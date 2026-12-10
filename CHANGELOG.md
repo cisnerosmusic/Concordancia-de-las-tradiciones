@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## 0.2.15 · 10 de diciembre de 2026
+- Corán, suras de La Meca: traducidas completas las suras 20, 21 y 23. Van 79 suras completas y 3.575 de 6.236 aleyas.
+- Notas del proyecto: la cita del Salmo 37:29 (21:105), el cielo enrollado (21:104, Isaías 34:4), el juicio de David y Salomón (21:79), el barzaj (23:100) y el refugio de María y su hijo (23:50).
+
 ## 0.2.14 · 10 de diciembre de 2026
 - Corán, suras de La Meca: traducidas completas las suras 25, 26 y 27. Van 76 suras completas y 3.264 de 6.236 aleyas, más de la mitad del Corán.
 - Notas del proyecto: la reina de Saba y el Targum Šení de Ester (27:22), la bestia de la tierra (27:82) y los poetas (26:227).
