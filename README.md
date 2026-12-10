@@ -1,6 +1,6 @@
 # Concordancia de las tradiciones
 
-**Versión 0.2.27 · borrador en verificación · 10 de diciembre de 2026**
+**Versión 0.2.28 · borrador en verificación · 10 de diciembre de 2026**
 
 Consulta en línea: **https://concordancia.ernestocisneros.art**
 
@@ -56,4 +56,4 @@ Las correcciones son bienvenidas, sobre todo de especialistas. Abre un *issue* i
 
 © 2026 Ernesto Cisneros Cino. Texto, datos y código se publican con licencia [Creative Commons Atribución 4.0 Internacional (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.es). Puedes copiar, adaptar y redistribuir el material, incluso con fines comerciales, citando la autoría. Los textos de terceros citados conservan su propia licencia.
 
-Cita sugerida: Cisneros Cino, Ernesto. *Concordancia de las tradiciones*, versión 0.2.27 (borrador), 2026. https://concordancia.ernestocisneros.art
+Cita sugerida: Cisneros Cino, Ernesto. *Concordancia de las tradiciones*, versión 0.2.28 (borrador), 2026. https://concordancia.ernestocisneros.art

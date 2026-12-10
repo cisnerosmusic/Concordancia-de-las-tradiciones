@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## 0.2.28 · 10 de diciembre de 2026
+
+- Corán: traducida desde el árabe la sura 4 (Las mujeres), completa. Notas del proyecto sobre «un solo ser» (4:1), la poligamia leída con 4:129 (4:3), la herencia de las hijas frente a Números 27:8 (4:11), el «camino» de 4:15, el arrepentimiento tardío (4:18), los parentescos prohibidos y Levítico 18 (4:23), el verbo ḍaraba (4:34), la etapa previa a la prohibición del vino (4:43), «oímos y desobedecemos» y Deuteronomio 5:27 (4:46), las diosas de La Meca (4:119), Abraham amigo de Dios (4:125), el regreso de Jesús (4:159) y la usura (4:161).
+- Nuevas filas de cruce: Adán y Eva (Corán 4:1; 7:189, sin la costilla de Gn 2) y Abraham (Corán 4:125, con Is 41:8, 2 Cr 20:7 y Sant 2:23).
+- Quedan 112 suras completas y 5.787 de 6.236 aleyas traducidas; faltan las suras 2 y 3.
+
 ## 0.2.27 · 10 de diciembre de 2026
 
 - Corán: traducida desde el árabe la sura 9 (El arrepentimiento), completa. Notas del proyecto sobre la ausencia de basmala (9:1), el alcance de 9:5 y su matiz en 9:6, la ŷizya (9:29), el calendario lunar y el nasīʾ (9:37), la cueva de la hégira (9:40), las ocho categorías de la limosna (9:60), la mezquita de Qubāʾ (9:108), la promesa de Abraham (9:114) y Tabūk (9:118).
