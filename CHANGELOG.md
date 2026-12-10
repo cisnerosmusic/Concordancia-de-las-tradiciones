@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## 0.2.3 · 9 de diciembre de 2026
+- Etapa 3 de la versión 0.2, primera parte: 1 Enoc en la Biblioteca, traducido al español desde R. H. Charles (1917).
+- Traducidos el Libro de los Vigilantes (caps. 1–36) y los capítulos citados en las fichas (46–48, 51, 106–107): 42 de 108. Los demás se muestran en inglés, marcados como pendientes.
+- Las filas de 1 Enoc abren su pasaje traducido.
+- Corrección: en 1 Enoc 8, Azâzêl enseña armas y adornos; los encantamientos los enseña Semjâzâ.
+
 ## 0.2.2 · 9 de diciembre de 2026
 - Nueva sección «Biblioteca»: la Reina-Valera 1909 completa (66 libros, 1.189 capítulos), con selector de libro y capítulo.
 - Cada pasaje citado en las fichas enlaza con su capítulo completo en la Biblioteca.
