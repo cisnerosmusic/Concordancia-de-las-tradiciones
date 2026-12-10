@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## 0.2.8 · 10 de diciembre de 2026
+- Corán: traducidas completas las suras 67–114 (los dos últimos ŷuzʾ). Con la sura 1 son 49 suras completas; 1.339 de 6.236 aleyas en total.
+- Notas del proyecto, entre otras: la primera revelación (96:1–5), el Año del Elefante (105), la fosa de Naŷrān (85), la niña enterrada viva (81:8–9) y la réplica a Nicea en 112:3.
+
 ## 0.2.7 · 10 de diciembre de 2026
 - Etapa 4 de la versión 0.2, primera parte: el Corán en la Biblioteca, con el texto árabe completo (6.236 aleyas) y la traducción del proyecto al lado.
 - Traducidos desde el árabe la sura 1 y los 424 versículos citados en las fichas (431 en total, de 32 suras). Los demás se muestran con el inglés de Pickthall, marcados como pendientes.
