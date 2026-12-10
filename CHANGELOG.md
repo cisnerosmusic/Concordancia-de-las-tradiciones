@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## 0.2.26 · 10 de diciembre de 2026
+
+- Corán: traducida desde el árabe la sura 5 (La mesa), completa. Notas del proyecto sobre la religión completada (5:3), los doce jefes (5:12), los gigantes de la tierra santa y su enlace con los nefilim y 1 Enoc 7 (5:22), Josué y Caleb (5:23), el talión (5:45), los aliados (5:51), «el tercero de tres» (5:73), el Negus (5:84), los animales consagrados (5:103), los milagros de Jesús y sus fuentes apócrifas (5:110) y la mesa (5:114).
+- Nuevas filas de cruce: Moisés (Corán 5:20–26, con Números 13–14 y los gigantes de 1 Enoc) y Jesús (Corán 5:110–115, con los evangelios de la infancia).
+- Quedan 110 suras completas y 5.487 de 6.236 aleyas traducidas; faltan las suras 2, 3, 4 y 9.
+
 ## 0.2.25 · 10 de diciembre de 2026
 
 - 1 Enoc como texto de referencia en las fichas: nuevas filas con pasaje legible en Adán y Eva (32:3–6; 69:6), Caín y Abel (22:5–7; 85:3–7), Enoc (12:1–4; 14:8–25; 81:1–6; 82:1–2), Noé (65:1–4; 67:1–3; 89:1–9), Abraham (89:10–12; 93:5), José (89:13–14), Moisés (89:16–38), Jesús (48:10; 90:37–38), Satán (69:2–12; 40:7; 54:6), Resurrección y juicio (1:3–9; 90:20–27; 91:15–17) y La creación (69:16–25; 72:1–3). Cada nota enlaza el pasaje con sus paralelos bíblicos y coránicos.
