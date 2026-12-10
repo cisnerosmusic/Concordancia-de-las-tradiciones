@@ -26,7 +26,7 @@ h2{font-size:clamp(28px,3.4vw,40px);margin-bottom:10px}
 pre,.scroll{overflow-x:auto}code{overflow-wrap:anywhere}html{scroll-padding-top:72px}
 button{font:inherit;color:inherit}:focus-visible{outline:2px solid var(--ver);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:6.5em;margin-inline-start:-7em;color:var(--mute);font-size:13px}.stack td:empty{display:none}}
+@media(max-width:600px){table{font-size:15px}.stack,.stack tbody,.stack tr,.stack td{display:block;width:auto!important;max-width:none}.stack thead{display:none}.stack tr{margin:0 0 14px;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--card,transparent)}.stack td{border:0;padding:4px 0;text-align:start;line-height:1.55;overflow-wrap:anywhere}.stack td::before{content:attr(data-l);display:block;margin:0 0 2px;color:var(--mute);font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;font-weight:600}.stack td:first-child{font-size:16px}.stack td:first-child::before{display:none}.stack td:empty{display:none}.stack tr.pas{padding:0;border:0;background:none;margin-top:-6px}.stack tr.pas td{padding:0}.stack tr.pas td::before{display:none}}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
@@ -40,7 +40,7 @@ button{font:inherit;color:inherit}:focus-visible{outline:2px solid var(--ver);ou
 .nav{display:flex;gap:18px;flex-wrap:wrap;margin-top:18px;font-size:15px}.nav a{color:#f4f6fb;text-underline-offset:4px}
 </style>
 <header class="band hd"><div class="in">
-<span class="ver">v0.2.33 · borrador en verificación · 10 dic 2026</span>
+<span class="ver">v0.2.34 · borrador en verificación · 10 dic 2026</span>
 <h1>Atlas Comparado de las Culturas</h1>
 <p class="sub" style="font-size:20px;font-style:italic;line-height:1.35;max-width:52ch;margin:2px 0 16px;opacity:.92">Un estudio histórico de las semejanzas, diferencias y conexiones entre las tradiciones humanas</p>
 <p>Figuras, relatos y palabras que viajan de Mesopotamia, Egipto, Canaán e Irán a la Biblia hebrea, el Libro de Enoc, los evangelios y el Corán. Junto a ese núcleo, paralelos de otras culturas (Grecia, la India, China, el mundo nórdico, África y América) que se comparan sin suponer contacto. Cada conexión indica dónde está, quién la escribió, en qué contexto y con qué grado de certeza.</p>
@@ -71,7 +71,7 @@ button{font:inherit;color:inherit}:focus-visible{outline:2px solid var(--ver);ou
 <h2 style="margin-top:46px">Los temas en el tiempo</h2>
 <p class="lead">Los tres temas transversales en una misma línea: cuándo se escribió cada relato de los maestros, cuándo surge cada advocación de María y los hitos de las religiones de los orishas. La escala no es uniforme: los milenios antiguos se comprimen y los últimos cinco siglos se amplían, porque ahí se concentran las Marías y los orishas. Toca un punto o una barra para ir a su sección.</p>
 <div class="chips" id="thf" role="group" aria-label="Temas"></div>
-<div class="scroll" id="thw"><svg id="th" role="img" aria-label="Línea del tiempo de los temas transversales"></svg></div>
+<p class="hint swipe">Desliza hacia los lados para ver el resto.</p><div class="scroll" id="thw"><svg id="th" role="img" aria-label="Línea del tiempo de los temas transversales"></svg></div>
 <p class="hint">Las Marías sin fecha conocida no aparecen. ★ advocaciones destacadas. Las barras de los orishas abarcan procesos largos, como la trata.</p>
 </div></section>
 
@@ -265,7 +265,7 @@ tr.pas td{background:var(--card);padding:0}.pbox{max-height:440px;overflow:auto;
 .terms{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px;margin-bottom:30px}
 .terms h3{font-size:22px;margin-bottom:6px}.terms p{margin:0}
 .mx th,.mx td{text-align:center;padding:9px 6px}.mx th:first-child,.mx td:first-child{text-align:start}
-.mx th{font-size:13px;vertical-align:bottom}
+.mx th{font-size:13px;vertical-align:bottom}.mx th:first-child,.mx td:first-child{position:sticky;inset-inline-start:0;background:var(--soft);box-shadow:6px 0 6px -6px rgba(0,0,0,.18);z-index:1;min-width:8.5em}.swipe{display:none}@media(max-width:600px){.swipe{display:block}}
 .k{display:inline-block;min-width:74px;font-size:12.5px;padding:3px 8px;border-radius:999px}
 .k.c{background:var(--lap);color:var(--bg)}.k.l{border:1.5px solid var(--lap);color:var(--lap)}.k.a{border:1.5px dashed var(--mute);color:var(--mute)}.k.n{color:var(--mute)}
 .note{background:var(--card);border-inline-start:4px solid var(--ver);padding:16px 18px;border-radius:8px;margin-top:22px;max-width:80ch}
@@ -292,7 +292,7 @@ tr.pas td{background:var(--card);padding:0}.pbox{max-height:440px;overflow:auto;
 <tr><td><b>Santos de los Últimos Días</b></td><td>66 (Biblia del rey Jacobo) más escrituras propias</td><td>Los apócrifos contienen muchas cosas verdaderas junto a interpolaciones humanas; no es necesario traducirlos.</td><td>Doctrina y Convenios, sección 91 (1833).</td></tr>
 </tbody></table></div>
 <h3 style="font-size:26px;margin:34px 0 12px">Libro por libro</h3>
-<div class="scroll"><table class="mx" style="min-width:760px"><thead><tr><th>Libro</th><th>Judaísmo</th><th>Católicos</th><th>Ortodoxos griegos</th><th>Ortodoxos eslavos</th><th>Anglicanos</th><th>Luteranos</th><th>Reformados y evangélicos</th></tr></thead><tbody id="mx"></tbody></table></div>
+<p class="hint swipe">Desliza hacia los lados para ver el resto.</p><div class="scroll"><table class="mx" style="min-width:760px"><thead><tr><th>Libro</th><th>Judaísmo</th><th>Católicos</th><th>Ortodoxos griegos</th><th>Ortodoxos eslavos</th><th>Anglicanos</th><th>Luteranos</th><th>Reformados y evangélicos</th></tr></thead><tbody id="mx"></tbody></table></div>
 <div class="leg"><span><span class="k c">canon</span> parte de la Biblia</span><span><span class="k l">se lee</span> en la Biblia o el culto, sin autoridad doctrinal</span><span><span class="k a">apéndice</span> impreso fuera del canon</span><span><span class="k n">no</span> no se incluye</span></div>
 <div class="note"><b>La Biblia en español.</b> La Biblia del Oso de Casiodoro de Reina (1569) incluía los deuterocanónicos entre los demás libros. Cipriano de Valera (1602) los agrupó entre los dos Testamentos. Desaparecieron de las ediciones protestantes en el s. XIX, cuando la Sociedad Bíblica Británica y Extranjera decidió en 1826 no financiar Biblias con apócrifos. Por eso la Reina-Valera 1909 no los trae: para el corpus se tomarán de una traducción católica antigua de dominio público, la de Torres Amat (1825) o la de Scío de San Miguel (1790–1793).</div>
 </div></section>
@@ -338,7 +338,7 @@ footer{font-size:14px;color:var(--mute);padding:24px max(5vw,16px);border-top:1p
 </div>
 </div></section>
 
-<footer><div class="in">Atlas Comparado de las Culturas · v0.2.33 · borrador en verificación del 10 de diciembre de 2026 · Fechas y atribuciones según el consenso académico aproximado; donde hay debate se indica. © 2026 Ernesto Cisneros Cino · <a href="https://creativecommons.org/licenses/by/4.0/deed.es" rel="license">CC BY 4.0</a> · <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones">Repositorio</a></div></footer>
+<footer><div class="in">Atlas Comparado de las Culturas · v0.2.34 · borrador en verificación del 10 de diciembre de 2026 · Fechas y atribuciones según el consenso académico aproximado; donde hay debate se indica. © 2026 Ernesto Cisneros Cino · <a href="https://creativecommons.org/licenses/by/4.0/deed.es" rel="license">CC BY 4.0</a> · <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones">Repositorio</a></div></footer>
 
 <script>
 {

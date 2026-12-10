@@ -1,5 +1,10 @@
 # Registro de cambios
 
+## 0.2.34 · 10 de diciembre de 2026
+
+- **Lectura en el móvil.** En pantallas estrechas, las tablas (fichas, Marías, maestros, orishas, cánones y demás) se muestran ahora como bloques: cada fila es una tarjeta y cada dato lleva su etiqueta encima, a todo el ancho. Antes el texto quedaba en una columna de una o dos palabras por línea. La página se acorta en el móvil de unos 239.000 a unos 182.000 píxeles.
+- La tabla «Libro por libro» de los cánones conserva la columna del libro fija al deslizar. Esa tabla y la línea del tiempo de los temas transversales llevan un aviso de deslizar en el móvil.
+
 ## 0.2.33 · 10 de diciembre de 2026
 
 - **Nuevo nombre: Atlas Comparado de las Culturas.** Subtítulo: «Un estudio histórico de las semejanzas, diferencias y conexiones entre las tradiciones humanas». Se conservan el dominio y el nombre del repositorio.
