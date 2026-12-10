@@ -1,5 +1,10 @@
 # Registro de cambios
 
+## 0.2.6 · 10 de diciembre de 2026
+- 1 Enoc completo: traducida la Epístola de Enoc (caps. 91–105) y el apéndice del cap. 108. Etapa 3 de la versión 0.2, hecha.
+- El Apocalipsis de las semanas se lee en el orden de los manuscritos (93:3–10 y 91:12–17), con nota sobre el fragmento de Qumrán que confirma su orden original.
+- Notas del proyecto en 105:2 («yo y mi Hijo») y 108:1.
+
 ## 0.2.5 · 10 de diciembre de 2026
 - 1 Enoc: traducidos el Libro astronómico (caps. 72–82) y las Visiones en sueños (caps. 83–90), con el Apocalipsis de los animales. Van 92 de 108 capítulos.
 - Notas del proyecto: el calendario de 364 días (82:6), la clave de la alegoría de los animales (85:3; 89), los setenta pastores (89:59) y el orden de los manuscritos en 90:13–19, que Charles reordena.
