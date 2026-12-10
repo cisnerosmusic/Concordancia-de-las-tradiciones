@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## 0.2.16 · 10 de diciembre de 2026
+- Corán, suras de La Meca: traducidas completas las suras 14, 15, 18 y 19. Van 83 suras completas y 3.847 de 6.236 aleyas.
+- Notas del proyecto: los Siete Durmientes de Éfeso (18:9), el nombre de Juan (19:7, Lucas 1:61), la conservación del texto (15:9), al-Ḥiŷr y Madāʾin Ṣāliḥ (15:80) y las «siete reiteradas» (15:87).
+
 ## 0.2.15 · 10 de diciembre de 2026
 - Corán, suras de La Meca: traducidas completas las suras 20, 21 y 23. Van 79 suras completas y 3.575 de 6.236 aleyas.
 - Notas del proyecto: la cita del Salmo 37:29 (21:105), el cielo enrollado (21:104, Isaías 34:4), el juicio de David y Salomón (21:79), el barzaj (23:100) y el refugio de María y su hijo (23:50).
