@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## 0.2.13 · 10 de diciembre de 2026
+- Corán, suras de La Meca: traducidas completas las suras 28, 29 y 30. Van 73 suras completas y 2.867 de 6.236 aleyas.
+- Notas del proyecto: la guerra entre Bizancio y Persia (30:2–4), la fiṭra (30:30), el Profeta que no leía ni escribía (29:48), el suegro de Moisés (28:27) y Coré tragado por la tierra (28:81).
+
 ## 0.2.12 · 10 de diciembre de 2026
 - Corán, suras de La Meca: traducidas completas las suras 31, 32, 34, 35 y 36. Van 70 suras completas y 2.664 de 6.236 aleyas.
 - Notas del proyecto: la ciudad de los enviados (36:13), la muerte de Salomón (34:14), la presa de Maʾrib (34:16) y Luqmān comparado con Esopo y Ajicar (31:12).
