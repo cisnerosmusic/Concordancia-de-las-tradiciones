@@ -1,5 +1,10 @@
 # Registro de cambios
 
+## 0.2.20 · 10 de diciembre de 2026
+
+- Corán: traducida desde el árabe la sura 6 (al-Anʿām, Los rebaños), completa. Con ella quedan traducidas las 86 suras de La Meca. Notas del proyecto sobre el sueño como muerte menor (6:60), la lista de dieciocho profetas (6:86), la Madre de las ciudades (6:92), la visión de Dios (6:103), las prohibiciones alimentarias de los judíos (6:146) y el paralelo con el Decálogo (6:151–153).
+- Quedan 90 suras completas y 4.713 de 6.236 aleyas traducidas; faltan las demás suras de Medina.
+
 ## 0.2.19 · 10 de diciembre de 2026
 
 - Corán: traducida desde el árabe la sura 7 (al-Aʿrāf, Los lugares elevados), completa. Notas del proyecto sobre el camello y el ojo de la aguja (7:40), los de al-Aʿrāf (7:46), Hegra (7:74), las plagas (7:133), el becerro (7:150), los setenta (7:155), el profeta ummī (7:157), los transgresores del sábado (7:166), la montaña alzada (7:171), el pacto primordial (7:172), Balaam (7:175) y la Hora (7:187).
