@@ -40,11 +40,11 @@ button{font:inherit;color:inherit}:focus-visible{outline:2px solid var(--ver);ou
 .nav{display:flex;gap:18px;flex-wrap:wrap;margin-top:18px;font-size:15px}.nav a{color:#f4f6fb;text-underline-offset:4px}
 </style>
 <header class="band hd"><div class="in">
-<span class="ver">v0.2.1 · borrador en verificación · 9 dic 2026</span>
+<span class="ver">v0.2.2 · borrador en verificación · 9 dic 2026</span>
 <h1>Concordancia de las tradiciones</h1>
 <p>Figuras, relatos y palabras que viajan de Mesopotamia, Egipto, Canaán e Irán a la Biblia hebrea, el Libro de Enoc, los evangelios y el Corán. Junto a ese núcleo, paralelos de otras culturas (Grecia, la India, China, el mundo nórdico, África y América) que se comparan sin suponer contacto. Cada conexión indica dónde está, quién la escribió, en qué contexto y con qué grado de certeza.</p>
 <p style="background:#f4f6fb;color:#1c3578;border-radius:10px;padding:12px 16px;font-size:15px;max-width:80ch"><b>Estado del trabajo:</b> borrador. Las referencias, fechas y atribuciones están redactadas a partir del consenso académico general, pero se están cotejando una a una con las ediciones y la bibliografía especializada. Las trece fichas han pasado una primera verificación, pero cada fila indica su propio estado: «Verificado» significa contrastado con fuentes secundarias fiables y, cuando se indica, con una edición; «En parte», que falta ese cotejo. Ninguna ficha ha sido revisada todavía por especialistas. Las citas marcadas como «trad. del proyecto» son traducciones propias, no de una edición española publicada.</p><p style="font-size:15px;max-width:80ch">© 2026 Ernesto Cisneros Cino. Publicado con licencia <a href="https://creativecommons.org/licenses/by/4.0/deed.es" rel="license">Creative Commons Atribución 4.0 Internacional (CC BY 4.0)</a>: puede copiarse, adaptarse y redistribuirse citando la autoría. Los textos de terceros citados conservan su propia licencia. Datos y código en <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones">GitHub</a>.</p>
-<nav class="nav"><a href="#mapa">Mapa</a><a href="#figura">Figura</a><a href="#maestros">Maestros y gigantes</a><a href="#marias">Las Marías</a><a href="#orishas">Los orishas</a><a href="#fuentes">Fuentes</a><a href="#canon">Cánones</a><a href="#palabras">Palabras que se pierden</a><a href="#ruta">Hoja de ruta</a></nav>
+<nav class="nav"><a href="#mapa">Mapa</a><a href="#figura">Figura</a><a href="#maestros">Maestros y gigantes</a><a href="#marias">Las Marías</a><a href="#orishas">Los orishas</a><a href="#biblioteca">Biblioteca</a><a href="#fuentes">Fuentes</a><a href="#canon">Cánones</a><a href="#palabras">Palabras que se pierden</a><a href="#ruta">Hoja de ruta</a></nav>
 </div></header>
 
 <style>
@@ -95,6 +95,10 @@ td.ref{font-weight:600;width:18%;font-size:15px}
 .trd{display:inline-block;font:600 11.5px/1.4 Spectral,serif;color:var(--lap);border:1px solid var(--lap);border-radius:5px;padding:0 5px;margin-inline-start:4px;white-space:nowrap;cursor:help}.trd.prov{border-style:dashed;color:var(--mute);border-color:var(--mute)}
 .pref{all:unset;cursor:pointer;font-weight:600;color:var(--ink)}.pref .rd{display:block;font:500 12.5px/1.4 Spectral,serif;color:var(--lap);text-decoration:underline;margin-top:3px}.pref[aria-expanded=true] .rd{color:var(--ver)}.pref:focus-visible{outline:2px solid var(--lap);outline-offset:3px}
 tr.pas td{background:var(--card);padding:0}.pbox{max-height:440px;overflow:auto;padding:16px 22px 10px;border-inline-start:4px solid var(--lap)}.pbox h4{font:600 15px/1.3 Spectral,serif;margin:4px 0 6px;color:var(--lap)}.pbox p{margin:0 0 12px;font-size:16.5px;line-height:1.65;max-width:78ch}.pbox sup{font-size:11px;color:var(--mute);margin:0 3px 0 4px}.pfoot{font-size:13px!important;color:var(--mute)}
+.libsel{display:flex;gap:10px;align-items:center;margin:6px 0 10px}.libsel select{font:500 16px/1.3 Spectral,serif;padding:8px 10px;border:1.5px solid var(--lap);border-radius:8px;background:var(--bg);color:var(--ink);min-width:240px}
+.libc{gap:6px}.libc .chip{min-width:38px;padding:4px 8px;font-size:13.5px;justify-content:center}
+.libbox{background:var(--card);border-inline-start:4px solid var(--lap);border-radius:8px;padding:18px 24px;margin-top:12px}.libbox h3{margin:0 0 10px}.libbox p.tx{font-size:17px;line-height:1.75;max-width:76ch;margin:0 0 14px}.libbox sup{font-size:11px;color:var(--mute);margin:0 3px 0 5px}.libnav{display:flex;justify-content:space-between;gap:10px;margin-top:8px}.libnav button{font:600 14px Spectral,serif;background:none;border:1.5px solid var(--lap);color:var(--lap);border-radius:8px;padding:6px 12px;cursor:pointer}.libnav button:disabled{opacity:.35;cursor:default}
+.plib{font:500 13px/1.4 Spectral,serif;color:var(--lap);margin-inline-start:10px}
 .nt{display:block;font-size:14px;color:var(--mute);margin-top:6px;font-style:italic}
 .vs{display:inline-block;font-size:12.5px;font-weight:600;white-space:nowrap}.vs.v{color:light-dark(#1d7a46,#5fd08f)}.vs.v::before{content:'✓ '}.vs.p{color:var(--ver)}.vs.p::before{content:'◐ '}.vs.n{color:var(--mute)}.vs.n::before{content:'○ '}
 #fextra{margin-top:26px}#fextra h3{font-size:22px;margin:0 0 10px}.xg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:28px;margin-bottom:24px}
@@ -202,6 +206,15 @@ tr.pas td{background:var(--card);padding:0}.pbox{max-height:440px;overflow:auto;
 <h3 style="font-size:22px;margin:30px 0 10px">Bibliografía de este tema</h3><ol class="bib" id="ob"></ol>
 </div></section>
 
+<section class="band" id="biblioteca"><div class="in">
+<h2>Biblioteca</h2>
+<p class="lead">Los textos completos, no solo los pasajes citados. Por ahora contiene la Biblia Reina-Valera 1909 entera (66 libros, 1.189 capítulos), con la ortografía original. Las próximas etapas añadirán 1 Enoc y el Corán. Elige un libro y un capítulo; desde las fichas, cada pasaje citado enlaza con su capítulo aquí.</p>
+<div class="libsel"><label for="libB">Libro</label> <select id="libB" aria-label="Libro"><option>Cargando…</option></select></div>
+<div class="chips libc" id="libC" role="group" aria-label="Capítulos"></div>
+<div id="libT" class="libbox" aria-live="polite"><p class="hint">Elige un libro para empezar.</p></div>
+</div></section>
+
+
 
 <style>
 #canon{background:var(--soft)}
@@ -281,7 +294,7 @@ footer{font-size:14px;color:var(--mute);padding:24px max(5vw,16px);border-top:1p
 </div>
 </div></section>
 
-<footer><div class="in">Concordancia de las tradiciones · v0.2.1 · borrador en verificación del 9 de diciembre de 2026 · Fechas y atribuciones según el consenso académico aproximado; donde hay debate se indica. © 2026 Ernesto Cisneros Cino · <a href="https://creativecommons.org/licenses/by/4.0/deed.es" rel="license">CC BY 4.0</a> · <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones">Repositorio</a></div></footer>
+<footer><div class="in">Concordancia de las tradiciones · v0.2.2 · borrador en verificación del 9 de diciembre de 2026 · Fechas y atribuciones según el consenso académico aproximado; donde hay debate se indica. © 2026 Ernesto Cisneros Cino · <a href="https://creativecommons.org/licenses/by/4.0/deed.es" rel="license">CC BY 4.0</a> · <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones">Repositorio</a></div></footer>
 
 <script>
 {
@@ -870,7 +883,7 @@ document.addEventListener('click',async e=>{const b=e.target.closest('.pref');if
   if(nx&&nx.classList.contains('pas')){nx.remove();b.setAttribute('aria-expanded','false');return}
   b.setAttribute('aria-expanded','true');const row=document.createElement('tr');row.className='pas';row.innerHTML='<td colspan="5"><p class="hint">Cargando el pasaje…</p></td>';tr.after(row);
   try{const d=await pasajes();const Q=d.pasajes[b.dataset.ref];if(!Q)throw new Error('sin pasaje');const P=Q.b,E=d.ediciones[Q.e];
-    row.firstChild.innerHTML=`<div class="pbox">${P.map(blk=>`<h4>${esc(blk[0])} ${rango(blk)}</h4><p>${blk[1].map(([c,v,t],i)=>`<sup>${i===0||v===1?c+':'+v:v}</sup>${esc(t)}`).join(' ')}</p>`).join('')}<p class="pfoot">${esc(E.nombre)}. ${esc(E.licencia)}</p></div>`}
+    row.firstChild.innerHTML=`<div class="pbox">${P.map(blk=>`<h4>${esc(blk[0])} ${rango(blk)}${blk[2]?`<a class="plib" href="#lib-${blk[2]}-${blk[1][0][0]}">Leer el capítulo completo</a>`:''}</h4><p>${blk[1].map(([c,v,t],i)=>`<sup>${i===0||v===1?c+':'+v:v}</sup>${esc(t)}`).join(' ')}</p>`).join('')}<p class="pfoot">${esc(E.nombre)}. ${esc(E.licencia)}</p></div>`}
   catch(err){row.firstChild.innerHTML='<p class="hint">No se pudo cargar el pasaje. Si abriste el archivo desde tu disco, ábrelo desde la página publicada o desde un servidor local.</p>'}});
 function renderFig(){
   const f=F.find(x=>x.id===cur);
@@ -1103,6 +1116,29 @@ function drawTH(){
 document.getElementById('thf').innerHTML=['Todos','Maestros y gigantes','Las Marías','Los orishas'].map((x,i)=>`<button class="chip" aria-pressed="${i?'false':'true'}" data-g="${i?esc(x):''}">${esc(x)}</button>`).join('');
 document.getElementById('thf').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;document.querySelectorAll('#thf .chip').forEach(x=>x.setAttribute('aria-pressed',x==b));thSel=b.dataset.g;drawTH()});
 new ResizeObserver(drawTH).observe(thw);drawTH();
+const LIB={idx:null,cache:{},cur:null};
+const libB=document.getElementById('libB'),libC=document.getElementById('libC'),libT=document.getElementById('libT');
+async function libIdx(){if(LIB.idx)return LIB.idx;const r=await fetch('biblioteca/rv/indice.json');LIB.idx=await r.json();
+  const g={AT:'Antiguo Testamento',NT:'Nuevo Testamento'};libB.innerHTML=['AT','NT'].map(t=>`<optgroup label="${g[t]}">${LIB.idx.libros.filter(x=>x[3]===t).map(x=>`<option value="${x[0]}">${esc(x[1])}</option>`).join('')}</optgroup>`).join('');return LIB.idx}
+async function libOpen(code,ch,scroll){
+  try{const ix=await libIdx();const meta=ix.libros.find(x=>x[0]===code);if(!meta)return;ch=Math.min(Math.max(1,+ch||1),meta[2]);
+    libB.value=code;
+    if(LIB.cur!==code){libC.innerHTML=Array.from({length:meta[2]},(_,i)=>`<button class="chip" data-c="${i+1}" aria-pressed="false">${i+1}</button>`).join('');LIB.cur=code}
+    libC.querySelectorAll('.chip').forEach(b=>b.setAttribute('aria-pressed',b.dataset.c==ch));
+    libT.innerHTML='<p class="hint">Cargando…</p>';
+    if(!LIB.cache[code]){const r=await fetch(`biblioteca/rv/${code}.json`);if(!r.ok)throw new Error(r.status);LIB.cache[code]=await r.json()}
+    const bk=LIB.cache[code],vs=bk.c[ch]||[];
+    libT.innerHTML=`<h3>${esc(bk.n)} ${ch}</h3><p class="tx">${vs.map(([v,t])=>`<sup id="v-${code}-${ch}-${v}">${v}</sup>${esc(t)}`).join(' ')}</p><div class="libnav"><button data-go="-1"${ch<=1?' disabled':''}>← Capítulo ${ch-1||''}</button><button data-go="1"${ch>=meta[2]?' disabled':''}>Capítulo ${ch<meta[2]?ch+1:''} →</button></div><p class="pfoot">${esc(ix.edicion)}. ${esc(ix.licencia)}</p>`;
+    libT.dataset.code=code;libT.dataset.ch=ch;
+    if(scroll)document.getElementById('biblioteca').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});
+  }catch(e){libT.innerHTML='<p class="hint">No se pudo cargar el texto. Si abriste el archivo desde tu disco, ábrelo desde la página publicada.</p>'}}
+libB.addEventListener('change',()=>libGo(libB.value,1));
+libC.addEventListener('click',e=>{const b=e.target.closest('.chip');if(b)libGo(LIB.cur,b.dataset.c)});
+libT.addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(b)libGo(libT.dataset.code,+libT.dataset.ch+ +b.dataset.go)});
+function libGo(code,ch){history.replaceState(null,'','#lib-'+code+'-'+ch);libOpen(code,ch,false)}
+function libHash(){const m=location.hash.match(/^#lib-([0-9A-Z]{3})-(\d+)$/);if(m){libOpen(m[1],m[2],true);return true}return false}
+addEventListener('hashchange',libHash);
+if(!libHash())libIdx().then(()=>libOpen('GEN',1,false)).catch(()=>{});
 const h0=location.hash.slice(1);if(F.some(f=>f.id===h0))cur=h0;
 addEventListener('hashchange',()=>setFig(location.hash.slice(1)));
 renderFig();

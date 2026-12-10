@@ -1,5 +1,10 @@
 # Registro de cambios
 
+## 0.2.2 · 9 de diciembre de 2026
+- Nueva sección «Biblioteca»: la Reina-Valera 1909 completa (66 libros, 1.189 capítulos), con selector de libro y capítulo.
+- Cada pasaje citado en las fichas enlaza con su capítulo completo en la Biblioteca.
+- Direcciones directas a cada capítulo (por ejemplo, `#lib-GEN-6`).
+
 ## 0.2.1 · 9 de diciembre de 2026
 - Etapa 2 de la versión 0.2: deuterocanónicos de Torres Amat (Sabiduría, Eclesiástico, 2 Macabeos), transcritos del escaneo de 1836.
 - Las cinco filas deuterocanónicas quedan cotejadas.
