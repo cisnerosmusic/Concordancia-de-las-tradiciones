@@ -1,5 +1,10 @@
 # Registro de cambios
 
+## 0.2.24 · 10 de diciembre de 2026
+
+- Corán: traducidas desde el árabe las suras 33 (Los partidos) y 8 (El botín). Notas del proyecto sobre la batalla del Foso (33:9), Yaṯrib (33:13), los Banū Qurayẓa (33:26), la gente de la casa (33:33), el versículo de hombres y mujeres (33:35), Zayd (33:37), el sello de los profetas (33:40), la fórmula de bendición (33:56), Moisés agraviado (33:69), el depósito (33:72), Badr (8:7 y 8:17) y la proporción de combatientes (8:66).
+- Quedan 109 suras completas y 5.373 de 6.236 aleyas traducidas; faltan las suras 2, 3, 4, 5 y 9.
+
 ## 0.2.23 · 10 de diciembre de 2026
 
 - Corán: traducidas desde el árabe las suras 13 (El trueno), 22 (La peregrinación) y 24 (La luz). Notas del proyecto sobre la Madre de la Escritura (13:39), la cuerda tendida (22:15), los magos o zoroastrianos (22:17), la ofrenda y la disposición interior (22:37), el permiso de combatir (22:39), el día de mil años (22:47), las «aleyas satánicas» (22:52), la pena de azotes (24:2), el liʿān (24:9), la calumnia contra ʿĀʾiša (24:11), el velo (24:31) y la aleya de la luz (24:35).
