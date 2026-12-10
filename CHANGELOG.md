@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## 0.2.29 · 10 de diciembre de 2026
+
+- Corán: traducida desde el árabe la sura 3 (La familia de ʿImrān), completa. Notas del proyecto sobre los versículos claros y ambiguos (3:7), el sentido de islām (3:19), el cántico de Ana y el Magníficat (3:26), ʿImrān y Amram (3:34), mutawaffī-ka (3:55), Adán y Jesús en Pablo (3:59), la mubāhala (3:61), la «palabra común» (3:64), el nervio de Jacob (3:93), Bakka (3:96), Uḥud (3:121), la muerte del Profeta (3:144), los mártires y 2 Macabeos (3:170) y el fuego del cielo de Elías (3:183).
+- Nuevas filas de cruce: Jesús (3:55; 3:59), María (3:33–34; 19:28, la cuestión de ʿImrān y Aarón) y Resurrección y juicio final (3:169–170, con 2 Macabeos y Sabiduría 3).
+- Quedan 113 suras completas y 5.969 de 6.236 aleyas traducidas; falta la sura 2.
+
 ## 0.2.28 · 10 de diciembre de 2026
 
 - Corán: traducida desde el árabe la sura 4 (Las mujeres), completa. Notas del proyecto sobre «un solo ser» (4:1), la poligamia leída con 4:129 (4:3), la herencia de las hijas frente a Números 27:8 (4:11), el «camino» de 4:15, el arrepentimiento tardío (4:18), los parentescos prohibidos y Levítico 18 (4:23), el verbo ḍaraba (4:34), la etapa previa a la prohibición del vino (4:43), «oímos y desobedecemos» y Deuteronomio 5:27 (4:46), las diosas de La Meca (4:119), Abraham amigo de Dios (4:125), el regreso de Jesús (4:159) y la usura (4:161).
