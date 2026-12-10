@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## 0.2.27 · 10 de diciembre de 2026
+
+- Corán: traducida desde el árabe la sura 9 (El arrepentimiento), completa. Notas del proyecto sobre la ausencia de basmala (9:1), el alcance de 9:5 y su matiz en 9:6, la ŷizya (9:29), el calendario lunar y el nasīʾ (9:37), la cueva de la hégira (9:40), las ocho categorías de la limosna (9:60), la mezquita de Qubāʾ (9:108), la promesa de Abraham (9:114) y Tabūk (9:118).
+- Nuevas filas de cruce: Abraham (Corán 9:114; 19:41–48, con Jubileos 12 y Génesis Rabá 38) y La creación (Corán 9:36–37, con el calendario de 1 Enoc 72–82, Jubileos 6 y Gn 1:14).
+- Quedan 111 suras completas y 5.615 de 6.236 aleyas traducidas; faltan las suras 2, 3 y 4.
+
 ## 0.2.26 · 10 de diciembre de 2026
 
 - Corán: traducida desde el árabe la sura 5 (La mesa), completa. Notas del proyecto sobre la religión completada (5:3), los doce jefes (5:12), los gigantes de la tierra santa y su enlace con los nefilim y 1 Enoc 7 (5:22), Josué y Caleb (5:23), el talión (5:45), los aliados (5:51), «el tercero de tres» (5:73), el Negus (5:84), los animales consagrados (5:103), los milagros de Jesús y sus fuentes apócrifas (5:110) y la mesa (5:114).
