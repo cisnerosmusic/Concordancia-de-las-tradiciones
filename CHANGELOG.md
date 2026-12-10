@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## 0.2.5 · 10 de diciembre de 2026
+- 1 Enoc: traducidos el Libro astronómico (caps. 72–82) y las Visiones en sueños (caps. 83–90), con el Apocalipsis de los animales. Van 92 de 108 capítulos.
+- Notas del proyecto: el calendario de 364 días (82:6), la clave de la alegoría de los animales (85:3; 89), los setenta pastores (89:59) y el orden de los manuscritos en 90:13–19, que Charles reordena.
+
 ## 0.2.4 · 9 de diciembre de 2026
 - 1 Enoc: traducidas las Parábolas completas (caps. 37–71). Van 73 de 108 capítulos.
 - Nota del proyecto en 71:14: Charles enmienda «Este es el Hijo del Hombre»; el etíope dice a Enoc «Tú eres el Hijo del Hombre».
