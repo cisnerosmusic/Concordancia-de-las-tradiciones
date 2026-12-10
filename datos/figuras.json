@@ -1,0 +1,3272 @@
+[
+ {
+  "id": "adan",
+  "n": "Adán y Eva",
+  "ver": true,
+  "nm": [
+   [
+    "אָדָם",
+    "ʾĀḏām",
+    "hebreo"
+   ],
+   [
+    "חַוָּה",
+    "Ḥawwāh",
+    "hebreo"
+   ],
+   [
+    "آدم · حواء",
+    "Ādam · Ḥawwāʾ",
+    "árabe (Ḥawwāʾ solo en los hadices)"
+   ],
+   [
+    "Gayōmard · Mashya y Mashyana",
+    "",
+    "persa medio"
+   ],
+   [
+    "Adapa",
+    "",
+    "acadio"
+   ],
+   [
+    "Πανδώρα",
+    "Pandṓra",
+    "griego"
+   ]
+  ],
+  "d": "Ningún texto antiguo tiene una «pareja original caída» idéntica a la del Génesis, pero sus piezas aparecen dispersas: el humano hecho de barro y de algo divino, el jardín de los dioses, la inmortalidad perdida, la serpiente, la primera mujer ligada a la entrada del mal. El Génesis las reúne; el cristianismo occidental añadió después la culpa heredada, que el judaísmo y el islam no comparten.",
+  "r": [
+   [
+    "enki",
+    "Enki y Ninhursag",
+    "En Dilmún, Enki come las ocho plantas de Ninhursag; ella lo maldice; para curar su costilla nace Ninti, «señora de la costilla».",
+    "h",
+    "p",
+    "Kramer; Katz 2007; Dickson 2007",
+    "Kramer vio aquí el origen de la costilla de Eva: en sumerio ti significa «costilla» y también «vivir», un juego que en hebreo no existe. Dickson y Katz discuten que Dilmún sea un «paraíso» en sentido bíblico. Texto pendiente de cotejo."
+   ],
+   [
+    "atra",
+    "Tablilla I",
+    "Los dioses menores se rebelan contra el trabajo; Enki propone crear al ser humano para que cargue con él; Nintu (Mami) mezcla arcilla con la carne y la sangre del dios sacrificado We-ila; los dioses escupen sobre la arcilla; tras diez meses nacen siete varones y siete mujeres.",
+    "p",
+    "v",
+    "Lambert y Millard 1969; Dalley 1989",
+    "El humano de barro con algo divino reaparece en Gn 2:7: polvo de la tierra y aliento de Dios. También en Gn 2:15 el humano es puesto a trabajar, aunque en un jardín y no para relevar a los dioses."
+   ],
+   [
+    "adapa",
+    "Tablilla de Amarna",
+    "Ea da a Adapa sabiduría pero no vida eterna; ante Anu, siguiendo el consejo de Ea, rechaza el pan y el agua de la vida; la humanidad sigue siendo mortal.",
+    "p",
+    "v",
+    "Izre’el 2001; Liverani",
+    "Como en Gn 3:22, la inmortalidad queda fuera del alcance humano. Se discute si Ea engaña a Adapa o lo protege."
+   ],
+   [
+    "enuma",
+    "Tablilla VI",
+    "Marduk forma al ser humano con la sangre del dios rebelde Kingu para que sirva a los dioses.",
+    "p",
+    "p",
+    "King 1902",
+    "Líneas pendientes de cotejo."
+   ],
+   [
+    "gilg",
+    "XI, final",
+    "Gilgamesh saca del fondo del agua la planta que rejuvenece; mientras se baña, una serpiente la roba y muda la piel.",
+    "p",
+    "v",
+    "George 2003",
+    "Inferencia del proyecto: serpiente, planta y pérdida de la vida eterna son los tres elementos del Edén en otra combinación. No implica dependencia."
+   ],
+   [
+    "tora",
+    "Gn 1:26–31; 2:4b–3:24",
+    "Dos relatos de fuentes distintas: la humanidad, varón y mujer, a imagen de Dios (Gn 1); el humano formado del polvo con aliento de vida, puesto en el jardín para labrarlo, la mujer formada de su costado, la serpiente, el fruto, la expulsión antes de que coman del árbol de la vida (Gn 2–3).",
+    "m",
+    "v",
+    "Reina-Valera 1909; Friedman 1987",
+    "La serpiente del Génesis es un animal astuto, no Satán: esa identificación llega siglos después (Sab 2:24; Ap 12:9). La mujer no recibe el nombre de Eva hasta Gn 3:20."
+   ],
+   [
+    "hes",
+    "Teogonía 570–612; Trabajos y días 47–105",
+    "Como castigo por el robo del fuego, Zeus manda modelar de tierra a la primera mujer; en Trabajos y días se llama Pandora y abre la tinaja de los males; dentro queda solo la esperanza.",
+    "p",
+    "v",
+    "Evelyn-White 1914",
+    "Paralelo griego de una primera mujer asociada a la entrada del mal. No hay dependencia demostrada en ninguna dirección."
+   ],
+   [
+    "lxx",
+    "Gn 2:8",
+    "El jardín se traduce parádeisos, del persa pairi-daēza, «recinto cercado».",
+    "i",
+    "v",
+    "Swete",
+    ""
+   ],
+   [
+    "jub",
+    "Jub 3",
+    "Adán es creado en la primera semana y la mujer en la segunda; entran en el jardín a los 40 y 80 días, conforme a las leyes de pureza tras el parto.",
+    "m",
+    "p",
+    "Charles 1902",
+    "Pendiente de cotejo."
+   ],
+   [
+    "sab",
+    "Sab 2:23–24",
+    "Dios creó al hombre para la incorrupción; por la envidia del diablo entró la muerte en el mundo.",
+    "m",
+    "v",
+    "Torres Amat 1825",
+    "Primera lectura judía de la serpiente como el diablo."
+   ],
+   [
+    "pab",
+    "Rom 5:12–21; 1 Co 15:22",
+    "Por un hombre entró el pecado en el mundo y por el pecado la muerte; como en Adán todos mueren, en Cristo todos serán vivificados.",
+    "m",
+    "v",
+    "Reina-Valera 1909; Westcott–Hort",
+    "El final de Rom 5:12, eph’ hō pántes hḗmarton, se entiende hoy mayoritariamente como «porque todos pecaron»."
+   ],
+   [
+    "vida",
+    "Versiones latina y griega",
+    "Penitencia de Adán y Eva en el río; la mujer es engañada otra vez; enfermedad y muerte de Adán.",
+    "m",
+    "p",
+    "Charles 1913",
+    "Pendiente de cotejo."
+   ],
+   [
+    "grab",
+    "8:1",
+    "Rabí Jeremías ben Eleazar: el primer humano fue creado andrógino. Rabí Samuel bar Najmán: con dos caras, que Dios separó después.",
+    "m",
+    "v",
+    "Sefaria",
+    "Así concilian Gn 1:27 («varón y hembra los creó») con Gn 2:21–22. La imagen recuerda al andrógino del Banquete de Platón."
+   ],
+   [
+    "agu",
+    "Contra duas epistulas Pelagianorum 4.4.7; De peccatorum meritis 1.10.11",
+    "Funda la doctrina del pecado original heredado en Rom 5:12 leído en latín: in quo omnes peccaverunt, «en quien todos pecaron».",
+    "m",
+    "v",
+    "Schaff; García Iglesias",
+    "La Vulgata traduce el griego eph’ hō por in quo, «en quien»; el griego se lee hoy como «porque». Una doctrina central del cristianismo occidental se apoyó en un matiz de traducción. Las Iglesias ortodoxas la formulan de otro modo."
+   ],
+   [
+    "cor",
+    "2:30–39; 7:11–27; 15:26–43; 20:115–123; 38:71–85",
+    "Dios anuncia a los ángeles un sucesor (jalīfa) en la tierra y enseña a Adán los nombres; Satán susurra a ambos (7:20) o solo a Adán (20:120), ofreciéndole el «árbol de la eternidad»; los dos comen, se arrepienten y son perdonados (2:37; 7:23).",
+    "m",
+    "v",
+    "Texto árabe; Pickthall 1930",
+    "La esposa no tiene nombre ni culpa especial: Ḥawwāʾ solo aparece en los hadices. No hay doctrina del pecado original. Inferencia del proyecto: el «árbol de la eternidad» (šaŷarat al-juld) está más cerca de la inmortalidad perdida de Adapa y Gilgamesh que del árbol del conocimiento del Génesis."
+   ],
+   [
+    "bund",
+    "Gran Bundahishn 6F.9 (West, cap. 15)",
+    "La semilla de Gayōmard, purificada por el sol, pasa cuarenta años en la tierra; brota una planta de ruibarbo de un solo tallo de la que surgen, unidos, Mashya y Mashyana; luego Ahriman los pervierte.",
+    "p",
+    "v",
+    "West 1880; Encyclopaedia Iranica",
+    "Numeración distinta según la recensión: la Iranica cita el Gran Bundahishn; West tradujo la versión india. Posterior al Génesis."
+   ],
+   [
+    "bsir",
+    "23a–b",
+    "Lilit, hecha de tierra como Adán, se niega a someterse a él y huye; se vuelve un demonio que amenaza a los recién nacidos.",
+    "p",
+    "v",
+    "Jewish Women’s Archive",
+    "Lilit no es la primera esposa de Adán en ningún texto bíblico. La palabra lilit aparece solo en Is 34:14, entre los animales de un lugar desierto; se discute si es un ave nocturna o un demonio. La leyenda de la primera esposa es medieval."
+   ]
+  ],
+  "lex": [
+   [
+    "אָדָם · אֲדָמָה",
+    "ʾāḏām · ʾăḏāmāh",
+    "Gn 2:7",
+    "«Ser humano» y «tierra»: el terrestre hecho de tierra. Con artículo, hāʾāḏām, es «el humano» genérico; el uso como nombre propio se fija más tarde en el relato."
+   ],
+   [
+    "צֵלָע",
+    "ṣēlāʿ",
+    "Gn 2:21",
+    "Se traduce «costilla», pero en otros pasajes significa «costado, lado», como los lados del tabernáculo (Éx 26:20). Por eso algunos rabinos entendieron que la mujer era una mitad del primer humano."
+   ],
+   [
+    "עֵזֶר כְּנֶגְדּוֹ",
+    "ʿēzer kənegdô",
+    "Gn 2:18",
+    "«Ayuda idónea». ʿēzer se usa sobre todo para Dios como ayuda de Israel (Sal 121:1–2); kənegdô significa «frente a él», «a su medida». No implica subordinación."
+   ],
+   [
+    "חַוָּה",
+    "Ḥawwāh",
+    "Gn 3:20",
+    "Relacionado con «vivir»: «madre de todos los vivientes». Es el hombre quien le da el nombre, después de la expulsión."
+   ],
+   [
+    "עֵדֶן",
+    "ʿēḏen",
+    "Gn 2:8",
+    "En hebreo suena a «delicia». Hipótesis: podría venir del sumerio edin, «llanura, estepa»."
+   ],
+   [
+    "خليفة",
+    "jalīfa",
+    "Corán 2:30",
+    "«Sucesor, representante». Adán no es solo el primer hombre sino el encargado de la tierra en nombre de Dios. La misma palabra dará «califa»."
+   ],
+   [
+    "ἐφ᾽ ᾧ → in quo",
+    "eph’ hō → in quo",
+    "Rom 5:12",
+    "«Porque» en griego; «en quien» en latín. De esa diferencia depende buena parte de la doctrina agustiniana del pecado original."
+   ]
+  ],
+  "bib": [
+   "Lambert, W. G. y A. R. Millard. <i>Atra-ḫasīs: The Babylonian Story of the Flood</i>. Oxford: Clarendon Press, 1969.",
+   "Dalley, S. <i>Myths from Mesopotamia</i>. Oxford: Oxford University Press, 1989.",
+   "Izre’el, S. <i>Adapa and the South Wind: Language Has the Power of Life and Death</i>. 2001.",
+   "Liverani, M. «Adapa, guest of the gods». En <i>Myth and Politics in Ancient Near Eastern Historiography</i>. Londres: Equinox.",
+   "Kramer, S. N. <i>History Begins at Sumer</i>, pp. 143–144.",
+   "Katz, D. «Enki and Ninhursaga, Part One: The Story of Dilmun». <i>Bibliotheca Orientalis</i> (2007).",
+   "Dickson, K. «Enki and Ninhursag: The Trickster in Paradise». <i>Journal of Near Eastern Studies</i> (2007). DOI 10.1086/512211.",
+   "Friedman, R. E. <i>Who Wrote the Bible?</i> Nueva York, 1987.",
+   "Hesíodo. <i>Teogonía</i>; <i>Trabajos y días</i>. Trad. H. G. Evelyn-White. Loeb, 1914.",
+   "West, E. W. <i>Pahlavi Texts, Part I</i>. Sacred Books of the East 5. Oxford, 1880.",
+   "Encyclopaedia Iranica, entradas sobre Gayōmart y la cosmogonía zoroástrica.",
+   "García Iglesias, L. «La cuestión de eph’ hṓi en Romanos 5,12». <i>Isimu</i> 11. Universidad Autónoma de Madrid.",
+   "Schaff, P. <i>History of the Christian Church</i>, vol. III, § 155.",
+   "Génesis Rabá 8:1. Sefaria.",
+   "Jewish Women’s Archive, «Lilith» (enciclopedia)."
+  ],
+  "log": [
+   "Atrahasis: se precisa que la mezcla lleva carne y sangre del dios, que los dioses escupen sobre la arcilla y que nacen siete parejas.",
+   "Corán: la v0.1 decía que Satán tienta a ambos. En 7:20 susurra a los dos; en 20:120, solo a Adán. Precisado.",
+   "Génesis: se aclara que la serpiente no es Satán en el texto hebreo.",
+   "Se añade la base textual del pecado original (Rom 5:12 en latín) y la diferencia con el griego.",
+   "Lilit: se documenta que la primera esposa de Adán es una leyenda medieval, no bíblica.",
+   "Fuentes añadidas: Enki y Ninhursag, Adapa, Gilgamesh (la serpiente), Hesíodo (Pandora), Jubileos, Sabiduría, Pablo, Génesis Rabá, Agustín, Alfabeto de Ben Sira.",
+   "Primeras «inferencias del proyecto» marcadas como tales dentro de las notas."
+  ]
+ },
+ {
+  "id": "cain",
+  "n": "Caín y Abel",
+  "ver": true,
+  "nm": [
+   [
+    "קַיִן · הֶבֶל",
+    "Qayin · Heḇel",
+    "hebreo"
+   ],
+   [
+    "Κάϊν · Ἅβελ",
+    "Káin · Ábel",
+    "griego"
+   ],
+   [
+    "قابيل · هابيل",
+    "Qābīl · Hābīl",
+    "árabe, tradición posterior al Corán"
+   ],
+   [
+    "Dumuzi · Enkimdu",
+    "",
+    "sumerio"
+   ]
+  ],
+  "d": "El primer homicidio deja tres silencios en el texto hebreo: por qué Dios prefiere la ofrenda de Abel, qué le dijo Caín a su hermano en el campo, qué se hizo con el cuerpo. Cada tradición posterior llenó esos silencios a su manera. El Corán retoma una de esas respuestas rabínicas.",
+  "r": [
+   [
+    "dum",
+    "ETCSL 4.08.33",
+    "Utu aconseja a Inanna casarse con el pastor Dumuzi; ella prefiere al agricultor Enkimdu; el pastor discute sus méritos; al final se reconcilian.",
+    "p",
+    "v",
+    "Kramer 1944; ETCSL",
+    "Kramer lo leyó como el motivo de Caín y Abel. Ediciones posteriores corrigieron su lectura: la diosa elige al pastor, como Dios la ofrenda de Abel. Aquí la rivalidad termina en amistad, no en sangre."
+   ],
+   [
+    "tora",
+    "Gn 4:1–16",
+    "El labrador Caín y el pastor Abel presentan ofrendas; Dios mira la de Abel; el pecado acecha a la puerta (4:7); en el campo Caín mata a su hermano; la voz de las sangres de su hermano clama desde la tierra (4:10); maldición, vida errante, señal que lo protege (4:15).",
+    "m",
+    "v",
+    "Reina-Valera 1909; Westermann 1984",
+    "En 4:8 el hebreo masorético dice «y dijo Caín a su hermano Abel» sin decir qué. El Pentateuco samaritano, la Septuaginta, la Peshitta y la Vulgata añaden «salgamos al campo». Quizá un copista saltó de un «campo» al siguiente; quizá el silencio es deliberado."
+   ],
+   [
+    "lxx",
+    "Gn 4:8",
+    "Añade la invitación que falta en el hebreo masorético: «Vamos al campo».",
+    "m",
+    "v",
+    "Swete; NET Bible",
+    "Muestra que la Septuaginta pudo traducir un texto hebreo algo distinto del que se conservó."
+   ],
+   [
+    "evan",
+    "Mt 23:35",
+    "Jesús habla de toda la sangre justa derramada, desde la de Abel el justo hasta la de Zacarías.",
+    "m",
+    "p",
+    "Reina-Valera 1909",
+    "Texto pendiente de cotejo."
+   ],
+   [
+    "cart",
+    "Heb 11:4; 12:24; 1 Jn 3:12; Judas 11",
+    "Abel ofreció mejor sacrificio por la fe; la sangre de Cristo habla mejor que la de Abel; Caín «era del maligno»; los impíos siguen «el camino de Caín».",
+    "m",
+    "p",
+    "Reina-Valera 1909; Dochhorn",
+    "Hipótesis (Dochhorn): 1 Jn 3:12 podría aludir a la tradición, documentada después en el Targum Pseudo-Jonatán, de que Caín fue engendrado por el diablo."
+   ],
+   [
+    "ire",
+    "I.31",
+    "Los cainitas, secta gnóstica, dicen que Caín procede del Poder de arriba y se consideran parientes de Esaú, Coré y los sodomitas.",
+    "p",
+    "v",
+    "New Advent",
+    "Inversión gnóstica: los réprobos de la Biblia se vuelven víctimas del Dios creador. Solo conocemos a los cainitas por su adversario."
+   ],
+   [
+    "misn",
+    "Sanedrín 4:5",
+    "No dice «la sangre de tu hermano» sino «las sangres»: la suya y la de su descendencia. Por eso fue creado un solo hombre: quien destruye una sola vida destruye un mundo entero; quien la salva, salva un mundo entero.",
+    "i",
+    "v",
+    "Sefaria; PThU",
+    "Algunos manuscritos de la Misná dicen «una sola alma de Israel»; otros, «una sola alma». Pendiente de cotejo con ediciones críticas."
+   ],
+   [
+    "grab",
+    "22:7",
+    "¿De qué hablaban en el campo? Según una opinión, se repartieron el mundo: uno tomaría la tierra, el otro los bienes muebles; luego discutieron.",
+    "m",
+    "p",
+    "PThU",
+    "Uno de los primeros intentos de llenar el silencio de Gn 4:8. Número de sección pendiente de cotejo."
+   ],
+   [
+    "cor",
+    "5:27–32",
+    "«Los dos hijos de Adán», sin nombres. Uno se niega a defenderse aunque el otro lo amenace. Dios envía un cuervo que escarba la tierra para mostrar al asesino cómo cubrir el cadáver de su hermano; él se arrepiente (5:31). Por eso se prescribió a los hijos de Israel que quien mata a una persona es como si matara a toda la humanidad (5:32).",
+    "m",
+    "v",
+    "Texto árabe; Pickthall 1930",
+    "5:32 retoma casi a la letra la enseñanza de la Misná y la presenta expresamente como prescrita a los hijos de Israel. Los nombres Qābīl y Hābīl son de la literatura posterior."
+   ],
+   [
+    "targ",
+    "Gn 4:1",
+    "Eva concibe a Caín de Samael, el ángel caído.",
+    "p",
+    "v",
+    "Dochhorn; García Martínez",
+    "Fecha discutida: material antiguo con redacción final posterior al islam."
+   ],
+   [
+    "pre",
+    "Cap. 21",
+    "Samael, montado en la serpiente, seduce a Eva, que concibe a Caín. Tras el crimen, un cuervo entierra a un compañero muerto ante Adán y Eva, que así aprenden a enterrar a Abel.",
+    "h",
+    "v",
+    "Friedlander 1916; Adelman 2009",
+    "En Pirqé quien aprende es Adán; en el Corán, el asesino; en el Midrash Tanjuma (Bereshit 10) son dos aves. Witztum sostiene que la versión coránica es anterior a los textos judíos conservados, aunque el origen de la tradición sea probablemente judío."
+   ]
+  ],
+  "lex": [
+   [
+    "קַיִן",
+    "Qayin",
+    "Gn 4:1",
+    "Eva dice qānîtî, «he adquirido»: el nombre suena a «adquisición». En otras lenguas semíticas qayn significa «herrero»; uno de sus descendientes es Tubal-Caín, forjador (Gn 4:22)."
+   ],
+   [
+    "הֶבֶל",
+    "heḇel",
+    "Gn 4:2",
+    "«Soplo, vapor». Es la palabra del Eclesiastés: «vanidad de vanidades» es hăḇēl hăḇālîm. Abel no dice una sola palabra en todo el relato."
+   ],
+   [
+    "דְּמֵי אָחִיךָ",
+    "dəmê ʾāḥîḵā",
+    "Gn 4:10",
+    "«Las sangres de tu hermano», en plural. De ese plural sale la enseñanza de la Misná y, a través de ella, el Corán 5:32."
+   ],
+   [
+    "חַטָּאת רֹבֵץ",
+    "ḥaṭṭāʾt rōḇēṣ",
+    "Gn 4:7",
+    "«El pecado acecha a la puerta». Hipótesis: rōḇēṣ podría evocar al rābiṣu acadio, un demonio «que acecha» en los umbrales."
+   ],
+   [
+    "וַיֹּאמֶר",
+    "wayyōʾmer",
+    "Gn 4:8",
+    "«Y dijo», sin discurso. Un verbo de habla sin palabras: el hueco que las versiones antiguas y los rabinos se apresuraron a llenar."
+   ],
+   [
+    "سَوْءَة",
+    "sawʾa",
+    "Corán 5:31",
+    "Traducido «cadáver», significa «vergüenza, desnudez»: es la misma palabra que el Corán usa para la desnudez de Adán y su esposa tras comer del árbol (7:22)."
+   ]
+  ],
+  "bib": [
+   "Westermann, C. <i>Genesis 1–11: A Commentary</i>. Londres: SPCK, 1984, p. 302.",
+   "NET Bible, nota textual a Gn 4:8.",
+   "Kramer, S. N. <i>Sumerian Mythology</i>. Filadelfia, 1944.",
+   "Electronic Text Corpus of Sumerian Literature (ETCSL), 4.08.33, «Dumuzid and Enkimdu». Universidad de Oxford.",
+   "Misná, Sanedrín 4:5. Sefaria.",
+   "Berman, S. A. <i>Midrash Tanhuma-Yelammedenu</i>. Hoboken, 1996, pp. 31–32.",
+   "Adelman, R. <i>The Return of the Repressed: Pirqe de-Rabbi Eliezer and the Pseudepigrapha</i>. Leiden: Brill, 2009.",
+   "Dochhorn, J. «Caín, hijo del diablo». Universidad San Dámaso.",
+   "García Martínez, F. «Samma’el in Pseudo-Jonathan and the Origin of Evil».",
+   "Ireneo de Lyon. <i>Contra las herejías</i> I.31. Ante-Nicene Fathers, 1885.",
+   "Friedlander, G. <i>Pirkê de Rabbi Eliezer</i>. Londres, 1916.",
+   "Witztum, J. Estudio sobre el cuervo en el Corán y sus paralelos judíos. Referencia exacta pendiente."
+  ],
+  "log": [
+   "Gn 4:8: se documenta la laguna del texto masorético y las versiones que añaden «salgamos al campo».",
+   "Misná: se añade la variante manuscrita «una sola alma de Israel» frente a «una sola alma».",
+   "Cuervo: además de Pirqé (posterior al Corán) se registra el Tanjuma (dos aves) y el argumento de Witztum sobre la prioridad coránica.",
+   "Fuentes añadidas: Dumuzi y Enkimdu, Septuaginta, Mateo, 1 Juan, Ireneo y los cainitas, Génesis Rabá, Targum Pseudo-Jonatán.",
+   "Se corrige la lectura antigua del poema sumerio: la diosa elige al pastor, no al agricultor."
+  ]
+ },
+ {
+  "id": "enoc",
+  "n": "Enoc",
+  "ver": true,
+  "nm": [
+   [
+    "חֲנוֹךְ",
+    "Ḥănôḵ",
+    "hebreo"
+   ],
+   [
+    "Ἑνώχ",
+    "Henṓch",
+    "griego"
+   ],
+   [
+    "إدريس",
+    "Idrīs",
+    "árabe, identificación tradicional"
+   ],
+   [
+    "מֵטַטְרוֹן",
+    "Meṭaṭrôn",
+    "hebreo (3 Enoc)"
+   ],
+   [
+    "Enmeduranna",
+    "Enmeduranki",
+    "sumerio (hipótesis)"
+   ],
+   [
+    "Ἑρμῆς Τρισμέγιστος",
+    "Hermês Trismégistos",
+    "griego (tradición árabe)"
+   ]
+  ],
+  "d": "Cuatro versículos del Génesis que no dicen que muriera bastaron para crear la figura más prolífica de la literatura antigua: el escriba que sube al cielo, el primero que escribe, el que conoce el calendario y el fin del mundo. De ese silencio salen un ángel judío (Metatrón), un profeta coránico (Idrīs), un sabio hermético y una ciudad celeste de los Santos de los Últimos Días.",
+  "r": [
+   [
+    "skl",
+    "Prisma Weld-Blundell",
+    "Enmeduranna, rey de Sippar, es el séptimo de los reyes antediluvianos. Un texto babilonio posterior, editado por Lambert, cuenta que los dioses Shamash y Adad lo llevaron al cielo y le enseñaron la adivinación.",
+    "h",
+    "v",
+    "ETCSL; Lambert; VanderKam 1984",
+    "Desde VanderKam (1984) los manuales presentan como consenso que Enoc, séptimo desde Adán, está modelado sobre Enmeduranki. Un estudio reciente («Enoch’s Imaginary Ancestor») sostiene que ningún texto precristiano conservado presenta a Enmeduranki como séptimo de diez: queda como hipótesis discutida."
+   ],
+   [
+    "tora",
+    "Gn 5:18–24; 4:17",
+    "Séptimo desde Adán; vivió 365 años; caminó con Dios y desapareció, porque Dios se lo llevó. No confundir con Enoc hijo de Caín (Gn 4:17), que da nombre a la primera ciudad.",
+    "m",
+    "v",
+    "Reina-Valera 1909",
+    "Observación común en los comentarios: 365 es el número de días del año solar."
+   ],
+   [
+    "lxx",
+    "Gn 5:24",
+    "Traduce «agradó a Dios» donde el hebreo dice «caminó con Dios»; también traduce «lo trasladó» (metéthēken) donde dice «lo tomó».",
+    "m",
+    "v",
+    "Carasik; Swete",
+    "De ahí viene el «trasladado» de Hebreos 11:5 y de Ben Sira griego."
+   ],
+   [
+    "enoc",
+    "Cinco libros, caps. 1–108",
+    "Viajes celestes, juicio de los Vigilantes (1–36), Parábolas del Hijo del Hombre (37–71), Libro astronómico con un año de 364 días (72–82), visiones de la historia, epístola final.",
+    "m",
+    "p",
+    "Charles 1917",
+    "En 71:14 Enoc mismo parece ser proclamado el Hijo del Hombre; la lectura se discute. Pendiente de cotejo."
+   ],
+   [
+    "gig",
+    "4Q530 y otros",
+    "Los gigantes tienen sueños que anuncian el diluvio y envían a uno de ellos a pedir a Enoc que los interprete. Entre los gigantes aparecen Gilgamesh y Hobabish (Humbaba).",
+    "i",
+    "p",
+    "Reeves 1992; Encyclopaedia Iranica",
+    "Los escribas judíos conocían la epopeya babilónica y convirtieron a su héroe en uno de los gigantes castigados. Fragmentos pendientes de cotejo."
+   ],
+   [
+    "sir",
+    "Eclo 44:16; 49:14",
+    "Enoc agradó al Señor y fue trasladado; nadie fue creado en la tierra como él.",
+    "m",
+    "v",
+    "Flusser (Encyclopaedia Judaica)",
+    "El hebreo de Ben Sira lo llama «señal de conocimiento para todas las generaciones»; la traducción griega de su nieto (c. 132 a. C.) dice «ejemplo de arrepentimiento». La traducción cambió el sentido de la figura."
+   ],
+   [
+    "jub",
+    "Jub 4:17–25",
+    "Enoc fue el primero de los nacidos en la tierra que aprendió la escritura, la ciencia y la sabiduría; anotó además los signos del cielo para que se conocieran las estaciones; desde el Edén escribe el juicio del mundo.",
+    "m",
+    "v",
+    "Charles 1902",
+    ""
+   ],
+   [
+    "cart",
+    "Heb 11:5; Judas 14–15",
+    "Por la fe fue trasladado para no ver la muerte. Judas cita como profecía de «Enoc, séptimo desde Adán» un texto que corresponde a 1 Enoc 1:9.",
+    "m",
+    "v",
+    "Reina-Valera 1909; Charles 1917",
+    "Un libro del Nuevo Testamento cita un texto que casi todas las Iglesias dejaron fuera de su canon. Solo la Iglesia etíope conservó 1 Enoc como Escritura."
+   ],
+   [
+    "en2",
+    "Caps. 1–73",
+    "Enoc atraviesa siete cielos (diez en la recensión larga), recibe la revelación de la creación, instruye a sus hijos y es llevado por los ángeles; el libro cierra con el nacimiento prodigioso de Melquisedec.",
+    "m",
+    "v",
+    "Orlov; Andersen 1983",
+    "Ya recibe títulos que luego serán de Metatrón, como «el Joven»."
+   ],
+   [
+    "mani",
+    "Libro de los Gigantes de Mani",
+    "Mani reelabora el Libro de los Gigantes judío y lo incluye entre sus escritos canónicos; aparecen fragmentos en Turfán (China) en varias lenguas iranias medias y en turco antiguo.",
+    "i",
+    "v",
+    "Henning 1943; Reeves 1992; Encyclopaedia Iranica",
+    "La historia de los Vigilantes y los gigantes es el esqueleto de la cosmología maniquea: un mito judío llegó por esta vía hasta Asia Central."
+   ],
+   [
+    "tal",
+    "Jaguigá 15a",
+    "Elisha ben Abuya ve en el cielo a Metatrón sentado, escribiendo los méritos de Israel; de ahí concluye que hay «dos poderes»: una herejía.",
+    "h",
+    "v",
+    "Orlov 2005",
+    "El Talmud no identifica a Metatrón con Enoc."
+   ],
+   [
+    "en3",
+    "3 Enoc 3–16",
+    "Metatrón revela a Rabí Ismael que fue Enoc, transformado en ángel de fuego y entronizado; se le llama «YHWH menor».",
+    "m",
+    "p",
+    "Orlov 2005",
+    "Primera identificación explícita de Enoc con Metatrón. Capítulos pendientes de cotejo."
+   ],
+   [
+    "cor",
+    "19:56–57; 21:85",
+    "Idrīs, veraz y profeta, elevado a un lugar alto; contado entre los pacientes.",
+    "h",
+    "v",
+    "Texto árabe; Britannica",
+    "El Corán no dice que Idrīs sea Enoc. La identificación es de la tradición posterior, que es unánime en ello. Algunos estudiosos modernos han propuesto otras figuras, como Esdras o Andrés."
+   ],
+   [
+    "idr",
+    "Tafsir y tradición hermética",
+    "Idrīs es el primero que escribió con el cálamo, observó los astros y fijó pesos y medidas; muchos autores lo identifican con Hermes Trismegisto, el primero de los «tres Hermes».",
+    "h",
+    "v",
+    "Faivre 1995; Lory; Britannica",
+    "Enoc, Idrīs, Hermes y el dios egipcio Thot llegan a fundirse en una sola figura: el sabio fundador de las ciencias."
+   ],
+   [
+    "lds",
+    "Moisés 6–7",
+    "Enoc predica el arrepentimiento, mueve montañas con su palabra y funda Sion, una ciudad donde no había pobres; la ciudad entera es llevada al cielo.",
+    "m",
+    "v",
+    "Perla de Gran Precio",
+    "Flusser señala que la tradición del arrepentimiento antes del diluvio reaparece aquí."
+   ]
+  ],
+  "lex": [
+   [
+    "חֲנוֹךְ",
+    "Ḥănôḵ",
+    "Gn 5:18",
+    "De la raíz ḥ-n-k, «dedicar, inaugurar, iniciar»: la misma de Janucá. Un nombre adecuado para el que inicia la escritura y el saber."
+   ],
+   [
+    "וַיִּתְהַלֵּךְ",
+    "wayyithallēḵ",
+    "Gn 5:24",
+    "«Caminó», en una forma que sugiere ir y venir, andar habitualmente con alguien. La Septuaginta lo interpretó como «agradó»."
+   ],
+   [
+    "וְאֵינֶנּוּ",
+    "wəʾênennû",
+    "Gn 5:24",
+    "«Y ya no estaba». No dice que muriera: de esa ausencia nace toda la literatura enóquica."
+   ],
+   [
+    "μετατίθημι",
+    "metatíthēmi",
+    "Gn 5:24 LXX; Heb 11:5",
+    "«Trasladar de un lugar a otro». Elección del traductor griego que fijó la idea de un Enoc llevado vivo al cielo."
+   ],
+   [
+    "מֵטַטְרוֹן",
+    "Meṭaṭrôn",
+    "3 Enoc; Jaguigá 15a",
+    "Etimología desconocida. Propuestas: del griego metà thrónon, «junto al trono», o del latín metator, «el que marca el camino». Ninguna está demostrada."
+   ],
+   [
+    "إدريس",
+    "Idrīs",
+    "Corán 19:56",
+    "Quizá de la raíz d-r-s, «estudiar»: «el que estudia» o «el intérprete». Es una hipótesis entre varias."
+   ]
+  ],
+  "bib": [
+   "VanderKam, J. C. <i>Enoch and the Growth of an Apocalyptic Tradition</i>. CBQ Monograph Series 16. Washington: Catholic Biblical Association, 1984.",
+   "Lambert, W. G. «Enmeduranki and Related Material». <i>Journal of Cuneiform Studies</i>.",
+   "«Enoch’s Imaginary Ancestor: From Ancient Babylonian Scholarship to Modern Academic Folklore». Bibliografía Orion, Universidad Hebrea. Autor por confirmar.",
+   "Charles, R. H. <i>The Book of Enoch</i>. Londres: SPCK, 1917; <i>The Book of Jubilees</i>. Londres, 1902.",
+   "Flusser, D. «Enoch». <i>Encyclopaedia Judaica</i>.",
+   "Reeves, J. C. <i>Jewish Lore in Manichaean Cosmogony: Studies in the Book of Giants Traditions</i>. Cincinnati: Hebrew Union College Press, 1992.",
+   "Henning, W. B. «The Book of the Giants» (1943).",
+   "Encyclopaedia Iranica, «Giants, The Book of».",
+   "Andersen, F. I. «2 (Slavonic Apocalypse of) Enoch». En J. H. Charlesworth (ed.), <i>The Old Testament Pseudepigrapha</i> I. 1983.",
+   "Orlov, A. A. <i>The Enoch-Metatron Tradition</i>. TSAJ 107. Tubinga: Mohr Siebeck, 2005.",
+   "Faivre, A. <i>The Eternal Hermes</i>. 1995.",
+   "<i>Perla de Gran Precio</i>, Libro de Moisés 6–7. Iglesia de Jesucristo de los Santos de los Últimos Días."
+  ],
+  "log": [
+   "Enmeduranki: se presentaba como parentesco probable. Hay consenso en los manuales, pero un estudio reciente lo discute: pasa a hipótesis, con ambas posiciones.",
+   "Idrīs: se precisa que la identificación con Enoc es unánime en la tradición islámica pero no aparece en el Corán.",
+   "Ben Sira: se documenta el cambio de sentido entre el hebreo y la traducción griega.",
+   "Fuentes añadidas: Lista real sumeria, Septuaginta, Ben Sira, Libro de los Gigantes, Jubileos 4, 2 Enoc, Talmud (Jaguigá 15a), 3 Enoc, Libro de los Gigantes de Mani, tradición islámica y hermética, Libro de Moisés."
+  ]
+ },
+ {
+  "id": "noe",
+  "n": "Noé y el diluvio",
+  "ver": true,
+  "nm": [
+   [
+    "נֹחַ",
+    "Nōaḥ",
+    "hebreo"
+   ],
+   [
+    "نوح",
+    "Nūḥ",
+    "árabe"
+   ],
+   [
+    "Zi-ud-sura",
+    "Ziusudra",
+    "sumerio"
+   ],
+   [
+    "Atra-ḫasīs",
+    "Atrahasis",
+    "acadio"
+   ],
+   [
+    "Ūta-napišti",
+    "Utnapishtim",
+    "acadio"
+   ],
+   [
+    "Ξίσουθρος",
+    "Xísouthros",
+    "griego (Beroso)"
+   ]
+  ],
+  "d": "El relato con más versiones del mundo antiguo: al menos cuatro mesopotámicas anteriores a la Biblia, además de las de la India y Grecia. Las mesopotámicas tienen una vía de transmisión documentada hacia el Levante; las de la India y Grecia son paralelos sin dependencia demostrada. Permite ver cómo una historia babilónica se vuelve lección moral en Israel y llamado profético en el Corán.",
+  "r": [
+   [
+    "skl",
+    "Prisma Weld-Blundell",
+    "Tras los reyes antediluvianos, el diluvio arrasa la tierra y la realeza vuelve a bajar del cielo, esta vez a Kish.",
+    "i",
+    "v",
+    "ETCSL",
+    "El diluvio marca la frontera entre el tiempo mítico y la historia, igual que en Génesis 5–11, donde diez generaciones de vidas larguísimas preceden al diluvio."
+   ],
+   [
+    "sbr",
+    "1.8.1",
+    "Manu salva a un pez pequeño; el pez le anuncia el diluvio y le pide construir una nave; Manu ata la nave al cuerno del pez, que la lleva a la montaña del norte; único superviviente, ofrece un sacrificio en las aguas.",
+    "p",
+    "v",
+    "Eggeling 1882; Britannica",
+    "Paralelo sin dependencia demostrada con Mesopotamia. Aquí el salvador es un pez, no un dios que avisa; la nave no lleva animales."
+   ],
+   [
+    "deu",
+    "Apolodoro, Biblioteca 1.7.2; Ovidio, Metamorfosis 1",
+    "Zeus destruye a los hombres de la edad de bronce; por consejo de Prometeo, Deucalión construye un arcón con provisiones; tras nueve días y noches llega al Parnaso con Pirra; arrojan piedras que se vuelven hombres y mujeres.",
+    "p",
+    "v",
+    "Frazer 1921; Britannica",
+    "En Apolodoro no se salvan animales. Juego etimológico: laós, «pueblo», de lâas, «piedra». Ya en el s. XIX se sospechó que las versiones tardías se contaminaron con el relato de Noé."
+   ],
+   [
+    "erid",
+    "Tablilla de Nippur (fragmentaria)",
+    "Los dioses deciden el diluvio; Enki avisa a Ziusudra, rey de Shuruppak; la tormenta dura siete días y siete noches; tras el sacrificio, Ziusudra recibe vida eterna.",
+    "i",
+    "v",
+    "Jacobsen 1981",
+    "Texto sumerio muy dañado: faltan las primeras 36 líneas."
+   ],
+   [
+    "arca",
+    "60 líneas",
+    "Instrucciones para una barca redonda de cuerda y costillas de madera, calafateada con betún; los animales entran «de dos en dos».",
+    "i",
+    "p",
+    "Finkel 2014",
+    "La forma redonda y la lectura «de dos en dos» proceden de la publicación de Finkel. Falta contrastarlas con Wasserman 2020."
+   ],
+   [
+    "atra",
+    "Tablilla III",
+    "Enki habla a la pared de cañas para avisar a Atrahasis sin romper su juramento; barca con techo, sellada con betún; familia y animales a bordo; hasta los dioses temen la tormenta; tras siete días, sacrificio.",
+    "i",
+    "v",
+    "Lambert y Millard 1969; Wasserman 2020",
+    "Numeración de líneas pendiente de cotejo con Wasserman. Se hallaron fragmentos del diluvio de Atrahasis en Ugarit (RS 22.421; RS 20.161+): el relato circulaba por la costa siria a fines de la Edad del Bronce, lo que da una vía de contacto plausible con Canaán."
+   ],
+   [
+    "gilg",
+    "XI 8–195; detalles en XI 65–66, 128, 142–157, 163",
+    "Betún para la barca (65–66); seis días y siete noches de tormenta (128); la barca encalla en el monte Nimush (142–143); suelta una paloma, una golondrina y un cuervo, que ya no vuelve (148–156); sacrificio (157); los dioses se juntan «como moscas» alrededor del que sacrifica (163).",
+    "i",
+    "v",
+    "George 2003",
+    "Varias líneas copian casi al pie de la letra a Atrahasis (por ejemplo XI 22 y 31). El orden de las aves difiere del Génesis, donde el cuervo sale primero."
+   ],
+   [
+    "tora",
+    "Gn 6:5–9:17; detalles en 6:14, 6:19, 7:2, 7:12, 7:24, 8:4, 8:6–12, 8:21, 9:12–17",
+    "Diluvio por la maldad humana; arca calafateada con brea (6:14); una pareja de cada especie (6:19) o «de siete en siete» los animales limpios (7:2); lluvia de cuarenta días (7:12) o aguas que prevalecen ciento cincuenta días (7:24); el arca reposa sobre los montes de Ararat (8:4); cuervo, luego paloma (8:6–12); sacrificio cuyo olor agrada a Dios (8:21); pacto del arco iris (9:12–17).",
+    "m",
+    "v",
+    "Reina-Valera 1909; Friedman 1987",
+    "Los duplicados (dos cifras de animales, dos duraciones, dos aves) sostienen la lectura de dos relatos entrelazados, J y P. El reparto exacto de versículos varía entre autores y algunos discuten que haya dos fuentes."
+   ],
+   [
+    "vend",
+    "Fargard 2, vv. 22–33",
+    "Ahura Mazda avisa a Yima de inviernos mortales (22) y le ordena construir un recinto o vara (25); entran las semillas de los mejores hombres, mujeres y ganados (27) y de cada árbol y fruto, dos de cada uno (28); Yima cumple (33).",
+    "h",
+    "v",
+    "Darmesteter 1880",
+    "Es un invierno, no un diluvio. Darmesteter (1880) veía aquí una adaptación zoroástrica del diluvio, tomada quizá de la Biblia o de Caldea. La fecha incierta del texto impide fijar la dirección. Pendiente: contrastar con estudios posteriores."
+   ],
+   [
+    "ber",
+    "Libro II (fragmentos)",
+    "Xisutros, último de los diez reyes antediluvianos, sobrevive al diluvio; suelta aves que regresan antes de hallar tierra; restos de la barca quedan en Armenia, en los montes de los gordieos, de donde la gente raspa betún para hacer amuletos.",
+    "p",
+    "v",
+    "Josefo, Ant. 1.93; Eusebio",
+    "Obra perdida, conocida solo por citas. Posterior al Génesis: transmite la línea babilónica, no la fuente del relato bíblico."
+   ],
+   [
+    "jub",
+    "Caps. 5–10",
+    "Reescribe el diluvio con fechas exactas en un calendario solar; Noé recibe y deja escrito un libro contra los espíritus malignos (10:13).",
+    "m",
+    "p",
+    "van Ruiten 1998; Charles 1902",
+    "Detalles de cronología pendientes de cotejo con la edición."
+   ],
+   [
+    "enoc",
+    "10:1–3; 106–107",
+    "El Altísimo envía a Uriel al hijo de Lamec para avisarle del fin (10:1–3). Noé nace con el cuerpo blanco como la nieve y rojo como la rosa; Lamec teme que no sea hijo suyo; Enoc anuncia el diluvio (106).",
+    "m",
+    "v",
+    "Charles 1917",
+    "Charles llama a los caps. 106–107 «Fragmento del Libro de Noé», obra perdida a la que también aluden Jubileos y el Génesis Apócrifo."
+   ],
+   [
+    "gapo",
+    "Cols. 5–12",
+    "Noé narra en primera persona su justicia, una visión sobre el pecado de los vigilantes, el diluvio y la salida del arca.",
+    "m",
+    "p",
+    "Peters 2008; Werman 1997",
+    "Columnas exactas pendientes de cotejo; el título del «libro de las palabras de Noé» está al final de la columna 5."
+   ],
+   [
+    "evan",
+    "Mt 24:37–39; Lc 17:26–27",
+    "Los días de Noé como imagen de la venida del Hijo del Hombre: la gente comía, bebía, se casaba, hasta que vino el diluvio.",
+    "m",
+    "v",
+    "Reina-Valera 1909",
+    ""
+   ],
+   [
+    "cart",
+    "Heb 11:7; 1 Pe 3:20; 2 Pe 2:5",
+    "Noé, modelo de fe; ocho personas salvadas por el agua, figura del bautismo; Noé «pregonero de justicia».",
+    "m",
+    "p",
+    "Reina-Valera 1909",
+    "Texto pendiente de cotejo."
+   ],
+   [
+    "jos",
+    "Ant. 1.3; cita de Beroso en 1.93",
+    "Relato del diluvio con detalles propios; cita a Beroso sobre los restos del arca en Armenia; dice que los armenios llaman al lugar «sitio del descenso».",
+    "m",
+    "v",
+    "Whiston 1737",
+    ""
+   ],
+   [
+    "cor",
+    "11:25–49; 23:23–30; 29:14–15; 54:9–15; sura 71",
+    "Noé llama a su pueblo durante «mil años menos cincuenta» (29:14); construye el arca entre burlas; su hijo se niega a subir y se ahoga (11:42–43); el arca se posa sobre al-Ŷūdī (11:44).",
+    "m",
+    "p",
+    "Texto árabe; Pickthall 1930",
+    "Cotejados 11:42–44 y 29:14; pendientes 23:23–30 y 54:9–15. En Génesis 9:29 Noé vive 950 años en total; en el Corán, 950 años es el tiempo de su predicación. El hijo ahogado no aparece en el Génesis."
+   ]
+  ],
+  "lex": [
+   [
+    "שִׁבְעָה שִׁבְעָה",
+    "šiḇʿāh šiḇʿāh",
+    "Gn 7:2",
+    "Literalmente «siete siete». Puede leerse siete ejemplares o siete parejas. La Reina-Valera 1909 conserva la ambigüedad («de siete en siete»); otras versiones eligen «siete parejas»."
+   ],
+   [
+    "כֹּפֶר",
+    "kōp̄er",
+    "Gn 6:14",
+    "«Brea». Es el único pasaje bíblico donde la palabra tiene ese sentido; es pariente del acadio kupru, «betún», el material que nombran Atrahasis y Gilgamesh."
+   ],
+   [
+    "הָרֵי אֲרָרָט",
+    "hārê ʾărārāṭ",
+    "Gn 8:4",
+    "«Los montes de Ararat», en plural. Ararat es la región de Urartu, no un pico concreto: la identificación con el monte actual es posterior."
+   ],
+   [
+    "תֵּבָה",
+    "tēḇāh",
+    "Gn 6:14; Éx 2:3",
+    "«Arca». La misma palabra designa la cesta de juncos donde ponen a Moisés: dos salvaciones por el agua con un mismo término."
+   ]
+  ],
+  "bib": [
+   "George, A. R. <i>The Babylonian Gilgamesh Epic: Introduction, Critical Edition and Cuneiform Texts</i>. Oxford: Oxford University Press, 2003.",
+   "George, A. R. «The Gilgameš Epic at Ugarit». <i>Aula Orientalis</i> 25 (2007): 237–254.",
+   "Lambert, W. G. y A. R. Millard. <i>Atra-ḫasīs: The Babylonian Story of the Flood</i>. Oxford: Clarendon Press, 1969.",
+   "Wasserman, N. <i>The Flood: The Akkadian Sources</i>. Orbis Biblicus et Orientalis 290. Lovaina: Peeters, 2020. Acceso abierto.",
+   "Jacobsen, Th. «The Eridu Genesis». <i>Journal of Biblical Literature</i> 100 (1981): 513–529.",
+   "Finkel, I. <i>The Ark Before Noah: Decoding the Story of the Flood</i>. Londres, 2014.",
+   "Friedman, R. E. <i>Who Wrote the Bible?</i> Nueva York, 1987.",
+   "Darmesteter, J. <i>The Zend-Avesta, Part I: The Vendîdâd</i>. Sacred Books of the East 4. Oxford: Clarendon Press, 1880.",
+   "Charles, R. H. <i>The Book of Enoch</i>. Londres: SPCK, 1917 (traducción de la 2.ª ed., Oxford, 1912).",
+   "van Ruiten, J. «The Interpretation of the Flood Story in the Book of Jubilees». En F. García Martínez y G. P. Luttikhuizen (eds.), <i>Interpretations of the Flood</i>. Leiden: Brill, 1998.",
+   "Peters, D. M. <i>Noah Traditions in the Dead Sea Scrolls</i>. Atlanta: Society of Biblical Literature, 2008.",
+   "Werman, C. «Qumran and the Book of Noah». Segundo Simposio Orion, Universidad Hebrea de Jerusalén, 1997.",
+   "Josefo, F. <i>Antigüedades judías</i>, libro I. Trad. W. Whiston, 1737.",
+   "Eggeling, J. <i>The Satapatha-Brâhmana</i> I. Sacred Books of the East 12. Oxford, 1882.",
+   "Apolodoro. <i>The Library</i>. Trad. J. G. Frazer. Loeb, 1921."
+  ],
+  "log": [
+   "Gn 7:2: la v0.1 decía «siete parejas». El texto dice «de siete en siete» y el hebreo es ambiguo. Corregido.",
+   "Atrahasis: el nombre del escriba tiene dos lecturas. Se quita la atribución a una persona y se da la fecha del colofón.",
+   "Gilgamesh: la tormenta dura seis días y siete noches (XI 128), no siete días como en Atrahasis y en el Génesis de Eridu.",
+   "Fuentes añadidas: Génesis de Eridu, Tablilla del Arca, Beroso, Jubileos, Génesis Apócrifo, Josefo, 1 y 2 Pedro.",
+   "Nueva relación documentada: fragmentos de Atrahasis hallados en Ugarit muestran que el relato circulaba en el Levante antes de que se escribiera el Génesis.",
+   "v0.1.7: se añaden la Lista real sumeria, Manu y el pez (Shatapatha Brahmana) y Deucalión (Apolodoro, Ovidio), distinguiendo transmisión documentada de paralelo independiente."
+  ]
+ },
+ {
+  "id": "abraham",
+  "n": "Abraham",
+  "ver": true,
+  "nm": [
+   [
+    "אַבְרָם",
+    "ʾAḇrām",
+    "hebreo (Gn 11–16)"
+   ],
+   [
+    "אַבְרָהָם",
+    "ʾAḇrāhām",
+    "hebreo"
+   ],
+   [
+    "Ἀβραάμ",
+    "Abraám",
+    "griego"
+   ],
+   [
+    "إبراهيم",
+    "Ibrāhīm",
+    "árabe"
+   ]
+  ],
+  "d": "Padre común de las religiones llamadas abrahámicas. Ninguna inscripción ni fuente externa lo menciona; desde Thompson (1974) y Van Seters (1975) la mayoría de los especialistas ve en sus relatos tradiciones fijadas en el primer milenio a. C., no memoria de un individuo del segundo. Las tradiciones posteriores lo convierten en el primer monoteísta que rompe los ídolos de su padre: esa escena no está en la Biblia, pero la comparten Jubileos, el Apocalipsis de Abraham, el midrás y el Corán.",
+  "r": [
+   [
+    "tora",
+    "Gn 11:26–12:9",
+    "Téraj sale de «Ur de los caldeos» con Abram, Sarai y Lot y se queda en Harán. Dios ordena a Abram dejar su tierra y le promete hacer de él una gran nación.",
+    "m",
+    "v",
+    "RV 1909",
+    "Los caldeos se asentaron en el sur de Mesopotamia hacia el s. IX a. C.: el nombre «Ur de los caldeos» refleja la geografía del primer milenio. La Septuaginta no menciona Ur: escribe «la tierra de los caldeos». La identificación con la Ur sumeria (Woolley, 1927) es la mayoritaria; la que la sitúa en Urfa no tiene apoyo anterior a los siglos VIII–IX d. C."
+   ],
+   [
+    "tora",
+    "Gn 15; 17",
+    "Alianza entre los animales partidos; «creyó a Jehová, y contóselo por justicia» (15:6). Cambio de nombre de Abram a Abraham y circuncisión como señal de la alianza.",
+    "m",
+    "v",
+    "RV 1909",
+    "Gn 15:6 es el verso sobre el que Pablo construye la justificación por la fe."
+   ],
+   [
+    "tora",
+    "Gn 16; 21:8–21",
+    "Agar, esclava egipcia de Sarai, da a luz a Ismael. Más tarde Abraham la despide con el niño; en el desierto un ángel les muestra un pozo.",
+    "m",
+    "v",
+    "RV 1909",
+    ""
+   ],
+   [
+    "tora",
+    "Gn 22:1–19",
+    "Dios prueba a Abraham pidiéndole que ofrezca a «tu hijo, tu único, Isaac» en la tierra de Moria; un ángel detiene su mano y un carnero ocupa el lugar del hijo.",
+    "m",
+    "v",
+    "RV 1909",
+    "Para la tradición judía es la Aqedá, «la atadura»."
+   ],
+   [
+    "tora",
+    "Gn 12:16; 24:10–64",
+    "Entre los bienes de Abraham hay camellos; su criado va a Harán a buscar esposa para Isaac con diez camellos.",
+    "m",
+    "v",
+    "RV 1909",
+    "Crítica arqueológica: Sapir-Hen y Ben-Yosef (2013) fechan los huesos de camello doméstico más antiguos del sur del Levante en el último tercio del s. X a. C. Si el relato se sitúa entre 2000 y 1500 a. C., el detalle es anacrónico y apunta a una redacción tardía. Hay autores que lo discuten (domesticación anterior en otras regiones)."
+   ],
+   [
+    "jub",
+    "11:15–12:31",
+    "Abram, con catorce años, espanta a los cuervos que devoran la semilla; enseña a los carpinteros a añadir al arado un recipiente que deja caer la semilla en el surco. Intenta apartar a Téraj de los ídolos; de noche quema la casa de los ídolos y su hermano Harán muere al intentar salvarlos.",
+    "i",
+    "v",
+    "Charles 1902 y 1913",
+    "Aquí Abraham es él mismo un héroe cultural: inventa un instrumento agrícola. Véase el tema «Los que vinieron a enseñar»."
+   ],
+   [
+    "jos",
+    "Antigüedades 1.154–168",
+    "Abram es el primero en proclamar que Dios, creador del universo, es uno, deduciéndolo de las irregularidades de la tierra, el mar y los astros. En Egipto refuta a los sabios de cada escuela y les enseña la aritmética y la astronomía, que de Egipto pasaron a los griegos.",
+    "i",
+    "v",
+    "Whiston 1737",
+    "Inferencia del proyecto: Josefo invierte el tópico griego de que el saber vino de Egipto: lo trae un antepasado de los judíos."
+   ],
+   [
+    "apab",
+    "1–8",
+    "Téraj fabrica ídolos y Abraham los vende. La estatua de piedra Mar-Umat se cae y se le rompe la cabeza; Abraham pone la de madera Barisat junto al fuego y arde. De ahí deduce que los ídolos no son dioses; una voz del cielo lo manda salir de la casa de su padre.",
+    "i",
+    "v",
+    "Box 1918; Kulik",
+    "Escrito después del año 70; el texto solo sobrevive en eslavo."
+   ],
+   [
+    "grab",
+    "38:13",
+    "Abraham atiende la tienda de ídolos de Téraj, destroza los ídolos y pone el bastón en manos del más grande; Nimrod lo arroja al horno y sale ileso.",
+    "i",
+    "p",
+    "",
+    "Pendiente de cotejo con la edición crítica (Theodor-Albeck). Datación de la compilación: siglo V."
+   ],
+   [
+    "pab",
+    "Rom 4; Gál 3:6–9; 4:21–31",
+    "Abraham fue justificado por la fe antes de la circuncisión: es padre de todos los creyentes. Alegoría: Agar es el Sinaí y la esclavitud; Sara, la Jerusalén de arriba, libre.",
+    "m",
+    "p",
+    "",
+    "Texto pendiente de cotejo en RV 1909."
+   ],
+   [
+    "cart",
+    "Heb 11:8–19",
+    "Modelo de fe: sale sin saber adónde va y ofrece a Isaac pensando que Dios puede resucitar a los muertos.",
+    "m",
+    "p",
+    "",
+    "Texto pendiente de cotejo en RV 1909."
+   ],
+   [
+    "evan",
+    "Jn 8:56–58; Lc 16:22",
+    "«Antes que Abraham fuese, yo soy». El «seno de Abraham» como lugar de descanso de los justos.",
+    "m",
+    "p",
+    "",
+    "Texto pendiente de cotejo en RV 1909."
+   ],
+   [
+    "cor",
+    "6:74–83",
+    "Abraham reprocha a su padre Āzar que tome ídolos por dioses. Al ver una estrella, la luna y el sol dice cada vez «este es mi Señor»; al verlos ocultarse, los rechaza: se vuelve hacia quien creó los cielos y la tierra.",
+    "m",
+    "v",
+    "Pickthall 1930",
+    "La Biblia llama Téraj al padre. «Āzar» podría venir de la forma Athar que da Eusebio; algunos exegetas sostienen que era un tío, porque en árabe se llama «padre» también al tío."
+   ],
+   [
+    "cor",
+    "21:51–70; 2:258",
+    "Rompe los ídolos de su pueblo salvo el mayor y dice que lo hizo este; lo arrojan al fuego y Dios dice: «¡Fuego, sé frescor y paz para Abraham!». Discute con un rey que dice dar la vida y la muerte; el Corán no lo nombra.",
+    "m",
+    "v",
+    "Pickthall 1930",
+    "La tradición islámica identifica a ese rey con Nimrod, igual que el midrás. Ni el horno ni el taller de ídolos están en el Génesis."
+   ],
+   [
+    "cor",
+    "2:124–129; 3:67; 14:35–41",
+    "Levanta los cimientos de la Casa con Ismael y ruega por su descendencia en un «valle sin cultivo». Abraham no era judío ni cristiano: era ḥanīf, sometido a Dios.",
+    "m",
+    "v",
+    "Pickthall 1930",
+    ""
+   ],
+   [
+    "cor",
+    "37:99–113",
+    "Pide un hijo justo; se le anuncia «un muchacho paciente». En sueños se ve sacrificándolo; el hijo acepta; Dios lo rescata con «un sacrificio grandioso». Después se le anuncia Isaac (37:112).",
+    "m",
+    "v",
+    "Pickthall 1930",
+    "El Corán no da el nombre del hijo. Muchos exegetas antiguos, entre ellos Muqatil (m. 767) y al-Tabari (m. 923), pensaban en Isaac; la lectura «Ismael» se volvió dominante después. Es el origen de la fiesta del Sacrificio (Eid al-Adha)."
+   ],
+   [
+    "had",
+    "Bujari 3364",
+    "Abraham deja a Agar y a Ismael junto a la Casa, en un valle sin agua. Agar sube siete veces de Safa a Marwa buscando a alguien; un ángel cava con el talón y brota el agua de Zamzam.",
+    "i",
+    "v",
+    "sunnah.com",
+    "Según el mismo hadiz, ese ir y venir es el origen del recorrido entre Safa y Marwa en la peregrinación."
+   ]
+  ],
+  "lex": [
+   [
+    "אַבְרָם / אַבְרָהָם",
+    "ʾAḇrām / ʾAḇrāhām",
+    "Gn 17:5",
+    "Abram suele entenderse «el padre es excelso». El texto explica Abraham como ʾaḇ hămôn gôyim, «padre de multitud de naciones»: una etimología popular, un juego de sonido más que una derivación gramatical."
+   ],
+   [
+    "צְדָקָה",
+    "ṣəḏāqāh",
+    "Gn 15:6",
+    "«Justicia». En hebreo es rectitud dentro de una relación. Pablo lee el verso en griego (dikaiosýnē) como justificación del creyente ante Dios: de esa lectura nace un debate central de la Reforma."
+   ],
+   [
+    "אוּר כַּשְׂדִּים",
+    "ʾÛr Kaśdîm",
+    "Gn 11:28",
+    "«Ur de los caldeos». La Septuaginta no lo traduce como ciudad: escribe «la tierra de los caldeos»."
+   ],
+   [
+    "עֲקֵדָה",
+    "ʿăqēḏāh",
+    "Gn 22:9",
+    "«Atadura», por el verbo «ató a Isaac». Es el nombre judío del episodio. En el islam el hijo se llama ḏabīḥ, «el sacrificado»."
+   ],
+   [
+    "حَنِيف",
+    "ḥanīf",
+    "Corán 3:67",
+    "Monoteísta puro, ni judío ni cristiano. Se ha relacionado con el siríaco ḥanpā, que en los autores cristianos significa «pagano»: la misma raíz con valor opuesto. Etimología discutida."
+   ]
+  ],
+  "log": [
+   "La v0.1 decía que el Corán narra el sacrificio de un hijo «cuyo nombre no se da». Se confirma; se añade que muchos exegetas antiguos pensaban en Isaac y que Ismael se impuso después.",
+   "Génesis Rabá 38:13 queda «En parte»: falta cotejar el texto con la edición crítica.",
+   "Se añaden el problema de «Ur de los caldeos», el anacronismo de los camellos y el debate sobre la historicidad, ausentes en la v0.1.",
+   "Se añaden Jubileos, Josefo, el Apocalipsis de Abraham y el hadiz de Agar."
+  ],
+  "bib": [
+   "Thompson, Th. L. <i>The Historicity of the Patriarchal Narratives: The Quest for the Historical Abraham</i>. Berlín: De Gruyter, 1974.",
+   "Van Seters, J. <i>Abraham in History and Tradition</i>. New Haven: Yale University Press, 1975.",
+   "Sapir-Hen, L. y E. Ben-Yosef. «The Introduction of Domestic Camels to the Southern Levant: Evidence from the Aravah Valley». <i>Tel Aviv</i> 40 (2013): 277–285.",
+   "Woolley, L. <i>Ur of the Chaldees</i>. Londres, 1929.",
+   "Charles, R. H. <i>The Book of Jubilees or the Little Genesis</i>. Londres: A. and C. Black, 1902.",
+   "Josefo, F. <i>Antigüedades judías</i>, libro 1. Trad. inglesa de W. Whiston, 1737.",
+   "Box, G. H. y J. I. Landsman. <i>The Apocalypse of Abraham</i>. Londres: SPCK, 1918.",
+   "Orlov, A. «“The Gods of My Father Terah”: Abraham the Iconoclast and the Polemics with the Divine Body Traditions in the Apocalypse of Abraham». <i>Journal for the Study of the Pseudepigrapha</i> 18, n.º 1 (2008).",
+   "Firestone, R. <i>Journeys in Holy Lands: The Evolution of the Abraham-Ishmael Legends in Islamic Exegesis</i>. Albany: SUNY Press, 1990.",
+   "Kugel, J. L. <i>Traditions of the Bible</i>. Cambridge (Mass.): Harvard University Press, 1998."
+  ]
+ },
+ {
+  "id": "jose",
+  "n": "José",
+  "ver": true,
+  "nm": [
+   [
+    "יוֹסֵף",
+    "Yôsēp̄",
+    "hebreo"
+   ],
+   [
+    "צָפְנַת פַּעְנֵחַ",
+    "Ṣāp̄naṯ Paʿnēaḥ",
+    "nombre egipcio (Gn 41:45)"
+   ],
+   [
+    "Ἰωσήφ",
+    "Iōsḗph",
+    "griego"
+   ],
+   [
+    "يوسف",
+    "Yūsuf",
+    "árabe"
+   ]
+  ],
+  "d": "La sura 12 es la única del Corán que cuenta una historia completa de principio a fin; el propio Corán la llama «el más bello de los relatos» (12:3). En la Biblia, la historia de José es distinta de los relatos de los patriarcas: es una novela de corte, con un sabio extranjero que asciende en el palacio. No hay mención de José fuera de la Biblia. Su fecha se discute: Redford (1970) la sitúa tarde por los nombres egipcios; Römer propone la época persa; otros autores defienden un trasfondo del Reino Nuevo.",
+  "r": [
+   [
+    "dosh",
+    "Papiro d’Orbiney (P. BM 10183)",
+    "Anpu y su hermano menor Bata trabajan juntos. La mujer de Anpu intenta seducir a Bata; él la rechaza; ella lo acusa ante su marido de haberla atacado. Anpu intenta matarlo; Bata huye y luego se descubre la verdad.",
+    "p",
+    "v",
+    "Lichtheim 1976",
+    "Copiado por el escriba Ennana a finales de la XIX dinastía, hacia el reinado de Seti II (c. 1200–1194 a. C.). El parecido está en el motivo de la mujer rechazada que acusa en falso, extendido también en Grecia (Belerofonte, Hipólito). No implica dependencia directa."
+   ],
+   [
+    "fam",
+    "Isla de Sehel",
+    "El rey Djoser se lamenta porque el Nilo lleva siete años sin crecida. El sabio Imhotep le indica que la crecida depende del dios Jnum; Jnum se le aparece en sueños y promete que el río volverá a crecer.",
+    "p",
+    "v",
+    "Lichtheim",
+    "Grabada en época ptolemaica, unos dos mil años después del reinado que describe. Comparte con Gn 41 los siete años de hambre y el sueño del rey; no hay dependencia demostrada en ninguna dirección."
+   ],
+   [
+    "tora",
+    "Gn 37",
+    "Jacob ama a José más que a sus otros hijos y le hace «una ropa de diversos colores». José cuenta dos sueños en que sus hermanos se inclinan ante él. Los hermanos lo echan a un pozo y lo venden; mojan la túnica en sangre y se la muestran a Jacob.",
+    "m",
+    "v",
+    "RV 1909",
+    "En 37:25–36 los compradores son a la vez ismaelitas y madianitas: la crítica ve aquí dos versiones entrelazadas del relato."
+   ],
+   [
+    "tora",
+    "Gn 39",
+    "Putifar, oficial del faraón, compra a José y le confía su casa. Su mujer intenta seducirlo; José huye dejando la ropa en su mano; ella lo acusa y él va a la cárcel.",
+    "m",
+    "v",
+    "RV 1909",
+    ""
+   ],
+   [
+    "tora",
+    "Gn 40–41",
+    "En la cárcel interpreta los sueños del copero y del panadero. Luego interpreta los del faraón: siete vacas gordas y siete flacas, siete años de abundancia y siete de hambre. El faraón lo pone sobre todo Egipto, le da el nombre de Zafnat-panéaj y por esposa a Asenat, hija de Potifera, sacerdote de On.",
+    "m",
+    "v",
+    "RV 1909",
+    "Los nombres egipcios son una pista para fechar el relato. Kitchen señala que el tipo de nombre «el dios habla y él vive» no está atestiguado antes del siglo XI a. C."
+   ],
+   [
+    "tora",
+    "Gn 42–50",
+    "Los hermanos bajan a Egipto a comprar grano; José los pone a prueba y se da a conocer. Jacob y su familia se instalan en Gosén. «Vosotros pensasteis mal sobre mí, mas Dios lo encaminó a bien» (50:20). Antes de morir, José pide que se lleven sus huesos.",
+    "m",
+    "v",
+    "RV 1909",
+    ""
+   ],
+   [
+    "hdt",
+    "Jos 24:32",
+    "Los huesos de José, traídos de Egipto, se entierran en Siquem, en la parcela que Jacob compró a los hijos de Hamor.",
+    "m",
+    "v",
+    "RV 1909",
+    "Cumple el juramento de Gn 50:25; Éx 13:19 cuenta que Moisés se llevó los huesos."
+   ],
+   [
+    "jas",
+    "1–21",
+    "Asenet, hija del sacerdote de Heliópolis, desprecia primero a José; luego se convierte a su Dios. Un ser celestial le da a comer un panal de miel. Se casan y nacen Manasés y Efraín. En la segunda parte, el hijo del faraón intenta raptarla.",
+    "i",
+    "v",
+    "Brooks 1918",
+    "Fecha y origen muy discutidos: entre el siglo II a. C. y el VI d. C., judío o cristiano."
+   ],
+   [
+    "test",
+    "Testamento de José 2–9",
+    "José moribundo recuerda cómo resistió durante años a «la egipcia de Menfis», que le prometía riquezas o lo amenazaba de muerte; él ayunaba y rezaba. La castidad es la virtud que enseña a sus hijos.",
+    "i",
+    "p",
+    "Sinker 1886",
+    "Fecha de la obra pendiente de precisar (véase la ficha de la fuente)."
+   ],
+   [
+    "tan",
+    "Vayeshev 5",
+    "La mujer de Putifar invita a las damas egipcias, les da cidras (etroguim) y cuchillos y hace entrar a José; al verlo tan hermoso se cortan las manos. Ella les dice: si vosotras hacéis esto tras un instante, ¿qué me pasará a mí, que lo veo cada día?",
+    "i",
+    "v",
+    "Kugel",
+    "Kugel sitúa las raíces del motivo en Filón de Alejandría (s. I). Se discute si el Tanjumá es anterior o posterior al Corán; también la dirección de la influencia."
+   ],
+   [
+    "evan",
+    "Jn 4:5",
+    "Jesús llega a Sicar, en Samaria, junto a la heredad que Jacob dio a su hijo José.",
+    "m",
+    "p",
+    "",
+    "Contenido verificado en otra versión; falta cotejo en RV 1909."
+   ],
+   [
+    "hch",
+    "Hch 7:9–16",
+    "Esteban resume la historia: los patriarcas venden a José por envidia, Dios lo libra y lo hace gobernador de Egipto; Jacob baja con su familia; los padres son llevados a Siquem y sepultados en el sepulcro que Abraham compró a los hijos de Hamor.",
+    "m",
+    "p",
+    "",
+    "Hch 7:16 atribuye a Abraham la compra en Siquem; el Génesis la atribuye a Jacob (33:19). Lo que Abraham compró, según Gn 23, fue la cueva de Macpela en Hebrón. Contenido verificado en otra versión; falta cotejo en RV 1909."
+   ],
+   [
+    "cart",
+    "Heb 11:22",
+    "Por la fe, José, al morir, se acordó de la salida de los hijos de Israel y dio órdenes acerca de sus huesos.",
+    "m",
+    "p",
+    "",
+    "Contenido verificado en otra versión; falta cotejo en RV 1909."
+   ],
+   [
+    "cor",
+    "12:3–18",
+    "El Corán presenta la historia como «el más bello de los relatos». José sueña con once estrellas, el sol y la luna que se postran ante él. Los hermanos lo arrojan al fondo de un pozo y llevan a su padre la camisa con sangre falsa; dicen que lo devoró un lobo.",
+    "m",
+    "v",
+    "Pickthall 1930",
+    ""
+   ],
+   [
+    "cor",
+    "12:23–29",
+    "La mujer del ʿAzīz (el gran señor) lo solicita; él huye hacia la puerta y ella le rasga la camisa por detrás. Un testigo de la casa dice: si está rasgada por delante, ella dice la verdad; si por detrás, miente. La camisa está rasgada por detrás.",
+    "m",
+    "v",
+    "Pickthall 1930",
+    "El Corán no da nombre a la mujer. Varios comentaristas dicen que el testigo era un niño de pecho que habló."
+   ],
+   [
+    "cor",
+    "12:30–35",
+    "Las damas de la ciudad critican a la mujer; ella las invita a un banquete, da a cada una un cuchillo y hace entrar a José. Al verlo se cortan las manos y exclaman: «¡Esto no es un ser humano, es un ángel noble!». José prefiere la cárcel.",
+    "m",
+    "v",
+    "Pickthall 1930",
+    "El episodio no está en el Génesis; tiene paralelo en el Midrás Tanjumá."
+   ],
+   [
+    "cor",
+    "12:93–96",
+    "José da a sus hermanos su camisa: «Echadla sobre el rostro de mi padre y recobrará la vista». Jacob, ciego de tristeza, vuelve a ver.",
+    "m",
+    "v",
+    "Pickthall 1930",
+    "La camisa recorre toda la sura: con sangre falsa, rasgada por detrás y como curación."
+   ],
+   [
+    "jami",
+    "Poema completo (1483)",
+    "Zulaija se enamora de Yusuf; tras la cárcel y los años, ella envejece y se arrepiente; Dios le devuelve la juventud y se casa con él.",
+    "i",
+    "v",
+    "",
+    "El nombre Zulaija no está en el Corán ni en los hadices: aparece en la tradición posterior y se difunde con este poema. En el poema la protagonista es ella."
+   ]
+  ],
+  "lex": [
+   [
+    "כְּתֹנֶת פַּסִּים",
+    "kəṯōneṯ passîm",
+    "Gn 37:3",
+    "La Septuaginta traduce «túnica variada» (chitṓn poikílos), de donde viene «de diversos colores». Otra lectura, apoyada en el arameo pas, «palma, mano», es «túnica de mangas largas». La expresión solo aparece otra vez para el vestido de Tamar, hija del rey David (2 Sm 13:18)."
+   ],
+   [
+    "צָפְנַת פַּעְנֵחַ",
+    "Ṣāp̄naṯ Paʿnēaḥ",
+    "Gn 41:45",
+    "Nombre egipcio de significado incierto. Steindorff (1889) propuso «el dios ha dicho: vivirá»; otros, «el dios habla y él vive». La Vulgata lo traduce «salvador del mundo»."
+   ],
+   [
+    "יוֹסֵף",
+    "Yôsēp̄",
+    "Gn 30:23–24",
+    "Raquel juega con dos verbos: ʾāsap̄, «quitó» («Dios ha quitado mi afrenta»); yāsap̄, «añadir» («añádame Jehová otro hijo»)."
+   ],
+   [
+    "قَمِيص",
+    "qamīṣ",
+    "Corán 12:18, 26, 93",
+    "«Camisa». Aparece en los tres momentos decisivos de la sura y ordena el relato: el engaño, la prueba de la inocencia, la curación."
+   ]
+  ],
+  "log": [
+   "La v0.1 resumía el Papiro d’Orbiney como «la mujer de Anubis acusa falsamente a Bata». Se precisan la fecha y el escriba; se aclara que el parecido es de motivo, sin dependencia demostrada.",
+   "Se añade que el Corán no da nombre a la mujer del ʿAzīz: «Zulaija» es de la tradición posterior.",
+   "Se añade el paralelo del Midrás Tanjumá para las damas que se cortan las manos, con la advertencia de que la dirección de la influencia se discute.",
+   "Se añaden la Estela del Hambre, José y Asenet, el Testamento de José, Hechos 7 y Jami."
+  ],
+  "bib": [
+   "Lichtheim, M. <i>Ancient Egyptian Literature</i>, vol. II: <i>The New Kingdom</i>. Berkeley: University of California Press, 1976.",
+   "Redford, D. B. <i>A Study of the Biblical Story of Joseph (Genesis 37–50)</i>. Supplements to Vetus Testamentum 20. Leiden: Brill, 1970.",
+   "Kitchen, K. A. <i>On the Reliability of the Old Testament</i>. Grand Rapids: Eerdmans, 2003.",
+   "Ede, F., R. Kratz y Th. Römer. <i>The Joseph Story: Diaspora Novella, Patriarchal Story, Exodus Narrative</i>. Acceso abierto (OAPEN).",
+   "Kugel, J. L. <i>In Potiphar’s House: The Interpretive Life of Biblical Texts</i>. San Francisco: HarperCollins, 1990.",
+   "Goldman, Sh. <i>The Wiles of Women / The Wiles of Men: Joseph and Potiphar’s Wife in Ancient Near Eastern, Jewish, and Islamic Folklore</i>. Albany: SUNY Press, 1995.",
+   "Burchard, Ch. <i>Untersuchungen zu Joseph und Aseneth</i>. WUNT 8. Tubinga: Mohr, 1965.",
+   "Kraemer, R. S. <i>When Aseneth Met Joseph</i>. Nueva York: Oxford University Press, 1998.",
+   "Barguet, P. <i>La stèle de la famine à Séhel</i>. El Cairo: IFAO, 1953.",
+   "Steindorff, G. «Der Name Josephs Saphenat-Pa‘neach». <i>Zeitschrift für ägyptische Sprache</i> 31 (1889): 41–42."
+  ]
+ },
+ {
+  "id": "moises",
+  "n": "Moisés",
+  "ver": true,
+  "nm": [
+   [
+    "מֹשֶׁה",
+    "Mōšeh",
+    "hebreo"
+   ],
+   [
+    "Μωϋσῆς",
+    "Mōysḗs",
+    "griego"
+   ],
+   [
+    "Moyses",
+    "Moyses",
+    "latín"
+   ],
+   [
+    "موسى",
+    "Mūsā",
+    "árabe"
+   ]
+  ],
+  "d": "Figura central de la Torá y el individuo más nombrado del Corán (unas 136 veces). Fuera de la Biblia no hay mención de Moisés ni de una salida de Israel de Egipto. La estela de Merneptah (c. 1208 a. C.) es la primera fuente externa que nombra a «Israel», pero ya como un pueblo en Canaán. La mayoría de los arqueólogos ha abandonado la búsqueda de un éxodo histórico; algunos defienden un núcleo de memoria de grupos pequeños. Ya en la Antigüedad egipcios, judíos y griegos discutían quién había sido Moisés: para Manetón, un sacerdote egipcio rebelde; para Artapano, el maestro de Orfeo.",
+  "r": [
+   [
+    "sarg",
+    "Tablillas de Nínive (K 3401 + Sm 2118)",
+    "Sargón cuenta que su madre, una sacerdotisa, lo dio a luz en secreto, lo puso en una cesta de juncos sellada con betún y lo echó al río. El aguador Aqqi lo sacó del agua, lo crió como hijo y lo hizo jardinero; la diosa Ishtar lo amó y llegó a rey.",
+    "p",
+    "v",
+    "Westenholz 1997",
+    "Se conoce por cuatro manuscritos, tres de la biblioteca de Asurbanipal (s. VII a. C.); la fecha de composición se discute. El niño abandonado en el agua que llega a jefe es un motivo extendido (Rank lo estudió en 1909 como «mito del nacimiento del héroe»): parecido de motivo, sin dependencia demostrada."
+   ],
+   [
+    "hamm",
+    "§196–200; §250–252",
+    "Si un hombre saca el ojo a otro de su rango, se le saca el ojo; si le rompe un hueso o un diente, igual. Si un buey cornea a un hombre en la calle no hay reclamación; si el dueño sabía que era peligroso y no lo controló, paga una multa.",
+    "i",
+    "v",
+    "King 1910; Roth 1995",
+    "Compárese Éx 21:23–25 (ojo por ojo, diente por diente) y Éx 21:28–36 (el buey que cornea). En Hammurabi el talión se aplica entre iguales y a los inferiores se les paga en plata. Wright (2009) sostiene que el autor del Código de la Alianza conoció las leyes de Hammurabi y las reelaboró; la tesis se discute."
+   ],
+   [
+    "tora",
+    "Éx 1–2",
+    "El faraón manda matar a los niños hebreos. Una mujer de Leví esconde a su hijo tres meses y lo pone en una arquilla de juncos calafateada con betún y pez a la orilla del río. La hija del faraón lo adopta y lo llama Moisés, «porque de las aguas lo saqué». Ya adulto mata a un egipcio y huye a Madián.",
+    "m",
+    "v",
+    "RV 1909",
+    ""
+   ],
+   [
+    "tora",
+    "Éx 3–4",
+    "En el monte Horeb, Dios le habla desde una zarza que arde sin consumirse y le revela su nombre: «YO SOY EL QUE SOY». Le da señales: la vara que se vuelve serpiente, la mano que se vuelve leprosa. En el camino Dios sale a matarlo y Séfora lo salva circuncidando a su hijo (4:24–26).",
+    "m",
+    "v",
+    "RV 1909",
+    "El episodio de 4:24–26, el «esposo de sangre», es uno de los más oscuros de la Biblia."
+   ],
+   [
+    "tora",
+    "Éx 7–15",
+    "Diez plagas; la Pascua; la salida de Egipto; el paso del mar y el cántico de Moisés y de María.",
+    "m",
+    "v",
+    "RV 1909",
+    "No hay rastro arqueológico de la estancia en Egipto ni de la travesía del desierto; Cades-barnea, donde Israel habría pasado 38 años, estaba deshabitado antes del siglo XII a. C. Los lugares del itinerario que se han identificado también existían en el primer milenio, época en que pudo fijarse el relato."
+   ],
+   [
+    "tora",
+    "Éx 19–24; 32–34",
+    "En el Sinaí Dios da el Decálogo y el Código de la Alianza. El pueblo adora un becerro de oro; Moisés rompe las tablas y vuelve a subir. Al bajar, la piel de su rostro resplandece y se cubre con un velo.",
+    "m",
+    "v",
+    "RV 1909",
+    ""
+   ],
+   [
+    "tora",
+    "Dt 34",
+    "Moisés ve la tierra prometida desde el monte Nebo y muere en Moab; nadie conoce su sepultura «hasta hoy». Tenía 120 años.",
+    "m",
+    "v",
+    "RV 1909",
+    ""
+   ],
+   [
+    "man",
+    "Josefo, Contra Apión 1.227–250",
+    "Un rey Amenofis quiere ver a los dioses y para ello confina a los leprosos e impuros en Avaris. Allí se ponen a las órdenes de Osarsef, sacerdote de Heliópolis, que les prohíbe adorar a los dioses; al final Osarsef cambia su nombre y se llama Moisés.",
+    "h",
+    "v",
+    "Whiston 1737",
+    "Versión egipcia y hostil del éxodo. Josefo la cita para refutarla. Manetón no nombra a los judíos; la identificación con Moisés puede ser un añadido posterior. Assmann la lee como memoria deformada de la revolución religiosa de Akenatón."
+   ],
+   [
+    "art",
+    "Eusebio, Preparación evangélica 9.27",
+    "Los griegos llamaron Museo a Moisés: fue maestro de Orfeo. Enseñó a los hombres muchas cosas útiles: inventó las naves, las máquinas para levantar piedras, las armas egipcias, las máquinas para sacar agua y la filosofía. Dividió Egipto en 36 nomos y los sacerdotes lo llamaron Hermes.",
+    "i",
+    "v",
+    "Gifford 1903",
+    "Moisés como héroe cultural: el mismo patrón del tema «Los que vinieron a enseñar». Artapano invierte el relato de Manetón: el sabio no es un rebelde, es el fundador de la civilización egipcia."
+   ],
+   [
+    "vulg",
+    "Éx 34:29",
+    "Jerónimo traduce que el rostro de Moisés estaba cornuta, «con cuernos».",
+    "i",
+    "v",
+    "",
+    "De aquí vienen los cuernos del Moisés de Miguel Ángel (1513–1515) y de siglos de arte cristiano. Hacia 1500 los eruditos ya sabían que era una mala traducción; los cuernos se sustituyeron a menudo por dos haces de rayos. Algunos autores defienden que Jerónimo eligió el término a propósito."
+   ],
+   [
+    "evan",
+    "Mt 17:1–8; Jn 1:17",
+    "Moisés y Elías aparecen junto a Jesús en la transfiguración. «La ley por Moisés fue dada: mas la gracia y la verdad por Jesucristo fué hecha».",
+    "m",
+    "p",
+    "",
+    "Falta cotejo en RV 1909."
+   ],
+   [
+    "cart",
+    "Judas 9; Heb 11:23–29",
+    "El arcángel Miguel disputa con el diablo sobre el cuerpo de Moisés y no se atreve a acusarlo, sino que dice: «El Señor te reprenda». Hebreos repasa la vida de Moisés como modelo de fe.",
+    "m",
+    "p",
+    "",
+    "Clemente de Alejandría y Orígenes atribuyen la escena de Judas a la Asunción de Moisés, obra hoy perdida en esa parte. Stokes (2017) propone que la disputa no era por el entierro sino por la subida de Moisés en cuerpo a la presencia de Dios. Contenido verificado en otra versión; falta cotejo en RV 1909."
+   ],
+   [
+    "cor",
+    "28:3–13",
+    "Dios inspira a la madre de Moisés: amamántalo y, si temes por él, échalo al río. La familia del faraón lo recoge; la mujer del faraón dice: «Será alegría de mis ojos y de los tuyos; no lo matéis». Dios lo devuelve a su madre como nodriza.",
+    "m",
+    "v",
+    "Pickthall 1930",
+    "En el Corán no lo adopta la hija sino la mujer del faraón, sin nombre; la tradición la llama Asiya."
+   ],
+   [
+    "cor",
+    "28:6, 38; 40:36–37",
+    "Hāmān es el ministro del faraón. El faraón le ordena cocer ladrillos y construirle una torre alta para subir hasta el Dios de Moisés.",
+    "m",
+    "v",
+    "Pickthall 1930",
+    "En la Biblia, Amán es el ministro del rey persa en el libro de Ester, muchos siglos después. La relación entre los dos personajes se discute (Silverstein 2008). La torre recuerda la de Babel."
+   ],
+   [
+    "cor",
+    "20:85–97",
+    "Mientras Moisés está en el monte, al-Sāmirī fabrica un becerro que muge; Moisés lo destierra y quema el becerro.",
+    "m",
+    "p",
+    "",
+    "Pendiente de cotejo. «Al-Sāmirī» se suele entender como «el samaritano», lo que plantea un anacronismo; hay otras explicaciones."
+   ],
+   [
+    "cor",
+    "7:143",
+    "Moisés pide a Dios: «Muéstrate a mí, para que te vea». Dios le responde que no lo verá, que mire al monte; Dios se manifiesta al monte, el monte se hace polvo y Moisés cae desvanecido.",
+    "m",
+    "v",
+    "Pickthall 1930",
+    "Compárese Éx 33:18–23, donde Moisés solo ve la espalda de Dios."
+   ],
+   [
+    "cor",
+    "18:60–82",
+    "Moisés viaja con su criado hasta «la confluencia de los dos mares»; el pez que llevaban vuelve al agua. Allí encuentra a un siervo de Dios dotado de un saber que Moisés no tiene: hunde una barca, mata a un muchacho, repara un muro. Al final explica las razones ocultas de cada acto.",
+    "m",
+    "v",
+    "Pickthall 1930",
+    "El Corán no nombra al siervo; la tradición lo llama al-Jidr. Se han señalado paralelos con el Romance de Alejandro (el pez que revive en el agua de la vida) y, más lejos, con Gilgamesh; se discute el grado de dependencia (van Bladel, Tesei)."
+   ]
+  ],
+  "lex": [
+   [
+    "מֹשֶׁה",
+    "Mōšeh",
+    "Éx 2:10",
+    "El texto lo explica en hebreo, māšāh, «sacar» del agua: es una etimología popular, puesta además en boca de una princesa egipcia. Desde Lepsius (s. XIX) se propone el egipcio msy, «nacido de», como en Tutmosis o Ramsés, con el nombre del dios omitido. Kitchen lo objeta porque los sonidos no corresponden en esa época."
+   ],
+   [
+    "אֶהְיֶה אֲשֶׁר אֶהְיֶה",
+    "ʾehyeh ʾăšer ʾehyeh",
+    "Éx 3:14",
+    "«Yo soy el que soy». La forma hebrea admite también «seré el que seré». La Septuaginta tradujo «yo soy el que es» (egṓ eimi ho ṓn); de ahí nació una larga lectura filosófica del nombre de Dios como el Ser."
+   ],
+   [
+    "יַם סוּף",
+    "yam sûp̄",
+    "Éx 13:18; 15:4",
+    "Literalmente «mar de juncos». La Septuaginta lo traduce «mar Rojo», que pasó así a casi todas las versiones."
+   ],
+   [
+    "קָרַן",
+    "qāran",
+    "Éx 34:29",
+    "Verbo derivado de qeren, «cuerno», «rayo». Casi todos lo entienden como «resplandecer»; la Vulgata puso cornuta, «cornuda». Algunos especialistas defienden que el sentido original sí eran cuernos, signo de poder divino en el antiguo Oriente."
+   ]
+  ],
+  "log": [
+   "La v0.1 daba la etimología egipcia del nombre como «probable». Se matiza: es la más extendida desde Lepsius, pero Kitchen la objeta por razones fonéticas.",
+   "La v0.1 decía que Moisés es en el Corán «el profeta más mencionado, más de cien veces». Se precisa: unas 136 veces, el individuo más nombrado.",
+   "Leyenda de Sargón: se precisan los manuscritos y se aclara que el parecido es de motivo.",
+   "Código de Hammurabi: la relación pasa de «Paralelo» a «Influencia probable» por la tesis de Wright (2009), con la advertencia de que se discute.",
+   "Se añaden Manetón, Artapano, la Vulgata, Judas 9, Hāmān y al-Jidr."
+  ],
+  "bib": [
+   "Westenholz, J. G. <i>Legends of the Kings of Akkade: The Texts</i>. Mesopotamian Civilizations 7. Winona Lake: Eisenbrauns, 1997.",
+   "Roth, M. T. <i>Law Collections from Mesopotamia and Asia Minor</i>. Atlanta: Scholars Press, 1995.",
+   "Wright, D. P. <i>Inventing God’s Law: How the Covenant Code of the Bible Used and Revised the Laws of Hammurabi</i>. Nueva York: Oxford University Press, 2009.",
+   "Finkelstein, I. y N. A. Silberman. <i>The Bible Unearthed</i>. Nueva York: Free Press, 2001.",
+   "Assmann, J. <i>Moses the Egyptian: The Memory of Egypt in Western Monotheism</i>. Cambridge (Mass.): Harvard University Press, 1997.",
+   "Freud, S. <i>Der Mann Moses und die monotheistische Religion</i>. Ámsterdam, 1939.",
+   "Rank, O. <i>Der Mythus von der Geburt des Helden</i>. Viena, 1909.",
+   "Mellinkoff, R. <i>The Horned Moses in Medieval Art and Thought</i>. Berkeley: University of California Press, 1970.",
+   "Silverstein, A. «Haman’s Transition from the Jahiliyya to Islam». <i>Jerusalem Studies in Arabic and Islam</i> 34 (2008): 285–308.",
+   "Tesei, T. «Some Cosmological Notions from Late Antiquity in Q 18:60–65». <i>Journal of the American Oriental Society</i> 135, n.º 1 (2015): 19–32.",
+   "Stokes, R. E. «Not over Moses’ Dead Body: Jude 9, 22–24 and the Assumption of Moses in their Early Jewish Context». <i>Journal for the Study of the New Testament</i> 40, n.º 2 (2017): 192–213."
+  ]
+ },
+ {
+  "id": "maria",
+  "n": "María",
+  "ver": true,
+  "nm": [
+   [
+    "מִרְיָם",
+    "Miryām",
+    "hebreo"
+   ],
+   [
+    "Μαριάμ",
+    "Mariám",
+    "griego"
+   ],
+   [
+    "ܡܪܝܡ",
+    "Maryam",
+    "siríaco"
+   ],
+   [
+    "مريم",
+    "Maryam",
+    "árabe"
+   ]
+  ],
+  "d": "Madre de Jesús. Los evangelios hablan poco de ella; la tradición posterior llenó los vacíos: su infancia, sus padres, su muerte. Es la única mujer nombrada en el Corán, unas 34 veces, con una sura propia (19). En el catolicismo y la ortodoxia es objeto de una veneración que el protestantismo rechaza en gran parte. Su presencia en la piedad de cada pueblo, a través de las apariciones y las imágenes, tiene una sección propia: «Las Marías de cada lugar».",
+  "r": [
+   [
+    "prof",
+    "Is 7:14",
+    "«He aquí que la virgen concebirá, y parirá hijo». El hebreo dice ʿalmāh, «muchacha joven»; la Septuaginta tradujo parthénos, «virgen». En su contexto, el oráculo se dirige al rey Acaz en el siglo VIII a. C.",
+    "h",
+    "p",
+    "",
+    "La lectura de este verso como profecía de María es cristiana. Falta cotejo literal en RV 1909."
+   ],
+   [
+    "evan",
+    "Lc 1:26–56; 2:1–52; Mt 1:18–25",
+    "Anunciación en Nazaret; visita a Isabel y el Magníficat; nacimiento en Belén; presentación en el Templo; el niño perdido y hallado. Mateo cuenta la concepción desde José y cita Isaías 7:14 según la Septuaginta.",
+    "m",
+    "p",
+    "",
+    "Mateo y Lucas no coinciden en los detalles del nacimiento. Falta cotejo en RV 1909."
+   ],
+   [
+    "evan",
+    "Jn 2:1–11; 19:25–27; Mc 3:31–35",
+    "En las bodas de Caná pide a Jesús que actúe; al pie de la cruz, Jesús la confía al discípulo amado. Marcos la presenta buscando a Jesús con sus hermanos, sin entenderlo.",
+    "m",
+    "p",
+    "",
+    "Falta cotejo en RV 1909."
+   ],
+   [
+    "prot",
+    "1–16",
+    "Joaquín y Ana, estériles, reciben el anuncio de una hija. María vive en el Templo desde los tres años y la alimenta un ángel. A los doce la confían a José, viudo y anciano. Tras el parto, una partera comprueba su virginidad.",
+    "i",
+    "p",
+    "",
+    "De este texto vienen los nombres de sus padres, la Presentación de María y la idea de José como anciano viudo con hijos de un matrimonio anterior. Pendiente de cotejo."
+   ],
+   [
+    "pmat",
+    "20",
+    "En la huida a Egipto, María descansa bajo una palmera; la palmera se inclina para darle sus frutos y de sus raíces brota agua.",
+    "i",
+    "p",
+    "",
+    "Pendiente de cotejo."
+   ],
+   [
+    "efe",
+    "Sesiones de junio y julio de 431",
+    "El concilio condena a Nestorio y sanciona el título Theotókos, «la que da a luz a Dios».",
+    "m",
+    "v",
+    "",
+    "Se celebró en la iglesia de María de Éfeso. Para algunos historiadores el concilio no «declaró» el título, que ya era de uso común, sino que condenó a quien lo rechazaba."
+   ],
+   [
+    "dog",
+    "Ineffabilis Deus (1854); Munificentissimus Deus (1950)",
+    "Inmaculada Concepción y Asunción, definidas como dogmas de fe.",
+    "m",
+    "v",
+    "",
+    ""
+   ],
+   [
+    "cor",
+    "3:35–47",
+    "La mujer de ʿImrān consagra a Dios lo que lleva en el vientre; da a luz una niña, María. Zacarías la tutela y la encuentra siempre con alimento: «Viene de Dios». Los ángeles le dicen que Dios la ha escogido por encima de las mujeres de los mundos y le anuncian a Jesús.",
+    "m",
+    "v",
+    "Pickthall 1930",
+    "Escena muy parecida al Protoevangelio (el Templo, el alimento celestial)."
+   ],
+   [
+    "cor",
+    "19:16–34",
+    "Se retira a un lugar oriental; el espíritu de Dios se le presenta como un hombre y le anuncia un hijo. Da a luz junto al tronco de una palmera, que deja caer dátiles; un arroyo brota a sus pies. Su pueblo la reprocha: «¡Hermana de Aarón!». El niño habla desde la cuna.",
+    "m",
+    "v",
+    "Pickthall 1930",
+    "«Hermana de Aarón» (19:28) la enlaza con Miriam, hermana de Moisés y de Aarón. Ya en tiempos de Mahoma unos cristianos de Najrán preguntaron por ello; según un hadiz de Muslim (2135), la respuesta fue que la gente se ponía nombres de profetas y justos anteriores. Críticos antiguos y modernos lo leen como confusión entre las dos Marías; los exegetas musulmanes, como un uso del parentesco por linaje."
+   ],
+   [
+    "cor",
+    "66:12; 21:91; 4:156",
+    "Modelo de los creyentes; Dios insufló en ella de su espíritu. Contra quienes la calumnian.",
+    "m",
+    "p",
+    "",
+    "Pendiente de cotejo."
+   ]
+  ],
+  "lex": [
+   [
+    "עַלְמָה",
+    "ʿalmāh",
+    "Is 7:14",
+    "Muchacha joven en edad de casarse. El término técnico para «virgen» sería bəṯûlāh. La Septuaginta eligió parthénos; de ahí viene la lectura cristiana."
+   ],
+   [
+    "Θεοτόκος",
+    "Theotókos",
+    "Éfeso, 431",
+    "«La que da a luz a Dios». En latín se tradujo Mater Dei, «Madre de Dios», que no es exactamente lo mismo: el griego habla del parto, no de la maternidad en general."
+   ],
+   [
+    "ἀειπάρθενος",
+    "aeipárthenos",
+    "tradición",
+    "«Siempre virgen». Los evangelios mencionan «hermanos» de Jesús (Mc 6:3). Para católicos y ortodoxos son parientes cercanos o hijos de José; muchos protestantes entienden hermanos de sangre."
+   ],
+   [
+    "أُخْتَ هَارُونَ",
+    "ukht Hārūn",
+    "Corán 19:28",
+    "«Hermana de Aarón». En árabe, ukht, «hermana», también puede indicar pertenencia a un linaje o a una tribu."
+   ]
+  ],
+  "log": [
+   "La v0.1 decía que María es la única mujer nombrada en el Corán. Se confirma; se precisa que su nombre aparece unas 34 veces.",
+   "Se añade el problema de «hermana de Aarón» con la explicación del hadiz y la lectura crítica.",
+   "Se añaden el Concilio de Éfeso y los dogmas de 1854 y 1950, con la posición ortodoxa y protestante.",
+   "Se crea la sección transversal «Las Marías de cada lugar» para las apariciones y advocaciones."
+  ],
+  "bib": [
+   "Shoemaker, S. J. <i>Mary in Early Christian Faith and Devotion</i>. New Haven: Yale University Press, 2016.",
+   "Pelikan, J. <i>Mary Through the Centuries</i>. New Haven: Yale University Press, 1996.",
+   "McAuliffe, J. D. «Chosen of All Women: Mary and Fāṭima in Qurʾānic Exegesis». <i>Islamochristiana</i> 7 (1981).",
+   "Stowasser, B. F. <i>Women in the Qurʾan, Traditions, and Interpretation</i>. Nueva York: Oxford University Press, 1994.",
+   "Pío IX. <i>Ineffabilis Deus</i>, 1854.",
+   "Pío XII. <i>Munificentissimus Deus</i>, 1950."
+  ]
+ },
+ {
+  "id": "jesus",
+  "n": "Jesús",
+  "ver": true,
+  "nm": [
+   [
+    "יֵשׁוּעַ",
+    "Yēšūaʿ",
+    "hebreo"
+   ],
+   [
+    "ܝܫܘܥ",
+    "Īšōʿ",
+    "arameo (siríaco)"
+   ],
+   [
+    "Ἰησοῦς",
+    "Iēsoûs",
+    "griego"
+   ],
+   [
+    "عيسى",
+    "ʿĪsā",
+    "árabe coránico"
+   ],
+   [
+    "يسوع",
+    "Yasūʿ",
+    "árabe de los cristianos"
+   ]
+  ],
+  "d": "Conviene distinguir tres figuras. El Jesús histórico: un judío de Galilea del siglo I, cuya existencia acepta casi toda la investigación. Solo dos hechos de su vida tienen un asentimiento casi universal: que lo bautizó Juan y que Poncio Pilato lo hizo crucificar, hacia el año 30 o 33. El Cristo de la fe: Hijo de Dios, muerto y resucitado, definido por los concilios. El ʿĪsā del Corán: Mesías, profeta y «palabra de Dios», nacido de virgen, que no es hijo de Dios y no murió en la cruz según la lectura mayoritaria. Los milagros y la resurrección quedan fuera del alcance del método histórico: son materia de fe.",
+  "r": [
+   [
+    "prof",
+    "Is 52:13–53:12",
+    "El siervo de Dios, despreciado y herido «por nuestras rebeliones», cargado con el pecado de muchos.",
+    "h",
+    "p",
+    "",
+    "Los cristianos lo leen como anuncio de la pasión. En el judaísmo el siervo suele entenderse como Israel. Falta cotejo en RV 1909."
+   ],
+   [
+    "dan",
+    "Dn 7:13–14",
+    "En una visión, «uno como un hijo de hombre» viene con las nubes del cielo y recibe del Anciano de días un reino eterno.",
+    "i",
+    "v",
+    "",
+    "El texto está en arameo: kebar ʾenāš, «como un ser humano». En los evangelios «el Hijo del hombre» aparece 81 veces en boca de Jesús; su sentido sigue sin consenso."
+   ],
+   [
+    "enoc",
+    "Parábolas (1 Enoc 37–71), caps. 46–48",
+    "Un Hijo del hombre preexistente, escondido antes de la creación, juzgará al final de los tiempos.",
+    "h",
+    "v",
+    "Charles 1917",
+    "Se discute si las Parábolas son anteriores a los evangelios y si tienen retoques cristianos."
+   ],
+   [
+    "pab",
+    "1 Co 15:3–8; Flp 2:6–11",
+    "El texto cristiano más antiguo: Cristo murió por nuestros pecados, fue sepultado, resucitó al tercer día y se apareció a Cefas, a los Doce, a más de quinientos y por último a Pablo. Un himno lo presenta en forma de Dios, que se vacía de sí y toma forma de siervo.",
+    "m",
+    "p",
+    "",
+    "Escritos hacia el año 54–57, unos veinte años después de la crucifixión. Falta cotejo en RV 1909."
+   ],
+   [
+    "evan",
+    "Mc 1:9–11; 15:1–39 y paralelos",
+    "Juan lo bautiza en el Jordán; predica el Reino de Dios en Galilea; en Jerusalén lo entregan a Pilato, que lo hace crucificar. Mateo y Lucas añaden los relatos del nacimiento; Juan, una cristología más alta.",
+    "m",
+    "p",
+    "",
+    "El bautismo y la crucifixión son los dos hechos con «asentimiento casi universal»: el bautismo resultaba incómodo para los cristianos (Juan parecía superior a Jesús) y por eso se tiene por histórico. Falta cotejo en RV 1909."
+   ],
+   [
+    "tthom",
+    "Dichos 1–114",
+    "Ciento catorce dichos de Jesús, sin milagros ni pasión. Casi dos tercios se parecen a los de los evangelios canónicos.",
+    "i",
+    "v",
+    "",
+    "Algunos especialistas ven en él un testimonio independiente, próximo a la fuente hipotética Q; la mayoría cree que depende de los evangelios o los armoniza."
+   ],
+   [
+    "jos",
+    "Antigüedades 18.63–64; 20.200",
+    "Josefo menciona a un Jesús, hombre sabio, ejecutado por Pilato. Más adelante cuenta la muerte de «el hermano de Jesús, llamado Cristo, cuyo nombre era Santiago».",
+    "m",
+    "v",
+    "Whiston 1737",
+    "El segundo pasaje se acepta casi unánimemente como auténtico. El primero, el «Testimonio flaviano», casi todos lo consideran retocado por cristianos (dice, por ejemplo, que Jesús era el Mesías), sobre un núcleo original que la mayoría cree auténtico."
+   ],
+   [
+    "tac",
+    "15.44",
+    "Cristo, de quien toman el nombre los cristianos, fue ejecutado durante el reinado de Tiberio por el procurador Poncio Pilato.",
+    "m",
+    "v",
+    "",
+    "Fuente romana independiente, escrita hacia el año 116."
+   ],
+   [
+    "plin",
+    "Cartas 10.96",
+    "Los cristianos se reúnen al amanecer un día fijo y cantan alternándose un himno a Cristo «como a un dios»; se comprometen con juramento a no robar ni cometer adulterio.",
+    "m",
+    "v",
+    "",
+    "Hacia el año 112. Muestra que Cristo recibía culto, no aporta datos de su vida."
+   ],
+   [
+    "suet",
+    "Claudio 25",
+    "Claudio expulsa de Roma a los judíos, que provocaban continuos disturbios «a instigación de Cresto».",
+    "h",
+    "v",
+    "",
+    "No es seguro que hable de Jesús: Chrestus era también un nombre griego común."
+   ],
+   [
+    "tal",
+    "Sanedrín 43a",
+    "«En la víspera de la Pascua colgaron a Yeshu»: un heraldo anunció durante cuarenta días que sería lapidado por practicar hechicería y desviar a Israel.",
+    "h",
+    "v",
+    "",
+    "Se discute si este Yeshu es Jesús de Nazaret y si el pasaje conserva memoria propia o reacciona a los evangelios (Schäfer)."
+   ],
+   [
+    "tom",
+    "2",
+    "Jesús niño modela doce pájaros de barro en sábado; cuando lo reprenden, da una palmada y los pájaros echan a volar.",
+    "i",
+    "p",
+    "",
+    "El Corán atribuye el mismo milagro a Jesús, con permiso de Dios (3:49; 5:110). Pendiente de cotejo."
+   ],
+   [
+    "arinf",
+    "Cap. 1",
+    "Jesús habla desde la cuna a su madre: dice que es el Hijo de Dios, el Logos que ella ha dado a luz.",
+    "i",
+    "v",
+    "Sike 1697",
+    "El Corán también hace hablar a Jesús en la cuna, pero para defender la honra de su madre y declararse siervo de Dios (19:30). Como no es seguro que este evangelio sea anterior al islam, la dirección de la influencia no está clara."
+   ],
+   [
+    "nic",
+    "Credo de Nicea (325); definición de Calcedonia (451)",
+    "El Hijo es «Dios de Dios, luz de luz», «de la misma sustancia que el Padre». En Cristo hay una sola persona en dos naturalezas, sin confusión ni división.",
+    "m",
+    "v",
+    "",
+    ""
+   ],
+   [
+    "tol",
+    "Varias recensiones",
+    "Parodia de la vida de Jesús: nacimiento ilegítimo, milagros hechos con el Nombre de Dios robado del Templo, muerte infamante.",
+    "h",
+    "v",
+    "Meerson y Schäfer 2014",
+    "Polémica medieval, probablemente escrita hacia el siglo X sobre material oral más antiguo. No es una fuente histórica sobre Jesús sino sobre la relación entre judíos y cristianos."
+   ],
+   [
+    "cor",
+    "3:45–51; 19:29–34",
+    "Los ángeles anuncian a María «una palabra» de Dios cuyo nombre es el Mesías, ʿĪsā hijo de María. Hablará a la gente desde la cuna; con permiso de Dios hará pájaros de barro que vuelan, curará al ciego y al leproso, dará vida a los muertos. En la cuna dice: «Soy siervo de Dios».",
+    "m",
+    "v",
+    "Pickthall 1930",
+    ""
+   ],
+   [
+    "cor",
+    "4:157–158",
+    "Los que dicen «matamos al Mesías» no lo mataron ni lo crucificaron: «les pareció así» (šubbiha lahum). Dios lo elevó hacia sí.",
+    "m",
+    "v",
+    "Pickthall 1930",
+    "La mayoría de los musulmanes entiende que Jesús no fue crucificado y que Dios lo subió vivo al cielo; muchos exegetas creen que otro ocupó su lugar. Una minoría de estudiosos modernos ha propuesto otras lecturas, discutidas. Ya en el siglo II el gnóstico Basílides, según Ireneo, decía que Simón de Cirene fue crucificado en lugar de Jesús: un paralelo con el docetismo cuya relación con el Corán se discute."
+   ],
+   [
+    "cor",
+    "4:171; 5:116; 9:30",
+    "Jesús es mensajero de Dios, su palabra depositada en María y un espíritu procedente de él. «No digáis “tres”». Jesús niega haber pedido que lo adoraran a él y a su madre como dioses.",
+    "m",
+    "p",
+    "",
+    "Pendiente de cotejo. La mención de la madre en 5:116 ha llevado a discutir qué tipo de cristianismo conocía el Corán."
+   ],
+   [
+    "cor",
+    "61:6",
+    "Jesús anuncia a un mensajero que vendrá después de él, «cuyo nombre será Aḥmad».",
+    "m",
+    "v",
+    "Pickthall 1930",
+    "Los exegetas musulmanes lo relacionan con el Paráclito de Jn 14–16; la crítica lo considera una lectura forzada del griego paráklētos."
+   ],
+   [
+    "cor",
+    "43:61",
+    "Jesús es un «signo de la Hora».",
+    "m",
+    "p",
+    "",
+    "En los hadices Jesús volverá al final de los tiempos, como gobernante justo; vencerá al falso mesías (al-Dajjāl). Pendiente de cotejo."
+   ],
+   [
+    "ahm",
+    "Jesús en la India (1899)",
+    "Jesús sobrevive a la cruz desmayado, viaja a Cachemira y muere allí de viejo; su tumba sería el santuario de Roza Bal, en Srinagar.",
+    "i",
+    "v",
+    "",
+    "Tesis ahmadí, rechazada por el resto de los musulmanes y por la investigación histórica. Los ahmadíes creen que la segunda venida se cumplió en Mirza Ghulam Ahmad."
+   ]
+  ],
+  "lex": [
+   [
+    "יֵשׁוּעַ",
+    "Yēšūaʿ",
+    "Esd 2:2",
+    "Forma abreviada de Yehošūaʿ (Josué), «Yahvé salva». Era un nombre corriente: Josefo menciona a una veintena de personas llamadas Jesús."
+   ],
+   [
+    "Χριστός",
+    "Christós",
+    "traducción",
+    "«Ungido», traducción griega del hebreo māšîaḥ, «mesías». Era un título, no un apellido."
+   ],
+   [
+    "בַּר אֱנָשׁ",
+    "bar ʾ(e)nāš",
+    "Dn 7:13",
+    "En arameo, «hijo de hombre» significa sencillamente «ser humano». Cuándo y cómo se convirtió en título es uno de los grandes debates de los estudios bíblicos."
+   ],
+   [
+    "ὁμοούσιος",
+    "homooúsios",
+    "Nicea, 325",
+    "«De la misma sustancia». La palabra no está en la Biblia; su adopción fue polémica precisamente por eso."
+   ],
+   [
+    "شُبِّهَ لَهُمْ",
+    "šubbiha lahum",
+    "Corán 4:157",
+    "«Se les hizo parecer», o «se les representó así». La construcción es ambigua: no dice qué o quién pareció qué. De esa ambigüedad nacen las distintas lecturas."
+   ],
+   [
+    "عِيسَى",
+    "ʿĪsā",
+    "Corán",
+    "Forma coránica del nombre de Jesús; su origen se discute. Los cristianos de lengua árabe dicen Yasūʿ, más cercano al arameo."
+   ]
+  ],
+  "log": [
+   "La v0.1 decía que para el Corán Jesús no es «hijo de Dios ni crucificado». Se precisa: la negación de la crucifixión es la lectura mayoritaria de 4:157, no la única.",
+   "Se añaden las fuentes no cristianas: Josefo, Tácito, Plinio, Suetonio y el Talmud, con el grado de autenticidad que la crítica atribuye a cada una.",
+   "El paralelo del niño que habla en la cuna se matiza: el Evangelio árabe de la infancia podría ser posterior al Corán.",
+   "Se añaden el Evangelio de Tomás, Nicea y Calcedonia, Toledot Yeshu y la Ahmadía."
+  ],
+  "bib": [
+   "Ehrman, B. D. <i>Did Jesus Exist? The Historical Argument for Jesus of Nazareth</i>. Nueva York: HarperOne, 2012.",
+   "Sanders, E. P. <i>The Historical Figure of Jesus</i>. Londres: Penguin, 1993.",
+   "Meier, J. P. <i>A Marginal Jew: Rethinking the Historical Jesus</i>. 5 vols. Nueva York y New Haven, 1991–2016.",
+   "Dunn, J. D. G. <i>Jesus Remembered</i>. Grand Rapids: Eerdmans, 2003.",
+   "Van Voorst, R. E. <i>Jesus Outside the New Testament</i>. Grand Rapids: Eerdmans, 2000.",
+   "Schäfer, P. <i>Jesus in the Talmud</i>. Princeton: Princeton University Press, 2007.",
+   "Meerson, M. y P. Schäfer (eds.). <i>Toledot Yeshu: The Life Story of Jesus</i>. Tubinga: Mohr Siebeck, 2014.",
+   "Gathercole, S. <i>The Gospel of Thomas: Introduction and Commentary</i>. Leiden: Brill, 2014.",
+   "Khalidi, T. <i>The Muslim Jesus</i>. Cambridge (Mass.): Harvard University Press, 2001.",
+   "Lawson, T. <i>The Crucifixion and the Qur’an</i>. Oxford: Oneworld, 2009.",
+   "Reynolds, G. S. <i>The Qur’an and the Bible: Text and Commentary</i>. New Haven: Yale University Press, 2018.",
+   "Fatoohi, L. «The Non-Crucifixion Verse». <i>American Journal of Islam and Society</i> (2023)."
+  ]
+ },
+ {
+  "id": "satan",
+  "n": "Satán, Iblís y las figuras del mal",
+  "ver": true,
+  "nm": [
+   [
+    "הַשָּׂטָן",
+    "haś-Śāṭān",
+    "hebreo"
+   ],
+   [
+    "διάβολος",
+    "diábolos",
+    "griego"
+   ],
+   [
+    "إبليس · الشيطان",
+    "Iblīs · aš-Šayṭān",
+    "árabe"
+   ],
+   [
+    "Aṇgra Mainyu · Ahriman",
+    "",
+    "avéstico · persa medio"
+   ],
+   [
+    "Māra · Namuci",
+    "",
+    "pali"
+   ],
+   [
+    "ꜥꜣpp",
+    "Apep (Apofis)",
+    "egipcio"
+   ]
+  ],
+  "d": "No todas las tradiciones tienen un Satán. Comparten, en cambio, unos pocos modos de pensar el mal: el caos anterior al orden, el fiscal al servicio de Dios, el principio opuesto, el rebelde caído, la fuerza interior. La figura cristiana e islámica del diablo reúne varios de esos modos que en otras partes aparecen separados.",
+  "typ": [
+   [
+    "El caos anterior al orden",
+    "Un monstruo, casi siempre una serpiente o un mar, que amenaza el mundo ordenado y es vencido por un dios.",
+    "Apofis (Egipto), Tiamat (Babilonia), Yam y Lotán (Ugarit), Vritra (India), Tifeo (Grecia), Leviatán (Biblia), el dragón del Apocalipsis."
+   ],
+   [
+    "El fiscal al servicio de Dios",
+    "Un ser de la corte divina que acusa o pone a prueba, siempre con permiso de Dios.",
+    "El satán de Job y Zacarías, el ángel que hace de satán ante Balaam, Mastema en Jubileos."
+   ],
+   [
+    "Dos principios en lucha",
+    "El mundo es campo de batalla entre un principio bueno y otro malo; cada ser elige bando.",
+    "Los dos espíritus de los Gathas, Ahriman, los Dos Espíritus de Qumrán y Belial, el maniqueísmo."
+   ],
+   [
+    "El rebelde caído",
+    "Un ser superior que desobedece por soberbia o deseo y cae con sus seguidores.",
+    "Los Vigilantes de Enoc, el diablo de la Vida de Adán y Eva, Iblís, la lectura cristiana de Lucifer. Su inversión: Tawûsî Melek para los yazidíes y el Iblís amante de los sufíes."
+   ],
+   [
+    "El mal interior",
+    "El mal como inclinación, deseo o miedo dentro de la persona, a veces personificado.",
+    "La inclinación al mal (yetzer hará) del Talmud, Mara en el budismo, el susurrador que se retira (Corán 114)."
+   ],
+   [
+    "El creador ignorante",
+    "El mundo material mismo es obra de un poder inferior o malo.",
+    "Yaldabaot en el gnosticismo; la materia como prisión de la luz en el maniqueísmo."
+   ]
+  ],
+  "r": [
+   [
+    "apep",
+    "Textos de los Ataúdes; Libro de los Muertos 17; Libro de derribar a Apofis",
+    "La serpiente del caos ataca cada noche la barca de Ra; los sacerdotes la combaten con figuras de cera que escupen, mutilan y queman.",
+    "p",
+    "v",
+    "Budge 1912; Wilkinson 2003",
+    "Sin culto ni adoradores: es el caos puro, no un dios rebelde."
+   ],
+   [
+    "rig",
+    "RV 1.32",
+    "Indra mata a Vritra, la serpiente enroscada en la montaña; así libera las aguas que retenía.",
+    "p",
+    "v",
+    "Griffith 1889",
+    "Vritra significa «obstáculo, lo que cubre». El combate contra el dragón es un mito indoeuropeo compartido."
+   ],
+   [
+    "baal",
+    "Ciclo de Baal (KTU 1.2–1.6)",
+    "Baal vence al Mar (Yam) y a Lotán, serpiente de siete cabezas; luego se enfrenta a la Muerte (Mot).",
+    "i",
+    "p",
+    "Pendiente de cotejo",
+    "El Lotán ugarítico y el Leviatán hebreo (Is 27:1; Sal 74:13–14) comparten nombre y rasgos: influencia probable en la imagen bíblica del monstruo, no en la figura de Satán."
+   ],
+   [
+    "gath",
+    "Yasna 30:3–6; 45:2",
+    "Dos espíritus primordiales, «gemelos», el mejor y el malo en pensamiento, palabra y obra; cada ser elige entre ellos.",
+    "h",
+    "v",
+    "Mills 1887; Encyclopaedia Iranica",
+    "En Y 45.2 el espíritu aṇgra («maléfico») se opone al «más benéfico». El nombre fijo Aṇgra Mainyu y un antidiós increado son propios del Avesta reciente. Algunos especialistas leen los dos espíritus como fuerzas mentales humanas."
+   ],
+   [
+    "tora",
+    "Nm 22:22, 32",
+    "El ángel del Señor se pone en el camino de Balaam «como satán», es decir, como adversario.",
+    "m",
+    "v",
+    "Day 1988",
+    "El ángel que hace de satán está al servicio de Dios: la palabra designa una función, no un enemigo."
+   ],
+   [
+    "hes",
+    "Teogonía 820–880",
+    "Gea da a luz a Tifeo, de cien cabezas de serpiente; Zeus lo fulmina y lo arroja al Tártaro.",
+    "p",
+    "v",
+    "Evelyn-White 1914",
+    ""
+   ],
+   [
+    "vend",
+    "Fargard 1",
+    "A cada tierra buena creada por Ahura Mazda, Angra Mainyu, «que es todo muerte», opone una plaga; la primera, el invierno.",
+    "h",
+    "v",
+    "Darmesteter 1880",
+    "Es el mismo invierno del que Yima salva a los seres vivos en el fargard 2."
+   ],
+   [
+    "hdt",
+    "2 Sm 24:1",
+    "El Señor incita a David a censar al pueblo.",
+    "m",
+    "v",
+    "Day 1988; Kelly 2006",
+    ""
+   ],
+   [
+    "prof",
+    "Zac 3:1–2; Is 14:12",
+    "El satán acusa al sumo sacerdote Josué y el Señor lo reprende. Isaías se burla del rey de Babilonia como de un lucero, hijo de la aurora, caído del cielo.",
+    "m",
+    "v",
+    "Reina-Valera 1909; Day 1988",
+    "Is 14 habla del rey de Babilonia. La Vulgata tradujo «lucifer»; después, los Padres de la Iglesia aplicaron el nombre a Satán."
+   ],
+   [
+    "escr",
+    "Job 1–2",
+    "El satán, con artículo, se presenta entre los «hijos de Dios» y pide permiso para probar a Job.",
+    "m",
+    "v",
+    "Day 1988; Kelly 2006",
+    "Con artículo es un cargo: el acusador. En hebreo, haś-śāṭān solo aparece en Job 1–2 y Zacarías 3."
+   ],
+   [
+    "cron",
+    "1 Cr 21:1",
+    "El mismo censo de 2 Sm 24, ahora incitado por «satán», sin artículo.",
+    "m",
+    "v",
+    "Day 1988",
+    "Escrito tras unos dos siglos de dominio persa. Que el cambio deba algo a Irán es una hipótesis extendida pero no demostrada."
+   ],
+   [
+    "mara",
+    "Padhana Sutta (Sn 3.2)",
+    "Mara (Namuci) tienta al futuro Buda con palabras de compasión y luego con sus diez ejércitos: deseo, descontento, hambre, ansia, pereza, miedo, duda, soberbia.",
+    "p",
+    "v",
+    "Ireland (Access to Insight)",
+    "Paralelo célebre con la tentación de Jesús en el desierto. No se ha demostrado dependencia en ninguna dirección."
+   ],
+   [
+    "enoc",
+    "1 Enoc 6–16",
+    "Doscientos vigilantes, guiados por Semyaza, se unen a mujeres humanas; Asael enseña armas y hechicería; sus hijos, los gigantes, corrompen la tierra.",
+    "i",
+    "p",
+    "Charles 1917",
+    "Origen de la idea de ángeles caídos que heredan el cristianismo y, en parte, el islam. Capítulos pendientes de cotejo detallado."
+   ],
+   [
+    "jub",
+    "10:8–9; 17:16; 48:1–3, 15–16",
+    "Mastema, «príncipe de los espíritus», pide a Dios conservar una décima parte de los demonios para probar a los hombres; propone la prueba de Abraham; ataca a Moisés en el camino.",
+    "m",
+    "v",
+    "Charles 1902; Werman",
+    "Mastema viene de la misma raíz que satán («hostilidad») y actúa con permiso divino, como en Job."
+   ],
+   [
+    "qum",
+    "1QS 3:13–4:26",
+    "Dios creó dos espíritus, de la verdad y del engaño; el Príncipe de las Luces y el Ángel de las Tinieblas dividen a la humanidad.",
+    "h",
+    "v",
+    "Collins; Wernberg-Møller 1961",
+    "Unos ven influencia irania (Collins se muestra abierto); otros, como Wernberg-Møller, Licht o Yadin, la rechazan y leen fuerzas psicológicas."
+   ],
+   [
+    "sab",
+    "Sab 2:24",
+    "«La muerte entró en el mundo por la envidia del diablo».",
+    "m",
+    "v",
+    "Torres Amat 1825",
+    ""
+   ],
+   [
+    "evan",
+    "Mt 4:1–11; Lc 10:18",
+    "El diablo tienta a Jesús en el desierto. «Veía a Satanás, como un rayo, que caía del cielo».",
+    "m",
+    "v",
+    "Reina-Valera 1909",
+    ""
+   ],
+   [
+    "apo",
+    "Ap 12:9; 20:2",
+    "«El gran dragón, la serpiente antigua, que se llama diablo y Satanás», arrojado del cielo con sus ángeles.",
+    "m",
+    "v",
+    "Reina-Valera 1909",
+    "Aquí confluyen tres modos: el dragón del caos, el acusador y el rebelde caído."
+   ],
+   [
+    "vida",
+    "Versión latina 12–16",
+    "El diablo cuenta que se negó a adorar a Adán como imagen de Dios cuando Miguel lo ordenó; por eso fue expulsado.",
+    "i",
+    "p",
+    "Charles 1913",
+    "Paralelo muy cercano al relato coránico. Pendiente de cotejo."
+   ],
+   [
+    "gno",
+    "Apócrifo de Juan",
+    "Yaldabaot, también Saklas, hijo defectuoso de la Sabiduría, crea el mundo material y aprisiona las almas.",
+    "p",
+    "v",
+    "Códices de Nag Hammadi II, III, IV; Berlín 8502",
+    ""
+   ],
+   [
+    "mani",
+    "Doctrina de los dos principios",
+    "La Luz y las Tinieblas existen desde siempre; el Príncipe de las Tinieblas invade la Luz y la atrapa en la materia.",
+    "i",
+    "v",
+    "Britannica; EBSCO",
+    "Mani fundió conscientemente elementos zoroastrianos, cristianos y budistas: aquí la herencia es explícita, no inferida."
+   ],
+   [
+    "tal",
+    "Bava Batra 16a",
+    "Resh Lakish: Satán, la inclinación al mal y el Ángel de la Muerte son uno solo.",
+    "m",
+    "v",
+    "Sefaria (ed. William Davidson)",
+    "Maimónides retoma la idea en la Guía de perplejos III:22."
+   ],
+   [
+    "cor",
+    "2:34; 7:11–18; 15:26–44; 18:50; 38:71–85",
+    "Iblís se niega a postrarse ante Adán: «Yo soy mejor que él; a mí me creaste de fuego y a él de barro» (7:12; 38:76). «Era de los genios» (18:50). Pide un plazo para extraviar a los hombres.",
+    "m",
+    "v",
+    "Texto árabe; Pickthall 1930",
+    "Se discute si Iblís era ángel o genio: 18:50 dice que era de los ŷinn; muchos clásicos lo consideraron ángel. Iblís y šayṭān no son siempre intercambiables."
+   ],
+   [
+    "suf",
+    "Kitab al-Tawasin (al-Hallaj); escritos de Ahmad Ghazali",
+    "Iblís como el monoteísta perfecto que no se postra ante nadie más que Dios, amante trágico expulsado.",
+    "m",
+    "v",
+    "Awn 1983; Elmi 2019",
+    "Posición mística minoritaria, rechazada por la mayoría de los teólogos."
+   ],
+   [
+    "bund",
+    "Asalto de Ahriman",
+    "Ahriman irrumpe en la creación buena e introduce la muerte, hasta su derrota final.",
+    "p",
+    "p",
+    "West 1880",
+    "Posterior a la Biblia y al Corán. Pendiente de cotejo de capítulos."
+   ],
+   [
+    "yaz",
+    "Mito de la creación",
+    "Tawûsî Melek se niega a postrarse ante Adán por fidelidad a Dios y gobierna el mundo como jefe de los siete ángeles.",
+    "h",
+    "p",
+    "Britannica; Kreyenbroek 1995 (pendiente de consulta)",
+    "Se incluye solo porque desde fuera se le identificó con Satán. Para los yazidíes no es una figura del mal: esa identificación es una lectura ajena que ellos rechazan."
+   ]
+  ],
+  "lex": [
+   [
+    "שָׂטָן",
+    "śāṭān",
+    "hebreo",
+    "Adversario, acusador. Se usa para personas (1 Sm 29:4) y para seres celestes. Con artículo, haś-śāṭān, es un cargo, el fiscal; solo aparece así en Job 1–2 y Zacarías 3."
+   ],
+   [
+    "διάβολος",
+    "diábolos",
+    "griego",
+    "Calumniador, el que acusa en falso. La Septuaginta traduce así el śāṭān hebreo; de ahí viene «diablo»."
+   ],
+   [
+    "إبليس",
+    "Iblīs",
+    "árabe",
+    "Muchos estudiosos lo ven como préstamo del griego diábolos; algunos autores musulmanes clásicos también lo consideraron extranjero. Otros lo derivan de la raíz b-l-s, «desesperar»."
+   ],
+   [
+    "הֵילֵל בֶּן־שָׁחַר",
+    "hêlēl ben-šaḥar",
+    "Is 14:12",
+    "«Brillante, hijo de la aurora», el lucero de la mañana. La Septuaginta tradujo heōsphóros; la Vulgata, lucifer, «portador de luz». Un título del rey de Babilonia se volvió nombre del diablo."
+   ],
+   [
+    "aṇgra mainyu",
+    "aṇgra mainyu",
+    "avéstico",
+    "«Espíritu maléfico», frente a spəṇta mainyu, «espíritu benéfico» o «que hace crecer». En persa medio se contrae en Ahriman."
+   ],
+   [
+    "deva · daēuua",
+    "deva · daēuua",
+    "sánscrito · avéstico",
+    "La misma palabra indoirania, pariente del latín deus, significa «dios» en la India y «demonio» en Irán. Con asura · ahura pasa lo contrario: demonio en la India tardía, «Señor» en Irán. El mal de un pueblo fue el dios del vecino."
+   ],
+   [
+    "יֵצֶר הָרָע",
+    "yēṣer hāraʿ",
+    "hebreo rabínico",
+    "La inclinación al mal. No es un demonio sino parte natural de la creación, necesaria si se encauza: sin ella, dicen los rabinos, nadie construiría casa ni tendría hijos."
+   ]
+  ],
+  "bib": [
+   "Day, P. L. <i>An Adversary in Heaven: śāṭān in the Hebrew Bible</i>. Harvard Semitic Monographs 43, 1988.",
+   "Kelly, H. A. <i>Satan: A Biography</i>. Cambridge: Cambridge University Press, 2006.",
+   "Collins, J. J. «The Two Spirits and the Origin of Evil». Berlín: De Gruyter. DOI 10.1515/9783110768534-004.",
+   "Wernberg-Møller, P. «A Reconsideration of the Two Spirits in the Rule of the Community». <i>Revue de Qumrân</i> 3 (1961): 413–441.",
+   "Werman, C. «Narrative in the Service of Halakha: Abraham, Prince Mastema, and the Paschal Offering in Jubilees».",
+   "Encyclopaedia Iranica, «Evil i. In ancient Iranian religions».",
+   "Mills, L. H. <i>The Zend-Avesta, Part III</i>. Sacred Books of the East 31. Oxford: Clarendon Press, 1887.",
+   "Awn, P. J. <i>Satan’s Tragedy and Redemption: Iblīs in Sufi Psychology</i>. Leiden: Brill, 1983.",
+   "Elmi, G. «Ahmad Ghazali’s Satan». <i>HTS Teologiese Studies</i> 75, n.º 3 (2019).",
+   "Budge, E. A. W. <i>Legends of the Gods</i>. Londres, 1912.",
+   "Griffith, R. T. H. <i>The Hymns of the Rigveda</i>. Benarés, 1889.",
+   "Hesíodo. <i>Teogonía</i>. Trad. H. G. Evelyn-White. Loeb, 1914.",
+   "Ireland, J. D. (trad.). <i>Padhana Sutta</i>, Sn 3.2. Access to Insight.",
+   "Talmud de Babilonia, Bava Batra 16a. Sefaria, edición William Davidson.",
+   "Kreyenbroek, P. G. <i>Yezidism: Its Background, Observances and Textual Tradition</i>. 1995. Pendiente de consulta."
+  ],
+  "log": [
+   "Gathas: la v0.1 daba a entender que Aṇgra Mainyu ya es un nombre propio en los Gathas. Allí hay dos espíritus y el adjetivo aṇgra; la figura personal de Ahriman es posterior. Precisado.",
+   "1 Crónicas 21:1: la v0.1 decía «probablemente nombre propio». Sin artículo, la palabra admite las dos lecturas. Corregido.",
+   "Is 14:12: se aclara que el texto habla del rey de Babilonia y que «Lucifer» es una traducción latina aplicada después a Satán.",
+   "Yazidíes: se incluyen con advertencia explícita; no se clasifica a Tawûsî Melek como figura del mal.",
+   "Fuentes añadidas: Apofis, Rigveda, Hesíodo, Sutta Nipata, Sabiduría, Regla de la Comunidad, Talmud, Apocalipsis, Apócrifo de Juan, maniqueísmo, yazidíes, sufismo.",
+   "Nueva sección: seis modos de representar el mal, para comparar sin forzar equivalencias entre figuras."
+  ]
+ },
+ {
+  "id": "ciro",
+  "n": "Ciro el Grande",
+  "ver": true,
+  "nm": [
+   [
+    "𐎤𐎢𐎽𐎢𐏁",
+    "Kūruš",
+    "persa antiguo"
+   ],
+   [
+    "Kuraš",
+    "",
+    "acadio"
+   ],
+   [
+    "כּוֹרֶשׁ",
+    "Kōreš",
+    "hebreo"
+   ],
+   [
+    "Κῦρος",
+    "Kŷros",
+    "griego"
+   ]
+  ],
+  "d": "Ciro II, fundador del Imperio persa aqueménida (reinó c. 559–530 a. C.). En 539 a. C. tomó Babilonia y puso fin al exilio de los judíos deportados por Nabucodonosor. Es el puente directo entre Irán y la Biblia: el único no israelita al que la Biblia llama «ungido», māšîaḥ. Tres miradas sobre él: los babilonios lo presentan como elegido de Marduk; los judíos, como instrumento de Yahvé; los griegos, como rey ejemplar o como conquistador castigado. En el siglo XX volvió a ser símbolo político: Truman dijo «Yo soy Ciro» por el reconocimiento de Israel; el sha de Irán celebró en 1971 los 2500 años de la monarquía en su nombre.",
+  "r": [
+   [
+    "nabc",
+    "Columna III",
+    "Ciro vence al ejército babilonio en Opis. Sippar cae «sin batalla»; Nabonido huye. El día 16, Ugbaru, gobernador de Gutium, entra en Babilonia con el ejército de Ciro «sin batalla». Hay paz en la ciudad; Ciro saluda a toda Babilonia.",
+    "m",
+    "v",
+    "Grayson",
+    ""
+   ],
+   [
+    "ciro",
+    "Líneas 1–45",
+    "Nabonido ofendió a los dioses e interrumpió las ofrendas; Marduk busca un rey justo, elige a Ciro, rey de Anšan, al que ordena marchar contra Babilonia, donde entra sin combate. Ciro restaura el culto de Marduk, devuelve a sus santuarios las imágenes de los dioses y reúne a sus pueblos para que vuelvan a sus casas.",
+    "m",
+    "v",
+    "Finkel",
+    "El mismo lenguaje (un dios elige a Ciro, lo toma de la mano, le abre las puertas) aparece en Isaías 45. Los judíos no se nombran: su regreso encaja en esta política general, pero el Cilindro no lo menciona."
+   ],
+   [
+    "prof",
+    "Is 44:28–45:7",
+    "Dios dice de Ciro: «Es mi pastor», que reconstruirá Jerusalén y el Templo. «Así dice Jehová a su ungido, a Ciro, al cual tomé yo por su mano derecha»: le abrirá las puertas aunque Ciro no lo conozca.",
+    "m",
+    "v",
+    "RV 1909",
+    "Los capítulos 40–55 de Isaías (el Deuteroisaías) se escribieron, según casi todos los especialistas, hacia el final del exilio, en tiempos del propio Ciro. Varios exegetas subrayan que «ungido» designa aquí un encargo temporal: Ciro no se convierte al yahvismo."
+   ],
+   [
+    "cron",
+    "2 Cr 36:22–23; Esd 1:1–4",
+    "En el primer año de Ciro, rey de Persia, un decreto proclama que Yahvé, Dios del cielo, le ha dado todos los reinos de la tierra y le ha encargado edificarle una casa en Jerusalén; los judíos pueden subir y reconstruirla.",
+    "m",
+    "v",
+    "RV 1909",
+    "El último verso de Crónicas y el primero de Esdras son el mismo texto."
+   ],
+   [
+    "cron",
+    "Esd 6:1–5",
+    "En tiempos de Darío se busca el decreto y se encuentra en Ecbatana un memorándum en arameo: Ciro ordena reconstruir el Templo, fija sus medidas, lo paga del tesoro real y devuelve los utensilios que se llevó Nabucodonosor.",
+    "m",
+    "v",
+    "RV 1909",
+    "La crítica discute la autenticidad de las dos versiones del decreto. La aramea de Esd 6, con su tono de archivo, suele considerarse más verosímil que la hebrea de Esd 1, que pone en boca de Ciro una confesión de fe en Yahvé."
+   ],
+   [
+    "dan",
+    "Dn 1:21; 6:28; 10:1",
+    "Daniel sigue en la corte «hasta el año primero del rey Ciro» y prospera bajo su reinado.",
+    "m",
+    "p",
+    "",
+    "Daniel se escribió hacia 167–164 a. C.; aquí Ciro es solo un marco cronológico. Falta cotejo en RV 1909."
+   ],
+   [
+    "hero",
+    "1.107–130; 1.201–214",
+    "El rey medo Astiages sueña que su nieto lo destronará y ordena matarlo; el encargado, Harpago, entrega el niño a un pastor que debe abandonarlo en el monte, pero el pastor lo cría en lugar de su hijo muerto. Ya rey, Ciro muere luchando contra los masagetas; la reina Tomiris mete su cabeza en un odre lleno de sangre: «sáciate de sangre».",
+    "i",
+    "v",
+    "Godley 1920",
+    "El niño condenado y salvado que llega a rey es el mismo motivo de Sargón y de Moisés. Heródoto advierte que conoce otras versiones; Jenofonte, por ejemplo, hace morir a Ciro en paz."
+   ],
+   [
+    "jen",
+    "Ciropedia 1–8",
+    "Ciro como modelo de gobernante: educado en la virtud persa, conquista la obediencia voluntaria de pueblos muy distintos.",
+    "p",
+    "v",
+    "Miller 1914",
+    "Retrato idealizado; un tratado político con forma de biografía."
+   ],
+   [
+    "jos",
+    "Antigüedades 11.1–7",
+    "Ciro lee la profecía de Isaías y reconoce que el Dios de Israel le ha dado el reino; por eso decreta el regreso y la reconstrucción del Templo.",
+    "i",
+    "v",
+    "Whiston 1737",
+    "Explicación judía posterior del decreto, que no está en la Biblia."
+   ],
+   [
+    "siral",
+    "Leyenda completa",
+    "Alejandro viaja hasta los confines del mundo y cierra con una puerta de hierro el paso a los pueblos bárbaros de Gog y Magog.",
+    "p",
+    "v",
+    "Budge 1889",
+    "Fuente probable del relato coránico de Dhū l-Qarnayn según van Bladel; otros estudiosos discuten el grado de dependencia."
+   ],
+   [
+    "cor",
+    "18:83–98",
+    "Le preguntan al Profeta por Dhū l-Qarnayn, «el de los dos cuernos». Es un rey a quien Dios dio poder: viaja hasta donde se pone el sol y hasta donde sale; levanta una barrera de hierro y cobre contra Gog y Magog, que caerá al final de los tiempos.",
+    "h",
+    "v",
+    "Pickthall 1930",
+    "Los primeros comentaristas (Ibn Isḥāq, Muqātil) lo identificaron con Alejandro Magno; otros, con reyes de Arabia del Sur. En el siglo XX, autores musulmanes como Abul Kalam Azad y Maududi propusieron a Ciro: un rey justo y monoteísta les parecía más acorde con el Corán que Alejandro, que era politeísta. La relación con Ciro es una hipótesis."
+   ]
+  ],
+  "lex": [
+   [
+    "מָשִׁיחַ",
+    "māšîaḥ",
+    "Is 45:1",
+    "«Ungido»: el rey, el sumo sacerdote. Aplicado a Ciro, un rey extranjero, el título no tiene todavía el sentido de salvador del fin de los tiempos que tomará después."
+   ],
+   [
+    "Kuraš šar kiššati",
+    "",
+    "Cilindro, l. 20",
+    "«Ciro, rey del universo»: titulatura babilonia tradicional, que Ciro adopta al ocupar Babilonia."
+   ],
+   [
+    "ذُو ٱلْقَرْنَيْن",
+    "Ḏū l-Qarnayn",
+    "Corán 18:83",
+    "«El de los dos cuernos», o «el de las dos épocas». En las monedas de los sucesores de Alejandro, este aparece con cuernos de carnero, como hijo de Amón."
+   ]
+  ],
+  "log": [
+   "La v0.1 decía que el Cilindro de Ciro «encaja con el decreto de Esdras». Se precisa: no menciona a los judíos ni Jerusalén; refleja una política general de restauración.",
+   "Se añade que la lectura del Cilindro como «primera carta de derechos humanos» es moderna (1971).",
+   "Se añaden la Crónica de Nabonido, Heródoto, Jenofonte, Josefo y la Leyenda siríaca de Alejandro.",
+   "Dhū l-Qarnayn: se precisa que la identificación con Ciro es del siglo XX y que los primeros exegetas pensaban en Alejandro."
+  ],
+  "bib": [
+   "Finkel, I. (ed.). <i>The Cyrus Cylinder: The King of Persia’s Proclamation from Ancient Babylon</i>. Londres: I. B. Tauris, 2013.",
+   "Kuhrt, A. <i>The Persian Empire: A Corpus of Sources from the Achaemenid Period</i>. Londres: Routledge, 2007.",
+   "Briant, P. <i>From Cyrus to Alexander: A History of the Persian Empire</i>. Winona Lake: Eisenbrauns, 2002.",
+   "Waerzeggers, C. Estudio sobre la Crónica de Nabonido y su posible contexto helenístico (texto difundido en <i>Bible and Interpretation</i>). Referencia completa pendiente.",
+   "Fried, L. S. «Cyrus the Messiah? The Historical Background to Isaiah 45:1». <i>Harvard Theological Review</i> 95 (2002).",
+   "Grayson, A. K. <i>Assyrian and Babylonian Chronicles</i>. Locust Valley: J. J. Augustin, 1975.",
+   "Van Bladel, K. «The Alexander Legend in the Qur’ān 18:83–102». En G. S. Reynolds (ed.), <i>The Qur’ān in Its Historical Context</i>. Londres: Routledge, 2008.",
+   "Grigor, T. Ponencia sobre la celebración de Persépolis de 1971. Simposio sobre Ciro, Smithsonian Institution."
+  ]
+ },
+ {
+  "id": "juicio",
+  "n": "Resurrección y juicio final",
+  "ver": true,
+  "th": "Cuatro ideas del más allá",
+  "nm": [
+   [
+    "תְּחִיַּת הַמֵּתִים",
+    "təḥiyyat ha-mētîm",
+    "hebreo rabínico"
+   ],
+   [
+    "ἀνάστασις",
+    "anástasis",
+    "griego"
+   ],
+   [
+    "يوم القيامة",
+    "yawm al-qiyāma",
+    "árabe"
+   ],
+   [
+    "frašō.kərəti",
+    "",
+    "avéstico"
+   ],
+   [
+    "frašegird",
+    "",
+    "persa medio"
+   ]
+  ],
+  "d": "Hay que distinguir dos ideas que a menudo se confunden. El juicio del alma al morir es antiguo: Egipto lo representa desde el siglo XV a. C. La resurrección de los cuerpos al final de los tiempos, seguida de un juicio universal, es más tardía. En la Biblia hebrea antigua no existe: todos bajan al sheol, un lugar de sombras como el de Mesopotamia. Aparece con claridad en Daniel 12 (c. 165 a. C.). Si esa idea llegó de Irán es una de las preguntas más debatidas del proyecto: unos lo defienden (Boyce, Hultgård, Hintze) y otros lo niegan (Bremmer). Todos admiten que los textos zoroastrianos detallados son tardíos.",
+  "r": [
+   [
+    "isht",
+    "Versión acadia",
+    "La diosa baja a la «tierra sin retorno», la casa de la que no sale quien entra, donde los muertos comen polvo y están vestidos de plumas, en la oscuridad.",
+    "p",
+    "v",
+    "",
+    "El más allá mesopotámico es igual para todos: no hay premio ni castigo. Es el punto de partida que comparten la Biblia hebrea antigua y la Grecia arcaica."
+   ],
+   [
+    "escr",
+    "Job 14:10–12; Sal 88:4–12",
+    "El hombre muere y no se levanta «hasta que no haya cielo». En el sheol nadie alaba a Dios: es la tierra del olvido.",
+    "p",
+    "p",
+    "",
+    "Falta cotejo en RV 1909."
+   ],
+   [
+    "ldm",
+    "Capítulo 125",
+    "Ante Osiris y 42 jueces, el difunto declara uno por uno los pecados que no cometió (la «confesión negativa»). Su corazón se pesa en una balanza contra la pluma de Maat, la verdad y el orden. Si pesa más, lo devora Ammit, monstruo con partes de león, cocodrilo e hipopótamo.",
+    "p",
+    "v",
+    "Budge 1895",
+    "Es el primer juicio moral individual documentado tras la muerte. La balanza reaparece en Irán, en el Corán (al-mīzān) y en la iconografía cristiana del arcángel Miguel. No hay resurrección del mundo: es un juicio de cada alma."
+   ],
+   [
+    "gath",
+    "Yasna 46:10–11; 30:4; 48:11–12",
+    "Quien siga los mandatos de Zaratustra cruzará el «puente del que separa» (Činvat); sus enemigos caerán en la «casa de la mentira». Se anuncia un salvador (saošyant) y la renovación del mundo.",
+    "i",
+    "v",
+    "Insler; Iranica",
+    "Los Gathas ya contienen juicio, premio y castigo. Que hablen de una resurrección corporal es discutido: el detalle llega en textos muy posteriores."
+   ],
+   [
+    "bund",
+    "Capítulo 34",
+    "El salvador Saošyant resucita a los muertos en los cuerpos que tenían. El metal de las montañas se funde y corre como un río: para los justos es como leche tibia; los malos sufren tres días. Luego el infierno queda limpio y el mundo, renovado.",
+    "p",
+    "v",
+    "West 1897; Iranica",
+    "Compilado en el siglo IX d. C.: posterior a la Biblia y al Corán, aunque recoge material avéstico perdido. Por eso el argumento de la influencia irania sobre el judaísmo no puede apoyarse solo en él."
+   ],
+   [
+    "plat",
+    "República 10.614–621",
+    "Er, soldado muerto en batalla, revive en la pira y cuenta lo que vio: un prado con cuatro aberturas, jueces que mandan a los justos al cielo y a los injustos bajo tierra, castigos multiplicados por diez y la elección de una nueva vida.",
+    "p",
+    "v",
+    "Jowett 1871",
+    "Juicio y castigo del alma, pero sin resurrección del cuerpo: el destino final es reencarnar."
+   ],
+   [
+    "prof",
+    "Ez 37:1–14; Is 26:19",
+    "El profeta ve un valle de huesos secos que se cubren de carne y reviven. «Tus muertos vivirán; junto con mi cuerpo muerto resucitarán».",
+    "h",
+    "v",
+    "RV 1909",
+    "En Ezequiel es una imagen de la restauración de Israel tras el exilio, no una doctrina sobre los individuos. Daniel la tomará como base."
+   ],
+   [
+    "dan",
+    "Dn 12:1–3",
+    "Miguel se levanta; «muchos de los que duermen en el polvo de la tierra serán despertados, unos para vida eterna, y otros para vergüenza y confusión perpetua».",
+    "i",
+    "v",
+    "RV 1909",
+    "Según la mayoría de los especialistas, es la primera afirmación clara de resurrección en la Biblia hebrea, escrita hacia 165 a. C. durante la persecución de Antíoco IV. No es universal: dice «muchos»."
+   ],
+   [
+    "enoc",
+    "Libro de los Vigilantes 22; Parábolas 51",
+    "Cuatro cavidades donde esperan las almas de justos y pecadores hasta el gran juicio. «En aquellos días la tierra devolverá lo que se le confió».",
+    "i",
+    "v",
+    "Charles 1917",
+    "El Libro de los Vigilantes es anterior a Daniel: la resurrección no surge de golpe en Daniel, ya circulaba."
+   ],
+   [
+    "mac",
+    "2 Mac 7; 12:43–45",
+    "Siete hermanos mueren torturados con su madre antes que comer cerdo. Uno dice al rey: el Rey del mundo nos resucitará para la vida eterna; para ti no habrá resurrección a la vida. Judas Macabeo hace ofrecer un sacrificio por los muertos.",
+    "i",
+    "p",
+    "",
+    "Resurrección como recompensa de los mártires. Falta cotejo en Torres Amat."
+   ],
+   [
+    "hch",
+    "Hch 23:6–8",
+    "Pablo divide al Sanedrín: los saduceos dicen que no hay resurrección, ni ángel, ni espíritu; los fariseos lo confiesan todo.",
+    "m",
+    "p",
+    "",
+    "Josefo confirma que los saduceos negaban la resurrección. En el siglo I la doctrina dividía a los judíos. Falta cotejo en RV 1909."
+   ],
+   [
+    "misn",
+    "Sanedrín 10:1",
+    "No tienen parte en el mundo venidero quien dice que no hay resurrección de los muertos, quien dice que la Torá no viene del cielo y el epicúreo.",
+    "m",
+    "v",
+    "Danby 1919",
+    "La frase inicial «todo Israel tiene parte en el mundo venidero» falta en los mejores manuscritos: probablemente es un añadido. La resurrección pasa a ser dogma del judaísmo rabínico y será el decimotercero de los principios de Maimónides."
+   ],
+   [
+    "evan",
+    "Mt 25:31–46",
+    "El Hijo del hombre se sienta en su trono y separa a las naciones como el pastor a las ovejas de los cabritos, según lo que hicieron con el hambriento, el forastero, el enfermo y el preso.",
+    "m",
+    "p",
+    "",
+    "Falta cotejo en RV 1909."
+   ],
+   [
+    "pab",
+    "1 Co 15:12–58",
+    "Si no hay resurrección de los muertos, tampoco Cristo resucitó. Se siembra un cuerpo animal, resucita un cuerpo espiritual. «¿Dónde está, oh muerte, tu aguijón?».",
+    "m",
+    "p",
+    "",
+    "Pablo, fariseo de formación, une la resurrección de Jesús a la de todos. Falta cotejo en RV 1909."
+   ],
+   [
+    "apo",
+    "Ap 20:11–15",
+    "Un gran trono blanco; los muertos son juzgados según sus obras, escritas en los libros; el mar y el Hades entregan a sus muertos; la muerte y el Hades son arrojados al lago de fuego.",
+    "m",
+    "p",
+    "",
+    "Falta cotejo en RV 1909."
+   ],
+   [
+    "cor",
+    "75; 99; 101; 21:47",
+    "El Día de la Resurrección (al-qiyāma) Dios reunirá hasta las yemas de los dedos. La tierra saca sus cargas; quien haya hecho el peso de un átomo de bien lo verá. Dios pondrá balanzas justas (al-mawāzīn) y a nadie se le hará injusticia.",
+    "m",
+    "v",
+    "Pickthall 1930",
+    "La resurrección corporal y el juicio son centrales en el Corán desde las suras de La Meca, a menudo en respuesta a quienes se burlan: «¿Cuando seamos huesos y polvo, seremos resucitados?»."
+   ],
+   [
+    "had",
+    "Bujari, Kitāb al-Riqāq y al-Tawḥīd",
+    "Sobre el infierno se tiende un puente (al-ṣirāṭ), más fino que un cabello y más afilado que una espada. Unos lo cruzan como el relámpago, otros arañados; otros caen.",
+    "i",
+    "p",
+    "",
+    "El Corán no describe el puente; es tradición de los hadices. El paralelo con el puente Činvat se ha señalado a menudo; la vía de transmisión se discute. Pendiente de precisar la numeración del hadiz."
+   ]
+  ],
+  "typ": [
+   [
+    "El lugar de sombras",
+    "Todos los muertos van al mismo sitio, sin premio ni castigo.",
+    "Mesopotamia («tierra sin retorno»), el sheol de la Biblia hebrea antigua, el Hades de Homero."
+   ],
+   [
+    "El juicio del alma",
+    "Cada difunto es juzgado al morir por sus obras; su destino depende del veredicto.",
+    "Egipto (pesaje del corazón), Irán (puente Činvat), Platón (mito de Er), el «juicio particular» cristiano."
+   ],
+   [
+    "La resurrección y el juicio final",
+    "Al final de los tiempos los muertos vuelven a la vida en su cuerpo y todos son juzgados a la vez.",
+    "Irán (frašegird, en textos tardíos), Daniel 12, 1 Enoc, fariseos, el Nuevo Testamento, la Misná, el Corán."
+   ],
+   [
+    "El ciclo de renacimientos",
+    "No hay final: las almas renacen según sus actos hasta liberarse.",
+    "India (karma y saṃsāra), Platón, los órficos y pitagóricos."
+   ]
+  ],
+  "lex": [
+   [
+    "שְׁאוֹל",
+    "šəʾôl",
+    "Gn 37:35; Job 14:13",
+    "El lugar de los muertos, bajo tierra, adonde van justos e injustos. No es un infierno: la Septuaginta lo tradujo «Hades»."
+   ],
+   [
+    "גֵּיהִנֹּם",
+    "gêhinnōm",
+    "Jos 15:8; Jr 7:31",
+    "El valle de Hinnom, junto a Jerusalén, donde según los profetas se quemaban niños en sacrificio. En la literatura judía tardía y en los evangelios (Gehenna) pasa a ser el lugar de castigo tras la muerte."
+   ],
+   [
+    "פַּרְדֵּס",
+    "pardēs",
+    "Cnt 4:13; Neh 2:8",
+    "«Jardín, huerto», préstamo del persa antiguo pairi-daēza, «recinto cercado». De ahí viene «paraíso». Es una de las huellas lingüísticas seguras de Irán en la Biblia."
+   ],
+   [
+    "ἀνάστασις",
+    "anástasis",
+    "1 Co 15",
+    "«Levantarse, ponerse de pie». La imagen es la de quien despierta del sueño, como en Daniel 12."
+   ],
+   [
+    "مِيزَان",
+    "mīzān",
+    "Corán 21:47",
+    "«Balanza». La imagen del pesaje de las obras une el Egipto antiguo, Irán, el Corán y el arte cristiano."
+   ]
+  ],
+  "log": [
+   "La v0.1 presentaba la influencia irania en la resurrección como «una de las más defendidas, sin consenso pleno». Se precisa quién la defiende y quién la niega y por qué: los textos iranios detallados son del siglo IX d. C.",
+   "Se añade Egipto: el juicio del alma con la balanza es muy anterior a Irán y a la Biblia.",
+   "Se distingue el juicio del alma de la resurrección final; se añade una tipología.",
+   "Se añaden Mesopotamia, Platón, 2 Macabeos, los saduceos, la Misná, el Apocalipsis y el puente de los hadices."
+  ],
+  "bib": [
+   "Boyce, M. «On the Antiquity of Zoroastrian Apocalyptic». <i>Bulletin of the School of Oriental and African Studies</i> 47, n.º 1 (1984): 57–75.",
+   "Hultgård, A. «Persian Apocalypticism». En J. J. Collins (ed.), <i>The Encyclopedia of Apocalypticism</i>, vol. 1. Nueva York: Continuum, 1998.",
+   "Hintze, A. «Defeating Death: Eschatology in Zoroastrianism, Judaism and Christianity». En <i>Irano-Judaica VII</i>. Jerusalén: Ben-Zvi Institute, 2019, 23–72.",
+   "Bremmer, J. N. <i>The Rise and Fall of the Afterlife</i>. Londres: Routledge, 2002.",
+   "Segal, A. F. <i>Life after Death: A History of the Afterlife in Western Religion</i>. Nueva York: Doubleday, 2004.",
+   "Collins, J. J. <i>Daniel</i>. Hermeneia. Minneapolis: Fortress, 1993.",
+   "Iranica Online. «Eschatology i. In Zoroastrianism and Zoroastrian Influence»; «Dūzaḵ».",
+   "Danby, H. <i>Tractate Sanhedrin</i>. Londres: SPCK, 1919.",
+   "Taylor, J. H. <i>Journey through the Afterlife: Ancient Egyptian Book of the Dead</i>. Londres: British Museum Press, 2010."
+  ]
+ },
+ {
+  "id": "creacion",
+  "n": "La creación",
+  "ver": true,
+  "th": "Modos de crear el mundo",
+  "nm": [
+   [
+    "בְּרֵאשִׁית",
+    "bərēʾšît",
+    "hebreo"
+   ],
+   [
+    "Enūma eliš",
+    "",
+    "acadio"
+   ],
+   [
+    "خَلْق",
+    "ḫalq",
+    "árabe"
+   ],
+   [
+    "sṛṣṭi",
+    "",
+    "sánscrito"
+   ],
+   [
+    "creatio ex nihilo",
+    "",
+    "latín"
+   ]
+  ],
+  "d": "No hay una creación sino muchas. Cada pueblo tuvo la suya, a veces cada ciudad: en Egipto, Heliópolis, Menfis y Hermópolis contaban versiones distintas. La propia Biblia tiene dos relatos seguidos (Génesis 1 y Génesis 2) y otros poemas donde Dios vence al mar. Casi todos los relatos antiguos parten de algo que ya existe (aguas, oscuridad, un vacío) y lo ordenan. La creación «de la nada» es una idea tardía: aparece con claridad en el cristianismo del siglo II. Esta ficha reúne los relatos por cultura y los agrupa por su manera de imaginar el origen.",
+  "r": [
+   [
+    "pir",
+    "Fórmulas 527 y 600",
+    "Atum, el que se creó a sí mismo, se alza como el montículo primordial (benben) en Heliópolis y produce de sí a Shu (el aire) y Tefnut (la humedad), primera pareja de la que nacen los demás dioses.",
+    "p",
+    "v",
+    "Sethe; Allen 2005",
+    "El relato de creación escrito más antiguo de este proyecto. El mundo surge de las aguas de Nun como el limo tras la crecida del Nilo."
+   ],
+   [
+    "atra",
+    "Tablilla I",
+    "Los dioses menores se rebelan contra el trabajo de cavar canales. Enki propone crear al hombre para que cargue con la tarea: la diosa madre mezcla arcilla con la carne y la sangre de un dios sacrificado. Todos los dioses escupen sobre el barro.",
+    "p",
+    "v",
+    "Dalley 1989",
+    "El hombre nace de barro y de sangre divina para trabajar. Génesis 2 también lo forma de tierra, pero para cuidar un jardín."
+   ],
+   [
+    "enuma",
+    "Tablillas I; IV–VI",
+    "Al principio solo están mezcladas las aguas dulces (Apsu) y saladas (Tiamat). Marduk vence a Tiamat, la parte en dos como un pescado seco: con una mitad hace el cielo, con la otra la tierra. Fija los astros y el calendario. De la sangre de Kingu, dios rebelde, se hace a la humanidad.",
+    "i",
+    "p",
+    "",
+    "Las tablillas más conocidas son del primer milenio a. C., de la biblioteca de Asurbanipal. Gunkel (1895) vio aquí el modelo de Génesis 1; Tsumura sostiene que təhôm y Tiamat son palabras emparentadas (no préstamo) y que Génesis 1:2 no describe ningún combate. Falta cotejo con la traducción de King (1902)."
+   ],
+   [
+    "aton",
+    "Himno completo",
+    "El sol crea y sostiene toda forma de vida, en cada tierra y en cada lengua.",
+    "p",
+    "p",
+    "",
+    "Paralelo frecuente con el Salmo 104. Falta cotejo."
+   ],
+   [
+    "baal",
+    "Baal contra Yam y Lotán",
+    "El dios de la tormenta vence al Mar y a la serpiente de siete cabezas.",
+    "h",
+    "p",
+    "",
+    "En los textos de Ugarit este combate no termina en la creación del mundo. Es un paralelo del lenguaje bíblico de combate (Sal 74), no un mito de creación. Falta cotejo."
+   ],
+   [
+    "shab",
+    "Líneas 48–64",
+    "Ptah, dios de los artesanos, concibe en su corazón y pronuncia con su lengua: así toman forma Atum y todos los dioses. Corazón y lengua gobiernan todo cuerpo.",
+    "p",
+    "v",
+    "Lichtheim 1973",
+    "Creación por el pensamiento y la palabra, siglos antes de Génesis 1 y de Juan 1. Paralelo sin dependencia demostrada."
+   ],
+   [
+    "tora",
+    "Gn 1:1–2:3",
+    "En seis días, por la palabra («dijo Dios: Sea…»), Dios separa la luz de la oscuridad y las aguas de arriba de las de abajo; crea al ser humano, varón y hembra, a su imagen; el séptimo día cesa.",
+    "m",
+    "p",
+    "",
+    "Atribuido a la fuente sacerdotal, hacia el siglo VI a. C. Muchos lo leen como respuesta al ambiente babilónico: los astros son lámparas, no dioses. Falta cotejo en RV 1909."
+   ],
+   [
+    "tora",
+    "Gn 2:4b–25",
+    "Otro relato, con otro orden: Dios forma al hombre (ʾādām) del polvo de la tierra (ʾădāmâ) y le insufla aliento; luego planta un jardín, hace los animales y por último a la mujer.",
+    "m",
+    "p",
+    "",
+    "Las diferencias de orden y de nombre divino (aquí YHWH Elohim) son la base de la hipótesis de las fuentes. Falta cotejo en RV 1909."
+   ],
+   [
+    "escr",
+    "Sal 74:13–17; 104; Job 26:12; 38; Prov 8:22–31",
+    "Dios divide el mar, quiebra las cabezas de Leviatán y fija los límites de la tierra. La Sabiduría estaba junto a él «antes de sus obras».",
+    "i",
+    "p",
+    "",
+    "Restos del lenguaje de combate con el mar. Proverbios 8 prepara el «Verbo» de Juan 1. Falta cotejo en RV 1909."
+   ],
+   [
+    "gath",
+    "Yasna 44:3–5",
+    "Zaratustra pregunta a Ahura Mazda quién sostiene la tierra y el cielo para que no caigan, quién hizo las aguas y las plantas, la luz y la oscuridad.",
+    "p",
+    "p",
+    "",
+    "Las preguntas suponen un creador único y sabio. Falta cotejo con Insler."
+   ],
+   [
+    "rig",
+    "10.129; 10.90; 10.121",
+    "Al principio no había ser ni no ser. ¿Quién sabe de dónde vino esta creación? Los dioses vinieron después; «quizá ni él lo sabe». En otro himno, los dioses sacrifican al ser primordial Púrusha y de su cuerpo salen el mundo y las clases sociales. En otro, un «embrión de oro» flota en las aguas.",
+    "p",
+    "v",
+    "Doniger 1981",
+    "El libro 10 es la parte más tardía del Rigveda. El himno 10.129 es el único texto antiguo de esta ficha que duda de su propia respuesta."
+   ],
+   [
+    "hes",
+    "Teogonía 116–210",
+    "Primero nace el Caos (el «hueco»), luego Gea, el Tártaro y Eros. Gea engendra a Urano; Crono castra a su padre para separar el cielo de la tierra.",
+    "p",
+    "p",
+    "",
+    "Paralelos con el Canto de Kumarbi hurrita. Falta cotejo con Evelyn-White (1914)."
+   ],
+   [
+    "tim",
+    "28a–30c",
+    "Un artesano divino, bueno y sin envidia, mira un modelo eterno y ordena una materia que se movía sin orden.",
+    "p",
+    "p",
+    "",
+    "No es creación de la nada sino ordenamiento. Filón y los Padres de la Iglesia lo leyeron junto a Génesis 1. Falta cotejo con Jowett."
+   ],
+   [
+    "jub",
+    "Jub 2",
+    "El ángel de la presencia narra a Moisés las veintidós obras de los seis días. Los ángeles se crean el primer día.",
+    "i",
+    "p",
+    "",
+    "Rellena un hueco de Génesis: cuándo se crearon los ángeles. Falta cotejo con Charles."
+   ],
+   [
+    "mac",
+    "2 Mac 7:28",
+    "La madre de los siete mártires pide a su hijo que mire el cielo y la tierra y reconozca que Dios no los hizo de cosas que existían.",
+    "i",
+    "v",
+    "NRSV",
+    "Se suele citar como primera afirmación de la creación de la nada. Gerhard May y otros lo discuten: puede significar solo que antes el mundo no existía, sin pensar en la materia. En cambio Sabiduría 11:17 habla de un mundo hecho «de materia informe»."
+   ],
+   [
+    "deu",
+    "Ovidio, Metamorfosis 1.76–88",
+    "Prometeo mezcla tierra con agua de lluvia y forma al ser humano a imagen de los dioses, el único animal que mira al cielo.",
+    "p",
+    "p",
+    "",
+    "Paralelo con Génesis 2:7 y con Nüwa. Falta cotejo."
+   ],
+   [
+    "evan",
+    "Jn 1:1–3",
+    "«En el principio era el Verbo (lógos)… todas las cosas por él fueron hechas».",
+    "m",
+    "p",
+    "",
+    "Juan reescribe el comienzo del Génesis con lenguaje filosófico griego. Falta cotejo en RV 1909."
+   ],
+   [
+    "gno",
+    "Códice II de Nag Hammadi",
+    "Un dios inferior e ignorante, Yaldabaot, nacido de un error de la Sabiduría, crea el mundo material y se cree el único dios.",
+    "h",
+    "p",
+    "",
+    "Inversión gnóstica: el creador del Génesis es un demiurgo imperfecto. Contra estas ideas la Iglesia formula la creación de la nada. Falta cotejo con Waldstein y Wisse."
+   ],
+   [
+    "teof",
+    "2.4; 2.10",
+    "Si Dios no hubiera creado la materia y la hubiera recibido ya hecha, sería como un artesano humano: Dios hizo todo de lo que no existía.",
+    "m",
+    "p",
+    "",
+    "Primera formulación cristiana explícita conocida de la creación de la nada. Falta cotejo con Ante-Nicene Fathers."
+   ],
+   [
+    "nuwa",
+    "Fragmento citado en el Taiping yulan",
+    "Cuando no existían los hombres, Nüwa moldeó figuras de barro amarillo. Cansada, arrastró una cuerda por el lodo: de las figuras hechas a mano vienen los nobles; de las gotas de la cuerda, los pobres.",
+    "p",
+    "p",
+    "",
+    "El barro explica también la desigualdad. Falta cotejo con una edición crítica."
+   ],
+   [
+    "pangu",
+    "Fragmentos citados en el Yiwen leiju",
+    "Al principio todo era como un huevo. Dentro nació Pangu; durante dieciocho mil años lo claro subió y formó el cielo, lo turbio bajó y formó la tierra. En versiones posteriores su cuerpo muerto se convierte en el mundo: sus ojos, el sol y la luna.",
+    "p",
+    "p",
+    "",
+    "Llega tarde (siglo III d. C.). Algunos autores sospechan influencia de mitos indios como el de Púrusha."
+   ],
+   [
+    "agu",
+    "De Genesi ad litteram 4–5",
+    "Dios creó todo a la vez; los seis días son un orden de comprensión para los ángeles, no un tiempo medido. Puso en el mundo «razones seminales» que se desarrollan después.",
+    "m",
+    "p",
+    "",
+    "Agustín ya leía los días del Génesis de forma no literal. Falta cotejo."
+   ],
+   [
+    "cor",
+    "7:54; 21:30; 41:9–12; 50:38; 2:117; 15:26–29",
+    "Dios creó los cielos y la tierra en seis días y no lo tocó la fatiga. Cielos y tierra estaban unidos y él los separó; del agua hizo todo lo vivo. Cuando decide algo, le dice «Sé» y es (kun fa-yakūn). Creó al hombre de barro sonoro.",
+    "m",
+    "v",
+    "Pickthall 1930",
+    "La frase «no lo tocó la fatiga» se lee como corrección del descanso del sábado. En 41:9–12 la suma de días (2 + 4 + 2) da ocho: los exegetas clásicos explican que los cuatro días incluyen los dos primeros."
+   ],
+   [
+    "edda",
+    "Völuspá 3; Grímnismál 40–41; Gylfaginning 4–8",
+    "Al principio había un abismo vacío, Ginnungagap, entre el hielo y el fuego. Del deshielo nace el gigante Ymir. Odín y sus hermanos lo matan: de su carne hacen la tierra, de su sangre el mar, de sus huesos los montes, de su cráneo el cielo.",
+    "p",
+    "v",
+    "Bellows 1923; Brodeur 1916",
+    "Mundo hecho del cuerpo de un ser primordial, como Tiamat, Púrusha y Pangu. Se ha propuesto un mito indoeuropeo común. Snorri escribe en una Islandia cristiana: parte puede ser síntesis suya."
+   ],
+   [
+    "pane",
+    "Caps. I–X",
+    "Los taínos salieron de dos cuevas de un monte de La Española, Cacibajagua y Amayaúna. El sol y la luna salieron de otra cueva. El mar nació de una calabaza donde Yaya guardó los huesos de su hijo: se convirtieron en peces y, al romperse la calabaza, el agua cubrió la tierra.",
+    "p",
+    "p",
+    "",
+    "No es creación del mundo desde la nada sino origen de los pueblos y de las cosas. Es el único testimonio directo de los mitos taínos, el pueblo de Cuba y La Española. Falta cotejo con la edición de Arrom."
+   ],
+   [
+    "popv",
+    "Primera parte",
+    "En el silencio, sobre el agua, los creadores Tepeu y Gucumatz dijeron «Tierra» y la tierra surgió. Quisieron seres que los nombraran: los de barro se deshicieron, los de madera no tenían alma y fueron destruidos; al fin hicieron a los primeros hombres de masa de maíz.",
+    "p",
+    "p",
+    "",
+    "Creación por la palabra y por ensayos sucesivos. El maíz como carne del hombre es el centro de la identidad maya. Falta cotejo con la edición de Christenson."
+   ],
+   [
+    "soles",
+    "Leyenda de los Soles",
+    "Hubo cuatro soles o edades, cada una destruida. Para la quinta, Quetzalcóatl baja al Mictlan, el mundo de los muertos, a buscar los «huesos preciosos». Los muele y los riega con sangre de su propio miembro: de ahí nacen los hombres actuales.",
+    "p",
+    "v",
+    "Velázquez 1945",
+    "El hombre nace del sacrificio de un dios, como en Atrahasis y Enuma Elish. Paralelo, no influencia: no hubo contacto."
+   ],
+   [
+    "yor",
+    "Versiones de Ife",
+    "El mundo de abajo era agua y pantano. Obatalá baja del cielo por una cadena de oro con un caracol lleno de tierra, una gallina y una nuez de palma. Vierte la tierra y la gallina la esparce: así nacen las colinas y los valles. Allí está Ile-Ife. Después Obatalá modela a los humanos con barro.",
+    "p",
+    "p",
+    "",
+    "En otras versiones Obatalá se emborracha con vino de palma y crea a los discapacitados; Odudúa termina la obra. Falta cotejo con Johnson (1921) o Bascom."
+   ]
+  ],
+  "typ": [
+   [
+    "Desde las aguas primordiales",
+    "Antes de todo hay un agua sin forma; de ella emerge la tierra.",
+    "Egipto (Nun y el montículo), Mesopotamia (Apsu y Tiamat), Génesis 1:2, Rigveda 10.129, el Popol Vuh, la tradición yoruba."
+   ],
+   [
+    "Por combate",
+    "Un dios vence al mar o a un monstruo y con su victoria ordena el mundo.",
+    "Marduk y Tiamat; restos poéticos en Sal 74 y Job 26; en México, Tlaltecuhtli partida en dos. En Ugarit hay combate sin creación."
+   ],
+   [
+    "Del cuerpo de un ser primordial",
+    "Un gigante o un dios muere y su cuerpo se vuelve el mundo.",
+    "Tiamat, Púrusha (Rigveda 10.90), Ymir, Pangu."
+   ],
+   [
+    "Por la palabra o el pensamiento",
+    "Basta concebir y nombrar para que las cosas existan.",
+    "Ptah en Menfis, Génesis 1, Juan 1, el Corán («Sé»), el Popol Vuh («Tierra»)."
+   ],
+   [
+    "Del huevo cósmico",
+    "El mundo sale de un huevo o de un embrión.",
+    "Rigveda 10.121, Pangu, la teogonía órfica, algunas versiones egipcias."
+   ],
+   [
+    "El que baja y extiende la tierra",
+    "Un dios desciende del cielo y extiende tierra sobre el agua.",
+    "Obatalá u Odudúa en Ife; en América del Norte, el animal que bucea para sacar tierra del fondo."
+   ],
+   [
+    "Salida desde la tierra",
+    "Los primeros humanos salen de cuevas o del interior de la tierra.",
+    "Los taínos de las cuevas de La Española; los incas de Pacaritambo."
+   ],
+   [
+    "Ensayos y edades sucesivas",
+    "Los dioses fracasan y vuelven a empezar, o el mundo se destruye y renace.",
+    "El Popol Vuh (barro, madera, maíz), los Cinco Soles nahuas, las edades de Hesíodo."
+   ],
+   [
+    "El ser humano de barro",
+    "El hombre se modela con tierra, a veces mezclada con sangre divina.",
+    "Atrahasis, Génesis 2, Prometeo en Ovidio, Nüwa, Obatalá, el Corán."
+   ],
+   [
+    "De la nada",
+    "Antes no había materia: Dios la crea.",
+    "2 Macabeos 7:28 (discutido), Teófilo de Antioquía y la doctrina cristiana posterior; el islam y el judaísmo medieval."
+   ]
+  ],
+  "lex": [
+   [
+    "בְּרֵאשִׁית",
+    "bərēʾšît",
+    "Gn 1:1",
+    "«En el principio» o «Cuando Dios comenzó a crear». La gramática admite ambas lecturas; la segunda, ya defendida por Rashi, deja abierto que algo existiera antes."
+   ],
+   [
+    "בָּרָא",
+    "bārāʾ",
+    "Gn 1:1, 27",
+    "«Crear». En la Biblia hebrea su sujeto es siempre Dios. Por sí solo no implica «de la nada»."
+   ],
+   [
+    "תֹּהוּ וָבֹהוּ",
+    "tōhû wābōhû",
+    "Gn 1:2",
+    "«Desordenada y vacía». La expresión rimada pasó al español como «tohubohu» (en francés tohu-bohu), «caos»."
+   ],
+   [
+    "תְּהוֹם",
+    "təhôm",
+    "Gn 1:2",
+    "«El abismo, las aguas profundas». Emparentada con el acadio tiāmtu («mar») y con el nombre de Tiamat. Según Tsumura, la fonética impide que sea un préstamo: es una palabra común a las lenguas semíticas, no la diosa."
+   ],
+   [
+    "λόγος",
+    "lógos",
+    "Jn 1:1",
+    "«Palabra», «razón», «cuenta». Juan une la palabra creadora del Génesis con el principio racional del mundo de la filosofía griega."
+   ],
+   [
+    "كُنْ فَيَكُونُ",
+    "kun fa-yakūn",
+    "Corán 2:117",
+    "«Sé» y es. Fórmula coránica de la creación por la orden divina."
+   ]
+  ],
+  "log": [
+   "La v0.1 solo tenía relatos de Oriente Próximo e Irán. Se añaden Egipto (Heliópolis y Menfis), la India, Grecia, Escandinavia, China, el pueblo yoruba, los taínos, los mayas kʼicheʼ y los nahuas, con cuatro nuevas franjas en el mapa.",
+   "Se distinguen los dos relatos del Génesis.",
+   "Se precisa que təhôm y Tiamat son palabras emparentadas (no préstamo) y que el combate de Baal en Ugarit no crea el mundo: el Baal pasa de «influencia probable» a «hipótesis».",
+   "Se añade la historia de la creación de la nada: 2 Macabeos (discutido), Platón, los gnósticos y Teófilo.",
+   "Se añade una tipología de diez modos de crear."
+  ],
+  "bib": [
+   "Lichtheim, M. <i>Ancient Egyptian Literature</i>, vol. 1. Berkeley: University of California Press, 1973.",
+   "Allen, J. P. <i>The Ancient Egyptian Pyramid Texts</i>. Atlanta: Society of Biblical Literature, 2005.",
+   "Dalley, S. <i>Myths from Mesopotamia</i>. Oxford: Oxford University Press, 1989.",
+   "Tsumura, D. T. <i>Creation and Destruction: A Reappraisal of the Chaoskampf Theory in the Old Testament</i>. Winona Lake: Eisenbrauns, 2005.",
+   "Gunkel, H. <i>Schöpfung und Chaos in Urzeit und Endzeit</i>. Gotinga: Vandenhoeck & Ruprecht, 1895.",
+   "May, G. <i>Creatio ex Nihilo: The Doctrine of «Creation out of Nothing» in Early Christian Thought</i>. Edimburgo: T&T Clark, 1994.",
+   "Doniger O’Flaherty, W. <i>The Rig Veda: An Anthology</i>. Londres: Penguin, 1981.",
+   "Birrell, A. <i>Chinese Mythology: An Introduction</i>. Baltimore: Johns Hopkins University Press, 1993.",
+   "Lindow, J. <i>Norse Mythology</i>. Oxford: Oxford University Press, 2001.",
+   "Arrom, J. J. (ed.). Fray Ramón Pané, <i>Relación acerca de las antigüedades de los indios</i>. México: Siglo XXI, 1974.",
+   "Christenson, A. J. <i>Popol Vuh: The Sacred Book of the Maya</i>. Winchester: O Books, 2003.",
+   "Velázquez, P. F. (trad.). <i>Códice Chimalpopoca: Anales de Cuauhtitlán y Leyenda de los Soles</i>. México: UNAM, 1945.",
+   "León-Portilla, M. «Mitos de los orígenes en Mesoamérica». <i>Arqueología Mexicana</i> 10, n.º 56 (2002).",
+   "Johnson, S. <i>The History of the Yorubas</i>. Londres: Routledge, 1921.",
+   "Leeming, D. A. <i>Creation Myths of the World</i>. Santa Bárbara: ABC-CLIO, 2010."
+  ]
+ }
+]

@@ -1,0 +1,1185 @@
+{
+ "maestros": [
+  {
+   "cultura": "Mesopotamia",
+   "quien": "Los apkallu, siete sabios mitad pez, enviados por el dios Ea desde el abismo de agua dulce",
+   "que": "Oannes, el primero, sale del mar y enseña la escritura, las matemáticas, a construir ciudades y templos, las leyes, la agricultura. Fuente: Beroso, Babyloniaca (c. 290–278 a. C., en fragmentos) y textos cuneiformes; figuras de los sabios se enterraban en las casas como protección.",
+   "tipo": "a",
+   "gigantes": "No",
+   "verificacion": "v",
+   "nota": "En el poema de Erra e Ishum (c. s. VIII a. C.) Marduk destierra a los sabios al abismo; algunos rituales los tratan como peligrosos. Adapa es uno de ellos."
+  },
+  {
+   "cultura": "Israel (Génesis)",
+   "quien": "Los «hijos de Dios», que se unen a las hijas de los hombres",
+   "que": "No se dice que enseñen nada. De la unión nacen los nefilim, «los valientes de antaño»; poco después llega el diluvio. Fuente: Gn 6:1–4; los anaquitas de Nm 13:33 y los refaítas de Dt 2:10–11 son pueblos de gigantes.",
+   "tipo": "t",
+   "gigantes": "Sí: la Septuaginta traduce nefilim por gígantes",
+   "verificacion": "p",
+   "nota": "Texto pendiente de cotejo."
+  },
+  {
+   "cultura": "Judaísmo (1 Enoc)",
+   "quien": "Doscientos Vigilantes, ángeles que bajan del cielo guiados por Semyaza",
+   "que": "Asael enseña a forjar espadas, escudos y corazas, a trabajar los metales, a hacer brazaletes y adornos, a usar el antimonio para pintar los ojos; Semyaza, encantamientos y el corte de raíces; Baraquiel, la astrología; otros, las señales de las nubes, del sol y de la luna. Fuente: 1 Enoc 6–8 (s. III a. C.), trad. Charles.",
+   "tipo": "t",
+   "gigantes": "Sí: los hijos de los Vigilantes, que el Libro de los Gigantes de Qumrán y luego Mani desarrollan",
+   "verificacion": "v",
+   "nota": "Hipótesis de Annus (2010): los Vigilantes serían una versión invertida, polémica, de los apkallu babilonios: los sabios que Babilonia veneraba se vuelven en Judea los culpables del diluvio."
+  },
+  {
+   "cultura": "Egipto",
+   "quien": "Thot (Theuth), dios de cabeza de ibis",
+   "que": "Inventa el número, el cálculo, la geometría, la astronomía, los juegos de tablero y sobre todo las letras; el rey Thamus le objeta que la escritura dará olvido, no memoria. Fuente: Platón, Fedro 274c–275b (c. 370 a. C.): un griego que cuenta un mito egipcio.",
+   "tipo": "a",
+   "gigantes": "No",
+   "verificacion": "v",
+   "nota": "Que Thot sea el dios de la escritura está en las fuentes egipcias; el diálogo con Thamus es de Platón. Pendiente: Osiris como maestro de la agricultura en Diodoro y Plutarco."
+  },
+  {
+   "cultura": "Grecia",
+   "quien": "Prometeo, titán, hijo de Jápeto",
+   "que": "Roba el fuego para los hombres; enseña los ortos y ocasos de los astros, los números, «la combinación de las letras», a domar animales, navegar, curar, adivinar, extraer metales. Fuentes: Hesíodo, Teogonía 507–616 (c. 700 a. C.); Prometeo encadenado 442–506 (s. V a. C., atribuido a Esquilo, autoría discutida).",
+   "tipo": "t",
+   "gigantes": "Sí: titanes vencidos por Zeus; gigantes; Tifeo",
+   "verificacion": "v",
+   "nota": "Castigo: Prometeo encadenado a la roca; a los hombres se les envía a Pandora."
+  },
+  {
+   "cultura": "Irán",
+   "quien": "Los divs, demonios de Ahriman, vencidos por el rey Tahmuras",
+   "que": "A cambio de que les perdone la vida, enseñan al rey a escribir en treinta escrituras distintas; su hijo Jamshid enseña los oficios, el tejido y la forja de armas. Fuente: Ferdousí, Shahnameh (c. 1010), sobre tradiciones preislámicas.",
+   "tipo": "c",
+   "gigantes": "Divs, no gigantes en sentido estricto",
+   "verificacion": "v",
+   "nota": "La escritura es botín arrancado al enemigo: viene del mal, pero sirve al bien."
+  },
+  {
+   "cultura": "India",
+   "quien": "El pez (luego Vishnu como Matsya) y los siete sabios (rishis)",
+   "que": "El pez ordena a Manu subir a la nave con los siete rishis y todas las semillas; tras el diluvio, los sabios y Manu repueblan el mundo. Fuente: Mahabharata, Vana Parva 3.186 (redacción c. s. III a. C.–s. III d. C.).",
+   "tipo": "r",
+   "gigantes": "No",
+   "verificacion": "v",
+   "nota": "Inferencia del proyecto: siete sabios antediluvianos en Mesopotamia y siete rishis que cruzan el diluvio en la India. Coincidencia sin dependencia demostrada."
+  },
+  {
+   "cultura": "China",
+   "quien": "Fuxi, Shennong, Cangjie: soberanos sabios de la antigüedad",
+   "que": "Fuxi observa el cielo y la tierra y traza los ocho trigramas, inventa las redes de pesca y la caza; Shennong, el «Divino Labrador», la agricultura; Cangjie, la escritura. Fuente: el Gran Tratado (Xici) del Yijing y obras posteriores.",
+   "tipo": "r",
+   "gigantes": "Pangu, el gigante primordial, aparece tarde (hacia el s. III d. C.)",
+   "verificacion": "p",
+   "nota": "Aquí el civilizador es un soberano humano, no un visitante: muestra que el motivo no exige que el maestro venga de fuera. Fechas pendientes de cotejo."
+  },
+  {
+   "cultura": "Mundo nórdico",
+   "quien": "Odín, que obtiene el saber para dioses y hombres",
+   "que": "Cuelga nueve noches del árbol del mundo, herido de lanza, ofrecido a sí mismo: así conquista las runas. Fuente: Hávamál 138–141, en el Códice Regio (c. 1270); Edda de Snorri (c. 1220). Autores cristianos que registran una tradición más antigua.",
+   "tipo": "c",
+   "gigantes": "Sí: los jötnar; del cuerpo del gigante Ymir se hace el mundo",
+   "verificacion": "v",
+   "nota": "Las partes más antiguas de Hávamál pueden ser muy anteriores al manuscrito; su fecha exacta es incierta."
+  },
+  {
+   "cultura": "Mesoamérica",
+   "quien": "Quetzalcóatl, señor de Tollan",
+   "que": "En las fuentes nahuas posteriores a la conquista, el Quetzalcóatl tolteca es el sacerdote-rey que enseña las artes y el culto. En la sucesión de soles o edades del mundo, la Historia de los mexicanos por sus pinturas (1531–34) dice que el primer sol estuvo habitado por gigantes. Fuentes: Leyenda de los Soles (1558, en náhuatl, autor indígena anónimo); Códice Florentino (Sahagún).",
+   "tipo": "r",
+   "gigantes": "Sí, en una de las fuentes; la Leyenda de los Soles no lo dice igual",
+   "verificacion": "v",
+   "nota": "La historia de que los mexicas tomaron a Cortés por Quetzalcóatl que regresaba aparece por primera vez en López de Gómara (1552); los historiadores no hallan rastro de ella antes de la conquista."
+  },
+  {
+   "cultura": "Andes",
+   "quien": "Viracocha, que surge del lago Titicaca",
+   "que": "Primero crea gigantes que lo ofenden y los convierte en piedra; luego talla a los humanos en piedra y los envía a poblar la tierra; sus hijos enseñan qué plantas son comestibles, cuáles curan y cuáles son veneno. Fuentes: Juan de Betanzos, Suma y narración de los Incas (1551); Cieza de León (1553).",
+   "tipo": "r",
+   "gigantes": "Sí: la primera creación",
+   "verificacion": "v",
+   "nota": "Betanzos estaba casado con una princesa inca y recogió relatos de su familia. Los rasgos de «dios blanco y barbado» provienen de cronistas españoles y faltan en las fuentes andinas; se discute cuánto debe el mito a la pastoral católica."
+  },
+  {
+   "cultura": "Islam",
+   "quien": "Harut y Marut, dos ángeles en Babilonia",
+   "que": "Enseñan magia, pero advierten antes: «Solo somos una prueba; no caigas en la incredulidad». Fuente: Corán 2:102; los comentaristas (al-Tabari) cuentan que bajaron a la tierra, pecaron y fueron colgados en un pozo de Babilonia.",
+   "tipo": "t",
+   "gigantes": "No",
+   "verificacion": "v",
+   "nota": "Patricia Crone vio aquí un desarrollo del Libro de los Vigilantes. Algunos teólogos, como al-Razi, negaron que los ángeles pudieran pecar."
+  }
+ ],
+ "marias_destacadas": [
+  {
+   "advocacion": "Virgen del Pilar · Zaragoza (España)",
+   "tradicion": "El 2 de enero del año 40, María, todavía viva en Jerusalén, se aparece «en carne mortal» al apóstol Santiago a orillas del Ebro, de pie sobre una columna de jaspe. Le pide un templo.",
+   "primera_fuente": "Finales del s. XIII (primera mención escrita de la dedicación, 1299); libro de milagros en 1438.",
+   "reconocimiento": "Culto aprobado por Calixto III (1456), Inocencio XIII (1723) y Pío X (1905).",
+   "identidad": "Patrona de la Hispanidad; su fiesta, el 12 de octubre, es fiesta nacional en España.",
+   "verificacion": "v",
+   "nota": "Los historiadores señalan que no hay ningún documento del primer milenio. Se considera la tradición mariana más antigua aceptada por la Iglesia."
+  },
+  {
+   "advocacion": "Virgen de Guadalupe · Tepeyac (México)",
+   "tradicion": "En diciembre de 1531 María se aparece cuatro veces al indígena Juan Diego en el cerro del Tepeyac; como prueba ante el obispo, su imagen queda impresa en la tilma de Juan Diego.",
+   "primera_fuente": "Miguel Sánchez, Imagen de la Virgen María (1648); Nican mopohua, en náhuatl, publicado por Luis Laso de la Vega (1649).",
+   "reconocimiento": "Juan Diego, beatificado en 1990 y canonizado en 2002 por Juan Pablo II.",
+   "identidad": "Símbolo nacional: Hidalgo la llevó como estandarte en 1810; Zapata, en la Revolución.",
+   "verificacion": "v",
+   "nota": "La Información de 1556 sobre el culto del Tepeyac menciona que la imagen la pintó un indio llamado Marcos y no dice nada de apariciones. Hacia 1576 Sahagún llamó «devoción sospechosa» a la del lugar, donde antes se veneraba a Tonantzin, «nuestra madre»; hoy se discute si allí hubo un templo de esa diosa. La autoría del Nican mopohua (¿Antonio Valeriano, s. XVI?) se discute. Antes de la canonización, el abad de la basílica Guillermo Schulenburg dudó públicamente de la existencia de Juan Diego."
+  },
+  {
+   "advocacion": "Virgen de la Caridad del Cobre · bahía de Nipe (Cuba)",
+   "tradicion": "Hacia 1612, dos indígenas (Juan y Rodrigo de Hoyos) y un niño esclavo negro de unos diez años, Juan Moreno, salen a buscar sal. Tras una tormenta encuentran flotando una imagen de madera con la inscripción «Yo soy la Virgen de la Caridad», con la ropa seca. Son «los tres Juanes», aunque solo dos se llamaban Juan.",
+   "primera_fuente": "Declaración jurada de Juan Moreno, ya anciano, el 1 de abril de 1687; el documento lo halló en el Archivo de Indias el historiador Leví Marrero en 1973.",
+   "reconocimiento": "Patrona de Cuba por decreto de Benedicto XV (10 de mayo de 1916); coronación canónica en 1936; Juan Pablo II la coronó en Santiago de Cuba el 24 de enero de 1998.",
+   "identidad": "La pidieron como patrona más de dos mil veteranos del Ejército Libertador, en 1915. Ante ella se leyó en 1801 la cédula de libertad de los esclavos del Cobre. En la santería se identifica con Ochún.",
+   "verificacion": "v",
+   "nota": "No es una aparición sino un hallazgo. Los tres Juanes (dos indígenas y un niño africano) se leen hoy como imagen del origen mezclado del pueblo cubano; Juan Pablo II lo dijo así en su homilía de 1998. El cariño popular la llama «Cachita»."
+  },
+  {
+   "advocacion": "Virgen de Luján (Argentina) y Aparecida (Brasil)",
+   "tradicion": "Luján, 1630: una carreta que lleva una imagen de la Inmaculada se detiene a orillas del río Luján y los bueyes no logran moverla. Aparecida, 1717: unos pescadores sacan del río Paraíba una pequeña imagen de la Inmaculada.",
+   "primera_fuente": "Pendiente de cotejo.",
+   "reconocimiento": "Patronas de sus países.",
+   "identidad": "El 12 de octubre, fiesta de Aparecida, es feriado nacional en Brasil.",
+   "verificacion": "p",
+   "nota": "Otros dos hallazgos, no apariciones: un modelo frecuente en la piedad ibérica y americana."
+  },
+  {
+   "advocacion": "Nuestra Señora de Lourdes · Pirineos (Francia)",
+   "tradicion": "Entre el 11 de febrero y el 16 de julio de 1858, Bernadette Soubirous, de catorce años, ve dieciocho veces a «una señora» en la gruta de Massabielle. El 25 de marzo la señora dice, en occitano: «Que soy era Immaculada Councepciou», «Yo soy la Inmaculada Concepción».",
+   "primera_fuente": "Interrogatorios y actas de la comisión diocesana, desde julio de 1858.",
+   "reconocimiento": "El obispo de Tarbes la declaró auténtica el 18 de enero de 1862. Bernadette fue canonizada en 1933.",
+   "identidad": "Uno de los santuarios más visitados del mundo. La Oficina Médica ha reconocido 72 curaciones como inexplicables (la última, en 2025).",
+   "verificacion": "v",
+   "nota": "Inferencia del proyecto: el nombre que se da la señora coincide con el dogma definido por Pío IX solo cuatro años antes (1854). Los católicos lo leen como confirmación; los críticos, como eco de la predicación de la época."
+  },
+  {
+   "advocacion": "Nuestra Señora de Fátima (Portugal)",
+   "tradicion": "Entre el 13 de mayo y el 13 de octubre de 1917, tres niños pastores (Lucía, Francisco y Jacinta) ven a una señora vestida de blanco. El 13 de octubre una multitud dice ver «danzar» el sol.",
+   "primera_fuente": "Prensa portuguesa de 1917; documentación crítica publicada por el santuario.",
+   "reconocimiento": "El obispo de Leiria la declaró digna de crédito el 13 de octubre de 1930.",
+   "identidad": "Juan Pablo II atribuyó a la Virgen de Fátima haber sobrevivido al atentado del 13 de mayo de 1981 y regaló la bala al santuario.",
+   "verificacion": "v",
+   "nota": "Sucede en plena Primera Guerra Mundial y bajo la república laica portuguesa: el contexto político pesó en su recepción."
+  },
+  {
+   "advocacion": "Zeitún · El Cairo (Egipto)",
+   "tradicion": "Entre 1968 y 1971, miles de personas de distintas religiones dicen ver una figura luminosa sobre la cúpula de la iglesia copta de Santa María.",
+   "primera_fuente": "Prensa egipcia de 1968.",
+   "reconocimiento": "Reconocida por la Iglesia copta ortodoxa, no por Roma.",
+   "identidad": "Fuera de la Iglesia católica: muestra que el fenómeno no es exclusivo de ella.",
+   "verificacion": "p",
+   "nota": "Pendiente de verificar con fuentes de primera mano."
+  },
+  {
+   "advocacion": "Medjugorje (Bosnia y Herzegovina)",
+   "tradicion": "Desde 1981, un grupo de jóvenes dice recibir apariciones y mensajes frecuentes de la «Reina de la Paz».",
+   "primera_fuente": "Testimonios desde 1981.",
+   "reconocimiento": "El 19 de septiembre de 2024 el Dicasterio para la Doctrina de la Fe concedió el nihil obstat a la experiencia espiritual, sin pronunciarse sobre el origen sobrenatural de las apariciones.",
+   "identidad": "Lugar de peregrinación masiva; caso de prueba de las nuevas normas.",
+   "verificacion": "v",
+   "nota": "Primera gran aplicación de las Normas de mayo de 2024."
+  }
+ ],
+ "marias_catalogo": [
+  {
+   "region": "América",
+   "pais": "México",
+   "advocacion": "Guadalupe",
+   "lugar": "Tepeyac, Ciudad de México",
+   "tipo": "A",
+   "fecha": "1531",
+   "nota": "Véase arriba. Patrona de México y «Emperatriz de América».",
+   "verificacion": "v",
+   "destacada": true
+  },
+  {
+   "region": "América",
+   "pais": "Cuba",
+   "advocacion": "Caridad del Cobre, «Cachita»",
+   "lugar": "Bahía de Nipe; santuario de El Cobre",
+   "tipo": "H",
+   "fecha": "c. 1612",
+   "nota": "Véase arriba. Patrona de Cuba desde 1916.",
+   "verificacion": "v",
+   "destacada": true
+  },
+  {
+   "region": "América",
+   "pais": "República Dominicana",
+   "advocacion": "Altagracia",
+   "lugar": "Higüey",
+   "tipo": "I",
+   "fecha": "s. XVI",
+   "nota": "Cuadro que, según la tradición, trajeron de España los hermanos Trejo. Copatrona con Nuestra Señora de las Mercedes (24 de septiembre).",
+   "verificacion": "v",
+   "destacada": false
+  },
+  {
+   "region": "América",
+   "pais": "Puerto Rico",
+   "advocacion": "Divina Providencia",
+   "lugar": "San Juan",
+   "tipo": "P",
+   "fecha": "",
+   "nota": "Patrona de Puerto Rico.",
+   "verificacion": "v",
+   "destacada": false
+  },
+  {
+   "region": "América",
+   "pais": "Haití",
+   "advocacion": "Perpetuo Socorro",
+   "lugar": "",
+   "tipo": "I",
+   "fecha": "",
+   "nota": "Icono de origen cretense venerado en Roma; patrona de Haití.",
+   "verificacion": "v",
+   "destacada": false
+  },
+  {
+   "region": "América",
+   "pais": "Guatemala",
+   "advocacion": "Virgen del Rosario",
+   "lugar": "Basílica de Santo Domingo, Ciudad de Guatemala",
+   "tipo": "P",
+   "fecha": "colonia",
+   "nota": "La devoción llega con los dominicos; declarada patrona definitivamente en tiempos recientes.",
+   "verificacion": "v",
+   "destacada": false
+  },
+  {
+   "region": "América",
+   "pais": "El Salvador",
+   "advocacion": "Nuestra Señora de la Paz",
+   "lugar": "San Miguel",
+   "tipo": "H",
+   "fecha": "1682",
+   "nota": "Unos mercaderes hallan en la playa una caja sellada; la burra que la lleva se echa en la plaza de San Miguel y no anda más. Coronada como patrona en 1921.",
+   "verificacion": "v",
+   "destacada": false
+  },
+  {
+   "region": "América",
+   "pais": "Honduras",
+   "advocacion": "Suyapa",
+   "lugar": "Tegucigalpa",
+   "tipo": "H",
+   "fecha": "1747",
+   "nota": "Talla de cedro de apenas seis centímetros. Patrona por decisión de Pío XI (1925).",
+   "verificacion": "v",
+   "destacada": false
+  },
+  {
+   "region": "América",
+   "pais": "Nicaragua",
+   "advocacion": "Purísima Concepción de El Viejo",
+   "lugar": "El Viejo, Chinandega",
+   "tipo": "I",
+   "fecha": "1562",
+   "nota": "Imagen hecha en Sevilla. La víspera del 8 de diciembre se celebra la «Gritería».",
+   "verificacion": "v",
+   "destacada": false
+  },
+  {
+   "region": "América",
+   "pais": "Nicaragua",
+   "advocacion": "Cuapa",
+   "lugar": "Cuapa, Chontales",
+   "tipo": "A",
+   "fecha": "1980",
+   "nota": "Apariciones al sacristán Bernardo Martínez.",
+   "verificacion": "p",
+   "destacada": false
+  },
+  {
+   "region": "América",
+   "pais": "Costa Rica",
+   "advocacion": "Nuestra Señora de los Ángeles, «la Negrita»",
+   "lugar": "Cartago",
+   "tipo": "H",
+   "fecha": "1635",
+   "nota": "La encontró sobre una roca una niña, Juana Pereira.",
+   "verificacion": "v",
+   "destacada": true
+  },
+  {
+   "region": "América",
+   "pais": "Panamá",
+   "advocacion": "Santa María la Antigua",
+   "lugar": "",
+   "tipo": "P",
+   "fecha": "1510",
+   "nota": "En su honor se fundó Santa María la Antigua del Darién. Proclamada patrona de la República el 9 de septiembre de 2000.",
+   "verificacion": "v",
+   "destacada": false
+  },
+  {
+   "region": "América",
+   "pais": "Venezuela",
+   "advocacion": "Coromoto",
+   "lugar": "Guanare",
+   "tipo": "A",
+   "fecha": "1651–1652",
+   "nota": "Se aparece al cacique de los cospes y le habla en su lengua; el 8 de septiembre de 1652 le deja una pequeña imagen. Es la única aparición que la Iglesia reconoce tradicionalmente en Venezuela.",
+   "verificacion": "v",
+   "destacada": true
+  },
+  {
+   "region": "América",
+   "pais": "Venezuela",
+   "advocacion": "Chiquinquirá, «la Chinita»",
+   "lugar": "Maracaibo",
+   "tipo": "H",
+   "fecha": "s. XVIII",
+   "nota": "Patrona del Zulia.",
+   "verificacion": "p",
+   "destacada": false
+  },
+  {
+   "region": "América",
+   "pais": "Venezuela",
+   "advocacion": "Betania",
+   "lugar": "Cúa, Miranda",
+   "tipo": "A",
+   "fecha": "1984",
+   "nota": "«Virgen Reconciliadora de los Pueblos».",
+   "verificacion": "p",
+   "destacada": false
+  },
+  {
+   "region": "América",
+   "pais": "Colombia",
+   "advocacion": "Rosario de Chiquinquirá",
+   "lugar": "Chiquinquirá, Boyacá",
+   "tipo": "I",
+   "fecha": "1586",
+   "nota": "Un lienzo deteriorado se renueva a la vista de María Ramos el 26 de diciembre de 1586.",
+   "verificacion": "v",
+   "destacada": true
+  },
+  {
+   "region": "América",
+   "pais": "Ecuador",
+   "advocacion": "Presentación del Quinche",
+   "lugar": "El Quinche",
+   "tipo": "I",
+   "fecha": "s. XVI",
+   "nota": "Talla de Diego de Robles. Las fuentes difieren sobre qué advocación es la patrona nacional.",
+   "verificacion": "v",
+   "destacada": false
+  },
+  {
+   "region": "América",
+   "pais": "Perú",
+   "advocacion": "La Merced; la Evangelización",
+   "lugar": "Lima",
+   "tipo": "P",
+   "fecha": "",
+   "nota": "Las fuentes difieren: unas dan la Merced, patrona de las armas; otras, Nuestra Señora de la Evangelización. Gran devoción regional a la Candelaria de Puno.",
+   "verificacion": "p",
+   "destacada": false
+  },
+  {
+   "region": "América",
+   "pais": "Bolivia",
+   "advocacion": "Copacabana",
+   "lugar": "Orillas del lago Titicaca",
+   "tipo": "I",
+   "fecha": "1583",
+   "nota": "La talló el indígena Francisco Tito Yupanqui; llegó al lugar el 2 de febrero de 1583. Uno de los santuarios más antiguos de América.",
+   "verificacion": "v",
+   "destacada": true
+  },
+  {
+   "region": "América",
+   "pais": "Brasil",
+   "advocacion": "Aparecida",
+   "lugar": "Río Paraíba, São Paulo",
+   "tipo": "H",
+   "fecha": "1717",
+   "nota": "Unos pescadores sacan del río una pequeña imagen de la Inmaculada. El 12 de octubre es feriado nacional.",
+   "verificacion": "v",
+   "destacada": true
+  },
+  {
+   "region": "América",
+   "pais": "Paraguay",
+   "advocacion": "Caacupé",
+   "lugar": "Caacupé",
+   "tipo": "I",
+   "fecha": "s. XVI",
+   "nota": "La talló un indígena guaraní que se salvó de un ataque. Su fiesta es el 8 de diciembre.",
+   "verificacion": "v",
+   "destacada": false
+  },
+  {
+   "region": "América",
+   "pais": "Uruguay",
+   "advocacion": "Virgen de los Treinta y Tres, «la Libertadora»",
+   "lugar": "Florida",
+   "tipo": "P",
+   "fecha": "1825",
+   "nota": "Su devoción nace con los Treinta y Tres Orientales, en la gesta de la independencia.",
+   "verificacion": "v",
+   "destacada": false
+  },
+  {
+   "region": "América",
+   "pais": "Argentina",
+   "advocacion": "Luján",
+   "lugar": "Luján, Buenos Aires",
+   "tipo": "H",
+   "fecha": "1630",
+   "nota": "Una carreta con una imagen de la Inmaculada se detiene y los bueyes no logran moverla.",
+   "verificacion": "v",
+   "destacada": true
+  },
+  {
+   "region": "América",
+   "pais": "Argentina",
+   "advocacion": "Rosario de San Nicolás",
+   "lugar": "San Nicolás de los Arroyos",
+   "tipo": "A",
+   "fecha": "1983–1990",
+   "nota": "",
+   "verificacion": "p",
+   "destacada": false
+  },
+  {
+   "region": "América",
+   "pais": "Chile",
+   "advocacion": "Virgen del Carmen de Maipú",
+   "lugar": "Maipú",
+   "tipo": "P",
+   "fecha": "1817–1818",
+   "nota": "Patrona del Ejército de los Andes (1817); O’Higgins la proclamó Patrona de la Nación el 14 de marzo de 1818.",
+   "verificacion": "v",
+   "destacada": false
+  },
+  {
+   "region": "América",
+   "pais": "Estados Unidos",
+   "advocacion": "Our Lady of Good Help",
+   "lugar": "Champion, Wisconsin",
+   "tipo": "A",
+   "fecha": "1859",
+   "nota": "Primera aparición aprobada en EE. UU. (2010).",
+   "verificacion": "v",
+   "destacada": false
+  },
+  {
+   "region": "Europa",
+   "pais": "España",
+   "advocacion": "Pilar",
+   "lugar": "Zaragoza",
+   "tipo": "T",
+   "fecha": "año 40",
+   "nota": "Véase arriba. Patrona de Aragón y de la Hispanidad.",
+   "verificacion": "v",
+   "destacada": true
+  },
+  {
+   "region": "Europa",
+   "pais": "España",
+   "advocacion": "Covadonga, «la Santina»",
+   "lugar": "Asturias",
+   "tipo": "T",
+   "fecha": "722",
+   "nota": "La tradición une la imagen de la cueva a la batalla de Pelayo contra los musulmanes. Coronada en 1918.",
+   "verificacion": "v",
+   "destacada": false
+  },
+  {
+   "region": "Europa",
+   "pais": "España",
+   "advocacion": "Montserrat, «la Moreneta»",
+   "lugar": "Montserrat, Cataluña",
+   "tipo": "I",
+   "fecha": "s. XII",
+   "nota": "Talla románica, una de las vírgenes negras de Europa. Patrona de Cataluña desde 1881; primera imagen mariana coronada en España.",
+   "verificacion": "v",
+   "destacada": true
+  },
+  {
+   "region": "Europa",
+   "pais": "España",
+   "advocacion": "Guadalupe de Extremadura",
+   "lugar": "Guadalupe, Cáceres",
+   "tipo": "I",
+   "fecha": "s. XIII–XIV",
+   "nota": "Patrona de Extremadura y «Reina de la Hispanidad» (coronada en 1928). De su nombre viene el de la Guadalupe mexicana.",
+   "verificacion": "v",
+   "destacada": false
+  },
+  {
+   "region": "Europa",
+   "pais": "España",
+   "advocacion": "El Rocío",
+   "lugar": "Almonte, Huelva",
+   "tipo": "I",
+   "fecha": "",
+   "nota": "Romería de Pentecostés con cientos de miles de peregrinos. Coronada en 1919.",
+   "verificacion": "v",
+   "destacada": false
+  },
+  {
+   "region": "Europa",
+   "pais": "España",
+   "advocacion": "Patronas autonómicas",
+   "lugar": "",
+   "tipo": "P",
+   "fecha": "",
+   "nota": "Bien Aparecida (Cantabria), Desamparados (Comunidad Valenciana), Valvanera (La Rioja), Candelaria (Canarias), entre otras.",
+   "verificacion": "v",
+   "destacada": false
+  },
+  {
+   "region": "Europa",
+   "pais": "Portugal",
+   "advocacion": "Fátima",
+   "lugar": "Cova da Iria",
+   "tipo": "A",
+   "fecha": "1917",
+   "nota": "Véase arriba.",
+   "verificacion": "v",
+   "destacada": true
+  },
+  {
+   "region": "Europa",
+   "pais": "Francia",
+   "advocacion": "Laus",
+   "lugar": "Hautes-Alpes",
+   "tipo": "A",
+   "fecha": "1664–1718",
+   "nota": "Apariciones a la pastora Benoîte Rencurel durante más de cincuenta años; aprobadas en 2008.",
+   "verificacion": "v",
+   "destacada": false
+  },
+  {
+   "region": "Europa",
+   "pais": "Francia",
+   "advocacion": "Medalla Milagrosa",
+   "lugar": "Rue du Bac, París",
+   "tipo": "A",
+   "fecha": "1830",
+   "nota": "Apariciones a la novicia Catalina Labouré; origen de la Medalla Milagrosa.",
+   "verificacion": "v",
+   "destacada": false
+  },
+  {
+   "region": "Europa",
+   "pais": "Francia",
+   "advocacion": "La Salette",
+   "lugar": "Isère",
+   "tipo": "A",
+   "fecha": "1846",
+   "nota": "Dos niños pastores. El obispo aprobó la devoción el 19 de septiembre de 1851.",
+   "verificacion": "v",
+   "destacada": false
+  },
+  {
+   "region": "Europa",
+   "pais": "Francia",
+   "advocacion": "Lourdes",
+   "lugar": "Pirineos",
+   "tipo": "A",
+   "fecha": "1858",
+   "nota": "Véase arriba.",
+   "verificacion": "v",
+   "destacada": true
+  },
+  {
+   "region": "Europa",
+   "pais": "Francia",
+   "advocacion": "Pontmain",
+   "lugar": "Mayenne",
+   "tipo": "A",
+   "fecha": "1871",
+   "nota": "Durante la guerra franco-prusiana, mientras avanzaban las tropas prusianas.",
+   "verificacion": "v",
+   "destacada": false
+  },
+  {
+   "region": "Europa",
+   "pais": "Bélgica",
+   "advocacion": "Beauraing; Banneux",
+   "lugar": "Namur; Lieja",
+   "tipo": "A",
+   "fecha": "1932–1933",
+   "nota": "Dos series de apariciones a niños, aprobadas.",
+   "verificacion": "v",
+   "destacada": false
+  },
+  {
+   "region": "Europa",
+   "pais": "Irlanda",
+   "advocacion": "Knock",
+   "lugar": "Mayo",
+   "tipo": "A",
+   "fecha": "1879",
+   "nota": "El 21 de agosto, quince testigos ven una aparición en el muro de la iglesia durante dos horas bajo la lluvia.",
+   "verificacion": "v",
+   "destacada": false
+  },
+  {
+   "region": "Europa",
+   "pais": "Inglaterra",
+   "advocacion": "Walsingham",
+   "lugar": "Norfolk",
+   "tipo": "T",
+   "fecha": "1061",
+   "nota": "Según la tradición, María pide a la noble Richeldis de Faverches construir una réplica de la casa de Nazaret.",
+   "verificacion": "v",
+   "destacada": false
+  },
+  {
+   "region": "Europa",
+   "pais": "Italia",
+   "advocacion": "Loreto, la Santa Casa",
+   "lugar": "Loreto, Marcas",
+   "tipo": "I",
+   "fecha": "",
+   "nota": "Se venera la que la tradición tiene por casa de la Sagrada Familia en Nazaret.",
+   "verificacion": "v",
+   "destacada": true
+  },
+  {
+   "region": "Europa",
+   "pais": "Italia",
+   "advocacion": "Siracusa",
+   "lugar": "Sicilia",
+   "tipo": "I",
+   "fecha": "1953",
+   "nota": "Una imagen de yeso que llora.",
+   "verificacion": "v",
+   "destacada": false
+  },
+  {
+   "region": "Europa",
+   "pais": "Polonia",
+   "advocacion": "Częstochowa, la Virgen Negra",
+   "lugar": "Jasna Góra",
+   "tipo": "I",
+   "fecha": "",
+   "nota": "Icono que la tradición atribuye a san Lucas; corazón espiritual de Polonia.",
+   "verificacion": "v",
+   "destacada": true
+  },
+  {
+   "region": "Europa",
+   "pais": "Polonia",
+   "advocacion": "Gietrzwałd; Leżajsk",
+   "lugar": "Varmia; Subcarpacia",
+   "tipo": "A",
+   "fecha": "1877; 1578",
+   "nota": "Apariciones reconocidas.",
+   "verificacion": "v",
+   "destacada": false
+  },
+  {
+   "region": "Europa",
+   "pais": "Lituania",
+   "advocacion": "Šiluva",
+   "lugar": "",
+   "tipo": "A",
+   "fecha": "1608",
+   "nota": "Aparición reconocida.",
+   "verificacion": "v",
+   "destacada": false
+  },
+  {
+   "region": "Europa",
+   "pais": "Letonia",
+   "advocacion": "Aglona",
+   "lugar": "",
+   "tipo": "I",
+   "fecha": "",
+   "nota": "Santuario de una virgen negra.",
+   "verificacion": "v",
+   "destacada": false
+  },
+  {
+   "region": "Europa",
+   "pais": "República Checa",
+   "advocacion": "Filippsdorf",
+   "lugar": "",
+   "tipo": "A",
+   "fecha": "1866",
+   "nota": "Aparición reconocida.",
+   "verificacion": "v",
+   "destacada": false
+  },
+  {
+   "region": "Europa",
+   "pais": "Austria",
+   "advocacion": "Mariazell",
+   "lugar": "Estiria",
+   "tipo": "I",
+   "fecha": "",
+   "nota": "El santuario más célebre de Europa central.",
+   "verificacion": "v",
+   "destacada": false
+  },
+  {
+   "region": "Europa",
+   "pais": "Alemania",
+   "advocacion": "Altötting",
+   "lugar": "Baviera",
+   "tipo": "I",
+   "fecha": "c. 1330",
+   "nota": "Virgen negra tallada en madera de tilo en Borgoña.",
+   "verificacion": "v",
+   "destacada": false
+  },
+  {
+   "region": "Europa",
+   "pais": "Suiza",
+   "advocacion": "Einsiedeln",
+   "lugar": "",
+   "tipo": "I",
+   "fecha": "",
+   "nota": "El santuario de peregrinación más importante de Suiza.",
+   "verificacion": "v",
+   "destacada": false
+  },
+  {
+   "region": "Europa",
+   "pais": "Bosnia y Herzegovina",
+   "advocacion": "Medjugorje",
+   "lugar": "",
+   "tipo": "A",
+   "fecha": "1981",
+   "nota": "Véase arriba.",
+   "verificacion": "v",
+   "destacada": true
+  },
+  {
+   "region": "Europa",
+   "pais": "Países Bajos",
+   "advocacion": "Señora de Todos los Pueblos",
+   "lugar": "Ámsterdam",
+   "tipo": "A",
+   "fecha": "1945",
+   "nota": "Su situación canónica ha cambiado varias veces.",
+   "verificacion": "p",
+   "destacada": false
+  },
+  {
+   "region": "Europa",
+   "pais": "Rusia (ortodoxa)",
+   "advocacion": "Kazán; Vladímir",
+   "lugar": "",
+   "tipo": "I",
+   "fecha": "1579; s. XII",
+   "nota": "Iconos tenidos por milagrosos; el de Kazán, según la tradición, fue hallado bajo tierra.",
+   "verificacion": "p",
+   "destacada": false
+  },
+  {
+   "region": "Europa",
+   "pais": "Grecia (ortodoxa)",
+   "advocacion": "Panagía de Tinos",
+   "lugar": "Tinos",
+   "tipo": "H",
+   "fecha": "1823",
+   "nota": "Icono hallado tras una visión.",
+   "verificacion": "p",
+   "destacada": false
+  },
+  {
+   "region": "Europa",
+   "pais": "Croacia",
+   "advocacion": "Marija Bistrica",
+   "lugar": "",
+   "tipo": "I",
+   "fecha": "",
+   "nota": "Principal santuario mariano croata.",
+   "verificacion": "p",
+   "destacada": false
+  },
+  {
+   "region": "Asia, África y Oriente Próximo",
+   "pais": "India",
+   "advocacion": "Nuestra Señora de la Buena Salud",
+   "lugar": "Vailankanni, Tamil Nadu",
+   "tipo": "A",
+   "fecha": "s. XVI",
+   "nota": "Uno de los grandes santuarios de Asia; lo visitan también hindúes. Fecha y relato de origen pendientes de cotejo.",
+   "verificacion": "p",
+   "destacada": true
+  },
+  {
+   "region": "Asia, África y Oriente Próximo",
+   "pais": "Vietnam",
+   "advocacion": "La Vang",
+   "lugar": "Quảng Trị",
+   "tipo": "A",
+   "fecha": "1798",
+   "nota": "Católicos escondidos en la selva durante una persecución dicen ver a María, que los consuela en su lengua. Centro mariano nacional desde 1961.",
+   "verificacion": "v",
+   "destacada": true
+  },
+  {
+   "region": "Asia, África y Oriente Próximo",
+   "pais": "Filipinas",
+   "advocacion": "Paz y Buen Viaje",
+   "lugar": "Antipolo",
+   "tipo": "I",
+   "fecha": "",
+   "nota": "Imagen de madera que menciona José Rizal; santuario internacional.",
+   "verificacion": "v",
+   "destacada": false
+  },
+  {
+   "region": "Asia, África y Oriente Próximo",
+   "pais": "China",
+   "advocacion": "María Auxiliadora",
+   "lugar": "Sheshan, Shanghái",
+   "tipo": "P",
+   "fecha": "",
+   "nota": "Primera basílica de Asia oriental.",
+   "verificacion": "v",
+   "destacada": false
+  },
+  {
+   "region": "Asia, África y Oriente Próximo",
+   "pais": "Japón",
+   "advocacion": "Akita",
+   "lugar": "",
+   "tipo": "A",
+   "fecha": "1973–1981",
+   "nota": "Aprobada por el obispo del lugar.",
+   "verificacion": "v",
+   "destacada": false
+  },
+  {
+   "region": "Asia, África y Oriente Próximo",
+   "pais": "Líbano",
+   "advocacion": "Nuestra Señora del Líbano",
+   "lugar": "Harissa",
+   "tipo": "P",
+   "fecha": "",
+   "nota": "Gran santuario de maronitas y otros cristianos; lo visitan también musulmanes.",
+   "verificacion": "p",
+   "destacada": false
+  },
+  {
+   "region": "Asia, África y Oriente Próximo",
+   "pais": "Pakistán",
+   "advocacion": "Santuario nacional mariano",
+   "lugar": "Mariamabad",
+   "tipo": "P",
+   "fecha": "",
+   "nota": "",
+   "verificacion": "v",
+   "destacada": false
+  },
+  {
+   "region": "Asia, África y Oriente Próximo",
+   "pais": "Egipto (copta)",
+   "advocacion": "Zeitún",
+   "lugar": "El Cairo",
+   "tipo": "A",
+   "fecha": "1968–1971",
+   "nota": "Véase arriba.",
+   "verificacion": "p",
+   "destacada": false
+  },
+  {
+   "region": "Asia, África y Oriente Próximo",
+   "pais": "Ruanda",
+   "advocacion": "Kibeho, «Madre del Verbo»",
+   "lugar": "",
+   "tipo": "A",
+   "fecha": "1981–1989",
+   "nota": "El obispo Augustin Misago la aprobó el 29 de junio de 2001; es la única aparición aprobada en África.",
+   "verificacion": "v",
+   "destacada": true
+  },
+  {
+   "region": "Asia, África y Oriente Próximo",
+   "pais": "Argelia",
+   "advocacion": "Notre-Dame d’Afrique",
+   "lugar": "Argel",
+   "tipo": "P",
+   "fecha": "",
+   "nota": "Basílica que veneran también musulmanes.",
+   "verificacion": "p",
+   "destacada": false
+  }
+ ],
+ "orishas_hitos": [
+  {
+   "fecha": "Siglos XVI–XIX",
+   "hecho": "La trata atlántica lleva africanos a toda América. Brasil fue el mayor destino de toda la trata; Cuba, uno de los últimos: allí la trata ilegal duró hasta la década de 1860 y la esclavitud hasta 1886 (en Brasil, hasta 1888).",
+   "verificacion": "v"
+  },
+  {
+   "fecha": "Siglos XVI–XIX",
+   "hecho": "En Cuba los africanos se agrupan en cabildos de nación (lucumí, congo, carabalí, arará), cofradías bajo el patronazgo de un santo católico. Fueron el refugio donde se mantuvieron lenguas, tambores y cultos.",
+   "verificacion": "v"
+  },
+  {
+   "fecha": "c. 1820–1840",
+   "hecho": "Caída del imperio de Oyó y guerras yorubas. Llegan a Bahía y a Cuba grandes cantidades de cautivos yorubas: hacia 1830 la gran mayoría de los africanos que desembarcaban en Salvador eran nagôs. Por eso lo yoruba pesa tanto en ambos países: fue la última gran ola.",
+   "verificacion": "v"
+  },
+  {
+   "fecha": "1835",
+   "hecho": "Revuelta de los malês en Salvador de Bahía, dirigida por africanos musulmanes, muchos de ellos yorubas. Tras la represión, muchos libertos regresan a la costa de África, donde se los conoce como agudás o «brasileños».",
+   "verificacion": "v"
+  },
+  {
+   "fecha": "1836",
+   "hecho": "Primera potencia abakuá (Efík Ebutón) en Regla, La Habana, fundada por africanos del Calabar a partir de la sociedad ékpè.",
+   "verificacion": "v"
+  },
+  {
+   "fecha": "Siglo XIX",
+   "hecho": "Babalawos africanos establecen el Ifá en Cuba. El más recordado es Remigio Herrera, Adeshina (c. 1811/1816–1905), nacido en tierra ijesha. Muchas ramas del Ifá cubano dicen descender de él.",
+   "verificacion": "v"
+  },
+  {
+   "fecha": "Siglo XIX",
+   "hecho": "Se funda en Salvador la Casa Branca del Engenho Velho (Ilê Axé Iyá Nassô Oká), considerada el terreiro de candomblé más antiguo de tradición nagô; de ella salieron el Gantois y el Ilê Axé Opô Afonjá.",
+   "verificacion": "v"
+  },
+  {
+   "fecha": "1906",
+   "hecho": "Fernando Ortiz publica Los negros brujos, primer estudio cubano del tema, con una mirada criminológica basada en informes policiales. Él mismo cambió después de enfoque y acuñó «transculturación».",
+   "verificacion": "v"
+  },
+  {
+   "fecha": "1938–1954",
+   "hecho": "Rómulo Lachatañeré publica ¡¡Oh, mío Yemayá!! (1938), una de las primeras recopilaciones de patakíes. Lydia Cabrera publica El Monte (1954), que describe la Regla de Ocha, el Ifá y el Palo Monte y se volvió libro de consulta para los propios creyentes.",
+   "verificacion": "v"
+  },
+  {
+   "fecha": "1984",
+   "hecho": "El Instituto del Patrimonio de Brasil (IPHAN) declara patrimonio nacional la Casa Branca: primer templo no católico protegido en el país.",
+   "verificacion": "v"
+  },
+  {
+   "fecha": "1991",
+   "hecho": "Cuba legaliza la Sociedad Cultural Yoruba, después de décadas de desconfianza oficial hacia las religiones afrocubanas.",
+   "verificacion": "v"
+  },
+  {
+   "fecha": "1993",
+   "hecho": "La Corte Suprema de Estados Unidos falla a favor de la Iglesia Lukumí Babalú Ayé contra la ciudad de Hialeah (Florida), que había prohibido los sacrificios rituales de animales: la ley apuntaba contra una religión concreta.",
+   "verificacion": "v"
+  },
+  {
+   "fecha": "2005 y 2008",
+   "hecho": "La UNESCO proclama el sistema de adivinación de Ifá obra maestra del patrimonio oral (2005) y lo inscribe en su Lista Representativa (2008). Se practica entre los yorubas y en la diáspora americana.",
+   "verificacion": "v"
+  }
+ ],
+ "orishas_tradiciones": [
+  {
+   "pais": "Cuba",
+   "tradicion": "Regla de Ocha (santería) e Ifá",
+   "origen": "Yoruba (lucumí)",
+   "rasgos": "Culto a los orishas, tambores batá, iniciación («hacer santo»), adivinación con caracoles y, para los babalawos, con el tablero de Ifá.",
+   "verificacion": "v"
+  },
+  {
+   "pais": "Cuba",
+   "tradicion": "Regla de Palo Monte (mayombe, briyumba, kimbisa)",
+   "origen": "Congo (pueblos bantúes de África central)",
+   "rasgos": "La nganga, recipiente que concentra fuerzas de la naturaleza y de los muertos. El monte como fuente de poder.",
+   "verificacion": "v"
+  },
+  {
+   "pais": "Cuba",
+   "tradicion": "Sociedad abakuá",
+   "origen": "Calabar: sociedad ékpè de los efik y ejagham (Nigeria y Camerún)",
+   "rasgos": "Sociedad masculina e iniciática, fundada en 1836. Sus enmascarados (íremes, los «diablitos») se volvieron símbolo de Cuba.",
+   "verificacion": "v"
+  },
+  {
+   "pais": "Cuba",
+   "tradicion": "Regla arará",
+   "origen": "Fon y ewe (antiguo Dahomey)",
+   "rasgos": "Culto a los vodún. Pocos grupos, sobre todo en Matanzas, muy influidos por la santería.",
+   "verificacion": "v"
+  },
+  {
+   "pais": "Brasil",
+   "tradicion": "Candomblé ketu (nagô)",
+   "origen": "Yoruba",
+   "rasgos": "La «nación» más extendida y estudiada. Casa Branca, Gantois y Opô Afonjá en Salvador.",
+   "verificacion": "v"
+  },
+  {
+   "pais": "Brasil",
+   "tradicion": "Candomblé jeje y tambor de mina",
+   "origen": "Fon y ewe",
+   "rasgos": "Culto a los voduns. La Casa das Minas de São Luís de Maranhão es su templo más famoso. En Bahía lo jeje y lo nagô se entrelazan tanto que se habla de un complejo «jeje-nagô».",
+   "verificacion": "v"
+  },
+  {
+   "pais": "Brasil",
+   "tradicion": "Candomblé angola",
+   "origen": "Pueblos bantúes de Angola y el Congo",
+   "rasgos": "Culto a los inquices. Reclama mayor reconocimiento frente al prestigio de lo nagô.",
+   "verificacion": "v"
+  },
+  {
+   "pais": "Brasil",
+   "tradicion": "Umbanda",
+   "origen": "Mezcla brasileña del siglo XX",
+   "rasgos": "Une orixás, espíritus de indígenas y de antiguos esclavos, catolicismo y espiritismo de Allan Kardec. Nace en Río de Janeiro a comienzos del siglo XX.",
+   "verificacion": "p"
+  },
+  {
+   "pais": "Haití",
+   "tradicion": "Vodú",
+   "origen": "Fon, congo y yoruba",
+   "rasgos": "Culto a los loas. La tradición sitúa en la ceremonia de Bois-Caïman (1791) el inicio de la revolución haitiana.",
+   "verificacion": "p"
+  },
+  {
+   "pais": "Trinidad y Tobago",
+   "tradicion": "Religión orisha (antes «Shango»)",
+   "origen": "Yoruba, llegada sobre todo con africanos liberados del siglo XIX",
+   "rasgos": "Changó tiene un lugar central; fuerte relación con el bautismo espiritual.",
+   "verificacion": "p"
+  },
+  {
+   "pais": "Estados Unidos",
+   "tradicion": "Lukumí y otras",
+   "origen": "Cuba, desde 1959; Brasil, Haití",
+   "rasgos": "Miami y Nueva York son hoy grandes centros. En Carolina del Sur, la aldea Oyotunji (1970) intentó una vuelta a lo yoruba sin elementos católicos.",
+   "verificacion": "p"
+  },
+  {
+   "pais": "Nigeria y Benín",
+   "tradicion": "Religión yoruba tradicional e Ifá",
+   "origen": "Origen",
+   "rasgos": "Viva, aunque minoritaria frente al cristianismo y el islam. La UNESCO advierte que los jóvenes pierden interés en el Ifá. El bosque sagrado de Ọ̀ṣun en Oshogbo es patrimonio mundial.",
+   "verificacion": "p"
+  }
+ ],
+ "orishas_patakies": [
+  {
+   "orisha": "Obatalá",
+   "relato": "Baja del cielo por una cadena con un caracol lleno de tierra y una gallina que la esparce sobre el agua: así nace la tierra firme en Ife. Luego modela a los humanos con barro.",
+   "fuente": "Tradición de Ife; Johnson (1921); versiones cubanas en Cabrera (1954). Ver la ficha «La creación».",
+   "verificacion": "p"
+  },
+  {
+   "orisha": "Yemayá",
+   "relato": "Madre de las aguas y, en muchas versiones, de numerosos orishas: de su cuerpo nacen ríos y dioses.",
+   "fuente": "Una de las versiones más antiguas impresas está en A. B. Ellis (1894), autor hoy muy cuestionado; en Cuba, Lachatañeré (1938).",
+   "verificacion": "p"
+  },
+  {
+   "orisha": "Changó",
+   "relato": "Rey de Oyó, dueño del trueno y del fuego, guerrero y mujeriego. En unas versiones se ahorca y sus seguidores afirman que no murió sino que subió al cielo; de ahí el saludo «obakoso», «el rey no se ahorcó».",
+   "fuente": "Tradición de Oyó (Johnson, 1921); en Cuba, Lachatañeré (1938), de donde tomaron su versión autores teatrales.",
+   "verificacion": "p"
+  },
+  {
+   "orisha": "Ochún",
+   "relato": "Cuando los orishas se rebelan contra Olofin y él deja de enviar lluvia, Ochún se convierte en aura tiñosa, vuela hasta el cielo con su súplica y salva al mundo. Por eso el aura es sagrada.",
+   "fuente": "Versiones cubanas y nigerianas; fuente escrita precisa pendiente.",
+   "verificacion": "p"
+  },
+  {
+   "orisha": "Orula (Orúnmila)",
+   "relato": "Es testigo de la creación y conoce el destino de cada persona. En varios relatos engaña a Ikú, la muerte, para salvar a quien lo consulta.",
+   "fuente": "Corpus de Ifá; Bascom (1969) publica versos de Ifá recogidos en Ife.",
+   "verificacion": "p"
+  },
+  {
+   "orisha": "Eleguá",
+   "relato": "Cura a Olofin de un mal que nadie podía curar y recibe como premio ser el primero en ser saludado y alimentado en toda ceremonia. Abre y cierra los caminos.",
+   "fuente": "Versiones cubanas; fuente escrita precisa pendiente.",
+   "verificacion": "p"
+  },
+  {
+   "orisha": "Babalú Ayé",
+   "relato": "Castigado con la enfermedad por su conducta, es rechazado en tierra lucumí y se marcha a tierra arará (Dahomey), donde lo reciben como rey. Por eso su culto tiene rasgos arará.",
+   "fuente": "Versiones cubanas; Cabrera (1954). Explica en forma de mito el cruce entre lo yoruba y lo fon.",
+   "verificacion": "p"
+  },
+  {
+   "orisha": "Ogún",
+   "relato": "Herrero y guerrero, abre el monte con su machete. En un patakí muy difundido, tras una falta grave se retira al monte y trabaja sin descanso hasta que Ochún lo hace volver con su miel y su baile.",
+   "fuente": "Versiones cubanas; fuente escrita precisa pendiente.",
+   "verificacion": "p"
+  }
+ ],
+ "orishas_santos": [
+  {
+   "orisha": "Obatalá / Oxalá",
+   "ambito": "Creación, pureza, paz; el color blanco",
+   "cuba": "Virgen de las Mercedes",
+   "brasil": "Senhor do Bonfim"
+  },
+  {
+   "orisha": "Yemayá / Iemanjá",
+   "ambito": "Mar, maternidad",
+   "cuba": "Virgen de Regla",
+   "brasil": "Nossa Senhora da Conceição (y, en el sur, de los Navegantes)"
+  },
+  {
+   "orisha": "Ochún / Oxum",
+   "ambito": "Ríos, amor, miel, fertilidad",
+   "cuba": "Virgen de la Caridad del Cobre",
+   "brasil": "Nossa Senhora das Candeias o da Conceição, según la casa"
+  },
+  {
+   "orisha": "Changó / Xangô",
+   "ambito": "Trueno, fuego, justicia",
+   "cuba": "Santa Bárbara",
+   "brasil": "San Jerónimo"
+  },
+  {
+   "orisha": "Oyá / Iansã",
+   "ambito": "Viento, centella, muertos",
+   "cuba": "Virgen de la Candelaria; también Santa Teresa",
+   "brasil": "Santa Bárbara"
+  },
+  {
+   "orisha": "Babalú Ayé / Omolu (Obaluaiê)",
+   "ambito": "Enfermedad y curación",
+   "cuba": "San Lázaro",
+   "brasil": "San Lázaro y San Roque"
+  },
+  {
+   "orisha": "Ogún / Ogum",
+   "ambito": "Hierro, guerra, trabajo",
+   "cuba": "San Pedro; también Santiago",
+   "brasil": "San Antonio en Bahía; San Jorge en Río"
+  },
+  {
+   "orisha": "Ochosi / Oxóssi",
+   "ambito": "Caza, justicia",
+   "cuba": "San Norberto",
+   "brasil": "San Jorge en Bahía"
+  },
+  {
+   "orisha": "Eleguá / Exu",
+   "ambito": "Caminos, mensajero",
+   "cuba": "Santo Niño de Atocha; San Antonio de Padua",
+   "brasil": "Sin santo fijo: los misioneros lo asimilaron al diablo"
+  },
+  {
+   "orisha": "Orula / Orunmilá",
+   "ambito": "Adivinación, sabiduría",
+   "cuba": "San Francisco de Asís",
+   "brasil": "Ifá casi desapareció en Brasil; se ha reintroducido desde Cuba y Nigeria"
+  },
+  {
+   "orisha": "Ibeyis / Ibejis",
+   "ambito": "Los gemelos, la niñez",
+   "cuba": "San Cosme y San Damián",
+   "brasil": "San Cosme y San Damián"
+  }
+ ]
+}
