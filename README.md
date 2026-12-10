@@ -1,6 +1,6 @@
 # Concordancia de las tradiciones
 
-**Versión 0.2.6 · borrador en verificación · 10 de diciembre de 2026**
+**Versión 0.2.7 · borrador en verificación · 10 de diciembre de 2026**
 
 Consulta en línea: **https://concordancia.ernestocisneros.art**
 
@@ -14,6 +14,7 @@ Cada conexión indica dónde está, quién la escribió, en qué contexto y con 
 - `pasajes.json`: el texto de cada referencia bíblica. Reina-Valera 1909 (dominio público; texto digital de BibleAquifer, CC0) y, para los deuterocanónicos, Torres Amat (2.ª ed., París, 1836; transcripción del proyecto desde el escaneo de Internet Archive). La página lo carga al pulsar «Leer el pasaje»; para eso debe abrirse desde un servidor (por ejemplo, GitHub Pages), no desde el disco.
 - `biblioteca/rv/`: la Biblia Reina-Valera 1909 completa (66 libros, un archivo JSON por libro más `indice.json`), dominio público.
 - `biblioteca/en1/`: 1 Enoc completo (108 capítulos), traducción del proyecto desde R. H. Charles (1917; dominio público, Project Gutenberg n.º 77935).
+- `biblioteca/cor/`: el Corán, una sura por archivo: texto árabe uthmaní (lectura de Ḥafṣ) y traducción del proyecto desde el árabe, en curso. Los versículos aún no traducidos muestran el inglés de Pickthall (1930). Textos base de dominio público vía fawazahmed0/quran-api (Unlicense).
 - `datos/`: los mismos datos en formatos abiertos.
   - `fuentes.json` y `fuentes.csv`: 106 fuentes con autoría, contexto, fechas y edición de trabajo.
   - `figuras.json` y `filas.csv`: 13 fichas (Adán y Eva, Caín y Abel, Enoc, Noé, Abraham, José, Moisés, María, Jesús, Ciro, Satán, Resurrección y juicio final, La creación) con cada referencia, su relación y su estado de verificación.
@@ -55,4 +56,4 @@ Las correcciones son bienvenidas, sobre todo de especialistas. Abre un *issue* i
 
 © 2026 Ernesto Cisneros Cino. Texto, datos y código se publican con licencia [Creative Commons Atribución 4.0 Internacional (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.es). Puedes copiar, adaptar y redistribuir el material, incluso con fines comerciales, citando la autoría. Los textos de terceros citados conservan su propia licencia.
 
-Cita sugerida: Cisneros Cino, Ernesto. *Concordancia de las tradiciones*, versión 0.2.6 (borrador), 2026. https://concordancia.ernestocisneros.art
+Cita sugerida: Cisneros Cino, Ernesto. *Concordancia de las tradiciones*, versión 0.2.7 (borrador), 2026. https://concordancia.ernestocisneros.art

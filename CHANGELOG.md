@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## 0.2.7 · 10 de diciembre de 2026
+- Etapa 4 de la versión 0.2, primera parte: el Corán en la Biblioteca, con el texto árabe completo (6.236 aleyas) y la traducción del proyecto al lado.
+- Traducidos desde el árabe la sura 1 y los 424 versículos citados en las fichas (431 en total, de 32 suras). Los demás se muestran con el inglés de Pickthall, marcados como pendientes.
+- Las 29 referencias coránicas de las fichas abren su pasaje traducido.
+- Notas del proyecto sobre paralelos y debates: la Mishná en 5:32, el Génesis Rabbá en 21:63, el Pseudo-Mateo en 19:25, la leyenda de Alejandro en 18:83, «hermana de Aarón» en 19:28, Aḥmad en 61:6, ʿUzayr en 9:30, entre otras.
+
 ## 0.2.6 · 10 de diciembre de 2026
 - 1 Enoc completo: traducida la Epístola de Enoc (caps. 91–105) y el apéndice del cap. 108. Etapa 3 de la versión 0.2, hecha.
 - El Apocalipsis de las semanas se lee en el orden de los manuscritos (93:3–10 y 91:12–17), con nota sobre el fragmento de Qumrán que confirma su orden original.
