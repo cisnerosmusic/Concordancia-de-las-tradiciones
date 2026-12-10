@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## 0.2.11 · 10 de diciembre de 2026
+- Corán, suras de La Meca: traducidas completas las suras 37, 38 y 39. Van 65 suras completas y 2.418 de 6.236 aleyas.
+- Notas del proyecto: la parábola de Natán (38:24, 2 Samuel 12), Asmodeo en el trono de Salomón (38:34, Guittín 68b), los corceles de Salomón (38:33), Ilyāsīn (37:130) y Jonás en Nínive (37:148).
+
 ## 0.2.10 · 10 de diciembre de 2026
 - Corán, suras de La Meca: traducidas completas las suras 40, 41, 42 y 43. Van 62 suras completas y 2.103 de 6.236 aleyas.
 - Notas del proyecto: «nada hay semejante a Él» (42:11), Qārūn como el Coré de Números 16 (40:24) y la condición imposible de 43:81.
