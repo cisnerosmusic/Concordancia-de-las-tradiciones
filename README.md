@@ -1,6 +1,6 @@
 # Concordancia de las tradiciones
 
-**Versión 0.1.19 · borrador en verificación · 9 de diciembre de 2026**
+**Versión 0.2.0 · borrador en verificación · 9 de diciembre de 2026**
 
 Figuras, relatos y palabras que viajan de Mesopotamia, Egipto, Canaán e Irán a la Biblia hebrea, el Libro de Enoc, los evangelios y el Corán. Junto a ese núcleo, paralelos de otras culturas (Grecia, la India, China, el mundo nórdico, África y América) que se comparan sin suponer contacto.
 
@@ -8,7 +8,8 @@ Cada conexión indica dónde está, quién la escribió, en qué contexto y con 
 
 ## Contenido
 
-- `index.html`: la página completa, autocontenida. Ábrela en cualquier navegador.
+- `index.html`: la página completa. Ábrela en cualquier navegador.
+- `pasajes.json`: el texto de cada referencia bíblica (Reina-Valera 1909, dominio público; texto digital de BibleAquifer, CC0). La página lo carga al pulsar «Leer el pasaje»; para eso debe abrirse desde un servidor (por ejemplo, GitHub Pages), no desde el disco.
 - `datos/`: los mismos datos en formatos abiertos.
   - `fuentes.json` y `fuentes.csv`: 106 fuentes con autoría, contexto, fechas y edición de trabajo.
   - `figuras.json` y `filas.csv`: 13 fichas (Adán y Eva, Caín y Abel, Enoc, Noé, Abraham, José, Moisés, María, Jesús, Ciro, Satán, Resurrección y juicio final, La creación) con cada referencia, su relación y su estado de verificación.
@@ -50,4 +51,4 @@ Las correcciones son bienvenidas, sobre todo de especialistas. Abre un *issue* i
 
 © 2026 Ernesto Cisneros Cino. Texto, datos y código se publican con licencia [Creative Commons Atribución 4.0 Internacional (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.es). Puedes copiar, adaptar y redistribuir el material, incluso con fines comerciales, citando la autoría. Los textos de terceros citados conservan su propia licencia.
 
-Cita sugerida: Cisneros Cino, Ernesto. *Concordancia de las tradiciones*, versión 0.1.19 (borrador), 2026. https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones
+Cita sugerida: Cisneros Cino, Ernesto. *Concordancia de las tradiciones*, versión 0.2.0 (borrador), 2026. https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones

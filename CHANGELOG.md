@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## 0.2.0 · 9 de diciembre de 2026
+- Comienza la versión 0.2 (texto completo). Etapa 1: Reina-Valera 1909.
+- Cada referencia bíblica abre su pasaje: 62 referencias, 2.024 versículos, ortografía original.
+- Las 27 filas bíblicas que estaban «En parte» quedan cotejadas con la RV 1909.
+- Correcciones del cotejo: Jn 1:17 («fué dada»); Mc 3:21 añadido en María; Mc 1:14–15 añadido en Jesús; Gn 2:2 («reposó»).
+
 ## 0.1.19 · 9 de diciembre de 2026
 - Licencia CC BY 4.0 y repositorio público.
 - Nuevo mapa «Los temas en el tiempo» con maestros, Marías y orishas.
