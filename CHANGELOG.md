@@ -1,5 +1,13 @@
 # Registro de cambios
 
+## 0.2.36 · 10 de diciembre de 2026
+
+- **Bundahishn completo en español.** Los 34 capítulos (615 versículos) en traducción del proyecto. Nuevos en esta versión: 16 a 24 (generación, fuegos sagrados, el árbol Gōkarn, criaturas fabulosas, ríos, líquidos, lagos, el origen de simios y osos, jefaturas), 26 a 28 (medidas, plantas, los demonios de Ahriman y el infierno) y 31 a 33 (genealogías de los kayánidas, de Zaratustra y de los mōbads). Se retiraron del texto base inglés unas notas al pie de West que la edición digital había mezclado con el capítulo 26.
+- Cuatro filas nuevas, todas con su pasaje:
+  - Adán y Eva: Bundahishn 18:1–4; 27:4, el haoma blanco que da la inmortalidad, como paralelo del árbol de la vida.
+  - Satán: Bundahishn 28:14–17, el demonio Eshm (aēšma, «ira»), del que procede por lo común el nombre de Asmodeo (Tob 3:8); y Bundahishn 23:1–3, uniones de humanos con demonios, como paralelo de Gn 6:1–4 y 1 Enoc 6–7.
+  - Moisés: Bundahishn 31:24, Kavād abandonado de niño en un río y criado por otro.
+
 ## 0.2.35 · 10 de diciembre de 2026
 
 - **Bundahishn: 19 de 34 capítulos traducidos** (326 de 616 versículos). Nuevos: 2 (los astros y la elección de las fravashis), 4 (el lamento del alma del buey), 5 (planetas y cosmología), 6 a 10 (las batallas del espíritu maligno contra el cielo, el agua, la tierra, las plantas y el buey), 11 (las siete regiones), 12 (las montañas, con el puente Chinwad y el Damāvand), 13 (los mares), 14 (los animales), el resto del 25 (el calendario) y 29 (los inmortales y el encierro de Dahāk).
