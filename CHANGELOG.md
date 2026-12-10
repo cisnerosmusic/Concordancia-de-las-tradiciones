@@ -1,5 +1,12 @@
 # Registro de cambios
 
+## 0.2.37 · 10 de diciembre de 2026
+
+- **Gathas de Zaratustra en la Biblioteca.** Los diecisiete himnos (Yasna 28–34, 43–51 y 53) en la versión inglesa de L. H. Mills (SBE 31, 1887), con numeración de estrofas de Geldner. Traducidos al español los Yasna 30 (los dos espíritus), 44 («Esto te pregunto, oh Ahura»), 45, 46 (el Puente del Juez) y 48 (los salvadores). Las glosas de Mills se conservan entre paréntesis. No se usó la versión de los Gathas de avesta.org porque es la de Bartholomae y Taraporewala (1951), de derechos inciertos.
+- La Biblioteca admite ahora libros con capítulos de número propio: los Gathas se navegan como Yasna 28… 53, y «anterior» y «siguiente» saltan del 34 al 43.
+- Las tres filas de los Gathas abren su pasaje. La de Yasna 44:3–5 queda verificada y compara las preguntas de Zaratustra con Is 45:7.
+- **Corrección de atribución.** En las versiones 0.2.33 a 0.2.36 se atribuyó al texto base del Bundahishn una licencia CC BY 4.0 que avesta.org no declara. El texto inglés de West es de dominio público; Joseph H. Peterson reserva los derechos de su edición digital (marcado y notas), que el proyecto no reproduce. Se corrigió la atribución en la página, en la Biblioteca, en los pasajes y en este README.
+
 ## 0.2.36 · 10 de diciembre de 2026
 
 - **Bundahishn completo en español.** Los 34 capítulos (615 versículos) en traducción del proyecto. Nuevos en esta versión: 16 a 24 (generación, fuegos sagrados, el árbol Gōkarn, criaturas fabulosas, ríos, líquidos, lagos, el origen de simios y osos, jefaturas), 26 a 28 (medidas, plantas, los demonios de Ahriman y el infierno) y 31 a 33 (genealogías de los kayánidas, de Zaratustra y de los mōbads). Se retiraron del texto base inglés unas notas al pie de West que la edición digital había mezclado con el capítulo 26.
