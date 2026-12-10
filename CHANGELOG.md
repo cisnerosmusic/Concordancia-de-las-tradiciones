@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## 0.2.4 · 9 de diciembre de 2026
+- 1 Enoc: traducidas las Parábolas completas (caps. 37–71). Van 73 de 108 capítulos.
+- Nota del proyecto en 71:14: Charles enmienda «Este es el Hijo del Hombre»; el etíope dice a Enoc «Tú eres el Hijo del Hombre».
+
 ## 0.2.3 · 9 de diciembre de 2026
 - Etapa 3 de la versión 0.2, primera parte: 1 Enoc en la Biblioteca, traducido al español desde R. H. Charles (1917).
 - Traducidos el Libro de los Vigilantes (caps. 1–36) y los capítulos citados en las fichas (46–48, 51, 106–107): 42 de 108. Los demás se muestran en inglés, marcados como pendientes.
