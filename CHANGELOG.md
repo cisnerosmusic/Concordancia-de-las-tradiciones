@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## 0.2.30 · 10 de diciembre de 2026
+
+- Corán completo: traducida desde el árabe la sura 2 (La vaca). Quedan en traducción del proyecto las 114 suras y las 6.236 aleyas; termina la etapa 4 de la hoja de ruta.
+- Notas del proyecto en la sura 2 sobre la matanza tras el becerro (2:54), las doce fuentes (2:60), las legumbres de Egipto (2:61), la vaca y sus dos ritos de la Torá (2:71), el becerro «bebido» (2:93), Gabriel y Miguel en Daniel y 1 Enoc (2:98), la abrogación (2:106), Jacob moribundo y el Šemaʿ (2:133), el «tinte» (2:138), la alquibla (2:143), Ṣafā y Marwa (2:158), la piedad y Miqueas 6 (2:177), el hilo blanco y el negro (2:187), Saúl, el Arca, Gedeón y Goliat (2:246–251), la aleya del Trono y el Salmo 121 (2:255), «no hay coacción en la religión» (2:256), el durmiente de cien años (2:259), las aves de Abraham (2:260), la usura y el año sabático (2:280) y el versículo más largo (2:282).
+- Nuevas filas de cruce: Moisés (Corán 2:67–73, con Nm 19 y Dt 21), Abraham (Corán 2:260, con Gn 15 y el Apocalipsis de Abraham) y Resurrección y juicio final (Corán 2:243; 2:259, con Ez 37 y los Paralipómenos de Jeremías).
+
 ## 0.2.29 · 10 de diciembre de 2026
 
 - Corán: traducida desde el árabe la sura 3 (La familia de ʿImrān), completa. Notas del proyecto sobre los versículos claros y ambiguos (3:7), el sentido de islām (3:19), el cántico de Ana y el Magníficat (3:26), ʿImrān y Amram (3:34), mutawaffī-ka (3:55), Adán y Jesús en Pablo (3:59), la mubāhala (3:61), la «palabra común» (3:64), el nervio de Jacob (3:93), Bakka (3:96), Uḥud (3:121), la muerte del Profeta (3:144), los mártires y 2 Macabeos (3:170) y el fuego del cielo de Elías (3:183).
