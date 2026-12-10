@@ -1,5 +1,10 @@
 # Registro de cambios
 
+## 0.2.22 · 10 de diciembre de 2026
+
+- Corán: traducidas desde el árabe las suras 47 (Muḥammad), 48 (La victoria), 49 (Las habitaciones) y 55 (El Clemente). Notas del proyecto sobre los cautivos (47:4), al-Ḥudaybiya (48:3 y 48:18), sakīna y šĕkīnāh (48:4), la siembra del Evangelio (48:29), islām e īmān (49:14), el estribillo de la sura 55 (55:13), al-naŷm (55:6) y los dos orientes (55:17).
+- Quedan 104 suras completas y 5.040 de 6.236 aleyas traducidas.
+
 ## 0.2.21 · 10 de diciembre de 2026
 
 - Corán: traducidas desde el árabe las suras de Medina 57 a 66. Notas del proyecto sobre el monacato (57:27), el ẓihār (58:2), la limosna previa a la audiencia (58:12–13), los Banū l-Naḍīr (59:2), emigrantes y anṣār (59:9), los nombres de Dios (59:22–24), los ummiyyūn (62:2), la oración del viernes (62:9), el plazo de espera (65:4), las dos esposas (66:4) y la mujer de Faraón (66:11).
