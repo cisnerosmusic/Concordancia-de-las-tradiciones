@@ -1,0 +1,698 @@
+{
+ "ramas": [
+  {
+   "id": "jud",
+   "rama_madre": "cat",
+   "inicio": 50,
+   "fin": 450,
+   "carril": 0,
+   "familia": "ant",
+   "nombre": "Judeocristianos (ebionitas, nazarenos)",
+   "nota": "Seguidores de Jesús que siguieron observando la Ley de Moisés. El acuerdo de Jerusalén (Hch 15; Gál 2, hacia 48–50) eximió a los gentiles de la circuncisión; desde entonces la mayoría de la Iglesia fue gentil y los grupos judeocristianos quedaron en minoría. Los Padres de la Iglesia todavía los describen en el siglo V.",
+   "fuente": "Hch 15; Gál 2; Epifanio, Panarion 29–30"
+  },
+  {
+   "id": "gno",
+   "rama_madre": "cat",
+   "inicio": 144,
+   "fin": 600,
+   "carril": 1,
+   "familia": "ant",
+   "nombre": "Gnósticos y marcionitas",
+   "nota": "Marción fue expulsado de la comunidad de Roma hacia 144: rechazaba el Antiguo Testamento y proponía un canon de un solo evangelio (Lucas recortado) y diez cartas de Pablo. Los grupos gnósticos (valentinianos, setianos) entendían la salvación como conocimiento secreto. La reacción contra ellos impulsó el canon de cuatro evangelios y la «regla de fe» de Ireneo (hacia 180). Pervivieron hasta los siglos V y VI.",
+   "fuente": "Ireneo, Contra las herejías; Tertuliano, Contra Marción; códices de Nag Hammadi"
+  },
+  {
+   "id": "arr",
+   "rama_madre": "cat",
+   "inicio": 325,
+   "fin": 589,
+   "carril": 2,
+   "familia": "ant",
+   "nombre": "Arrianos",
+   "nota": "Arrio, presbítero de Alejandría, enseñaba que el Hijo fue creado por el Padre. Nicea (325) lo condenó y declaró al Hijo «consustancial» (homooúsios) al Padre. El arrianismo fue la fe de godos, vándalos y lombardos, evangelizados por Ulfilas; los visigodos de Hispania lo abandonaron en el III Concilio de Toledo (589).",
+   "fuente": "Credo de Nicea; actas del III Concilio de Toledo"
+  },
+  {
+   "id": "ori",
+   "rama_madre": "cat",
+   "inicio": 431,
+   "fin": null,
+   "carril": 3,
+   "familia": "ori",
+   "nombre": "Iglesia del Oriente («nestoriana»)",
+   "nota": "La Iglesia del Imperio persa ya se había declarado independiente de los obispos del Imperio romano (sínodo de 424). No aceptó la condena de Nestorio en Éfeso (431) y fue llamada «nestoriana», nombre que ella misma rechaza. Llegó a la India, a Asia central y a China, donde la estela de Xi’an se erigió en 781. En la Arabia de Mahoma había cristianos de esta y de otras iglesias.",
+   "fuente": "Estela de Xi’an (781); Baum y Winkler 2003"
+  },
+  {
+   "id": "mia",
+   "rama_madre": "cat",
+   "inicio": 451,
+   "fin": null,
+   "carril": 4,
+   "familia": "ori",
+   "nombre": "Ortodoxas orientales (copta, siríaca, armenia, etíope)",
+   "nota": "Rechazaron Calcedonia (451), que definió en Cristo dos naturalezas en una sola persona; ellas hablan de una sola naturaleza encarnada del Verbo, siguiendo a Cirilo de Alejandría (miafisismo). La ruptura tuvo también causas políticas y de lengua: Egipto, Siria y Armenia frente a Constantinopla. La Iglesia etíope conserva en su canon 1 Enoc y Jubileos (véase la Biblioteca).",
+   "fuente": "Definición de Calcedonia; Tanner 1990"
+  },
+  {
+   "id": "ort",
+   "rama_madre": "cat",
+   "inicio": 1054,
+   "fin": null,
+   "carril": 5,
+   "familia": "ori",
+   "nombre": "Iglesias ortodoxas",
+   "nota": "La separación entre Roma y Constantinopla fue lenta: lengua (latín y griego), autoridad del papa, el Filioque añadido al credo en Occidente, el pan ázimo. En 1054 el legado Humberto y el patriarca Miguel Cerulario se excomulgaron mutuamente; el saqueo de Constantinopla por la Cuarta Cruzada (1204) hizo la ruptura irreparable. Las excomuniones de 1054 se levantaron en 1965.",
+   "fuente": "Bula de Humberto (1054); Declaración común católico-ortodoxa (1965)"
+  },
+  {
+   "id": "vcr",
+   "rama_madre": "ort",
+   "inicio": 1666,
+   "fin": null,
+   "carril": 6,
+   "familia": "ori",
+   "nombre": "Viejos creyentes",
+   "nota": "Rechazaron las reformas litúrgicas del patriarca Nikón de Moscú: santiguarse con tres dedos en lugar de dos, corregir los libros según el uso griego. El sínodo de 1666–1667 los condenó.",
+   "fuente": "Crummey 1970"
+  },
+  {
+   "id": "coe",
+   "rama_madre": "ort",
+   "inicio": 1596,
+   "fin": null,
+   "carril": 7,
+   "familia": "ori",
+   "nombre": "Iglesias católicas orientales",
+   "nota": "Conservan su liturgia oriental pero están en comunión con Roma. La Unión de Brest (1596) unió a parte de los ortodoxos de las actuales Ucrania y Bielorrusia; siguieron otras uniones. Los maronitas del Líbano sostienen que su comunión con Roma nunca se interrumpió.",
+   "fuente": "Unión de Brest (1596)"
+  },
+  {
+   "id": "cat",
+   "rama_madre": null,
+   "inicio": 30,
+   "fin": null,
+   "carril": 8,
+   "familia": "cat",
+   "nombre": "Gran Iglesia · Iglesia católica",
+   "nota": "De la comunidad de Jerusalén (hacia 30) a la «Gran Iglesia» de los concilios y, tras 1054, a la Iglesia latina o católica romana. Ortodoxos y católicos reclaman por igual la continuidad con la Iglesia de los primeros siglos; el tronco del gráfico sigue la línea occidental solo porque de ella salen las ramas posteriores.",
+   "fuente": "Tanner 1990; MacCulloch 2009"
+  },
+  {
+   "id": "val",
+   "rama_madre": "cat",
+   "inicio": 1173,
+   "fin": null,
+   "carril": 9,
+   "familia": "pro",
+   "nombre": "Valdenses",
+   "nota": "Pedro Valdo, mercader de Lyon, renunció a sus bienes hacia 1173 y predicó la pobreza y la Biblia en lengua vulgar. Excomulgados en 1184, sobrevivieron en los valles alpinos y se sumaron a la Reforma en el sínodo de Chanforan (1532). Existen hoy, sobre todo en Italia y en el Río de la Plata.",
+   "fuente": "Cameron 2000"
+  },
+  {
+   "id": "hus",
+   "rama_madre": "cat",
+   "inicio": 1415,
+   "fin": null,
+   "carril": 10,
+   "familia": "pro",
+   "nombre": "Husitas y hermanos moravos",
+   "nota": "Jan Hus, de Praga, criticó las indulgencias y la autoridad papal siguiendo a Wyclif; el Concilio de Constanza lo hizo quemar en 1415. Sus seguidores dieron la comunión con pan y vino a los laicos (utraquismo). De ellos salió la Unidad de los Hermanos (1457), renovada en Herrnhut (1722) como Iglesia morava.",
+   "fuente": "Actas del Concilio de Constanza"
+  },
+  {
+   "id": "vca",
+   "rama_madre": "cat",
+   "inicio": 1870,
+   "fin": null,
+   "carril": 11,
+   "familia": "cat",
+   "nombre": "Viejos católicos",
+   "nota": "Rechazaron el dogma de la infalibilidad papal del Concilio Vaticano I (1870). Se organizaron en Alemania, Suiza y Austria y se unieron a la antigua Iglesia de Utrecht (Unión de Utrecht, 1889).",
+   "fuente": "Declaración de Utrecht (1889)"
+  },
+  {
+   "id": "lut",
+   "rama_madre": "cat",
+   "inicio": 1517,
+   "fin": null,
+   "carril": 12,
+   "familia": "pro",
+   "nombre": "Luteranos",
+   "nota": "Martín Lutero publicó sus 95 tesis contra las indulgencias en 1517. Leyendo a Pablo (Rom 1:17; 3:28) sostuvo la justificación por la sola fe y la autoridad de la sola Escritura. Excomulgado en 1521 y condenado en la Dieta de Worms, su doctrina se fijó en la Confesión de Augsburgo (1530). La Paz de Augsburgo (1555) dejó a cada príncipe elegir la religión de su territorio.",
+   "fuente": "95 tesis (1517); Confesión de Augsburgo (1530)"
+  },
+  {
+   "id": "ang",
+   "rama_madre": "cat",
+   "inicio": 1534,
+   "fin": null,
+   "carril": 13,
+   "familia": "pro",
+   "nombre": "Anglicanos",
+   "nota": "Enrique VIII se declaró cabeza de la Iglesia de Inglaterra por el Acta de Supremacía (1534), después de que el papa se negara a anular su matrimonio. La doctrina se fijó más tarde: Libro de oración común (1549) y Treinta y Nueve Artículos (1563).",
+   "fuente": "Acta de Supremacía (1534)"
+  },
+  {
+   "id": "cua",
+   "rama_madre": "ang",
+   "inicio": 1652,
+   "fin": null,
+   "carril": 14,
+   "familia": "pro",
+   "nombre": "Cuáqueros (Sociedad de Amigos)",
+   "nota": "George Fox predicó desde 1652 la «luz interior»: Dios habla a cada persona sin clero ni sacramentos. Reuniones en silencio, pacifismo e igualdad; fueron pioneros del abolicionismo.",
+   "fuente": "Diario de George Fox"
+  },
+  {
+   "id": "bau",
+   "rama_madre": "ang",
+   "inicio": 1609,
+   "fin": null,
+   "carril": 15,
+   "familia": "pro",
+   "nombre": "Bautistas",
+   "nota": "John Smyth, separatista inglés exiliado en Ámsterdam, bautizó en 1609 a creyentes adultos, rechazando el bautismo de niños. Congregaciones autónomas; en Estados Unidos llegaron a ser la mayor familia protestante.",
+   "fuente": "McBeth 1987"
+  },
+  {
+   "id": "adv",
+   "rama_madre": "bau",
+   "inicio": 1863,
+   "fin": null,
+   "carril": 16,
+   "familia": "res",
+   "nombre": "Adventistas del Séptimo Día",
+   "nota": "William Miller, predicador bautista, anunció el regreso de Cristo para 1844. Tras la «gran decepción», un grupo con Ellen G. White organizó en 1863 la Iglesia Adventista del Séptimo Día, que guarda el sábado.",
+   "fuente": "Knight 2004"
+  },
+  {
+   "id": "tdj",
+   "rama_madre": "adv",
+   "inicio": 1879,
+   "fin": null,
+   "carril": 17,
+   "familia": "res",
+   "nombre": "Testigos de Jehová",
+   "nota": "Charles Taze Russell, influido por predicadores adventistas, fundó en 1879 la revista La Atalaya. Rechazan la Trinidad y la inmortalidad del alma; el nombre «testigos de Jehová» se adoptó en 1931.",
+   "fuente": "Penton 1985"
+  },
+  {
+   "id": "met",
+   "rama_madre": "ang",
+   "inicio": 1784,
+   "fin": null,
+   "carril": 18,
+   "familia": "pro",
+   "nombre": "Metodistas",
+   "nota": "Movimiento de renovación dentro de la Iglesia de Inglaterra impulsado por John y Charles Wesley desde 1738. En Estados Unidos se organizó como iglesia propia en 1784; en Inglaterra la separación se consumó después de la muerte de John Wesley (1791).",
+   "fuente": "Heitzenrater 1995"
+  },
+  {
+   "id": "ejs",
+   "rama_madre": "met",
+   "inicio": 1878,
+   "fin": null,
+   "carril": 19,
+   "familia": "pro",
+   "nombre": "Ejército de Salvación",
+   "nota": "William Booth, predicador metodista, fundó en Londres la Misión Cristiana (1865), rebautizada Ejército de Salvación en 1878, con estructura militar y trabajo social entre los pobres.",
+   "fuente": "Booth 1890"
+  },
+  {
+   "id": "pen",
+   "rama_madre": "met",
+   "inicio": 1906,
+   "fin": null,
+   "carril": 20,
+   "familia": "pro",
+   "nombre": "Pentecostales",
+   "nota": "Nacen del movimiento de santidad metodista. El avivamiento de la calle Azusa en Los Ángeles (1906), dirigido por el predicador afroamericano William J. Seymour, difundió el hablar en lenguas como signo del bautismo en el Espíritu (Hch 2). Es la rama que más creció en el siglo XX.",
+   "fuente": "Synan 1997"
+  },
+  {
+   "id": "ref",
+   "rama_madre": "cat",
+   "inicio": 1523,
+   "fin": null,
+   "carril": 21,
+   "familia": "pro",
+   "nombre": "Reformados (calvinistas, presbiterianos)",
+   "nota": "Ulrico Zuinglio reformó Zúrich desde 1523; Juan Calvino, Ginebra (1536–1538 y desde 1541; Institución, 1536). En el Coloquio de Marburgo (1529) no se pusieron de acuerdo con Lutero sobre la eucaristía: para Zuinglio era un memorial. Ramas: presbiterianos escoceses (Knox, 1560), hugonotes franceses, puritanos, Iglesia reformada neerlandesa.",
+   "fuente": "Calvino, Institución (1536); actas de Marburgo (1529)"
+  },
+  {
+   "id": "ana",
+   "rama_madre": "ref",
+   "inicio": 1525,
+   "fin": null,
+   "carril": 22,
+   "familia": "pro",
+   "nombre": "Anabaptistas y menonitas",
+   "nota": "En Zúrich, en enero de 1525, discípulos de Zuinglio (Grebel, Manz) se rebautizaron como adultos. Separación de Iglesia y Estado, pacifismo; los persiguieron católicos y protestantes. Menno Simons los reorganizó en los Países Bajos (menonitas).",
+   "fuente": "Confesión de Schleitheim (1527)"
+  },
+  {
+   "id": "ami",
+   "rama_madre": "ana",
+   "inicio": 1693,
+   "fin": null,
+   "carril": 23,
+   "familia": "pro",
+   "nombre": "Amish",
+   "nota": "Jakob Ammann se separó de los menonitas suizos en 1693 por una disciplina más estricta, sobre todo el trato de los excomulgados.",
+   "fuente": "Nolt 1992"
+  },
+  {
+   "id": "uni",
+   "rama_madre": "ref",
+   "inicio": 1568,
+   "fin": null,
+   "carril": 24,
+   "familia": "res",
+   "nombre": "Unitarios",
+   "nota": "Rechazan la Trinidad. En Transilvania, el Edicto de Torda (1568) toleró la iglesia de Ferenc Dávid; en Polonia, los socinianos. Más tarde se extendieron por Inglaterra y Nueva Inglaterra.",
+   "fuente": "Edicto de Torda (1568)"
+  },
+  {
+   "id": "rst",
+   "rama_madre": "ref",
+   "inicio": 1809,
+   "fin": null,
+   "carril": 25,
+   "familia": "res",
+   "nombre": "Restauracionismo (Discípulos de Cristo, Iglesias de Cristo)",
+   "nota": "Los presbiterianos Thomas y Alexander Campbell, junto con Barton Stone, quisieron restaurar la iglesia del Nuevo Testamento sin credos ni denominaciones (Declaración y discurso, 1809). El intento de unidad acabó produciendo nuevas ramas.",
+   "fuente": "Th. Campbell, Declaración y discurso (1809)"
+  },
+  {
+   "id": "sud",
+   "rama_madre": "rst",
+   "inicio": 1830,
+   "fin": null,
+   "carril": 26,
+   "familia": "res",
+   "nombre": "Santos de los Últimos Días",
+   "nota": "Joseph Smith publicó el Libro de Mormón y fundó su iglesia en 1830, en el mismo ambiente restauracionista del norte de Nueva York; no fue la escisión de una iglesia concreta, sino el fruto de las revelaciones que él declaró recibir. Véase la ficha de Enoc (Libro de Moisés).",
+   "fuente": "Libro de Mormón (1830); Bushman 2005"
+  }
+ ],
+ "acontecimientos": [
+  {
+   "fecha": "c. 30–33",
+   "titulo": "Crucifixión de Jesús",
+   "que_paso": "Poncio Pilato lo hace crucificar en Jerusalén. Sus seguidores afirman haberlo visto resucitado.",
+   "por_que_importa": "Es uno de los dos hechos de su vida con asentimiento casi universal entre los historiadores (véase la ficha de Jesús).",
+   "fuente": "Tácito, Anales 15.44; 1 Co 15:3–8"
+  },
+  {
+   "fecha": "c. 34–36",
+   "titulo": "Conversión de Pablo",
+   "que_paso": "Saulo, fariseo y perseguidor, pasa a predicar a Jesús entre los no judíos.",
+   "por_que_importa": "Sin haber conocido a Jesús, se convierte en el principal difusor de su mensaje fuera del judaísmo (véase la ficha de Pablo).",
+   "fuente": "Gál 1:13–17; Hch 9"
+  },
+  {
+   "fecha": "c. 48–50",
+   "titulo": "Asamblea de Jerusalén",
+   "que_paso": "Apóstoles y ancianos acuerdan no imponer la circuncisión a los gentiles.",
+   "por_que_importa": "Abre la Iglesia a los no judíos y es el modelo de los concilios posteriores.",
+   "fuente": "Hch 15; Gál 2"
+  },
+  {
+   "fecha": "c. 50–60",
+   "titulo": "Cartas de Pablo",
+   "que_paso": "Romanos, 1 y 2 Corintios, Gálatas, Filipenses, 1 Tesalonicenses y Filemón.",
+   "por_que_importa": "Son los textos cristianos más antiguos: anteriores a los cuatro evangelios.",
+   "fuente": "Sanders 2015"
+  },
+  {
+   "fecha": "70",
+   "titulo": "Destrucción del Templo",
+   "que_paso": "Los romanos arrasan Jerusalén al final de la guerra judía.",
+   "por_que_importa": "Judíos y cristianos se reorganizan por separado: el judaísmo rabínico en torno a la Torá, los cristianos en torno a sus propios escritos.",
+   "fuente": "Josefo, Guerra judía 6"
+  },
+  {
+   "fecha": "c. 144",
+   "titulo": "Marción, expulsado en Roma",
+   "que_paso": "Propone un canon propio sin Antiguo Testamento.",
+   "por_que_importa": "Obliga a la Gran Iglesia a definir qué libros son Escritura.",
+   "fuente": "Tertuliano, Contra Marción"
+  },
+  {
+   "fecha": "313",
+   "titulo": "Edicto de Milán",
+   "que_paso": "Constantino y Licinio conceden libertad de culto a los cristianos.",
+   "por_que_importa": "Fin de las persecuciones; la Iglesia pasa a tener apoyo imperial.",
+   "fuente": "Lactancio, Sobre la muerte de los perseguidores 48"
+  },
+  {
+   "fecha": "325",
+   "titulo": "Concilio de Nicea",
+   "que_paso": "Condena a Arrio: el Hijo es «consustancial» al Padre. Se fija el cálculo de la Pascua.",
+   "por_que_importa": "Primer concilio ecuménico; el credo de Nicea es todavía el texto común de la mayoría de las iglesias.",
+   "fuente": "Tanner 1990"
+  },
+  {
+   "fecha": "367",
+   "titulo": "Carta festal 39 de Atanasio",
+   "que_paso": "Primera lista de los 27 libros del Nuevo Testamento actual.",
+   "por_que_importa": "El canon no cayó del cielo: se fue cerrando entre los siglos II y IV (véase «Cánones»).",
+   "fuente": "Atanasio, Carta festal 39"
+  },
+  {
+   "fecha": "380",
+   "titulo": "Edicto de Tesalónica",
+   "que_paso": "Teodosio declara el cristianismo niceno religión del Imperio.",
+   "por_que_importa": "De religión perseguida a religión oficial en menos de setenta años.",
+   "fuente": "Código Teodosiano 16.1.2"
+  },
+  {
+   "fecha": "381",
+   "titulo": "Concilio de Constantinopla I",
+   "que_paso": "Afirma la divinidad del Espíritu Santo y completa el credo.",
+   "por_que_importa": "Queda formulada la doctrina de la Trinidad.",
+   "fuente": "Tanner 1990"
+  },
+  {
+   "fecha": "431",
+   "titulo": "Concilio de Éfeso",
+   "que_paso": "María es «Madre de Dios» (Theotókos); Nestorio es condenado.",
+   "por_que_importa": "Primera gran ruptura duradera: la Iglesia del Oriente.",
+   "fuente": "Tanner 1990"
+  },
+  {
+   "fecha": "451",
+   "titulo": "Concilio de Calcedonia",
+   "que_paso": "Cristo es una persona en dos naturalezas.",
+   "por_que_importa": "Segunda gran ruptura: coptos, sirios, armenios y etíopes no lo aceptan.",
+   "fuente": "Tanner 1990"
+  },
+  {
+   "fecha": "589",
+   "titulo": "III Concilio de Toledo",
+   "que_paso": "El rey visigodo Recaredo abandona el arrianismo. El credo se recita con el Filioque.",
+   "por_que_importa": "La añadidura del Filioque, nacida en Hispania, será siglos después uno de los motivos de la separación con Oriente.",
+   "fuente": "Actas del III Concilio de Toledo"
+  },
+  {
+   "fecha": "787",
+   "titulo": "Concilio de Nicea II",
+   "que_paso": "Se restaura la veneración de las imágenes tras la crisis iconoclasta.",
+   "por_que_importa": "Último concilio que reconocen a la vez ortodoxos y católicos.",
+   "fuente": "Tanner 1990"
+  },
+  {
+   "fecha": "1054",
+   "titulo": "Excomuniones mutuas",
+   "que_paso": "El legado de Roma y el patriarca de Constantinopla se excomulgan.",
+   "por_que_importa": "Fecha simbólica del cisma entre Oriente y Occidente; la ruptura fue un proceso.",
+   "fuente": "Bula de Humberto (1054)"
+  },
+  {
+   "fecha": "1204",
+   "titulo": "Cuarta Cruzada",
+   "que_paso": "Los cruzados saquean Constantinopla.",
+   "por_que_importa": "Convierte el distanciamiento en hostilidad duradera.",
+   "fuente": "Nicetas Coniates, Historia"
+  },
+  {
+   "fecha": "1215",
+   "titulo": "Concilio de Letrán IV",
+   "que_paso": "Define la transubstanciación y obliga a la confesión anual.",
+   "por_que_importa": "Fija prácticas que la Reforma discutirá tres siglos después.",
+   "fuente": "Tanner 1990"
+  },
+  {
+   "fecha": "1378–1417",
+   "titulo": "Cisma de Occidente",
+   "que_paso": "Dos y luego tres papas rivales; lo resuelve el Concilio de Constanza, que también hace quemar a Jan Hus (1415).",
+   "por_que_importa": "El descrédito del papado prepara la Reforma.",
+   "fuente": "Tanner 1990"
+  },
+  {
+   "fecha": "1439",
+   "titulo": "Concilio de Florencia",
+   "que_paso": "Unión de las iglesias griega y latina.",
+   "por_que_importa": "La rechazan en Oriente; se disuelve tras la caída de Constantinopla (1453).",
+   "fuente": "Tanner 1990"
+  },
+  {
+   "fecha": "1517",
+   "titulo": "Las 95 tesis",
+   "que_paso": "Lutero discute las indulgencias en Wittenberg.",
+   "por_que_importa": "Comienza la Reforma protestante.",
+   "fuente": "95 tesis"
+  },
+  {
+   "fecha": "1529",
+   "titulo": "Coloquio de Marburgo",
+   "que_paso": "Lutero y Zuinglio no se ponen de acuerdo sobre la eucaristía.",
+   "por_que_importa": "La Reforma nace dividida: luteranos y reformados.",
+   "fuente": "Actas de Marburgo"
+  },
+  {
+   "fecha": "1534",
+   "titulo": "Acta de Supremacía",
+   "que_paso": "Enrique VIII se proclama cabeza de la Iglesia de Inglaterra.",
+   "por_que_importa": "Nace el anglicanismo, del que saldrán bautistas, cuáqueros y metodistas.",
+   "fuente": "Acta de Supremacía"
+  },
+  {
+   "fecha": "1545–1563",
+   "titulo": "Concilio de Trento",
+   "que_paso": "Responde a la Reforma: Escritura y tradición, siete sacramentos, canon con los deuterocanónicos.",
+   "por_que_importa": "Fija el catolicismo moderno hasta el siglo XX.",
+   "fuente": "Tanner 1990"
+  },
+  {
+   "fecha": "1555",
+   "titulo": "Paz de Augsburgo",
+   "que_paso": "«Cuius regio, eius religio»: cada príncipe decide la religión de su territorio.",
+   "por_que_importa": "La fe se vuelve frontera política.",
+   "fuente": "Paz de Augsburgo"
+  },
+  {
+   "fecha": "1618–1648",
+   "titulo": "Guerra de los Treinta Años",
+   "que_paso": "Guerra de religión y de Estados en Europa central; termina con la Paz de Westfalia.",
+   "por_que_importa": "El agotamiento por las guerras de religión abre paso a la tolerancia y al Estado laico.",
+   "fuente": "MacCulloch 2003"
+  },
+  {
+   "fecha": "1738",
+   "titulo": "Experiencia de Aldersgate",
+   "que_paso": "John Wesley siente su corazón «extrañamente encendido».",
+   "por_que_importa": "Inicio del metodismo y de los grandes avivamientos.",
+   "fuente": "Diario de John Wesley"
+  },
+  {
+   "fecha": "1854",
+   "titulo": "Inmaculada Concepción",
+   "que_paso": "Pío IX define el dogma.",
+   "por_que_importa": "Primera definición dogmática de un papa sin concilio (véase la ficha de María).",
+   "fuente": "Ineffabilis Deus (1854)"
+  },
+  {
+   "fecha": "1870",
+   "titulo": "Concilio Vaticano I",
+   "que_paso": "Define la infalibilidad del papa cuando habla ex cathedra.",
+   "por_que_importa": "Provoca la separación de los viejos católicos.",
+   "fuente": "Pastor aeternus (1870)"
+  },
+  {
+   "fecha": "1906",
+   "titulo": "Calle Azusa",
+   "que_paso": "Avivamiento pentecostal en Los Ángeles.",
+   "por_que_importa": "Comienza la rama de mayor crecimiento en el siglo XX.",
+   "fuente": "Synan 1997"
+  },
+  {
+   "fecha": "1910",
+   "titulo": "Conferencia misionera de Edimburgo",
+   "que_paso": "Misiones protestantes de todo el mundo buscan coordinarse.",
+   "por_que_importa": "Se considera el inicio del movimiento ecuménico, que llevará al Consejo Mundial de Iglesias (1948).",
+   "fuente": "MacCulloch 2009"
+  }
+ ],
+ "pensadores": [
+  {
+   "nombre": "Pablo de Tarso",
+   "fechas": "c. 5 – c. 64/67",
+   "lugar": "Tarso, Antioquía, Roma",
+   "aporte": "Lleva el mensaje a los no judíos y le da su primera teología: fe, gracia, Adán y Cristo, la Iglesia como cuerpo.",
+   "obra": "Cartas (c. 50–60)"
+  },
+  {
+   "nombre": "Ignacio de Antioquía",
+   "fechas": "m. c. 110",
+   "lugar": "Antioquía",
+   "aporte": "Defiende la autoridad del obispo y usa por primera vez la expresión «Iglesia católica».",
+   "obra": "Cartas, escritas camino del martirio"
+  },
+  {
+   "nombre": "Justino Mártir",
+   "fechas": "c. 100–165",
+   "lugar": "Samaria, Roma",
+   "aporte": "Primer filósofo cristiano: las «semillas del Logos» estaban ya en la filosofía griega.",
+   "obra": "Apologías; Diálogo con Trifón"
+  },
+  {
+   "nombre": "Ireneo de Lyon",
+   "fechas": "c. 130–202",
+   "lugar": "Esmirna, Lyon",
+   "aporte": "Frente a los gnósticos fija la regla de fe, la sucesión de los obispos y los cuatro evangelios.",
+   "obra": "Contra las herejías"
+  },
+  {
+   "nombre": "Tertuliano",
+   "fechas": "c. 160–c. 225",
+   "lugar": "Cartago",
+   "aporte": "Crea el vocabulario teológico latino: «Trinitas», una sustancia y tres personas.",
+   "obra": "Apologético; Contra Práxeas"
+  },
+  {
+   "nombre": "Orígenes",
+   "fechas": "c. 185–254",
+   "lugar": "Alejandría, Cesarea",
+   "aporte": "Primer gran exegeta y teólogo sistemático; lectura alegórica de la Biblia. Condenado tres siglos después de su muerte (553).",
+   "obra": "Hexapla; Sobre los principios"
+  },
+  {
+   "nombre": "Atanasio de Alejandría",
+   "fechas": "c. 296–373",
+   "lugar": "Alejandría",
+   "aporte": "Defensor de Nicea frente a los arrianos; primera lista del canon de 27 libros.",
+   "obra": "Sobre la encarnación; Carta festal 39"
+  },
+  {
+   "nombre": "Los Capadocios",
+   "fechas": "s. IV",
+   "lugar": "Capadocia",
+   "aporte": "Basilio, Gregorio Nacianceno y Gregorio de Nisa: una esencia y tres hipóstasis.",
+   "obra": "Sobre el Espíritu Santo; Discursos teológicos"
+  },
+  {
+   "nombre": "Jerónimo",
+   "fechas": "c. 347–420",
+   "lugar": "Roma, Belén",
+   "aporte": "Traduce la Biblia al latín desde el hebreo y el griego.",
+   "obra": "Vulgata"
+  },
+  {
+   "nombre": "Agustín de Hipona",
+   "fechas": "354–430",
+   "lugar": "Tagaste, Milán, Hipona",
+   "aporte": "Pecado original, gracia, las dos ciudades. Su lectura de Pablo domina la teología latina hasta Lutero.",
+   "obra": "Confesiones; La ciudad de Dios"
+  },
+  {
+   "nombre": "Pseudo-Dionisio Areopagita",
+   "fechas": "c. 500",
+   "lugar": "Siria",
+   "aporte": "Teología mística y jerarquías celestes, bajo el nombre del ateniense convertido por Pablo (Hch 17:34).",
+   "obra": "Los nombres divinos; La jerarquía celeste"
+  },
+  {
+   "nombre": "Boecio",
+   "fechas": "c. 480–524",
+   "lugar": "Roma, Pavía",
+   "aporte": "Puente entre la filosofía antigua y la Edad Media.",
+   "obra": "La consolación de la filosofía"
+  },
+  {
+   "nombre": "Juan Damasceno",
+   "fechas": "c. 675–749",
+   "lugar": "Damasco, Mar Saba",
+   "aporte": "Defensa de las imágenes; síntesis de la teología griega. Escribe sobre el islam desde dentro del califato.",
+   "obra": "La fuente del conocimiento"
+  },
+  {
+   "nombre": "Anselmo de Canterbury",
+   "fechas": "1033–1109",
+   "lugar": "Aosta, Bec, Canterbury",
+   "aporte": "«La fe que busca entender»; argumento ontológico; teoría de la satisfacción.",
+   "obra": "Proslogion; Por qué Dios se hizo hombre"
+  },
+  {
+   "nombre": "Tomás de Aquino",
+   "fechas": "1225–1274",
+   "lugar": "Nápoles, París",
+   "aporte": "Une la fe cristiana con Aristóteles, conocido en Occidente a través de los filósofos árabes y judíos.",
+   "obra": "Suma teológica"
+  },
+  {
+   "nombre": "Erasmo de Rotterdam",
+   "fechas": "1466–1536",
+   "lugar": "Rotterdam, Basilea",
+   "aporte": "Edita el Nuevo Testamento griego (1516), que usarán Lutero y los traductores protestantes.",
+   "obra": "Elogio de la locura; Novum Instrumentum"
+  },
+  {
+   "nombre": "Martín Lutero",
+   "fechas": "1483–1546",
+   "lugar": "Wittenberg",
+   "aporte": "Sola fe, sola Escritura; traduce la Biblia al alemán.",
+   "obra": "95 tesis; La libertad del cristiano"
+  },
+  {
+   "nombre": "Juan Calvino",
+   "fechas": "1509–1564",
+   "lugar": "Noyon, Ginebra",
+   "aporte": "Soberanía de Dios y predestinación; modelo de iglesia reformada.",
+   "obra": "Institución de la religión cristiana"
+  },
+  {
+   "nombre": "Teresa de Ávila",
+   "fechas": "1515–1582",
+   "lugar": "Ávila",
+   "aporte": "Reforma carmelita y mística de la oración interior; doctora de la Iglesia desde 1970.",
+   "obra": "Las moradas"
+  },
+  {
+   "nombre": "Blaise Pascal",
+   "fechas": "1623–1662",
+   "lugar": "París",
+   "aporte": "Matemático y apologista: el corazón tiene razones que la razón no conoce.",
+   "obra": "Pensamientos"
+  },
+  {
+   "nombre": "Søren Kierkegaard",
+   "fechas": "1813–1855",
+   "lugar": "Copenhague",
+   "aporte": "Fe como decisión personal frente a la cristiandad establecida; precursor del existencialismo.",
+   "obra": "Temor y temblor"
+  },
+  {
+   "nombre": "John Henry Newman",
+   "fechas": "1801–1890",
+   "lugar": "Oxford, Birmingham",
+   "aporte": "Explica cómo una doctrina se desarrolla con el tiempo sin dejar de ser la misma: clave para entender esta sección.",
+   "obra": "Ensayo sobre el desarrollo de la doctrina cristiana"
+  }
+ ],
+ "bibliografia": [
+  "Tanner, N. P. (ed.). <i>Decrees of the Ecumenical Councils</i>. 2 vols. Londres y Washington: Sheed &amp; Ward y Georgetown University Press, 1990.",
+  "MacCulloch, D. <i>A History of Christianity: The First Three Thousand Years</i>. Londres: Allen Lane, 2009.",
+  "MacCulloch, D. <i>Reformation: Europe’s House Divided, 1490–1700</i>. Londres: Allen Lane, 2003.",
+  "Pelikan, J. <i>The Christian Tradition: A History of the Development of Doctrine</i>. 5 vols. Chicago: University of Chicago Press, 1971–1989.",
+  "Chadwick, H. <i>The Early Church</i>. Ed. revisada. Londres: Penguin, 1993.",
+  "Ehrman, B. D. <i>Lost Christianities</i>. Nueva York: Oxford University Press, 2003.",
+  "Baum, W. y Winkler, D. W. <i>The Church of the East: A Concise History</i>. Londres: RoutledgeCurzon, 2003.",
+  "Sanders, E. P. <i>Paul: The Apostle’s Life, Letters, and Thought</i>. Minneapolis: Fortress, 2015.",
+  "Brown, P. <i>Augustine of Hippo: A Biography</i>. Berkeley: University of California Press, 1967 (ed. revisada, 2000).",
+  "Newman, J. H. <i>An Essay on the Development of Christian Doctrine</i>. Londres: J. Toovey, 1845.",
+  "Cameron, E. <i>Waldenses: Rejections of Holy Church in Medieval Europe</i>. Oxford: Blackwell, 2000.",
+  "Crummey, R. O. <i>The Old Believers and the World of Antichrist</i>. Madison: University of Wisconsin Press, 1970.",
+  "McBeth, H. L. <i>The Baptist Heritage</i>. Nashville: Broadman, 1987.",
+  "Heitzenrater, R. P. <i>Wesley and the People Called Methodists</i>. Nashville: Abingdon, 1995.",
+  "Knight, G. R. <i>A Brief History of Seventh-day Adventists</i>. 2.ª ed. Hagerstown: Review and Herald, 2004.",
+  "Penton, M. J. <i>Apocalypse Delayed: The Story of Jehovah’s Witnesses</i>. Toronto: University of Toronto Press, 1985.",
+  "Booth, W. <i>In Darkest England and the Way Out</i>. Londres: Salvation Army, 1890.",
+  "Synan, V. <i>The Holiness-Pentecostal Tradition</i>. Grand Rapids: Eerdmans, 1997.",
+  "Nolt, S. M. <i>A History of the Amish</i>. Intercourse: Good Books, 1992.",
+  "Bushman, R. L. <i>Joseph Smith: Rough Stone Rolling</i>. Nueva York: Knopf, 2005."
+ ]
+}

@@ -1,5 +1,10 @@
 # Registro de cambios
 
+## 0.2.31 · 10 de diciembre de 2026
+
+- Nueva sección transversal «El cristianismo: concilios, divisiones y reformas»: árbol interactivo de 27 ramas desde la comunidad de Jerusalén hasta 1950 (judeocristianos, gnósticos, arrianos, Iglesia del Oriente, ortodoxas orientales, ortodoxas, católicas orientales, valdenses, husitas, Reforma y sus ramas, nuevos movimientos de los siglos XIX y XX), con el motivo y la fuente de cada separación; tabla de 31 concilios y fechas clave; 22 pensadores de Pablo a Newman; bibliografía propia. Datos en `datos/cristianismo.json`.
+- Nueva ficha: Pablo de Tarso, con pasajes legibles de Gálatas, Hechos, Filipenses, 1 Corintios, Romanos y 2 Pedro, notas de lengua y la discusión sobre la «nueva perspectiva».
+
 ## 0.2.30 · 10 de diciembre de 2026
 
 - Corán completo: traducida desde el árabe la sura 2 (La vaca). Quedan en traducción del proyecto las 114 suras y las 6.236 aleyas; termina la etapa 4 de la hoja de ruta.
