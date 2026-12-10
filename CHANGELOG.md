@@ -1,5 +1,10 @@
 # Registro de cambios
 
+## 0.2.18 · 10 de diciembre de 2026
+
+- Corán: traducidas desde el árabe las suras 11 (Hūd, completa) y 10 (Jonás). Notas del proyecto sobre el Trono sobre el agua (11:7), el desafío de las diez suras (11:13), la risa de Sara (11:71) y la salvación del cuerpo de Faraón (10:92).
+- Quedan 88 suras completas y 4.371 de 6.236 aleyas traducidas.
+
 ## 0.2.17 · 10 de diciembre de 2026
 - Corán, suras de La Meca: traducidas completas las suras 12, 16 y 17. Van 86 suras completas y 4.164 de 6.236 aleyas.
 - Notas del proyecto: el viaje nocturno (17:1), las dos destrucciones del Templo (17:7), el decálogo de 17:22–38, el vino antes de su prohibición (16:67), la abrogación (16:101), el maestro extranjero (16:103) y el «rey» de Egipto en la historia de José (12:43).
