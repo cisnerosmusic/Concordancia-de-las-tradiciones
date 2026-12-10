@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## 0.2.9 · 10 de diciembre de 2026
+- Corán, suras de La Meca: traducidas completas las suras 44, 45, 46, 50, 51, 52, 53, 54 y 56. Van 58 suras completas y 1.829 de 6.236 aleyas.
+- Notas del proyecto: los huéspedes de Abraham (51:24, Génesis 18), las diosas al-Lāt, al-ʿUzzà y Manāt (53:19–20), la luna hendida (54:1) y la pureza ritual (56:79).
+
 ## 0.2.8 · 10 de diciembre de 2026
 - Corán: traducidas completas las suras 67–114 (los dos últimos ŷuzʾ). Con la sura 1 son 49 suras completas; 1.339 de 6.236 aleyas en total.
 - Notas del proyecto, entre otras: la primera revelación (96:1–5), el Año del Elefante (105), la fosa de Naŷrān (85), la niña enterrada viva (81:8–9) y la réplica a Nicea en 112:3.
