@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## 0.2.12 · 10 de diciembre de 2026
+- Corán, suras de La Meca: traducidas completas las suras 31, 32, 34, 35 y 36. Van 70 suras completas y 2.664 de 6.236 aleyas.
+- Notas del proyecto: la ciudad de los enviados (36:13), la muerte de Salomón (34:14), la presa de Maʾrib (34:16) y Luqmān comparado con Esopo y Ajicar (31:12).
+
 ## 0.2.11 · 10 de diciembre de 2026
 - Corán, suras de La Meca: traducidas completas las suras 37, 38 y 39. Van 65 suras completas y 2.418 de 6.236 aleyas.
 - Notas del proyecto: la parábola de Natán (38:24, 2 Samuel 12), Asmodeo en el trono de Salomón (38:34, Guittín 68b), los corceles de Salomón (38:33), Ilyāsīn (37:130) y Jonás en Nínive (37:148).
