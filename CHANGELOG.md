@@ -1,5 +1,12 @@
 # Registro de cambios
 
+## 0.2.25 · 10 de diciembre de 2026
+
+- 1 Enoc como texto de referencia en las fichas: nuevas filas con pasaje legible en Adán y Eva (32:3–6; 69:6), Caín y Abel (22:5–7; 85:3–7), Enoc (12:1–4; 14:8–25; 81:1–6; 82:1–2), Noé (65:1–4; 67:1–3; 89:1–9), Abraham (89:10–12; 93:5), José (89:13–14), Moisés (89:16–38), Jesús (48:10; 90:37–38), Satán (69:2–12; 40:7; 54:6), Resurrección y juicio (1:3–9; 90:20–27; 91:15–17) y La creación (69:16–25; 72:1–3). Cada nota enlaza el pasaje con sus paralelos bíblicos y coránicos.
+- La fila de 1 Enoc en la ficha de Enoc ya abre texto (1:1–9; 71:14) y no dice que la traducción esté incompleta.
+- Satán: nueva fila del Corán 2:102 (Hārūt y Mārūt), paralelo de los Vigilantes que enseñan la magia; aleya traducida desde el árabe.
+- Biblioteca: el texto de presentación recoge los deuterocanónicos, 1 Enoc completo y el Corán.
+
 ## 0.2.24 · 10 de diciembre de 2026
 
 - Corán: traducidas desde el árabe las suras 33 (Los partidos) y 8 (El botín). Notas del proyecto sobre la batalla del Foso (33:9), Yaṯrib (33:13), los Banū Qurayẓa (33:26), la gente de la casa (33:33), el versículo de hombres y mujeres (33:35), Zayd (33:37), el sello de los profetas (33:40), la fórmula de bendición (33:56), Moisés agraviado (33:69), el depósito (33:72), Badr (8:7 y 8:17) y la proporción de combatientes (8:66).
