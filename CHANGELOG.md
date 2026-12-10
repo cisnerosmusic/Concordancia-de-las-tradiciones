@@ -1,5 +1,13 @@
 # Registro de cambios
 
+## 0.2.33 · 10 de diciembre de 2026
+
+- **Nuevo nombre: Atlas Comparado de las Culturas.** Subtítulo: «Un estudio histórico de las semejanzas, diferencias y conexiones entre las tradiciones humanas». Se conservan el dominio y el nombre del repositorio.
+- **Etapa 5 iniciada: Bundahishn en la Biblioteca.** Texto completo (34 capítulos, 616 versículos) en la versión inglesa de E. W. West (SBE 5, 1880), desde la edición digital de J. H. Peterson (avesta.org, CC BY 4.0). Traducción del proyecto de los capítulos 1 (la creación y el pacto de los nueve mil años), 3 (el asalto de Ahriman), 15 (Gayōmard, Mashya y Mashyana), 30 (la resurrección) y 34 (el cómputo de los doce mil años), y de 25:1. Los capítulos pendientes se muestran en inglés con aviso; los parciales, con los versículos pendientes en cursiva.
+- Las filas del Bundahishn abren ahora su pasaje: Satán (1:9–22; 3:10–27), Adán y Eva (3:19–23; 15:1–9) y Resurrección y juicio final (30:7–20; 30:29–33). La fila de la resurrección citaba «Capítulo 34», número del Gran Bundahishn; ahora usa la numeración de West y lo advierte.
+- Fila nueva en La creación: Bundahishn 1:23–28; 25:1 (las seis creaciones y los seis periodos Gahambar), como paralelo de Gn 1.
+- Corregido «Las trece fichas» por «Las catorce fichas» en el estado del trabajo.
+
 ## 0.2.32 · 10 de diciembre de 2026
 
 Auditoría general.
