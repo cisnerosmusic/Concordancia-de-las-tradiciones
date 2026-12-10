@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## 0.2.35 · 10 de diciembre de 2026
+
+- **Bundahishn: 19 de 34 capítulos traducidos** (326 de 616 versículos). Nuevos: 2 (los astros y la elección de las fravashis), 4 (el lamento del alma del buey), 5 (planetas y cosmología), 6 a 10 (las batallas del espíritu maligno contra el cielo, el agua, la tierra, las plantas y el buey), 11 (las siete regiones), 12 (las montañas, con el puente Chinwad y el Damāvand), 13 (los mares), 14 (los animales), el resto del 25 (el calendario) y 29 (los inmortales y el encierro de Dahāk).
+- Fila nueva en Noé: Bundahishn 7:4–7, la lluvia de Tishtar que cubre toda la tierra; se advierte que no es un diluvio contra la humanidad.
+- Fila nueva en Satán: Bundahishn 12:31; 29:8–9, Dahāk atado en el Damāvand hasta el fin, como paralelo de Azazel (1 Enoc 10:4–6) y de Satán atado mil años (Ap 20).
+
 ## 0.2.34 · 10 de diciembre de 2026
 
 - **Lectura en el móvil.** En pantallas estrechas, las tablas (fichas, Marías, maestros, orishas, cánones y demás) se muestran ahora como bloques: cada fila es una tarjeta y cada dato lleva su etiqueta encima, a todo el ancho. Antes el texto quedaba en una columna de una o dos palabras por línea. La página se acorta en el móvil de unos 239.000 a unos 182.000 píxeles.

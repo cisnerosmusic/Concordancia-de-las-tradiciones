@@ -2,7 +2,7 @@
 
 *Un estudio histórico de las semejanzas, diferencias y conexiones entre las tradiciones humanas*
 
-**Versión 0.2.34 · borrador en verificación · 10 de diciembre de 2026**
+**Versión 0.2.35 · borrador en verificación · 10 de diciembre de 2026**
 
 Consulta en línea: **https://concordancia.ernestocisneros.art**
 
@@ -19,7 +19,7 @@ Cada conexión indica dónde está, quién la escribió, en qué contexto y con 
 - `biblioteca/rv/`: la Biblia Reina-Valera 1909 completa (66 libros, un archivo JSON por libro más `indice.json`), dominio público.
 - `biblioteca/en1/`: 1 Enoc completo (108 capítulos), traducción del proyecto desde R. H. Charles (1917; dominio público, Project Gutenberg n.º 77935).
 - `biblioteca/cor/`: el Corán, una sura por archivo: texto árabe uthmaní (lectura de Ḥafṣ) y traducción completa del proyecto desde el árabe (114 suras, 6.236 aleyas), cotejada con Rodwell, Palmer y Pickthall. Textos base de dominio público vía fawazahmed0/quran-api (Unlicense).
-- `biblioteca/bun/`: el Bundahishn completo (34 capítulos, 616 versículos) en la versión inglesa de E. W. West (Sacred Books of the East 5, 1880; dominio público, edición digital de Joseph H. Peterson en avesta.org, CC BY 4.0), con traducción del proyecto en curso (capítulos 1, 3, 15, 30 y 34, y 25:1).
+- `biblioteca/bun/`: el Bundahishn completo (34 capítulos, 616 versículos) en la versión inglesa de E. W. West (Sacred Books of the East 5, 1880; dominio público, edición digital de Joseph H. Peterson en avesta.org, CC BY 4.0), con traducción del proyecto en curso (19 de 34 capítulos: 1–15, 25, 29, 30 y 34).
 - `datos/`: los mismos datos en formatos abiertos.
   - `fuentes.json` y `fuentes.csv`: 106 fuentes con autoría, contexto, fechas y edición de trabajo.
   - `figuras.json` y `filas.csv`: 14 fichas (Adán y Eva, Caín y Abel, Enoc, Noé, Abraham, José, Moisés, María, Jesús, Ciro, Pablo, Satán, Resurrección y juicio final, La creación) con cada referencia, su relación y su estado de verificación.
@@ -61,4 +61,4 @@ Las correcciones son bienvenidas, sobre todo de especialistas. Abre un *issue* i
 
 © 2026 Ernesto Cisneros Cino. Texto, datos y código se publican con licencia [Creative Commons Atribución 4.0 Internacional (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.es). Puedes copiar, adaptar y redistribuir el material, incluso con fines comerciales, citando la autoría. Los textos de terceros citados conservan su propia licencia.
 
-Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 0.2.34 (borrador), 2026. https://concordancia.ernestocisneros.art
+Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 0.2.35 (borrador), 2026. https://concordancia.ernestocisneros.art
