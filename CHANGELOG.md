@@ -1,5 +1,15 @@
 # Registro de cambios
 
+## 0.2.32 · 10 de diciembre de 2026
+
+Auditoría general.
+
+- Citas: se compararon todas las citas entre comillas de las fichas con el texto de su pasaje. Se corrigieron once que reproducían versiones anteriores de la traducción del Corán o una ortografía distinta de la Reina-Valera 1909 (por ejemplo, «Enoc, séptimo desde Adam», «árbol de la inmortalidad», «como un hijo de hombre»).
+- Corán: cuatro filas que figuraban «en parte» (Noé, el becerro de al-Sāmirī, María en 66:12 y Jesús en 4:171) quedan verificadas contra la traducción completa; la de 43:61 recoge las dos lecturas, «conocimiento» y «signo».
+- Biblioteca: se corrige el texto de presentación, que daba a entender que los deuterocanónicos estaban completos en ella; se leen en los pasajes citados. Se actualizan las cifras de la etapa 1 (69 referencias, 2.116 versículos).
+- Datos abiertos: se regeneran `datos/figuras.json`, `datos/fuentes.json`, `datos/fuentes.csv`, `datos/filas.csv` (258 filas, con la ficha de Pablo) y `datos/palabras.json` desde la página.
+- Comprobaciones sin incidencias: identificadores y anclas internas, 1.411 capítulos de la Biblioteca, todos los pasajes de las 14 fichas, ausencia de errores de script y de desbordes en móvil, ausencia de raya y de «, y» en los textos del proyecto.
+
 ## 0.2.31 · 10 de diciembre de 2026
 
 - Nueva sección transversal «El cristianismo: concilios, divisiones y reformas»: árbol interactivo de 27 ramas desde la comunidad de Jerusalén hasta 1950 (judeocristianos, gnósticos, arrianos, Iglesia del Oriente, ortodoxas orientales, ortodoxas, católicas orientales, valdenses, husitas, Reforma y sus ramas, nuevos movimientos de los siglos XIX y XX), con el motivo y la fuente de cada separación; tabla de 31 concilios y fechas clave; 22 pensadores de Pablo a Newman; bibliografía propia. Datos en `datos/cristianismo.json`.
