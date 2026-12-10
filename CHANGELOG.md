@@ -1,5 +1,10 @@
 # Registro de cambios
 
+## 0.2.21 · 10 de diciembre de 2026
+
+- Corán: traducidas desde el árabe las suras de Medina 57 a 66. Notas del proyecto sobre el monacato (57:27), el ẓihār (58:2), la limosna previa a la audiencia (58:12–13), los Banū l-Naḍīr (59:2), emigrantes y anṣār (59:9), los nombres de Dios (59:22–24), los ummiyyūn (62:2), la oración del viernes (62:9), el plazo de espera (65:4), las dos esposas (66:4) y la mujer de Faraón (66:11).
+- Quedan 100 suras completas y 4.877 de 6.236 aleyas traducidas.
+
 ## 0.2.20 · 10 de diciembre de 2026
 
 - Corán: traducida desde el árabe la sura 6 (al-Anʿām, Los rebaños), completa. Con ella quedan traducidas las 86 suras de La Meca. Notas del proyecto sobre el sueño como muerte menor (6:60), la lista de dieciocho profetas (6:86), la Madre de las ciudades (6:92), la visión de Dios (6:103), las prohibiciones alimentarias de los judíos (6:146) y el paralelo con el Decálogo (6:151–153).
