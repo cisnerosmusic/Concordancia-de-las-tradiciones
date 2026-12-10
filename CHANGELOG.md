@@ -1,5 +1,10 @@
 # Registro de cambios
 
+## 0.2.23 · 10 de diciembre de 2026
+
+- Corán: traducidas desde el árabe las suras 13 (El trueno), 22 (La peregrinación) y 24 (La luz). Notas del proyecto sobre la Madre de la Escritura (13:39), la cuerda tendida (22:15), los magos o zoroastrianos (22:17), la ofrenda y la disposición interior (22:37), el permiso de combatir (22:39), el día de mil años (22:47), las «aleyas satánicas» (22:52), la pena de azotes (24:2), el liʿān (24:9), la calumnia contra ʿĀʾiša (24:11), el velo (24:31) y la aleya de la luz (24:35).
+- Quedan 107 suras completas y 5.225 de 6.236 aleyas traducidas.
+
 ## 0.2.22 · 10 de diciembre de 2026
 
 - Corán: traducidas desde el árabe las suras 47 (Muḥammad), 48 (La victoria), 49 (Las habitaciones) y 55 (El Clemente). Notas del proyecto sobre los cautivos (47:4), al-Ḥudaybiya (48:3 y 48:18), sakīna y šĕkīnāh (48:4), la siembra del Evangelio (48:29), islām e īmān (49:14), el estribillo de la sura 55 (55:13), al-naŷm (55:6) y los dos orientes (55:17).
