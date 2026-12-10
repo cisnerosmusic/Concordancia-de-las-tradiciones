@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## 0.2.38 · 10 de diciembre de 2026
+
+- **Gathas completos en español.** Los diecisiete himnos (239 estrofas: las 238 de Geldner y la fórmula inicial del Yasna 28) en traducción del proyecto desde L. H. Mills (SBE 31, 1887). Nuevos en esta versión: Yasna 28, 29 (el lamento del Alma de la Vaca y la elección de Zaratustra), 31 a 34, 43 (las visiones de la llamada), 47, 49 a 51 (con el Puente Činvat en 51:13) y 53 (las bodas de Pouruchistā). Las indicaciones de quién habla, que Mills añade, van entre paréntesis.
+
 ## 0.2.37 · 10 de diciembre de 2026
 
 - **Gathas de Zaratustra en la Biblioteca.** Los diecisiete himnos (Yasna 28–34, 43–51 y 53) en la versión inglesa de L. H. Mills (SBE 31, 1887), con numeración de estrofas de Geldner. Traducidos al español los Yasna 30 (los dos espíritus), 44 («Esto te pregunto, oh Ahura»), 45, 46 (el Puente del Juez) y 48 (los salvadores). Las glosas de Mills se conservan entre paréntesis. No se usó la versión de los Gathas de avesta.org porque es la de Bartholomae y Taraporewala (1951), de derechos inciertos.
