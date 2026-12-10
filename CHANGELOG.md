@@ -1,5 +1,10 @@
 # Registro de cambios
 
+## 0.2.19 · 10 de diciembre de 2026
+
+- Corán: traducida desde el árabe la sura 7 (al-Aʿrāf, Los lugares elevados), completa. Notas del proyecto sobre el camello y el ojo de la aguja (7:40), los de al-Aʿrāf (7:46), Hegra (7:74), las plagas (7:133), el becerro (7:150), los setenta (7:155), el profeta ummī (7:157), los transgresores del sábado (7:166), la montaña alzada (7:171), el pacto primordial (7:172), Balaam (7:175) y la Hora (7:187).
+- Quedan 89 suras completas y 4.558 de 6.236 aleyas traducidas.
+
 ## 0.2.18 · 10 de diciembre de 2026
 
 - Corán: traducidas desde el árabe las suras 11 (Hūd, completa) y 10 (Jonás). Notas del proyecto sobre el Trono sobre el agua (11:7), el desafío de las diez suras (11:13), la risa de Sara (11:71) y la salvación del cuerpo de Faraón (10:92).
