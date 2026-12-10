@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## 0.2.1 · 9 de diciembre de 2026
+- Etapa 2 de la versión 0.2: deuterocanónicos de Torres Amat (Sabiduría, Eclesiástico, 2 Macabeos), transcritos del escaneo de 1836.
+- Las cinco filas deuterocanónicas quedan cotejadas.
+- Hallazgos del cotejo: en 2 Mac 7:28 Torres Amat (desde la Vulgata) dice «de la nada»; en Sab 2:23, «inmortal» en lugar de «para la incorrupción»; en Eclo 44:16, Enoc es llevado «al paraíso para predicar al fin del mundo á las naciones la penitencia».
+- Numeración de la Vulgata indicada (Eclo 49:16; 2 Mac 12:43–46).
+
 ## 0.2.0 · 9 de diciembre de 2026
 - Comienza la versión 0.2 (texto completo). Etapa 1: Reina-Valera 1909.
 - Cada referencia bíblica abre su pasaje: 62 referencias, 2.024 versículos, ortografía original.
