@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## 0.2.40 · 10 dic 2026
+
+- Nota en la Biblioteca, en la ficha de fuente del Vendidad y en el README: los fargards no incluidos son casi todo ley de pureza ritual y no aportan cruces con las fichas.
+
 ## 0.2.39 · 10 dic 2026
 
 - Biblioteca: el Vendidad en selección (fargards 1, 2 y 19, 109 versículos), traducción del proyecto desde J. Darmesteter (SBE 4, 1895). El resto del libro, casi todo ley de pureza ritual, queda fuera por ahora.
