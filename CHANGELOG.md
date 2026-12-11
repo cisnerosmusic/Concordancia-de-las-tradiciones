@@ -1,5 +1,10 @@
 # Registro de cambios
 
+## 0.3.4 · 11 dic 2026
+
+- Biblioteca: Atrahasis, fragmentos de Clay (1922): tablilla de la Pierpont Morgan, tablilla del Museo Británico y fragmento asirio, con introducción de contexto y advertencia sobre las tesis de Clay.
+- Fichas: las de Atrahasis I y III citan ahora la parte que conserva Clay; nueva ficha Atrahasis II (plagas y hambre antes del diluvio, en Noé).
+
 ## 0.3.3 · 11 dic 2026
 
 - Biblioteca: Epopeya de Gilgamesh completa en lo conservado (doce tablillas), traducida desde Campbell Thompson (1928), con introducción de contexto.
