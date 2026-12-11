@@ -1,5 +1,10 @@
 # Registro de cambios
 
+## 0.3.3 · 11 dic 2026
+
+- Biblioteca: Epopeya de Gilgamesh completa en lo conservado (doce tablillas), traducida desde Campbell Thompson (1928), con introducción de contexto.
+- Fichas: las dos de Gilgamesh pasan a citar el texto de la Biblioteca. Se advierte que Thompson lee Nisir donde hoy se lee Nimush, y «maldición» donde hoy se lee que la serpiente muda la piel.
+
 ## 0.3.2 · 11 dic 2026
 
 - Biblioteca: Enuma Elish completo en lo conservado (siete tablillas), traducido desde Langdon (1923), que incluye las tablillas de Asur, cotejado con King (1902); con introducción de contexto.
