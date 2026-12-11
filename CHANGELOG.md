@@ -1,5 +1,12 @@
 # Registro de cambios
 
+## 0.3.7 · 11 dic 2026
+
+- Biblioteca: Cilindro de Ciro desde Rogers (1912), líneas 1–38; se advierte que Rogers no conocía el fragmento de Yale (líneas 36–45).
+- Biblioteca: Beroso, fragmentos de los orígenes desde Cory (1832): Oannes, creación, reyes antediluvianos, diluvio de Xisutros, torre. Se advierte que el fragmento de la torre es de Abideno, con una glosa hebrea.
+- Fichas: Ciro y el diluvio de Beroso citan ahora el texto de la Biblioteca; nueva ficha de la creación según Beroso.
+- Hoja de ruta: etapa 1, Mesopotamia, hecha.
+
 ## 0.3.6 · 11 dic 2026
 
 - Biblioteca: Código de Hammurabi completo, desde King (1910), con Johns (1903) para la ley 12 que King omite y para la laguna 66–99. Introducción de contexto con los paralelos del Código de la Alianza y las diferencias (ley dada por el rey o por Dios, clases sociales, castigo del hijo del culpable).
