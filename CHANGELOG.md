@@ -1,5 +1,12 @@
 # Registro de cambios
 
+## 0.3.10 · 11 dic 2026
+
+- Biblioteca, etapa 2 (India): ocho himnos del Rigveda desde Griffith (1896); el diluvio de Manu y el huevo de oro del Shatapatha Brahmana desde Eggeling (1882, 1900); el Padhana Sutta desde Fausbøll (1881), que sustituye la traducción con derechos de Ireland. Cada obra con introducción de contexto.
+- Fichas: las del Rigveda, el Shatapatha y Mara citan ahora el texto de la Biblioteca; nueva ficha en Adán y Eva sobre Yama y Yami.
+- Títulos de capítulo más claros en las selecciones (Rigveda 10.129, Shatapatha Brahmana 1.8.1).
+- Hoja de ruta: etapa 2, India, hecha.
+
 ## 0.3.9 · 11 dic 2026
 
 - Biblioteca: texto hebreo del Códice de Leningrado (UXLC 2.6) en paralelo con la Reina-Valera 1909 en los 39 libros del Antiguo Testamento, versículo por versículo, con la referencia hebrea cuando la numeración difiere (títulos de los Salmos, Malaquías 4, Joel, entre otros). Botón para ocultarlo; introducción de contexto sobre el códice.
