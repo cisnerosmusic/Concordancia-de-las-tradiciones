@@ -1,5 +1,10 @@
 # Registro de cambios
 
+## 0.2.44 · 10 dic 2026
+
+- Jubileos: capítulos 18–24 traducidos (la atadura de Isaac con Mastema avergonzado, la muerte de Sara como décima prueba, la bendición de Abraham a Jacob, sus testamentos, su muerte con Jacob dormido en su seno, el apocalipsis del capítulo 23, la primogenitura y los pozos de Isaac).
+- Ficha del juicio final: nueva fila, Jub 23:26–31. Los días vuelven a alargarse y ya no hay Satanás; «sus huesos descansarán en la tierra y sus espíritus tendrán mucha alegría».
+
 ## 0.2.43 · 10 dic 2026
 
 - Jubileos: capítulos 11–17 traducidos (Mastema y los cuervos, la infancia de Abram, el incendio de la casa de los ídolos, la llamada y el hebreo como «lengua de la creación», Egipto, la alianza entre los pedazos, la circuncisión, el nacimiento de Isaac, Abraham y la primera fiesta de las Cabañas, Agar e Ismael, y Mastema que propone la prueba de Abraham). Las lagunas del texto etíope (13:5 y 13:24–25, donde falta el encuentro con Melquisedec) se señalan.
