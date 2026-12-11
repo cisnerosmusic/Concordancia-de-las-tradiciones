@@ -2,7 +2,7 @@
 
 *Un estudio histórico de las semejanzas, diferencias y conexiones entre las tradiciones humanas*
 
-**Versión 0.3.12 · borrador en verificación · 11 de diciembre de 2026**
+**Versión 0.3.13 · borrador en verificación · 11 de diciembre de 2026**
 
 Consulta en línea: **https://concordancia.ernestocisneros.art**
 
@@ -30,6 +30,7 @@ Cada conexión indica dónde está, quién la escribió, en qué contexto y con 
 - `biblioteca/ciro/`: Cilindro de Ciro, líneas 1–38, traducción del proyecto desde R. W. Rogers, «Cuneiform Parallels to the Old Testament» (1912), de dominio público. Con introducción de contexto.
 - `biblioteca/ber/`: Beroso, fragmentos de la Babyloniaca sobre los orígenes (transmitidos por Alejandro Polihístor, Apolodoro y Abideno), traducción del proyecto desde I. P. Cory, «Ancient Fragments» (1832), de dominio público. Con introducción de contexto.
 - `biblioteca/heb/`: texto hebreo del Códice de Leningrado (B 19A) para los 39 libros del Antiguo Testamento, según el Unicode/XML Leningrad Codex (UXLC 2.6, Tanach.us, octubre de 2026), de libre copia. Cada versículo hebreo va junto al de la Reina-Valera 1909 según la tabla estándar de versificación; se indica la numeración hebrea cuando difiere.
+- `biblioteca/grc/`: texto griego del Nuevo Testamento de Eberhard Nestle (1904), de dominio público, según la transcripción digital de biblicalhumanities.org (CC0), versículo por versículo junto a la Reina-Valera 1909; se indican los versículos que faltan en el texto crítico y la numeración griega cuando difiere.
 - `biblioteca/rig/`: Rigveda, himnos 1.32, 7.86, 10.10, 10.14, 10.72, 10.90, 10.121 y 10.129, traducción del proyecto desde R. T. H. Griffith (1896), de dominio público.
 - `biblioteca/sbr/`: Shatapatha Brahmana 1.8.1 (diluvio de Manu) y 11.1.6 (huevo de oro), traducción del proyecto desde J. Eggeling (Sacred Books of the East 12 y 44, 1882 y 1900), de dominio público.
 - `biblioteca/mara/`: Padhana Sutta (Sutta Nipata 3.2), traducción del proyecto desde V. Fausbøll (Sacred Books of the East 10, 1881), de dominio público. Todos con introducción de contexto.
@@ -90,4 +91,4 @@ Las correcciones son bienvenidas, sobre todo de especialistas. Abre un *issue* i
 
 © 2026 Ernesto Cisneros Cino. Texto, datos y código se publican con licencia [Creative Commons Atribución 4.0 Internacional (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.es). Puedes copiar, adaptar y redistribuir el material, incluso con fines comerciales, citando la autoría. Los textos de terceros citados conservan su propia licencia.
 
-Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 0.3.12 (borrador), 2026. https://concordancia.ernestocisneros.art
+Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 0.3.13 (borrador), 2026. https://concordancia.ernestocisneros.art

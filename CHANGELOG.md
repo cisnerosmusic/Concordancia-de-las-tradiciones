@@ -1,5 +1,10 @@
 # Registro de cambios
 
+## 0.3.13 · 11 dic 2026
+
+- Biblioteca: texto griego del Nuevo Testamento (Nestle 1904) en paralelo con la Reina-Valera 1909 en los 27 libros, con botón para ocultarlo e introducción de contexto. Se usa Nestle 1904 en lugar de Westcott–Hort, que no existe en copia libre con acentos.
+- Se señalan los catorce versículos de la Reina-Valera que faltan en el texto crítico, la «coma joánica» de 1 Juan 5:7, el final largo y el final breve de Marcos, así como las diferencias de numeración (Hch 19:41, 2 Co 13:12–14, 3 Jn 14–15, Ap 12:18).
+
 ## 0.3.12 · 11 dic 2026
 
 - Biblioteca, etapa 4 (América): Popol Vuh (creación y hombres de maíz) en el castellano de Ximénez, edición de Scherzer (1857); Historia de los mexicanos por sus pinturas, capítulos II–V, edición de García Icazbalceta (1891); Ramón Pané, proemio y capítulos I–XI, traducidos del italiano de Ulloa (1571). Cada obra con introducción de contexto.
