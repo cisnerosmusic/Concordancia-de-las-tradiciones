@@ -1,5 +1,12 @@
 # Registro de cambios
 
+## 0.2.39 · 10 dic 2026
+
+- Biblioteca: el Vendidad en selección (fargards 1, 2 y 19, 109 versículos), traducción del proyecto desde J. Darmesteter (SBE 4, 1895). El resto del libro, casi todo ley de pureza ritual, queda fuera por ahora.
+- Las dos filas del Vendidad que ya existían (diluvio y Satanás) abren ahora su pasaje.
+- Ficha de Jesús: nueva fila, Vendidad 19:1–10, la tentación de Zaratustra por Angra Mainyu, como paralelo de Mt 4:1–11 y Lc 4:1–13.
+- Ficha del juicio final: nueva fila, Vendidad 19:27–32, el alma ante el puente Činvat.
+
 ## 0.2.38 · 10 de diciembre de 2026
 
 - **Gathas completos en español.** Los diecisiete himnos (239 estrofas: las 238 de Geldner y la fórmula inicial del Yasna 28) en traducción del proyecto desde L. H. Mills (SBE 31, 1887). Nuevos en esta versión: Yasna 28, 29 (el lamento del Alma de la Vaca y la elección de Zaratustra), 31 a 34, 43 (las visiones de la llamada), 47, 49 a 51 (con el Puente Činvat en 51:13) y 53 (las bodas de Pouruchistā). Las indicaciones de quién habla, que Mills añade, van entre paréntesis.
