@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## 0.2.46 · 10 dic 2026
+
+- Jubileos: capítulos 32–38 traducidos (Leví sacerdote en Betel y el segundo diezmo, las siete tablas que lee Jacob, la muerte de Raquel, Rubén y Bilhá, la guerra con los reyes amorreos, la venta de José y el origen del día de la expiación, la muerte de Rebeca, el testamento y la muerte de Isaac, la muerte de Lía, la guerra de Esaú contra Jacob y la lista de los reyes de Edom).
+
 ## 0.2.45 · 10 dic 2026
 
 - Jubileos: capítulos 25–31 traducidos (la bendición de Rebeca a Jacob, la bendición robada, la huida a Harán y el sueño de la escalera en Betel, Raquel y Lía con el nacimiento de los doce hijos fechado día por día, el pacto con Labán en Galaad, Dina y Siquén, la elección de Leví para el sacerdocio y la bendición de Isaac a Leví y Judá).
