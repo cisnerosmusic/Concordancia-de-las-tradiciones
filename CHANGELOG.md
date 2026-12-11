@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## 0.3.8 · 11 dic 2026
+
+- Se añade «(Imperio persa)» junto a «Irán» donde el texto habla del contacto histórico con la Biblia: la presentación, la figura de Ciro, la resurrección y la palabra «paraíso». Se deja «Irán» solo cuando nombra la tradición religiosa, el país moderno o el término de las propias fuentes.
+
 ## 0.3.7 · 11 dic 2026
 
 - Biblioteca: Cilindro de Ciro desde Rogers (1912), líneas 1–38; se advierte que Rogers no conocía el fragmento de Yale (líneas 36–45).
