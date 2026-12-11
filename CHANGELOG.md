@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## 0.3.11 · 11 dic 2026
+
+- Biblioteca, etapa 3 (China): fragmentos sobre Nüwa y Pangu en chino clásico, frase por frase con caracteres tradicionales, pinyin y traducción directa del proyecto. Introducción de contexto con las aclaraciones de edición (lectura corrupta del Taiping yulan, variantes, fecha tardía de Pangu).
+- Fichas de Nüwa y Pangu: pasan de pendientes a verificadas y citan el texto de la Biblioteca.
+- Hoja de ruta: etapa 3, China, hecha.
+
 ## 0.3.10 · 11 dic 2026
 
 - Biblioteca, etapa 2 (India): ocho himnos del Rigveda desde Griffith (1896); el diluvio de Manu y el huevo de oro del Shatapatha Brahmana desde Eggeling (1882, 1900); el Padhana Sutta desde Fausbøll (1881), que sustituye la traducción con derechos de Ireland. Cada obra con introducción de contexto.
