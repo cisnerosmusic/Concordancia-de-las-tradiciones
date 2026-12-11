@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## 0.2.58 · 11 dic 2026
+
+- Biblioteca: Protoevangelio de Santiago e Infancia de Jesús según Tomás, completos, traducidos desde A. Walker (Ante-Nicene Fathers, 1886), con introducción de contexto.
+- Fichas: las filas del Protoevangelio (ahora capítulos 1–20) y de Tomás 2 quedan verificadas contra el texto; se corrige que es Salomé, no la partera, quien comprueba la virginidad de María. Nueva fila en Jesús: Infancia de Tomás 6–7 (el maestro Zaqueo y la alfa, historia que Ireneo ya conocía hacia 180).
+- Hoja de ruta: etapa 8 (apócrifos de la infancia) en curso.
+
 ## 0.2.57 · 11 dic 2026
 
 - Biblioteca: Flavio Josefo, los pasajes que citan las fichas con su capítulo completo, traducidos desde W. Whiston (1737): el diluvio y Beroso, Abraham, Ciro, las sectas judías y el censo de Cirenio, Pilato y el «Testimonio flaviano», Juan el Bautista, la muerte de Santiago, Beroso sobre Nabucodonosor y Manetón sobre el éxodo. Con introducción de contexto.
