@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## 0.2.56 · 11 dic 2026
+
+- Biblioteca: José y Asenet completo (29 capítulos), traducido desde E. W. Brooks (1918), con introducción de contexto. Brooks se transcribió del escaneo de Internet Archive, sin sus notas de variantes.
+- Fichas: la fila de José se divide en dos (capítulos 1–21, la conversión y la boda; 22–29, el complot del hijo del faraón). Nueva fila en Satán: José y Asenet 12 (el diablo como «león antiguo», padre de los ídolos), como paralelo.
+- Hoja de ruta: la etapa 6 (pseudoepígrafos judíos) queda hecha.
+
 ## 0.2.55 · 11 dic 2026
 
 - Biblioteca: Apocalipsis de Abraham completo (32 capítulos), traducido desde G. H. Box (1918), con introducción de contexto. Box se transcribió del escaneo de Internet Archive, separando el texto de sus notas.
