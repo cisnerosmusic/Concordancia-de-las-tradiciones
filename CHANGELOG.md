@@ -1,5 +1,10 @@
 # Registro de cambios
 
+## 0.2.51 · 10 dic 2026
+
+- Biblioteca: Testamentos de los Doce Patriarcas (Sinker, 1886), con introducción de contexto. Traducidos los testamentos de Rubén, Simeón y José; los otros nueve se muestran en inglés hasta que se traduzcan.
+- Ficha de José: la fila del Testamento de José (2–9) abre su pasaje y queda verificada.
+
 ## 0.2.50 · 10 dic 2026
 
 - Biblioteca: 2 Enoc completo (68 capítulos), traducción del proyecto desde W. R. Morfill (1896), con introducción de contexto.
