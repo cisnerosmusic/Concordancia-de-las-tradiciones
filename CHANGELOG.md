@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## 0.2.45 · 10 dic 2026
+
+- Jubileos: capítulos 25–31 traducidos (la bendición de Rebeca a Jacob, la bendición robada, la huida a Harán y el sueño de la escalera en Betel, Raquel y Lía con el nacimiento de los doce hijos fechado día por día, el pacto con Labán en Galaad, Dina y Siquén, la elección de Leví para el sacerdocio y la bendición de Isaac a Leví y Judá).
+
 ## 0.2.44 · 10 dic 2026
 
 - Jubileos: capítulos 18–24 traducidos (la atadura de Isaac con Mastema avergonzado, la muerte de Sara como décima prueba, la bendición de Abraham a Jacob, sus testamentos, su muerte con Jacob dormido en su seno, el apocalipsis del capítulo 23, la primogenitura y los pozos de Isaac).
