@@ -1,5 +1,12 @@
 # Registro de cambios
 
+## 0.2.50 · 10 dic 2026
+
+- Biblioteca: 2 Enoc completo (68 capítulos), traducción del proyecto desde W. R. Morfill (1896), con introducción de contexto.
+- Ficha de Enoc: la fila de 2 Enoc pasa a 2 Enoc 22:1–10; 23:1–3 (Enoc ungido y vestido de gloria; los 366 libros) y abre su pasaje. La nota aclara que el apéndice de Melquisedec no está en Morfill y se retira la mención de «el Joven», que no figura en este texto.
+- Ficha de Satanás: nueva fila, 2 Enoc 29:3–4; 31:3–6 (el ángel que quiso poner su trono por encima de las nubes; Satanael seduce a Eva).
+- Ficha de la creación: nueva fila, 2 Enoc 24–30 (creación desde lo invisible con Adoil y Arcas; el hombre de siete sustancias).
+
 ## 0.2.49 · 10 dic 2026
 
 - Biblioteca: Vida de Adán y Eva, completa en sus dos versiones (latina, 51 capítulos; griega o Apocalipsis de Moisés, 43 capítulos), traducción del proyecto desde L. S. A. Wells (Charles, 1913), con introducción de contexto.
