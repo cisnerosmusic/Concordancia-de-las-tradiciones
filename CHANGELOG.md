@@ -1,5 +1,10 @@
 # Registro de cambios
 
+## 0.2.54 · 11 dic 2026
+
+- Biblioteca: traducidos los Testamentos de Gad, Aser y Benjamín. Los Testamentos de los Doce Patriarcas quedan completos en español.
+- Fichas: dos filas nuevas, como influencia probable. Caín y Abel: Benjamín 7 (las siete venganzas de Caín, leídas al pie de la letra de Gn 4:15 y 4:24). Pablo: Benjamín 11 (profecía cristiana sobre un descendiente de Benjamín que llevará la luz a los gentiles).
+
 ## 0.2.53 · 11 dic 2026
 
 - Biblioteca: traducidos los Testamentos de Isacar, Zabulón, Dan y Neftalí. Ya están en español nueve de los doce; faltan Gad, Aser y Benjamín.
