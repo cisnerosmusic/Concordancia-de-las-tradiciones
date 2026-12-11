@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## 0.2.48 · 10 dic 2026
+
+- Jubileos completo: capítulos 46–50 traducidos (la muerte de José y la esclavitud, el nacimiento de Moisés, Mastema contra Moisés y los hechiceros, las diez plagas, Mastema atado en la noche del éxodo, la ley de la Pascua y la ley del sábado con el cómputo final de cuarenta y nueve jubileos hasta el Sinaí).
+- Ficha de Satanás: la fila de Mastema (Jub 10:8–9; 17:16; 48:1–3, 15–16) abre su pasaje. Se corrige la cita a «el jefe de los espíritus», como dice el texto.
+- Corrección en Jub 10:8: la aposición «Mastema, el jefe de los espíritus» había perdido una coma.
+
 ## 0.2.47 · 10 dic 2026
 
 - Jubileos: capítulos 39–45 traducidos (José y la mujer de Potifar, los sueños del faraón y los siete años de abundancia, Judá y Tamar, los hermanos en Egipto con la copa de Benjamín, el reconocimiento en lengua hebrea, la bajada de Jacob con las setenta almas y su muerte, y los libros de los padres entregados a Leví).
