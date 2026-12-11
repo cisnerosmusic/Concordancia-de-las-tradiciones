@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## 0.2.61 · 11 dic 2026
+
+- Hoja de ruta: etapa 5 (Avesta y Bundahishn) marcada como hecha; todas sus fichas estaban ya verificadas.
+
 ## 0.2.60 · 11 dic 2026
 
 - Biblioteca: Evangelio árabe de la infancia completo (55 capítulos), traducido desde Walker (1886), con introducción de contexto.
