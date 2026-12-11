@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## 0.2.55 · 11 dic 2026
+
+- Biblioteca: Apocalipsis de Abraham completo (32 capítulos), traducido desde G. H. Box (1918), con introducción de contexto. Box se transcribió del escaneo de Internet Archive, separando el texto de sus notas.
+- Fichas: la fila de Abraham pasa a citar el texto («Merumat», como en Box) y se añaden tres filas, como influencia probable. Abraham: Apoc. Abr. 9–12 y 15 (el sacrificio de Génesis 15 convertido en viaje al cielo). Satán: Apoc. Abr. 13–14 y 23 (Azazel, tentador del Edén). Adán y Eva: Apoc. Abr. 23 (el fruto como racimo de uvas).
+- Fuente: se retira la mención a la traducción de A. Kulik, que no se usa.
+
 ## 0.2.54 · 11 dic 2026
 
 - Biblioteca: traducidos los Testamentos de Gad, Aser y Benjamín. Los Testamentos de los Doce Patriarcas quedan completos en español.
