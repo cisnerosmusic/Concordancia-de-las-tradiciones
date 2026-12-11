@@ -1,5 +1,10 @@
 # Registro de cambios
 
+## 0.2.43 · 10 dic 2026
+
+- Jubileos: capítulos 11–17 traducidos (Mastema y los cuervos, la infancia de Abram, el incendio de la casa de los ídolos, la llamada y el hebreo como «lengua de la creación», Egipto, la alianza entre los pedazos, la circuncisión, el nacimiento de Isaac, Abraham y la primera fiesta de las Cabañas, Agar e Ismael, y Mastema que propone la prueba de Abraham). Las lagunas del texto etíope (13:5 y 13:24–25, donde falta el encuentro con Melquisedec) se señalan.
+- Ficha de Abraham: la fila de Jubileos pasa a Jub 11:14–12:14 y abre su pasaje.
+
 ## 0.2.42 · 10 dic 2026
 
 - Jubileos: capítulos 5–10 traducidos (los ángeles y los gigantes, el diluvio, la alianza con Noé y la fiesta de las Semanas, el calendario de 364 días, el reparto de la tierra, los espíritus malignos, Mastema y la torre de Babel). En 9:2 la transcripción en línea dice «Ham»; se corrige a «Elam», como en Charles.
