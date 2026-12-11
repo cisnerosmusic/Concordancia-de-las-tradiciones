@@ -1,5 +1,10 @@
 # Registro de cambios
 
+## 0.3.0 · 11 dic 2026
+
+- Se cierra la versión 0.2 en la 0.2.62: texto completo en español de todos los corpus de la Biblioteca, con introducción de contexto para cada texto extrabíblico.
+- Empieza la versión 0.3: originales en paralelo (hebreo masorético, griego de la Septuaginta y del Nuevo Testamento, árabe coránico, avéstico, ge’ez) y cotejo de las traducciones del proyecto con el original.
+
 ## 0.2.62 · 11 dic 2026
 
 - Biblioteca: Zamyad Yasht (Yasht 19) completo, en 16 secciones y 97 párrafos, traducido desde Darmesteter (1883), con introducción de contexto.
