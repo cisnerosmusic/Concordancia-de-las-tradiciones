@@ -1,5 +1,10 @@
 # Registro de cambios
 
+## 0.2.62 · 11 dic 2026
+
+- Biblioteca: Zamyad Yasht (Yasht 19) completo, en 16 secciones y 97 párrafos, traducido desde Darmesteter (1883), con introducción de contexto.
+- Fichas nuevas: Yima pierde la Gloria por mentir (Adán y Eva); Âtar y Azi Dahâka, derrota final de Angra Mainyu (Satán); resurrección y renovación del mundo (juicio final); el salvador Saoshyant (Jesús).
+
 ## 0.2.61 · 11 dic 2026
 
 - Hoja de ruta: etapa 5 (Avesta y Bundahishn) marcada como hecha; todas sus fichas estaban ya verificadas.

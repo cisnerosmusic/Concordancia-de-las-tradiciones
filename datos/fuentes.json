@@ -278,6 +278,18 @@
   "tx": "J. Darmesteter, «Sacred Books of the East», vol. 4 (1880; 2.ª ed. 1895), dominio público. Los fargards 1, 2 y 19 en la Biblioteca, en traducción del proyecto. Los otros diecinueve fargards no se incluyen: son casi todo ley de pureza ritual (cadáveres, impurezas, purificaciones, penas y expiaciones) y no aportan cruces con las fichas del atlas."
  },
  {
+  "id": "zam",
+  "n": "Zamyad Yasht (Yasht 19)",
+  "l": "ira",
+  "a": -500,
+  "b": -200,
+  "t": 550,
+  "lg": "Avéstico reciente",
+  "au": "Anónimo, círculos sacerdotales (magos). Himno del Avesta reciente; fecha muy discutida.",
+  "cx": "Himno a la Tierra y a la Gloria real (xvarenah). Recorre la historia irania a través de los dueños de la Gloria: Yima, que la pierde por mentir; Thraêtaona, que mata al dragón Azi Dahâka; los Kavis; Zaratustra; Vîstâspa. Termina con el salvador Saoshyant, la resurrección de los muertos y la renovación del mundo.",
+  "tx": "J. Darmesteter, «Sacred Books of the East», vol. 23 (1883), dominio público. Completo en la Biblioteca, en traducción del proyecto, con introducción de contexto."
+ },
+ {
   "id": "bund",
   "n": "Bundahishn",
   "l": "ira",
