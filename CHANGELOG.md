@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## 0.2.60 · 11 dic 2026
+
+- Biblioteca: Evangelio árabe de la infancia completo (55 capítulos), traducido desde Walker (1886), con introducción de contexto.
+- Fichas: la ficha del capítulo 1 pasa a verificada; nueva ficha sobre Tito y Dúmaco (capítulo 23), los ladrones de Lucas 23.
+- Hoja de ruta: etapa 8 (apócrifos cristianos de la infancia) hecha.
+
 ## 0.2.59 · 11 dic 2026
 
 - Biblioteca: Evangelio del Pseudo-Mateo completo (prólogo y 42 capítulos), traducido desde A. Walker (Ante-Nicene Fathers, 1886), con introducción de contexto.
