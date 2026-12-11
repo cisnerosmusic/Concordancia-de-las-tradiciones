@@ -1,5 +1,10 @@
 # Registro de cambios
 
+## 0.3.2 · 11 dic 2026
+
+- Biblioteca: Enuma Elish completo en lo conservado (siete tablillas), traducido desde Langdon (1923), que incluye las tablillas de Asur, cotejado con King (1902); con introducción de contexto.
+- Fichas: las dos del Enuma Elish pasan a verificadas. Se corrige que la humanidad nace de la sangre de Kingu (no de la de Marduk, como leyó King) y que la imagen del cuerpo partido depende del traductor.
+
 ## 0.3.1 · 11 dic 2026
 
 - Hoja de ruta de la 0.3: etapas nuevas de textos completos desde ediciones de dominio público: Mesopotamia (en curso), India, China, América (Popol Vuh, Leyenda de los Soles, Ramón Pané). Los textos sin traducción libre se resumen.
