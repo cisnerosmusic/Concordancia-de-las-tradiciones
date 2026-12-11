@@ -1,5 +1,10 @@
 # Registro de cambios
 
+## 0.2.59 · 11 dic 2026
+
+- Biblioteca: Evangelio del Pseudo-Mateo completo (prólogo y 42 capítulos), traducido desde A. Walker (Ante-Nicene Fathers, 1886), con introducción de contexto.
+- Fichas: la fila de la palmera (Pseudo-Mateo 20) queda verificada contra el texto. Nueva fila en María: Pseudo-Mateo 13–14, el texto que introdujo el buey y el asno en el nacimiento, con la nota sobre Habacuc 3:2 en la Septuaginta.
+
 ## 0.2.58 · 11 dic 2026
 
 - Biblioteca: Protoevangelio de Santiago e Infancia de Jesús según Tomás, completos, traducidos desde A. Walker (Ante-Nicene Fathers, 1886), con introducción de contexto.

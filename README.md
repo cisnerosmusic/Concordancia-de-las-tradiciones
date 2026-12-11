@@ -2,7 +2,7 @@
 
 *Un estudio histórico de las semejanzas, diferencias y conexiones entre las tradiciones humanas*
 
-**Versión 0.2.58 · borrador en verificación · 11 de diciembre de 2026**
+**Versión 0.2.59 · borrador en verificación · 11 de diciembre de 2026**
 
 Consulta en línea: **https://concordancia.ernestocisneros.art**
 
@@ -29,6 +29,7 @@ Cada conexión indica dónde está, quién la escribió, en qué contexto y con 
 - `biblioteca/jas/`: José y Asenet completo (29 capítulos), traducido por el proyecto desde la versión inglesa de E. W. Brooks (1918), de dominio público, con introducción de contexto.
 - `biblioteca/jos/`: pasajes de Flavio Josefo que citan las fichas, con su capítulo completo (Antigüedades judías 1.3, 1.7–8, 11.1, 18.1, 18.3, 18.5, 20.9; Contra Apión 1.19 y 1.26), traducidos por el proyecto desde la versión inglesa de W. Whiston (1737), de dominio público, con introducción de contexto.
 - `biblioteca/prot/` y `biblioteca/tom/`: el Protoevangelio de Santiago (24 capítulos) y la Infancia de Jesús según Tomás (19 capítulos, primera forma griega), completos, traducidos por el proyecto desde la versión inglesa de A. Walker (Ante-Nicene Fathers, 1886), de dominio público, con introducción de contexto.
+- `biblioteca/pmat/`: el Evangelio del Pseudo-Mateo completo (prólogo y 42 capítulos), traducido por el proyecto desde la versión inglesa de A. Walker (Ante-Nicene Fathers, 1886), de dominio público, con introducción de contexto.
 - Cada texto extrabíblico de la Biblioteca lleva una introducción de contexto (qué es, hallazgo y transmisión, idioma, destinatarios, conexiones, importancia, diferencias y cautelas), guardada en `biblioteca/rv/indice.json`.
 - `biblioteca/bun/`: el Bundahishn completo (34 capítulos, 615 versículos), traducción del proyecto desde la versión inglesa de E. W. West (Sacred Books of the East 5, 1880), de dominio público, según la transcripción digital de Joseph H. Peterson en avesta.org.
 - `datos/`: los mismos datos en formatos abiertos.
@@ -72,4 +73,4 @@ Las correcciones son bienvenidas, sobre todo de especialistas. Abre un *issue* i
 
 © 2026 Ernesto Cisneros Cino. Texto, datos y código se publican con licencia [Creative Commons Atribución 4.0 Internacional (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.es). Puedes copiar, adaptar y redistribuir el material, incluso con fines comerciales, citando la autoría. Los textos de terceros citados conservan su propia licencia.
 
-Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 0.2.58 (borrador), 2026. https://concordancia.ernestocisneros.art
+Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 0.2.59 (borrador), 2026. https://concordancia.ernestocisneros.art
