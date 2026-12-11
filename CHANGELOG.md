@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## 0.2.57 · 11 dic 2026
+
+- Biblioteca: Flavio Josefo, los pasajes que citan las fichas con su capítulo completo, traducidos desde W. Whiston (1737): el diluvio y Beroso, Abraham, Ciro, las sectas judías y el censo de Cirenio, Pilato y el «Testimonio flaviano», Juan el Bautista, la muerte de Santiago, Beroso sobre Nabucodonosor y Manetón sobre el éxodo. Con introducción de contexto.
+- Fichas: los pasajes de Josefo y Manetón se abren ya desde las filas. La fila del diluvio pasa a citar la numeración de Niese (1.72–108) y se amplía; la de Santiago cita el texto traducido; Manetón usa la grafía Osarsif.
+- Hoja de ruta: etapa 7 (Josefo) hecha.
+
 ## 0.2.56 · 11 dic 2026
 
 - Biblioteca: José y Asenet completo (29 capítulos), traducido desde E. W. Brooks (1918), con introducción de contexto. Brooks se transcribió del escaneo de Internet Archive, sin sus notas de variantes.
