@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## 0.3.1 · 11 dic 2026
+
+- Hoja de ruta de la 0.3: etapas nuevas de textos completos desde ediciones de dominio público: Mesopotamia (en curso), India, China, América (Popol Vuh, Leyenda de los Soles, Ramón Pané). Los textos sin traducción libre se resumen.
+
 ## 0.3.0 · 11 dic 2026
 
 - Se cierra la versión 0.2 en la 0.2.62: texto completo en español de todos los corpus de la Biblioteca, con introducción de contexto para cada texto extrabíblico.
