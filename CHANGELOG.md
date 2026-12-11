@@ -1,5 +1,10 @@
 # Registro de cambios
 
+## 0.2.42 · 10 dic 2026
+
+- Jubileos: capítulos 5–10 traducidos (los ángeles y los gigantes, el diluvio, la alianza con Noé y la fiesta de las Semanas, el calendario de 364 días, el reparto de la tierra, los espíritus malignos, Mastema y la torre de Babel). En 9:2 la transcripción en línea dice «Ham»; se corrige a «Elam», como en Charles.
+- Ficha del diluvio: la fila de Jubileos pasa a Jub 5:20–32; 10:10–14, abre su pasaje y queda verificada.
+
 ## 0.2.41 · 10 dic 2026
 
 - Biblioteca: introducción de contexto antes de cada texto extrabíblico (1 Enoc, Jubileos, Corán, Bundahishn, Gathas y Vendidad). Ocho apartados: qué es, hallazgo y transmisión, idioma, a quién va dirigido, qué conecta, por qué es importante, dónde difiere y cautelas. Se abre en el primer capítulo y queda plegada en los demás.
