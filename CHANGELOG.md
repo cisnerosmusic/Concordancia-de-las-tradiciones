@@ -1,5 +1,12 @@
 # Registro de cambios
 
+## 0.3.14 · 11 dic 2026
+
+- Septuaginta de Swete en la biblioteca: el griego de los Setenta aparece junto al hebreo y la Reina-Valera en los libros del Antiguo Testamento, con un interruptor propio («Septuaginta (Swete)»).
+- Alineación por tablas de equivalencia: Salmos con la numeración griega, Daniel 3 con la oración de Azarías y el canto de los tres jóvenes junto al versículo 23, Nehemías y Esdras como 2 Esdras, 1 Reyes 20 y 21 intercambiados.
+- Capítulos de orden muy distinto (Éxodo 35–40, 1 Reyes 4–7, Jeremías 25–52, Proverbios 24–31) señalados sin alinear; el Eclesiastés no está en la transcripción.
+- Introducción de contexto y corrección de la Septuaginta, con sus diferencias y las erratas conocidas de la transcripción.
+
 ## 0.3.13 · 11 dic 2026
 
 - Biblioteca: texto griego del Nuevo Testamento (Nestle 1904) en paralelo con la Reina-Valera 1909 en los 27 libros, con botón para ocultarlo e introducción de contexto. Se usa Nestle 1904 en lugar de Westcott–Hort, que no existe en copia libre con acentos.
