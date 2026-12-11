@@ -1,5 +1,10 @@
 # Registro de cambios
 
+## 0.3.5 · 11 dic 2026
+
+- Biblioteca: Descenso de Ishtar, Mito de Adapa y Leyenda de Sargón, desde Harper (1901), con introducción de contexto.
+- Fichas: las tres citan ahora el texto de la Biblioteca; en Sargón se advierte de las lecturas de 1901 que hoy se corrigen (madre sacerdotisa, cincuenta y cinco años de reinado).
+
 ## 0.3.4 · 11 dic 2026
 
 - Biblioteca: Atrahasis, fragmentos de Clay (1922): tablilla de la Pierpont Morgan, tablilla del Museo Británico y fragmento asirio, con introducción de contexto y advertencia sobre las tesis de Clay.

@@ -2,7 +2,7 @@
 
 *Un estudio histórico de las semejanzas, diferencias y conexiones entre las tradiciones humanas*
 
-**Versión 0.3.4 · borrador en verificación · 11 de diciembre de 2026**
+**Versión 0.3.5 · borrador en verificación · 11 de diciembre de 2026**
 
 Consulta en línea: **https://concordancia.ernestocisneros.art**
 
@@ -25,6 +25,7 @@ Cada conexión indica dónde está, quién la escribió, en qué contexto y con 
 - `biblioteca/enu/`: Enuma Elish, las siete tablillas, traducción del proyecto desde la versión inglesa de S. Langdon, «The Babylonian Epic of Creation» (Oxford, 1923), cotejada con L. W. King (1902); ambas de dominio público. Con introducción de contexto.
 - `biblioteca/gil/`: Epopeya de Gilgamesh, las doce tablillas, traducción del proyecto desde la versión inglesa de R. Campbell Thompson, «The Epic of Gilgamish» (Londres, 1928), de dominio público; incluye los pasajes babilónicos antiguos e hititas con que Thompson suple las lagunas. Con introducción de contexto.
 - `biblioteca/atr/`: Atrahasis, los fragmentos A, B y C que tradujo A. T. Clay, «A Hebrew Deluge Story in Cuneiform» (Yale, 1922), de dominio público; traducción del proyecto con introducción de contexto. No es el poema completo: la edición casi completa (Lambert y Millard, 1969) tiene derechos.
+- `biblioteca/isht/`, `biblioteca/adapa/`, `biblioteca/sarg/`: Descenso de Ishtar, Mito de Adapa y Leyenda de Sargón, traducción del proyecto desde la antología de R. F. Harper, «Assyrian and Babylonian Literature» (Nueva York, 1901), de dominio público. Con introducción de contexto.
 - `biblioteca/jub/`: el Libro de los Jubileos en la versión inglesa de R. H. Charles (1913), de dominio público, en la transcripción de pseudepigrapha.com. Traducción completa del proyecto, en sus cincuenta capítulos.
 - `biblioteca/vae/`: la Vida de Adán y Eva en sus dos versiones, latina (51 capítulos) y griega, llamada Apocalipsis de Moisés (43 capítulos), en la versión inglesa de L. S. A. Wells (R. H. Charles, 1913), de dominio público, en la transcripción de pseudepigrapha.com. Traducción completa del proyecto. Algunos números de versículo se perdieron en la transcripción y faltan en la numeración.
 - `biblioteca/en2/`: 2 Enoc (Libro de los secretos de Enoc), 68 capítulos, en la versión inglesa de W. R. Morfill editada por R. H. Charles (1896), de dominio público, en la transcripción de pseudepigrapha.com. Traducción completa del proyecto.
@@ -78,4 +79,4 @@ Las correcciones son bienvenidas, sobre todo de especialistas. Abre un *issue* i
 
 © 2026 Ernesto Cisneros Cino. Texto, datos y código se publican con licencia [Creative Commons Atribución 4.0 Internacional (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.es). Puedes copiar, adaptar y redistribuir el material, incluso con fines comerciales, citando la autoría. Los textos de terceros citados conservan su propia licencia.
 
-Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 0.3.4 (borrador), 2026. https://concordancia.ernestocisneros.art
+Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 0.3.5 (borrador), 2026. https://concordancia.ernestocisneros.art
