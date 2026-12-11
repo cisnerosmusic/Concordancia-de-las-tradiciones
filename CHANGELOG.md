@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## 0.2.49 · 10 dic 2026
+
+- Biblioteca: Vida de Adán y Eva, completa en sus dos versiones (latina, 51 capítulos; griega o Apocalipsis de Moisés, 43 capítulos), traducción del proyecto desde L. S. A. Wells (Charles, 1913), con introducción de contexto.
+- Corrección de la transcripción: en la versión griega, 37:4–6 estaba desplazado dentro del capítulo 39; se devuelve a su sitio.
+- Fichas: la fila de Adán y Eva pasa a Vida latina 6–11; 45–48 y la de Satanás a Vida latina 12–16. Las dos abren su pasaje y quedan verificadas.
+
 ## 0.2.48 · 10 dic 2026
 
 - Jubileos completo: capítulos 46–50 traducidos (la muerte de José y la esclavitud, el nacimiento de Moisés, Mastema contra Moisés y los hechiceros, las diez plagas, Mastema atado en la noche del éxodo, la ley de la Pascua y la ley del sábado con el cómputo final de cuarenta y nueve jubileos hasta el Sinaí).
