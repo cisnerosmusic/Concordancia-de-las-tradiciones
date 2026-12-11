@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## 0.2.41 · 10 dic 2026
+
+- Biblioteca: introducción de contexto antes de cada texto extrabíblico (1 Enoc, Jubileos, Corán, Bundahishn, Gathas y Vendidad). Ocho apartados: qué es, hallazgo y transmisión, idioma, a quién va dirigido, qué conecta, por qué es importante, dónde difiere y cautelas. Se abre en el primer capítulo y queda plegada en los demás.
+- Biblioteca: Libro de los Jubileos (Charles, 1913). Capítulos 1–4 en traducción del proyecto; los 46 restantes, en inglés hasta que se traduzcan.
+- Fichas: las filas de Jub 2, Jub 3 y Jub 4:17–25 abren su pasaje y quedan verificadas. La de Jub 3 se corrige: la mujer se crea en la primera semana y se le muestra a Adán en la segunda.
+
 ## 0.2.40 · 10 dic 2026
 
 - Nota en la Biblioteca, en la ficha de fuente del Vendidad y en el README: los fargards no incluidos son casi todo ley de pureza ritual y no aportan cruces con las fichas.
