@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## 0.2.47 · 10 dic 2026
+
+- Jubileos: capítulos 39–45 traducidos (José y la mujer de Potifar, los sueños del faraón y los siete años de abundancia, Judá y Tamar, los hermanos en Egipto con la copa de Benjamín, el reconocimiento en lengua hebrea, la bajada de Jacob con las setenta almas y su muerte, y los libros de los padres entregados a Leví).
+
 ## 0.2.46 · 10 dic 2026
 
 - Jubileos: capítulos 32–38 traducidos (Leví sacerdote en Betel y el segundo diezmo, las siete tablas que lee Jacob, la muerte de Raquel, Rubén y Bilhá, la guerra con los reyes amorreos, la venta de José y el origen del día de la expiación, la muerte de Rebeca, el testamento y la muerte de Isaac, la muerte de Lía, la guerra de Esaú contra Jacob y la lista de los reyes de Edom).
