@@ -1,5 +1,10 @@
 # Registro de cambios
 
+## 0.2.53 · 11 dic 2026
+
+- Biblioteca: traducidos los Testamentos de Isacar, Zabulón, Dan y Neftalí. Ya están en español nueve de los doce; faltan Gad, Aser y Benjamín.
+- Fichas: tres filas nuevas, como influencia probable. José: Zabulón 2–4 (la venta contada desde dentro, con culpables que Génesis no nombra). Noé: Neftalí 3 (los Vigilantes castigados en el diluvio, junto a Sodoma). Enoc: Leví 14 y Dan 5 (Enoc citado como profeta, con profecías que no están en el 1 Enoc conservado).
+
 ## 0.2.52 · 11 dic 2026
 
 - Biblioteca: traducidos los Testamentos de Leví (19 capítulos) y de Judá (26 capítulos). Ya están en español cinco de los doce: Rubén, Simeón, Leví, Judá y José.
