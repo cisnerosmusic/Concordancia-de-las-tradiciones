@@ -101,6 +101,15 @@
     "Yama y Yami son la pareja primordial de la India, emparentada con Yima y Yimeh de Irán. No hay pecado ni expulsión del paraíso: el himno discute el incesto que la primera pareja parece obligada a cometer, el mismo problema que la tradición judía resolvió con las hermanas de Caín y Abel. Yama, primer mortal, abre a los demás el camino de la muerte."
    ],
    [
+    "popv",
+    "Popol Vuh 2, 5–9",
+    "Los primeros hombres, hechos de maíz, lo ven y lo saben todo. Los creadores se inquietan: «¿por ventura, han de ser ellos también dioses?»; les empañan los ojos con vaho, como a un espejo. Después, mientras duermen, les dan mujeres.",
+    "p",
+    "v",
+    "Ximénez (Scherzer 1857)",
+    "Compárese Gn 3:22 («He aquí el hombre es como uno de nos») y Gn 2:21 (la mujer formada mientras Adán duerme). El texto se escribió hacia 1550, ya bajo la evangelización: unos estudiosos ven aquí eco bíblico, otros tradición maya propia. No hay pecado ni expulsión: los dioses limitan el saber humano sin culpa de los hombres."
+   ],
+   [
     "gilg",
     "Gilgamesh XI 258–300",
     "Utnapishtim revela a Gilgamesh una planta espinosa del fondo del océano que devuelve la juventud: «El anciano que vuelve a ser hombre en la flor de la edad». Gilgamesh la saca buceando con piedras atadas a los pies; mientras se baña en un estanque, una serpiente «olfateó la fragancia de la planta» y se la arrebata.",
@@ -936,6 +945,24 @@
     "v",
     "Cory 1832; Josefo, Ant. 1.93",
     "Obra perdida, conocida solo por citas. Posterior al Génesis: transmite la línea babilónica, no la fuente del relato bíblico. Aclaración de edición: «gordieos» es la lectura de Josefo; Cory lee «corcireos» y la versión armenia de Eusebio «corduos». Todas apuntan a Corduena, al sur del lago Van."
+   ],
+   [
+    "popv",
+    "Popol Vuh 1, 18–21",
+    "Los hombres de palo, que no se acordaban de sus creadores, son destruidos por un gran diluvio enviado por el corazón del cielo, Huracán: llueve resina, las fieras los despedazan, sus propios utensilios se rebelan contra ellos; los que quedan son los monos.",
+    "p",
+    "v",
+    "Ximénez (Scherzer 1857)",
+    "Diluvio de castigo por ingratitud, como el de Génesis 6 por la maldad. No hay arca ni superviviente: la humanidad fallida es sustituida por otra."
+   ],
+   [
+    "hmp",
+    "Historia de los mexicanos V",
+    "Al final del cuarto sol llueve tanto que el cielo cae sobre la tierra; las aguas arrastran a los hombres, que se convierten en peces. Los dioses abren cuatro caminos, crean cuatro hombres y, convertidos en árboles, levantan de nuevo el cielo.",
+    "p",
+    "v",
+    "García Icazbalceta 1891",
+    "Diluvio sin castigo moral, que cierra una edad del mundo. Los hombres no se salvan: se convierten en peces."
    ],
    [
     "jub",
@@ -3800,21 +3827,30 @@
    ],
    [
     "pane",
-    "Caps. I–X",
+    "Pané, caps. I–XI",
     "Los taínos salieron de dos cuevas de un monte de La Española, Cacibajagua y Amayaúna. El sol y la luna salieron de otra cueva. El mar nació de una calabaza donde Yaya guardó los huesos de su hijo: se convirtieron en peces y, al romperse la calabaza, el agua cubrió la tierra.",
     "p",
-    "p",
-    "",
-    "No es creación del mundo desde la nada sino origen de los pueblos y de las cosas. Es el único testimonio directo de los mitos taínos, el pueblo de Cuba y La Española. Falta cotejo con la edición de Arrom."
+    "v",
+    "Ulloa 1571; Arrom 1974",
+    "No es creación del mundo desde la nada sino origen de los pueblos y de las cosas. Es el único testimonio directo de los mitos taínos, el pueblo de Cuba y La Española. La Biblioteca traduce del italiano de Ulloa, que escribe Cacibagiagua, Amaiauua y Giaia."
    ],
    [
     "popv",
-    "Primera parte",
-    "En el silencio, sobre el agua, los creadores Tepeu y Gucumatz dijeron «Tierra» y la tierra surgió. Quisieron seres que los nombraran: los de barro se deshicieron, los de madera no tenían alma y fueron destruidos; al fin hicieron a los primeros hombres de masa de maíz.",
+    "Popol Vuh 1, 5–9; 2, 1–4",
+    "En el silencio, sobre el agua, los creadores Tepeu y Cucumatz dijeron «Tierra» y la tierra surgió. Quisieron seres que los nombraran: los de barro se deshicieron, los de madera no tenían corazón ni entendimiento y fueron destruidos; al fin hicieron a los primeros hombres de masa de maíz.",
     "p",
+    "v",
+    "Ximénez (Scherzer 1857)",
+    "Creación por la palabra y por ensayos sucesivos. El maíz como carne del hombre es el centro de la identidad maya. La edición moderna de referencia, con el texto kʼicheʼ, es la de Christenson (2003)."
+   ],
+   [
+    "hmp",
+    "Historia de los mexicanos II–V",
+    "Quetzalcóatl y Huitzilopochtli hacen el fuego, medio sol y la primera pareja humana, a la que mandan labrar la tierra; los dioses hacen la tierra del gran pez Cipactli. Siguen cuatro soles, cada uno destruido: los gigantes devorados por jaguares, el viento que vuelve monos a los hombres, la lluvia de fuego, el diluvio que hace caer el cielo.",
     "p",
-    "",
-    "Creación por la palabra y por ensayos sucesivos. El maíz como carne del hombre es el centro de la identidad maya. Falta cotejo con la edición de Christenson."
+    "v",
+    "García Icazbalceta 1891",
+    "Edades sucesivas de la humanidad, como en Hesíodo y en el Popol Vuh. La tierra hecha del cuerpo de un monstruo acuático recuerda a Tiamat. Es la versión escrita más antigua del mito de los soles (hacia 1531)."
    ],
    [
     "soles",

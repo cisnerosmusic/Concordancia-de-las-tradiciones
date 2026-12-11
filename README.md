@@ -2,7 +2,7 @@
 
 *Un estudio histórico de las semejanzas, diferencias y conexiones entre las tradiciones humanas*
 
-**Versión 0.3.11 · borrador en verificación · 11 de diciembre de 2026**
+**Versión 0.3.12 · borrador en verificación · 11 de diciembre de 2026**
 
 Consulta en línea: **https://concordancia.ernestocisneros.art**
 
@@ -34,6 +34,9 @@ Cada conexión indica dónde está, quién la escribió, en qué contexto y con 
 - `biblioteca/sbr/`: Shatapatha Brahmana 1.8.1 (diluvio de Manu) y 11.1.6 (huevo de oro), traducción del proyecto desde J. Eggeling (Sacred Books of the East 12 y 44, 1882 y 1900), de dominio público.
 - `biblioteca/mara/`: Padhana Sutta (Sutta Nipata 3.2), traducción del proyecto desde V. Fausbøll (Sacred Books of the East 10, 1881), de dominio público. Todos con introducción de contexto.
 - `biblioteca/nuwa/`, `biblioteca/pangu/`: fragmentos chinos sobre Nüwa (Huainanzi 6, Fengsu tongyi, Tianwen con el comentario de Wang Yi) y Pangu (Sanwu liji, Wuyun linian ji), con los caracteres, el pinyin y la traducción directa del chino clásico por el proyecto. Texto chino desde Wikisource en chino. Con introducción de contexto.
+- `biblioteca/popv/`: Popol Vuh, creación y hombres de maíz, en el castellano de fray Francisco Ximénez según la edición de Karl Scherzer (Viena, 1857), de dominio público.
+- `biblioteca/hmp/`: Historia de los mexicanos por sus pinturas, capítulos II–V, según la edición de Joaquín García Icazbalceta (1891), de dominio público.
+- `biblioteca/pane/`: Ramón Pané, Relación acerca de las antigüedades de los indios, proemio y capítulos I–XI, traducción del proyecto desde el italiano de Alfonso de Ulloa (1571). Todos con introducción de contexto.
 - `biblioteca/jub/`: el Libro de los Jubileos en la versión inglesa de R. H. Charles (1913), de dominio público, en la transcripción de pseudepigrapha.com. Traducción completa del proyecto, en sus cincuenta capítulos.
 - `biblioteca/vae/`: la Vida de Adán y Eva en sus dos versiones, latina (51 capítulos) y griega, llamada Apocalipsis de Moisés (43 capítulos), en la versión inglesa de L. S. A. Wells (R. H. Charles, 1913), de dominio público, en la transcripción de pseudepigrapha.com. Traducción completa del proyecto. Algunos números de versículo se perdieron en la transcripción y faltan en la numeración.
 - `biblioteca/en2/`: 2 Enoc (Libro de los secretos de Enoc), 68 capítulos, en la versión inglesa de W. R. Morfill editada por R. H. Charles (1896), de dominio público, en la transcripción de pseudepigrapha.com. Traducción completa del proyecto.
@@ -87,4 +90,4 @@ Las correcciones son bienvenidas, sobre todo de especialistas. Abre un *issue* i
 
 © 2026 Ernesto Cisneros Cino. Texto, datos y código se publican con licencia [Creative Commons Atribución 4.0 Internacional (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.es). Puedes copiar, adaptar y redistribuir el material, incluso con fines comerciales, citando la autoría. Los textos de terceros citados conservan su propia licencia.
 
-Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 0.3.11 (borrador), 2026. https://concordancia.ernestocisneros.art
+Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 0.3.12 (borrador), 2026. https://concordancia.ernestocisneros.art

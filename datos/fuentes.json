@@ -1148,7 +1148,7 @@
   "lg": "Español (original perdido; se conserva en italiano)",
   "au": "Fray Ramón Pané, ermitaño jerónimo, por encargo de Colón. Vivió entre los taínos de La Española entre 1494 y 1498 y aprendió su lengua.",
   "cx": "El primer libro escrito en América en una lengua europea y la primera etnografía del continente. Recoge los mitos taínos de La Española, pueblo emparentado con los taínos de Cuba. El original se perdió: llegó a través de la traducción italiana de la Historia de Fernando Colón (1571). Edición de referencia: José Juan Arrom (1974).",
-  "tx": "Se parafrasea."
+  "tx": "Proemio y capítulos I–XI en la biblioteca, traducidos por el proyecto desde el italiano de Ulloa (1571), de dominio público."
  },
  {
   "id": "popv",
@@ -1160,7 +1160,7 @@
   "lg": "Kʼicheʼ (maya), en alfabeto latino",
   "au": "Autores kʼicheʼ anónimos que dicen escribir a partir de un «libro antiguo». Solo se conserva la copia del dominico Francisco Ximénez (1701–1703) con traducción española, hoy en la Biblioteca Newberry de Chicago.",
   "cx": "Escrito ya bajo dominio español, cuando las antiguas creencias estaban prohibidas. Narra la creación, las hazañas de los gemelos Hunahpú e Ixbalanqué y la historia de los linajes kʼicheʼ hasta 1550.",
-  "tx": "Traducción de Ximénez (1701), dominio público."
+  "tx": "Creación y hombres de maíz en la biblioteca, en el castellano de Ximénez según la edición de Scherzer (1857), de dominio público."
  },
  {
   "id": "soles",
@@ -1172,6 +1172,17 @@
   "au": "Autor indígena anónimo; parte del Códice Chimalpopoca.",
   "cx": "Relato náhuatl de las cuatro edades o «soles» destruidos antes del actual y de la nueva creación de los hombres por Quetzalcóatl. Una versión emparentada está en la Historia de los mexicanos por sus pinturas (c. 1531–1534).",
   "tx": "Traducción de P. F. Velázquez (1945), UNAM; se parafrasea."
+ },
+ {
+  "id": "hmp",
+  "n": "Historia de los mexicanos por sus pinturas",
+  "l": "ame",
+  "a": 1531,
+  "b": 1534,
+  "lg": "Español (con nombres nahuas)",
+  "au": "Fraile anónimo, probablemente franciscano (se ha atribuido a Andrés de Olmos), a partir de códices pintados y de informantes nahuas.",
+  "cx": "Relato de la religión y la historia mexica escrito en los primeros años de la Nueva España. Sus primeros capítulos cuentan la creación del mundo por los cuatro hijos de Tonacatecuhtli, los cuatro soles o edades y el diluvio que hizo caer el cielo. Es la versión escrita más antigua del mito de los soles.",
+  "tx": "Capítulos II–V en la biblioteca, según la edición de García Icazbalceta (1891), de dominio público."
  },
  {
   "id": "cor",

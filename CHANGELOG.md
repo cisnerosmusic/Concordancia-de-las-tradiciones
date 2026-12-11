@@ -1,5 +1,12 @@
 # Registro de cambios
 
+## 0.3.12 · 11 dic 2026
+
+- Biblioteca, etapa 4 (América): Popol Vuh (creación y hombres de maíz) en el castellano de Ximénez, edición de Scherzer (1857); Historia de los mexicanos por sus pinturas, capítulos II–V, edición de García Icazbalceta (1891); Ramón Pané, proemio y capítulos I–XI, traducidos del italiano de Ulloa (1571). Cada obra con introducción de contexto.
+- La Leyenda de los Soles sigue resumida: la traducción de Paso y Troncoso (1903) no está disponible en copia libre; la Historia de los mexicanos por sus pinturas da la versión más antigua del mismo mito.
+- Fichas: Popol Vuh y Pané pasan a verificadas; nuevas fichas en Adán y Eva (los hombres de maíz), en Noé (diluvios del Popol Vuh y de la Historia de los mexicanos) y en Creación (Historia de los mexicanos).
+- Hoja de ruta: etapa 4, América, hecha.
+
 ## 0.3.11 · 11 dic 2026
 
 - Biblioteca, etapa 3 (China): fragmentos sobre Nüwa y Pangu en chino clásico, frase por frase con caracteres tradicionales, pinyin y traducción directa del proyecto. Introducción de contexto con las aclaraciones de edición (lectura corrupta del Taiping yulan, variantes, fecha tardía de Pangu).
