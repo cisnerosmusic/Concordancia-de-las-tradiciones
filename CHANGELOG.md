@@ -1,5 +1,10 @@
 # Registro de cambios
 
+## 0.3.9 · 11 dic 2026
+
+- Biblioteca: texto hebreo del Códice de Leningrado (UXLC 2.6) en paralelo con la Reina-Valera 1909 en los 39 libros del Antiguo Testamento, versículo por versículo, con la referencia hebrea cuando la numeración difiere (títulos de los Salmos, Malaquías 4, Joel, entre otros). Botón para ocultarlo; introducción de contexto sobre el códice.
+- Casos señalados: Nehemías 7:68 no está en el códice; Isaías 64:1 y Salmos 13:6 forman parte en el hebreo de otro versículo.
+
 ## 0.3.8 · 11 dic 2026
 
 - Se añade «(Imperio persa)» junto a «Irán» donde el texto habla del contacto histórico con la Biblia: la presentación, la figura de Ciro, la resurrección y la palabra «paraíso». Se deja «Irán» solo cuando nombra la tradición religiosa, el país moderno o el término de las propias fuentes.

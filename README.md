@@ -2,7 +2,7 @@
 
 *Un estudio histórico de las semejanzas, diferencias y conexiones entre las tradiciones humanas*
 
-**Versión 0.3.8 · borrador en verificación · 11 de diciembre de 2026**
+**Versión 0.3.9 · borrador en verificación · 11 de diciembre de 2026**
 
 Consulta en línea: **https://concordancia.ernestocisneros.art**
 
@@ -29,6 +29,7 @@ Cada conexión indica dónde está, quién la escribió, en qué contexto y con 
 - `biblioteca/hamm/`: Código de Hammurabi completo (prólogo, leyes y epílogo), traducción del proyecto desde la versión inglesa de L. W. King (1910), de dominio público; la ley que King omite y las tres leyes conocidas de la laguna 66–99 se completan con C. H. W. Johns (1903). Con introducción de contexto y aclaraciones de edición.
 - `biblioteca/ciro/`: Cilindro de Ciro, líneas 1–38, traducción del proyecto desde R. W. Rogers, «Cuneiform Parallels to the Old Testament» (1912), de dominio público. Con introducción de contexto.
 - `biblioteca/ber/`: Beroso, fragmentos de la Babyloniaca sobre los orígenes (transmitidos por Alejandro Polihístor, Apolodoro y Abideno), traducción del proyecto desde I. P. Cory, «Ancient Fragments» (1832), de dominio público. Con introducción de contexto.
+- `biblioteca/heb/`: texto hebreo del Códice de Leningrado (B 19A) para los 39 libros del Antiguo Testamento, según el Unicode/XML Leningrad Codex (UXLC 2.6, Tanach.us, octubre de 2026), de libre copia. Cada versículo hebreo va junto al de la Reina-Valera 1909 según la tabla estándar de versificación; se indica la numeración hebrea cuando difiere.
 - `biblioteca/jub/`: el Libro de los Jubileos en la versión inglesa de R. H. Charles (1913), de dominio público, en la transcripción de pseudepigrapha.com. Traducción completa del proyecto, en sus cincuenta capítulos.
 - `biblioteca/vae/`: la Vida de Adán y Eva en sus dos versiones, latina (51 capítulos) y griega, llamada Apocalipsis de Moisés (43 capítulos), en la versión inglesa de L. S. A. Wells (R. H. Charles, 1913), de dominio público, en la transcripción de pseudepigrapha.com. Traducción completa del proyecto. Algunos números de versículo se perdieron en la transcripción y faltan en la numeración.
 - `biblioteca/en2/`: 2 Enoc (Libro de los secretos de Enoc), 68 capítulos, en la versión inglesa de W. R. Morfill editada por R. H. Charles (1896), de dominio público, en la transcripción de pseudepigrapha.com. Traducción completa del proyecto.
@@ -82,4 +83,4 @@ Las correcciones son bienvenidas, sobre todo de especialistas. Abre un *issue* i
 
 © 2026 Ernesto Cisneros Cino. Texto, datos y código se publican con licencia [Creative Commons Atribución 4.0 Internacional (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.es). Puedes copiar, adaptar y redistribuir el material, incluso con fines comerciales, citando la autoría. Los textos de terceros citados conservan su propia licencia.
 
-Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 0.3.8 (borrador), 2026. https://concordancia.ernestocisneros.art
+Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 0.3.9 (borrador), 2026. https://concordancia.ernestocisneros.art
