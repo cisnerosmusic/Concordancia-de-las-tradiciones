@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## 0.3.6 · 11 dic 2026
+
+- Biblioteca: Código de Hammurabi completo, desde King (1910), con Johns (1903) para la ley 12 que King omite y para la laguna 66–99. Introducción de contexto con los paralelos del Código de la Alianza y las diferencias (ley dada por el rey o por Dios, clases sociales, castigo del hijo del culpable).
+- Ficha de Hammurabi: cita ahora el texto de la Biblioteca y advierte que King lee mal la ley 250.
+- Hoja de ruta: Código de Hammurabi hecho; siguen el Cilindro de Ciro y Beroso.
+
 ## 0.3.5 · 11 dic 2026
 
 - Biblioteca: Descenso de Ishtar, Mito de Adapa y Leyenda de Sargón, desde Harper (1901), con introducción de contexto.
