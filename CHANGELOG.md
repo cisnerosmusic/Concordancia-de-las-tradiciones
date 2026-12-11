@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## 0.2.52 · 11 dic 2026
+
+- Biblioteca: traducidos los Testamentos de Leví (19 capítulos) y de Judá (26 capítulos). Ya están en español cinco de los doce: Rubén, Simeón, Leví, Judá y José.
+- Fichas: tres filas nuevas, todas como paralelo. Jesús: Testamento de Leví 18 (el Sacerdote nuevo, con rasgos del bautismo que delatan la mano cristiana). Satán: Leví 18 y Judá 25 (Beliar atado y arrojado al fuego). Resurrección y juicio: Judá 25 (resurrección de los patriarcas y de los justos).
+- La fuente de los Testamentos describe ahora también los de Leví y Judá.
+
 ## 0.2.51 · 10 dic 2026
 
 - Biblioteca: Testamentos de los Doce Patriarcas (Sinker, 1886), con introducción de contexto. Traducidos los testamentos de Rubén, Simeón y José; los otros nueve se muestran en inglés hasta que se traduzcan.
