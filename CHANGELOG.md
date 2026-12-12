@@ -1,5 +1,12 @@
 # Registro de cambios
 
+## 0.3.27 · 12 dic 2026
+
+- Mapa «El mundo en el tiempo»: nuevo grupo «Europa atlántica, celta y nórdica», con 17 pueblos y culturas: megalitismo atlántico, Edad del Bronce nórdica, Hallstatt, La Tène, galos, britanos (prerromanos y del oeste), Irlanda gaélica, caledonios y pictos, pueblos germánicos (cultura de Jastorf y Germania), reinos anglosajones, Danelaw, reino de Inglaterra, Escandinavia vikinga, reinos escandinavos y Sápmi, la tierra de los pueblos sámi.
+- 36 acontecimientos nuevos, de Carnac, Newgrange, Skara Brae y Stonehenge al carro solar de Trundholm, Hallstatt, Vix, el saqueo galo de Roma, Alesia, Teutoburgo, Boudica, la Germania de Tácito, Sutton Hoo, Beda, Lindisfarne, Jelling, Islandia, L’Anse aux Meadows, Hastings, las Eddas y la misión entre los sámi.
+- 9 rutas nuevas: los celtas hacia Italia y hacia Galacia, cimbrios y teutones, los godos, anglos y sajones, las rutas vikingas del oeste y del Atlántico norte, los varegos y los normandos.
+- La cámara da menos peso a estos acontecimientos para que el hilo principal del atlas, el Oriente Próximo, siga en primer plano cuando coinciden en el tiempo.
+
 ## 0.3.26 · 12 dic 2026
 
 - Lectura interlineal, fase 4 (árabe, ge’ez y avéstico): 12 versículos con análisis gramatical hecho a mano por el proyecto, revisado con gramáticas y léxicos de dominio público (Wright para el árabe, Dillmann para el ge’ez, Bartholomae y Jackson para el avéstico).

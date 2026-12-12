@@ -41,7 +41,7 @@ button{font:inherit;color:inherit}:focus-visible{outline:2px solid var(--ver);ou
 .nav{display:flex;gap:18px;flex-wrap:wrap;margin-top:18px;font-size:15px}.nav a{color:#f4f6fb;text-underline-offset:4px}
 </style>
 <header class="band hd"><div class="in">
-<span class="ver">v0.3.26 · borrador en verificación · 12 dic 2026</span>
+<span class="ver">v0.3.27 · borrador en verificación · 12 dic 2026</span>
 <h1>Atlas Comparado de las Culturas</h1>
 <p class="sub" style="font-size:20px;font-style:italic;line-height:1.35;max-width:52ch;margin:2px 0 16px;opacity:.92">Un estudio histórico de las semejanzas, diferencias y conexiones entre las tradiciones humanas</p>
 <p>Figuras, relatos y palabras que viajan de Mesopotamia, Egipto, Canaán e Irán (Imperio persa) a la Biblia hebrea, el Libro de Enoc, los evangelios y el Corán. Junto a ese núcleo, paralelos de otras culturas (Grecia, la India, China, el mundo nórdico, África y América) que se comparan sin suponer contacto. Cada conexión indica dónde está, quién la escribió, en qué contexto y con qué grado de certeza.</p>
@@ -69,7 +69,7 @@ button{font:inherit;color:inherit}:focus-visible{outline:2px solid var(--ver);ou
 #geo{width:100%;height:100%;display:block}
 .g-sea{fill:light-dark(#dfe8f2,#0f1a2e)}.g-land{fill:light-dark(#f4efe3,#1d2638);stroke:light-dark(#b9ae95,#3a4560);stroke-width:.6;vector-effect:non-scaling-stroke}.g-lake{fill:light-dark(#dfe8f2,#0f1a2e);stroke:light-dark(#9fb4cc,#2c3d5c);stroke-width:.5;vector-effect:non-scaling-stroke}.g-riv{fill:none;stroke:light-dark(#8fb0d6,#33507a);stroke-width:1;vector-effect:non-scaling-stroke}
 .gz{opacity:0;transition:opacity .6s;pointer-events:none}.gz.on{opacity:1}.gz path{fill-opacity:.2;stroke-width:1.3;stroke-linejoin:round}.gz.unc path{stroke-dasharray:5 4}
-.z-mes{--zc:#b0632a}.z-egi{--zc:#b8901d}.z-lev{--zc:#2f6fb5}.z-ana{--zc:#8a5a9c}.z-ira{--zc:#2f8a5f}.z-gre{--zc:#a3394a}.z-ara{--zc:#3c8f8f}.z-ind{--zc:#c0603a}.z-chi{--zc:#b03a2e}.z-ame{--zc:#5e7d2a}.z-eur{--zc:#4a5fa8}.z-rus{--zc:#6b6b8f}.z-col{--zc:#9a7b4f}.z-afr{--zc:#8c5a2b}
+.z-mes{--zc:#b0632a}.z-egi{--zc:#b8901d}.z-lev{--zc:#2f6fb5}.z-ana{--zc:#8a5a9c}.z-ira{--zc:#2f8a5f}.z-gre{--zc:#a3394a}.z-ara{--zc:#3c8f8f}.z-ind{--zc:#c0603a}.z-chi{--zc:#b03a2e}.z-ame{--zc:#5e7d2a}.z-eur{--zc:#4a5fa8}.z-nor{--zc:#3f7f8f}.z-rus{--zc:#6b6b8f}.z-col{--zc:#9a7b4f}.z-afr{--zc:#8c5a2b}
 .gz path{fill:var(--zc);stroke:var(--zc)}
 .g-lbl text{paint-order:stroke;stroke:light-dark(#fffaf0,#0e1422);stroke-linejoin:round;pointer-events:none}.g-lbl .zl{fill:light-dark(#3b3020,#e7dcc6);font-family:Marcellus,serif;letter-spacing:.02em}.g-lbl .wl{fill:var(--ink);font-family:Spectral,serif;font-style:italic}
 .gr{display:none;cursor:pointer}.gr.on{display:inline}.gr path{fill:none;stroke-width:2.6;stroke:var(--rc);animation:gdraw 1.6s ease-out}.gr circle{fill:var(--rc)}.gr.sel path{stroke-width:4.5}
@@ -310,7 +310,7 @@ tr.pas td{background:var(--card);padding:0}.pbox{max-height:440px;overflow:auto;
 <div id="libShelf" class="shelf"><p class="hint">Cargando la biblioteca…</p></div>
 </div></section>
 <div id="libR" class="libr" hidden role="dialog" aria-modal="true" aria-label="Sala de lectura">
-<header class="librh"><button type="button" class="librx" id="libX">← Biblioteca</button><nav class="crumb" id="libCrumb" aria-label="Ubicación"></nav><div class="librc" id="libNav"><button type="button" data-go="-1" aria-label="Capítulo anterior">‹</button><select id="libS" aria-label="Capítulo"></select><button type="button" data-go="1" aria-label="Capítulo siguiente">›</button></div><span class="libver">v0.3.26</span></header>
+<header class="librh"><button type="button" class="librx" id="libX">← Biblioteca</button><nav class="crumb" id="libCrumb" aria-label="Ubicación"></nav><div class="librc" id="libNav"><button type="button" data-go="-1" aria-label="Capítulo anterior">‹</button><select id="libS" aria-label="Capítulo"></select><button type="button" data-go="1" aria-label="Capítulo siguiente">›</button></div><span class="libver">v0.3.27</span></header>
 <div class="librb"><div id="libT" class="libbox" aria-live="polite"></div></div>
 </div>
 
@@ -394,7 +394,7 @@ footer{font-size:14px;color:var(--mute);padding:24px max(5vw,16px);border-top:1p
 </div>
 </div></section>
 
-<footer><div class="in">Atlas Comparado de las Culturas · v0.3.26 · borrador en verificación del 12 de diciembre de 2026 · Fechas y atribuciones según el consenso académico aproximado; donde hay debate se indica. © 2026 Ernesto Cisneros Cino · <a href="https://creativecommons.org/licenses/by/4.0/deed.es" rel="license">CC BY 4.0</a> · <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones">Repositorio</a></div></footer>
+<footer><div class="in">Atlas Comparado de las Culturas · v0.3.27 · borrador en verificación del 12 de diciembre de 2026 · Fechas y atribuciones según el consenso académico aproximado; donde hay debate se indica. © 2026 Ernesto Cisneros Cino · <a href="https://creativecommons.org/licenses/by/4.0/deed.es" rel="license">CC BY 4.0</a> · <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones">Repositorio</a></div></footer>
 
 <script>
 {
@@ -1476,7 +1476,7 @@ function setYear(y,now){year=y;const A=act(y);
   yrb.innerHTML=`<b>${fy(y)}</b><span>${esc(era(y))}</span>`;rng.setAttribute('aria-valuetext',fy(y));
   const pts=focusPts(A);applyVB();panel(A);
   if(follow){const key=A.E.map(n=>n.e[0]).concat(A.R.map(n=>n.r[0])).join();if(key!==lastFocus||now){lastFocus=key;clearTimeout(setYear.t);setYear.t=setTimeout(()=>flyTo(pts.length?bboxOf(pts):world()),now?0:220)}}}
-function focusPts(A){const NE=PR(25,45),NE2=PR(60,22),it=[...A.E.map(n=>({id:n.e[0],P:[n.p],w:1})),...A.R.map(n=>({id:n.r[0],P:n.P,w:2}))];const C=[];it.forEach(i=>{const c=i.P.reduce((s,p)=>[s[0]+p[0]/i.P.length,s[1]+p[1]/i.P.length],[0,0]);let best=null,bd=1e9;C.forEach(k=>{const d=Math.hypot(k.c[0]-c[0],k.c[1]-c[1]);if(d<bd){bd=d;best=k}});if(best&&bd<190){best.items.push(i);best.c=[(best.c[0]*(best.items.length-1)+c[0])/best.items.length,(best.c[1]*(best.items.length-1)+c[1])/best.items.length]}else C.push({c,items:[i]})});const wt=k=>k.items.reduce((s,i)=>s+i.w,0)+(k.c[0]>NE[0]&&k.c[0]<NE2[0]&&k.c[1]>NE[1]&&k.c[1]<NE2[1]?.5:0);C.sort((a,b)=>wt(b)-wt(a));FOC=new Set(C.length>1?C[0].items.map(i=>i.id):[]);return C.length?C[0].items.flatMap(i=>i.P):[]}
+function focusPts(A){const NE=PR(25,45),NE2=PR(60,22),it=[...A.E.map(n=>({id:n.e[0],P:[n.p],w:n.e[10]??1})),...A.R.map(n=>({id:n.r[0],P:n.P,w:2*(n.r[9]??1)}))];const C=[];it.forEach(i=>{const c=i.P.reduce((s,p)=>[s[0]+p[0]/i.P.length,s[1]+p[1]/i.P.length],[0,0]);let best=null,bd=1e9;C.forEach(k=>{const d=Math.hypot(k.c[0]-c[0],k.c[1]-c[1]);if(d<bd){bd=d;best=k}});if(best&&bd<190){best.items.push(i);best.c=[(best.c[0]*(best.items.length-1)+c[0])/best.items.length,(best.c[1]*(best.items.length-1)+c[1])/best.items.length]}else C.push({c,items:[i]})});const wt=k=>k.items.reduce((s,i)=>s+i.w,0)+(k.c[0]>NE[0]&&k.c[0]<NE2[0]&&k.c[1]>NE[1]&&k.c[1]<NE2[1]?.5:0);C.sort((a,b)=>wt(b)-wt(a));FOC=new Set(C.length>1?C[0].items.map(i=>i.id):[]);return C.length?C[0].items.flatMap(i=>i.P):[]}
 let FOC=new Set(),ZSEL=null;
 function badge(c){return`<span class="cb c-${c}" title="${esc(CED[c])}">${CE[c]}</span>`}
 function links(L){return L.length?`<p class="gk">${L.map(([t,h])=>`<a href="${h}">${esc(t)}</a>`).join('')}</p>`:''}

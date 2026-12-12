@@ -308,9 +308,82 @@ R += [
  ['may_',1620,1620,'El Mayflower','mig','h',[[-4.14,50.37,'Plymouth'],[-40.0,46.0,''],[-70.67,41.96,'Plymouth (Nueva Inglaterra)']],'Puritanos ingleses fundan una colonia en Nueva Inglaterra.',[]],
 ]
 
+Z += [
+ ['meg','Megalitismo atlántico',-3500,-1500,0,0,0,0,'nor','h','Dólmenes, tumbas de corredor, menhires y círculos de piedra desde Portugal hasta Escandinavia. Empieza hacia 4800 a. C. en Bretaña, antes del comienzo de este mapa; Stonehenge se termina hacia 1500 a. C.'],
+ ['bno','Edad del Bronce nórdica',-1700,-500,0,0,0,0,'nor','h','Dinamarca, el sur de Suecia y de Noruega y el norte de Alemania: túmulos, grabados rupestres de barcos y carros; objetos rituales como el carro solar de Trundholm.'],
+ ['hal','Cultura de Hallstatt',-800,-450,0,0,0,0,'nor','h','Primera Edad del Hierro de Europa central, llamada así por la necrópolis y las minas de sal de Hallstatt (Austria). Tumbas principescas con importaciones griegas y etruscas. Contorno del núcleo occidental, hacia 600 a. C.'],
+ ['lat','Cultura de La Tène (celtas)',-450,-60,0,0,0,0,'nor','h','Segunda Edad del Hierro, con su arte de curvas y espirales; se extiende con los movimientos celtas por Europa. Contorno del núcleo centroeuropeo, hacia 300 a. C.; la cultura llega también a la Galia, a Britania, Irlanda e Hispania.'],
+ ['gal','Galia (pueblos galos)',-400,-51,0,0,0,0,'nor','h','Pueblos celtas de la Galia (arvernos, eduos, belgas…), con druidas y ciudades fortificadas (oppida). El sur se convierte en provincia romana en 121 a. C.; César conquista el resto entre 58 y 51 a. C.'],
+ ['bri','Britanos (Britania prerromana)',-600,43,0,0,0,0,'nor','h','Pueblos celtas de Britania al sur de los ríos Forth y Clyde. Roma inicia la conquista en 43 d. C.'],
+ ['bri2','Britanos del oeste',410,1066,0,0,0,0,'nor','h','Gales, Cornualles y Strathclyde: tras la retirada romana, los britanos quedan en el oeste frente a los anglosajones. Cornualles cae en el siglo X, Strathclyde se integra en Escocia en el XI y Gales resiste hasta 1283.'],
+ ['gae','Irlanda gaélica',400,1169,0,0,0,0,'nor','h','Reinos gaélicos nunca conquistados por Roma; cristianizada en el siglo V (Patricio), sus monasterios conservan la cultura latina. La invasión anglonormanda empieza en 1169.'],
+ ['pic','Caledonios y pictos',80,843,0,0,0,0,'nor','h','Pueblos del norte de Escocia que Roma no conquistó. Los romanos los llaman picti, ‘pintados’, desde 297. Dejaron piedras talladas con símbolos aún no descifrados. En 843 se unen con los escotos.'],
+ ['anglo','Reinos anglosajones',450,926,0,0,0,0,'nor','h','Anglos, sajones y jutos llegados del norte de Alemania y Jutlandia: Northumbria, Mercia, Anglia Oriental, Wessex, Kent… Contorno hacia 700.'],
+ ['dnl','Danelaw',878,954,0,0,0,0,'nor','h','Territorio del este de Inglaterra bajo ley danesa tras el acuerdo entre Alfredo el Grande y Guthrum; York cae en 954 ante Wessex.'],
+ ['ing','Reino de Inglaterra',927,1602,0,0,0,0,'eur','h','Unificado por Æthelstan en 927; conquistado por los normandos en 1066. En 1603 se une a Escocia bajo una misma corona.'],
+ ['ger1','Pueblos germánicos (cultura de Jastorf)',-600,-101,0,0,0,0,'nor','d','Cultura de la Edad del Hierro del norte de Alemania y Jutlandia que suele relacionarse con los primeros pueblos germánicos; la relación entre cultura material y lengua se discute.'],
+ ['ger2','Germania (pueblos germánicos)',-100,476,0,0,0,0,'nor','h','Entre el Rin, el Danubio y el Vístula, más el sur de Escandinavia: cimbrios, suevos, queruscos, godos, vándalos, francos, alamanes, sajones. Roma no logra conquistarla tras Teutoburgo (9 d. C.).'],
+ ['vik','Escandinavia vikinga',793,1066,0,0,0,0,'nor','h','Daneses, noruegos y suecos: saqueo, comercio y colonización del Atlántico norte a Bizancio. Islandia se coloniza desde 874. Los reinos se cristianizan entre 965 y 1100.'],
+ ['esc','Reinos escandinavos',1067,1850,0,0,0,0,'nor','h','Dinamarca, Noruega y Suecia (con Finlandia hasta 1809); unidas en la Unión de Kalmar (1397–1523). Suecia es gran potencia en el siglo XVII. El norte, Sápmi, queda bajo su dominio.'],
+ ['sapm','Sápmi (pueblos sámi)',-500,1850,0,0,0,0,'nor','d','Tierra de los sámi, cazadores, pescadores y después pastores de renos, del norte de Noruega, Suecia y Finlandia a la península de Kola. Su origen como pueblo se sitúa en el primer milenio a. C.; Tácito los menciona hacia 98 d. C. Su religión, con tambores rituales y lugares sagrados (sieidi), fue perseguida por las misiones de los siglos XVII y XVIII.'],
+]
+E += [
+ ['crn',-3500,-3000,'Alineamientos de Carnac','religion',-3.08,47.59,'h','Miles de menhires en hileras, levantados entre 4500 y 3300 a. C.: uno de los grandes conjuntos megalíticos de Europa.',[]],
+ ['nwg',-3200,None,'Newgrange (Brú na Bóinne)','religion',-6.48,53.69,'h','Tumba de corredor cuyo pasillo ilumina el sol al amanecer del solsticio de invierno. Más antigua que las pirámides de Guiza.',[]],
+ ['skb',-3180,-2500,'Skara Brae','ciudad',-3.34,59.05,'h','Aldea de piedra en las Orcadas, con muebles de losas: la mejor conservada de la Europa neolítica.',[]],
+ ['sth',-3000,-1500,'Stonehenge','religion',-1.83,51.18,'h','Construido por fases entre 3000 y 1500 a. C.; los grandes bloques (sarsens) se levantan hacia 2500. Está orientado a los solsticios.',[]],
+ ['tnm',-1700,-500,'Grabados rupestres de Tanum','religion',11.39,58.70,'h','Barcos, carros, guerreros y escenas rituales de la Edad del Bronce nórdica, en el oeste de Suecia.',[]],
+ ['tru',-1400,None,'Carro solar de Trundholm','religion',11.60,55.90,'h','Un caballo de bronce arrastra un disco dorado por una cara y oscuro por la otra: el viaje del sol de día y de noche.',[]],
+ ['egt',-1370,None,'La joven de Egtved','religion',9.31,55.61,'h','Enterrada en un ataúd de roble en Jutlandia. Los análisis químicos sugieren que había viajado desde el sur de Alemania; la interpretación se discute.',[]],
+ ['hst',-800,-450,'Necrópolis y minas de sal de Hallstatt','ciudad',13.64,47.56,'h','La sal enriqueció a una élite enterrada con espadas, vajilla de bronce y objetos importados. Da nombre a la primera Edad del Hierro europea.',[]],
+ ['hoc',-530,None,'Tumba principesca de Hochdorf','religion',9.00,48.89,'h','Un jefe celta enterrado en un lecho de bronce, con un caldero griego y un carro.',[]],
+ ['vix',-500,None,'Tumba de Vix','religion',4.53,47.86,'h','Una mujer de alto rango enterrada con una crátera griega de bronce de 1,64 m: el comercio entre celtas y la Marsella griega.',[]],
+ ['ltn',-450,-100,'Depósito de La Tène','religion',7.01,47.01,'h','Armas y objetos arrojados en el lago de Neuchâtel (Suiza), quizá como ofrenda; el lugar da nombre a la segunda Edad del Hierro.',[]],
+ ['rgl',-390,None,'Los galos saquean Roma','guerra',12.48,41.89,'h','Los senones de Breno vencen en el río Alia y saquean Roma. Livio da la fecha de 390 a. C.; otros cálculos, 387.',[]],
+ ['dlf',-279,None,'Los celtas atacan Delfos','guerra',22.50,38.48,'h','Una expedición celta llega al santuario de Apolo; parte de ella pasa después a Asia Menor y funda Galacia.',[]],
+ ['gdp',-150,-1,'Caldero de Gundestrup','religion',9.85,56.84,'h','Plata con dioses y escenas rituales, uno de ellos con cuernos de ciervo. Hallado en una turbera de Dinamarca; quizá fabricado en Tracia.',[]],
+ ['als',-52,None,'Asedio de Alesia','guerra',4.50,47.54,'h','César vence a Vercingétorix y la Galia queda sometida. En la Guerra de las Galias (libro VI) describe a los druidas y sus enseñanzas.',[]],
+ ['tbg',9,None,'Batalla del bosque de Teutoburgo','guerra',8.13,52.41,'h','Arminio, jefe querusco, destruye tres legiones de Varo. Roma renuncia a conquistar Germania hasta el Elba.',[]],
+ ['bdc',60,61,'Revuelta de Boudica','guerra',0.90,51.89,'h','La reina de los icenos incendia Camuloduno, Londinio y Verulamio antes de ser vencida.',[]],
+ ['tcg',98,None,'Tácito escribe la Germania','texto',8.5,51.0,'h','Etnografía romana de los pueblos germánicos, sus dioses y costumbres; al final nombra a los fenni, que suelen identificarse con los sámi.',[]],
+ ['hdw',122,None,'Muro de Adriano','politica',-2.30,55.00,'h','Frontera fortificada de 117 km entre Britania romana y el norte caledonio.',[]],
+ ['pct',297,None,'Primera mención de los pictos','texto',-3.90,57.00,'h','Un panegírico latino de 297 nombra a los picti, ‘pintados’, enemigos de la Britania romana.',[]],
+ ['brx',410,None,'Fin de la Britania romana','politica',-1.50,52.50,'h','El emperador Honorio deja a las ciudades britanas defenderse por sí mismas.',[]],
+ ['sth2',625,None,'Barco funerario de Sutton Hoo','religion',1.34,52.09,'h','Un rey de Anglia Oriental, probablemente Rædwald, enterrado en un barco con un yelmo, armas y monedas francas.',[]],
+ ['bed',731,None,'Beda termina la Historia eclesiástica','texto',-1.38,54.98,'h','En el monasterio de Jarrow, la principal fuente para los reinos anglosajones y su conversión.',[]],
+ ['lnd',793,None,'Saqueo de Lindisfarne','guerra',-1.80,55.67,'h','Ataque nórdico al monasterio de la costa de Northumbria: el comienzo convencional de la era vikinga.',[]],
+ ['ken',843,None,'Cináed mac Ailpín, rey de pictos y escotos','politica',-3.45,56.40,'h','La unión de los dos pueblos da origen al reino de Alba, la futura Escocia.',[]],
+ ['gha',865,None,'Desembarca el Gran Ejército danés','guerra',1.30,52.30,'h','Conquista Northumbria, Anglia Oriental y parte de Mercia; Wessex resiste con Alfredo el Grande.',[]],
+ ['icel',874,930,'Colonización de Islandia y primer Althing','politica',-21.12,64.26,'h','Colonos noruegos ocupan la isla; en 930 se reúne en Thingvellir el Althing, asamblea de los hombres libres.',[]],
+ ['oht',890,None,'Ohthere habla de los sámi a Alfredo el Grande','texto',18.50,69.50,'h','Un noruego del extremo norte cuenta que cobra tributo a los finnas (los sámi) en pieles, plumas y dientes de morsa. El relato se conserva en el Orosio inglés.',[]],
+ ['jel',965,None,'Piedras de Jelling','religion',9.42,55.76,'h','Harald Diente Azul proclama en runas que hizo cristianos a los daneses.',[]],
+ ['ice',1000,None,'Islandia adopta el cristianismo','religion',-21.12,64.26,'h','Decisión del Althing para evitar una guerra civil; durante un tiempo se tolera el culto privado a los antiguos dioses.',[]],
+ ['lam',1000,None,'L’Anse aux Meadows','ciudad',-55.53,51.60,'h','Campamento nórdico en Terranova, hacia el año 1000: los primeros europeos en América, que las sagas llaman Vinland.',[]],
+ ['hst2',1066,None,'Stamford Bridge y Hastings','guerra',0.49,50.91,'h','Harold vence a los noruegos de Harald Hardrada y cae ante Guillermo de Normandía: fin de la era vikinga y de la Inglaterra anglosajona.',[]],
+ ['upp',1075,None,'Adán de Bremen describe el templo de Upsala','religion',17.63,59.90,'h','Estatuas de Thor, Odín y Frey y grandes sacrificios cada nueve años; su exactitud se discute.',[]],
+ ['edd',1220,1270,'Las Eddas','texto',-21.40,64.60,'h','Snorri Sturluson escribe su Edda hacia 1220; el Códice Regio de la Edda poética se copia hacia 1270. Son la fuente principal de la mitología nórdica, puesta por escrito en época cristiana.',[]],
+ ['shf',1673,None,'Schefferus publica Lapponia','texto',17.64,59.86,'h','Primera monografía sobre los sámi, escrita en latín en Upsala y traducida a varias lenguas europeas.',[]],
+ ['wst',1716,1727,'Thomas von Westen y la misión entre los sámi','religion',15.40,68.50,'h','Misionero noruego que persigue la religión sámi y confisca sus tambores rituales; los pocos que se conservan están en museos.',[]],
+]
+R += [
+ ['cel1',-400,-387,'Los celtas cruzan los Alpes','mig','h',[[8.0,47.8,'Europa central'],[9.2,45.5,'Valle del Po'],[11.3,44.5,''],[12.48,41.89,'Roma']],'Pueblos galos se asientan en el norte de Italia (la Galia Cisalpina) y los senones saquean Roma.',[]],
+ ['cel2',-280,-275,'Los celtas hacia los Balcanes y Galacia','mig','h',[[16.0,48.0,'Panonia'],[20.5,44.8,''],[23.3,42.7,''],[26.5,41.5,'Tracia'],[29.0,41.0,'Bósforo'],[32.85,39.90,'Galacia']],'Tras el ataque a Delfos, tres pueblos celtas pasan a Asia Menor; a sus descendientes escribe Pablo la carta a los Gálatas.',[['Gálatas 1','#lib-GAL-1']]],
+ ['cim',-113,-101,'Cimbrios y teutones','mig','h',[[9.5,56.5,'Jutlandia'],[11.0,52.0,''],[14.3,46.9,'Noreia'],[7.5,47.5,''],[4.81,44.14,'Arausio'],[5.45,43.53,'Aquae Sextiae'],[8.42,45.32,'Vercelas']],'Pueblos del norte que vencen a varios ejércitos romanos (Noreia, 113; Arausio, 105) hasta que Mario los destruye en 102 y 101 a. C.',[]],
+ ['got',100,250,'Migración de los godos','mig','d',[[18.5,57.5,'Gotland'],[18.6,54.4,'Vístula'],[24.0,50.5,''],[30.5,47.0,'Mar Negro']],'Jordanes (siglo VI) los hace venir de Escandinavia; la arqueología sigue su rastro desde el Vístula hasta el mar Negro, pero el origen escandinavo se discute.',[]],
+ ['asx',430,550,'Llegada de anglos, sajones y jutos','mig','h',[[9.5,54.8,'Angeln'],[8.5,53.5,'Sajonia'],[4.5,52.8,''],[1.3,51.3,'Kent']],'Grupos del norte de Alemania y Jutlandia se asientan en Britania tras el fin del dominio romano.',[]],
+ ['vkw',793,1000,'Rutas vikingas del oeste','viaje','h',[[5.32,60.39,'Bergen'],[-1.20,60.30,'Shetland'],[-3.00,59.00,'Orcadas'],[-6.50,57.50,'Hébridas'],[-6.26,53.35,'Dublín']],'Saqueos y asentamientos en Escocia e Irlanda; Dublín es fundada como puerto nórdico hacia 841.',[]],
+ ['vka',860,1000,'Los nórdicos en el Atlántico norte','viaje','h',[[5.32,60.39,'Noruega'],[-6.80,62.00,'Feroe'],[-21.90,64.15,'Islandia'],[-45.50,61.00,'Groenlandia'],[-55.53,51.60,'Vinland']],'De las Feroe a Islandia (874), Groenlandia (Erik el Rojo, hacia 985) y Terranova (Leif Erikson, hacia 1000).',[]],
+ ['vke',860,1000,'Varegos: la ruta del este','viaje','h',[[17.55,59.33,'Birka'],[22.0,59.5,''],[31.27,58.52,'Nóvgorod'],[30.52,50.45,'Kiev'],[31.0,46.5,''],[28.98,41.01,'Constantinopla']],'Por los ríos de Rusia hasta Bizancio, donde los varegos forman la guardia del emperador. La Crónica de Néstor atribuye a uno de ellos, Riúrik, la fundación de la Rus.',[]],
+ ['nmd',911,1091,'Normandos: de Normandía a Sicilia','camp','h',[[0.10,49.40,'Normandía'],[4.80,45.70,''],[7.00,44.00,''],[14.25,40.85,'Nápoles'],[15.60,38.20,''],[13.36,38.12,'Palermo']],'Descendientes de los vikingos asentados en Normandía (911) conquistan el sur de Italia y Sicilia (1061–1091); en 1066, Inglaterra.',[]],
+]
+
+NOR_E={'crn','nwg','skb','sth','tnm','tru','egt','hst','hoc','vix','ltn','gdp','tbg','bdc','tcg','hdw','pct','brx','sth2','bed','lnd','ken','gha','icel','oht','jel','ice','lam','hst2','upp','edd','shf','wst','als'}
+NOR_R={'cim','got','asx','vkw','vka','vke','nmd'}
+E=[e+[0.5] if e[0] in NOR_E else e for e in E]
+R=[r+[0.5] if r[0] in NOR_R else r for r in R]
 ERAS = [[-3500,-2000,'Bronce antiguo'],[-2000,-1550,'Bronce medio'],[-1550,-1150,'Bronce reciente'],[-1150,-1000,'Hierro I'],[-1000,-586,'Hierro II: reinos de Israel y Judá'],[-586,-332,'Exilio y época persa'],[-332,-63,'Época helenística'],[-63,330,'Época romana'],[330,632,'Antigüedad tardía'],[632,1450,'Califatos y Edad Media'],[1450,1760,'Imperios oceánicos y Reforma'],[1760,1851,'Revolución Industrial']]
 
-GR = {'mes':'Mesopotamia','egi':'Egipto y Nubia','lev':'Levante: Canaán, Israel y Judá','ana':'Anatolia','ira':'Irán','gre':'Grecia y Roma','ara':'Arabia e islam','ind':'India','chi':'China y Asia central','ame':'América','eur':'Europa','rus':'Rusia','col':'Colonias europeas','afr':'África'}
+GR = {'mes':'Mesopotamia','egi':'Egipto y Nubia','lev':'Levante: Canaán, Israel y Judá','ana':'Anatolia','ira':'Irán','gre':'Grecia y Roma','ara':'Arabia e islam','ind':'India','chi':'China y Asia central','ame':'América','eur':'Europa','nor':'Europa atlántica, celta y nórdica','rus':'Rusia','col':'Colonias europeas','afr':'África'}
 
 ZJ=json.load(open('/home/claude/mapbuild/zonas.json'))
 Z=[[z[0],z[1],z[2],z[3],ZJ[z[0]]['lab'][0],ZJ[z[0]]['lab'][1],ZJ[z[0]]['d'],ZJ[z[0]]['bb'],z[8],z[9],z[10]] for z in Z]
