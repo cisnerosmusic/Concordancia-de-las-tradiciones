@@ -1,5 +1,12 @@
 # Registro de cambios
 
+## 0.3.19 · 11 dic 2026
+
+- El mapa llega hasta la Revolución Industrial (1850). Nuevos contornos: Song, Ming y Qing; mamelucos; otomanos en tres etapas; Persia safávida y qajar; imperio mogol; Rusia; Sacro Imperio y Confederación Germánica; España, Portugal, Francia, Gran Bretaña, los Habsburgo, Polonia-Lituania y las Provincias Unidas; incas; virreinatos españoles, Brasil, las Trece Colonias, Estados Unidos en tres etapas, Nueva Francia y la Norteamérica británica; las repúblicas independientes de América; Malí, Songhai, Congo, Oyó, Dahomey y Etiopía.
+- 38 acontecimientos nuevos, entre ellos la expulsión de los judíos de España, la Reforma, Trento, Guadalupe y la Caridad del Cobre, Sabbatai Zevi, el jasidismo, la Haskalá, las revoluciones americana, francesa y haitiana, la máquina de vapor, las primeras fábricas y el ferrocarril, la caída de Oyó y los cabildos de La Habana.
+- 12 rutas nuevas: askenazíes hacia Polonia, exilio sefardí, conversos hacia Ámsterdam, Vasco da Gama, la primera vuelta al mundo, el Mayflower y las cuatro grandes rutas de la trata atlántica, enlazadas con la sección de los orishas.
+- Nuevo tipo de acontecimiento: industria. La escala del tiempo se reparte de nuevo para dar espacio a la época moderna.
+
 ## 0.3.18 · 11 dic 2026
 
 - Mapa: los óvalos de los pueblos y reinos se sustituyen por contornos trazados según los atlas históricos de referencia, recortados con la costa real (Natural Earth). Egipto sigue el valle del Nilo; los imperios muestran su extensión en un momento representativo, indicado en la ficha de cada uno.

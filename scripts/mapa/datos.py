@@ -78,6 +78,62 @@ Z = [
  ['tai','Taínos',1000,1550,-72.0,19.0,6,1.6,'ame','h','Pueblos de las Antillas Mayores; Pané describe sus creencias.'],
 ]
 
+Z += [
+ ['song','China: dinastía Song',960,1126,110.0,30.0,0,0,'chi','h','China reunificada; imprenta y papel moneda.'],
+ ['song2','China: Song del Sur',1127,1279,113.0,27.0,0,0,'chi','h','Tras perder el norte ante los yurchen; cae ante los mongoles.'],
+ ['ming','China: dinastía Ming',1368,1643,110.0,31.0,0,0,'chi','h','Expulsa a los mongoles; reconstruye la Gran Muralla.'],
+ ['qing','China: dinastía Qing',1644,1850,105.0,36.0,0,0,'chi','h','Dinastía manchú; contorno hacia 1800, con Mongolia, Xinjiang, Tíbet y Taiwán.'],
+ ['mam','Sultanato mameluco',1250,1517,32.0,28.0,0,0,'ara','h','Egipto y Siria; frena a los mongoles en Ain Yalut (1260).'],
+ ['ot1','Imperio otomano',1453,1516,31.0,39.5,0,0,'ana','h','Con capital en Constantinopla (Estambul) desde 1453.'],
+ ['ot2','Imperio otomano',1517,1699,31.0,37.0,0,0,'ana','h','Tras conquistar Egipto y Siria; contorno hacia 1683, con Hungría, el norte del mar Negro, el Levante, Irak, Egipto, el Hiyaz y la costa del norte de África.'],
+ ['ot3','Imperio otomano',1700,1850,31.0,37.0,0,0,'ana','h','Tras la paz de Karlowitz (1699) pierde Hungría y, en 1783, Crimea; Egipto queda casi autónomo desde 1805.'],
+ ['saf','Persia safávida',1501,1736,53.0,32.5,0,0,'ira','h','Ismail I impone el islam chiita como religión del Estado.'],
+ ['per','Persia afsárida y qajar',1737,1850,53.0,32.5,0,0,'ira','h','Nader Shah y, desde 1789, la dinastía qajar; pierde el Cáucaso ante Rusia (1813 y 1828).'],
+ ['mug','Imperio mogol',1526,1850,78.0,23.0,0,0,'ind','h','Fundado por Babur; contorno hacia 1700, con Aurangzeb. En el siglo XVIII se fragmenta y avanza la Compañía Británica de las Indias Orientales.'],
+ ['rus1','Rusia (zarato de Moscú)',1480,1689,45.0,58.0,0,0,'rus','h','Moscú se libera de la Horda de Oro y avanza hacia el Volga y Siberia; contorno hacia 1600.'],
+ ['rus','Imperio ruso',1690,1850,90.0,62.0,0,0,'rus','h','Desde Pedro el Grande; contorno hacia 1800, del Báltico al Pacífico.'],
+ ['hre','Sacro Imperio Romano Germánico',962,1806,10.5,50.0,0,0,'eur','h','Conjunto de principados, ciudades y obispados bajo un emperador electo; Napoleón lo disuelve en 1806.'],
+ ['esp','Castilla y Aragón (España)',1479,1850,-3.7,40.2,0,0,'eur','h','Unión dinástica de los Reyes Católicos.'],
+ ['por','Portugal',1143,1850,-8.0,39.7,0,0,'eur','h','Abre la ruta marítima a la India por el sur de África.'],
+ ['fra','Francia',987,1850,2.5,46.8,0,0,'eur','h','Contorno hacia 1700.'],
+ ['gb','Inglaterra y Escocia (Gran Bretaña)',1603,1850,-2.5,53.5,0,0,'eur','h','Unión de coronas en 1603; Gran Bretaña desde 1707; Irlanda se une en 1801. Cuna de la Revolución Industrial.'],
+ ['hab','Monarquía de los Habsburgo',1526,1850,17.5,47.5,0,0,'eur','h','Austria, Bohemia y Hungría; contorno hacia 1750.'],
+ ['pol','Polonia-Lituania',1569,1795,26.0,53.0,0,0,'eur','h','Mancomunidad que acoge a la mayor población judía del mundo; repartida entre Rusia, Prusia y Austria (1772–1795).'],
+ ['ned','Provincias Unidas (Países Bajos)',1581,1795,5.5,52.3,0,0,'eur','h','República comercial; Ámsterdam acoge a los judíos sefardíes.'],
+ ['inca','Imperio inca (Tawantinsuyu)',1438,1533,-73.0,-14.0,0,0,'ame','h','Desde Pachacútec; contorno hacia 1525, de Ecuador al centro de Chile.'],
+ ['nesp','Virreinato de Nueva España',1535,1821,-102.0,24.0,0,0,'col','h','Con la capitanía de Guatemala; contorno hacia 1790.'],
+ ['mexi','México independiente',1821,1847,-102.0,24.0,0,0,'ame','h','Pierde Texas (1836) y, tras la guerra con Estados Unidos, la mitad norte de su territorio (1848).'],
+ ['cub','Cuba española',1511,1850,-79.5,22.0,0,0,'col','h','Colonia española hasta 1898; desde fines del siglo XVIII, gran economía azucarera basada en la esclavitud.'],
+ ['peru','Virreinato del Perú',1542,1824,-70.0,-12.0,0,0,'col','h','Con el Alto Perú (Bolivia); contorno hacia 1780.'],
+ ['ngr','Virreinato de Nueva Granada',1717,1819,-72.0,5.0,0,0,'col','h','Colombia, Venezuela, Ecuador y Panamá.'],
+ ['chi_','Capitanía General de Chile',1541,1818,-71.0,-32.0,0,0,'col','h','Dependiente del virreinato del Perú.'],
+ ['rpl','Virreinato del Río de la Plata',1776,1816,-61.0,-30.0,0,0,'col','h','Argentina, Uruguay, Paraguay y, hasta 1810, el Alto Perú.'],
+ ['bra1','Brasil portugués',1532,1693,-41.0,-14.0,0,0,'col','h','Capitanías de la costa: plantaciones de azúcar con mano de obra esclavizada.'],
+ ['bra','Brasil portugués',1694,1822,-52.0,-12.0,0,0,'col','h','La fiebre del oro y el tratado de Madrid (1750) lo extienden al interior; independiente desde 1822.'],
+ ['col13','Trece Colonias británicas',1607,1775,-77.0,38.5,0,0,'col','h','De Virginia (1607) a Georgia (1732).'],
+ ['usa1','Estados Unidos',1776,1802,-82.0,39.0,0,0,'ame','h','Hasta el Misisipi desde el tratado de París (1783).'],
+ ['usa2','Estados Unidos',1803,1847,-90.0,39.0,0,0,'ame','h','Con Luisiana (1803) y Florida (1819); Texas, república independiente desde 1836, se incorpora en 1845.'],
+ ['usa3','Estados Unidos',1848,1850,-100.0,39.0,0,0,'ame','h','Tras la guerra con México llega al Pacífico.'],
+ ['hai','Haití',1804,1850,-72.8,19.0,0,0,'ame','h','Primera república fundada por antiguos esclavizados.'],
+ ['nfr','Nueva Francia',1608,1763,-80.0,44.0,0,0,'col','d','Canadá y Luisiana: fuertes y misiones dispersos más que un territorio ocupado; pasa a Gran Bretaña y España en 1763.'],
+ ['bna','Norteamérica británica',1763,1850,-100.0,58.0,0,0,'col','d','Canadá y las tierras de la Compañía de la Bahía de Hudson; el interior lo habitan pueblos indígenas.'],
+ ['braI','Imperio del Brasil',1822,1850,-52.0,-12.0,0,0,'ame','h','Independiente de Portugal con un emperador de la misma dinastía; mantiene la esclavitud hasta 1888.'],
+ ['gcol','Gran Colombia',1819,1830,-72.0,5.0,0,0,'ame','h','La república de Bolívar; se divide en 1830.'],
+ ['ngr2','Nueva Granada, Venezuela y Ecuador',1831,1850,-72.0,5.0,0,0,'ame','h','Tres repúblicas surgidas de la Gran Colombia.'],
+ ['peru2','Perú y Bolivia',1824,1850,-70.0,-12.0,0,0,'ame','h','Repúblicas independientes tras Ayacucho.'],
+ ['chi2','Chile',1818,1850,-71.0,-32.0,0,0,'ame','h','Independiente desde 1818.'],
+ ['rpl2','Argentina, Uruguay y Paraguay',1816,1850,-61.0,-30.0,0,0,'ame','h','Repúblicas surgidas del virreinato del Río de la Plata; el sur sigue en manos de pueblos indígenas.'],
+ ['cam','Centroamérica',1821,1850,-87.5,14.5,0,0,'ame','h','Provincias Unidas del Centro de América (1823–1841) y después cinco repúblicas.'],
+ ['mexi2','México',1848,1850,-102.0,23.5,0,0,'ame','h','Tras el tratado de Guadalupe Hidalgo, con la frontera del río Bravo.'],
+ ['dbund','Confederación Germánica',1815,1850,10.5,50.0,0,0,'eur','h','Liga de estados alemanes creada en el Congreso de Viena tras la disolución del Sacro Imperio.'],
+ ['mal','Imperio de Malí',1235,1600,-8.0,13.5,0,0,'afr','h','El imperio de Mansa Musa, con Tombuctú; contorno hacia 1350.'],
+ ['son','Imperio songhai',1464,1591,-2.0,15.0,0,0,'afr','h','Gao y Tombuctú; cae ante Marruecos en 1591.'],
+ ['kon','Reino del Congo',1390,1857,14.5,-6.5,0,0,'afr','h','Su rey se convierte al cristianismo en 1491; gran fuente de esclavizados hacia Brasil y el Caribe.'],
+ ['oyo','Imperio de Oyó',1600,1836,4.0,8.5,0,0,'afr','h','Estado yoruba; su caída alimentó la trata hacia Cuba y Brasil y llevó al Caribe el culto de los orishas.'],
+ ['dah','Reino de Dahomey',1600,1850,2.1,7.5,0,0,'afr','h','Reino fon con salida al mar en Uidá, gran puerto de la trata.'],
+ ['eti','Etiopía (dinastía salomónica)',1270,1850,38.5,10.5,0,0,'afr','h','Reino cristiano cuyo canon bíblico incluye 1 Enoc y Jubileos.'],
+]
+
 # Acontecimientos: [id, desde, hasta, título, tipo, lon, lat, certeza, descripción, enlaces]
 E = [
  ['cun',-3400,-3100,'Nace la escritura en Uruk','texto',45.64,31.32,'h','Tablillas de contabilidad con signos que derivan en la escritura cuneiforme.',[]],
@@ -167,6 +223,47 @@ E = [
  ['xim',1701,None,'Ximénez copia el Popol Vuh','texto',-91.11,14.94,'h','El dominico copia y traduce el manuscrito en Chichicastenango; es la única copia conservada.',[['Popol Vuh','#lib-POP-1']]],
 ]
 
+E += [
+ ['gut',1455,None,'Biblia de Gutenberg','texto',8.27,50.0,'h','Primer gran libro impreso en Europa con tipos móviles.',[]],
+ ['cst',1453,None,'Caída de Constantinopla','guerra',28.98,41.01,'h','Mehmed II pone fin al Imperio bizantino.',[]],
+ ['gra',1492,None,'Toma de Granada','guerra',-3.6,37.18,'h','Fin del último reino musulmán de la península ibérica.',[]],
+ ['exp',1492,None,'Expulsión de los judíos de España','religion',-3.6,37.18,'h','El decreto de la Alhambra obliga a convertirse o a marcharse; en Portugal llega la conversión forzosa en 1497.',[]],
+ ['pac',1438,None,'Pachacútec funda el imperio inca','politica',-71.97,-13.53,'h','Desde Cuzco, el Tawantinsuyu se extiende por los Andes.',[]],
+ ['caj',1532,None,'Pizarro captura a Atahualpa en Cajamarca','guerra',-78.52,-7.16,'h','Comienzo de la conquista del imperio inca.',[]],
+ ['lut',1517,None,'Lutero y la Reforma','religion',12.65,51.87,'h','Las 95 tesis de Wittenberg abren la división del cristianismo occidental.',[]],
+ ['egy',1517,None,'Los otomanos conquistan Egipto','guerra',31.24,30.04,'h','Fin del sultanato mameluco; el sultán asume el título de califa.',[]],
+ ['pnp',1526,None,'Batalla de Panipat','guerra',76.97,29.39,'h','Babur vence al sultán de Delhi y funda el imperio mogol.',[]],
+ ['gua',1531,None,'Virgen de Guadalupe','religion',-99.12,19.48,'t','Según la tradición, se aparece al indígena Juan Diego en el cerro del Tepeyac.',[['María','#maria']]],
+ ['tre',1545,1563,'Concilio de Trento','religion',11.12,46.07,'h','Respuesta católica a la Reforma; fija el canon con los deuterocanónicos.',[]],
+ ['saf_',1565,None,'Safed: Shulján Aruj y la cábala de Luria','texto',35.5,32.96,'h','Josef Karo publica el código de la ley judía; Isaac Luria renueva la mística.',[]],
+ ['lep',1571,None,'Batalla de Lepanto','guerra',21.0,38.3,'h','La Liga Santa derrota a la flota otomana.',[]],
+ ['cob',1612,None,'Virgen de la Caridad del Cobre','religion',-75.7,20.8,'t','Dos indígenas y un niño esclavo negro la encuentran flotando en la bahía de Nipe.',[['María','#maria']]],
+ ['wes',1648,None,'Paz de Westfalia','politica',7.63,51.96,'h','Fin de la guerra de los Treinta Años entre católicos y protestantes.',[]],
+ ['jme',1648,1649,'Matanzas de Jmelnitski','guerra',30.5,49.0,'h','La revuelta cosaca contra Polonia arrasa comunidades judías de Ucrania.',[]],
+ ['szv',1665,1666,'Sabbatai Zevi se proclama mesías','religion',27.14,38.42,'h','En Esmirna; conmociona al mundo judío y termina convertido al islam.',[]],
+ ['vie',1683,None,'Asedio otomano de Viena','guerra',16.37,48.21,'h','Su fracaso marca el comienzo del retroceso otomano en Europa.',[]],
+ ['bst',1740,1760,'El Baal Shem Tov y el jasidismo','religion',27.42,49.44,'h','En Podolia nace un movimiento de piedad popular judía.',[]],
+ ['pla',1757,None,'Batalla de Plassey','guerra',88.25,23.8,'h','La Compañía Británica de las Indias Orientales se adueña de Bengala.',[]],
+ ['wat',1769,None,'Máquina de vapor de Watt','industria',-4.25,55.86,'h','James Watt patenta un condensador separado que hace eficiente la máquina de vapor.',[]],
+ ['ark',1771,None,'Fábrica de Arkwright en Cromford','industria',-1.56,53.11,'h','Primera fábrica textil movida por agua con trabajo en turnos: el modelo de la industria moderna.',[]],
+ ['usi',1776,None,'Independencia de Estados Unidos','politica',-75.15,39.95,'h','Declaración de Filadelfia.',[]],
+ ['men',1783,None,'Mendelssohn publica Jerusalén','texto',13.4,52.52,'h','En Berlín: la Haskalá, ilustración judía, defiende la libertad religiosa.',[]],
+ ['rev',1789,None,'Revolución francesa','politica',2.35,48.86,'h','Declaración de los derechos del hombre; en 1791 Francia emancipa a los judíos.',[]],
+ ['hai_',1791,1804,'Revolución haitiana','guerra',-72.2,19.76,'h','La rebelión de los esclavizados de Saint-Domingue funda Haití.',[]],
+ ['pal',1791,None,'Zona de Asentamiento en Rusia','politica',27.5,52.0,'h','Catalina II limita la residencia de los judíos a las provincias del oeste.',[]],
+ ['nap',1798,1801,'Napoleón en Egipto','guerra',31.24,30.04,'h','Con la expedición viajan sabios; hallan la piedra de Rosetta.',[]],
+ ['san',1807,None,'Gran Sanedrín de Napoleón','religion',2.35,48.86,'h','Asamblea de rabinos convocada para definir el lugar de los judíos en el Estado.',[]],
+ ['abo',1807,None,'Gran Bretaña prohíbe la trata','politica',-0.13,51.51,'h','La esclavitud en sus colonias se abolirá en 1833; Cuba la mantendrá hasta 1886.',[['Los orishas','#orishas']]],
+ ['aya',1824,None,'Batalla de Ayacucho','guerra',-74.2,-13.15,'h','Culmina la independencia de la América española continental.',[]],
+ ['fer',1830,None,'Ferrocarril Liverpool–Mánchester','industria',-2.6,53.45,'h','Primer ferrocarril de viajeros con horarios y locomotoras de vapor.',[]],
+ ['lds',1830,None,'Joseph Smith y el Libro de Moisés','texto',-76.9,42.9,'h','En el estado de Nueva York; incluye una visión ampliada de Enoc.',[['Enoc','#enoc']]],
+ ['male',1835,None,'Revuelta de los malês en Bahía','guerra',-38.5,-12.97,'h','Africanos musulmanes, muchos de ellos yorubas, se alzan en Salvador.',[['Los orishas','#orishas']]],
+ ['oyo_',1835,None,'Abandono de Oyó-Ile','guerra',4.2,8.95,'h','La capital yoruba cae en las guerras con los fulani; miles de cautivos son vendidos a Cuba y Brasil.',[['Los orishas','#orishas']]],
+ ['cab',1800,1850,'Cabildos de nación en La Habana','religion',-82.36,23.13,'h','Cofradías africanas, como las lucumíes, donde se reorganiza el culto de los orishas.',[['Los orishas','#orishas']]],
+ ['bab',1844,None,'El Báb anuncia su misión','religion',52.53,29.61,'h','En Shiraz; de su movimiento surgirá la fe bahaí.',[]],
+ ['r48',1848,None,'Revoluciones de 1848','politica',16.37,48.21,'h','Oleada revolucionaria en Europa; el mismo año se publica el Manifiesto comunista.',[]],
+]
+
 # Rutas: [id, desde, hasta, título, tipo, certeza, puntos [[lon,lat,nombre]], descripción, enlaces]
 R = [
  ['abr',-1900,-1850,'El viaje de Abraham','mig','t',[[46.10,30.96,'Ur'],[43.5,32.8,''],[40.89,34.55,'Mari'],[39.03,36.87,'Harán'],[36.3,33.5,'Damasco'],[35.28,32.21,'Siquem'],[35.22,31.93,'Betel'],[34.0,30.9,''],[31.82,30.79,'Egipto'],[34.6,31.2,''],[35.10,31.53,'Hebrón']],'Génesis 11:31 a 13:18. La fecha es la que suele deducirse del relato; no hay confirmación histórica de Abraham. La «Ur de los caldeos» es un anacronismo (los caldeos aparecen siglos después).',[['Abraham','#abraham'],['Génesis 12','#lib-GEN-12']]],
@@ -196,9 +293,24 @@ R = [
  ['coln',1492,1492,'Primer viaje de Colón','viaje','h',[[-6.9,37.2,'Palos'],[-15.4,28.1,'Canarias'],[-74.5,24.05,'Guanahaní']],'Sale de Palos en agosto y llega a las Bahamas en octubre.',[]],
 ]
 
-ERAS = [[-3500,-2000,'Bronce antiguo'],[-2000,-1550,'Bronce medio'],[-1550,-1150,'Bronce reciente'],[-1150,-1000,'Hierro I'],[-1000,-586,'Hierro II: reinos de Israel y Judá'],[-586,-332,'Exilio y época persa'],[-332,-63,'Época helenística'],[-63,330,'Época romana'],[330,632,'Antigüedad tardía'],[632,1450,'Califatos y Edad Media'],[1450,1710,'Conquista de América']]
+R += [
+ ['ask',1350,1550,'Judíos de Alemania hacia Polonia y Lituania','mig','h',[[8.27,50.0,'Renania'],[13.4,51.5,''],[17.0,51.1,''],[19.94,50.06,'Cracovia'],[21.0,52.23,''],[25.28,54.69,'Vilna']],'Expulsados o perseguidos en el oeste, los askenazíes encuentran privilegios en Polonia: allí nacerá la mayor comunidad judía del mundo.',[]],
+ ['sef1',1492,1520,'Exilio sefardí hacia el Imperio otomano','mig','h',[[-5.98,37.39,'Sevilla'],[0.0,38.5,''],[8.0,39.0,''],[14.0,38.0,''],[20.0,37.0,''],[22.95,40.64,'Salónica'],[28.98,41.01,'Estambul']],'El sultán Bayezid II acoge a los expulsados; Salónica llega a ser una ciudad de mayoría judía.',[]],
+ ['sef2',1492,1520,'Exilio sefardí hacia el norte de África','mig','h',[[-5.98,37.39,''],[-5.6,36.0,''],[-5.0,34.03,'Fez']],'',[]],
+ ['sef3',1590,1620,'Conversos portugueses hacia Ámsterdam','mig','h',[[-9.14,38.7,'Lisboa'],[-10.0,44.0,''],[-4.0,49.0,''],[4.9,52.37,'Ámsterdam']],'Descendientes de judíos convertidos a la fuerza vuelven al judaísmo en los Países Bajos; de esa comunidad saldrá Spinoza.',[]],
+ ['gam',1497,1498,'Vasco da Gama llega a la India','viaje','h',[[-9.14,38.7,'Lisboa'],[-23.5,15.0,'Cabo Verde'],[-25.0,-10.0,''],[18.5,-34.4,'Cabo de Buena Esperanza'],[40.7,-15.0,'Mozambique'],[40.1,-3.2,'Malindi'],[75.78,11.25,'Calicut']],'Abre la ruta marítima directa entre Europa y Asia.',[]],
+ ['mag1',1519,1521,'Primera vuelta al mundo (Magallanes y Elcano)','viaje','h',[[-6.35,36.78,'Sanlúcar'],[-15.4,28.1,'Canarias'],[-43.2,-22.9,'Río de Janeiro'],[-67.7,-49.3,'San Julián'],[-70.9,-53.5,'Estrecho de Magallanes'],[-110.0,-30.0,''],[-150.0,-10.0,''],[-179.9,5.0,'']],'Magallanes muere en Filipinas; Elcano regresa en 1522 con 18 hombres.',[]],
+ ['mag2',1521,1522,'Primera vuelta al mundo (Magallanes y Elcano)','viaje','h',[[179.9,8.0,''],[144.8,13.4,'Guam'],[123.9,10.3,'Cebú'],[127.4,0.8,'Molucas'],[125.0,-9.0,'Timor'],[80.0,-30.0,''],[18.5,-34.4,'Cabo de Buena Esperanza'],[-23.5,15.0,'Cabo Verde'],[-6.35,36.78,'Sanlúcar']],'',[]],
+ ['tra1',1526,1850,'Trata atlántica: golfo de Benín a Cuba','dep','h',[[2.08,6.36,'Uidá'],[-20.0,5.0,''],[-50.0,15.0,''],[-82.36,23.13,'La Habana']],'Unos 12,5 millones de africanos fueron embarcados hacia América entre los siglos XVI y XIX; casi dos millones murieron en la travesía. De esta ruta llegaron los yorubas que llevaron a Cuba el culto de los orishas.',[['Los orishas','#orishas']]],
+ ['tra2',1550,1850,'Trata atlántica: golfo de Benín a Bahía','dep','h',[[2.08,6.36,''],[-15.0,-2.0,''],[-38.5,-12.97,'Salvador de Bahía']],'',[]],
+ ['tra3',1575,1850,'Trata atlántica: Angola y el Congo a Brasil','dep','h',[[13.23,-8.84,'Luanda'],[-10.0,-15.0,''],[-43.2,-22.9,'Río de Janeiro']],'',[]],
+ ['tra4',1530,1850,'Trata atlántica: Senegambia al Caribe','dep','h',[[-17.4,14.67,'Gorea'],[-40.0,13.0,''],[-75.5,10.4,'Cartagena de Indias']],'',[]],
+ ['may_',1620,1620,'El Mayflower','mig','h',[[-4.14,50.37,'Plymouth'],[-40.0,46.0,''],[-70.67,41.96,'Plymouth (Nueva Inglaterra)']],'Puritanos ingleses fundan una colonia en Nueva Inglaterra.',[]],
+]
 
-GR = {'mes':'Mesopotamia','egi':'Egipto y Nubia','lev':'Levante: Canaán, Israel y Judá','ana':'Anatolia','ira':'Irán','gre':'Grecia y Roma','ara':'Arabia e islam','ind':'India','chi':'China y Asia central','ame':'América'}
+ERAS = [[-3500,-2000,'Bronce antiguo'],[-2000,-1550,'Bronce medio'],[-1550,-1150,'Bronce reciente'],[-1150,-1000,'Hierro I'],[-1000,-586,'Hierro II: reinos de Israel y Judá'],[-586,-332,'Exilio y época persa'],[-332,-63,'Época helenística'],[-63,330,'Época romana'],[330,632,'Antigüedad tardía'],[632,1450,'Califatos y Edad Media'],[1450,1760,'Imperios oceánicos y Reforma'],[1760,1851,'Revolución Industrial']]
+
+GR = {'mes':'Mesopotamia','egi':'Egipto y Nubia','lev':'Levante: Canaán, Israel y Judá','ana':'Anatolia','ira':'Irán','gre':'Grecia y Roma','ara':'Arabia e islam','ind':'India','chi':'China y Asia central','ame':'América','eur':'Europa','rus':'Rusia','col':'Colonias europeas','afr':'África'}
 
 ZJ=json.load(open('/home/claude/mapbuild/zonas.json'))
 Z=[[z[0],z[1],z[2],z[3],ZJ[z[0]]['lab'][0],ZJ[z[0]]['lab'][1],ZJ[z[0]]['d'],ZJ[z[0]]['bb'],z[8],z[9],z[10]] for z in Z]
