@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## 0.3.16 · 11 dic 2026
+
+- Biblioteca reorganizada como estantería por culturas: la Biblia; judaísmo antiguo (textos fuera del canon); cristianismo antiguo (evangelios apócrifos); islam; Irán (Imperio persa); Mesopotamia; India; China; América.
+- La Biblia aparece como una sola obra, con un índice en dos Testamentos y los libros agrupados por secciones (Pentateuco, históricos, poéticos, profetas; evangelios, Hechos, cartas, Apocalipsis). Las obras de varias partes (Testamentos de los Doce Patriarcas, Rigveda, Josefo, Vida de Adán y Eva, Shatapatha Brahmana) tienen también su índice.
+- Sala de lectura aparte, a pantalla completa: cada capítulo empieza arriba, sin saltos dentro de la página. Selector de capítulo, flechas de anterior y siguiente, ruta de navegación y versión visible; se cierra con «← Biblioteca» o con Esc.
+
 ## 0.3.15 · 11 dic 2026
 
 - Texto avéstico en paralelo (escritura avéstica y transliteración) en las Gathas, el Vendidad (fargards 1, 2 y 19) y el Zamyad Yasht, según Geldner en la transcripción de Peterson (CC BY 4.0), con su introducción de contexto y corrección.
