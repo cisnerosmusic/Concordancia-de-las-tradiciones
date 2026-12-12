@@ -441,13 +441,51 @@ E += [
  ['llu',1274,1315,'Ramon Llull','texto',2.65,39.57,'h','Filósofo mallorquín que escribe en catalán, árabe y latín; busca un arte racional para dialogar con judíos y musulmanes.',[]],
 ]
 
+Z += [
+ ['kerm','Reino de Kerma',-2500,-1500,0,0,0,0,'egi','h','Primer gran reino de Nubia, rival de Egipto, con capital en Kerma, junto a la tercera catarata. Tutmosis I lo conquista hacia 1500 a. C.; sus herederos fundarán Kush.'],
+ ['tich','Cultura de Tichitt',-2200,-300,0,0,0,0,'afr','h','Aldeas de piedra seca en los escarpes del sureste de Mauritania y en la región de los lagos de Malí: ganado, mijo perla domesticado y una jerarquía de asentamientos. Suele atribuirse a antepasados de los soninké, fundadores después de Ghana. La cronología fina se discute.'],
+ ['nok','Cultura Nok',-1500,-1,0,0,0,0,'afr','h','Agricultores de mijo perla del centro de Nigeria. Desde hacia 900 a. C. modelan grandes figuras de terracota y trabajan el hierro; la cultura decae desde 400 a. C. y desaparece hacia el cambio de era.'],
+ ['crtg','Cartago',-814,-146,0,0,0,0,'afr','h','Colonia de Tiro convertida en potencia del Mediterráneo occidental: norte de África, oeste de Sicilia, Cerdeña y, desde 237 a. C., el sureste de Hispania. Contorno hacia 300 a. C. Roma la destruye en 146 a. C.'],
+ ['gara','Garamantes',-1000,700,0,0,0,0,'afr','h','Pueblo del Fezán (sur de Libia) con ciudades, carros y canales subterráneos (foggaras) que regaban los oasis; intermediarios del comercio a través del Sahara. Decaen cuando se agota el agua fósil.'],
+ ['urew','Cultura Urewe',-500,500,0,0,0,0,'afr','h','Cerámica y hierro temprano en torno al lago Victoria, asociados a los primeros hablantes de lenguas bantúes de la región de los Grandes Lagos.'],
+ ['djen','Djenné-Djeno y el delta interior del Níger',-250,1400,0,0,0,0,'afr','h','Una de las ciudades más antiguas al sur del Sahara, crecida sin palacios ni murallas iniciales, con comercio de hierro, cobre y oro anterior a las caravanas árabes. Se abandona hacia 1400 por la vecina Djenné.'],
+ ['ghan','Imperio de Ghana (Wagadu)',700,1200,0,0,0,0,'afr','h','Reino soninké entre el Senegal y el Níger, enriquecido por el oro y las caravanas. Los autores árabes lo mencionan desde el siglo VIII; su origen es probablemente anterior. Decae en el siglo XI.'],
+ ['zimb','Gran Zimbabue',1100,1450,0,0,0,0,'afr','h','Reino de la meseta de Zimbabue, heredero de Mapungubwe, con capital amurallada en piedra seca y comercio de oro con la costa suajili.'],
+ ['ife','Ife (reino yoruba)',1000,1599,0,0,0,0,'afr','h','Ciudad sagrada de los yoruba, donde según sus tradiciones comenzó el mundo. Entre los siglos XII y XV produce cabezas de latón y terracota de un naturalismo único. Después, el poder pasa a Oyó.'],
+]
+E += [
+ ['jir',-313000,None,'Jebel Irhoud','yac',-8.87,31.85,'h','Restos humanos de hace unos 315.000 años (datados en 2017): rostro moderno y cráneo todavía alargado. Son los más antiguos atribuidos a Homo sapiens y sugieren que la especie se formó en toda África, no solo en el este.',[]],
+ ['blb',-98000,-71000,'Cueva de Blombos','yac',21.22,-34.41,'h','Taller de pigmento de hace 100.000 años, cuentas de concha y ocre grabado con líneas cruzadas de hace unos 75.000: de los primeros indicios de pensamiento simbólico.',[]],
+ ['shl',-28000,-1000,'Shum Laka','yac',10.08,5.86,'h','Refugio de Camerún ocupado durante unos 30.000 años. El ADN de cuatro niños enterrados hace 8.000 y 3.000 años (publicado en 2020) revela cazadores-recolectores muy distintos de los actuales hablantes de lenguas bantúes, en la región donde esas lenguas nacieron.',[]],
+ ['ounj',-9400,None,'Ounjougou','yac',-3.60,14.40,'h','Cerámica de al menos 9400 a. C., junto al acantilado de Bandiagara (Malí): de la más antigua de África, quizá inventada para cocer cereales silvestres cuando el Sahara se volvió húmedo.',[]],
+ ['tass',-8000,-100,'Arte rupestre de Tassili n’Ajjer','religion',8.00,25.50,'h','Miles de pinturas y grabados, los más antiguos de hace unos 10.000 años: fauna salvaje, figuras de «cabezas redondas», pastores con su ganado y, al final, caballos y camellos. Registran cómo el Sahara verde se convirtió en desierto.',[]],
+ ['krm',-2500,-1500,'Kerma, capital nubia','ciudad',30.40,19.60,'h','La deffufa, un enorme templo de adobe; tumbas reales con cientos de acompañantes sacrificados.',[]],
+ ['dht',-2000,-300,'Dhar Tichitt','ciudad',-9.40,18.45,'h','Centenares de recintos de piedra seca a lo largo de 800 km de escarpes: uno de los primeros paisajes de aldeas de África occidental.',[]],
+ ['nokt',-900,-1,'Terracotas de Nok','religion',8.10,9.80,'h','Cabezas y figuras de barro cocido, a menudo halladas en contextos funerarios; muchas han salido del país por el expolio y el mercado del arte.',[]],
+ ['cfu',-814,None,'Fundación de Cartago','politica',10.32,36.85,'h','Según la tradición, colonos de Tiro guiados por Elisa (la Dido de Virgilio). La arqueología confirma una ciudad a finales del siglo IX a. C.',[]],
+ ['cdes',-146,None,'Roma destruye Cartago','guerra',10.32,36.85,'h','Fin de la tercera guerra púnica; el territorio se convierte en la provincia romana de África.',[]],
+ ['grm',-500,500,'Garama','ciudad',12.95,26.55,'h','Capital de los garamantes, en pleno desierto del Fezán; Heródoto ya menciona a este pueblo.',[]],
+ ['djd',-250,1400,'Djenné-Djeno','ciudad',-4.55,13.89,'h','Ciudad de barro excavada desde 1977; llegó a tener unos 10.000 habitantes.',[]],
+ ['kmb',1068,None,'Al-Bakri describe la capital de Ghana','texto',-7.98,15.76,'h','Dos ciudades: la de los mercaderes musulmanes, con doce mezquitas; la del rey, con sus bosques sagrados. Suele identificarse con Kumbi Saleh.',[]],
+ ['igu',850,1000,'Bronces de Igbo-Ukwu','religion',7.02,6.02,'h','Vasos y adornos de bronce fundidos a la cera perdida con una finura sin igual en su época, junto a miles de cuentas de vidrio, algunas llegadas de muy lejos.',[]],
+ ['mpg',1075,1220,'Mapungubwe','ciudad',29.39,-22.20,'h','Primer reino del sur de África, sobre una colina junto al Limpopo; en sus tumbas apareció un rinoceronte de oro.',[]],
+ ['gzw',1250,1450,'Muros de Gran Zimbabue','ciudad',30.93,-20.27,'h','El mayor conjunto de piedra seca del África subsahariana. Los colonos europeos negaron durante décadas que lo hubieran construido africanos.',[]],
+ ['ifh',1100,1450,'Cabezas de Ife','religion',4.56,7.47,'h','Retratos de latón y terracota. Ife es para los yoruba el lugar donde los orishas crearon el mundo.',[['Los orishas cruzan el Atlántico','#orishas']]],
+]
+R += [
+ ['out',-68000,-48000,'La salida de África','mig','h',[[38.0,9.0,'África oriental'],[43.4,12.6,'Bab el-Mandeb'],[52.0,18.0,''],[60.0,24.0,''],[75.0,20.0,'India'],[95.0,18.0,''],[103.0,5.0,'Sunda'],[118.0,-6.0,''],[130.0,-12.0,'Sahul']],'Grupos de Homo sapiens salen de África hace unos 70.000 a 50.000 años y se cruzan con neandertales y denisovanos. Una ruta costera los lleva por el sur de Asia hasta Australia; otras, hacia Europa y Asia oriental. Las fechas exactas se discuten.',[]],
+ ['ban',-1500,500,'Expansión bantú: rama oriental','mig','h',[[9.5,6.0,'Camerún y Nigeria'],[15.0,2.0,''],[22.0,-1.5,''],[30.0,-2.5,'Grandes Lagos'],[34.0,-9.0,''],[32.0,-19.0,''],[30.0,-26.0,'Sur de África']],'Desde la frontera entre Nigeria y Camerún, agricultores que hablan lenguas bantúes se extienden durante unos dos milenios por casi toda el África central y austral, con el hierro y nuevos cultivos. El ritmo y las rutas se reconstruyen con la lingüística, la arqueología y el ADN.',[]],
+ ['ban2',-1000,500,'Expansión bantú: rama occidental','mig','h',[[9.5,6.0,'Camerún'],[11.5,-1.0,''],[13.2,-6.0,'Congo'],[14.5,-12.0,'Angola'],[17.5,-19.0,'']],'Por la selva y la costa atlántica hasta Angola y Namibia.',[]],
+ ['trs',300,1600,'Caravanas a través del Sahara','viaje','h',[[-4.27,31.28,'Siyilmasa'],[-6.5,25.0,''],[-10.0,17.5,'Awdaghust'],[-7.98,15.76,'Kumbi Saleh'],[-3.0,16.77,'Tombuctú']],'Con el camello, la sal del norte se cambia por el oro del Sahel; por las mismas rutas llegan el islam y la escritura árabe.',[]],
+]
+
 NOR_E={'tld','avr','tlt','nvs','svl','llu','cct','vsr','odo','clo','vou','tdr','boe','lmb','tol','isi','cov','poi','pip','aqg','crl','sgo','stb','vrd','clu','crn','nwg','skb','sth','tnm','tru','egt','hst','hoc','vix','ltn','gdp','tbg','bdc','tcg','hdw','pct','brx','sth2','bed','lnd','ken','gha','icel','oht','jel','ice','lam','hst2','upp','edd','shf','wst','als'}
 NOR_R={'vgr','vnr','atl','lmr','cim','got','asx','vkw','vka','vke','nmd'}
 E=[e+[0.5] if e[0] in NOR_E else e for e in E]
 R=[r+[0.5] if r[0] in NOR_R else r for r in R]
-ERAS = [[-3500,-2000,'Bronce antiguo'],[-2000,-1550,'Bronce medio'],[-1550,-1150,'Bronce reciente'],[-1150,-1000,'Hierro I'],[-1000,-586,'Hierro II: reinos de Israel y Judá'],[-586,-332,'Exilio y época persa'],[-332,-63,'Época helenística'],[-63,330,'Época romana'],[330,632,'Antigüedad tardía'],[632,1450,'Califatos y Edad Media'],[1450,1760,'Imperios oceánicos y Reforma'],[1760,1851,'Revolución Industrial']]
+ERAS = [[-320000,-10000,'Paleolítico · costas actuales: el mar estaba más bajo'],[-10000,-3500,'Holoceno: primeras cerámicas, ganado y cultivos'],[-3500,-2000,'Bronce antiguo'],[-2000,-1550,'Bronce medio'],[-1550,-1150,'Bronce reciente'],[-1150,-1000,'Hierro I'],[-1000,-586,'Hierro II: reinos de Israel y Judá'],[-586,-332,'Exilio y época persa'],[-332,-63,'Época helenística'],[-63,330,'Época romana'],[330,632,'Antigüedad tardía'],[632,1450,'Califatos y Edad Media'],[1450,1760,'Imperios oceánicos y Reforma'],[1760,1851,'Revolución Industrial']]
 
-GR = {'mes':'Mesopotamia','egi':'Egipto y Nubia','lev':'Levante: Canaán, Israel y Judá','ana':'Anatolia','ira':'Irán','gre':'Grecia y Roma','ara':'Arabia e islam','ind':'India','chi':'China y Asia central','ame':'América','eur':'Europa','nor':'Europa atlántica, celta y nórdica','rus':'Rusia','col':'Colonias europeas','afr':'África'}
+GR = {'mes':'Mesopotamia','egi':'Egipto y Nubia','lev':'Levante: Canaán, Israel y Judá','ana':'Anatolia','ira':'Irán','gre':'Grecia y Roma','ara':'Arabia e islam','ind':'India','chi':'China y Asia central','ame':'América','eur':'Europa','nor':'Europa atlántica, celta y nórdica','rus':'Rusia','col':'Colonias europeas','afr':'África','oce':'Oceanía','jap':'Japón'}
 
 ZJ=json.load(open('/home/claude/mapbuild/zonas.json'))
 Z=[[z[0],z[1],z[2],z[3],ZJ[z[0]]['lab'][0],ZJ[z[0]]['lab'][1],ZJ[z[0]]['d'],ZJ[z[0]]['bb'],z[8],z[9],z[10]] for z in Z]

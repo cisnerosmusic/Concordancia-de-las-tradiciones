@@ -2,7 +2,7 @@
 
 *Un estudio histórico de las semejanzas, diferencias y conexiones entre las tradiciones humanas*
 
-**Versión 0.3.30 · borrador en verificación · 12 de diciembre de 2026**
+**Versión 0.4.1 · borrador en verificación · 12 de diciembre de 2026**
 
 Consulta en línea: **https://concordancia.ernestocisneros.art**
 
@@ -36,7 +36,7 @@ La página se lee de arriba abajo en este orden: el mapa «El mundo en el tiempo
 - `biblioteca/lxx/`: Septuaginta según la edición de Henry Barclay Swete (dominio público), en la transcripción digital de First1KGreek (CC BY-SA 4.0), versículo por versículo junto al hebreo y la Reina-Valera 1909 en el Antiguo Testamento, alineada por tablas de equivalencia; se indican la numeración griega cuando difiere, los versículos que faltan y los capítulos que no se alinean.
 - `biblioteca/ave/`: texto avéstico de las Gathas, los fargards 1, 2 y 19 del Vendidad y el Zamyad Yasht, según la edición de Karl F. Geldner (1886–1896, dominio público), en la transcripción de Joseph H. Peterson (avesta.org, licencia CC BY 4.0); el proyecto lo convierte a escritura avéstica Unicode y a transliteración académica.
 - `biblioteca/gez/`: texto ge’ez completo de 1 Enoc según August Dillmann (1851, dominio público), en la digitalización de Michal Jerabek (1995) pasada a Unicode por Ran HaCohen. **Este archivo solo puede usarse con fines no comerciales y no puede venderse**: el aviso de copyright de Jerabek va dentro del propio archivo y debe acompañar a cualquier copia.
-- `datos/mapa.json` y `datos/mapa-base.json`: datos del mapa interactivo «El mundo en el tiempo» (pueblos y reinos con contornos históricos, acontecimientos y rutas del 3500 a. C. a 1850, con su grado de certeza) y su base geográfica, derivada de Natural Earth (dominio público). Los scripts que los generan están en `scripts/mapa/`.
+- `datos/mapa.json` y `datos/mapa-base.json`: datos del mapa interactivo «El mundo en el tiempo» (pueblos y reinos con contornos históricos, acontecimientos y rutas desde los primeros Homo sapiens, hace unos 315.000 años, hasta 1850, con su grado de certeza) y su base geográfica, derivada de Natural Earth (dominio público). Los scripts que los generan están en `scripts/mapa/`.
 - `datos/interlineal.json`: lectura palabra por palabra de 72 versículos (hebreo, arameo, griego, árabe, ge’ez y avéstico) con transliteración, glosa, análisis gramatical, traducción literal y notas en dos niveles. Los scripts que lo generan están en `scripts/interlineal/`.
 - `biblioteca/rig/`: Rigveda, himnos 1.32, 7.86, 10.10, 10.14, 10.72, 10.90, 10.121 y 10.129, traducción del proyecto desde R. T. H. Griffith (1896), de dominio público.
 - `biblioteca/sbr/`: Shatapatha Brahmana 1.8.1 (diluvio de Manu) y 11.1.6 (huevo de oro), traducción del proyecto desde J. Eggeling (Sacred Books of the East 12 y 44, 1882 y 1900), de dominio público.
@@ -98,4 +98,4 @@ Las correcciones son bienvenidas, sobre todo de especialistas. Abre un *issue* i
 
 © 2026 Ernesto Cisneros Cino. Texto, datos y código se publican con licencia [Creative Commons Atribución 4.0 Internacional (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.es). Puedes copiar, adaptar y redistribuir el material, incluso con fines comerciales, citando la autoría. Los textos de terceros citados conservan su propia licencia.
 
-Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 0.3.30 (borrador), 2026. https://concordancia.ernestocisneros.art
+Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 0.4.1 (borrador), 2026. https://concordancia.ernestocisneros.art

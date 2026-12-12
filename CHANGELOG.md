@@ -1,5 +1,15 @@
 # Registro de cambios
 
+## 0.4.1 · 12 dic 2026 · comienza la versión 0.4
+
+Fase 1 de la 0.4: el mapa del mundo entero. Primera entrega: tiempo profundo y África.
+
+- La línea del tiempo del mapa empieza ahora hace unos 315.000 años. El primer tramo, comprimido, llega al 3500 a. C.; las fechas de ese tramo se dan en «hace N años». Dos épocas nuevas: Paleolítico (con el aviso de que las costas son las actuales y el mar estaba más bajo) y Holoceno.
+- Nuevo tipo de acontecimiento: yacimiento arqueológico.
+- África: 10 zonas nuevas (Kerma, Tichitt, Nok, Cartago, garamantes, Urewe, Djenné-Djeno, Ghana, Gran Zimbabue e Ife) y 17 acontecimientos: Jebel Irhoud, Blombos, Shum Laka (con su ADN antiguo), Ounjougou, el arte de Tassili n’Ajjer, Kerma, Dhar Tichitt, las terracotas de Nok, la fundación y la destrucción de Cartago, Garama, Djenné-Djeno, la descripción de Ghana por al-Bakri, los bronces de Igbo-Ukwu, Mapungubwe, Gran Zimbabue y las cabezas de Ife.
+- 4 rutas: la salida de África (hasta Sahul), las dos ramas de la expansión bantú y las caravanas del Sahara.
+- Hoja de ruta: la 0.4 pasa a «en curso», con la fase 1 detallada.
+
 ## 0.3.30 · 12 dic 2026 · cierre de la versión 0.3
 
 - Nuevo orden de la página: mapa; capas del tiempo, con la elección del tema; desarrollo del tema elegido; fuentes y su contexto; temas transversales en el tiempo; los que vinieron a enseñar; las Marías; los orishas; el cristianismo, con los que dieron profundidad a su pensamiento; qué libros cuenta cada iglesia; palabras que se pierden; Biblioteca; cómo se construye; hoja de ruta.
