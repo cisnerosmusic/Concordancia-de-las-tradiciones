@@ -1,5 +1,13 @@
 # Registro de cambios
 
+## 0.3.21 · 12 dic 2026
+
+- Verificación de citas: las 183 citas entre comillas de las fichas bíblicas coinciden con el texto de la Biblioteca. Se corrigen seis que no coincidían (María, Satán, Ciro, el juicio y la creación).
+- Nueva convención: las comillas latinas «» marcan solo citas literales; las comillas simples ‘ ’ marcan significados y glosas.
+- Revisión de las citas del Corán, Enoc y el Avesta frente al texto original (árabe, ge'ez y avéstico). Todas son fieles. Ajustes de puntuación y redacción en Corán 2:259, 7:13, 7:18, 11:33, 20:87, 20:90, 41:11 y 41:12; la ficha de Abraham cita «valle sin cultivos» como en 14:37.
+- 1 Enoc 90:38: nota sobre la palabra ge'ez nagar, que los editores corrigen en «cordero»; «se alegró por ellos y por todos los toros», como dice el original.
+- Hoja de ruta: el árabe coránico figura como hecho (las 114 suras en texto uthmaní junto a la traducción del proyecto).
+
 ## 0.3.20 · 12 dic 2026
 
 - Las capas del tiempo marcan con ◆ y borde dorado los 46 textos que se pueden leer completos o en selección en la Biblioteca.
