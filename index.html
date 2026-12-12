@@ -41,7 +41,7 @@ button{font:inherit;color:inherit}:focus-visible{outline:2px solid var(--ver);ou
 .nav{display:flex;gap:18px;flex-wrap:wrap;margin-top:18px;font-size:15px}.nav a{color:#f4f6fb;text-underline-offset:4px}
 </style>
 <header class="band hd"><div class="in">
-<span class="ver">v0.3.17 · borrador en verificación · 11 dic 2026</span>
+<span class="ver">v0.3.18 · borrador en verificación · 11 dic 2026</span>
 <h1>Atlas Comparado de las Culturas</h1>
 <p class="sub" style="font-size:20px;font-style:italic;line-height:1.35;max-width:52ch;margin:2px 0 16px;opacity:.92">Un estudio histórico de las semejanzas, diferencias y conexiones entre las tradiciones humanas</p>
 <p>Figuras, relatos y palabras que viajan de Mesopotamia, Egipto, Canaán e Irán (Imperio persa) a la Biblia hebrea, el Libro de Enoc, los evangelios y el Corán. Junto a ese núcleo, paralelos de otras culturas (Grecia, la India, China, el mundo nórdico, África y América) que se comparan sin suponer contacto. Cada conexión indica dónde está, quién la escribió, en qué contexto y con qué grado de certeza.</p>
@@ -68,9 +68,9 @@ button{font:inherit;color:inherit}:focus-visible{outline:2px solid var(--ver);ou
 .geomap{position:relative;height:min(62vh,560px);min-height:320px;border:1px solid var(--line);border-radius:12px;overflow:hidden;touch-action:none;cursor:grab;background:var(--card)}.geomap:active{cursor:grabbing}
 #geo{width:100%;height:100%;display:block}
 .g-sea{fill:light-dark(#dfe8f2,#0f1a2e)}.g-land{fill:light-dark(#f4efe3,#1d2638);stroke:light-dark(#b9ae95,#3a4560);stroke-width:.6;vector-effect:non-scaling-stroke}.g-lake{fill:light-dark(#dfe8f2,#0f1a2e);stroke:light-dark(#9fb4cc,#2c3d5c);stroke-width:.5;vector-effect:non-scaling-stroke}.g-riv{fill:none;stroke:light-dark(#8fb0d6,#33507a);stroke-width:1;vector-effect:non-scaling-stroke}
-.gz{opacity:0;transition:opacity .6s;pointer-events:none}.gz.on{opacity:1}.gz ellipse{fill-opacity:.17;stroke-width:1.2;vector-effect:non-scaling-stroke}.gz.unc ellipse{stroke-dasharray:5 4}
+.gz{opacity:0;transition:opacity .6s;pointer-events:none}.gz.on{opacity:1}.gz path{fill-opacity:.2;stroke-width:1.3;stroke-linejoin:round}.gz.unc path{stroke-dasharray:5 4}
 .z-mes{--zc:#b0632a}.z-egi{--zc:#b8901d}.z-lev{--zc:#2f6fb5}.z-ana{--zc:#8a5a9c}.z-ira{--zc:#2f8a5f}.z-gre{--zc:#a3394a}.z-ara{--zc:#3c8f8f}.z-ind{--zc:#c0603a}.z-chi{--zc:#b03a2e}.z-ame{--zc:#5e7d2a}
-.gz ellipse{fill:var(--zc);stroke:var(--zc)}
+.gz path{fill:var(--zc);stroke:var(--zc)}
 .g-lbl text{paint-order:stroke;stroke:light-dark(#fffaf0,#0e1422);stroke-linejoin:round;pointer-events:none}.g-lbl .zl{fill:light-dark(#3b3020,#e7dcc6);font-family:Marcellus,serif;letter-spacing:.02em}.g-lbl .wl{fill:var(--ink);font-family:Spectral,serif;font-style:italic}
 .gr{display:none;cursor:pointer}.gr.on{display:inline}.gr path{fill:none;stroke-width:2.6;stroke:var(--rc);animation:gdraw 1.6s ease-out}.gr circle{fill:var(--rc)}.gr.sel path{stroke-width:4.5}
 .r-mig{--rc:#2f6fb5}.r-dep{--rc:#c23a20}.r-camp{--rc:#7a3b1e}.r-viaje{--rc:#7b3fa0}
@@ -88,7 +88,7 @@ button{font:inherit;color:inherit}:focus-visible{outline:2px solid var(--ver);ou
 .gcards{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:12px}.gcard{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px}.gcard.sel{border-color:var(--lap);box-shadow:0 0 0 2px var(--lap) inset}.gcard h4{margin:4px 0 6px;font:600 17px/1.3 Spectral,serif}.gcard h4 .lnk{font:inherit;color:var(--ink);text-decoration:none}.gcard h4 .lnk:hover{color:var(--lap);text-decoration:underline}.gcard p{margin:0;font-size:15px;line-height:1.5}.gm{display:flex;flex-wrap:wrap;align-items:center;gap:6px;font-size:12.5px;color:var(--mute)}
 .cb{font-size:11.5px;border-radius:999px;padding:1px 8px;border:1px solid}.cb.c-h{color:#2f7d4f;border-color:#2f7d4f}.cb.c-d{color:#a06a00;border-color:#a06a00}.cb.c-t{color:#7b3fa0;border-color:#7b3fa0}
 .gel{font-style:italic;color:var(--mute)}.gcard:has(.gel){opacity:.8}.gk{display:flex;flex-wrap:wrap;gap:4px 12px;margin-top:8px!important;font-size:14px}.gk a{color:var(--lap)}
-.gzt{font:600 14px Spectral,serif;text-transform:uppercase;letter-spacing:.04em;color:var(--mute);margin:20px 0 8px}.gzs{display:flex;flex-wrap:wrap;gap:6px}.gzs .chip{border-inline-start:4px solid var(--zc);min-height:34px;padding:4px 10px;font-size:13.5px}
+.gzt{font:600 14px Spectral,serif;text-transform:uppercase;letter-spacing:.04em;color:var(--mute);margin:20px 0 8px}.gzn{margin-top:10px!important;max-width:80ch}.gzs{display:flex;flex-wrap:wrap;gap:6px}.gzs .chip{border-inline-start:4px solid var(--zc);min-height:34px;padding:4px 10px;font-size:13.5px}
 @media (max-width:600px){.gtk .tm{display:none}.geoyr b{font-size:20px}.gbtn{padding:6px 9px}.gsp{display:none}}
 </style>
 <section class="band" id="mundo"><div class="in">
@@ -99,7 +99,7 @@ button{font:inherit;color:inherit}:focus-visible{outline:2px solid var(--ver);ou
 <div class="geotl"><label class="sr" for="geoR">Año</label><input type="range" id="geoR" min="0" max="1000" step="1" value="0"><div class="gtk" id="geoTk" aria-hidden="true"></div></div>
 <div class="geoleg"><span><i class="dot t-guerra"></i>Guerra</span><span><i class="dot t-politica"></i>Política</span><span><i class="dot t-ciudad"></i>Ciudades</span><span><i class="dot t-texto"></i>Textos</span><span><i class="dot t-religion"></i>Religión</span><span><i class="dot t-catastrofe"></i>Catástrofe</span><span><i class="ln c-h"></i>Documentado</span><span><i class="ln c-d"></i>Discutido</span><span><i class="ln c-t"></i>Tradición</span></div>
 <div id="geoP" class="geop" aria-live="polite"></div>
-<p class="hint" style="max-width:80ch;margin-top:18px">Las zonas de los pueblos y reinos son óvalos aproximados que marcan su núcleo, no fronteras: en la Antigüedad los límites eran difusos y cambiaban. «Documentado» indica fuentes de la época o arqueología; «Discutido», fechas o alcance en debate; «Tradición», un relato sin confirmación independiente, como los viajes de los patriarcas o el Éxodo, que se dibujan con la fecha que suele deducirse del relato. Las costas y los ríos son los actuales: el golfo Pérsico llegaba entonces más al norte y los cauces se han desplazado. Base geográfica: Natural Earth (dominio público). Arrastra para mover el mapa; Ctrl o ⌘ con la rueda para acercar.</p>
+<p class="hint" style="max-width:80ch;margin-top:18px">Los contornos de los pueblos y reinos siguen los mapas de los atlas históricos de referencia y se recortan con la costa real; muestran la extensión en un momento representativo (la ficha de cada uno dice cuál) y llevan línea discontinua cuando su extensión se discute. En la Antigüedad los límites eran difusos: eran franjas más que líneas que cambiaban de un reinado a otro. «Documentado» indica fuentes de la época o arqueología; «Discutido», fechas o alcance en debate; «Tradición», un relato sin confirmación independiente, como los viajes de los patriarcas o el Éxodo, que se dibujan con la fecha que suele deducirse del relato. Las costas y los ríos son los actuales: el golfo Pérsico llegaba entonces más al norte y los cauces se han desplazado. Base geográfica: Natural Earth (dominio público). Arrastra para mover el mapa; Ctrl o ⌘ con la rueda para acercar.</p>
 </div></section>
 
 <section class="band mapa" id="mapa"><div class="in">
@@ -308,7 +308,7 @@ tr.pas td{background:var(--card);padding:0}.pbox{max-height:440px;overflow:auto;
 <div id="libShelf" class="shelf"><p class="hint">Cargando la biblioteca…</p></div>
 </div></section>
 <div id="libR" class="libr" hidden role="dialog" aria-modal="true" aria-label="Sala de lectura">
-<header class="librh"><button type="button" class="librx" id="libX">← Biblioteca</button><nav class="crumb" id="libCrumb" aria-label="Ubicación"></nav><div class="librc" id="libNav"><button type="button" data-go="-1" aria-label="Capítulo anterior">‹</button><select id="libS" aria-label="Capítulo"></select><button type="button" data-go="1" aria-label="Capítulo siguiente">›</button></div><span class="libver">v0.3.17</span></header>
+<header class="librh"><button type="button" class="librx" id="libX">← Biblioteca</button><nav class="crumb" id="libCrumb" aria-label="Ubicación"></nav><div class="librc" id="libNav"><button type="button" data-go="-1" aria-label="Capítulo anterior">‹</button><select id="libS" aria-label="Capítulo"></select><button type="button" data-go="1" aria-label="Capítulo siguiente">›</button></div><span class="libver">v0.3.18</span></header>
 <div class="librb"><div id="libT" class="libbox" aria-live="polite"></div></div>
 </div>
 
@@ -392,7 +392,7 @@ footer{font-size:14px;color:var(--mute);padding:24px max(5vw,16px);border-top:1p
 </div>
 </div></section>
 
-<footer><div class="in">Atlas Comparado de las Culturas · v0.3.17 · borrador en verificación del 11 de diciembre de 2026 · Fechas y atribuciones según el consenso académico aproximado; donde hay debate se indica. © 2026 Ernesto Cisneros Cino · <a href="https://creativecommons.org/licenses/by/4.0/deed.es" rel="license">CC BY 4.0</a> · <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones">Repositorio</a></div></footer>
+<footer><div class="in">Atlas Comparado de las Culturas · v0.3.18 · borrador en verificación del 11 de diciembre de 2026 · Fechas y atribuciones según el consenso académico aproximado; donde hay debate se indica. © 2026 Ernesto Cisneros Cino · <a href="https://creativecommons.org/licenses/by/4.0/deed.es" rel="license">CC BY 4.0</a> · <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones">Repositorio</a></div></footer>
 
 <script>
 {
@@ -1421,7 +1421,7 @@ async function init(){
   el('rect',{x:-2000,y:-2000,width:W0+4000,height:H0+4000,class:'g-sea'},svg);
   el('path',{d:B.land,class:'g-land'},svg);el('path',{d:B.lake,class:'g-lake'},svg);el('path',{d:B.riv,class:'g-riv'},svg);
   gZ=el('g',{},svg);gR=el('g',{},svg);gE=el('g',{},svg);gL=el('g',{class:'g-lbl'},svg);
-  D.Z.forEach(z=>{const[c0,c1]=PR(z[4],z[5]),ex=Math.abs(PR(z[4]+z[6],z[5])[0]-c0),ey=Math.abs(PR(z[4],z[5]+z[7])[1]-c1);const g=el('g',{class:`gz z-${z[8]}${z[9]!=='h'?' unc':''}`},gZ);el('ellipse',{cx:c0,cy:c1,rx:ex,ry:ey},g);const t=el('text',{x:c0,y:c1,'text-anchor':'middle'},gL);t.textContent=z[1];t.setAttribute('class','zl');ZN.push({z,g,t,c:[c0,c1],r:[ex,ey]})});
+  D.Z.forEach(z=>{const[c0,c1]=PR(z[4],z[5]),bb=z[7];const g=el('g',{class:`gz z-${z[8]}${z[9]!=='h'?' unc':''}`},gZ);el('path',{d:z[6],'vector-effect':'non-scaling-stroke'},g);const t=el('text',{x:c0,y:c1,'text-anchor':'middle','dominant-baseline':'middle'},gL);t.textContent=z[1];t.setAttribute('class','zl');ZN.push({z,g,t,c:[c0,c1],r:[(bb[2]-bb[0])/2,(bb[3]-bb[1])/2],bb})});
   D.R.forEach(r=>{const P=r[6].map(p=>PR(p[0],p[1]));const g=el('g',{class:`gr r-${r[4]} c-${r[5]}`},gR);const p=el('path',{d:catmull(P),'marker-end':`url(#geoAr-${r[4]})`,'vector-effect':'non-scaling-stroke'},g);const ws=r[6].map((q,i)=>q[2]?{p:P[i],n:q[2]}:null).filter(Boolean);const dots=ws.map(w=>el('circle',{cx:w.p[0],cy:w.p[1],r:2},g));const lbs=ws.map(w=>{const t=el('text',{x:w.p[0],y:w.p[1],class:'wl'},gL);t.textContent=w.n;return t});g.addEventListener('click',()=>pick('r',r[0]));RN.push({r,g,P,dots,lbs,path:p})});
   D.E.forEach(e=>{const[x,y]=PR(e[5],e[6]);const g=el('g',{class:`ge t-${e[4]}`,tabindex:'-1'},gE);const c=el('circle',{cx:x,cy:y,r:5},g);el('title',{},g).textContent=e[3];g.addEventListener('click',()=>pick('e',e[0]));EN.push({e,g,c,p:[x,y]})});
   vb={x:0,y:OY,w:W0,h:H0};fit();
@@ -1448,13 +1448,13 @@ function setYear(y,now){year=y;const A=act(y);
   const pts=focusPts(A);applyVB();panel(A);
   if(follow){const key=A.E.map(n=>n.e[0]).concat(A.R.map(n=>n.r[0])).join();if(key!==lastFocus||now){lastFocus=key;clearTimeout(setYear.t);setYear.t=setTimeout(()=>flyTo(pts.length?bboxOf(pts):world()),now?0:220)}}}
 function focusPts(A){const NE=PR(25,45),NE2=PR(60,22),it=[...A.E.map(n=>({id:n.e[0],P:[n.p],w:1})),...A.R.map(n=>({id:n.r[0],P:n.P,w:2}))];const C=[];it.forEach(i=>{const c=i.P.reduce((s,p)=>[s[0]+p[0]/i.P.length,s[1]+p[1]/i.P.length],[0,0]);let best=null,bd=1e9;C.forEach(k=>{const d=Math.hypot(k.c[0]-c[0],k.c[1]-c[1]);if(d<bd){bd=d;best=k}});if(best&&bd<190){best.items.push(i);best.c=[(best.c[0]*(best.items.length-1)+c[0])/best.items.length,(best.c[1]*(best.items.length-1)+c[1])/best.items.length]}else C.push({c,items:[i]})});const wt=k=>k.items.reduce((s,i)=>s+i.w,0)+(k.c[0]>NE[0]&&k.c[0]<NE2[0]&&k.c[1]>NE[1]&&k.c[1]<NE2[1]?.5:0);C.sort((a,b)=>wt(b)-wt(a));FOC=new Set(C.length>1?C[0].items.map(i=>i.id):[]);return C.length?C[0].items.flatMap(i=>i.P):[]}
-let FOC=new Set();
+let FOC=new Set(),ZSEL=null;
 function badge(c){return`<span class="cb c-${c}" title="${esc(CED[c])}">${CE[c]}</span>`}
 function links(L){return L.length?`<p class="gk">${L.map(([t,h])=>`<a href="${h}">${esc(t)}</a>`).join('')}</p>`:''}
 function panel(A){const it=[...A.E.map(n=>({k:'e',id:n.e[0],a:n.e[1],b:n.e[2],t:n.e[3],ty:TY[n.e[4]],c:n.e[7],d:n.e[8],L:n.e[9],cls:'t-'+n.e[4]})),...A.R.filter(n=>n.r[7]).map(n=>({k:'r',id:n.r[0],a:n.r[1],b:n.r[2],t:n.r[3],ty:RT[n.r[4]],c:n.r[5],d:n.r[7],L:n.r[8],cls:'r-'+n.r[4]}))].sort((x,y)=>x.a-y.a);
   const zs=A.Z.map(n=>n.z);
   pan.innerHTML=(it.length?`<div class="gcards">${it.map(i=>`<article class="gcard${sel===i.id?' sel':''}" data-k="${i.k}" data-id="${i.id}"><div class="gm"><i class="dot ${i.cls}"></i>${esc(i.ty)} · ${fr(i.a,i.b)} ${badge(i.c)}${FOC.size&&!FOC.has(i.id)?'<span class="gel">mientras tanto, en otro lugar</span>':''}</div><h4><button type="button" class="lnk" data-k="${i.k}" data-id="${i.id}">${esc(i.t)}</button></h4><p>${esc(i.d)}</p>${links(i.L)}</article>`).join('')}</div>`:`<p class="hint">Sin acontecimientos registrados en estos años. Mueve la línea del tiempo o usa «Siguiente».</p>`)+
-   (zs.length?`<h4 class="gzt">Pueblos y reinos en ${fy(year)}</h4><div class="gzs">${zs.map(z=>`<button type="button" class="chip z-${z[8]}" data-z="${z[0]}" title="${esc(z[10])}">${esc(z[1])}${z[9]!=='h'?' <small>(discutido)</small>':''}</button>`).join('')}</div>`:'')}
+   (zs.length?`<h4 class="gzt">Pueblos y reinos en ${fy(year)}</h4><div class="gzs">${zs.map(z=>`<button type="button" class="chip z-${z[8]}" data-z="${z[0]}" title="${esc(z[10])}">${esc(z[1])}${z[9]!=='h'?' <small>(discutido)</small>':''}</button>`).join('')}</div><p class="gzn hint">${(()=>{const n=zs.find(z=>z[0]===ZSEL);return n?`<b>${esc(n[1])}</b> · ${fr(n[2],n[3])}${n[9]!=='h'?' · discutido':''}. ${esc(n[10])}`:'Toca un pueblo o reino para ver su ficha y acercarte a él.'})()}</p>`:'')}
 function pick(k,id){sel=id;const n=k==='e'?EN.find(n=>n.e[0]===id):RN.find(n=>n.r[0]===id);if(!n)return;const pts=k==='e'?[n.p]:n.P;follow=false;syncFollow();flyTo(bboxOf(pts,k==='e'?110:70));setYear(year);const c=pan.querySelector(`.gcard[data-id="${id}"]`);if(c)c.scrollIntoView({block:'nearest',behavior:'smooth'})}
 function syncFollow(){$('geoF').setAttribute('aria-pressed',follow)}
 const evYears=()=>[...D.E.map(e=>e[1]),...D.R.filter(r=>r[7]).map(r=>r[1])].sort((a,b)=>a-b);
@@ -1467,7 +1467,7 @@ function bind(){
   const zoom=f=>{follow=false;syncFollow();const cx=vb.x+vb.w/2,cy=vb.y+vb.h/2,w=Math.min(world().w,Math.max(40,vb.w*f));flyTo({x:cx-w/2,y:cy-w/aspect()/2,w,h:w/aspect()},300)};
   $('geoZi').addEventListener('click',()=>zoom(.6));$('geoZo').addEventListener('click',()=>zoom(1/.6));
   $('geoPlay').addEventListener('click',()=>{if(playT){clearInterval(playT);playT=0;$('geoPlay').textContent='▶ Reproducir';return}follow=true;syncFollow();if(+rng.value>=1000)rng.value=0;$('geoPlay').textContent='❚❚ Pausa';playT=setInterval(()=>{const v=+rng.value+1;if(v>1000){clearInterval(playT);playT=0;$('geoPlay').textContent='▶ Reproducir';return}rng.value=v;sel=null;setYear(u2y(v))},110)});
-  pan.addEventListener('click',e=>{const b=e.target.closest('[data-id].lnk');if(b){pick(b.dataset.k,b.dataset.id);return}const z=e.target.closest('[data-z]');if(z){const n=ZN.find(n=>n.z[0]===z.dataset.z);follow=false;syncFollow();flyTo(bboxOf([[n.c[0]-n.r[0],n.c[1]-n.r[1]],[n.c[0]+n.r[0],n.c[1]+n.r[1]]],60))}});
+  pan.addEventListener('click',e=>{const b=e.target.closest('[data-id].lnk');if(b){pick(b.dataset.k,b.dataset.id);return}const z=e.target.closest('[data-z]');if(z){const n=ZN.find(n=>n.z[0]===z.dataset.z);ZSEL=n.z[0];const zn=pan.querySelector('.gzn');if(zn)zn.innerHTML=`<b>${esc(n.z[1])}</b> · ${fr(n.z[2],n.z[3])}${n.z[9]!=='h'?' · discutido':''}. ${esc(n.z[10])}`;follow=false;syncFollow();flyTo(bboxOf([[n.bb[0],n.bb[1]],[n.bb[2],n.bb[3]]],40))}});
   let drag=null;
   wrap.addEventListener('pointerdown',e=>{if(e.button!==0)return;drag={x:e.clientX,y:e.clientY,v:{...vb},moved:false};wrap.setPointerCapture(e.pointerId)});
   wrap.addEventListener('pointermove',e=>{if(!drag)return;const dx=e.clientX-drag.x,dy=e.clientY-drag.y;if(!drag.moved&&Math.hypot(dx,dy)<4)return;if(!drag.moved){drag.moved=true;follow=false;syncFollow();cancelAnimationFrame(anim)}const k=vb.w/wrap.clientWidth;vb={...vb,x:drag.v.x-dx*k,y:drag.v.y-dy*k};applyVB()});

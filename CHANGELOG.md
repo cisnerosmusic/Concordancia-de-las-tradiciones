@@ -1,5 +1,12 @@
 # Registro de cambios
 
+## 0.3.18 · 11 dic 2026
+
+- Mapa: los óvalos de los pueblos y reinos se sustituyen por contornos trazados según los atlas históricos de referencia, recortados con la costa real (Natural Earth). Egipto sigue el valle del Nilo; los imperios muestran su extensión en un momento representativo, indicado en la ficha de cada uno.
+- Fases nuevas para seguir los cambios de extensión: imperio neoasirio (formación y apogeo), república romana (antes y después de 133 a. C.), reino ptolemaico y seléucida (antes y después de Panion y de la pérdida de Mesopotamia), Partia e imperio parto, imperio bizantino en tres etapas.
+- Zonas nuevas: Babilonia entre los casitas y Asiria, Urartu y Lidia.
+- Al tocar un pueblo o reino, su ficha aparece bajo la lista.
+
 ## 0.3.17 · 11 dic 2026
 
 - Nuevo mapa interactivo «El mundo en el tiempo»: línea del tiempo del 3500 a. C. al 1700 d. C. con 64 pueblos y reinos, 85 acontecimientos (guerras, política, ciudades, textos, religión, catástrofes) y 25 rutas (migraciones, deportaciones, campañas y viajes).
