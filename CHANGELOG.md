@@ -1,5 +1,12 @@
 # Registro de cambios
 
+## 0.3.25 · 12 dic 2026
+
+- Lectura interlineal, fase 3 (griego): 20 versículos del Nuevo Testamento según Nestle 1904 (Mt 1:21, 1:23, 4:1, 16:16; Mc 6:3, 9:43, 14:62; Lc 16:23, 23:43; Jn 1:1, 21:15; Rom 3:28, 5:12; 1 Co 1:2, 15:12; Gál 1:1, 2:16; Heb 11:5; Jds 14; Ap 12:9). En total, 60 versículos y 1014 palabras analizadas.
+- Morfología y lemas del griego: biblicalhumanities.org (Ulrik Sandborg-Petersen sobre el trabajo de Maurice A. Robinson, CC0). Transliteración automática del proyecto, con acentos y espíritu áspero.
+- Varias lecturas griegas completan a las hebreas en la misma nota: ʿalmāh (Is 7:14 y Mt 1:23), gêhinnōm (Jr 7:31 y Mc 9:43), šəʾôl (Gn 37:35 y Lc 16:23), pardēs (Cnt 4:13 y Lc 23:43), bar ʾĕnāš (Dn 7:13 y Mc 14:62), Yēšûaʿ (Neh 8:17 y Mt 1:21).
+- La sección «Palabras que cambian al traducir» suma lecturas para lógos y agápē · philía.
+
 ## 0.3.24 · 12 dic 2026
 
 - Notas de lengua y sección «Palabras que cambian al traducir»: 73 notas pasan a la convención de comillas. Los significados y glosas van ahora entre comillas simples (‘brea’, ‘soplo, vapor’); las comillas latinas quedan para las citas literales de la Reina-Valera («vanidad de vanidades», «Yo soy el que soy») y para palabras españolas citadas como tales («califa», «diablo», «paraíso»).
