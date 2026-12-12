@@ -1,5 +1,13 @@
 # Registro de cambios
 
+## 0.3.29 · 12 dic 2026 · cierre de la versión 0.3
+
+- Mapa: al-Ándalus se divide en fases (hasta 1084; almorávides y almohades, 1085–1235; reino nazarí de Granada, 1238–1492). Se añaden los reinos cristianos del norte (1085–1229), Aragón y Cataluña (1085–1237), la Corona de Aragón (1238–1478), la Corona de Castilla (1230–1478) y el reino de Portugal antes del Algarve (1143–1248). El mapa ya no muestra al-Ándalus entero hasta 1492.
+- 7 acontecimientos: toma de Toledo, Averroes, Maimónides, los traductores de Toledo, Las Navas de Tolosa, la toma de Sevilla y Ramon Llull.
+- Revisión general: 341 archivos de datos válidos; capítulos de los 119 libros completos; enlaces a la Biblioteca comprobados; recorrido sin errores por las 14 fichas, las 40 obras y el primer capítulo de cada libro; sin desbordamiento horizontal en móvil; 183 citas bíblicas sin fallos.
+- La sala de lectura ya no pide la Septuaginta del Eclesiastés, que no existe en la transcripción de Swete usada (antes producía un error 404 silencioso).
+- Hoja de ruta: la versión 0.3 queda cerrada en 0.3.29; la 0.4 pasa a ser la próxima.
+
 ## 0.3.28 · 12 dic 2026
 
 - Mapa: Europa occidental entre Roma y el Sacro Imperio. 14 zonas nuevas: Imperio romano de Occidente (395–476), reinos visigodos de Tolosa y de Toledo, suevos, vándalos, burgundios, ostrogodos, lombardos, reino franco merovingio, Imperio carolingio, las tres Francias del Tratado de Verdún y el reino de Asturias y León.

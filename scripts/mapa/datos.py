@@ -60,7 +60,7 @@ Z = [
  ['ras','Califato de los rashidun',632,661,42.0,27.0,12,8,'ara','h','Los cuatro primeros califas, desde Medina.'],
  ['ome','Califato omeya',661,750,25.0,30.0,33,10,'ara','h','Capital en Damasco; de al-Ándalus al Indo. Contorno hacia 750.'],
  ['aba','Califato abasí',750,1258,45.0,30.0,15,8,'ara','h','Capital en Bagdad desde 762. Contorno hacia 850; muchas provincias se independizan después.'],
- ['and','Al-Ándalus',711,1492,-4.5,38.5,3.8,2.2,'ara','h','La península ibérica bajo dominio musulmán, cada vez más reducida. Contorno hacia 1000.'],
+ ['and','Al-Ándalus',711,1084,-4.5,38.5,3.8,2.2,'ara','h','La península ibérica bajo dominio musulmán: emirato y califato de Córdoba (929–1031) y después los reinos de taifas. Contorno hacia 1000.'],
  ['mng','Imperio mongol',1206,1368,95.0,45.0,32,11,'chi','h','Saquea Bagdad en 1258. Contorno hacia 1279, ya dividido en kanatos.'],
  ['ind','Civilización del Indo',-2600,-1900,69.5,27.5,6,5,'ind','h','Harappa y Mohenjo-Daro.'],
  ['ved','India védica',-1500,-500,76.0,29.5,6,3,'ind','d','Del Punjab al Ganges; fechas aproximadas.'],
@@ -94,7 +94,7 @@ Z += [
  ['rus','Imperio ruso',1690,1850,90.0,62.0,0,0,'rus','h','Desde Pedro el Grande; contorno hacia 1800, del Báltico al Pacífico.'],
  ['hre','Sacro Imperio Romano Germánico',962,1806,10.5,50.0,0,0,'eur','h','Conjunto de principados, ciudades y obispados bajo un emperador electo; Napoleón lo disuelve en 1806.'],
  ['esp','Castilla y Aragón (España)',1479,1850,-3.7,40.2,0,0,'eur','h','Unión dinástica de los Reyes Católicos.'],
- ['por','Portugal',1143,1850,-8.0,39.7,0,0,'eur','h','Abre la ruta marítima a la India por el sur de África.'],
+ ['por','Portugal',1249,1850,-8.0,39.7,0,0,'eur','h','Abre la ruta marítima a la India por el sur de África.'],
  ['fra','Francia',987,1850,2.5,46.8,0,0,'eur','h','Contorno hacia 1700.'],
  ['gb','Inglaterra y Escocia (Gran Bretaña)',1603,1850,-2.5,53.5,0,0,'eur','h','Unión de coronas en 1603; Gran Bretaña desde 1707; Irlanda se une en 1801. Cuna de la Revolución Industrial.'],
  ['hab','Monarquía de los Habsburgo',1526,1850,17.5,47.5,0,0,'eur','h','Austria, Bohemia y Hungría; contorno hacia 1750.'],
@@ -421,7 +421,27 @@ R += [
  ['lmr',568,572,'Los lombardos: de Panonia a Pavía','mig','h',[[19.0,47.0,'Panonia'],[13.43,46.09,'Cividale'],[9.16,45.19,'Pavía']],'Alboíno conduce a su pueblo a Italia; Pavía cae en 572 tras un asedio de tres años.',[]],
 ]
 
-NOR_E={'cct','vsr','odo','clo','vou','tdr','boe','lmb','tol','isi','cov','poi','pip','aqg','crl','sgo','stb','vrd','clu','crn','nwg','skb','sth','tnm','tru','egt','hst','hoc','vix','ltn','gdp','tbg','bdc','tcg','hdw','pct','brx','sth2','bed','lnd','ken','gha','icel','oht','jel','ice','lam','hst2','upp','edd','shf','wst','als'}
+
+Z += [
+ ['and2','Al-Ándalus (almorávides y almohades)',1085,1235,0,0,0,0,'ara','h','Tras la caída de Toledo (1085) los taifas llaman a los almorávides del Magreb; desde 1147 gobiernan los almohades. La derrota de Las Navas de Tolosa (1212) abre el valle del Guadalquivir a Castilla. Contorno hacia 1150.'],
+ ['crn1','Reinos cristianos del norte',1085,1229,0,0,0,0,'eur','h','León, Castilla y Navarra. Su frontera baja del Duero al Tajo con la toma de Toledo (1085). Castilla y León se separan en 1157 y se reúnen en 1230. Contorno hacia 1150.'],
+ ['arag1','Aragón y Cataluña',1085,1237,0,0,0,0,'eur','h','El reino de Aragón toma Zaragoza (1118) y se une a los condados catalanes en 1137; Tortosa y Lérida caen en 1148 y 1149. Contorno hacia 1150.'],
+ ['arag','Corona de Aragón',1238,1478,0,0,0,0,'eur','h','Jaime I conquista Mallorca (1229) y Valencia (1238); después la Corona se extiende por Sicilia, Cerdeña y Nápoles. Contorno peninsular hacia 1300.'],
+ ['por1','Reino de Portugal',1143,1248,0,0,0,0,'eur','h','Reconocido en 1143; Alfonso Enríquez toma Lisboa en 1147 con ayuda de cruzados del norte. El Algarve se conquista en 1249.'],
+ ['cas','Corona de Castilla',1230,1478,0,0,0,0,'eur','h','Unión definitiva de Castilla y León (1230). Fernando III toma Córdoba (1236) y Sevilla (1248). En 1479 se une a la Corona de Aragón por el matrimonio de Isabel y Fernando.'],
+ ['nazr','Reino nazarí de Granada',1238,1492,0,0,0,0,'ara','h','Último Estado musulmán de la península, tributario de Castilla durante buena parte de su historia; construye la Alhambra. Cae en 1492.'],
+]
+E += [
+ ['tld',1085,None,'Alfonso VI toma Toledo','guerra',-4.02,39.86,'h','La antigua capital visigoda pasa a Castilla; la frontera llega al Tajo.',[]],
+ ['avr',1126,1198,'Averroes en Córdoba','texto',-4.78,37.88,'h','Comentarista de Aristóteles; sus obras, traducidas al latín, alimentan la filosofía escolástica.',[]],
+ ['mmd',1138,1204,'Maimónides','texto',-4.78,37.88,'h','Nace en Córdoba y huye de los almohades; escribe en Fustat la Guía de perplejos y la Mishné Torá.',[]],
+ ['tlt',1130,1284,'Traductores de Toledo','texto',-4.02,39.86,'h','Obras árabes de filosofía, astronomía y medicina pasan al latín y, con Alfonso X, al castellano.',[]],
+ ['nvs',1212,None,'Batalla de Las Navas de Tolosa','guerra',-3.58,38.30,'h','Castilla, Aragón y Navarra vencen a los almohades.',[]],
+ ['svl',1248,None,'Fernando III toma Sevilla','guerra',-5.99,37.39,'h','Tras Córdoba (1236) y Jaén (1246), el valle del Guadalquivir queda en manos castellanas.',[]],
+ ['llu',1274,1315,'Ramon Llull','texto',2.65,39.57,'h','Filósofo mallorquín que escribe en catalán, árabe y latín; busca un arte racional para dialogar con judíos y musulmanes.',[]],
+]
+
+NOR_E={'tld','avr','tlt','nvs','svl','llu','cct','vsr','odo','clo','vou','tdr','boe','lmb','tol','isi','cov','poi','pip','aqg','crl','sgo','stb','vrd','clu','crn','nwg','skb','sth','tnm','tru','egt','hst','hoc','vix','ltn','gdp','tbg','bdc','tcg','hdw','pct','brx','sth2','bed','lnd','ken','gha','icel','oht','jel','ice','lam','hst2','upp','edd','shf','wst','als'}
 NOR_R={'vgr','vnr','atl','lmr','cim','got','asx','vkw','vka','vke','nmd'}
 E=[e+[0.5] if e[0] in NOR_E else e for e in E]
 R=[r+[0.5] if r[0] in NOR_R else r for r in R]
