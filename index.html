@@ -14,7 +14,7 @@
    PICTURE: la línea del tiempo por tradiciones, que se ilumina según la figura elegida.
    COLOUR and TYPE: lapislázuli dominante, blanco, bermellón de acento; Marcellus (inscripción) + Spectral, Noto para hebreo, griego y árabe.
    LAYOUT: banda de título, el mapa a todo ancho, la tabla de la figura, fichas de fuentes, glosario, hoja de ruta. */
-:root{color-scheme:light dark;--bg:light-dark(#fcfcfa,#0e1422);--ink:light-dark(#18202e,#e7eaf1);--mute:light-dark(#5a6375,#9ba4b6);--lap:light-dark(#1f3f8f,#8aa4f2);--band:light-dark(#1c3578,#13224a);--ver:light-dark(#c23a20,#ff7b5e);--line:light-dark(#e1e4eb,#263049);--card:light-dark(#ffffff,#151d30);--soft:light-dark(#eef1f8,#1a2440)}
+:root{color-scheme:light dark;--bg:light-dark(#fcfcfa,#0e1422);--ink:light-dark(#18202e,#e7eaf1);--mute:light-dark(#5a6375,#9ba4b6);--lap:light-dark(#1f3f8f,#8aa4f2);--band:light-dark(#1c3578,#13224a);--ver:light-dark(#c23a20,#ff7b5e);--line:light-dark(#e1e4eb,#263049);--card:light-dark(#ffffff,#151d30);--soft:light-dark(#eef1f8,#1a2440);--lib:light-dark(#a8740b,#e0b04a)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Spectral,"Noto Serif",Georgia,serif;overflow-x:clip}
@@ -41,7 +41,7 @@ button{font:inherit;color:inherit}:focus-visible{outline:2px solid var(--ver);ou
 .nav{display:flex;gap:18px;flex-wrap:wrap;margin-top:18px;font-size:15px}.nav a{color:#f4f6fb;text-underline-offset:4px}
 </style>
 <header class="band hd"><div class="in">
-<span class="ver">v0.3.19 · borrador en verificación · 11 dic 2026</span>
+<span class="ver">v0.3.20 · borrador en verificación · 11 dic 2026</span>
 <h1>Atlas Comparado de las Culturas</h1>
 <p class="sub" style="font-size:20px;font-style:italic;line-height:1.35;max-width:52ch;margin:2px 0 16px;opacity:.92">Un estudio histórico de las semejanzas, diferencias y conexiones entre las tradiciones humanas</p>
 <p>Figuras, relatos y palabras que viajan de Mesopotamia, Egipto, Canaán e Irán (Imperio persa) a la Biblia hebrea, el Libro de Enoc, los evangelios y el Corán. Junto a ese núcleo, paralelos de otras culturas (Grecia, la India, China, el mundo nórdico, África y América) que se comparan sin suponer contacto. Cada conexión indica dónde está, quién la escribió, en qué contexto y con qué grado de certeza.</p>
@@ -56,7 +56,7 @@ button{font:inherit;color:inherit}:focus-visible{outline:2px solid var(--ver);ou
 .chip[aria-pressed=true]{background:var(--lap);border-color:var(--lap);color:var(--bg)}
 #tlw{background:var(--card);border:1px solid var(--line);border-radius:14px}
 #tl{display:block}
-#tl .src{cursor:pointer}#tl .src.off{opacity:.22}
+#tl .src{cursor:pointer}#tl .src.off{opacity:.22}.src.nolib{opacity:.12}.src.inlib rect.bar{stroke:var(--lib);stroke-width:2}.tlleg{display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px;font-size:13.5px;color:var(--mute);margin:10px 0}.tlleg span{display:inline-flex;align-items:center;gap:6px}.tlleg .lb{display:inline-block;width:26px;height:8px;border-radius:4px;background:var(--lap);outline:2px solid var(--lib);outline-offset:0}.tlleg .lb.no{outline:none}.tlleg span:first-child{color:var(--lib);font-weight:600}.cardlib{display:inline-block;margin-top:10px;font-weight:600;color:var(--lib)}
 .hint{font-size:13px;color:var(--mute);margin:8px 0 0}
 .leg{display:flex;flex-wrap:wrap;gap:14px;font-size:14px;color:var(--mute);margin-top:10px}
 #srcpanel:empty{display:none}
@@ -104,8 +104,9 @@ button{font:inherit;color:inherit}:focus-visible{outline:2px solid var(--ver);ou
 
 <section class="band mapa" id="mapa"><div class="in">
 <h2>Las capas del tiempo</h2>
-<p class="lead">Cada barra es un texto, situado en su época de composición según la crítica histórica. Las líneas punteadas marcan siglos de transmisión oral antes de la escritura. Elige una figura: se iluminan los textos donde aparece. Toca una barra para ver su ficha.</p>
+<p class="lead">Cada barra es un texto, situado en su época de composición según la crítica histórica. Las líneas punteadas marcan siglos de transmisión oral antes de la escritura. Elige una figura: se iluminan los textos donde aparece. Toca una barra para ver su ficha. Los textos marcados con ◆ y borde dorado se pueden leer completos (o en selección) en la Biblioteca de este estudio.</p>
 <div class="chips" id="chips" role="group" aria-label="Figuras"></div>
+<p class="tlleg"><span><i class="lb"></i>◆ En la Biblioteca</span><span><i class="lb no"></i>Solo pasajes citados o resumen</span><button type="button" class="chip" id="tlLib" aria-pressed="false">Mostrar solo los textos de la Biblioteca</button></p>
 <div class="scroll" id="tlw"><svg id="tl" role="img" aria-label="Línea del tiempo de las fuentes por tradición"></svg></div>
 <p class="hint">En pantallas estrechas, desliza el mapa hacia los lados. Las fechas son aproximadas; muchas son objeto de debate.</p>
 <div id="srcpanel" aria-live="polite"></div>
@@ -308,7 +309,7 @@ tr.pas td{background:var(--card);padding:0}.pbox{max-height:440px;overflow:auto;
 <div id="libShelf" class="shelf"><p class="hint">Cargando la biblioteca…</p></div>
 </div></section>
 <div id="libR" class="libr" hidden role="dialog" aria-modal="true" aria-label="Sala de lectura">
-<header class="librh"><button type="button" class="librx" id="libX">← Biblioteca</button><nav class="crumb" id="libCrumb" aria-label="Ubicación"></nav><div class="librc" id="libNav"><button type="button" data-go="-1" aria-label="Capítulo anterior">‹</button><select id="libS" aria-label="Capítulo"></select><button type="button" data-go="1" aria-label="Capítulo siguiente">›</button></div><span class="libver">v0.3.19</span></header>
+<header class="librh"><button type="button" class="librx" id="libX">← Biblioteca</button><nav class="crumb" id="libCrumb" aria-label="Ubicación"></nav><div class="librc" id="libNav"><button type="button" data-go="-1" aria-label="Capítulo anterior">‹</button><select id="libS" aria-label="Capítulo"></select><button type="button" data-go="1" aria-label="Capítulo siguiente">›</button></div><span class="libver">v0.3.20</span></header>
 <div class="librb"><div id="libT" class="libbox" aria-live="polite"></div></div>
 </div>
 
@@ -392,7 +393,7 @@ footer{font-size:14px;color:var(--mute);padding:24px max(5vw,16px);border-top:1p
 </div>
 </div></section>
 
-<footer><div class="in">Atlas Comparado de las Culturas · v0.3.19 · borrador en verificación del 11 de diciembre de 2026 · Fechas y atribuciones según el consenso académico aproximado; donde hay debate se indica. © 2026 Ernesto Cisneros Cino · <a href="https://creativecommons.org/licenses/by/4.0/deed.es" rel="license">CC BY 4.0</a> · <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones">Repositorio</a></div></footer>
+<footer><div class="in">Atlas Comparado de las Culturas · v0.3.20 · borrador en verificación del 11 de diciembre de 2026 · Fechas y atribuciones según el consenso académico aproximado; donde hay debate se indica. © 2026 Ernesto Cisneros Cino · <a href="https://creativecommons.org/licenses/by/4.0/deed.es" rel="license">CC BY 4.0</a> · <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones">Repositorio</a></div></footer>
 
 <script>
 {
@@ -1018,7 +1019,9 @@ const LN=Object.fromEntries(LANES);
 const esc=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const rtl=t=>/[֐-ۿ]/.test(t);
 const when=s=>{const f=y=>y<0?-y:y;if(s.a===s.b)return 'c. '+f(s.a)+(s.a<0?' a. C.':' d. C.');if(s.b<0)return 'c. '+f(s.a)+'–'+f(s.b)+' a. C.';if(s.a>0)return 'c. '+s.a+'–'+s.b+' d. C.';return 'c. '+f(s.a)+' a. C.–'+s.b+' d. C.'};
-let cur='noe';
+let cur='noe',onlyLib=false;
+const LIBSRC={tora:'GEN-1',hdt:'JOS-1',prof:'ISA-1',escr:'PSA-1',cron:'1CH-1',dan:'DAN-1',evan:'MAT-1',cart:'HEB-1',apo:'REV-1',pab:'ROM-1',hch:'ACT-1',lxx:'GEN-1',enoc:'EN1-1',jub:'JUB-1',vida:'VAE-1',en2:'EN2-1',jos:'w-jos',test:'w-test',apab:'ABR-1',jas:'ASE-1',prot:'PRT-1',tom:'TOM-1',pmat:'PMT-1',arinf:'ARB-1',cor:'COR-1',gath:'GAT-28',vend:'VND-1',zam:'ZAM-1',bund:'BUN-1',enuma:'ENU-1',gilg:'GIL-1',atra:'ATR-1',isht:'ISH-1',adapa:'ADA-1',sarg:'SRG-1',hamm:'HAM-1',ciro:'CIR-1',ber:'BER-1',rig:'w-rig',sbr:'w-sbr',mara:'PAD-1',nuwa:'NUW-1',pangu:'PAN-1',popv:'POP-1',hmp:'HMP-1',pane:'PNE-1'};
+const LIBNOTE={lxx:' (en paralelo con el hebreo del Antiguo Testamento)',hdt:' (de Josué a 2 Reyes)',prof:' (los libros proféticos)',escr:' (Salmos, Proverbios y Job)',cron:' (Crónicas, Esdras y Nehemías)',cart:' (Hebreos y cartas generales)',pab:' (cartas de Pablo)'};
 const tl=document.getElementById('tl'),tw=document.getElementById('tlw');
 function draw(){
   const W=Math.max(tw.clientWidth,880),pl=168,pr=24,x0=-2200,x1=1900;
@@ -1036,13 +1039,13 @@ function draw(){
     const h=Math.max(rows.length,1)*34+14;
     body+=`<line x1="0" x2="${W}" y1="${y}" y2="${y}" stroke="var(--line)"/><text x="14" y="${y+24}" font-size="13" font-weight="600" fill="var(--lap)">${esc(lab)}</text>`;
     for(const [s,r,xs,xe,st] of place){
-      const ry=y+12+r*34,on=act.has(s.id);
+      const ry=y+12+r*34,on=act.has(s.id),lib=!!LIBSRC[s.id];
       const col=on?'var(--ver)':'var(--lap)';
-      body+=`<g class="src${on?'':' off'}" data-id="${s.id}" tabindex="0" role="button" aria-label="${esc(s.n)}">`
+      body+=`<g class="src${on?'':' off'}${lib?' inlib':''}${onlyLib&&!lib?' nolib':''}" data-id="${s.id}" tabindex="0" role="button" aria-label="${esc(s.n)}${lib?', en la Biblioteca':''}">`
       +(s.pre?`<line x1="${st}" x2="${xs}" y1="${ry+3}" y2="${ry+3}" stroke="${col}" stroke-dasharray="3 4" stroke-width="2"/>`:'')
       +(s.t?`<line x1="${xe}" x2="${X(s.t)}" y1="${ry+3}" y2="${ry+3}" stroke="${col}" stroke-dasharray="3 4" stroke-width="2"/><circle cx="${X(s.t)}" cy="${ry+3}" r="3" fill="${col}"/>`:'')
-      +`<rect x="${xs}" y="${ry}" width="${xe-xs}" height="7" rx="3.5" fill="${col}"/>`
-      +(xs+s.n.length*6.7>W-8?`<text x="${W-8}" text-anchor="end" y="${ry+22}" font-size="12.5" fill="var(--ink)"${on?' font-weight="600"':''}>${esc(s.n)}</text>`:`<text x="${xs}" y="${ry+22}" font-size="12.5" fill="var(--ink)"${on?' font-weight="600"':''}>${esc(s.n)}</text>`)
+      +`<rect class="bar" x="${xs}" y="${ry}" width="${xe-xs}" height="7" rx="3.5" fill="${col}"/>`
+      +(xs+s.n.length*6.7>W-8?`<text x="${W-8}" text-anchor="end" y="${ry+22}" font-size="12.5" fill="var(--ink)"${on?' font-weight="600"':''}>${lib?'<tspan fill="var(--lib)">◆ </tspan>':''}${esc(s.n)}</text>`:`<text x="${xs}" y="${ry+22}" font-size="12.5" fill="var(--ink)"${on?' font-weight="600"':''}>${lib?'<tspan fill="var(--lib)">◆ </tspan>':''}${esc(s.n)}</text>`)
       +`<rect x="${Math.min(st,xs)-4}" y="${ry-6}" width="${Math.max(xe,xs+s.n.length*6.7)-Math.min(st,xs)+8}" height="34" fill="transparent"/></g>`;
     }
     y+=h;
@@ -1052,7 +1055,7 @@ function draw(){
   tl.setAttribute('width',W);tl.setAttribute('height',y+8);tl.setAttribute('viewBox',`0 0 ${W} ${y+8}`);
   tl.innerHTML=ax+body;
 }
-function card(s){return `<article class="card" id="src-${s.id}"><h3>${esc(s.n)}</h3><p class="meta">${esc(LN[s.l])} · ${esc(when(s))} · ${esc(s.lg)}</p><dl><dt>Autoría</dt><dd>${esc(s.au)}</dd><dt>Contexto</dt><dd>${esc(s.cx)}</dd><dt>Texto para el corpus</dt><dd>${esc(s.tx)}</dd></dl></article>`}
+function card(s){return `<article class="card" id="src-${s.id}"><h3>${esc(s.n)}</h3><p class="meta">${esc(LN[s.l])} · ${esc(when(s))} · ${esc(s.lg)}</p><dl><dt>Autoría</dt><dd>${esc(s.au)}</dd><dt>Contexto</dt><dd>${esc(s.cx)}</dd><dt>Texto para el corpus</dt><dd>${esc(s.tx)}</dd></dl>${LIBSRC[s.id]?`<a class="cardlib" href="#lib-${LIBSRC[s.id]}">◆ Leer en la Biblioteca${esc(LIBNOTE[s.id]||'')} →</a>`:''}</article>`}
 function showSrc(id){const s=SI[id];if(!s)return;const p=document.getElementById('srcpanel');p.innerHTML=card(s);p.scrollIntoView({block:'nearest',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})}
 const ES_ED=/RV 1909|Reina|Torres Amat|Ximénez|Velázquez|Arrom|Cabrera|Lachatañeré|Ortiz/;
 function trd(txt,ed,st){if(!/[«“]/.test(txt))return '';if(ed&&ES_ED.test(ed))return '';const t=ed?`Traducción al español hecha por el proyecto a partir de ${ed}. No procede de una edición española publicada.`:'Traducción provisional del proyecto; falta fijar la edición base.';return ` <span class="trd${ed?'':' prov'}" title="${esc(t)}">${ed?'trad. del proyecto':'trad. provisional'}</span>`}
@@ -1081,6 +1084,7 @@ function setFig(id){if(!F.some(f=>f.id===id))return;cur=id;if(location.hash!=='#
 document.getElementById('chips').innerHTML=F.map(f=>`<button class="chip" data-id="${f.id}" aria-pressed="false">${esc(f.n)}</button>`).join('');
 document.getElementById('chips').addEventListener('click',e=>{const b=e.target.closest('.chip');if(b)setFig(b.dataset.id)});
 tl.addEventListener('click',e=>{const g=e.target.closest('.src');if(g)showSrc(g.dataset.id)});
+document.getElementById('tlLib').addEventListener('click',e=>{onlyLib=!onlyLib;e.currentTarget.setAttribute('aria-pressed',onlyLib);draw()});
 tl.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){const g=e.target.closest('.src');if(g){e.preventDefault();showSrc(g.dataset.id)}}});
 document.getElementById('ft').addEventListener('click',e=>{const b=e.target.closest('[data-src]');if(b)showSrc(b.dataset.src)});
 document.getElementById('srcs').innerHTML=LANES.map(([k,lab])=>{const it=S.filter(s=>s.l===k).sort((p,q)=>p.a-q.a);return `<h3 class="lane-h">${esc(lab)}</h3><div class="grid">${it.map(card).join('')}</div>`}).join('');

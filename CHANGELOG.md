@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## 0.3.20 · 12 dic 2026
+
+- Las capas del tiempo marcan con ◆ y borde dorado los 46 textos que se pueden leer completos o en selección en la Biblioteca.
+- Nuevo interruptor «Mostrar solo los textos de la Biblioteca», que atenúa los demás.
+- La ficha de cada texto de la Biblioteca enlaza con su lectura («◆ Leer en la Biblioteca»).
+
 ## 0.3.19 · 11 dic 2026
 
 - El mapa llega hasta la Revolución Industrial (1850). Nuevos contornos: Song, Ming y Qing; mamelucos; otomanos en tres etapas; Persia safávida y qajar; imperio mogol; Rusia; Sacro Imperio y Confederación Germánica; España, Portugal, Francia, Gran Bretaña, los Habsburgo, Polonia-Lituania y las Provincias Unidas; incas; virreinatos españoles, Brasil, las Trece Colonias, Estados Unidos en tres etapas, Nueva Francia y la Norteamérica británica; las repúblicas independientes de América; Malí, Songhai, Congo, Oyó, Dahomey y Etiopía.
