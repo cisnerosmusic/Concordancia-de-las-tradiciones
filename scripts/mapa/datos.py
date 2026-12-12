@@ -377,8 +377,52 @@ R += [
  ['nmd',911,1091,'Normandos: de Normandía a Sicilia','camp','h',[[0.10,49.40,'Normandía'],[4.80,45.70,''],[7.00,44.00,''],[14.25,40.85,'Nápoles'],[15.60,38.20,''],[13.36,38.12,'Palermo']],'Descendientes de los vikingos asentados en Normandía (911) conquistan el sur de Italia y Sicilia (1061–1091); en 1066, Inglaterra.',[]],
 ]
 
-NOR_E={'crn','nwg','skb','sth','tnm','tru','egt','hst','hoc','vix','ltn','gdp','tbg','bdc','tcg','hdw','pct','brx','sth2','bed','lnd','ken','gha','icel','oht','jel','ice','lam','hst2','upp','edd','shf','wst','als'}
-NOR_R={'cim','got','asx','vkw','vka','vke','nmd'}
+Z += [
+ ['romoc','Imperio romano de Occidente',395,476,0,0,0,0,'gre','h','Tras la muerte de Teodosio (395) el imperio se divide. Occidente pierde Britania (410), África (439) y buena parte de Hispania y la Galia ante los pueblos germánicos; en 476 Odoacro depone al último emperador.'],
+ ['vis1','Reino visigodo de Tolosa',418,507,0,0,0,0,'eur','h','Asentados en Aquitania como federados de Roma; desde 470 dominan casi toda Hispania. Contorno hacia 500. Vencidos por los francos en Vouillé (507).'],
+ ['sue','Reino suevo',411,585,0,0,0,0,'eur','h','Reino germánico de Gallaecia, con capital en Braga. Los visigodos lo anexionan en 585.'],
+ ['vis2','Reino visigodo de Toledo',507,711,0,0,0,0,'eur','h','Hispania y la Septimania, con capital en Toledo. Abandona el arrianismo en 589 (III Concilio de Toledo). Cae ante la conquista musulmana desde 711.'],
+ ['vnd','Reino vándalo',429,534,0,0,0,0,'eur','h','Los vándalos pasan de Hispania a África en 429, toman Cartago en 439 y saquean Roma en 455. Bizancio los vence en 534.'],
+ ['bur','Reino burgundio',443,534,0,0,0,0,'eur','h','Asentados en el valle del Ródano y del Saona; su derrota ante los hunos inspira el Cantar de los nibelungos. Los francos lo anexionan en 534.'],
+ ['ost','Reino ostrogodo de Italia',493,553,0,0,0,0,'eur','h','Teodorico gobierna Italia desde Rávena con administración romana. Justiniano lo destruye en una larga guerra (535–553).'],
+ ['lom','Reino lombardo',568,774,0,0,0,0,'eur','h','Los lombardos ocupan el norte y el centro de Italia y los ducados de Spoleto y Benevento. Rávena, Roma, Nápoles y el extremo sur siguen bizantinos. Contorno aproximado. Carlomagno lo conquista en 774.'],
+ ['franm','Reino franco (merovingios)',481,750,0,0,0,0,'eur','h','Clodoveo une a los francos y conquista la Galia; sus sucesores reparten el reino entre hijos. Contorno hacia 600.'],
+ ['carol','Imperio carolingio',751,843,0,0,0,0,'eur','h','Pipino el Breve funda la dinastía en 751; Carlomagno conquista Lombardía, Sajonia y la Marca Hispánica y es coronado emperador en 800. Contorno hacia 814.'],
+ ['fro','Francia occidental',843,986,0,0,0,0,'eur','h','La parte de Carlos el Calvo tras el Tratado de Verdún; origen del reino de Francia, que en 987 pasa a los Capetos.'],
+ ['fea','Francia oriental',843,961,0,0,0,0,'eur','h','La parte de Luis el Germánico tras Verdún; con Otón I se convierte en el Sacro Imperio (962).'],
+ ['fme','Francia media: Lotaringia e Italia',843,961,0,0,0,0,'eur','h','La parte de Lotario I, entre las otras dos: de Frisia a Italia. Se fragmenta pronto; Lotaringia pasa a Francia oriental y el reino de Italia queda unido al Imperio en 962.'],
+ ['ast','Reino de Asturias y León',718,1084,0,0,0,0,'eur','h','Reino cristiano del norte de la península, en Asturias y luego en León (910). Su frontera avanza hacia el Duero; Castilla se separa como condado y reino. En 1085 Alfonso VI toma Toledo.'],
+]
+E += [
+ ['cct',451,None,'Batalla de los Campos Cataláunicos','guerra',4.40,48.90,'h','Romanos, visigodos y francos frenan a Atila en la Galia.',[]],
+ ['vsr',455,None,'Los vándalos saquean Roma','guerra',12.48,41.89,'h','Genserico saquea la ciudad durante dos semanas; de ahí viene la palabra «vandalismo».',[]],
+ ['odo',476,None,'Odoacro depone a Rómulo Augústulo','politica',12.20,44.42,'h','En Rávena: fin convencional del Imperio romano de Occidente.',[]],
+ ['clo',496,None,'Bautismo de Clodoveo','religion',4.03,49.25,'h','En Reims, hacia 496–508. El rey franco adopta el cristianismo católico y no el arriano de los demás reinos germánicos.',[]],
+ ['vou',507,None,'Batalla de Vouillé','guerra',0.16,46.64,'h','Clodoveo vence a los visigodos, que se repliegan en Hispania.',[]],
+ ['tdr',493,526,'Teodorico en Rávena','politica',12.20,44.42,'h','El rey ostrogodo gobierna Italia con funcionarios romanos; su mausoleo y sus iglesias siguen en pie.',[]],
+ ['boe',524,None,'Boecio escribe la Consolación de la filosofía','texto',9.16,45.19,'h','Preso en Pavía por orden de Teodorico; el libro será uno de los más leídos de la Edad Media.',[]],
+ ['lmb',568,None,'Los lombardos entran en Italia','guerra',13.43,46.09,'h','Desde Panonia, guiados por Alboíno; toman Cividale y después Pavía, su capital.',[]],
+ ['tol',589,None,'III Concilio de Toledo','religion',-4.02,39.86,'h','El rey Recaredo y los visigodos abandonan el arrianismo y adoptan el credo católico.',[]],
+ ['isi',615,636,'Isidoro de Sevilla escribe las Etimologías','texto',-5.99,37.39,'h','Enciclopedia del saber antiguo organizada por el origen de las palabras; libro de referencia durante toda la Edad Media.',[]],
+ ['cov',722,None,'Batalla de Covadonga','guerra',-5.05,43.31,'d','Según las crónicas asturianas del siglo IX, Pelayo vence a una fuerza musulmana y nace el reino de Asturias; su alcance real se discute.',[]],
+ ['poi',732,None,'Batalla de Poitiers','guerra',0.33,46.58,'h','Carlos Martel vence a la expedición de Abd al-Rahman al-Gafiqi.',[]],
+ ['pip',751,None,'Pipino el Breve, rey de los francos','politica',3.32,49.38,'h','Depone al último merovingio con apoyo del papa. En 756 entrega al papado las tierras de Rávena y Roma: el origen de los Estados Pontificios.',[]],
+ ['aqg',794,814,'Aquisgrán y el renacimiento carolingio','texto',6.08,50.78,'h','Alcuino de York dirige la escuela de palacio; se copian los clásicos y nace la minúscula carolina, base de nuestras letras minúsculas.',[]],
+ ['crl',800,None,'Coronación de Carlomagno','politica',12.45,41.90,'h','El papa León III lo corona emperador en Roma el día de Navidad.',[]],
+ ['sgo',830,None,'Hallazgo del sepulcro de Santiago','religion',-8.54,42.88,'d','Según la tradición, hacia 820–830; Compostela se convierte en una de las grandes metas de peregrinación de la cristiandad.',[]],
+ ['stb',842,None,'Juramentos de Estrasburgo','texto',7.75,48.58,'h','Primer documento escrito en una lengua romance (antecesora del francés) y en alto alemán antiguo.',[]],
+ ['vrd',843,None,'Tratado de Verdún','politica',5.38,49.16,'h','Los nietos de Carlomagno se reparten el imperio en tres reinos.',[]],
+ ['clu',910,None,'Fundación de Cluny','religion',4.66,46.43,'h','Abadía benedictina independiente de los señores locales; dirigirá la reforma de la Iglesia en los siglos siguientes.',[]],
+]
+R += [
+ ['vgr',376,418,'Los visigodos: del Danubio a Tolosa','mig','h',[[28.0,44.5,'Danubio'],[26.56,41.68,'Adrianópolis'],[21.0,41.0,''],[13.5,45.7,''],[12.48,41.89,'Roma'],[8.9,44.4,''],[4.0,43.6,''],[1.44,43.60,'Tolosa']],'Cruzan el Danubio en 376, vencen al emperador Valente en Adrianópolis (378), saquean Roma con Alarico (410) y se asientan en Aquitania (418).',[]],
+ ['vnr',406,439,'Los vándalos: del Rin a Cartago','mig','h',[[8.27,50.0,'Maguncia'],[2.5,48.0,''],[-1.0,43.5,''],[-4.0,40.0,''],[-5.6,36.0,'Estrecho'],[1.0,36.0,''],[10.32,36.85,'Cartago']],'Cruzan el Rin helado en 406, entran en Hispania en 409, pasan a África en 429 y toman Cartago en 439.',[]],
+ ['atl',441,452,'Las campañas de Atila','camp','h',[[19.0,47.5,'Panonia'],[8.3,49.5,''],[4.40,48.90,'Campos Cataláunicos'],[9.2,45.5,''],[13.37,45.77,'Aquilea']],'Los hunos saquean los Balcanes, invaden la Galia (451) e Italia (452), donde arrasan Aquilea.',[]],
+ ['lmr',568,572,'Los lombardos: de Panonia a Pavía','mig','h',[[19.0,47.0,'Panonia'],[13.43,46.09,'Cividale'],[9.16,45.19,'Pavía']],'Alboíno conduce a su pueblo a Italia; Pavía cae en 572 tras un asedio de tres años.',[]],
+]
+
+NOR_E={'cct','vsr','odo','clo','vou','tdr','boe','lmb','tol','isi','cov','poi','pip','aqg','crl','sgo','stb','vrd','clu','crn','nwg','skb','sth','tnm','tru','egt','hst','hoc','vix','ltn','gdp','tbg','bdc','tcg','hdw','pct','brx','sth2','bed','lnd','ken','gha','icel','oht','jel','ice','lam','hst2','upp','edd','shf','wst','als'}
+NOR_R={'vgr','vnr','atl','lmr','cim','got','asx','vkw','vka','vke','nmd'}
 E=[e+[0.5] if e[0] in NOR_E else e for e in E]
 R=[r+[0.5] if r[0] in NOR_R else r for r in R]
 ERAS = [[-3500,-2000,'Bronce antiguo'],[-2000,-1550,'Bronce medio'],[-1550,-1150,'Bronce reciente'],[-1150,-1000,'Hierro I'],[-1000,-586,'Hierro II: reinos de Israel y Judá'],[-586,-332,'Exilio y época persa'],[-332,-63,'Época helenística'],[-63,330,'Época romana'],[330,632,'Antigüedad tardía'],[632,1450,'Califatos y Edad Media'],[1450,1760,'Imperios oceánicos y Reforma'],[1760,1851,'Revolución Industrial']]

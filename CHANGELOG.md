@@ -1,5 +1,12 @@
 # Registro de cambios
 
+## 0.3.28 · 12 dic 2026
+
+- Mapa: Europa occidental entre Roma y el Sacro Imperio. 14 zonas nuevas: Imperio romano de Occidente (395–476), reinos visigodos de Tolosa y de Toledo, suevos, vándalos, burgundios, ostrogodos, lombardos, reino franco merovingio, Imperio carolingio, las tres Francias del Tratado de Verdún y el reino de Asturias y León.
+- 19 acontecimientos: Campos Cataláunicos, saqueo vándalo de Roma, Odoacro, bautismo de Clodoveo, Vouillé, Teodorico en Rávena, Boecio, los lombardos en Italia, III Concilio de Toledo, Isidoro de Sevilla, Covadonga, Poitiers, Pipino el Breve, el renacimiento carolingio, la coronación de Carlomagno, el sepulcro de Santiago, los Juramentos de Estrasburgo, el Tratado de Verdún y Cluny.
+- 4 rutas: los visigodos del Danubio a Tolosa, los vándalos del Rin a Cartago, las campañas de Atila y los lombardos de Panonia a Pavía.
+- Se cubre el hueco de Occidente entre 395 y 476, que el mapa dejaba vacío al terminar el Imperio romano unido.
+
 ## 0.3.27 · 12 dic 2026
 
 - Mapa «El mundo en el tiempo»: nuevo grupo «Europa atlántica, celta y nórdica», con 17 pueblos y culturas: megalitismo atlántico, Edad del Bronce nórdica, Hallstatt, La Tène, galos, britanos (prerromanos y del oeste), Irlanda gaélica, caledonios y pictos, pueblos germánicos (cultura de Jastorf y Germania), reinos anglosajones, Danelaw, reino de Inglaterra, Escandinavia vikinga, reinos escandinavos y Sápmi, la tierra de los pueblos sámi.
