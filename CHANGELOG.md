@@ -1,5 +1,13 @@
 # Registro de cambios
 
+## 0.3.23 · 12 dic 2026
+
+- Lectura interlineal, fase 1 completa: 20 versículos hebreos y arameos (Gn 1:1, 1:2, 2:7, 2:18, 2:21, 3:20, 4:7, 4:10, 5:24, 6:14, 15:6, 17:5, 37:3; Éx 3:14, 34:29; Is 7:14, 14:12, 45:1; Job 1:6; Dn 7:13), enlazados con 23 notas de lengua de las fichas.
+- Dos modos de lectura: simple (glosas, traducción literal y una nota breve) y desarrollado (análisis de cada palabra, Reina-Valera, tres notas y fuentes). La primera vez se pregunta cuál se prefiere; la elección se recuerda en el navegador y se puede cambiar en cada lectura.
+- Los versículos de más de nueve palabras se muestran recortados alrededor de la palabra clave, con un botón para ver el versículo completo.
+- En la Biblioteca, los versículos con lectura interlineal llevan el botón «◆ Palabra por palabra», que abre la lectura bajo el versículo y enlaza con su ficha.
+- Hoja de ruta actualizada.
+
 ## 0.3.22 · 12 dic 2026
 
 - Piloto de lectura interlineal: en las notas de lengua, el botón «Palabra por palabra» abre el versículo clave en hebreo con transliteración y glosa bajo cada palabra. Al tocar una palabra se ve su análisis gramatical y su lema (número de Strong). Cada lectura trae la traducción literal del proyecto, la Reina-Valera 1909, notas y un enlace al capítulo en la Biblioteca.
