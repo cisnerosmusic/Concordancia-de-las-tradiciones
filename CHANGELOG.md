@@ -1,5 +1,13 @@
 # Registro de cambios
 
+## 0.3.24 · 12 dic 2026
+
+- Notas de lengua y sección «Palabras que cambian al traducir»: 73 notas pasan a la convención de comillas. Los significados y glosas van ahora entre comillas simples (‘brea’, ‘soplo, vapor’); las comillas latinas quedan para las citas literales de la Reina-Valera («vanidad de vanidades», «Yo soy el que soy») y para palabras españolas citadas como tales («califa», «diablo», «paraíso»).
+- Lectura interlineal, fase 2 (hebreo II): 20 versículos más (Gn 1:27, 2:8, 4:1, 4:2, 4:8, 5:18, 7:2, 8:4, 11:28, 22:9, 30:24, 37:35, 41:45; Éx 2:10, 15:4; Lv 16:8; Sal 82:1; Cnt 4:13; Jr 7:31; Neh 8:17). En total, 40 versículos y 560 palabras analizadas.
+- Una nota de lengua puede tener ahora varias lecturas (por ejemplo, bārāʾ en Gn 1:1 y 1:27).
+- La sección «Palabras que cambian al traducir» enlaza nueve palabras con su lectura interlineal (rûaḥ, nep̄eš, ʾĕlōhîm, YHWH, śāṭān, šəʾôl, ʿalmāh, māšîaḥ, pairi-daēza).
+- Corrección de la morfología de Jr 7:31, donde la Open Scriptures Hebrew Bible intercambia ‘hijos’ e ‘hijas’.
+
 ## 0.3.23 · 12 dic 2026
 
 - Lectura interlineal, fase 1 completa: 20 versículos hebreos y arameos (Gn 1:1, 1:2, 2:7, 2:18, 2:21, 3:20, 4:7, 4:10, 5:24, 6:14, 15:6, 17:5, 37:3; Éx 3:14, 34:29; Is 7:14, 14:12, 45:1; Job 1:6; Dn 7:13), enlazados con 23 notas de lengua de las fichas.
