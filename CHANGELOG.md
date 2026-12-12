@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## 0.3.22 · 12 dic 2026
+
+- Piloto de lectura interlineal: en las notas de lengua, el botón «Palabra por palabra» abre el versículo clave en hebreo con transliteración y glosa bajo cada palabra. Al tocar una palabra se ve su análisis gramatical y su lema (número de Strong). Cada lectura trae la traducción literal del proyecto, la Reina-Valera 1909, notas y un enlace al capítulo en la Biblioteca.
+- Cuatro versículos de prueba: Is 7:14 (ʿalmāh, ficha de María), Job 1:6 (haś-śāṭān, ficha de Satán), Is 45:1 (māšîaḥ, ficha de Ciro) y Gn 1:1 (bərēʾšît y bārāʾ, ficha de la creación).
+- Fuentes: Códice de Leningrado (dominio público); lemas y morfología de la Open Scriptures Hebrew Bible (CC BY 4.0); glosas del proyecto a partir de Brown-Driver-Briggs y de Strong (dominio público). Los datos están en datos/interlineal.json y los scripts en scripts/interlineal.
+
 ## 0.3.21 · 12 dic 2026
 
 - Verificación de citas: las 183 citas entre comillas de las fichas bíblicas coinciden con el texto de la Biblioteca. Se corrigen seis que no coincidían (María, Satán, Ciro, el juicio y la creación).
