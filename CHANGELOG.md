@@ -1,5 +1,16 @@
 # Registro de cambios
 
+## 0.3.30 · 12 dic 2026 · cierre de la versión 0.3
+
+- Nuevo orden de la página: mapa; capas del tiempo, con la elección del tema; desarrollo del tema elegido; fuentes y su contexto; temas transversales en el tiempo; los que vinieron a enseñar; las Marías; los orishas; el cristianismo, con los que dieron profundidad a su pensamiento; qué libros cuenta cada iglesia; palabras que se pierden; Biblioteca; cómo se construye; hoja de ruta.
+- La gráfica de los temas transversales sale de «Las capas del tiempo» y abre su propia sección, justo antes de esos temas.
+- La Biblioteca pasa después de «Palabras que se pierden».
+- «Cómo se construye y qué falta» y la hoja de ruta se separan en dos secciones.
+- El menú superior sigue el nuevo orden.
+- Botón «← Volver»: aparece tras saltar a otra sección desde un enlace, el menú o una gráfica, y devuelve al punto donde se estaba. Se oculta dentro de la sala de lectura, que tiene su propio botón.
+- Hoja de ruta: la versión 0.3 queda cerrada en 0.3.30.
+- README: orden de la página y descripción de los datos interlineales.
+
 ## 0.3.29 · 12 dic 2026 · cierre de la versión 0.3
 
 - Mapa: al-Ándalus se divide en fases (hasta 1084; almorávides y almohades, 1085–1235; reino nazarí de Granada, 1238–1492). Se añaden los reinos cristianos del norte (1085–1229), Aragón y Cataluña (1085–1237), la Corona de Aragón (1238–1478), la Corona de Castilla (1230–1478) y el reino de Portugal antes del Algarve (1143–1248). El mapa ya no muestra al-Ándalus entero hasta 1492.
