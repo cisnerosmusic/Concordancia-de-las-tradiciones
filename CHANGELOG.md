@@ -1,5 +1,12 @@
 # Registro de cambios
 
+## 0.3.15 · 11 dic 2026
+
+- Texto avéstico en paralelo (escritura avéstica y transliteración) en las Gathas, el Vendidad (fargards 1, 2 y 19) y el Zamyad Yasht, según Geldner en la transcripción de Peterson (CC BY 4.0), con su introducción de contexto y corrección.
+- Texto ge’ez en paralelo en los 108 capítulos de 1 Enoc, según Dillmann (1851) en la digitalización de Jerabek y HaCohen (uso no comercial), con su introducción de contexto y corrección.
+- Diferencias de numeración señaladas: Vendidad 1 y 2 (Geldner frente a Darmesteter); 1 Enoc 14, 20, 26, 30, 60, 61, 98, 103 y 108 (Dillmann frente a Charles).
+- Hoja de ruta: originales avéstico y ge’ez marcados como hechos.
+
 ## 0.3.14 · 11 dic 2026
 
 - Septuaginta de Swete en la biblioteca: el griego de los Setenta aparece junto al hebreo y la Reina-Valera en los libros del Antiguo Testamento, con un interruptor propio («Septuaginta (Swete)»).
