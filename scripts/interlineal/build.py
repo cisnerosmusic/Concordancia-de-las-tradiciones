@@ -29,7 +29,33 @@ for e in G:
     toks=[[t,gk.tl(t),g,gk.dec(m),f"{l} (Strong {n})"] for (t,m,n,l),g in zip(vs,e['gl'])]
     rv=[x[1] for x in json.load(open(B+f'rv/{code}.json'))['c'][c] if x[0]==int(v)][0]
     out.append(dict(id=e['id'],lg='grc',ref=e['ref'],bk=code,c=int(c),v=int(v),key=e['key'],t=toks,lit=e['lit'],rv=rv,breve=e['breve'],nota=e['nota'],fig=e['fig'],pal=[k for k,vv in PALG.items() if e['id'] in vv]))
-json.dump(dict(v=3,src={'heb':SRC,'grc':SRCG},I=out),open('/home/claude/concordancia/datos/interlineal.json','w'),ensure_ascii=False,separators=(',',':'))
+from entries_p4 import P
+RVL={'cor':'Traducción del Corán en la Biblioteca','gez':'1 Enoc en la Biblioteca (desde Charles)','GAT':'Gathas en la Biblioteca (desde Mills)','ZAM':'Zamyad Yasht en la Biblioteca (desde Darmesteter)'}
+SRCX={'ara':'Texto árabe: Corán en escritura uthmaní, lectura de Ḥafṣ (dominio público). Transliteración, análisis gramatical y glosas del proyecto, revisados con la gramática árabe de W. Wright (3.ª ed., 1896–1898, dominio público).',
+ 'gez':'Texto ge’ez: edición de Dillmann (1851, dominio público) en la transcripción de Michal Jerabek y Ran HaCohen (uso no comercial). Transliteración, análisis y glosas del proyecto, revisados con la gramática (1857) y el léxico (1865) de Dillmann, de dominio público.',
+ 'ave':'Texto avéstico: edición de Geldner (1886–1896, dominio público) en la transcripción de Joseph H. Peterson (CC BY 4.0). Análisis y glosas del proyecto, revisados con el diccionario de Bartholomae (1904) y la gramática de Jackson (1892), de dominio público. Las Gathas admiten traducciones muy distintas; las glosas siguen la interpretación más común.'}
+import re as _r
+for e in P:
+    k=e['src'][0]
+    if k=='cor':
+        _,su,v=e['src'];d=json.load(open(B+f'cor/COR-{su}.json'));row=[x for x in d['v'] if x[0]==v][0]
+        ar=row[1].replace('عِلۡمٍ','عِلۡمٍ ').split();assert len(ar)==len(e['t']),(e['id'],len(ar),len(e['t']))
+        toks=[[o,t,g,m,l] for o,(t,g,m,l) in zip(ar,e['t'])];rv=row[2];bk,c=('COR',su);lab=RVL['cor']
+    elif k=='gez':
+        _,c,v=e['src'];g=[x for x in json.load(open(B+'gez/EN1.json'))['c'][c] if x[0]==v][0][1]
+        ws=[w for w in g.replace('።','').split(' ፡ ')];ws=[w.strip() for w in ws if w.strip()]
+        assert len(ws)==len(e['t']),(e['id'],len(ws),len(e['t']))
+        toks=[[o,t,gg,m,l] for o,(t,gg,m,l) in zip(ws,e['t'])]
+        rv=[x for x in json.load(open(B+'en1/EN1.json'))['c'][c] if x[0]==v][0][1];bk='EN1';lab=RVL['gez']
+    else:
+        _,code,c,v=e['src'];row=[x for x in json.load(open(B+f'ave/{code}.json'))['c'][c] if x[0]==v][0]
+        sc=[w.strip(' .,') for w in row[1].split('⸱') if w.strip(' .,')];tl=row[3].rstrip('.,').replace(',','').split()
+        for i in e.get('merge',[]): sc[i:i+2]=[sc[i]+'⸱'+sc[i+1]]
+        assert len(sc)==len(tl)==len(e['gl'])==len(e['m'])==len(e['lem']),(e['id'],len(sc),len(tl),len(e['gl']),len(e['m']),len(e['lem']))
+        toks=[[o,t,g,m,l] for o,t,g,m,l in zip(sc,tl,e['gl'],e['m'],e['lem'])]
+        rv=[x for x in json.load(open(B+f'{code.lower()}/{code}.json'))['c'][c] if x[0]==v][0][1];bk=code;lab=RVL[code]
+    out.append(dict(id=e['id'],lg=e['lg'],ref=e['ref'],bk=bk,c=int(c),v=v,key=e['key'],t=toks,lit=e['lit'],rv=rv,rvl=lab,breve=e['breve'],nota=e['nota'],fig=e['fig'],pal=[]))
+json.dump(dict(v=4,src={'heb':SRC,'grc':SRCG,**SRCX},I=out),open('/home/claude/concordancia/datos/interlineal.json','w'),ensure_ascii=False,separators=(',',':'))
 print(len(out),'entradas',sum(len(o['t']) for o in out),'palabras')
 for o in out:
     for k in ('lit','breve','nota'):

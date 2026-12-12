@@ -1,5 +1,16 @@
 # Registro de cambios
 
+## 0.3.26 · 12 dic 2026
+
+- Lectura interlineal, fase 4 (árabe, ge’ez y avéstico): 12 versículos con análisis gramatical hecho a mano por el proyecto, revisado con gramáticas y léxicos de dominio público (Wright para el árabe, Dillmann para el ge’ez, Bartholomae y Jackson para el avéstico).
+  - Corán 2:30 (jalīfa), 3:67 (ḥanīf), 19:28 (ujt Hārūn), 4:157 (šubbiha lahum), 2:117 (kun fa-yakūn) y 18:83 (Ḏū l-Qarnayn).
+  - 1 Enoc 1:9 (el verso citado por Judas), 48:10 (masiḥ, ‘ungido’) y 69:6 (Gadreel, que extravió a Eva).
+  - Yasna 30:3 (los espíritus gemelos), Yasna 45:2 (spəṇta y aṇgra mainyu) y Zamyad Yasht 89 (el Saoshyant y la renovación del mundo).
+- Cada lectura de estas lenguas muestra la traducción de la Biblioteca en lugar de la Reina-Valera.
+- Las lecturas del Corán aparecen también en la sala de lectura, junto a cada aleya.
+- Transliteración del árabe según la convención de los arabistas españoles (j para خ, ŷ para ج); la nota de lengua de María pasa a ujt Hārūn.
+- Con esta fase se completa la lectura interlineal prevista para la versión 0.3: 72 versículos y 1270 palabras.
+
 ## 0.3.25 · 12 dic 2026
 
 - Lectura interlineal, fase 3 (griego): 20 versículos del Nuevo Testamento según Nestle 1904 (Mt 1:21, 1:23, 4:1, 16:16; Mc 6:3, 9:43, 14:62; Lc 16:23, 23:43; Jn 1:1, 21:15; Rom 3:28, 5:12; 1 Co 1:2, 15:12; Gál 1:1, 2:16; Heb 11:5; Jds 14; Ap 12:9). En total, 60 versículos y 1014 palabras analizadas.
