@@ -1,5 +1,13 @@
 # Registro de cambios
 
+## 0.3.17 · 11 dic 2026
+
+- Nuevo mapa interactivo «El mundo en el tiempo»: línea del tiempo del 3500 a. C. al 1700 d. C. con 64 pueblos y reinos, 85 acontecimientos (guerras, política, ciudades, textos, religión, catástrofes) y 25 rutas (migraciones, deportaciones, campañas y viajes).
+- Las andanzas de los hebreos paso a paso: patriarcas, Éxodo, deportaciones a Asiria y Babilonia, regreso del exilio, viajes de Pablo y diáspora.
+- Cámara que sigue la acción: viaja hasta donde ocurre algo y vuelve al mundo entero cuando no hay nada; los acontecimientos simultáneos en otro lugar se marcan como «mientras tanto».
+- Cada elemento lleva su grado de certeza (documentado, discutido o tradición) y enlaza con las figuras y los capítulos de la biblioteca.
+- El menú distingue ahora «Mapa» de «Línea del tiempo».
+
 ## 0.3.16 · 11 dic 2026
 
 - Biblioteca reorganizada como estantería por culturas: la Biblia; judaísmo antiguo (textos fuera del canon); cristianismo antiguo (evangelios apócrifos); islam; Irán (Imperio persa); Mesopotamia; India; China; América.
