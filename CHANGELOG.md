@@ -1,5 +1,16 @@
 # Registro de cambios
 
+## 0.4.2 · 12 dic 2026 · Oceanía en el mapa
+
+Segunda entrega de la fase 1 de la 0.4.
+
+- 7 zonas nuevas en un grupo propio, Oceanía: pueblos aborígenes de Australia, pueblos de Nueva Guinea, Tonga y Samoa, islas de la Sociedad, Hawái, Rapa Nui y Aotearoa.
+- 16 acontecimientos: Madjedbebe (con la discusión sobre sus 65.000 años), lago Mungo, la subida del mar que parte Sahul, Kuk, Budj Bim, la cerámica lapita, Teouma, los primeros polinesios, Taputapuātea, Nan Madol, los moai de Rapa Nui, Wairau Bar, Tupaia con Cook, la Primera Flota en Sydney, el reino de Hawái y el Tratado de Waitangi.
+- 7 rutas: la expansión austronesia desde Taiwán, los navegantes lapita, el paso al este de Polinesia, los viajes a Hawái, Rapa Nui y Aotearoa, además del contacto con América que revela el ADN (marcado como discutido).
+- Las rutas que cruzan el antimeridiano se dibujan a ambos lados del mapa.
+- En el tiempo profundo la cámara ya no se acerca tanto a un solo yacimiento.
+- Fechas verificadas en fuentes actuales: UNESCO (Kuk, Budj Bim, Nan Madol, Taputapuātea), Clarkson y colegas (2017), Wilmshurst y colegas (2011), Ioannidis y colegas (2020), DiNapoli y colegas (2020).
+
 ## 0.4.1 · 12 dic 2026 · comienza la versión 0.4
 
 Fase 1 de la 0.4: el mapa del mundo entero. Primera entrega: tiempo profundo y África.
