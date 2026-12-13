@@ -5,7 +5,7 @@
 - Lote 3 de fichas nuevas: Mahoma (figuras), El ayuno ritual, La peregrinación y La imagen sagrada y su prohibición (prácticas).
 - Mahoma se trata como figura histórica, desde la lectura crítica: las fuentes no musulmanas más antiguas (Doctrina Jacobi, Tomás el Presbítero, Sebeos), el Documento de Medina, la Sīra de Ibn Ishaq y las inscripciones de la Cúpula de la Roca; la lectura tradicional se indica como tal.
 - Catorce fuentes nuevas en el catálogo (Didajé, Mahāsaccaka Sutta, Tattvārtha Sūtra, Egeria, Códice Calixtino, Sahih de al-Bujari, II Concilio de Nicea, relieves de Sanchi, entre otras).
-- Veintiséis pasajes nuevos con texto (Reina-Valera 1909, Corán y textos de la Biblioteca).
+- Veinticinco pasajes nuevos con texto (Reina-Valera 1909, Corán y textos de la Biblioteca).
 
 ## 0.5.8 · 13 dic 2026 · Lote 2 completo: seis fichas de Asia
 
