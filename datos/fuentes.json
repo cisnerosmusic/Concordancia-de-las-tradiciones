@@ -218,7 +218,7 @@
   "lg": "Egipcio medio (jeroglífico)",
   "au": "Atribuido al faraón Akenatón; inscrito en la tumba de Ay en Amarna.",
   "cx": "Celebra al disco solar como creador único que da vida a hombres, animales y plantas en todas las tierras. Su estructura y varias imágenes (los leones en la noche, los barcos, la variedad de lo creado) se parecen al Salmo 104. La vía de transmisión sigue en debate.",
-  "tx": "Traducción de J. H. Breasted (principios del s. XX), dominio público."
+  "tx": "Traducción del proyecto a partir de la versión inglesa de J. H. Breasted (1912), de dominio público; en la Biblioteca."
  },
  {
   "id": "dosh",
@@ -1073,6 +1073,105 @@
   "au": "Eznik de Kolb, obispo armenio.",
   "cx": "Refutación de los paganos, de los zoroastrianos, de los filósofos griegos y de los marcionitas; conserva el mito zurvanita del nacimiento de Ohrmazd y Ahrimán.",
   "tx": "Se parafrasea según Zaehner (1955)."
+ },
+ {
+  "id": "hho",
+  "n": "Himnos homéricos 30–32 (Tierra, Sol y Luna)",
+  "l": "gre",
+  "a": -600,
+  "b": -100,
+  "lg": "Griego antiguo",
+  "au": "Poetas anónimos; la colección se atribuyó a Homero en la Antigüedad.",
+  "cx": "Tres himnos breves a la Tierra madre de todos, al Sol y a la Luna; de fecha incierta.",
+  "tx": "Traducción del proyecto desde el griego; en la Biblioteca."
+ },
+ {
+  "id": "solinv",
+  "n": "Culto del Sol invicto",
+  "l": "gre",
+  "a": 274,
+  "b": 400,
+  "lg": "Latín",
+  "au": "Culto oficial instituido por el emperador Aureliano; el Cronógrafo de 354, calendario romano ilustrado, registra sus fiestas.",
+  "cx": "El Sol invicto como dios protector del Imperio, con templo propio en Roma y juegos el 25 de diciembre.",
+  "tx": "Se resume según Hijmans (2003)."
+ },
+ {
+  "id": "cantico",
+  "n": "Francisco de Asís, Cántico de las criaturas",
+  "l": "cri",
+  "a": 1225,
+  "b": 1226,
+  "lg": "Umbro (italiano antiguo)",
+  "au": "Francisco de Asís, al final de su vida.",
+  "cx": "Alabanza a Dios por el hermano Sol, la hermana Luna, el viento, el agua, el fuego, la madre Tierra y la hermana Muerte; uno de los primeros textos literarios en italiano.",
+  "tx": "Texto umbro de dominio público; traducción del proyecto."
+ },
+ {
+  "id": "huainanzi",
+  "n": "Huainanzi",
+  "l": "chn",
+  "a": -139,
+  "b": -139,
+  "lg": "Chino clásico",
+  "au": "Obra colectiva de los sabios reunidos por Liu An, rey de Huainan, presentada al emperador en 139 a. C.",
+  "cx": "Enciclopedia filosófica de tendencia taoísta, con mitos antiguos dispersos (Nüwa, el arquero Yi, Heng E).",
+  "tx": "Texto chino de dominio público; se parafrasea."
+ },
+ {
+  "id": "jat",
+  "n": "Jātaka",
+  "l": "ind",
+  "a": -300,
+  "b": 500,
+  "lg": "Pali",
+  "au": "Canon pali (Khuddaka Nikāya); los versos son antiguos, la prosa y su comentario se fijaron hacia el s. V d. C.",
+  "cx": "547 historias de las vidas anteriores del Buda, muchas como animal.",
+  "tx": "Traducción inglesa dirigida por E. B. Cowell (1895–1907), dominio público; se parafrasea."
+ },
+ {
+  "id": "av12",
+  "n": "Atharvaveda 12.1 (Bhūmi Sūkta)",
+  "l": "ind",
+  "a": -1100,
+  "b": -800,
+  "lg": "Sánscrito védico",
+  "au": "Poetas védicos anónimos; el cuarto Veda reúne himnos, conjuros y oraciones.",
+  "cx": "Himno de sesenta y tres estrofas a la Tierra, madre que sostiene a todos los seres.",
+  "tx": "Traducción inglesa de W. D. Whitney (1905), dominio público; se parafrasea."
+ },
+ {
+  "id": "polo",
+  "n": "Polo de Ondegardo, Los errores y supersticiones de los indios",
+  "l": "ame",
+  "a": 1559,
+  "b": 1585,
+  "lg": "Castellano",
+  "au": "Juan Polo de Ondegardo, jurista y corregidor del Cuzco; el tratado se publicó en 1585 junto al Confesionario del Tercer Concilio de Lima.",
+  "cx": "Lista de los cultos andinos que los curas debían conocer para extirparlos.",
+  "tx": "Texto castellano de 1585, dominio público; se parafrasea."
+ },
+ {
+  "id": "nidana",
+  "n": "Nidānakathā",
+  "l": "ind",
+  "a": 400,
+  "b": 500,
+  "lg": "Pali",
+  "au": "Introducción al comentario de los Jātaka, atribuida a la escuela de Buddhaghosa.",
+  "cx": "Biografía continua del Buda desde sus vidas anteriores hasta los primeros años de su enseñanza.",
+  "tx": "Traducción inglesa de T. W. Rhys Davids (1880), dominio público; se parafrasea."
+ },
+ {
+  "id": "panch",
+  "n": "Pañcatantra",
+  "l": "ind",
+  "a": 200,
+  "b": 500,
+  "lg": "Sánscrito",
+  "au": "Atribuido al brahmán Viṣṇuśarman; muchas recensiones.",
+  "cx": "Cinco libros de fábulas de animales para educar a unos príncipes en el gobierno y la prudencia; traducido al persa en el s. VI y al árabe como Kalila wa-Dimna.",
+  "tx": "Se parafrasea."
  },
  {
   "id": "kal",

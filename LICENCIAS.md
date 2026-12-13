@@ -72,6 +72,7 @@ CC BY 4.0 (obra del proyecto): uso libre, incluso comercial, citando la autoría
 | `biblioteca/ana/` | Traducción del proyecto (CC BY 4.0) desde el chino; texto chino de chinese-poetry (MIT) pasado a tradicionales con OpenCC y corregido contra Legge (dominio público). |
 | `biblioteca/apab/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
 | `biblioteca/arinf/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
+| `biblioteca/aton/` | Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Breasted (1912), de dominio público. |
 | `biblioteca/atr/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
 | `biblioteca/avo/` | Traducción del proyecto (CC BY 4.0) desde el hebreo de Vilna (dominio público); cotejo puntual con Kulp (CC BY). |
 | `biblioteca/ber/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
@@ -86,6 +87,7 @@ CC BY 4.0 (obra del proyecto): uso libre, incluso comercial, citando la autoría
 | `biblioteca/gil/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
 | `biblioteca/git/` | Traducción del proyecto (CC BY 4.0) directa del sánscrito (dominio público). |
 | `biblioteca/hamm/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
+| `biblioteca/hho/` | Traducción del proyecto (CC BY 4.0) desde el griego (dominio público); codificación de Perseus (CC BY-SA). |
 | `biblioteca/isht/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
 | `biblioteca/jas/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
 | `biblioteca/jos/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |

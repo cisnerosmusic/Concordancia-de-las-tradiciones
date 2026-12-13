@@ -1,5 +1,12 @@
 # Registro de cambios
 
+## v0.5.11 · 2026-12-13
+
+- Lote 5 de fichas nuevas (motivos cósmicos): El Sol como divinidad, La Luna y sus divinidades, La Tierra como madre, El nacimiento extraordinario y Los animales como maestros y mensajeros.
+- Biblioteca: estantes nuevos de Egipto y Grecia. Gran Himno a Atón (traducción del proyecto desde la versión inglesa de Breasted, 1912) e Himnos homéricos 30, 31 y 32, a la Tierra, al Sol y a la Luna (traducción del proyecto desde el griego).
+- Biblioteca: Sahagún, libro 3, capítulo I (el nacimiento de Huitzilopochtli).
+- Nueve fuentes nuevas en el catálogo y treinta y cuatro pasajes nuevos.
+
 ## v0.5.10 · 2026-12-13
 
 - Lote 4 de fichas nuevas (América y África): Quetzalcóatl, Viracocha y Orunmilá (figuras), La adivinación (prácticas), El embaucador y transgresor y Los gemelos míticos (mitos).

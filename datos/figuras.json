@@ -7076,5 +7076,737 @@
   "log": [
    "v0.5: ficha nueva (lote 4). Filas del Popol Vuh, de la Biblia, de las Gathas y de Pané cotejadas con la Biblioteca; las demás, en verificación parcial."
   ]
+ },
+ {
+  "id": "sol",
+  "n": "El Sol como divinidad",
+  "fam": "mit",
+  "ver": true,
+  "nm": [],
+  "d": "El Sol fue dios en Egipto (Ra, Atón), en Mesopotamia (Utu, Shamash), en la India (Sūrya), entre los incas (Inti), en Japón (Amaterasu, diosa) y en Mesoamérica, donde los astros nacen de un sacrificio. Da la luz, el calor y el ritmo de los días; lo ve todo, por eso suele ser también juez. La Biblia y el Corán lo tratan como una criatura más y prohíben adorarlo.",
+  "lex": [
+   [
+    "שֶׁמֶשׁ",
+    "šemeš",
+    "Sal 104:19",
+    "«Sol»; el mismo nombre del dios Shamash de Mesopotamia, dios de la justicia."
+   ],
+   [
+    "inti",
+    "",
+    "",
+    "«Sol» en quechua; el dios del Estado inca, padre de los reyes."
+   ]
+  ],
+  "r": [
+   [
+    "aton",
+    "Gran Himno a Atón",
+    "«Hermoso es tu amanecer en el horizonte del cielo, Atón vivo, principio de la vida.»",
+    "p",
+    "v",
+    "Traducción del proyecto desde Breasted 1912",
+    "El sol como dios único, creador de todos los pueblos."
+   ],
+   [
+    "escr",
+    "Sal 104:19–24",
+    "«Sale el sol, recógense, y échanse en sus cuevas. Sale el hombre á su hacienda… ¡Cuán muchas son tus obras, oh Jehová!»",
+    "i",
+    "v",
+    "Reina-Valera 1909",
+    "El parecido con el himno a Atón («Todo león sale de su guarida»; «¡Qué numerosas son tus obras!») es muy citado; la vía de transmisión se discute. En el salmo el sol es obra de Dios, no Dios."
+   ],
+   [
+    "tora",
+    "Gn 1:16",
+    "«E hizo Dios las dos grandes lumbreras; la lumbrera mayor para que señorease en el día.»",
+    "p",
+    "v",
+    "Reina-Valera 1909",
+    "El relato evita la palabra «sol» (šemeš), que era también nombre de un dios."
+   ],
+   [
+    "tora",
+    "Dt 4:19",
+    "No sea que «viendo el sol y la luna y las estrellas… te inclines á ellos, y les sirvas».",
+    "p",
+    "v",
+    "Reina-Valera 1909",
+    ""
+   ],
+   [
+    "hdt",
+    "2 R 23:11",
+    "Josías: «Quitó también los caballos que los reyes de Judá habían dedicado al sol… y quemó al fuego los carros del sol».",
+    "p",
+    "v",
+    "Reina-Valera 1909",
+    "Hubo culto al sol en el propio templo de Jerusalén (véase también Ez 8:16)."
+   ],
+   [
+    "prof",
+    "Mal 4:2",
+    "«nacerá el Sol de justicia, y en sus alas traerá salud.»",
+    "p",
+    "v",
+    "Reina-Valera 1909",
+    "El sol alado era un emblema egipcio y persa; los cristianos aplicaron el título a Cristo."
+   ],
+   [
+    "cor",
+    "41:37",
+    "«No os postréis ante el sol ni ante la luna; postraos ante Dios, que los creó.»",
+    "p",
+    "v",
+    "Traducción del proyecto desde el árabe",
+    "En 27:24 la abubilla encuentra al pueblo de Saba «postrándose ante el sol en lugar de Dios»."
+   ],
+   [
+    "hho",
+    "Himno homérico 31, al Sol",
+    "Helios alumbra a hombres y dioses desde su carro: «mira terrible con sus ojos desde su casco de oro».",
+    "p",
+    "v",
+    "Traducción del proyecto desde el griego",
+    ""
+   ],
+   [
+    "gita",
+    "Bhagavad Gita 10:21; 15:12",
+    "«de las luces, el sol radiante»; «El esplendor que está en el sol e ilumina el mundo entero… sabe que ese esplendor es mío».",
+    "p",
+    "v",
+    "Traducción del proyecto desde el sánscrito",
+    "Para Krishna el sol es una manifestación de lo divino, no lo divino entero."
+   ],
+   [
+    "koj",
+    "Kojiki, libro 1",
+    "Ofendida por su hermano Susanoo, la diosa del sol Amaterasu se encierra en una cueva y el mundo queda a oscuras; los dioses la hacen salir con una danza, risas y un espejo.",
+    "p",
+    "p",
+    "Paráfrasis del proyecto",
+    "La familia imperial japonesa se tenía por descendiente de Amaterasu."
+   ],
+   [
+    "soles",
+    "Leyenda de los Soles",
+    "Para que haya un sol en la quinta edad, el dios pobre y enfermo Nanahuatzin se arroja a una hoguera en Teotihuacan y sale convertido en sol; pero no se mueve hasta que los demás dioses se sacrifican.",
+    "p",
+    "p",
+    "Paráfrasis del proyecto",
+    "El sol vive de sacrificio: base de la teología mexica de la guerra y de las ofrendas de sangre."
+   ],
+   [
+    "popv",
+    "Popol Vuh 5, 15–17",
+    "Tras vencer a la muerte, los gemelos suben al cielo: «uno de ellos fué puesto por sol, y el otro por luna».",
+    "p",
+    "v",
+    "Ximénez, ed. Scherzer 1857",
+    ""
+   ],
+   [
+    "cie",
+    "Cieza, El señorío de los Incas, cap. V",
+    "Tras mucho tiempo sin sol, «salió de la isla de Titicaca… el sol muy resplandeciente».",
+    "p",
+    "v",
+    "Cieza, ed. 1880",
+    "El Inca se llamaba «hijo del Sol»; el gran templo del Cuzco, el Coricancha, era del Sol."
+   ],
+   [
+    "solinv",
+    "Culto del Sol invicto (Roma, desde 274)",
+    "El emperador Aureliano hizo del Sol invicto un dios oficial de Roma; un calendario del año 354 señala el 25 de diciembre como su nacimiento y, en otra lista, el de Cristo.",
+    "h",
+    "p",
+    "Paráfrasis del proyecto",
+    "Si la Navidad se fijó para reemplazar esa fiesta o por un cálculo propio de los cristianos (la concepción el 25 de marzo) se discute."
+   ],
+   [
+    "cantico",
+    "Francisco de Asís, Cántico de las criaturas (1225)",
+    "«Alabado seas, mi Señor, con todas tus criaturas, especialmente el señor hermano Sol, que es el día y por el cual nos alumbras.»",
+    "p",
+    "v",
+    "Traducción del proyecto desde el umbro",
+    "El sol es hermano, no dios: lleva «significación» del Altísimo."
+   ]
+  ],
+  "bib": [
+   "Hornung, E. <i>Conceptions of God in Ancient Egypt: The One and the Many</i>. Ithaca: Cornell University Press, 1982.",
+   "Assmann, J. <i>Egyptian Solar Religion in the New Kingdom</i>. Londres: Kegan Paul, 1995.",
+   "Smith, M. S. <i>The Early History of God</i>. 2.ª ed. Grand Rapids: Eerdmans, 2002.",
+   "Hijmans, S. «Sol Invictus, the Winter Solstice, and the Origins of Christmas». <i>Mouseion</i> 3 (2003): 377–398."
+  ],
+  "log": [
+   "v0.5: ficha nueva (lote 5). El himno a Atón y los himnos homéricos entran en la Biblioteca. Filas de la Biblioteca cotejadas; las demás, en verificación parcial."
+  ]
+ },
+ {
+  "id": "luna",
+  "n": "La Luna y sus divinidades",
+  "fam": "mit",
+  "ver": true,
+  "nm": [],
+  "d": "La Luna mide el tiempo: los meses, las fiestas, los calendarios. Fue dios varón en Mesopotamia (Nanna, Sin) y entre muchos pueblos germánicos, diosa en Grecia (Selene, luego Ártemis), en Roma y en Mesoamérica. Crece, mengua y renace, por eso se asoció con la muerte y la vuelta a la vida, con la fertilidad y con las aguas.",
+  "lex": [
+   [
+    "יָרֵחַ",
+    "yārēaḥ",
+    "Sal 121:6",
+    "«Luna»; emparentado con yeraḥ, «mes»."
+   ],
+   [
+    "hilāl",
+    "",
+    "Corán 2:189",
+    "«Luna nueva», la que fija el comienzo de los meses del calendario islámico."
+   ]
+  ],
+  "r": [
+   [
+    "hho",
+    "Himno homérico 32, a la Luna",
+    "La Luna se baña en el Océano y conduce sus caballos «en mitad del mes»: «Es para los mortales una señal y un signo».",
+    "p",
+    "v",
+    "Traducción del proyecto desde el griego",
+    ""
+   ],
+   [
+    "tora",
+    "Gn 1:16",
+    "«la lumbrera menor para que señorease en la noche».",
+    "p",
+    "v",
+    "Reina-Valera 1909",
+    ""
+   ],
+   [
+    "escr",
+    "Sal 104:19–24",
+    "«Hizo la luna para los tiempos: el sol conoce su ocaso.»",
+    "p",
+    "v",
+    "Reina-Valera 1909",
+    ""
+   ],
+   [
+    "cor",
+    "10:5",
+    "«Él es quien hizo del sol un resplandor y de la luna una luz; y le fijó fases para que sepáis el número de los años.»",
+    "p",
+    "v",
+    "Traducción del proyecto desde el árabe",
+    ""
+   ],
+   [
+    "cor",
+    "2:189",
+    "«Te preguntan por las lunas nuevas. Di: «Son fechas para la gente y para la peregrinación»».",
+    "p",
+    "v",
+    "Traducción del proyecto desde el árabe",
+    "El calendario islámico es puramente lunar."
+   ],
+   [
+    "cor",
+    "54:1",
+    "«Se ha acercado la Hora y se ha hendido la luna.»",
+    "p",
+    "v",
+    "Traducción del proyecto desde el árabe",
+    ""
+   ],
+   [
+    "nabc",
+    "Inscripciones de Nabonido (siglo VI a. C.)",
+    "El último rey de Babilonia, devoto del dios luna Sin, restaura su templo de Harrán y vive diez años en el oasis de Teima, lejos del culto de Marduk.",
+    "p",
+    "p",
+    "Paráfrasis del proyecto",
+    "Los sacerdotes de Marduk lo acusaron de impiedad; Ciro se presentó como restaurador (véase el Cilindro de Ciro)."
+   ],
+   [
+    "sah",
+    "Sahagún, libro 3, cap. I",
+    "Coyolxauhqui, que quiere matar a su madre, muere a manos de Huitzilopochtli recién nacido: «murió hecha pedazos, y la cabeza quedó en aquella sierra de Coatepec».",
+    "h",
+    "v",
+    "Sahagún, ed. Bustamante 1829",
+    "Muchos estudiosos ven en Coyolxauhqui a la luna vencida por el sol; el texto no lo dice. En 1978 apareció en el Templo Mayor la gran piedra que la representa despedazada."
+   ],
+   [
+    "popv",
+    "Popol Vuh 5, 15–17",
+    "Uno de los gemelos es puesto por sol, «y el otro por luna».",
+    "p",
+    "v",
+    "Ximénez, ed. Scherzer 1857",
+    "Uno de los dos héroes varones se hace luna; en la tradición maya posterior la luna es una diosa."
+   ],
+   [
+    "huainanzi",
+    "Huainanzi, cap. 6",
+    "Heng E roba el elixir de la inmortalidad que la Reina Madre del Oeste había dado a su esposo, el arquero Yi; después huye a la luna.",
+    "p",
+    "p",
+    "Paráfrasis del proyecto",
+    "Es el origen de la diosa lunar Chang'e (antes Heng E) y de la fiesta de mediados de otoño."
+   ],
+   [
+    "jat",
+    "Sasa Jātaka (Jātaka 316)",
+    "El futuro Buda, nacido liebre, se arroja al fuego para dar de comer a un mendigo, que resulta ser el dios Sakka; este dibuja la liebre en la luna para que se recuerde su virtud.",
+    "p",
+    "p",
+    "Paráfrasis del proyecto",
+    "La liebre o el conejo en la luna aparece también en China y en Mesoamérica."
+   ]
+  ],
+  "bib": [
+   "Krupp, E. C. <i>Beyond the Blue Horizon: Myths and Legends of the Sun, Moon, Stars, and Planets</i>. Nueva York: HarperCollins, 1991.",
+   "Beaulieu, P.-A. <i>The Reign of Nabonidus, King of Babylon</i>. New Haven: Yale University Press, 1989.",
+   "Matos Moctezuma, E. <i>Vida y muerte en el Templo Mayor</i>. México: Fondo de Cultura Económica, 1986."
+  ],
+  "log": [
+   "v0.5: ficha nueva (lote 5). Filas de la Biblioteca cotejadas; las demás, en verificación parcial."
+  ]
+ },
+ {
+  "id": "tierra",
+  "n": "La Tierra como madre",
+  "fam": "mit",
+  "ver": true,
+  "nm": [],
+  "d": "La tierra da el alimento y recibe a los muertos: muchas culturas la llamaron madre. Unas la hicieron diosa (Gea en Grecia, Pṛthivī en la India, Pachamama en los Andes, Asase Yaa entre los akan); otras, como la Biblia y el Corán, la ven como materia de la que Dios forma al hombre y a la que este vuelve. La idea de una «Madre Tierra» universal es en parte moderna: se discute cuánto debe a las fuentes antiguas.",
+  "lex": [
+   [
+    "אֲדָמָה",
+    "ʾădāmāh",
+    "Gn 2:7",
+    "«Tierra de cultivo»: de ella sale ʾādām, el hombre."
+   ],
+   [
+    "pacha",
+    "",
+    "",
+    "«Tierra», «mundo» y «tiempo» en quechua; Pachamama, la madre tierra."
+   ]
+  ],
+  "r": [
+   [
+    "hho",
+    "Himno homérico 30, a la Tierra",
+    "«A la Tierra, madre de todos, cantaré, la de firmes cimientos, la más antigua»; «de ti depende dar la vida a los mortales o quitársela».",
+    "p",
+    "v",
+    "Traducción del proyecto desde el griego",
+    ""
+   ],
+   [
+    "hes",
+    "Hesíodo, Teogonía 116–133",
+    "Después del Caos nace la Tierra de ancho pecho, asiento seguro de todo; ella engendra al Cielo estrellado para que la cubra, a los montes y al mar.",
+    "p",
+    "p",
+    "Paráfrasis del proyecto",
+    ""
+   ],
+   [
+    "av12",
+    "Atharvaveda 12.1 (himno a la Tierra)",
+    "«La Tierra es mi madre y yo soy hijo de la Tierra»; el poeta le pide perdón por herirla al cavar.",
+    "p",
+    "p",
+    "Paráfrasis del proyecto",
+    "Uno de los himnos más largos del Atharvaveda (63 estrofas)."
+   ],
+   [
+    "tora",
+    "Gn 2:7; 3:19",
+    "«Formó, pues, Jehová Dios al hombre del polvo de la tierra»; «polvo eres, y al polvo serás tornado».",
+    "p",
+    "v",
+    "Reina-Valera 1909",
+    "La tierra es materia, no madre; el aliento de vida viene de Dios."
+   ],
+   [
+    "escr",
+    "Job 1:21",
+    "«Desnudo salí del vientre de mi madre, y desnudo tornaré allá.»",
+    "p",
+    "v",
+    "Reina-Valera 1909",
+    "«Allá» se ha leído como el seno de la tierra; la imagen aparece también en Eclesiástico 40:1, «la madre de todos»."
+   ],
+   [
+    "cor",
+    "71:17–18",
+    "«Dios os ha hecho brotar de la tierra como plantas; luego os hará volver a ella y os sacará de nuevo.»",
+    "p",
+    "v",
+    "Traducción del proyecto desde el árabe",
+    ""
+   ],
+   [
+    "sah",
+    "Sahagún, libro 3, cap. I",
+    "Coatlicue, la de la falda de serpientes, barre en la sierra de Coatepec cuando «descendió sobre ella una pelotilla de pluma».",
+    "p",
+    "v",
+    "Sahagún, ed. Bustamante 1829",
+    "La gran escultura de Coatlicue (hallada en 1790) se ha interpretado como la tierra que da y devora la vida."
+   ],
+   [
+    "polo",
+    "Polo de Ondegardo, Los errores y supersticiones de los indios (1585)",
+    "Los indios adoran a la tierra, a la que llaman Pachamama, derramándole chicha y ofreciéndole coca cuando siembran.",
+    "p",
+    "p",
+    "Paráfrasis del proyecto",
+    "El culto a la Pachamama sigue vivo en los Andes, mezclado con el de la Virgen."
+   ],
+   [
+    "cantico",
+    "Francisco de Asís, Cántico de las criaturas (1225)",
+    "«Alabado seas, mi Señor, por nuestra hermana la madre Tierra, la cual nos sustenta y gobierna y produce diversos frutos con coloridas flores y hierba.»",
+    "p",
+    "v",
+    "Traducción del proyecto desde el umbro",
+    "La tierra es hermana y madre a la vez: criatura, no diosa."
+   ],
+   [
+    "bet",
+    "Betanzos, cap. II",
+    "Viracocha hace salir a cada pueblo «de las cuevas, rios y fuentes é altas sierras».",
+    "p",
+    "v",
+    "Betanzos, ed. 1880",
+    "Los pueblos andinos nacen de la tierra misma, de su lugar de origen."
+   ]
+  ],
+  "bib": [
+   "Dieterich, A. <i>Mutter Erde</i>. Leipzig: Teubner, 1905.",
+   "Gill, S. D. <i>Mother Earth: An American Story</i>. Chicago: University of Chicago Press, 1987.",
+   "Mariscotti de Görlitz, A. M. <i>Pachamama Santa Tierra</i>. Berlín: Mann, 1978."
+  ],
+  "log": [
+   "v0.5: ficha nueva (lote 5). Filas de la Biblioteca cotejadas; el Cántico se traduce del original; las demás, en verificación parcial."
+  ]
+ },
+ {
+  "id": "nacimiento",
+  "n": "El nacimiento extraordinario",
+  "fam": "mit",
+  "ver": true,
+  "nm": [],
+  "d": "El héroe, el profeta o el dios nace de un modo fuera de lo común: de una virgen, de una madre estéril o muy anciana, de un dios que se une a una mortal, de una semilla guardada, de un objeto caído del cielo; o bien lo abandonan al nacer y lo salva el agua. Desde el siglo XIX se han hecho listas de este «patrón del héroe» (Otto Rank, Lord Raglan); se discute si revelan un origen común o solo una manera universal de decir que alguien es especial.",
+  "lex": [
+   [
+    "עַלְמָה",
+    "ʿalmāh",
+    "Isaías 7:14",
+    "«Muchacha joven»; la traducción griega de los Setenta puso parthénos, «virgen», que cita Mateo 1:23."
+   ],
+   [
+    "parthénos",
+    "",
+    "Mateo 1:23",
+    "«Virgen» en griego."
+   ]
+  ],
+  "r": [
+   [
+    "evan",
+    "Lc 1:34–35",
+    "«¿Cómo será esto? porque no conozco varón… El Espíritu Santo vendrá sobre ti.»",
+    "p",
+    "v",
+    "Reina-Valera 1909",
+    ""
+   ],
+   [
+    "evan",
+    "Mt 1:18–23",
+    "María «se halló haber concebido del Espíritu Santo… He aquí la virgen concebirá y parirá un hijo».",
+    "p",
+    "v",
+    "Reina-Valera 1909",
+    ""
+   ],
+   [
+    "cor",
+    "19:16–22",
+    "«¿Cómo voy a tener un muchacho, si no me ha tocado ningún hombre…?»; el enviado le responde que Dios dice: «Eso es fácil para mí».",
+    "p",
+    "v",
+    "Traducción del proyecto desde el árabe",
+    "El Corán afirma el nacimiento virginal de Jesús sin hacerlo hijo de Dios."
+   ],
+   [
+    "tora",
+    "Gn 18:10–14",
+    "Sara, ya anciana, se ríe del anuncio: «¿Hay para Dios alguna cosa difícil?».",
+    "p",
+    "v",
+    "Reina-Valera 1909",
+    "La madre estéril o anciana: Sara, Rebeca, Raquel, Ana (madre de Samuel), Isabel (madre de Juan el Bautista)."
+   ],
+   [
+    "tora",
+    "Éx 2:1–10",
+    "La madre de Moisés lo pone en «una arquilla de juncos» en el río; la hija del faraón lo saca de las aguas.",
+    "p",
+    "v",
+    "Reina-Valera 1909",
+    ""
+   ],
+   [
+    "sarg",
+    "Leyenda de Sargón 1–13",
+    "«Me puso en una barca-cesta de juncos; con pez cerró mi puerta. Me entregó al río.»",
+    "p",
+    "v",
+    "Westenholz 1997; Harper 1901",
+    "El paralelo más citado de Moisés; el texto acadio es probablemente del siglo VIII a. C."
+   ],
+   [
+    "mbh",
+    "Mahābhārata 1 y 3",
+    "Kuntī, todavía soltera, invoca al dios Sol y concibe a Karṇa, que nace con armadura; avergonzada, lo pone en una cesta en el río.",
+    "p",
+    "p",
+    "Paráfrasis del proyecto",
+    ""
+   ],
+   [
+    "nidana",
+    "Nidānakathā (introducción a los Jātaka)",
+    "La reina Māyā sueña que un elefante blanco entra en su costado; el niño nace de pie en el jardín de Lumbini, da siete pasos y anuncia que es el primero del mundo.",
+    "p",
+    "p",
+    "Paráfrasis del proyecto",
+    "La Nidānakathā es del siglo V d. C.; los textos más antiguos del canon cuentan mucho menos."
+   ],
+   [
+    "bhpur",
+    "Bhāgavata Purāṇa 10",
+    "Krishna nace en la cárcel donde el rey Kaṃsa tiene presos a sus padres; Vasudeva lo saca de noche cruzando el río Yamunā y lo cambia por una niña.",
+    "p",
+    "p",
+    "Paráfrasis del proyecto",
+    "El rey que quiere matar al niño anunciado tiene paralelo en Herodes (Mt 2:16)."
+   ],
+   [
+    "sah",
+    "Sahagún, libro 3, cap. I",
+    "Coatlicue guarda en su seno una pelotilla de plumas caída del cielo, «de que dicen se empreñó»; Huitzilopochtli habla desde el vientre y nace armado.",
+    "p",
+    "v",
+    "Sahagún, ed. Bustamante 1829",
+    ""
+   ],
+   [
+    "popv",
+    "Popol Vuh 4, 2",
+    "La doncella Xquic concibe a los gemelos por la saliva de una calavera: «Te he dado… señal en mi saliva y mi baba».",
+    "p",
+    "v",
+    "Ximénez, ed. Scherzer 1857",
+    ""
+   ],
+   [
+    "bund",
+    "Bundahishn 32:8–9",
+    "La semilla de Zaratustra se guarda en un lago bajo la protección de los espíritus de los justos; de ella nacerán, de madres vírgenes, los tres salvadores del fin de los tiempos.",
+    "p",
+    "v",
+    "Traducción del proyecto desde la inglesa de West",
+    "La virginidad de las madres la añade la tradición zoroastriana posterior; aquí se dice que la semilla se unirá «con una madre»."
+   ],
+   [
+    "deu",
+    "Apolodoro, Biblioteca 2.4.1",
+    "Acrisio encierra a su hija Dánae en una cámara de bronce; Zeus entra como lluvia de oro y nace Perseo, que es echado al mar en un arca con su madre.",
+    "p",
+    "p",
+    "Paráfrasis del proyecto",
+    ""
+   ]
+  ],
+  "bib": [
+   "Rank, O. <i>El mito del nacimiento del héroe</i>. Barcelona: Paidós, 1981 (orig. 1909).",
+   "Raglan, Lord. <i>The Hero</i>. Londres: Methuen, 1936.",
+   "Brown, R. E. <i>The Birth of the Messiah</i>. Nueva York: Doubleday, 1993.",
+   "Lewis, B. <i>The Sargon Legend</i>. Cambridge (Mass.): ASOR, 1980."
+  ],
+  "log": [
+   "v0.5: ficha nueva (lote 5). Filas de la Biblioteca cotejadas; las demás, en verificación parcial."
+  ]
+ },
+ {
+  "id": "animales",
+  "n": "Los animales como maestros y mensajeros",
+  "fam": "mit",
+  "ver": true,
+  "nm": [],
+  "d": "Los animales llevan mensajes de los dioses, guían, alimentan o enseñan a los hombres; a veces hablan. En unas tradiciones son modelos de sabiduría práctica (la hormiga), en otras señales del cielo (la paloma, el cuervo), en otras maestros de vida (las fábulas de la India, los cuentos de animales de África y América). El budismo y el jainismo ven en ellos seres en el ciclo de las vidas, como el ser humano.",
+  "lex": [
+   [
+    "hudhud",
+    "",
+    "Corán 27:20",
+    "«Abubilla», el ave mensajera de Salomón."
+   ]
+  ],
+  "r": [
+   [
+    "escr",
+    "Job 12:7–9",
+    "«pregunta ahora á las bestias, que ellas te enseñarán; y á las aves de los cielos, que ellas te lo mostrarán.»",
+    "p",
+    "v",
+    "Reina-Valera 1909",
+    ""
+   ],
+   [
+    "escr",
+    "Pr 6:6–8",
+    "«Ve á la hormiga, oh perezoso, mira sus caminos, y sé sabio.»",
+    "p",
+    "v",
+    "Reina-Valera 1909",
+    ""
+   ],
+   [
+    "cor",
+    "27:18–28",
+    "Una hormiga avisa a las suyas del paso de Salomón; la abubilla trae noticias de la reina de Saba y lleva una carta.",
+    "p",
+    "v",
+    "Traducción del proyecto desde el árabe",
+    ""
+   ],
+   [
+    "cor",
+    "16:68–69",
+    "«Y tu Señor inspiró a la abeja: «Hazte casas en las montañas»».",
+    "p",
+    "v",
+    "Traducción del proyecto desde el árabe",
+    "La sura 16 se llama «La abeja»."
+   ],
+   [
+    "cor",
+    "5:31",
+    "«Dios envió un cuervo que escarbaba la tierra para mostrarle cómo ocultar el cadáver de su hermano.»",
+    "p",
+    "v",
+    "Traducción del proyecto desde el árabe",
+    "El cuervo enseña a Caín a enterrar; la misma historia está en la tradición judía (Pirqé de Rabí Eliézer)."
+   ],
+   [
+    "tora",
+    "Gn 8:6–11",
+    "Noé envía al cuervo y a la paloma; esta vuelve con «una hoja de oliva tomada en su pico».",
+    "p",
+    "v",
+    "Reina-Valera 1909",
+    ""
+   ],
+   [
+    "gilg",
+    "Gilgamesh XI 145–154",
+    "Utnapíshtim suelta una paloma, una golondrina y un cuervo; el cuervo «vio la bajada de las aguas» y no volvió.",
+    "i",
+    "v",
+    "Campbell Thompson 1928; George 2003",
+    "Véase la ficha de Noé."
+   ],
+   [
+    "tora",
+    "Nm 22:28–30",
+    "«Jehová abrió la boca al asna», que ve al ángel que Balaam no ve.",
+    "p",
+    "v",
+    "Reina-Valera 1909",
+    ""
+   ],
+   [
+    "hdt",
+    "1 R 17:4–6",
+    "«los cuervos le traían pan y carne por la mañana» a Elías en el arroyo de Querit.",
+    "p",
+    "v",
+    "Reina-Valera 1909",
+    ""
+   ],
+   [
+    "evan",
+    "Mt 3:16; 6:26",
+    "El Espíritu desciende «como paloma»; «Mirad las aves del cielo, que no siembran, ni siegan».",
+    "p",
+    "v",
+    "Reina-Valera 1909",
+    ""
+   ],
+   [
+    "edda",
+    "Snorri, Edda menor (Gylfaginning 38)",
+    "Dos cuervos, Huginn («pensamiento») y Muninn («memoria»), vuelan cada mañana por el mundo y vuelven a contarle a Odín lo que han visto.",
+    "p",
+    "p",
+    "Paráfrasis del proyecto",
+    ""
+   ],
+   [
+    "popv",
+    "Popol Vuh 4, 10",
+    "Un ratón atrapado por los gemelos les revela dónde está escondido el equipo de juego de pelota de su padre.",
+    "p",
+    "v",
+    "Ximénez, ed. Scherzer 1857",
+    "En Xibalbá, los mensajes pasan de un piojo a un sapo, a una culebra y a un halcón (Popol Vuh 5, 1)."
+   ],
+   [
+    "jat",
+    "Sasa Jātaka (Jātaka 316)",
+    "El futuro Buda, nacido liebre, enseña a sus amigos el mono, el chacal y la nutria a dar limosna; luego se ofrece él mismo como alimento.",
+    "p",
+    "p",
+    "Paráfrasis del proyecto",
+    "Muchas de las 547 vidas anteriores del Buda son vidas de animal."
+   ],
+   [
+    "panch",
+    "Pañcatantra (siglos III–V)",
+    "Libro de fábulas de animales para enseñar a unos príncipes el arte de gobernar y la prudencia; pasó al persa, al árabe (Calila e Dimna) y al castellano en 1251.",
+    "p",
+    "p",
+    "Paráfrasis del proyecto",
+    ""
+   ],
+   [
+    "zhu",
+    "Zhuangzi 2:70",
+    "«Una vez Zhuang Zhou soñó que era una mariposa… esto se llama la transformación de las cosas.»",
+    "p",
+    "v",
+    "Traducción del proyecto desde el chino",
+    "El animal no enseña con palabras: enseña la duda sobre quién sueña a quién."
+   ]
+  ],
+  "bib": [
+   "Clark, K. J. y otros (eds.). <i>Animals in Religion</i>. Nueva York: Columbia University Press, 2014.",
+   "Waldau, P. y K. Patton (eds.). <i>A Communion of Subjects: Animals in Religion, Science, and Ethics</i>. Nueva York: Columbia University Press, 2006.",
+   "Tlili, S. <i>Animals in the Qur'an</i>. Cambridge: Cambridge University Press, 2012."
+  ],
+  "log": [
+   "v0.5: ficha nueva (lote 5). Filas de la Biblioteca cotejadas; las demás, en verificación parcial."
+  ]
  }
 ]

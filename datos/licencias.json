@@ -32,6 +32,12 @@
    "edicion": "Evangelio árabe de la infancia, traducción del proyecto desde la versión inglesa de Alexander Walker, en Ante-Nicene Fathers, vol. 8 (1886), hecha sobre el latín de H. Sike (1697)",
    "licencia_original": "Texto inglés de dominio público (New Advent). Walker no divide en versículos: cada capítulo se lee como un párrafo. Traducción del proyecto, revisable"
   },
+  "aton": {
+   "clase": "proyecto",
+   "nota": "Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Breasted (1912), de dominio público.",
+   "edicion": "Gran Himno a Atón, traducción del proyecto a partir de la versión inglesa de James Henry Breasted, «Development of Religion and Thought in Ancient Egypt» (Nueva York, 1912)",
+   "licencia_original": "Texto egipcio antiguo; versión inglesa de 1912 de dominio público, leída sobre el escaneo de archive.org. Traducción del proyecto, revisable"
+  },
   "atr": {
    "clase": "proyecto",
    "nota": "Traducción del proyecto (CC BY 4.0) desde un texto de dominio público.",
@@ -176,6 +182,12 @@
    "edicion": "Códice de Leningrado (B 19A), según el Unicode/XML Leningrad Codex, UXLC 2.6 (Tanach.us, octubre de 2026)",
    "licencia_original": "El texto hebreo puede copiarse sin restricción; se cita Tanach.us como fuente. No es el Westminster Leningrad Codex (WLC)"
   },
+  "hho": {
+   "clase": "proyecto",
+   "nota": "Traducción del proyecto (CC BY 4.0) desde el griego (dominio público); codificación de Perseus (CC BY-SA).",
+   "edicion": "Himnos homéricos 30, 31 y 32, traducción del proyecto desde el griego según el texto de H. G. Evelyn-White (Loeb, 1914), en la codificación del Perseus Digital Library",
+   "licencia_original": "Texto griego antiguo, de dominio público (la codificación digital de Perseus es CC BY-SA). Traducción del proyecto (CC BY 4.0). Cada párrafo empieza en el verso que indica su número"
+  },
   "hmp": {
    "clase": "dp",
    "nota": "Texto castellano del siglo XVI, de dominio público.",
@@ -287,7 +299,7 @@
   "sah": {
    "clase": "dp",
    "nota": "Texto castellano del siglo XVI (edición de 1829), dominio público.",
-   "edicion": "Bernardino de Sahagún, Historia general de las cosas de Nueva España, libro 1, capítulo V, y libro 3, capítulos III a XIV, según la edición de Carlos María de Bustamante (México, 1829), tomo 1",
+   "edicion": "Bernardino de Sahagún, Historia general de las cosas de Nueva España, libro 1, capítulo V, y libro 3, capítulos I y III a XIV, según la edición de Carlos María de Bustamante (México, 1829), tomo 1",
    "licencia_original": "Texto castellano del siglo XVI, en edición de 1829, de dominio público; leído sobre el escaneo de archive.org y corregido a mano. Se conserva la ortografía de la edición. Párrafos del proyecto"
   },
   "san": {
