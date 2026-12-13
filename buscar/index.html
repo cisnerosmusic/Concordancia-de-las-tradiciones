@@ -76,9 +76,11 @@ function puntua(d,toks){
   let p=0;
   for(const t of toks){
     const re=new RegExp('(^|[^\\p{L}\\p{N}])'+t.replace(/[.*+?^${}()|[\]\\]/g,'\\$&'),'u');
+    const entera=new RegExp('(^|[^\\p{L}\\p{N}])'+t.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'($|[^\\p{L}\\p{N}])','u');
     let v=0;
-    // vale más al comienzo de una palabra; dentro de otra palabra («eva» en «Nueva») apenas cuenta
-    if(re.test(d.N))v=d.N.startsWith(t)?14:10;
+    // la palabra entera en el título vale más («Eva» en «Adán y Eva» antes que «Evangelios»); al comienzo de una palabra, algo menos; dentro de otra palabra («eva» en «Nueva») apenas cuenta
+    if(entera.test(d.N))v=d.N.startsWith(t)?18:16;
+    else if(re.test(d.N))v=d.N.startsWith(t)?14:10;
     else if(re.test(d.K))v=8;
     else if(re.test(d.S))v=3;
     else if(re.test(d.X))v=2;

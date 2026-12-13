@@ -396,14 +396,15 @@ pagina('', 'Página no encontrada · ' + SITIO, 'La página no existe. Desde aqu
        '<h1>Página no encontrada</h1><p class="resp">Esta dirección no existe o ha cambiado. Prueba con las <a href="/fichas/">fichas</a>, la <a href="/pensamiento/">historia del pensamiento</a>, las <a href="/fuentes/">fuentes</a>, los <a href="/textos/">textos</a> o la <a href="/">página interactiva</a>.</p>')
 SALIDA['404.html'] = SALIDA['404.html'].replace('href="fonts/', 'href="/fonts/').replace('href="apple-touch-icon.png"', 'href="/apple-touch-icon.png"').replace('href="manifest.webmanifest"', 'href="/manifest.webmanifest"').replace('href="web.css"', 'href="/web.css"').replace('href="favicon.svg"', 'href="/favicon.svg"').replace('<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">', '<meta name="robots" content="noindex">')
 SALIDA['404.html'] = re.sub(r'<link rel="canonical"[^>]*>\n<link rel="alternate" hreflang="es"[^>]*>\n<link rel="alternate" hreflang="x-default"[^>]*>\n', '', SALIDA['404.html'])
-SALIDA['404.html'] = re.sub(r'href="(fichas|pensamiento|fuentes|textos|palabras|acerca)/"', r'href="/\1/"', SALIDA['404.html']).replace('class="marca" href=""', 'class="marca" href="/"').replace('<a href="">Inicio</a>', '<a href="/">Inicio</a>').replace('href="llms.txt"', 'href="/llms.txt"')
+SALIDA['404.html'] = re.sub(r'href="(fichas|pensamiento|fuentes|textos|palabras|acerca|buscar)/"', r'href="/\1/"', SALIDA['404.html']).replace('class="marca" href=""', 'class="marca" href="/"').replace('<a href="">Inicio</a>', '<a href="/">Inicio</a>').replace('href="llms.txt"', 'href="/llms.txt"')
 
 # ---------- buscador ----------
 # Índice estático (buscador.json) y página /buscar/. Sin servidor ni bibliotecas: el navegador descarga el índice
 # una sola vez y busca sin distinguir mayúsculas, tildes ni puntos vocálicos (niqqud, harakat).
 from urllib.parse import quote
 def fragmento(t):  # enlace a un texto concreto de la página (Text Fragments: Chrome, Edge, Safari, Firefox 131+)
-    t = re.sub(r'\s+', ' ', t).strip()[:80]
+    t = re.sub(r'\s+', ' ', t).strip()
+    if len(t) > 80: t = t[:80].rsplit(' ', 1)[0].rstrip(',;:')  # los fragmentos de texto solo casan palabras enteras
     return '#:~:text=' + quote(t, safe='').replace('-', '%2D')
 BUS = []  # [tipo, título, contexto, texto, claves, url]
 def doc(t, n, s, x, k, u): BUS.append([t, n, s, x, ' '.join(x_ for x_ in k if x_), u])
@@ -468,9 +469,11 @@ function puntua(d,toks){
   let p=0;
   for(const t of toks){
     const re=new RegExp('(^|[^\\p{L}\\p{N}])'+t.replace(/[.*+?^${}()|[\]\\]/g,'\\$&'),'u');
+    const entera=new RegExp('(^|[^\\p{L}\\p{N}])'+t.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'($|[^\\p{L}\\p{N}])','u');
     let v=0;
-    // vale más al comienzo de una palabra; dentro de otra palabra («eva» en «Nueva») apenas cuenta
-    if(re.test(d.N))v=d.N.startsWith(t)?14:10;
+    // la palabra entera en el título vale más («Eva» en «Adán y Eva» antes que «Evangelios»); al comienzo de una palabra, algo menos; dentro de otra palabra («eva» en «Nueva») apenas cuenta
+    if(entera.test(d.N))v=d.N.startsWith(t)?18:16;
+    else if(re.test(d.N))v=d.N.startsWith(t)?14:10;
     else if(re.test(d.K))v=8;
     else if(re.test(d.S))v=3;
     else if(re.test(d.X))v=2;
