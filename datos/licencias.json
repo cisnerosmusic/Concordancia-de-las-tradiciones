@@ -337,6 +337,12 @@
    "nota": "Traducción del proyecto (CC BY 4.0) desde un texto de dominio público.",
    "edicion": "Zamyad Yasht, traducción del proyecto desde la versión inglesa de James Darmesteter, «Sacred Books of the East», vol. 23 (1883)",
    "licencia_original": "Texto inglés de dominio público. Secciones (karde) y párrafos (§§) según Darmesteter. Traducción del proyecto, revisable"
+  },
+  "zhu": {
+   "clase": "proyecto",
+   "nota": "Traducción del proyecto (CC BY 4.0) desde el chino antiguo (dominio público); texto chino del Kanseki Repository (Kanripo), que no declara licencia: se cita la fuente.",
+   "edicion": "Traducción directa del chino clásico por el proyecto. Texto chino de los capítulos 1 a 7 según el Kanseki Repository (Kanripo, Instituto de Investigación en Humanidades de la Universidad de Kioto), que toma como base la edición de la base de datos CHANT; párrafos según su numeración",
+   "licencia_original": "Texto chino antiguo (siglos IV y III a. C.), de dominio público. La transcripción de Kanripo no declara licencia en su repositorio: se reproduce solo el texto antiguo, citando la fuente. Traducción española del proyecto, revisable. Sin pinyin"
   }
  },
  "archivos": {

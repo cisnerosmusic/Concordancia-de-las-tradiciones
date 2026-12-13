@@ -104,6 +104,7 @@ CC BY 4.0 (obra del proyecto): uso libre, incluso comercial, citando la autoría
 | `biblioteca/vae/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
 | `biblioteca/vnd/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
 | `biblioteca/zam/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
+| `biblioteca/zhu/` | Traducción del proyecto (CC BY 4.0) desde el chino antiguo (dominio público); texto chino del Kanseki Repository (Kanripo), que no declara licencia: se cita la fuente. |
 | `index.html` | Página, textos y código del proyecto. Las citas breves de terceros conservan su licencia. |
 | `datos/figuras.json` | Fichas del atlas (todas juntas). |
 | `datos/fichas/` | Cada ficha completa, la que carga la página al elegirla. |

@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## 0.5.7 · 13 dic 2026 · Lote 2: el Zhuangzi (capítulos interiores)
+
+- **Zhuangzi**, los siete capítulos interiores completos (326 párrafos), traducción directa del chino clásico por el proyecto, con el chino en paralelo. Texto chino del Kanseki Repository (Kanripo, Universidad de Kioto), base CHANT; Kanripo no declara licencia en su repositorio, así que solo se reproduce el texto antiguo (dominio público) citando la fuente.
+- Introducción de ocho apartados: la edición de Guo Xiang (33 de los 52 capítulos), la atribución discutida incluso de los capítulos interiores, Confucio y Laozi como personajes literarios, la canción del loco de Chu (4:68) frente a Analectas 18:5, el sueño de la mariposa junto a Descartes y Calderón como paralelos.
+- Con esto están en la Biblioteca los seis textos nuevos del lote 2; faltan sus seis fichas.
+
 ## 0.5.6 · 13 dic 2026 · Lote 2: la Bhagavad Gita
 
 - **Bhagavad Gita** completa: 18 capítulos, 701 estrofas (con 13:1, que falta en muchos manuscritos), traducción directa del sánscrito por el proyecto, con el sánscrito en devanagari en paralelo (dominio público; datos de gita/gita, Unlicense). Fuente Noto Serif Devanagari cargada solo cuando hace falta.

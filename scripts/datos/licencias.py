@@ -38,6 +38,7 @@ BIBLIOTECA={
  'ana':('proyecto','Traducción del proyecto (CC BY 4.0) desde el chino; texto chino de chinese-poetry (MIT) pasado a tradicionales con OpenCC y corregido contra Legge (dominio público).'),
  'git':('proyecto','Traducción del proyecto (CC BY 4.0) directa del sánscrito (dominio público).'),
  'san':('dp','Sánscrito de la Bhagavad Gita, dominio público; datos de gita/gita (Unlicense).'),
+ 'zhu':('proyecto','Traducción del proyecto (CC BY 4.0) desde el chino antiguo (dominio público); texto chino del Kanseki Repository (Kanripo), que no declara licencia: se cita la fuente.'),
  'ttc':('proyecto','Traducción del proyecto (CC BY 4.0) desde el chino de la recensión de Wang Bi (dominio público, transcripción de Wikisource), cotejada con Legge 1891 (dominio público).'),
  'avo':('proyecto','Traducción del proyecto (CC BY 4.0) desde el hebreo de Vilna (dominio público); cotejo puntual con Kulp (CC BY).'),
 }
