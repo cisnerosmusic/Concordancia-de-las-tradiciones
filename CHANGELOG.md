@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## v0.6.10 · 2026-12-13 · camino «El nacimiento de la música»
+
+- Sexto camino para curiosos, que completa la primera serie: «El nacimiento de la música». Pregunta de partida: ¿cantábamos antes de hablar? Siete etapas: la hipótesis de Darwin (1871) frente a la de Spencer; la universalidad del canto (315 sociedades, nanas y canciones de baile reconocibles sin entender la lengua; Mehr y otros, 2019); imitar al pájaro y al río (los kaluli de Bosavi, según Feld; el canto de garganta de Tuva, según Levin); el ritmo del trabajo (Bücher, 1896); las flautas de hueso de Hohle Fels y Geissenklösterle (unos 40.000 años); la música sagrada en las fuentes del atlas; el himno hurrita a Nikkal (Ugarit, hacia 1400 a. C.) y el epitafio de Seikilos.
+- Cada teoría sobre el origen de la música se presenta como hipótesis, con cautelas: la crítica a Bücher, las supuestas flautas neandertales, las lecturas discutidas de la notación hurrita.
+- La sección de caminos ya no anuncia caminos en preparación; invita a proponer otros.
+
 ## v0.6.9 · 2026-12-13 · camino «Matemáticas antiguas»
 
 - Quinto camino para curiosos, «Matemáticas antiguas», con π como hilo conductor. Pregunta de partida: si la Biblia dice que π vale 3, ¿cómo acabamos calculando billones de sus cifras? Siete etapas: la escritura nacida de la contabilidad y la base 60 de los babilonios (que sigue en los relojes); el «mar de fundición» de 1 Reyes 7:23 (π = 3); el papiro Rhind (3,16), la tablilla de Susa (3,125) y la raíz de 2 de la tablilla YBC 7289; Arquímedes y sus polígonos de 96 lados; Liu Hui y Zu Chongzhi (355/113, récord durante unos novecientos años); Aryabhata, su palabra āsanna («aproximado») y la serie infinita de Madhava; la ley de Indiana de 1897 y el récord de 314 billones de cifras (2025), frente a los 15 decimales que usa la NASA.
