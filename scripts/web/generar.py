@@ -404,14 +404,16 @@ CAM = jl('datos/caminos.json')
 CAMINOS = CAM['caminos']
 SK = {c['id']: slug(c['t']) for c in CAMINOS}
 LIBCOD = {l[0] for l in IND['libros']}
+# Los enlaces de los caminos llevan a la página interactiva (el atlas), que existe en el dominio y en el artefacto;
+# las fuentes, que no tienen vista propia en ella, llevan a su página de consulta en el dominio.
 def enlace(tipo, ref, rel):
     try:
-        if tipo == 'ficha': return rel + 'fichas/%s/' % SF[ref]
-        if tipo == 'fuente': return rel + 'fuentes/%s/' % SS[ref]
-        if tipo == 'escuela': return rel + 'pensamiento/%s/' % SE[ref]
-        if tipo == 'pregunta': return rel + 'pensamiento/preguntas/%s/' % SQ[ref]
-        if tipo == 'comparacion': return rel + 'pensamiento/comparaciones/%s/' % SC[ref]
-        if tipo == 'texto': return rel + 'textos/%s/' % SO[ref]
+        if tipo == 'ficha': SF[ref]; return rel + '#' + ref
+        if tipo == 'fuente': return BASE + '/fuentes/%s/' % SS[ref]
+        if tipo == 'escuela': SE[ref]; return rel + '#pz-' + ref
+        if tipo == 'pregunta': SQ[ref]; return rel + '#pzq-' + ref
+        if tipo == 'comparacion': SC[ref]; return rel + '#pzco-' + ref
+        if tipo == 'texto': SO[ref]; return rel + '#lib-w-' + ref
         if tipo == 'camino': return rel + 'caminos/%s/' % SK[ref]
         if tipo == 'lib':
             if ref.split('-')[0] not in LIBCOD: raise KeyError(ref)
@@ -427,12 +429,15 @@ def minutos(c): return max(3, -(-palabras_camino(c) // 180))
 TIPO_VER = {'ficha': 'Ficha', 'fuente': 'Fuente', 'escuela': 'Pensamiento', 'pregunta': 'Gran pregunta', 'comparacion': 'Comparación', 'texto': 'Biblioteca', 'lib': 'Leer', 'sec': 'Atlas interactivo', 'camino': 'Otro camino', 'ext': 'Fuera del atlas'}
 CAMINO_JS = r"""<script>
 (()=>{const es=[...document.querySelectorAll('.etapa,#destino')],bar=document.getElementById('cprog');if(!bar||!('IntersectionObserver' in window))return;
-const txt=bar.querySelector('span'),fill=bar.querySelector('i'),T=es.length-1;
+const txt=bar.querySelector('span'),fill=bar.querySelector('i'),pa=bar.querySelector('.pa'),T=es.length-1;
 const io=new IntersectionObserver(xs=>{for(const x of xs)if(x.isIntersecting){const i=es.indexOf(x.target);bar.hidden=false;
-txt.textContent=i<T?'Etapa '+(i+1)+' de '+T:'Destino';fill.style.width=Math.round((i+1)/(T+1)*100)+'%';
+txt.textContent=i<T?'Etapa '+(i+1)+' de '+T:'Destino';pa.href=i?'#'+es[i-1].id:'#inicio';fill.style.width=Math.round((i+1)/(T+1)*100)+'%';
 document.querySelectorAll('.cmap a').forEach((a,j)=>{if(j===i)a.setAttribute('aria-current','step');else a.removeAttribute('aria-current')})}},{rootMargin:'-40% 0px -55% 0px'});
 es.forEach(e=>io.observe(e))})();
 </script>"""
+def navega(ant, sig, rel):  # siempre: volver al punto anterior, seguir y salir al atlas
+    return '<nav class="sig" aria-label="Navegación del camino"><a class="ant" href="%s">← %s</a>%s<a class="sal" href="%s">Salir al Atlas</a></nav>' % (
+        ant[0], E(ant[1]), '<a class="sgt" href="%s">%s →</a>' % (sig[0], E(sig[1])) if sig else '', rel)
 def ver_lista(lst, rel): return '<ul class="ver">%s</ul>' % ''.join('<li><small>%s</small> <a href="%s">%s</a></li>' % (E(TIPO_VER[t]), E(enlace(t, r, rel)), E(et)) for t, r, et in lst) if lst else ''
 for c in CAMINOS:
     ruta = 'caminos/%s/' % SK[c['id']]; rel = '../../'
@@ -441,16 +446,18 @@ for c in CAMINOS:
     etapas = ''
     for i, e in enumerate(c['etapas']):
         sig = ('#e%d' % (i + 2), 'Siguiente: ' + c['etapas'][i + 1]['t']) if i + 1 < n else ('#destino', 'Llegar al destino')
-        etapas += '<section class="etapa" id="e%d" aria-labelledby="e%dt"><p class="kick">Etapa %d de %d</p><h2 id="e%dt">%s</h2>%s%s%s<p class="sig"><a href="%s">%s →</a></p></section>\n' % (
+        ant = ('#e%d' % i, 'Etapa anterior') if i else ('#inicio', 'Inicio del camino')
+        etapas += '<section class="etapa" id="e%d" aria-labelledby="e%dt"><p class="kick">Etapa %d de %d</p><h2 id="e%dt">%s</h2>%s%s%s%s</section>\n' % (
             i + 1, i + 1, i + 1, n, i + 1, E(e['t']), ''.join('<p>%s</p>' % E(x) for x in e['p']),
-            '<p class="nota"><b>Cautela.</b> %s</p>' % E(e['cautela']) if e.get('cautela') else '', ver_lista(e.get('ver'), rel), sig[0], E(sig[1]))
-    dest = '<section id="destino" class="destino" aria-labelledby="dt"><p class="kick">Destino</p><h2 id="dt">Preguntas para seguir</h2><ul class="preg">%s</ul><h3>Por dónde seguir</h3>%s</section>' % (
-        ''.join('<li>%s</li>' % E(q) for q in c['preguntas']), ver_lista(c['sigue'], rel))
+            '<p class="nota"><b>Cautela.</b> %s</p>' % E(e['cautela']) if e.get('cautela') else '', ver_lista(e.get('ver'), rel), navega(ant, sig, rel))
+    dest = '<section id="destino" class="destino" aria-labelledby="dt"><p class="kick">Destino</p><h2 id="dt">Preguntas para seguir</h2><ul class="preg">%s</ul><h3>Por dónde seguir</h3>%s%s</section>' % (
+        ''.join('<li>%s</li>' % E(q) for q in c['preguntas']), ver_lista(c['sigue'], rel),
+        navega(('#e%d' % n, 'Etapa anterior'), ('../', 'Otros caminos'), rel))
     bib = '<h2>Fuentes de este camino</h2><ul class="bib">%s</ul>' % ''.join('<li>%s</li>' % bib_html(b) for b in c['bib']) if c.get('bib') else ''
-    cuerpo = ('<article class="camino">\n<p class="kick">Caminos para curiosos · %d etapas · unos %d minutos</p>\n<h1>%s</h1>\n<p class="cq">%s</p>\n<p class="resp">%s</p>\n'
-              '<nav class="cmap" aria-label="Etapas del camino"><ol>%s</ol></nav>\n<p><a class="btn" href="#e1">Empezar el camino →</a></p>\n'
-              '<div id="cprog" class="cprog" hidden aria-hidden="true"><span></span><b><i></i></b></div>\n%s%s\n%s\n</article>\n%s') % (
-        n, mins, E(c['t']), E(c['q']), E(c['intro']), mapa, etapas, dest, bib, CAMINO_JS)
+    cuerpo = ('<article class="camino" id="inicio">\n<p class="kick">Caminos para curiosos · %d etapas · unos %d minutos</p>\n<h1>%s</h1>\n<p class="cq">%s</p>\n<p class="resp">%s</p>\n'
+              '<nav class="cmap" id="etapas" aria-label="Etapas del camino"><ol>%s</ol></nav>\n<p class="arranque"><a class="btn" href="#e1">Empezar el camino →</a> <a href="../">Otros caminos</a> · <a href="%s">Salir al Atlas</a></p>\n'
+              '<div id="cprog" class="cprog" hidden><span aria-hidden="true"></span><b aria-hidden="true"><i></i></b><a class="pa" href="#inicio">← Anterior</a><a href="#etapas">Etapas</a><a href="%s">Atlas</a></div>\n%s%s\n%s\n</article>\n%s') % (
+        n, mins, E(c['t']), E(c['q']), E(c['intro']), mapa, rel, rel, etapas, dest, bib, CAMINO_JS)
     desc = recorta('%s %s' % (c['q'], c['intro']))
     ld = [articulo(c['t'], desc, ruta, None, {'@type': ['Article', 'LearningResource'], 'timeRequired': 'PT%dM' % mins, 'learningResourceType': 'Recorrido guiado',
           'educationalLevel': 'Introductorio', 'teaches': c['q']})]

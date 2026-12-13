@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## v0.6.6 · 2026-12-13 · navegación de los caminos
+
+- Los enlaces de los caminos fallaban en la vista previa del atlas (el artefacto), que no contiene las páginas de consulta. Ahora llevan a la página interactiva (ficha, escuela, pregunta, comparación u obra de la Biblioteca), que existe en todas partes; las fuentes, que no tienen vista propia en ella, llevan a su página en el dominio.
+- Navegación completa en cada etapa: «Etapa anterior» (o «Inicio del camino»), «Siguiente» y «Salir al Atlas»; en el destino, «Otros caminos». La barra fija de progreso añade «Anterior», «Etapas» y «Atlas». Al llegar a la página interactiva desde un camino aparece un botón «Volver al camino».
+- «Las fuentes y su contexto» queda plegada en la página interactiva, como el estado del trabajo: una línea con el número de fuentes y el enlace a sus páginas propias; se despliega al pulsar.
+
 ## v0.6.5 · 2026-12-13 · Caminos para curiosos
 
 - **Caminos para curiosos**, recorridos guiados por el atlas: parten de una pregunta, avanzan por etapas breves en lenguaje narrativo, enlazan en cada etapa con fichas, fuentes, escuelas y textos de la Biblioteca; terminan en un destino con preguntas abiertas y otros caminos. Duran entre tres y diez minutos (calculado a 180 palabras por minuto).
