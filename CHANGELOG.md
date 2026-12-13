@@ -1,5 +1,13 @@
 # Registro de cambios
 
+## 0.4.10 · 12 dic 2026 · Qumrán: el Documento de Damasco
+
+- Segunda entrega de la fase 2: el Documento de Damasco completo en la Biblioteca (veinte capítulos, 280 versículos), traducción del proyecto desde R. H. Charles (1913, dominio público), con las lecturas de los manuscritos A y B donde difieren.
+- Introducción de ocho apartados: hallazgo en la Genizá de El Cairo (1896–1897) y copias de Qumrán (cuevas 4, 5 y 6); cautelas sobre la numeración de Charles frente a la de columnas y líneas, su datación superada, el sentido de «Damasco» y las partes que solo conocen las copias de Qumrán.
+- Nueva fuente en el catálogo (Documento de Damasco) y cuatro filas nuevas en las fichas: los Vigilantes (Enoc), las tres redes de Belial (Satán), el animal caído en un pozo en sábado (Jesús, frente a Mt 12:11) y Janés y su hermano (Moisés).
+- Los demás rollos de Qumrán no tienen traducción completa de dominio público: siguen resumidos en las fichas.
+- Hoja de ruta actualizada.
+
 ## 0.4.9 · 12 dic 2026 · Talmud de Babilonia en la Biblioteca
 
 - Primera entrega de la fase 2 (nuevos corpus): el Talmud de Babilonia en selección, once lecturas (83 segmentos) ligadas a las fichas: quien destruye una vida (Sanedrín 37a), la creación de Adán (38a–38b), la luz escondida (Jaguigá 12a), el Pardés y Metatrón (14b–15a), Azazel, Uzá y Azael (Yomá 67b), quién escribió los libros de la Biblia (Bava Batra 14b–15a), Satán, la inclinación al mal y el ángel de la muerte (16a), Hillel y los conversos (Shabat 31a), el horno de Ajnai (Bava Metsía 59b), la resurrección (Sanedrín 90a–90b) y el juicio de Yeshu (43a).
