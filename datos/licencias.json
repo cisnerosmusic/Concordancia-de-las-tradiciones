@@ -86,6 +86,12 @@
    "edicion": "Corán. Texto árabe uthmaní (lectura de Ḥafṣ) y traducción del proyecto desde el árabe, con apoyo de Rodwell (1861), Palmer (1880) y Pickthall (1930)",
    "licencia_original": "Texto árabe e inglés de dominio público, vía fawazahmed0/quran-api (Unlicense). Traducción completa del proyecto (114 suras, 6.236 aleyas), revisable."
   },
+  "dhp": {
+   "clase": "proyecto",
+   "nota": "Traducción del proyecto (CC BY 4.0) desde el pali (SuttaCentral, CC0), guiada por Sujato (CC0) y cotejada con Müller 1881 (dominio público).",
+   "edicion": "Traducción del proyecto desde el pali de la edición Mahāsaṅgīti (SuttaCentral, CC0), guiada por la versión inglesa de Bhikkhu Sujato (CC0) y cotejada con la de F. Max Müller («The Dhammapada», Sacred Books of the East, vol. 10, 1881), de dominio público",
+   "licencia_original": "Texto pali y versión de Sujato: CC0. Versión de Müller: dominio público (Müller murió en 1900). Traducción española del proyecto, revisable"
+  },
   "en1": {
    "clase": "proyecto",
    "nota": "Traducción del proyecto (CC BY 4.0) desde un texto de dominio público.",
@@ -220,8 +226,8 @@
   },
   "pli": {
    "clase": "dp",
-   "nota": "Pali del Aṅguttara Nikāya (edición Mahāsaṅgīti) en SuttaCentral, CC0.",
-   "edicion": "Texto pali del Aṅguttara Nikāya 3.65 según la edición Mahāsaṅgīti (Tipiṭaka del VI Concilio, revisado), en SuttaCentral",
+   "nota": "Pali del Kālāma Sutta y del Dhammapada (edición Mahāsaṅgīti) en SuttaCentral, CC0.",
+   "edicion": "Textos pali del canon según la edición Mahāsaṅgīti (Tipiṭaka del VI Concilio, revisado), en SuttaCentral: el Kālāma Sutta (Aṅguttara Nikāya 3.65) y el Dhammapada",
    "licencia_original": "CC0 (dominio público)"
   },
   "pmat": {

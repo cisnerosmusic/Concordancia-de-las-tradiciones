@@ -53,7 +53,7 @@ Dominio público o CC0: sin restricciones.
 | `biblioteca/grc/` | Nestle 1904, dominio público; datos digitales CC0. |
 | `biblioteca/heb/` | Hebreo del Códice de Leningrado según UXLC (Tanach.us), de libre copia. |
 | `biblioteca/hmp/` | Texto castellano del siglo XVI, de dominio público. |
-| `biblioteca/pli/` | Pali del Aṅguttara Nikāya (edición Mahāsaṅgīti) en SuttaCentral, CC0. |
+| `biblioteca/pli/` | Pali del Kālāma Sutta y del Dhammapada (edición Mahāsaṅgīti) en SuttaCentral, CC0. |
 | `biblioteca/popv/` | Texto castellano de dominio público (edición de 1857). |
 | `biblioteca/rv/` | Reina-Valera 1909, dominio público; texto digital BibleAquifer (CC0). |
 | `datos/mapa-base.json` | Contornos de tierra derivados de Natural Earth (dominio público). |
@@ -73,6 +73,7 @@ CC BY 4.0 (obra del proyecto): uso libre, incluso comercial, citando la autoría
 | `biblioteca/bun/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
 | `biblioteca/ciro/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
 | `biblioteca/cor/` | Traducción del proyecto desde textos de dominio público (vía fawazahmed0/quran-api, Unlicense). |
+| `biblioteca/dhp/` | Traducción del proyecto (CC BY 4.0) desde el pali (SuttaCentral, CC0), guiada por Sujato (CC0) y cotejada con Müller 1881 (dominio público). |
 | `biblioteca/en1/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
 | `biblioteca/en2/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
 | `biblioteca/enu/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |

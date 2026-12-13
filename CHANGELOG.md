@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## 0.5.4 · 12 dic 2026 · Lote 2: el Dhammapada
+
+- **Dhammapada**, las 423 estrofas en sus 26 capítulos: traducción del proyecto desde el pali (edición Mahāsaṅgīti, CC0), guiada por Bhikkhu Sujato (CC0) y cotejada con Max Müller (1881, dominio público), con el pali en paralelo estrofa por estrofa. Introducción de ocho apartados; notas del proyecto en los versos que dependen de juegos de palabras o de un sentido simbólico (97, 283, 294, 295).
+- La carpeta pli reúne ahora el pali del Kālāma Sutta y del Dhammapada.
+- Hoja de ruta: lote 2 en curso.
+
 ## 0.5.3 · 12 dic 2026 · Lote 2: primeros textos de Asia en la Biblioteca
 
 - **Kālāma Sutta** (Aṅguttara Nikāya 3.65), completo: traducción del proyecto desde la versión inglesa de Bhikkhu Sujato (CC0), con el texto pali de la edición Mahāsaṅgīti (CC0) en paralelo, párrafo por párrafo. Introducción de ocho apartados, con la cautela sobre su lectura moderna como «carta del libre examen».
