@@ -1,5 +1,13 @@
 # Registro de cambios
 
+## 0.4.12 · 12 dic 2026 · Textos maniqueos
+
+- Cuarta entrega de la fase 2: «Textos maniqueos (selección)» en la Biblioteca, en un grupo nuevo, «Maniqueísmo». Tres lecturas: los fragmentos de la Carta del Fundamento citados por Agustín; la carta de Mani a Marcelo; la exposición de la doctrina por su discípulo Turbón en los Hechos de Arquelao (capítulos 7–11).
+- Traducción del proyecto desde las versiones inglesas de dominio público de Stothert (1887) y Salmond (1886).
+- Introducción de ocho apartados: los libros perdidos de Mani, los hallazgos de Turfán, Medinet Madi, Colonia y Kellis; cautelas sobre unas fuentes que proceden de adversarios.
+- La fila «Doctrina de los dos principios» (ficha de Satán) abre el pasaje; la ficha del maniqueísmo enlaza la selección.
+- Hoja de ruta actualizada.
+
 ## 0.4.11 · 12 dic 2026 · Nag Hammadi: el Evangelio de Tomás
 
 - Tercera entrega de la fase 2: el Evangelio de Tomás completo en la Biblioteca (prólogo y 114 dichos), traducción del proyecto desde el copto, cotejada con la versión de dominio público de Mark M. Mattison.
