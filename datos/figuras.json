@@ -3452,6 +3452,499 @@
   ]
  },
  {
+  "id": "monstruo",
+  "n": "El combate contra el monstruo",
+  "fam": "mit",
+  "ver": true,
+  "nm": [],
+  "d": "Un dios o un héroe vence a una serpiente, un dragón o un ser de las aguas; con esa victoria se funda o se defiende el orden del mundo. El motivo aparece en casi todas las culturas de este atlas; los estudiosos lo llaman Chaoskampf («combate contra el caos»). Dentro del Oriente Próximo hay una vía de transmisión documentada (de Ugarit a la Biblia hebrea y de esta al Apocalipsis); entre Mesopotamia, la India, Grecia, Escandinavia y Japón, en cambio, lo que hay son paralelos: algunos especialistas los atribuyen a una herencia indoeuropea común (Indra, Zeus, Thor), otros a un tema humano universal. La ficha no decide entre ambas explicaciones.",
+  "r": [
+   [
+    "enuma",
+    "Enuma Elish I 1–10; IV 93–146; V 1–22; VI 1–34",
+    "Marduk se enfrenta a Tiamat, el mar primordial; le lanza el viento a la boca, la atraviesa con una flecha, parte su cuerpo en dos como un pescado seco y con las dos mitades hace el cielo y la tierra.",
+    "p",
+    "v",
+    "Langdon 1923",
+    "El combate es aquí acto de creación: el mundo se hace con el cuerpo del monstruo. Véase la ficha de la creación."
+   ],
+   [
+    "rig",
+    "Rigveda 1.32",
+    "Indra, ebrio de soma, mata con el rayo a Vṛtra, la serpiente que retenía las aguas; los ríos corren al mar «como vacas mugientes».",
+    "p",
+    "v",
+    "Griffith 1896",
+    "En la India el monstruo no es el mar sino el que lo encierra: su muerte libera las aguas. Vṛtra significa «el que obstruye»."
+   ],
+   [
+    "baal",
+    "KTU 1.5 i 1–3; 1.2 iv",
+    "Baal vence a Yam, el Mar; un texto lo celebra por haber herido a Lotán, «la serpiente huidiza, la serpiente tortuosa, el poderoso de siete cabezas».",
+    "p",
+    "v",
+    "Smith 1994",
+    "Es el eslabón documentado entre los mitos del Levante y la Biblia: los mismos epítetos reaparecen en Isaías."
+   ],
+   [
+    "prof",
+    "Is 27:1",
+    "«En aquel día Jehová visitará con su espada dura… sobre leviathán, serpiente rolliza, y sobre leviathán serpiente retuerta; y matará al dragón que está en la mar.»",
+    "i",
+    "v",
+    "Reina-Valera 1909",
+    "Leviatán es el Lotán de Ugarit, con sus mismos calificativos (bṭn brḥ, bṭn ʿqltn). Isaías traslada el combate del principio del mundo al final de los tiempos."
+   ],
+   [
+    "escr",
+    "Sal 74:13–17; 104; Job 26:12; 38; Prov 8:22–31",
+    "«Tú quebrantaste las cabezas de los ballenas en las aguas; tú magullaste las cabezas del leviathán» (Sal 74:13–14). Dios «hiere la arrogancia» de Rahab (Job 26:12).",
+    "i",
+    "v",
+    "Reina-Valera 1909",
+    "Restos poéticos de un combate primordial que el Génesis 1 no cuenta: allí las aguas no luchan."
+   ],
+   [
+    "apo",
+    "Ap 12:9; 20:2",
+    "El gran dragón, «la serpiente antigua, que se llama Diablo y Satanás», es arrojado del cielo por Miguel y atado mil años.",
+    "i",
+    "v",
+    "Reina-Valera 1909",
+    "El monstruo del mar se ha convertido en el adversario personal de Dios; véase la ficha de Satán."
+   ],
+   [
+    "apep",
+    "Textos de Apofis",
+    "Cada noche, la serpiente Apofis ataca la barca del sol en el inframundo; Ra y sus defensores (Set entre ellos) la vencen para que el sol pueda salir.",
+    "p",
+    "v",
+    "Faulkner 1937",
+    "En Egipto el combate no termina nunca: se repite cada noche. El monstruo amenaza el orden; no lo funda."
+   ],
+   [
+    "illu",
+    "KBo 3.7 (mito de Illuyanka)",
+    "El dios hitita de la tormenta es vencido por la serpiente Illuyanka; la diosa Inara la emborracha en un banquete y el dios la mata. El relato se recitaba en la fiesta de primavera (purulli).",
+    "p",
+    "v",
+    "Beckman 1982",
+    "Uno de los paralelos que suelen citarse para el combate de Zeus y Tifón."
+   ],
+   [
+    "hes",
+    "Teogonía 820–868",
+    "Zeus fulmina a Tifón, monstruo de cien cabezas de serpiente que Gea engendró para disputarle el poder; lo arroja al Tártaro; de él vienen los vientos dañinos.",
+    "p",
+    "v",
+    "Evelyn-White 1914",
+    "Con Tifón se cierra la lucha por el poder entre los dioses griegos. Muchos lo relacionan con mitos hititas y hurritas (Illuyanka, Ullikummi); la vía de transmisión se discute."
+   ],
+   [
+    "zam",
+    "Zamyad Yasht 37–40",
+    "Thraētaona abate a Aži Dahāka, el dragón de tres cabezas; Kərəsāspa mata a la serpiente Sruuara, devoradora de caballos y de hombres.",
+    "p",
+    "v",
+    "Darmesteter 1883",
+    "En la tradición persa posterior, Dahak queda encadenado en el monte Damavand hasta el final de los tiempos."
+   ],
+   [
+    "edda",
+    "Gylfaginning 48; 51",
+    "Thor pesca a la Serpiente del Mundo, Jörmungandr, con una cabeza de buey como cebo; en el Ragnarök se matan el uno al otro: Thor da nueve pasos y cae envenenado.",
+    "p",
+    "v",
+    "Anderson 1880",
+    "El héroe no sobrevive al monstruo: el combate final destruye a los dos."
+   ],
+   [
+    "koj",
+    "Kojiki I (Chamberlain, sec. XVIII)",
+    "Susanoo, desterrado del cielo, emborracha con sake a Yamata-no-Orochi, la serpiente de ocho cabezas y ocho colas; luego la despedaza; en una cola encuentra la espada Kusanagi, una de las insignias imperiales.",
+    "p",
+    "v",
+    "Chamberlain 1882",
+    "Como en el mito hitita, el monstruo cae emborrachado. Es un paralelo de motivo: no hay contacto conocido."
+   ]
+  ],
+  "lex": [
+   [
+    "לִוְיָתָן",
+    "liwyāṯān",
+    "Is 27:1; Sal 74:14",
+    "Leviatán: de una raíz que significa «enroscar». En ugarítico es ltn, Lotán."
+   ],
+   [
+    "वृत्र",
+    "vṛtra",
+    "Rigveda 1.32",
+    "De la raíz vṛ, «cubrir, encerrar»: el que obstruye las aguas."
+   ]
+  ],
+  "bib": [
+   "Gunkel, H. <i>Schöpfung und Chaos in Urzeit und Endzeit</i>. Gotinga: Vandenhoeck & Ruprecht, 1895.",
+   "Day, J. <i>God’s Conflict with the Dragon and the Sea</i>. Cambridge: Cambridge University Press, 1985.",
+   "Watkins, C. <i>How to Kill a Dragon: Aspects of Indo-European Poetics</i>. Nueva York: Oxford University Press, 1995.",
+   "Smith, M. S. <i>The Ugaritic Baal Cycle</i>. Vol. 1. Leiden: Brill, 1994.",
+   "Beckman, G. «The Anatolian Myth of Illuyanka». <i>Journal of the Ancient Near Eastern Society</i> 14 (1982): 11–25."
+  ],
+  "log": [
+   "v0.5: ficha nueva (lote 1). Filas con texto en la Biblioteca cotejadas; las demás, con las ediciones citadas."
+  ]
+ },
+ {
+  "id": "descienden",
+  "n": "Los seres que descienden del cielo",
+  "fam": "mit",
+  "ver": true,
+  "nm": [],
+  "d": "Seres del cielo que bajan a la tierra: para reinar, para enseñar, para unirse a los humanos o para salvar. En unos relatos la bajada funda una dinastía (Kish, Japón, Tonga); en otros es una caída culpable (los Vigilantes); en otros, una encarnación periódica de lo divino (los avatares). Esta ficha recoge los que bajan; la sección «Los que vinieron a enseñar» recoge, más en concreto, a los que traen el saber.",
+  "r": [
+   [
+    "skl",
+    "Lista real sumeria, inicio",
+    "«Cuando la realeza bajó del cielo, la realeza estuvo en Eridu.» Tras el diluvio, «la realeza bajó otra vez del cielo» y estuvo en Kish.",
+    "p",
+    "v",
+    "ETCSL 2.1.1",
+    "No baja un ser sino una institución: la realeza misma es de origen celeste."
+   ],
+   [
+    "tora",
+    "Gn 6:1–4",
+    "«Viendo los hijos de Dios que las hijas de los hombres eran hermosas, tomáronse mujeres»; de ellos nacen los gigantes, «los valientes que desde la antigüedad fueron varones de nombre».",
+    "p",
+    "v",
+    "Reina-Valera 1909",
+    "Cuatro versículos sin juicio explícito, justo antes del diluvio. Quiénes son los «hijos de Dios» se discute desde la Antigüedad: ángeles, según 1 Enoc; descendientes de Set, según la exégesis cristiana posterior."
+   ],
+   [
+    "enoc",
+    "1 Enoc 6–16",
+    "Doscientos Vigilantes, guiados por Semyaza, bajan al monte Hermón, juran unirse, toman mujeres y enseñan a los hombres los metales, las armas, los cosméticos, la magia y la astrología; nacen los gigantes y la tierra clama.",
+    "i",
+    "v",
+    "Charles 1917",
+    "Desarrolla Gn 6:1–4 (o una tradición común a ambos) y convierte la bajada en la raíz del mal en el mundo. Véase la ficha de Enoc."
+   ],
+   [
+    "jub",
+    "Jubileos 4:15",
+    "En los días de Jared «descendieron a la tierra los ángeles del Señor llamados Vigilantes», enviados a enseñar a los hombres y a hacer justicia; solo después pecaron.",
+    "i",
+    "v",
+    "Charles 1913",
+    "A diferencia de 1 Enoc, la bajada es en origen una misión buena que se corrompe."
+   ],
+   [
+    "cor",
+    "2:102",
+    "Los demonios enseñaban a los hombres la magia «y lo que se hizo bajar sobre los dos ángeles en Babel, Hārūt y Mārūt», que advertían: «Nosotros no somos más que una prueba».",
+    "h",
+    "v",
+    "Traducción del proyecto",
+    "Los comentaristas musulmanes los relacionaron con ángeles caídos por amor a una mujer, una historia próxima a la de Semyaza en tradiciones judías tardías. La relación con 1 Enoc es una hipótesis."
+   ],
+   [
+    "koj",
+    "Kojiki I (Chamberlain, sec. XXXIII–XXXIV)",
+    "Por orden de Amaterasu, su nieto Ninigi baja de la Llanura del Alto Cielo al monte Takachiho, en Himuka, con el espejo, la joya y la espada. Su bisnieto será Jimmu, el primer emperador.",
+    "p",
+    "v",
+    "Chamberlain 1882",
+    "Funda la dinastía imperial japonesa en una bajada del cielo; véase la ficha del origen divino del poder (lote 8)."
+   ],
+   [
+    "gita",
+    "Bhagavad Gita 4:7–8",
+    "Krishna dice: «Cada vez que decae la justicia y se alza la injusticia, me manifiesto; para proteger a los buenos, destruir a los malvados y establecer la justicia, nazco de era en era».",
+    "p",
+    "v",
+    "Telang 1882",
+    "La doctrina de los avatares: el dios no baja una vez, sino cada vez que hace falta. Véase la ficha de Krishna (lote 2)."
+   ],
+   [
+    "tonga",
+    "Tradición tongana de Ahoʻeitu",
+    "El dios celeste Tangaloa ʻEitumatupuʻa baja a la tierra por un árbol de casuarina y engendra con una mujer, Ilaheva, a Ahoʻeitu; el muchacho sube al cielo a buscar a su padre y vuelve como primer Tuʻi Tonga, el rey sagrado de Tonga.",
+    "p",
+    "v",
+    "Gifford 1924",
+    "Como en Japón, la bajada funda una dinastía; los reyes de Tonga se decían descendientes del cielo."
+   ],
+   [
+    "evan",
+    "Jn 3:13",
+    "«Nadie subió al cielo, sino el que descendió del cielo, el Hijo del hombre.»",
+    "p",
+    "v",
+    "Reina-Valera 1909",
+    "En el cuarto evangelio la bajada no es una caída ni una fundación de dinastía, sino la encarnación del que viene de Dios. Véase la ficha de Jesús."
+   ]
+  ],
+  "lex": [
+   [
+    "עִירִין",
+    "ʿîrîn",
+    "Dn 4:13; 1 Enoc (arameo)",
+    "«Los que están despiertos», los Vigilantes: ángeles que no duermen. La palabra está en Daniel y en los fragmentos arameos de Enoc de Qumrán."
+   ],
+   [
+    "अवतार",
+    "avatāra",
+    "Bhagavad Gita (posterior)",
+    "«Descenso», de ava- («abajo») y tṛ («cruzar»). La Gita expone la idea sin usar todavía la palabra como término técnico."
+   ]
+  ],
+  "bib": [
+   "Nickelsburg, G. W. E. <i>1 Enoch 1: A Commentary</i>. Minneapolis: Fortress, 2001.",
+   "Reed, A. Y. <i>Fallen Angels and the History of Judaism and Christianity</i>. Cambridge: Cambridge University Press, 2005.",
+   "Gifford, E. W. <i>Tongan Myths and Tales</i>. Honolulu: Bishop Museum, 1924.",
+   "Chamberlain, B. H. (trad.). <i>Ko-ji-ki, or Records of Ancient Matters</i>. Yokohama, 1882."
+  ],
+  "log": [
+   "v0.5: ficha nueva (lote 1)."
+  ]
+ },
+ {
+  "id": "sufrimiento",
+  "n": "El origen del sufrimiento",
+  "fam": "ide",
+  "ver": true,
+  "nm": [],
+  "d": "¿Por qué sufren los seres humanos? Las respuestas se agrupan en unas pocas familias: una falta al principio (Génesis, Pandora); un orden fijado por los dioses que reserva la muerte a los hombres (Gilgamesh); un adversario que daña la creación buena (el zoroastrismo); una prueba (Job, el Corán); el deseo y la ignorancia (el budismo); las propias acciones, que vuelven sobre uno (el karma); o el miedo y las opiniones, que se curan pensando (Epicuro, los estoicos). La ficha las pone una junto a otra sin decidir entre ellas.",
+  "r": [
+   [
+    "gilg",
+    "Gilgamesh X B iii",
+    "«Cuando los dioses crearon a los mortales, asignaron la muerte al hombre y retuvieron la vida en sus manos.» Por eso Siduri aconseja gozar de lo que hay.",
+    "p",
+    "v",
+    "Campbell Thompson 1928",
+    "No hay culpa: la muerte es el reparto que hicieron los dioses."
+   ],
+   [
+    "tora",
+    "Gn 3:16–19",
+    "Tras comer del árbol, la mujer parirá con dolor; el hombre comerá con el sudor de su frente «hasta que vuelvas a la tierra… pues polvo eres, y al polvo serás tornado».",
+    "p",
+    "v",
+    "Reina-Valera 1909",
+    "El dolor, el trabajo y la muerte son consecuencia de una desobediencia. La doctrina cristiana del pecado original (Agustín) es una lectura posterior."
+   ],
+   [
+    "hes",
+    "Trabajos y días 90–105",
+    "Antes los hombres vivían sin males ni fatigas; Pandora abre la tinaja y se esparcen miles de desgracias; solo la Esperanza queda dentro.",
+    "p",
+    "v",
+    "Evelyn-White 1914",
+    "Como en el Génesis, el mal entra por una mujer y por una curiosidad; aquí, como castigo de Zeus por el fuego robado por Prometeo."
+   ],
+   [
+    "bund",
+    "Bundahishn 1:9–22; 3:10–27",
+    "Ahriman invade la creación buena de Ohrmazd y trae la muerte, la enfermedad, el hambre y las alimañas; el primer hombre y el primer toro mueren por su ataque.",
+    "p",
+    "v",
+    "West 1880",
+    "El sufrimiento viene de un adversario real, no de Dios; véase la ficha de Satán."
+   ],
+   [
+    "escr",
+    "Job 1–2",
+    "Satán obtiene permiso para probar a Job; pierde hijos, bienes y salud. Sus amigos sostienen que sufre por algún pecado; al final Dios le habla desde el torbellino sin explicarle la causa (Job 38–41).",
+    "p",
+    "v",
+    "Reina-Valera 1909",
+    "El libro rechaza la explicación de que todo sufrimiento es castigo, sin poner otra en su lugar."
+   ],
+   [
+    "dcp",
+    "Dhammacakkappavattana Sutta (SN 56.11)",
+    "La primera noble verdad: nacer, envejecer, enfermar y morir es sufrimiento (dukkha); la segunda: su origen es el anhelo (taṇhā), que lleva a renacer.",
+    "p",
+    "v",
+    "Sujato (SuttaCentral, CC0)",
+    "La causa no está en un dios ni en un adversario sino en el deseo; por eso puede cesar (tercera verdad) por un camino (cuarta)."
+   ],
+   [
+    "brup",
+    "Bṛhadāraṇyaka Upaniṣad 4.4.5",
+    "«Según obra, según se conduce, así llega a ser: el que hace el bien llega a ser bueno; el que hace el mal llega a ser malo.»",
+    "p",
+    "p",
+    "Müller 1884",
+    "La raíz de la doctrina del karma: el sufrimiento de ahora es fruto de actos anteriores, en esta vida o en otras."
+   ],
+   [
+    "epic",
+    "Carta a Meneceo 124–125",
+    "«La muerte no es nada para nosotros»: cuando nosotros somos, la muerte no es; cuando la muerte es, nosotros no somos. Lo que hace sufrir es el miedo, no la muerte.",
+    "p",
+    "p",
+    "Diógenes Laercio 10.124–125, trad. Hicks (Loeb, 1925)",
+    "Una respuesta sin dioses que intervengan: el sufrimiento se cura con el razonamiento."
+   ],
+   [
+    "epict",
+    "Enquiridión 5",
+    "«No son las cosas las que perturban a los hombres, sino las opiniones sobre las cosas.»",
+    "p",
+    "p",
+    "Higginson 1865",
+    "Para los estoicos el mal está en el juicio, no en lo que sucede."
+   ],
+   [
+    "cor",
+    "2:155–156",
+    "«Os probaremos con algo de temor y de hambre…» Los pacientes, cuando les alcanza una desgracia, dicen: «Somos de Dios y a Él volveremos».",
+    "p",
+    "v",
+    "Traducción del proyecto",
+    "El sufrimiento como prueba, la misma idea que el prólogo de Job, con la paciencia (ṣabr) como respuesta."
+   ]
+  ],
+  "lex": [
+   [
+    "दुक्ख",
+    "dukkha",
+    "SN 56.11",
+    "Se traduce «sufrimiento», pero abarca también la insatisfacción y la inestabilidad de todo lo condicionado. Se ha explicado como «eje mal encajado» (du-kha), etimología discutida."
+   ],
+   [
+    "הֶבֶל",
+    "heḇel",
+    "Ec 1:2",
+    "«Vanidad» en la Reina-Valera; literalmente «vaho, soplo»: lo que no dura."
+   ]
+  ],
+  "bib": [
+   "Bowker, J. <i>Problems of Suffering in Religions of the World</i>. Cambridge: Cambridge University Press, 1970.",
+   "Ehrman, B. D. <i>God’s Problem</i>. Nueva York: HarperOne, 2008.",
+   "Harvey, P. <i>An Introduction to Buddhism</i>. 2.ª ed. Cambridge: Cambridge University Press, 2013.",
+   "Hadot, P. <i>¿Qué es la filosofía antigua?</i> México: FCE, 1998."
+  ],
+  "log": [
+   "v0.5: ficha nueva (lote 1). Las filas de Epicuro, Epicteto y la Upanishad quedan en verificación parcial hasta cotejar las ediciones."
+  ]
+ },
+ {
+  "id": "legisladores",
+  "n": "Los grandes legisladores",
+  "fam": "pod",
+  "ver": true,
+  "nm": [],
+  "d": "Reyes, profetas y sabios a los que se atribuye la ley de un pueblo. La pregunta común es de dónde viene la autoridad de la ley: de un dios que se la entrega al legislador (Hammurabi, Moisés, Manu), de un oráculo o una ninfa (Licurgo, Numa) o del propio legislador y de la ciudad (Solón). Algunas de estas figuras son históricas (Ur-Namma, Hammurabi, Solón); otras son legendarias o de historicidad discutida (Moisés, Manu, Licurgo, Numa): así se indica.",
+  "r": [
+   [
+    "urnam",
+    "Código de Ur-Namma, prólogo",
+    "El rey de Ur declara haber establecido la justicia en el país por orden del dios Nanna; siguen leyes casuísticas con penas en plata.",
+    "p",
+    "v",
+    "Roth 1997",
+    "La colección de leyes más antigua conocida (hacia 2100 a. C.), tres siglos anterior a Hammurabi."
+   ],
+   [
+    "hamm",
+    "Hammurabi, prólogo y epílogo",
+    "Anu y Enlil llaman a Hammurabi para «hacer aparecer la justicia en el país»; en el epílogo se presenta como «el rey de justicia a quien Shamash ha conferido el derecho». En la cabecera de la estela, el dios sol Shamash está sentado ante el rey.",
+    "p",
+    "v",
+    "King 1910",
+    "La ley la escribe el rey, pero su autoridad viene de los dioses; Shamash no dicta las leyes, entrega la potestad de juzgar."
+   ],
+   [
+    "hamm",
+    "Hammurabi §196–200; §250–252",
+    "Ojo por ojo, diente por diente; el buey que acornea. Las mismas leyes, con los mismos casos, están en Éx 21:23–25 y 21:28–32.",
+    "i",
+    "v",
+    "King 1910",
+    "Es la coincidencia mejor estudiada entre Mesopotamia y la Biblia: probablemente una tradición jurídica común del Oriente Próximo más que una copia directa."
+   ],
+   [
+    "tora",
+    "Éx 24:12; 31:18",
+    "Dios llama a Moisés al monte para darle «tablas de piedra, y la ley, y mandamientos»; las tablas están «escritas con el dedo de Dios».",
+    "p",
+    "v",
+    "Reina-Valera 1909",
+    "A diferencia de Hammurabi, el legislador no es el autor: Moisés solo recibe y transmite. La historicidad de Moisés no está demostrada; véase su ficha."
+   ],
+   [
+    "manu",
+    "Mánava Dharmaśāstra 1.1–4; 1.58",
+    "Los grandes sabios piden a Manu que les declare las leyes de todas las castas; Manu responde que el Creador le enseñó a él esas leyes y él las enseñó a Bhṛgu, que las recitará.",
+    "p",
+    "p",
+    "Bühler 1886",
+    "El texto se compuso hacia los siglos II a. C.–II d. C.; Manu es el primer hombre de la tradición india, no un legislador histórico."
+   ],
+   [
+    "plutv",
+    "Plutarco, Licurgo 5–6",
+    "Licurgo consulta el oráculo de Delfos y trae de allí la rhêtra, el pacto que funda la constitución de Esparta.",
+    "p",
+    "p",
+    "Perrin (Loeb, 1914)",
+    "Plutarco mismo advierte que de Licurgo no se puede afirmar nada con seguridad."
+   ],
+   [
+    "plutv",
+    "Plutarco, Numa 4; 8",
+    "El rey Numa dice recibir sus leyes en encuentros nocturnos con la ninfa Egeria. Plutarco lo compara con Licurgo y Minos, que también atribuían sus leyes a los dioses para que el pueblo las aceptara.",
+    "p",
+    "p",
+    "Perrin (Loeb, 1914)",
+    "Ya en la Antigüedad se sospechaba que el origen divino era un recurso del legislador; Tito Livio (1.19) lo dice abiertamente."
+   ],
+   [
+    "plutv",
+    "Plutarco, Solón 15; 25",
+    "Solón cancela las deudas que esclavizaban a los atenienses, hace grabar sus leyes en tablas de madera giratorias (axones) y se va de viaje diez años para que no le pidan cambiarlas.",
+    "p",
+    "p",
+    "Perrin (Loeb, 1914)",
+    "El contraste: un legislador histórico (594 a. C.) que no invoca a ningún dios; la ley es obra humana y puede revisarse."
+   ],
+   [
+    "cor",
+    "5:48",
+    "«A cada uno de vosotros le hemos dado una norma (širʿa) y un camino»: la Torá, el Evangelio y el Corán como leyes sucesivas dadas por Dios.",
+    "p",
+    "v",
+    "Traducción del proyecto",
+    "En el islam el legislador es solo Dios; el Profeta transmite. De širʿa viene šarīʿa."
+   ]
+  ],
+  "lex": [
+   [
+    "תּוֹרָה",
+    "tôrāh",
+    "Éx 24:12",
+    "Se traduce «ley», pero el sentido primero es «enseñanza, instrucción»."
+   ],
+   [
+    "mīšarum",
+    "mīšarum",
+    "Hammurabi, prólogo",
+    "«Rectitud, justicia» en acadio: también el nombre de los edictos reales que perdonaban deudas."
+   ]
+  ],
+  "bib": [
+   "Roth, M. T. <i>Law Collections from Mesopotamia and Asia Minor</i>. 2.ª ed. Atlanta: Scholars Press, 1997.",
+   "Westbrook, R. (ed.). <i>A History of Ancient Near Eastern Law</i>. 2 vols. Leiden: Brill, 2003.",
+   "Bühler, G. (trad.). <i>The Laws of Manu</i>. Sacred Books of the East 25. Oxford, 1886.",
+   "Szegedy-Maszak, A. «Legends of the Greek Lawgivers». <i>Greek, Roman and Byzantine Studies</i> 19 (1978): 199–209."
+  ],
+  "log": [
+   "v0.5: ficha nueva (lote 1). Las filas de Plutarco y de Manu quedan en verificación parcial hasta cotejar las ediciones."
+  ]
+ },
+ {
   "id": "ciro",
   "n": "Ciro el Grande",
   "fam": "fig",

@@ -642,6 +642,128 @@
   "tx": "Traducción de H. Rackham y W. H. S. Jones (Loeb); se parafrasea."
  },
  {
+  "id": "koj",
+  "n": "Kojiki",
+  "l": "jap",
+  "a": 712,
+  "b": 712,
+  "lg": "Japonés antiguo escrito con caracteres chinos",
+  "au": "Compilado por Ō no Yasumaro a partir de la recitación de Hieda no Are, por encargo de la corte.",
+  "cx": "La crónica más antigua del Japón: mitos de los dioses (Izanagi e Izanami, Amaterasu, Susanoo), la bajada de Ninigi y la historia de los emperadores hasta el siglo VII. Legitima a la dinastía imperial como descendiente de la diosa del sol.",
+  "tx": "Traducción de B. H. Chamberlain (1882), dominio público; se parafrasea."
+ },
+ {
+  "id": "illu",
+  "n": "Mito hitita de Illuyanka",
+  "l": "mes",
+  "a": -1600,
+  "b": -1200,
+  "lg": "Hitita",
+  "au": "Anónimo; tablillas de Hattusa, la capital hitita. El texto lo atribuye a un sacerdote llamado Kella.",
+  "cx": "Dos versiones del combate entre el dios de la tormenta y la serpiente Illuyanka, recitadas en la fiesta de primavera (purulli). Paralelo del combate de Zeus y Tifón.",
+  "tx": "Traducción de G. Beckman (1982); se parafrasea."
+ },
+ {
+  "id": "gita",
+  "n": "Bhagavad Gita",
+  "l": "ind",
+  "a": -200,
+  "b": 200,
+  "lg": "Sánscrito",
+  "au": "Atribuida a Vyāsa; es parte del libro VI del Mahābhārata.",
+  "cx": "Diálogo de Krishna con el guerrero Arjuna antes de la batalla de Kurukshetra: el deber, la acción sin apego, la devoción y la doctrina de los avatares (4:7–8).",
+  "tx": "Traducción de K. T. Telang (Sacred Books of the East 8, 1882), dominio público; se parafrasea."
+ },
+ {
+  "id": "tonga",
+  "n": "Tradición tongana de Ahoʻeitu",
+  "l": "oce",
+  "a": 1920,
+  "b": 1924,
+  "pre": 1000,
+  "lg": "Tongano",
+  "au": "Tradición oral recogida por E. W. Gifford en Tonga en 1920–1921.",
+  "cx": "Origen de los Tuʻi Tonga, los reyes sagrados de Tonga: hijos del dios celeste Tangaloa ʻEitumatupuʻa y de una mujer de la tierra.",
+  "tx": "E. W. Gifford, Tongan Myths and Tales (1924); se parafrasea."
+ },
+ {
+  "id": "dcp",
+  "n": "Dhammacakkappavattana Sutta (SN 56.11)",
+  "l": "ind",
+  "a": -400,
+  "b": -100,
+  "lg": "Pali",
+  "au": "Atribuido al primer sermón del Buda en Sarnath; transmitido oralmente y fijado en el canon pali.",
+  "cx": "Las cuatro nobles verdades: el sufrimiento, su origen, su cese y el camino que lleva a su cese.",
+  "tx": "Traducción de Bhikkhu Sujato (SuttaCentral), dedicada al dominio público (CC0); se parafrasea."
+ },
+ {
+  "id": "brup",
+  "n": "Bṛhadāraṇyaka Upaniṣad",
+  "l": "ind",
+  "a": -700,
+  "b": -500,
+  "lg": "Sánscrito védico",
+  "au": "Anónima; enseñanzas atribuidas al sabio Yājñavalkya.",
+  "cx": "Una de las Upanishads más antiguas: el ātman, el brahman y, en 4.4.5, la idea de que uno llega a ser según sus actos, raíz de la doctrina del karma.",
+  "tx": "Traducción de F. Max Müller (Sacred Books of the East 15, 1884), dominio público; se parafrasea."
+ },
+ {
+  "id": "epic",
+  "n": "Epicuro, Carta a Meneceo",
+  "l": "gre",
+  "a": -300,
+  "b": -270,
+  "lg": "Griego",
+  "au": "Epicuro de Samos, fundador del Jardín en Atenas.",
+  "cx": "Resumen de su ética: los dioses no intervienen, la muerte no es nada para nosotros, el placer es ausencia de dolor y de turbación. Se conserva gracias a Diógenes Laercio (10.122–135).",
+  "tx": "Traducción de R. D. Hicks (Loeb, 1925); se parafrasea."
+ },
+ {
+  "id": "epict",
+  "n": "Epicteto, Enquiridión",
+  "l": "gre",
+  "a": 125,
+  "b": 135,
+  "lg": "Griego",
+  "au": "Arriano, discípulo de Epicteto, resumió sus enseñanzas.",
+  "cx": "Manual estoico: distinguir lo que depende de nosotros de lo que no; lo que perturba no son las cosas sino las opiniones sobre ellas.",
+  "tx": "Traducción de T. W. Higginson (1865), dominio público; se parafrasea."
+ },
+ {
+  "id": "urnam",
+  "n": "Código de Ur-Namma",
+  "l": "mes",
+  "a": -2100,
+  "b": -2050,
+  "lg": "Sumerio",
+  "au": "Atribuido a Ur-Namma, fundador de la tercera dinastía de Ur, o a su hijo Shulgi.",
+  "cx": "La colección de leyes más antigua conocida: un prólogo que invoca al dios Nanna y unas cuarenta leyes casuísticas con penas pecuniarias.",
+  "tx": "Traducción de M. T. Roth (1997); se parafrasea."
+ },
+ {
+  "id": "manu",
+  "n": "Leyes de Manu (Mānava Dharmaśāstra)",
+  "l": "ind",
+  "a": -200,
+  "b": 200,
+  "lg": "Sánscrito",
+  "au": "Atribuidas a Manu, el primer hombre de la tradición india, por boca del sabio Bhṛgu.",
+  "cx": "Tratado del dharma: deberes de las castas y de las etapas de la vida, derecho civil y penal, purificación. Fue el texto jurídico más influyente de la India clásica.",
+  "tx": "Traducción de G. Bühler (Sacred Books of the East 25, 1886), dominio público; se parafrasea."
+ },
+ {
+  "id": "plutv",
+  "n": "Plutarco, Vidas paralelas",
+  "l": "gre",
+  "a": 100,
+  "b": 120,
+  "lg": "Griego",
+  "au": "Plutarco de Queronea.",
+  "cx": "Biografías emparejadas de griegos y romanos. Las de Licurgo, Numa y Solón tratan de legisladores: dos que atribuyen sus leyes a los dioses y uno que no.",
+  "tx": "Traducción de B. Perrin (Loeb, 1914); se parafrasea."
+ },
+ {
   "id": "tal",
   "n": "Talmud de Babilonia",
   "l": "jud",

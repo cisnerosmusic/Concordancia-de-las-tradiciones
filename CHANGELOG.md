@@ -1,5 +1,15 @@
 # Registro de cambios
 
+## 0.5.2 · 12 dic 2026 · Lote 1 completo
+
+- **El combate contra el monstruo** (motivos míticos, 12 filas): Marduk y Tiamat, Indra y Vṛtra, Baal y Lotán, el Leviatán de Isaías 27:1 (con los mismos epítetos que Lotán: la vía de transmisión documentada), los Salmos y Job, el dragón del Apocalipsis, Ra y Apofis, Illuyanka, Zeus y Tifón, Thraētaona y Kərəsāspa, Thor y Jörmungandr, Susanoo y Orochi.
+- **Los seres que descienden del cielo** (motivos míticos, 9 filas): la realeza que baja del cielo en la Lista real sumeria, los hijos de Dios de Génesis 6, los Vigilantes de 1 Enoc y de Jubileos, Hārūt y Mārūt (Corán 2:102), Ninigi en el Kojiki, los avatares de la Bhagavad Gita, Ahoʻeitu y los reyes de Tonga, el que «descendió del cielo» en Juan 3:13.
+- **El origen del sufrimiento** (ideas, 10 filas): Gilgamesh, Génesis 3, Pandora, Ahriman en el Bundahishn, Job, la primera noble verdad, el karma de la Bṛhadāraṇyaka Upaniṣad, Epicuro, Epicteto, la prueba en el Corán 2:155–156.
+- **Los grandes legisladores** (poder y orden, 9 filas): Ur-Namma, Hammurabi (prólogo, epílogo y sus leyes paralelas al Éxodo), Moisés y las tablas, Manu, Licurgo, Numa y Egeria, Solón, la širʿa del Corán 5:48.
+- Once fuentes nuevas en el catálogo (Kojiki, Illuyanka, Bhagavad Gita, Ahoʻeitu, Dhammacakkappavattana Sutta, Bṛhadāraṇyaka Upaniṣad, Epicuro, Epicteto, Ur-Namma, Manu, Plutarco: Vidas paralelas) y dos carriles nuevos en «Las capas del tiempo»: Japón y Oceanía. El eje llega ahora a 1950.
+- Diez pasajes nuevos que se leen desde las fichas.
+- Termina el lote 1 de la v0.5.
+
 ## 0.5.1 · 12 dic 2026 · Lote 1: Gilgamesh y Zaratustra
 
 - Ficha nueva **Gilgamesh** (12 filas): la Lista real sumeria, los poemas sumerios de Bilgames, la epopeya (dos tercios divino; Enkidu de arcilla; Siduri; el diluvio; la planta y la serpiente), el paralelo de Siduri con Eclesiastés 9:7–9, el árbol de la vida de Génesis 3, Atrahasis como fuente, el Gilgamesh gigante del Libro de los Gigantes de Qumrán y el Gílgamos de Eliano. Historicidad probable pero no demostrada.
