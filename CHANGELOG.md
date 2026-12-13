@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## v0.5.14 · 2026-12-13
+
+- Lote 8 de fichas nuevas: El origen divino del poder político y Los pactos fundacionales y la paz (poder y orden); La tradición oral como biblioteca, La lengua sagrada, Los calendarios y la medición del tiempo, Los números y la geometría sagrada, Las religiones y tradiciones desaparecidas (saber y memoria).
+- Con este lote se completan todas las fichas previstas en la versión 0.5.
+- Diecinueve fuentes nuevas en el catálogo y treinta y cuatro pasajes nuevos.
+
 ## v0.5.13 · 2026-12-13
 
 - Lote 7 de fichas nuevas (prácticas): Los ritos de iniciación, El sacrificio y la ofrenda, El trance y los estados alterados de conciencia, La música y la danza como comunicación espiritual.
