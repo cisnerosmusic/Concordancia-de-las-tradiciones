@@ -1,5 +1,15 @@
 # Registro de cambios
 
+## 0.4.9 · 12 dic 2026 · Talmud de Babilonia en la Biblioteca
+
+- Primera entrega de la fase 2 (nuevos corpus): el Talmud de Babilonia en selección, once lecturas (83 segmentos) ligadas a las fichas: quien destruye una vida (Sanedrín 37a), la creación de Adán (38a–38b), la luz escondida (Jaguigá 12a), el Pardés y Metatrón (14b–15a), Azazel, Uzá y Azael (Yomá 67b), quién escribió los libros de la Biblia (Bava Batra 14b–15a), Satán, la inclinación al mal y el ángel de la muerte (16a), Hillel y los conversos (Shabat 31a), el horno de Ajnai (Bava Metsía 59b), la resurrección (Sanedrín 90a–90b) y el juicio de Yeshu (43a).
+- Traducción del proyecto desde el inglés de Steinsaltz (William Davidson Edition, Sefaria, CC BY-NC), con el texto arameo y hebreo vocalizado en paralelo y su folio.
+- Introducción de ocho apartados con cautelas: traducción de una traducción; la variante «de Israel» en Sanedrín 37a; Sanedrín 43a suprimido por la censura desde Basilea (1578) y el debate sobre su fecha y su sentido.
+- Nuevo grupo en la Biblioteca: «Judaísmo rabínico».
+- Los pasajes de las fichas (Jaguigá 15a, Sanedrín 43a, Bava Batra 16a, Misná Sanedrín 4:5 y 10:1) se pueden leer desde las tablas.
+- «Los que encontraron otra respuesta»: nuevo caso límite, «No está en el cielo» (Bava Metsía 59b).
+- Hoja de ruta: fase 2 iniciada.
+
 ## 0.4.8 · 12 dic 2026 · Hoja de ruta
 
 - En el apartado de la versión 0.3 se quitan los rótulos en azul («1. Mesopotamia: hecha» y los demás); el contenido queda en texto corrido.
