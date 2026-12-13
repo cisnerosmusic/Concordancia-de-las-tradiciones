@@ -1,5 +1,13 @@
 # Registro de cambios
 
+## v0.6.2 · 2026-12-13
+
+- El atlas pasa a ser un sitio web con estructura de árbol. Además de la página interactiva, hay 483 direcciones propias: 59 fichas (`/fichas/<nombre>/`), 232 fuentes (`/fuentes/<nombre>/`), 103 escuelas, 17 preguntas y 8 comparaciones (`/pensamiento/…`), 56 obras de la Biblioteca (`/textos/<nombre>/`), el glosario (`/palabras/`) y la página del proyecto (`/acerca/`), con páginas índice para cada sección.
+- Cada página lleva título y descripción propios, dirección canónica, metadatos para redes (Open Graph, X), migas de pan y datos estructurados schema.org (Article, BreadcrumbList, FAQPage en las preguntas, DefinedTermSet en el glosario, Dataset, Person). Empiezan con una respuesta directa y enlazan entre sí y con la vista interactiva.
+- Archivos para buscadores y asistentes de IA: `robots.txt` (da la bienvenida a todos, incluidos los rastreadores de IA), `sitemap.xml`, `llms.txt` (resumen y mapa del sitio en Markdown), `llms-full.txt` (todo el contenido en Markdown), `humans.txt` y una página 404.
+- La página interactiva estrena título, descripción, datos estructurados, imagen para redes (`og.png`), icono (`favicon.svg`) y enlaces rastreables a las páginas de consulta.
+- Las páginas se generan con `scripts/web/generar.py`; la comprobación automática del repositorio verifica que estén al día.
+
 ## v0.6.1 · 2026-12-13
 
 - «Historia del pensamiento» queda conectada con el resto del atlas. Diecisiete grandes preguntas comparativas (de qué está hecha la realidad, si existe algo permanente, si hace falta un creador, si somos libres, por qué sufrimos, qué hace legítimo al poder…), con 116 respuestas de una línea, una por escuela; al elegir una pregunta, el gráfico muestra solo las escuelas que le responden.

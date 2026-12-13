@@ -1,0 +1,35 @@
+/* Atlas Comparado de las Culturas · páginas de consulta (generadas por scripts/web/generar.py). Solo modo oscuro. */
+:root{color-scheme:dark;--bg:#0B0F0D;--p1:#1F2A1F;--p2:#3E5A3F;--salvia:#8CA98C;--ink:#D9C7A3;--oro:#B08D57;--mute:color-mix(in srgb,#D9C7A3 68%,#0B0F0D)}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.62 Spectral,Georgia,"Noto Serif",serif}
+a{color:var(--oro);text-underline-offset:3px}a:hover{color:var(--ink)}
+.in{max-width:920px;margin:0 auto;padding:0 20px}
+.salta{position:absolute;left:-999px}.salta:focus{left:12px;top:12px;background:var(--oro);color:var(--bg);padding:8px 12px;z-index:9}
+.cab{background:var(--p1);border-bottom:1px solid var(--p2)}
+.cab .in{display:flex;flex-wrap:wrap;align-items:center;gap:6px 22px;padding-top:12px;padding-bottom:12px}
+.marca{font:400 22px Marcellus,serif;color:var(--ink);text-decoration:none}
+.cab nav{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:15.5px}.cab nav a{color:var(--ink);text-decoration:none;padding:6px 0}.cab nav a:hover{color:var(--oro)}
+.migas{font-size:14px;color:var(--mute);margin:22px 0 8px}.migas a{color:var(--mute)}
+h1,h2,h3{font-family:Marcellus,serif;font-weight:400;line-height:1.2}
+h1{font-size:clamp(30px,5vw,44px);margin:4px 0 12px}h2{font-size:26px;margin:36px 0 10px;border-top:1px solid var(--p2);padding-top:16px}h3{font-size:20px;margin:0 0 4px}
+.kick{margin:0;font-size:14px;color:var(--salvia);letter-spacing:.02em}
+.resp{font-size:20px;max-width:70ch}
+.nota,small{color:var(--mute)}.nota{font-size:15px}
+.orig,.orig2{font-family:"Noto Serif",serif}.orig2{font-size:20px;margin:0 0 10px}.orig2 i{font-size:15px;color:var(--mute);margin-left:6px}
+ul,ol{padding-left:22px}li{margin:0 0 6px}
+.cols{columns:2 300px;column-gap:28px}.cols li{break-inside:avoid}
+.tarj{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:12px}
+.tarj li{background:var(--p1);border:1px solid var(--p2);border-radius:10px;padding:14px 16px;margin:0}.tarj li>a{font:400 19px Marcellus,serif}.tarj p{margin:6px 0 0;font-size:15.5px;color:var(--mute)}
+.nm{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:8px 22px}.nm .orig{font-size:21px}
+.ficha{display:grid;grid-template-columns:minmax(120px,170px) 1fr;gap:8px 18px}.ficha dt{color:var(--mute);font-size:15px}.ficha dd{margin:0}
+.lex dt{margin-top:12px}.lex dt .orig{font-size:21px}.lex dd{margin:2px 0 0}
+.tabla{overflow-x:auto;border:1px solid var(--p2);border-radius:10px}
+table{border-collapse:collapse;width:100%;font-size:15.5px;min-width:720px}th,td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--p2)}
+th{background:var(--p1);font-weight:600;font-size:14px;color:var(--mute)}tr:last-child td{border-bottom:0}
+.resps{padding-left:24px}.resps li{margin:0 0 16px}.resps h3{font-size:19px}.resps p{margin:2px 0 0}
+.typ li{margin-bottom:10px}.bib li{font-size:15.5px}
+.abrir{margin:34px 0}.btn{display:inline-block;background:var(--oro);color:var(--bg);text-decoration:none;font-weight:600;padding:12px 18px;border-radius:999px;min-height:44px}.btn:hover{background:var(--ink);color:var(--bg)}
+.pie{margin-top:48px;border-top:1px solid var(--p2);background:var(--p1);font-size:14.5px;color:var(--mute)}.pie .in{padding-top:14px;padding-bottom:18px}.pie p{margin:4px 0}.pie a{color:var(--mute)}
+@media(max-width:600px){body{font-size:17px}.ficha{grid-template-columns:1fr}.ficha dt{margin-top:8px}.resp{font-size:18.5px}}
+:focus-visible{outline:2px solid var(--oro);outline-offset:2px}

@@ -1,0 +1,479 @@
+#!/usr/bin/env python3
+"""Genera las páginas estáticas del sitio (una URL por ficha, fuente, escuela, pregunta, comparación y obra),
+el mapa del sitio y los archivos para buscadores y modelos de lenguaje (robots.txt, llms.txt, llms-full.txt, humans.txt).
+
+Uso:  python3 scripts/web/generar.py            (escribe los archivos)
+      python3 scripts/web/generar.py --comprobar (falla si alguno está desfasado)
+
+Las páginas son la versión legible por buscadores y por asistentes de IA; la página interactiva sigue siendo index.html.
+Todo sale de datos/ y de biblioteca/rv/indice.json: no se edita a mano.
+"""
+import json, os, re, sys, html, unicodedata, glob, shutil
+
+RAIZ = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
+BASE = 'https://concordancia.ernestocisneros.art'
+SITIO = 'Atlas Comparado de las Culturas'
+AUTOR = 'Ernesto Cisneros Cino'
+MESES = {m: i + 1 for i, m in enumerate('enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre'.split())}
+GENERADAS = ['fichas', 'fuentes', 'pensamiento', 'textos', 'palabras', 'acerca']
+
+def leer(p): return open(os.path.join(RAIZ, p), encoding='utf-8').read()
+def jl(p): return json.loads(leer(p))
+E = lambda t: html.escape(str(t), quote=True)
+
+def slug(t, sinpar=False):
+    if sinpar: t = re.sub(r'\s*\([^)]*\)', '', t) or t
+    t = t.replace('–', '-').replace('—', '-')
+    t = unicodedata.normalize('NFKD', t).encode('ascii', 'ignore').decode().lower()
+    return re.sub(r'[^a-z0-9]+', '-', t).strip('-')[:70].strip('-')
+
+def recorta(t, n=158):
+    t = re.sub(r'<[^>]+>', '', t).replace('\n', ' ').strip()
+    if len(t) <= n: return t
+    c = t[:n].rsplit(' ', 1)[0].rstrip(',;:')
+    return c + '…'
+
+def bib_html(t):  # la bibliografía solo admite cursivas
+    return re.sub(r'&lt;(/?)i&gt;', r'<\1i>', E(t))
+
+# ---------- datos ----------
+idx = leer('index.html')
+m = re.search(r'Atlas Comparado de las Culturas · v(\d+\.\d+\.\d+) · borrador en verificación del (\d+) de (\w+) de (\d{4})', idx)
+VERSION = m.group(1); FECHA = '%s-%02d-%02d' % (m.group(4), MESES[m.group(3)], int(m.group(2)))
+LANES = dict(re.findall(r"\['(\w+)','([^']+)'\]", re.search(r'const LANES=\[(.*?)\];', idx).group(1)))
+FAM = [('fig', 'Figuras'), ('mit', 'Motivos míticos'), ('ide', 'Ideas'), ('pra', 'Prácticas'), ('pod', 'Poder y orden'), ('sab', 'Saber y memoria')]
+REL = {'m': 'Misma figura', 'i': 'Influencia probable', 'p': 'Paralelo', 'h': 'Hipótesis'}
+VER = {'v': 'Verificado', 'p': 'En parte', 'n': 'Pendiente'}
+FIG = jl('datos/figuras.json')
+FICHAS = {f['id']: jl('datos/fichas/%s.json' % f['id']) for f in FIG}
+FUENTES = jl('datos/fuentes.json'); SI = {s['id']: s for s in FUENTES}
+PZ = jl('datos/pensamiento.json'); ESC = PZ['escuelas']; EI = {p['id']: p for p in ESC}
+PAL = jl('datos/palabras.json')
+IND = jl('biblioteca/rv/indice.json')
+ZN = {'eur': 'Europa y Mediterráneo', 'nea': 'Oriente Próximo y norte de África', 'ind': 'India', 'chn': 'China', 'jtb': 'Tíbet y Japón', 'afr': 'África subsahariana', 'ame': 'América', 'oce': 'Oceanía'}
+SN = {1: 'Los fundamentos (hasta 600 a. C.)', 2: 'La gran expansión (600–200 a. C.)', 3: 'La Antigüedad tardía (200 a. C.–600)', 4: 'Las tradiciones medievales (600–1450)', 5: 'África, América y Oceanía', 6: 'Del Renacimiento a la Ilustración (1450–1760)', 7: 'Otras corrientes'}
+
+SF = {f['id']: slug(f['n']) for f in FIG}
+SS = {}
+for s in FUENTES:
+    b = slug(s['n'], True); SS[s['id']] = b if b not in SS.values() else b + '-' + s['id']
+SE = {p['id']: slug(p['n']) for p in ESC}
+SQ = {q['id']: slug(q['q'].strip('¿?')) for q in PZ['preguntas']}
+SC = {c['id']: slug(c['t']) for c in PZ['coincidencias']}
+OBRAS = {k: v for k, v in IND['obras'].items() if v.get('intro')}
+LIBROS = {}
+for l in IND['libros']: LIBROS.setdefault(l[4], []).append(l)
+for k in list(OBRAS):
+    if k not in LIBROS: del OBRAS[k]
+def obra_nombre(k):
+    ls = LIBROS[k]
+    if len(ls) == 1: return ls[0][1]
+    return OBRAS[k]['edicion'].split(';')[0].split(',')[0] if k != 'rv' else 'Biblia (Reina-Valera 1909)'
+SO = {}
+for k in OBRAS:
+    b = slug(obra_nombre(k), True) or k; SO[k] = b if b not in SO.values() else b + '-' + k
+
+def yr(y): return '%d a. C.' % -y if y < 0 else str(y)
+def cuando(s):
+    f = lambda y: -y if y < 0 else y
+    if s['a'] == s['b']: return 'c. %d %s' % (f(s['a']), 'a. C.' if s['a'] < 0 else 'd. C.')
+    if s['b'] < 0: return 'c. %d–%d a. C.' % (f(s['a']), f(s['b']))
+    if s['a'] > 0: return 'c. %d–%d d. C.' % (s['a'], s['b'])
+    return 'c. %d a. C.–%d d. C.' % (f(s['a']), s['b'])
+def lapso(p): return '%s–%s' % (yr(p['a']), 'hoy' if p.get('c') else yr(p['b']))
+
+# ---------- plantilla ----------
+PERSONA = {'@type': 'Person', '@id': BASE + '/acerca/#autor', 'name': AUTOR, 'url': BASE + '/acerca/',
+           'jobTitle': 'Compositor, artista multidisciplinar e investigador independiente',
+           'sameAs': ['https://orcid.org/0009-0002-2833-1787', 'https://ernestocisneros.art', 'https://x.com/ErnestCisneros1', 'https://medium.com/@ernestocisnerosmusic']}
+WEB = {'@type': 'WebSite', '@id': BASE + '/#website', 'url': BASE + '/', 'name': SITIO, 'inLanguage': 'es', 'publisher': {'@id': BASE + '/acerca/#autor'}}
+LIC = 'https://creativecommons.org/licenses/by/4.0/'
+PAGINAS = []  # (ruta, prioridad)
+
+def migas(c):
+    return {'@type': 'BreadcrumbList', 'itemListElement': [{'@type': 'ListItem', 'position': i + 1, 'name': n, 'item': BASE + '/' + r} for i, (n, r) in enumerate(c)]}
+
+def pagina(ruta, titulo, desc, cuerpo, ld=None, crumbs=(), prio='0.6', tipo='article', abrir=None):
+    prof = ruta.count('/'); rel = '../' * prof
+    canon = BASE + '/' + ruta
+    tit = titulo if len(titulo) <= 62 else titulo[:60].rsplit(' ', 1)[0] + '…'
+    tcompleto = '%s · %s' % (tit, SITIO) if ruta else titulo
+    c = [('Inicio', '')] + list(crumbs)
+    grafo = [WEB, PERSONA, migas(c)] + (ld or [])
+    nav = ' <span aria-hidden="true">›</span> '.join(('<a href="%s">%s</a>' % (rel + r, E(n)) if r != ruta else '<span aria-current="page">%s</span>' % E(n)) for n, r in c)
+    ab = '<p class="abrir"><a class="btn" href="%s%s">%s</a></p>' % (rel, abrir[0], E(abrir[1])) if abrir else ''
+    doc = f'''<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{E(tcompleto)}</title>
+<meta name="description" content="{E(desc)}">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="author" content="{E(AUTOR)}">
+<link rel="canonical" href="{canon}">
+<link rel="alternate" hreflang="es" href="{canon}">
+<link rel="alternate" hreflang="x-default" href="{canon}">
+<link rel="alternate" type="text/markdown" title="Resumen para modelos de lenguaje" href="{BASE}/llms.txt">
+<link rel="icon" href="{rel}favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#0B0F0D">
+<meta property="og:type" content="{tipo}">
+<meta property="og:site_name" content="{SITIO}">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="{E(titulo)}">
+<meta property="og:description" content="{E(desc)}">
+<meta property="og:url" content="{canon}">
+<meta property="og:image" content="{BASE}/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="{SITIO}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{E(titulo)}">
+<meta name="twitter:description" content="{E(desc)}">
+<meta name="twitter:image" content="{BASE}/og.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Marcellus&family=Spectral:ital,wght@0,400;0,600;1,400&display=swap">
+<link rel="stylesheet" href="{rel}web.css">
+<script type="application/ld+json">{json.dumps({'@context': 'https://schema.org', '@graph': grafo}, ensure_ascii=False, separators=(',', ':'))}</script>
+</head>
+<body>
+<a class="salta" href="#contenido">Saltar al contenido</a>
+<header class="cab"><div class="in"><a class="marca" href="{rel}">{SITIO}</a>
+<nav aria-label="Secciones"><a href="{rel}fichas/">Fichas</a><a href="{rel}pensamiento/">Historia del pensamiento</a><a href="{rel}fuentes/">Fuentes</a><a href="{rel}textos/">Textos</a><a href="{rel}palabras/">Palabras</a><a href="{rel}acerca/">Acerca</a></nav></div></header>
+<main id="contenido" class="in">
+<nav class="migas" aria-label="Ruta">{nav}</nav>
+{cuerpo}
+{ab}
+</main>
+<footer class="pie"><div class="in"><p>{SITIO} · v{VERSION} · borrador en verificación · actualizado el <time datetime="{FECHA}">{int(FECHA[8:])} de {list(MESES)[int(FECHA[5:7]) - 1]} de {FECHA[:4]}</time>.</p>
+<p>© {FECHA[:4]} <a href="{rel}acerca/">{AUTOR}</a> · <a href="https://creativecommons.org/licenses/by/4.0/deed.es" rel="license">CC BY 4.0</a> (obra del proyecto; algunos textos de terceros solo admiten uso no comercial: <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones/blob/main/LICENCIAS.md">licencias</a>) · <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones">Repositorio</a> · <a href="{rel}llms.txt">llms.txt</a></p></div></footer>
+</body>
+</html>
+'''
+    SALIDA[os.path.join(ruta, 'index.html') if ruta else '404.html'] = doc
+    if ruta: PAGINAS.append((ruta, prio))
+
+def articulo(nombre, desc, ruta, sobre=None, extra=None):
+    a = {'@type': 'Article', '@id': BASE + '/' + ruta + '#articulo', 'headline': nombre[:110], 'description': desc, 'inLanguage': 'es',
+         'url': BASE + '/' + ruta, 'mainEntityOfPage': BASE + '/' + ruta, 'author': {'@id': BASE + '/acerca/#autor'},
+         'publisher': {'@id': BASE + '/acerca/#autor'}, 'dateModified': FECHA, 'datePublished': FECHA,
+         'isPartOf': {'@id': BASE + '/#website'}, 'license': LIC, 'image': BASE + '/og.png'}
+    if sobre: a['about'] = sobre
+    if extra: a.update(extra)
+    return a
+
+SALIDA = {}
+
+# ---------- fichas ----------
+ESC_POR_FICHA = {}
+for p in ESC:
+    for f in p.get('f', []): ESC_POR_FICHA.setdefault(f, []).append(p)
+FICHAS_POR_FUENTE = {}
+for fid, f in FICHAS.items():
+    for r in f['r']: FICHAS_POR_FUENTE.setdefault(r[0], []).append((fid, r))
+
+for fid, f in FICHAS.items():
+    ruta = 'fichas/%s/' % SF[fid]; rel = '../../'
+    desc = recorta(f['d'])
+    nm = ''.join('<li><span class="orig" lang="und">%s</span>%s <small>%s</small></li>' % (E(o), ' <i>%s</i>' % E(t) if t else '', E(l)) for o, t, l in f.get('nm', []))
+    filas = sorted(f['r'], key=lambda r: SI[r[0]]['a'])
+    tr = ''.join('<tr><td><a href="%sfuentes/%s/">%s</a><br><small>%s · %s</small></td><td>%s</td><td>%s%s</td><td>%s</td><td>%s%s</td></tr>' % (
+        rel, SS[r[0]], E(SI[r[0]]['n']), E(LANES.get(SI[r[0]]['l'], '')), E(cuando(SI[r[0]])), E(r[1]), E(r[2]),
+        '<br><small>%s</small>' % E(r[6]) if len(r) > 6 and r[6] else '', REL[r[3]], VER.get(r[4] if len(r) > 4 else 'n', ''),
+        '<br><small>%s</small>' % E(r[5]) if len(r) > 5 and r[5] else '') for r in filas)
+    typ = ''
+    if f.get('typ'):
+        typ = '<h2>%s</h2><ol class="typ">%s</ol>' % (E(f.get('th') or 'Modos'), ''.join('<li><b>%s.</b> %s <small>%s</small></li>' % (E(t), E(d), E(e)) for t, d, e in f['typ']))
+    lex = ''
+    if f.get('lex'):
+        lex = '<h2>Palabras clave</h2><dl class="lex">%s</dl>' % ''.join('<dt><span class="orig" lang="und">%s</span> <i>%s</i> <small>%s</small></dt><dd>%s</dd>' % (E(o), E(t), E(rf), E(n)) for o, t, rf, n in f['lex'])
+    esc = ESC_POR_FICHA.get(fid, [])
+    escs = '<h2>Escuelas de pensamiento relacionadas</h2><ul class="cols">%s</ul>' % ''.join('<li><a href="%spensamiento/%s/">%s</a> <small>%s</small></li>' % (rel, SE[p['id']], E(p['n']), E(lapso(p))) for p in sorted(esc, key=lambda p: p['a'])) if esc else ''
+    bib = '<h2>Bibliografía</h2><ul class="bib">%s</ul>' % ''.join('<li>%s</li>' % bib_html(b) for b in f['bib']) if f.get('bib') else ''
+    fam = dict(FAM)[f['fam']]
+    cuerpo = f'''<article>
+<p class="kick">{E(fam)}</p>
+<h1>{E(f['n'])}</h1>
+<p class="resp">{E(f['d'])}</p>
+{'<h2>Nombres en las lenguas de origen</h2><ul class="nm">' + nm + '</ul>' if nm else ''}
+<h2>{E(f['n'])} en las fuentes</h2>
+<p class="nota">{len(filas)} fuentes ordenadas por fecha. Relación: misma figura, influencia probable, paralelo o hipótesis. Verificación: cotejado con el texto o pendiente.</p>
+<div class="tabla"><table><thead><tr><th>Fuente</th><th>Referencia</th><th>Qué cuenta</th><th>Relación</th><th>Verificación</th></tr></thead><tbody>{tr}</tbody></table></div>
+{typ}{lex}{escs}{bib}
+</article>'''
+    ld = [articulo(f['n'], desc, ruta, {'@type': 'Thing', 'name': f['n']}, {'keywords': ', '.join([f['n'], fam, 'religiones comparadas', 'mitología comparada'])})]
+    pagina(ruta, f['n'] + ': fuentes y paralelos', desc, cuerpo, ld, [('Fichas', 'fichas/'), (f['n'], ruta)], '0.8', abrir=('#' + fid, 'Abrir en el atlas interactivo'))
+
+secs = ''
+for k, n in FAM:
+    fs = [f for f in FIG if f['fam'] == k]
+    secs += '<h2>%s</h2><ul class="tarj">%s</ul>' % (E(n), ''.join('<li><a href="%s/">%s</a><p>%s</p></li>' % (SF[f['id']], E(f['n']), E(recorta(f['d'], 150))) for f in fs))
+desc = 'Las %d fichas del atlas: figuras, mitos, ideas y prácticas comparadas en fuentes de Mesopotamia, Egipto, la Biblia, el Corán, la India, China y América.' % len(FIG)
+pagina('fichas/', 'Fichas temáticas', desc, '<h1>Fichas temáticas</h1><p class="resp">%s Cada ficha reúne lo que dice cada fuente, con su fecha, su relación con las demás y su grado de verificación.</p>%s' % (E(desc), secs),
+       [{'@type': 'CollectionPage', 'name': 'Fichas temáticas', 'url': BASE + '/fichas/', 'isPartOf': {'@id': BASE + '/#website'}, 'inLanguage': 'es'}], [('Fichas', 'fichas/')], '0.9', 'website', ('#figura', 'Ver las fichas en el atlas interactivo'))
+
+# ---------- fuentes ----------
+for s in FUENTES:
+    ruta = 'fuentes/%s/' % SS[s['id']]; rel = '../../'
+    desc = recorta('%s (%s, %s). %s' % (s['n'], LANES.get(s['l'], ''), cuando(s), s.get('cx', '')))
+    usos = FICHAS_POR_FUENTE.get(s['id'], [])
+    us = '<h2>En las fichas</h2><ul>%s</ul>' % ''.join('<li><a href="%sfichas/%s/">%s</a>: %s <small>(%s)</small></li>' % (rel, SF[fid], E(FICHAS[fid]['n']), E(r[2]), E(r[1])) for fid, r in usos) if usos else ''
+    items = [('Tradición', LANES.get(s['l'], s['l'])), ('Fecha', cuando(s) + (' (con material anterior)' if s.get('pre') else ''))] + [(a, s[b]) for a, b in (('Lengua', 'lg'), ('Autoría', 'au'), ('Contexto', 'cx'), ('Texto y traducción', 'tx')) if s.get(b)]
+    dl = ''.join('<dt>%s</dt><dd>%s</dd>' % (E(a), E(b)) for a, b in items)
+    cuerpo = f'''<article><p class="kick">{E(LANES.get(s['l'], ''))} · {E(cuando(s))}</p><h1>{E(s['n'])}</h1>
+<p class="resp">{E(s.get('cx', ''))}</p><dl class="ficha">{dl}</dl>{us}</article>'''
+    ld = [articulo(s['n'], desc, ruta, {'@type': 'CreativeWork', 'name': s['n'], 'inLanguage': s.get('lg', ''), 'temporalCoverage': cuando(s)})]
+    pagina(ruta, s['n'], desc, cuerpo, ld, [('Fuentes', 'fuentes/'), (s['n'], ruta)], '0.6', abrir=('#fuentes', 'Ver las fuentes en el atlas interactivo'))
+secs = ''
+for k, n in LANES.items():
+    ss = sorted([s for s in FUENTES if s['l'] == k], key=lambda s: s['a'])
+    if ss: secs += '<h2>%s</h2><ul class="cols">%s</ul>' % (E(n), ''.join('<li><a href="%s/">%s</a> <small>%s</small></li>' % (SS[s['id']], E(s['n']), E(cuando(s))) for s in ss))
+desc = 'Las %d fuentes del atlas, de Mesopotamia a América: fecha, lengua, autoría, contexto de composición y traducción libre de derechos.' % len(FUENTES)
+pagina('fuentes/', 'Las fuentes y su contexto', desc, '<h1>Las fuentes y su contexto</h1><p class="resp">%s</p>%s' % (E(desc), secs),
+       [{'@type': 'CollectionPage', 'name': 'Las fuentes y su contexto', 'url': BASE + '/fuentes/', 'isPartOf': {'@id': BASE + '/#website'}, 'inLanguage': 'es'}], [('Fuentes', 'fuentes/')], '0.8', 'website')
+
+# ---------- historia del pensamiento ----------
+FN = {f['id']: f['n'] for f in FIG}
+CODIGO_OBRA = {l[0]: l[4] for l in IND['libros']}
+for p in ESC:
+    ruta = 'pensamiento/%s/' % SE[p['id']]; rel = '../../'
+    desc = recorta('%s (%s, %s): %s' % (p['n'], ZN[p['z']], lapso(p), p['cc']))
+    o = '<p class="orig2" lang="und">%s%s <small>%s</small></p>' % (E(p['o'][0]), ' <i>%s</i>' % E(p['o'][1]) if p['o'][1] != p['o'][0] else '', E(p['o'][2])) if p.get('o') else ''
+    qs = [(q, r[1]) for q in PZ['preguntas'] for r in q['r'] if r[0] == p['id']]
+    qh = '<h2>Las grandes preguntas</h2><dl class="ficha">%s</dl>' % ''.join('<dt><a href="%spensamiento/preguntas/%s/">%s</a></dt><dd>%s</dd>' % (rel, SQ[q['id']], E(q['q']), E(t)) for q, t in qs) if qs else ''
+    cs = [c for c in PZ['coincidencias'] if p['id'] in c['e']]
+    ch = '<h2>Comparaciones</h2><ul>%s</ul>' % ''.join('<li><a href="%spensamiento/comparaciones/%s/">%s</a></li>' % (rel, SC[c['id']], E(c['t'])) for c in cs) if cs else ''
+    fh = '<h2>Fichas del atlas</h2><ul>%s</ul>' % ''.join('<li><a href="%sfichas/%s/">%s</a></li>' % (rel, SF[f], E(FN[f])) for f in p.get('f', [])) if p.get('f') else ''
+    lh = '<h2>Textos en la Biblioteca</h2><ul>%s</ul>' % ''.join('<li><a href="%stextos/%s/">%s</a></li>' % (rel, SO[CODIGO_OBRA[c]], E(t)) for c, ch_, t in p['l'] if CODIGO_OBRA.get(c) in SO) if p.get('l') else ''
+    cuerpo = f'''<article><p class="kick">{E(ZN[p['z']])} · {E(SN[p['s']])}</p><h1>{E(p['n'])}</h1>{o}
+<p class="resp"><b>Concepto central.</b> {E(p['cc'])}</p>
+<dl class="ficha"><dt>Fechas</dt><dd>{E(p['fd'])}</dd><dt>Figuras</dt><dd>{E(p['fg'])}</dd><dt>Fuentes</dt><dd>{E(p['fu'])}</dd>{'<dt>Cautela</dt><dd>%s</dd>' % E(p['nt']) if p.get('nt') else ''}</dl>
+{qh}{ch}{fh}{lh}</article>'''
+    ld = [articulo(p['n'], desc, ruta, {'@type': 'Thing', 'name': p['n'], 'alternateName': p['o'][1] if p.get('o') else None}, {'temporalCoverage': lapso(p).replace('hoy', '..')})]
+    ld[0]['about'] = {k: v for k, v in ld[0]['about'].items() if v}
+    pagina(ruta, p['n'] + ': historia y concepto central', desc, cuerpo, ld, [('Historia del pensamiento', 'pensamiento/'), (p['n'], ruta)], '0.7', abrir=('#pz-' + p['id'], 'Ver en el gráfico interactivo'))
+
+for q in PZ['preguntas']:
+    ruta = 'pensamiento/preguntas/%s/' % SQ[q['id']]; rel = '../../../'
+    rs = [(EI[s], t) for s, t in q['r']]
+    resumen = ' '.join('%s: %s' % (p['n'], t) for p, t in rs)
+    desc = recorta('%s Respuestas de %s.' % (q['q'], ', '.join(p['n'] for p, _ in rs[:4])))
+    li = ''.join('<li><h3><a href="%spensamiento/%s/">%s</a> <small>%s · %s</small></h3><p>%s</p></li>' % (rel, SE[p['id']], E(p['n']), E(ZN[p['z']]), E(lapso(p)), E(t)) for p, t in rs)
+    cuerpo = f'''<article><p class="kick">Las grandes preguntas</p><h1>{E(q['q'])}</h1>
+<p class="resp">{len(rs)} escuelas y tradiciones de pensamiento responden de forma distinta, en orden cronológico:</p><ol class="resps">{li}</ol>
+<p class="nota">Categoría comparativa del proyecto: no supone que estas escuelas se hicieran literalmente la misma pregunta.</p></article>'''
+    ld = [articulo(q['q'], desc, ruta), {'@type': 'FAQPage', 'mainEntity': [{'@type': 'Question', 'name': q['q'], 'answerCount': len(rs),
+          'acceptedAnswer': {'@type': 'Answer', 'text': resumen}}]}]
+    pagina(ruta, q['q'], desc, cuerpo, ld, [('Historia del pensamiento', 'pensamiento/'), ('Las grandes preguntas', 'pensamiento/preguntas/'), (q['q'], ruta)], '0.8', abrir=('#pzq-' + q['id'], 'Ver en el gráfico interactivo'))
+
+for c in PZ['coincidencias']:
+    ruta = 'pensamiento/comparaciones/%s/' % SC[c['id']]; rel = '../../../'
+    desc = recorta(c['tx'])
+    ls = ''.join('<li><a href="%spensamiento/%s/">%s</a> <small>%s</small></li>' % (rel, SE[e], E(EI[e]['n']), E(lapso(EI[e]))) for e in c['e'])
+    cuerpo = f'<article><p class="kick">Comparaciones</p><h1>{E(c["t"])}</h1><p class="resp">{E(c["tx"])}</p><p class="nota"><b>Cautela.</b> {E(c["nt"])}</p><h2>Escuelas comparadas</h2><ul>{ls}</ul></article>'
+    pagina(ruta, c['t'], desc, cuerpo, [articulo(c['t'], desc, ruta)], [('Historia del pensamiento', 'pensamiento/'), ('Comparaciones', 'pensamiento/comparaciones/'), (c['t'], ruta)], '0.7', abrir=('#pzco-' + c['id'], 'Ver en el atlas interactivo'))
+
+ql = ''.join('<li><a href="%s/">%s</a> <small>%d respuestas</small></li>' % (SQ[q['id']], E(q['q']), len(q['r'])) for q in PZ['preguntas'])
+desc = 'Diecisiete grandes preguntas de la filosofía y las respuestas de las escuelas de pensamiento del mundo, de Grecia y la India a China, el islam y África.'
+pagina('pensamiento/preguntas/', 'Las grandes preguntas del pensamiento', desc, '<h1>Las grandes preguntas</h1><p class="resp">%s</p><ul class="cols">%s</ul>' % (E(desc), ql),
+       [{'@type': 'CollectionPage', 'name': 'Las grandes preguntas', 'url': BASE + '/pensamiento/preguntas/', 'inLanguage': 'es'}], [('Historia del pensamiento', 'pensamiento/'), ('Las grandes preguntas', 'pensamiento/preguntas/')], '0.8', 'website')
+cl = ''.join('<li><a href="%s/">%s</a><p>%s</p></li>' % (SC[c['id']], E(c['t']), E(recorta(c['tx'], 150))) for c in PZ['coincidencias'])
+desc = 'Ocho comparaciones entre tradiciones de pensamiento lejanas: atomismo, materialismo, escepticismo, lógica, no violencia, comunidad, verdad y poder.'
+pagina('pensamiento/comparaciones/', 'Comparaciones entre tradiciones', desc, '<h1>Comparaciones</h1><p class="resp">%s Una semejanza no demuestra influencia: cada comparación lo advierte.</p><ul class="tarj">%s</ul>' % (E(desc), cl),
+       [{'@type': 'CollectionPage', 'name': 'Comparaciones', 'url': BASE + '/pensamiento/comparaciones/', 'inLanguage': 'es'}], [('Historia del pensamiento', 'pensamiento/'), ('Comparaciones', 'pensamiento/comparaciones/')], '0.7', 'website')
+secs = ''
+for k, n in SN.items():
+    ps = sorted([p for p in ESC if p['s'] == k], key=lambda p: p['a'])
+    secs += '<h2>%s</h2><ul class="cols">%s</ul>' % (E(n), ''.join('<li><a href="%s/">%s</a> <small>%s · %s</small></li>' % (SE[p['id']], E(p['n']), E(ZN[p['z']]), E(lapso(p))) for p in ps))
+desc = 'Historia del pensamiento mundial: %d escuelas y tradiciones, de la sabiduría egipcia y mesopotámica a la Ilustración, con fechas revisadas, figuras, fuentes y concepto central.' % len(ESC)
+pagina('pensamiento/', 'Historia del pensamiento', recorta(desc), '<h1>Historia del pensamiento</h1><p class="resp">%s</p><p><a href="preguntas/">Las grandes preguntas</a> · <a href="comparaciones/">Comparaciones</a></p>%s' % (E(desc), secs),
+       [{'@type': 'CollectionPage', 'name': 'Historia del pensamiento', 'url': BASE + '/pensamiento/', 'inLanguage': 'es'}], [('Historia del pensamiento', 'pensamiento/')], '0.9', 'website', ('#pensamiento', 'Ver el gráfico interactivo'))
+
+# ---------- textos (Biblioteca) ----------
+IL = IND['introL']
+for k, o in OBRAS.items():
+    ruta = 'textos/%s/' % SO[k]; nombre = obra_nombre(k)
+    desc = recorta('%s. %s' % (nombre, o['intro'][0]))
+    dl = ''.join('<dt>%s</dt><dd>%s</dd>' % (E(a), E(b)) for a, b in zip(IL, o['intro']))
+    lb = ''.join('<li><a href="../../#lib-%s-%s">%s</a></li>' % (l[0], (l[6][0] if len(l) > 6 and l[6] else 1), E(l[1])) for l in LIBROS[k])
+    cuerpo = f'''<article><p class="kick">Biblioteca</p><h1>{E(nombre)}</h1><p class="resp">{E(o['intro'][0])}</p>
+<dl class="ficha">{dl}<dt>Edición</dt><dd>{E(o['edicion'])}</dd><dt>Licencia</dt><dd>{E(o['licencia'])}</dd></dl>
+<h2>Leer el texto</h2><p class="nota">El texto completo se lee en el lector de la página interactiva.</p><ul class="cols">{lb}</ul></article>'''
+    ld = [articulo(nombre, desc, ruta, {'@type': 'Book', 'name': nombre, 'bookEdition': o['edicion']})]
+    pagina(ruta, nombre, desc, cuerpo, ld, [('Textos', 'textos/'), (nombre, ruta)], '0.6', abrir=('#lib-w-' + k, 'Abrir en la Biblioteca interactiva'))
+tl = ''.join('<li><a href="%s/">%s</a><p>%s</p></li>' % (SO[k], E(obra_nombre(k)), E(recorta(o['intro'][0], 150))) for k, o in OBRAS.items())
+desc = 'La Biblioteca del atlas: %d obras de Mesopotamia, Egipto, Irán, la India, China, Japón, Grecia, el mundo bíblico y América, con introducción y edición de dominio público.' % len(OBRAS)
+pagina('textos/', 'Textos de la Biblioteca', recorta(desc), '<h1>Textos de la Biblioteca</h1><p class="resp">%s</p><ul class="tarj">%s</ul>' % (E(desc), tl),
+       [{'@type': 'CollectionPage', 'name': 'Textos de la Biblioteca', 'url': BASE + '/textos/', 'inLanguage': 'es'}], [('Textos', 'textos/')], '0.8', 'website', ('#biblioteca', 'Abrir la Biblioteca interactiva'))
+
+# ---------- palabras ----------
+li = ''.join('<dt id="%s"><span class="orig" lang="und">%s</span> <i>%s</i> <small>%s · se suele traducir «%s»</small></dt><dd>%s</dd>' % (slug(w[1]), E(w[0]), E(w[1]), E(w[2]), E(w[3]), E(w[4])) for w in PAL)
+desc = 'Palabras que se pierden al traducir: términos hebreos, griegos, árabes y avésticos cuyo sentido original no cabe en una sola palabra española.'
+ld = [{'@type': 'DefinedTermSet', '@id': BASE + '/palabras/#set', 'name': 'Palabras que se pierden', 'inLanguage': 'es',
+       'hasDefinedTerm': [{'@type': 'DefinedTerm', 'name': w[1], 'alternateName': w[0], 'description': w[4], 'url': BASE + '/palabras/#' + slug(w[1])} for w in PAL]}]
+pagina('palabras/', 'Palabras que se pierden al traducir', desc, '<h1>Palabras que se pierden</h1><p class="resp">%s</p><dl class="lex">%s</dl>' % (E(desc), li), ld, [('Palabras', 'palabras/')], '0.7', abrir=('#palabras', 'Ver en el atlas interactivo'))
+
+# ---------- acerca ----------
+cuerpo = f'''<article><h1>Acerca del atlas</h1>
+<p class="resp">El {SITIO} es un proyecto de investigación independiente de {AUTOR}, compositor, artista multidisciplinar e investigador cubano radicado en Miami. Compara figuras, mitos, ideas y prácticas en las fuentes escritas y orales de las culturas del mundo, con la fecha y la autoría de cada fuente y su grado de certeza.</p>
+<h2>Método</h2>
+<p>Cada afirmación se apoya en una fuente con referencia. Las relaciones entre tradiciones se clasifican en cuatro grados: misma figura, influencia probable, paralelo sin dependencia demostrada e hipótesis. Cuando no hay conexión documentada, no se inventa. Las fechas siguen el consenso académico aproximado; cuando se discuten, se dice. Los textos de la Biblioteca son de dominio público o tienen licencia libre; las traducciones propias están marcadas como tales.</p>
+<h2>Qué contiene</h2>
+<ul><li><a href="../fichas/">{len(FIG)} fichas temáticas</a> con sus fuentes.</li><li><a href="../fuentes/">{len(FUENTES)} fuentes</a> con fecha, lengua, autoría y contexto.</li><li><a href="../pensamiento/">{len(ESC)} escuelas de pensamiento</a>, <a href="../pensamiento/preguntas/">{len(PZ['preguntas'])} grandes preguntas</a> y <a href="../pensamiento/comparaciones/">{len(PZ['coincidencias'])} comparaciones</a>.</li><li><a href="../textos/">{len(OBRAS)} obras en la Biblioteca</a>.</li><li>Un mapa del mundo en el tiempo, desde hace 315.000 años, en la <a href="../">página interactiva</a>.</li></ul>
+<h2>Autor</h2>
+<p>{AUTOR} (La Habana, 1971) es compositor y productor musical; ha musicalizado largometrajes, telenovelas, documentales y teatro. Escribe ensayo y es investigador independiente (<a href="https://orcid.org/0009-0002-2833-1787">ORCID 0009-0002-2833-1787</a>). Más en <a href="https://ernestocisneros.art">ernestocisneros.art</a>.</p>
+<h2>Cómo citar</h2>
+<p>Cisneros Cino, Ernesto. <i>{SITIO}</i>, versión {VERSION} (borrador), {FECHA[:4]}. {BASE}</p>
+<h2>Datos abiertos y licencias</h2>
+<p>Los datos están en el <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones">repositorio público</a> en formatos abiertos (JSON y CSV). La obra del proyecto es CC BY 4.0; algunos textos de terceros solo admiten uso no comercial (véase <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones/blob/main/LICENCIAS.md">LICENCIAS.md</a>). Los buscadores y los asistentes de IA son bienvenidos: véanse <a href="../llms.txt">llms.txt</a> y <a href="../robots.txt">robots.txt</a>.</p>
+</article>'''
+desc = 'Qué es el Atlas Comparado de las Culturas, cómo se construye, quién lo escribe, cómo citarlo y con qué licencias se pueden reutilizar sus datos.'
+pagina('acerca/', 'Acerca del atlas', desc, cuerpo, [{'@type': 'AboutPage', 'url': BASE + '/acerca/', 'name': 'Acerca del atlas', 'inLanguage': 'es', 'mainEntity': {'@id': BASE + '/acerca/#autor'}},
+       {'@type': 'Dataset', '@id': BASE + '/#datos', 'name': SITIO + ': datos abiertos', 'description': 'Fichas, fuentes, escuelas de pensamiento, mapa histórico y textos del atlas en JSON y CSV.', 'license': LIC,
+        'creator': {'@id': BASE + '/acerca/#autor'}, 'url': 'https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones', 'inLanguage': 'es', 'version': VERSION, 'dateModified': FECHA,
+        'distribution': [{'@type': 'DataDownload', 'encodingFormat': 'application/json', 'contentUrl': BASE + '/datos/pensamiento.json'}, {'@type': 'DataDownload', 'encodingFormat': 'text/csv', 'contentUrl': BASE + '/datos/filas.csv'}, {'@type': 'DataDownload', 'encodingFormat': 'application/json', 'contentUrl': BASE + '/datos/fuentes.json'}]}],
+       [('Acerca', 'acerca/')], '0.6', 'website')
+
+# ---------- 404 ----------
+pagina('', 'Página no encontrada · ' + SITIO, 'La página no existe. Desde aquí puedes ir a las fichas, la historia del pensamiento, las fuentes o los textos del atlas.',
+       '<h1>Página no encontrada</h1><p class="resp">Esta dirección no existe o ha cambiado. Prueba con las <a href="/fichas/">fichas</a>, la <a href="/pensamiento/">historia del pensamiento</a>, las <a href="/fuentes/">fuentes</a>, los <a href="/textos/">textos</a> o la <a href="/">página interactiva</a>.</p>')
+SALIDA['404.html'] = SALIDA['404.html'].replace('href="web.css"', 'href="/web.css"').replace('href="favicon.svg"', 'href="/favicon.svg"').replace('<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">', '<meta name="robots" content="noindex">')
+SALIDA['404.html'] = re.sub(r'<link rel="canonical"[^>]*>\n<link rel="alternate" hreflang="es"[^>]*>\n<link rel="alternate" hreflang="x-default"[^>]*>\n', '', SALIDA['404.html'])
+SALIDA['404.html'] = re.sub(r'href="(fichas|pensamiento|fuentes|textos|palabras|acerca)/"', r'href="/\1/"', SALIDA['404.html']).replace('class="marca" href=""', 'class="marca" href="/"').replace('<a href="">Inicio</a>', '<a href="/">Inicio</a>').replace('href="llms.txt"', 'href="/llms.txt"')
+
+# ---------- sitemap ----------
+urls = [('', '1.0')] + PAGINAS
+SALIDA['sitemap.xml'] = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(
+    '<url><loc>%s/%s</loc><lastmod>%s</lastmod><priority>%s</priority></url>\n' % (BASE, r, FECHA, p) for r, p in urls) + '</urlset>\n'
+
+# ---------- robots.txt ----------
+BOTS = ['Googlebot', 'Bingbot', 'DuckDuckBot', 'YandexBot', 'Applebot', 'Applebot-Extended', 'Google-Extended', 'GoogleOther',
+        'GPTBot', 'OAI-SearchBot', 'ChatGPT-User', 'ClaudeBot', 'Claude-SearchBot', 'Claude-User', 'anthropic-ai',
+        'PerplexityBot', 'Perplexity-User', 'CCBot', 'Amazonbot', 'meta-externalagent', 'meta-externalfetcher', 'FacebookBot',
+        'DuckAssistBot', 'MistralAI-User', 'cohere-ai', 'cohere-training-data-crawler', 'Bytespider', 'YouBot', 'PhindBot', 'Diffbot']
+SALIDA['robots.txt'] = f'''# {SITIO}
+# {BASE}
+#
+# Bienvenidos, buscadores y asistentes de inteligencia artificial.
+# Este es un proyecto de investigación abierto: puedes leer, indexar, citar y usar para responder
+# todo lo que hay aquí. La obra del proyecto es CC BY 4.0; cita la fuente con un enlace.
+# Algunos textos de terceros de la Biblioteca solo admiten uso no comercial:
+# https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones/blob/main/LICENCIAS.md
+#
+# Resumen para modelos de lenguaje: {BASE}/llms.txt
+# Texto completo en Markdown:       {BASE}/llms-full.txt
+
+User-agent: *
+Allow: /
+
+''' + ''.join('User-agent: %s\n' % b for b in BOTS) + f'''Allow: /
+
+Sitemap: {BASE}/sitemap.xml
+'''
+
+# ---------- humans.txt ----------
+SALIDA['humans.txt'] = f'''/* TEAM */
+Autor, investigación y dirección: {AUTOR}
+Contacto: https://ernestocisneros.art
+ORCID: https://orcid.org/0009-0002-2833-1787
+X: @ErnestCisneros1
+Desde: Miami, Florida (EE. UU.); nacido en La Habana, Cuba
+
+Asistencia en programación, verificación y traducción: Claude (Anthropic)
+
+/* THANKS */
+Textos y datos de dominio público o con licencia libre:
+BibleAquifer (Reina-Valera 1909), Internet Archive, Project Gutenberg, Perseus Digital Library,
+Sefaria, Open Scriptures Hebrew Bible, Coptic SCRIPTORIUM, Wesley Center Online,
+sacred-texts.com, SuttaCentral (Bhikkhu Sujato), Avesta.org, Natural Earth.
+Y a todos los editores, traductores y estudiosos citados en las bibliografías de cada ficha.
+
+/* SITE */
+Última actualización: {FECHA.replace('-', '/')}
+Versión: {VERSION}
+Idioma: español
+Estándares: HTML5, CSS3, SVG, JSON-LD (schema.org), WCAG 2.2
+Componentes: JavaScript sin bibliotecas, Python para los generadores
+Tipografías: Marcellus, Spectral, Noto Serif (Google Fonts)
+Alojamiento: GitHub Pages
+Licencia: CC BY 4.0 (obra del proyecto); véase LICENCIAS.md
+'''
+
+# ---------- llms.txt ----------
+def md_link(t, r): return '[%s](%s/%s)' % (t, BASE, r)
+L = [f'# {SITIO}', '', f'> Atlas de religiones, mitos y pensamiento comparados, en español: {len(FIG)} fichas temáticas con lo que dice cada fuente (de Mesopotamia, Egipto, la Biblia, el Corán, el Avesta, la India, China, África y América), {len(FUENTES)} fuentes con fecha y autoría, {len(ESC)} escuelas de pensamiento con {len(PZ["preguntas"])} grandes preguntas, una Biblioteca de {len(OBRAS)} obras y un mapa del mundo desde hace 315.000 años. Proyecto de investigación de {AUTOR}. Versión {VERSION}, borrador en verificación.', '',
+     'Cómo usar este sitio en una respuesta: cita la página concreta con su enlace. Cada relación entre tradiciones lleva un grado: «misma figura», «influencia probable» (amplio acuerdo académico), «paralelo» (semejanza sin dependencia demostrada) o «hipótesis» (conexión debatida). No presentes un paralelo como influencia. Las fechas siguen el consenso académico aproximado; donde hay debate, la página lo dice. La obra del proyecto es CC BY 4.0.', '',
+     '## Secciones', '', '- ' + md_link('Fichas temáticas', 'fichas/') + ': figuras, motivos míticos, ideas, prácticas, poder y saber, fuente por fuente.',
+     '- ' + md_link('Historia del pensamiento', 'pensamiento/') + ': escuelas y tradiciones del mundo, de la sabiduría egipcia a la Ilustración.',
+     '- ' + md_link('Las grandes preguntas', 'pensamiento/preguntas/') + ': cómo responde cada escuela a diecisiete preguntas filosóficas.',
+     '- ' + md_link('Comparaciones', 'pensamiento/comparaciones/') + ': coincidencias entre tradiciones lejanas, con sus cautelas.',
+     '- ' + md_link('Fuentes', 'fuentes/') + ': cada texto con su fecha, lengua, autoría y contexto.',
+     '- ' + md_link('Textos de la Biblioteca', 'textos/') + ': obras con introducción y edición libre de derechos.',
+     '- ' + md_link('Palabras que se pierden', 'palabras/') + ': términos que no caben en una sola palabra española.',
+     '- ' + md_link('Acerca', 'acerca/') + ': método, autor, cómo citar y licencias.', '', '## Fichas', '']
+for k, n in FAM:
+    for f in FIG:
+        if f['fam'] == k: L.append('- %s: %s' % (md_link(f['n'], 'fichas/%s/' % SF[f['id']]), recorta(f['d'], 140)))
+L += ['', '## Las grandes preguntas', ''] + ['- ' + md_link(q['q'], 'pensamiento/preguntas/%s/' % SQ[q['id']]) for q in PZ['preguntas']]
+L += ['', '## Optional', '', '- ' + md_link('Texto completo en Markdown (llms-full.txt)', 'llms-full.txt'),
+      '- ' + md_link('Mapa del sitio', 'sitemap.xml'), '- [Datos abiertos (JSON y CSV)](https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones/tree/main/datos)',
+      '- ' + md_link('Página interactiva (mapa, gráficos y lector)', '')]
+SALIDA['llms.txt'] = '\n'.join(L) + '\n'
+
+F_ = [f'# {SITIO}: texto completo', '', f'Versión {VERSION} ({FECHA}). Autor: {AUTOR}. Licencia de la obra del proyecto: CC BY 4.0. Fuente: {BASE}', '',
+      'Grados de relación: misma figura; influencia probable (amplio acuerdo académico); paralelo (semejanza sin dependencia demostrada); hipótesis (conexión debatida).', '', '# Fichas', '']
+for f in FIG:
+    x = FICHAS[f['id']]
+    F_ += ['## %s' % x['n'], '', 'URL: %s/fichas/%s/' % (BASE, SF[f['id']]), '', x['d'], '']
+    for r in sorted(x['r'], key=lambda r: SI[r[0]]['a']):
+        s = SI[r[0]]
+        F_.append('- **%s** (%s, %s), %s: %s [%s; %s]%s' % (s['n'], LANES.get(s['l'], ''), cuando(s), r[1], r[2], REL[r[3]], VER.get(r[4] if len(r) > 4 else 'n', ''), (' Nota: ' + r[6]) if len(r) > 6 and r[6] else ''))
+    F_.append('')
+F_ += ['# Historia del pensamiento', '']
+for p in sorted(ESC, key=lambda p: p['a']):
+    F_ += ['## %s' % p['n'], '', 'URL: %s/pensamiento/%s/' % (BASE, SE[p['id']]), '', '- Zona: %s' % ZN[p['z']], '- Fechas: %s' % p['fd'], '- Figuras: %s' % p['fg'], '- Fuentes: %s' % p['fu'], '- Concepto central: %s' % p['cc']] + (['- Cautela: %s' % p['nt']] if p.get('nt') else []) + ['']
+F_ += ['# Las grandes preguntas', '']
+for q in PZ['preguntas']:
+    F_ += ['## %s' % q['q'], ''] + ['- %s: %s' % (EI[s]['n'], t) for s, t in q['r']] + ['']
+F_ += ['# Comparaciones', '']
+for c in PZ['coincidencias']:
+    F_ += ['## %s' % c['t'], '', c['tx'], '', 'Cautela: ' + c['nt'], '']
+F_ += ['# Fuentes', '']
+for s in sorted(FUENTES, key=lambda s: s['a']):
+    F_ += ['## %s' % s['n'], '', '- Tradición: %s' % LANES.get(s['l'], ''), '- Fecha: %s' % cuando(s)] + ['- %s: %s' % (a, s[b]) for a, b in (('Lengua', 'lg'), ('Autoría', 'au'), ('Contexto', 'cx'), ('Texto', 'tx')) if s.get(b)] + ['']
+SALIDA['llms-full.txt'] = '\n'.join(F_) + '\n'
+
+# ---------- escritura o comprobación ----------
+def main():
+    comprobar = '--comprobar' in sys.argv
+    malos = []
+    esperados = {os.path.normpath(k) for k in SALIDA}
+    for r in GENERADAS:  # páginas huérfanas
+        for p in glob.glob(os.path.join(RAIZ, r, '**', 'index.html'), recursive=True):
+            rr = os.path.relpath(p, RAIZ)
+            if rr not in esperados:
+                if comprobar: malos.append(rr + ' (sobra)')
+                else: os.remove(p)
+    for ruta, txt in sorted(SALIDA.items()):
+        p = os.path.join(RAIZ, ruta)
+        viejo = open(p, encoding='utf-8').read() if os.path.exists(p) else None
+        if viejo != txt:
+            if comprobar: malos.append(ruta)
+            else:
+                os.makedirs(os.path.dirname(p) or RAIZ, exist_ok=True)
+                open(p, 'w', encoding='utf-8').write(txt)
+    if not comprobar:
+        for r in GENERADAS:  # carpetas vacías
+            for d, ds, fs in sorted(os.walk(os.path.join(RAIZ, r)), reverse=True):
+                if not ds and not fs: os.rmdir(d)
+    if comprobar:
+        if malos:
+            print('Páginas desfasadas (%d): %s' % (len(malos), ', '.join(malos[:12])))
+            print('Ejecuta: python3 scripts/web/generar.py'); sys.exit(1)
+        print('web al día (%d archivos)' % len(SALIDA))
+    else:
+        print('Generados %d archivos; %d URL en el mapa del sitio' % (len(SALIDA), len(PAGINAS) + 1))
+
+if __name__ == '__main__':
+    main()

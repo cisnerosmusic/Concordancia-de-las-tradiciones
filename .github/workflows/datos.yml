@@ -10,3 +10,5 @@ jobs:
           node-version: '20'
       - name: Comprobar que datos/ y LICENCIAS.md coinciden con index.html
         run: python3 scripts/datos/exportar.py --comprobar
+      - name: Comprobar que las páginas web y los archivos para buscadores están al día
+        run: python3 scripts/web/generar.py --comprobar

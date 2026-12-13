@@ -1,0 +1,25 @@
+/* TEAM */
+Autor, investigación y dirección: Ernesto Cisneros Cino
+Contacto: https://ernestocisneros.art
+ORCID: https://orcid.org/0009-0002-2833-1787
+X: @ErnestCisneros1
+Desde: Miami, Florida (EE. UU.); nacido en La Habana, Cuba
+
+Asistencia en programación, verificación y traducción: Claude (Anthropic)
+
+/* THANKS */
+Textos y datos de dominio público o con licencia libre:
+BibleAquifer (Reina-Valera 1909), Internet Archive, Project Gutenberg, Perseus Digital Library,
+Sefaria, Open Scriptures Hebrew Bible, Coptic SCRIPTORIUM, Wesley Center Online,
+sacred-texts.com, SuttaCentral (Bhikkhu Sujato), Avesta.org, Natural Earth.
+Y a todos los editores, traductores y estudiosos citados en las bibliografías de cada ficha.
+
+/* SITE */
+Última actualización: 2026/12/13
+Versión: 0.6.2
+Idioma: español
+Estándares: HTML5, CSS3, SVG, JSON-LD (schema.org), WCAG 2.2
+Componentes: JavaScript sin bibliotecas, Python para los generadores
+Tipografías: Marcellus, Spectral, Noto Serif (Google Fonts)
+Alojamiento: GitHub Pages
+Licencia: CC BY 4.0 (obra del proyecto); véase LICENCIAS.md
