@@ -134,6 +134,12 @@
    "edicion": "Enuma Elish, traducción del proyecto desde la versión inglesa de Stephen Langdon, «The Babylonian Epic of Creation» (Oxford, 1923), cotejada con L. W. King, «The Seven Tablets of Creation» (1902)",
    "licencia_original": "Texto inglés de dominio público (Langdon murió en 1937; obra de 1923). Numeración de líneas de Langdon. Traducción del proyecto, revisable"
   },
+  "epic": {
+   "clase": "proyecto",
+   "nota": "Traducción del proyecto (CC BY 4.0) desde el griego (dominio público); codificación de Perseus (CC BY-SA).",
+   "edicion": "Epicuro, Carta a Meneceo (en Diógenes Laercio, Vidas de los filósofos 10.122–135), traducción del proyecto desde el griego según el texto de R. D. Hicks (Loeb, 1925), en la codificación del Perseus Digital Library",
+   "licencia_original": "Texto griego antiguo, de dominio público (codificación digital de Perseus, CC BY-SA). Traducción del proyecto (CC BY 4.0). Los números son las secciones de Diógenes Laercio"
+  },
   "evtom": {
    "clase": "cc-by",
    "nota": "Traducción del proyecto (CC BY 4.0) desde el copto de Coptic SCRIPTORIUM (CC BY 4.0: citar a sus editores), cotejada con Mattison (dominio público).",

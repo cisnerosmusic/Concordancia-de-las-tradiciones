@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## v0.5.12 · 2026-12-13
+
+- Lote 6 de fichas nuevas (ideas): El destino y el libre albedrío, La justicia y el equilibrio moral, La no violencia, El perdón y la reconciliación, El individuo y la comunidad, La virtud y la vida buena, más una sola ficha para La realidad sin un dios creador y el pensamiento sin revelación.
+- Biblioteca: Epicuro, Carta a Meneceo (Diógenes Laercio 10.122–135), traducción del proyecto desde el griego, en el estante de Grecia.
+- Once fuentes nuevas en el catálogo y cincuenta y un pasajes nuevos.
+
 ## v0.5.11 · 2026-12-13
 
 - Lote 5 de fichas nuevas (motivos cósmicos): El Sol como divinidad, La Luna y sus divinidades, La Tierra como madre, El nacimiento extraordinario y Los animales como maestros y mensajeros.

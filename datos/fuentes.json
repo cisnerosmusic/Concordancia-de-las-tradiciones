@@ -1174,6 +1174,127 @@
   "tx": "Se parafrasea."
  },
  {
+  "id": "asoka13",
+  "n": "Ashoka, edicto en roca 13",
+  "l": "ind",
+  "a": -260,
+  "b": -250,
+  "lg": "Prácrito (escritura brahmi y kharoshthi)",
+  "au": "El emperador Ashoka Maurya, grabado en rocas de su imperio.",
+  "cx": "El rey se arrepiente de la conquista de Kalinga y proclama la conquista por el dharma.",
+  "tx": "Traducción inglesa de E. Hultzsch (1925), dominio público; se parafrasea."
+ },
+ {
+  "id": "arist",
+  "n": "Aristóteles, Ética a Nicómaco",
+  "l": "gre",
+  "a": -340,
+  "b": -322,
+  "lg": "Griego",
+  "au": "Aristóteles de Estagira; apuntes de sus lecciones en el Liceo.",
+  "cx": "Tratado sobre la felicidad, la virtud como término medio, la amistad y la vida contemplativa.",
+  "tx": "Texto griego de dominio público; se parafrasea."
+ },
+ {
+  "id": "mozi",
+  "n": "Mozi",
+  "l": "chn",
+  "a": -430,
+  "b": -250,
+  "lg": "Chino clásico",
+  "au": "Mo Di y su escuela.",
+  "cx": "Doctrina del amor universal, contra la guerra ofensiva, el lujo y los funerales costosos.",
+  "tx": "Texto chino de dominio público; se parafrasea."
+ },
+ {
+  "id": "cvr",
+  "n": "Comisión de la Verdad y la Reconciliación de Sudáfrica",
+  "l": "afr",
+  "a": 1995,
+  "b": 1998,
+  "lg": "Inglés y lenguas sudafricanas",
+  "au": "Comisión creada por ley tras el fin del apartheid, presidida por el arzobispo Desmond Tutu.",
+  "cx": "Audiencias públicas de víctimas y verdugos; amnistía a cambio de confesión completa; informe final en 1998.",
+  "tx": "Se resume; el informe es un documento oficial."
+ },
+ {
+  "id": "yoma",
+  "n": "Misná, tratado Yomá",
+  "l": "jud",
+  "a": 150,
+  "b": 200,
+  "lg": "Hebreo misnaico",
+  "au": "Compilada por el rabino Yehudá ha-Nasí hacia el año 200.",
+  "cx": "El tratado del Día de la Expiación (Yom Kipur): el rito del Templo y el valor del arrepentimiento.",
+  "tx": "Texto hebreo de dominio público; se parafrasea."
+ },
+ {
+  "id": "jinasena",
+  "n": "Jinasena, Ādi Purāṇa",
+  "l": "ind",
+  "a": 830,
+  "b": 900,
+  "lg": "Sánscrito",
+  "au": "Jinasena, monje jaina digambara, terminado por su discípulo Guṇabhadra.",
+  "cx": "Historia universal jaina desde el primer tīrthaṅkara; incluye una refutación de la idea de un creador.",
+  "tx": "Se parafrasea."
+ },
+ {
+  "id": "lucr",
+  "n": "Lucrecio, De la naturaleza de las cosas",
+  "l": "gre",
+  "a": -60,
+  "b": -50,
+  "lg": "Latín",
+  "au": "Tito Lucrecio Caro, poeta epicúreo romano.",
+  "cx": "Poema que expone la física de Epicuro: átomos, vacío, desviación, mortalidad del alma, origen natural de la religión.",
+  "tx": "Texto latino de dominio público; se parafrasea."
+ },
+ {
+  "id": "carv",
+  "n": "Cārvāka (Lokāyata)",
+  "l": "ind",
+  "a": -600,
+  "b": 1400,
+  "lg": "Sánscrito",
+  "au": "Escuela materialista india, atribuida a Bṛhaspati; sus obras se perdieron.",
+  "cx": "Solo vale la percepción; no hay alma ni otro mundo; crítica de los Vedas y de los sacrificios. Se conoce por sus adversarios, sobre todo el Sarvadarśanasaṃgraha de Mādhava (s. XIV).",
+  "tx": "Traducción inglesa de Cowell y Gough (1882), dominio público; se parafrasea."
+ },
+ {
+  "id": "gandhi",
+  "n": "M. K. Gandhi, Hind Swaraj",
+  "l": "ind",
+  "a": 1909,
+  "b": 1909,
+  "lg": "Gujarati (con versión inglesa de 1910)",
+  "au": "Mohandas Karamchand Gandhi.",
+  "cx": "Diálogo sobre el autogobierno de la India y la resistencia por la fuerza del alma (satyagraha).",
+  "tx": "Se parafrasea."
+ },
+ {
+  "id": "xunzi",
+  "n": "Xunzi",
+  "l": "chn",
+  "a": -280,
+  "b": -230,
+  "lg": "Chino clásico",
+  "au": "Xun Kuang, filósofo confuciano.",
+  "cx": "La naturaleza humana es mala y se corrige con los ritos y la educación; el Cielo es un orden natural que no responde a las súplicas.",
+  "tx": "Texto chino de dominio público; se parafrasea."
+ },
+ {
+  "id": "mbiti",
+  "n": "John S. Mbiti, African Religions and Philosophy",
+  "l": "afr",
+  "a": 1969,
+  "b": 1969,
+  "lg": "Inglés",
+  "au": "John Samuel Mbiti, teólogo y filósofo keniano.",
+  "cx": "Primera gran síntesis de las religiones africanas escrita por un africano; formula la idea de la persona en comunidad.",
+  "tx": "Se parafrasea; cita breve."
+ },
+ {
   "id": "kal",
   "n": "Kālāma Sutta (AN 3.65)",
   "l": "ind",
@@ -1424,7 +1545,7 @@
   "lg": "Griego",
   "au": "Epicuro de Samos, fundador del Jardín en Atenas.",
   "cx": "Resumen de su ética: los dioses no intervienen, la muerte no es nada para nosotros, el placer es ausencia de dolor y de turbación. Se conserva gracias a Diógenes Laercio (10.122–135).",
-  "tx": "Traducción de R. D. Hicks (Loeb, 1925); se parafrasea."
+  "tx": "Traducción del proyecto desde el griego (Diógenes Laercio 10.122–135); en la Biblioteca."
  },
  {
   "id": "epict",

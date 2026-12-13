@@ -83,6 +83,7 @@ CC BY 4.0 (obra del proyecto): uso libre, incluso comercial, citando la autoría
 | `biblioteca/en1/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
 | `biblioteca/en2/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
 | `biblioteca/enu/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
+| `biblioteca/epic/` | Traducción del proyecto (CC BY 4.0) desde el griego (dominio público); codificación de Perseus (CC BY-SA). |
 | `biblioteca/gat/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
 | `biblioteca/gil/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
 | `biblioteca/git/` | Traducción del proyecto (CC BY 4.0) directa del sánscrito (dominio público). |

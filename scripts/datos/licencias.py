@@ -43,6 +43,7 @@ BIBLIOTECA={
  'cie':('dp','Texto castellano de hacia 1550 (edición de 1880), dominio público; transcripción del Proyecto Gutenberg.'),
  'aton':('proyecto','Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Breasted (1912), de dominio público.'),
  'hho':('proyecto','Traducción del proyecto (CC BY 4.0) desde el griego (dominio público); codificación de Perseus (CC BY-SA).'),
+ 'epic':('proyecto','Traducción del proyecto (CC BY 4.0) desde el griego (dominio público); codificación de Perseus (CC BY-SA).'),
  'zhu':('proyecto','Traducción del proyecto (CC BY 4.0) desde el chino antiguo (dominio público); texto chino del Kanseki Repository (Kanripo), que no declara licencia: se cita la fuente.'),
  'ttc':('proyecto','Traducción del proyecto (CC BY 4.0) desde el chino de la recensión de Wang Bi (dominio público, transcripción de Wikisource), cotejada con Legge 1891 (dominio público).'),
  'avo':('proyecto','Traducción del proyecto (CC BY 4.0) desde el hebreo de Vilna (dominio público); cotejo puntual con Kulp (CC BY).'),
