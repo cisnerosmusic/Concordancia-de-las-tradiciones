@@ -15,7 +15,7 @@ BASE = 'https://concordancia.ernestocisneros.art'
 SITIO = 'Atlas Comparado de las Culturas'
 AUTOR = 'Ernesto Cisneros Cino'
 MESES = {m: i + 1 for i, m in enumerate('enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre'.split())}
-GENERADAS = ['fichas', 'fuentes', 'pensamiento', 'textos', 'palabras', 'acerca']
+GENERADAS = ['fichas', 'fuentes', 'pensamiento', 'textos', 'palabras', 'acerca', 'buscar']
 
 def leer(p): return open(os.path.join(RAIZ, p), encoding='utf-8').read()
 def jl(p): return json.loads(leer(p))
@@ -113,7 +113,8 @@ PERSONA = {'@type': 'Person', '@id': BASE + '/acerca/#autor', 'name': AUTOR, 'ur
            'image': BASE + '/og.png', 'identifier': {'@type': 'PropertyValue', 'propertyID': 'ORCID', 'value': '0009-0002-2833-1787'},
            'knowsAbout': ['religiones comparadas', 'mitología comparada', 'historia de las religiones', 'historia del pensamiento', 'composición musical'],
            'sameAs': ['https://orcid.org/0009-0002-2833-1787', 'https://ernestocisneros.art', 'https://x.com/ErnestCisneros1', 'https://medium.com/@ernestocisnerosmusic']}
-WEB = {'@type': 'WebSite', '@id': BASE + '/#website', 'url': BASE + '/', 'name': SITIO, 'inLanguage': 'es', 'publisher': {'@id': BASE + '/acerca/#autor'}}
+WEB = {'@type': 'WebSite', '@id': BASE + '/#website', 'url': BASE + '/', 'name': SITIO, 'inLanguage': 'es', 'publisher': {'@id': BASE + '/acerca/#autor'},
+       'potentialAction': {'@type': 'SearchAction', 'target': {'@type': 'EntryPoint', 'urlTemplate': BASE + '/buscar/?q={search_term_string}'}, 'query-input': 'required name=search_term_string'}}
 LIC = 'https://creativecommons.org/licenses/by/4.0/'
 PAGINAS = []  # (ruta, prioridad)
 
@@ -174,7 +175,7 @@ def pagina(ruta, titulo, desc, cuerpo, ld=None, crumbs=(), prio='0.6', tipo='art
 <body>
 <a class="salta" href="#contenido">Saltar al contenido</a>
 <header class="cab"><div class="in"><a class="marca" href="{rel}">{SITIO}</a>
-<nav aria-label="Secciones"><a href="{rel}fichas/">Fichas</a><a href="{rel}pensamiento/">Historia del pensamiento</a><a href="{rel}fuentes/">Fuentes</a><a href="{rel}textos/">Textos</a><a href="{rel}palabras/">Palabras</a><a href="{rel}acerca/">Acerca</a></nav></div></header>
+<nav aria-label="Secciones"><a href="{rel}fichas/">Fichas</a><a href="{rel}pensamiento/">Historia del pensamiento</a><a href="{rel}fuentes/">Fuentes</a><a href="{rel}textos/">Textos</a><a href="{rel}palabras/">Palabras</a><a href="{rel}acerca/">Acerca</a><a href="{rel}buscar/">Buscar</a></nav></div></header>
 <main id="contenido" class="in">
 <nav class="migas" aria-label="Ruta">{nav}</nav>
 {cuerpo}
@@ -396,6 +397,128 @@ pagina('', 'Página no encontrada · ' + SITIO, 'La página no existe. Desde aqu
 SALIDA['404.html'] = SALIDA['404.html'].replace('href="fonts/', 'href="/fonts/').replace('href="apple-touch-icon.png"', 'href="/apple-touch-icon.png"').replace('href="manifest.webmanifest"', 'href="/manifest.webmanifest"').replace('href="web.css"', 'href="/web.css"').replace('href="favicon.svg"', 'href="/favicon.svg"').replace('<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">', '<meta name="robots" content="noindex">')
 SALIDA['404.html'] = re.sub(r'<link rel="canonical"[^>]*>\n<link rel="alternate" hreflang="es"[^>]*>\n<link rel="alternate" hreflang="x-default"[^>]*>\n', '', SALIDA['404.html'])
 SALIDA['404.html'] = re.sub(r'href="(fichas|pensamiento|fuentes|textos|palabras|acerca)/"', r'href="/\1/"', SALIDA['404.html']).replace('class="marca" href=""', 'class="marca" href="/"').replace('<a href="">Inicio</a>', '<a href="/">Inicio</a>').replace('href="llms.txt"', 'href="/llms.txt"')
+
+# ---------- buscador ----------
+# Índice estático (buscador.json) y página /buscar/. Sin servidor ni bibliotecas: el navegador descarga el índice
+# una sola vez y busca sin distinguir mayúsculas, tildes ni puntos vocálicos (niqqud, harakat).
+from urllib.parse import quote
+def fragmento(t):  # enlace a un texto concreto de la página (Text Fragments: Chrome, Edge, Safari, Firefox 131+)
+    t = re.sub(r'\s+', ' ', t).strip()[:80]
+    return '#:~:text=' + quote(t, safe='').replace('-', '%2D')
+BUS = []  # [tipo, título, contexto, texto, claves, url]
+def doc(t, n, s, x, k, u): BUS.append([t, n, s, x, ' '.join(x_ for x_ in k if x_), u])
+for fid, f in FICHAS.items():
+    k = [w for o, tr, l in f.get('nm', []) for w in (o, tr)] + [w for o, tr, rf, n in f.get('lex', []) for w in (o, tr)]
+    doc('f', f['n'], dict(FAM)[f['fam']], f['d'], k, 'fichas/%s/' % SF[fid])
+    for o, tr, rf, n in f.get('lex', []):
+        doc('w', '%s (%s)' % (tr, o), '%s · %s' % (f['n'], rf), n, [o, tr, rf], 'fichas/%s/%s' % (SF[fid], fragmento(tr)))
+    for r in f['r']:
+        s = SI[r[0]]
+        nota = r[6] if len(r) > 6 and r[6] else ''
+        doc('r', '%s · %s' % (s['n'], r[1]), '%s · %s · %s' % (f['n'], REL[r[3]], VER.get(r[4] if len(r) > 4 else 'n', '')),
+            r[2] + (' ' + nota if nota else ''), [r[5] if len(r) > 5 else ''], 'fichas/%s/%s' % (SF[fid], fragmento(r[1])))
+for s in FUENTES:
+    doc('s', s['n'], '%s · %s' % (LANES.get(s['l'], ''), cuando(s)), s.get('cx', ''), [s.get('lg', ''), s.get('au', '')], 'fuentes/%s/' % SS[s['id']])
+for p in ESC:
+    doc('e', p['n'], '%s · %s' % (ZN[p['z']], lapso(p)), p['cc'], (p['o'][:2] if p.get('o') else []) + [p.get('fg', '')], 'pensamiento/%s/' % SE[p['id']])
+for q in PZ['preguntas']:
+    doc('q', q['q'], 'Las grandes preguntas · %d respuestas' % len(q['r']), ' '.join(t for _, t in q['r']), [], 'pensamiento/preguntas/%s/' % SQ[q['id']])
+for c in PZ['coincidencias']:
+    doc('c', c['t'], 'Comparaciones', c['tx'], [], 'pensamiento/comparaciones/%s/' % SC[c['id']])
+for k_, o in OBRAS.items():
+    doc('o', obra_nombre(k_), 'Biblioteca', o['intro'][0], [o.get('edicion', '')], 'textos/%s/' % SO[k_])
+for w in PAL:
+    doc('w', '%s (%s)' % (w[1], w[0]), 'Palabras que se pierden · %s · «%s»' % (w[2], w[3]), w[4], [w[0], w[1]], 'palabras/#' + slug(w[1]))
+TEM = jl('datos/temas.json')
+for m in TEM['maestros']:
+    doc('t', m['quien'], 'Los que vinieron a enseñar · %s' % m['cultura'], m['que'], [m['cultura']], '#maestros')
+for m in TEM['marias_destacadas']:
+    doc('t', m['advocacion'], 'Las Marías de cada lugar', m['tradicion'], [], '#marias')
+for m in TEM['marias_catalogo']:
+    if not m.get('destacada'):
+        doc('t', '%s · %s' % (m['advocacion'], m['lugar']), 'Las Marías de cada lugar · %s · %s' % (m['pais'], m.get('fecha', '')), m.get('nota', ''), [], '#marias')
+for m in TEM['orishas_patakies']:
+    doc('t', m['orisha'], 'Los orishas cruzan el Atlántico · patakí', m['relato'], [m.get('fuente', '')], '#orishas')
+for m in TEM['orishas_tradiciones']:
+    doc('t', '%s (%s)' % (m['tradicion'], m['pais']), 'Los orishas cruzan el Atlántico', m['rasgos'], [m.get('origen', '')], '#orishas')
+for m in TEM['orishas_santos']:
+    doc('t', m['orisha'], 'Los orishas cruzan el Atlántico · santos', '%s. Cuba: %s. Brasil: %s.' % (m['ambito'], m['cuba'], m['brasil']), [], '#orishas')
+SALIDA['buscador.json'] = json.dumps({'v': VERSION, 'd': BUS}, ensure_ascii=False, separators=(',', ':')) + '\n'
+
+BUSCAR_JS = r'''<script>
+(()=>{
+const TIPOS={f:'Fichas',r:'En las fichas',s:'Fuentes',e:'Pensamiento',q:'Preguntas',c:'Comparaciones',o:'Biblioteca',w:'Palabras',t:'Temas'};
+const PESO={f:6,e:4,s:4,q:3,c:3,o:3,w:3,t:2,r:1};
+const $=s=>document.querySelector(s),inp=$('#q'),out=$('#res'),est=$('#est'),flt=$('#flt');
+// minúsculas, sin tildes ni puntos vocálicos; el resultado conserva la longitud del original para poder resaltar
+const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f\u0591-\u05c7\u0610-\u061a\u064b-\u065f\u0670\u02be\u02bf\u02bc\u2019\u02b9]/g,'').toLowerCase();
+const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'})[c]);
+let D=null,filtro='',tm=0;
+function mapa(s){const m=[];let n='';for(let i=0;i<s.length;i++){const c=norm(s[i]);for(const ch of c){n+=ch;m.push(i)}}return [n,m]}
+function resalta(s,toks,corte){
+  let [n,m]=mapa(s),ini=0,fin=s.length;
+  if(corte){let p=-1;for(const t of toks){const i=n.indexOf(t);if(i>=0&&(p<0||i<p))p=i}
+    if(p<0)p=0;ini=Math.max(0,m[p]-70);fin=Math.min(s.length,ini+corte);
+    if(ini>0){const b=s.indexOf(' ',ini);if(b>0&&b<m[p])ini=b+1}}
+  const marca=new Array(s.length).fill(0);
+  for(const t of toks){let i=n.indexOf(t);while(i>=0){for(let j=i;j<i+t.length;j++)marca[m[j]]=1;i=n.indexOf(t,i+t.length)}}
+  let h='',on=0;for(let i=ini;i<fin;i++){if(marca[i]&&!on){h+='<mark>';on=1}if(!marca[i]&&on){h+='</mark>';on=0}h+=esc(s[i])}
+  if(on)h+='</mark>';return (ini>0?'… ':'')+h+(fin<s.length?' …':'')}
+function puntua(d,toks){
+  let p=0;
+  for(const t of toks){
+    const re=new RegExp('(^|[^\\p{L}\\p{N}])'+t.replace(/[.*+?^${}()|[\]\\]/g,'\\$&'),'u');
+    let v=0;
+    // vale más al comienzo de una palabra; dentro de otra palabra («eva» en «Nueva») apenas cuenta
+    if(re.test(d.N))v=d.N.startsWith(t)?14:10;
+    else if(re.test(d.K))v=8;
+    else if(re.test(d.S))v=3;
+    else if(re.test(d.X))v=2;
+    else if(d.N.includes(t)||d.K.includes(t)||d.S.includes(t)||d.X.includes(t))v=0.3;
+    if(!v)return 0;p+=v}
+  return p+PESO[d.t]*0.5}
+function buscar(){
+  const q=inp.value.trim(),toks=norm(q).split(/[\s,;()«»"]+/).filter(t=>t.length>0);
+  const u=new URL(location);if(q)u.searchParams.set('q',q);else u.searchParams.delete('q');history.replaceState(null,'',u);
+  if(!toks.length){out.innerHTML='';est.textContent='Escribe un nombre, una palabra o una referencia (por ejemplo «diluvio», «Ziusudra», «Gn 6:14» o «karma»).';flt.hidden=true;return}
+  const r=[],cuenta={};
+  for(const d of D){const p=puntua(d,toks);if(p){r.push([p,d]);cuenta[d.t]=(cuenta[d.t]||0)+1}}
+  r.sort((a,b)=>b[0]-a[0]);
+  flt.hidden=!r.length;
+  flt.innerHTML='<button type="button" data-t=""'+(filtro?'':' aria-pressed="true"')+'>Todo <small>'+r.length+'</small></button>'+
+    Object.keys(TIPOS).filter(t=>cuenta[t]).map(t=>'<button type="button" data-t="'+t+'"'+(filtro===t?' aria-pressed="true"':'')+'>'+TIPOS[t]+' <small>'+cuenta[t]+'</small></button>').join('');
+  const vis=r.filter(x=>!filtro||x[1].t===filtro),lim=vis.slice(0,80);
+  est.textContent=r.length?(vis.length+(vis.length===1?' resultado':' resultados')+(vis.length>80?'; se muestran los 80 primeros':'')+'.'):'Sin resultados. Prueba con menos palabras o con otra grafía.';
+  out.innerHTML=lim.map(([p,d])=>'<li class="t-'+d.t+'"><p class="kick">'+TIPOS[d.t]+' · '+esc(d.s)+'</p><h3><a href="'+'../'+d.u+'">'+resalta(d.n,toks)+'</a></h3><p>'+resalta(d.x,toks,240)+'</p></li>').join('')}
+flt.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;filtro=b.dataset.t;buscar()});
+inp.addEventListener('input',()=>{clearTimeout(tm);tm=setTimeout(buscar,120)});
+$('#fb').addEventListener('submit',e=>{e.preventDefault();buscar()});
+const q0=new URLSearchParams(location.search).get('q');if(q0)inp.value=q0;
+est.textContent='Cargando el índice…';
+fetch('../buscador.json').then(r=>r.json()).then(j=>{
+  D=j.d.map(([t,n,s,x,k,u])=>({t,n,s,x,u,N:norm(n),S:norm(s),X:norm(x),K:norm(k)}));buscar()})
+ .catch(()=>{est.textContent='No se pudo cargar el índice de búsqueda.'});
+document.addEventListener('keydown',e=>{if(e.key==='/'&&document.activeElement!==inp){e.preventDefault();inp.focus()}});
+})();
+</script>'''
+BUSCAR_CSS = '''<style>
+#fb{display:flex;gap:8px;margin:14px 0 6px}#fb input{flex:1;min-width:0;font:inherit;font-size:20px;padding:12px 16px;background:var(--p1);color:var(--ink);border:1px solid var(--p2);border-radius:999px}
+#fb input:focus{outline:2px solid var(--oro);outline-offset:1px}#fb button{font:inherit;font-weight:600;background:var(--oro);color:var(--bg);border:0;border-radius:999px;padding:0 20px;min-height:48px;cursor:pointer}
+#est{font-size:15px;color:var(--mute);margin:6px 0 10px}#flt{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 14px}
+#flt button{font:inherit;font-size:14.5px;background:transparent;color:var(--ink);border:1px solid var(--p2);border-radius:999px;padding:5px 12px;min-height:34px;cursor:pointer}
+#flt button[aria-pressed="true"]{background:var(--p2);border-color:var(--salvia)}#flt small{color:var(--mute)}
+#res{list-style:none;padding:0}#res li{border-top:1px solid var(--p2);padding:14px 0 10px;margin:0}#res h3{font-size:21px;margin:2px 0 4px}#res h3 a{text-decoration:none}
+#res p{margin:0;font-size:16px}#res li>p:last-child{color:var(--mute)}mark{background:color-mix(in srgb,#B08D57 38%,transparent);color:var(--ink);border-radius:3px;padding:0 1px}
+</style>'''
+desc = 'Buscador del atlas: fichas, filas de cada ficha, fuentes, escuelas de pensamiento, preguntas, textos de la Biblioteca, palabras y temas transversales.'
+cuerpo = f'''{BUSCAR_CSS}<h1>Buscar en el atlas</h1>
+<p class="resp">Busca a la vez en las {len(FIG)} fichas y sus filas, las {len(FUENTES)} fuentes, las {len(ESC)} escuelas de pensamiento, la Biblioteca, las palabras y los temas transversales. No distingue mayúsculas ni tildes.</p>
+<form id="fb" role="search" action="./" method="get"><label for="q" class="salta">Buscar</label><input id="q" name="q" type="search" autocomplete="off" spellcheck="false" placeholder="Diluvio, Ziusudra, Gn 6:14, karma…" autofocus><button type="submit">Buscar</button></form>
+<p id="est" role="status" aria-live="polite"></p><div id="flt" role="group" aria-label="Filtrar por tipo" hidden></div><ol id="res"></ol>
+<noscript><p class="nota">El buscador necesita JavaScript. Sin él puedes recorrer las <a href="../fichas/">fichas</a>, las <a href="../fuentes/">fuentes</a> o el <a href="../llms-full.txt">texto completo</a>.</p></noscript>
+{BUSCAR_JS}'''
+pagina('buscar/', 'Buscar en el atlas', desc, cuerpo, [{'@type': 'SearchResultsPage', 'name': 'Buscar en el atlas', 'url': BASE + '/buscar/', 'inLanguage': 'es', 'isPartOf': {'@id': BASE + '/#website'}}],
+       [('Buscar', 'buscar/')], '0.5', 'website')
 
 # ---------- sitemap ----------
 urls = [('', '1.0')] + PAGINAS
