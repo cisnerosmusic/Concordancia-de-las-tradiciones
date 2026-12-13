@@ -49,3 +49,4 @@ html{scroll-behavior:smooth}
 @media (prefers-reduced-motion:reduce){.cprog i{transition:none}html{scroll-behavior:auto}}
 
 .cfig{margin:4px 0 18px}.cfig img{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--line);background:var(--card)}
+.tarj li{overflow:hidden}.tarj .tim{display:block;margin:-14px -16px 12px;border-bottom:1px solid var(--p2)}.tarj .tim img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover}

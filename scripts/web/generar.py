@@ -471,7 +471,8 @@ for c in CAMINOS:
           'educationalLevel': 'Introductorio', 'teaches': c['q']})]
     if ogi: ld[0]['image'] = {'@type': 'ImageObject', 'url': BASE + '/img/caminos/' + im['f'] + '-1280.webp', 'width': 1280, 'height': 853, 'caption': im['alt']}
     pagina(ruta, c['t'] + ': un camino para curiosos', desc, cuerpo, ld, [('Caminos para curiosos', 'caminos/'), (c['t'], ruta)], '0.8', og=ogi)
-tar = ''.join('<li><a href="%s/">%s</a><p class="cq">%s</p><p>%s</p><small>%d etapas · unos %d minutos</small></li>' % (SK[c['id']], E(c['t']), E(c['q']), E(recorta(c['intro'], 170)), len(c['etapas']), minutos(c)) for c in CAMINOS)
+def mini(c): return '<a class="tim" href="%s/" tabindex="-1" aria-hidden="true"><img src="../img/caminos/%s-768.webp" width="768" height="512" alt="" loading="lazy" decoding="async"></a>' % (SK[c['id']], c['img']['f']) if c.get('img') else ''
+tar = ''.join('<li>%s<a href="%s/">%s</a><p class="cq">%s</p><p>%s</p><small>%d etapas · unos %d minutos</small></li>' % (mini(c), SK[c['id']], E(c['t']), E(c['q']), E(recorta(c['intro'], 170)), len(c['etapas']), minutos(c)) for c in CAMINOS)
 prox = ''.join('<li><b>%s.</b> %s</li>' % (E(t), E(q)) for t, q in CAM.get('proximos', []))
 desc = 'Caminos para curiosos: recorridos guiados por el atlas de religiones, mitos y pensamiento, de 3 a 10 minutos, que parten de una pregunta y terminan en otras.'
 cuerpo = ('<h1>Caminos para curiosos</h1>\n<p class="resp">Recorridos guiados por el atlas, en lenguaje sencillo. Cada camino empieza con una pregunta, avanza por etapas breves que enlazan con las fichas, las fuentes y los textos; termina en un destino: nuevas preguntas para seguir por tu cuenta. Duran entre tres y diez minutos.</p>\n'

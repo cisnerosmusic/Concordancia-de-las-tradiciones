@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## v0.6.14 · 2026-12-13 · miniaturas en las tarjetas de los caminos
+
+- Las tarjetas de los caminos (en la portada y en la página «Caminos para curiosos») muestran ahora la ilustración de cada camino en su parte superior. Se cargan solo cuando se acercan a la pantalla, para no frenar la portada; en la página de caminos la miniatura también lleva al camino.
+
 ## v0.6.13 · 2026-12-13 · ilustraciones de los caminos
 
 - Cada uno de los ocho caminos abre con una ilustración propia, preparada por Ernesto Cisneros Cino en el estilo de grabado y la paleta del atlas. Va bajo la pregunta de partida, antes de la introducción.
