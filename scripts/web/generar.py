@@ -121,7 +121,8 @@ PAGINAS = []  # (ruta, prioridad)
 def migas(c):
     return {'@type': 'BreadcrumbList', 'itemListElement': [{'@type': 'ListItem', 'position': i + 1, 'name': n, 'item': BASE + '/' + r} for i, (n, r) in enumerate(c)]}
 
-def pagina(ruta, titulo, desc, cuerpo, ld=None, crumbs=(), prio='0.6', tipo='article', abrir=None):
+def pagina(ruta, titulo, desc, cuerpo, ld=None, crumbs=(), prio='0.6', tipo='article', abrir=None, og=None):
+    ogu, ogw, ogh, oga = og or (BASE + '/og.png', 1200, 630, SITIO)
     prof = ruta.count('/'); rel = '../' * prof
     canon = BASE + '/' + ruta
     pub, mod = fechas(ruta, cuerpo)
@@ -159,14 +160,14 @@ def pagina(ruta, titulo, desc, cuerpo, ld=None, crumbs=(), prio='0.6', tipo='art
 <meta property="og:title" content="{E(titulo)}">
 <meta property="og:description" content="{E(desc)}">
 <meta property="og:url" content="{canon}">
-<meta property="og:image" content="{BASE}/og.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="{SITIO}">
+<meta property="og:image" content="{ogu}">
+<meta property="og:image:width" content="{ogw}">
+<meta property="og:image:height" content="{ogh}">
+<meta property="og:image:alt" content="{E(oga)}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{E(titulo)}">
 <meta name="twitter:description" content="{E(desc)}">
-<meta name="twitter:image" content="{BASE}/og.png">
+<meta name="twitter:image" content="{ogu}">
 <link rel="preload" href="{rel}fonts/spectral-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{rel}fonts/tipografias.css">
 <link rel="stylesheet" href="{rel}web.css">
@@ -443,6 +444,13 @@ for c in CAMINOS:
     ruta = 'caminos/%s/' % SK[c['id']]; rel = '../../'
     n = len(c['etapas']); mins = minutos(c)
     mapa = ''.join('<li><a href="#e%d">%s</a></li>' % (i + 1, E(e['t'])) for i, e in enumerate(c['etapas'])) + '<li><a href="#destino">Destino</a></li>'
+    im = c.get('img'); ogi = None; figura = ''
+    if im:
+        for sx in ('-768.webp', '-1280.webp', '-og.jpg'):
+            if not os.path.exists(os.path.join(RAIZ, 'img', 'caminos', im['f'] + sx)): sys.exit('caminos: falta la imagen img/caminos/%s%s' % (im['f'], sx))
+        b = rel + 'img/caminos/' + im['f']
+        figura = '<figure class="cfig"><img src="%s-1280.webp" srcset="%s-768.webp 768w, %s-1280.webp 1280w" sizes="(min-width: 960px) 880px, calc(100vw - 40px)" width="1280" height="853" alt="%s" fetchpriority="high" decoding="async"></figure>\n' % (b, b, b, E(im['alt']))
+        ogi = (BASE + '/img/caminos/' + im['f'] + '-og.jpg', 1200, 630, im['alt'])
     etapas = ''
     for i, e in enumerate(c['etapas']):
         sig = ('#e%d' % (i + 2), 'Siguiente: ' + c['etapas'][i + 1]['t']) if i + 1 < n else ('#destino', 'Llegar al destino')
@@ -454,14 +462,15 @@ for c in CAMINOS:
         ''.join('<li>%s</li>' % E(q) for q in c['preguntas']), ver_lista(c['sigue'], rel),
         navega(('#e%d' % n, 'Etapa anterior'), ('../', 'Otros caminos'), rel))
     bib = '<h2>Fuentes de este camino</h2><ul class="bib">%s</ul>' % ''.join('<li>%s</li>' % bib_html(b) for b in c['bib']) if c.get('bib') else ''
-    cuerpo = ('<article class="camino" id="inicio">\n<p class="kick">Caminos para curiosos · %d etapas · unos %d minutos</p>\n<h1>%s</h1>\n<p class="cq">%s</p>\n<p class="resp">%s</p>\n'
+    cuerpo = ('<article class="camino" id="inicio">\n<p class="kick">Caminos para curiosos · %d etapas · unos %d minutos</p>\n<h1>%s</h1>\n<p class="cq">%s</p>\n%s<p class="resp">%s</p>\n'
               '<nav class="cmap" id="etapas" aria-label="Etapas del camino"><ol>%s</ol></nav>\n<p class="arranque"><a class="btn" href="#e1">Empezar el camino →</a> <a href="../">Otros caminos</a> · <a href="%s">Salir al Atlas</a></p>\n'
               '<div id="cprog" class="cprog" hidden><span aria-hidden="true"></span><b aria-hidden="true"><i></i></b><a class="pa" href="#inicio">← Anterior</a><a href="#etapas">Etapas</a><a href="%s">Atlas</a></div>\n%s%s\n%s\n</article>\n%s') % (
-        n, mins, E(c['t']), E(c['q']), E(c['intro']), mapa, rel, rel, etapas, dest, bib, CAMINO_JS)
+        n, mins, E(c['t']), E(c['q']), figura, E(c['intro']), mapa, rel, rel, etapas, dest, bib, CAMINO_JS)
     desc = recorta('%s %s' % (c['q'], c['intro']))
     ld = [articulo(c['t'], desc, ruta, None, {'@type': ['Article', 'LearningResource'], 'timeRequired': 'PT%dM' % mins, 'learningResourceType': 'Recorrido guiado',
           'educationalLevel': 'Introductorio', 'teaches': c['q']})]
-    pagina(ruta, c['t'] + ': un camino para curiosos', desc, cuerpo, ld, [('Caminos para curiosos', 'caminos/'), (c['t'], ruta)], '0.8')
+    if ogi: ld[0]['image'] = {'@type': 'ImageObject', 'url': BASE + '/img/caminos/' + im['f'] + '-1280.webp', 'width': 1280, 'height': 853, 'caption': im['alt']}
+    pagina(ruta, c['t'] + ': un camino para curiosos', desc, cuerpo, ld, [('Caminos para curiosos', 'caminos/'), (c['t'], ruta)], '0.8', og=ogi)
 tar = ''.join('<li><a href="%s/">%s</a><p class="cq">%s</p><p>%s</p><small>%d etapas · unos %d minutos</small></li>' % (SK[c['id']], E(c['t']), E(c['q']), E(recorta(c['intro'], 170)), len(c['etapas']), minutos(c)) for c in CAMINOS)
 prox = ''.join('<li><b>%s.</b> %s</li>' % (E(t), E(q)) for t, q in CAM.get('proximos', []))
 desc = 'Caminos para curiosos: recorridos guiados por el atlas de religiones, mitos y pensamiento, de 3 a 10 minutos, que parten de una pregunta y terminan en otras.'

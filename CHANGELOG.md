@@ -1,5 +1,12 @@
 # Registro de cambios
 
+## v0.6.13 · 2026-12-13 · ilustraciones de los caminos
+
+- Cada uno de los ocho caminos abre con una ilustración propia, preparada por Ernesto Cisneros Cino en el estilo de grabado y la paleta del atlas. Va bajo la pregunta de partida, antes de la introducción.
+- Las imágenes se sirven desde el propio sitio en WebP (768 y 1280 píxeles de ancho, el navegador elige según la pantalla), con texto alternativo que describe cada escena para quien no puede verla.
+- Cada camino tiene ahora su propia imagen para compartir en redes (og:image de 1200 × 630) y la declara en sus datos estructurados.
+- El generador se detiene si a un camino le falta alguna de sus imágenes.
+
 ## v0.6.12 · 2026-12-13 · fondo propio para los caminos; ubuntu
 
 - La sección «Caminos para curiosos» de la portada tiene ahora un fondo propio, cálido, con un filete inferior, para que no se confunda con el mapa que la sigue.

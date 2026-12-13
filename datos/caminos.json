@@ -183,7 +183,11 @@
     "MacCulloch, D. <i>A History of Christianity: The First Three Thousand Years</i>. Londres: Allen Lane, 2009.",
     "Tanner, N. P. (ed.). <i>Decrees of the Ecumenical Councils</i>. Londres y Washington: Sheed & Ward y Georgetown University Press, 1990.",
     "Las demás informaciones proceden de las secciones «Qué libros cuenta cada iglesia» y «El cristianismo: concilios, divisiones y reformas» del atlas; también de las fichas enlazadas, donde cada dato lleva su fuente."
-   ]
+   ],
+   "img": {
+    "f": "solo-la-biblia",
+    "alt": "Una Biblia abierta sobre raíces de las que brota un árbol; en sus ramas se levantan iglesias de distintas tradiciones: una basílica bizantina, una catedral gótica, una capilla de madera y otros templos."
+   }
   },
   {
    "id": "grecia",
@@ -394,7 +398,11 @@
     "Jenófanes, fragmentos B11, B15 y B16 (Diels-Kranz 21), conservados por Sexto Empírico y Clemente de Alejandría. Véase la entrada «Xenophanes» de la <i>Stanford Encyclopedia of Philosophy</i>.",
     "Platón. <i>Apología de Sócrates</i> 24b (la acusación).",
     "Las demás informaciones proceden de las escuelas de «Historia del pensamiento», de las fuentes y de las fichas del atlas enlazadas en cada etapa."
-   ]
+   ],
+   "img": {
+    "f": "grecia-y-roma",
+    "alt": "Un filósofo griego pensativo frente al busto de un emperador romano coronado de laurel; detrás, la Acrópolis, un acueducto y el Coliseo; delante, una esfera armilar, rollos y un dibujo geométrico."
+   }
   },
   {
    "id": "matematicas",
@@ -551,7 +559,11 @@
     "Edington, W. E. «House Bill No. 246, Indiana State Legislature, 1897». <i>Proceedings of the Indiana Academy of Science</i> 45 (1935), pp. 206–210.",
     "StorageReview. «StorageReview Sets New Pi Record: 314 Trillion Digits on a Dell PowerEdge R7725» (11 de diciembre de 2025); reconocido por Guinness World Records (junio de 2026).",
     "Rayman, M. «How Many Decimals of Pi Do We Really Need?». NASA/JPL Edu, 2016."
-   ]
+   ],
+   "img": {
+    "f": "matematicas-antiguas",
+    "alt": "Escrituras e instrumentos matemáticos de varias culturas: tablillas cuneiformes, un ábaco, un papiro con figuras geométricas, un compás y una piedra con el cero maya; al fondo, una pirámide maya, las de Egipto, un templo griego y una pagoda."
+   }
   },
   {
    "id": "musica",
@@ -718,7 +730,11 @@
     "Bücher, K. <i>Arbeit und Rhythmus</i>. Leipzig, 1896 (2.ª ed. ampliada, 1899).",
     "Conard, N. J., M. Malina y S. C. Münzel. «New flutes document the earliest musical tradition in southwestern Germany». <i>Nature</i> 460 (2009), pp. 737–740. DOI 10.1038/nature08169.",
     "Sobre los himnos hurritas de Ugarit: Laroche, E., catálogo de los textos hurritas (1955 y 1968), donde el himno a Nikkal es «h.6»."
-   ]
+   ],
+   "img": {
+    "f": "el-nacimiento-de-la-musica",
+    "alt": "Músicos antiguos de distintas culturas: un hombre que toca una flauta de hueso junto a pinturas rupestres de danzantes, una arpista egipcia, un lirista mesopotámico y una flautista asiática; alrededor, un tambor, una flauta de pan, un laúd y unos platillos."
+   }
   },
   {
    "id": "cielo",
@@ -871,7 +887,11 @@
     "Gullberg, S. R., D. W. Hamacher y otros. «A cultural comparison of the “dark constellations” in the Milky Way». <i>Journal of Astronomical History and Heritage</i> 23, 2 (2020), pp. 390–404.",
     "Finney, B. <i>Hokule‘a: The Way to Tahiti</i>. Nueva York: Dodd, Mead, 1979. Polynesian Voyaging Society, archivo del viaje de 1976.",
     "<i>Song shi</i> (Historia de la dinastía Song), tratado astronómico, cap. 56; <i>Song huiyao</i>, cap. 52 (la estrella invitada de 1054)."
-   ]
+   ],
+   "img": {
+    "f": "el-primer-libro-del-hombre-el-cielo",
+    "alt": "Personas de distintas culturas miran juntas el cielo nocturno: un sacerdote con una tablilla, una mujer egipcia, un sabio oriental; al fondo, las pirámides de Egipto, una pirámide maya y Stonehenge bajo las constelaciones; delante, una esfera armilar y un mapa estelar."
+   }
   },
   {
    "id": "numeros",
@@ -1020,7 +1040,11 @@
     "Leonardo de Pisa. <i>Liber Abaci</i> (1202). Trad. inglesa de L. E. Sigler, <i>Fibonacci’s Liber Abaci</i>. Nueva York: Springer, 2002.",
     "Statuto dell’Arte del Cambio de Florencia (1299), rúbrica sobre la prohibición de escribir «per abbacum».",
     "Leibniz, G. W. «Explication de l’arithmétique binaire, qui se sert des seuls caractères 0 et 1». <i>Mémoires de l’Académie royale des sciences</i>, año 1703 (París, 1705)."
-   ]
+   ],
+   "img": {
+    "f": "contar-de-sesenta-en-sesenta",
+    "alt": "Un escriba mesopotámico anota números en una tablilla de arcilla; a su lado, tablillas con 1, 10, 60, 600, 3.600 y 216.000, un astrolabio y un zigurat; arriba, el número 60, un reloj, los 60 minutos de la hora y los 360 grados del círculo."
+   }
   },
   {
    "id": "memoria",
@@ -1172,7 +1196,11 @@
     "Roberts, M. N. y A. F. Roberts. <i>Memory: Luba Art and the Making of History</i>. Nueva York: Museum for African Art, 1996.",
     "Cicerón. <i>Sobre el orador</i> 2.86.351–354 (Simónides y el arte de la memoria).",
     "Ong, W. J. <i>Oralidad y escritura</i>. México: Fondo de Cultura Económica, 1987."
-   ]
+   ],
+   "img": {
+    "f": "la-memoria-antes-de-la-escritura",
+    "alt": "Un anciano narra junto a una hoguera ante niños y adultos que lo escuchan; alrededor, pinturas rupestres, cuerdas anudadas, un tótem y una pirámide escalonada bajo la luna."
+   }
   },
   {
    "id": "invisible",
@@ -1337,7 +1365,11 @@
     "Eliade, M. <i>Le chamanisme et les techniques archaïques de l’extase</i>. París: Payot, 1951.",
     "Leeuwenhoek, A. van. Carta a Henry Oldenburg, Delft, 9 de octubre de 1676 (Royal Society, EL/L1/22); extracto en <i>Philosophical Transactions</i> 12, n.º 133 (1677), pp. 821–831.",
     "Las demás citas proceden de las fichas, las fuentes y los textos del atlas enlazados en cada etapa."
-   ]
+   ],
+   "img": {
+    "f": "el-universo-invisible",
+    "alt": "Una mujer mira hacia arriba, absorta; a su alrededor flota lo que los sentidos no alcanzan: galaxias, un agujero negro, ondas, un átomo, células, una molécula de ADN y neuronas; abajo, un radiotelescopio, un observatorio, un microscopio y libros."
+   }
   }
  ],
  "proximos": []
