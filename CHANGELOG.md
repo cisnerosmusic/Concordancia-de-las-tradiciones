@@ -1,5 +1,13 @@
 # Registro de cambios
 
+## 0.4.5 · 12 dic 2026 · Japón en el mapa; termina la fase 1
+
+Quinta y última entrega de la fase 1 de la 0.4 (el mapa del mundo entero).
+
+- 9 zonas en un grupo propio, Japón: Jōmon, Yayoi, Epi-Jōmon de Hokkaido, Kofun y Yamato, Satsumon y Okhotsk, Nara y Heian, los shogunatos, los ainu y el reino de Ryūkyū.
+- 11 acontecimientos: la cerámica de Ōdai Yamamoto, Sannai-Maruyama, la llegada del arroz (fecha discutida), Himiko y la Crónica de Wei (ubicación de Yamatai discutida), los túmulos de Mozu-Furuichi, la llegada del budismo, el Kojiki, el Nihon Shoki, Francisco Javier, los cristianos ocultos y la rebelión de Shakushain.
+- 2 rutas: los agricultores yayoi y las llegadas del continente en época kofun, con el modelo de tres raíces del ADN antiguo (Cooke y colegas, 2021).
+
 ## 0.4.4 · 12 dic 2026 · América del Sur en el mapa
 
 Cuarta entrega de la fase 1 de la 0.4.

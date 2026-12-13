@@ -573,12 +573,42 @@ R += [
  ['tupn',-500,1500,'Expansión tupí-guaraní: rama tupinambá','mig','d',[[-62.0,-11.0,'Rondonia'],[-55.0,-7.0,''],[-47.0,-4.0,''],[-39.0,-7.0,''],[-38.5,-13.0,''],[-43.2,-23.0,'Costa atlántica']],'Otra rama llega a la costa atlántica, donde los europeos encontrarán en 1500 a los tupinambá. Su lengua, el tupí, será la lengua general del Brasil colonial.',[]],
 ]
 
+Z += [
+ ['jomn','Cultura Jōmon',-14000,-901,0,0,0,0,'jap','h','Más de diez milenios de cazadores, pescadores y recolectores sedentarios, con algunas de las cerámicas más antiguas del mundo, figurillas de barro (dogū) y círculos de piedra. Su nombre significa ‘marca de cuerda’, por la decoración de sus vasijas.'],
+ ['yayo','Cultura Yayoi',-900,249,0,0,0,0,'jap','h','Llegan desde el continente el arroz de regadío, el bronce y el hierro. El cultivo avanza de forma desigual de Kyushu hacia el este; el norte sigue otro camino.'],
+ ['epij','Epi-Jōmon (Hokkaido)',-900,599,0,0,0,0,'jap','h','En Hokkaido continúa la vida de cazadores, pescadores y recolectores, enriquecida con herramientas de hierro llegadas del sur.'],
+ ['kofn','Kofun y Yamato',250,709,0,0,0,0,'jap','h','Época de los grandes túmulos en forma de ojo de cerradura. Se forma en torno a Yamato el poder que dará origen a la casa imperial; llegan del continente la escritura china y el budismo.'],
+ ['sats','Satsumon y Okhotsk',600,1199,0,0,0,0,'jap','h','En Hokkaido, los satsumon comercian salmón con Honshu; en la costa norte viven los okhotsk, cazadores de focas y ballenas. De su encuentro se cree que nació la cultura ainu.'],
+ ['nara','Japón: Nara y Heian',710,1184,0,0,0,0,'jap','h','Corte imperial en Nara (710) y en Heian, hoy Kioto (794). Se fijan por escrito los mitos en el Kojiki y el Nihon Shoki; budismo y kami conviven.'],
+ ['shog','Japón: los shogunatos',1185,1850,0,0,0,0,'jap','h','Gobiernos militares de Kamakura, Muromachi y Tokugawa, con el emperador como figura sagrada en Kioto. Desde 1639 el país limita casi del todo el contacto exterior.'],
+ ['ainu','Ainu',1200,1850,0,0,0,0,'jap','h','Pueblo de Hokkaido, el sur de Sajalín y las Kuriles, de cazadores, pescadores y comerciantes. Para ellos todo ser tiene un kamuy, un espíritu con el que se trata mediante ritos, como el envío del espíritu del oso.'],
+ ['ryuk','Reino de Ryūkyū',1429,1850,0,0,0,0,'jap','h','Reino insular unificado en 1429 desde Shuri (Okinawa), puente comercial entre China, Japón y el sudeste asiático. Desde 1609 queda sometido al dominio de Satsuma sin dejar de rendir tributo a China.'],
+]
+
+E += [
+ ['odai',-14500,None,'Ōdai Yamamoto','yac',140.56,41.07,'h','Cuarenta y seis fragmentos de cerámica hallados en 1998 en Aomori, fechados hasta hace unos 16.500 años: de la cerámica más antigua conocida, anterior a la agricultura.',[]],
+ ['snmr',-3900,-2200,'Sannai-Maruyama','ciudad',140.70,40.81,'h','Gran aldea jōmon habitada durante unos dos milenios, con edificios sobre pilares, casas semienterradas, caminos y miles de figurillas. Patrimonio de la Humanidad desde 2021 con otros 16 sitios del norte.',[]],
+ ['arrz',-900,-800,'Llega el arroz de regadío','yac',130.20,33.50,'d','Los primeros arrozales aparecen en el norte de Kyushu; la fecha de comienzo del Yayoi, que antes se situaba hacia 300 a. C., se ha adelantado con el radiocarbono y aún se discute.',[]],
+ ['himk',239,248,'Himiko, reina de Wa','politica',135.84,34.54,'d','La Crónica de Wei (hacia 297) cuenta que la reina Himiko, que gobernaba por medio de la adivinación, envía una embajada a China en 238 o 239 y recibe espejos de bronce. El Kojiki y el Nihon Shoki no la nombran. Dónde estaba Yamatai, en Kinai o en Kyushu, sigue en discusión; la marca está en Makimuku (Nara).',[]],
+ ['dsnk',400,500,'Túmulos de Mozu-Furuichi','religion',135.49,34.56,'h','Cuarenta y nueve túmulos para la élite levantados entre finales del siglo IV y el V, cerca de Osaka; el mayor, Daisenryō, se atribuye a un emperador. En todo Japón se conocen unos 160.000 kofun.',[]],
+ ['budj',538,552,'Llega el budismo','religion',135.82,34.47,'d','Un rey de Baekje (Corea) envía imágenes y sutras a la corte de Yamato. El Nihon Shoki da el año 552; otras fuentes, 538.',[]],
+ ['kjk',712,None,'Kojiki','texto',135.80,34.69,'h','«Crónica de hechos antiguos»: Ō no Yasumaro pone por escrito lo que recitaba Hieda no Are. Narra la creación de las islas por Izanagi e Izanami, el mito de Amaterasu y la descendencia divina de los emperadores. Usa caracteres chinos también por su sonido.',[]],
+ ['nhs',720,None,'Nihon Shoki','texto',135.80,34.69,'h','Crónica oficial en chino clásico. Al narrar los mitos recoge a menudo varias versiones a la vez («un libro dice…»): conserva las variantes en lugar de imponer una.',[]],
+ ['xav',1549,None,'Francisco Javier en Kagoshima','religion',130.56,31.60,'h','El jesuita llega a Japón y empieza la misión cristiana, que en pocas décadas reúne a cientos de miles de fieles.',[]],
+ ['kkr',1614,1873,'Los cristianos ocultos','religion',129.87,32.75,'h','El shogunato prohíbe el cristianismo en 1614; tras la rebelión de Shimabara (1637–1638) la persecución se endurece. En la región de Nagasaki, comunidades enteras conservan en secreto su fe durante unos 250 años, hasta que se levanta la prohibición en 1873.',[]],
+ ['shk',1669,1672,'Rebelión de Shakushain','guerra',142.40,42.33,'h','Los ainu se alzan contra el clan Matsumae por las condiciones del comercio que este les impone. Shakushain es asesinado tras firmar la paz; el control japonés sobre Hokkaido se refuerza.',[]],
+]
+R += [
+ ['yyr',-900,-200,'Llegan los agricultores yayoi','mig','h',[[127.0,35.0,'Sur de Corea'],[129.3,34.4,'Tsushima'],[130.2,33.6,'Norte de Kyushu'],[133.5,34.2,''],[135.8,34.6,'Kinai'],[139.5,35.8,'Kantō']],'Gente del continente trae el arroz de regadío. Según el ADN antiguo (Cooke y colegas, 2021), los japoneses actuales tienen tres raíces: los jōmon, aislados desde hace 20.000 a 15.000 años; los agricultores yayoi, de ascendencia del noreste de Asia; y una llegada posterior, en la época kofun, de ascendencia de Asia oriental.',[]],
+ ['kfm',300,700,'Del continente a Yamato','mig','d',[[126.9,37.5,'Península coreana'],[128.5,35.2,''],[129.3,34.4,''],[133.0,34.3,''],[135.8,34.6,'Yamato']],'Llegan artesanos, escribas y monjes de la península coreana con el hierro, la escritura y el budismo. El ADN antiguo apunta a una nueva llegada de población en esta época.',[]],
+]
+
 NOR_E={'tld','avr','tlt','nvs','svl','llu','cct','vsr','odo','clo','vou','tdr','boe','lmb','tol','isi','cov','poi','pip','aqg','crl','sgo','stb','vrd','clu','crn','nwg','skb','sth','tnm','tru','egt','hst','hoc','vix','ltn','gdp','tbg','bdc','tcg','hdw','pct','brx','sth2','bed','lnd','ken','gha','icel','oht','jel','ice','lam','hst2','upp','edd','shf','wst','als'}
 NOR_R={'vgr','vnr','atl','lmr','cim','got','asx','vkw','vka','vke','nmd'}
 E=[e+[0.5] if e[0] in NOR_E else e for e in E]
 R=[r+[0.5] if r[0] in NOR_R else r for r in R]
-OCE_E={'carl','chvh','nzl','twk','csrb','tqo','hvr','rjes','pvpt','hopw','chco','cahk','haue','pbr','seqy','lpt','teou','tgs','tpt','nmad','moai','wai','tpa','syd','hwk','wtg'}
-OCE_R={'arw','tupg','tupn','thlr','trt','aus','lap','pol1','pol2','pol3','pol4','amp'}
+OCE_E={'himk','dsnk','budj','kjk','nhs','xav','kkr','shk','carl','chvh','nzl','twk','csrb','tqo','hvr','rjes','pvpt','hopw','chco','cahk','haue','pbr','seqy','lpt','teou','tgs','tpt','nmad','moai','wai','tpa','syd','hwk','wtg'}
+OCE_R={'kfm','arw','tupg','tupn','thlr','trt','aus','lap','pol1','pol2','pol3','pol4','amp'}
 E=[e+[0.5] if e[0] in OCE_E else e for e in E]
 R=[r+[0.5] if r[0] in OCE_R else r for r in R]
 ERAS = [[-320000,-10000,'Paleolítico · costas actuales: el mar estaba más bajo'],[-10000,-3500,'Holoceno: primeras cerámicas, ganado y cultivos'],[-3500,-2000,'Bronce antiguo'],[-2000,-1550,'Bronce medio'],[-1550,-1150,'Bronce reciente'],[-1150,-1000,'Hierro I'],[-1000,-586,'Hierro II: reinos de Israel y Judá'],[-586,-332,'Exilio y época persa'],[-332,-63,'Época helenística'],[-63,330,'Época romana'],[330,632,'Antigüedad tardía'],[632,1450,'Califatos y Edad Media'],[1450,1760,'Imperios oceánicos y Reforma'],[1760,1851,'Revolución Industrial']]
