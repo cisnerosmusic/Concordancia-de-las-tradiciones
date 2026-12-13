@@ -2,7 +2,7 @@
 
 *Un estudio histórico de las semejanzas, diferencias y conexiones entre las tradiciones humanas*
 
-**Versión 0.4.5 · borrador en verificación · 12 de diciembre de 2026**
+**Versión 0.4.6 · borrador en verificación · 12 de diciembre de 2026**
 
 Consulta en línea: **https://concordancia.ernestocisneros.art**
 
@@ -14,7 +14,7 @@ Cada conexión indica dónde está, quién la escribió, en qué contexto y con 
 
 ## Contenido
 
-La página se lee de arriba abajo en este orden: el mapa «El mundo en el tiempo»; «Las capas del tiempo», donde se elige el tema; el desarrollo del tema elegido, con sus referencias y notas de lengua; las fuentes y su contexto; los temas transversales en el tiempo, seguidos de «Los que vinieron a enseñar», «Las Marías de cada lugar», «Los orishas cruzan el Atlántico» y «El cristianismo: concilios, divisiones y reformas»; qué libros cuenta cada iglesia; palabras que se pierden al traducir; la Biblioteca; cómo se construye el proyecto, y la hoja de ruta.
+La página se lee de arriba abajo en este orden: el mapa «El mundo en el tiempo»; «Las capas del tiempo», donde se elige el tema; el desarrollo del tema elegido, con sus referencias y notas de lengua; las fuentes y su contexto; los temas transversales en el tiempo, seguidos de «Los que vinieron a enseñar», su contrapunto «Los que encontraron otra respuesta», el registro «Hipótesis y contraejemplos», «Las Marías de cada lugar», «Los orishas cruzan el Atlántico» y «El cristianismo: concilios, divisiones y reformas»; qué libros cuenta cada iglesia; palabras que se pierden al traducir; la Biblioteca; cómo se construye el proyecto; la hoja de ruta.
 
 - `index.html`: la página completa. Ábrela en cualquier navegador.
 - `pasajes.json`: el texto de cada referencia bíblica. Reina-Valera 1909 (dominio público; texto digital de BibleAquifer, CC0) y, para los deuterocanónicos, Torres Amat (2.ª ed., París, 1836; transcripción del proyecto desde el escaneo de Internet Archive). La página lo carga al pulsar «Leer el pasaje»; para eso debe abrirse desde un servidor (por ejemplo, GitHub Pages), no desde el disco.
@@ -98,4 +98,4 @@ Las correcciones son bienvenidas, sobre todo de especialistas. Abre un *issue* i
 
 © 2026 Ernesto Cisneros Cino. Texto, datos y código se publican con licencia [Creative Commons Atribución 4.0 Internacional (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.es). Puedes copiar, adaptar y redistribuir el material, incluso con fines comerciales, citando la autoría. Los textos de terceros citados conservan su propia licencia.
 
-Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 0.4.5 (borrador), 2026. https://concordancia.ernestocisneros.art
+Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 0.4.6 (borrador), 2026. https://concordancia.ernestocisneros.art

@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## 0.4.6 · 12 dic 2026 · Otra respuesta e hipótesis
+
+- Nueva sección «Los que encontraron otra respuesta», contrapunto de «Los que vinieron a enseñar»: tradiciones en que el saber nace de la observación, del ensayo y error, de los animales, de un accidente o del ingenio humano, o no recurre a nada sobrenatural. Ocho casos verificados en su fuente (Génesis 4, Jenófanes, Demócrito, Sobre la medicina antigua, Lucrecio, Plinio, Han Feizi, el Āyācana Sutta) y tres casos fronterizos (Cangjie, el mito de Protágoras, los cheroquis), con bibliografía.
+- Nueva sección «Hipótesis y contraejemplos»: registro abierto con cinco hipótesis (una acotada, tres refutadas, una abierta), cada una con su alcance, casos a favor, contraejemplos, ambiguos, balance y fecha de revisión. Aviso fijo sobre el sesgo de selección.
+- Enlace desde «Los que vinieron a enseñar» a su contrapunto; navegación y hoja de ruta actualizadas.
+
 ## 0.4.5 · 12 dic 2026 · Japón en el mapa; termina la fase 1
 
 Quinta y última entrega de la fase 1 de la 0.4 (el mapa del mundo entero).
