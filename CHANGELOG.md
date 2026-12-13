@@ -1,5 +1,13 @@
 # Registro de cambios
 
+## v0.6.4 · 2026-12-13 · buscador global
+
+- **Buscador global** en `/buscar/`. Una sola caja recorre todo el atlas: 59 fichas, 805 referencias de las fichas, 232 fuentes, 103 escuelas, 17 preguntas, 8 comparaciones, 56 obras de la Biblioteca, 181 palabras (las del glosario y las de las notas de lengua de las fichas) y 99 entradas de los temas de la página interactiva (maestros, Marías, orishas). En total, 1.560 entradas.
+- **Cómo busca.** No distingue mayúsculas ni tildes; en hebreo y árabe ignora los signos vocálicos, así que «נח» encuentra «נֹחַ». Puntúa más alto lo que empieza por la palabra buscada, de modo que «eva» no devuelve «Nueva» antes que Eva. Acepta referencias como «Gn 6:14». Filtra por tipo de resultado, resalta las coincidencias y lleva al pasaje exacto de la página cuando el navegador lo permite (`#:~:text=`). La consulta queda en la dirección (`/buscar/?q=diluvio`), lista para compartir; la tecla «/» pone el cursor en la caja.
+- **Sin terceros.** El índice es un archivo estático, `buscador.json` (unos 620 KB, unos 215 KB comprimido), que genera `scripts/web/generar.py` a partir de `datos/` junto con las demás páginas. No usa servicios externos ni cookies.
+- **Enlaces.** «Buscar» en el menú de las páginas de consulta, arriba y en el pie de la página interactiva. El sitio declara el buscador en sus datos estructurados (`SearchAction`), lo que permite a los buscadores ofrecer una caja de búsqueda propia del atlas.
+- Pendiente para versiones siguientes: buscar también dentro del texto completo de las obras de la Biblioteca y una caja con sugerencias en la página interactiva.
+
 ## v0.6.3 · 2026-12-13 · auditorías externas
 
 Se aplican dos auditorías externas del sitio y del repositorio (una de ellas con puntuación global de 79 sobre 100). Cada hallazgo se contrastó antes de aplicarse.
