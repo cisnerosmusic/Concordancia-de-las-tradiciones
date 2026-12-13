@@ -186,6 +186,217 @@
    ]
   },
   {
+   "id": "grecia",
+   "t": "Grecia y Roma",
+   "q": "¿Qué pensaban de los dioses quienes inventaron la filosofía?",
+   "intro": "Los griegos nos dejaron la palabra «filosofía», el teatro, la democracia y unas historias de dioses que todavía se cuentan. Lo curioso es que fueron ellos mismos los primeros en poner en duda esas historias. Este camino recorre mil años, de Hesíodo al cierre de las escuelas de Atenas: cómo unos pueblos que llenaron el cielo de dioses aprendieron a hacerles preguntas. Y qué pasó cuando Roma, la heredera, se hizo cristiana.",
+   "etapas": [
+    {
+     "t": "Dioses con defectos",
+     "p": [
+      "Imagina una familia enorme, poderosa e inmortal, que se pelea como cualquier otra. Así presenta Hesíodo a los dioses en la Teogonía, hacia el 700 a. C.: nacen unos de otros, se rebelan contra sus padres, se disputan el trono. Zeus llega a reinar después de vencer a Tifeo, un monstruo de cien cabezas de serpiente.",
+      "Son dioses que se enamoran, se ponen celosos y castigan. Cuando Prometeo roba el fuego para los humanos, Zeus manda fabricar a la primera mujer como castigo; en Trabajos y días se llama Pandora y abre la tinaja de los males. Al mismo tiempo, los himnos homéricos cantan con asombro a la Tierra, madre de todo, al Sol y a la Luna."
+     ],
+     "ver": [
+      [
+       "lib",
+       "TEO-1",
+       "Leer el origen de los dioses en la Teogonía"
+      ],
+      [
+       "lib",
+       "TYD-1",
+       "Leer el mito de Pandora"
+      ],
+      [
+       "ficha",
+       "monstruo",
+       "El combate contra el monstruo"
+      ]
+     ]
+    },
+    {
+     "t": "¿Y si los bueyes tuvieran manos?",
+     "p": [
+      "En el siglo VI a. C., en Mileto, una ciudad griega de la costa de la actual Turquía, unos pensadores empezaron a explicar el mundo de otra manera. En vez de preguntar qué dios hizo esto, preguntaron de qué está hecho todo. Tales dijo que del agua; Anaximandro, de algo sin límites, el ápeiron; Anaxímenes, del aire.",
+      "Por la misma época, un poeta errante, Jenófanes, se atrevió con los dioses de siempre. Se quejaba de que Homero y Hesíodo les atribuyeran robos, adulterios y engaños. Y señaló algo inquietante: los etíopes imaginan a sus dioses de piel oscura y nariz chata; los tracios, de ojos azules y pelo rojo. Si los bueyes y los caballos tuvieran manos para dibujar, dijo, pintarían dioses con forma de buey y de caballo."
+     ],
+     "ver": [
+      [
+       "escuela",
+       "mileto",
+       "La escuela de Mileto"
+      ],
+      [
+       "pregunta",
+       "realidad",
+       "¿De qué está hecha la realidad?"
+      ]
+     ]
+    },
+    {
+     "t": "Condenado por preguntar",
+     "p": [
+      "En el año 399 a. C., Atenas juzgó a un hombre de setenta años que no había escrito nada. Se llamaba Sócrates y su delito era preguntar. Lo acusaron de no reconocer a los dioses de la ciudad, de introducir divinidades nuevas y de corromper a los jóvenes. Fue condenado a muerte. Según su discípulo Platón, había dicho que una vida sin examen no merece vivirse.",
+      "Platón siguió preguntando. Imaginó que detrás de las cosas que vemos hay realidades perfectas y eternas, las Ideas. En el Timeo describe a un artesano divino que ordena una materia que ya existía, mirando un modelo eterno. En la República termina con el mito de Er, un soldado que vuelve de la muerte y cuenta cómo se juzga a las almas antes de que vuelvan a nacer."
+     ],
+     "cautela": "A Sócrates lo conocemos por testigos que no coinciden, sobre todo Platón y Jenofonte; lo que «dijo» Sócrates es a menudo lo que Platón le hace decir.",
+     "ver": [
+      [
+       "escuela",
+       "socr",
+       "El pensamiento socrático"
+      ],
+      [
+       "escuela",
+       "plat",
+       "Platón y la Academia"
+      ],
+      [
+       "fuente",
+       "tim",
+       "El Timeo de Platón"
+      ]
+     ]
+    },
+    {
+     "t": "Átomos, vacío y una vida sin miedo",
+     "p": [
+      "Demócrito propuso que todo está hecho de vacío y de partículas diminutas que no se pueden cortar: los átomos. Un siglo después, Epicuro abrió en Atenas una escuela en un jardín, donde enseñaba dos cosas: que los dioses existen pero no se ocupan de nosotros; que la muerte no es nada para nosotros: cuando ella está, nosotros ya no estamos.",
+      "Epicuro no era un ateo de taberna. Escribió una frase que todavía sorprende: «Impío no es quien suprime los dioses de la mayoría, sino quien atribuye a los dioses las opiniones de la mayoría». Siglos más tarde, el romano Lucrecio puso esas ideas en un largo poema: para él, entender la naturaleza era la mejor medicina contra el miedo."
+     ],
+     "ver": [
+      [
+       "lib",
+       "EPI-1",
+       "Leer la Carta a Meneceo de Epicuro"
+      ],
+      [
+       "escuela",
+       "epic",
+       "El epicureísmo"
+      ],
+      [
+       "ficha",
+       "sinrevelacion",
+       "La realidad sin un dios creador"
+      ]
+     ]
+    },
+    {
+     "t": "Lo que depende de ti",
+     "p": [
+      "Hacia el 300 a. C., Zenón de Citio enseñaba bajo un pórtico pintado de Atenas, la Stoa; de ahí el nombre de estoicos. Su idea era sencilla de decir y difícil de vivir: la virtud es el único bien; hay que vivir de acuerdo con la razón que ordena el mundo.",
+      "Roma adoptó esta filosofía como propia. La practicaron un consejero de Nerón, Séneca; un antiguo esclavo, Epicteto; un emperador, Marco Aurelio. Epicteto lo resumió así: distingue lo que depende de ti de lo que no; lo que te perturba no son las cosas, sino lo que opinas de ellas. Otros griegos, los escépticos, fueron más lejos: ante dos razones igual de fuertes, mejor suspender el juicio y quedarse en paz."
+     ],
+     "cautela": "Pirrón, el fundador del escepticismo, viajó con Alejandro Magno hasta la India; si lo que vio allí influyó en su filosofía se discute.",
+     "ver": [
+      [
+       "escuela",
+       "estoa",
+       "El estoicismo"
+      ],
+      [
+       "escuela",
+       "escep",
+       "El escepticismo"
+      ],
+      [
+       "pregunta",
+       "vivir",
+       "¿Cómo debemos vivir?"
+      ]
+     ]
+    },
+    {
+     "t": "Roma, la casa de todos los dioses",
+     "p": [
+      "Roma no tenía problema en sumar dioses: los de los pueblos que conquistaba se instalaban en la ciudad. La diosa egipcia Isis tuvo templos y fieles; Apuleyo, en el siglo II, dejó el relato más detallado que conservamos de una iniciación en sus misterios. Los soldados veneraban a Mitra en santuarios con forma de cueva, con siete grados de iniciación. Y en 274 el emperador Aureliano hizo oficial el culto al Sol invicto; un calendario del año 354 marca su nacimiento el 25 de diciembre.",
+      "Los romanos tampoco dejaron de discutir. Cicerón escribió un diálogo con su hermano a favor y en contra de la adivinación. Y Plutarco, que fue sacerdote en Delfos, se preguntaba por qué tantos oráculos se habían quedado en silencio."
+     ],
+     "cautela": "Que la Navidad se fijara el 25 de diciembre para reemplazar la fiesta del Sol invicto es una hipótesis: otros la explican por un cálculo propio de los cristianos. Se discute.",
+     "ver": [
+      [
+       "lib",
+       "APU-11",
+       "Leer la iniciación de Lucio en los misterios de Isis"
+      ],
+      [
+       "ficha",
+       "iniciacion",
+       "Los ritos de iniciación"
+      ],
+      [
+       "ficha",
+       "sol",
+       "El Sol como divinidad"
+      ],
+      [
+       "ficha",
+       "adivinacion",
+       "La adivinación"
+      ]
+     ]
+    },
+    {
+     "t": "El final que no fue un final",
+     "p": [
+      "En el año 64, tras el incendio de Roma, el historiador Tácito cuenta que Nerón culpó a los cristianos. Durante dos siglos y medio fueron una minoría sospechosa. Todo cambió muy deprisa: en 313 se les concedió libertad de culto y en 380 el emperador Teodosio declaró el cristianismo religión del Imperio. En 529, Justiniano cerró las escuelas paganas de Atenas.",
+      "Pero la filosofía griega no murió: se mudó de casa. Justino, un filósofo cristiano del siglo II, decía que en los griegos ya había «semillas del Logos», de la razón divina. El artesano del Timeo influyó en cómo los cristianos pensaron la creación; Plotino y los neoplatónicos dieron palabras a sus místicos. Los dioses del Olimpo se fueron. Las preguntas que los griegos les hicieron siguen aquí."
+     ],
+     "ver": [
+      [
+       "sec",
+       "cristianismo",
+       "El cristianismo: concilios, divisiones y reformas"
+      ],
+      [
+       "escuela",
+       "neopl",
+       "El neoplatonismo"
+      ],
+      [
+       "fuente",
+       "tac",
+       "Tácito, Anales"
+      ]
+     ]
+    }
+   ],
+   "preguntas": [
+    "Si tus dioses se parecieran a ti, como decía Jenófanes, ¿cómo serían?",
+    "¿Se puede respetar lo sagrado y, al mismo tiempo, hacerle preguntas incómodas?",
+    "¿Qué depende de ti hoy? ¿Y qué no?"
+   ],
+   "sigue": [
+    [
+     "pregunta",
+     "creador",
+     "¿Hace falta un creador para explicar el universo?"
+    ],
+    [
+     "comparacion",
+     "atomos",
+     "El atomismo griego y el indio"
+    ],
+    [
+     "camino",
+     "biblia",
+     "Solo la Biblia"
+    ],
+    [
+     "camino",
+     "invisible",
+     "El universo invisible"
+    ]
+   ],
+   "bib": [
+    "Jenófanes, fragmentos B11, B15 y B16 (Diels-Kranz 21), conservados por Sexto Empírico y Clemente de Alejandría. Véase la entrada «Xenophanes» de la <i>Stanford Encyclopedia of Philosophy</i>.",
+    "Platón. <i>Apología de Sócrates</i> 24b (la acusación).",
+    "Las demás informaciones proceden de las escuelas de «Historia del pensamiento», de las fuentes y de las fichas del atlas enlazadas en cada etapa."
+   ]
+  },
+  {
    "id": "memoria",
    "t": "La memoria antes de la escritura",
    "q": "¿Cómo se guardaba lo importante cuando nadie sabía escribir?",
@@ -504,10 +715,6 @@
   }
  ],
  "proximos": [
-  [
-   "Grecia y Roma",
-   "¿Qué pensaban de los dioses quienes inventaron la filosofía?"
-  ],
   [
    "Matemáticas antiguas",
    "¿Para qué contaban y medían los primeros pueblos?"

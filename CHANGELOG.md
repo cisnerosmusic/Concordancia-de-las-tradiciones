@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## v0.6.8 · 2026-12-13 · camino «Grecia y Roma»
+
+- Cuarto camino para curiosos, «Grecia y Roma», en el tono cercano de «Solo la Biblia». Pregunta de partida: ¿qué pensaban de los dioses quienes inventaron la filosofía? Siete etapas: los dioses de Hesíodo; los pensadores de Mileto y la crítica de Jenófanes (si los bueyes tuvieran manos, pintarían dioses con forma de buey); el juicio de Sócrates y las Ideas de Platón; los átomos y la vida sin miedo de Epicuro y Lucrecio; los estoicos y los escépticos; Roma, que acoge a Isis, a Mitra y al Sol invicto; el Imperio cristiano y la filosofía griega que pasa al cristianismo.
+- Datos nuevos con fuente: los fragmentos de Jenófanes (Diels-Kranz 21 B11, B15 y B16) y la acusación contra Sócrates (Platón, Apología 24b). Lo discutido va como cautela: el Sócrates de los testigos, la influencia india sobre Pirrón, el origen de la fecha de la Navidad.
+- Quedan en preparación «Matemáticas antiguas» y «El nacimiento de la música».
+
 ## v0.6.7 · 2026-12-13 · camino «Solo la Biblia»
 
 - Tercer camino para curiosos, «Solo la Biblia», escrito en un tono más cercano para quien no sabe nada del tema. Parte de una pregunta: si hay un solo Dios y un solo Jesús, ¿por qué hay tantas iglesias cristianas? Siete etapas (unos siete minutos): la Biblia como biblioteca de libros escritos durante más de mil años en tres lenguas; sus dos mitades, la judía y la cristiana; qué es el canon (de kanón, la vara de medir) y cómo se fue fijando; por qué una Biblia tiene 24, 66, 73 u 81 libros según quién la lea; traducir también es interpretar (Isaías 7:14, Romanos 5:12); los concilios y las separaciones de Oriente; la Reforma, que quiso volver «solo a la Escritura» y nació dividida.
