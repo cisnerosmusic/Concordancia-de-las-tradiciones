@@ -1,5 +1,16 @@
 # Registro de cambios
 
+## 0.5.8 · 13 dic 2026 · Lote 2 completo: seis fichas de Asia
+
+- **Siddhartha Gautama, el Buda** (figuras, 11 filas): el pilar de Ashoka en Lumbini, la tentación de Mara, el primer sermón, los versos del despertar, el Kālāma Sutta, las últimas palabras (DN 16), Mani, el Buda como avatar de Vishnu, Barlaam y Josafat.
+- **Confucio** (figuras, 11 filas): las Analectas (2:4, 7:1, 9:5, 11:12, 15:24), la regla de oro junto a Hillel y Mateo 7:12, Sima Qian, Confucio como personaje del Zhuangzi, Confucius Sinarum Philosophus (1687).
+- **Lao-Tsé** (figuras, 8 filas): la biografía dudosa de Sima Qian, Guodian, su muerte en el Zhuangzi, su divinización (165) y el Huahu jing.
+- **Krishna** (figuras, 10 filas): la Chandogya Upanishad, la columna de Heliodoro, Megástenes, cuatro pasajes de la Gita, su muerte en el Mahabharata, la infancia en el Bhagavata Purana; frente a Mt 2:16, la nota de que no hay base para la supuesta copia de la vida de Krishna en el Evangelio.
+- **La meditación y la contemplación** (prácticas, 13 filas) y **La duda como camino hacia el conocimiento** (ideas, 12 filas).
+- 21 fuentes nuevas en el catálogo; 41 pasajes nuevos de la Biblioteca para «Leer el pasaje» (Kālāma Sutta, Dhammapada, Analectas, Tao Te Ching, Zhuangzi, Bhagavad Gita, Biblia, Corán, Talmud, Rigveda).
+- La fila de la Gita en «Los seres que descienden del cielo» enlaza ahora con la traducción de la Biblioteca; la introducción de las Analectas cita a Hillel con las palabras de la Biblioteca.
+- Hoja de ruta: lote 2 hecho.
+
 ## 0.5.7 · 13 dic 2026 · Lote 2: el Zhuangzi (capítulos interiores)
 
 - **Zhuangzi**, los siete capítulos interiores completos (326 párrafos), traducción directa del chino clásico por el proyecto, con el chino en paralelo. Texto chino del Kanseki Repository (Kanripo, Universidad de Kioto), base CHANT; Kanripo no declara licencia en su repositorio, así que solo se reproduce el texto antiguo (dominio público) citando la fuente.

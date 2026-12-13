@@ -672,7 +672,7 @@
   "lg": "Sánscrito",
   "au": "Atribuida a Vyāsa; es parte del libro VI del Mahābhārata.",
   "cx": "Diálogo de Krishna con el guerrero Arjuna antes de la batalla de Kurukshetra: el deber, la acción sin apego, la devoción y la doctrina de los avatares (4:7–8).",
-  "tx": "Traducción de K. T. Telang (Sacred Books of the East 8, 1882), dominio público; se parafrasea."
+  "tx": "Completa en la Biblioteca: traducción del proyecto desde el sánscrito, con el texto devanagari en paralelo."
  },
  {
   "id": "tonga",
@@ -696,6 +696,237 @@
   "au": "Atribuido al primer sermón del Buda en Sarnath; transmitido oralmente y fijado en el canon pali.",
   "cx": "Las cuatro nobles verdades: el sufrimiento, su origen, su cese y el camino que lleva a su cese.",
   "tx": "Traducción de Bhikkhu Sujato (SuttaCentral), dedicada al dominio público (CC0); se parafrasea."
+ },
+ {
+  "id": "kal",
+  "n": "Kālāma Sutta (AN 3.65)",
+  "l": "ind",
+  "a": -400,
+  "b": -100,
+  "lg": "Pali",
+  "au": "Discurso atribuido al Buda en el Aṅguttara Nikāya del canon pali; tradición oral fijada por escrito en Sri Lanka hacia el s. I a. C.",
+  "cx": "A los kālāmas de Kesamutta, confundidos por maestros rivales: no aceptar una enseñanza por la tradición, las escrituras, la lógica ni el prestigio del maestro, sino por sus efectos, comprobados por uno mismo.",
+  "tx": "Completo en la Biblioteca: traducción del proyecto desde Bhikkhu Sujato (CC0), con el pali en paralelo."
+ },
+ {
+  "id": "dhp",
+  "n": "Dhammapada",
+  "l": "ind",
+  "a": -400,
+  "b": -100,
+  "lg": "Pali",
+  "au": "Antología de 423 estrofas atribuidas al Buda, en el Khuddaka Nikāya del canon pali.",
+  "cx": "Sentencias sobre la mente, la diligencia, el dominio de sí, el deseo y la extinción (nibbāna), en 26 capítulos temáticos. Hay versiones paralelas en gandhari, sánscrito y chino.",
+  "tx": "Completo en la Biblioteca: traducción del proyecto desde el pali (CC0), guiada por Sujato y cotejada con Müller (1881), con el pali en paralelo."
+ },
+ {
+  "id": "ana",
+  "n": "Analectas (Lunyu)",
+  "l": "chn",
+  "a": -450,
+  "b": -250,
+  "lg": "Chino clásico",
+  "au": "Dichos y diálogos de Confucio y sus discípulos, reunidos por varias generaciones de la escuela.",
+  "cx": "El hombre noble, la humanidad (ren), los ritos, la piedad filial, el estudio y el gobierno por la virtud. Uno de los Cuatro Libros, base de los exámenes imperiales de 1313 a 1905.",
+  "tx": "Completas en la Biblioteca: traducción del proyecto desde el chino, cotejada con Legge, con el chino en paralelo."
+ },
+ {
+  "id": "ttc",
+  "n": "Tao Te Ching (Laozi)",
+  "l": "chn",
+  "a": -400,
+  "b": -250,
+  "lg": "Chino clásico",
+  "au": "Atribuido a Laozi, de historicidad muy dudosa; probablemente una compilación de los siglos IV y III a. C.",
+  "cx": "81 capítulos breves sobre el Tao, la virtud, el no actuar y el gobierno mínimo. Copias en Guodian (hacia 300 a. C.) y Mawangdui (168 a. C.); texto recibido de Wang Bi (s. III).",
+  "tx": "Completo en la Biblioteca: traducción del proyecto desde el chino de Wang Bi, cotejada con Legge (1891), con el chino en paralelo."
+ },
+ {
+  "id": "zhu",
+  "n": "Zhuangzi",
+  "l": "chn",
+  "a": -350,
+  "b": -250,
+  "lg": "Chino clásico",
+  "au": "Los siete capítulos interiores se atribuyen a Zhuang Zhou (hacia 369–286 a. C.); los demás, a discípulos y continuadores. Edición de Guo Xiang (s. IV).",
+  "cx": "Parábolas y paradojas sobre la libertad, la relatividad de los juicios, la aceptación de la muerte y la vida según el Tao.",
+  "tx": "Capítulos interiores completos en la Biblioteca: traducción del proyecto desde el chino, con el chino en paralelo."
+ },
+ {
+  "id": "asoka",
+  "n": "Inscripción de Ashoka en Lumbini",
+  "l": "ind",
+  "a": -249,
+  "b": -249,
+  "lg": "Prácrito (escritura brahmi)",
+  "au": "Mandada grabar por el emperador maurya Ashoka en el vigésimo año de su reinado.",
+  "cx": "Pilar de piedra en Rummindei (Lumbini, Nepal), redescubierto en 1896: conmemora la visita del rey al lugar donde nació el Buda.",
+  "tx": "E. Hultzsch, Corpus Inscriptionum Indicarum I (1925); se parafrasea."
+ },
+ {
+  "id": "dn16",
+  "n": "Mahāparinibbāna Sutta (DN 16)",
+  "l": "ind",
+  "a": -400,
+  "b": -100,
+  "lg": "Pali",
+  "au": "Canon pali (Dīgha Nikāya); tradición oral fijada por escrito hacia el s. I a. C.",
+  "cx": "Los últimos meses del Buda, su muerte en Kusinara y el reparto de sus reliquias.",
+  "tx": "Traducción de Bhikkhu Sujato (SuttaCentral), CC0; se parafrasea."
+ },
+ {
+  "id": "mn10",
+  "n": "Satipaṭṭhāna Sutta (MN 10)",
+  "l": "ind",
+  "a": -400,
+  "b": -100,
+  "lg": "Pali",
+  "au": "Canon pali (Majjhima Nikāya); tradición oral fijada por escrito hacia el s. I a. C.",
+  "cx": "Los cuatro fundamentos de la atención: el cuerpo, las sensaciones, la mente y los fenómenos; empieza por la atención a la respiración.",
+  "tx": "Traducción de Bhikkhu Sujato (SuttaCentral), CC0; se parafrasea."
+ },
+ {
+  "id": "bhpur",
+  "n": "Bhāgavata Purāṇa",
+  "l": "ind",
+  "a": 800,
+  "b": 1000,
+  "lg": "Sánscrito",
+  "au": "Atribuido por la tradición a Vyāsa; la mayoría de los estudiosos lo fecha en los siglos IX o X, en el sur de la India.",
+  "cx": "Las encarnaciones de Vishnu; el libro 10 cuenta por extenso la vida de Krishna. Texto central de la devoción krishnaíta.",
+  "tx": "Se parafrasea; sin edición cotejada en esta versión."
+ },
+ {
+  "id": "barl",
+  "n": "Barlaam y Josafat",
+  "l": "cri",
+  "a": 950,
+  "b": 1050,
+  "lg": "Griego (de versiones georgiana y árabe)",
+  "au": "Atribuido durante siglos a Juan Damasceno; hoy se atribuye la versión griega a Eutimio el Hagiorita (hacia el año 1000).",
+  "cx": "Novela edificante, traducida a casi todas las lenguas de Europa, que adapta la vida del Buda a un santo cristiano.",
+  "tx": "Se parafrasea."
+ },
+ {
+  "id": "shiji",
+  "n": "Sima Qian, Registros del historiador (Shiji)",
+  "l": "chn",
+  "a": -109,
+  "b": -91,
+  "lg": "Chino clásico",
+  "au": "Sima Qian (hacia 145–86 a. C.), historiador de la corte Han, continuando la obra de su padre.",
+  "cx": "Primera historia general de China. El capítulo 47 es la biografía de Confucio; el 63, la de Laozi.",
+  "tx": "Se parafrasea."
+ },
+ {
+  "id": "csp",
+  "n": "Confucius Sinarum Philosophus",
+  "l": "cri",
+  "a": 1687,
+  "b": 1687,
+  "lg": "Latín",
+  "au": "Jesuitas de la misión de China: Prospero Intorcetta, Christian Herdtrich, François de Rougemont y Philippe Couplet.",
+  "cx": "Primera traducción latina amplia de los clásicos confucianos (París, 1687), con una vida de Confucio; dio a conocer a Europa su figura.",
+  "tx": "Se parafrasea."
+ },
+ {
+  "id": "gdn",
+  "n": "Laozi de Guodian",
+  "l": "chn",
+  "a": -300,
+  "b": -300,
+  "lg": "Chino antiguo (escritura de Chu)",
+  "au": "Copias anónimas en tiras de bambú de una tumba de Guodian (Hubei), excavada en 1993.",
+  "cx": "Tres grupos de tiras con unos dos quintos del Tao Te Ching actual, en otro orden.",
+  "tx": "Se parafrasea."
+ },
+ {
+  "id": "laoming",
+  "n": "Laozi ming (inscripción de Bian Shao)",
+  "l": "chn",
+  "a": 165,
+  "b": 165,
+  "lg": "Chino clásico",
+  "au": "Bian Shao, funcionario de la corte del emperador Huan de Han.",
+  "cx": "Inscripción conmemorativa del sacrificio imperial a Laozi en Ku (hoy Luyi, Henan); conservada en copias posteriores.",
+  "tx": "Se parafrasea."
+ },
+ {
+  "id": "huahu",
+  "n": "Huahu jing (Laozi convierte a los bárbaros)",
+  "l": "chn",
+  "a": 300,
+  "b": 300,
+  "lg": "Chino clásico",
+  "au": "Atribuido a Wang Fu, maestro taoísta de hacia el 300.",
+  "cx": "Polémica taoísta contra el budismo: Laozi habría ido a la India y enseñado allí como el Buda. Ampliado varias veces; prohibido y quemado en 1281.",
+  "tx": "Se parafrasea."
+ },
+ {
+  "id": "chup",
+  "n": "Chāndogya Upaniṣad",
+  "l": "ind",
+  "a": -700,
+  "b": -500,
+  "lg": "Sánscrito védico tardío",
+  "au": "Anónima; ligada al Samaveda. Una de las Upanishads más antiguas.",
+  "cx": "Diálogos sobre el Atman y el Brahman («tú eres eso», 6.8.7) y sobre el sentido interior del sacrificio.",
+  "tx": "F. Max Müller, Sacred Books of the East 1 (1879), dominio público; se parafrasea."
+ },
+ {
+  "id": "helio",
+  "n": "Columna de Heliodoro (Besnagar)",
+  "l": "ind",
+  "a": -113,
+  "b": -113,
+  "lg": "Prácrito (escritura brahmi)",
+  "au": "Mandada levantar por Heliodoro, embajador del rey indogriego Antialcidas.",
+  "cx": "Columna con un Garuda en lo alto, dedicada a Vasudeva, en Besnagar (Vidisha, Madhya Pradesh); fecha aproximada.",
+  "tx": "Se parafrasea."
+ },
+ {
+  "id": "arr",
+  "n": "Arriano, Índica (citando a Megástenes)",
+  "l": "gre",
+  "a": 130,
+  "b": 150,
+  "lg": "Griego",
+  "au": "Arriano de Nicomedia, que resume la obra perdida de Megástenes, embajador de Seleuco en la corte de Chandragupta hacia el 300 a. C.",
+  "cx": "Descripción de la India: pueblos, ciudades, costumbres y dioses, identificados con dioses griegos.",
+  "tx": "Se parafrasea."
+ },
+ {
+  "id": "mbh",
+  "n": "Mahābhārata",
+  "l": "ind",
+  "a": -400,
+  "b": 400,
+  "lg": "Sánscrito",
+  "au": "Atribuido a Vyāsa; compuesto y ampliado durante siglos.",
+  "cx": "La epopeya de la guerra entre Pandavas y Kauravas; contiene la Bhagavad Gita (libro 6) y la muerte de Krishna (libro 16).",
+  "tx": "Se parafrasea."
+ },
+ {
+  "id": "filo",
+  "n": "Filocalia",
+  "l": "cri",
+  "a": 1782,
+  "b": 1782,
+  "lg": "Griego",
+  "au": "Compilada por Nicodemo del Monte Athos y Macario de Corinto; publicada en Venecia en 1782.",
+  "cx": "Textos de monjes orientales de los siglos IV al XV sobre la vigilancia interior y la oración del corazón.",
+  "tx": "Se parafrasea."
+ },
+ {
+  "id": "ghaz",
+  "n": "Al-Ghazali, El que libra del error (al-Munqidh min al-dalal)",
+  "l": "isl",
+  "a": 1100,
+  "b": 1108,
+  "lg": "Árabe",
+  "au": "Abu Hamid al-Ghazali (1058–1111), teólogo y místico persa.",
+  "cx": "Autobiografía intelectual: la crisis de la duda, el examen de los teólogos, los filósofos y los ismailíes; el camino de los sufíes.",
+  "tx": "C. Field, «The Confessions of al-Ghazzali» (1909), dominio público; se parafrasea."
  },
  {
   "id": "brup",
