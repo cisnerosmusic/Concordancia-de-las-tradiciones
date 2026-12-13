@@ -5,7 +5,7 @@
 - Lote 4 de fichas nuevas (América y África): Quetzalcóatl, Viracocha y Orunmilá (figuras), La adivinación (prácticas), El embaucador y transgresor y Los gemelos míticos (mitos).
 - Biblioteca: el Popol Vuh se completa con la historia de los gemelos Hun-ahpu y Xbalanque (Vucub-caquix y sus hijos, Hun-hun-ahpu en Xibalbá, Xquic y el nacimiento de los gemelos, los gemelos en Xibalbá, el Sol y la Luna); ahora tiene seis capítulos y los hombres de maíz pasan al capítulo 6.
 - Biblioteca: textos nuevos con su introducción: Sahagún, Historia general (libro 1, cap. V; libro 3, caps. III–XIV, sobre Quetzalcóatl y Tula), Betanzos, Suma y narración de los Incas (caps. I–II) y Cieza de León, El señorío de los Incas (cap. V), sobre Viracocha.
-- Veinte fuentes nuevas en el catálogo y veintiséis pasajes nuevos; las fichas de la creación y de Adán y Eva siguen la nueva numeración del Popol Vuh.
+- Veinte fuentes nuevas en el catálogo y veinticuatro pasajes nuevos; las fichas de la creación y de Adán y Eva siguen la nueva numeración del Popol Vuh.
 
 ## v0.5.9 · 2026-12-13
 
