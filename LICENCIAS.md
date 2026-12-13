@@ -56,6 +56,7 @@ Dominio público o CC0: sin restricciones.
 | `biblioteca/pli/` | Pali del Kālāma Sutta y del Dhammapada (edición Mahāsaṅgīti) en SuttaCentral, CC0. |
 | `biblioteca/popv/` | Texto castellano de dominio público (edición de 1857). |
 | `biblioteca/rv/` | Reina-Valera 1909, dominio público; texto digital BibleAquifer (CC0). |
+| `biblioteca/san/` | Sánscrito de la Bhagavad Gita, dominio público; datos de gita/gita (Unlicense). |
 | `datos/mapa-base.json` | Contornos de tierra derivados de Natural Earth (dominio público). |
 
 ## Obra del proyecto (CC BY 4.0)
@@ -80,6 +81,7 @@ CC BY 4.0 (obra del proyecto): uso libre, incluso comercial, citando la autoría
 | `biblioteca/enu/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
 | `biblioteca/gat/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
 | `biblioteca/gil/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
+| `biblioteca/git/` | Traducción del proyecto (CC BY 4.0) directa del sánscrito (dominio público). |
 | `biblioteca/hamm/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
 | `biblioteca/isht/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
 | `biblioteca/jas/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |

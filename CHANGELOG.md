@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## 0.5.6 · 13 dic 2026 · Lote 2: la Bhagavad Gita
+
+- **Bhagavad Gita** completa: 18 capítulos, 701 estrofas (con 13:1, que falta en muchos manuscritos), traducción directa del sánscrito por el proyecto, con el sánscrito en devanagari en paralelo (dominio público; datos de gita/gita, Unlicense). Fuente Noto Serif Devanagari cargada solo cuando hace falta.
+- Introducción de ocho apartados: la historicidad de Krishna, no demostrada; la datación (s. II a. C.–II d. C.); los versos 2:19–20 y la Katha Upanishad; la inscripción de Heliodoro en Besnagar; la tensión entre la no violencia y la exhortación al combate, y el deber de casta por nacimiento (3:35, 18:41–48).
+- Hoja de ruta: lote 2 en curso.
+
 ## 0.5.5 · 12 dic 2026 · Lote 2: las Analectas de Confucio
 
 - **Analectas** completas: los 20 libros en 512 capítulos (división de Yang Bojun), traducción directa del chino clásico por el proyecto, cotejada con James Legge (dominio público), con el chino en paralelo. El texto chino viene del repositorio chinese-poetry (MIT), pasado a caracteres tradicionales con OpenCC y corregido a mano contra el chino de la edición de Legge (por ejemplo, 穀, 竈, 曆, 弔, 尸 y 硜, que la conversión automática había cambiado).

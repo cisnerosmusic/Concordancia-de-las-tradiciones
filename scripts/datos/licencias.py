@@ -36,6 +36,8 @@ BIBLIOTECA={
  'pli':('dp','Pali del Kālāma Sutta y del Dhammapada (edición Mahāsaṅgīti) en SuttaCentral, CC0.'),
  'dhp':('proyecto','Traducción del proyecto (CC BY 4.0) desde el pali (SuttaCentral, CC0), guiada por Sujato (CC0) y cotejada con Müller 1881 (dominio público).'),
  'ana':('proyecto','Traducción del proyecto (CC BY 4.0) desde el chino; texto chino de chinese-poetry (MIT) pasado a tradicionales con OpenCC y corregido contra Legge (dominio público).'),
+ 'git':('proyecto','Traducción del proyecto (CC BY 4.0) directa del sánscrito (dominio público).'),
+ 'san':('dp','Sánscrito de la Bhagavad Gita, dominio público; datos de gita/gita (Unlicense).'),
  'ttc':('proyecto','Traducción del proyecto (CC BY 4.0) desde el chino de la recensión de Wang Bi (dominio público, transcripción de Wikisource), cotejada con Legge 1891 (dominio público).'),
  'avo':('proyecto','Traducción del proyecto (CC BY 4.0) desde el hebreo de Vilna (dominio público); cotejo puntual con Kulp (CC BY).'),
 }

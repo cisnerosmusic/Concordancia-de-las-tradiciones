@@ -140,6 +140,12 @@
    "edicion": "Epopeya de Gilgamesh, traducción del proyecto desde la versión inglesa de R. Campbell Thompson, «The Epic of Gilgamish» (Londres, 1928)",
    "licencia_original": "Texto inglés de dominio público (obra de 1928; Thompson murió en 1941). Numeración de Thompson por columnas. Traducción del proyecto, revisable"
   },
+  "git": {
+   "clase": "proyecto",
+   "nota": "Traducción del proyecto (CC BY 4.0) directa del sánscrito (dominio público).",
+   "edicion": "Traducción directa del sánscrito por el proyecto, sobre el texto devanagari de dominio público del conjunto de datos gita/gita (GitHub, Unlicense), con su numeración de 701 estrofas",
+   "licencia_original": "Texto sánscrito antiguo, de dominio público. Traducción española del proyecto, revisable"
+  },
   "grc": {
    "clase": "dp",
    "nota": "Nestle 1904, dominio público; datos digitales CC0.",
@@ -265,6 +271,12 @@
    "nota": "Reina-Valera 1909, dominio público; texto digital BibleAquifer (CC0).",
    "edicion": "Reina-Valera 1909",
    "licencia_original": "Dominio público. Texto digital: BibleAquifer/ReinaValera1909 (CC0). Se conserva la ortografía original."
+  },
+  "san": {
+   "clase": "dp",
+   "nota": "Sánscrito de la Bhagavad Gita, dominio público; datos de gita/gita (Unlicense).",
+   "edicion": "Texto sánscrito de la Bhagavad Gita en devanagari, del conjunto de datos gita/gita (GitHub, Unlicense)",
+   "licencia_original": "Dominio público"
   },
   "sarg": {
    "clase": "proyecto",
