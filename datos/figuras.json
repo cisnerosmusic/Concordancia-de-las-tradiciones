@@ -103,7 +103,7 @@
    ],
    [
     "popv",
-    "Popol Vuh 2, 5–9",
+    "Popol Vuh 6, 5–9",
     "Los primeros hombres, hechos de maíz, lo ven y lo saben todo. Los creadores se inquietan: «¿por ventura, han de ser ellos también dioses?»; les empañan los ojos con vaho, como a un espejo. Después, mientras duermen, les dan mujeres.",
     "p",
     "v",
@@ -4741,7 +4741,7 @@
    ],
    [
     "popv",
-    "Popol Vuh 1, 5–9; 2, 1–4",
+    "Popol Vuh 1, 5–9; 6, 1–4",
     "En el silencio, sobre el agua, los creadores Tepeu y Cucumatz dijeron «Tierra» y la tierra surgió. Quisieron seres que los nombraran: los de barro se deshicieron, los de madera no tenían corazón ni entendimiento y fueron destruidos; al fin hicieron a los primeros hombres de masa de maíz.",
     "p",
     "v",
@@ -6294,6 +6294,787 @@
   ],
   "log": [
    "v0.5: ficha nueva (lote 3). Filas de la Biblioteca cotejadas; las demás, en verificación parcial."
+  ]
+ },
+ {
+  "id": "quetzalcoatl",
+  "n": "Quetzalcóatl",
+  "fam": "fig",
+  "ver": true,
+  "nm": [
+   [
+    "Quetzalcōātl",
+    "",
+    "náhuatl"
+   ],
+   [
+    "Kʼukʼulkan",
+    "",
+    "maya yucateco"
+   ],
+   [
+    "Qʼuqʼumatz",
+    "Cucumatz",
+    "kʼicheʼ"
+   ]
+  ],
+  "d": "«Serpiente emplumada»: uno de los dioses mayores de Mesoamérica. Hay dos figuras que las fuentes mezclan. Una es el dios: creador en las leyendas nahuas de los soles, señor del viento (Ehécatl), patrono de los sacerdotes y de las artes; la serpiente con plumas ya aparece en Teotihuacan hacia el año 200, aunque no se sabe qué nombre le daban allí. La otra es Ce Ácatl Topiltzin Quetzalcóatl, rey sacerdote de Tula, al que un rival engaña y que se va hacia el oriente. Que ese rey existiera es dudoso: las fuentes son todas posteriores a la conquista y mezclan mito, historia de Tula y propaganda de los linajes. También se discute la creencia, muy difundida, de que los mexicas tomaron a Cortés por Quetzalcóatl que volvía.",
+  "lex": [
+   [
+    "quetzalli",
+    "",
+    "Sahagún, libro 1, cap. V",
+    "La pluma larga y verde del quetzal, signo de lo precioso."
+   ],
+   [
+    "cōātl",
+    "",
+    "",
+    "«Serpiente»; también «gemelo», de ahí el cuate mexicano. Algunos autores leen en el nombre «gemelo precioso» y lo relacionan con su doble, Xólotl; es una hipótesis."
+   ]
+  ],
+  "r": [
+   [
+    "teoti",
+    "Templo de la Serpiente Emplumada, Teotihuacan (hacia 200)",
+    "La fachada alterna cabezas de serpiente rodeadas de plumas con otras cabezas de forma geométrica; bajo el templo se enterraron más de cien sacrificados.",
+    "h",
+    "p",
+    "Paráfrasis del proyecto",
+    "Es la imagen más antigua de la serpiente emplumada; no se sabe si los teotihuacanos la llamaban Quetzalcóatl ni qué creían de ella."
+   ],
+   [
+    "popv",
+    "Popol Vuh 1, 5–9; 6, 1–4",
+    "Tepeu y Cucumatz crean la tierra con la palabra; Cucumatz se llama así porque los creadores «estaban cubiertos con plumas verdes».",
+    "p",
+    "v",
+    "Ximénez, ed. Scherzer 1857",
+    "Cucumatz (Qʼuqʼumatz) significa también «serpiente emplumada» en kʼicheʼ. El nombre y la imagen coinciden; si es el mismo dios que el Quetzalcóatl nahua se discute."
+   ],
+   [
+    "hmp",
+    "Historia de los mexicanos II–V",
+    "Quetzalcóatl es uno de los cuatro hijos de la pareja creadora; con Huitzilopochtli hace el fuego, un medio sol, la primera pareja humana y los días; con Tezcatlipoca levanta el cielo.",
+    "m",
+    "v",
+    "Texto castellano de hacia 1535",
+    ""
+   ],
+   [
+    "soles",
+    "Leyenda de los Soles",
+    "Para crear a los hombres de la quinta edad, Quetzalcóatl baja al mundo de los muertos (Mictlan), engaña a su señor para llevarse los huesos de los antiguos y los muele; los dioses se sangran sobre ellos y así nace la nueva humanidad.",
+    "m",
+    "p",
+    "Paráfrasis del proyecto",
+    "Un creador que da su propia sangre por los hombres."
+   ],
+   [
+    "sah",
+    "Sahagún, libro 1, cap. V",
+    "«Este Quetzalcoatl aunque fué hombre, teníanle por dios»; barre el camino a los dioses de la lluvia.",
+    "m",
+    "v",
+    "Sahagún, ed. Bustamante 1829",
+    "Sahagún lo explica como un hombre divinizado, a la manera de los autores cristianos que leían así a los dioses paganos."
+   ],
+   [
+    "sah",
+    "Sahagún, libro 3, caps. III–IV",
+    "En Tula, Quetzalcóatl es rico y penitente; el hechicero Titlacaoan le hace beber pulque: «se emborrachó, y comenzó á llorar tristemente».",
+    "m",
+    "v",
+    "Sahagún, ed. Bustamante 1829",
+    "Véase la ficha del embaucador."
+   ],
+   [
+    "sah",
+    "Sahagún, libro 3, caps. XIII–XIV",
+    "Se va de Tula: «vinieron á llamarme, y llámame el sol»; en la costa se embarca en «una balsa formada de culebras» hacia Tlapallan.",
+    "m",
+    "v",
+    "Sahagún, ed. Bustamante 1829",
+    "El texto no dice que prometiera volver."
+   ],
+   [
+    "landa",
+    "Diego de Landa, Relación de las cosas de Yucatán (hacia 1566)",
+    "Los mayas de Yucatán contaban que un gran señor llamado Kukulcán llegó a Chichén Itzá desde el oeste, gobernó y se volvió a México; añade que entre los mexicanos se le tenía por dios y se le llamaba Quetzalcóatl.",
+    "i",
+    "p",
+    "Paráfrasis del proyecto",
+    "El templo de Kukulcán de Chichén Itzá (siglos IX–XII) muestra la relación con el centro de México; cómo se produjo se discute."
+   ],
+   [
+    "cortes2",
+    "Hernán Cortés, Segunda carta de relación (1520)",
+    "Según Cortés, Moctezuma le dijo que sus antepasados habían llegado guiados por un señor que se fue y que siempre habían esperado que sus descendientes volvieran a sujetarlos; por eso lo recibía como enviado de ese señor.",
+    "h",
+    "p",
+    "Paráfrasis del proyecto",
+    "Cortés no nombra a Quetzalcóatl. La identificación de Cortés con el dios que vuelve aparece en fuentes posteriores (Sahagún, libro 12; cronistas de fines del siglo XVI); muchos historiadores la tienen por una construcción colonial."
+   ],
+   [
+    "cie",
+    "Cieza, El señorío de los Incas, cap. V",
+    "En los Andes, los españoles pensaron que el hombre blanco que enseñó y se fue por el mar «podria ser algun apóstol»; Cieza contesta: «lo cual es burla».",
+    "p",
+    "v",
+    "Cieza, ed. 1880",
+    "En México, Sigüenza y Góngora y después Servando Teresa de Mier identificaron a Quetzalcóatl con el apóstol Tomás. Véase la ficha de Viracocha."
+   ]
+  ],
+  "bib": [
+   "Florescano, E. <i>El mito de Quetzalcóatl</i>. México: Fondo de Cultura Económica, 1993.",
+   "Nicholson, H. B. <i>Topiltzin Quetzalcoatl: The Once and Future Lord of the Toltecs</i>. Boulder: University Press of Colorado, 2001.",
+   "Townsend, C. «Burying the White Gods». <i>American Historical Review</i> 108 (2003): 659–687.",
+   "Restall, M. <i>When Montezuma Met Cortés</i>. Nueva York: Ecco, 2018.",
+   "Sugiyama, S. <i>Human Sacrifice, Militarism, and Rulership: Materialization of State Ideology at the Feathered Serpent Pyramid, Teotihuacan</i>. Cambridge: Cambridge University Press, 2005."
+  ],
+  "log": [
+   "v0.5: ficha nueva (lote 4). Filas del Popol Vuh, de la Historia de los mexicanos, de Sahagún y de Cieza cotejadas con la Biblioteca; las demás, en verificación parcial."
+  ]
+ },
+ {
+  "id": "viracocha",
+  "n": "Viracocha",
+  "fam": "fig",
+  "ver": true,
+  "nm": [
+   [
+    "Wiraqucha",
+    "",
+    "quechua"
+   ],
+   [
+    "Con Tici Viracocha Pachayachachic",
+    "",
+    "quechua, según Betanzos"
+   ],
+   [
+    "Ticiviracocha",
+    "",
+    "quechua, según Cieza"
+   ]
+  ],
+  "d": "El creador de las tradiciones andinas recogidas por los españoles: sale del lago Titicaca, hace el sol, la luna y las estrellas, labra en Tiahuanaco los modelos de los pueblos y los hace salir de la tierra; después recorre los Andes y se va por el mar. Todo lo que se sabe de él viene de crónicas posteriores a la conquista. Los historiadores discuten si era un dios antiguo y general o una elaboración de la teología inca del siglo XV, que los cronistas cristianos convirtieron en un creador único parecido al Dios bíblico. Tampoco se sabe con seguridad qué significa el nombre.",
+  "lex": [
+   [
+    "pacha",
+    "",
+    "Betanzos, cap. II",
+    "«Mundo», «tierra» y también «tiempo»."
+   ],
+   [
+    "yachachiq",
+    "",
+    "Betanzos, cap. II",
+    "«El que enseña» o «el que hace saber»; Betanzos traduce el título entero «Dios hacedor del mundo»."
+   ]
+  ],
+  "r": [
+   [
+    "bet",
+    "Betanzos, cap. I",
+    "En tiempos de oscuridad, «salió de una laguna… un Señor que llamaron Con Tici Viracocha»; en Tiahuanaco hizo el sol, la luna y las estrellas.",
+    "m",
+    "v",
+    "Betanzos, ed. 1880",
+    ""
+   ],
+   [
+    "tora",
+    "Gn 1:16",
+    "«E hizo Dios las dos grandes lumbreras… hizo también las estrellas.»",
+    "p",
+    "v",
+    "Reina-Valera 1909",
+    "Los dos creadores hacen los astros; Viracocha lo hace en un lugar concreto de la tierra."
+   ],
+   [
+    "bet",
+    "Betanzos, cap. I",
+    "A la primera gente, que le hizo un deservicio, «hízolos que se tornasen piedra»; luego labró en piedra los modelos de los pueblos futuros.",
+    "m",
+    "v",
+    "Betanzos, ed. 1880",
+    "Una humanidad fallida y destruida, como los hombres de palo del Popol Vuh."
+   ],
+   [
+    "bet",
+    "Betanzos, cap. II",
+    "Los enviados de Viracocha llaman a cada pueblo desde su fuente, su río o su cueva: «salid é poblad esta tierra».",
+    "m",
+    "v",
+    "Betanzos, ed. 1880",
+    "Cada pueblo nace de su propio lugar de origen (pacarina): no hay una pareja primera común."
+   ],
+   [
+    "bet",
+    "Betanzos, cap. II",
+    "En Cacha los indios quieren matarlo; hace caer fuego del cielo. Los ancianos le describen como «un hombre alto de cuerpo» con vestidura blanca y algo parecido a un breviario en la mano.",
+    "m",
+    "v",
+    "Betanzos, ed. 1880",
+    "El retrato puede estar teñido de ideas cristianas; Betanzos no dice que fuera blanco de piel."
+   ],
+   [
+    "bet",
+    "Betanzos, cap. II",
+    "Llegado a Puerto Viejo, «se metió por la mar juntamente con ellos», andando sobre el agua como si fuera tierra.",
+    "m",
+    "v",
+    "Betanzos, ed. 1880",
+    ""
+   ],
+   [
+    "cie",
+    "Cieza, El señorío de los Incas, cap. V",
+    "Un hombre «blanco de crecido cuerpo» llegó del sur; le llamaban «Hacedor de todas las cosas criadas, Principio dellas, Padre del sol».",
+    "m",
+    "v",
+    "Cieza, ed. 1880",
+    "Cieza distingue a este hacedor de un segundo personaje, sin nombre, que sana enfermos y al que quieren apedrear en Cacha."
+   ],
+   [
+    "cie",
+    "Cieza, El señorío de los Incas, cap. V",
+    "Los partidarios de Huáscar llamaron viracochas a los españoles, «diciendo ser enviados por mano de su gran dios Ticiviracocha»; Cieza rechaza la etimología «espuma de la mar».",
+    "h",
+    "v",
+    "Cieza, ed. 1880",
+    "De aquí y de otros cronistas nace la idea de que los indios creyeron dioses a los españoles; hoy se discute."
+   ],
+   [
+    "molina",
+    "Cristóbal de Molina, Relación de las fábulas y ritos de los incas (hacia 1575)",
+    "El Hacedor destruyó a la primera humanidad con un diluvio; en Tiahuanaco pintó en piedras los pueblos con sus trajes y sus lenguas y los mandó salir de la tierra.",
+    "m",
+    "p",
+    "Paráfrasis del proyecto",
+    "Molina, cura del Cuzco que hablaba quechua, añade el diluvio que no está en Betanzos."
+   ],
+   [
+    "huaro",
+    "Manuscrito de Huarochirí (hacia 1608), cap. 2",
+    "Cuniraya Viracocha, que anda como un pobre harapiento, deja su semen en un fruto de lúcuma; la doncella Cavillaca lo come y queda preñada; avergonzada, huye al mar y se convierte en piedra.",
+    "m",
+    "p",
+    "Paráfrasis del proyecto",
+    "En el único texto andino escrito en quechua, Viracocha aparece también como embaucador. Véase la ficha del embaucador."
+   ]
+  ],
+  "bib": [
+   "Pease, F. <i>El dios creador andino</i>. Lima: Mosca Azul, 1973.",
+   "Urbano, H. «Wiracocha y Ayar». Cuzco: Centro Bartolomé de las Casas, 1981.",
+   "Itier, C. «Viracocha o el océano». <i>Bulletin de l'Institut Français d'Études Andines</i> 42 (2013).",
+   "Salomon, F. y G. Urioste. <i>The Huarochirí Manuscript</i>. Austin: University of Texas Press, 1991."
+  ],
+  "log": [
+   "v0.5: ficha nueva (lote 4). Filas de Betanzos, Cieza y la Biblia cotejadas con la Biblioteca; Molina y Huarochirí, en verificación parcial."
+  ]
+ },
+ {
+  "id": "orunmila",
+  "n": "Orunmilá",
+  "fam": "fig",
+  "ver": true,
+  "nm": [
+   [
+    "Ọ̀rúnmìlà",
+    "Orunmila",
+    "yoruba"
+   ],
+   [
+    "Ifá",
+    "",
+    "yoruba"
+   ],
+   [
+    "Orula",
+    "Orúnmila",
+    "lucumí (Cuba)"
+   ]
+  ],
+  "d": "El orisha de la sabiduría y de la adivinación entre los yorubas de Nigeria y Benín. Se le llama «testigo del destino» porque estuvo presente cuando cada persona eligió su destino antes de nacer. Habla a través del sistema de Ifá: el babalawo, su sacerdote, obtiene uno de los 256 signos (odù) con nueces de palma o con una cadena adivinatoria y recita los versos que le corresponden. En Cuba, la Regla de Ifá lo venera como Orula. Algunas tradiciones lo presentan como un sabio que vivió en Ile-Ife; no hay pruebas históricas de ello. Las fuentes escritas son de fines del siglo XIX en adelante.",
+  "lex": [
+   [
+    "babaláwo",
+    "",
+    "",
+    "«Padre del secreto»: el sacerdote de Ifá."
+   ],
+   [
+    "odù",
+    "",
+    "",
+    "Cada uno de los 256 signos de Ifá, con su conjunto de versos."
+   ]
+  ],
+  "r": [
+   [
+    "yor",
+    "Tradición oral de Ife",
+    "Orunmilá está presente en la creación del mundo y conoce el destino de cada ser; en las versiones de Ifá aconseja a los otros orishas qué sacrificios deben hacer para que sus empresas salgan bien.",
+    "m",
+    "p",
+    "Paráfrasis del proyecto",
+    ""
+   ],
+   [
+    "ellis",
+    "A. B. Ellis, The Yoruba-speaking Peoples (1894)",
+    "Ifá es el dios de la adivinación y de la palabra de los otros dioses; se le consulta antes de cualquier asunto importante; sus sacerdotes echan dieciséis nueces de palma y marcan las figuras en un tablero con polvo.",
+    "m",
+    "p",
+    "Paráfrasis del proyecto",
+    "Una de las primeras descripciones europeas; Ellis era oficial colonial y no hablaba yoruba."
+   ],
+   [
+    "johnson",
+    "Samuel Johnson, The History of the Yorubas (1921)",
+    "El babalawo enseña durante años los versos de Ifá; el oráculo se consulta en el nacimiento, el matrimonio, la enfermedad y la guerra.",
+    "m",
+    "p",
+    "Paráfrasis del proyecto",
+    "Johnson, pastor anglicano yoruba, terminó la obra en 1897."
+   ],
+   [
+    "ifa",
+    "UNESCO, Sistema de adivinación Ifá (proclamado en 2005)",
+    "El corpus de Ifá contiene 256 signos, cada uno con versos memorizados que tratan de historia, medicina, ética y religión; se transmite de maestro a discípulo.",
+    "m",
+    "p",
+    "Paráfrasis del proyecto",
+    "La UNESCO lo inscribió en la lista del patrimonio cultural inmaterial en 2008."
+   ],
+   [
+    "tora",
+    "Éx 28:30",
+    "«Y pondrás en el racional del juicio Urim y Thummim… delante de Jehová.»",
+    "p",
+    "v",
+    "Reina-Valera 1909",
+    "El sumo sacerdote de Israel también consultaba a Dios con objetos sagrados. Véase la ficha de la adivinación."
+   ]
+  ],
+  "bib": [
+   "Bascom, W. <i>Ifa Divination: Communication between Gods and Men in West Africa</i>. Bloomington: Indiana University Press, 1969.",
+   "Abímbọ́lá, W. <i>Ifá: An Exposition of Ifá Literary Corpus</i>. Ibadan: Oxford University Press Nigeria, 1976.",
+   "Ellis, A. B. <i>The Yoruba-speaking Peoples of the Slave Coast of West Africa</i>. Londres: Chapman and Hall, 1894.",
+   "Bolívar, N. <i>Los orishas en Cuba</i>. La Habana: Ediciones Unión, 1990."
+  ],
+  "log": [
+   "v0.5: ficha nueva (lote 4). No hay aún textos de Ifá en la Biblioteca: las filas yorubas están en verificación parcial."
+  ]
+ },
+ {
+  "id": "adivinacion",
+  "n": "La adivinación",
+  "fam": "pra",
+  "ver": true,
+  "nm": [],
+  "d": "Preguntar a lo divino, o a lo oculto, qué va a pasar o qué conviene hacer: echando suertes, leyendo las entrañas de un animal, el vuelo de las aves, grietas en el hueso o figuras en el suelo, consultando a los muertos o a un oráculo. Casi todas las culturas antiguas la practicaron; algunas la aceptan solo por medios autorizados (Urim y Tumim, la suerte en manos de Dios) y prohíben los demás.",
+  "lex": [
+   [
+    "גּוֹרָל",
+    "gôrāl",
+    "Pr 16:33",
+    "«Suerte», la piedrecilla que se echa; de ahí «lo que le toca a cada uno»."
+   ],
+   [
+    "ifá",
+    "",
+    "",
+    "El oráculo yoruba (véase Orunmilá)."
+   ]
+  ],
+  "r": [
+   [
+    "tora",
+    "Dt 18:10–12",
+    "«No sea hallado en ti… practicante de adivinaciones, ni agorero, ni sortílego… ni quien pregunte á los muertos.»",
+    "p",
+    "v",
+    "Reina-Valera 1909",
+    ""
+   ],
+   [
+    "tora",
+    "Éx 28:30",
+    "«pondrás en el racional del juicio Urim y Thummim».",
+    "p",
+    "v",
+    "Reina-Valera 1909",
+    "La adivinación permitida: por medio del sumo sacerdote. No se sabe cómo eran ni cómo funcionaban."
+   ],
+   [
+    "hdt",
+    "1 S 28:7–15",
+    "Saúl, sin respuesta de Dios «ni por mano de profetas, ni por sueños», busca a la mujer de Endor para que le haga subir a Samuel.",
+    "p",
+    "v",
+    "Reina-Valera 1909",
+    ""
+   ],
+   [
+    "escr",
+    "Pr 16:33",
+    "«La suerte se echa en el seno: mas de Jehová es el juicio de ella.»",
+    "p",
+    "v",
+    "Reina-Valera 1909",
+    ""
+   ],
+   [
+    "hch",
+    "Hch 1:24–26",
+    "Los apóstoles oran y echan suertes: «cayó la suerte sobre Matías».",
+    "p",
+    "v",
+    "Reina-Valera 1909",
+    ""
+   ],
+   [
+    "cor",
+    "5:90",
+    "«El vino, el juego de azar, las piedras erguidas y las flechas adivinatorias no son sino una impureza obra de Satanás.»",
+    "p",
+    "v",
+    "Traducción del proyecto desde el árabe",
+    "El islam prohíbe echar suertes con flechas (azlām), práctica de la Arabia preislámica."
+   ],
+   [
+    "baru",
+    "Textos de extispicina babilonios (Bārûtu)",
+    "El adivino (bārû) examina el hígado de un cordero sacrificado; cada marca tiene su presagio: «si la vesícula está hinchada a la derecha…».",
+    "p",
+    "p",
+    "Paráfrasis del proyecto",
+    "Se conservan modelos de hígado en arcilla para enseñar el oficio."
+   ],
+   [
+    "shang",
+    "Inscripciones oraculares de Anyang (hacia 1250–1050 a. C.)",
+    "Los reyes Shang preguntaban a sus antepasados aplicando calor a caparazones de tortuga y omóplatos de buey; leían las grietas y grababan la pregunta y la respuesta.",
+    "p",
+    "p",
+    "Paráfrasis del proyecto",
+    "Son los textos chinos más antiguos conservados."
+   ],
+   [
+    "ana",
+    "Analectas 7:17",
+    "Confucio: «Si me dieran unos años más para estudiar el Libro de los Cambios hasta los cincuenta, podría no cometer grandes errores».",
+    "p",
+    "v",
+    "Traducción del proyecto desde el chino",
+    "El Libro de los Cambios (Yijing) nació como manual adivinatorio; el pasaje es dudoso."
+   ],
+   [
+    "dn1",
+    "Brahmajāla Sutta (DN 1)",
+    "Entre las cosas de las que se aparta el monje están leer señales en el cuerpo, interpretar sueños, predecir por los astros y consultar a los espíritus: son «artes bajas».",
+    "p",
+    "p",
+    "Sujato (SuttaCentral, CC0), paráfrasis",
+    ""
+   ],
+   [
+    "cicdiv",
+    "Cicerón, Sobre la adivinación (44 a. C.)",
+    "Quinto defiende la adivinación con los augurios y los oráculos; Marco, el propio Cicerón, la critica: no puede haber ciencia de lo que sucede por azar.",
+    "p",
+    "p",
+    "Paráfrasis del proyecto",
+    "El primer examen crítico de la adivinación que se conserva."
+   ],
+   [
+    "ellis",
+    "A. B. Ellis, The Yoruba-speaking Peoples (1894)",
+    "Los sacerdotes de Ifá echan dieciséis nueces de palma y marcan las figuras en un tablero con polvo.",
+    "p",
+    "p",
+    "Paráfrasis del proyecto",
+    "Véase la ficha de Orunmilá."
+   ],
+   [
+    "popv",
+    "Popol Vuh 1, 14–15",
+    "Los creadores piden a Xpiyacoc y Xmucane, «los adivinos», que vean si los hombres deben hacerse de palo: «echad suertes con maises y con tzités».",
+    "p",
+    "v",
+    "Ximénez, ed. Scherzer 1857",
+    "Los dioses mismos consultan la suerte. Los adivinos mayas siguen usando hoy semillas de tzité."
+   ]
+  ],
+  "bib": [
+   "Cryer, F. H. <i>Divination in Ancient Israel and its Near Eastern Environment</i>. Sheffield: JSOT Press, 1994.",
+   "Koch-Westenholz, U. <i>Babylonian Liver Omens</i>. Copenhague: Museum Tusculanum, 2000.",
+   "Keightley, D. N. <i>Sources of Shang History</i>. Berkeley: University of California Press, 1978.",
+   "Bascom, W. <i>Ifa Divination</i>. Bloomington: Indiana University Press, 1969."
+  ],
+  "log": [
+   "v0.5: ficha nueva (lote 4). Filas bíblicas, coránicas, de las Analectas y del Popol Vuh cotejadas con la Biblioteca; las demás, en verificación parcial."
+  ]
+ },
+ {
+  "id": "embaucador",
+  "n": "El embaucador y transgresor",
+  "fam": "mit",
+  "ver": true,
+  "nm": [],
+  "d": "El personaje que engaña, roba, cambia de forma, rompe las reglas y se burla de los dioses y de los hombres. A veces trae bienes (el fuego, la luz, la lira) y a veces solo caos; a menudo es las dos cosas. Los estudiosos lo llaman con la palabra inglesa trickster. Se discute si es un tipo universal o una etiqueta que junta figuras muy distintas.",
+  "lex": [
+   [
+    "trickster",
+    "",
+    "",
+    "«Embaucador»: término de la antropología desde fines del siglo XIX."
+   ]
+  ],
+  "r": [
+   [
+    "yor",
+    "Tradición yoruba (Èṣù)",
+    "Èṣù se pasea entre dos amigos con un gorro rojo por un lado y negro por el otro; cada uno jura que era de un color y acaban peleando, mientras Èṣù se ríe.",
+    "m",
+    "p",
+    "Paráfrasis del proyecto",
+    "Versión muy difundida; no se ha verificado su primera fuente escrita. Èṣù es también el mensajero que lleva los sacrificios prescritos por Ifá."
+   ],
+   [
+    "hhom",
+    "Himno homérico a Hermes",
+    "El día en que nace, Hermes sale de la cuna, inventa la lira con una tortuga, roba las vacas de Apolo haciéndolas andar hacia atrás y jura ante Zeus que no sabe nada.",
+    "m",
+    "p",
+    "Paráfrasis del proyecto",
+    "Apolo acaba encantado con la lira y los dos se reconcilian."
+   ],
+   [
+    "hes",
+    "Hesíodo, Teogonía 535–616",
+    "Prometeo engaña a Zeus en el reparto del sacrificio y roba el fuego para los hombres; Zeus responde enviando a la primera mujer, Pandora.",
+    "p",
+    "p",
+    "Paráfrasis del proyecto",
+    ""
+   ],
+   [
+    "edda",
+    "Snorri, Edda menor (Gylfaginning 49)",
+    "Loki, hermoso y astuto, unas veces ayuda a los dioses y otras los pone en peligro; hace que el ciego Höd mate a Balder con una rama de muérdago.",
+    "m",
+    "p",
+    "Paráfrasis del proyecto",
+    "Aquí el embaucador se vuelve enemigo de los dioses y acaba encadenado."
+   ],
+   [
+    "sah",
+    "Sahagún, libro 3, cap. V",
+    "Titlacaoan «se volvió y convirtió en un indio forastero y se llamó Tobeyo»; desnudo en el mercado, enamora a la hija del señor de Tula.",
+    "m",
+    "v",
+    "Sahagún, ed. Bustamante 1829",
+    "Titlacaoan es Tezcatlipoca. Sus burlas acaban con Tula."
+   ],
+   [
+    "sah",
+    "Sahagún, libro 3, cap. IX",
+    "El hechicero «hacia bailar un muchachuelo en la palma de sus manos»; los toltecas se aplastan unos a otros para verlo.",
+    "m",
+    "v",
+    "Sahagún, ed. Bustamante 1829",
+    ""
+   ],
+   [
+    "popv",
+    "Popol Vuh 5, 4",
+    "En la casa oscura de Xibalbá los gemelos no queman el ocote, sino que ponen en su lugar plumas rojas de guacamaya.",
+    "m",
+    "v",
+    "Ximénez, ed. Scherzer 1857",
+    "Los gemelos vencen a los señores de la muerte con engaños, no con fuerza."
+   ],
+   [
+    "huaro",
+    "Manuscrito de Huarochirí, cap. 2",
+    "Cuniraya Viracocha, vestido de pobre, deja preñada a Cavillaca con un fruto de lúcuma.",
+    "m",
+    "p",
+    "Paráfrasis del proyecto",
+    "Véase la ficha de Viracocha."
+   ],
+   [
+    "pane",
+    "Pané, caps. X–XI",
+    "Deminán Caracaracol descuelga la calabaza de Giaia; al caer se rompe y de ella sale el mar; después pide cazabe al viejo Bayamanaco.",
+    "p",
+    "v",
+    "Traducción del proyecto desde el italiano",
+    "El mar nace de una travesura."
+   ],
+   [
+    "boas",
+    "Franz Boas, Tsimshian Mythology (1916)",
+    "El Cuervo, hambriento y travieso, roba la luz del día que un jefe guardaba en una caja y la suelta sobre el mundo.",
+    "m",
+    "p",
+    "Paráfrasis del proyecto",
+    "Uno de los ciclos del Cuervo de la costa del Pacífico norte de América."
+   ],
+   [
+    "rattray",
+    "R. S. Rattray, Akan-Ashanti Folk-Tales (1930)",
+    "Anansi, la araña, consigue del dios del cielo que todas las historias se llamen suyas trayéndole, con astucias, a la pitón, al leopardo, a los avispones y a un espíritu del bosque.",
+    "m",
+    "p",
+    "Paráfrasis del proyecto",
+    "Anansi pasó con los esclavos al Caribe."
+   ],
+   [
+    "tora",
+    "Gn 27:18–24",
+    "Jacob se hace pasar por Esaú ante su padre ciego: «La voz es la voz de Jacob, mas las manos, las manos de Esaú».",
+    "h",
+    "v",
+    "Reina-Valera 1909",
+    "Varios estudiosos (Susan Niditch) leen a Jacob como un embaucador bíblico; el relato no lo condena expresamente."
+   ]
+  ],
+  "bib": [
+   "Radin, P. <i>The Trickster: A Study in American Indian Mythology</i>. Nueva York: Philosophical Library, 1956.",
+   "Hyde, L. <i>Trickster Makes This World</i>. Nueva York: Farrar, Straus and Giroux, 1998.",
+   "Pelton, R. D. <i>The Trickster in West Africa</i>. Berkeley: University of California Press, 1980.",
+   "Niditch, S. <i>Underdogs and Tricksters</i>. San Francisco: Harper and Row, 1987."
+  ],
+  "log": [
+   "v0.5: ficha nueva (lote 4). Filas de Sahagún, del Popol Vuh, de Pané y de la Biblia cotejadas con la Biblioteca; las demás, en verificación parcial."
+  ]
+ },
+ {
+  "id": "gemelos",
+  "n": "Los gemelos míticos",
+  "fam": "mit",
+  "ver": true,
+  "nm": [],
+  "d": "Hermanos nacidos a la vez que fundan pueblos, vencen monstruos, se enfrentan entre sí o representan dos fuerzas opuestas. En muchas culturas el nacimiento de gemelos se vivió como algo extraordinario, sagrado o peligroso.",
+  "lex": [
+   [
+    "תְּאוֹמִים",
+    "təʾômîm",
+    "Gn 25:24",
+    "«Mellizos». De la forma aramea viene el nombre del apóstol Tomás, «el gemelo»."
+   ],
+   [
+    "yə̄mā",
+    "",
+    "Yasna 30:3",
+    "«Gemelos» en avéstico: así llama Zaratustra a los dos espíritus primordiales."
+   ]
+  ],
+  "r": [
+   [
+    "popv",
+    "Popol Vuh 4, 2",
+    "La cabeza de Hun-hun-ahpu, colgada en un árbol de Xibalbá, escupe en la mano de la doncella Xquic: «Te he dado… señal en mi saliva y mi baba».",
+    "m",
+    "v",
+    "Ximénez, ed. Scherzer 1857",
+    "Así quedan concebidos los gemelos."
+   ],
+   [
+    "popv",
+    "Popol Vuh 4, 6–7",
+    "Nacen «Hun-ahpu y Xbalanque», sus hermanos mayores los maltratan y los gemelos los convierten en monos.",
+    "m",
+    "v",
+    "Ximénez, ed. Scherzer 1857",
+    "Dos parejas de hermanos: los mayores, artistas envidiosos; los menores, cazadores astutos."
+   ],
+   [
+    "popv",
+    "Popol Vuh 5, 15–17",
+    "Tras vencer a los señores de Xibalbá, «uno de ellos fué puesto por sol, y el otro por luna».",
+    "m",
+    "v",
+    "Ximénez, ed. Scherzer 1857",
+    "Los gemelos que vengan a su padre y se convierten en astros."
+   ],
+   [
+    "tora",
+    "Gn 25:21–26",
+    "«Dos gentes hay en tu seno… he aquí mellizos en su vientre»: Jacob nace agarrado al talón de Esaú.",
+    "p",
+    "v",
+    "Reina-Valera 1909",
+    "Los gemelos rivales son los antepasados de dos pueblos, Israel y Edom."
+   ],
+   [
+    "livio",
+    "Tito Livio, Desde la fundación de la ciudad 1.4–7",
+    "Rómulo y Remo, hijos de Marte y de una vestal, son abandonados en el Tíber, amamantados por una loba y criados por un pastor; al fundar Roma discuten por los augurios y Rómulo mata a Remo.",
+    "p",
+    "p",
+    "Paráfrasis del proyecto",
+    ""
+   ],
+   [
+    "hhom",
+    "Himno homérico 33, a los Dioscuros",
+    "Cástor y Pólux, hijos de Zeus, socorren a los marineros en la tormenta y calman los vientos.",
+    "p",
+    "p",
+    "Paráfrasis del proyecto",
+    "En otras versiones solo Pólux es inmortal y comparte su inmortalidad con su hermano."
+   ],
+   [
+    "gath",
+    "Yasna 30:3–6; 45:2",
+    "«Así son los espíritus primordiales que, como una pareja… (Son) una cosa mejor y otra peor.»",
+    "p",
+    "v",
+    "Mills 1887",
+    "La palabra avéstica traducida por «pareja» significa «gemelos»."
+   ],
+   [
+    "eznik",
+    "Eznik de Kolb, Contra las sectas (siglo V)",
+    "Según los zurvanitas, el dios Zurván deseó un hijo y concibió dos: Ohrmazd por su sacrificio, Ahrimán por su duda; prometió el reino al primero que naciera y Ahrimán se adelantó.",
+    "i",
+    "p",
+    "Paráfrasis del proyecto",
+    "La doctrina zurvanita desarrolla la idea de los «gemelos» de Yasna 30:3."
+   ],
+   [
+    "pane",
+    "Pané, caps. X–XI",
+    "«los cuatro hijos gemelos de Itiba Tahuuaua, que murió de parto» descuelgan la calabaza de la que sale el mar.",
+    "p",
+    "v",
+    "Traducción del proyecto desde el italiano",
+    "Cuatro hermanos nacidos a la vez, protagonistas del origen del mar en la tradición taína."
+   ],
+   [
+    "ellis",
+    "A. B. Ellis, The Yoruba-speaking Peoples (1894)",
+    "Los yorubas veneran a los gemelos (ibeji) y, si uno muere, la madre lleva una figura de madera en su lugar y la cuida como al niño vivo.",
+    "p",
+    "p",
+    "Paráfrasis del proyecto",
+    "La tierra yoruba tiene una de las tasas de nacimientos de gemelos más altas del mundo."
+   ]
+  ],
+  "bib": [
+   "Tedlock, D. <i>Popol Vuh</i>. Edición revisada. Nueva York: Simon and Schuster, 1996.",
+   "Ward, D. <i>The Divine Twins: An Indo-European Myth in Germanic Tradition</i>. Berkeley: University of California Press, 1968.",
+   "Zaehner, R. C. <i>Zurvan: A Zoroastrian Dilemma</i>. Oxford: Clarendon Press, 1955.",
+   "Peek, P. M. (ed.). <i>Twins in African and Diaspora Cultures</i>. Bloomington: Indiana University Press, 2011."
+  ],
+  "log": [
+   "v0.5: ficha nueva (lote 4). Filas del Popol Vuh, de la Biblia, de las Gathas y de Pané cotejadas con la Biblioteca; las demás, en verificación parcial."
   ]
  }
 ]

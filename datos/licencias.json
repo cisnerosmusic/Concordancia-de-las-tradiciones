@@ -62,6 +62,12 @@
    "edicion": "Beroso, fragmentos de la Babyloniaca sobre los orígenes, traducción del proyecto desde la versión inglesa de I. P. Cory, «Ancient Fragments» (Londres, 1832)",
    "licencia_original": "Texto inglés de dominio público (obra de 1832). Capítulo 1: fragmentos transmitidos por Alejandro Polihístor; capítulo 2: por Apolodoro; capítulo 3: por Abideno. Numeración por párrafos del proyecto. Traducción del proyecto, revisable"
   },
+  "bet": {
+   "clase": "dp",
+   "nota": "Texto castellano de 1551 (edición de 1880), dominio público; transcripción del Proyecto Gutenberg.",
+   "edicion": "Juan de Betanzos, Suma y narración de los Incas, capítulos I y II, según la edición de Marcos Jiménez de la Espada (Madrid, 1880), en la transcripción del Proyecto Gutenberg",
+   "licencia_original": "Texto castellano de 1551, en edición de 1880, de dominio público. Se conservan la ortografía de la edición y sus corchetes; se quitan las llamadas a notas. Párrafos de la edición"
+  },
   "bun": {
    "clase": "proyecto",
    "nota": "Traducción del proyecto (CC BY 4.0) desde un texto de dominio público.",
@@ -73,6 +79,12 @@
    "nota": "Traducción del proyecto desde R. H. Charles (1913, dominio público) en la transcripción del Wesley Center for Applied Theology, que solo permite uso personal o académico no comercial.",
    "edicion": "Traducción del proyecto desde la versión inglesa de R. H. Charles, «Fragments of a Zadokite Work», en «The Apocrypha and Pseudepigrapha of the Old Testament», vol. 2 (Oxford, 1913), pp. 799–834, hecha sobre el texto hebreo publicado por Solomon Schechter (1910); transcripción digital del Wesley Center for Applied Theology",
    "licencia_original": "Traducción de Charles de dominio público. La transcripción del Wesley Center permite el uso personal y académico no comercial con su aviso. Traducción española del proyecto, revisable"
+  },
+  "cie": {
+   "clase": "dp",
+   "nota": "Texto castellano de hacia 1550 (edición de 1880), dominio público; transcripción del Proyecto Gutenberg.",
+   "edicion": "Pedro Cieza de León, Segunda parte de la Crónica del Perú, que trata del señorío de los Incas, capítulo V, según la edición de Marcos Jiménez de la Espada (Madrid, 1880), en la transcripción del Proyecto Gutenberg",
+   "licencia_original": "Texto castellano de hacia 1550, en edición de 1880, de dominio público. Se conserva la ortografía de la edición; se quitan las llamadas a notas. Párrafos de la edición"
   },
   "ciro": {
    "clase": "proyecto",
@@ -271,6 +283,12 @@
    "nota": "Reina-Valera 1909, dominio público; texto digital BibleAquifer (CC0).",
    "edicion": "Reina-Valera 1909",
    "licencia_original": "Dominio público. Texto digital: BibleAquifer/ReinaValera1909 (CC0). Se conserva la ortografía original."
+  },
+  "sah": {
+   "clase": "dp",
+   "nota": "Texto castellano del siglo XVI (edición de 1829), dominio público.",
+   "edicion": "Bernardino de Sahagún, Historia general de las cosas de Nueva España, libro 1, capítulo V, y libro 3, capítulos III a XIV, según la edición de Carlos María de Bustamante (México, 1829), tomo 1",
+   "licencia_original": "Texto castellano del siglo XVI, en edición de 1829, de dominio público; leído sobre el escaneo de archive.org y corregido a mano. Se conserva la ortografía de la edición. Párrafos del proyecto"
   },
   "san": {
    "clase": "dp",

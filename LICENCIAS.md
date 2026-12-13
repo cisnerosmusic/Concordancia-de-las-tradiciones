@@ -50,12 +50,15 @@ Dominio público o CC0: sin restricciones.
 | Ruta | Nota |
 |---|---|
 | `biblioteca/avh/` | Hebreo de la Misná (Avot) según la edición Romm, Vilna 1913, de dominio público, vía Sefaria. |
+| `biblioteca/bet/` | Texto castellano de 1551 (edición de 1880), dominio público; transcripción del Proyecto Gutenberg. |
+| `biblioteca/cie/` | Texto castellano de hacia 1550 (edición de 1880), dominio público; transcripción del Proyecto Gutenberg. |
 | `biblioteca/grc/` | Nestle 1904, dominio público; datos digitales CC0. |
 | `biblioteca/heb/` | Hebreo del Códice de Leningrado según UXLC (Tanach.us), de libre copia. |
 | `biblioteca/hmp/` | Texto castellano del siglo XVI, de dominio público. |
 | `biblioteca/pli/` | Pali del Kālāma Sutta y del Dhammapada (edición Mahāsaṅgīti) en SuttaCentral, CC0. |
 | `biblioteca/popv/` | Texto castellano de dominio público (edición de 1857). |
 | `biblioteca/rv/` | Reina-Valera 1909, dominio público; texto digital BibleAquifer (CC0). |
+| `biblioteca/sah/` | Texto castellano del siglo XVI (edición de 1829), dominio público. |
 | `biblioteca/san/` | Sánscrito de la Bhagavad Gita, dominio público; datos de gita/gita (Unlicense). |
 | `datos/mapa-base.json` | Contornos de tierra derivados de Natural Earth (dominio público). |
 
