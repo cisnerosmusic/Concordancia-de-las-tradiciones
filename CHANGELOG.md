@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## 0.4.8 · 12 dic 2026 · Hoja de ruta
+
+- En el apartado de la versión 0.3 se quitan los rótulos en azul («1. Mesopotamia: hecha» y los demás); el contenido queda en texto corrido.
+
 ## 0.4.7 · 12 dic 2026 · Lema del atlas
 
 - Bajo el título y el subtítulo, en cursiva, el lema del proyecto: «La humanidad no es una respuesta única, sino una extraordinaria diversidad de respuestas ante una realidad compartida.»
