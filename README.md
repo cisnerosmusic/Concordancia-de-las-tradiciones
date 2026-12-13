@@ -2,7 +2,7 @@
 
 *Un estudio histórico de las semejanzas, diferencias y conexiones entre las tradiciones humanas*
 
-**Versión 0.4.15 · borrador en verificación · 12 de diciembre de 2026**
+**Versión 0.5.0 · borrador en verificación · 12 de diciembre de 2026**
 
 Consulta en línea: **https://concordancia.ernestocisneros.art**
 
@@ -69,7 +69,7 @@ La página se lee de arriba abajo en este orden: el mapa «El mundo en el tiempo
 - `biblioteca/bun/`: el Bundahishn completo (34 capítulos, 615 versículos), traducción del proyecto desde la versión inglesa de E. W. West (Sacred Books of the East 5, 1880), de dominio público, según la transcripción digital de Joseph H. Peterson en avesta.org.
 - `datos/`: los mismos datos en formatos abiertos. Se regeneran desde `index.html` con `python3 scripts/datos/exportar.py`; `--comprobar` avisa si alguno ha quedado desfasado.
   - `fuentes.json` y `fuentes.csv`: 109 fuentes con autoría, contexto, fechas y edición de trabajo.
-  - `fichas/`: cada ficha completa en su propio archivo (`fichas/noe.json`, etc.). **Es la fuente de verdad de las fichas**: para corregir una ficha se edita aquí; `index.html` solo guarda su identificador y su nombre, en el orden en que aparecen.
+  - `fichas/`: cada ficha completa en su propio archivo (`fichas/noe.json`, etc.). Cada ficha lleva su familia (`fam`): `fig` figuras, `mit` motivos míticos, `ide` ideas, `pra` prácticas, `pod` poder y orden, `sab` saber y memoria. Las fichas temáticas pueden omitir los nombres en su lengua (`nm`) y las notas de lengua (`lex`). **Es la fuente de verdad de las fichas**: para corregir una ficha se edita aquí; `index.html` solo guarda su identificador y su nombre, en el orden en que aparecen.
   - `figuras.json` y `filas.csv`: 14 fichas (Adán y Eva, Caín y Abel, Enoc, Noé, Abraham, José, Moisés, María, Jesús, Ciro, Pablo, Satán, Resurrección y juicio final, La creación) con sus 301 referencias, su relación y su estado de verificación.
   - `temas.json`: los tres temas transversales («Los que vinieron a enseñar», «Las Marías de cada lugar», «Los orishas cruzan el Atlántico»).
   - `cristianismo.json`: ramas, acontecimientos, pensadores y bibliografía de «El cristianismo: concilios, divisiones y reformas».
@@ -120,4 +120,4 @@ El material de terceros conserva su licencia; no todo admite uso comercial:
 
 El detalle, carpeta por carpeta, está en [LICENCIAS.md](LICENCIAS.md) y en `datos/licencias.json`, que genera `scripts/datos/exportar.py`.
 
-Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 0.4.15 (borrador), 2026. https://concordancia.ernestocisneros.art
+Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 0.5.0 (borrador), 2026. https://concordancia.ernestocisneros.art

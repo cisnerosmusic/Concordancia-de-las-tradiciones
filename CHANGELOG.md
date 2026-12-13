@@ -1,5 +1,14 @@
 # Registro de cambios
 
+## 0.5.0 · 12 dic 2026 · Estructura de la versión 0.5
+
+- Se cierra la versión 0.4 (en 0.4.15) y se declara la 0.5: ampliación de 14 a unas 60 fichas, en seis familias (figuras, motivos míticos, ideas, prácticas, poder y orden, saber y memoria), publicadas en ocho lotes.
+- «Las capas del tiempo» tiene ahora una pestaña por familia, con el número de fichas y de fichas en preparación; cada familia muestra las que vendrán y en qué lote.
+- Plantilla para fichas temáticas: los nombres en su lengua y las notas de lengua son opcionales.
+- Cada ficha de `datos/fichas/` lleva su familia (`fam`); el exportador comprueba que coincide con el índice de `index.html`.
+- Hoja de ruta: criterios de la v0.5 (historicidad dudosa declarada; Mahoma como figura histórica, con prioridad a la crítica; Ubuntu como formulación del siglo XX; una sola ficha para «la realidad sin un dios creador» y «el pensamiento sin revelación») y textos nuevos para la Biblioteca con su dominio público verificado. Se descarta la Edda de Brodeur (1916): su traductor murió en 1971; se usará la de Rasmus B. Anderson (1880).
+- Corrección: al elegir una ficha ya no se desmarca el botón «Mostrar solo los textos de la Biblioteca».
+
 ## 0.4.15 · 12 dic 2026 · Pirqé Avot
 
 - Pirqé Avot (Ética de los Padres) completo en la Biblioteca, en el grupo «Judaísmo rabínico»: seis capítulos, 108 mishnayot, traducción del proyecto desde el hebreo de la edición de Vilna (1913), con el texto hebreo en paralelo. Todo de dominio público u obra del proyecto: sin restricción no comercial.

@@ -2,6 +2,7 @@
  {
   "id": "adan",
   "n": "Adán y Eva",
+  "fam": "fig",
   "ver": true,
   "nm": [
    [
@@ -328,6 +329,7 @@
  {
   "id": "cain",
   "n": "Caín y Abel",
+  "fam": "fig",
   "ver": true,
   "nm": [
    [
@@ -534,6 +536,7 @@
  {
   "id": "enoc",
   "n": "Enoc",
+  "fam": "fig",
   "ver": true,
   "nm": [
    [
@@ -803,6 +806,7 @@
  {
   "id": "noe",
   "n": "Noé y el diluvio",
+  "fam": "fig",
   "ver": true,
   "nm": [
    [
@@ -1101,6 +1105,7 @@
  {
   "id": "abraham",
   "n": "Abraham",
+  "fam": "fig",
   "ver": true,
   "nm": [
    [
@@ -1379,6 +1384,7 @@
  {
   "id": "jose",
   "n": "José",
+  "fam": "fig",
   "ver": true,
   "nm": [
    [
@@ -1642,6 +1648,7 @@
  {
   "id": "moises",
   "n": "Moisés",
+  "fam": "fig",
   "ver": true,
   "nm": [
    [
@@ -1925,6 +1932,7 @@
  {
   "id": "maria",
   "n": "María",
+  "fam": "fig",
   "ver": true,
   "nm": [
    [
@@ -2103,6 +2111,7 @@
  {
   "id": "jesus",
   "n": "Jesús",
+  "fam": "fig",
   "ver": true,
   "nm": [
    [
@@ -2466,6 +2475,7 @@
  {
   "id": "pablo",
   "n": "Pablo de Tarso",
+  "fam": "fig",
   "ver": true,
   "nm": [
    [
@@ -2616,6 +2626,7 @@
  {
   "id": "satan",
   "n": "Satán, Iblís y las figuras del mal",
+  "fam": "fig",
   "ver": true,
   "nm": [
    [
@@ -3090,6 +3101,7 @@
  {
   "id": "ciro",
   "n": "Ciro el Grande",
+  "fam": "fig",
   "ver": true,
   "nm": [
    [
@@ -3255,6 +3267,7 @@
  {
   "id": "juicio",
   "n": "Resurrección y juicio final",
+  "fam": "fig",
   "ver": true,
   "th": "Cuatro ideas del más allá",
   "nm": [
@@ -3578,6 +3591,7 @@
  {
   "id": "creacion",
   "n": "La creación",
+  "fam": "fig",
   "ver": true,
   "th": "Modos de crear el mundo",
   "nm": [

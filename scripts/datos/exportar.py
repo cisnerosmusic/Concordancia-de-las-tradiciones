@@ -36,6 +36,7 @@ def generar():
     fichas=[json.load(open(os.path.join(RAIZ,'datos','fichas',f['id']+'.json'),encoding='utf-8')) for f in D['F']]
     for f,l in zip(fichas,D['F']):
         if f['n']!=l['n']: sys.exit('El nombre de la ficha %s no coincide entre index.html y datos/fichas/'%f['id'])
+        if f.get('fam')!=l.get('fam'): sys.exit('La familia de la ficha %s no coincide entre index.html y datos/fichas/'%f['id'])
     D['F']=fichas
     out['datos/figuras.json']=js(D['F'])
     out['datos/fuentes.json']=js(D['S'])
