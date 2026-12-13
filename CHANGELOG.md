@@ -1,5 +1,12 @@
 # Registro de cambios
 
+## v0.6.9 · 2026-12-13 · camino «Matemáticas antiguas»
+
+- Quinto camino para curiosos, «Matemáticas antiguas», con π como hilo conductor. Pregunta de partida: si la Biblia dice que π vale 3, ¿cómo acabamos calculando billones de sus cifras? Siete etapas: la escritura nacida de la contabilidad y la base 60 de los babilonios (que sigue en los relojes); el «mar de fundición» de 1 Reyes 7:23 (π = 3); el papiro Rhind (3,16), la tablilla de Susa (3,125) y la raíz de 2 de la tablilla YBC 7289; Arquímedes y sus polígonos de 96 lados; Liu Hui y Zu Chongzhi (355/113, récord durante unos novecientos años); Aryabhata, su palabra āsanna («aproximado») y la serie infinita de Madhava; la ley de Indiana de 1897 y el récord de 314 billones de cifras (2025), frente a los 15 decimales que usa la NASA.
+- Es el primer camino que sale del marco temporal del atlas: su última etapa llega a hoy. Datos nuevos con fuente en la bibliografía del camino; lo discutido va como cautela (el grosor del borde del mar de bronce, la tablilla de Susa, lo que intuía Aryabhata).
+- Corrección: al llegar a la página interactiva con el nombre de una ficha en la dirección (por ejemplo, `#oral` desde un camino), la página cargaba la ficha pero se quedaba arriba, en el mapa. Ahora baja hasta la ficha.
+- Queda en preparación «El nacimiento de la música».
+
 ## v0.6.8 · 2026-12-13 · camino «Grecia y Roma»
 
 - Cuarto camino para curiosos, «Grecia y Roma», en el tono cercano de «Solo la Biblia». Pregunta de partida: ¿qué pensaban de los dioses quienes inventaron la filosofía? Siete etapas: los dioses de Hesíodo; los pensadores de Mileto y la crítica de Jenófanes (si los bueyes tuvieran manos, pintarían dioses con forma de buey); el juicio de Sócrates y las Ideas de Platón; los átomos y la vida sin miedo de Epicuro y Lucrecio; los estoicos y los escépticos; Roma, que acoge a Isis, a Mitra y al Sol invicto; el Imperio cristiano y la filosofía griega que pasa al cristianismo.

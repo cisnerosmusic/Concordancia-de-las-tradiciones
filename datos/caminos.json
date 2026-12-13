@@ -397,6 +397,163 @@
    ]
   },
   {
+   "id": "matematicas",
+   "t": "Matemáticas antiguas",
+   "q": "Si la Biblia dice que π vale 3, ¿cómo acabamos calculando billones de sus cifras?",
+   "intro": "Dibuja un círculo. Mide lo que tiene de ancho y lo que mide su contorno. Divide una cosa entre la otra y te saldrá siempre el mismo número, un poco más de tres. Ese número, que hoy llamamos π, ha obsesionado a escribas, sacerdotes, filósofos y astrónomos durante cuatro mil años. Este camino lo persigue de cultura en cultura, con algunas sorpresas por el camino.",
+   "etapas": [
+    {
+     "t": "La escritura nació para llevar cuentas",
+     "p": [
+      "Antes de escribir poemas, los humanos escribieron recibos. Las tablillas más antiguas de Uruk, en Mesopotamia, de entre el 3400 y el 3100 a. C., son de contabilidad: tantas ovejas, tantos sacos de cebada. De esos signos para contar salió la escritura cuneiforme. En los Andes, sin escritura, el quipu guardaba números en cuerdas anudadas.",
+      "Los babilonios contaban de sesenta en sesenta, no de diez en diez. Sesenta se puede dividir exactamente entre 2, 3, 4, 5, 6, 10, 12, 15, 20 y 30: un número comodísimo para repartir. Esa costumbre sigue viva en tu muñeca: una hora tiene 60 minutos y un minuto, 60 segundos."
+     ],
+     "ver": [
+      [
+       "sec",
+       "mundo",
+       "El nacimiento de la escritura en el mapa del atlas"
+      ],
+      [
+       "ficha",
+       "numeros",
+       "Los números y la geometría sagrada"
+      ]
+     ]
+    },
+    {
+     "t": "Un mar de bronce de treinta codos",
+     "p": [
+      "En el templo de Salomón había una enorme pila de bronce para el agua, «el mar de fundición». El primer libro de los Reyes la describe así: «de diez codos del un lado al otro, perfectamente redondo… y ceñíalo alrededor un cordón de treinta codos» (1 Reyes 7:23).",
+      "Haz la cuenta: treinta entre diez da tres. Para el autor, una vuelta mide tres veces el ancho. No era una rareza: muchos cálculos babilonios usaban también el 3. Para medir una vasija, un campo o un granero, bastaba."
+     ],
+     "cautela": "El versículo 26 dice que el borde tenía «un palmo» de grueso. Desde antiguo hay lectores que proponen que el ancho se midió por fuera y el contorno por dentro. Es una explicación posible, no una prueba: el texto describe un objeto, no es un tratado de geometría.",
+     "ver": [
+      [
+       "lib",
+       "1KI-7",
+       "Leer 1 Reyes 7 en la Reina-Valera"
+      ]
+     ]
+    },
+    {
+     "t": "Escribas que sabían más",
+     "p": [
+      "Otros escribas afinaron. Hacia el 1650 a. C., en Egipto, el escriba Ahmose copió el papiro que hoy llamamos Rhind. En uno de sus problemas hay un campo redondo de 9 unidades de diámetro; la receta dice: quita un noveno, te queda 8; multiplica 8 por 8 y tienes el área, 64. Sin saberlo, está usando un π de 3,16: un error de menos del uno por ciento.",
+      "En Mesopotamia, una tablilla hallada en Susa parece usar 3 y un octavo, es decir, 3,125. Y hay una tablilla babilonia más pequeña, del tamaño de una mano, que es una joya: un estudiante dibujó un cuadrado con su diagonal y escribió la raíz cuadrada de 2 con un error de menos de una parte en dos millones. Era, probablemente, un ejercicio de escuela."
+     ],
+     "cautela": "Que la tablilla de Susa use 3,125 como valor del círculo es una interpretación de los especialistas que se ha discutido.",
+     "ver": [
+      [
+       "sec",
+       "mundo",
+       "Egipto y Mesopotamia en el mapa"
+      ]
+     ]
+    },
+    {
+     "t": "Arquímedes encierra el círculo",
+     "p": [
+      "En el siglo III a. C., Arquímedes de Siracusa tuvo una idea brillante. Un círculo es difícil de medir, pero un polígono no. Así que dibujó un hexágono dentro del círculo y otro por fuera; luego fue doblando los lados: 12, 24, 48, hasta 96. El círculo quedaba atrapado entre los dos polígonos.",
+      "Su resultado: π está entre 223/71 y 22/7, es decir, entre 3,1408 y 3,1429. Ya no era una aproximación sin más: era una jaula con dos barrotes demostrados. El 22/7 de Arquímedes se sigue enseñando en las escuelas más de dos mil años después."
+     ],
+     "ver": [
+      [
+       "camino",
+       "grecia",
+       "Grecia y Roma, el camino"
+      ],
+      [
+       "escuela",
+       "pitag",
+       "El pitagorismo: el número como estructura del mundo"
+      ]
+     ]
+    },
+    {
+     "t": "Doce mil lados en China",
+     "p": [
+      "En China se hizo lo mismo, con más paciencia. Liu Hui, en el año 263, aplicó el método de los polígonos y llegó a 3,14. Dos siglos después, Zu Chongzhi, astrónomo y matemático de la corte, siguió el método hasta un polígono de 12.288 lados y concluyó que π está entre 3,1415926 y 3,1415927.",
+      "Nadie en el mundo lo hizo mejor durante unos novecientos años. Zu dejó además una fracción fácil de recordar y asombrosamente precisa: 355/113, que acierta seis decimales. La llamó milü, la «razón cercana»."
+     ],
+     "ver": [
+      [
+       "ficha",
+       "calendario",
+       "Los calendarios: Zu Chongzhi también hizo uno"
+      ]
+     ]
+    },
+    {
+     "t": "Una palabra en sánscrito: «aproximadamente»",
+     "p": [
+      "En el año 499, en la India, Aryabhata tenía veintitrés años y escribió en verso: un círculo de 20.000 de diámetro mide aproximadamente 62.832 de contorno. Eso da 3,1416. Pero lo más interesante es una palabra: āsanna, «aproximado». Aryabhata no presenta su número como el valor exacto, sino como uno que se acerca.",
+      "Hacia 1400, en Kerala, al sur de la India, Madhava de Sangamagrama encontró algo nuevo: una suma infinita de fracciones que se acerca a π tanto como uno quiera. Llegó a once decimales, dos siglos antes de que Europa diera con series parecidas. Mucho después, en la década de 1760, se demostró que π no puede escribirse como una fracción; y en 1882, que es imposible construir con regla y compás un cuadrado de la misma área que un círculo. La «cuadratura del círculo», el sueño de los griegos, era imposible."
+     ],
+     "cautela": "Si Aryabhata intuía que π no es una fracción exacta es una lectura posible de su palabra āsanna; él no lo demostró.",
+     "ver": [
+      [
+       "sec",
+       "pensamiento",
+       "La historia del pensamiento: India y China"
+      ]
+     ]
+    },
+    {
+     "t": "De la vasija a la supercomputadora",
+     "p": [
+      "En 1897, la Cámara de Representantes del estado de Indiana, en Estados Unidos, aprobó por 67 votos contra 0 una ley que, entre otras cosas, implicaba que π vale 3,2. Un profesor de matemáticas, Clarence Waldo, pasaba por allí por otro asunto, se enteró y habló con los senadores. El Senado la aparcó para siempre.",
+      "Hoy π se calcula por deporte. En 2025 un solo servidor trabajó unos 110 días seguidos para obtener 314 billones de cifras. ¿Hace falta? La NASA usa 15 decimales para navegar entre planetas; con unos 40 se podría calcular el contorno del universo observable con un error menor que un átomo. Del cordón de treinta codos a los 314 billones de cifras: π nunca se termina. Y nosotros no hemos dejado de perseguirlo."
+     ],
+     "ver": [
+      [
+       "ficha",
+       "numeros",
+       "Los números y la geometría sagrada"
+      ]
+     ]
+    }
+   ],
+   "preguntas": [
+    "¿Por qué crees que tantas culturas, sin conocerse, se obsesionaron con el círculo?",
+    "Para medir una vasija, ¿el 3 de la Biblia es un error o una aproximación razonable?",
+    "¿Cuántas cifras de π te sabes de memoria? ¿Y cuántas necesitas de verdad?"
+   ],
+   "sigue": [
+    [
+     "ficha",
+     "numeros",
+     "Los números y la geometría sagrada"
+    ],
+    [
+     "ficha",
+     "calendario",
+     "Los calendarios y la medición del tiempo"
+    ],
+    [
+     "camino",
+     "memoria",
+     "La memoria antes de la escritura"
+    ],
+    [
+     "camino",
+     "grecia",
+     "Grecia y Roma"
+    ]
+   ],
+   "bib": [
+    "Papiro matemático Rhind (Museo Británico), problemas 48 y 50. Véase MacTutor History of Mathematics, «Mathematics in Egyptian papyri».",
+    "Muroi, K. «The oldest example of π = 3 + 1/8 in Sumer: calculation of the area of a circular plot». arXiv:1610.03380 (2016). Sobre las tablillas de Susa: Bruins, E. M. y M. Rutten, <i>Textes mathématiques de Suse</i>. París, 1961.",
+    "Fowler, D. y E. Robson. «Square root approximations in Old Babylonian mathematics: YBC 7289 in context». <i>Historia Mathematica</i> 25 (1998), pp. 366–378.",
+    "Arquímedes. <i>Medida del círculo</i>, proposición 3.",
+    "MacTutor History of Mathematics, biografías de Liu Hui, Zu Chongzhi, Aryabhata y Madhava de Sangamagrama.",
+    "Aryabhata. <i>Āryabhaṭīya</i>, Gaṇitapāda 10.",
+    "Edington, W. E. «House Bill No. 246, Indiana State Legislature, 1897». <i>Proceedings of the Indiana Academy of Science</i> 45 (1935), pp. 206–210.",
+    "StorageReview. «StorageReview Sets New Pi Record: 314 Trillion Digits on a Dell PowerEdge R7725» (11 de diciembre de 2025); reconocido por Guinness World Records (junio de 2026).",
+    "Rayman, M. «How Many Decimals of Pi Do We Really Need?». NASA/JPL Edu, 2016."
+   ]
+  },
+  {
    "id": "memoria",
    "t": "La memoria antes de la escritura",
    "q": "¿Cómo se guardaba lo importante cuando nadie sabía escribir?",
@@ -715,10 +872,6 @@
   }
  ],
  "proximos": [
-  [
-   "Matemáticas antiguas",
-   "¿Para qué contaban y medían los primeros pueblos?"
-  ],
   [
    "El nacimiento de la música",
    "¿Cantábamos antes de hablar? Canciones de trabajo, imitar a los animales"
