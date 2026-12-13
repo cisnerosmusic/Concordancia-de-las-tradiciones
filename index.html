@@ -18,8 +18,9 @@ addEventListener('DOMContentLoaded',()=>{new MutationObserver(ms=>{if(hecho.size
    PICTURE: la línea del tiempo por tradiciones, que se ilumina según la figura elegida.
    COLOUR and TYPE: lapislázuli dominante, blanco, bermellón de acento; Marcellus (inscripción) + Spectral, Noto para hebreo, griego y árabe.
    LAYOUT: banda de título, el mapa a todo ancho, la tabla de la figura, fichas de fuentes, glosario, hoja de ruta. */
-:root{color-scheme:light dark;--bg:light-dark(#fcfcfa,#0e1422);--ink:light-dark(#18202e,#e7eaf1);--mute:light-dark(#5a6375,#9ba4b6);--lap:light-dark(#1f3f8f,#8aa4f2);--band:light-dark(#1c3578,#13224a);--ver:light-dark(#c23a20,#ff7b5e);--line:light-dark(#e1e4eb,#263049);--card:light-dark(#ffffff,#151d30);--soft:light-dark(#eef1f8,#1a2440);--lib:light-dark(#a8740b,#e0b04a)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+/* Paleta (v0.6, solo modo oscuro): #0B0F0D fondo; #1F2A1F y #3E5A3F fondos y bordes; #8CA98C salvia; #D9C7A3 arena, texto; #B08D57 oro viejo, acentos. */:root{color-scheme:dark;--bg:#0B0F0D;--ink:#D9C7A3;--mute:color-mix(in srgb,#D9C7A3 68%,#0B0F0D);--lap:#B08D57;--band:#1F2A1F;--ver:#C47A4E;--line:#3E5A3F;--card:#1F2A1F;--soft:color-mix(in srgb,#1F2A1F 55%,#0B0F0D);--lib:#B08D57;--p0:#0B0F0D;--p1:#1F2A1F;--p2:#3E5A3F;--p3:#8CA98C;--p4:#D9C7A3;--p5:#B08D57}
+a{color:var(--lap)}::selection{background:#3E5A3F;color:#D9C7A3}
+
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Spectral,"Noto Serif",Georgia,serif;overflow-x:clip}
 h1,h2,h3{font-family:Marcellus,Spectral,serif;font-weight:400;line-height:1.08;text-wrap:balance;margin:0}
@@ -38,20 +39,20 @@ button{font:inherit;color:inherit}:focus-visible{outline:2px solid var(--ver);ou
 <body>
 
 <style>
-.hd{background:var(--band);color:#f4f6fb;padding-bottom:26px}
+.hd{background:var(--band);color:#D9C7A3;border-bottom:1px solid #3E5A3F;padding-bottom:26px}
 .hd h1{font-size:clamp(34px,5vw,52px)}
-.hd p{max-width:70ch;margin:12px 0 0;color:#cdd6ee}
-.ver{display:inline-block;font:600 13px/1 Spectral,serif;background:#f4f6fb;color:#1c3578;padding:6px 10px;border-radius:999px;margin-bottom:14px}
-.nav{display:flex;gap:18px;flex-wrap:wrap;margin-top:18px;font-size:15px}.nav a{color:#f4f6fb;text-underline-offset:4px}
+.hd p{max-width:70ch;margin:12px 0 0;color:color-mix(in srgb,#D9C7A3 85%,#1F2A1F)}
+.ver{display:inline-block;font:600 13px/1 Spectral,serif;background:#B08D57;color:#0B0F0D;padding:6px 10px;border-radius:999px;margin-bottom:14px}
+.nav{display:flex;gap:18px;flex-wrap:wrap;margin-top:18px;font-size:15px}.nav a{color:#D9C7A3;text-underline-offset:4px}
 </style>
 <header class="band hd"><div class="in">
-<span class="ver">v0.5.15 · borrador en verificación · 12 dic 2026</span>
+<span class="ver">v0.6.0 · borrador en verificación · 13 dic 2026</span>
 <h1>Atlas Comparado de las Culturas</h1>
 <p class="sub" style="font-size:20px;font-style:italic;line-height:1.35;max-width:52ch;margin:2px 0 16px;opacity:.92">Un estudio histórico de las semejanzas, diferencias y conexiones entre las tradiciones humanas</p>
 <p class="sub lema" style="font-size:18px;font-style:italic;line-height:1.4;max-width:52ch;margin:0 0 16px;opacity:.85">La humanidad no es una respuesta única, sino una extraordinaria diversidad de respuestas ante una realidad compartida.</p>
 <p>Figuras, relatos y palabras que viajan de Mesopotamia, Egipto, Canaán e Irán (Imperio persa) a la Biblia hebrea, el Libro de Enoc, los evangelios y el Corán. Junto a ese núcleo, paralelos de otras culturas (Grecia, la India, China, el mundo nórdico, África y América) que se comparan sin suponer contacto. Cada conexión indica dónde está, quién la escribió, en qué contexto y con qué grado de certeza.</p>
-<p style="background:#f4f6fb;color:#1c3578;border-radius:10px;padding:12px 16px;font-size:15px;max-width:80ch"><b>Estado del trabajo:</b> borrador. Las referencias, fechas y atribuciones están redactadas a partir del consenso académico general, pero se están cotejando una a una con las ediciones y la bibliografía especializada. Las catorce fichas han pasado una primera verificación, pero cada fila indica su propio estado: «Verificado» significa contrastado con fuentes secundarias fiables y, cuando se indica, con una edición; «En parte», que falta ese cotejo. Ninguna ficha ha sido revisada todavía por especialistas. Las citas marcadas como «trad. del proyecto» son traducciones propias, no de una edición española publicada.</p><p style="font-size:15px;max-width:80ch">© 2026 Ernesto Cisneros Cino. Publicado con licencia <a href="https://creativecommons.org/licenses/by/4.0/deed.es" rel="license">Creative Commons Atribución 4.0 Internacional (CC BY 4.0)</a>: puede copiarse, adaptarse y redistribuirse citando la autoría. Los textos de terceros citados conservan su propia licencia. Datos y código en <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones">GitHub</a>.</p>
-<nav class="nav"><a href="#mundo">Mapa</a><a href="#mapa">Capas del tiempo</a><a href="#figura">Tema</a><a href="#fuentes">Fuentes</a><a href="#transversales">Temas transversales</a><a href="#maestros">Maestros</a><a href="#otra">Otra respuesta</a><a href="#hipotesis">Hipótesis</a><a href="#marias">Las Marías</a><a href="#orishas">Los orishas</a><a href="#cristianismo">Cristianismo</a><a href="#canon">Cánones</a><a href="#palabras">Palabras que se pierden</a><a href="#biblioteca">Biblioteca</a><a href="#ruta">Cómo se construye</a><a href="#hoja">Hoja de ruta</a></nav>
+<p style="background:#0B0F0D;color:#D9C7A3;border:1px solid #3E5A3F;border-radius:10px;padding:12px 16px;font-size:15px;max-width:80ch"><b>Estado del trabajo:</b> borrador. Las referencias, fechas y atribuciones están redactadas a partir del consenso académico general, pero se están cotejando una a una con las ediciones y la bibliografía especializada. Las catorce fichas han pasado una primera verificación, pero cada fila indica su propio estado: «Verificado» significa contrastado con fuentes secundarias fiables y, cuando se indica, con una edición; «En parte», que falta ese cotejo. Ninguna ficha ha sido revisada todavía por especialistas. Las citas marcadas como «trad. del proyecto» son traducciones propias, no de una edición española publicada.</p><p style="font-size:15px;max-width:80ch">© 2026 Ernesto Cisneros Cino. Publicado con licencia <a href="https://creativecommons.org/licenses/by/4.0/deed.es" rel="license">Creative Commons Atribución 4.0 Internacional (CC BY 4.0)</a>: puede copiarse, adaptarse y redistribuirse citando la autoría. Los textos de terceros citados conservan su propia licencia. Datos y código en <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones">GitHub</a>.</p>
+<nav class="nav"><a href="#mundo">Mapa</a><a href="#mapa">Capas del tiempo</a><a href="#figura">Tema</a><a href="#fuentes">Fuentes</a><a href="#transversales">Temas transversales</a><a href="#pensamiento">Historia del pensamiento</a><a href="#maestros">Maestros</a><a href="#otra">Otra respuesta</a><a href="#hipotesis">Hipótesis</a><a href="#marias">Las Marías</a><a href="#orishas">Los orishas</a><a href="#cristianismo">Cristianismo</a><a href="#canon">Cánones</a><a href="#palabras">Palabras que se pierden</a><a href="#biblioteca">Biblioteca</a><a href="#ruta">Cómo se construye</a><a href="#hoja">Hoja de ruta</a></nav>
 </div></header>
 
 <style>
@@ -72,27 +73,27 @@ button{font:inherit;color:inherit}:focus-visible{outline:2px solid var(--ver);ou
 .gbtn{font:600 14.5px Spectral,serif;background:var(--card);border:1.5px solid var(--lap);color:var(--lap);border-radius:8px;padding:6px 12px;min-height:40px;cursor:pointer}.gbtn.sq{width:40px;padding:0;font-size:20px}
 .geomap{position:relative;height:min(62vh,560px);min-height:320px;border:1px solid var(--line);border-radius:12px;overflow:hidden;touch-action:none;cursor:grab;background:var(--card)}.geomap:active{cursor:grabbing}
 #geo{width:100%;height:100%;display:block}
-.g-sea{fill:light-dark(#dfe8f2,#0f1a2e)}.g-land{fill:light-dark(#f4efe3,#1d2638);stroke:light-dark(#b9ae95,#3a4560);stroke-width:.6;vector-effect:non-scaling-stroke}.g-lake{fill:light-dark(#dfe8f2,#0f1a2e);stroke:light-dark(#9fb4cc,#2c3d5c);stroke-width:.5;vector-effect:non-scaling-stroke}.g-riv{fill:none;stroke:light-dark(#8fb0d6,#33507a);stroke-width:1;vector-effect:non-scaling-stroke}
+.g-sea{fill:#0B0F0D}.g-land{fill:#1F2A1F;stroke:#3E5A3F;stroke-width:.6;vector-effect:non-scaling-stroke}.g-lake{fill:#0B0F0D;stroke:#3E5A3F;stroke-width:.5;vector-effect:non-scaling-stroke}.g-riv{fill:none;stroke:color-mix(in srgb,#3E5A3F 60%,#8CA98C);stroke-width:1;vector-effect:non-scaling-stroke}
 .gz{opacity:0;transition:opacity .6s;pointer-events:none}.gz.on{opacity:1}.gz path{fill-opacity:.2;stroke-width:1.3;stroke-linejoin:round}.gz.unc path{stroke-dasharray:5 4}
-.z-mes{--zc:#b0632a}.z-egi{--zc:#b8901d}.z-lev{--zc:#2f6fb5}.z-ana{--zc:#8a5a9c}.z-ira{--zc:#2f8a5f}.z-gre{--zc:#a3394a}.z-ara{--zc:#3c8f8f}.z-ind{--zc:#c0603a}.z-chi{--zc:#b03a2e}.z-ame{--zc:#5e7d2a}.z-eur{--zc:#4a5fa8}.z-nor{--zc:#3f7f8f}.z-rus{--zc:#6b6b8f}.z-col{--zc:#9a7b4f}.z-afr{--zc:#8c5a2b}.z-oce{--zc:#c2477a}.z-jap{--zc:#7a4fb0}
+.z-mes{--zc:#b0632a}.z-egi{--zc:#b8901d}.z-lev{--zc:#6E9BD1}.z-ana{--zc:#8a5a9c}.z-ira{--zc:#2f8a5f}.z-gre{--zc:#a3394a}.z-ara{--zc:#3c8f8f}.z-ind{--zc:#c0603a}.z-chi{--zc:#b03a2e}.z-ame{--zc:#5e7d2a}.z-eur{--zc:#4a5fa8}.z-nor{--zc:#3f7f8f}.z-rus{--zc:#6b6b8f}.z-col{--zc:#9a7b4f}.z-afr{--zc:#8c5a2b}.z-oce{--zc:#c2477a}.z-jap{--zc:#7a4fb0}
 .gz path{fill:var(--zc);stroke:var(--zc)}
-.g-lbl text{paint-order:stroke;stroke:light-dark(#fffaf0,#0e1422);stroke-linejoin:round;pointer-events:none}.g-lbl .zl{fill:light-dark(#3b3020,#e7dcc6);font-family:Marcellus,serif;letter-spacing:.02em}.g-lbl .wl{fill:var(--ink);font-family:Spectral,serif;font-style:italic}
+.g-lbl text{paint-order:stroke;stroke:#0B0F0D;stroke-linejoin:round;pointer-events:none}.g-lbl .zl{fill:#D9C7A3;font-family:Marcellus,serif;letter-spacing:.02em}.g-lbl .wl{fill:var(--ink);font-family:Spectral,serif;font-style:italic}
 .gr{display:none;cursor:pointer}.gr.on{display:inline}.gr path{fill:none;stroke-width:2.6;stroke:var(--rc);animation:gdraw 1.6s ease-out}.gr circle{fill:var(--rc)}.gr.sel path{stroke-width:4.5}
-.r-mig{--rc:#2f6fb5}.r-dep{--rc:#c23a20}.r-camp{--rc:#7a3b1e}.r-viaje{--rc:#7b3fa0}
+.r-mig{--rc:#6E9BD1}.r-dep{--rc:#D0644A}.r-camp{--rc:#B8683F}.r-viaje{--rc:#A27BC0}
 .gr.c-d path{stroke-dasharray:8 5}.gr.c-t path{stroke-dasharray:2.5 5;stroke-linecap:round}
 @keyframes gdraw{from{opacity:0}to{opacity:1}}
-.ge{display:none;cursor:pointer}.ge.on{display:inline}.ge circle{stroke:#fff;stroke-width:1.5;vector-effect:non-scaling-stroke}.ge.on circle{animation:gpulse 2.4s ease-in-out infinite}.ge.sel circle{stroke:var(--ink);stroke-width:2.5}
+.ge{display:none;cursor:pointer}.ge.on{display:inline}.ge circle{stroke:#D9C7A3;stroke-width:1.5;vector-effect:non-scaling-stroke}.ge.on circle{animation:gpulse 2.4s ease-in-out infinite}.ge.sel circle{stroke:var(--ink);stroke-width:2.5}
 @keyframes gpulse{50%{stroke-width:5;stroke-opacity:.5}}
-.t-yac{fill:#8a5a2b;background:#8a5a2b}
-.t-guerra{fill:#c23a20;background:#c23a20}.t-politica{fill:#1f3f8f;background:#1f3f8f}.t-ciudad{fill:#2f7d6b;background:#2f7d6b}.t-texto{fill:#b8860b;background:#b8860b}.t-religion{fill:#7b3fa0;background:#7b3fa0}.t-catastrofe{fill:#444;background:#444}.t-industria{fill:#5c6b73;background:#5c6b73}
-.geoyr{position:absolute;left:12px;top:10px;pointer-events:none;background:light-dark(rgba(255,255,255,.85),rgba(14,20,34,.85));border-radius:8px;padding:6px 12px}.geoyr b{display:block;font:400 26px/1.1 Marcellus,serif;color:var(--ink)}.geoyr span{font-size:13px;color:var(--mute)}
+.t-yac{fill:#B07A45;background:#B07A45}
+.t-guerra{fill:#D0644A;background:#D0644A}.t-politica{fill:#5E7FC2;background:#5E7FC2}.t-ciudad{fill:#4FA08C;background:#4FA08C}.t-texto{fill:#b8860b;background:#b8860b}.t-religion{fill:#A27BC0;background:#A27BC0}.t-catastrofe{fill:#8A8A80;background:#8A8A80}.t-industria{fill:#8E9CA3;background:#8E9CA3}
+.geoyr{position:absolute;left:12px;top:10px;pointer-events:none;background:rgba(11,15,13,.85);border-radius:8px;padding:6px 12px}.geoyr b{display:block;font:400 26px/1.1 Marcellus,serif;color:var(--ink)}.geoyr span{font-size:13px;color:var(--mute)}
 .geotl{position:relative;margin:12px 0 26px}.geotl input{width:100%;accent-color:var(--lap);height:28px}.gtk{position:relative;height:16px}.gtk span{position:absolute;transform:translateX(-50%);font-size:11.5px;color:var(--mute);white-space:nowrap}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 .geoleg{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13.5px;color:var(--mute);margin-bottom:14px}.geoleg span{display:inline-flex;align-items:center;gap:6px}
-.dot{display:inline-block;width:10px;height:10px;border-radius:50%;flex:none}.dot.r-mig{background:#2f6fb5}.dot.r-dep{background:#c23a20}.dot.r-camp{background:#7a3b1e}.dot.r-viaje{background:#7b3fa0}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;flex:none}.dot.r-mig{background:#6E9BD1}.dot.r-dep{background:#D0644A}.dot.r-camp{background:#B8683F}.dot.r-viaje{background:#A27BC0}
 .ln{display:inline-block;width:26px;border-top:2.6px solid var(--mute)}.ln.c-d{border-top-style:dashed}.ln.c-t{border-top-style:dotted;border-top-width:3px}
 .gcards{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:12px}.gcard{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px}.gcard.sel{border-color:var(--lap);box-shadow:0 0 0 2px var(--lap) inset}.gcard h4{margin:4px 0 6px;font:600 17px/1.3 Spectral,serif}.gcard h4 .lnk{font:inherit;color:var(--ink);text-decoration:none}.gcard h4 .lnk:hover{color:var(--lap);text-decoration:underline}.gcard p{margin:0;font-size:15px;line-height:1.5}.gm{display:flex;flex-wrap:wrap;align-items:center;gap:6px;font-size:12.5px;color:var(--mute)}
-.cb{font-size:11.5px;border-radius:999px;padding:1px 8px;border:1px solid}.cb.c-h{color:#2f7d4f;border-color:#2f7d4f}.cb.c-d{color:#a06a00;border-color:#a06a00}.cb.c-t{color:#7b3fa0;border-color:#7b3fa0}
+.cb{font-size:11.5px;border-radius:999px;padding:1px 8px;border:1px solid}.cb.c-h{color:#2f7d4f;border-color:#2f7d4f}.cb.c-d{color:#a06a00;border-color:#a06a00}.cb.c-t{color:#A27BC0;border-color:#A27BC0}
 .gel{font-style:italic;color:var(--mute)}.gcard:has(.gel){opacity:.8}.gk{display:flex;flex-wrap:wrap;gap:4px 12px;margin-top:8px!important;font-size:14px}.gk a{color:var(--lap)}
 .gzt{font:600 14px Spectral,serif;text-transform:uppercase;letter-spacing:.04em;color:var(--mute);margin:20px 0 8px}.gzn{margin-top:10px!important;max-width:80ch}.gzs{display:flex;flex-wrap:wrap;gap:6px}.gzs .chip{border-inline-start:4px solid var(--zc);min-height:34px;padding:4px 10px;font-size:13.5px}
 @media (max-width:600px){.gtk .tm{display:none}.geoyr b{font-size:20px}.gbtn{padding:6px 9px}.gsp{display:none}}
@@ -100,7 +101,7 @@ button{font:inherit;color:inherit}:focus-visible{outline:2px solid var(--ver);ou
 <section class="band" id="mundo"><div class="in">
 <h2>El mundo en el tiempo</h2>
 <p class="lead">Un mapa que avanza con los siglos. Mueve la línea del tiempo o pulsa «Reproducir»: el mapa muestra los pueblos y reinos de cada época, sus guerras, sus textos, las migraciones y deportaciones. Con «Seguir la acción» activado, la cámara viaja hasta donde ocurre algo y vuelve al mundo entero cuando no hay nada que contar. Las andanzas de los hebreos, desde los relatos patriarcales hasta la diáspora, se marcan paso a paso. El primer tramo de la línea, comprimido, recorre el tiempo profundo: de los primeros Homo sapiens, hace unos 315.000 años, al 3500 a. C. En ese tramo las costas son las actuales, aunque el mar estaba entonces mucho más bajo.</p>
-<div class="geoctl"><button type="button" class="gbtn" id="geoPlay">▶ Reproducir</button><button type="button" class="gbtn" id="geoPrev" aria-label="Acontecimiento anterior">‹ Anterior</button><button type="button" class="gbtn" id="geoNext" aria-label="Acontecimiento siguiente">Siguiente ›</button><button type="button" class="chip" id="geoF" aria-pressed="true">Seguir la acción</button><span class="gsp"></span><button type="button" class="gbtn" id="geoWd">Mundo</button><button type="button" class="gbtn sq" id="geoZi" aria-label="Acercar">+</button><button type="button" class="gbtn sq" id="geoZo" aria-label="Alejar">−</button></div>
+<div class="geoctl"><button type="button" class="gbtn" id="geoPlay">▶ Reproducir</button><button type="button" class="gbtn" id="geoPrev" aria-label="Acontecimiento anterior">‹ Anterior</button><button type="button" class="gbtn" id="geoNext" aria-label="Acontecimiento siguiente">Siguiente ›</button><button type="button" class="chip" id="geoF" aria-pressed="false">Seguir la acción</button><span class="gsp"></span><button type="button" class="gbtn" id="geoWd">Mundo</button><button type="button" class="gbtn sq" id="geoZi" aria-label="Acercar">+</button><button type="button" class="gbtn sq" id="geoZo" aria-label="Alejar">−</button></div>
 <div class="geomap" id="geoW"><svg id="geo" role="img" aria-label="Mapa del mundo antiguo con los acontecimientos del año elegido; la lista de abajo los describe"></svg><div class="geoyr" id="geoYr" aria-hidden="true"></div></div>
 <div class="geotl"><label class="sr" for="geoR">Año</label><input type="range" id="geoR" min="0" max="1200" step="1" value="0"><div class="gtk" id="geoTk" aria-hidden="true"></div></div>
 <div class="geoleg"><span><i class="dot t-yac"></i>Yacimiento</span><span><i class="dot t-guerra"></i>Guerra</span><span><i class="dot t-politica"></i>Política</span><span><i class="dot t-ciudad"></i>Ciudades</span><span><i class="dot t-texto"></i>Textos</span><span><i class="dot t-religion"></i>Religión</span><span><i class="dot t-catastrofe"></i>Catástrofe</span><span><i class="dot t-industria"></i>Industria</span><span><i class="ln c-h"></i>Documentado</span><span><i class="ln c-d"></i>Discutido</span><span><i class="ln c-t"></i>Tradición</span></div>
@@ -134,9 +135,9 @@ td.ref{font-weight:600;width:18%;font-size:15px}
 .lnk{background:none;border:0;padding:0;color:var(--lap);text-decoration:underline;text-underline-offset:3px;cursor:pointer;text-align:start;min-height:0}
 .trad{display:block;font-size:13px;color:var(--mute)}
 .b{display:inline-block;font-size:13px;line-height:1.2;padding:4px 9px;border-radius:999px;white-space:nowrap}
-.b.m{background:var(--lap);color:var(--bg)}.b.i{background:var(--ver);color:#fff}
+.b.m{background:var(--lap);color:var(--bg)}.b.i{background:var(--ver);color:#0B0F0D}
 .b.p{border:1.5px solid var(--lap);color:var(--lap)}.b.h{border:1.5px dashed var(--ver);color:var(--ver)}
-.hd p a{color:#dbe6ff;text-decoration:underline}
+.hd p a{color:#B08D57;text-decoration:underline}
 .trd{display:inline-block;font:600 11.5px/1.4 Spectral,serif;color:var(--lap);border:1px solid var(--lap);border-radius:5px;padding:0 5px;margin-inline-start:4px;white-space:nowrap;cursor:help}.trd.prov{border-style:dashed;color:var(--mute);border-color:var(--mute)}
 .pref{all:unset;cursor:pointer;font-weight:600;color:var(--ink)}.pref .rd{display:block;font:500 12.5px/1.4 Spectral,serif;color:var(--lap);text-decoration:underline;margin-top:3px}.pref[aria-expanded=true] .rd{color:var(--ver)}.pref:focus-visible{outline:2px solid var(--lap);outline-offset:3px}
 tr.pas td{background:var(--card);padding:0}.pbox{max-height:440px;overflow:auto;padding:16px 22px 10px;border-inline-start:4px solid var(--lap)}.pbox h4{font:600 15px/1.3 Spectral,serif;margin:4px 0 6px;color:var(--lap)}.pbox p{margin:0 0 12px;font-size:16.5px;line-height:1.65;max-width:78ch}.pbox sup{font-size:11px;color:var(--mute);margin:0 3px 0 4px}.pfoot{font-size:13px!important;color:var(--mute)}
@@ -156,7 +157,7 @@ tr.pas td{background:var(--card);padding:0}.pbox{max-height:440px;overflow:auto;
 @media (max-width:600px){.librh{padding:8px 12px}.crumb{order:3;flex-basis:100%}.librb{padding:14px 12px 50px}}
 .plib{font:500 13px/1.4 Spectral,serif;color:var(--lap);margin-inline-start:10px}
 .nt{display:block;font-size:14px;color:var(--mute);margin-top:6px;font-style:italic}
-.vs{display:inline-block;font-size:12.5px;font-weight:600;white-space:nowrap}.vs.v{color:light-dark(#1d7a46,#5fd08f)}.vs.v::before{content:'✓ '}.vs.p{color:var(--ver)}.vs.p::before{content:'◐ '}.vs.n{color:var(--mute)}.vs.n::before{content:'○ '}
+.vs{display:inline-block;font-size:12.5px;font-weight:600;white-space:nowrap}.vs.v{color:#8CA98C}.vs.v::before{content:'✓ '}.vs.p{color:var(--ver)}.vs.p::before{content:'◐ '}.vs.n{color:var(--mute)}.vs.n::before{content:'○ '}
 #fextra{margin-top:26px}#fextra h3{font-size:22px;margin:0 0 10px}.xg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:28px;margin-bottom:24px}
 .typ{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:12px;margin-bottom:28px}.ty{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px}.ty b{font-family:Marcellus,serif;font-weight:400;font-size:19px;color:var(--lap)}.ty p{margin:6px 0}.ty small{color:var(--mute);font-size:14px}
 .card .ilb{color:inherit}.ilb{margin-top:8px;font:600 14px Spectral,serif;background:none;border:1.5px solid var(--lib);color:var(--ink);border-radius:999px;padding:5px 12px;cursor:pointer}.ilw{color:var(--ink);background:var(--card);border-inline-start:4px solid var(--lib);border-radius:8px;padding:14px 16px;margin:-4px 0 18px;font-size:15.5px;line-height:1.55}.ilw p{margin:0 0 8px}.ilr{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px}.ilt{display:flex;flex-direction:column;align-items:center;gap:1px;min-width:64px;border:1px solid var(--line);border-radius:8px;padding:6px 8px;background:var(--bg);color:var(--ink);cursor:pointer;direction:ltr;font:inherit}.ilt b{font:400 23px/1.5 'Noto Serif Hebrew','SBL Hebrew','Ezra SIL',serif;direction:rtl}.ilt i{font-size:13.5px;color:var(--mute)}.ilt small{font-size:13.5px;text-align:center}.ilt b.ilg{font:400 21px/1.5 'Noto Serif','Gentium Plus','GFS Didot',serif;direction:ltr}.ilt b.ila{font:400 25px/1.8 'Amiri','Scheherazade New','Noto Naskh Arabic',serif;direction:rtl}.ilt b.ile{font:400 20px/1.6 'Noto Serif Ethiopic','Abyssinica SIL',serif}.ilt b.ilv{font:400 21px/1.6 'Noto Sans Avestan',sans-serif;direction:rtl}.ilt.key{border:2px solid var(--lib)}.ilt.on{outline:2px solid var(--lap);outline-offset:1px}.ilm{font-size:14px;color:var(--mute);min-height:1.4em}.ilmode{font-size:13.5px;color:var(--mute)}.ilmode button,.ilask button,.ilfull{font:600 13.5px Spectral,serif;background:none;border:1.5px solid var(--lap);color:var(--lap);border-radius:999px;padding:4px 12px;cursor:pointer}.ilmode button[aria-pressed=true]{background:var(--lap);color:var(--bg)}.ilask button{font-size:15px;padding:7px 16px}.ild{align-self:center;color:var(--mute);font-size:22px;padding:0 4px}.ilbr{font-style:italic}.ilb.inl{margin:0 0 0 6px;font-size:13px;padding:2px 10px;vertical-align:baseline}.libbox .ilw{margin:8px 0 14px}.av .ilb{margin:2px 0 8px}.iln{padding-inline-start:20px;margin:6px 0 8px}.iln li{margin-bottom:6px}.ils{font-size:13px;color:var(--mute)}
@@ -189,12 +190,39 @@ tr.pas td{background:var(--card);padding:0}.pbox{max-height:440px;overflow:auto;
 <p class="hint swipe">Desliza hacia los lados para ver el resto.</p><div class="scroll" id="thw"><svg id="th" role="img" aria-label="Línea del tiempo de los temas transversales"></svg></div>
 <p class="hint">Las Marías sin fecha conocida no aparecen. ★ advocaciones destacadas. Las barras de los orishas abarcan procesos largos, como la trata.</p>
 </div></section>
+<section class="band" id="pensamiento"><div class="in">
+<h2>Historia del pensamiento</h2>
+<p class="lead">Un tema transversal nuevo: las escuelas y tradiciones de pensamiento del mundo, de las enseñanzas sapienciales de Egipto y Mesopotamia a la Ilustración. El tiempo corre de izquierda a derecha; cada franja es una gran zona del mundo. La escala no es uniforme: los milenios antiguos se comprimen. Toca una barra para ver su ficha breve: nombre, nombre original, fechas, figuras, fuentes y concepto central.</p>
+<div class="chips" id="pzf" role="group" aria-label="Épocas"></div>
+<p class="hint swipe">Desliza hacia los lados para ver el resto.</p><div class="scroll" id="pzw"><svg id="pz" role="img" aria-label="Línea del tiempo de las escuelas de pensamiento por zonas del mundo; la lista de fichas de abajo las describe"></svg></div>
+<p class="hint pzleg"><span><i class="pzb"></i>Época de actividad documentada</span><span><i class="pzo"></i>Tradición oral anterior a la primera documentación</span><span><i class="pzc"></i>Sigue viva hoy</span></p>
+<div id="pzx" aria-live="polite"></div>
+<details class="pzl"><summary>Todas las fichas, por épocas</summary><div id="pzl"></div></details>
+<p class="hint" style="max-width:80ch">Las fechas se han revisado una a una; cuando la investigación las discute, la ficha lo dice. Las barras de las tradiciones orales empiezan en la primera documentación escrita: la práctica es anterior y no se le asigna una fecha de fundación. Las escuelas no se ordenan por importancia: la lista no es un canon. Estado: borrador, pendiente de revisión por especialistas.</p>
+</div></section>
 
 
 <style>
+#pensamiento{background:var(--bg)}
+.pzleg{display:flex;flex-wrap:wrap;gap:6px 18px}.pzleg span{display:inline-flex;align-items:center;gap:6px}
+.pzleg i{display:inline-block;width:26px;height:7px;border-radius:3.5px}
+.pzleg .pzb{background:var(--lap)}.pzleg .pzo{height:0;border-top:2px dotted #8CA98C;border-radius:0}.pzleg .pzc{width:0;height:0;border-radius:0;border-top:6px solid transparent;border-bottom:6px solid transparent;border-left:9px solid var(--lap)}
+#pz .pzi{cursor:pointer}#pz .pzi:focus{outline:none}#pz .pzi:focus rect.bar,#pz .pzi.sel rect.bar{stroke:#D9C7A3;stroke-width:2}
+#pz .pzi.sel text{fill:#B08D57;font-weight:700}
+.pzcard{background:var(--card);border:1px solid var(--line);border-inline-start:4px solid var(--lap);border-radius:10px;padding:16px 18px;margin-top:16px;max-width:860px}
+.pzcard h3{margin:2px 0 4px;font-size:22px}.pzcard .pzk{margin:0;font-size:13px;color:#8CA98C}
+.pzcard .pzo2{margin:0 0 8px;font-size:18px}.pzcard .pzo2 i{font-size:14px;color:var(--mute);margin-inline-start:8px}.pzcard .pzo2 small{font-size:13px;color:var(--mute);margin-inline-start:6px}
+.pzcard dl{display:grid;grid-template-columns:minmax(110px,150px) 1fr;gap:6px 14px;margin:8px 0 0;font-size:15.5px}
+.pzcard dt{color:var(--mute);font-size:14px}.pzcard dd{margin:0}
+@media(max-width:560px){.pzcard dl{grid-template-columns:1fr}.pzcard dt{margin-top:6px}}
+.pzl{margin-top:22px}.pzl summary{cursor:pointer;font:600 16px Spectral,serif;color:var(--lap);min-height:44px;display:flex;align-items:center}
+.pzl h3.pzs{font-family:Marcellus,serif;font-weight:400;font-size:21px;margin:22px 0 4px;color:var(--ink)}
+.pzl .pzg{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,380px),1fr));gap:12px}.pzl .pzcard{margin-top:0;max-width:none}
+</style>
+<style>
 #maestros{background:var(--bg)}#otra{background:var(--soft)}#hipotesis{background:var(--bg)}
 .via{display:inline-block;font-size:12px;font-weight:600;padding:2px 8px;border-radius:999px;margin:0 4px 4px 0;white-space:nowrap;border:1.5px solid var(--lap);color:var(--lap)}
-.via.s{background:light-dark(#dfeee5,#173527);color:light-dark(#1d6b40,#7fd6a3);border-color:transparent}
+.via.s{background:#3E5A3F;color:#D9C7A3;border-color:transparent}
 .via.i{border-color:var(--ver);color:var(--ver)}
 .hpl{display:grid;gap:16px}
 .hpc{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
@@ -203,15 +231,15 @@ tr.pas td{background:var(--card);padding:0}.pbox{max-height:440px;overflow:auto;
 .hpc dt{color:var(--mute);font-size:14px}.hpc dd{margin:0}
 @media(max-width:560px){.hpc dl{grid-template-columns:1fr}.hpc dt{margin-top:6px}}
 .hst{display:inline-block;font-size:12.5px;font-weight:600;padding:3px 9px;border-radius:999px;margin-inline-start:8px;vertical-align:middle}
-.hst.s{background:light-dark(#dfeee5,#173527);color:light-dark(#1d6b40,#7fd6a3)}
+.hst.s{background:#3E5A3F;color:#D9C7A3}
 .hst.c{border:1.5px solid var(--lap);color:var(--lap)}
-.hst.r{background:var(--ver);color:#fff}
+.hst.r{background:var(--ver);color:#0B0F0D}
 .hst.a{border:1.5px dashed var(--mute);color:var(--mute)}
 
 .ax{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:12px;margin:0 0 26px}
 .ax div{border-top:3px solid var(--lap);padding-top:10px}.ax b{font-family:Marcellus,serif;font-weight:400;font-size:20px}.ax p{margin:4px 0 0;font-size:15px;color:var(--mute)}
 .e{display:inline-block;font-size:12.5px;font-weight:600;padding:3px 9px;border-radius:999px;white-space:nowrap}
-.e.r{background:light-dark(#dfeee5,#173527);color:light-dark(#1d6b40,#7fd6a3)}.e.t{background:var(--ver);color:#fff}.e.a{border:1.5px solid var(--ver);color:var(--ver)}.e.c{border:1.5px solid var(--lap);color:var(--lap)}
+.e.r{background:#3E5A3F;color:#D9C7A3}.e.t{background:var(--ver);color:#0B0F0D}.e.a{border:1.5px solid var(--ver);color:var(--ver)}.e.c{border:1.5px solid var(--lap);color:var(--lap)}
 #mg td:nth-child(1){width:11%}#mg td:nth-child(2){width:17%}#mg td:nth-child(3){width:34%}
 .not{background:var(--card);border:1px solid var(--line);border-inline-start:4px solid var(--lap);border-radius:8px;padding:16px 18px;margin-top:24px}
 </style>
@@ -326,8 +354,8 @@ tr.pas td{background:var(--card);padding:0}.pbox{max-height:440px;overflow:auto;
 #crt .lb{font:13px Spectral,Georgia,serif;fill:var(--ink)}
 #crt .ax{font:11px Spectral,Georgia,serif;fill:var(--mute)}#crt .gr{stroke:var(--line);stroke-width:1}
 #crt .sel .ln{stroke-width:9}#crt .sel .lb{font-weight:700}
-.f-ant{stroke:var(--mute);color:var(--mute)}.f-ori{stroke:light-dark(#a8661a,#e0a85a);color:light-dark(#a8661a,#e0a85a)}
-.f-cat{stroke:var(--lap);color:var(--lap)}.f-pro{stroke:light-dark(#2f7a4a,#6fcf97);color:light-dark(#2f7a4a,#6fcf97)}
+.f-ant{stroke:var(--mute);color:var(--mute)}.f-ori{stroke:#B08D57;color:#B08D57}
+.f-cat{stroke:var(--lap);color:var(--lap)}.f-pro{stroke:#8CA98C;color:#8CA98C}
 .f-res{stroke:var(--ver);color:var(--ver)}
 .crleg{display:flex;flex-wrap:wrap;gap:16px;font-size:14px;color:var(--mute);margin:10px 0 0}
 .crleg i{display:inline-block;width:22px;height:5px;border-radius:3px;background:currentColor;vertical-align:middle;margin-inline-end:6px}
@@ -360,7 +388,7 @@ tr.pas td{background:var(--card);padding:0}.pbox{max-height:440px;overflow:auto;
 
 
 <div id="libR" class="libr" hidden role="dialog" aria-modal="true" aria-label="Sala de lectura">
-<header class="librh"><button type="button" class="librx" id="libX">← Biblioteca</button><nav class="crumb" id="libCrumb" aria-label="Ubicación"></nav><div class="librc" id="libNav"><button type="button" data-go="-1" aria-label="Capítulo anterior">‹</button><select id="libS" aria-label="Capítulo"></select><button type="button" data-go="1" aria-label="Capítulo siguiente">›</button></div><span class="libver">v0.5.15</span></header>
+<header class="librh"><button type="button" class="librx" id="libX">← Biblioteca</button><nav class="crumb" id="libCrumb" aria-label="Ubicación"></nav><div class="librc" id="libNav"><button type="button" data-go="-1" aria-label="Capítulo anterior">‹</button><select id="libS" aria-label="Capítulo"></select><button type="button" data-go="1" aria-label="Capítulo siguiente">›</button></div><span class="libver">v0.6.0</span></header>
 <div class="librb"><div id="libT" class="libbox" aria-live="polite"></div></div>
 </div>
 
@@ -404,12 +432,12 @@ tr.pas td{background:var(--card);padding:0}.pbox{max-height:440px;overflow:auto;
 </div></section>
 
 <style>
-#palabras{background:var(--band);color:#eef1f8}
-#palabras .lead{color:#c3cde8}
-#palabras .card{background:light-dark(#22408a,#1a2b5c);border-color:transparent;color:#eef1f8}
+#palabras{background:var(--band);color:#D9C7A3}
+#palabras .lead{color:var(--mute)}
+#palabras .card{background:#0B0F0D;border-color:#3E5A3F;color:#D9C7A3}
 .w-o{font-size:30px;line-height:1.3;margin:0}
 .w-t{font-style:italic;color:#c3cde8;margin:0 0 8px;font-size:15px}
-.w-u{display:inline-block;font-size:13px;background:#eef1f8;color:#1c3578;border-radius:999px;padding:3px 10px;margin-bottom:8px}
+.w-u{display:inline-block;font-size:13px;background:#3E5A3F;color:#D9C7A3;border-radius:999px;padding:3px 10px;margin-bottom:8px}
 </style>
 <section class="band" id="palabras"><div class="in">
 <h2>Palabras que se pierden al traducir</h2>
@@ -453,12 +481,12 @@ footer{font-size:14px;color:var(--mute);padding:24px max(5vw,16px);border-top:1p
 <div class="ph"><b>v0.3</b><p style="margin:0">Versión 0.3 (cerrada en 0.3.30). Originales en paralelo: hebreo masorético (Códice de Leningrado: hecho, los 39 libros junto a la Reina-Valera, desde el UXLC 2.6), griego (Nuevo Testamento: hecho, los 27 libros junto a la Reina-Valera, desde Nestle 1904, en lugar de Westcott–Hort, que no existe en copia libre con acentos; Septuaginta: hecha, junto al hebreo en los libros de la Reina-Valera, desde Swete), árabe coránico (hecho: las 114 suras en texto uthmaní junto a la traducción del proyecto), avéstico (hecho: Gathas, Vendidad 1, 2 y 19 y Zamyad Yasht según Geldner, en escritura avéstica y transliteración, desde la transcripción de Peterson) y ge’ez (hecho: 1 Enoc completo según Dillmann, desde la transcripción de Jerabek y HaCohen). Lectura interlineal de las palabras clave (hecho: 72 versículos en cuatro fases: 40 hebreos y arameos, 20 griegos del Nuevo Testamento, 6 del Corán, 3 de 1 Enoc en ge’ez y 3 avésticos). Se cotejan con el original las traducciones del proyecto (hecho en la versión 0.3.21). Nuevos textos completos, cada uno con su introducción de contexto, solo desde ediciones de dominio público: Mesopotamia (Enuma Elish: hecho, las siete tablillas desde Langdon, 1923. Gilgamesh: hecho, las doce tablillas desde Campbell Thompson, 1928. Atrahasis: hechos los fragmentos de Clay, 1922. Descenso de Ishtar, Adapa y Leyenda de Sargón: hechos, desde Harper, 1901. Código de Hammurabi: hecho, prólogo, leyes y epílogo desde King, 1910, con Johns, 1903, para lo que falta. Cilindro de Ciro: hecho, desde Rogers, 1912. Beroso: hechos los fragmentos de los orígenes, desde Cory, 1832). India (Rigveda: hechos los himnos 1.32, 7.86, 10.10, 10.14, 10.72, 10.90, 10.121 y 10.129, desde Griffith, 1896. Shatapatha Brahmana: hechos el diluvio de Manu y el huevo de oro, desde Eggeling, 1882 y 1900. Padhana Sutta: hecho, desde Fausbøll, 1881). China (Nüwa: Huainanzi 6, Fengsu tongyi y Tianwen; Pangu: Sanwu liji y Wuyun linian ji; en chino clásico con pinyin, traducidos directamente por el proyecto). América (Popol Vuh: creación y hombres de maíz en el castellano de Ximénez, edición de Scherzer, 1857. Historia de los mexicanos por sus pinturas: capítulos II–V, edición de García Icazbalceta, 1891, en lugar de la Leyenda de los Soles, cuya traducción de Paso y Troncoso, 1903, no está disponible en copia libre. Ramón Pané: proemio y capítulos I–XI, traducidos del italiano de Ulloa, 1571). Los textos sin traducción libre (sumerios, ugaríticos, textos de las Pirámides) se resumen y no se citan. Mapa interactivo «El mundo en el tiempo» (hecho, adelantado de la v0.4): pueblos y reinos, guerras, textos, migraciones y deportaciones del 3500 a. C. a la Revolución Industrial (1850), con línea del tiempo y cámara que sigue la acción: 165 pueblos y reinos, 185 acontecimientos y 50 rutas, con Europa atlántica, celta y nórdica y los reinos de la Alta Edad Media.</p></div>
 <div class="ph"><b>v0.4</b><p style="margin:0">Versión 0.4 (cerrada en 0.4.15). Fase 1, el mapa del mundo entero: tiempo profundo desde los primeros Homo sapiens (hecho, con la salida de África); África (hecho: de Jebel Irhoud y Blombos a Ife y Gran Zimbabue, con la expansión bantú y las caravanas del Sahara); Oceanía (hecho: de Madjedbebe y el lago Mungo a la expansión austronesia, los navegantes lapita y el poblamiento de Hawái, Rapa Nui y Aotearoa); América del Norte (hecho: de las huellas de White Sands y Clovis a Poverty Point, Hopewell, Cahokia, Chaco, la liga haudenosaunee, los thule y el Sendero de Lágrimas); América del Sur (hecho: lo que dice hoy el ADN antiguo, el debate de 2026 sobre Monte Verde, de Caral a Chavín, Nasca, Tiwanaku y la Amazonía de Casarabe, con las expansiones arawak y tupí-guaraní); Japón (hecho: de la cerámica jōmon de hace 16.500 años a Himiko, el Kojiki, el Nihon Shoki, los ainu y los cristianos ocultos). Fase 1 terminada. Añadidas también dos secciones: «Los que encontraron otra respuesta» (contrapunto de «Los que vinieron a enseñar») e «Hipótesis y contraejemplos», un registro abierto de las reglas generales del proyecto con sus excepciones. Fase 2, nuevos corpus en la Biblioteca: Talmud de Babilonia (hecho: once lecturas ligadas a las fichas, con el arameo en paralelo); Qumrán (hecho: el Documento de Damasco completo, desde Charles; los demás rollos no tienen traducción libre y se resumen en las fichas); Nag Hammadi (hecho: el Evangelio de Tomás completo, con el copto en paralelo); textos maniqueos (hecho: la Carta del Fundamento, la carta a Marcelo y la exposición de Turbón); Pirqé Avot (hecho: completo, con el hebreo de Vilna). Antes de crecer, la infraestructura: licencias por carpeta y exportación automática de los datos abiertos (hecho); carga bajo demanda de fichas, pasajes, índice de la Biblioteca, lectura palabra por palabra y tipografías (hecho: la página abre con unos 290 KB propios en lugar de casi 800); más adelante, páginas estáticas por ficha y por obra para buscadores y motores de respuesta. Después, unas cien figuras y temas.</p></div>
 <div class="ph"><b>v0.5</b><p style="margin:0">Versión 0.5 (cerrada en 0.5.15). Ampliación de las fichas, de 14 a unas 60, en seis familias: figuras, motivos míticos, ideas, prácticas, poder y orden, saber y memoria (hecho: pestañas por familia en «Las capas del tiempo» y plantilla para fichas temáticas, sin nombres en su lengua cuando no los hay). Se publican por lotes, cada ficha con sus filas cotejadas antes de salir. Lote 1, desde la Biblioteca actual (hecho): Gilgamesh, Zaratustra, el combate contra el monstruo, los seres que descienden del cielo, el origen del sufrimiento, los grandes legisladores. Lote 2, Asia: el Buda, Confucio, Lao-Tsé, Krishna, la meditación, la duda (hecho: las seis fichas y los seis textos nuevos de la Biblioteca, el Kālāma Sutta, el Dhammapada, la Bhagavad Gita, el Tao Te Ching, el Zhuangzi y las Analectas, con su lengua original en paralelo). Lote 3: Mahoma, el ayuno, la peregrinación, la imagen sagrada (hecho: las cuatro fichas; Mahoma, desde la lectura histórica crítica). Lote 4, América y África: Quetzalcóatl, Viracocha, Orunmilá, la adivinación, el embaucador, los gemelos (hecho: las seis fichas; en la Biblioteca, el Popol Vuh completo hasta los hombres de maíz con la historia de los gemelos, los capítulos de Sahagún sobre Quetzalcóatl, Betanzos y Cieza de León sobre Viracocha). Lote 5, motivos cósmicos: el Sol, la Luna, la Tierra madre, el nacimiento extraordinario, los animales maestros (hecho: las cinco fichas; en la Biblioteca, el Gran Himno a Atón, los himnos homéricos a la Tierra, al Sol y a la Luna, el nacimiento de Huitzilopochtli según Sahagún). Lote 6, ideas: destino, justicia, no violencia, perdón, individuo y comunidad, virtud; «la realidad sin un dios creador» y «el pensamiento sin revelación» en una sola ficha (hecho: las siete fichas; en la Biblioteca, la Carta a Meneceo de Epicuro). Lote 7, prácticas: iniciación, sacrificio, trance, música y danza (hecho: las cuatro fichas; en la Biblioteca, la párodos de Las bacantes de Eurípides y la iniciación de Lucio en los misterios de Isis según Apuleyo). Lote 8: el poder divino, los pactos, la tradición oral, la lengua sagrada, los calendarios, los números, las religiones desaparecidas (hecho: las siete fichas; con este lote se completan las fichas previstas en la versión 0.5). Criterios: la historicidad dudosa se declara siempre (Krishna, Lao-Tsé, Zaratustra y cualquier otra); Mahoma se presenta sobre todo como figura histórica, con prioridad a la crítica histórica sobre la tradición y sin imágenes suyas; Ubuntu se presenta como formulación del siglo XX de ideas más antiguas; cada fila nombra un pueblo y una fuente concretos. Textos nuevos para la Biblioteca, con dominio público verificado: Analectas de Confucio, Tao Te Ching y Zhuangzi (James Legge, 1861–1891; murió en 1897), Bhagavad Gita (K. T. Telang, 1882; murió en 1893), Dhammapada (Max Müller, 1881; murió en 1900), Kojiki (B. H. Chamberlain, 1882; murió en 1935), Edda menor (Rasmus B. Anderson, 1880; murió en 1936; se descarta la de Brodeur, 1916, porque su autor murió en 1971), Teogonía de Hesíodo (H. G. Evelyn-White, 1914; murió en 1924), Kālāma Sutta (Bhikkhu Sujato, dedicado al dominio público, CC0). Cierre (hecho): entran en la Biblioteca el Kojiki (prefacio y ocho secciones del libro I), el Gylfaginning de Snorri (trece secciones) y la Teogonía de Hesíodo (tres pasajes) con el mito de Pandora de Trabajos y días; las filas que los citan pasan a llevar su pasaje.</p></div>
-<div class="ph now"><b>v0.6 · en preparación</b><p style="margin:0">Tres tareas. El mapa se abrirá en la fecha más antigua (hace 315.000 años) con el mundo entero a la vista. Un nuevo tema transversal, «Historia del pensamiento», con su propio gráfico (el tiempo en un eje, las grandes zonas del mundo en el otro) y una ficha breve de cada escuela: nombre, nombre original, fechas verificadas, figuras, fuentes y concepto central. Una paleta nueva, solo en modo oscuro: fondos y bordes en verdes profundos (#0B0F0D, #1F2A1F, #3E5A3F), texto en arena (#D9C7A3), acentos en oro viejo (#B08D57) y salvia (#8CA98C).</p></div>
+<div class="ph now"><b>v0.6 · en curso</b><p style="margin:0">Tres tareas, hechas en la 0.6.0. El mapa se abre en la fecha más antigua (hace 315.000 años) con el mundo entero a la vista; «Seguir la acción» empieza desactivado. Nuevo tema transversal, «Historia del pensamiento»: un gráfico con el tiempo en un eje y ocho grandes zonas del mundo en el otro, con 103 escuelas, tradiciones y figuras (las 80 de la propuesta inicial y 23 corrientes más); cada una con su ficha breve: nombre, nombre original, fechas revisadas, figuras, fuentes y concepto central. Al revisar las fechas se corrigieron varias de la propuesta: las Enseñanzas de Ptahhotep se compusieron en el Imperio Medio, no en el Antiguo; el Nyāya Sūtra es de hacia 100 d. C. y el Vaiśeṣika Sūtra de hacia 100 a. C.; la autoría de los Hatata etíopes se discute; Ahmad Baba no condenó la esclavitud en general. Paleta nueva, solo en modo oscuro: fondos y bordes en verdes profundos (#0B0F0D, #1F2A1F, #3E5A3F), texto en arena (#D9C7A3), acentos en oro viejo (#B08D57) y salvia (#8CA98C). Pendiente: conectar las escuelas con las fichas temáticas y con las grandes preguntas que comparten (de qué está hecha la realidad, si hace falta un creador, qué hace legítimo al poder); la revisión de las fichas por especialistas.</p></div>
 </div>
 </div></section>
 
 
-<footer><div class="in">Atlas Comparado de las Culturas · v0.5.15 · borrador en verificación del 12 de diciembre de 2026 · Fechas y atribuciones según el consenso académico aproximado; donde hay debate se indica. © 2026 Ernesto Cisneros Cino · <a href="https://creativecommons.org/licenses/by/4.0/deed.es" rel="license">CC BY 4.0</a> (obra del proyecto; algunos textos de terceros solo admiten uso no comercial: <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones/blob/main/LICENCIAS.md">licencias</a>) · <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones">Repositorio</a></div></footer>
+<footer><div class="in">Atlas Comparado de las Culturas · v0.6.0 · borrador en verificación del 13 de diciembre de 2026 · Fechas y atribuciones según el consenso académico aproximado; donde hay debate se indica. © 2026 Ernesto Cisneros Cino · <a href="https://creativecommons.org/licenses/by/4.0/deed.es" rel="license">CC BY 4.0</a> (obra del proyecto; algunos textos de terceros solo admiten uso no comercial: <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones/blob/main/LICENCIAS.md">licencias</a>) · <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones">Repositorio</a></div></footer>
 
 <script>
 {
@@ -1005,6 +1033,51 @@ function drawTH(){
 document.getElementById('thf').innerHTML=['Todos','Maestros y gigantes','Las Marías','Los orishas'].map((x,i)=>`<button class="chip" aria-pressed="${i?'false':'true'}" data-g="${i?esc(x):''}">${esc(x)}</button>`).join('');
 document.getElementById('thf').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;document.querySelectorAll('#thf .chip').forEach(x=>x.setAttribute('aria-pressed',x==b));thSel=b.dataset.g;drawTH()});
 new ResizeObserver(drawTH).observe(thw);drawTH();
+
+/* Historia del pensamiento (v0.6) */
+(function(){
+const ZN=[['eur','Europa y|Mediterráneo'],['nea','Oriente Próximo|y norte de África'],['ind','India'],['chn','China'],['jtb','Tíbet y Japón'],['afr','África|subsahariana'],['ame','América'],['oce','Oceanía']];
+const SN={1:'Los fundamentos (hasta 600 a. C.)',2:'La gran expansión (600–200 a. C.)',3:'La Antigüedad tardía (200 a. C.–600)',4:'Las tradiciones medievales (600–1450)',5:'África, América y Oceanía',6:'Del Renacimiento a la Ilustración (1450–1760)',7:'Otras corrientes'};
+const ZL=Object.fromEntries(ZN.map(([k,v])=>[k,v.replace('|',' ')]));
+const w=document.getElementById('pzw'),svg=document.getElementById('pz'),X0=document.getElementById('pzx'),LS=document.getElementById('pzl');
+let D=[],sel='',sec=0;
+const yr=y=>y<0?(-y)+' a. C.':String(y);
+function card(p){const o=p.o?`<p class="pzo2" lang="und">${esc(p.o[0])}${p.o[1]&&p.o[1]!==p.o[0]?`<i>${esc(p.o[1])}</i>`:''}<small>${esc(p.o[2])}</small></p>`:'';
+ return `<article class="pzcard" id="pzc-${p.id}"><p class="pzk">${esc(ZL[p.z])} · ${esc(SN[p.s])}</p><h3>${esc(p.n)}</h3>${o}<dl><dt>Fechas</dt><dd>${esc(p.fd)}</dd><dt>Figuras</dt><dd>${esc(p.fg)}</dd><dt>Fuentes</dt><dd>${esc(p.fu)}</dd><dt>Concepto central</dt><dd>${esc(p.cc)}</dd>${p.nt?`<dt>Cautela</dt><dd>${esc(p.nt)}</dd>`:''}</dl></article>`}
+function draw(){
+ if(!D.length)return;
+ const W=Math.max(w.clientWidth,1000),pl=176,pr=20,inner=W-pl-pr;
+ const seg=[[-2700,-600,0,.2],[-600,600,.2,.52],[600,1800,.52,.92],[1800,2010,.92,1]];
+ const X=y=>{for(const[a,b,u,v]of seg)if(y<=b)return pl+(u+(Math.max(y,a)-a)/(b-a)*(v-u))*inner;return pl+inner};
+ let y=34,body='';
+ for(const[z,lab]of ZN){
+  const it=D.filter(p=>p.z===z&&(!sec||p.s===sec)).sort((p,q)=>p.a-q.a||q.b-p.b);if(!it.length)continue;
+  const rows=[],pl2=[];
+  for(const p of it){const xs=X(p.a),xe=Math.max(X(p.b),xs+6),lw=p.n.length*6.3,over=xs+lw>W-8,st=(over?xe-lw:xs)-(p.pre?30:0),en=Math.max(xe+(p.c?10:0),over?xe:xs+lw)+12;
+   let r=rows.findIndex(e=>e<=st);if(r<0){r=rows.length;rows.push(0)}rows[r]=en;pl2.push([p,r,xs,xe,over])}
+  const rh=32,h=Math.max(rows.length*rh+14,lab.includes('|')?44:0);
+  body+=`<line x1="0" x2="${W}" y1="${y}" y2="${y}" stroke="var(--line)"/><text x="12" y="${y+22}" font-size="13" font-weight="600" fill="var(--lap)">${lab.split('|').map((t,i)=>`<tspan x="12" dy="${i?16:0}">${esc(t)}</tspan>`).join('')}</text>`;
+  for(const[p,r,xs,xe,over]of pl2){const ry=y+12+r*rh;
+   body+=`<a href="#pzc-${p.id}" class="pzi${sel===p.id?' sel':''}" data-id="${p.id}"><title>${esc(p.n)}: ${esc(yr(p.a))}–${p.c?'hoy':esc(yr(p.b))}</title>`+
+   (p.pre?`<line x1="${xs-30}" x2="${xs}" y1="${ry+3.5}" y2="${ry+3.5}" stroke="#8CA98C" stroke-width="2" stroke-dasharray="2 3"/>`:'')+
+   `<rect class="bar" x="${xs}" y="${ry}" width="${xe-xs}" height="7" rx="3.5" fill="var(--lap)"/>`+
+   (p.c?`<path d="M${xe+2} ${ry-1}l7 4.5-7 4.5z" fill="var(--lap)"/>`:'')+
+   `<text x="${over?xe:xs}" text-anchor="${over?'end':'start'}" y="${ry+21}" font-size="12" fill="var(--ink)">${esc(p.n)}</text></a>`}
+  y+=h}
+ let ax='';
+ for(const t of [-2500,-1500,-600,0,500,1000,1500,1800,2000]){const x=X(t);ax+=`<line x1="${x}" x2="${x}" y1="20" y2="${y}" stroke="var(--line)" stroke-dasharray="${t===0?'':'2 4'}"/><text x="${x}" y="14" font-size="11.5" text-anchor="middle" fill="var(--mute)">${t<0?(-t)+' a. C.':t}</text>`}
+ svg.setAttribute('width',W);svg.setAttribute('height',y+8);svg.setAttribute('viewBox',`0 0 ${W} ${y+8}`);svg.innerHTML=ax+body}
+function show(id,scroll){sel=id;const p=D.find(q=>q.id===id);if(!p)return;X0.innerHTML=card(p).replace(`id="pzc-${p.id}"`,'');svg.querySelectorAll('.pzi').forEach(a=>a.classList.toggle('sel',a.dataset.id===id));if(scroll)X0.scrollIntoView({block:'nearest',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})}
+svg.addEventListener('click',e=>{const a=e.target.closest('.pzi');if(!a)return;e.preventDefault();show(a.dataset.id,true)});
+svg.addEventListener('keydown',e=>{if(e.key!=='Enter'&&e.key!==' ')return;const a=e.target.closest('.pzi');if(!a)return;e.preventDefault();show(a.dataset.id,true)});
+const F=document.getElementById('pzf');
+F.innerHTML=[['Todas',0],['Hasta 600 a. C.',1],['600–200 a. C.',2],['200 a. C.–600',3],['600–1450',4],['África, América y Oceanía',5],['1450–1760',6],['Otras corrientes',7]].map(([t,k])=>`<button type="button" class="chip" aria-pressed="${k?'false':'true'}" data-s="${k}">${esc(t)}</button>`).join('');
+F.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;F.querySelectorAll('.chip').forEach(x=>x.setAttribute('aria-pressed',x===b));sec=+b.dataset.s;draw()});
+fetch('datos/pensamiento.json').then(r=>r.json()).then(d=>{D=d;draw();
+ LS.innerHTML=Object.keys(SN).map(k=>`<h3 class="pzs">${esc(SN[k])}</h3><div class="pzg">${D.filter(p=>p.s===+k).map(card).join('')}</div>`).join('');
+ document.querySelector('#pensamiento .pzl summary').textContent=`Todas las fichas (${D.length}), por épocas`;
+ new ResizeObserver(draw).observe(w)}).catch(()=>{X0.innerHTML='<p class="hint">No se pudieron cargar los datos. Si abriste el archivo desde tu disco, ábrelo desde la página publicada.</p>'});
+})();
 const OGA={d:'ave',lang:'ae',dir:'rtl',cls:'ae',ab:'Geldner',lab:'Texto avéstico (Geldner)',it:'Texto avéstico',nm:'el avéstico',miss:'Este párrafo no está en el texto avéstico de Geldner.',tl:1},OGX={gat:OGA,vnd:OGA,zam:OGA,avo:{d:'avh',lang:'he',dir:'rtl',cls:'he',ab:'',lab:'Texto hebreo (Vilna, 1913)',it:'Texto hebreo',nm:'el hebreo',miss:'Esta mishná no está en el texto hebreo.'},evtom:{d:'cop',lang:'cop',dir:'ltr',cls:'cop',ab:'',lab:'Texto copto (Códice II de Nag Hammadi)',it:'Texto copto',nm:'el copto',miss:'Este dicho no está en el texto copto.'},dhp:{d:'pli',lang:'pi-Latn',dir:'ltr',cls:'tl',ab:'',lab:'Texto pali (edición Mahāsaṅgīti)',it:'Texto pali',nm:'el pali',miss:'Esta estrofa no está en el texto pali.'},git:{d:'san',lang:'sa',dir:'ltr',cls:'sa',ab:'',lab:'Texto sánscrito (devanagari)',it:'Texto sánscrito',nm:'el sánscrito',miss:'Esta estrofa no está en el texto sánscrito.'},kal:{d:'pli',lang:'pi-Latn',dir:'ltr',cls:'tl',ab:'',lab:'Texto pali (edición Mahāsaṅgīti)',it:'Texto pali',nm:'el pali',miss:'Este párrafo no está en el texto pali.'},tal:{d:'tlm',lang:'he',dir:'rtl',cls:'he',ab:'',lab:'Texto arameo y hebreo (William Davidson)',it:'Texto arameo y hebreo',nm:'el arameo',miss:'Este segmento no está en el texto arameo.'},en1:{d:'gez',lang:'gez',dir:'ltr',cls:'gz',ab:'ge’ez',lab:'Texto ge’ez (Dillmann 1851)',it:'Texto ge’ez',nm:'el ge’ez',miss:'Este versículo no está en el texto ge’ez de Dillmann: Charles lo toma del griego.'}};
 const LIB={idx:null,cache:{},cur:null,heb:true,lxx:true};try{LIB.heb=localStorage.getItem('heb')!=='0';LIB.lxx=localStorage.getItem('lxx')!=='0'}catch(_){}
 const libT=document.getElementById('libT'),libR=document.getElementById('libR'),libS=document.getElementById('libS'),libCrumb=document.getElementById('libCrumb'),libNav=document.getElementById('libNav'),libShelf=document.getElementById('libShelf');
@@ -1126,22 +1199,22 @@ const TY={yac:'Yacimientos',guerra:'Guerra',politica:'Política',ciudad:'Ciudade
 const RT={mig:'Migración',dep:'Deportación o diáspora',camp:'Campaña militar',viaje:'Viaje'};
 const CE={h:'Documentado',d:'Discutido',t:'Tradición'};
 const CED={h:'fuentes de la época o arqueología',d:'fechas o alcance en debate',t:'relato sin confirmación independiente'};
-let B,D,W0,H0,OY,vb,follow=true,year=-3300,sel=null,anim=0,playT=0,lastFocus='';
+let B,D,W0,H0,OY,vb,follow=false,year=null,sel=null,anim=0,playT=0,lastFocus='';
 const el=(t,a,p)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);if(p)p.appendChild(e);return e};
 function catmull(P){if(P.length<3)return'M'+P.map(p=>p.join(' ')).join(' L');let d=`M${P[0][0].toFixed(1)} ${P[0][1].toFixed(1)}`;for(let i=0;i<P.length-1;i++){const p0=P[i-1]||P[i],p1=P[i],p2=P[i+1],p3=P[i+2]||p2;const c1=[p1[0]+(p2[0]-p0[0])/6,p1[1]+(p2[1]-p0[1])/6],c2=[p2[0]-(p3[0]-p1[0])/6,p2[1]-(p3[1]-p1[1])/6];d+=` C${c1[0].toFixed(1)} ${c1[1].toFixed(1)} ${c2[0].toFixed(1)} ${c2[1].toFixed(1)} ${p2[0].toFixed(1)} ${p2[1].toFixed(1)}`}return d}
 let gZ,gR,gE,gL,ZN=[],RN=[],EN=[];
 async function init(){
   try{const[a,b]=await Promise.all([fetch('datos/mapa-base.json').then(r=>r.json()),fetch('datos/mapa.json').then(r=>r.json())]);B=a;D=b}catch(e){pan.innerHTML='<p class="hint">No se pudo cargar el mapa. Si abriste el archivo desde tu disco, ábrelo desde la página publicada.</p>';return}
   W0=B.w;H0=B.h;OY=B.oy;
-  el('defs',{},svg).innerHTML=Object.entries({mig:'#2f6fb5',dep:'#c23a20',camp:'#7a3b1e',viaje:'#7b3fa0'}).map(([k,c])=>`<marker id="geoAr-${k}" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="9" markerHeight="9" markerUnits="strokeWidth" orient="auto"><path d="M0 1L10 5L0 9z" fill="${c}"/></marker>`).join('');
+  el('defs',{},svg).innerHTML=Object.entries({mig:'#6E9BD1',dep:'#D0644A',camp:'#B8683F',viaje:'#A27BC0'}).map(([k,c])=>`<marker id="geoAr-${k}" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="9" markerHeight="9" markerUnits="strokeWidth" orient="auto"><path d="M0 1L10 5L0 9z" fill="${c}"/></marker>`).join('');
   el('rect',{x:-2000,y:-2000,width:W0+4000,height:H0+4000,class:'g-sea'},svg);
   el('path',{d:B.land,class:'g-land'},svg);el('path',{d:B.lake,class:'g-lake'},svg);el('path',{d:B.riv,class:'g-riv'},svg);
   gZ=el('g',{},svg);gR=el('g',{},svg);gE=el('g',{},svg);gL=el('g',{class:'g-lbl'},svg);
   D.Z.forEach(z=>{const[c0,c1]=PR(z[4],z[5]),bb=z[7];const g=el('g',{class:`gz z-${z[8]}${z[9]!=='h'?' unc':''}`},gZ);el('path',{d:z[6],'vector-effect':'non-scaling-stroke'},g);const t=el('text',{x:c0,y:c1,'text-anchor':'middle','dominant-baseline':'middle'},gL);t.textContent=z[1];t.setAttribute('class','zl');ZN.push({z,g,t,c:[c0,c1],r:[(bb[2]-bb[0])/2,(bb[3]-bb[1])/2],bb})});
   D.R.forEach(r=>{const nl=x=>x>180?x-360:x<-180?x+360:x,wr=r[6].some(q=>q[0]>180)?-360:r[6].some(q=>q[0]<-180)?360:0,P=r[6].map(p=>PR(nl(p[0]),p[1]));const g=el('g',{class:`gr r-${r[4]} c-${r[5]}`},gR);const p=el('path',{d:wr?catmull(r[6].map(q=>PR(q[0],q[1])))+catmull(r[6].map(q=>PR(q[0]+wr,q[1]))):catmull(P),'marker-end':`url(#geoAr-${r[4]})`,'vector-effect':'non-scaling-stroke'},g);const ws=r[6].map((q,i)=>q[2]?{p:P[i],n:q[2]}:null).filter(Boolean);const dots=ws.map(w=>el('circle',{cx:w.p[0],cy:w.p[1],r:2},g));const lbs=ws.map(w=>{const t=el('text',{x:w.p[0],y:w.p[1],class:'wl'},gL);t.textContent=w.n;return t});g.addEventListener('click',()=>pick('r',r[0]));RN.push({r,g,P,dots,lbs,path:p})});
   D.E.forEach(e=>{const[x,y]=PR(e[5],e[6]);const g=el('g',{class:`ge t-${e[4]}`,tabindex:'-1'},gE);const c=el('circle',{cx:x,cy:y,r:5},g);el('title',{},g).textContent=e[3];g.addEventListener('click',()=>pick('e',e[0]));EN.push({e,g,c,p:[x,y]})});
-  vb={x:0,y:OY,w:W0,h:H0};fit();
-  rng.value=Math.round(y2u(year));setYear(year,true);
+  vb={x:0,y:OY,w:W0,h:H0};fit();vb=world();applyVB();
+  if(year==null)year=u2y(0);rng.value=Math.round(y2u(year));syncFollow();setYear(year,true);
   new ResizeObserver(()=>{fit();applyVB()}).observe(wrap);
   bind()}
 function aspect(){const r=wrap.getBoundingClientRect();return r.width/Math.max(1,r.height)}

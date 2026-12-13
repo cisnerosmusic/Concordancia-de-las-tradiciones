@@ -1,5 +1,12 @@
 # Registro de cambios
 
+## v0.6.0 · 2026-12-13
+
+- El mapa «El mundo en el tiempo» se abre en la fecha más antigua (hace 315.000 años) con el mundo entero a la vista; «Seguir la acción» empieza desactivado.
+- Nuevo tema transversal, «Historia del pensamiento» (sección propia, en el menú tras «Temas transversales»): gráfico con el tiempo en un eje y ocho grandes zonas del mundo en el otro; 103 escuelas, tradiciones y figuras, filtrables por época; ficha breve de cada una (nombre, nombre original, fechas, figuras, fuentes, concepto central y cautela cuando hace falta). Datos en `datos/pensamiento.json`.
+- Fechas revisadas una a una frente a la propuesta inicial; se corrigen, entre otras, las Enseñanzas de Ptahhotep (compuestas en el Imperio Medio), el Nyāya Sūtra (hacia 100 d. C.), el Vaiśeṣika Sūtra (hacia 100 a. C.), la Sāṃkhyakārikā (época gupta) y la autoría discutida de los Hatata etíopes. Las tradiciones orales empiezan en su primera documentación escrita, sin fecha de fundación.
+- Paleta nueva, solo en modo oscuro: #0B0F0D de fondo; #1F2A1F y #3E5A3F para fondos y bordes; texto en arena #D9C7A3; acentos en oro viejo #B08D57; salvia #8CA98C. Se retira el modo claro. Los colores de las categorías del mapa se aclaran para leerse sobre el fondo oscuro.
+
 ## v0.5.15 · 2026-12-13 · cierre de la versión 0.5
 
 - Biblioteca: el Kojiki (fragmento del prefacio de Ō no Yasumaro y ocho secciones del libro I), traducción del proyecto desde la versión inglesa de Chamberlain (1882), en un estante nuevo, «Japón»; el Gylfaginning de Snorri Sturluson (trece secciones: la creación, Loki, los cuervos de Odín, la pesca de la Serpiente de Midgard, la muerte de Balder, el Ragnarök y la renovación), traducción del proyecto desde la versión inglesa de Anderson (1880), en un estante nuevo, «Escandinavia»; Hesíodo, Teogonía (versos 116–210, 535–616 y 820–880) y Trabajos y días (47–105), traducción del proyecto desde el griego, en «Grecia y Roma». Cada obra con su introducción en ocho campos.
