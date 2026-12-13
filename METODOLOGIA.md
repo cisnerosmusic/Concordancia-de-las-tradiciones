@@ -59,6 +59,10 @@ El campo `ver` de `datos/figuras.json` indica que la ficha entera ha pasado una 
 - Las notas del proyecto van como «(Nota del proyecto: …)».
 - Las lagunas se marcan; no se rellenan.
 
+## Caminos para curiosos (`datos/caminos.json`)
+
+Recorridos guiados de 3 a 10 minutos, escritos a mano: `id`, `t` (título), `q` (pregunta de partida), `intro`, `etapas` (cada una con `t`, `p` (párrafos), `cautela` opcional y `ver`: enlaces `[tipo, referencia, etiqueta]`), `preguntas` (el destino), `sigue` (por dónde seguir) y `bib` (fuentes del camino). Los tipos de enlace son `ficha`, `fuente`, `escuela`, `pregunta`, `comparacion`, `texto`, `lib`, `sec`, `camino` y `ext`. Un camino introduce, no sustituye a las fichas: cada dato que no esté ya en el atlas lleva su fuente en `bib`; lo discutido va como cautela. La duración se calcula a 180 palabras por minuto.
+
 ## Comprobaciones automáticas
 
 - `scripts/datos/integridad.py`: referencias rotas, códigos desconocidos, identificadores repetidos, fechas invertidas.

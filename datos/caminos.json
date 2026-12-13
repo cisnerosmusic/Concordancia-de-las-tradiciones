@@ -1,0 +1,149 @@
+{
+ "nota": "Caminos para curiosos: recorridos guiados por el atlas. Fuente de verdad de los caminos (se edita a mano). Enlaces: [tipo, referencia, etiqueta]; tipos: ficha, fuente, escuela, pregunta, comparacion, texto (carpeta de la Biblioteca), lib (libro-capítulo del lector), sec (sección de la página interactiva), camino, ext (dirección externa).",
+ "caminos": [
+  {
+   "id": "memoria",
+   "t": "La memoria antes de la escritura",
+   "q": "¿Cómo se guardaba lo importante cuando nadie sabía escribir?",
+   "intro": "Escribir es un invento reciente. Durante casi toda su historia, la humanidad guardó sus leyes, sus genealogías, sus cantos y sus dioses en un solo lugar: la memoria de las personas. Este camino recorre cómo lo hizo y qué pasó cuando, por fin, aquello se puso por escrito.",
+   "etapas": [
+    {
+     "t": "Trescientos mil años sin escribir",
+     "p": [
+      "En Jebel Irhoud, en Marruecos, aparecieron restos de hace unos 315.000 años atribuidos a Homo sapiens. La escritura más antigua, en cambio, nace en Uruk, en Mesopotamia, entre el 3400 y el 3100 a. C., en tablillas de contabilidad. Si la historia de nuestra especie fuera un día entero, escribiríamos solo desde los últimos veinticuatro minutos.",
+      "Eso no significa que antes no hubiera signos. En la cueva de Blombos, en Sudáfrica, alguien grabó líneas cruzadas sobre un trozo de ocre hace unos 75.000 años. No es escritura: no sabemos qué quería decir. Pero muestra una mente que ya fija ideas en objetos."
+     ],
+     "ver": [["sec", "mundo", "El mundo en el tiempo: de Jebel Irhoud a Uruk"]]
+    },
+    {
+     "t": "Historias que duran siete mil años",
+     "p": [
+      "¿Cuánto puede durar un recuerdo transmitido de boca en boca? Más de lo que solemos creer. En 2016, el geógrafo Patrick Nunn y el lingüista Nicholas Reid reunieron relatos de pueblos aborígenes de 21 lugares de la costa de Australia que describen tierras que el mar cubrió. El mar llegó a su nivel actual hace unos 7.000 años, de modo que, si esos relatos recuerdan aquella subida, tienen al menos esa edad.",
+      "En Oregón, los klamath cuentan la batalla entre Llao (señor del mundo de abajo) y Skell (señor del cielo) que hizo arder una montaña hasta dejar un gran hueco. Hace unos 7.700 años el volcán Mazama estalló y se hundió; en su caldera está hoy el lago del Cráter, Giiwas en lengua klamath."
+     ],
+     "cautela": "Que un relato conserve un hecho tan antiguo es una interpretación de los investigadores, no una certeza: se discute cuánto de la historia es recuerdo y cuánto explicación posterior del paisaje.",
+     "ver": [["ficha", "oral", "La tradición oral como biblioteca"]]
+    },
+    {
+     "t": "Técnicas para no cambiar una sílaba",
+     "p": [
+      "Los himnos del Rigveda se compusieron hacia 1500–1200 a. C. y se transmitieron de memoria durante siglos antes de escribirse. Para que no se alterara ni un sonido, los recitadores aprendían cada himno de varias maneras: palabra por palabra, por pares, en zigzag. Si alguien se equivocaba en una versión, las otras delataban el error.",
+      "Por eso los Vedas se llaman śruti, «lo oído»: su autoridad está en lo que se escucha y se repite, no en una página. La UNESCO declaró esta recitación patrimonio oral de la humanidad en 2003."
+     ],
+     "ver": [["fuente", "vedaoral", "La recitación védica"], ["texto", "rig", "El Rigveda en la Biblioteca"]]
+    },
+    {
+     "t": "Personas que eran bibliotecas",
+     "p": [
+      "En África occidental, los griots (jeli en mandinga) recitan con música la historia de Sundiata, fundador del imperio de Malí en el siglo XIII. El griot es la memoria de su pueblo: genealogías, hazañas, pactos.",
+      "En Japón, el prefacio del Kojiki cuenta que Hieda no Are tenía una memoria prodigiosa y recitaba las antiguas tradiciones; Ō no Yasumaro las puso por escrito en 712. Y la tradición budista cuenta que, tras la muerte del Buda, quinientos monjes se reunieron: Ānanda recitó los discursos, Upāli las reglas, todos los repitieron juntos. Ese canon no se escribió hasta el siglo I a. C., en Sri Lanka."
+     ],
+     "ver": [["fuente", "sundiata", "La epopeya de Sundiata"], ["lib", "KOP-1", "Leer el prefacio del Kojiki"], ["fuente", "concilio", "El primer concilio budista"]]
+    },
+    {
+     "t": "Objetos que ayudan a recordar",
+     "p": [
+      "La memoria no trabaja sola: se apoya en objetos. Entre los luba, en el Congo, la asociación mbudye guardaba la historia del reino con la lukasa, una tablilla de madera cubierta de cuentas y conchas. Quien sabía leerla recorría sus dibujos con el dedo y recitaba los lugares, los jefes y las migraciones que representaban.",
+      "En los Andes, el quipu registraba información con cuerdas anudadas; en el atlas aparece uno en Caral, la ciudad sagrada de hace unos 5.000 años. Y los griegos contaban que el poeta Simónides inventó un arte de la memoria: recordar colocando cada cosa en un lugar imaginado, como quien recorre una casa. Cicerón lo narra en Sobre el orador."
+     ],
+     "ver": [["sec", "mundo", "Caral en el mapa"]]
+    },
+    {
+     "t": "Cuando la memoria se pone por escrito",
+     "p": [
+      "Muchos libros sagrados dicen, en sus primeras líneas, que vienen de una voz. Los autores del Popol Vuh escriben «las antiguas historias» porque el libro antiguo ya no se puede ver. Lucas dice que pone por escrito lo que contaron quienes lo vieron. Y Corán significa «recitación»: su recopilación escrita es posterior a la muerte del Profeta.",
+      "No todos celebraron el cambio. En el Fedro de Platón, el dios Thoth ofrece la escritura al rey Thamus como remedio para la memoria; el rey responde que producirá olvido, porque la gente recordará desde fuera, por signos ajenos. La paradoja es que esa crítica nos llega… porque Platón la escribió."
+     ],
+     "ver": [["lib", "POP-1", "Leer el comienzo del Popol Vuh"], ["fuente", "fedro", "Platón, Fedro"], ["ficha", "lengua", "La lengua sagrada"]]
+    }
+   ],
+   "preguntas": [
+    "¿Qué sabes tú de memoria, sin haberlo leído nunca?",
+    "¿Qué se gana y qué se pierde cuando una historia pasa de la voz a la página?",
+    "¿Qué recuerdos de tu familia viven solo en la memoria de alguien?"
+   ],
+   "sigue": [["ficha", "oral", "La tradición oral como biblioteca"], ["ficha", "calendario", "Los calendarios y la medición del tiempo"], ["ficha", "desaparecidas", "Las religiones y tradiciones desaparecidas"], ["camino", "invisible", "El universo invisible"]],
+   "bib": [
+    "Nunn, P. D. y N. J. Reid. «Aboriginal Memories of Inundation of the Australian Coast Dating from More than 7000 Years Ago». <i>Australian Geographer</i> 47, 1 (2016), pp. 11–47. DOI 10.1080/00049182.2015.1077539.",
+    "Crater Lake National Park (Servicio de Parques Nacionales de EE. UU.). Historia del parque: el volcán Mazama y los relatos klamath de Llao y Skell.",
+    "Roberts, M. N. y A. F. Roberts. <i>Memory: Luba Art and the Making of History</i>. Nueva York: Museum for African Art, 1996.",
+    "Cicerón. <i>Sobre el orador</i> 2.86.351–354 (Simónides y el arte de la memoria).",
+    "Ong, W. J. <i>Oralidad y escritura</i>. México: Fondo de Cultura Económica, 1987."
+   ]
+  },
+  {
+   "id": "invisible",
+   "t": "El universo invisible",
+   "q": "¿Cómo imaginamos, en diferentes culturas, aquello que nuestros sentidos no pueden percibir?",
+   "intro": "Nadie ha visto un átomo a simple vista, ni un alma, ni el destino. Sin embargo, todas las culturas han dado forma a lo que no se ve: lo han puesto arriba, en el cielo; dentro, en el trance; abajo, en lo diminuto; o han preferido callar. Este camino visita esas respuestas sin decidir cuál es la verdadera.",
+   "etapas": [
+    {
+     "t": "Arriba: lo que baja del cielo",
+     "p": [
+      "Para muchos pueblos, lo invisible vive arriba y, a veces, desciende. La Lista real sumeria empieza así: «Cuando la realeza bajó del cielo, la realeza estuvo en Eridu». En el Kojiki, el nieto de la diosa del Sol baja de la Llanura del Alto Cielo con un espejo, una joya y una espada; su bisnieto será el primer emperador de Japón. En Tonga, un dios celeste baja por un árbol de casuarina y engendra al primer rey sagrado.",
+      "No siempre es una bendición: en el Libro de Enoc, doscientos Vigilantes bajan al monte Hermón y enseñan a los humanos lo que no debían saber."
+     ],
+     "ver": [["ficha", "descienden", "Los seres que descienden del cielo"], ["lib", "KOJ-33", "Leer la bajada de Ninigi en el Kojiki"]]
+    },
+    {
+     "t": "Dentro: viajar sin moverse",
+     "p": [
+      "Otras tradiciones buscan lo invisible hacia dentro. El chamán de Siberia y del Ártico, según el estudio clásico de Mircea Eliade, viaja en trance al cielo o al mundo de abajo para curar o guiar a los muertos. En Delfos, la Pitia profetizaba en trance; Plutarco, que fue sacerdote allí, lo atribuía a un vapor de la tierra.",
+      "Pablo habla de un hombre «arrebatado hasta el tercer cielo»; no sabe si fue «en el cuerpo» o «fuera del cuerpo». Y en el Zhuangzi un maestro, inmóvil como madera seca, explica: «Hace un momento me he perdido a mí mismo»."
+     ],
+     "cautela": "Eliade generalizó la palabra «chamán», que viene de Siberia; hoy se discute que exista un chamanismo universal.",
+     "ver": [["ficha", "trance", "El trance y los estados alterados de conciencia"], ["lib", "ZHU-2", "Leer el capítulo 2 del Zhuangzi"]]
+    },
+    {
+     "t": "Lo que guía sin verse",
+     "p": [
+      "Hay fuerzas invisibles que no son seres sino principios. Para el pensamiento yoruba, cada persona elige su orí, su destino, antes de nacer; la adivinación de Ifá ayuda a reconocerlo. En China, el Tao es el camino y la fuente de todo, aunque no se deja nombrar. Heráclito habló de un logos común que gobierna el cambio.",
+      "Las Upanishads, hacia 800–500 a. C., fueron más lejos: lo más íntimo de cada uno, el ātman, es lo mismo que la realidad última, el brahman. «Tú eres eso», le dice un padre a su hijo en la Chāndogya Upaniṣad."
+     ],
+     "ver": [["escuela", "ifa", "Pensamiento yoruba e Ifá"], ["escuela", "dao", "Taoísmo filosófico"], ["escuela", "heracl", "Heráclito"], ["escuela", "upan", "Las Upanishads"]]
+    },
+    {
+     "t": "Abajo: lo demasiado pequeño",
+     "p": [
+      "En Grecia, Leucipo y Demócrito propusieron que todo está hecho de vacío y de partículas que no se dividen: los átomos. En la India, la escuela de Kaṇāda llegó a una idea parecida con sus propias reglas: átomos eternos con cualidades, que se unen por pares. No hay pruebas de que una tradición conociera a la otra: dos culturas, mirando lo mismo, imaginaron algo semejante.",
+      "Para el romano Lucrecio, conocer esa naturaleza invisible tenía una consecuencia: el miedo a los dioses se disipa cuando se entiende que nada nace de la nada por voluntad divina."
+     ],
+     "ver": [["comparacion", "atomos", "El atomismo griego y el indio"], ["pregunta", "realidad", "¿De qué está hecha la realidad?"]]
+    },
+    {
+     "t": "El derecho a no saber",
+     "p": [
+      "Algunas de las respuestas más antiguas son dudas. El himno de la creación del Rigveda (10.129) termina diciendo que quien vigila el mundo desde el cielo más alto quizá sabe cómo empezó… o quizá no lo sabe.",
+      "Confucio, según las Analectas, no hablaba de prodigios ni de espíritus. Y en el Kālāma Sutta el Buda aconseja no aceptar nada solo por tradición, por escritura o por la autoridad del maestro, sino por haberlo comprobado uno mismo. Ante lo invisible, también cabe el silencio prudente."
+     ],
+     "ver": [["lib", "R10-129", "Leer el himno 10.129 del Rigveda"], ["ficha", "sinrevelacion", "La realidad sin un dios creador"], ["lib", "KAL-1", "Leer el Kālāma Sutta"]]
+    },
+    {
+     "t": "Cuando lo invisible se deja ver",
+     "p": [
+      "En 1676, el comerciante holandés Antonie van Leeuwenhoek escribió a la Royal Society de Londres: con sus lentes había visto «animálculos» en el agua de lluvia, de pozo, de mar y en agua donde había dejado pimienta en remojo. Un mundo entero de seres vivos, invisible hasta entonces, se dejaba ver por primera vez.",
+      "No resolvió las preguntas de las etapas anteriores: un microscopio no muestra el destino ni el alma. Pero recuerda algo que todas las culturas intuyeron: lo que no vemos no es necesariamente lo que no existe."
+     ],
+     "ver": [["pregunta", "conocer", "¿Podemos conocer la verdad?"]]
+    }
+   ],
+   "preguntas": [
+    "¿Qué es invisible para ti y cómo te lo imaginas?",
+    "¿Es ver la única forma de saber que algo existe?",
+    "¿Por qué crees que culturas sin contacto imaginaron cosas parecidas?"
+   ],
+   "sigue": [["pregunta", "alma", "¿Existe un alma permanente?"], ["pregunta", "creador", "¿Hace falta un creador para explicar el universo?"], ["ficha", "animales", "Los animales como maestros y mensajeros"], ["camino", "memoria", "La memoria antes de la escritura"]],
+   "bib": [
+    "Eliade, M. <i>Le chamanisme et les techniques archaïques de l’extase</i>. París: Payot, 1951.",
+    "Leeuwenhoek, A. van. Carta a Henry Oldenburg, Delft, 9 de octubre de 1676 (Royal Society, EL/L1/22); extracto en <i>Philosophical Transactions</i> 12, n.º 133 (1677), pp. 821–831.",
+    "Las demás citas proceden de las fichas, las fuentes y los textos del atlas enlazados en cada etapa."
+   ]
+  }
+ ],
+ "proximos": [
+  ["Solo la Biblia", "¿Qué cuenta la Biblia cuando se la lee sola, sin los textos de alrededor?"],
+  ["Grecia y Roma", "¿Qué pensaban de los dioses quienes inventaron la filosofía?"],
+  ["Matemáticas antiguas", "¿Para qué contaban y medían los primeros pueblos?"],
+  ["El nacimiento de la música", "¿Cantábamos antes de hablar? Canciones de trabajo, imitar a los animales"]
+ ]
+}

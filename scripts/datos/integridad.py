@@ -63,6 +63,17 @@ for k, o in IND['obras'].items():
     if o.get('intro') and len(o['intro']) != len(IND['introL']): mal('obra %s: la introducción tiene %d campos y deben ser %d' % (k, len(o['intro']), len(IND['introL'])))
     if not o.get('licencia'): mal('obra %s: falta la licencia' % k)
 
+# caminos para curiosos: los enlaces los comprueba el generador; aquí, que cada camino tenga lo necesario y aparezca en la página interactiva
+CAM = jl('datos/caminos.json')
+IDX = open(os.path.join(RAIZ, 'index.html'), encoding='utf-8').read()
+import re, unicodedata
+def _slug(t): return re.sub(r'[^a-z0-9]+', '-', unicodedata.normalize('NFKD', t).encode('ascii', 'ignore').decode().lower()).strip('-')[:70].strip('-')
+for c in CAM['caminos']:
+    for k in ('id', 't', 'q', 'intro', 'etapas', 'preguntas', 'sigue'):
+        if not c.get(k): mal('camino %s: falta «%s»' % (c.get('id'), k))
+    if not 3 <= len(c.get('etapas', [])) <= 8: mal('camino %s: debe tener entre 3 y 8 etapas' % c.get('id'))
+    if 'caminos/%s/' % _slug(c['t']) not in IDX: mal('camino %s: no aparece en index.html (sección «Caminos para curiosos»)' % c['id'])
+
 if errores:
     print('Integridad: %d problemas' % len(errores))
     for e in errores[:60]: print(' -', e)

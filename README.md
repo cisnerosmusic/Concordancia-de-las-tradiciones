@@ -2,7 +2,7 @@
 
 *Un estudio histórico de las semejanzas, diferencias y conexiones entre las tradiciones humanas*
 
-**Versión 0.6.4 · borrador en verificación · 13 de diciembre de 2026**
+**Versión 0.6.5 · borrador en verificación · 13 de diciembre de 2026**
 
 Consulta en línea: **https://concordancia.ernestocisneros.art**
 
@@ -70,7 +70,7 @@ La página se lee de arriba abajo en este orden: el mapa «El mundo en el tiempo
 - `biblioteca/arinf/`: Evangelio árabe de la infancia, 55 capítulos, traducción del proyecto desde la versión inglesa de A. Walker (1886), hecha sobre el latín de H. Sike (1697).
 - Cada texto extrabíblico de la Biblioteca lleva una introducción de contexto (qué es, hallazgo y transmisión, idioma, destinatarios, conexiones, importancia, diferencias y cautelas), guardada en `biblioteca/rv/indice.json`.
 - `biblioteca/bun/`: el Bundahishn completo (34 capítulos, 615 versículos), traducción del proyecto desde la versión inglesa de E. W. West (Sacred Books of the East 5, 1880), de dominio público, según la transcripción digital de Joseph H. Peterson en avesta.org.
-- Páginas de consulta (una dirección por tema, para buscadores, asistentes de IA y lectores que llegan desde un enlace): `fichas/`, `fuentes/`, `pensamiento/` (con `preguntas/` y `comparaciones/`), `textos/`, `palabras/`, `acerca/` y el buscador global `buscar/` (con su índice `buscador.json`), más `404.html`, `sitemap.xml`, `robots.txt`, `llms.txt`, `llms-full.txt` y `humans.txt`. Las genera `scripts/web/generar.py` a partir de `datos/` y del índice de la Biblioteca; no se editan a mano. Después de cambiar datos: `python3 scripts/datos/exportar.py` y luego `python3 scripts/web/generar.py` (`--comprobar` avisa si algo ha quedado desfasado). Estilos en `web.css`; imagen para redes en `og.png`.
+- Páginas de consulta (una dirección por tema, para buscadores, asistentes de IA y lectores que llegan desde un enlace): `fichas/`, `fuentes/`, `pensamiento/` (con `preguntas/` y `comparaciones/`), `textos/`, `palabras/`, `acerca/`, los Caminos para curiosos (`caminos/`, desde `datos/caminos.json`) y el buscador global `buscar/` (con su índice `buscador.json`), más `404.html`, `sitemap.xml`, `robots.txt`, `llms.txt`, `llms-full.txt` y `humans.txt`. Las genera `scripts/web/generar.py` a partir de `datos/` y del índice de la Biblioteca; no se editan a mano. Después de cambiar datos: `python3 scripts/datos/exportar.py` y luego `python3 scripts/web/generar.py` (`--comprobar` avisa si algo ha quedado desfasado). Estilos en `web.css`; imagen para redes en `og.png`.
 - `datos/`: los mismos datos en formatos abiertos. Se regeneran desde `index.html` con `python3 scripts/datos/exportar.py`; `--comprobar` avisa si alguno ha quedado desfasado.
   - `fuentes.json` y `fuentes.csv`: las fuentes (232 en la 0.6.4) con autoría, contexto, fechas y edición de trabajo.
   - `fichas/`: cada ficha completa en su propio archivo (`fichas/noe.json`, etc.). Cada ficha lleva su familia (`fam`): `fig` figuras, `mit` motivos míticos, `ide` ideas, `pra` prácticas, `pod` poder y orden, `sab` saber y memoria. Las fichas temáticas pueden omitir los nombres en su lengua (`nm`) y las notas de lengua (`lex`). **Es la fuente de verdad de las fichas**: para corregir una ficha se edita aquí; `index.html` solo guarda su identificador y su nombre, en el orden en que aparecen.
@@ -124,4 +124,4 @@ El material de terceros conserva su licencia; no todo admite uso comercial:
 
 El detalle, carpeta por carpeta, está en [LICENCIAS.md](LICENCIAS.md) y en `datos/licencias.json`, que genera `scripts/datos/exportar.py`.
 
-Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 0.6.4 (borrador), 2026. https://concordancia.ernestocisneros.art
+Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 0.6.5 (borrador), 2026. https://concordancia.ernestocisneros.art

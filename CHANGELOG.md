@@ -1,5 +1,12 @@
 # Registro de cambios
 
+## v0.6.5 · 2026-12-13 · Caminos para curiosos
+
+- **Caminos para curiosos**, recorridos guiados por el atlas: parten de una pregunta, avanzan por etapas breves en lenguaje narrativo, enlazan en cada etapa con fichas, fuentes, escuelas y textos de la Biblioteca; terminan en un destino con preguntas abiertas y otros caminos. Duran entre tres y diez minutos (calculado a 180 palabras por minuto).
+- Dos caminos de prueba: «La memoria antes de la escritura» (seis etapas: el tiempo sin escritura, los relatos aborígenes y klamath que podrían recordar hechos de hace 7.000 años, la recitación védica, los griots y Hieda no Are, la lukasa luba y el arte de la memoria de Simónides, el paso a la escritura y la crítica del Fedro) y «El universo invisible» (seis etapas: lo que baja del cielo, el trance, los principios invisibles, el atomismo griego e indio, la duda, los «animálculos» de Leeuwenhoek). Los datos nuevos llevan su fuente: Nunn y Reid (2016), el Servicio de Parques Nacionales de EE. UU. sobre el lago del Cráter, Roberts y Roberts (1996), Cicerón y la carta de Leeuwenhoek de 1676. Lo discutido va como cautela.
+- Páginas `/caminos/` y una por camino, con mapa de etapas, botón «siguiente», barra de progreso y forma de cita; sección nueva al comienzo de la página interactiva; enlace en todos los menús; entrada en el buscador, en `llms.txt` y en el mapa del sitio. Datos en `datos/caminos.json`; la comprobación de integridad verifica que cada camino esté completo y enlazado.
+- En preparación: «Solo la Biblia», «Grecia y Roma», «Matemáticas antiguas» y «El nacimiento de la música».
+
 ## v0.6.4 · 2026-12-13 · buscador global
 
 - **Buscador global** en `/buscar/`. Una sola caja recorre todo el atlas: 59 fichas, 805 referencias de las fichas, 232 fuentes, 103 escuelas, 17 preguntas, 8 comparaciones, 56 obras de la Biblioteca, 181 palabras (las del glosario y las de las notas de lengua de las fichas) y 99 entradas de los temas de la página interactiva (maestros, Marías, orishas). En total, 1.560 entradas.

@@ -15,7 +15,7 @@ BASE = 'https://concordancia.ernestocisneros.art'
 SITIO = 'Atlas Comparado de las Culturas'
 AUTOR = 'Ernesto Cisneros Cino'
 MESES = {m: i + 1 for i, m in enumerate('enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre'.split())}
-GENERADAS = ['fichas', 'fuentes', 'pensamiento', 'textos', 'palabras', 'acerca', 'buscar']
+GENERADAS = ['caminos', 'fichas', 'fuentes', 'pensamiento', 'textos', 'palabras', 'acerca', 'buscar']
 
 def leer(p): return open(os.path.join(RAIZ, p), encoding='utf-8').read()
 def jl(p): return json.loads(leer(p))
@@ -175,7 +175,7 @@ def pagina(ruta, titulo, desc, cuerpo, ld=None, crumbs=(), prio='0.6', tipo='art
 <body>
 <a class="salta" href="#contenido">Saltar al contenido</a>
 <header class="cab"><div class="in"><a class="marca" href="{rel}">{SITIO}</a>
-<nav aria-label="Secciones"><a href="{rel}fichas/">Fichas</a><a href="{rel}pensamiento/">Historia del pensamiento</a><a href="{rel}fuentes/">Fuentes</a><a href="{rel}textos/">Textos</a><a href="{rel}palabras/">Palabras</a><a href="{rel}acerca/">Acerca</a><a href="{rel}buscar/">Buscar</a></nav></div></header>
+<nav aria-label="Secciones"><a href="{rel}caminos/">Caminos</a><a href="{rel}fichas/">Fichas</a><a href="{rel}pensamiento/">Historia del pensamiento</a><a href="{rel}fuentes/">Fuentes</a><a href="{rel}textos/">Textos</a><a href="{rel}palabras/">Palabras</a><a href="{rel}acerca/">Acerca</a><a href="{rel}buscar/">Buscar</a></nav></div></header>
 <main id="contenido" class="in">
 <nav class="migas" aria-label="Ruta">{nav}</nav>
 {cuerpo}
@@ -396,7 +396,73 @@ pagina('', 'Página no encontrada · ' + SITIO, 'La página no existe. Desde aqu
        '<h1>Página no encontrada</h1><p class="resp">Esta dirección no existe o ha cambiado. Prueba con las <a href="/fichas/">fichas</a>, la <a href="/pensamiento/">historia del pensamiento</a>, las <a href="/fuentes/">fuentes</a>, los <a href="/textos/">textos</a> o la <a href="/">página interactiva</a>.</p>')
 SALIDA['404.html'] = SALIDA['404.html'].replace('href="fonts/', 'href="/fonts/').replace('href="apple-touch-icon.png"', 'href="/apple-touch-icon.png"').replace('href="manifest.webmanifest"', 'href="/manifest.webmanifest"').replace('href="web.css"', 'href="/web.css"').replace('href="favicon.svg"', 'href="/favicon.svg"').replace('<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">', '<meta name="robots" content="noindex">')
 SALIDA['404.html'] = re.sub(r'<link rel="canonical"[^>]*>\n<link rel="alternate" hreflang="es"[^>]*>\n<link rel="alternate" hreflang="x-default"[^>]*>\n', '', SALIDA['404.html'])
-SALIDA['404.html'] = re.sub(r'href="(fichas|pensamiento|fuentes|textos|palabras|acerca|buscar)/"', r'href="/\1/"', SALIDA['404.html']).replace('class="marca" href=""', 'class="marca" href="/"').replace('<a href="">Inicio</a>', '<a href="/">Inicio</a>').replace('href="llms.txt"', 'href="/llms.txt"')
+SALIDA['404.html'] = re.sub(r'href="(caminos|fichas|pensamiento|fuentes|textos|palabras|acerca|buscar)/"', r'href="/\1/"', SALIDA['404.html']).replace('class="marca" href=""', 'class="marca" href="/"').replace('<a href="">Inicio</a>', '<a href="/">Inicio</a>').replace('href="llms.txt"', 'href="/llms.txt"')
+
+# ---------- caminos para curiosos ----------
+# Recorridos guiados: una pregunta de partida, etapas narrativas con enlaces al resto del atlas y un destino con preguntas abiertas.
+CAM = jl('datos/caminos.json')
+CAMINOS = CAM['caminos']
+SK = {c['id']: slug(c['t']) for c in CAMINOS}
+LIBCOD = {l[0] for l in IND['libros']}
+def enlace(tipo, ref, rel):
+    try:
+        if tipo == 'ficha': return rel + 'fichas/%s/' % SF[ref]
+        if tipo == 'fuente': return rel + 'fuentes/%s/' % SS[ref]
+        if tipo == 'escuela': return rel + 'pensamiento/%s/' % SE[ref]
+        if tipo == 'pregunta': return rel + 'pensamiento/preguntas/%s/' % SQ[ref]
+        if tipo == 'comparacion': return rel + 'pensamiento/comparaciones/%s/' % SC[ref]
+        if tipo == 'texto': return rel + 'textos/%s/' % SO[ref]
+        if tipo == 'camino': return rel + 'caminos/%s/' % SK[ref]
+        if tipo == 'lib':
+            if ref.split('-')[0] not in LIBCOD: raise KeyError(ref)
+            return rel + '#lib-' + ref
+        if tipo == 'sec': return rel + '#' + ref
+        if tipo == 'ext': return ref
+    except KeyError: pass
+    sys.exit('caminos: enlace roto %s «%s»' % (tipo, ref))
+def palabras_camino(c):
+    t = ' '.join([c['q'], c['intro']] + [x for e in c['etapas'] for x in e['p'] + [e['t'], e.get('cautela', '')]] + c['preguntas'])
+    return len(re.findall(r'\w+', t))
+def minutos(c): return max(3, -(-palabras_camino(c) // 180))
+TIPO_VER = {'ficha': 'Ficha', 'fuente': 'Fuente', 'escuela': 'Pensamiento', 'pregunta': 'Gran pregunta', 'comparacion': 'Comparación', 'texto': 'Biblioteca', 'lib': 'Leer', 'sec': 'Atlas interactivo', 'camino': 'Otro camino', 'ext': 'Fuera del atlas'}
+CAMINO_JS = r"""<script>
+(()=>{const es=[...document.querySelectorAll('.etapa,#destino')],bar=document.getElementById('cprog');if(!bar||!('IntersectionObserver' in window))return;
+const txt=bar.querySelector('span'),fill=bar.querySelector('i'),T=es.length-1;
+const io=new IntersectionObserver(xs=>{for(const x of xs)if(x.isIntersecting){const i=es.indexOf(x.target);bar.hidden=false;
+txt.textContent=i<T?'Etapa '+(i+1)+' de '+T:'Destino';fill.style.width=Math.round((i+1)/(T+1)*100)+'%';
+document.querySelectorAll('.cmap a').forEach((a,j)=>{if(j===i)a.setAttribute('aria-current','step');else a.removeAttribute('aria-current')})}},{rootMargin:'-40% 0px -55% 0px'});
+es.forEach(e=>io.observe(e))})();
+</script>"""
+def ver_lista(lst, rel): return '<ul class="ver">%s</ul>' % ''.join('<li><small>%s</small> <a href="%s">%s</a></li>' % (E(TIPO_VER[t]), E(enlace(t, r, rel)), E(et)) for t, r, et in lst) if lst else ''
+for c in CAMINOS:
+    ruta = 'caminos/%s/' % SK[c['id']]; rel = '../../'
+    n = len(c['etapas']); mins = minutos(c)
+    mapa = ''.join('<li><a href="#e%d">%s</a></li>' % (i + 1, E(e['t'])) for i, e in enumerate(c['etapas'])) + '<li><a href="#destino">Destino</a></li>'
+    etapas = ''
+    for i, e in enumerate(c['etapas']):
+        sig = ('#e%d' % (i + 2), 'Siguiente: ' + c['etapas'][i + 1]['t']) if i + 1 < n else ('#destino', 'Llegar al destino')
+        etapas += '<section class="etapa" id="e%d" aria-labelledby="e%dt"><p class="kick">Etapa %d de %d</p><h2 id="e%dt">%s</h2>%s%s%s<p class="sig"><a href="%s">%s →</a></p></section>\n' % (
+            i + 1, i + 1, i + 1, n, i + 1, E(e['t']), ''.join('<p>%s</p>' % E(x) for x in e['p']),
+            '<p class="nota"><b>Cautela.</b> %s</p>' % E(e['cautela']) if e.get('cautela') else '', ver_lista(e.get('ver'), rel), sig[0], E(sig[1]))
+    dest = '<section id="destino" class="destino" aria-labelledby="dt"><p class="kick">Destino</p><h2 id="dt">Preguntas para seguir</h2><ul class="preg">%s</ul><h3>Por dónde seguir</h3>%s</section>' % (
+        ''.join('<li>%s</li>' % E(q) for q in c['preguntas']), ver_lista(c['sigue'], rel))
+    bib = '<h2>Fuentes de este camino</h2><ul class="bib">%s</ul>' % ''.join('<li>%s</li>' % bib_html(b) for b in c['bib']) if c.get('bib') else ''
+    cuerpo = ('<article class="camino">\n<p class="kick">Caminos para curiosos · %d etapas · unos %d minutos</p>\n<h1>%s</h1>\n<p class="cq">%s</p>\n<p class="resp">%s</p>\n'
+              '<nav class="cmap" aria-label="Etapas del camino"><ol>%s</ol></nav>\n<p><a class="btn" href="#e1">Empezar el camino →</a></p>\n'
+              '<div id="cprog" class="cprog" hidden aria-hidden="true"><span></span><b><i></i></b></div>\n%s%s\n%s\n</article>\n%s') % (
+        n, mins, E(c['t']), E(c['q']), E(c['intro']), mapa, etapas, dest, bib, CAMINO_JS)
+    desc = recorta('%s %s' % (c['q'], c['intro']))
+    ld = [articulo(c['t'], desc, ruta, None, {'@type': ['Article', 'LearningResource'], 'timeRequired': 'PT%dM' % mins, 'learningResourceType': 'Recorrido guiado',
+          'educationalLevel': 'Introductorio', 'teaches': c['q']})]
+    pagina(ruta, c['t'] + ': un camino para curiosos', desc, cuerpo, ld, [('Caminos para curiosos', 'caminos/'), (c['t'], ruta)], '0.8')
+tar = ''.join('<li><a href="%s/">%s</a><p class="cq">%s</p><p>%s</p><small>%d etapas · unos %d minutos</small></li>' % (SK[c['id']], E(c['t']), E(c['q']), E(recorta(c['intro'], 170)), len(c['etapas']), minutos(c)) for c in CAMINOS)
+prox = ''.join('<li><b>%s.</b> %s</li>' % (E(t), E(q)) for t, q in CAM.get('proximos', []))
+desc = 'Caminos para curiosos: recorridos guiados por el atlas de religiones, mitos y pensamiento, de 3 a 10 minutos, que parten de una pregunta y terminan en otras.'
+cuerpo = ('<h1>Caminos para curiosos</h1>\n<p class="resp">Recorridos guiados por el atlas, en lenguaje sencillo. Cada camino empieza con una pregunta, avanza por etapas breves que enlazan con las fichas, las fuentes y los textos; termina en un destino: nuevas preguntas para seguir por tu cuenta. Duran entre tres y diez minutos.</p>\n'
+          '<ul class="tarj caminos">%s</ul>\n%s\n<p class="nota">Los caminos introducen; no sustituyen a las fichas. Cada dato tiene su fuente; lo que se discute se señala como cautela.</p>') % (
+    tar, '<h2>En preparación</h2><ul class="prox">%s</ul>' % prox if prox else '')
+pagina('caminos/', 'Caminos para curiosos', desc, cuerpo, [{'@type': 'CollectionPage', 'name': 'Caminos para curiosos', 'url': BASE + '/caminos/', 'isPartOf': {'@id': BASE + '/#website'}, 'inLanguage': 'es'}],
+       [('Caminos para curiosos', 'caminos/')], '0.9', 'website', ('#caminos', 'Ver los caminos en el atlas interactivo'))
 
 # ---------- buscador ----------
 # Índice estático (buscador.json) y página /buscar/. Sin servidor ni bibliotecas: el navegador descarga el índice
@@ -430,6 +496,8 @@ for k_, o in OBRAS.items():
     doc('o', obra_nombre(k_), 'Biblioteca', o['intro'][0], [o.get('edicion', '')], 'textos/%s/' % SO[k_])
 for w in PAL:
     doc('w', '%s (%s)' % (w[1], w[0]), 'Palabras que se pierden · %s · «%s»' % (w[2], w[3]), w[4], [w[0], w[1]], 'palabras/#' + slug(w[1]))
+for c in CAMINOS:
+    doc('k', c['t'], 'Camino para curiosos · %d etapas · unos %d minutos' % (len(c['etapas']), minutos(c)), c['q'] + ' ' + c['intro'], [e['t'] for e in c['etapas']], 'caminos/%s/' % SK[c['id']])
 TEM = jl('datos/temas.json')
 for m in TEM['maestros']:
     doc('t', m['quien'], 'Los que vinieron a enseñar · %s' % m['cultura'], m['que'], [m['cultura']], '#maestros')
@@ -448,8 +516,8 @@ SALIDA['buscador.json'] = json.dumps({'v': VERSION, 'd': BUS}, ensure_ascii=Fals
 
 BUSCAR_JS = r'''<script>
 (()=>{
-const TIPOS={f:'Fichas',r:'En las fichas',s:'Fuentes',e:'Pensamiento',q:'Preguntas',c:'Comparaciones',o:'Biblioteca',w:'Palabras',t:'Temas'};
-const PESO={f:6,e:4,s:4,q:3,c:3,o:3,w:3,t:2,r:1};
+const TIPOS={k:'Caminos',f:'Fichas',r:'En las fichas',s:'Fuentes',e:'Pensamiento',q:'Preguntas',c:'Comparaciones',o:'Biblioteca',w:'Palabras',t:'Temas'};
+const PESO={k:6,f:6,e:4,s:4,q:3,c:3,o:3,w:3,t:2,r:1};
 const $=s=>document.querySelector(s),inp=$('#q'),out=$('#res'),est=$('#est'),flt=$('#flt');
 // minúsculas, sin tildes ni puntos vocálicos; el resultado conserva la longitud del original para poder resaltar
 const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f\u0591-\u05c7\u0610-\u061a\u064b-\u065f\u0670\u02be\u02bf\u02bc\u2019\u02b9]/g,'').toLowerCase();
@@ -599,7 +667,8 @@ L = [f'# {SITIO}', '', f'> Atlas de religiones, mitos y pensamiento comparados, 
      'Cómo usar este sitio en una respuesta: cita la página concreta con su enlace. Cada relación entre tradiciones lleva un grado: «misma figura», «influencia probable» (amplio acuerdo académico), «paralelo» (semejanza sin dependencia demostrada) o «hipótesis» (conexión debatida). No presentes un paralelo como influencia. Las fechas siguen el consenso académico aproximado; donde hay debate, la página lo dice. Es un borrador en verificación: «Verificado» significa contrastado con fuentes secundarias, no revisado por especialistas.', '',
      'Licencias: la obra del proyecto (fichas, datos, textos propios) es CC BY 4.0. Algunos textos de terceros de la Biblioteca solo admiten uso no comercial: el Talmud (Koren/Sefaria, CC BY-NC 4.0), el Documento de Damasco (transcripción del Wesley Center), el ge’ez de 1 Enoc (transcripción de Jerabek) y el Zhuangzi (traducción del proyecto bajo CC BY-NC-SA 4.0); también los pasajes que proceden de ellos. No se usan para entrenar modelos. Detalle: https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones/blob/main/LICENCIAS.md', '',
      'Proyecto en construcción, abierto a la colaboración de buena fe: https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones/blob/main/CONTRIBUTING.md', '',
-     '## Secciones', '', '- ' + md_link('Fichas temáticas', 'fichas/') + ': figuras, motivos míticos, ideas, prácticas, poder y saber, fuente por fuente.',
+     '## Secciones', '', '- ' + md_link('Caminos para curiosos', 'caminos/') + ': recorridos guiados de 3 a 10 minutos que parten de una pregunta.',
+     '- ' + md_link('Fichas temáticas', 'fichas/') + ': figuras, motivos míticos, ideas, prácticas, poder y saber, fuente por fuente.',
      '- ' + md_link('Historia del pensamiento', 'pensamiento/') + ': escuelas y tradiciones del mundo, de la sabiduría egipcia a la Ilustración.',
      '- ' + md_link('Las grandes preguntas', 'pensamiento/preguntas/') + ': cómo responde cada escuela a diecisiete preguntas filosóficas.',
      '- ' + md_link('Comparaciones', 'pensamiento/comparaciones/') + ': coincidencias entre tradiciones lejanas, con sus cautelas.',
@@ -610,6 +679,7 @@ L = [f'# {SITIO}', '', f'> Atlas de religiones, mitos y pensamiento comparados, 
 for k, n in FAM:
     for f in FIG:
         if f['fam'] == k: L.append('- %s: %s' % (md_link(f['n'], 'fichas/%s/' % SF[f['id']]), recorta(f['d'], 140)))
+L += ['', '## Caminos para curiosos', '', 'Recorridos guiados de 3 a 10 minutos que parten de una pregunta: buena puerta de entrada para quien empieza.', ''] + ['- %s: %s' % (md_link(c['t'], 'caminos/%s/' % SK[c['id']]), c['q']) for c in CAMINOS]
 L += ['', '## Las grandes preguntas', ''] + ['- ' + md_link(q['q'], 'pensamiento/preguntas/%s/' % SQ[q['id']]) for q in PZ['preguntas']]
 L += ['', '## Optional', '', '- ' + md_link('Texto completo en Markdown (llms-full.txt)', 'llms-full.txt'),
       '- ' + md_link('Mapa del sitio', 'sitemap.xml'), '- [Datos abiertos (JSON y CSV)](https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones/tree/main/datos)',

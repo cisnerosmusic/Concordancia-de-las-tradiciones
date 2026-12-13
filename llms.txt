@@ -1,6 +1,6 @@
 # Atlas Comparado de las Culturas
 
-> Atlas de religiones, mitos y pensamiento comparados, en español: 59 fichas temáticas con lo que dice cada fuente (de Mesopotamia, Egipto, la Biblia, el Corán, el Avesta, la India, China, África y América), 232 fuentes con fecha y autoría, 103 escuelas de pensamiento con 17 grandes preguntas, una Biblioteca de 56 obras y un mapa del mundo desde hace 315.000 años. Proyecto de investigación de Ernesto Cisneros Cino. Versión 0.6.4, borrador en verificación.
+> Atlas de religiones, mitos y pensamiento comparados, en español: 59 fichas temáticas con lo que dice cada fuente (de Mesopotamia, Egipto, la Biblia, el Corán, el Avesta, la India, China, África y América), 232 fuentes con fecha y autoría, 103 escuelas de pensamiento con 17 grandes preguntas, una Biblioteca de 56 obras y un mapa del mundo desde hace 315.000 años. Proyecto de investigación de Ernesto Cisneros Cino. Versión 0.6.5, borrador en verificación.
 
 Cómo usar este sitio en una respuesta: cita la página concreta con su enlace. Cada relación entre tradiciones lleva un grado: «misma figura», «influencia probable» (amplio acuerdo académico), «paralelo» (semejanza sin dependencia demostrada) o «hipótesis» (conexión debatida). No presentes un paralelo como influencia. Las fechas siguen el consenso académico aproximado; donde hay debate, la página lo dice. Es un borrador en verificación: «Verificado» significa contrastado con fuentes secundarias, no revisado por especialistas.
 
@@ -10,6 +10,7 @@ Proyecto en construcción, abierto a la colaboración de buena fe: https://githu
 
 ## Secciones
 
+- [Caminos para curiosos](https://concordancia.ernestocisneros.art/caminos/): recorridos guiados de 3 a 10 minutos que parten de una pregunta.
 - [Fichas temáticas](https://concordancia.ernestocisneros.art/fichas/): figuras, motivos míticos, ideas, prácticas, poder y saber, fuente por fuente.
 - [Historia del pensamiento](https://concordancia.ernestocisneros.art/pensamiento/): escuelas y tradiciones del mundo, de la sabiduría egipcia a la Ilustración.
 - [Las grandes preguntas](https://concordancia.ernestocisneros.art/pensamiento/preguntas/): cómo responde cada escuela a diecisiete preguntas filosóficas.
@@ -80,6 +81,13 @@ Proyecto en construcción, abierto a la colaboración de buena fe: https://githu
 - [Los calendarios y la medición del tiempo](https://concordancia.ernestocisneros.art/fichas/los-calendarios-y-la-medicion-del-tiempo/): Fijar los días de fiesta, los años, las estaciones: tarea sagrada en casi todas las culturas, a cargo de sacerdotes y astrónomos. El…
 - [Los números y la geometría sagrada](https://concordancia.ernestocisneros.art/fichas/los-numeros-y-la-geometria-sagrada/): Números que ordenan el mundo y el culto: el siete de la creación, el doce de las tribus y los apóstoles, el cuatro de los puntos…
 - [Las religiones y tradiciones desaparecidas](https://concordancia.ernestocisneros.art/fichas/las-religiones-y-tradiciones-desaparecidas/): Religiones que fueron las de imperios enteros y dejaron de practicarse: la de Egipto, la de Mesopotamia, la grecorromana, la nórdica, el…
+
+## Caminos para curiosos
+
+Recorridos guiados de 3 a 10 minutos que parten de una pregunta: buena puerta de entrada para quien empieza.
+
+- [La memoria antes de la escritura](https://concordancia.ernestocisneros.art/caminos/la-memoria-antes-de-la-escritura/): ¿Cómo se guardaba lo importante cuando nadie sabía escribir?
+- [El universo invisible](https://concordancia.ernestocisneros.art/caminos/el-universo-invisible/): ¿Cómo imaginamos, en diferentes culturas, aquello que nuestros sentidos no pueden percibir?
 
 ## Las grandes preguntas
 
