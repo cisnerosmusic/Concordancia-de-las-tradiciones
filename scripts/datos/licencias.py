@@ -38,7 +38,10 @@ for k in OTRAS: BIBLIOTECA.setdefault(k,('proyecto',_PD_TRAD))
 ARCHIVOS={
  'index.html':('proyecto','Página, textos y código del proyecto. Las citas breves de terceros conservan su licencia.'),
  'pasajes.json':('mixto','Pasajes de la Biblioteca citados en las fichas. Cada pasaje indica su edición: los que vienen de tal (Talmud) y cdd (Documento de Damasco) son NO COMERCIALES; los de lxx, CC BY-SA; los de evtom y ave, CC BY; el resto, del proyecto o de dominio público.'),
- 'datos/figuras.json':('proyecto','Fichas del atlas.'),
+ 'datos/figuras.json':('proyecto','Fichas del atlas (todas juntas).'),
+ 'datos/fichas/':('proyecto','Cada ficha completa, la que carga la página al elegirla.'),
+ 'pasajes/':('mixto','El mismo contenido de pasajes.json repartido en 16 archivos para cargarlo por partes; misma licencia que pasajes.json.'),
+ 'datos/interlineal-indice.json':('proyecto','Índice ligero de datos/interlineal.json (solo referencias), para marcar los versículos al abrir la página.'),
  'datos/filas.csv':('proyecto','Filas de las fichas en tabla.'),
  'datos/fuentes.json':('proyecto','Catálogo de fuentes.'),
  'datos/fuentes.csv':('proyecto','Catálogo de fuentes en tabla.'),

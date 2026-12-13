@@ -40,6 +40,7 @@ Reúne material de varias clases: véase la nota.
 | Ruta | Nota |
 |---|---|
 | `pasajes.json` | Pasajes de la Biblioteca citados en las fichas. Cada pasaje indica su edición: los que vienen de tal (Talmud) y cdd (Documento de Damasco) son NO COMERCIALES; los de lxx, CC BY-SA; los de evtom y ave, CC BY; el resto, del proyecto o de dominio público. |
+| `pasajes/` | El mismo contenido de pasajes.json repartido en 16 archivos para cargarlo por partes; misma licencia que pasajes.json. |
 | `datos/interlineal.json` | Lecturas palabra por palabra. Los versículos en ge’ez usan la transcripción de Jerabek (NO COMERCIAL); los avésticos, la de Peterson (CC BY 4.0); los lemas hebreos, Open Scriptures Hebrew Bible (CC BY 4.0). Glosas y análisis del proyecto. |
 
 ## Dominio público o CC0
@@ -95,7 +96,9 @@ CC BY 4.0 (obra del proyecto): uso libre, incluso comercial, citando la autoría
 | `biblioteca/vnd/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
 | `biblioteca/zam/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
 | `index.html` | Página, textos y código del proyecto. Las citas breves de terceros conservan su licencia. |
-| `datos/figuras.json` | Fichas del atlas. |
+| `datos/figuras.json` | Fichas del atlas (todas juntas). |
+| `datos/fichas/` | Cada ficha completa, la que carga la página al elegirla. |
+| `datos/interlineal-indice.json` | Índice ligero de datos/interlineal.json (solo referencias), para marcar los versículos al abrir la página. |
 | `datos/filas.csv` | Filas de las fichas en tabla. |
 | `datos/fuentes.json` | Catálogo de fuentes. |
 | `datos/fuentes.csv` | Catálogo de fuentes en tabla. |

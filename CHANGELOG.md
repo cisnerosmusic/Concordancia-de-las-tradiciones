@@ -1,5 +1,16 @@
 # Registro de cambios
 
+## 0.4.14 · 12 dic 2026 · Carga bajo demanda
+
+- La página abre con unos 290 KB de archivos propios en lugar de casi 800 (sin contar las tipografías), medido en móvil antes de cualquier clic.
+- Fichas: cada una en `datos/fichas/<id>.json`, que se carga al elegirla; `index.html` guarda solo el índice (identificador y nombre). Las fichas pasan a editarse en esos archivos.
+- Pasajes: `pasajes.json` (849 KB) se reparte en dieciséis archivos `pasajes/NN.json`; al pulsar «Leer el pasaje» se descarga solo el que lo contiene.
+- Biblioteca: su índice (`biblioteca/rv/indice.json`, 149 KB) se carga al acercarse a la sección o al abrir un enlace de la Biblioteca, no al abrir la página.
+- Palabra por palabra: al abrir se carga un índice de 6 KB (`datos/interlineal-indice.json`); el análisis completo, solo al pedir una lectura.
+- Tipografías: las de chino, ge’ez, avéstico y copto se piden solo cuando aparece en pantalla un texto que las necesita. La hoja de estilos inicial de Google Fonts pasa de 274 KB a 25 KB (la del chino era la más pesada).
+- `scripts/datos/exportar.py` genera también los archivos de pasajes y el índice del interlineal, y comprueba que el índice de fichas de `index.html` coincide con `datos/fichas/`.
+- Hoja de ruta actualizada.
+
 ## 0.4.13 · 12 dic 2026 · Licencias y datos abiertos al día
 
 - Nuevo `LICENCIAS.md`, con la licencia de cada carpeta de la Biblioteca y de cada archivo de datos, agrupados en seis clases: solo uso no comercial (Talmud, ge’ez de Jerabek, Documento de Damasco), CC BY-SA (Septuaginta), CC BY de terceros con atribución obligatoria (avéstico de Peterson, copto de Coptic SCRIPTORIUM), archivos mixtos (`pasajes.json`, `datos/interlineal.json`), dominio público y obra del proyecto (CC BY 4.0). La misma información, legible por máquina, en `datos/licencias.json`.

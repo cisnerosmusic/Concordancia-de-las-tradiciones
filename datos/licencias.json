@@ -296,7 +296,19 @@
   },
   "datos/figuras.json": {
    "clase": "proyecto",
-   "nota": "Fichas del atlas."
+   "nota": "Fichas del atlas (todas juntas)."
+  },
+  "datos/fichas/": {
+   "clase": "proyecto",
+   "nota": "Cada ficha completa, la que carga la página al elegirla."
+  },
+  "pasajes/": {
+   "clase": "mixto",
+   "nota": "El mismo contenido de pasajes.json repartido en 16 archivos para cargarlo por partes; misma licencia que pasajes.json."
+  },
+  "datos/interlineal-indice.json": {
+   "clase": "proyecto",
+   "nota": "Índice ligero de datos/interlineal.json (solo referencias), para marcar los versículos al abrir la página."
   },
   "datos/filas.csv": {
    "clase": "proyecto",

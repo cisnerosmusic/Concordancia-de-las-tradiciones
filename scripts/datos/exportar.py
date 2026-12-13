@@ -1,12 +1,24 @@
-"""Regenera datos/ y LICENCIAS.md a partir de index.html y de la Biblioteca.
+"""Regenera los archivos derivados del atlas: datos/ abiertos, LICENCIAS.md y los archivos que la página carga bajo demanda.
+
+Fuentes de verdad: index.html (fuentes, temas, cristianismo, palabras, orden de las fichas), datos/fichas/<id>.json (cada ficha completa),
+pasajes.json (todos los pasajes) y datos/interlineal.json (generado por scripts/interlineal/).
+Derivados: datos/figuras.json, filas.csv, fuentes.json, fuentes.csv, temas.json, cristianismo.json, palabras.json, licencias.json,
+LICENCIAS.md, pasajes/NN.json (pasajes.json repartido en 16 archivos) y datos/interlineal-indice.json.
 
 Uso (desde la raíz del repositorio):
   python3 scripts/datos/exportar.py              escribe los archivos
   python3 scripts/datos/exportar.py --comprobar  no escribe; falla si algo está desfasado
+  --raiz DIR                                     trabaja sobre otra copia del sitio
 Requiere Node.js (lee las constantes de index.html sin ejecutar la página).
 """
 import csv,io,json,os,subprocess,sys
 AQUI=os.path.dirname(os.path.abspath(__file__));RAIZ=os.path.abspath(os.path.join(AQUI,'..','..'))
+if '--raiz' in sys.argv: RAIZ=os.path.abspath(sys.argv[sys.argv.index('--raiz')+1])
+PJN=16
+def pjh(k):
+    h=0
+    for c in k: h=(h*31+ord(c))%1000003
+    return h%PJN
 sys.path.insert(0,AQUI)
 from licencias import CLASES,BIBLIOTECA,ARCHIVOS
 
@@ -21,6 +33,10 @@ def dic(campos,fila): return dict(zip(campos,fila))
 
 def generar():
     D=volcar();out={}
+    fichas=[json.load(open(os.path.join(RAIZ,'datos','fichas',f['id']+'.json'),encoding='utf-8')) for f in D['F']]
+    for f,l in zip(fichas,D['F']):
+        if f['n']!=l['n']: sys.exit('El nombre de la ficha %s no coincide entre index.html y datos/fichas/'%f['id'])
+    D['F']=fichas
     out['datos/figuras.json']=js(D['F'])
     out['datos/fuentes.json']=js(D['S'])
     out['datos/palabras.json']=js(D['L'])
@@ -57,6 +73,15 @@ def generar():
     lic={'clases':CLASES,'biblioteca':{c:{'clase':BIBLIOTECA[c][0],'nota':BIBLIOTECA[c][1],'edicion':(ix['obras'].get(c) or {}).get('edicion',''),'licencia_original':(ix['obras'].get(c) or {}).get('licencia','')} for c in carpetas},
          'archivos':{k:{'clase':v[0],'nota':v[1]} for k,v in ARCHIVOS.items()}}
     out['datos/licencias.json']=js(lic)
+    # pasajes repartidos
+    P=json.load(open(os.path.join(RAIZ,'pasajes.json'),encoding='utf-8'))
+    parts=[{'ediciones':{},'pasajes':{}} for _ in range(PJN)]
+    for k,v in P['pasajes'].items():
+        q=parts[pjh(k)];q['pasajes'][k]=v;q['ediciones'][v['e']]=P['ediciones'][v['e']]
+    for n,q in enumerate(parts): out['pasajes/%02d.json'%n]=json.dumps(q,ensure_ascii=False,separators=(',',':'))
+    # índice ligero del interlineal
+    I=json.load(open(os.path.join(RAIZ,'datos','interlineal.json'),encoding='utf-8'))
+    out['datos/interlineal-indice.json']=json.dumps({'v':I.get('v'),'I':[{k:e[k] for k in ('id','ref','lg','bk','c','v','fig','pal') if k in e} for e in I['I']]},ensure_ascii=False,separators=(',',':'))
     out['LICENCIAS.md']=md(lic)
     return out
 
@@ -82,7 +107,8 @@ if __name__=='__main__':
         p=os.path.join(RAIZ,ruta);viejo=open(p,encoding='utf-8').read() if os.path.exists(p) else None
         if viejo!=txt:
             mal.append(ruta)
-            if not comprobar: open(p,'w',encoding='utf-8').write(txt)
+            if not comprobar:
+                os.makedirs(os.path.dirname(p),exist_ok=True);open(p,'w',encoding='utf-8').write(txt)
     if comprobar:
         if mal: sys.exit('Desfasados respecto a index.html: '+', '.join(mal)+'\nEjecuta: python3 scripts/datos/exportar.py')
         print('datos/ al día')

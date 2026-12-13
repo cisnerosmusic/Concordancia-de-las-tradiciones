@@ -2,7 +2,7 @@
 
 *Un estudio histórico de las semejanzas, diferencias y conexiones entre las tradiciones humanas*
 
-**Versión 0.4.13 · borrador en verificación · 12 de diciembre de 2026**
+**Versión 0.4.14 · borrador en verificación · 12 de diciembre de 2026**
 
 Consulta en línea: **https://concordancia.ernestocisneros.art**
 
@@ -18,8 +18,8 @@ Cada conexión indica dónde está, quién la escribió, en qué contexto y con 
 
 La página se lee de arriba abajo en este orden: el mapa «El mundo en el tiempo»; «Las capas del tiempo», donde se elige el tema; el desarrollo del tema elegido, con sus referencias y notas de lengua; las fuentes y su contexto; los temas transversales en el tiempo, seguidos de «Los que vinieron a enseñar», su contrapunto «Los que encontraron otra respuesta», el registro «Hipótesis y contraejemplos», «Las Marías de cada lugar», «Los orishas cruzan el Atlántico» y «El cristianismo: concilios, divisiones y reformas»; qué libros cuenta cada iglesia; palabras que se pierden al traducir; la Biblioteca; cómo se construye el proyecto; la hoja de ruta.
 
-- `index.html`: la página completa. Ábrela en cualquier navegador.
-- `pasajes.json`: el texto de cada referencia bíblica. Reina-Valera 1909 (dominio público; texto digital de BibleAquifer, CC0) y, para los deuterocanónicos, Torres Amat (2.ª ed., París, 1836; transcripción del proyecto desde el escaneo de Internet Archive). Incluye también pasajes de otras obras de la Biblioteca, cada uno con su edición y su licencia (algunos son no comerciales: véase [LICENCIAS.md](LICENCIAS.md)). La página lo carga al pulsar «Leer el pasaje»; para eso debe abrirse desde un servidor (por ejemplo, GitHub Pages), no desde el disco.
+- `index.html`: la página. Contiene el texto de las secciones, el catálogo de fuentes y el índice de las fichas; lo demás (cada ficha, los pasajes, la Biblioteca, la lectura palabra por palabra, el mapa y las tipografías de escrituras poco frecuentes) se carga solo cuando hace falta. Por eso debe abrirse desde un servidor (por ejemplo, GitHub Pages), no desde el disco.
+- `pasajes.json`: el texto de cada referencia bíblica. Reina-Valera 1909 (dominio público; texto digital de BibleAquifer, CC0) y, para los deuterocanónicos, Torres Amat (2.ª ed., París, 1836; transcripción del proyecto desde el escaneo de Internet Archive). Incluye también pasajes de otras obras de la Biblioteca, cada uno con su edición y su licencia (algunos son no comerciales: véase [LICENCIAS.md](LICENCIAS.md)). Es el archivo de trabajo: la página no lo carga entero, sino repartido en `pasajes/00.json` a `pasajes/15.json`, que genera `scripts/datos/exportar.py`, y solo la parte que contiene el pasaje pulsado; para eso debe abrirse desde un servidor (por ejemplo, GitHub Pages), no desde el disco.
 - `biblioteca/rv/`: la Biblia Reina-Valera 1909 completa (66 libros, un archivo JSON por libro más `indice.json`), dominio público.
 - `biblioteca/en1/`: 1 Enoc completo (108 capítulos), traducción del proyecto desde R. H. Charles (1917; dominio público, Project Gutenberg n.º 77935).
 - `biblioteca/cor/`: el Corán, una sura por archivo: texto árabe uthmaní (lectura de Ḥafṣ) y traducción completa del proyecto desde el árabe (114 suras, 6.236 aleyas), cotejada con Rodwell, Palmer y Pickthall. Textos base de dominio público vía fawazahmed0/quran-api (Unlicense).
@@ -67,10 +67,12 @@ La página se lee de arriba abajo en este orden: el mapa «El mundo en el tiempo
 - `biblioteca/bun/`: el Bundahishn completo (34 capítulos, 615 versículos), traducción del proyecto desde la versión inglesa de E. W. West (Sacred Books of the East 5, 1880), de dominio público, según la transcripción digital de Joseph H. Peterson en avesta.org.
 - `datos/`: los mismos datos en formatos abiertos. Se regeneran desde `index.html` con `python3 scripts/datos/exportar.py`; `--comprobar` avisa si alguno ha quedado desfasado.
   - `fuentes.json` y `fuentes.csv`: 109 fuentes con autoría, contexto, fechas y edición de trabajo.
+  - `fichas/`: cada ficha completa en su propio archivo (`fichas/noe.json`, etc.). **Es la fuente de verdad de las fichas**: para corregir una ficha se edita aquí; `index.html` solo guarda su identificador y su nombre, en el orden en que aparecen.
   - `figuras.json` y `filas.csv`: 14 fichas (Adán y Eva, Caín y Abel, Enoc, Noé, Abraham, José, Moisés, María, Jesús, Ciro, Pablo, Satán, Resurrección y juicio final, La creación) con sus 301 referencias, su relación y su estado de verificación.
   - `temas.json`: los tres temas transversales («Los que vinieron a enseñar», «Las Marías de cada lugar», «Los orishas cruzan el Atlántico»).
   - `cristianismo.json`: ramas, acontecimientos, pensadores y bibliografía de «El cristianismo: concilios, divisiones y reformas».
   - `palabras.json`: palabras clave en su lengua original.
+  - `interlineal-indice.json`: índice ligero de `interlineal.json` (solo referencias), que la página carga al abrir para marcar los versículos; el análisis completo se carga al pulsar «Palabra por palabra».
   - `licencias.json`: la licencia de cada carpeta de la Biblioteca y de cada archivo de datos, en formato legible por máquina (la misma información que `LICENCIAS.md`).
 
 ## Códigos
@@ -116,4 +118,4 @@ El material de terceros conserva su licencia; no todo admite uso comercial:
 
 El detalle, carpeta por carpeta, está en [LICENCIAS.md](LICENCIAS.md) y en `datos/licencias.json`, que genera `scripts/datos/exportar.py`.
 
-Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 0.4.13 (borrador), 2026. https://concordancia.ernestocisneros.art
+Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 0.4.14 (borrador), 2026. https://concordancia.ernestocisneros.art
