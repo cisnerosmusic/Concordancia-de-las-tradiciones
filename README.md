@@ -2,7 +2,7 @@
 
 *Un estudio histórico de las semejanzas, diferencias y conexiones entre las tradiciones humanas*
 
-**Versión 0.4.10 · borrador en verificación · 12 de diciembre de 2026**
+**Versión 0.4.11 · borrador en verificación · 12 de diciembre de 2026**
 
 Consulta en línea: **https://concordancia.ernestocisneros.art**
 
@@ -39,6 +39,8 @@ La página se lee de arriba abajo en este orden: el mapa «El mundo en el tiempo
 - `biblioteca/tal/`: Talmud de Babilonia, selección de once lecturas ligadas a las fichas (Sanedrín 37a, 38a–38b, 43a y 90a–90b; Jaguigá 12a, 14b–15a; Yomá 67b; Bava Batra 14b–16a; Shabat 31a; Bava Metsía 59b), traducción del proyecto desde la versión inglesa de Adin Even-Israel Steinsaltz (William Davidson Edition, Koren, en Sefaria). **Licencia CC BY-NC 4.0: solo uso no comercial**. Con introducción de contexto y cautelas.
 - `biblioteca/tlm/`: texto arameo y hebreo vocalizado de esos mismos segmentos (William Davidson Edition, Koren, en Sefaria; CC BY-NC 4.0), con su folio y número de segmento.
 - `biblioteca/cdd/`: Documento de Damasco completo (veinte capítulos en la numeración de R. H. Charles), traducción del proyecto desde «Fragments of a Zadokite Work», en Charles, «The Apocrypha and Pseudepigrapha of the Old Testament», vol. 2 (Oxford, 1913), de dominio público; transcripción del Wesley Center for Applied Theology (uso no comercial). Con introducción de contexto y cautelas.
+- `biblioteca/evtom/`: Evangelio de Tomás completo (prólogo y 114 dichos), traducción del proyecto desde el copto, cotejada con la versión inglesa de Mark M. Mattison (dominio público). Con introducción de contexto y cautelas.
+- `biblioteca/cop/`: texto copto del Evangelio de Tomás (Códice II de Nag Hammadi), edición de Paul Dilley y otros en Coptic SCRIPTORIUM, licencia CC BY 4.0.
 - `datos/mapa.json` y `datos/mapa-base.json`: datos del mapa interactivo «El mundo en el tiempo» (pueblos y reinos con contornos históricos, acontecimientos y rutas desde los primeros Homo sapiens, hace unos 315.000 años, hasta 1850, con su grado de certeza) y su base geográfica, derivada de Natural Earth (dominio público). Los scripts que los generan están en `scripts/mapa/`.
 - `datos/interlineal.json`: lectura palabra por palabra de 72 versículos (hebreo, arameo, griego, árabe, ge’ez y avéstico) con transliteración, glosa, análisis gramatical, traducción literal y notas en dos niveles. Los scripts que lo generan están en `scripts/interlineal/`.
 - `biblioteca/rig/`: Rigveda, himnos 1.32, 7.86, 10.10, 10.14, 10.72, 10.90, 10.121 y 10.129, traducción del proyecto desde R. T. H. Griffith (1896), de dominio público.
@@ -101,4 +103,4 @@ Las correcciones son bienvenidas, sobre todo de especialistas. Abre un *issue* i
 
 © 2026 Ernesto Cisneros Cino. Texto, datos y código se publican con licencia [Creative Commons Atribución 4.0 Internacional (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.es). Puedes copiar, adaptar y redistribuir el material, incluso con fines comerciales, citando la autoría. Los textos de terceros citados conservan su propia licencia.
 
-Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 0.4.10 (borrador), 2026. https://concordancia.ernestocisneros.art
+Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 0.4.11 (borrador), 2026. https://concordancia.ernestocisneros.art

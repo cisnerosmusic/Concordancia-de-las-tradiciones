@@ -1,5 +1,13 @@
 # Registro de cambios
 
+## 0.4.11 · 12 dic 2026 · Nag Hammadi: el Evangelio de Tomás
+
+- Tercera entrega de la fase 2: el Evangelio de Tomás completo en la Biblioteca (prólogo y 114 dichos), traducción del proyecto desde el copto, cotejada con la versión de dominio público de Mark M. Mattison.
+- Texto copto en paralelo, dicho por dicho, según la edición de Paul Dilley en Coptic SCRIPTORIUM (CC BY 4.0), con la fuente Noto Sans Coptic.
+- Introducción de ocho apartados: el hallazgo de 1945, los fragmentos griegos de Oxirrinco, la relación con los sinópticos y con la fuente Q, el debate sobre su fecha y sobre si es gnóstico; nota sobre el dicho 114.
+- El grupo de evangelios apócrifos de la Biblioteca se amplía; la ficha del Evangelio de Tomás enlaza el texto.
+- Hoja de ruta actualizada.
+
 ## 0.4.10 · 12 dic 2026 · Qumrán: el Documento de Damasco
 
 - Segunda entrega de la fase 2: el Documento de Damasco completo en la Biblioteca (veinte capítulos, 280 versículos), traducción del proyecto desde R. H. Charles (1913, dominio público), con las lecturas de los manuscritos A y B donde difieren.
