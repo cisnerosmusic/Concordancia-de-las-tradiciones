@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## 0.5.5 · 12 dic 2026 · Lote 2: las Analectas de Confucio
+
+- **Analectas** completas: los 20 libros en 512 capítulos (división de Yang Bojun), traducción directa del chino clásico por el proyecto, cotejada con James Legge (dominio público), con el chino en paralelo. El texto chino viene del repositorio chinese-poetry (MIT), pasado a caracteres tradicionales con OpenCC y corregido a mano contra el chino de la edición de Legge (por ejemplo, 穀, 竈, 曆, 弔, 尸 y 硜, que la conversión automática había cambiado).
+- Introducción de ocho apartados: Confucio como figura histórica, con la atribución de cada dicho insegura; la regla de oro en forma negativa (12:2, 15:24) junto a Hillel, Tobías 4:15 y Mateo 7:12, como paralelo; el diálogo con el Tao Te Ching (14:34). Notas del proyecto en los pasajes oscuros o discutidos (2:16, 3:5, 8:9, 17:25, 20:1, entre otros).
+- Hoja de ruta: lote 2 en curso.
+
 ## 0.5.4 · 12 dic 2026 · Lote 2: el Dhammapada
 
 - **Dhammapada**, las 423 estrofas en sus 26 capítulos: traducción del proyecto desde el pali (edición Mahāsaṅgīti, CC0), guiada por Bhikkhu Sujato (CC0) y cotejada con Max Müller (1881, dominio público), con el pali en paralelo estrofa por estrofa. Introducción de ocho apartados; notas del proyecto en los versos que dependen de juegos de palabras o de un sentido simbólico (97, 283, 294, 295).

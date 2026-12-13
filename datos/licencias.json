@@ -14,6 +14,12 @@
    "edicion": "Mito de Adapa, traducción del proyecto desde la versión inglesa publicada en R. F. Harper, «Assyrian and Babylonian Literature» (Nueva York, 1901)",
    "licencia_original": "Texto inglés de dominio público (obra de 1901). Numeración del proyecto. Traducción del proyecto, revisable"
   },
+  "ana": {
+   "clase": "proyecto",
+   "nota": "Traducción del proyecto (CC BY 4.0) desde el chino; texto chino de chinese-poetry (MIT) pasado a tradicionales con OpenCC y corregido contra Legge (dominio público).",
+   "edicion": "Traducción directa del chino clásico por el proyecto, cotejada con la versión inglesa de James Legge («The Chinese Classics», vol. 1), de dominio público. Texto chino del repositorio chinese-poetry (licencia MIT), en caracteres simplificados, pasado a tradicionales con OpenCC y corregido a mano contra el texto chino de la edición de Legge. División en 512 capítulos según Yang Bojun",
+   "licencia_original": "Texto chino antiguo y versión de Legge, de dominio público (Legge murió en 1897). Traducción española del proyecto, revisable. Sin pinyin en esta versión"
+  },
   "apab": {
    "clase": "proyecto",
    "nota": "Traducción del proyecto (CC BY 4.0) desde un texto de dominio público.",

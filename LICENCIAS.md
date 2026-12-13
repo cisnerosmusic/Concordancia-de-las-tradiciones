@@ -65,6 +65,7 @@ CC BY 4.0 (obra del proyecto): uso libre, incluso comercial, citando la autoría
 | Ruta | Nota |
 |---|---|
 | `biblioteca/adapa/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
+| `biblioteca/ana/` | Traducción del proyecto (CC BY 4.0) desde el chino; texto chino de chinese-poetry (MIT) pasado a tradicionales con OpenCC y corregido contra Legge (dominio público). |
 | `biblioteca/apab/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
 | `biblioteca/arinf/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
 | `biblioteca/atr/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
