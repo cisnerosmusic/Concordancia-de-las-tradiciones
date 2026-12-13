@@ -1,5 +1,10 @@
 # Registro de cambios
 
+## v0.6.12 · 2026-12-13 · fondo propio para los caminos; ubuntu
+
+- La sección «Caminos para curiosos» de la portada tiene ahora un fondo propio, cálido, con un filete inferior, para que no se confunda con el mapa que la sigue.
+- Historia del pensamiento: nueva escuela «Ubuntu (África austral)», junto al pensamiento akan. El proverbio umuntu ngumuntu ngabantu («una persona es persona a través de otras personas»); su primer tratado escrito (Samkange y Samkange, Hunhuism or Ubuntuism, Zimbabue, 1980); su entrada en el epílogo de la Constitución provisional de Sudáfrica (1993); Ramose y Tutu (1999). Se enlaza con las fichas de la comunidad y del perdón, y responde a la pregunta sobre el individuo y la comunidad. Lo discutido va como nota: cuánto es tradición y cuánto lectura moderna, y la crítica a su uso en la Comisión de la Verdad.
+
 ## v0.6.11 · 2026-12-13 · caminos «El primer libro del hombre: el cielo» y «Contar de sesenta en sesenta»
 
 - Dos caminos nuevos para unir costumbres y civilizaciones. «El primer libro del hombre: el cielo» parte de una pregunta: ¿qué aprendimos mirando al cielo antes de tener libros? Siete etapas: Newgrange y Stonehenge orientados a los solsticios; el disco de Nebra (hacia 1600 a. C., registro Memoria del Mundo de la UNESCO); Sirio y la crecida del Nilo en el calendario egipcio de 365 días; MUL.APIN y el camino de la Luna, antepasado del zodíaco, junto al Enuma Elish V; el emú del cielo de los pueblos aborígenes de Australia, una constelación de sombras; la navegación por las estrellas del Pacífico y el viaje de la Hōkūle‘a (1976); la estrella invitada de 1054, hoy la nebulosa del Cangrejo.

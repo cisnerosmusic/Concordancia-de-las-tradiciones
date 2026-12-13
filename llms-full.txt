@@ -1,6 +1,6 @@
 # Atlas Comparado de las Culturas: texto completo
 
-Versión 0.6.11 (2026-12-13). Autor: Ernesto Cisneros Cino. Licencia de la obra del proyecto: CC BY 4.0. Fuente: https://concordancia.ernestocisneros.art
+Versión 0.6.12 (2026-12-13). Autor: Ernesto Cisneros Cino. Licencia de la obra del proyecto: CC BY 4.0. Fuente: https://concordancia.ernestocisneros.art
 
 Este archivo reúne solo la obra del proyecto (fichas, fuentes, escuelas, preguntas y comparaciones): no reproduce los textos de terceros de uso no comercial. Las menciones del Talmud, el Documento de Damasco o el Zhuangzi que aparecen aquí son referencias y resúmenes del proyecto, no esos textos.
 
@@ -2278,6 +2278,17 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/pensamiento-akan/
 - Fuentes: Proverbios y tambores parlantes; Gyekye, An Essay on African Philosophical Thought (1987)
 - Concepto central: La persona (onipa) como alma, espíritu y linaje; el individuo existe en la comunidad.
 
+## Ubuntu (África austral)
+
+URL: https://concordancia.ernestocisneros.art/pensamiento/ubuntu-africa-austral/
+
+- Zona: África subsahariana
+- Fechas: Palabra y proverbio de las lenguas bantúes, de origen oral sin fecha (en zulú y xhosa, umuntu ngumuntu ngabantu). Primer tratado escrito: Hunhuism or Ubuntuism, de Stanlake y Tommie Marie Samkange (Zimbabue, 1980); en 1993 entra en el epílogo de la Constitución provisional de Sudáfrica.
+- Figuras: Stanlake y Tommie Marie Samkange, Mogobe B. Ramose, Desmond Tutu
+- Fuentes: Samkange y Samkange, Hunhuism or Ubuntuism (1980); Ramose, African Philosophy through Ubuntu (1999); Tutu, No Future Without Forgiveness (1999)
+- Concepto central: «Una persona es persona a través de otras personas»: la humanidad no se tiene sola; se alcanza en el trato con los demás.
+- Cautela: La barra marca solo su formulación escrita como filosofía; el proverbio es mucho más antiguo. Se discute cuánto de esa formulación viene de la tradición y cuánto de su lectura moderna; también se ha criticado su uso para pedir perdón a las víctimas en la Comisión de la Verdad.
+
 # Las grandes preguntas
 
 ## ¿De qué está hecha la realidad?
@@ -2420,6 +2431,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/pensamiento-akan/
 - Pensamiento andino: Reciprocidad (ayni) dentro de la comunidad (ayllu).
 - Contractualismo: La sociedad política nace de un acuerdo entre individuos.
 - Pensamiento akan: La persona existe en la comunidad, pero tiene también un destino propio.
+- Ubuntu (África austral): Uno llega a ser persona por medio de los demás; la comunidad no anula al individuo: lo hace posible.
 
 ## ¿Puede el lenguaje representar la realidad?
 
