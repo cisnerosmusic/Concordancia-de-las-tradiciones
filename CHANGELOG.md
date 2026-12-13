@@ -1,5 +1,12 @@
 # Registro de cambios
 
+## v0.5.13 · 2026-12-13
+
+- Lote 7 de fichas nuevas (prácticas): Los ritos de iniciación, El sacrificio y la ofrenda, El trance y los estados alterados de conciencia, La música y la danza como comunicación espiritual.
+- Biblioteca: Eurípides, Las bacantes, párodos (vv. 64–169), traducción del proyecto desde el griego; Apuleyo, Metamorfosis 11.23–24 (la iniciación en los misterios de Isis), traducción del proyecto desde el latín. El estante de Grecia pasa a llamarse «Grecia y Roma».
+- Licencia: por decisión del proyecto, el texto chino del Zhuangzi (transcripción de Kanripo) y su traducción se publican bajo CC BY-NC-SA 4.0 (uso no comercial).
+- Diez fuentes nuevas en el catálogo y treinta y un pasajes nuevos.
+
 ## v0.5.12 · 2026-12-13
 
 - Lote 6 de fichas nuevas (ideas): El destino y el libre albedrío, La justicia y el equilibrio moral, La no violencia, El perdón y la reconciliación, El individuo y la comunidad, La virtud y la vida buena, más una sola ficha para La realidad sin un dios creador y el pensamiento sin revelación.

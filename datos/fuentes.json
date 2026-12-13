@@ -1295,6 +1295,116 @@
   "tx": "Se parafrasea; cita breve."
  },
  {
+  "id": "apul",
+  "n": "Apuleyo, Metamorfosis (El asno de oro)",
+  "l": "gre",
+  "a": 150,
+  "b": 180,
+  "lg": "Latín",
+  "au": "Apuleyo de Madaura, escritor y filósofo platónico del norte de África.",
+  "cx": "Novela en once libros; el último cuenta la iniciación de Lucio en los misterios de Isis, el relato más detallado de una iniciación mistérica antigua.",
+  "tx": "Traducción del proyecto desde el latín (11.23–24); en la Biblioteca."
+ },
+ {
+  "id": "eur",
+  "n": "Eurípides, Las bacantes",
+  "l": "gre",
+  "a": -407,
+  "b": -405,
+  "lg": "Griego ático",
+  "au": "Eurípides de Atenas; estrenada después de su muerte, en 405 a. C.",
+  "cx": "Tragedia sobre la llegada de Dioniso a Tebas, el éxtasis de las ménades y el castigo del rey Penteo.",
+  "tx": "Traducción del proyecto desde el griego (párodos, vv. 64–169); en la Biblioteca."
+ },
+ {
+  "id": "khalsa",
+  "n": "Fundación del Khalsa",
+  "l": "ind",
+  "a": 1699,
+  "b": 1699,
+  "lg": "Panyabí",
+  "au": "Relato de la tradición sij, conservado en fuentes de los siglos XVIII y XIX.",
+  "cx": "El décimo gurú, Gobind Singh, funda la orden de los iniciados (Khalsa) en Anandpur.",
+  "tx": "Se resume."
+ },
+ {
+  "id": "vinaya",
+  "n": "Vinaya Piṭaka, Mahāvagga",
+  "l": "ind",
+  "a": -300,
+  "b": -100,
+  "lg": "Pali",
+  "au": "Canon pali; reglas de la comunidad monástica atribuidas al Buda.",
+  "cx": "Origen y reglas de la ordenación, de la vida en común y de las ceremonias de la Saṅgha.",
+  "tx": "Traducción inglesa de Rhys Davids y Oldenberg (1881), dominio público; se parafrasea."
+ },
+ {
+  "id": "mitra",
+  "n": "Misterios de Mitra",
+  "l": "gre",
+  "a": 80,
+  "b": 400,
+  "lg": "Latín y griego (inscripciones)",
+  "au": "Culto mistérico romano, extendido sobre todo entre soldados y funcionarios.",
+  "cx": "Santuarios en forma de cueva (mitreos) con la imagen de Mitra matando un toro; siete grados de iniciación.",
+  "tx": "Se resume según Burkert y Clauss."
+ },
+ {
+  "id": "vangennep",
+  "n": "Arnold van Gennep, Los ritos de paso",
+  "l": "gre",
+  "a": 1909,
+  "b": 1909,
+  "lg": "Francés",
+  "au": "Arnold van Gennep, etnógrafo francés.",
+  "cx": "Estudio comparado de los ritos que acompañan los cambios de lugar, estado, posición social y edad.",
+  "tx": "Texto francés de 1909, dominio público; se parafrasea."
+ },
+ {
+  "id": "plutdel",
+  "n": "Plutarco, Sobre la desaparición de los oráculos",
+  "l": "gre",
+  "a": 95,
+  "b": 115,
+  "lg": "Griego",
+  "au": "Plutarco de Queronea, sacerdote de Apolo en Delfos.",
+  "cx": "Diálogo sobre por qué han dejado de hablar muchos oráculos; explica el trance de la Pitia.",
+  "tx": "Traducción inglesa de F. C. Babbitt (Loeb, 1936); se parafrasea."
+ },
+ {
+  "id": "mevlevi",
+  "n": "Orden mevleví",
+  "l": "isl",
+  "a": 1273,
+  "b": 2000,
+  "lg": "Persa y turco",
+  "au": "Orden sufí fundada en Konya en torno a Yalal al-Din Rumi.",
+  "cx": "Ceremonia del samāʿ con el giro de los derviches, la flauta de caña y los poemas de Rumi.",
+  "tx": "Se resume."
+ },
+ {
+  "id": "eliade",
+  "n": "Mircea Eliade, El chamanismo",
+  "l": "gre",
+  "a": 1951,
+  "b": 1951,
+  "lg": "Francés",
+  "au": "Mircea Eliade, historiador rumano de las religiones.",
+  "cx": "Síntesis comparada del chamanismo de Siberia, Asia Central, América y otras regiones.",
+  "tx": "Se parafrasea."
+ },
+ {
+  "id": "nataraja",
+  "n": "Śiva Naṭarāja",
+  "l": "ind",
+  "a": 900,
+  "b": 1100,
+  "lg": "Sin texto (bronce); himnos tamiles",
+  "au": "Talleres de bronce de la dinastía Chola, en el sur de la India.",
+  "cx": "Imagen de Śiva como rey de la danza, dentro de un arco de fuego.",
+  "tx": "Se describe según Coomaraswamy (1918)."
+ },
+ {
   "id": "kal",
   "n": "Kālāma Sutta (AN 3.65)",
   "l": "ind",

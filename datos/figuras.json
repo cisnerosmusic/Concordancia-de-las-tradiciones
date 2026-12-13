@@ -8753,5 +8753,603 @@
   "log": [
    "v0.5: ficha nueva (lote 6), que une las dos previstas por decisión del proyecto. Filas de la Biblioteca cotejadas; las demás, en verificación parcial."
   ]
+ },
+ {
+  "id": "iniciacion",
+  "n": "Los ritos de iniciación",
+  "fam": "pra",
+  "ver": true,
+  "nm": [],
+  "d": "Ritos que hacen pasar a alguien de una condición a otra: de niño a adulto, de profano a miembro de una comunidad o de unos misterios. Arnold van Gennep (1909) describió en ellos tres fases: separación, margen (una muerte simbólica, una prueba, un tiempo fuera del mundo) e incorporación. El agua, la sangre, el corte, el vestido nuevo y el nombre nuevo se repiten en tradiciones muy distantes.",
+  "lex": [
+   [
+    "μυστήριον",
+    "mystḗrion",
+    "",
+    "«Rito secreto», de myéō, «cerrar los ojos o la boca»: lo que el iniciado no puede revelar."
+   ],
+   [
+    "βάπτισμα",
+    "báptisma",
+    "Rom 6:4",
+    "«Inmersión»."
+   ],
+   [
+    "upanayana",
+    "",
+    "",
+    "«Llevar cerca» del maestro: la iniciación védica que hace al varón «nacido dos veces» (dvija)."
+   ]
+  ],
+  "r": [
+   [
+    "tora",
+    "Gn 17:10–12",
+    "«Será circuncidado todo varón de entre vosotros… de edad de ocho días.»",
+    "p",
+    "v",
+    "Reina-Valera 1909",
+    "La señal de la alianza en la carne; en el islam la circuncisión es costumbre, no mandato coránico."
+   ],
+   [
+    "evan",
+    "Mt 3:16–17",
+    "Jesús sale del agua del bautismo: el Espíritu desciende «como paloma» y una voz lo llama Hijo amado.",
+    "p",
+    "v",
+    "Reina-Valera 1909",
+    ""
+   ],
+   [
+    "pab",
+    "Rom 6:3–4",
+    "«somos sepultados juntamente con él á muerte por el bautismo.»",
+    "p",
+    "v",
+    "Reina-Valera 1909",
+    "El bautismo como muerte y resurrección simbólicas: la fase de «margen» de Van Gennep."
+   ],
+   [
+    "avot",
+    "Avot 5:21",
+    "«a los cinco años, a la Escritura; a los diez, a la Misná; a los trece, a los preceptos.»",
+    "p",
+    "v",
+    "Traducción del proyecto desde el hebreo",
+    "La base de la mayoría de edad religiosa judía (bar mitsvá), cuya ceremonia es medieval."
+   ],
+   [
+    "apul",
+    "Apuleyo, Metamorfosis 11.23–24",
+    "El iniciado en los misterios de Isis: «Llegué a los confines de la muerte; pisé el umbral de Proserpina… a media noche vi el sol brillar».",
+    "p",
+    "v",
+    "Traducción del proyecto desde el latín",
+    "Apuleyo cuenta la experiencia de Lucio, pero el secreto le impide decir qué se hizo."
+   ],
+   [
+    "hhom",
+    "Himno homérico a Deméter 480–482",
+    "Dichoso entre los hombres quien ha visto los misterios de Eleusis; el no iniciado no tendrá la misma suerte después de muerto.",
+    "p",
+    "p",
+    "Paráfrasis del proyecto",
+    "Los misterios de Eleusis se celebraron casi dos mil años; su contenido sigue siendo secreto."
+   ],
+   [
+    "manu",
+    "Leyes de Manu 2.36–38; 2.169–170",
+    "El niño brahmán recibe la iniciación (upanayana) hacia los ocho años: el maestro le da el cordón sagrado y la estrofa Gāyatrī; nace por segunda vez, de la Veda como madre.",
+    "p",
+    "p",
+    "Paráfrasis del proyecto",
+    "Reservada a las tres castas altas y, en la práctica, a los varones."
+   ],
+   [
+    "vinaya",
+    "Vinaya, Mahāvagga 1.12",
+    "Para entrar en la orden, el candidato se rapa, se pone la túnica ocre y repite tres veces: «Me refugio en el Buda, en el Dharma y en la Saṅgha».",
+    "p",
+    "p",
+    "Paráfrasis del proyecto",
+    "Más tarde se distinguió la salida del mundo (pabbajjā) de la ordenación plena (upasampadā)."
+   ],
+   [
+    "mitra",
+    "Misterios de Mitra (siglos I–IV)",
+    "Los iniciados subían siete grados, del Cuervo al Padre, cada uno bajo la protección de un planeta; se reunían en cuevas para un banquete ritual.",
+    "p",
+    "p",
+    "Paráfrasis del proyecto",
+    "Casi todo se sabe por la arqueología: no se conserva ningún texto de la propia religión."
+   ],
+   [
+    "popv",
+    "Popol Vuh 5, 6–8",
+    "Los gemelos pasan por la casa del frío, la de los tigres, la del fuego y la de los murciélagos sin morir.",
+    "h",
+    "v",
+    "Ximénez, ed. Scherzer 1857",
+    "Algunos estudiosos leen las casas de Xibalbá como pruebas de iniciación; el texto no lo dice."
+   ],
+   [
+    "khalsa",
+    "Fundación del Khalsa (1699)",
+    "El gurú Gobind Singh inicia a los primeros cinco sijs del Khalsa con agua endulzada removida con una espada (amrit); reciben nombres nuevos y deben llevar los cinco signos.",
+    "p",
+    "p",
+    "Paráfrasis del proyecto",
+    "El relato se conserva en fuentes sijs posteriores."
+   ],
+   [
+    "vangennep",
+    "Arnold van Gennep, Los ritos de paso (1909)",
+    "Todo cambio de condición se hace por ritos de separación, de margen y de agregación.",
+    "p",
+    "p",
+    "Paráfrasis del proyecto",
+    "El esquema sigue en uso; también se ha criticado por aplicarse a todo."
+   ]
+  ],
+  "bib": [
+   "Van Gennep, A. <i>Los ritos de paso</i>. Madrid: Taurus, 1986 (orig. 1909).",
+   "Burkert, W. <i>Cultos mistéricos antiguos</i>. Madrid: Trotta, 2005.",
+   "Eliade, M. <i>Iniciaciones místicas</i>. Madrid: Taurus, 1975."
+  ],
+  "log": [
+   "v0.5: ficha nueva (lote 7). Apuleyo entra en la Biblioteca. Filas de la Biblioteca cotejadas; las demás, en verificación parcial."
+  ]
+ },
+ {
+  "id": "sacrificio",
+  "n": "El sacrificio y la ofrenda",
+  "fam": "pra",
+  "ver": true,
+  "nm": [],
+  "d": "Dar algo a lo divino: frutos, animales, a veces seres humanos, incienso, oraciones. El sacrificio alimenta a los dioses, sella pactos, expía faltas o reparte la carne en un banquete común. Casi todas las tradiciones lo practicaron y casi todas acabaron interiorizándolo: el corazón contrito, el conocimiento, la disposición interior.",
+  "lex": [
+   [
+    "קָרְבָּן",
+    "qorbān",
+    "Lv 1:2",
+    "«Lo que se acerca» (a Dios): la ofrenda."
+   ],
+   [
+    "यज्ञ",
+    "yajña",
+    "Bhagavad Gita 4:33",
+    "«Sacrificio», «culto»; el centro de la religión védica."
+   ],
+   [
+    "qurbān",
+    "",
+    "Corán 5:27",
+    "«Ofrenda», de la misma raíz semítica que el hebreo."
+   ]
+  ],
+  "r": [
+   [
+    "tora",
+    "Gn 4:3–5",
+    "Caín ofrece frutos de la tierra; Abel, primogénitos de sus ovejas: «miró Jehová con agrado á Abel y á su ofrenda».",
+    "p",
+    "v",
+    "Reina-Valera 1909",
+    ""
+   ],
+   [
+    "tora",
+    "Gn 22:1–13",
+    "Dios pide a Abraham que le ofrezca a Isaac; en el último momento un ángel lo detiene y un carnero toma su lugar.",
+    "p",
+    "v",
+    "Reina-Valera 1909",
+    "El relato se ha leído como el rechazo del sacrificio humano."
+   ],
+   [
+    "cor",
+    "37:102–107",
+    "«¡Hijo mío! He visto en sueños que te sacrificaba»; «Y lo rescatamos con un sacrificio magnífico».",
+    "p",
+    "v",
+    "Traducción del proyecto desde el árabe",
+    "Se conmemora en la Fiesta del Sacrificio (ʿĪd al-Aḍḥà)."
+   ],
+   [
+    "tora",
+    "Lv 1:3–9",
+    "El holocausto de un becerro sin defecto: «olor suave á Jehová».",
+    "p",
+    "v",
+    "Reina-Valera 1909",
+    ""
+   ],
+   [
+    "gilg",
+    "Gilgamesh XI 155–161",
+    "Tras el diluvio, Utnapíshtim ofrece un sacrificio: los dioses huelen el buen olor y se juntan como moscas alrededor del sacrificador.",
+    "p",
+    "v",
+    "Campbell Thompson 1928; George 2003",
+    "Los dioses necesitan el sacrificio de los hombres, que el diluvio casi suprime."
+   ],
+   [
+    "escr",
+    "Sal 51:16–17",
+    "«Porque no quieres tú sacrificio… Los sacrificios de Dios son el espíritu quebrantado.»",
+    "p",
+    "v",
+    "Reina-Valera 1909",
+    "La misma idea en Oseas 6:6."
+   ],
+   [
+    "cart",
+    "Heb 10:4; 10:10–12",
+    "«Porque la sangre de los toros y de los machos cabríos no puede quitar los pecados»; Cristo ofreció «un solo sacrificio» para siempre.",
+    "p",
+    "v",
+    "Reina-Valera 1909",
+    "La muerte de Jesús entendida como el sacrificio que termina con todos los demás."
+   ],
+   [
+    "cor",
+    "22:37",
+    "«Ni su carne ni su sangre llegan a Dios, sino que le llega vuestro temor de Él.»",
+    "p",
+    "v",
+    "Traducción del proyecto desde el árabe",
+    ""
+   ],
+   [
+    "rig",
+    "Rigveda 10.129; 10.90; 10.121",
+    "Los dioses sacrifican al hombre primordial, Puruṣa, y de sus miembros nace el mundo.",
+    "p",
+    "v",
+    "Traducción del proyecto desde el sánscrito",
+    "El sacrificio como acto que crea y sostiene el orden del mundo."
+   ],
+   [
+    "gita",
+    "Bhagavad Gita 9:26; 4:33",
+    "«Quien me ofrece con devoción una hoja, una flor, un fruto o agua, yo acepto esa ofrenda»; «Mejor que el sacrificio de bienes es el sacrificio del conocimiento».",
+    "p",
+    "v",
+    "Traducción del proyecto desde el sánscrito",
+    ""
+   ],
+   [
+    "dhp",
+    "Dhammapada 106–108",
+    "Cien años de sacrificios mensuales valen menos que honrar un instante a quien se ha cultivado.",
+    "p",
+    "v",
+    "Traducción del proyecto desde el pali",
+    "En el Kūṭadanta Sutta (DN 5), el Buda describe un sacrificio sin animales muertos."
+   ],
+   [
+    "ana",
+    "Analectas 3:12; 3:17",
+    "Confucio: «Ofrecía los sacrificios como si los antepasados estuvieran presentes»; a quien quería suprimir el cordero le dice: «tú aprecias el cordero; yo aprecio el rito».",
+    "p",
+    "v",
+    "Traducción del proyecto desde el chino",
+    ""
+   ],
+   [
+    "hes",
+    "Hesíodo, Teogonía 535–557",
+    "En Mecona, Prometeo engaña a Zeus: le da los huesos cubiertos de grasa y deja la carne para los hombres; por eso los hombres queman huesos a los dioses.",
+    "p",
+    "p",
+    "Paráfrasis del proyecto",
+    "Un mito que explica el reparto del sacrificio griego."
+   ],
+   [
+    "soles",
+    "Leyenda de los Soles",
+    "Para que el sol se mueva, los dioses se sacrifican en Teotihuacan: el sol vive de sangre.",
+    "p",
+    "p",
+    "Paráfrasis del proyecto",
+    "Fundamento mítico del sacrificio humano mexica, confirmado por la arqueología del Templo Mayor."
+   ]
+  ],
+  "bib": [
+   "Hubert, H. y M. Mauss. <i>De la naturaleza y de la función del sacrificio</i>. En Mauss, <i>Obras</i> I. Barcelona: Barral, 1970 (orig. 1899).",
+   "Burkert, W. <i>Homo Necans</i>. Berkeley: University of California Press, 1983.",
+   "Girard, R. <i>La violencia y lo sagrado</i>. Barcelona: Anagrama, 1983.",
+   "López Luján, L. <i>La Casa de las Águilas</i>. México: Fondo de Cultura Económica, 2006."
+  ],
+  "log": [
+   "v0.5: ficha nueva (lote 7). Filas de la Biblioteca cotejadas; Hesíodo y la Leyenda de los Soles, en verificación parcial."
+  ]
+ },
+ {
+  "id": "trance",
+  "n": "El trance y los estados alterados de conciencia",
+  "fam": "pra",
+  "ver": true,
+  "nm": [],
+  "d": "Estados en que la persona parece fuera de sí: poseída por un dios o un espíritu, arrebatada al cielo, en éxtasis o en un silencio interior absoluto. Se buscan con música y danza, ayuno, plantas o bebidas sagradas, respiración o meditación. Unas tradiciones los cultivan (chamanes, ménades, sufíes); otras los vigilan o desconfían de ellos.",
+  "lex": [
+   [
+    "ἔκστασις",
+    "ékstasis",
+    "",
+    "«Salir de sí»."
+   ],
+   [
+    "ἐνθουσιασμός",
+    "enthousiasmós",
+    "",
+    "«Tener al dios dentro»: entusiasmo."
+   ],
+   [
+    "wajd",
+    "",
+    "",
+    "«Encuentro», «éxtasis» en el sufismo."
+   ]
+  ],
+  "r": [
+   [
+    "hdt",
+    "1 S 10:5–6",
+    "Saúl encontrará una compañía de profetas que bajan con «salterio, y adufe, y flauta, y arpa… y serás mudado en otro hombre».",
+    "p",
+    "v",
+    "Reina-Valera 1909",
+    "El profetismo extático de Israel, con música; véase también 1 S 19:23–24."
+   ],
+   [
+    "hdt",
+    "2 R 3:15",
+    "Eliseo pide un tañedor: «mientras el tañedor tocaba, la mano de Jehová fué sobre Eliseo».",
+    "p",
+    "v",
+    "Reina-Valera 1909",
+    ""
+   ],
+   [
+    "hch",
+    "Hch 2:1–4",
+    "Los discípulos reciben el Espíritu en Pentecostés: lenguas como de fuego, «y comenzaron á hablar en otras lenguas».",
+    "p",
+    "v",
+    "Reina-Valera 1909",
+    ""
+   ],
+   [
+    "pab",
+    "2 Co 12:2–4",
+    "Pablo conoce a un hombre «arrebatado hasta el tercer cielo… si en el cuerpo, no lo sé; si fuera del cuerpo, no lo sé».",
+    "p",
+    "v",
+    "Reina-Valera 1909",
+    ""
+   ],
+   [
+    "eur",
+    "Eurípides, Las bacantes 64–169",
+    "Las ménades, arrancadas de los telares «por el aguijón de Dioniso», corren a los montes, danzan al son de tambores y flautas, despedazan animales vivos.",
+    "p",
+    "v",
+    "Traducción del proyecto desde el griego",
+    "La tragedia (405 a. C.) muestra el éxtasis dionisiaco como gozo y como peligro."
+   ],
+   [
+    "plutdel",
+    "Plutarco, Sobre la desaparición de los oráculos",
+    "La Pitia de Delfos profetizaba en trance; Plutarco, sacerdote de Delfos, lo atribuía a un vapor que salía de la tierra y cuenta el caso de una sacerdotisa que murió tras un trance violento.",
+    "p",
+    "p",
+    "Paráfrasis del proyecto",
+    "La geología ha encontrado fallas bajo el templo; si hubo gases es discutido."
+   ],
+   [
+    "pane",
+    "Pané, caps. X–XI",
+    "La cogioba «es cierto polvo que ellos toman a veces para purgarse».",
+    "p",
+    "v",
+    "Traducción del proyecto desde el italiano",
+    "Los behiques taínos aspiraban cohoba para hablar con los cemíes; Pané lo describe en capítulos posteriores."
+   ],
+   [
+    "bujari",
+    "Al-Bujari, Sahih (libro del comienzo de la revelación)",
+    "Aisha cuenta que la revelación le llegaba a veces como el sonido de una campana, lo más penoso para él, y que en un día de mucho frío lo vio con la frente empapada de sudor al terminar.",
+    "p",
+    "p",
+    "Paráfrasis del proyecto",
+    ""
+   ],
+   [
+    "ghaz",
+    "Al-Ghazali, Revivificación de las ciencias religiosas, libro de la audición (samāʿ)",
+    "Escuchar música y poesía puede llevar al éxtasis (wajd) si el corazón está lleno del amor de Dios; es lícito o ilícito según quien escucha.",
+    "p",
+    "p",
+    "Paráfrasis del proyecto",
+    "Base de la práctica sufí del samāʿ."
+   ],
+   [
+    "zhu",
+    "Zhuangzi 2:1–2",
+    "«¿Puede el cuerpo volverse de verdad como madera seca y el corazón como ceniza apagada?» «Hace un momento me he perdido a mí mismo.»",
+    "p",
+    "v",
+    "Traducción del proyecto desde el chino",
+    "Un trance de quietud, no de agitación; véase la ficha de la meditación."
+   ],
+   [
+    "eliade",
+    "Mircea Eliade, El chamanismo y las técnicas arcaicas del éxtasis (1951)",
+    "El chamán de Siberia y del Ártico viaja en trance al cielo o al mundo de abajo para curar, guiar a los muertos o pedir caza.",
+    "p",
+    "p",
+    "Paráfrasis del proyecto",
+    "La obra de Eliade generalizó el término «chamán»; hoy se discute que haya un chamanismo universal."
+   ]
+  ],
+  "bib": [
+   "Lewis, I. M. <i>Ecstatic Religion</i>. 3.ª ed. Londres: Routledge, 2003.",
+   "Rouget, G. <i>La música y el trance</i>. Madrid: Alianza, 1990.",
+   "Wilson, R. R. <i>Prophecy and Society in Ancient Israel</i>. Filadelfia: Fortress, 1980."
+  ],
+  "log": [
+   "v0.5: ficha nueva (lote 7). Las bacantes entran en la Biblioteca. Filas de la Biblioteca cotejadas; las demás, en verificación parcial."
+  ]
+ },
+ {
+  "id": "musica",
+  "n": "La música y la danza como comunicación espiritual",
+  "fam": "pra",
+  "ver": true,
+  "nm": [],
+  "d": "Cantar, tocar y danzar para hablar con lo divino, para alabarlo, para atraerlo o para que posea a los que danzan. La música ordena el alma según Platón y Confucio; abre la puerta del trance en el culto de Dioniso, entre los sufíes o en los cultos afroamericanos; es el lenguaje del cielo en la liturgia cristiana. Algunas corrientes religiosas la han limitado o prohibido.",
+  "lex": [
+   [
+    "זִמְרָה",
+    "zimrāh",
+    "Sal 150",
+    "«Canto con instrumentos»; de la misma raíz, mizmôr, «salmo»."
+   ],
+   [
+    "樂",
+    "yuè",
+    "Analectas 8:8",
+    "«Música»; el mismo carácter, leído lè, significa «alegría»."
+   ]
+  ],
+  "r": [
+   [
+    "tora",
+    "Éx 15:20–21",
+    "«María la profetisa… tomó un pandero en su mano, y todas las mujeres salieron en pos de ella con panderos y danzas.»",
+    "p",
+    "v",
+    "Reina-Valera 1909",
+    ""
+   ],
+   [
+    "hdt",
+    "2 S 6:14–16",
+    "«David saltaba con toda su fuerza delante de Jehová»; su mujer Mical lo desprecia al verlo danzar.",
+    "p",
+    "v",
+    "Reina-Valera 1909",
+    ""
+   ],
+   [
+    "hdt",
+    "1 S 16:23",
+    "Cuando el espíritu malo atormentaba a Saúl, «David tomaba el arpa, y tañía con su mano; y Saúl tenía refrigerio».",
+    "p",
+    "v",
+    "Reina-Valera 1909",
+    "La música como remedio del alma."
+   ],
+   [
+    "escr",
+    "Sal 150",
+    "«alabadle con salterio y arpa»; «Alabadle con adufe y flauta… Todo lo que respira alabe á JAH.»",
+    "p",
+    "v",
+    "Reina-Valera 1909",
+    ""
+   ],
+   [
+    "pab",
+    "Col 3:16",
+    "«enseñándoos y exhortándoos los unos á los otros con salmos é himnos y canciones espirituales.»",
+    "p",
+    "v",
+    "Reina-Valera 1909",
+    ""
+   ],
+   [
+    "ana",
+    "Analectas 8:8; 17:11",
+    "«Elévate con los Cantos, afírmate con los ritos, complétate con la música»; «¡La música, la música! ¿Es acaso la campana y el tambor?»",
+    "p",
+    "v",
+    "Traducción del proyecto desde el chino",
+    "Para Confucio la música forma el carácter y ordena la sociedad."
+   ],
+   [
+    "gita",
+    "Bhagavad Gita 10:22",
+    "«De los Vedas soy el Samaveda.»",
+    "p",
+    "v",
+    "Traducción del proyecto desde el sánscrito",
+    "El Sāmaveda es el Veda de los cantos: los himnos del Rigveda puestos en melodía para el sacrificio."
+   ],
+   [
+    "eur",
+    "Eurípides, Las bacantes 64–169",
+    "El tambor de cuero, inventado por los Coribantes, se mezcla con «el soplo de dulce voz de las flautas frigias»: «Pronto danzará la tierra entera».",
+    "p",
+    "v",
+    "Traducción del proyecto desde el griego",
+    ""
+   ],
+   [
+    "popv",
+    "Popol Vuh 4, 8",
+    "Los gemelos tocan la flauta y el tambor; el canto se llama «Hun-ahpu-coy»: sus hermanos convertidos en monos vuelven bailando.",
+    "p",
+    "v",
+    "Ximénez, ed. Scherzer 1857",
+    "Hun-batz y Hun-choven, flautistas y cantores, quedaron como patronos de los músicos y artistas mayas."
+   ],
+   [
+    "tim",
+    "Platón, Timeo 47c–e",
+    "La armonía musical, que tiene movimientos afines a los del alma, fue dada por las Musas para ordenar el alma desarmonizada, no para el placer irracional.",
+    "p",
+    "p",
+    "Paráfrasis del proyecto",
+    ""
+   ],
+   [
+    "ghaz",
+    "Al-Ghazali, libro de la audición (samāʿ)",
+    "La audición de música y poesía es lícita para quien busca a Dios y despierta en el corazón lo que ya está en él.",
+    "p",
+    "p",
+    "Paráfrasis del proyecto",
+    "Algunos juristas musulmanes prohibieron los instrumentos; el debate sigue."
+   ],
+   [
+    "mevlevi",
+    "Orden mevleví (desde el siglo XIII)",
+    "Los derviches giran sobre sí mismos al son de la flauta de caña (ney), con la mano derecha hacia el cielo y la izquierda hacia la tierra.",
+    "p",
+    "p",
+    "Paráfrasis del proyecto",
+    "La orden se formó en torno a Rumi (1207–1273) y a su hijo Sultán Walad."
+   ],
+   [
+    "nataraja",
+    "Śiva Naṭarāja, bronces chola (siglos X–XI)",
+    "Śiva baila dentro de un círculo de llamas la danza que crea, sostiene y destruye el mundo; aplasta con el pie al enano de la ignorancia.",
+    "p",
+    "p",
+    "Paráfrasis del proyecto",
+    "La imagen más célebre está en el templo de Chidambaram."
+   ]
+  ],
+  "bib": [
+   "Rouget, G. <i>La música y el trance</i>. Madrid: Alianza, 1990.",
+   "Shiloah, A. <i>Music in the World of Islam</i>. Detroit: Wayne State University Press, 1995.",
+   "Coomaraswamy, A. K. <i>The Dance of Shiva</i>. Nueva York: Sunwise Turn, 1918.",
+   "Cook, S. <i>«Yue Ji»: Record of Music</i>. <i>Asian Music</i> 26 (1995)."
+  ],
+  "log": [
+   "v0.5: ficha nueva (lote 7). Filas de la Biblioteca cotejadas; las demás, en verificación parcial."
+  ]
  }
 ]

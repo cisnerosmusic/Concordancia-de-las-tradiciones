@@ -14,6 +14,7 @@ SOLO USO NO COMERCIAL: material de terceros con licencia o permiso no comercial,
 | `biblioteca/gez/` | Ge’ez de Dillmann (dominio público) en la transcripción de Michal Jerabek (1995) y Ran HaCohen: solo uso no comercial; no puede venderse. El aviso va dentro del archivo. |
 | `biblioteca/tal/` | Traducción del proyecto desde la versión inglesa de Steinsaltz (William Davidson Edition, Koren), CC BY-NC 4.0: la traducción derivada es también no comercial. |
 | `biblioteca/tlm/` | Arameo vocalizado de la William Davidson Edition (Koren, vía Sefaria), CC BY-NC 4.0. |
+| `biblioteca/zhu/` | Texto chino antiguo según la transcripción del Kanseki Repository (Kanripo), que no declara licencia; por decisión del proyecto, el texto chino y la traducción se publican bajo CC BY-NC-SA 4.0, citando la fuente. |
 
 ## CC BY-SA 4.0 de terceros
 
@@ -39,7 +40,7 @@ Reúne material de varias clases: véase la nota.
 
 | Ruta | Nota |
 |---|---|
-| `pasajes.json` | Pasajes de la Biblioteca citados en las fichas. Cada pasaje indica su edición: los que vienen de tal (Talmud) y cdd (Documento de Damasco) son NO COMERCIALES; los de lxx, CC BY-SA; los de evtom y ave, CC BY; el resto, del proyecto o de dominio público. |
+| `pasajes.json` | Pasajes de la Biblioteca citados en las fichas. Cada pasaje indica su edición: los que vienen de tal (Talmud), cdd (Documento de Damasco) y zhu (Zhuangzi) son NO COMERCIALES; los de lxx, CC BY-SA; los de evtom y ave, CC BY; el resto, del proyecto o de dominio público. |
 | `pasajes/` | El mismo contenido de pasajes.json repartido en 16 archivos para cargarlo por partes; misma licencia que pasajes.json. |
 | `datos/interlineal.json` | Lecturas palabra por palabra. Los versículos en ge’ez usan la transcripción de Jerabek (NO COMERCIAL); los avésticos, la de Peterson (CC BY 4.0); los lemas hebreos, Open Scriptures Hebrew Bible (CC BY 4.0). Glosas y análisis del proyecto. |
 
@@ -71,6 +72,7 @@ CC BY 4.0 (obra del proyecto): uso libre, incluso comercial, citando la autoría
 | `biblioteca/adapa/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
 | `biblioteca/ana/` | Traducción del proyecto (CC BY 4.0) desde el chino; texto chino de chinese-poetry (MIT) pasado a tradicionales con OpenCC y corregido contra Legge (dominio público). |
 | `biblioteca/apab/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
+| `biblioteca/apul/` | Traducción del proyecto (CC BY 4.0) desde el latín (dominio público); codificación de Perseus (CC BY-SA). |
 | `biblioteca/arinf/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
 | `biblioteca/aton/` | Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Breasted (1912), de dominio público. |
 | `biblioteca/atr/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
@@ -84,6 +86,7 @@ CC BY 4.0 (obra del proyecto): uso libre, incluso comercial, citando la autoría
 | `biblioteca/en2/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
 | `biblioteca/enu/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
 | `biblioteca/epic/` | Traducción del proyecto (CC BY 4.0) desde el griego (dominio público); codificación de Perseus (CC BY-SA). |
+| `biblioteca/eur/` | Traducción del proyecto (CC BY 4.0) desde el griego (dominio público); codificación de Perseus (CC BY-SA). |
 | `biblioteca/gat/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
 | `biblioteca/gil/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
 | `biblioteca/git/` | Traducción del proyecto (CC BY 4.0) directa del sánscrito (dominio público). |
@@ -110,7 +113,6 @@ CC BY 4.0 (obra del proyecto): uso libre, incluso comercial, citando la autoría
 | `biblioteca/vae/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
 | `biblioteca/vnd/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
 | `biblioteca/zam/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
-| `biblioteca/zhu/` | Traducción del proyecto (CC BY 4.0) desde el chino antiguo (dominio público); texto chino del Kanseki Repository (Kanripo), que no declara licencia: se cita la fuente. |
 | `index.html` | Página, textos y código del proyecto. Las citas breves de terceros conservan su licencia. |
 | `datos/figuras.json` | Fichas del atlas (todas juntas). |
 | `datos/fichas/` | Cada ficha completa, la que carga la página al elegirla. |

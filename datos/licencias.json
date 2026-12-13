@@ -26,6 +26,12 @@
    "edicion": "Apocalipsis de Abraham, traducción del proyecto desde la versión inglesa de G. H. Box y J. I. Landsman (1918)",
    "licencia_original": "Texto inglés de dominio público, transcrito del escaneo de Internet Archive. La edición de Box divide en capítulos sin versículos: cada capítulo se lee como un párrafo. Traducción del proyecto, revisable"
   },
+  "apul": {
+   "clase": "proyecto",
+   "nota": "Traducción del proyecto (CC BY 4.0) desde el latín (dominio público); codificación de Perseus (CC BY-SA).",
+   "edicion": "Apuleyo, Metamorfosis (El asno de oro), libro 11, capítulos 23 y 24, traducción del proyecto desde el latín según el texto de S. Gaselee (Loeb, 1915), en la codificación del Perseus Digital Library",
+   "licencia_original": "Texto latino de dominio público (codificación digital de Perseus, CC BY-SA). Traducción del proyecto (CC BY 4.0)"
+  },
   "arinf": {
    "clase": "proyecto",
    "nota": "Traducción del proyecto (CC BY 4.0) desde un texto de dominio público.",
@@ -139,6 +145,12 @@
    "nota": "Traducción del proyecto (CC BY 4.0) desde el griego (dominio público); codificación de Perseus (CC BY-SA).",
    "edicion": "Epicuro, Carta a Meneceo (en Diógenes Laercio, Vidas de los filósofos 10.122–135), traducción del proyecto desde el griego según el texto de R. D. Hicks (Loeb, 1925), en la codificación del Perseus Digital Library",
    "licencia_original": "Texto griego antiguo, de dominio público (codificación digital de Perseus, CC BY-SA). Traducción del proyecto (CC BY 4.0). Los números son las secciones de Diógenes Laercio"
+  },
+  "eur": {
+   "clase": "proyecto",
+   "nota": "Traducción del proyecto (CC BY 4.0) desde el griego (dominio público); codificación de Perseus (CC BY-SA).",
+   "edicion": "Eurípides, Las bacantes, versos 64–169 (párodos o canto de entrada del coro), traducción del proyecto desde el griego según el texto de Gilbert Murray (Oxford, 1913), en la codificación del Perseus Digital Library",
+   "licencia_original": "Texto griego de dominio público (codificación digital de Perseus, CC BY-SA). Traducción del proyecto (CC BY 4.0). Cada párrafo lleva el número del primer verso"
   },
   "evtom": {
    "clase": "cc-by",
@@ -375,10 +387,10 @@
    "licencia_original": "Texto inglés de dominio público. Secciones (karde) y párrafos (§§) según Darmesteter. Traducción del proyecto, revisable"
   },
   "zhu": {
-   "clase": "proyecto",
-   "nota": "Traducción del proyecto (CC BY 4.0) desde el chino antiguo (dominio público); texto chino del Kanseki Repository (Kanripo), que no declara licencia: se cita la fuente.",
+   "clase": "nc",
+   "nota": "Texto chino antiguo según la transcripción del Kanseki Repository (Kanripo), que no declara licencia; por decisión del proyecto, el texto chino y la traducción se publican bajo CC BY-NC-SA 4.0, citando la fuente.",
    "edicion": "Traducción directa del chino clásico por el proyecto. Texto chino de los capítulos 1 a 7 según el Kanseki Repository (Kanripo, Instituto de Investigación en Humanidades de la Universidad de Kioto), que toma como base la edición de la base de datos CHANT; párrafos según su numeración",
-   "licencia_original": "Texto chino antiguo (siglos IV y III a. C.), de dominio público. La transcripción de Kanripo no declara licencia en su repositorio: se reproduce solo el texto antiguo, citando la fuente. Traducción española del proyecto, revisable. Sin pinyin"
+   "licencia_original": "Texto chino antiguo (siglos IV y III a. C.) según la transcripción de Kanripo, que no declara licencia. Por decisión del proyecto, el texto chino y la traducción española del proyecto se publican bajo licencia CC BY-NC-SA 4.0 (uso no comercial, citando la fuente). Traducción revisable. Sin pinyin"
   }
  },
  "archivos": {
@@ -388,7 +400,7 @@
   },
   "pasajes.json": {
    "clase": "mixto",
-   "nota": "Pasajes de la Biblioteca citados en las fichas. Cada pasaje indica su edición: los que vienen de tal (Talmud) y cdd (Documento de Damasco) son NO COMERCIALES; los de lxx, CC BY-SA; los de evtom y ave, CC BY; el resto, del proyecto o de dominio público."
+   "nota": "Pasajes de la Biblioteca citados en las fichas. Cada pasaje indica su edición: los que vienen de tal (Talmud), cdd (Documento de Damasco) y zhu (Zhuangzi) son NO COMERCIALES; los de lxx, CC BY-SA; los de evtom y ave, CC BY; el resto, del proyecto o de dominio público."
   },
   "datos/figuras.json": {
    "clase": "proyecto",
