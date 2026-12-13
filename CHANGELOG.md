@@ -1,5 +1,13 @@
 # Registro de cambios
 
+## v0.6.1 · 2026-12-13
+
+- «Historia del pensamiento» queda conectada con el resto del atlas. Diecisiete grandes preguntas comparativas (de qué está hecha la realidad, si existe algo permanente, si hace falta un creador, si somos libres, por qué sufrimos, qué hace legítimo al poder…), con 116 respuestas de una línea, una por escuela; al elegir una pregunta, el gráfico muestra solo las escuelas que le responden.
+- Ocho comparaciones entre tradiciones lejanas (el atomismo griego y el indio, el materialismo, los límites del conocimiento, la lógica, la no violencia, la persona y la comunidad, la verdad que libera, las explicaciones del poder), cada una con su cautela: una semejanza no demuestra influencia.
+- Cada ficha de escuela enlaza con sus preguntas, sus comparaciones, las fichas temáticas del atlas (72 escuelas) y los textos de la Biblioteca (12 escuelas). Cada ficha temática muestra, a su vez, las escuelas de pensamiento relacionadas.
+- Enlaces directos: `#pz-<escuela>`, `#pzq-<pregunta>` y `#pzco-<comparación>`.
+- Se corrigen las parejas dudosas de la propuesta inicial: «cartesianismo» y «Spinoza» pasan a Racionalismo moderno; «cristianismo», a Patrística; «empirismo moral», a la Ilustración escocesa (Hume); «Mulla Sadra», a la escuela de Isfahán.
+
 ## v0.6.0 · 2026-12-13
 
 - El mapa «El mundo en el tiempo» se abre en la fecha más antigua (hace 315.000 años) con el mundo entero a la vista; «Seguir la acción» empieza desactivado.
