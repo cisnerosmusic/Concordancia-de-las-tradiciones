@@ -1,5 +1,10 @@
 # Registro de cambios
 
+## v0.6.15 · 2026-12-13 · tarjetas de caminos sin miniatura
+
+- Se retiran las miniaturas de las tarjetas de los caminos (portada y página de caminos): cargaban demasiado la vista general. La ilustración queda solo dentro de cada camino, al abrirlo, y como imagen para compartir la página en redes (og:image).
+- En las tarjetas de la portada, el título del camino va ahora antes de su pregunta.
+
 ## v0.6.14 · 2026-12-13 · miniaturas en las tarjetas de los caminos
 
 - Las tarjetas de los caminos (en la portada y en la página «Caminos para curiosos») muestran ahora la ilustración de cada camino en su parte superior. Se cargan solo cuando se acercan a la pantalla, para no frenar la portada; en la página de caminos la miniatura también lleva al camino.
