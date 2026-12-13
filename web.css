@@ -1,5 +1,5 @@
 /* Atlas Comparado de las Culturas · páginas de consulta (generadas por scripts/web/generar.py). Solo modo oscuro. */
-:root{color-scheme:dark;--bg:#0B0F0D;--p1:#1F2A1F;--p2:#3E5A3F;--salvia:#8CA98C;--ink:#D9C7A3;--oro:#B08D57;--mute:color-mix(in srgb,#D9C7A3 68%,#0B0F0D)}
+:root{color-scheme:dark;--bg:#0B0F0D;--p1:#1F2A1F;--p2:#3E5A3F;--salvia:#8CA98C;--ink:#D9C7A3;--oro:#B08D57;--mute:color-mix(in srgb,#D9C7A3 74%,#0B0F0D)}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.62 Spectral,Georgia,"Noto Serif",serif}
@@ -16,7 +16,7 @@ h1{font-size:clamp(30px,5vw,44px);margin:4px 0 12px}h2{font-size:26px;margin:36p
 .kick{margin:0;font-size:14px;color:var(--salvia);letter-spacing:.02em}
 .resp{font-size:20px;max-width:70ch}
 .nota,small{color:var(--mute)}.nota{font-size:15px}
-.orig,.orig2{font-family:"Noto Serif",serif}.orig2{font-size:20px;margin:0 0 10px}.orig2 i{font-size:15px;color:var(--mute);margin-left:6px}
+.orig,.orig2 span{font-family:"Noto Serif","Noto Serif Hebrew","Noto Naskh Arabic","Noto Serif TC","Noto Serif Devanagari","Noto Serif Ethiopic","Noto Sans Coptic","Noto Sans Avestan",Spectral,serif}.orig2{font-size:20px;margin:0 0 10px}.orig2 i{font-size:15px;color:var(--mute);margin-left:6px}
 ul,ol{padding-left:22px}li{margin:0 0 6px}
 .cols{columns:2 300px;column-gap:28px}.cols li{break-inside:avoid}
 .tarj{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:12px}
@@ -33,3 +33,4 @@ th{background:var(--p1);font-weight:600;font-size:14px;color:var(--mute)}tr:last
 .pie{margin-top:48px;border-top:1px solid var(--p2);background:var(--p1);font-size:14.5px;color:var(--mute)}.pie .in{padding-top:14px;padding-bottom:18px}.pie p{margin:4px 0}.pie a{color:var(--mute)}
 @media(max-width:600px){body{font-size:17px}.ficha{grid-template-columns:1fr}.ficha dt{margin-top:8px}.resp{font-size:18.5px}}
 :focus-visible{outline:2px solid var(--oro);outline-offset:2px}
+.cita{margin:40px 0 0;padding:14px 18px;border:1px solid var(--p2);border-radius:10px;background:var(--p1);font-size:15.5px}.cita h2{font-size:18px;margin:0 0 6px}.cita p{margin:0;overflow-wrap:anywhere}

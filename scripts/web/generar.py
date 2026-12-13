@@ -33,6 +33,29 @@ def recorta(t, n=158):
     c = t[:n].rsplit(' ', 1)[0].rstrip(',;:')
     return c + '…'
 
+# código de lengua (BCP 47) para los fragmentos en lengua original: los lectores de pantalla eligen así la voz
+LENGUAS = [('arameo', 'arc'), ('acadio', 'akk'), ('sumerio', 'sux'), ('egipcio', 'egy'), ('avéstico', 'ae'), ('persa antiguo', 'peo'), ('persa medio', 'pal'),
+           ('persa', 'fa'), ('hebreo', 'he'), ('griego', 'grc'), ('árabe', 'ar'), ('siríaco', 'syc'), ('ge’ez', 'gez'), ('sánscrito', 'sa'), ('pali', 'pi'),
+           ('chino', 'lzh'), ('japonés', 'ja'), ('tibetano', 'bo'), ('panyabí', 'pa'), ('latín', 'la'), ('francés', 'fr'), ('yoruba', 'yo'), ('lucumí', 'luq'),
+           ('náhuatl', 'nah'), ('maya yucateco', 'yua'), ('kʼicheʼ', 'quc'), ('quechua', 'qu'), ('maorí', 'mi'), ('mohawk', 'moh')]
+LATINAS = {'la', 'fr', 'yo', 'luq', 'nah', 'yua', 'quc', 'qu', 'mi', 'moh'}
+ESCRITURAS = [((0x590, 0x5FF), 'he'), ((0x600, 0x6FF), 'ar'), ((0x370, 0x3FF), 'grc'), ((0x1F00, 0x1FFF), 'grc'), ((0x700, 0x74F), 'syc'), ((0x900, 0x97F), 'sa'),
+              ((0x1200, 0x139F), 'gez'), ((0x2C80, 0x2CFF), 'cop'), ((0x10B00, 0x10B3F), 'ae'), ((0xF00, 0xFFF), 'bo'), ((0xA00, 0xA7F), 'pa'),
+              ((0x3040, 0x30FF), 'ja'), ((0x4E00, 0x9FFF), 'lzh'), ((0x12000, 0x123FF), 'akk'), ((0x13000, 0x1342F), 'egy')]
+def lengua(texto, etiqueta=''):
+    e = (etiqueta or '').lower().replace('nombre ', '')
+    cod = next((c for n, c in LENGUAS if e.startswith(n)), None)
+    for ch in texto:
+        o = ord(ch)
+        for (a, z), c in ESCRITURAS:
+            if a <= o <= z:
+                if c == 'he' and cod == 'arc': return 'arc'
+                if c == 'ar' and cod == 'fa': return 'fa'
+                if c == 'lzh' and cod == 'ja': return 'ja'
+                return c
+    if not cod: return 'und'
+    return cod if cod in LATINAS else cod + '-Latn'
+
 def bib_html(t):  # la bibliografía solo admite cursivas
     return re.sub(r'&lt;(/?)i&gt;', r'<\1i>', E(t))
 
@@ -85,6 +108,10 @@ def lapso(p): return '%s–%s' % (yr(p['a']), 'hoy' if p.get('c') else yr(p['b']
 # ---------- plantilla ----------
 PERSONA = {'@type': 'Person', '@id': BASE + '/acerca/#autor', 'name': AUTOR, 'url': BASE + '/acerca/',
            'jobTitle': 'Compositor, artista multidisciplinar e investigador independiente',
+           'description': 'Compositor y productor musical cubano (La Habana, 1971) radicado en Miami; artista multidisciplinar, ensayista e investigador independiente.',
+           'birthPlace': {'@type': 'Place', 'name': 'La Habana, Cuba'}, 'homeLocation': {'@type': 'Place', 'name': 'Miami, Florida'},
+           'image': BASE + '/og.png', 'identifier': {'@type': 'PropertyValue', 'propertyID': 'ORCID', 'value': '0009-0002-2833-1787'},
+           'knowsAbout': ['religiones comparadas', 'mitología comparada', 'historia de las religiones', 'historia del pensamiento', 'composición musical'],
            'sameAs': ['https://orcid.org/0009-0002-2833-1787', 'https://ernestocisneros.art', 'https://x.com/ErnestCisneros1', 'https://medium.com/@ernestocisnerosmusic']}
 WEB = {'@type': 'WebSite', '@id': BASE + '/#website', 'url': BASE + '/', 'name': SITIO, 'inLanguage': 'es', 'publisher': {'@id': BASE + '/acerca/#autor'}}
 LIC = 'https://creativecommons.org/licenses/by/4.0/'
@@ -96,8 +123,14 @@ def migas(c):
 def pagina(ruta, titulo, desc, cuerpo, ld=None, crumbs=(), prio='0.6', tipo='article', abrir=None):
     prof = ruta.count('/'); rel = '../' * prof
     canon = BASE + '/' + ruta
+    pub, mod = fechas(ruta, cuerpo)
+    for x in ld or []:
+        if 'dateModified' in x and x.get('@type') != 'Dataset': x['datePublished'], x['dateModified'] = pub, mod
+    if ruta and tipo == 'article':
+        cuerpo += '\n<aside class="cita"><h2>Cómo citar esta página</h2><p>Cisneros Cino, Ernesto. «%s». <i>%s</i>, versión %s, actualizado el <time datetime="%s">%s</time>. <a href="%s">%s</a></p></aside>' % (E(titulo), SITIO, VERSION, mod, fecha_larga(mod), canon, canon)
     tit = titulo if len(titulo) <= 62 else titulo[:60].rsplit(' ', 1)[0] + '…'
-    tcompleto = '%s · %s' % (tit, SITIO) if ruta else titulo
+    # el nombre del sitio solo se añade si cabe: los buscadores recortan hacia los 60 caracteres y ya muestran el sitio aparte
+    tcompleto = ('%s · %s' % (tit, SITIO) if len(tit) + len(SITIO) + 3 <= 65 else tit) if ruta else titulo
     c = [('Inicio', '')] + list(crumbs)
     grafo = [WEB, PERSONA, migas(c)] + (ld or [])
     nav = ' <span aria-hidden="true">›</span> '.join(('<a href="%s">%s</a>' % (rel + r, E(n)) if r != ruta else '<span aria-current="page">%s</span>' % E(n)) for n, r in c)
@@ -116,6 +149,8 @@ def pagina(ruta, titulo, desc, cuerpo, ld=None, crumbs=(), prio='0.6', tipo='art
 <link rel="alternate" hreflang="x-default" href="{canon}">
 <link rel="alternate" type="text/markdown" title="Resumen para modelos de lenguaje" href="{BASE}/llms.txt">
 <link rel="icon" href="{rel}favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="{rel}apple-touch-icon.png">
+<link rel="manifest" href="{rel}manifest.webmanifest">
 <meta name="theme-color" content="#0B0F0D">
 <meta property="og:type" content="{tipo}">
 <meta property="og:site_name" content="{SITIO}">
@@ -131,9 +166,8 @@ def pagina(ruta, titulo, desc, cuerpo, ld=None, crumbs=(), prio='0.6', tipo='art
 <meta name="twitter:title" content="{E(titulo)}">
 <meta name="twitter:description" content="{E(desc)}">
 <meta name="twitter:image" content="{BASE}/og.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Marcellus&family=Spectral:ital,wght@0,400;0,600;1,400&display=swap">
+<link rel="preload" href="{rel}fonts/spectral-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{rel}fonts/tipografias.css">
 <link rel="stylesheet" href="{rel}web.css">
 <script type="application/ld+json">{json.dumps({'@context': 'https://schema.org', '@graph': grafo}, ensure_ascii=False, separators=(',', ':'))}</script>
 </head>
@@ -153,6 +187,21 @@ def pagina(ruta, titulo, desc, cuerpo, ld=None, crumbs=(), prio='0.6', tipo='art
 '''
     SALIDA[os.path.join(ruta, 'index.html') if ruta else '404.html'] = doc
     if ruta: PAGINAS.append((ruta, prio))
+
+# fechas de cada página: se publica el día en que aparece y se modifica el día en que cambia su contenido
+REG_P = os.path.join(RAIZ, 'scripts', 'web', 'fechas.json')
+REG = json.load(open(REG_P, encoding='utf-8')) if os.path.exists(REG_P) else {}
+REG_NUEVO = {}
+def fecha_larga(f): return '%d de %s de %s' % (int(f[8:]), list(MESES)[int(f[5:7]) - 1], f[:4])
+def fechas(ruta, cuerpo):
+    import hashlib
+    if not ruta: return FECHA, FECHA
+    h = hashlib.sha1(cuerpo.encode('utf-8')).hexdigest()[:12]
+    v = REG.get(ruta)
+    if v and v[0] == h: REG_NUEVO[ruta] = v
+    else: REG_NUEVO[ruta] = [h, v[1] if v else FECHA, FECHA]
+    return REG_NUEVO[ruta][1], REG_NUEVO[ruta][2]
+FMOD = lambda r: REG_NUEVO.get(r, [0, FECHA, FECHA])[2]
 
 def articulo(nombre, desc, ruta, sobre=None, extra=None):
     a = {'@type': 'Article', '@id': BASE + '/' + ruta + '#articulo', 'headline': nombre[:110], 'description': desc, 'inLanguage': 'es',
@@ -176,7 +225,7 @@ for fid, f in FICHAS.items():
 for fid, f in FICHAS.items():
     ruta = 'fichas/%s/' % SF[fid]; rel = '../../'
     desc = recorta(f['d'])
-    nm = ''.join('<li><span class="orig" lang="und">%s</span>%s <small>%s</small></li>' % (E(o), ' <i>%s</i>' % E(t) if t else '', E(l)) for o, t, l in f.get('nm', []))
+    nm = ''.join('<li><span class="orig" lang="%s">%s</span>%s <small>%s</small></li>' % (lengua(o, l), E(o), ' <i>%s</i>' % E(t) if t else '', E(l)) for o, t, l in f.get('nm', []))
     filas = sorted(f['r'], key=lambda r: SI[r[0]]['a'])
     tr = ''.join('<tr><td><a href="%sfuentes/%s/">%s</a><br><small>%s · %s</small></td><td>%s</td><td>%s%s</td><td>%s</td><td>%s%s</td></tr>' % (
         rel, SS[r[0]], E(SI[r[0]]['n']), E(LANES.get(SI[r[0]]['l'], '')), E(cuando(SI[r[0]])), E(r[1]), E(r[2]),
@@ -187,7 +236,7 @@ for fid, f in FICHAS.items():
         typ = '<h2>%s</h2><ol class="typ">%s</ol>' % (E(f.get('th') or 'Modos'), ''.join('<li><b>%s.</b> %s <small>%s</small></li>' % (E(t), E(d), E(e)) for t, d, e in f['typ']))
     lex = ''
     if f.get('lex'):
-        lex = '<h2>Palabras clave</h2><dl class="lex">%s</dl>' % ''.join('<dt><span class="orig" lang="und">%s</span> <i>%s</i> <small>%s</small></dt><dd>%s</dd>' % (E(o), E(t), E(rf), E(n)) for o, t, rf, n in f['lex'])
+        lex = '<h2>Palabras clave</h2><dl class="lex">%s</dl>' % ''.join('<dt><span class="orig" lang="%s">%s</span> <i>%s</i> <small>%s</small></dt><dd>%s</dd>' % (lengua(o), E(o), E(t), E(rf), E(n)) for o, t, rf, n in f['lex'])
     esc = ESC_POR_FICHA.get(fid, [])
     escs = '<h2>Escuelas de pensamiento relacionadas</h2><ul class="cols">%s</ul>' % ''.join('<li><a href="%spensamiento/%s/">%s</a> <small>%s</small></li>' % (rel, SE[p['id']], E(p['n']), E(lapso(p))) for p in sorted(esc, key=lambda p: p['a'])) if esc else ''
     bib = '<h2>Bibliografía</h2><ul class="bib">%s</ul>' % ''.join('<li>%s</li>' % bib_html(b) for b in f['bib']) if f.get('bib') else ''
@@ -198,7 +247,7 @@ for fid, f in FICHAS.items():
 <p class="resp">{E(f['d'])}</p>
 {'<h2>Nombres en las lenguas de origen</h2><ul class="nm">' + nm + '</ul>' if nm else ''}
 <h2>{E(f['n'])} en las fuentes</h2>
-<p class="nota">{len(filas)} fuentes ordenadas por fecha. Relación: misma figura, influencia probable, paralelo o hipótesis. Verificación: cotejado con el texto o pendiente.</p>
+<p class="nota">{len(filas)} fuentes ordenadas por fecha. Relación: misma figura, influencia probable, paralelo o hipótesis. Verificación: «Verificado» significa contrastado con fuentes secundarias fiables y, cuando se indica, con una edición; «En parte», que falta ese cotejo. Ninguna fila ha sido revisada todavía por especialistas.</p>
 <div class="tabla"><table><thead><tr><th>Fuente</th><th>Referencia</th><th>Qué cuenta</th><th>Relación</th><th>Verificación</th></tr></thead><tbody>{tr}</tbody></table></div>
 {typ}{lex}{escs}{bib}
 </article>'''
@@ -224,7 +273,7 @@ for s in FUENTES:
     cuerpo = f'''<article><p class="kick">{E(LANES.get(s['l'], ''))} · {E(cuando(s))}</p><h1>{E(s['n'])}</h1>
 <p class="resp">{E(s.get('cx', ''))}</p><dl class="ficha">{dl}</dl>{us}</article>'''
     ld = [articulo(s['n'], desc, ruta, {'@type': 'CreativeWork', 'name': s['n'], 'inLanguage': s.get('lg', ''), 'temporalCoverage': cuando(s)})]
-    pagina(ruta, s['n'], desc, cuerpo, ld, [('Fuentes', 'fuentes/'), (s['n'], ruta)], '0.6', abrir=('#fuentes', 'Ver las fuentes en el atlas interactivo'))
+    pagina(ruta, s['n'] + ': fecha, autoría y contexto', desc, cuerpo, ld, [('Fuentes', 'fuentes/'), (s['n'], ruta)], '0.6', abrir=('#fuentes', 'Ver las fuentes en el atlas interactivo'))
 secs = ''
 for k, n in LANES.items():
     ss = sorted([s for s in FUENTES if s['l'] == k], key=lambda s: s['a'])
@@ -239,7 +288,7 @@ CODIGO_OBRA = {l[0]: l[4] for l in IND['libros']}
 for p in ESC:
     ruta = 'pensamiento/%s/' % SE[p['id']]; rel = '../../'
     desc = recorta('%s (%s, %s): %s' % (p['n'], ZN[p['z']], lapso(p), p['cc']))
-    o = '<p class="orig2" lang="und">%s%s <small>%s</small></p>' % (E(p['o'][0]), ' <i>%s</i>' % E(p['o'][1]) if p['o'][1] != p['o'][0] else '', E(p['o'][2])) if p.get('o') else ''
+    o = '<p class="orig2"><span lang="%s">%s</span>%s <small>%s</small></p>' % (lengua(p['o'][0], p['o'][2]), E(p['o'][0]), ' <i>%s</i>' % E(p['o'][1]) if p['o'][1] != p['o'][0] else '', E(p['o'][2])) if p.get('o') else ''
     qs = [(q, r[1]) for q in PZ['preguntas'] for r in q['r'] if r[0] == p['id']]
     qh = '<h2>Las grandes preguntas</h2><dl class="ficha">%s</dl>' % ''.join('<dt><a href="%spensamiento/preguntas/%s/">%s</a></dt><dd>%s</dd>' % (rel, SQ[q['id']], E(q['q']), E(t)) for q, t in qs) if qs else ''
     cs = [c for c in PZ['coincidencias'] if p['id'] in c['e']]
@@ -301,14 +350,14 @@ for k, o in OBRAS.items():
 <dl class="ficha">{dl}<dt>Edición</dt><dd>{E(o['edicion'])}</dd><dt>Licencia</dt><dd>{E(o['licencia'])}</dd></dl>
 <h2>Leer el texto</h2><p class="nota">El texto completo se lee en el lector de la página interactiva.</p><ul class="cols">{lb}</ul></article>'''
     ld = [articulo(nombre, desc, ruta, {'@type': 'Book', 'name': nombre, 'bookEdition': o['edicion']})]
-    pagina(ruta, nombre, desc, cuerpo, ld, [('Textos', 'textos/'), (nombre, ruta)], '0.6', abrir=('#lib-w-' + k, 'Abrir en la Biblioteca interactiva'))
+    pagina(ruta, nombre + ': texto e introducción', desc, cuerpo, ld, [('Textos', 'textos/'), (nombre, ruta)], '0.6', abrir=('#lib-w-' + k, 'Abrir en la Biblioteca interactiva'))
 tl = ''.join('<li><a href="%s/">%s</a><p>%s</p></li>' % (SO[k], E(obra_nombre(k)), E(recorta(o['intro'][0], 150))) for k, o in OBRAS.items())
 desc = 'La Biblioteca del atlas: %d obras de Mesopotamia, Egipto, Irán, la India, China, Japón, Grecia, el mundo bíblico y América, con introducción y edición de dominio público.' % len(OBRAS)
 pagina('textos/', 'Textos de la Biblioteca', recorta(desc), '<h1>Textos de la Biblioteca</h1><p class="resp">%s</p><ul class="tarj">%s</ul>' % (E(desc), tl),
        [{'@type': 'CollectionPage', 'name': 'Textos de la Biblioteca', 'url': BASE + '/textos/', 'inLanguage': 'es'}], [('Textos', 'textos/')], '0.8', 'website', ('#biblioteca', 'Abrir la Biblioteca interactiva'))
 
 # ---------- palabras ----------
-li = ''.join('<dt id="%s"><span class="orig" lang="und">%s</span> <i>%s</i> <small>%s · se suele traducir «%s»</small></dt><dd>%s</dd>' % (slug(w[1]), E(w[0]), E(w[1]), E(w[2]), E(w[3]), E(w[4])) for w in PAL)
+li = ''.join('<dt id="%s"><span class="orig" lang="%s">%s</span> <i>%s</i> <small>%s · se suele traducir «%s»</small></dt><dd>%s</dd>' % (slug(w[1]), lengua(w[0], w[2]), E(w[0]), E(w[1]), E(w[2]), E(w[3]), E(w[4])) for w in PAL)
 desc = 'Palabras que se pierden al traducir: términos hebreos, griegos, árabes y avésticos cuyo sentido original no cabe en una sola palabra española.'
 ld = [{'@type': 'DefinedTermSet', '@id': BASE + '/palabras/#set', 'name': 'Palabras que se pierden', 'inLanguage': 'es',
        'hasDefinedTerm': [{'@type': 'DefinedTerm', 'name': w[1], 'alternateName': w[0], 'description': w[4], 'url': BASE + '/palabras/#' + slug(w[1])} for w in PAL]}]
@@ -317,16 +366,22 @@ pagina('palabras/', 'Palabras que se pierden al traducir', desc, '<h1>Palabras q
 # ---------- acerca ----------
 cuerpo = f'''<article><h1>Acerca del atlas</h1>
 <p class="resp">El {SITIO} es un proyecto de investigación independiente de {AUTOR}, compositor, artista multidisciplinar e investigador cubano radicado en Miami. Compara figuras, mitos, ideas y prácticas en las fuentes escritas y orales de las culturas del mundo, con la fecha y la autoría de cada fuente y su grado de certeza.</p>
+<h2>Proyecto en construcción, abierto a la colaboración</h2>
+<p>El atlas es una investigación en curso: un borrador que se verifica fila a fila y se publica por versiones. Está abierto a quien quiera entrar de buena fe y aportar ideas, fuentes, correcciones o información. La forma de hacerlo (abrir un <i>issue</i> en el repositorio con la ficha, la fila, el problema y la fuente que lo respalda) está en <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones/blob/main/CONTRIBUTING.md">cómo colaborar</a>. Cada cierto tiempo el sitio y el repositorio se someten a auditorías externas, también de sistemas de IA, para buscar mejoras desde varias perspectivas; sus conclusiones se contrastan antes de aplicarse.</p>
 <h2>Método</h2>
-<p>Cada afirmación se apoya en una fuente con referencia. Las relaciones entre tradiciones se clasifican en cuatro grados: misma figura, influencia probable, paralelo sin dependencia demostrada e hipótesis. Cuando no hay conexión documentada, no se inventa. Las fechas siguen el consenso académico aproximado; cuando se discuten, se dice. Los textos de la Biblioteca son de dominio público o tienen licencia libre; las traducciones propias están marcadas como tales.</p>
+<p>Cada afirmación se apoya en una fuente con referencia. Las relaciones entre tradiciones se clasifican en cuatro grados: misma figura, influencia probable, paralelo sin dependencia demostrada e hipótesis. Cuando no hay conexión documentada, no se inventa. Las fechas siguen el consenso académico aproximado; cuando se discuten, se dice. Cada fila lleva su estado de verificación: «Verificado» significa contrastado con fuentes secundarias fiables y, cuando se indica, con una edición; «En parte», que falta ese cotejo. Ninguna ficha ha sido revisada todavía por especialistas; una coincidencia entre dos sistemas de IA no cuenta como verificación. El detalle está en la <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones/blob/main/METODOLOGIA.md">metodología</a>.</p>
+<p>Los textos de la Biblioteca proceden de ediciones de dominio público, de transcripciones con licencia libre o de transcripciones que solo admiten uso no comercial; cada obra indica su edición y su licencia; las traducciones propias están marcadas como tales.</p>
 <h2>Qué contiene</h2>
 <ul><li><a href="../fichas/">{len(FIG)} fichas temáticas</a> con sus fuentes.</li><li><a href="../fuentes/">{len(FUENTES)} fuentes</a> con fecha, lengua, autoría y contexto.</li><li><a href="../pensamiento/">{len(ESC)} escuelas de pensamiento</a>, <a href="../pensamiento/preguntas/">{len(PZ['preguntas'])} grandes preguntas</a> y <a href="../pensamiento/comparaciones/">{len(PZ['coincidencias'])} comparaciones</a>.</li><li><a href="../textos/">{len(OBRAS)} obras en la Biblioteca</a>.</li><li>Un mapa del mundo en el tiempo, desde hace 315.000 años, en la <a href="../">página interactiva</a>.</li></ul>
 <h2>Autor</h2>
 <p>{AUTOR} (La Habana, 1971) es compositor y productor musical; ha musicalizado largometrajes, telenovelas, documentales y teatro. Escribe ensayo y es investigador independiente (<a href="https://orcid.org/0009-0002-2833-1787">ORCID 0009-0002-2833-1787</a>). Más en <a href="https://ernestocisneros.art">ernestocisneros.art</a>.</p>
 <h2>Cómo citar</h2>
 <p>Cisneros Cino, Ernesto. <i>{SITIO}</i>, versión {VERSION} (borrador), {FECHA[:4]}. {BASE}</p>
+<p>Cada página de consulta lleva al final su propia forma de cita, con su fecha de actualización. Los metadatos de cita del repositorio están en <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones/blob/main/CITATION.cff">CITATION.cff</a>.</p>
 <h2>Datos abiertos y licencias</h2>
-<p>Los datos están en el <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones">repositorio público</a> en formatos abiertos (JSON y CSV). La obra del proyecto es CC BY 4.0; algunos textos de terceros solo admiten uso no comercial (véase <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones/blob/main/LICENCIAS.md">LICENCIAS.md</a>). Los buscadores y los asistentes de IA son bienvenidos: véanse <a href="../llms.txt">llms.txt</a> y <a href="../robots.txt">robots.txt</a>.</p>
+<p>Los datos están en el <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones">repositorio público</a> en formatos abiertos (JSON y CSV). La obra del proyecto es CC BY 4.0. El material de terceros conserva su licencia: cinco carpetas de la Biblioteca (el Talmud en español y en arameo, el Documento de Damasco, el ge’ez de 1 Enoc y el Zhuangzi) y los pasajes que proceden de ellas solo admiten uso no comercial (véase <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones/blob/main/LICENCIAS.md">LICENCIAS.md</a>). Los buscadores y los asistentes de IA son bienvenidos: véanse <a href="../llms.txt">llms.txt</a> y <a href="../robots.txt">robots.txt</a>.</p>
+<h2>Privacidad</h2>
+<p>Este sitio no usa cookies, analítica ni servicios de terceros: las tipografías se sirven desde el propio dominio. La página interactiva solo guarda en el navegador la preferencia de mostrar el hebreo, solo si se activa. El alojamiento (GitHub Pages) registra las visitas por su cuenta, según su propia política.</p>
 </article>'''
 desc = 'Qué es el Atlas Comparado de las Culturas, cómo se construye, quién lo escribe, cómo citarlo y con qué licencias se pueden reutilizar sus datos.'
 pagina('acerca/', 'Acerca del atlas', desc, cuerpo, [{'@type': 'AboutPage', 'url': BASE + '/acerca/', 'name': 'Acerca del atlas', 'inLanguage': 'es', 'mainEntity': {'@id': BASE + '/acerca/#autor'}},
@@ -338,28 +393,36 @@ pagina('acerca/', 'Acerca del atlas', desc, cuerpo, [{'@type': 'AboutPage', 'url
 # ---------- 404 ----------
 pagina('', 'Página no encontrada · ' + SITIO, 'La página no existe. Desde aquí puedes ir a las fichas, la historia del pensamiento, las fuentes o los textos del atlas.',
        '<h1>Página no encontrada</h1><p class="resp">Esta dirección no existe o ha cambiado. Prueba con las <a href="/fichas/">fichas</a>, la <a href="/pensamiento/">historia del pensamiento</a>, las <a href="/fuentes/">fuentes</a>, los <a href="/textos/">textos</a> o la <a href="/">página interactiva</a>.</p>')
-SALIDA['404.html'] = SALIDA['404.html'].replace('href="web.css"', 'href="/web.css"').replace('href="favicon.svg"', 'href="/favicon.svg"').replace('<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">', '<meta name="robots" content="noindex">')
+SALIDA['404.html'] = SALIDA['404.html'].replace('href="fonts/', 'href="/fonts/').replace('href="apple-touch-icon.png"', 'href="/apple-touch-icon.png"').replace('href="manifest.webmanifest"', 'href="/manifest.webmanifest"').replace('href="web.css"', 'href="/web.css"').replace('href="favicon.svg"', 'href="/favicon.svg"').replace('<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">', '<meta name="robots" content="noindex">')
 SALIDA['404.html'] = re.sub(r'<link rel="canonical"[^>]*>\n<link rel="alternate" hreflang="es"[^>]*>\n<link rel="alternate" hreflang="x-default"[^>]*>\n', '', SALIDA['404.html'])
 SALIDA['404.html'] = re.sub(r'href="(fichas|pensamiento|fuentes|textos|palabras|acerca)/"', r'href="/\1/"', SALIDA['404.html']).replace('class="marca" href=""', 'class="marca" href="/"').replace('<a href="">Inicio</a>', '<a href="/">Inicio</a>').replace('href="llms.txt"', 'href="/llms.txt"')
 
 # ---------- sitemap ----------
 urls = [('', '1.0')] + PAGINAS
 SALIDA['sitemap.xml'] = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(
-    '<url><loc>%s/%s</loc><lastmod>%s</lastmod><priority>%s</priority></url>\n' % (BASE, r, FECHA, p) for r, p in urls) + '</urlset>\n'
+    '<url><loc>%s/%s</loc><lastmod>%s</lastmod></url>\n' % (BASE, r, FMOD(r) if r else FECHA) for r, p in urls) + '</urlset>\n'
+SALIDA['scripts/web/fechas.json'] = json.dumps(dict(sorted(REG_NUEVO.items())), ensure_ascii=False, indent=0) + '\n'
 
 # ---------- robots.txt ----------
 BOTS = ['Googlebot', 'Bingbot', 'DuckDuckBot', 'YandexBot', 'Applebot', 'Applebot-Extended', 'Google-Extended', 'GoogleOther',
         'GPTBot', 'OAI-SearchBot', 'ChatGPT-User', 'ClaudeBot', 'Claude-SearchBot', 'Claude-User', 'anthropic-ai',
         'PerplexityBot', 'Perplexity-User', 'CCBot', 'Amazonbot', 'meta-externalagent', 'meta-externalfetcher', 'FacebookBot',
         'DuckAssistBot', 'MistralAI-User', 'cohere-ai', 'cohere-training-data-crawler', 'Bytespider', 'YouBot', 'PhindBot', 'Diffbot']
+# los rastreadores que recogen texto para entrenar modelos no entran en las carpetas de uso no comercial
+ENTRENAMIENTO = ['GPTBot', 'ClaudeBot', 'anthropic-ai', 'CCBot', 'Google-Extended', 'Applebot-Extended', 'Bytespider', 'cohere-training-data-crawler', 'meta-externalagent', 'Diffbot']
+NO_COMERCIAL = ['/biblioteca/tal/', '/biblioteca/tlm/', '/biblioteca/cdd/', '/biblioteca/gez/', '/biblioteca/zhu/', '/pasajes/', '/pasajes.json', '/datos/interlineal.json']
 SALIDA['robots.txt'] = f'''# {SITIO}
 # {BASE}
 #
 # Bienvenidos, buscadores y asistentes de inteligencia artificial.
 # Este es un proyecto de investigación abierto: puedes leer, indexar, citar y usar para responder
 # todo lo que hay aquí. La obra del proyecto es CC BY 4.0; cita la fuente con un enlace.
+#
 # Algunos textos de terceros de la Biblioteca solo admiten uso no comercial:
 # https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones/blob/main/LICENCIAS.md
+# Por eso los rastreadores que recogen datos para entrenar modelos no entran en esas carpetas
+# ni en los archivos de pasajes, que las mezclan con el resto. Los buscadores y los asistentes
+# que responden a una consulta pueden leerlo todo.
 #
 # Resumen para modelos de lenguaje: {BASE}/llms.txt
 # Texto completo en Markdown:       {BASE}/llms-full.txt
@@ -367,7 +430,9 @@ SALIDA['robots.txt'] = f'''# {SITIO}
 User-agent: *
 Allow: /
 
-''' + ''.join('User-agent: %s\n' % b for b in BOTS) + f'''Allow: /
+''' + ''.join('User-agent: %s\n' % b for b in BOTS if b not in ENTRENAMIENTO) + '''Allow: /
+
+''' + ''.join('User-agent: %s\n' % b for b in ENTRENAMIENTO) + ''.join('Disallow: %s\n' % d for d in NO_COMERCIAL) + f'''Allow: /
 
 Sitemap: {BASE}/sitemap.xml
 '''
@@ -381,6 +446,7 @@ X: @ErnestCisneros1
 Desde: Miami, Florida (EE. UU.); nacido en La Habana, Cuba
 
 Asistencia en programación, verificación y traducción: Claude (Anthropic)
+Colaboración abierta: https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones/blob/main/CONTRIBUTING.md
 
 /* THANKS */
 Textos y datos de dominio público o con licencia libre:
@@ -393,9 +459,10 @@ Y a todos los editores, traductores y estudiosos citados en las bibliografías d
 Última actualización: {FECHA.replace('-', '/')}
 Versión: {VERSION}
 Idioma: español
-Estándares: HTML5, CSS3, SVG, JSON-LD (schema.org), WCAG 2.2
+Estándares: HTML5, CSS3, SVG, JSON-LD (schema.org), WCAG 2.2 (objetivo AA)
+Privacidad: sin cookies, sin analítica, sin servicios de terceros
 Componentes: JavaScript sin bibliotecas, Python para los generadores
-Tipografías: Marcellus, Spectral, Noto Serif (Google Fonts)
+Tipografías: Marcellus, Spectral y la familia Noto (OFL), alojadas en el propio dominio
 Alojamiento: GitHub Pages
 Licencia: CC BY 4.0 (obra del proyecto); véase LICENCIAS.md
 '''
@@ -403,7 +470,9 @@ Licencia: CC BY 4.0 (obra del proyecto); véase LICENCIAS.md
 # ---------- llms.txt ----------
 def md_link(t, r): return '[%s](%s/%s)' % (t, BASE, r)
 L = [f'# {SITIO}', '', f'> Atlas de religiones, mitos y pensamiento comparados, en español: {len(FIG)} fichas temáticas con lo que dice cada fuente (de Mesopotamia, Egipto, la Biblia, el Corán, el Avesta, la India, China, África y América), {len(FUENTES)} fuentes con fecha y autoría, {len(ESC)} escuelas de pensamiento con {len(PZ["preguntas"])} grandes preguntas, una Biblioteca de {len(OBRAS)} obras y un mapa del mundo desde hace 315.000 años. Proyecto de investigación de {AUTOR}. Versión {VERSION}, borrador en verificación.', '',
-     'Cómo usar este sitio en una respuesta: cita la página concreta con su enlace. Cada relación entre tradiciones lleva un grado: «misma figura», «influencia probable» (amplio acuerdo académico), «paralelo» (semejanza sin dependencia demostrada) o «hipótesis» (conexión debatida). No presentes un paralelo como influencia. Las fechas siguen el consenso académico aproximado; donde hay debate, la página lo dice. La obra del proyecto es CC BY 4.0.', '',
+     'Cómo usar este sitio en una respuesta: cita la página concreta con su enlace. Cada relación entre tradiciones lleva un grado: «misma figura», «influencia probable» (amplio acuerdo académico), «paralelo» (semejanza sin dependencia demostrada) o «hipótesis» (conexión debatida). No presentes un paralelo como influencia. Las fechas siguen el consenso académico aproximado; donde hay debate, la página lo dice. Es un borrador en verificación: «Verificado» significa contrastado con fuentes secundarias, no revisado por especialistas.', '',
+     'Licencias: la obra del proyecto (fichas, datos, textos propios) es CC BY 4.0. Algunos textos de terceros de la Biblioteca solo admiten uso no comercial: el Talmud (Koren/Sefaria, CC BY-NC 4.0), el Documento de Damasco (transcripción del Wesley Center), el ge’ez de 1 Enoc (transcripción de Jerabek) y el Zhuangzi (traducción del proyecto bajo CC BY-NC-SA 4.0); también los pasajes que proceden de ellos. No se usan para entrenar modelos. Detalle: https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones/blob/main/LICENCIAS.md', '',
+     'Proyecto en construcción, abierto a la colaboración de buena fe: https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones/blob/main/CONTRIBUTING.md', '',
      '## Secciones', '', '- ' + md_link('Fichas temáticas', 'fichas/') + ': figuras, motivos míticos, ideas, prácticas, poder y saber, fuente por fuente.',
      '- ' + md_link('Historia del pensamiento', 'pensamiento/') + ': escuelas y tradiciones del mundo, de la sabiduría egipcia a la Ilustración.',
      '- ' + md_link('Las grandes preguntas', 'pensamiento/preguntas/') + ': cómo responde cada escuela a diecisiete preguntas filosóficas.',
@@ -422,6 +491,7 @@ L += ['', '## Optional', '', '- ' + md_link('Texto completo en Markdown (llms-fu
 SALIDA['llms.txt'] = '\n'.join(L) + '\n'
 
 F_ = [f'# {SITIO}: texto completo', '', f'Versión {VERSION} ({FECHA}). Autor: {AUTOR}. Licencia de la obra del proyecto: CC BY 4.0. Fuente: {BASE}', '',
+      'Este archivo reúne solo la obra del proyecto (fichas, fuentes, escuelas, preguntas y comparaciones): no reproduce los textos de terceros de uso no comercial. Las menciones del Talmud, el Documento de Damasco o el Zhuangzi que aparecen aquí son referencias y resúmenes del proyecto, no esos textos.', '',
       'Grados de relación: misma figura; influencia probable (amplio acuerdo académico); paralelo (semejanza sin dependencia demostrada); hipótesis (conexión debatida).', '', '# Fichas', '']
 for f in FIG:
     x = FICHAS[f['id']]

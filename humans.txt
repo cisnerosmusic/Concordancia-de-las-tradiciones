@@ -6,6 +6,7 @@ X: @ErnestCisneros1
 Desde: Miami, Florida (EE. UU.); nacido en La Habana, Cuba
 
 Asistencia en programación, verificación y traducción: Claude (Anthropic)
+Colaboración abierta: https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones/blob/main/CONTRIBUTING.md
 
 /* THANKS */
 Textos y datos de dominio público o con licencia libre:
@@ -16,10 +17,11 @@ Y a todos los editores, traductores y estudiosos citados en las bibliografías d
 
 /* SITE */
 Última actualización: 2026/12/13
-Versión: 0.6.2
+Versión: 0.6.3
 Idioma: español
-Estándares: HTML5, CSS3, SVG, JSON-LD (schema.org), WCAG 2.2
+Estándares: HTML5, CSS3, SVG, JSON-LD (schema.org), WCAG 2.2 (objetivo AA)
+Privacidad: sin cookies, sin analítica, sin servicios de terceros
 Componentes: JavaScript sin bibliotecas, Python para los generadores
-Tipografías: Marcellus, Spectral, Noto Serif (Google Fonts)
+Tipografías: Marcellus, Spectral y la familia Noto (OFL), alojadas en el propio dominio
 Alojamiento: GitHub Pages
 Licencia: CC BY 4.0 (obra del proyecto); véase LICENCIAS.md

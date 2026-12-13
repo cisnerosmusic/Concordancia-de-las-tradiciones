@@ -1,5 +1,25 @@
 # Registro de cambios
 
+## v0.6.3 · 2026-12-13 · auditorías externas
+
+Se aplican dos auditorías externas del sitio y del repositorio (una de ellas con puntuación global de 79 sobre 100). Cada hallazgo se contrastó antes de aplicarse.
+
+- **Proyecto abierto.** El atlas se declara proyecto de investigación en construcción, abierto a la colaboración de buena fe: aviso en la cabecera, en «Acerca» y en `llms.txt`; nuevos `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, `AGENTS.md` (reglas para agentes de IA: no inventar referencias ni fechas, no presentar un paralelo como influencia, no rellenar lagunas en silencio, no dar por verificado lo que solo confirma otra IA), `METODOLOGIA.md` (método y diccionario de datos) y `CITATION.cff`. Enlazado desde la sección Ideas de ernestocisneros.art.
+- **Tipografías propias.** Se retira Google Fonts: Marcellus, Spectral y la familia Noto se sirven desde `fonts/`, recortadas a los caracteres que el atlas usa y cada una con su `unicode-range` (el chino, el ge’ez o el avéstico solo se descargan cuando aparecen). Lo genera `scripts/web/tipografias.py`. Elimina el bloqueo del renderizado, la dependencia de un tercero y el envío de la IP de cada visitante a Google; corrige el salto de diseño de la cabecera (CLS medido: 0).
+- **Accesibilidad.** Contraste del texto secundario de 4,48:1 a 5,16:1 (`--mute` al 74 %); en la página interactiva, enlace «Saltar al contenido», región `main`, menú de páginas de consulta arriba, líneas del tiempo con `role="group"`, zonas desplazables recorribles con el teclado y orden de encabezados corregido en el mapa. En las páginas de consulta, cada fragmento en otra lengua lleva su código (`he`, `ar`, `grc`, `lzh`, `sa`, `akk-Latn`…), no `und`. Las fechas del deslizador del mapa ya no se solapan en móvil.
+- **Licencias coherentes.** «Acerca» ya no dice que toda la Biblioteca es de dominio público o libre: nombra las cinco carpetas de uso no comercial. `llms.txt` y `llms-full.txt` lo advierten. `robots.txt` cierra esas carpetas y los archivos de pasajes a los rastreadores que recogen datos para entrenar modelos; los buscadores y los asistentes que responden consultas siguen entrando en todo. Zhuangzi: el texto chino antiguo es de dominio público; la transcripción de Kanripo no declara licencia y el proyecto deja de presentarla como relicenciada; la traducción española del proyecto sigue bajo CC BY-NC-SA 4.0.
+- **Buscadores.** Fechas propias por página (se publica el día en que aparece y se modifica cuando cambia su contenido; registro en `scripts/web/fechas.json`), también en el mapa del sitio. Títulos sin duplicados (las páginas de fuentes y de textos se distinguen) y de 65 caracteres como máximo. Bloque «Cómo citar esta página» en cada página de consulta. Autor con descripción, imagen, ORCID como identificador y temas; conjunto de datos con sus descargas. Icono para iOS y manifiesto web. Aviso de privacidad en «Acerca»: sin cookies, sin analítica, sin terceros.
+- **Datos.** La franja «África occidental» pasa a «África subsahariana» (incluye a Mbiti y la Comisión de la Verdad sudafricana). Los nombres de las épocas del mapa dejan de ser solo del Levante («Hierro II: reinos de Israel y Judá» pasa a «Hierro II: Asiria y Babilonia, la India védica, los Zhou»; lo mismo con las demás). README con recuentos al día. Nueva comprobación automática de integridad referencial (`scripts/datos/integridad.py`), también en el CI.
+- **Estado del trabajo** compacto: una línea desplegable en lugar del recuadro grande.
+
+Hallazgos no aplicados, y por qué:
+
+- Cabeceras de seguridad (HSTS, CSP, X-Frame-Options): GitHub Pages no permite añadirlas; requieren poner Cloudflare delante, decisión del autor. El riesgo es bajo (sitio estático, sin formularios ni cuentas).
+- Registros del mapa que terminan después de 1850 (el Reino del Congo, los cristianos ocultos): no son errores; son procesos que empiezan antes del horizonte del mapa y terminan después.
+- Escala de verificación de nueve niveles: se documenta como propuesta en `METODOLOGIA.md`; se adoptará cuando haya revisores externos que permitan distinguir esos niveles con honestidad.
+- Buscador interno (Pagefind), versión en inglés, modularizar el JavaScript, `content-visibility` en las secciones largas: quedan para versiones siguientes. El último puede romper los enlaces de ancla y necesita pruebas propias.
+- Bing Webmaster Tools y la indexación en Google: dependen de la cuenta del autor.
+
 ## v0.6.2 · 2026-12-13
 
 - El atlas pasa a ser un sitio web con estructura de árbol. Además de la página interactiva, hay 483 direcciones propias: 59 fichas (`/fichas/<nombre>/`), 232 fuentes (`/fuentes/<nombre>/`), 103 escuelas, 17 preguntas y 8 comparaciones (`/pensamiento/…`), 56 obras de la Biblioteca (`/textos/<nombre>/`), el glosario (`/palabras/`) y la página del proyecto (`/acerca/`), con páginas índice para cada sección.

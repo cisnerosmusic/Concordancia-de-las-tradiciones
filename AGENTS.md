@@ -1,0 +1,41 @@
+# Instrucciones para agentes de IA
+
+Este archivo es para cualquier agente de IA (Claude, GPT, Copilot, Cursor, Grok, Gemini u otros) que trabaje en este repositorio o lo audite. Léelo antes de cambiar nada.
+
+## Qué es el proyecto
+
+El **Atlas Comparado de las Culturas** (https://concordancia.ernestocisneros.art) es un proyecto de investigación de Ernesto Cisneros Cino: compara figuras, mitos, ideas y prácticas en las fuentes de las culturas del mundo, con la fecha, la autoría y el grado de certeza de cada una. Está en español. Es un borrador en verificación continua, abierto a la colaboración de buena fe.
+
+## Reglas de contenido (no negociables)
+
+1. **No inventes.** Ni referencias, ni capítulos o versículos, ni ediciones, ni páginas, ni fechas, ni autores. Si no puedes localizar una fuente, dilo; no la completes de memoria.
+2. **Si no hay conexión, no la hay.** No fabriques relaciones entre tradiciones para completar una tabla. Un paralelo no es una influencia: para hablar de influencia hacen falta cronología compatible, una vía de contacto plausible y coincidencias de detalle.
+3. **No rellenes lagunas en silencio.** Si un texto o una traducción tiene huecos, se marcan. Los corchetes `[ ]` son solo para restituciones del editor; las notas del proyecto van como «(Nota del proyecto: …)».
+4. **No declares verificado lo que no lo está.** Que otro sistema de IA esté de acuerdo no es una verificación. «Verificado» exige el cotejo con fuentes secundarias fiables y, cuando se indica, con una edición.
+5. **Distingue siempre** texto, consenso académico, hipótesis e inferencia del proyecto. Donde hay debate, se dice.
+6. **Respeta las licencias.** Consulta `LICENCIAS.md` antes de copiar, mover o reutilizar textos de terceros. Algunos son solo de uso no comercial. No relicencies material de terceros.
+7. **Los textos extrabíblicos de la Biblioteca** llevan la introducción de ocho campos (`introL` en `biblioteca/rv/indice.json`).
+
+## Reglas de estilo
+
+- Nunca uses la raya larga (el guion largo de diálogo, U+2014). Usa paréntesis, comas, dos puntos u otra construcción.
+- Evita la construcción «, y»: resuélvela con punto y coma, dos puntos, otra sintaxis o paréntesis.
+- La versión debe quedar siempre visible (cabecera y pie de `index.html`, hoja de ruta, README).
+- Revisa erratas, ortografía y signos antes de publicar.
+
+## Arquitectura
+
+- `index.html` es la página interactiva y contiene el catálogo; `datos/fichas/*.json` es la fuente de verdad de las fichas.
+- `datos/` se regenera con `python3 scripts/datos/exportar.py`; las páginas de consulta, el mapa del sitio, `robots.txt`, `llms.txt`, `llms-full.txt` y `humans.txt`, con `python3 scripts/web/generar.py`. **No edites a mano** los archivos generados: el CI falla.
+- Las tipografías se generan con `python3 scripts/web/tipografias.py` (no uses Google Fonts ni otros servicios externos).
+- Antes de terminar, ejecuta:
+
+```bash
+python3 scripts/datos/integridad.py
+python3 scripts/datos/exportar.py --comprobar
+python3 scripts/web/generar.py --comprobar
+```
+
+## Si auditas el proyecto
+
+Las auditorías son bienvenidas. Señala la evidencia (archivo, línea, URL, herramienta) de cada hallazgo y separa lo medido de lo supuesto. No propongas «corregir» una cautela, una fecha discutida o una relación clasificada como «paralelo» sin una fuente que lo respalde.

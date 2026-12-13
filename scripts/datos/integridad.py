@@ -1,0 +1,70 @@
+#!/usr/bin/env python3
+"""Comprueba la integridad referencial de los datos del atlas.
+
+Uso:  python3 scripts/datos/integridad.py
+
+Falla (código 1) si encuentra referencias rotas: filas de fichas que citan una fuente que no existe,
+códigos de relación o de verificación desconocidos, escuelas que enlazan fichas o libros inexistentes,
+preguntas o comparaciones que citan escuelas inexistentes, identificadores repetidos o fechas invertidas.
+No juzga el contenido: solo que todo lo que se nombra exista.
+"""
+import json, os, sys
+
+RAIZ = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
+def jl(p): return json.load(open(os.path.join(RAIZ, p), encoding='utf-8'))
+
+errores = []
+def mal(m): errores.append(m)
+
+FIG = jl('datos/figuras.json'); FUENTES = jl('datos/fuentes.json'); PZ = jl('datos/pensamiento.json'); IND = jl('biblioteca/rv/indice.json')
+SI = {s['id'] for s in FUENTES}; FI = {f['id'] for f in FIG}
+LIBROS = {l[0] for l in IND['libros']}
+
+for nombre, ids in (('fuentes', [s['id'] for s in FUENTES]), ('fichas', [f['id'] for f in FIG]), ('escuelas', [p['id'] for p in PZ['escuelas']])):
+    vistos = set()
+    for i in ids:
+        if i in vistos: mal('%s: identificador repetido «%s»' % (nombre, i))
+        vistos.add(i)
+
+for s in FUENTES:
+    if s['a'] > s['b']: mal('fuente %s: la fecha inicial (%s) es posterior a la final (%s)' % (s['id'], s['a'], s['b']))
+
+for f in FIG:
+    p = os.path.join(RAIZ, 'datos', 'fichas', f['id'] + '.json')
+    if not os.path.exists(p): mal('ficha %s: falta datos/fichas/%s.json' % (f['id'], f['id'])); continue
+    x = json.load(open(p, encoding='utf-8'))
+    if x['id'] != f['id']: mal('ficha %s: el archivo dice id «%s»' % (f['id'], x['id']))
+    if not x.get('r'): mal('ficha %s: no tiene filas' % f['id'])
+    for i, r in enumerate(x.get('r', [])):
+        if r[0] not in SI: mal('ficha %s, fila %d: la fuente «%s» no existe' % (f['id'], i + 1, r[0]))
+        if r[3] not in 'miph' or len(r[3]) != 1: mal('ficha %s, fila %d: relación desconocida «%s»' % (f['id'], i + 1, r[3]))
+        if len(r) > 4 and r[4] not in ('v', 'p', 'n'): mal('ficha %s, fila %d: verificación desconocida «%s»' % (f['id'], i + 1, r[4]))
+        if not r[1].strip() or not r[2].strip(): mal('ficha %s, fila %d: falta la referencia o el texto' % (f['id'], i + 1))
+
+EI = {p['id'] for p in PZ['escuelas']}
+for p in PZ['escuelas']:
+    if p['a'] > p['b']: mal('escuela %s: fechas invertidas' % p['id'])
+    for f in p.get('f', []):
+        if f not in FI: mal('escuela %s: la ficha «%s» no existe' % (p['id'], f))
+    for l in p.get('l', []):
+        if l[0] not in LIBROS: mal('escuela %s: el libro «%s» no está en la Biblioteca' % (p['id'], l[0]))
+for q in PZ['preguntas']:
+    for r in q['r']:
+        if r[0] not in EI: mal('pregunta %s: la escuela «%s» no existe' % (q['id'], r[0]))
+for c in PZ['coincidencias']:
+    for e in c['e']:
+        if e not in EI: mal('comparación %s: la escuela «%s» no existe' % (c['id'], e))
+
+for l in IND['libros']:
+    d = os.path.join(RAIZ, 'biblioteca', l[4])
+    if not os.path.isdir(d): mal('Biblioteca: falta la carpeta biblioteca/%s/ del libro %s' % (l[4], l[0]))
+OBRAS = set(IND['obras'])
+for k, o in IND['obras'].items():
+    if o.get('intro') and len(o['intro']) != len(IND['introL']): mal('obra %s: la introducción tiene %d campos y deben ser %d' % (k, len(o['intro']), len(IND['introL'])))
+    if not o.get('licencia'): mal('obra %s: falta la licencia' % k)
+
+if errores:
+    print('Integridad: %d problemas' % len(errores))
+    for e in errores[:60]: print(' -', e)
+    sys.exit(1)
+print('Integridad: sin referencias rotas (%d fichas, %d fuentes, %d escuelas, %d libros)' % (len(FIG), len(FUENTES), len(PZ['escuelas']), len(LIBROS)))

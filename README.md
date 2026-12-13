@@ -2,11 +2,13 @@
 
 *Un estudio histórico de las semejanzas, diferencias y conexiones entre las tradiciones humanas*
 
-**Versión 0.6.2 · borrador en verificación · 13 de diciembre de 2026**
+**Versión 0.6.3 · borrador en verificación · 13 de diciembre de 2026**
 
 Consulta en línea: **https://concordancia.ernestocisneros.art**
 
-> **Licencias.** La obra del proyecto es CC BY 4.0, pero el repositorio incluye textos de terceros con otras licencias; algunos son **solo para uso no comercial** (`biblioteca/tal/`, `tlm/`, `gez/`, `cdd/` y partes de `pasajes.json` y `datos/interlineal.json`). Consulta [LICENCIAS.md](LICENCIAS.md) antes de reutilizar nada.
+> **Licencias.** La obra del proyecto es CC BY 4.0, pero el repositorio incluye textos de terceros con otras licencias; algunos son **solo para uso no comercial** (`biblioteca/tal/`, `tlm/`, `gez/`, `cdd/`, `zhu/` y partes de `pasajes.json` y `datos/interlineal.json`). Consulta [LICENCIAS.md](LICENCIAS.md) antes de reutilizar nada.
+
+**Proyecto en construcción y abierto.** Es una investigación en borrador, en verificación continua. Quien quiera colaborar de buena fe (ideas, fuentes, correcciones, información) es bienvenido: lee [CONTRIBUTING.md](CONTRIBUTING.md). Los agentes de IA que trabajen en el repositorio deben seguir [AGENTS.md](AGENTS.md). El método y el significado de cada campo están en [METODOLOGIA.md](METODOLOGIA.md); para citar, [CITATION.cff](CITATION.cff).
 
 El proyecto se llamó antes «Concordancia de las tradiciones»; el dominio y el nombre del repositorio se conservan.
 
@@ -18,7 +20,7 @@ Cada conexión indica dónde está, quién la escribió, en qué contexto y con 
 
 La página se lee de arriba abajo en este orden: el mapa «El mundo en el tiempo»; «Las capas del tiempo», donde se elige el tema; el desarrollo del tema elegido, con sus referencias y notas de lengua; las fuentes y su contexto; los temas transversales en el tiempo, seguidos de «Los que vinieron a enseñar», su contrapunto «Los que encontraron otra respuesta», el registro «Hipótesis y contraejemplos», «Las Marías de cada lugar», «Los orishas cruzan el Atlántico» y «El cristianismo: concilios, divisiones y reformas»; qué libros cuenta cada iglesia; palabras que se pierden al traducir; la Biblioteca; cómo se construye el proyecto; la hoja de ruta.
 
-- `index.html`: la página. Contiene el texto de las secciones, el catálogo de fuentes y el índice de las fichas; lo demás (cada ficha, los pasajes, la Biblioteca, la lectura palabra por palabra, el mapa y las tipografías de escrituras poco frecuentes) se carga solo cuando hace falta. Por eso debe abrirse desde un servidor (por ejemplo, GitHub Pages), no desde el disco.
+- `index.html`: la página. Contiene el texto de las secciones, el catálogo de fuentes y el índice de las fichas; lo demás (cada ficha, los pasajes, la Biblioteca, la lectura palabra por palabra, el mapa y las tipografías de escrituras poco frecuentes) se carga solo cuando hace falta. Las tipografías están alojadas en `fonts/` (licencia OFL), sin servicios externos; las genera `scripts/web/tipografias.py`, que las recorta a los caracteres que el atlas usa. Por eso debe abrirse desde un servidor (por ejemplo, GitHub Pages), no desde el disco.
 - `pasajes.json`: el texto de cada referencia bíblica. Reina-Valera 1909 (dominio público; texto digital de BibleAquifer, CC0) y, para los deuterocanónicos, Torres Amat (2.ª ed., París, 1836; transcripción del proyecto desde el escaneo de Internet Archive). Incluye también pasajes de otras obras de la Biblioteca, cada uno con su edición y su licencia (algunos son no comerciales: véase [LICENCIAS.md](LICENCIAS.md)). Es el archivo de trabajo: la página no lo carga entero, sino repartido en `pasajes/00.json` a `pasajes/15.json`, que genera `scripts/datos/exportar.py`, y solo la parte que contiene el pasaje pulsado; para eso debe abrirse desde un servidor (por ejemplo, GitHub Pages), no desde el disco.
 - `biblioteca/rv/`: la Biblia Reina-Valera 1909 completa (66 libros, un archivo JSON por libro más `indice.json`), dominio público.
 - `biblioteca/en1/`: 1 Enoc completo (108 capítulos), traducción del proyecto desde R. H. Charles (1917; dominio público, Project Gutenberg n.º 77935).
@@ -70,9 +72,9 @@ La página se lee de arriba abajo en este orden: el mapa «El mundo en el tiempo
 - `biblioteca/bun/`: el Bundahishn completo (34 capítulos, 615 versículos), traducción del proyecto desde la versión inglesa de E. W. West (Sacred Books of the East 5, 1880), de dominio público, según la transcripción digital de Joseph H. Peterson en avesta.org.
 - Páginas de consulta (una dirección por tema, para buscadores, asistentes de IA y lectores que llegan desde un enlace): `fichas/`, `fuentes/`, `pensamiento/` (con `preguntas/` y `comparaciones/`), `textos/`, `palabras/` y `acerca/`, más `404.html`, `sitemap.xml`, `robots.txt`, `llms.txt`, `llms-full.txt` y `humans.txt`. Las genera `scripts/web/generar.py` a partir de `datos/` y del índice de la Biblioteca; no se editan a mano. Después de cambiar datos: `python3 scripts/datos/exportar.py` y luego `python3 scripts/web/generar.py` (`--comprobar` avisa si algo ha quedado desfasado). Estilos en `web.css`; imagen para redes en `og.png`.
 - `datos/`: los mismos datos en formatos abiertos. Se regeneran desde `index.html` con `python3 scripts/datos/exportar.py`; `--comprobar` avisa si alguno ha quedado desfasado.
-  - `fuentes.json` y `fuentes.csv`: 109 fuentes con autoría, contexto, fechas y edición de trabajo.
+  - `fuentes.json` y `fuentes.csv`: las fuentes (232 en la 0.6.3) con autoría, contexto, fechas y edición de trabajo.
   - `fichas/`: cada ficha completa en su propio archivo (`fichas/noe.json`, etc.). Cada ficha lleva su familia (`fam`): `fig` figuras, `mit` motivos míticos, `ide` ideas, `pra` prácticas, `pod` poder y orden, `sab` saber y memoria. Las fichas temáticas pueden omitir los nombres en su lengua (`nm`) y las notas de lengua (`lex`). **Es la fuente de verdad de las fichas**: para corregir una ficha se edita aquí; `index.html` solo guarda su identificador y su nombre, en el orden en que aparecen.
-  - `figuras.json` y `filas.csv`: 14 fichas (Adán y Eva, Caín y Abel, Enoc, Noé, Abraham, José, Moisés, María, Jesús, Ciro, Pablo, Satán, Resurrección y juicio final, La creación) con sus 301 referencias, su relación y su estado de verificación.
+  - `figuras.json` y `filas.csv`: el índice de las fichas (59 en la 0.6.3, en seis familias) y todas sus referencias (805 en la 0.6.3), con su relación y su estado de verificación. Los recuentos exactos de cada versión los da `python3 scripts/datos/exportar.py --comprobar`.
   - `temas.json`: los tres temas transversales («Los que vinieron a enseñar», «Las Marías de cada lugar», «Los orishas cruzan el Atlántico»).
   - `cristianismo.json`: ramas, acontecimientos, pensadores y bibliografía de «El cristianismo: concilios, divisiones y reformas».
   - `palabras.json`: palabras clave en su lengua original.
@@ -108,7 +110,7 @@ Ninguna ficha ha sido revisada todavía por especialistas. Las citas que no proc
 
 ## Cómo contribuir
 
-Las correcciones son bienvenidas, sobre todo de especialistas. Abre un *issue* indicando la ficha, la fila, el problema y la fuente que lo respalda.
+Las correcciones son bienvenidas, sobre todo de especialistas. Abre un *issue* indicando la ficha, la fila, el problema y la fuente que lo respalda. Las normas completas están en [CONTRIBUTING.md](CONTRIBUTING.md) y las de convivencia en [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md).
 
 ## Licencia
 
@@ -116,10 +118,10 @@ Las correcciones son bienvenidas, sobre todo de especialistas. Abre un *issue* i
 
 El material de terceros conserva su licencia; no todo admite uso comercial:
 
-- **Solo uso no comercial:** `biblioteca/tal/` y `biblioteca/tlm/` (Talmud, CC BY-NC 4.0, Koren/Sefaria), `biblioteca/gez/` (transcripción de Jerabek), `biblioteca/cdd/` (transcripción del Wesley Center); también los pasajes que vienen de ellos en `pasajes.json` y los versículos en ge’ez de `datos/interlineal.json`.
+- **Solo uso no comercial:** `biblioteca/tal/` y `biblioteca/tlm/` (Talmud, CC BY-NC 4.0, Koren/Sefaria), `biblioteca/gez/` (transcripción de Jerabek), `biblioteca/cdd/` (transcripción del Wesley Center), `biblioteca/zhu/` (Zhuangzi: el texto chino antiguo es de dominio público, pero la transcripción de Kanripo no declara licencia y el proyecto no la relicencia; la traducción española del proyecto es CC BY-NC-SA 4.0); también los pasajes que vienen de ellos en `pasajes.json` y los versículos en ge’ez de `datos/interlineal.json`.
 - **CC BY-SA 4.0:** `biblioteca/lxx/` (Septuaginta, First1KGreek).
 - **CC BY 4.0 de terceros, con atribución obligatoria:** `biblioteca/ave/` (Peterson), `biblioteca/cop/` y `biblioteca/evtom/` (Coptic SCRIPTORIUM), los lemas hebreos de `datos/interlineal.json` (Open Scriptures Hebrew Bible).
 
 El detalle, carpeta por carpeta, está en [LICENCIAS.md](LICENCIAS.md) y en `datos/licencias.json`, que genera `scripts/datos/exportar.py`.
 
-Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 0.6.2 (borrador), 2026. https://concordancia.ernestocisneros.art
+Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 0.6.3 (borrador), 2026. https://concordancia.ernestocisneros.art

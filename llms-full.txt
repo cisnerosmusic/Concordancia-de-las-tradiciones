@@ -1,6 +1,8 @@
 # Atlas Comparado de las Culturas: texto completo
 
-Versión 0.6.2 (2026-12-13). Autor: Ernesto Cisneros Cino. Licencia de la obra del proyecto: CC BY 4.0. Fuente: https://concordancia.ernestocisneros.art
+Versión 0.6.3 (2026-12-13). Autor: Ernesto Cisneros Cino. Licencia de la obra del proyecto: CC BY 4.0. Fuente: https://concordancia.ernestocisneros.art
+
+Este archivo reúne solo la obra del proyecto (fichas, fuentes, escuelas, preguntas y comparaciones): no reproduce los textos de terceros de uso no comercial. Las menciones del Talmud, el Documento de Damasco o el Zhuangzi que aparecen aquí son referencias y resúmenes del proyecto, no esos textos.
 
 Grados de relación: misma figura; influencia probable (amplio acuerdo académico); paralelo (semejanza sin dependencia demostrada); hipótesis (conexión debatida).
 
@@ -513,7 +515,7 @@ No hay una creación sino muchas. Cada pueblo tuvo la suya, a veces cada ciudad:
 - **Historia de los mexicanos por sus pinturas** (América indígena, c. 1531–1534 d. C.), Historia de los mexicanos II–V: Quetzalcóatl y Huitzilopochtli hacen el fuego, medio sol y la primera pareja humana, a la que mandan labrar la tierra; los dioses hacen la tierra del gran pez Cipactli. Siguen cuatro soles, cada uno destruido: los gigantes devorados por jaguares, el viento que vuelve monos a los hombres, la lluvia de fuego, el diluvio que hace caer el cielo. [Paralelo; Verificado] Nota: Edades sucesivas de la humanidad, como en Hesíodo y en el Popol Vuh. La tierra hecha del cuerpo de un monstruo acuático recuerda a Tiamat. Es la versión escrita más antigua del mito de los soles (hacia 1531).
 - **Popol Vuh** (América indígena, c. 1554–1558 d. C.), Popol Vuh 1, 5–9; 6, 1–4: En el silencio, sobre el agua, los creadores Tepeu y Cucumatz dijeron «Tierra» y la tierra surgió. Quisieron seres que los nombraran: los de barro se deshicieron, los de madera no tenían corazón ni entendimiento y fueron destruidos; al fin hicieron a los primeros hombres de masa de maíz. [Paralelo; Verificado] Nota: Creación por la palabra y por ensayos sucesivos. El maíz como carne del hombre es el centro de la identidad maya. La edición moderna de referencia, con el texto kʼicheʼ, es la de Christenson (2003).
 - **Leyenda de los Soles** (América indígena, c. 1558 d. C.), Leyenda de los Soles: Hubo cuatro soles o edades, cada una destruida. Para la quinta, Quetzalcóatl baja al Mictlan, el mundo de los muertos, a buscar los «huesos preciosos». Los muele y los riega con sangre de su propio miembro: de ahí nacen los hombres actuales. [Paralelo; Verificado] Nota: El hombre nace del sacrificio de un dios, como en Atrahasis y Enuma Elish. Paralelo, no influencia: no hubo contacto.
-- **Tradición oral de Ife (yoruba)** (África occidental, c. 1897–1900 d. C.), Versiones de Ife: El mundo de abajo era agua y pantano. Obatalá baja del cielo por una cadena de oro con un caracol lleno de tierra, una gallina y una nuez de palma. Vierte la tierra y la gallina la esparce: así nacen las colinas y los valles. Allí está Ile-Ife. Después Obatalá modela a los humanos con barro. [Paralelo; En parte] Nota: En otras versiones Obatalá se emborracha con vino de palma y crea a los discapacitados; Odudúa termina la obra. Falta cotejo con Johnson (1921) o Bascom.
+- **Tradición oral de Ife (yoruba)** (África subsahariana, c. 1897–1900 d. C.), Versiones de Ife: El mundo de abajo era agua y pantano. Obatalá baja del cielo por una cadena de oro con un caracol lleno de tierra, una gallina y una nuez de palma. Vierte la tierra y la gallina la esparce: así nacen las colinas y los valles. Allí está Ile-Ife. Después Obatalá modela a los humanos con barro. [Paralelo; En parte] Nota: En otras versiones Obatalá se emborracha con vino de palma y crea a los discapacitados; Odudúa termina la obra. Falta cotejo con Johnson (1921) o Bascom.
 
 ## Siddhartha Gautama, el Buda
 
@@ -735,10 +737,10 @@ URL: https://concordancia.ernestocisneros.art/fichas/orunmila/
 El orisha de la sabiduría y de la adivinación entre los yorubas de Nigeria y Benín. Se le llama «testigo del destino» porque estuvo presente cuando cada persona eligió su destino antes de nacer. Habla a través del sistema de Ifá: el babalawo, su sacerdote, obtiene uno de los 256 signos (odù) con nueces de palma o con una cadena adivinatoria y recita los versos que le corresponden. En Cuba, la Regla de Ifá lo venera como Orula. Algunas tradiciones lo presentan como un sabio que vivió en Ile-Ife; no hay pruebas históricas de ello. Las fuentes escritas son de fines del siglo XIX en adelante.
 
 - **Torá (Pentateuco)** (Biblia hebrea, c. 900–400 a. C.), Éx 28:30: «Y pondrás en el racional del juicio Urim y Thummim… delante de Jehová.» [Paralelo; Verificado] Nota: El sumo sacerdote de Israel también consultaba a Dios con objetos sagrados. Véase la ficha de la adivinación.
-- **Corpus de Ifá** (África occidental, c. 1500–2008 d. C.), UNESCO, Sistema de adivinación Ifá (proclamado en 2005): El corpus de Ifá contiene 256 signos, cada uno con versos memorizados que tratan de historia, medicina, ética y religión; se transmite de maestro a discípulo. [Misma figura; En parte] Nota: La UNESCO lo inscribió en la lista del patrimonio cultural inmaterial en 2008.
-- **A. B. Ellis, The Yoruba-speaking Peoples of the Slave Coast** (África occidental, c. 1894 d. C.), A. B. Ellis, The Yoruba-speaking Peoples (1894): Ifá es el dios de la adivinación y de la palabra de los otros dioses; se le consulta antes de cualquier asunto importante; sus sacerdotes echan dieciséis nueces de palma y marcan las figuras en un tablero con polvo. [Misma figura; En parte] Nota: Una de las primeras descripciones europeas; Ellis era oficial colonial y no hablaba yoruba.
-- **Tradición oral de Ife (yoruba)** (África occidental, c. 1897–1900 d. C.), Tradición oral de Ife: Orunmilá está presente en la creación del mundo y conoce el destino de cada ser; en las versiones de Ifá aconseja a los otros orishas qué sacrificios deben hacer para que sus empresas salgan bien. [Misma figura; En parte]
-- **Samuel Johnson, The History of the Yorubas** (África occidental, c. 1897–1921 d. C.), Samuel Johnson, The History of the Yorubas (1921): El babalawo enseña durante años los versos de Ifá; el oráculo se consulta en el nacimiento, el matrimonio, la enfermedad y la guerra. [Misma figura; En parte] Nota: Johnson, pastor anglicano yoruba, terminó la obra en 1897.
+- **Corpus de Ifá** (África subsahariana, c. 1500–2008 d. C.), UNESCO, Sistema de adivinación Ifá (proclamado en 2005): El corpus de Ifá contiene 256 signos, cada uno con versos memorizados que tratan de historia, medicina, ética y religión; se transmite de maestro a discípulo. [Misma figura; En parte] Nota: La UNESCO lo inscribió en la lista del patrimonio cultural inmaterial en 2008.
+- **A. B. Ellis, The Yoruba-speaking Peoples of the Slave Coast** (África subsahariana, c. 1894 d. C.), A. B. Ellis, The Yoruba-speaking Peoples (1894): Ifá es el dios de la adivinación y de la palabra de los otros dioses; se le consulta antes de cualquier asunto importante; sus sacerdotes echan dieciséis nueces de palma y marcan las figuras en un tablero con polvo. [Misma figura; En parte] Nota: Una de las primeras descripciones europeas; Ellis era oficial colonial y no hablaba yoruba.
+- **Tradición oral de Ife (yoruba)** (África subsahariana, c. 1897–1900 d. C.), Tradición oral de Ife: Orunmilá está presente en la creación del mundo y conoce el destino de cada ser; en las versiones de Ifá aconseja a los otros orishas qué sacrificios deben hacer para que sus empresas salgan bien. [Misma figura; En parte]
+- **Samuel Johnson, The History of the Yorubas** (África subsahariana, c. 1897–1921 d. C.), Samuel Johnson, The History of the Yorubas (1921): El babalawo enseña durante años los versos de Ifá; el oráculo se consulta en el nacimiento, el matrimonio, la enfermedad y la guerra. [Misma figura; En parte] Nota: Johnson, pastor anglicano yoruba, terminó la obra en 1897.
 
 ## La adivinación
 
@@ -758,7 +760,7 @@ Preguntar a lo divino, o a lo oculto, qué va a pasar o qué conviene hacer: ech
 - **Hechos de los Apóstoles** (Cristianismo, c. 80–110 d. C.), Hch 1:24–26: Los apóstoles oran y echan suertes: «cayó la suerte sobre Matías». [Paralelo; Verificado]
 - **Corán** (Islam, c. 610–650 d. C.), 5:90: «El vino, el juego de azar, las piedras erguidas y las flechas adivinatorias no son sino una impureza obra de Satanás.» [Paralelo; Verificado] Nota: El islam prohíbe echar suertes con flechas (azlām), práctica de la Arabia preislámica.
 - **Popol Vuh** (América indígena, c. 1554–1558 d. C.), Popol Vuh 1, 14–15: Los creadores piden a Xpiyacoc y Xmucane, «los adivinos», que vean si los hombres deben hacerse de palo: «echad suertes con maises y con tzités». [Paralelo; Verificado] Nota: Los dioses mismos consultan la suerte. Los adivinos mayas siguen usando hoy semillas de tzité.
-- **A. B. Ellis, The Yoruba-speaking Peoples of the Slave Coast** (África occidental, c. 1894 d. C.), A. B. Ellis, The Yoruba-speaking Peoples (1894): Los sacerdotes de Ifá echan dieciséis nueces de palma y marcan las figuras en un tablero con polvo. [Paralelo; En parte] Nota: Véase la ficha de Orunmilá.
+- **A. B. Ellis, The Yoruba-speaking Peoples of the Slave Coast** (África subsahariana, c. 1894 d. C.), A. B. Ellis, The Yoruba-speaking Peoples (1894): Los sacerdotes de Ifá echan dieciséis nueces de palma y marcan las figuras en un tablero con polvo. [Paralelo; En parte] Nota: Véase la ficha de Orunmilá.
 
 ## El embaucador y transgresor
 
@@ -775,9 +777,9 @@ El personaje que engaña, roba, cambia de forma, rompe las reglas y se burla de 
 - **Bernardino de Sahagún, Historia general de las cosas de Nueva España** (América indígena, c. 1547–1577 d. C.), Sahagún, libro 3, cap. IX: El hechicero «hacia bailar un muchachuelo en la palma de sus manos»; los toltecas se aplastan unos a otros para verlo. [Misma figura; Verificado]
 - **Popol Vuh** (América indígena, c. 1554–1558 d. C.), Popol Vuh 5, 4: En la casa oscura de Xibalbá los gemelos no queman el ocote, sino que ponen en su lugar plumas rojas de guacamaya. [Misma figura; Verificado] Nota: Los gemelos vencen a los señores de la muerte con engaños, no con fuerza.
 - **Manuscrito de Huarochirí** (América indígena, c. 1598–1608 d. C.), Manuscrito de Huarochirí, cap. 2: Cuniraya Viracocha, vestido de pobre, deja preñada a Cavillaca con un fruto de lúcuma. [Misma figura; En parte] Nota: Véase la ficha de Viracocha.
-- **Tradición oral de Ife (yoruba)** (África occidental, c. 1897–1900 d. C.), Tradición yoruba (Èṣù): Èṣù se pasea entre dos amigos con un gorro rojo por un lado y negro por el otro; cada uno jura que era de un color y acaban peleando, mientras Èṣù se ríe. [Misma figura; En parte] Nota: Versión muy difundida; no se ha verificado su primera fuente escrita. Èṣù es también el mensajero que lleva los sacrificios prescritos por Ifá.
+- **Tradición oral de Ife (yoruba)** (África subsahariana, c. 1897–1900 d. C.), Tradición yoruba (Èṣù): Èṣù se pasea entre dos amigos con un gorro rojo por un lado y negro por el otro; cada uno jura que era de un color y acaban peleando, mientras Èṣù se ríe. [Misma figura; En parte] Nota: Versión muy difundida; no se ha verificado su primera fuente escrita. Èṣù es también el mensajero que lleva los sacrificios prescritos por Ifá.
 - **Franz Boas, Tsimshian Mythology** (América indígena, c. 1916 d. C.), Franz Boas, Tsimshian Mythology (1916): El Cuervo, hambriento y travieso, roba la luz del día que un jefe guardaba en una caja y la suelta sobre el mundo. [Misma figura; En parte] Nota: Uno de los ciclos del Cuervo de la costa del Pacífico norte de América.
-- **R. S. Rattray, Akan-Ashanti Folk-Tales** (África occidental, c. 1930 d. C.), R. S. Rattray, Akan-Ashanti Folk-Tales (1930): Anansi, la araña, consigue del dios del cielo que todas las historias se llamen suyas trayéndole, con astucias, a la pitón, al leopardo, a los avispones y a un espíritu del bosque. [Misma figura; En parte] Nota: Anansi pasó con los esclavos al Caribe.
+- **R. S. Rattray, Akan-Ashanti Folk-Tales** (África subsahariana, c. 1930 d. C.), R. S. Rattray, Akan-Ashanti Folk-Tales (1930): Anansi, la araña, consigue del dios del cielo que todas las historias se llamen suyas trayéndole, con astucias, a la pitón, al leopardo, a los avispones y a un espíritu del bosque. [Misma figura; En parte] Nota: Anansi pasó con los esclavos al Caribe.
 
 ## Los gemelos míticos
 
@@ -794,7 +796,7 @@ Hermanos nacidos a la vez que fundan pueblos, vencen monstruos, se enfrentan ent
 - **Popol Vuh** (América indígena, c. 1554–1558 d. C.), Popol Vuh 4, 2: La cabeza de Hun-hun-ahpu, colgada en un árbol de Xibalbá, escupe en la mano de la doncella Xquic: «Te he dado… señal en mi saliva y mi baba». [Misma figura; Verificado] Nota: Así quedan concebidos los gemelos.
 - **Popol Vuh** (América indígena, c. 1554–1558 d. C.), Popol Vuh 4, 6–7: Nacen «Hun-ahpu y Xbalanque», sus hermanos mayores los maltratan y los gemelos los convierten en monos. [Misma figura; Verificado] Nota: Dos parejas de hermanos: los mayores, artistas envidiosos; los menores, cazadores astutos.
 - **Popol Vuh** (América indígena, c. 1554–1558 d. C.), Popol Vuh 5, 15–17: Tras vencer a los señores de Xibalbá, «uno de ellos fué puesto por sol, y el otro por luna». [Misma figura; Verificado] Nota: Los gemelos que vengan a su padre y se convierten en astros.
-- **A. B. Ellis, The Yoruba-speaking Peoples of the Slave Coast** (África occidental, c. 1894 d. C.), A. B. Ellis, The Yoruba-speaking Peoples (1894): Los yorubas veneran a los gemelos (ibeji) y, si uno muere, la madre lleva una figura de madera en su lugar y la cuida como al niño vivo. [Paralelo; En parte] Nota: La tierra yoruba tiene una de las tasas de nacimientos de gemelos más altas del mundo.
+- **A. B. Ellis, The Yoruba-speaking Peoples of the Slave Coast** (África subsahariana, c. 1894 d. C.), A. B. Ellis, The Yoruba-speaking Peoples (1894): Los yorubas veneran a los gemelos (ibeji) y, si uno muere, la madre lleva una figura de madera en su lugar y la cuida como al niño vivo. [Paralelo; En parte] Nota: La tierra yoruba tiene una de las tasas de nacimientos de gemelos más altas del mundo.
 
 ## El Sol como divinidad
 
@@ -966,7 +968,7 @@ Renunciar a la venganza o a la deuda del ofensor para rehacer la relación rota.
 - **Misná, tratado Yomá** (Judaísmo extrabíblico, c. 150–200 d. C.), Misná, Yomá 8:9: El Día de la Expiación borra las faltas contra Dios; las faltas contra el prójimo no se borran hasta que uno se reconcilia con él. [Paralelo; En parte]
 - **Corán** (Islam, c. 610–650 d. C.), 42:40: «La retribución de un mal es un mal semejante. Pero el que perdona y se reconcilia tiene su recompensa a cargo de Dios.» [Paralelo; Verificado] Nota: Se permite la revancha medida; se prefiere el perdón.
 - **Corán** (Islam, c. 610–650 d. C.), 24:22: «Que perdonen y pasen por alto. ¿No amáis que Dios os perdone?» [Paralelo; Verificado]
-- **Comisión de la Verdad y la Reconciliación de Sudáfrica** (África occidental, c. 1995–1998 d. C.), Comisión de la Verdad y la Reconciliación de Sudáfrica (1995–1998): Amnistía a cambio de confesar públicamente los crímenes del apartheid; su presidente, Desmond Tutu, la justificó con la idea africana de ubuntu. [Paralelo; En parte] Nota: Muy elogiada y muy criticada: muchas víctimas sintieron que se les pedía perdonar sin justicia.
+- **Comisión de la Verdad y la Reconciliación de Sudáfrica** (África subsahariana, c. 1995–1998 d. C.), Comisión de la Verdad y la Reconciliación de Sudáfrica (1995–1998): Amnistía a cambio de confesar públicamente los crímenes del apartheid; su presidente, Desmond Tutu, la justificó con la idea africana de ubuntu. [Paralelo; En parte] Nota: Muy elogiada y muy criticada: muchas víctimas sintieron que se les pedía perdonar sin justicia.
 
 ## El individuo y la comunidad
 
@@ -984,7 +986,7 @@ URL: https://concordancia.ernestocisneros.art/fichas/el-individuo-y-la-comunidad
 - **Pirqé Avot (Ética de los Padres)** (Judaísmo extrabíblico, c. 180–250 d. C.), Avot 2:4: «no te apartes de la comunidad… no juzgues a tu prójimo hasta que llegues a su lugar.» [Paralelo; Verificado]
 - **Corán** (Islam, c. 610–650 d. C.), 3:103: «aferraos todos a la cuerda de Dios y no os dividáis.» [Paralelo; Verificado]
 - **Corán** (Islam, c. 610–650 d. C.), 49:13: «os hemos hecho pueblos y tribus para que os conozcáis.» [Paralelo; Verificado]
-- **John S. Mbiti, African Religions and Philosophy** (África occidental, c. 1969 d. C.), John Mbiti, African Religions and Philosophy (1969): Mbiti resume la idea africana de la persona: «Soy porque somos; y como somos, por eso soy». [Paralelo; En parte] Nota: La fórmula es de Mbiti, teólogo keniano; se discute si generaliza demasiado sobre «África».
+- **John S. Mbiti, African Religions and Philosophy** (África subsahariana, c. 1969 d. C.), John Mbiti, African Religions and Philosophy (1969): Mbiti resume la idea africana de la persona: «Soy porque somos; y como somos, por eso soy». [Paralelo; En parte] Nota: La fórmula es de Mbiti, teólogo keniano; se discute si generaliza demasiado sobre «África».
 
 ## La virtud y la vida buena
 
@@ -1154,7 +1156,7 @@ Antes de la escritura, y durante mucho tiempo después, los textos sagrados vivi
 - **Pirqé Avot (Ética de los Padres)** (Judaísmo extrabíblico, c. 180–250 d. C.), Avot 1:1: «Moisés recibió la Torá en el Sinaí y la transmitió a Josué; Josué, a los ancianos; los ancianos, a los profetas.» [Paralelo; Verificado]
 - **Corán** (Islam, c. 610–650 d. C.), 96:1–5: «¡Recita en el nombre de tu Señor, que creó!» [Paralelo; Verificado] Nota: La revelación llega como palabra recitada; la recopilación escrita es posterior a la muerte del Profeta.
 - **Kojiki** (Japón, c. 712 d. C.), Kojiki, prefacio: Hieda no Are, de memoria prodigiosa, recitaba las antiguas tradiciones; Ō no Yasumaro las puso por escrito en 712. [Paralelo; Verificado]
-- **Epopeya de Sundiata** (África occidental, c. 1235–1960 d. C.), Epopeya de Sundiata (tradición mandinga): Los griots (jeli) recitan con música la historia del fundador del imperio de Malí en el siglo XIII; el griot es la memoria del pueblo. [Paralelo; En parte] Nota: Versión escrita más conocida: D. T. Niane (1960), según el griot Mamadou Kouyaté.
+- **Epopeya de Sundiata** (África subsahariana, c. 1235–1960 d. C.), Epopeya de Sundiata (tradición mandinga): Los griots (jeli) recitan con música la historia del fundador del imperio de Malí en el siglo XIII; el griot es la memoria del pueblo. [Paralelo; En parte] Nota: Versión escrita más conocida: D. T. Niane (1960), según el griot Mamadou Kouyaté.
 - **Popol Vuh** (América indígena, c. 1554–1558 d. C.), Popol Vuh 1, 1–2: «Aquí escribiremos y empezaremos las antiguas historias»: los autores ponen por escrito lo que ya no se puede ver en el libro antiguo. [Paralelo; Verificado]
 
 ## La lengua sagrada
@@ -4272,7 +4274,7 @@ Cautela: Cuatro contextos sin relación entre sí; Maquiavelo y Hobbes no conoci
 
 ## Epopeya de Sundiata
 
-- Tradición: África occidental
+- Tradición: África subsahariana
 - Fecha: c. 1235–1960 d. C.
 - Lengua: Mandinga
 - Autoría: Griots (jeli) de la tradición mandinga, de generación en generación.
@@ -4308,7 +4310,7 @@ Cautela: Cuatro contextos sin relación entre sí; Maquiavelo y Hobbes no conoci
 
 ## Corpus de Ifá
 
-- Tradición: África occidental
+- Tradición: África subsahariana
 - Fecha: c. 1500–2008 d. C.
 - Lengua: Yoruba
 - Autoría: Sacerdotes de Ifá (babalawos), por transmisión oral de maestro a discípulo.
@@ -4488,7 +4490,7 @@ Cautela: Cuatro contextos sin relación entre sí; Maquiavelo y Hobbes no conoci
 
 ## A. B. Ellis, The Yoruba-speaking Peoples of the Slave Coast
 
-- Tradición: África occidental
+- Tradición: África subsahariana
 - Fecha: c. 1894 d. C.
 - Lengua: Inglés
 - Autoría: Alfred Burdon Ellis, oficial del ejército británico en África occidental.
@@ -4497,7 +4499,7 @@ Cautela: Cuatro contextos sin relación entre sí; Maquiavelo y Hobbes no conoci
 
 ## Samuel Johnson, The History of the Yorubas
 
-- Tradición: África occidental
+- Tradición: África subsahariana
 - Fecha: c. 1897–1921 d. C.
 - Lengua: Inglés
 - Autoría: Samuel Johnson, pastor anglicano yoruba; terminada en 1897 y publicada por su hermano en 1921.
@@ -4506,7 +4508,7 @@ Cautela: Cuatro contextos sin relación entre sí; Maquiavelo y Hobbes no conoci
 
 ## Tradición oral de Ife (yoruba)
 
-- Tradición: África occidental
+- Tradición: África subsahariana
 - Fecha: c. 1897–1900 d. C.
 - Lengua: Yoruba
 - Autoría: Relatos orales de los sacerdotes de Ifá y de los linajes de Ile-Ife. Se pusieron por escrito a partir del siglo XIX: Samuel Johnson terminó su History of the Yorubas en 1897 (publicada en 1921).
@@ -4551,7 +4553,7 @@ Cautela: Cuatro contextos sin relación entre sí; Maquiavelo y Hobbes no conoci
 
 ## R. S. Rattray, Akan-Ashanti Folk-Tales
 
-- Tradición: África occidental
+- Tradición: África subsahariana
 - Fecha: c. 1930 d. C.
 - Lengua: Twi (con traducción inglesa)
 - Autoría: Cuentos recogidos por el antropólogo colonial Robert Sutherland Rattray entre los ashanti de Ghana.
@@ -4569,7 +4571,7 @@ Cautela: Cuatro contextos sin relación entre sí; Maquiavelo y Hobbes no conoci
 
 ## John S. Mbiti, African Religions and Philosophy
 
-- Tradición: África occidental
+- Tradición: África subsahariana
 - Fecha: c. 1969 d. C.
 - Lengua: Inglés
 - Autoría: John Samuel Mbiti, teólogo y filósofo keniano.
@@ -4578,7 +4580,7 @@ Cautela: Cuatro contextos sin relación entre sí; Maquiavelo y Hobbes no conoci
 
 ## Comisión de la Verdad y la Reconciliación de Sudáfrica
 
-- Tradición: África occidental
+- Tradición: África subsahariana
 - Fecha: c. 1995–1998 d. C.
 - Lengua: Inglés y lenguas sudafricanas
 - Autoría: Comisión creada por ley tras el fin del apartheid, presidida por el arzobispo Desmond Tutu.
