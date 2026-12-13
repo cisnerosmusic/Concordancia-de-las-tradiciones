@@ -31,6 +31,8 @@ BIBLIOTECA={
  'cor':('proyecto','Traducción del proyecto desde textos de dominio público (vía fawazahmed0/quran-api, Unlicense).'),
  'popv':('dp','Texto castellano de dominio público (edición de 1857).'),
  'hmp':('dp','Texto castellano del siglo XVI, de dominio público.'),
+ 'avh':('dp','Hebreo de la Misná (Avot) según la edición Romm, Vilna 1913, de dominio público, vía Sefaria.'),
+ 'avo':('proyecto','Traducción del proyecto (CC BY 4.0) desde el hebreo de Vilna (dominio público); cotejo puntual con Kulp (CC BY).'),
 }
 OTRAS=['en1','en2','jub','vae','test','apab','jas','jos','prot','tom','pmat','arinf','gat','vnd','zam','bun','enu','gil','atr','isht','adapa','sarg','hamm','ciro','ber','rig','sbr','mara','nuwa','pangu','pane','man']
 for k in OTRAS: BIBLIOTECA.setdefault(k,('proyecto',_PD_TRAD))

@@ -38,6 +38,18 @@
    "edicion": "Texto avéstico según Karl F. Geldner, «Avesta, the Sacred Books of the Parsis» (Stuttgart, 1886–1896), en la transcripción digital de Joseph H. Peterson (avesta.org, 1995; revisada en 2021–2023)",
    "licencia_original": "Edición de Geldner de dominio público; transcripción de Peterson con licencia CC BY 4.0. Transliteración y escritura avéstica convertidas por el proyecto"
   },
+  "avh": {
+   "clase": "dp",
+   "nota": "Hebreo de la Misná (Avot) según la edición Romm, Vilna 1913, de dominio público, vía Sefaria.",
+   "edicion": "Texto hebreo de la Misná, tratado Avot, según la edición Romm (Vilna, 1913), vía Sefaria",
+   "licencia_original": "Dominio público"
+  },
+  "avo": {
+   "clase": "proyecto",
+   "nota": "Traducción del proyecto (CC BY 4.0) desde el hebreo de Vilna (dominio público); cotejo puntual con Kulp (CC BY).",
+   "edicion": "Traducción del proyecto desde el hebreo de la Misná, tratado Avot, según la edición Romm (Vilna, 1913), de dominio público, vía Sefaria; cotejada en los pasajes dudosos con la versión inglesa de Joshua Kulp (Mishnah Yomit, CC BY)",
+   "licencia_original": "Texto hebreo de dominio público. Traducción española del proyecto, revisable"
+  },
   "ber": {
    "clase": "proyecto",
    "nota": "Traducción del proyecto (CC BY 4.0) desde un texto de dominio público.",

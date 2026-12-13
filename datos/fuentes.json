@@ -554,6 +554,17 @@
   "tx": "Traducciones antiguas parciales, a revisar."
  },
  {
+  "id": "avot",
+  "n": "Pirqé Avot (Ética de los Padres)",
+  "l": "jud",
+  "a": 180,
+  "b": 250,
+  "lg": "Hebreo misnaico",
+  "au": "Máximas de unos sesenta sabios, de la Gran Asamblea al siglo III, reunidas en la Misná de Rabí Judá el Príncipe; el capítulo 6 es un añadido posterior.",
+  "cx": "Abre con la cadena de la tradición (Moisés, Josué, los ancianos, los profetas, la Gran Asamblea) que funda la autoridad de la Torá oral. Reúne la ética de los sabios: el estudio, el trabajo, la humildad, el juicio benévolo, la libertad dentro de lo previsto (3:15).",
+  "tx": "Completo en la Biblioteca: traducción del proyecto desde el hebreo de Vilna (1913), de dominio público, con el texto hebreo en paralelo."
+ },
+ {
   "id": "tal",
   "n": "Talmud de Babilonia",
   "l": "jud",

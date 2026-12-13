@@ -1,5 +1,12 @@
 # Registro de cambios
 
+## 0.4.15 · 12 dic 2026 · Pirqé Avot
+
+- Pirqé Avot (Ética de los Padres) completo en la Biblioteca, en el grupo «Judaísmo rabínico»: seis capítulos, 108 mishnayot, traducción del proyecto desde el hebreo de la edición de Vilna (1913), con el texto hebreo en paralelo. Todo de dominio público u obra del proyecto: sin restricción no comercial.
+- Introducción de ocho apartados: la cadena de la tradición y la Torá oral, el capítulo 6 como añadido, la lectura sabática, los paralelos con los evangelios y con Josefo; cautelas sobre atribuciones, numeración y variantes (4:20), y sobre el dicho de 1:5.
+- Nueva fuente en el catálogo (Pirqé Avot) y una fila nueva en la ficha de Moisés (Avot 1:1), que abre el pasaje.
+- Hoja de ruta: Pirqé Avot hecho; termina la lista de corpus de la fase 2.
+
 ## 0.4.14 · 12 dic 2026 · Carga bajo demanda
 
 - La página abre con unos 290 KB de archivos propios en lugar de casi 800 (sin contar las tipografías), medido en móvil antes de cualquier clic.

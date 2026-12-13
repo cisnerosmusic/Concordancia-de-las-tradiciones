@@ -2,7 +2,7 @@
 
 *Un estudio histórico de las semejanzas, diferencias y conexiones entre las tradiciones humanas*
 
-**Versión 0.4.14 · borrador en verificación · 12 de diciembre de 2026**
+**Versión 0.4.15 · borrador en verificación · 12 de diciembre de 2026**
 
 Consulta en línea: **https://concordancia.ernestocisneros.art**
 
@@ -40,6 +40,8 @@ La página se lee de arriba abajo en este orden: el mapa «El mundo en el tiempo
 - `biblioteca/gez/`: texto ge’ez completo de 1 Enoc según August Dillmann (1851, dominio público), en la digitalización de Michal Jerabek (1995) pasada a Unicode por Ran HaCohen. **Este archivo solo puede usarse con fines no comerciales y no puede venderse**: el aviso de copyright de Jerabek va dentro del propio archivo y debe acompañar a cualquier copia.
 - `biblioteca/tal/`: Talmud de Babilonia, selección de once lecturas ligadas a las fichas (Sanedrín 37a, 38a–38b, 43a y 90a–90b; Jaguigá 12a, 14b–15a; Yomá 67b; Bava Batra 14b–16a; Shabat 31a; Bava Metsía 59b), traducción del proyecto desde la versión inglesa de Adin Even-Israel Steinsaltz (William Davidson Edition, Koren, en Sefaria). **Licencia CC BY-NC 4.0: solo uso no comercial**. Con introducción de contexto y cautelas.
 - `biblioteca/tlm/`: texto arameo y hebreo vocalizado de esos mismos segmentos (William Davidson Edition, Koren, en Sefaria; CC BY-NC 4.0), con su folio y número de segmento.
+- `biblioteca/avo/`: Pirqé Avot (Ética de los Padres) completo, seis capítulos, traducción del proyecto desde el hebreo de la edición de Vilna (1913), con introducción de contexto y cautelas.
+- `biblioteca/avh/`: texto hebreo de Pirqé Avot según la edición Romm (Vilna, 1913), de dominio público, vía Sefaria.
 - `biblioteca/cdd/`: Documento de Damasco completo (veinte capítulos en la numeración de R. H. Charles), traducción del proyecto desde «Fragments of a Zadokite Work», en Charles, «The Apocrypha and Pseudepigrapha of the Old Testament», vol. 2 (Oxford, 1913), de dominio público; transcripción del Wesley Center for Applied Theology (uso no comercial). Con introducción de contexto y cautelas.
 - `biblioteca/evtom/`: Evangelio de Tomás completo (prólogo y 114 dichos), traducción del proyecto desde el copto, cotejada con la versión inglesa de Mark M. Mattison (dominio público). Con introducción de contexto y cautelas.
 - `biblioteca/cop/`: texto copto del Evangelio de Tomás (Códice II de Nag Hammadi), edición de Paul Dilley y otros en Coptic SCRIPTORIUM, licencia CC BY 4.0.
@@ -118,4 +120,4 @@ El material de terceros conserva su licencia; no todo admite uso comercial:
 
 El detalle, carpeta por carpeta, está en [LICENCIAS.md](LICENCIAS.md) y en `datos/licencias.json`, que genera `scripts/datos/exportar.py`.
 
-Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 0.4.14 (borrador), 2026. https://concordancia.ernestocisneros.art
+Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 0.4.15 (borrador), 2026. https://concordancia.ernestocisneros.art

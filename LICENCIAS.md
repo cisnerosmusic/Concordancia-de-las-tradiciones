@@ -49,6 +49,7 @@ Dominio público o CC0: sin restricciones.
 
 | Ruta | Nota |
 |---|---|
+| `biblioteca/avh/` | Hebreo de la Misná (Avot) según la edición Romm, Vilna 1913, de dominio público, vía Sefaria. |
 | `biblioteca/grc/` | Nestle 1904, dominio público; datos digitales CC0. |
 | `biblioteca/heb/` | Hebreo del Códice de Leningrado según UXLC (Tanach.us), de libre copia. |
 | `biblioteca/hmp/` | Texto castellano del siglo XVI, de dominio público. |
@@ -66,6 +67,7 @@ CC BY 4.0 (obra del proyecto): uso libre, incluso comercial, citando la autoría
 | `biblioteca/apab/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
 | `biblioteca/arinf/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
 | `biblioteca/atr/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
+| `biblioteca/avo/` | Traducción del proyecto (CC BY 4.0) desde el hebreo de Vilna (dominio público); cotejo puntual con Kulp (CC BY). |
 | `biblioteca/ber/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
 | `biblioteca/bun/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
 | `biblioteca/ciro/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
