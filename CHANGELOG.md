@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## v0.6.11 · 2026-12-13 · caminos «El primer libro del hombre: el cielo» y «Contar de sesenta en sesenta»
+
+- Dos caminos nuevos para unir costumbres y civilizaciones. «El primer libro del hombre: el cielo» parte de una pregunta: ¿qué aprendimos mirando al cielo antes de tener libros? Siete etapas: Newgrange y Stonehenge orientados a los solsticios; el disco de Nebra (hacia 1600 a. C., registro Memoria del Mundo de la UNESCO); Sirio y la crecida del Nilo en el calendario egipcio de 365 días; MUL.APIN y el camino de la Luna, antepasado del zodíaco, junto al Enuma Elish V; el emú del cielo de los pueblos aborígenes de Australia, una constelación de sombras; la navegación por las estrellas del Pacífico y el viaje de la Hōkūle‘a (1976); la estrella invitada de 1054, hoy la nebulosa del Cangrejo.
+- «Contar de sesenta en sesenta» pregunta por qué una hora tiene 60 minutos, un día 24 horas y un teléfono cuenta con ceros y unos. Siete etapas: contar falanges (12 y 60) y contar de veinte en veinte; la base 60 sumeria y el valor de posición; las horas egipcias y los minutos babilonios (y el fracaso de la hora decimal de 1793); los números romanos nacidos de las muescas; Brahmagupta (628), al-Juarismi y la palabra «algoritmo»; Fibonacci (1202) y la prohibición florentina de 1299; Leibniz, el binario (1703) y los hexagramas del Libro de los Cambios.
+- Lo discutido va como cautela: la lectura calendárica del disco de Nebra, la fecha de MUL.APIN, el origen del 12 y el 60 en las falanges, los motivos de la prohibición de Florencia y la relación entre Leibniz y el Libro de los Cambios.
+
 ## v0.6.10 · 2026-12-13 · camino «El nacimiento de la música»
 
 - Sexto camino para curiosos, que completa la primera serie: «El nacimiento de la música». Pregunta de partida: ¿cantábamos antes de hablar? Siete etapas: la hipótesis de Darwin (1871) frente a la de Spencer; la universalidad del canto (315 sociedades, nanas y canciones de baile reconocibles sin entender la lengua; Mehr y otros, 2019); imitar al pájaro y al río (los kaluli de Bosavi, según Feld; el canto de garganta de Tuva, según Levin); el ritmo del trabajo (Bücher, 1896); las flautas de hueso de Hohle Fels y Geissenklösterle (unos 40.000 años); la música sagrada en las fuentes del atlas; el himno hurrita a Nikkal (Ugarit, hacia 1400 a. C.) y el epitafio de Seikilos.

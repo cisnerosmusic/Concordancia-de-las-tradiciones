@@ -721,6 +721,308 @@
    ]
   },
   {
+   "id": "cielo",
+   "t": "El primer libro del hombre: el cielo",
+   "q": "¿Qué aprendimos mirando al cielo antes de tener libros?",
+   "intro": "Antes de que existieran los libros, había uno abierto cada noche sobre nuestras cabezas. El cielo es puntual: el Sol sale cada día por un sitio un poco distinto, la Luna cambia de cara, las estrellas vuelven en la misma estación. Quien aprendía a leerlo sabía cuándo sembrar, cuándo llegaría la crecida, hacia dónde remar. Este camino recorre ese primer libro y cómo lo leyeron culturas que nunca se conocieron.",
+   "etapas": [
+    {
+     "t": "Un reloj que nadie tuvo que inventar",
+     "p": [
+      "Hace más de cinco mil años, en Irlanda, alguien construyó la tumba de Newgrange de modo que, al amanecer del solsticio de invierno, un rayo de sol recorre su pasillo hasta la cámara del fondo. Es más antigua que las pirámides de Guiza. Stonehenge, levantado por fases entre el 3000 y el 1500 a. C., también está orientado a los solsticios.",
+      "Ninguno de esos pueblos escribía. No les hacía falta: el día más corto del año, el sol volvía a pasar por el mismo hueco de piedra. El monumento era el calendario."
+     ],
+     "ver": [
+      [
+       "sec",
+       "mundo",
+       "Newgrange y Stonehenge en el mapa del atlas"
+      ],
+      [
+       "ficha",
+       "calendario",
+       "Los calendarios y la medición del tiempo"
+      ]
+     ]
+    },
+    {
+     "t": "Un disco con el cielo dentro",
+     "p": [
+      "En 1999, unos buscadores furtivos desenterraron en una colina de Nebra, en Alemania, un disco de bronce de unos 32 centímetros con incrustaciones de oro: un sol o una luna llena, una luna creciente y estrellas, entre ellas un grupo de siete que casi todos identifican con las Pléyades. Tiene unos 3.600 años.",
+      "Es la representación concreta de fenómenos celestes más antigua que se conoce; la UNESCO lo incluyó en 2013 en su registro Memoria del Mundo. Más tarde le añadieron dos arcos de oro en los bordes, que parecen marcar los puntos del horizonte por donde sale y se pone el sol entre un solsticio y el otro. Un calendario que se podía llevar en las manos."
+     ],
+     "cautela": "Se ha propuesto que la luna creciente junto a las Pléyades fuera una regla para ajustar el año de la luna con el del sol. Es una interpretación, no un hecho comprobado.",
+     "ver": [
+      [
+       "ficha",
+       "sol",
+       "El Sol como divinidad"
+      ]
+     ]
+    },
+    {
+     "t": "Cuando vuelve la estrella, llega el río",
+     "p": [
+      "En Egipto, la estrella más brillante del cielo nocturno, Sirio (Sopdet para los egipcios), desaparecía unos setenta días bajo el horizonte. Su regreso, justo antes del amanecer, coincidía con los primeros signos de la crecida del Nilo, que traía el limo fértil desde las tierras altas de Etiopía. Con ella empezaba el año.",
+      "El calendario civil egipcio tenía 365 días: doce meses de treinta días más cinco días añadidos. No tenía años bisiestos, así que se atrasaba un cuarto de día cada año. La estrella y el calendario solo volvían a coincidir cada 1.460 años. Los egipcios también se fijaron en grupos de estrellas que salían uno tras otro para medir la noche: de ahí sus doce horas nocturnas."
+     ],
+     "ver": [
+      [
+       "camino",
+       "numeros",
+       "Contar de sesenta en sesenta: por qué el día tiene 24 horas"
+      ]
+     ]
+    },
+    {
+     "t": "Doce casas para la Luna",
+     "p": [
+      "En Mesopotamia, los sacerdotes observaron el cielo durante siglos y lo pusieron por escrito. Una recopilación en tablillas, llamada MUL.APIN por sus primeras palabras, reúne lo que sabían hacia el año 1000 a. C.: qué estrellas salen juntas, cuándo aparece cada una y cuáles están en el camino de la Luna. Esas 17 o 18 constelaciones son las antepasadas directas de los doce signos del zodíaco.",
+      "El poema babilonio de la creación lo cuenta a su manera: el dios Marduk «fijó el año y trazó los signos» y «para los doce meses colocó tres estrellas en cada uno». Cuando hoy alguien dice que es de Leo o de Escorpio, está usando, sin saberlo, un mapa babilonio."
+     ],
+     "cautela": "La fecha de MUL.APIN se discute: hubo quien la llevó al tercer milenio a. C.; hoy la mayoría la sitúa hacia el 1000 a. C., con copias mucho más tardías.",
+     "ver": [
+      [
+       "lib",
+       "ENU-5",
+       "Leer el Enuma Elish, tablilla V"
+      ],
+      [
+       "fuente",
+       "enuma",
+       "El Enuma Elish"
+      ]
+     ]
+    },
+    {
+     "t": "Un emú hecho de sombra",
+     "p": [
+      "Los griegos unieron puntos de luz para dibujar sus figuras. Muchos pueblos aborígenes de Australia miraron también lo que hay entre las estrellas: las manchas oscuras de la Vía Láctea, que son nubes de polvo. En ellas ven un emú gigante. Su cabeza es la mancha negra junto a la Cruz del Sur, el Saco de Carbón; su cuello y su cuerpo se extienden a lo largo de la Vía Láctea.",
+      "No es solo una imagen bonita. La posición del emú en el cielo cambia a lo largo del año; esos cambios coinciden con la época de cría de los emúes y de la recogida de sus huevos. El cielo, otra vez, como almanaque. Los incas también leyeron figuras en las sombras de la Vía Láctea."
+     ],
+     "ver": [
+      [
+       "ficha",
+       "animales",
+       "Los animales como maestros y mensajeros"
+      ]
+     ]
+    },
+    {
+     "t": "Navegar sin instrumentos",
+     "p": [
+      "Los navegantes del Pacífico cruzaron miles de kilómetros de océano sin brújula. Usaban una «brújula de estrellas» que llevaban en la cabeza: el horizonte dividido en casas, cada una marcada por el lugar donde salen o se ponen ciertas estrellas, junto con el sol, la luna, el oleaje y las aves.",
+      "Durante décadas hubo historiadores que dudaron de que eso fuera posible. En 1976, la canoa Hōkūle‘a navegó de Hawái a Tahití sin instrumentos, guiada por Mau Piailug, un navegante de la isla de Satawal, en Micronesia. Su nombre, «estrella de la alegría», es el de Arturo, la estrella que pasa justo por encima de Hawái y ayuda a encontrarla."
+     ],
+     "ver": [
+      [
+       "sec",
+       "mundo",
+       "El Pacífico en el mapa del atlas"
+      ]
+     ]
+    },
+    {
+     "t": "Una estrella invitada",
+     "p": [
+      "El 4 de julio de 1054, los astrónomos de la corte china anotaron la aparición de una «estrella invitada» cerca de la estrella que hoy llamamos zeta de Tauro. Brilló más que Venus y, según sus registros, se pudo ver de día durante 23 días; casi dos años después dejó de verse.",
+      "Novecientos años más tarde, los astrónomos comprendieron qué habían visto: la explosión de una estrella, una supernova, cuyos restos forman hoy la nebulosa del Cangrejo. Las notas de aquellos funcionarios chinos sirvieron para fechar el fenómeno. El primer libro del hombre sigue abierto; solo hemos cambiado de anteojos."
+     ],
+     "ver": [
+      [
+       "camino",
+       "invisible",
+       "El universo invisible"
+      ]
+     ]
+    }
+   ],
+   "preguntas": [
+    "¿Qué estrellas o figuras del cielo sabes reconocer? ¿Quién te las enseñó?",
+    "¿Por qué crees que tantos calendarios religiosos dependen de la Luna o del Sol?",
+    "Si miraras las sombras del cielo en vez de las luces, ¿qué figura verías?"
+   ],
+   "sigue": [
+    [
+     "ficha",
+     "calendario",
+     "Los calendarios y la medición del tiempo"
+    ],
+    [
+     "ficha",
+     "sol",
+     "El Sol como divinidad"
+    ],
+    [
+     "camino",
+     "numeros",
+     "Contar de sesenta en sesenta"
+    ],
+    [
+     "camino",
+     "matematicas",
+     "Matemáticas antiguas"
+    ]
+   ],
+   "bib": [
+    "Meller, H. (ed.). <i>Der geschmiedete Himmel: Die weite Welt im Herzen Europas vor 3600 Jahren</i>. Stuttgart: Theiss, 2004. Registro Memoria del Mundo de la UNESCO, «Nebra Sky Disc» (2013).",
+    "Hunger, H. y D. Pingree. <i>MUL.APIN: An Astronomical Compendium in Cuneiform</i>. Archiv für Orientforschung, Beiheft 24. Horn, 1989.",
+    "The Metropolitan Museum of Art. «Telling Time in Ancient Egypt», Heilbrunn Timeline of Art History.",
+    "Gullberg, S. R., D. W. Hamacher y otros. «A cultural comparison of the “dark constellations” in the Milky Way». <i>Journal of Astronomical History and Heritage</i> 23, 2 (2020), pp. 390–404.",
+    "Finney, B. <i>Hokule‘a: The Way to Tahiti</i>. Nueva York: Dodd, Mead, 1979. Polynesian Voyaging Society, archivo del viaje de 1976.",
+    "<i>Song shi</i> (Historia de la dinastía Song), tratado astronómico, cap. 56; <i>Song huiyao</i>, cap. 52 (la estrella invitada de 1054)."
+   ]
+  },
+  {
+   "id": "numeros",
+   "t": "Contar de sesenta en sesenta",
+   "q": "¿Por qué una hora tiene 60 minutos, un día 24 horas y tu teléfono solo cuenta con ceros y unos?",
+   "intro": "Mira un reloj digital. Las horas van de 0 a 23; los minutos, de 0 a 59; las cifras son indias, llegadas por el mundo árabe; y por dentro, el aparato lo calcula todo con dos únicos signos, 0 y 1. En esa pantalla pequeña conviven cinco mil años de historia: Sumer, Egipto, Roma, la India, Bagdad, Pisa y un filósofo alemán que se carteaba con un jesuita en China. Este camino va de una a otra.",
+   "etapas": [
+    {
+     "t": "La calculadora que llevas en la mano",
+     "p": [
+      "Contamos de diez en diez porque tenemos diez dedos. Pero la mano esconde otra cuenta. Toca con el pulgar cada una de las tres falanges de los otros cuatro dedos: llegas a doce. Ahora, por cada docena, levanta un dedo de la otra mano. Cuando la tienes entera, has contado cinco docenas: sesenta.",
+      "Así se sigue contando en partes de Asia; es posible que de ahí vengan la docena y el sesenta. Otros pueblos contaron con manos y pies, de veinte en veinte. Los mayas lo hacían; el francés todavía lo recuerda cuando dice quatre-vingts, «cuatro veintes», para decir ochenta."
+     ],
+     "cautela": "Que el 12 y el 60 nazcan de contar falanges es una hipótesis atractiva, propuesta entre otros por el historiador Georges Ifrah; no está demostrada.",
+     "ver": [
+      [
+       "ficha",
+       "numeros",
+       "Los números y la geometría sagrada"
+      ]
+     ]
+    },
+    {
+     "t": "Sumer: un número que se deja dividir",
+     "p": [
+      "Los sumerios (y después los babilonios) contaron de sesenta en sesenta. Tenía una ventaja enorme: sesenta se puede repartir exactamente entre 2, 3, 4, 5, 6, 10, 12, 15, 20 y 30. Un tercio, que en nuestro sistema es 0,333… sin fin, en el suyo era una cifra limpia.",
+      "Además inventaron algo que hoy damos por hecho: el valor de posición. Un mismo signo vale más o menos según el lugar que ocupa, como nuestro 1 en 1, 10 o 100. Durante siglos no tuvieron cero: un hueco vacío podía confundirse. Hacia el 300 a. C. empezaron a marcar ese hueco con dos cuñas inclinadas: un antepasado del cero."
+     ],
+     "ver": [
+      [
+       "camino",
+       "matematicas",
+       "Matemáticas antiguas: la historia de π"
+      ]
+     ]
+    },
+    {
+     "t": "Doce horas de noche, sesenta minutos",
+     "p": [
+      "La hora es egipcia. Los egipcios dividieron la noche en doce partes siguiendo grupos de estrellas que salían uno tras otro; con las doce horas del día, el total fue de veinticuatro. Los minutos y los segundos son babilonios: dividir de sesenta en sesenta. Lo mismo los grados: un círculo tiene 360.",
+      "Tu reloj, por tanto, mezcla Egipto y Babilonia. Hubo quien quiso cambiarlo: en 1793 la Revolución francesa impuso la hora decimal, con días de diez horas de cien minutos. No prosperó. Cinco mil años de costumbre pesaron más que la razón de los decimales."
+     ],
+     "ver": [
+      [
+       "camino",
+       "cielo",
+       "El primer libro del hombre: el cielo"
+      ]
+     ]
+    },
+    {
+     "t": "I, V, X: contar con muescas",
+     "p": [
+      "Los números romanos vienen de los etruscos y, probablemente, de algo más humilde: los palos de los pastores, en los que cada animal era una muesca. Cada quinta muesca se marcaba distinta, en forma de V; cada décima, cruzada, en forma de X. Por eso IIII y luego V.",
+      "Servían para anotar, pero no para calcular: no tienen cero ni valor de posición. Intenta multiplicar XLVII por XIX sin pasarlo antes a nuestras cifras. Para las cuentas se usaba el ábaco; los números romanos solo guardaban el resultado. Todavía los vemos en relojes, en nombres de reyes y en capítulos de libros."
+     ],
+     "ver": [
+      [
+       "camino",
+       "grecia",
+       "Grecia y Roma"
+      ]
+     ]
+    },
+    {
+     "t": "Diez signos y un cero",
+     "p": [
+      "En la India se juntaron tres ideas: diez signos, valor de posición y un cero. En el año 628, el astrónomo Brahmagupta escribió las reglas del cero como número: es lo que queda al restar un número de sí mismo; sumarlo no cambia nada; multiplicar por cero da cero. Con la división se le resistió. En América, los mayas habían llegado por su cuenta a un signo para el cero.",
+      "Las cifras indias llegaron a Bagdad hacia el año 773. Hacia el 825, el sabio persa al-Juarismi escribió un libro sobre el cálculo con los números indios. Su nombre, latinizado, nos dio la palabra «algoritmo». Por eso llamamos «arábigos» a unos números que son indios: los europeos los recibieron de los árabes."
+     ],
+     "ver": [
+      [
+       "fuente",
+       "mayazero",
+       "El cero maya"
+      ],
+      [
+       "sec",
+       "pensamiento",
+       "La historia del pensamiento: India"
+      ]
+     ]
+    },
+    {
+     "t": "Florencia prohíbe los números",
+     "p": [
+      "Leonardo de Pisa, a quien siglos después llamaron Fibonacci, aprendió las cifras indias de niño, en el puerto de Bugía, en el norte de África, donde trabajaba su padre. En 1202 publicó el Liber Abaci, que empieza presentando «las nueve figuras de los indios» y el cero, al que llamó zephirum, del árabe ṣifr. De ahí vienen «cifra» y «cero».",
+      "La novedad no gustó a todos. En 1299, el gremio de cambistas de Florencia prohibió a sus miembros usar esos números en sus libros de cuentas: había que escribir las cantidades en números romanos o con letras. Un cero se convierte fácilmente en un seis o un nueve. Pese a todo, las cifras indias ganaron la partida."
+     ],
+     "cautela": "Por qué se prohibieron se discute: el miedo al fraude es la explicación más citada; otros ven detrás una lucha entre gremios de la ciudad.",
+     "ver": [
+      [
+       "ficha",
+       "numeros",
+       "Los números y la geometría sagrada"
+      ]
+     ]
+    },
+    {
+     "t": "Ceros y unos",
+     "p": [
+      "En 1703, el filósofo y matemático Gottfried Leibniz presentó en París su aritmética binaria, «que se sirve solo de los caracteres 0 y 1». Poco antes, el jesuita Joachim Bouvet, misionero en China, le había enviado los sesenta y cuatro hexagramas del Libro de los Cambios. Leibniz vio en sus líneas enteras y partidas los números del 0 al 63 escritos en binario. Quedó entusiasmado.",
+      "Leibniz no construyó ningún ordenador, pero tres siglos después todos funcionan con su sistema. Vuelve a mirar el reloj de tu teléfono: horas egipcias, minutos babilonios, cifras indias con nombre árabe, calculadas con ceros y unos. Cinco mil años caben en una pantalla."
+     ],
+     "cautela": "Leibniz llegó al binario antes de conocer el Libro de los Cambios; la coincidencia con los hexagramas, que él atribuía al legendario Fu Xi, es una correspondencia matemática, no una prueba de que los antiguos chinos calcularan en binario.",
+     "ver": [
+      [
+       "escuela",
+       "dao",
+       "El pensamiento chino: el Tao"
+      ]
+     ]
+    }
+   ],
+   "preguntas": [
+    "¿Cuántas cosas cuentas a lo largo del día sin darte cuenta de que usas tres sistemas distintos?",
+    "Si mañana tuviéramos que elegir una base para contar, ¿escogerías el 10, el 12 o el 60? ¿Por qué?",
+    "¿Qué otras costumbres de hoy crees que vienen de civilizaciones de hace miles de años?"
+   ],
+   "sigue": [
+    [
+     "camino",
+     "cielo",
+     "El primer libro del hombre: el cielo"
+    ],
+    [
+     "camino",
+     "matematicas",
+     "Matemáticas antiguas"
+    ],
+    [
+     "ficha",
+     "numeros",
+     "Los números y la geometría sagrada"
+    ],
+    [
+     "ficha",
+     "calendario",
+     "Los calendarios y la medición del tiempo"
+    ]
+   ],
+   "bib": [
+    "Ifrah, G. <i>Historia universal de las cifras</i>. Madrid: Espasa, 1997 (original francés, 1981 y 1994).",
+    "Lombardi, M. A. «Why is a minute divided into 60 seconds, an hour into 60 minutes, yet there are only 24 hours in a day?». <i>Scientific American</i> (2007).",
+    "MacTutor History of Mathematics, «A history of Zero» y biografía de Brahmagupta.",
+    "Leonardo de Pisa. <i>Liber Abaci</i> (1202). Trad. inglesa de L. E. Sigler, <i>Fibonacci’s Liber Abaci</i>. Nueva York: Springer, 2002.",
+    "Statuto dell’Arte del Cambio de Florencia (1299), rúbrica sobre la prohibición de escribir «per abbacum».",
+    "Leibniz, G. W. «Explication de l’arithmétique binaire, qui se sert des seuls caractères 0 et 1». <i>Mémoires de l’Académie royale des sciences</i>, año 1703 (París, 1705)."
+   ]
+  },
+  {
    "id": "memoria",
    "t": "La memoria antes de la escritura",
    "q": "¿Cómo se guardaba lo importante cuando nadie sabía escribir?",
