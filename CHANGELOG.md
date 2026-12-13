@@ -1,5 +1,12 @@
 # Registro de cambios
 
+## v0.5.15 · 2026-12-13 · cierre de la versión 0.5
+
+- Biblioteca: el Kojiki (fragmento del prefacio de Ō no Yasumaro y ocho secciones del libro I), traducción del proyecto desde la versión inglesa de Chamberlain (1882), en un estante nuevo, «Japón»; el Gylfaginning de Snorri Sturluson (trece secciones: la creación, Loki, los cuervos de Odín, la pesca de la Serpiente de Midgard, la muerte de Balder, el Ragnarök y la renovación), traducción del proyecto desde la versión inglesa de Anderson (1880), en un estante nuevo, «Escandinavia»; Hesíodo, Teogonía (versos 116–210, 535–616 y 820–880) y Trabajos y días (47–105), traducción del proyecto desde el griego, en «Grecia y Roma». Cada obra con su introducción en ocho campos.
+- Las diecisiete filas que citan estas obras pasan a llevar su pasaje (diecisiete pasajes nuevos). Se corrigen afirmaciones que el texto no sostiene (el propósito de la castración del Cielo, la «curiosidad» de Pandora, el enfado de Amaterasu) y la numeración de las secciones de Snorri, que ahora sigue a Anderson.
+- Se descarta del todo la traducción de Brodeur (1916) de la Edda en prosa.
+- La hoja de ruta da por cerrada la versión 0.5 y anuncia las tres tareas de la 0.6.
+
 ## v0.5.14 · 2026-12-13
 
 - Lote 8 de fichas nuevas: El origen divino del poder político y Los pactos fundacionales y la paz (poder y orden); La tradición oral como biblioteca, La lengua sagrada, Los calendarios y la medición del tiempo, Los números y la geometría sagrada, Las religiones y tradiciones desaparecidas (saber y memoria).

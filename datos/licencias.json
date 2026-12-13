@@ -122,6 +122,12 @@
    "edicion": "Traducción del proyecto desde el pali de la edición Mahāsaṅgīti (SuttaCentral, CC0), guiada por la versión inglesa de Bhikkhu Sujato (CC0) y cotejada con la de F. Max Müller («The Dhammapada», Sacred Books of the East, vol. 10, 1881), de dominio público",
    "licencia_original": "Texto pali y versión de Sujato: CC0. Versión de Müller: dominio público (Müller murió en 1900). Traducción española del proyecto, revisable"
   },
+  "edda": {
+   "clase": "proyecto",
+   "nota": "Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Anderson (1880), de dominio público.",
+   "edicion": "Snorri Sturluson, Edda menor (o Edda en prosa), Gylfaginning («La alucinación de Gylfi»), selección; traducción del proyecto desde la versión inglesa de Rasmus B. Anderson, The Younger Edda (1880; Project Gutenberg 18947)",
+   "licencia_original": "Versión inglesa de dominio público. Traducción del proyecto (CC BY 4.0), revisable; no se ha cotejado con el original nórdico"
+  },
   "en1": {
    "clase": "proyecto",
    "nota": "Traducción del proyecto (CC BY 4.0) desde un texto de dominio público.",
@@ -200,6 +206,12 @@
    "edicion": "Códice de Leningrado (B 19A), según el Unicode/XML Leningrad Codex, UXLC 2.6 (Tanach.us, octubre de 2026)",
    "licencia_original": "El texto hebreo puede copiarse sin restricción; se cita Tanach.us como fuente. No es el Westminster Leningrad Codex (WLC)"
   },
+  "hes": {
+   "clase": "proyecto",
+   "nota": "Traducción del proyecto (CC BY 4.0) desde el griego (dominio público); codificación de Perseus (CC BY-SA).",
+   "edicion": "Hesíodo, Teogonía (versos 116–210, 535–616 y 820–880) y Trabajos y días (versos 47–105); traducción del proyecto desde el griego según el texto de Hugh G. Evelyn-White (Loeb, 1914), en la codificación del Perseus Digital Library",
+   "licencia_original": "Texto griego de dominio público (codificación digital de Perseus, CC BY-SA). Traducción del proyecto (CC BY 4.0). Cada párrafo lleva el número del primer verso"
+  },
   "hho": {
    "clase": "proyecto",
    "nota": "Traducción del proyecto (CC BY 4.0) desde el griego (dominio público); codificación de Perseus (CC BY-SA).",
@@ -241,6 +253,12 @@
    "nota": "Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Bhikkhu Sujato (SuttaCentral, CC0), cotejada con el pali.",
    "edicion": "Traducción del proyecto desde la versión inglesa de Bhikkhu Sujato (SuttaCentral, 2018), dedicada al dominio público (CC0), cotejada con el texto pali de la edición Mahāsaṅgīti",
    "licencia_original": "Texto inglés y texto pali: CC0 (dominio público). Traducción española del proyecto, revisable"
+  },
+  "koj": {
+   "clase": "proyecto",
+   "nota": "Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Chamberlain (1882), de dominio público.",
+   "edicion": "Kojiki (Registro de las cosas antiguas), libro I y prefacio, selección; traducción del proyecto desde la versión inglesa de Basil Hall Chamberlain (1882; reimpresión de 1919, sacred-texts.com)",
+   "licencia_original": "Versión inglesa de dominio público. Traducción del proyecto (CC BY 4.0), revisable; no se ha cotejado con el original japonés"
   },
   "lxx": {
    "clase": "cc-by-sa",

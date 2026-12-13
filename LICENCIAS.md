@@ -82,6 +82,7 @@ CC BY 4.0 (obra del proyecto): uso libre, incluso comercial, citando la autoría
 | `biblioteca/ciro/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
 | `biblioteca/cor/` | Traducción del proyecto desde textos de dominio público (vía fawazahmed0/quran-api, Unlicense). |
 | `biblioteca/dhp/` | Traducción del proyecto (CC BY 4.0) desde el pali (SuttaCentral, CC0), guiada por Sujato (CC0) y cotejada con Müller 1881 (dominio público). |
+| `biblioteca/edda/` | Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Anderson (1880), de dominio público. |
 | `biblioteca/en1/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
 | `biblioteca/en2/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
 | `biblioteca/enu/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
@@ -91,12 +92,14 @@ CC BY 4.0 (obra del proyecto): uso libre, incluso comercial, citando la autoría
 | `biblioteca/gil/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
 | `biblioteca/git/` | Traducción del proyecto (CC BY 4.0) directa del sánscrito (dominio público). |
 | `biblioteca/hamm/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
+| `biblioteca/hes/` | Traducción del proyecto (CC BY 4.0) desde el griego (dominio público); codificación de Perseus (CC BY-SA). |
 | `biblioteca/hho/` | Traducción del proyecto (CC BY 4.0) desde el griego (dominio público); codificación de Perseus (CC BY-SA). |
 | `biblioteca/isht/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
 | `biblioteca/jas/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
 | `biblioteca/jos/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
 | `biblioteca/jub/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
 | `biblioteca/kal/` | Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Bhikkhu Sujato (SuttaCentral, CC0), cotejada con el pali. |
+| `biblioteca/koj/` | Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Chamberlain (1882), de dominio público. |
 | `biblioteca/man/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
 | `biblioteca/mara/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
 | `biblioteca/nuwa/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
