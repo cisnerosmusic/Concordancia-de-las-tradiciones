@@ -1,5 +1,12 @@
 # Registro de cambios
 
+## 0.5.1 · 12 dic 2026 · Lote 1: Gilgamesh y Zaratustra
+
+- Ficha nueva **Gilgamesh** (12 filas): la Lista real sumeria, los poemas sumerios de Bilgames, la epopeya (dos tercios divino; Enkidu de arcilla; Siduri; el diluvio; la planta y la serpiente), el paralelo de Siduri con Eclesiastés 9:7–9, el árbol de la vida de Génesis 3, Atrahasis como fuente, el Gilgamesh gigante del Libro de los Gigantes de Qumrán y el Gílgamos de Eliano. Historicidad probable pero no demostrada.
+- Ficha nueva **Zaratustra** (15 filas): los Gathas (la llamada, la huida, las preguntas, la boda de su hija), la tentación de Vendidad 19, la Gloria del Zamyad Yasht, la genealogía y la cronología del Bundahishn, las fechas y la fama de mago entre los griegos (Janto, el Alcibíades I, Plutarco, Plinio), los magos de Mateo 2 como hipótesis, el Shabuhragan de Mani y los magos de Corán 22:17. Historicidad y fecha discutidas, declaradas al principio.
+- Siete fuentes nuevas en el catálogo: poemas sumerios de Bilgames, Eclesiastés, Eliano, Diógenes Laercio, Alcibíades I, Plutarco (Isis y Osiris), Plinio el Viejo.
+- Trece pasajes nuevos que se leen desde las fichas.
+
 ## 0.5.0 · 12 dic 2026 · Estructura de la versión 0.5
 
 - Se cierra la versión 0.4 (en 0.4.15) y se declara la 0.5: ampliación de 14 a unas 60 fichas, en seis familias (figuras, motivos míticos, ideas, prácticas, poder y orden, saber y memoria), publicadas en ocho lotes.

@@ -565,6 +565,83 @@
   "tx": "Completo en la Biblioteca: traducción del proyecto desde el hebreo de Vilna (1913), de dominio público, con el texto hebreo en paralelo."
  },
  {
+  "id": "gsum",
+  "n": "Poemas sumerios de Bilgames",
+  "l": "mes",
+  "a": -2100,
+  "b": -1800,
+  "lg": "Sumerio",
+  "au": "Anónimos; copias de las escuelas de escribas de Nippur y Ur en época paleobabilónica, quizá compuestos en la corte de la tercera dinastía de Ur, que se decía descendiente de Gilgamesh.",
+  "cx": "Cinco poemas independientes: Bilgames y Huwawa, Bilgames y el Toro del Cielo, Bilgames y Akka, la muerte de Bilgames y Bilgames, Enkidu y el inframundo. Son la materia prima de la epopeya acadia, que no los traduce sino que los reorganiza.",
+  "tx": "Electronic Text Corpus of Sumerian Literature (Oxford), traducción inglesa en línea; se parafrasea."
+ },
+ {
+  "id": "qoh",
+  "n": "Eclesiastés (Qohélet)",
+  "l": "heb",
+  "a": -300,
+  "b": -200,
+  "lg": "Hebreo bíblico tardío",
+  "au": "Atribuido por el texto a «Qohélet, hijo de David, rey en Jerusalén», es decir, a Salomón; la crítica lo fecha en época persa o helenística por su lengua.",
+  "cx": "Reflexión escéptica sobre el sentido de la vida bajo el sol. Su consejo de disfrutar el pan, el vino, los vestidos limpios y la esposa (9:7–9) coincide con el de Siduri en Gilgamesh.",
+  "tx": "Reina-Valera 1909."
+ },
+ {
+  "id": "elia",
+  "n": "Eliano, Historia de los animales",
+  "l": "gre",
+  "a": 200,
+  "b": 235,
+  "lg": "Griego",
+  "au": "Claudio Eliano, sofista romano de Preneste que escribió en griego.",
+  "cx": "Colección de curiosidades sobre animales. En 12.21 cuenta cómo un águila salvó al niño Gílgamos, futuro rey de Babilonia: la única mención de Gilgamesh en la literatura griega.",
+  "tx": "Traducción de A. F. Scholfield (Loeb, 1958–1959); se parafrasea."
+ },
+ {
+  "id": "dl",
+  "n": "Diógenes Laercio, Vidas de los filósofos",
+  "l": "gre",
+  "a": 200,
+  "b": 250,
+  "lg": "Griego",
+  "au": "Diógenes Laercio, compilador griego del siglo III.",
+  "cx": "El proemio discute si la filosofía empezó entre los bárbaros y recoge las fechas griegas de Zoroastro: seis mil años antes de Jerjes según Janto de Lidia; cinco mil antes de Troya según Hermodoro.",
+  "tx": "Traducción de R. D. Hicks (Loeb, 1925); se parafrasea."
+ },
+ {
+  "id": "alc",
+  "n": "Platón (?), Alcibíades I",
+  "l": "gre",
+  "a": -390,
+  "b": -340,
+  "lg": "Griego ático",
+  "au": "Atribuido a Platón; su autenticidad se discute desde el siglo XIX.",
+  "cx": "Sócrates compara la educación de Alcibíades con la de los príncipes persas, a los que se enseña «la magia de Zoroastro, hijo de Oromasdes». Es la mención griega más antigua conservada del nombre.",
+  "tx": "Traducción de W. R. M. Lamb (Loeb, 1927); se parafrasea."
+ },
+ {
+  "id": "plut",
+  "n": "Plutarco, Isis y Osiris",
+  "l": "gre",
+  "a": 100,
+  "b": 120,
+  "lg": "Griego",
+  "au": "Plutarco de Queronea, sacerdote de Delfos.",
+  "cx": "Tratado sobre la religión egipcia que, en los capítulos 46–47, resume la doctrina persa de los dos principios, Oromazes y Areimanios, atribuida a Zoroastro el mago.",
+  "tx": "Traducción de F. C. Babbitt (Loeb, 1936); se parafrasea."
+ },
+ {
+  "id": "plinv",
+  "n": "Plinio el Viejo, Historia natural",
+  "l": "gre",
+  "a": 77,
+  "b": 79,
+  "lg": "Latín",
+  "au": "Gayo Plinio Segundo, naturalista romano, muerto en la erupción del Vesubio.",
+  "cx": "Enciclopedia del saber romano. Hace de Zoroastro el inventor de la magia (libro 30) y dice que fue el único hombre que rió el día de su nacimiento (7.72).",
+  "tx": "Traducción de H. Rackham y W. H. S. Jones (Loeb); se parafrasea."
+ },
+ {
   "id": "tal",
   "n": "Talmud de Babilonia",
   "l": "jud",
