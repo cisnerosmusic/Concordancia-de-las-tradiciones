@@ -1,5 +1,14 @@
 # Registro de cambios
 
+## 0.4.3 · 12 dic 2026 · América del Norte indígena en el mapa
+
+Tercera entrega de la fase 1 de la 0.4.
+
+- 5 zonas nuevas: cultura de Poverty Point, Adena y Hopewell, cultura del Misisipi, Pueblo ancestral (Chaco) y la liga haudenosaunee (con fecha de fundación discutida). Mientras existe la liga, el contorno de las Trece Colonias ya no cubre su territorio.
+- 9 acontecimientos: las huellas de White Sands, Clovis, Poverty Point, las obras de tierra de Hopewell, Pueblo Bonito, Cahokia, la Gran Ley de la Paz, la Revuelta de los Pueblos (1680) y el silabario cheroqui de Sequoyah.
+- 4 rutas: la entrada por la costa del Pacífico y el corredor entre los hielos (ambas discutidas), la migración thule hasta Groenlandia y el Sendero de Lágrimas.
+- Fechas verificadas: USGS y Science (White Sands, 2023), Waters y colegas (Clovis, 2020), UNESCO (Poverty Point, Hopewell, Cahokia, Chaco), Servicio de Parques Nacionales de Estados Unidos (Sendero de Lágrimas).
+
 ## 0.4.2 · 12 dic 2026 · Oceanía en el mapa
 
 Segunda entrega de la fase 1 de la 0.4.
