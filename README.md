@@ -2,9 +2,11 @@
 
 *Un estudio histórico de las semejanzas, diferencias y conexiones entre las tradiciones humanas*
 
-**Versión 0.4.12 · borrador en verificación · 12 de diciembre de 2026**
+**Versión 0.4.13 · borrador en verificación · 12 de diciembre de 2026**
 
 Consulta en línea: **https://concordancia.ernestocisneros.art**
+
+> **Licencias.** La obra del proyecto es CC BY 4.0, pero el repositorio incluye textos de terceros con otras licencias; algunos son **solo para uso no comercial** (`biblioteca/tal/`, `tlm/`, `gez/`, `cdd/` y partes de `pasajes.json` y `datos/interlineal.json`). Consulta [LICENCIAS.md](LICENCIAS.md) antes de reutilizar nada.
 
 El proyecto se llamó antes «Concordancia de las tradiciones»; el dominio y el nombre del repositorio se conservan.
 
@@ -17,7 +19,7 @@ Cada conexión indica dónde está, quién la escribió, en qué contexto y con 
 La página se lee de arriba abajo en este orden: el mapa «El mundo en el tiempo»; «Las capas del tiempo», donde se elige el tema; el desarrollo del tema elegido, con sus referencias y notas de lengua; las fuentes y su contexto; los temas transversales en el tiempo, seguidos de «Los que vinieron a enseñar», su contrapunto «Los que encontraron otra respuesta», el registro «Hipótesis y contraejemplos», «Las Marías de cada lugar», «Los orishas cruzan el Atlántico» y «El cristianismo: concilios, divisiones y reformas»; qué libros cuenta cada iglesia; palabras que se pierden al traducir; la Biblioteca; cómo se construye el proyecto; la hoja de ruta.
 
 - `index.html`: la página completa. Ábrela en cualquier navegador.
-- `pasajes.json`: el texto de cada referencia bíblica. Reina-Valera 1909 (dominio público; texto digital de BibleAquifer, CC0) y, para los deuterocanónicos, Torres Amat (2.ª ed., París, 1836; transcripción del proyecto desde el escaneo de Internet Archive). La página lo carga al pulsar «Leer el pasaje»; para eso debe abrirse desde un servidor (por ejemplo, GitHub Pages), no desde el disco.
+- `pasajes.json`: el texto de cada referencia bíblica. Reina-Valera 1909 (dominio público; texto digital de BibleAquifer, CC0) y, para los deuterocanónicos, Torres Amat (2.ª ed., París, 1836; transcripción del proyecto desde el escaneo de Internet Archive). Incluye también pasajes de otras obras de la Biblioteca, cada uno con su edición y su licencia (algunos son no comerciales: véase [LICENCIAS.md](LICENCIAS.md)). La página lo carga al pulsar «Leer el pasaje»; para eso debe abrirse desde un servidor (por ejemplo, GitHub Pages), no desde el disco.
 - `biblioteca/rv/`: la Biblia Reina-Valera 1909 completa (66 libros, un archivo JSON por libro más `indice.json`), dominio público.
 - `biblioteca/en1/`: 1 Enoc completo (108 capítulos), traducción del proyecto desde R. H. Charles (1917; dominio público, Project Gutenberg n.º 77935).
 - `biblioteca/cor/`: el Corán, una sura por archivo: texto árabe uthmaní (lectura de Ḥafṣ) y traducción completa del proyecto desde el árabe (114 suras, 6.236 aleyas), cotejada con Rodwell, Palmer y Pickthall. Textos base de dominio público vía fawazahmed0/quran-api (Unlicense).
@@ -63,11 +65,13 @@ La página se lee de arriba abajo en este orden: el mapa «El mundo en el tiempo
 - `biblioteca/arinf/`: Evangelio árabe de la infancia, 55 capítulos, traducción del proyecto desde la versión inglesa de A. Walker (1886), hecha sobre el latín de H. Sike (1697).
 - Cada texto extrabíblico de la Biblioteca lleva una introducción de contexto (qué es, hallazgo y transmisión, idioma, destinatarios, conexiones, importancia, diferencias y cautelas), guardada en `biblioteca/rv/indice.json`.
 - `biblioteca/bun/`: el Bundahishn completo (34 capítulos, 615 versículos), traducción del proyecto desde la versión inglesa de E. W. West (Sacred Books of the East 5, 1880), de dominio público, según la transcripción digital de Joseph H. Peterson en avesta.org.
-- `datos/`: los mismos datos en formatos abiertos.
-  - `fuentes.json` y `fuentes.csv`: 106 fuentes con autoría, contexto, fechas y edición de trabajo.
-  - `figuras.json` y `filas.csv`: 14 fichas (Adán y Eva, Caín y Abel, Enoc, Noé, Abraham, José, Moisés, María, Jesús, Ciro, Pablo, Satán, Resurrección y juicio final, La creación) con cada referencia, su relación y su estado de verificación.
+- `datos/`: los mismos datos en formatos abiertos. Se regeneran desde `index.html` con `python3 scripts/datos/exportar.py`; `--comprobar` avisa si alguno ha quedado desfasado.
+  - `fuentes.json` y `fuentes.csv`: 109 fuentes con autoría, contexto, fechas y edición de trabajo.
+  - `figuras.json` y `filas.csv`: 14 fichas (Adán y Eva, Caín y Abel, Enoc, Noé, Abraham, José, Moisés, María, Jesús, Ciro, Pablo, Satán, Resurrección y juicio final, La creación) con sus 301 referencias, su relación y su estado de verificación.
   - `temas.json`: los tres temas transversales («Los que vinieron a enseñar», «Las Marías de cada lugar», «Los orishas cruzan el Atlántico»).
+  - `cristianismo.json`: ramas, acontecimientos, pensadores y bibliografía de «El cristianismo: concilios, divisiones y reformas».
   - `palabras.json`: palabras clave en su lengua original.
+  - `licencias.json`: la licencia de cada carpeta de la Biblioteca y de cada archivo de datos, en formato legible por máquina (la misma información que `LICENCIAS.md`).
 
 ## Códigos
 
@@ -102,6 +106,14 @@ Las correcciones son bienvenidas, sobre todo de especialistas. Abre un *issue* i
 
 ## Licencia
 
-© 2026 Ernesto Cisneros Cino. Texto, datos y código se publican con licencia [Creative Commons Atribución 4.0 Internacional (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.es). Puedes copiar, adaptar y redistribuir el material, incluso con fines comerciales, citando la autoría. Los textos de terceros citados conservan su propia licencia.
+© 2026 Ernesto Cisneros Cino. La obra del proyecto (textos, traducciones propias de textos de dominio público, fichas, datos y código) se publica con licencia [Creative Commons Atribución 4.0 Internacional (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.es): puedes copiarla, adaptarla y redistribuirla, incluso con fines comerciales, citando la autoría.
 
-Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 0.4.12 (borrador), 2026. https://concordancia.ernestocisneros.art
+El material de terceros conserva su licencia; no todo admite uso comercial:
+
+- **Solo uso no comercial:** `biblioteca/tal/` y `biblioteca/tlm/` (Talmud, CC BY-NC 4.0, Koren/Sefaria), `biblioteca/gez/` (transcripción de Jerabek), `biblioteca/cdd/` (transcripción del Wesley Center); también los pasajes que vienen de ellos en `pasajes.json` y los versículos en ge’ez de `datos/interlineal.json`.
+- **CC BY-SA 4.0:** `biblioteca/lxx/` (Septuaginta, First1KGreek).
+- **CC BY 4.0 de terceros, con atribución obligatoria:** `biblioteca/ave/` (Peterson), `biblioteca/cop/` y `biblioteca/evtom/` (Coptic SCRIPTORIUM), los lemas hebreos de `datos/interlineal.json` (Open Scriptures Hebrew Bible).
+
+El detalle, carpeta por carpeta, está en [LICENCIAS.md](LICENCIAS.md) y en `datos/licencias.json`, que genera `scripts/datos/exportar.py`.
+
+Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 0.4.13 (borrador), 2026. https://concordancia.ernestocisneros.art

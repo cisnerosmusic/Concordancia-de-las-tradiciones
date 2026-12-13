@@ -309,7 +309,7 @@
   "lg": "Siríaco, persa medio y otras",
   "au": "Mani (216–274 o 277), profeta nacido en Mesopotamia en ambiente judeocristiano (elcasaíta), protegido por Sapor I y ejecutado bajo Bahram I.",
   "cx": "Dos principios eternos e independientes, Luz y Tinieblas. El Príncipe de las Tinieblas invade el reino de la Luz; la historia es la tarea de liberar la luz atrapada en la materia. Agustín de Hipona fue maniqueo en su juventud.",
-  "tx": "Fuentes dispersas en muchas lenguas; selección pendiente."
+  "tx": "Selección en la Biblioteca: la Carta del Fundamento citada por Agustín, la carta a Marcelo y la exposición de Turbón en los Hechos de Arquelao (traducción del proyecto desde versiones de dominio público). Los textos originales de Turfán y Medinet Madi tienen ediciones con derechos."
  },
  {
   "id": "lds",
@@ -444,6 +444,17 @@
   "tx": "Torres Amat, 2.ª edición, reimpresión de París (Salvá), 1836; escaneo en Internet Archive, dominio público. Transcripción del proyecto, con la ortografía original."
  },
  {
+  "id": "cdd",
+  "n": "Documento de Damasco (CD)",
+  "l": "jud",
+  "a": -150,
+  "b": -50,
+  "lg": "Hebreo",
+  "au": "Anónimo; grupo de la «nueva alianza en la tierra de Damasco». Dos copias medievales de la Genizá de El Cairo y diez fragmentos de Qumrán (cuevas 4, 5 y 6).",
+  "cx": "Exhortación y leyes de un grupo que vive en campamentos con familias, guiado por sacerdotes y un Inspector, a la espera del Mesías de Aarón y de Israel. Cita a los Vigilantes de 1 Enoc, el libro de los Jubileos y las tres redes de Belial.",
+  "tx": "Completo en la Biblioteca: traducción del proyecto desde R. H. Charles (1913), de dominio público."
+ },
+ {
   "id": "qum",
   "n": "Regla de la Comunidad (1QS)",
   "l": "jud",
@@ -529,7 +540,7 @@
   "lg": "Hebreo misnaico",
   "au": "Compilada por el rabino Judá ha-Nasí en Galilea sobre tradiciones orales de los sabios (tanaítas).",
   "cx": "Primer gran código de la ley oral judía. Sanedrín 4:5, comentando a Caín, enseña que quien destruye una sola vida es como si destruyera un mundo entero, mientras quien la salva salva un mundo entero. El Corán 5:32 presenta esta enseñanza como prescrita a los hijos de Israel.",
-  "tx": "Traducciones antiguas parciales de dominio público."
+  "tx": "Sanedrín 4:5 y 10:1 se leen en la Biblioteca, dentro de la selección del Talmud de Babilonia (traducción del proyecto desde Steinsaltz)."
  },
  {
   "id": "grab",
@@ -551,7 +562,7 @@
   "lg": "Arameo y hebreo",
   "au": "Compilación de las academias rabínicas de Babilonia (amoraítas), sobre la Misná.",
   "cx": "En Bava Batra 16a, Resh Lakish afirma que Satán, la inclinación al mal (yetzer hará) y el Ángel de la Muerte son uno solo. El judaísmo rabínico tiende así a interiorizar el mal más que a personificarlo como antidiós.",
-  "tx": "Texto y traducción libre en Sefaria (edición William Davidson)."
+  "tx": "Once lecturas en la Biblioteca: traducción del proyecto desde el inglés de Steinsaltz (edición William Davidson, Sefaria, CC BY-NC), con el texto arameo y hebreo en paralelo."
  },
  {
   "id": "bsir",
@@ -914,7 +925,7 @@
   "lg": "Griego; completo solo en copto",
   "au": "Anónimo, atribuido al apóstol Tomás.",
   "cx": "Colección de 114 dichos de Jesús sin relato de su vida ni de su muerte. Hallado completo en copto en Nag Hammadi (1945); tres fragmentos griegos de Oxirrinco datan de entre 130 y 250. Su fecha de composición y su relación con los evangelios canónicos se discuten.",
-  "tx": "Traducciones modernas; se parafrasea."
+  "tx": "Completo en la Biblioteca: traducción del proyecto desde el copto (Coptic SCRIPTORIUM, CC BY), cotejada con la versión de dominio público de Mark M. Mattison, con el texto copto en paralelo."
  },
  {
   "id": "arinf",

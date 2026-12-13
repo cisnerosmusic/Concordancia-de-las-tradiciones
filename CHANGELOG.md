@@ -1,5 +1,13 @@
 # Registro de cambios
 
+## 0.4.13 · 12 dic 2026 · Licencias y datos abiertos al día
+
+- Nuevo `LICENCIAS.md`, con la licencia de cada carpeta de la Biblioteca y de cada archivo de datos, agrupados en seis clases: solo uso no comercial (Talmud, ge’ez de Jerabek, Documento de Damasco), CC BY-SA (Septuaginta), CC BY de terceros con atribución obligatoria (avéstico de Peterson, copto de Coptic SCRIPTORIUM), archivos mixtos (`pasajes.json`, `datos/interlineal.json`), dominio público y obra del proyecto (CC BY 4.0). La misma información, legible por máquina, en `datos/licencias.json`.
+- El README avisa arriba de que no todo el repositorio admite uso comercial; la sección de licencia lo detalla. El pie de la página enlaza las licencias.
+- Nuevo exportador `scripts/datos/exportar.py`: regenera desde `index.html` `figuras.json`, `filas.csv`, `fuentes.json`, `fuentes.csv`, `temas.json`, `cristianismo.json`, `palabras.json`, `licencias.json` y `LICENCIAS.md`. Con `--comprobar` falla si algo está desfasado; una comprobación automática lo ejecuta en cada envío al repositorio.
+- `datos/` estaba desfasado desde la v0.3.12: ahora tiene las 109 fuentes y las filas añadidas después (Talmud, Documento de Damasco y correcciones de las fichas).
+- Hoja de ruta: la infraestructura antes de crecer.
+
 ## 0.4.12 · 12 dic 2026 · Textos maniqueos
 
 - Cuarta entrega de la fase 2: «Textos maniqueos (selección)» en la Biblioteca, en un grupo nuevo, «Maniqueísmo». Tres lecturas: los fragmentos de la Carta del Fundamento citados por Agustín; la carta de Mani a Marcelo; la exposición de la doctrina por su discípulo Turbón en los Hechos de Arquelao (capítulos 7–11).

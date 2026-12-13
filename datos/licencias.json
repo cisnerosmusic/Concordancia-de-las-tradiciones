@@ -1,0 +1,346 @@
+{
+ "clases": {
+  "proyecto": "CC BY 4.0 (obra del proyecto): uso libre, incluso comercial, citando la autoría.",
+  "dp": "Dominio público o CC0: sin restricciones.",
+  "cc-by": "CC BY 4.0 de terceros: uso libre, incluso comercial, citando a sus autores.",
+  "cc-by-sa": "CC BY-SA 4.0 de terceros: uso libre citando a sus autores; lo derivado debe compartirse con la misma licencia.",
+  "nc": "SOLO USO NO COMERCIAL: material de terceros con licencia o permiso no comercial, o traducción derivada de él.",
+  "mixto": "Reúne material de varias clases: véase la nota."
+ },
+ "biblioteca": {
+  "adapa": {
+   "clase": "proyecto",
+   "nota": "Traducción del proyecto (CC BY 4.0) desde un texto de dominio público.",
+   "edicion": "Mito de Adapa, traducción del proyecto desde la versión inglesa publicada en R. F. Harper, «Assyrian and Babylonian Literature» (Nueva York, 1901)",
+   "licencia_original": "Texto inglés de dominio público (obra de 1901). Numeración del proyecto. Traducción del proyecto, revisable"
+  },
+  "apab": {
+   "clase": "proyecto",
+   "nota": "Traducción del proyecto (CC BY 4.0) desde un texto de dominio público.",
+   "edicion": "Apocalipsis de Abraham, traducción del proyecto desde la versión inglesa de G. H. Box y J. I. Landsman (1918)",
+   "licencia_original": "Texto inglés de dominio público, transcrito del escaneo de Internet Archive. La edición de Box divide en capítulos sin versículos: cada capítulo se lee como un párrafo. Traducción del proyecto, revisable"
+  },
+  "arinf": {
+   "clase": "proyecto",
+   "nota": "Traducción del proyecto (CC BY 4.0) desde un texto de dominio público.",
+   "edicion": "Evangelio árabe de la infancia, traducción del proyecto desde la versión inglesa de Alexander Walker, en Ante-Nicene Fathers, vol. 8 (1886), hecha sobre el latín de H. Sike (1697)",
+   "licencia_original": "Texto inglés de dominio público (New Advent). Walker no divide en versículos: cada capítulo se lee como un párrafo. Traducción del proyecto, revisable"
+  },
+  "atr": {
+   "clase": "proyecto",
+   "nota": "Traducción del proyecto (CC BY 4.0) desde un texto de dominio público.",
+   "edicion": "Atrahasis, fragmentos A, B y C, traducción del proyecto desde la versión inglesa de A. T. Clay, «A Hebrew Deluge Story in Cuneiform» (Yale, 1922)",
+   "licencia_original": "Texto inglés de dominio público (obra de 1922). Capítulo 1: tablilla A (Pierpont Morgan); 2: tablilla B (Museo Británico); 3: fragmento asirio C. Numeración de Clay. Traducción del proyecto, revisable"
+  },
+  "ave": {
+   "clase": "cc-by",
+   "nota": "Avéstico de Geldner (dominio público) en la transcripción de Joseph H. Peterson (avesta.org), CC BY 4.0.",
+   "edicion": "Texto avéstico según Karl F. Geldner, «Avesta, the Sacred Books of the Parsis» (Stuttgart, 1886–1896), en la transcripción digital de Joseph H. Peterson (avesta.org, 1995; revisada en 2021–2023)",
+   "licencia_original": "Edición de Geldner de dominio público; transcripción de Peterson con licencia CC BY 4.0. Transliteración y escritura avéstica convertidas por el proyecto"
+  },
+  "ber": {
+   "clase": "proyecto",
+   "nota": "Traducción del proyecto (CC BY 4.0) desde un texto de dominio público.",
+   "edicion": "Beroso, fragmentos de la Babyloniaca sobre los orígenes, traducción del proyecto desde la versión inglesa de I. P. Cory, «Ancient Fragments» (Londres, 1832)",
+   "licencia_original": "Texto inglés de dominio público (obra de 1832). Capítulo 1: fragmentos transmitidos por Alejandro Polihístor; capítulo 2: por Apolodoro; capítulo 3: por Abideno. Numeración por párrafos del proyecto. Traducción del proyecto, revisable"
+  },
+  "bun": {
+   "clase": "proyecto",
+   "nota": "Traducción del proyecto (CC BY 4.0) desde un texto de dominio público.",
+   "edicion": "Bundahishn, traducción del proyecto desde la versión inglesa de E. W. West (Sacred Books of the East 5, 1880)",
+   "licencia_original": "Texto inglés de West, de dominio público, según la transcripción digital de Joseph H. Peterson (avesta.org). Traducción del proyecto, revisable"
+  },
+  "cdd": {
+   "clase": "nc",
+   "nota": "Traducción del proyecto desde R. H. Charles (1913, dominio público) en la transcripción del Wesley Center for Applied Theology, que solo permite uso personal o académico no comercial.",
+   "edicion": "Traducción del proyecto desde la versión inglesa de R. H. Charles, «Fragments of a Zadokite Work», en «The Apocrypha and Pseudepigrapha of the Old Testament», vol. 2 (Oxford, 1913), pp. 799–834, hecha sobre el texto hebreo publicado por Solomon Schechter (1910); transcripción digital del Wesley Center for Applied Theology",
+   "licencia_original": "Traducción de Charles de dominio público. La transcripción del Wesley Center permite el uso personal y académico no comercial con su aviso. Traducción española del proyecto, revisable"
+  },
+  "ciro": {
+   "clase": "proyecto",
+   "nota": "Traducción del proyecto (CC BY 4.0) desde un texto de dominio público.",
+   "edicion": "Cilindro de Ciro, traducción del proyecto desde la versión inglesa de R. W. Rogers, «Cuneiform Parallels to the Old Testament» (Nueva York, 1912)",
+   "licencia_original": "Texto inglés de dominio público (obra de 1912). Numeración por líneas del cilindro, como en Rogers. Traducción del proyecto, revisable"
+  },
+  "cop": {
+   "clase": "cc-by",
+   "nota": "Copto de Coptic SCRIPTORIUM (edición de Paul Dilley y otros), CC BY 4.0.",
+   "edicion": "Texto copto del Códice II de Nag Hammadi (pp. 32–51), edición y anotación de Paul Dilley, Lydia Bremer-McCollum, Caroline T. Schroeder y Amir Zeldes en Coptic SCRIPTORIUM",
+   "licencia_original": "CC BY 4.0 (Coptic SCRIPTORIUM, copticscriptorium.org). El proyecto une los morfemas en palabras para mostrarlo"
+  },
+  "cor": {
+   "clase": "proyecto",
+   "nota": "Traducción del proyecto desde textos de dominio público (vía fawazahmed0/quran-api, Unlicense).",
+   "edicion": "Corán. Texto árabe uthmaní (lectura de Ḥafṣ) y traducción del proyecto desde el árabe, con apoyo de Rodwell (1861), Palmer (1880) y Pickthall (1930)",
+   "licencia_original": "Texto árabe e inglés de dominio público, vía fawazahmed0/quran-api (Unlicense). Traducción completa del proyecto (114 suras, 6.236 aleyas), revisable."
+  },
+  "en1": {
+   "clase": "proyecto",
+   "nota": "Traducción del proyecto (CC BY 4.0) desde un texto de dominio público.",
+   "edicion": "1 Enoc. Traducción del proyecto desde R. H. Charles, The Book of Enoch (Londres: SPCK, 1917)",
+   "licencia_original": "Texto base de dominio público (Project Gutenberg, n.º 77935). Se omiten los signos críticos de Charles."
+  },
+  "en2": {
+   "clase": "proyecto",
+   "nota": "Traducción del proyecto (CC BY 4.0) desde un texto de dominio público.",
+   "edicion": "2 Enoc o Libro de los secretos de Enoc, traducción del proyecto desde la versión inglesa de W. R. Morfill, editada por R. H. Charles (1896)",
+   "licencia_original": "Texto inglés de dominio público, en la transcripción de pseudepigrapha.com. Traducción del proyecto, revisable"
+  },
+  "enu": {
+   "clase": "proyecto",
+   "nota": "Traducción del proyecto (CC BY 4.0) desde un texto de dominio público.",
+   "edicion": "Enuma Elish, traducción del proyecto desde la versión inglesa de Stephen Langdon, «The Babylonian Epic of Creation» (Oxford, 1923), cotejada con L. W. King, «The Seven Tablets of Creation» (1902)",
+   "licencia_original": "Texto inglés de dominio público (Langdon murió en 1937; obra de 1923). Numeración de líneas de Langdon. Traducción del proyecto, revisable"
+  },
+  "evtom": {
+   "clase": "cc-by",
+   "nota": "Traducción del proyecto (CC BY 4.0) desde el copto de Coptic SCRIPTORIUM (CC BY 4.0: citar a sus editores), cotejada con Mattison (dominio público).",
+   "edicion": "Traducción del proyecto desde el texto copto del Códice II de Nag Hammadi (edición de Paul Dilley en Coptic SCRIPTORIUM), cotejada con la versión inglesa de Mark M. Mattison, de dominio público",
+   "licencia_original": "Texto copto: Coptic SCRIPTORIUM, CC BY 4.0. Traducción de Mattison: dominio público. Traducción española del proyecto, revisable"
+  },
+  "gat": {
+   "clase": "proyecto",
+   "nota": "Traducción del proyecto (CC BY 4.0) desde un texto de dominio público.",
+   "edicion": "Gathas de Zaratustra, traducción del proyecto desde la versión inglesa de L. H. Mills (Sacred Books of the East 31, 1887). Numeración de estrofas de Geldner",
+   "licencia_original": "Texto inglés de Mills, de dominio público. Traducción del proyecto, revisable; las glosas de Mills van entre paréntesis"
+  },
+  "gez": {
+   "clase": "nc",
+   "nota": "Ge’ez de Dillmann (dominio público) en la transcripción de Michal Jerabek (1995) y Ran HaCohen: solo uso no comercial; no puede venderse. El aviso va dentro del archivo.",
+   "edicion": "Texto etiópico según August Dillmann, «Liber Henoch aethiopice» (Leipzig, 1851), en la digitalización de Michal Jerabek (Library of Ethiopic Texts, Praga, 1995), pasada a Unicode por Ran HaCohen (Universidad de Tel Aviv)",
+   "licencia_original": "Edición de Dillmann de dominio público. Transcripción: «1995 Library of Ethiopian Texts, created and maintained by Michal Jerabek, Prague», con permiso de uso, copia y distribución solo para fines no comerciales; no puede venderse. El aviso completo acompaña al archivo de datos"
+  },
+  "gil": {
+   "clase": "proyecto",
+   "nota": "Traducción del proyecto (CC BY 4.0) desde un texto de dominio público.",
+   "edicion": "Epopeya de Gilgamesh, traducción del proyecto desde la versión inglesa de R. Campbell Thompson, «The Epic of Gilgamish» (Londres, 1928)",
+   "licencia_original": "Texto inglés de dominio público (obra de 1928; Thompson murió en 1941). Numeración de Thompson por columnas. Traducción del proyecto, revisable"
+  },
+  "grc": {
+   "clase": "dp",
+   "nota": "Nestle 1904, dominio público; datos digitales CC0.",
+   "edicion": "Nuevo Testamento griego de Eberhard Nestle (Stuttgart y Londres, 1904), según la transcripción digital de biblicalhumanities.org",
+   "licencia_original": "Texto de dominio público (edición de 1904); datos digitales con licencia CC0"
+  },
+  "hamm": {
+   "clase": "proyecto",
+   "nota": "Traducción del proyecto (CC BY 4.0) desde un texto de dominio público.",
+   "edicion": "Código de Hammurabi, traducción del proyecto desde la versión inglesa de L. W. King, «The Code of Hammurabi» (1910), según el texto de la Avalon Project (Yale Law School). La ley que King omite y las tres leyes de la laguna se completan con la traducción de C. H. W. Johns, «The Oldest Code of Laws in the World» (Edimburgo, 1903)",
+   "licencia_original": "Textos ingleses de dominio público (obras de 1903 y 1910). Capítulo 1: prólogo; capítulo 2: leyes, con la numeración tradicional de Scheil; capítulo 3: epílogo, dividido por el proyecto. Traducción del proyecto, revisable"
+  },
+  "heb": {
+   "clase": "dp",
+   "nota": "Hebreo del Códice de Leningrado según UXLC (Tanach.us), de libre copia.",
+   "edicion": "Códice de Leningrado (B 19A), según el Unicode/XML Leningrad Codex, UXLC 2.6 (Tanach.us, octubre de 2026)",
+   "licencia_original": "El texto hebreo puede copiarse sin restricción; se cita Tanach.us como fuente. No es el Westminster Leningrad Codex (WLC)"
+  },
+  "hmp": {
+   "clase": "dp",
+   "nota": "Texto castellano del siglo XVI, de dominio público.",
+   "edicion": "Historia de los mexicanos por sus pinturas, capítulos II–V, según la edición de Joaquín García Icazbalceta en la «Nueva colección de documentos para la historia de México», tomo 3 (México, 1891)",
+   "licencia_original": "Texto castellano del siglo XVI, de dominio público. Se conserva la ortografía de la edición. Párrafos del proyecto"
+  },
+  "isht": {
+   "clase": "proyecto",
+   "nota": "Traducción del proyecto (CC BY 4.0) desde un texto de dominio público.",
+   "edicion": "Descenso de Ishtar, traducción del proyecto desde la versión inglesa publicada en R. F. Harper, «Assyrian and Babylonian Literature» (Nueva York, 1901)",
+   "licencia_original": "Texto inglés de dominio público (obra de 1901). Numeración del proyecto. Traducción del proyecto, revisable"
+  },
+  "jas": {
+   "clase": "proyecto",
+   "nota": "Traducción del proyecto (CC BY 4.0) desde un texto de dominio público.",
+   "edicion": "José y Asenet, traducción del proyecto desde la versión inglesa de E. W. Brooks (1918)",
+   "licencia_original": "Texto inglés de dominio público, transcrito del escaneo de Internet Archive. La edición de Brooks divide en capítulos sin versículos: cada capítulo se lee como un párrafo. Traducción del proyecto, revisable"
+  },
+  "jos": {
+   "clase": "proyecto",
+   "nota": "Traducción del proyecto (CC BY 4.0) desde un texto de dominio público.",
+   "edicion": "Flavio Josefo, pasajes escogidos de las Antigüedades judías y de Contra Apión, traducción del proyecto desde la versión inglesa de W. Whiston (1737)",
+   "licencia_original": "Texto inglés de dominio público (Project Gutenberg). Se numeran los capítulos y secciones de Whiston. Traducción del proyecto, revisable"
+  },
+  "jub": {
+   "clase": "proyecto",
+   "nota": "Traducción del proyecto (CC BY 4.0) desde un texto de dominio público.",
+   "edicion": "Libro de los Jubileos, traducción del proyecto desde la versión inglesa de R. H. Charles («The Apocrypha and Pseudepigrapha of the Old Testament», vol. 2, 1913)",
+   "licencia_original": "Texto inglés de Charles, de dominio público, en la transcripción de pseudepigrapha.com. Traducción del proyecto, revisable"
+  },
+  "lxx": {
+   "clase": "cc-by-sa",
+   "nota": "Septuaginta de Swete (dominio público) en la transcripción de First1KGreek, CC BY-SA 4.0.",
+   "edicion": "Septuaginta según la edición de Henry Barclay Swete, «The Old Testament in Greek according to the Septuagint» (Cambridge, 1887–1894), en la transcripción digital del proyecto First1KGreek (Open Greek and Latin) preparada por nathans/lxx-swete",
+   "licencia_original": "Edición de Swete de dominio público; transcripción digital con licencia CC BY-SA 4.0 (los archivos de la Septuaginta se comparten con esa misma licencia)"
+  },
+  "man": {
+   "clase": "proyecto",
+   "nota": "Traducción del proyecto (CC BY 4.0) desde un texto de dominio público.",
+   "edicion": "Traducción del proyecto desde dos versiones inglesas de dominio público: Agustín, «Against the Fundamental Epistle of Manichaeus», trad. de Richard Stothert (Nicene and Post-Nicene Fathers, serie 1, vol. 4, 1887); Hegemonio, «Acts of the Disputation with Manes» (Hechos de Arquelao), trad. de S. D. F. Salmond (Ante-Nicene Fathers, vol. 6, 1886); transcripciones de New Advent",
+   "licencia_original": "Traducciones inglesas de dominio público. Traducción española del proyecto, revisable"
+  },
+  "mara": {
+   "clase": "proyecto",
+   "nota": "Traducción del proyecto (CC BY 4.0) desde un texto de dominio público.",
+   "edicion": "Padhana Sutta (Sutta Nipata 3.2), traducción del proyecto desde la versión inglesa de V. Fausbøll en los «Sacred Books of the East», vol. 10, parte 2 (1881)",
+   "licencia_original": "Texto inglés de dominio público (Fausbøll murió en 1908). Estrofas numeradas como en Fausbøll (424–448 en la numeración continua del Sutta Nipata). Traducción del proyecto, revisable"
+  },
+  "nuwa": {
+   "clase": "proyecto",
+   "nota": "Traducción del proyecto (CC BY 4.0) desde un texto de dominio público.",
+   "edicion": "Fragmentos sobre Nüwa en chino clásico, con pinyin y traducción del proyecto: Huainanzi 6; Ying Shao, Fengsu tongyi (citado en el Taiping yulan 78); Chuci, Tianwen, con el comentario de Wang Yi",
+   "licencia_original": "Textos chinos antiguos, de dominio público; transcripción de Wikisource en chino, cotejada con la lectura habitual de las ediciones clásicas. Traducción directa del chino clásico por el proyecto, revisable. Pinyin del proyecto"
+  },
+  "pane": {
+   "clase": "proyecto",
+   "nota": "Traducción del proyecto (CC BY 4.0) desde un texto de dominio público.",
+   "edicion": "Ramón Pané, Relación acerca de las antigüedades de los indios (proemio y capítulos I–XI), traducción del proyecto desde la versión italiana de Alfonso de Ulloa en las «Historie» de Fernando Colón (Venecia, 1571)",
+   "licencia_original": "Texto italiano de dominio público (1571), leído sobre el escaneo de archive.org. Traducción del proyecto, revisable"
+  },
+  "pangu": {
+   "clase": "proyecto",
+   "nota": "Traducción del proyecto (CC BY 4.0) desde un texto de dominio público.",
+   "edicion": "Fragmentos sobre Pangu en chino clásico, con pinyin y traducción del proyecto: Xu Zheng, Sanwu liji (citado en el Yiwen leiju 1); Wuyun linian ji (citado en el Gujin tushu jicheng)",
+   "licencia_original": "Textos chinos antiguos, de dominio público; transcripción de Wikisource en chino. Traducción directa del chino clásico por el proyecto, revisable. Pinyin del proyecto"
+  },
+  "pmat": {
+   "clase": "proyecto",
+   "nota": "Traducción del proyecto (CC BY 4.0) desde un texto de dominio público.",
+   "edicion": "Evangelio del Pseudo-Mateo, traducción del proyecto desde la versión inglesa de Alexander Walker, en Ante-Nicene Fathers, vol. 8 (1886)",
+   "licencia_original": "Texto inglés de dominio público (New Advent). Walker no divide en versículos: cada capítulo se lee como un párrafo. Traducción del proyecto, revisable"
+  },
+  "popv": {
+   "clase": "dp",
+   "nota": "Texto castellano de dominio público (edición de 1857).",
+   "edicion": "Popol Vuh (selección), texto castellano de fray Francisco Ximénez según la edición de Karl Scherzer, «Las historias del origen de los indios de esta provincia de Guatemala» (Viena, 1857)",
+   "licencia_original": "Texto de dominio público (traducción de hacia 1701–1721, edición de 1857). Se conservan la ortografía y la sintaxis de la edición. División en capítulos y párrafos del proyecto"
+  },
+  "prot": {
+   "clase": "proyecto",
+   "nota": "Traducción del proyecto (CC BY 4.0) desde un texto de dominio público.",
+   "edicion": "Protoevangelio de Santiago, traducción del proyecto desde la versión inglesa de Alexander Walker, en Ante-Nicene Fathers, vol. 8 (1886)",
+   "licencia_original": "Texto inglés de dominio público (New Advent). Walker no divide en versículos: cada capítulo se lee como un párrafo. Traducción del proyecto, revisable"
+  },
+  "rig": {
+   "clase": "proyecto",
+   "nota": "Traducción del proyecto (CC BY 4.0) desde un texto de dominio público.",
+   "edicion": "Rigveda (selección), traducción del proyecto desde la versión inglesa de R. T. H. Griffith, «The Hymns of the Rigveda» (2.ª edición, Benarés, 1896)",
+   "licencia_original": "Texto inglés de dominio público (Griffith murió en 1906). Himnos por libro (mandala) y número; estrofas numeradas como en el original. Traducción del proyecto, revisable"
+  },
+  "rv": {
+   "clase": "dp",
+   "nota": "Reina-Valera 1909, dominio público; texto digital BibleAquifer (CC0).",
+   "edicion": "Reina-Valera 1909",
+   "licencia_original": "Dominio público. Texto digital: BibleAquifer/ReinaValera1909 (CC0). Se conserva la ortografía original."
+  },
+  "sarg": {
+   "clase": "proyecto",
+   "nota": "Traducción del proyecto (CC BY 4.0) desde un texto de dominio público.",
+   "edicion": "Leyenda de Sargón, traducción del proyecto desde la versión inglesa publicada en R. F. Harper, «Assyrian and Babylonian Literature» (Nueva York, 1901)",
+   "licencia_original": "Texto inglés de dominio público (obra de 1901). Numeración del proyecto. Traducción del proyecto, revisable"
+  },
+  "sbr": {
+   "clase": "proyecto",
+   "nota": "Traducción del proyecto (CC BY 4.0) desde un texto de dominio público.",
+   "edicion": "Shatapatha Brahmana (selección), traducción del proyecto desde la versión inglesa de J. Eggeling en los «Sacred Books of the East», vol. 12 (1882) para 1.8.1 y vol. 44 (1900) para 11.1.6",
+   "licencia_original": "Texto inglés de dominio público (Eggeling murió en 1918). Se traducen la parte narrativa de 1.8.1 (párrafos 1–11) y de 11.1.6 (párrafos 1–13); se omite la parte ritual que sigue. Traducción del proyecto, revisable"
+  },
+  "tal": {
+   "clase": "nc",
+   "nota": "Traducción del proyecto desde la versión inglesa de Steinsaltz (William Davidson Edition, Koren), CC BY-NC 4.0: la traducción derivada es también no comercial.",
+   "edicion": "Selección del proyecto: 83 segmentos de seis tratados del Talmud de Babilonia, traducidos al español desde la versión inglesa del rabino Adin Even-Israel Steinsaltz (Koren Noé Talmud, William Davidson Edition) publicada en Sefaria",
+   "licencia_original": "Versión inglesa de Steinsaltz y texto arameo vocalizado: © Koren Publishers, licencia CC BY-NC 4.0, vía Sefaria. Traducción española del proyecto, de uso no comercial, revisable"
+  },
+  "test": {
+   "clase": "proyecto",
+   "nota": "Traducción del proyecto (CC BY 4.0) desde un texto de dominio público.",
+   "edicion": "Testamentos de los Doce Patriarcas, traducción del proyecto desde la versión inglesa de R. Sinker («Ante-Nicene Fathers», vol. 8, 1886)",
+   "licencia_original": "Texto inglés de dominio público, en la transcripción de New Advent. La edición de Sinker divide en capítulos sin versículos: cada capítulo se lee como un párrafo. Traducción del proyecto, revisable"
+  },
+  "tlm": {
+   "clase": "nc",
+   "nota": "Arameo vocalizado de la William Davidson Edition (Koren, vía Sefaria), CC BY-NC 4.0.",
+   "edicion": "Texto arameo y hebreo vocalizado del Talmud de Babilonia según la William Davidson Edition (Koren, con la vocalización del rabino Adin Even-Israel Steinsaltz), en Sefaria; base de la edición de Vilna",
+   "licencia_original": "© Koren Publishers, licencia CC BY-NC 4.0, vía Sefaria. Uso no comercial"
+  },
+  "tom": {
+   "clase": "proyecto",
+   "nota": "Traducción del proyecto (CC BY 4.0) desde un texto de dominio público.",
+   "edicion": "Infancia de Jesús según Tomás, traducción del proyecto desde la versión inglesa de Alexander Walker, en Ante-Nicene Fathers, vol. 8 (1886)",
+   "licencia_original": "Texto inglés de dominio público (New Advent). Walker no divide en versículos: cada capítulo se lee como un párrafo. Traducción del proyecto, revisable"
+  },
+  "vae": {
+   "clase": "proyecto",
+   "nota": "Traducción del proyecto (CC BY 4.0) desde un texto de dominio público.",
+   "edicion": "Vida de Adán y Eva, versiones latina y griega, traducción del proyecto desde la versión inglesa de L. S. A. Wells en R. H. Charles («The Apocrypha and Pseudepigrapha of the Old Testament», vol. 2, 1913)",
+   "licencia_original": "Texto inglés de dominio público, en la transcripción de pseudepigrapha.com. Algunos números de versículo se perdieron en esa transcripción y faltan en la numeración. Traducción del proyecto, revisable"
+  },
+  "vnd": {
+   "clase": "proyecto",
+   "nota": "Traducción del proyecto (CC BY 4.0) desde un texto de dominio público.",
+   "edicion": "Vendidad, selección (fargards 1, 2 y 19), traducción del proyecto desde la versión inglesa de James Darmesteter (Sacred Books of the East 4, 2.ª ed., 1895). Los otros diecinueve fargards no se incluyen: son casi todo ley de pureza ritual (cadáveres, impurezas, purificaciones, penas y expiaciones) y no aportan cruces con las fichas del atlas",
+   "licencia_original": "Texto inglés de Darmesteter, de dominio público, tomado de sacred-texts.com. Traducción del proyecto, revisable"
+  },
+  "zam": {
+   "clase": "proyecto",
+   "nota": "Traducción del proyecto (CC BY 4.0) desde un texto de dominio público.",
+   "edicion": "Zamyad Yasht, traducción del proyecto desde la versión inglesa de James Darmesteter, «Sacred Books of the East», vol. 23 (1883)",
+   "licencia_original": "Texto inglés de dominio público. Secciones (karde) y párrafos (§§) según Darmesteter. Traducción del proyecto, revisable"
+  }
+ },
+ "archivos": {
+  "index.html": {
+   "clase": "proyecto",
+   "nota": "Página, textos y código del proyecto. Las citas breves de terceros conservan su licencia."
+  },
+  "pasajes.json": {
+   "clase": "mixto",
+   "nota": "Pasajes de la Biblioteca citados en las fichas. Cada pasaje indica su edición: los que vienen de tal (Talmud) y cdd (Documento de Damasco) son NO COMERCIALES; los de lxx, CC BY-SA; los de evtom y ave, CC BY; el resto, del proyecto o de dominio público."
+  },
+  "datos/figuras.json": {
+   "clase": "proyecto",
+   "nota": "Fichas del atlas."
+  },
+  "datos/filas.csv": {
+   "clase": "proyecto",
+   "nota": "Filas de las fichas en tabla."
+  },
+  "datos/fuentes.json": {
+   "clase": "proyecto",
+   "nota": "Catálogo de fuentes."
+  },
+  "datos/fuentes.csv": {
+   "clase": "proyecto",
+   "nota": "Catálogo de fuentes en tabla."
+  },
+  "datos/temas.json": {
+   "clase": "proyecto",
+   "nota": "Secciones temáticas (maestros, Marías, orishas)."
+  },
+  "datos/cristianismo.json": {
+   "clase": "proyecto",
+   "nota": "Árbol del cristianismo."
+  },
+  "datos/palabras.json": {
+   "clase": "proyecto",
+   "nota": "Palabras que se pierden al traducir."
+  },
+  "datos/mapa.json": {
+   "clase": "proyecto",
+   "nota": "Eventos, zonas y rutas del mapa."
+  },
+  "datos/mapa-base.json": {
+   "clase": "dp",
+   "nota": "Contornos de tierra derivados de Natural Earth (dominio público)."
+  },
+  "datos/interlineal.json": {
+   "clase": "mixto",
+   "nota": "Lecturas palabra por palabra. Los versículos en ge’ez usan la transcripción de Jerabek (NO COMERCIAL); los avésticos, la de Peterson (CC BY 4.0); los lemas hebreos, Open Scriptures Hebrew Bible (CC BY 4.0). Glosas y análisis del proyecto."
+  },
+  "datos/licencias.json": {
+   "clase": "proyecto",
+   "nota": "Este mismo inventario."
+  },
+  "scripts/": {
+   "clase": "proyecto",
+   "nota": "Código del proyecto."
+  }
+ }
+}

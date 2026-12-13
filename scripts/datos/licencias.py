@@ -1,0 +1,53 @@
+"""Licencia de cada carpeta y archivo de datos del atlas (fuente única para LICENCIAS.md y datos/licencias.json)."""
+# Clases:
+#   proyecto     obra propia del proyecto: CC BY 4.0
+#   dp           dominio público o CC0: sin restricciones
+#   cc-by        material de terceros CC BY 4.0: uso libre, citando a sus autores
+#   cc-by-sa     material de terceros CC BY-SA 4.0: uso libre, citando y compartiendo igual
+#   nc           material de terceros o derivado con restricción NO COMERCIAL
+#   mixto        archivo que reúne material de varias clases (se indica cuál)
+CLASES={
+ 'proyecto':'CC BY 4.0 (obra del proyecto): uso libre, incluso comercial, citando la autoría.',
+ 'dp':'Dominio público o CC0: sin restricciones.',
+ 'cc-by':'CC BY 4.0 de terceros: uso libre, incluso comercial, citando a sus autores.',
+ 'cc-by-sa':'CC BY-SA 4.0 de terceros: uso libre citando a sus autores; lo derivado debe compartirse con la misma licencia.',
+ 'nc':'SOLO USO NO COMERCIAL: material de terceros con licencia o permiso no comercial, o traducción derivada de él.',
+ 'mixto':'Reúne material de varias clases: véase la nota.',
+}
+_PD_TRAD='Traducción del proyecto (CC BY 4.0) desde un texto de dominio público.'
+# carpeta de biblioteca -> (clase, nota)
+BIBLIOTECA={
+ 'rv':('dp','Reina-Valera 1909, dominio público; texto digital BibleAquifer (CC0).'),
+ 'heb':('dp','Hebreo del Códice de Leningrado según UXLC (Tanach.us), de libre copia.'),
+ 'grc':('dp','Nestle 1904, dominio público; datos digitales CC0.'),
+ 'lxx':('cc-by-sa','Septuaginta de Swete (dominio público) en la transcripción de First1KGreek, CC BY-SA 4.0.'),
+ 'ave':('cc-by','Avéstico de Geldner (dominio público) en la transcripción de Joseph H. Peterson (avesta.org), CC BY 4.0.'),
+ 'gez':('nc','Ge’ez de Dillmann (dominio público) en la transcripción de Michal Jerabek (1995) y Ran HaCohen: solo uso no comercial; no puede venderse. El aviso va dentro del archivo.'),
+ 'tal':('nc','Traducción del proyecto desde la versión inglesa de Steinsaltz (William Davidson Edition, Koren), CC BY-NC 4.0: la traducción derivada es también no comercial.'),
+ 'tlm':('nc','Arameo vocalizado de la William Davidson Edition (Koren, vía Sefaria), CC BY-NC 4.0.'),
+ 'cdd':('nc','Traducción del proyecto desde R. H. Charles (1913, dominio público) en la transcripción del Wesley Center for Applied Theology, que solo permite uso personal o académico no comercial.'),
+ 'cop':('cc-by','Copto de Coptic SCRIPTORIUM (edición de Paul Dilley y otros), CC BY 4.0.'),
+ 'evtom':('cc-by','Traducción del proyecto (CC BY 4.0) desde el copto de Coptic SCRIPTORIUM (CC BY 4.0: citar a sus editores), cotejada con Mattison (dominio público).'),
+ 'cor':('proyecto','Traducción del proyecto desde textos de dominio público (vía fawazahmed0/quran-api, Unlicense).'),
+ 'popv':('dp','Texto castellano de dominio público (edición de 1857).'),
+ 'hmp':('dp','Texto castellano del siglo XVI, de dominio público.'),
+}
+OTRAS=['en1','en2','jub','vae','test','apab','jas','jos','prot','tom','pmat','arinf','gat','vnd','zam','bun','enu','gil','atr','isht','adapa','sarg','hamm','ciro','ber','rig','sbr','mara','nuwa','pangu','pane','man']
+for k in OTRAS: BIBLIOTECA.setdefault(k,('proyecto',_PD_TRAD))
+# archivos sueltos
+ARCHIVOS={
+ 'index.html':('proyecto','Página, textos y código del proyecto. Las citas breves de terceros conservan su licencia.'),
+ 'pasajes.json':('mixto','Pasajes de la Biblioteca citados en las fichas. Cada pasaje indica su edición: los que vienen de tal (Talmud) y cdd (Documento de Damasco) son NO COMERCIALES; los de lxx, CC BY-SA; los de evtom y ave, CC BY; el resto, del proyecto o de dominio público.'),
+ 'datos/figuras.json':('proyecto','Fichas del atlas.'),
+ 'datos/filas.csv':('proyecto','Filas de las fichas en tabla.'),
+ 'datos/fuentes.json':('proyecto','Catálogo de fuentes.'),
+ 'datos/fuentes.csv':('proyecto','Catálogo de fuentes en tabla.'),
+ 'datos/temas.json':('proyecto','Secciones temáticas (maestros, Marías, orishas).'),
+ 'datos/cristianismo.json':('proyecto','Árbol del cristianismo.'),
+ 'datos/palabras.json':('proyecto','Palabras que se pierden al traducir.'),
+ 'datos/mapa.json':('proyecto','Eventos, zonas y rutas del mapa.'),
+ 'datos/mapa-base.json':('dp','Contornos de tierra derivados de Natural Earth (dominio público).'),
+ 'datos/interlineal.json':('mixto','Lecturas palabra por palabra. Los versículos en ge’ez usan la transcripción de Jerabek (NO COMERCIAL); los avésticos, la de Peterson (CC BY 4.0); los lemas hebreos, Open Scriptures Hebrew Bible (CC BY 4.0). Glosas y análisis del proyecto.'),
+ 'datos/licencias.json':('proyecto','Este mismo inventario.'),
+ 'scripts/':('proyecto','Código del proyecto.'),
+}

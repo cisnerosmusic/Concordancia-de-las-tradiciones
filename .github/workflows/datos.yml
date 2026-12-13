@@ -1,0 +1,12 @@
+name: Datos abiertos al día
+on: [push, pull_request]
+jobs:
+  comprobar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Comprobar que datos/ y LICENCIAS.md coinciden con index.html
+        run: python3 scripts/datos/exportar.py --comprobar

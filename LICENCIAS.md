@@ -1,0 +1,107 @@
+# Licencias
+
+Este archivo se genera con `scripts/datos/exportar.py`; no lo edites a mano.
+
+La obra del proyecto (textos, traducciones, fichas, datos y código) se publica con licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es): puede usarse incluso con fines comerciales, citando la autoría. **Pero el repositorio también contiene material de terceros con otras licencias, algunas solo para uso no comercial.** Antes de reutilizar una carpeta o un archivo, comprueba su clase en esta tabla. La misma información está en `datos/licencias.json`.
+
+## Solo uso no comercial
+
+SOLO USO NO COMERCIAL: material de terceros con licencia o permiso no comercial, o traducción derivada de él.
+
+| Ruta | Nota |
+|---|---|
+| `biblioteca/cdd/` | Traducción del proyecto desde R. H. Charles (1913, dominio público) en la transcripción del Wesley Center for Applied Theology, que solo permite uso personal o académico no comercial. |
+| `biblioteca/gez/` | Ge’ez de Dillmann (dominio público) en la transcripción de Michal Jerabek (1995) y Ran HaCohen: solo uso no comercial; no puede venderse. El aviso va dentro del archivo. |
+| `biblioteca/tal/` | Traducción del proyecto desde la versión inglesa de Steinsaltz (William Davidson Edition, Koren), CC BY-NC 4.0: la traducción derivada es también no comercial. |
+| `biblioteca/tlm/` | Arameo vocalizado de la William Davidson Edition (Koren, vía Sefaria), CC BY-NC 4.0. |
+
+## CC BY-SA 4.0 de terceros
+
+CC BY-SA 4.0 de terceros: uso libre citando a sus autores; lo derivado debe compartirse con la misma licencia.
+
+| Ruta | Nota |
+|---|---|
+| `biblioteca/lxx/` | Septuaginta de Swete (dominio público) en la transcripción de First1KGreek, CC BY-SA 4.0. |
+
+## CC BY 4.0 de terceros (citar a sus autores)
+
+CC BY 4.0 de terceros: uso libre, incluso comercial, citando a sus autores.
+
+| Ruta | Nota |
+|---|---|
+| `biblioteca/ave/` | Avéstico de Geldner (dominio público) en la transcripción de Joseph H. Peterson (avesta.org), CC BY 4.0. |
+| `biblioteca/cop/` | Copto de Coptic SCRIPTORIUM (edición de Paul Dilley y otros), CC BY 4.0. |
+| `biblioteca/evtom/` | Traducción del proyecto (CC BY 4.0) desde el copto de Coptic SCRIPTORIUM (CC BY 4.0: citar a sus editores), cotejada con Mattison (dominio público). |
+
+## Archivos mixtos
+
+Reúne material de varias clases: véase la nota.
+
+| Ruta | Nota |
+|---|---|
+| `pasajes.json` | Pasajes de la Biblioteca citados en las fichas. Cada pasaje indica su edición: los que vienen de tal (Talmud) y cdd (Documento de Damasco) son NO COMERCIALES; los de lxx, CC BY-SA; los de evtom y ave, CC BY; el resto, del proyecto o de dominio público. |
+| `datos/interlineal.json` | Lecturas palabra por palabra. Los versículos en ge’ez usan la transcripción de Jerabek (NO COMERCIAL); los avésticos, la de Peterson (CC BY 4.0); los lemas hebreos, Open Scriptures Hebrew Bible (CC BY 4.0). Glosas y análisis del proyecto. |
+
+## Dominio público o CC0
+
+Dominio público o CC0: sin restricciones.
+
+| Ruta | Nota |
+|---|---|
+| `biblioteca/grc/` | Nestle 1904, dominio público; datos digitales CC0. |
+| `biblioteca/heb/` | Hebreo del Códice de Leningrado según UXLC (Tanach.us), de libre copia. |
+| `biblioteca/hmp/` | Texto castellano del siglo XVI, de dominio público. |
+| `biblioteca/popv/` | Texto castellano de dominio público (edición de 1857). |
+| `biblioteca/rv/` | Reina-Valera 1909, dominio público; texto digital BibleAquifer (CC0). |
+| `datos/mapa-base.json` | Contornos de tierra derivados de Natural Earth (dominio público). |
+
+## Obra del proyecto (CC BY 4.0)
+
+CC BY 4.0 (obra del proyecto): uso libre, incluso comercial, citando la autoría.
+
+| Ruta | Nota |
+|---|---|
+| `biblioteca/adapa/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
+| `biblioteca/apab/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
+| `biblioteca/arinf/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
+| `biblioteca/atr/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
+| `biblioteca/ber/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
+| `biblioteca/bun/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
+| `biblioteca/ciro/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
+| `biblioteca/cor/` | Traducción del proyecto desde textos de dominio público (vía fawazahmed0/quran-api, Unlicense). |
+| `biblioteca/en1/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
+| `biblioteca/en2/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
+| `biblioteca/enu/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
+| `biblioteca/gat/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
+| `biblioteca/gil/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
+| `biblioteca/hamm/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
+| `biblioteca/isht/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
+| `biblioteca/jas/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
+| `biblioteca/jos/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
+| `biblioteca/jub/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
+| `biblioteca/man/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
+| `biblioteca/mara/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
+| `biblioteca/nuwa/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
+| `biblioteca/pane/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
+| `biblioteca/pangu/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
+| `biblioteca/pmat/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
+| `biblioteca/prot/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
+| `biblioteca/rig/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
+| `biblioteca/sarg/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
+| `biblioteca/sbr/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
+| `biblioteca/test/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
+| `biblioteca/tom/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
+| `biblioteca/vae/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
+| `biblioteca/vnd/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
+| `biblioteca/zam/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
+| `index.html` | Página, textos y código del proyecto. Las citas breves de terceros conservan su licencia. |
+| `datos/figuras.json` | Fichas del atlas. |
+| `datos/filas.csv` | Filas de las fichas en tabla. |
+| `datos/fuentes.json` | Catálogo de fuentes. |
+| `datos/fuentes.csv` | Catálogo de fuentes en tabla. |
+| `datos/temas.json` | Secciones temáticas (maestros, Marías, orishas). |
+| `datos/cristianismo.json` | Árbol del cristianismo. |
+| `datos/palabras.json` | Palabras que se pierden al traducir. |
+| `datos/mapa.json` | Eventos, zonas y rutas del mapa. |
+| `datos/licencias.json` | Este mismo inventario. |
+| `scripts/` | Código del proyecto. |
