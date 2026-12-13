@@ -53,6 +53,7 @@ Dominio público o CC0: sin restricciones.
 | `biblioteca/grc/` | Nestle 1904, dominio público; datos digitales CC0. |
 | `biblioteca/heb/` | Hebreo del Códice de Leningrado según UXLC (Tanach.us), de libre copia. |
 | `biblioteca/hmp/` | Texto castellano del siglo XVI, de dominio público. |
+| `biblioteca/pli/` | Pali del Aṅguttara Nikāya (edición Mahāsaṅgīti) en SuttaCentral, CC0. |
 | `biblioteca/popv/` | Texto castellano de dominio público (edición de 1857). |
 | `biblioteca/rv/` | Reina-Valera 1909, dominio público; texto digital BibleAquifer (CC0). |
 | `datos/mapa-base.json` | Contornos de tierra derivados de Natural Earth (dominio público). |
@@ -82,6 +83,7 @@ CC BY 4.0 (obra del proyecto): uso libre, incluso comercial, citando la autoría
 | `biblioteca/jas/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
 | `biblioteca/jos/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
 | `biblioteca/jub/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
+| `biblioteca/kal/` | Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Bhikkhu Sujato (SuttaCentral, CC0), cotejada con el pali. |
 | `biblioteca/man/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
 | `biblioteca/mara/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
 | `biblioteca/nuwa/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
@@ -94,6 +96,7 @@ CC BY 4.0 (obra del proyecto): uso libre, incluso comercial, citando la autoría
 | `biblioteca/sbr/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
 | `biblioteca/test/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
 | `biblioteca/tom/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
+| `biblioteca/ttc/` | Traducción del proyecto (CC BY 4.0) desde el chino de la recensión de Wang Bi (dominio público, transcripción de Wikisource), cotejada con Legge 1891 (dominio público). |
 | `biblioteca/vae/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
 | `biblioteca/vnd/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
 | `biblioteca/zam/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |

@@ -32,6 +32,9 @@ BIBLIOTECA={
  'popv':('dp','Texto castellano de dominio público (edición de 1857).'),
  'hmp':('dp','Texto castellano del siglo XVI, de dominio público.'),
  'avh':('dp','Hebreo de la Misná (Avot) según la edición Romm, Vilna 1913, de dominio público, vía Sefaria.'),
+ 'kal':('proyecto','Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Bhikkhu Sujato (SuttaCentral, CC0), cotejada con el pali.'),
+ 'pli':('dp','Pali del Aṅguttara Nikāya (edición Mahāsaṅgīti) en SuttaCentral, CC0.'),
+ 'ttc':('proyecto','Traducción del proyecto (CC BY 4.0) desde el chino de la recensión de Wang Bi (dominio público, transcripción de Wikisource), cotejada con Legge 1891 (dominio público).'),
  'avo':('proyecto','Traducción del proyecto (CC BY 4.0) desde el hebreo de Vilna (dominio público); cotejo puntual con Kulp (CC BY).'),
 }
 OTRAS=['en1','en2','jub','vae','test','apab','jas','jos','prot','tom','pmat','arinf','gat','vnd','zam','bun','enu','gil','atr','isht','adapa','sarg','hamm','ciro','ber','rig','sbr','mara','nuwa','pangu','pane','man']

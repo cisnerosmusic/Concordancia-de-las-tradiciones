@@ -176,6 +176,12 @@
    "edicion": "Libro de los Jubileos, traducción del proyecto desde la versión inglesa de R. H. Charles («The Apocrypha and Pseudepigrapha of the Old Testament», vol. 2, 1913)",
    "licencia_original": "Texto inglés de Charles, de dominio público, en la transcripción de pseudepigrapha.com. Traducción del proyecto, revisable"
   },
+  "kal": {
+   "clase": "proyecto",
+   "nota": "Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Bhikkhu Sujato (SuttaCentral, CC0), cotejada con el pali.",
+   "edicion": "Traducción del proyecto desde la versión inglesa de Bhikkhu Sujato (SuttaCentral, 2018), dedicada al dominio público (CC0), cotejada con el texto pali de la edición Mahāsaṅgīti",
+   "licencia_original": "Texto inglés y texto pali: CC0 (dominio público). Traducción española del proyecto, revisable"
+  },
   "lxx": {
    "clase": "cc-by-sa",
    "nota": "Septuaginta de Swete (dominio público) en la transcripción de First1KGreek, CC BY-SA 4.0.",
@@ -211,6 +217,12 @@
    "nota": "Traducción del proyecto (CC BY 4.0) desde un texto de dominio público.",
    "edicion": "Fragmentos sobre Pangu en chino clásico, con pinyin y traducción del proyecto: Xu Zheng, Sanwu liji (citado en el Yiwen leiju 1); Wuyun linian ji (citado en el Gujin tushu jicheng)",
    "licencia_original": "Textos chinos antiguos, de dominio público; transcripción de Wikisource en chino. Traducción directa del chino clásico por el proyecto, revisable. Pinyin del proyecto"
+  },
+  "pli": {
+   "clase": "dp",
+   "nota": "Pali del Aṅguttara Nikāya (edición Mahāsaṅgīti) en SuttaCentral, CC0.",
+   "edicion": "Texto pali del Aṅguttara Nikāya 3.65 según la edición Mahāsaṅgīti (Tipiṭaka del VI Concilio, revisado), en SuttaCentral",
+   "licencia_original": "CC0 (dominio público)"
   },
   "pmat": {
    "clase": "proyecto",
@@ -277,6 +289,12 @@
    "nota": "Traducción del proyecto (CC BY 4.0) desde un texto de dominio público.",
    "edicion": "Infancia de Jesús según Tomás, traducción del proyecto desde la versión inglesa de Alexander Walker, en Ante-Nicene Fathers, vol. 8 (1886)",
    "licencia_original": "Texto inglés de dominio público (New Advent). Walker no divide en versículos: cada capítulo se lee como un párrafo. Traducción del proyecto, revisable"
+  },
+  "ttc": {
+   "clase": "proyecto",
+   "nota": "Traducción del proyecto (CC BY 4.0) desde el chino de la recensión de Wang Bi (dominio público, transcripción de Wikisource), cotejada con Legge 1891 (dominio público).",
+   "edicion": "Traducción directa del chino clásico por el proyecto, sobre la recensión de Wang Bi (siglo III) transcrita en Wikisource en chino, cotejada con la versión inglesa de James Legge («The Tao Teh King», Sacred Books of the East, vol. 39, 1891), de dominio público",
+   "licencia_original": "Texto chino antiguo, de dominio público. Versión de Legge, de dominio público (Legge murió en 1897). Traducción española del proyecto, revisable. Sin pinyin en esta versión"
   },
   "vae": {
    "clase": "proyecto",

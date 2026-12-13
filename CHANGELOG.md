@@ -1,5 +1,12 @@
 # Registro de cambios
 
+## 0.5.3 · 12 dic 2026 · Lote 2: primeros textos de Asia en la Biblioteca
+
+- **Kālāma Sutta** (Aṅguttara Nikāya 3.65), completo: traducción del proyecto desde la versión inglesa de Bhikkhu Sujato (CC0), con el texto pali de la edición Mahāsaṅgīti (CC0) en paralelo, párrafo por párrafo. Introducción de ocho apartados, con la cautela sobre su lectura moderna como «carta del libre examen».
+- **Tao Te Ching**, los 81 capítulos: traducción directa del chino de la recensión de Wang Bi (dominio público), cotejada con Legge (1891, dominio público), con el chino en paralelo. La introducción declara que la existencia de Laozi es dudosa y que el libro es probablemente una compilación de los siglos IV y III a. C.; señala las diferencias con los manuscritos de Mawangdui y Guodian. Sin pinyin en esta versión: el lector ya no muestra la línea vacía.
+- Estanterías «India» y «China» ampliadas; licencias de kal, pli y ttc en LICENCIAS.md y datos/licencias.json.
+- Hoja de ruta: lote 2 en curso.
+
 ## 0.5.2 · 12 dic 2026 · Lote 1 completo
 
 - **El combate contra el monstruo** (motivos míticos, 12 filas): Marduk y Tiamat, Indra y Vṛtra, Baal y Lotán, el Leviatán de Isaías 27:1 (con los mismos epítetos que Lotán: la vía de transmisión documentada), los Salmos y Job, el dragón del Apocalipsis, Ra y Apofis, Illuyanka, Zeus y Tifón, Thraētaona y Kərəsāspa, Thor y Jörmungandr, Susanoo y Orochi.
