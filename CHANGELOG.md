@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## 0.4.7 · 12 dic 2026 · Lema del atlas
+
+- Bajo el título y el subtítulo, en cursiva, el lema del proyecto: «La humanidad no es una respuesta única, sino una extraordinaria diversidad de respuestas ante una realidad compartida.»
+
 ## 0.4.6 · 12 dic 2026 · Otra respuesta e hipótesis
 
 - Nueva sección «Los que encontraron otra respuesta», contrapunto de «Los que vinieron a enseñar»: tradiciones en que el saber nace de la observación, del ensayo y error, de los animales, de un accidente o del ingenio humano, o no recurre a nada sobrenatural. Ocho casos verificados en su fuente (Génesis 4, Jenófanes, Demócrito, Sobre la medicina antigua, Lucrecio, Plinio, Han Feizi, el Āyācana Sutta) y tres casos fronterizos (Cangjie, el mito de Protágoras, los cheroquis), con bibliografía.
