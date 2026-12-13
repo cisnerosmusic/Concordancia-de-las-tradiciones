@@ -1,5 +1,13 @@
 # Registro de cambios
 
+## 0.4.4 · 12 dic 2026 · América del Sur en el mapa
+
+Cuarta entrega de la fase 1 de la 0.4.
+
+- 8 zonas nuevas: Caral (Norte Chico), Chavín, Nasca, Moche, Wari, Tiwanaku, la cultura Casarabe de los Llanos de Mojos y el reino chimú. Los contornos de Moche, Wari y Chimú se ajustaron para no solaparse.
+- 9 acontecimientos: Monte Verde (marcado como discutido, con el estudio de Science de 2026 que lo rejuvenece y las críticas que ha recibido), Caral, Chavín de Huántar, las líneas de Nasca, la Puerta del Sol, Cotoca y Landívar, el Taki Onqoy, el manuscrito de Huarochirí y las reducciones jesuitas.
+- 5 rutas: los primeros sudamericanos por el Pacífico y hacia la Amazonía (con el ADN antiguo de Posth y colegas, 2018, y la «población Y»), los agricultores ceramistas que llegan al Caribe (Fernandes y colegas, 2021) y las dos ramas de la expansión tupí-guaraní.
+
 ## 0.4.3 · 12 dic 2026 · América del Norte indígena en el mapa
 
 Tercera entrega de la fase 1 de la 0.4.
