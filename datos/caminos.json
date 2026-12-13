@@ -2,6 +2,190 @@
  "nota": "Caminos para curiosos: recorridos guiados por el atlas. Fuente de verdad de los caminos (se edita a mano). Enlaces: [tipo, referencia, etiqueta]; tipos: ficha, fuente, escuela, pregunta, comparacion, texto (carpeta de la Biblioteca), lib (libro-capítulo del lector), sec (sección de la página interactiva), camino, ext (dirección externa).",
  "caminos": [
   {
+   "id": "biblia",
+   "t": "Solo la Biblia",
+   "q": "Si hay un solo Dios y un solo Jesús, ¿por qué hay tantas iglesias cristianas?",
+   "intro": "Seguramente has visto una Biblia: en una mesa de noche, en un hotel, en casa de tus abuelos. Parece un solo libro. Pero si la abres con calma descubres otra cosa: muchos libros, muchas voces, muchos siglos. Este camino no te pide creer ni dejar de creer. Te propone entender qué tienes en las manos, quién decidió lo que contiene y por qué un mismo libro ha dado lugar a tantas maneras de ser cristiano.",
+   "etapas": [
+    {
+     "t": "No es un libro: es una biblioteca",
+     "p": [
+      "La palabra «Biblia» viene del griego ta biblía, que significa «los libros», en plural. Y eso es exactamente lo que es: una biblioteca entera encuadernada en un solo volumen. Hay leyes, poemas de amor, cartas, genealogías, profecías, cantos de guerra y de duelo, historias de familias que se pelean y se reconcilian.",
+      "Esos libros se escribieron a lo largo de más de mil años: algunos poemas y proverbios recogen material que podría remontarse a hacia el 1000 a. C.; las últimas cartas cristianas son de comienzos del siglo II. Se escribieron en tres lenguas: hebreo, unos pocos capítulos en arameo (en Daniel, por ejemplo) y griego. Casi ninguno lleva firma."
+     ],
+     "ver": [
+      [
+       "lib",
+       "GEN-1",
+       "Abrir el Génesis por la primera página"
+      ],
+      [
+       "sec",
+       "biblioteca",
+       "La Biblioteca del atlas"
+      ]
+     ]
+    },
+    {
+     "t": "Dos mitades, dos pueblos",
+     "p": [
+      "La biblioteca tiene dos grandes partes. La primera es la Biblia del pueblo judío, que los judíos llaman Tanaj (Torá, Profetas y Escritos) y los cristianos Antiguo Testamento. La tradición atribuye la Torá a Moisés; los historiadores creen que su forma final se fijó mucho después, hacia el siglo V a. C., tras el exilio en Babilonia. Las dos lecturas conviven: el atlas las presenta sin decidir entre ellas.",
+      "La segunda parte, el Nuevo Testamento, solo la reconocen los cristianos. Un dato que sorprende: sus textos más antiguos no son los evangelios sino las cartas de Pablo, escritas hacia el 50–60, unos veinte años después de la muerte de Jesús. Los evangelios llegaron más tarde. Jesús hablaba arameo; sus palabras nos llegan ya traducidas al griego."
+     ],
+     "ver": [
+      [
+       "fuente",
+       "tora",
+       "La Torá"
+      ],
+      [
+       "fuente",
+       "pab",
+       "Las cartas de Pablo"
+      ],
+      [
+       "ficha",
+       "jesus",
+       "Jesús en las fuentes"
+      ]
+     ]
+    },
+    {
+     "t": "¿Qué es el canon?",
+     "p": [
+      "«Canon» viene del griego kanón: la vara recta que servía para medir. Con el tiempo pasó a significar «regla» y, aplicado a la Biblia, la lista de libros que una comunidad acepta como Escritura. Lo que está dentro del canon se lee como palabra de Dios; lo que queda fuera puede ser valioso, pero no tiene la misma autoridad.",
+      "Esa lista no cayó del cielo de una vez. Hacia el año 144, un cristiano de Roma llamado Marción propuso una Biblia sin el Antiguo Testamento. Eso obligó a las demás comunidades a preguntarse qué libros eran los suyos. La primera lista conocida de los 27 libros del Nuevo Testamento actual es de Atanasio de Alejandría, en el año 367: más de tres siglos después de Jesús."
+     ],
+     "ver": [
+      [
+       "sec",
+       "canon",
+       "Qué libros cuenta cada iglesia"
+      ]
+     ]
+    },
+    {
+     "t": "¿Cuántos libros tiene la Biblia? Depende de a quién preguntes",
+     "p": [
+      "Aquí llega la primera sorpresa grande. Una Biblia judía tiene 24 libros (los mismos 39 del Antiguo Testamento cristiano, contados de otra manera). Una católica tiene 73. Una protestante, 66. Las ortodoxas, entre 76 y 79. La de la Iglesia etíope, 81: es la única que incluye completo el Libro de Enoc, que la carta de Judas cita en el propio Nuevo Testamento.",
+      "¿Por qué la diferencia? Porque los primeros cristianos leían la Biblia hebrea en una traducción griega, la Septuaginta, que tenía más libros. Siglos después, los reformadores protestantes prefirieron la lista hebrea y apartaron esos libros. Las Biblias protestantes en español los incluyeron durante un tiempo: la Biblia del Oso, de Casiodoro de Reina (1569), los traía; desaparecieron en el siglo XIX."
+     ],
+     "cautela": "Una misma palabra cambia de sentido según quién la use: para un protestante, «apócrifos» son esos libros de más; para un católico, son libros que no están en ningún canon. El atlas lo explica en «Qué libros cuenta cada iglesia».",
+     "ver": [
+      [
+       "sec",
+       "canon",
+       "La tabla de los cánones, iglesia por iglesia"
+      ],
+      [
+       "ficha",
+       "enoc",
+       "Enoc"
+      ],
+      [
+       "lib",
+       "EN1-1",
+       "Leer 1 Enoc"
+      ]
+     ]
+    },
+    {
+     "t": "Traducir también es interpretar",
+     "p": [
+      "Casi nadie lee la Biblia en hebreo o en griego: la leemos traducida. Y cada traducción elige. En Isaías 7:14 el hebreo dice ʿalmāh, «muchacha joven»; la Septuaginta griega escribió parthénos, «virgen». Así lo cita el evangelio de Mateo al hablar de María.",
+      "Otro ejemplo: en la carta a los Romanos (5:12) el griego dice que la muerte pasó a todos «porque todos pecaron». La traducción latina, la Vulgata, que fue la Biblia de Occidente durante más de mil años, dice «en quien todos pecaron». Sobre esa lectura construyó Agustín buena parte de la doctrina del pecado original. Una preposición puede mover siglos de teología."
+     ],
+     "ver": [
+      [
+       "fuente",
+       "lxx",
+       "La Septuaginta"
+      ],
+      [
+       "fuente",
+       "vulg",
+       "La Vulgata"
+      ],
+      [
+       "ficha",
+       "adan",
+       "Adán y Eva y el pecado original"
+      ],
+      [
+       "ficha",
+       "maria",
+       "María"
+      ]
+     ]
+    },
+    {
+     "t": "Un solo Jesús, muchas preguntas",
+     "p": [
+      "Los cristianos de los primeros siglos estaban de acuerdo en lo esencial: Jesús. Lo difícil era explicar quién era. ¿Un hombre elegido por Dios? ¿Dios mismo? ¿Las dos cosas a la vez? ¿Y cómo? Para responder se reunieron concilios: en Nicea (325) se declaró que el Hijo es de la misma sustancia que el Padre; en Éfeso (431), que María es Madre de Dios; en Calcedonia (451), que Cristo es una persona con dos naturalezas.",
+      "Cada respuesta dejó a alguien fuera. La Iglesia del Oriente, la del Imperio persa, no aceptó la condena de Nestorio en Éfeso; siguió su propio camino y llegó a la India y a China. Tras Calcedonia, coptos, sirios, armenios y etíopes siguieron su propio camino. En 1054, Roma y Constantinopla se excomulgaron mutuamente; detrás había lengua (latín y griego), la autoridad del papa y una palabra añadida al credo. No fue un portazo sino un alejamiento lento."
+     ],
+     "ver": [
+      [
+       "sec",
+       "cristianismo",
+       "El cristianismo: concilios, divisiones y reformas"
+      ]
+     ]
+    },
+    {
+     "t": "Volver a la Biblia… y leerla distinto",
+     "p": [
+      "En 1517, Martín Lutero cuestionó en Wittenberg la venta de indulgencias. Su idea central era volver a la fuente: «solo la Escritura», sin más autoridad que la Biblia. Tradujo la Biblia al alemán para que cualquiera pudiera leerla. Pero ocurrió algo inesperado: en 1529, Lutero y Zuinglio leyeron los mismos versículos sobre la última cena y no se pusieron de acuerdo. La Reforma nació ya dividida.",
+      "Desde entonces el árbol no ha dejado de ramificarse: anglicanos, bautistas, metodistas, pentecostales y muchos más. Casi todos dicen seguir solo la Biblia. Ahí está la respuesta a la pregunta de partida: hay un solo Jesús, pero un libro tan grande, escrito durante tantos siglos y traducido tantas veces, admite más de una lectura honesta. Las iglesias son, en parte, maneras distintas de leer."
+     ],
+     "ver": [
+      [
+       "sec",
+       "cristianismo",
+       "El árbol de las iglesias"
+      ],
+      [
+       "ficha",
+       "pablo",
+       "Pablo de Tarso"
+      ]
+     ]
+    }
+   ],
+   "preguntas": [
+    "¿Por qué crees que importa tanto quién decide qué libros entran en la Biblia?",
+    "¿Puede un mismo texto decir cosas distintas a personas distintas sin que ninguna mienta?",
+    "Si hay una Biblia en tu casa o en la de tus abuelos, ¿cuántos libros tiene? ¿De qué iglesia es?"
+   ],
+   "sigue": [
+    [
+     "sec",
+     "canon",
+     "Qué libros cuenta cada iglesia"
+    ],
+    [
+     "sec",
+     "cristianismo",
+     "El cristianismo: concilios, divisiones y reformas"
+    ],
+    [
+     "ficha",
+     "jesus",
+     "Jesús"
+    ],
+    [
+     "camino",
+     "memoria",
+     "La memoria antes de la escritura"
+    ]
+   ],
+   "bib": [
+    "MacCulloch, D. <i>A History of Christianity: The First Three Thousand Years</i>. Londres: Allen Lane, 2009.",
+    "Tanner, N. P. (ed.). <i>Decrees of the Ecumenical Councils</i>. Londres y Washington: Sheed & Ward y Georgetown University Press, 1990.",
+    "Las demás informaciones proceden de las secciones «Qué libros cuenta cada iglesia» y «El cristianismo: concilios, divisiones y reformas» del atlas; también de las fichas enlazadas, donde cada dato lleva su fuente."
+   ]
+  },
+  {
    "id": "memoria",
    "t": "La memoria antes de la escritura",
    "q": "¿Cómo se guardaba lo importante cuando nadie sabía escribir?",
@@ -13,7 +197,13 @@
       "En Jebel Irhoud, en Marruecos, aparecieron restos de hace unos 315.000 años atribuidos a Homo sapiens. La escritura más antigua, en cambio, nace en Uruk, en Mesopotamia, entre el 3400 y el 3100 a. C., en tablillas de contabilidad. Si la historia de nuestra especie fuera un día entero, escribiríamos solo desde los últimos veinticuatro minutos.",
       "Eso no significa que antes no hubiera signos. En la cueva de Blombos, en Sudáfrica, alguien grabó líneas cruzadas sobre un trozo de ocre hace unos 75.000 años. No es escritura: no sabemos qué quería decir. Pero muestra una mente que ya fija ideas en objetos."
      ],
-     "ver": [["sec", "mundo", "El mundo en el tiempo: de Jebel Irhoud a Uruk"]]
+     "ver": [
+      [
+       "sec",
+       "mundo",
+       "El mundo en el tiempo: de Jebel Irhoud a Uruk"
+      ]
+     ]
     },
     {
      "t": "Historias que duran siete mil años",
@@ -22,7 +212,13 @@
       "En Oregón, los klamath cuentan la batalla entre Llao (señor del mundo de abajo) y Skell (señor del cielo) que hizo arder una montaña hasta dejar un gran hueco. Hace unos 7.700 años el volcán Mazama estalló y se hundió; en su caldera está hoy el lago del Cráter, Giiwas en lengua klamath."
      ],
      "cautela": "Que un relato conserve un hecho tan antiguo es una interpretación de los investigadores, no una certeza: se discute cuánto de la historia es recuerdo y cuánto explicación posterior del paisaje.",
-     "ver": [["ficha", "oral", "La tradición oral como biblioteca"]]
+     "ver": [
+      [
+       "ficha",
+       "oral",
+       "La tradición oral como biblioteca"
+      ]
+     ]
     },
     {
      "t": "Técnicas para no cambiar una sílaba",
@@ -30,7 +226,18 @@
       "Los himnos del Rigveda se compusieron hacia 1500–1200 a. C. y se transmitieron de memoria durante siglos antes de escribirse. Para que no se alterara ni un sonido, los recitadores aprendían cada himno de varias maneras: palabra por palabra, por pares, en zigzag. Si alguien se equivocaba en una versión, las otras delataban el error.",
       "Por eso los Vedas se llaman śruti, «lo oído»: su autoridad está en lo que se escucha y se repite, no en una página. La UNESCO declaró esta recitación patrimonio oral de la humanidad en 2003."
      ],
-     "ver": [["fuente", "vedaoral", "La recitación védica"], ["texto", "rig", "El Rigveda en la Biblioteca"]]
+     "ver": [
+      [
+       "fuente",
+       "vedaoral",
+       "La recitación védica"
+      ],
+      [
+       "texto",
+       "rig",
+       "El Rigveda en la Biblioteca"
+      ]
+     ]
     },
     {
      "t": "Personas que eran bibliotecas",
@@ -38,7 +245,23 @@
       "En África occidental, los griots (jeli en mandinga) recitan con música la historia de Sundiata, fundador del imperio de Malí en el siglo XIII. El griot es la memoria de su pueblo: genealogías, hazañas, pactos.",
       "En Japón, el prefacio del Kojiki cuenta que Hieda no Are tenía una memoria prodigiosa y recitaba las antiguas tradiciones; Ō no Yasumaro las puso por escrito en 712. Y la tradición budista cuenta que, tras la muerte del Buda, quinientos monjes se reunieron: Ānanda recitó los discursos, Upāli las reglas, todos los repitieron juntos. Ese canon no se escribió hasta el siglo I a. C., en Sri Lanka."
      ],
-     "ver": [["fuente", "sundiata", "La epopeya de Sundiata"], ["lib", "KOP-1", "Leer el prefacio del Kojiki"], ["fuente", "concilio", "El primer concilio budista"]]
+     "ver": [
+      [
+       "fuente",
+       "sundiata",
+       "La epopeya de Sundiata"
+      ],
+      [
+       "lib",
+       "KOP-1",
+       "Leer el prefacio del Kojiki"
+      ],
+      [
+       "fuente",
+       "concilio",
+       "El primer concilio budista"
+      ]
+     ]
     },
     {
      "t": "Objetos que ayudan a recordar",
@@ -46,7 +269,13 @@
       "La memoria no trabaja sola: se apoya en objetos. Entre los luba, en el Congo, la asociación mbudye guardaba la historia del reino con la lukasa, una tablilla de madera cubierta de cuentas y conchas. Quien sabía leerla recorría sus dibujos con el dedo y recitaba los lugares, los jefes y las migraciones que representaban.",
       "En los Andes, el quipu registraba información con cuerdas anudadas; en el atlas aparece uno en Caral, la ciudad sagrada de hace unos 5.000 años. Y los griegos contaban que el poeta Simónides inventó un arte de la memoria: recordar colocando cada cosa en un lugar imaginado, como quien recorre una casa. Cicerón lo narra en Sobre el orador."
      ],
-     "ver": [["sec", "mundo", "Caral en el mapa"]]
+     "ver": [
+      [
+       "sec",
+       "mundo",
+       "Caral en el mapa"
+      ]
+     ]
     },
     {
      "t": "Cuando la memoria se pone por escrito",
@@ -54,7 +283,23 @@
       "Muchos libros sagrados dicen, en sus primeras líneas, que vienen de una voz. Los autores del Popol Vuh escriben «las antiguas historias» porque el libro antiguo ya no se puede ver. Lucas dice que pone por escrito lo que contaron quienes lo vieron. Y Corán significa «recitación»: su recopilación escrita es posterior a la muerte del Profeta.",
       "No todos celebraron el cambio. En el Fedro de Platón, el dios Thoth ofrece la escritura al rey Thamus como remedio para la memoria; el rey responde que producirá olvido, porque la gente recordará desde fuera, por signos ajenos. La paradoja es que esa crítica nos llega… porque Platón la escribió."
      ],
-     "ver": [["lib", "POP-1", "Leer el comienzo del Popol Vuh"], ["fuente", "fedro", "Platón, Fedro"], ["ficha", "lengua", "La lengua sagrada"]]
+     "ver": [
+      [
+       "lib",
+       "POP-1",
+       "Leer el comienzo del Popol Vuh"
+      ],
+      [
+       "fuente",
+       "fedro",
+       "Platón, Fedro"
+      ],
+      [
+       "ficha",
+       "lengua",
+       "La lengua sagrada"
+      ]
+     ]
     }
    ],
    "preguntas": [
@@ -62,7 +307,28 @@
     "¿Qué se gana y qué se pierde cuando una historia pasa de la voz a la página?",
     "¿Qué recuerdos de tu familia viven solo en la memoria de alguien?"
    ],
-   "sigue": [["ficha", "oral", "La tradición oral como biblioteca"], ["ficha", "calendario", "Los calendarios y la medición del tiempo"], ["ficha", "desaparecidas", "Las religiones y tradiciones desaparecidas"], ["camino", "invisible", "El universo invisible"]],
+   "sigue": [
+    [
+     "ficha",
+     "oral",
+     "La tradición oral como biblioteca"
+    ],
+    [
+     "ficha",
+     "calendario",
+     "Los calendarios y la medición del tiempo"
+    ],
+    [
+     "ficha",
+     "desaparecidas",
+     "Las religiones y tradiciones desaparecidas"
+    ],
+    [
+     "camino",
+     "invisible",
+     "El universo invisible"
+    ]
+   ],
    "bib": [
     "Nunn, P. D. y N. J. Reid. «Aboriginal Memories of Inundation of the Australian Coast Dating from More than 7000 Years Ago». <i>Australian Geographer</i> 47, 1 (2016), pp. 11–47. DOI 10.1080/00049182.2015.1077539.",
     "Crater Lake National Park (Servicio de Parques Nacionales de EE. UU.). Historia del parque: el volcán Mazama y los relatos klamath de Llao y Skell.",
@@ -83,7 +349,18 @@
       "Para muchos pueblos, lo invisible vive arriba y, a veces, desciende. La Lista real sumeria empieza así: «Cuando la realeza bajó del cielo, la realeza estuvo en Eridu». En el Kojiki, el nieto de la diosa del Sol baja de la Llanura del Alto Cielo con un espejo, una joya y una espada; su bisnieto será el primer emperador de Japón. En Tonga, un dios celeste baja por un árbol de casuarina y engendra al primer rey sagrado.",
       "No siempre es una bendición: en el Libro de Enoc, doscientos Vigilantes bajan al monte Hermón y enseñan a los humanos lo que no debían saber."
      ],
-     "ver": [["ficha", "descienden", "Los seres que descienden del cielo"], ["lib", "KOJ-33", "Leer la bajada de Ninigi en el Kojiki"]]
+     "ver": [
+      [
+       "ficha",
+       "descienden",
+       "Los seres que descienden del cielo"
+      ],
+      [
+       "lib",
+       "KOJ-33",
+       "Leer la bajada de Ninigi en el Kojiki"
+      ]
+     ]
     },
     {
      "t": "Dentro: viajar sin moverse",
@@ -92,7 +369,18 @@
       "Pablo habla de un hombre «arrebatado hasta el tercer cielo»; no sabe si fue «en el cuerpo» o «fuera del cuerpo». Y en el Zhuangzi un maestro, inmóvil como madera seca, explica: «Hace un momento me he perdido a mí mismo»."
      ],
      "cautela": "Eliade generalizó la palabra «chamán», que viene de Siberia; hoy se discute que exista un chamanismo universal.",
-     "ver": [["ficha", "trance", "El trance y los estados alterados de conciencia"], ["lib", "ZHU-2", "Leer el capítulo 2 del Zhuangzi"]]
+     "ver": [
+      [
+       "ficha",
+       "trance",
+       "El trance y los estados alterados de conciencia"
+      ],
+      [
+       "lib",
+       "ZHU-2",
+       "Leer el capítulo 2 del Zhuangzi"
+      ]
+     ]
     },
     {
      "t": "Lo que guía sin verse",
@@ -100,7 +388,28 @@
       "Hay fuerzas invisibles que no son seres sino principios. Para el pensamiento yoruba, cada persona elige su orí, su destino, antes de nacer; la adivinación de Ifá ayuda a reconocerlo. En China, el Tao es el camino y la fuente de todo, aunque no se deja nombrar. Heráclito habló de un logos común que gobierna el cambio.",
       "Las Upanishads, hacia 800–500 a. C., fueron más lejos: lo más íntimo de cada uno, el ātman, es lo mismo que la realidad última, el brahman. «Tú eres eso», le dice un padre a su hijo en la Chāndogya Upaniṣad."
      ],
-     "ver": [["escuela", "ifa", "Pensamiento yoruba e Ifá"], ["escuela", "dao", "Taoísmo filosófico"], ["escuela", "heracl", "Heráclito"], ["escuela", "upan", "Las Upanishads"]]
+     "ver": [
+      [
+       "escuela",
+       "ifa",
+       "Pensamiento yoruba e Ifá"
+      ],
+      [
+       "escuela",
+       "dao",
+       "Taoísmo filosófico"
+      ],
+      [
+       "escuela",
+       "heracl",
+       "Heráclito"
+      ],
+      [
+       "escuela",
+       "upan",
+       "Las Upanishads"
+      ]
+     ]
     },
     {
      "t": "Abajo: lo demasiado pequeño",
@@ -108,7 +417,18 @@
       "En Grecia, Leucipo y Demócrito propusieron que todo está hecho de vacío y de partículas que no se dividen: los átomos. En la India, la escuela de Kaṇāda llegó a una idea parecida con sus propias reglas: átomos eternos con cualidades, que se unen por pares. No hay pruebas de que una tradición conociera a la otra: dos culturas, mirando lo mismo, imaginaron algo semejante.",
       "Para el romano Lucrecio, conocer esa naturaleza invisible tenía una consecuencia: el miedo a los dioses se disipa cuando se entiende que nada nace de la nada por voluntad divina."
      ],
-     "ver": [["comparacion", "atomos", "El atomismo griego y el indio"], ["pregunta", "realidad", "¿De qué está hecha la realidad?"]]
+     "ver": [
+      [
+       "comparacion",
+       "atomos",
+       "El atomismo griego y el indio"
+      ],
+      [
+       "pregunta",
+       "realidad",
+       "¿De qué está hecha la realidad?"
+      ]
+     ]
     },
     {
      "t": "El derecho a no saber",
@@ -116,7 +436,23 @@
       "Algunas de las respuestas más antiguas son dudas. El himno de la creación del Rigveda (10.129) termina diciendo que quien vigila el mundo desde el cielo más alto quizá sabe cómo empezó… o quizá no lo sabe.",
       "Confucio, según las Analectas, no hablaba de prodigios ni de espíritus. Y en el Kālāma Sutta el Buda aconseja no aceptar nada solo por tradición, por escritura o por la autoridad del maestro, sino por haberlo comprobado uno mismo. Ante lo invisible, también cabe el silencio prudente."
      ],
-     "ver": [["lib", "R10-129", "Leer el himno 10.129 del Rigveda"], ["ficha", "sinrevelacion", "La realidad sin un dios creador"], ["lib", "KAL-1", "Leer el Kālāma Sutta"]]
+     "ver": [
+      [
+       "lib",
+       "R10-129",
+       "Leer el himno 10.129 del Rigveda"
+      ],
+      [
+       "ficha",
+       "sinrevelacion",
+       "La realidad sin un dios creador"
+      ],
+      [
+       "lib",
+       "KAL-1",
+       "Leer el Kālāma Sutta"
+      ]
+     ]
     },
     {
      "t": "Cuando lo invisible se deja ver",
@@ -124,7 +460,13 @@
       "En 1676, el comerciante holandés Antonie van Leeuwenhoek escribió a la Royal Society de Londres: con sus lentes había visto «animálculos» en el agua de lluvia, de pozo, de mar y en agua donde había dejado pimienta en remojo. Un mundo entero de seres vivos, invisible hasta entonces, se dejaba ver por primera vez.",
       "No resolvió las preguntas de las etapas anteriores: un microscopio no muestra el destino ni el alma. Pero recuerda algo que todas las culturas intuyeron: lo que no vemos no es necesariamente lo que no existe."
      ],
-     "ver": [["pregunta", "conocer", "¿Podemos conocer la verdad?"]]
+     "ver": [
+      [
+       "pregunta",
+       "conocer",
+       "¿Podemos conocer la verdad?"
+      ]
+     ]
     }
    ],
    "preguntas": [
@@ -132,7 +474,28 @@
     "¿Es ver la única forma de saber que algo existe?",
     "¿Por qué crees que culturas sin contacto imaginaron cosas parecidas?"
    ],
-   "sigue": [["pregunta", "alma", "¿Existe un alma permanente?"], ["pregunta", "creador", "¿Hace falta un creador para explicar el universo?"], ["ficha", "animales", "Los animales como maestros y mensajeros"], ["camino", "memoria", "La memoria antes de la escritura"]],
+   "sigue": [
+    [
+     "pregunta",
+     "alma",
+     "¿Existe un alma permanente?"
+    ],
+    [
+     "pregunta",
+     "creador",
+     "¿Hace falta un creador para explicar el universo?"
+    ],
+    [
+     "ficha",
+     "animales",
+     "Los animales como maestros y mensajeros"
+    ],
+    [
+     "camino",
+     "memoria",
+     "La memoria antes de la escritura"
+    ]
+   ],
    "bib": [
     "Eliade, M. <i>Le chamanisme et les techniques archaïques de l’extase</i>. París: Payot, 1951.",
     "Leeuwenhoek, A. van. Carta a Henry Oldenburg, Delft, 9 de octubre de 1676 (Royal Society, EL/L1/22); extracto en <i>Philosophical Transactions</i> 12, n.º 133 (1677), pp. 821–831.",
@@ -141,9 +504,17 @@
   }
  ],
  "proximos": [
-  ["Solo la Biblia", "¿Qué cuenta la Biblia cuando se la lee sola, sin los textos de alrededor?"],
-  ["Grecia y Roma", "¿Qué pensaban de los dioses quienes inventaron la filosofía?"],
-  ["Matemáticas antiguas", "¿Para qué contaban y medían los primeros pueblos?"],
-  ["El nacimiento de la música", "¿Cantábamos antes de hablar? Canciones de trabajo, imitar a los animales"]
+  [
+   "Grecia y Roma",
+   "¿Qué pensaban de los dioses quienes inventaron la filosofía?"
+  ],
+  [
+   "Matemáticas antiguas",
+   "¿Para qué contaban y medían los primeros pueblos?"
+  ],
+  [
+   "El nacimiento de la música",
+   "¿Cantábamos antes de hablar? Canciones de trabajo, imitar a los animales"
+  ]
  ]
 }

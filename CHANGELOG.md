@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## v0.6.7 · 2026-12-13 · camino «Solo la Biblia»
+
+- Tercer camino para curiosos, «Solo la Biblia», escrito en un tono más cercano para quien no sabe nada del tema. Parte de una pregunta: si hay un solo Dios y un solo Jesús, ¿por qué hay tantas iglesias cristianas? Siete etapas (unos siete minutos): la Biblia como biblioteca de libros escritos durante más de mil años en tres lenguas; sus dos mitades, la judía y la cristiana; qué es el canon (de kanón, la vara de medir) y cómo se fue fijando; por qué una Biblia tiene 24, 66, 73 u 81 libros según quién la lea; traducir también es interpretar (Isaías 7:14, Romanos 5:12); los concilios y las separaciones de Oriente; la Reforma, que quiso volver «solo a la Escritura» y nació dividida.
+- Todos los datos salen de las secciones «Qué libros cuenta cada iglesia» y «El cristianismo: concilios, divisiones y reformas» y de las fichas del atlas; la fe y la crítica histórica se presentan sin decidir entre ellas.
+- Quedan en preparación «Grecia y Roma», «Matemáticas antiguas» y «El nacimiento de la música».
+
 ## v0.6.6 · 2026-12-13 · navegación de los caminos
 
 - Los enlaces de los caminos fallaban en la vista previa del atlas (el artefacto), que no contiene las páginas de consulta. Ahora llevan a la página interactiva (ficha, escuela, pregunta, comparación u obra de la Biblioteca), que existe en todas partes; las fuentes, que no tienen vista propia en ella, llevan a su página en el dominio.
