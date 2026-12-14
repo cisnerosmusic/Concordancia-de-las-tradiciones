@@ -344,6 +344,12 @@
    "edicion": "Versión china de Kumarajiva (金剛般若波羅蜜經, 402 d. C.), según la edición de Jiang Weinong (basada en la copia de Liu Gongquan hallada en Dunhuang, con 62 caracteres añadidos de la versión de Bodhiruci), transcrita en Wikisource en chino",
    "licencia_original": "Texto chino de dominio público. Transcripción de Wikisource en chino (CC BY-SA 4.0)"
   },
+  "lat": {
+   "clase": "cc-by-sa",
+   "nota": "Texto latino de Lucrecio en Wikisource en latín (CC BY-SA 4.0); el poema es de dominio público.",
+   "edicion": "",
+   "licencia_original": ""
+  },
   "ldm": {
    "clase": "proyecto",
    "nota": "Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Renouf y Naville (1904), de dominio público.",
@@ -355,6 +361,12 @@
    "nota": "Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Bellows (1923), de dominio público.",
    "edicion": "Edda poética, Lokasenna (Las injurias de Loki), las 65 estrofas con la prosa del manuscrito (P1 a P7); traducción del proyecto desde la versión inglesa de Henry Adams Bellows, The Poetic Edda (Nueva York, American-Scandinavian Foundation, 1923; Proyecto Gutenberg 73533)",
    "licencia_original": "Versión inglesa de dominio público. Traducción del proyecto (CC BY 4.0), revisable; sin texto nórdico en paralelo"
+  },
+  "luc": {
+   "clase": "proyecto",
+   "nota": "Traducción del proyecto (CC BY 4.0) desde el latín, con ayuda de la versión inglesa de Munro (1886), de dominio público.",
+   "edicion": "Tito Lucrecio Caro, De rerum natura, libros I y V completos. Traducción del proyecto, hecha sobre el texto latino con la ayuda de la versión inglesa en prosa de H. A. J. Munro (4.ª ed., Cambridge, 1886; reimpresión de 1900), con el texto latino de Wikisource en paralelo. Cada párrafo lleva el número del verso latino en que empieza",
+   "licencia_original": "Texto latino de Wikisource en latín (CC BY-SA 4.0); el poema y la versión de Munro son de dominio público. Traducción del proyecto (CC BY 4.0), revisable"
   },
   "lxx": {
    "clase": "cc-by-sa",

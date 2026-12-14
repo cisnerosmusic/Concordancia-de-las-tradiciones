@@ -24,6 +24,7 @@ CC BY-SA 4.0 de terceros: uso libre citando a sus autores; lo derivado debe comp
 | Ruta | Nota |
 |---|---|
 | `biblioteca/kum/` | Versión china de Kumarajiva (402), de dominio público; transcripción de Wikisource en chino (CC BY-SA 4.0). |
+| `biblioteca/lat/` | Texto latino de Lucrecio en Wikisource en latín (CC BY-SA 4.0); el poema es de dominio público. |
 | `biblioteca/lxx/` | Septuaginta de Swete (dominio público) en la transcripción de First1KGreek, CC BY-SA 4.0. |
 | `biblioteca/non/` | Textos nórdicos de Wikisource en islandés (CC BY-SA 4.0): la Völuspá de Bugge (1867) normalizada y el Hávamál en ortografía moderna; los poemas son de dominio público. |
 | `biblioteca/upn/` | Sánscrito de Wikisource en sánscrito (CC BY-SA 4.0), numerado por vedicscriptures/upanishads; el texto antiguo es de dominio público. |
@@ -121,6 +122,7 @@ CC BY 4.0 (obra del proyecto): uso libre, incluso comercial, citando la autoría
 | `biblioteca/koj/` | Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Chamberlain (1882), de dominio público. |
 | `biblioteca/ldm/` | Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Renouf y Naville (1904), de dominio público. |
 | `biblioteca/lok/` | Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Bellows (1923), de dominio público. |
+| `biblioteca/luc/` | Traducción del proyecto (CC BY 4.0) desde el latín, con ayuda de la versión inglesa de Munro (1886), de dominio público. |
 | `biblioteca/mab/` | Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Lady Charlotte Guest (1838–1849), de dominio público. |
 | `biblioteca/man/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
 | `biblioteca/mara/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |

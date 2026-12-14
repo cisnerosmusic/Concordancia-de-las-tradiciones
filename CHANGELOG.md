@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## v0.6.61 · 2026-12-14 · Lucrecio, libros I y V
+
+- En el estante «Grecia y Roma», los libros I y V de De la naturaleza de las cosas de Lucrecio, completos, traducidos por el proyecto desde el latín con ayuda de la versión inglesa de Munro, con el texto latino de Wikisource en paralelo: los átomos, el vacío y el universo infinito; el nacimiento del mundo, de la vida y de la civilización.
+- Notas del proyecto sobre los nombres míticos, los versos repetidos y las lagunas del manuscrito.
+- La fuente «Lucrecio» remite ahora a la Biblioteca.
+
 ## v0.6.60 · 2026-12-14 · Yijing (selección)
 
 - En el estante «China», una selección del Yijing, el Libro de los Cambios, traducida por el proyecto desde la versión inglesa de James Legge (1882), con el texto chino al lado de cada párrafo: los hexagramas 1, 2, 11, 12, 63 y 64; los capítulos 1, 4, 5, 9 y 11 de la primera parte del Gran Comentario y el capítulo 2 de la segunda; los capítulos 1 a 10 del Comentario sobre los trigramas.

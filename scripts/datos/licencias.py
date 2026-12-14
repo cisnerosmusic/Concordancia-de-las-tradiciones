@@ -45,6 +45,8 @@ BIBLIOTECA={
  'aton':('proyecto','Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Breasted (1912), de dominio público.'),
  'ldm':('proyecto','Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Renouf y Naville (1904), de dominio público.'),
  'pth':('proyecto','Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Gunn (1906), de dominio público.'),
+ 'luc':('proyecto','Traducción del proyecto (CC BY 4.0) desde el latín, con ayuda de la versión inglesa de Munro (1886), de dominio público.'),
+ 'lat':('cc-by-sa','Texto latino de Lucrecio en Wikisource en latín (CC BY-SA 4.0); el poema es de dominio público.'),
  'tim':('proyecto','Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Bury (1929), de dominio público; digitalización de Perseus Digital Library (CC BY-SA 4.0).'),
  'vaj':('proyecto','Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Max Müller (1894), de dominio público.'),
  'kum':('cc-by-sa','Versión china de Kumarajiva (402), de dominio público; transcripción de Wikisource en chino (CC BY-SA 4.0).'),
