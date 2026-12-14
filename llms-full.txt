@@ -1,6 +1,6 @@
 # Atlas Comparado de las Culturas: texto completo
 
-Versión 0.6.45 (2026-12-13). Autor: Ernesto Cisneros Cino. Licencia de la obra del proyecto: CC BY 4.0. Fuente: https://concordancia.ernestocisneros.art
+Versión 0.6.46 (2026-12-13). Autor: Ernesto Cisneros Cino. Licencia de la obra del proyecto: CC BY 4.0. Fuente: https://concordancia.ernestocisneros.art
 
 Este archivo reúne solo la obra del proyecto (fichas, fuentes, escuelas, preguntas y comparaciones): no reproduce los textos de terceros de uso no comercial. Las menciones del Talmud, el Documento de Damasco o el Zhuangzi que aparecen aquí son referencias y resúmenes del proyecto, no esos textos.
 
@@ -2860,7 +2860,7 @@ Cautela: Cuatro contextos sin relación entre sí; Maquiavelo y Hobbes no conoci
 - Lengua: Sánscrito védico tardío
 - Autoría: Anónima; ligada al Samaveda. Una de las Upanishads más antiguas.
 - Contexto: Diálogos sobre el Atman y el Brahman («tú eres eso», 6.8.7) y sobre el sentido interior del sacrificio.
-- Texto: F. Max Müller, Sacred Books of the East 1 (1879), dominio público; se parafrasea.
+- Texto: F. Max Müller, Sacred Books of the East 1 (1879), dominio público; se parafrasea. El libro 6 está completo en la Biblioteca, desde la versión de Hume (1921), con el sánscrito.
 
 ## Bṛhadāraṇyaka Upaniṣad
 
@@ -2869,7 +2869,7 @@ Cautela: Cuatro contextos sin relación entre sí; Maquiavelo y Hobbes no conoci
 - Lengua: Sánscrito védico
 - Autoría: Anónima; enseñanzas atribuidas al sabio Yājñavalkya.
 - Contexto: Una de las Upanishads más antiguas: el ātman, el brahman y, en 4.4.5, la idea de que uno llega a ser según sus actos, raíz de la doctrina del karma.
-- Texto: Traducción de F. Max Müller (Sacred Books of the East 15, 1884), dominio público; se parafrasea.
+- Texto: Traducción de F. Max Müller (Sacred Books of the East 15, 1884), dominio público; se parafrasea. Los pasajes 1.4, 2.4 y 4.4 están en la Biblioteca, desde la versión de Hume (1921), con el sánscrito.
 
 ## Himnos homéricos
 

@@ -22,7 +22,9 @@ CC BY-SA 4.0 de terceros: uso libre citando a sus autores; lo derivado debe comp
 
 | Ruta | Nota |
 |---|---|
+| `biblioteca/kum/` | Versión china de Kumarajiva (402), de dominio público; transcripción de Wikisource en chino (CC BY-SA 4.0). |
 | `biblioteca/lxx/` | Septuaginta de Swete (dominio público) en la transcripción de First1KGreek, CC BY-SA 4.0. |
+| `biblioteca/upn/` | Sánscrito de Wikisource en sánscrito (CC BY-SA 4.0), numerado por vedicscriptures/upanishads; el texto antiguo es de dominio público. |
 
 ## CC BY 4.0 de terceros (citar a sus autores)
 
@@ -56,7 +58,6 @@ Dominio público o CC0: sin restricciones.
 | `biblioteca/grc/` | Nestle 1904, dominio público; datos digitales CC0. |
 | `biblioteca/heb/` | Hebreo del Códice de Leningrado según UXLC (Tanach.us), de libre copia. |
 | `biblioteca/hmp/` | Texto castellano del siglo XVI, de dominio público. |
-| `biblioteca/kum/` | Versión china de Kumarajiva (402), de dominio público; transcripción de Wikisource en chino (CC BY-SA 4.0). |
 | `biblioteca/pli/` | Pali del Kālāma Sutta y del Dhammapada (edición Mahāsaṅgīti) en SuttaCentral, CC0. |
 | `biblioteca/plt/` | Texto griego de Burnet (1902), de dominio público; digitalización de Perseus Digital Library (CC BY-SA 4.0). |
 | `biblioteca/popv/` | Texto castellano de dominio público (edición de 1857). |
@@ -119,6 +120,7 @@ CC BY 4.0 (obra del proyecto): uso libre, incluso comercial, citando la autoría
 | `biblioteca/tim/` | Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Bury (1929), de dominio público; digitalización de Perseus Digital Library (CC BY-SA 4.0). |
 | `biblioteca/tom/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
 | `biblioteca/ttc/` | Traducción del proyecto (CC BY 4.0) desde el chino de la recensión de Wang Bi (dominio público, transcripción de Wikisource), cotejada con Legge 1891 (dominio público). |
+| `biblioteca/upa/` | Traducción del proyecto (CC BY 4.0) desde la versión inglesa de R. E. Hume (1921), de dominio público. |
 | `biblioteca/vae/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
 | `biblioteca/vaj/` | Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Max Müller (1894), de dominio público. |
 | `biblioteca/vnd/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |

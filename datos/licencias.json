@@ -261,7 +261,7 @@
    "licencia_original": "Versión inglesa de dominio público. Traducción del proyecto (CC BY 4.0), revisable; no se ha cotejado con el original japonés"
   },
   "kum": {
-   "clase": "dp",
+   "clase": "cc-by-sa",
    "nota": "Versión china de Kumarajiva (402), de dominio público; transcripción de Wikisource en chino (CC BY-SA 4.0).",
    "edicion": "Versión china de Kumarajiva (金剛般若波羅蜜經, 402 d. C.), según la edición de Jiang Weinong (basada en la copia de Liu Gongquan hallada en Dunhuang, con 62 caracteres añadidos de la versión de Bodhiruci), transcrita en Wikisource en chino",
    "licencia_original": "Texto chino de dominio público. Transcripción de Wikisource en chino (CC BY-SA 4.0)"
@@ -421,6 +421,18 @@
    "nota": "Traducción del proyecto (CC BY 4.0) desde el chino de la recensión de Wang Bi (dominio público, transcripción de Wikisource), cotejada con Legge 1891 (dominio público).",
    "edicion": "Traducción directa del chino clásico por el proyecto, sobre la recensión de Wang Bi (siglo III) transcrita en Wikisource en chino, cotejada con la versión inglesa de James Legge («The Tao Teh King», Sacred Books of the East, vol. 39, 1891), de dominio público",
    "licencia_original": "Texto chino antiguo, de dominio público. Versión de Legge, de dominio público (Legge murió en 1897). Traducción española del proyecto, revisable. Sin pinyin en esta versión"
+  },
+  "upa": {
+   "clase": "proyecto",
+   "nota": "Traducción del proyecto (CC BY 4.0) desde la versión inglesa de R. E. Hume (1921), de dominio público.",
+   "edicion": "Upanishads (selección): Isha, Kena, Katha, Mundaka y Mandukya completas; Chandogya 6 y Brihadaranyaka 1.4, 2.4 y 4.4. Traducción del proyecto a partir de la versión inglesa de Robert Ernest Hume, «The Thirteen Principal Upanishads» (Oxford University Press, 1921)",
+   "licencia_original": "Versión inglesa de Hume de dominio público (Hume murió en 1948). Traducción del proyecto (CC BY 4.0), revisable"
+  },
+  "upn": {
+   "clase": "cc-by-sa",
+   "nota": "Sánscrito de Wikisource en sánscrito (CC BY-SA 4.0), numerado por vedicscriptures/upanishads; el texto antiguo es de dominio público.",
+   "edicion": "Texto sánscrito de las Upanishads en devanagari, según las transcripciones de Wikisource en sánscrito, numeradas por el conjunto de datos vedicscriptures/upanishads (GitHub)",
+   "licencia_original": "Transcripciones de Wikisource en sánscrito, CC BY-SA 4.0 (créditos de los colaboradores en sa.wikisource.org); separación y numeración de vedicscriptures/upanishads. El texto antiguo es de dominio público"
   },
   "vae": {
    "clase": "proyecto",

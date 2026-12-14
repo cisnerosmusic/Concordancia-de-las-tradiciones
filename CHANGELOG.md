@@ -1,5 +1,12 @@
 # Registro de cambios
 
+## v0.6.46 · 2026-12-14 · Upanishads (selección)
+
+- Entra en la Biblioteca, en el estante «India», una selección de Upanishads en traducción del proyecto desde la versión inglesa de R. E. Hume (1921): Isha, Kena, Katha, Mundaka y Mandukya completas; el libro 6 de la Chandogya (Uddalaka enseña a Shvetaketu: «tú eres eso»); también los pasajes 1.4 (la creación desde el Ser), 2.4 (Yajnavalkya y Maitreyi) y 4.4 (la muerte, el karma y la liberación) de la Brihadaranyaka.
+- Cada verso lleva en paralelo el sánscrito de Wikisource en sánscrito (CC BY-SA 4.0), en la numeración de vedicscriptures/upanishads. La numeración de la traducción sigue la sánscrita.
+- Introducción de contexto en ocho apartados para la traducción y para el sánscrito. Las fuentes «Chāndogya Upaniṣad» y «Bṛhadāraṇyaka Upaniṣad» del atlas enlazan ahora con la Biblioteca (6.8 y 4.4).
+- La transcripción china del Sutra del Diamante figura ahora como CC BY-SA 4.0, la licencia de Wikisource.
+
 ## v0.6.45 · 2026-12-14 · El Sutra del Diamante, completo
 
 - El Sutra del Diamante (Vajracchedikā Prajñāpāramitā) entra completo en la Biblioteca, en el estante «India»: sus 32 secciones en traducción del proyecto desde la versión inglesa de Max Müller (Sacred Books of the East 49, 1894), hecha sobre el sánscrito.
