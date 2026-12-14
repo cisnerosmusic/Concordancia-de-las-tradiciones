@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## v0.6.37 · 2026-12-14 · Camino «Las aguas que lo cubrieron todo»
+
+- Nuevo camino para curiosos: «¿Por qué tantos pueblos cuentan un diluvio?». Desde la tablilla que George Smith leyó en 1872 hasta Atrahasis, la Tablilla del Arca, las dos versiones entrelazadas del Génesis, Manu y el pez, Deucalión y Pirra, los hombres de madera del Popol Vuh, Nüwa y Yu el Grande. Revisa las hipótesis geológicas (Ur, el mar Negro, el río Amarillo, la subida del mar tras la glaciación) y cierra con el balance de lo que sabemos, lo que se supone y lo que no sabremos. Enlaza con los textos de la Biblioteca.
+
 ## v0.6.36 · 2026-12-14 · Camino «El primer dios»
 
 - Nuevo camino para curiosos: «¿Cuál fue el primer dios de los hombres?». Recorre el Hombre león de Hohlenstein-Stadel, la Venus de Willendorf, el «Hechicero» de Trois-Frères, Göbekli Tepe y los cráneos de Jericó; presenta las teorías de Tylor, Schmidt y Gimbutas y la ciencia cognitiva; termina con *Dyēus ph₂tēr, el «padre cielo» reconstruido, y las preguntas del Rigveda. Cierra con un balance: lo que sabemos, lo que se supone y lo que no sabremos.

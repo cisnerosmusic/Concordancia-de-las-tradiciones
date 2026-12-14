@@ -1566,6 +1566,212 @@
     "Barrett, J. L. <i>Why Would Anyone Believe in God?</i> Walnut Creek: AltaMira, 2004.",
     "West, M. L. <i>Indo-European Poetry and Myth</i>. Oxford: Oxford University Press, 2007."
    ]
+  },
+  {
+   "id": "diluvio",
+   "t": "Las aguas que lo cubrieron todo",
+   "q": "¿Por qué tantos pueblos cuentan un diluvio?",
+   "intro": "Un dios o los dioses deciden acabar con la humanidad; las aguas lo cubren todo; unos pocos sobreviven en una barca y vuelven a poblar el mundo. Esta historia aparece en Mesopotamia, en la Biblia, en la India, en Grecia, en el Popol Vuh. ¿Por qué? ¿Se copiaron unos a otros? ¿Recuerdan todos una misma catástrofe? ¿O es que las inundaciones son tan humanas como el miedo? Este camino compara los relatos, separa los que dependen unos de otros de los que nacieron por su cuenta y revisa qué dice la geología.",
+   "etapas": [
+    {
+     "t": "Una tablilla en un almacén de Londres",
+     "p": [
+      "En noviembre de 1872, George Smith, un antiguo grabador de billetes que había aprendido solo a leer la escritura cuneiforme, estudiaba en el Museo Británico tablillas traídas de la biblioteca del rey asirio Asurbanipal, en Nínive. En una de ellas leyó que una barca se posaba sobre un monte y que alguien soltaba una paloma para buscar tierra seca.",
+      "El 3 de diciembre presentó su traducción ante la Sociedad de Arqueología Bíblica; entre el público estaba el primer ministro, William Gladstone. Era la undécima tablilla de la Epopeya de Gilgamesh: un relato del diluvio escrito en Mesopotamia, más antiguo que los manuscritos conocidos del Génesis. El periódico Daily Telegraph pagó una expedición para que Smith buscara en Nínive los fragmentos que faltaban; los encontró."
+     ],
+     "ver": [
+      [
+       "lib",
+       "GIL-11",
+       "Leer Gilgamesh, tablilla XI: el diluvio"
+      ],
+      [
+       "ficha",
+       "gilgamesh",
+       "Gilgamesh"
+      ]
+     ]
+    },
+    {
+     "t": "Mil años antes que Noé",
+     "p": [
+      "Después de Smith aparecieron versiones más antiguas. En el poema de Atrahasis, copiado hacia 1640 a. C., los dioses han creado a los hombres para que trabajen por ellos; pero los hombres se multiplican y hacen tanto ruido que el dios Enlil no puede dormir. Primero envía epidemias y sequías; al final, el diluvio. El dios Enki, más astuto, avisa en secreto a Atrahasis para que construya una barca.",
+      "Una tablilla de hacia 1750 a. C., estudiada por Irving Finkel en el Museo Británico, da incluso las instrucciones de construcción: la barca es redonda, de cuerda tejida con costillas de madera, como los coracles que se usaron en el Éufrates hasta el siglo XX. En la versión sumeria el superviviente se llama Ziusudra; en la de Gilgamesh, Utnapishtim; el sacerdote babilonio Beroso, que escribió en griego hacia 280 a. C., lo llama Xisutros."
+     ],
+     "cautela": "Los textos mesopotámicos más antiguos sobre el diluvio son unos mil años anteriores a la redacción del Génesis, pero eso no dice cuándo empezó a contarse la historia de Noé de forma oral.",
+     "ver": [
+      [
+       "lib",
+       "ATR-1",
+       "Leer Atrahasis: «el diluvio que has ordenado»"
+      ],
+      [
+       "fuente",
+       "arca",
+       "La Tablilla del Arca"
+      ],
+      [
+       "lib",
+       "BER-1",
+       "Leer a Beroso: Xisutros y el diluvio"
+      ]
+     ]
+    },
+    {
+     "t": "Dos relatos en uno",
+     "p": [
+      "El parecido de Gilgamesh con el Génesis es demasiado preciso para ser casual: el aviso a un solo hombre justo, la barca calafateada con betún, los animales, el monte donde se posa, las aves que se sueltan para ver si hay tierra seca, el sacrificio final cuyo olor agrada a la divinidad. Casi todos los especialistas aceptan que el relato bíblico recoge una tradición mesopotámica y la transforma: ya no hay dioses enfadados por el ruido, sino un solo Dios que juzga la violencia humana y luego promete no volver a destruir la tierra.",
+      "Si se lee despacio Génesis 6–9 aparecen detalles que no encajan: Noé mete en el arca una pareja de cada animal (6:19), pero luego siete parejas de los animales puros (7:2); el diluvio dura cuarenta días (7:17) o ciento cincuenta (7:24). Muchos estudiosos explican estas dobles versiones porque el texto final entrelaza dos relatos anteriores. El Corán vuelve a contar la historia de Noé (Nuh) varias veces, sobre todo como un profeta al que su pueblo no quiso escuchar."
+     ],
+     "cautela": "La hipótesis de las dos fuentes entrelazadas es mayoritaria en el estudio académico de la Biblia, pero no unánime; hay quien lee el texto como una sola composición con repeticiones deliberadas.",
+     "ver": [
+      [
+       "lib",
+       "GEN-7",
+       "Leer Génesis 7"
+      ],
+      [
+       "lib",
+       "GEN-8",
+       "Leer Génesis 8: el cuervo y la paloma"
+      ],
+      [
+       "ficha",
+       "noe",
+       "Noé y el diluvio"
+      ],
+      [
+       "lib",
+       "COR-11",
+       "Leer el Corán, sura 11"
+      ]
+     ]
+    },
+    {
+     "t": "Un pez que crece",
+     "p": [
+      "En la India, el Shatapatha Brahmana, un texto ritual compuesto entre los siglos VIII y VI a. C., cuenta otra versión. Una mañana, mientras se lava las manos, Manu encuentra un pececillo que le pide protección: «Cuídame y yo te salvaré». Manu lo cría en una jarra, luego en un estanque, luego en el mar. El pez le anuncia el diluvio; Manu construye una barca, ata la cuerda al cuerno del pez y este lo lleva hasta una montaña del norte.",
+      "Manu se salva solo, sin familia y sin animales. De la ofrenda que hace después nace una mujer, Ida, con la que vuelve a empezar la humanidad. En relatos posteriores el pez es una forma del dios Vishnu, su primer avatar."
+     ],
+     "cautela": "No hay acuerdo sobre si el relato de Manu procede de Mesopotamia o nació en la India: hubo contactos comerciales antiguos entre ambas regiones, pero el relato indio es muy distinto en casi todo.",
+     "ver": [
+      [
+       "lib",
+       "SB1-1",
+       "Leer el Shatapatha Brahmana: Manu y el pez"
+      ]
+     ]
+    },
+    {
+     "t": "Piedras que se vuelven personas",
+     "p": [
+      "Los griegos tenían su propio diluvio. Zeus, harto de la maldad de los hombres de la edad de bronce, inunda la tierra. Por consejo de su padre Prometeo, Deucalión construye un cofre y se salva con su mujer, Pirra; tras nueve días y nueve noches el cofre se posa en el monte Parnaso.",
+      "Solos en un mundo vacío, piden consejo a los dioses. El oráculo les ordena arrojar a su espalda «los huesos de su madre». Entienden que la madre es la Tierra y sus huesos, las piedras: las que lanza Deucalión se convierten en hombres; las que lanza Pirra, en mujeres. Lo cuentan Apolodoro y, con más arte, Ovidio en las Metamorfosis."
+     ],
+     "ver": [
+      [
+       "fuente",
+       "deu",
+       "Deucalión y Pirra"
+      ],
+      [
+       "ficha",
+       "tierra",
+       "La Tierra como madre"
+      ]
+     ]
+    },
+    {
+     "t": "Ni castigo ni barca",
+     "p": [
+      "En América hubo destrucciones por agua, pero con otra lógica. En el Popol Vuh maya, los dioses hacen primero hombres de barro, que se deshacen; luego, hombres de madera, que no tienen alma ni memoria de sus creadores. Para acabar con ellos envían un diluvio y una lluvia oscura; los animales y hasta las piedras de moler se rebelan contra ellos. Los pocos que sobreviven son los monos. En la tradición mexica, una de las edades anteriores del mundo, el Sol de agua, terminó también en inundación.",
+      "En China el gran relato no es de castigo sino de trabajo. La diosa Nüwa repara el cielo roto y detiene las aguas; después, Yu el Grande pasa trece años abriendo cauces y dragando ríos hasta domar la inundación. Por ese mérito funda la primera dinastía, la Xia. Lo que salva no es una barca: es la ingeniería."
+     ],
+     "ver": [
+      [
+       "lib",
+       "POP-1",
+       "Leer el Popol Vuh: los hombres de madera"
+      ],
+      [
+       "lib",
+       "NUW-1",
+       "Leer el Huainanzi: Nüwa repara el cielo"
+      ],
+      [
+       "lib",
+       "HMP-1",
+       "Leer la Historia de los mexicanos por sus pinturas"
+      ]
+     ]
+    },
+    {
+     "t": "¿Hubo un diluvio?",
+     "p": [
+      "En 1929, Leonard Woolley excavó en Ur, en Irak, una capa de limo de unos dos metros y medio, sin restos humanos, y anunció que había encontrado el diluvio de Noé. Pronto se vio que era una inundación local: no aparecía en otras ciudades cercanas ni en las mismas fechas. En 1997, los geólogos William Ryan y Walter Pitman propusieron que el Mediterráneo había irrumpido de golpe en el mar Negro, entonces un lago, hacia el 5600 a. C. La idea tuvo mucho eco; varios estudios posteriores apuntan a una subida mucho más lenta.",
+      "Hay casos mejor documentados de inundaciones reales que pudieron dejar huella en relatos. En 2016, un equipo chino fechó hacia 1920 a. C. una enorme avenida del río Amarillo, provocada por un terremoto y por la rotura de una presa natural. Lo relacionó con el diluvio de Yu. En Australia, los geógrafos Patrick Nunn y Nicholas Reid reunieron relatos aborígenes de 21 lugares de la costa que describen el mar cubriendo tierras que hoy están sumergidas: si son recuerdos, tienen más de 7.000 años, cuando el mar alcanzó su nivel actual.",
+      "Al final de la última glaciación, el mar subió unos 120 metros en pocos miles de años. Muchos pueblos costeros vieron cómo el agua se tragaba sus tierras; los ríos se desbordan en todas partes. Ninguna capa geológica muestra, en cambio, una inundación que cubriera a la vez toda la tierra."
+     ],
+     "cautela": "Relacionar un relato con un suceso geológico concreto es siempre una hipótesis. El estudio sobre el río Amarillo y el de los relatos aborígenes han sido discutidos por otros especialistas.",
+     "ver": [
+      [
+       "sec",
+       "mundo",
+       "El mapa del atlas"
+      ],
+      [
+       "ficha",
+       "oral",
+       "La tradición oral como biblioteca"
+      ]
+     ]
+    },
+    {
+     "t": "Lo que sabemos, lo que se supone y lo que no sabremos",
+     "p": [
+      "Lo que sabemos. El relato mesopotámico del diluvio es muy antiguo y el del Génesis depende de él. Hay relatos de inundaciones en casi todo el mundo, pero no son iguales: unos son castigo divino, otros un error de los dioses, otros el fin de una edad del mundo, otros una obra de ingeniería. No hay pruebas geológicas de un diluvio universal.",
+      "Lo que se supone. Que detrás de algunos relatos hay inundaciones reales (el fin del hielo, ríos desbordados, quizá el mar Negro); también, que los relatos viajaron por las rutas del comercio. Es razonable; en cada caso concreto se discute.",
+      "Lo que probablemente no sabremos nunca. Quién contó la primera historia de un diluvio, ni si los relatos del Viejo y del Nuevo Mundo comparten algún origen remoto o nacieron por separado del mismo miedo al agua."
+     ]
+    }
+   ],
+   "preguntas": [
+    "¿Por qué crees que en tantos relatos se salva una sola familia y no un pueblo entero?",
+    "Si los dioses de Atrahasis destruyen a los hombres por hacer ruido y el Dios del Génesis por su violencia, ¿qué dice cada relato de su idea de lo divino?",
+    "¿Conoces alguna inundación en tu tierra que se recuerde todavía en historias o canciones?"
+   ],
+   "sigue": [
+    [
+     "ficha",
+     "noe",
+     "Noé y el diluvio"
+    ],
+    [
+     "ficha",
+     "gilgamesh",
+     "Gilgamesh"
+    ],
+    [
+     "ficha",
+     "creacion",
+     "La creación"
+    ],
+    [
+     "camino",
+     "primerdios",
+     "El primer dios"
+    ]
+   ],
+   "bib": [
+    "Smith, G. «The Chaldean Account of the Deluge». <i>Transactions of the Society of Biblical Archaeology</i> 2 (1873), pp. 213–234.",
+    "Lambert, W. G. y A. R. Millard. <i>Atra-ḫasīs: The Babylonian Story of the Flood</i>. Oxford: Clarendon Press, 1969.",
+    "Finkel, I. <i>The Ark Before Noah: Decoding the Story of the Flood</i>. Londres: Hodder &amp; Stoughton, 2014.",
+    "Woolley, C. L. <i>Ur of the Chaldees</i>. Londres: Ernest Benn, 1929.",
+    "Ryan, W. B. F. y W. C. Pitman. <i>Noah's Flood: The New Scientific Discoveries About the Event That Changed History</i>. Nueva York: Simon &amp; Schuster, 1998.",
+    "Wu, Q. y otros. «Outburst flood at 1920 BCE supports historicity of China's Great Flood and the Xia dynasty». <i>Science</i> 353 (2016), pp. 579–582.",
+    "Nunn, P. D. y N. J. Reid. «Aboriginal Memories of Inundation of the Australian Coast Dating from More than 7000 Years Ago». <i>Australian Geographer</i> 47, 1 (2016), pp. 11–47.",
+    "Dundes, A. (ed.). <i>The Flood Myth</i>. Berkeley: University of California Press, 1988."
+   ]
   }
  ],
  "proximos": []
