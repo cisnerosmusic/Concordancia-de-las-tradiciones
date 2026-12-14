@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## v0.6.58 · 2026-12-14 · Culhwch y Olwen
+
+- En el estante «Mundo celta», Culhwch y Olwen completo, el relato artúrico más antiguo en prosa, en traducción del proyecto desde la versión inglesa de Lady Charlotte Guest: unas 13.500 palabras en cinco partes (el nacimiento de Culhwch y el catálogo de la corte de Arturo; la búsqueda de Olwen; las tareas del gigante Ysbaddaden; la espada de Gwrnach y la liberación de Mabon; la caza de Twrch Trwyth y la boda).
+- Introducción de ocho campos, con el Arturo galés anterior a la novela francesa y las cautelas sobre las identificaciones con dioses celtas.
+- La fuente «Culhwch y Olwen» se añade al catálogo.
+
 ## v0.6.57 · 2026-12-14 · Mabinogi
 
 - Nuevo estante «Mundo celta» en la Biblioteca, con las Cuatro Ramas del Mabinogi completas (Pwyll, Branwen, Manawydan y Math) en traducción del proyecto desde la versión inglesa de Lady Charlotte Guest: unas 22.300 palabras, con los nombres en la grafía galesa moderna.

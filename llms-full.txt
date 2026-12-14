@@ -1,6 +1,6 @@
 # Atlas Comparado de las Culturas: texto completo
 
-Versión 0.6.57 (2026-12-13). Autor: Ernesto Cisneros Cino. Licencia de la obra del proyecto: CC BY 4.0. Fuente: https://concordancia.ernestocisneros.art
+Versión 0.6.58 (2026-12-13). Autor: Ernesto Cisneros Cino. Licencia de la obra del proyecto: CC BY 4.0. Fuente: https://concordancia.ernestocisneros.art
 
 Este archivo reúne solo la obra del proyecto (fichas, fuentes, escuelas, preguntas y comparaciones): no reproduce los textos de terceros de uso no comercial. Las menciones del Talmud, el Documento de Damasco o el Zhuangzi que aparecen aquí son referencias y resúmenes del proyecto, no esos textos.
 
@@ -4319,6 +4319,15 @@ Cautela: Cuatro contextos sin relación entre sí; Maquiavelo y Hobbes no conoci
 - Autoría: Anónimo; redactado probablemente entre fines del siglo XI y comienzos del XII. Se conserva en el Libro Blanco de Rhydderch (hacia 1350) y el Libro Rojo de Hergest (hacia 1382–1410).
 - Contexto: Cuatro relatos enlazados de la Gales medieval: Pwyll y Rhiannon, Branwen y Bendigeidfran, el encantamiento de Dyfed, Gwydion, Lleu y Blodeuedd.
 - Texto: Las cuatro ramas completas en la Biblioteca, traducidas por el proyecto desde la versión inglesa de Lady Charlotte Guest, de dominio público.
+
+## Culhwch y Olwen
+
+- Tradición: Europa del norte
+- Fecha: c. 1350–1410 d. C.
+- Lengua: Galés medio
+- Autoría: Anónimo; redactado probablemente hacia 1100. Se conserva en el Libro Blanco de Rhydderch (hacia 1350) y el Libro Rojo de Hergest (hacia 1382–1410).
+- Contexto: El relato artúrico más antiguo en prosa: Culhwch, primo de Arturo, debe cumplir las tareas del gigante Ysbaddaden para casarse con su hija Olwen; incluye la liberación de Mabon y la caza del jabalí Twrch Trwyth.
+- Texto: Completo en la Biblioteca, traducido por el proyecto desde la versión inglesa de Lady Charlotte Guest, de dominio público.
 
 ## Jami, Yusuf y Zulaija
 

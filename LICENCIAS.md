@@ -89,6 +89,7 @@ CC BY 4.0 (obra del proyecto): uso libre, incluso comercial, citando la autoría
 | `biblioteca/bun/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
 | `biblioteca/ciro/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
 | `biblioteca/cor/` | Traducción del proyecto desde textos de dominio público (vía fawazahmed0/quran-api, Unlicense). |
+| `biblioteca/cul/` | Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Lady Charlotte Guest (1838–1849), de dominio público. |
 | `biblioteca/dhp/` | Traducción del proyecto (CC BY 4.0) desde el pali (SuttaCentral, CC0), guiada por Sujato (CC0) y cotejada con Müller 1881 (dominio público). |
 | `biblioteca/edda/` | Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Anderson (1880), de dominio público. |
 | `biblioteca/edp/` | Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Bellows (1923), de dominio público. |

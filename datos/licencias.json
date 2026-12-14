@@ -128,6 +128,12 @@
    "edicion": "Corán. Texto árabe uthmaní (lectura de Ḥafṣ) y traducción del proyecto desde el árabe, con apoyo de Rodwell (1861), Palmer (1880) y Pickthall (1930)",
    "licencia_original": "Texto árabe e inglés de dominio público, vía fawazahmed0/quran-api (Unlicense). Traducción completa del proyecto (114 suras, 6.236 aleyas), revisable."
   },
+  "cul": {
+   "clase": "proyecto",
+   "nota": "Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Lady Charlotte Guest (1838–1849), de dominio público.",
+   "edicion": "Culhwch y Olwen, completo; traducción del proyecto desde la versión inglesa de Lady Charlotte Guest, «Kilhwch and Olwen», en The Mabinogion (1838–1849; texto de Project Gutenberg, n.º 5160). La división en cinco partes es del proyecto",
+   "licencia_original": "Versión inglesa de dominio público. Traducción del proyecto (CC BY 4.0), revisable; no se ha cotejado con el texto galés medio"
+  },
   "dhp": {
    "clase": "proyecto",
    "nota": "Traducción del proyecto (CC BY 4.0) desde el pali (SuttaCentral, CC0), guiada por Sujato (CC0) y cotejada con Müller 1881 (dominio público).",
