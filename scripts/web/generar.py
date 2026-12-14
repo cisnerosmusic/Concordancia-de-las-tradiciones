@@ -608,6 +608,15 @@ cuerpo = f'''{BUSCAR_CSS}<h1>Buscar en el atlas</h1>
 pagina('buscar/', 'Buscar en el atlas', desc, cuerpo, [{'@type': 'SearchResultsPage', 'name': 'Buscar en el atlas', 'url': BASE + '/buscar/', 'inLanguage': 'es', 'isPartOf': {'@id': BASE + '/#website'}}],
        [('Buscar', 'buscar/')], '0.5', 'website')
 
+# /biblioteca/ solo guarda los JSON de los textos: quien llega a esa dirección va a la lista de textos.
+# GitHub Pages no permite redirecciones 301; se usa una página mínima con refresco, enlace canónico y noindex.
+SALIDA['biblioteca/index.html'] = (
+    '<!DOCTYPE html>\n<html lang="es">\n<head>\n<meta charset="utf-8">\n<title>Biblioteca: textos del atlas</title>\n'
+    '<meta name="robots" content="noindex, follow">\n<link rel="canonical" href="%s/textos/">\n'
+    '<meta http-equiv="refresh" content="0; url=../textos/">\n</head>\n<body>\n'
+    '<p>La Biblioteca está en <a href="../textos/">Textos de la Biblioteca</a> y, para leer, en la <a href="../#biblioteca">Biblioteca interactiva</a>.</p>\n'
+    '</body>\n</html>\n') % BASE
+
 # ---------- sitemap ----------
 urls = [('', '1.0')] + PAGINAS
 # Imágenes de cada URL para el sitemap: las escenas de la portada (leídas de index.html) y la ilustración de cada camino.

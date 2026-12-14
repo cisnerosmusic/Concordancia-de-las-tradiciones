@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## v0.6.32 · 2026-12-13 · /biblioteca/ redirige; la comprobación de datos, reparada
+
+- La dirección /biblioteca/ (antes un error 404: la carpeta solo guarda los JSON de los textos) lleva ahora a la lista de textos (/textos/), con enlace canónico y sin indexarse.
+- La comprobación automática de los datos (GitHub Actions, «Datos abiertos al día») fallaba desde la v0.6.20: el guion que alinea las escenas usaba una variable llamada S, el mismo nombre que la constante de datos de las figuras, y el lector de datos encontraba dos. La variable se renombra; la comprobación vuelve a pasar. La web publicada no se vio afectada: el despliegue de GitHub Pages es independiente y terminó bien en todas las versiones.
+- Revisado a raíz de una auditoría externa: el mapa del sitio no tiene saltos de línea dentro de las direcciones ni de las fechas (cada entrada va en una sola línea; el archivo es XML válido); los cortes que se vieron vienen de la herramienta que lo mostró. Las fechas de modificación se calculan por el contenido de cada página: hoy coinciden porque todas las páginas se publicaron y revisaron el mismo día; a partir de ahora cada una cambiará solo cuando cambie su contenido.
+
 ## v0.6.31 · 2026-12-13 · icono nuevo e imagen para compartir la portada
 
 - Icono nuevo del atlas, tomado de la cabecera: una estrella dorada de ocho puntas sobre la curva de la Tierra al amanecer. Se sirve como SVG para los navegadores modernos, como favicon.ico (16, 32 y 48 píxeles) para los antiguos y para los buscadores, y en PNG para iPhone (180) y para instalar la web como aplicación (192 y 512).
