@@ -128,6 +128,12 @@
    "edicion": "Snorri Sturluson, Edda menor (o Edda en prosa), Gylfaginning («La alucinación de Gylfi»), selección; traducción del proyecto desde la versión inglesa de Rasmus B. Anderson, The Younger Edda (1880; Project Gutenberg 18947)",
    "licencia_original": "Versión inglesa de dominio público. Traducción del proyecto (CC BY 4.0), revisable; no se ha cotejado con el original nórdico"
   },
+  "edp": {
+   "clase": "proyecto",
+   "nota": "Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Bellows (1923), de dominio público.",
+   "edicion": "Edda poética, Völuspá (La profecía de la vidente), las 66 estrofas; traducción del proyecto desde la versión inglesa de Henry Adams Bellows, The Poetic Edda (Nueva York, American-Scandinavian Foundation, 1923; Proyecto Gutenberg 73533), revisada contra el texto nórdico de Bugge (1867)",
+   "licencia_original": "Versión inglesa de dominio público. Traducción del proyecto (CC BY 4.0), revisable. Texto nórdico normalizado de Wikisource (CC BY-SA 4.0)"
+  },
   "en1": {
    "clase": "proyecto",
    "nota": "Traducción del proyecto (CC BY 4.0) desde un texto de dominio público.",
@@ -307,6 +313,12 @@
    "nota": "Traducción del proyecto (CC BY 4.0) desde un texto de dominio público.",
    "edicion": "Padhana Sutta (Sutta Nipata 3.2), traducción del proyecto desde la versión inglesa de V. Fausbøll en los «Sacred Books of the East», vol. 10, parte 2 (1881)",
    "licencia_original": "Texto inglés de dominio público (Fausbøll murió en 1908). Estrofas numeradas como en Fausbøll (424–448 en la numeración continua del Sutta Nipata). Traducción del proyecto, revisable"
+  },
+  "non": {
+   "clase": "cc-by-sa",
+   "nota": "Texto nórdico de Bugge (1867), de dominio público, en la normalización de Wikisource en islandés (CC BY-SA 4.0).",
+   "edicion": "",
+   "licencia_original": ""
   },
   "nuwa": {
    "clase": "proyecto",

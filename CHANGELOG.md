@@ -1,5 +1,12 @@
 # Registro de cambios
 
+## v0.6.50 · 2026-12-14 · Völuspá
+
+- Entra en la Biblioteca, en el estante «Escandinavia y Finlandia», la Völuspá (La profecía de la vidente), el primer poema de la Edda poética: las 66 estrofas en traducción del proyecto desde la versión inglesa de Bellows (1923), revisada contra el nórdico.
+- El texto nórdico antiguo de Bugge (1867), en la normalización de Wikisource, va en paralelo estrofa por estrofa, ordenado según la numeración de Bellows; una nota explica dónde difieren las dos numeraciones.
+- Introducción de ocho campos: los dos manuscritos, la lista interpolada de los enanos, la estrofa 65 del Hauksbók y la discusión sobre la influencia cristiana en el final. Los versos perdidos se marcan con «(…)».
+- La fuente «Eddas» enlaza ahora con la Völuspá en la Biblioteca.
+
 ## v0.6.49 · 2026-12-14 · Kalevala, runo 1
 
 - Entra en la Biblioteca el primer canto de la Kalevala de Elias Lönnrot (1849): el preludio del cantor, la creación del mundo a partir de los huevos rotos del pato sobre la rodilla de Ilmatar y el nacimiento de Väinämöinen. Los 344 versos, traducidos por el proyecto verso a verso desde el finés, con la versión inglesa de Kirby (1907) como apoyo.

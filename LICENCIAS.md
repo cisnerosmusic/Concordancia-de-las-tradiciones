@@ -24,6 +24,7 @@ CC BY-SA 4.0 de terceros: uso libre citando a sus autores; lo derivado debe comp
 |---|---|
 | `biblioteca/kum/` | Versión china de Kumarajiva (402), de dominio público; transcripción de Wikisource en chino (CC BY-SA 4.0). |
 | `biblioteca/lxx/` | Septuaginta de Swete (dominio público) en la transcripción de First1KGreek, CC BY-SA 4.0. |
+| `biblioteca/non/` | Texto nórdico de Bugge (1867), de dominio público, en la normalización de Wikisource en islandés (CC BY-SA 4.0). |
 | `biblioteca/upn/` | Sánscrito de Wikisource en sánscrito (CC BY-SA 4.0), numerado por vedicscriptures/upanishads; el texto antiguo es de dominio público. |
 
 ## CC BY 4.0 de terceros (citar a sus autores)
@@ -88,6 +89,7 @@ CC BY 4.0 (obra del proyecto): uso libre, incluso comercial, citando la autoría
 | `biblioteca/cor/` | Traducción del proyecto desde textos de dominio público (vía fawazahmed0/quran-api, Unlicense). |
 | `biblioteca/dhp/` | Traducción del proyecto (CC BY 4.0) desde el pali (SuttaCentral, CC0), guiada por Sujato (CC0) y cotejada con Müller 1881 (dominio público). |
 | `biblioteca/edda/` | Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Anderson (1880), de dominio público. |
+| `biblioteca/edp/` | Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Bellows (1923), de dominio público. |
 | `biblioteca/en1/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
 | `biblioteca/en2/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
 | `biblioteca/enu/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
