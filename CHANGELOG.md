@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## v0.6.27 · 2026-12-13 · las capas del tiempo, alineadas
+
+- En «Las capas del tiempo», la escena baja hasta que su línea dorada coincide con las pestañas de familias (Figuras, Motivos míticos… Saber y memoria), como ya se hizo con los botones de épocas en la historia del pensamiento. Solo en pantallas medianas y grandes.
+
 ## v0.6.26 · 2026-12-13 · nueva escena para «Cómo se construye y qué falta»
 
 - «Cómo se construye y qué falta» cambia de escena: las herramientas de la obra (sillares, mazo, compás, regla, rollos y un plano de arcos) en lugar del edificio terminado. Cuenta mejor que el atlas está en construcción.
