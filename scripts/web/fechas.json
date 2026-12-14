@@ -1,6 +1,6 @@
 {
 "acerca/": [
-"b4eac481a550",
+"d5c4f70e4478",
 "2026-12-13",
 "2026-12-13"
 ],
@@ -1370,7 +1370,7 @@
 "2026-12-13"
 ],
 "fuentes/samuel-johnson-the-history-of-the-yorubas/": [
-"4ddc635b1b59",
+"81e23ee0857d",
 "2026-12-13",
 "2026-12-13"
 ],
@@ -2250,7 +2250,7 @@
 "2026-12-13"
 ],
 "textos/": [
-"d1eb7c9b200c",
+"fa5e86552c94",
 "2026-12-13",
 "2026-12-13"
 ],
@@ -2446,6 +2446,11 @@
 ],
 "textos/historia-de-los-mexicanos-por-sus-pinturas/": [
 "bc39ababdf23",
+"2026-12-13",
+"2026-12-13"
+],
+"textos/historia-de-los-yorubas/": [
+"626ade1e7132",
 "2026-12-13",
 "2026-12-13"
 ],

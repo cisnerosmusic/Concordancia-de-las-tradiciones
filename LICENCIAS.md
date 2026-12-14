@@ -144,6 +144,7 @@ CC BY 4.0 (obra del proyecto): uso libre, incluso comercial, citando la autoría
 | `biblioteca/vaf/` | Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Bellows (1923), de dominio público. |
 | `biblioteca/vaj/` | Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Max Müller (1894), de dominio público. |
 | `biblioteca/vnd/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
+| `biblioteca/yor/` | Traducción del proyecto (CC BY 4.0) desde el texto inglés de Samuel Johnson (1921), de dominio público. |
 | `biblioteca/zam/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
 | `index.html` | Página, textos y código del proyecto. Las citas breves de terceros conservan su licencia. |
 | `datos/figuras.json` | Fichas del atlas (todas juntas). |

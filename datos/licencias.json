@@ -572,6 +572,12 @@
    "edicion": "Vendidad, selección (fargards 1, 2 y 19), traducción del proyecto desde la versión inglesa de James Darmesteter (Sacred Books of the East 4, 2.ª ed., 1895). Los otros diecinueve fargards no se incluyen: son casi todo ley de pureza ritual (cadáveres, impurezas, purificaciones, penas y expiaciones) y no aportan cruces con las fichas del atlas",
    "licencia_original": "Texto inglés de Darmesteter, de dominio público, tomado de sacred-texts.com. Traducción del proyecto, revisable"
   },
+  "yor": {
+   "clase": "proyecto",
+   "nota": "Traducción del proyecto (CC BY 4.0) desde el texto inglés de Samuel Johnson (1921), de dominio público.",
+   "edicion": "Samuel Johnson, The History of the Yorubas from the Earliest Times to the Beginning of the British Protectorate (Londres, Routledge, 1921; Internet Archive, historyofyorubas00john), parte I, capítulos 1 (Origen e historia antigua) y 3 (La religión) y el apartado sobre los funerales del capítulo 8; parte II, capítulo 1 (Los fundadores de la nación yoruba). Traducción del proyecto",
+   "licencia_original": "Texto inglés de 1921, de dominio público. Traducción del proyecto (CC BY 4.0), revisable"
+  },
   "zam": {
    "clase": "proyecto",
    "nota": "Traducción del proyecto (CC BY 4.0) desde un texto de dominio público.",

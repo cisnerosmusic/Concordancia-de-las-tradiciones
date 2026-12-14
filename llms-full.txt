@@ -1,6 +1,6 @@
 # Atlas Comparado de las Culturas: texto completo
 
-Versión 0.6.58 (2026-12-13). Autor: Ernesto Cisneros Cino. Licencia de la obra del proyecto: CC BY 4.0. Fuente: https://concordancia.ernestocisneros.art
+Versión 0.6.59 (2026-12-13). Autor: Ernesto Cisneros Cino. Licencia de la obra del proyecto: CC BY 4.0. Fuente: https://concordancia.ernestocisneros.art
 
 Este archivo reúne solo la obra del proyecto (fichas, fuentes, escuelas, preguntas y comparaciones): no reproduce los textos de terceros de uso no comercial. Las menciones del Talmud, el Documento de Damasco o el Zhuangzi que aparecen aquí son referencias y resúmenes del proyecto, no esos textos.
 
@@ -4561,7 +4561,7 @@ Cautela: Cuatro contextos sin relación entre sí; Maquiavelo y Hobbes no conoci
 - Lengua: Inglés
 - Autoría: Samuel Johnson, pastor anglicano yoruba; terminada en 1897 y publicada por su hermano en 1921.
 - Contexto: Historia y costumbres de los yorubas escritas por uno de ellos, a partir de la tradición oral.
-- Texto: Texto inglés de 1921, dominio público; se parafrasea.
+- Texto: Texto inglés de 1921, dominio público. En la Biblioteca, traducidos por el proyecto, los capítulos sobre los orígenes, la religión, los reyes míticos y los funerales.
 
 ## Tradición oral de Ife (yoruba)
 

@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## v0.6.59 · 2026-12-14 · Historia de los yorubas (selección)
+
+- Nuevo estante «África occidental» en la Biblioteca, con una selección de The History of the Yorubas de Samuel Johnson (1921), traducida por el proyecto: unas 16.800 palabras en cuatro capítulos (origen e historia antigua; la religión; los fundadores de la nación yoruba; los funerales).
+- Notas del proyecto donde Johnson interpreta desde su fe cristiana o sostiene orígenes que hoy no se aceptan (La Meca, Nimrod, Eshu como Satanás, los paralelos bíblicos), además de notas sobre Ifá, el Gelede y la muerte de Shangó en el culto.
+- La fuente «Samuel Johnson, The History of the Yorubas» enlaza ahora con la Biblioteca.
+
 ## v0.6.58 · 2026-12-14 · Culhwch y Olwen
 
 - En el estante «Mundo celta», Culhwch y Olwen completo, el relato artúrico más antiguo en prosa, en traducción del proyecto desde la versión inglesa de Lady Charlotte Guest: unas 13.500 palabras en cinco partes (el nacimiento de Culhwch y el catálogo de la corte de Arturo; la búsqueda de Olwen; las tareas del gigante Ysbaddaden; la espada de Gwrnach y la liberación de Mabon; la caza de Twrch Trwyth y la boda).
