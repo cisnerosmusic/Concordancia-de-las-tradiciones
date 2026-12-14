@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## v0.6.23 · 2026-12-13 · Biblioteca: el texto arriba
+
+- En la Biblioteca, el título y la explicación empiezan arriba, sin el espacio de entrada de las demás secciones; la escena de la sala de lectura baja junto al texto y se oscurece por debajo de él para que se lea bien. En el móvil sigue como franja sobre el título.
+
 ## v0.6.22 · 2026-12-13 · escena para «Las Marías de cada lugar»
 
 - «Las Marías de cada lugar» abre con su escena: María sola, con su corona de estrellas, sobre las montañas y las nubes. Una sola figura, como dice la sección: las advocaciones son títulos de una misma María, no diosas distintas.
