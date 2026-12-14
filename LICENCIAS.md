@@ -76,6 +76,7 @@ CC BY 4.0 (obra del proyecto): uso libre, incluso comercial, citando la autoría
 | Ruta | Nota |
 |---|---|
 | `biblioteca/adapa/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
+| `biblioteca/alv/` | Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Bellows (1923), de dominio público. |
 | `biblioteca/ana/` | Traducción del proyecto (CC BY 4.0) desde el chino; texto chino de chinese-poetry (MIT) pasado a tradicionales con OpenCC y corregido contra Legge (dominio público). |
 | `biblioteca/apab/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
 | `biblioteca/apul/` | Traducción del proyecto (CC BY 4.0) desde el latín (dominio público); codificación de Perseus (CC BY-SA). |
@@ -102,9 +103,12 @@ CC BY 4.0 (obra del proyecto): uso libre, incluso comercial, citando la autoría
 | `biblioteca/grey/` | Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Grey (1855), de dominio público. |
 | `biblioteca/gri/` | Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Bellows (1923), de dominio público. |
 | `biblioteca/hamm/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
+| `biblioteca/har/` | Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Bellows (1923), de dominio público. |
 | `biblioteca/hav/` | Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Bellows (1923), de dominio público. |
 | `biblioteca/hes/` | Traducción del proyecto (CC BY 4.0) desde el griego (dominio público); codificación de Perseus (CC BY-SA). |
 | `biblioteca/hho/` | Traducción del proyecto (CC BY 4.0) desde el griego (dominio público); codificación de Perseus (CC BY-SA). |
+| `biblioteca/hym/` | Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Bellows (1923), de dominio público. |
+| `biblioteca/hyn/` | Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Bellows (1923), de dominio público. |
 | `biblioteca/isht/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
 | `biblioteca/jas/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
 | `biblioteca/jos/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
@@ -122,6 +126,7 @@ CC BY 4.0 (obra del proyecto): uso libre, incluso comercial, citando la autoría
 | `biblioteca/pmat/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
 | `biblioteca/prot/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
 | `biblioteca/pth/` | Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Gunn (1906), de dominio público. |
+| `biblioteca/rgs/` | Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Bellows (1923), de dominio público. |
 | `biblioteca/rig/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
 | `biblioteca/sarg/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
 | `biblioteca/sbr/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |

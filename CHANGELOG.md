@@ -1,5 +1,10 @@
 # Registro de cambios
 
+## v0.6.55 · 2026-12-14 · Los poemas de dioses de la Edda, completos
+
+- Entran en la Biblioteca los cinco poemas de dioses de la Edda poética que faltaban, completos, en traducción del proyecto desde la versión inglesa de Bellows (1923): Hymiskvida (40 estrofas: Thor pesca la serpiente de Midgard), Hárbardsljód (60: el duelo de jactancias entre Thor y Odín disfrazado de barquero), Alvíssmál (35: los nombres de las cosas en cada mundo), Rígsthula (49 conservadas: el origen de esclavos, libres y nobles) e Hyndluljód (51, con el fragmento de la «Völuspá breve»).
+- Con estos, el estante «Escandinavia y Finlandia» tiene todos los poemas mitológicos de la Edda poética, cada uno con su introducción de ocho campos. Solo la Völuspá y el Hávamál llevan el nórdico en paralelo.
+
 ## v0.6.54 · 2026-12-14 · Skírnismál y Lokasenna
 
 - Entran en la Biblioteca dos poemas completos más de la Edda poética, con la prosa del manuscrito, en traducción del proyecto desde la versión inglesa de Bellows (1923): el Skírnismál (43 estrofas: Skírnir corteja a la giganta Gerd para Freyr, con regalos y con una maldición rúnica) y la Lokasenna (65 estrofas: Loki injuria a todos los dioses en el banquete de Ægir hasta que llega Thor; la prosa final cuenta su castigo).

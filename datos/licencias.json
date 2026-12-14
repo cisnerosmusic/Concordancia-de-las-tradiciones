@@ -14,6 +14,12 @@
    "edicion": "Mito de Adapa, traducción del proyecto desde la versión inglesa publicada en R. F. Harper, «Assyrian and Babylonian Literature» (Nueva York, 1901)",
    "licencia_original": "Texto inglés de dominio público (obra de 1901). Numeración del proyecto. Traducción del proyecto, revisable"
   },
+  "alv": {
+   "clase": "proyecto",
+   "nota": "Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Bellows (1923), de dominio público.",
+   "edicion": "Edda poética, Alvíssmál (El diálogo de Alvís), las 35 estrofas; traducción del proyecto desde la versión inglesa de Henry Adams Bellows, The Poetic Edda (Nueva York, American-Scandinavian Foundation, 1923; Proyecto Gutenberg 73533)",
+   "licencia_original": "Versión inglesa de dominio público. Traducción del proyecto (CC BY 4.0), revisable; sin texto nórdico en paralelo"
+  },
   "ana": {
    "clase": "proyecto",
    "nota": "Traducción del proyecto (CC BY 4.0) desde el chino; texto chino de chinese-poetry (MIT) pasado a tradicionales con OpenCC y corregido contra Legge (dominio público).",
@@ -224,6 +230,12 @@
    "edicion": "Código de Hammurabi, traducción del proyecto desde la versión inglesa de L. W. King, «The Code of Hammurabi» (1910), según el texto de la Avalon Project (Yale Law School). La ley que King omite y las tres leyes de la laguna se completan con la traducción de C. H. W. Johns, «The Oldest Code of Laws in the World» (Edimburgo, 1903)",
    "licencia_original": "Textos ingleses de dominio público (obras de 1903 y 1910). Capítulo 1: prólogo; capítulo 2: leyes, con la numeración tradicional de Scheil; capítulo 3: epílogo, dividido por el proyecto. Traducción del proyecto, revisable"
   },
+  "har": {
+   "clase": "proyecto",
+   "nota": "Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Bellows (1923), de dominio público.",
+   "edicion": "Edda poética, Hárbardsljód (El cantar de Hárbard), las 60 estrofas con la prosa inicial (P1); traducción del proyecto desde la versión inglesa de Henry Adams Bellows, The Poetic Edda (Nueva York, American-Scandinavian Foundation, 1923; Proyecto Gutenberg 73533)",
+   "licencia_original": "Versión inglesa de dominio público. Traducción del proyecto (CC BY 4.0), revisable; sin texto nórdico en paralelo"
+  },
   "hav": {
    "clase": "proyecto",
    "nota": "Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Bellows (1923), de dominio público.",
@@ -253,6 +265,18 @@
    "nota": "Texto castellano del siglo XVI, de dominio público.",
    "edicion": "Historia de los mexicanos por sus pinturas, capítulos II–V, según la edición de Joaquín García Icazbalceta en la «Nueva colección de documentos para la historia de México», tomo 3 (México, 1891)",
    "licencia_original": "Texto castellano del siglo XVI, de dominio público. Se conserva la ortografía de la edición. Párrafos del proyecto"
+  },
+  "hym": {
+   "clase": "proyecto",
+   "nota": "Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Bellows (1923), de dominio público.",
+   "edicion": "Edda poética, Hymiskvida (El cantar de Hymir), las 40 estrofas; traducción del proyecto desde la versión inglesa de Henry Adams Bellows, The Poetic Edda (Nueva York, American-Scandinavian Foundation, 1923; Proyecto Gutenberg 73533)",
+   "licencia_original": "Versión inglesa de dominio público. Traducción del proyecto (CC BY 4.0), revisable; sin texto nórdico en paralelo"
+  },
+  "hyn": {
+   "clase": "proyecto",
+   "nota": "Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Bellows (1923), de dominio público.",
+   "edicion": "Edda poética, Hyndluljód (El cantar de Hyndla), las 51 estrofas, con el fragmento de la «Völuspá breve» (estrofas 30 a 45); traducción del proyecto desde la versión inglesa de Henry Adams Bellows, The Poetic Edda (Nueva York, American-Scandinavian Foundation, 1923; Proyecto Gutenberg 73533)",
+   "licencia_original": "Versión inglesa de dominio público. Traducción del proyecto (CC BY 4.0), revisable; sin texto nórdico en paralelo"
   },
   "isht": {
    "clase": "proyecto",
@@ -397,6 +421,12 @@
    "nota": "Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Gunn (1906), de dominio público.",
    "edicion": "Enseñanzas de Ptahhotep, traducción del proyecto a partir de la versión inglesa de Battiscombe Gunn, «The Instruction of Ptah-hotep and the Instruction of Ke'gemni» (Londres: John Murray, 1906)",
    "licencia_original": "Texto egipcio antiguo; versión inglesa de 1906 de dominio público (Project Gutenberg, n.º 30508). Traducción del proyecto (CC BY 4.0), revisable"
+  },
+  "rgs": {
+   "clase": "proyecto",
+   "nota": "Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Bellows (1923), de dominio público.",
+   "edicion": "Edda poética, Rígsthula (El cantar de Ríg), las 49 estrofas conservadas con la prosa inicial (P1); traducción del proyecto desde la versión inglesa de Henry Adams Bellows, The Poetic Edda (Nueva York, American-Scandinavian Foundation, 1923; Proyecto Gutenberg 73533)",
+   "licencia_original": "Versión inglesa de dominio público. Traducción del proyecto (CC BY 4.0), revisable; sin texto nórdico en paralelo"
   },
   "rig": {
    "clase": "proyecto",
