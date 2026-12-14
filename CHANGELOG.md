@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## v0.6.24 · 2026-12-13 · nuevo horizonte para el pie
+
+- El pie de la portada cambia de escena: una franja de cielo estrellado con la curva de la Tierra al amanecer, más baja y despejada. Queda por encima de los enlaces finales, que ya no se escriben sobre la imagen.
+
 ## v0.6.23 · 2026-12-13 · Biblioteca: el texto arriba
 
 - En la Biblioteca, el título y la explicación empiezan arriba, sin el espacio de entrada de las demás secciones; la escena de la sala de lectura baja junto al texto y se oscurece por debajo de él para que se lea bien. En el móvil sigue como franja sobre el título.
