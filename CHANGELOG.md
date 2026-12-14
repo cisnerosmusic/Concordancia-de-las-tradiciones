@@ -1,5 +1,10 @@
 # Registro de cambios
 
+## v0.6.19 · 2026-12-13 · el mapa y la ficha del tema, sin escena
+
+- «El mundo en el tiempo» vuelve a abrir sin escena ilustrada: el mapa ya es la imagen de la sección.
+- La ficha del tema («Desarrollo del evento») tampoco lleva escena: quien llega a ella va directo al contenido.
+
 ## v0.6.18 · 2026-12-13 · nueva escena para los temas transversales
 
 - «Los temas transversales en el tiempo» cambia de escena: un lazo infinito dorado que une la montaña, el templo y el árbol bajo el sol, en lugar de los rostros de las culturas.
