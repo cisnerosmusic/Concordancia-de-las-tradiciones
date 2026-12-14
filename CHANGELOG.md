@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## v0.6.17 · 2026-12-13 · escenas ilustradas en la portada
+
+- La cabecera, el pie y dieciséis secciones de la portada abren ahora con una escena ilustrada, preparada por Ernesto Cisneros Cino en el mismo grabado dorado de los caminos. La imagen ocupa la parte derecha y se funde con el fondo por la izquierda y por abajo; el título y la explicación de la sección quedan sobre la zona oscura, como en un rótulo de cine. Al acercarse, cada escena aparece despacio (sin movimiento si el sistema pide reducirlo).
+- Quedan sin imagen «Hipótesis y contraejemplos», que va plegada, y «Las Marías de cada lugar». En «Los que encontraron otra respuesta» va la imagen de la observación, el ensayo y el ingenio humano.
+- Peso: cada escena pesa entre 40 y 130 KB y solo se descarga cuando su sección se acerca a la pantalla. En la vista previa del proyecto, donde no caben los archivos sueltos, se usa una sola hoja que las reúne todas.
+
 ## v0.6.16 · 2026-12-13 · «Hipótesis y contraejemplos» plegada
 
 - La sección «Hipótesis y contraejemplos» de la portada muestra ahora solo su título y su explicación; los estados, las hipótesis y la nota sobre el sesgo de selección quedan dentro de un bloque plegado («Ver las 5 hipótesis… Abrir»), como el recuadro del estado del trabajo y las fichas de las fuentes. Es material de trabajo y cortaba el recorrido de la página. Un enlace que apunte dentro del bloque lo abre solo.
