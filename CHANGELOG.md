@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## v0.6.40 · 2026-12-14 · Camino «El mapa del más allá»
+
+- Nuevo camino para curiosos: «¿Adónde vamos al morir?». De la tierra sin retorno de Ishtar, el Sheol y el Hades al viaje del alma egipcia, el puente Chinvat, el renacimiento de las Upanishads y del budismo, la resurrección de Daniel y de los mártires de 2 Macabeos, el origen persa de la palabra paraíso y del nombre Gehena, y los muertos que se quedan (Mictlan, los antepasados chinos, los egungun yorubas, el Día de Muertos). Cierra con el balance.
+
 ## v0.6.39 · 2026-12-14 · Camino «Un solo dios»
 
 - Nuevo camino para curiosos: «¿Cuándo empezó a haber un solo dios?». De los dioses supremos (Marduk y sus cincuenta nombres, la reunión de los dioses del Salmo 82) a Akenatón y Atón, el Ahura Mazda de Zaratustra, las inscripciones de Kuntillet Ajrud («Yahvé y su asherá»), la reforma de Josías y el «no hay Dios fuera de mí» de Isaías 45. Sigue con el dios de los filósofos (Jenófanes, Aristóteles, Plotino) y tres maneras de decir uno: la Trinidad, el tawhid y el Ik Onkar sij. Cierra con el balance.

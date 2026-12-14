@@ -2232,6 +2232,221 @@
     "Boyce, M. <i>Zoroastrians: Their Religious Beliefs and Practices</i>. Londres: Routledge, 1979.",
     "Kirk, G. S., J. E. Raven y M. Schofield. <i>Los filósofos presocráticos</i>. Madrid: Gredos, 1987 (Jenófanes, fragmentos 15 y 23)."
    ]
+  },
+  {
+   "id": "masalla",
+   "t": "El mapa del más allá",
+   "q": "¿Adónde vamos al morir?",
+   "intro": "Ninguna pregunta ha recibido tantas respuestas. Para unos, los muertos bajan a un lugar oscuro donde se come polvo; para otros cruzan un puente, son juzgados, vuelven a nacer, esperan la resurrección o se quedan en casa con su familia. Este camino dibuja un mapa de esos destinos, de las tierras sin retorno a los paraísos. También muestra cómo una misma tradición pudo cambiar de mapa con el tiempo.",
+   "etapas": [
+    {
+     "t": "La tierra sin retorno",
+     "p": [
+      "Los textos más antiguos describen un más allá triste. En Mesopotamia, el poema del descenso de Ishtar habla de «la casa de la que nunca sale quien entra», donde los muertos se sientan en la oscuridad, vestidos de plumas como aves, en un lugar donde «el polvo es su sustento, su alimento la arcilla». No es un castigo: es el destino de todos, buenos y malos.",
+      "La Biblia hebrea conoce un lugar parecido, el Sheol. Un salmo pregunta: «en la muerte no hay memoria de ti: ¿quién te loará en el sepulcro?». El Eclesiastés aconseja actuar ahora, «porque en el sepulcro, adonde tú vas, no hay obra, ni industria, ni ciencia, ni sabiduría». En la Odisea, el alma de Aquiles le dice a Ulises que preferiría ser jornalero de un campesino pobre antes que reinar sobre todos los muertos."
+     ],
+     "ver": [
+      [
+       "lib",
+       "ISH-1",
+       "Leer el Descenso de Ishtar: la tierra sin retorno"
+      ],
+      [
+       "lib",
+       "ECC-9",
+       "Leer Eclesiastés 9"
+      ],
+      [
+       "lib",
+       "PSA-6",
+       "Leer el Salmo 6"
+      ]
+     ]
+    },
+    {
+     "t": "El viaje del alma egipcia",
+     "p": [
+      "Egipto imaginó lo contrario: un viaje lleno de peligros con un destino feliz. El difunto atravesaba la Duat, el mundo de abajo, con fórmulas para cruzar puertas, vencer serpientes y conocer los nombres de los guardianes. Al final llegaba a la Sala de la Justicia, donde su corazón se pesaba contra la pluma de Maat, la verdad. Si salía bien, iba al Campo de Aaru, un Egipto perfecto donde se ara, se siega y se ama.",
+      "Para lograrlo había que conservar el cuerpo (de ahí las momias) y llevar consigo el rollo de papiro con las fórmulas que hoy llamamos Libro de los Muertos."
+     ],
+     "ver": [
+      [
+       "lib",
+       "LDM-125",
+       "Leer el Libro de los Muertos, capítulo 125: el juicio"
+      ],
+      [
+       "lib",
+       "LDM-110",
+       "Leer el capítulo 110: el Campo de Aaru"
+      ],
+      [
+       "ficha",
+       "juicio",
+       "Resurrección y juicio final"
+      ]
+     ]
+    },
+    {
+     "t": "El puente que se estrecha",
+     "p": [
+      "En la tradición de Zaratustra, el alma pasa tres noches junto a su cuerpo. Luego llega al puente Chinvat, el puente del juicio. El Vendidad cuenta que una doncella hermosa, acompañada de perros, sale al encuentro del justo y lo hace subir hasta la morada de Ahura Mazda; al malvado se lo llevan atado los demonios.",
+      "Textos persas posteriores añaden una imagen inolvidable: el puente se ensancha bajo los pies del justo y se vuelve fino como el filo de una navaja para el malvado, que cae al abismo. La doncella es su propia conciencia: hermosa si obró bien, horrible si obró mal. El islam conoce también un puente sobre el infierno, el sirat."
+     ],
+     "cautela": "La imagen de la doncella como conciencia del difunto y del puente que cambia de anchura procede de textos zoroástricos tardíos; el Vendidad y los Gathas la presentan de forma más breve.",
+     "ver": [
+      [
+       "lib",
+       "VND-19",
+       "Leer el Vendidad 19: el puente Chinvat"
+      ],
+      [
+       "ficha",
+       "zaratustra",
+       "Zaratustra"
+      ]
+     ]
+    },
+    {
+     "t": "Volver a nacer",
+     "p": [
+      "En la India, las Upanishads enseñaron otra respuesta: el alma no va a un lugar para siempre, vuelve a nacer. Según cómo haya actuado, renacerá en un cuerpo mejor o peor. Esa cadena de nacimientos y muertes es el samsara; la ley que la gobierna, el karma. La meta no es un paraíso, sino salir del ciclo.",
+      "El budismo aceptó el renacimiento pero negó que hubiera un alma fija que pase de un cuerpo a otro: lo que continúa es un flujo de causas, como la llama que enciende otra vela. La liberación, el nirvana, es el fin de ese flujo. En Grecia, los pitagóricos creían también en la transmigración de las almas. Platón cerró La República con el mito de Er, un guerrero que volvió de la muerte y contó cómo las almas eligen su próxima vida."
+     ],
+     "ver": [
+      [
+       "fuente",
+       "chup",
+       "La Chāndogya Upaniṣad"
+      ],
+      [
+       "fuente",
+       "plat",
+       "Platón, República (el mito de Er)"
+      ],
+      [
+       "ficha",
+       "destino",
+       "El destino y el libre albedrío"
+      ]
+     ]
+    },
+    {
+     "t": "Despertar del polvo",
+     "p": [
+      "La idea de que los muertos resucitarán con su cuerpo aparece tarde en la Biblia. El libro de Daniel, escrito hacia el 165 a. C., durante la persecución de Antíoco IV, dice: «muchos de los que duermen en el polvo de la tierra serán despertados, unos para vida eterna, y otros para vergüenza y confusión perpetua».",
+      "Los mártires de 2 Macabeos lo proclaman ante el rey: «el rey del universo nos resucitará algún dia para la vida eterna». La resurrección nace, así, como respuesta a una injusticia: si los justos mueren por su fe, Dios tiene que hacerles justicia después. En tiempos de Jesús, los fariseos creían en ella y los saduceos no. Pablo habló de un «cuerpo espiritual»; el Corán anuncia también la resurrección y el juicio."
+     ],
+     "ver": [
+      [
+       "lib",
+       "DAN-12",
+       "Leer Daniel 12: los que duermen en el polvo"
+      ],
+      [
+       "lib",
+       "2MA-7",
+       "Leer 2 Macabeos 7: los siete hermanos"
+      ],
+      [
+       "lib",
+       "1CO-15",
+       "Leer 1 Corintios 15: el cuerpo espiritual"
+      ]
+     ]
+    },
+    {
+     "t": "Jardines y fuego",
+     "p": [
+      "La palabra paraíso viene del persa antiguo: designaba un jardín cercado. Los griegos la tomaron para los parques de los reyes persas y los traductores judíos de la Biblia, para el jardín del Edén. Así un jardín real se convirtió en el lugar de los bienaventurados: «hoy estarás conmigo en el paraíso», dice Jesús al buen ladrón. El Corán describe jardines por los que corren ríos.",
+      "El infierno tiene también un origen geográfico. Gehena viene del valle de Hinnom, junto a Jerusalén, donde según Jeremías se quemaban niños en sacrificio. Ese valle maldito pasó a ser el nombre del lugar de castigo de los malvados. Siglos después, Dante le dio forma de embudo con nueve círculos."
+     ],
+     "ver": [
+      [
+       "lib",
+       "LUK-23",
+       "Leer Lucas 23: «hoy estarás conmigo en el paraíso»"
+      ],
+      [
+       "lib",
+       "JER-7",
+       "Leer Jeremías 7: el valle de Hinnom"
+      ],
+      [
+       "ficha",
+       "sacrificio",
+       "El sacrificio y la ofrenda"
+      ]
+     ]
+    },
+    {
+     "t": "Los muertos que se quedan",
+     "p": [
+      "En muchas culturas los muertos no se van del todo. Para los mexicas, el destino no dependía de cómo se había vivido, sino de cómo se había muerto: los guerreros caídos y las mujeres muertas de parto acompañaban al sol; los ahogados y los muertos por un rayo iban al Tlalocan, el paraíso del dios de la lluvia; los demás emprendían un viaje de cuatro años hasta el Mictlan, con un perro que los ayudaba a cruzar un río.",
+      "En China, los antepasados reciben ofrendas en el altar de la casa y siguen formando parte de la familia. Entre los yorubas, los antepasados vuelven a visitar a los vivos en las mascaradas egungun. El Día de Muertos mexicano, con sus altares y sus caminos de flores, mezcla esa idea indígena con el calendario católico: una noche al año, los muertos vuelven a casa."
+     ],
+     "ver": [
+      [
+       "ficha",
+       "comunidad",
+       "El individuo y la comunidad"
+      ],
+      [
+       "ficha",
+       "oral",
+       "La tradición oral como biblioteca"
+      ],
+      [
+       "sec",
+       "orishas",
+       "Los orishas en el atlas"
+      ]
+     ]
+    },
+    {
+     "t": "Lo que sabemos, lo que se supone y lo que no sabremos",
+     "p": [
+      "Lo que sabemos. Los mapas del más allá cambian con el tiempo, incluso dentro de una misma tradición: Israel pasó del Sheol sombrío a la resurrección en unos pocos siglos; la idea del juicio individual tiene en Egipto su forma documentada más antigua. Hay tres grandes respuestas: un lugar para siempre, un ciclo de renacimientos y la permanencia junto a los vivos.",
+      "Lo que se supone. Que la fe persa influyó en la resurrección y el juicio judíos; que la creencia en el más allá nació del cuidado de los muertos y del sueño, en el que vemos a los que ya no están. Son hipótesis serias y discutidas.",
+      "Lo que no sabremos por la historia. Adónde vamos de verdad. Los textos cuentan lo que cada cultura esperó o temió; la respuesta a la pregunta queda para cada uno."
+     ]
+    }
+   ],
+   "preguntas": [
+    "¿Por qué crees que los primeros más allá eran tristes e iguales para todos, mientras que los posteriores distinguen entre buenos y malos?",
+    "Para los mexicas importaba cómo morías; para los egipcios, cómo habías vivido. ¿Qué dice cada idea de esas sociedades?",
+    "¿Qué tradiciones de tu familia mantienen presentes a los muertos?"
+   ],
+   "sigue": [
+    [
+     "ficha",
+     "juicio",
+     "Resurrección y juicio final"
+    ],
+    [
+     "camino",
+     "primerdios",
+     "El primer dios"
+    ],
+    [
+     "camino",
+     "diablo",
+     "La biografía del diablo"
+    ],
+    [
+     "pregunta",
+     "alma",
+     "¿Qué es el alma?"
+    ]
+   ],
+   "bib": [
+    "Bremmer, J. N. <i>The Rise and Fall of the Afterlife</i>. Londres: Routledge, 2002.",
+    "Segal, A. F. <i>Life after Death: A History of the Afterlife in Western Religion</i>. Nueva York: Doubleday, 2004.",
+    "Taylor, J. H. <i>Journey through the Afterlife: Ancient Egyptian Book of the Dead</i>. Londres: British Museum Press, 2010.",
+    "Boyce, M. <i>Zoroastrians: Their Religious Beliefs and Practices</i>. Londres: Routledge, 1979.",
+    "Sahagún, B. de. <i>Historia general de las cosas de Nueva España</i>, libro III, apéndice, caps. 1–3 (los destinos de los muertos).",
+    "Homero. <i>Odisea</i>, canto XI, vv. 488–491 (Aquiles a Ulises). Platón. <i>República</i>, X, 614b–621d (el mito de Er)."
+   ]
   }
  ],
  "proximos": []
