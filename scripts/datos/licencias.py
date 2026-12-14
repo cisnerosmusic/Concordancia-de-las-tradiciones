@@ -18,6 +18,7 @@ _PD_TRAD='Traducción del proyecto (CC BY 4.0) desde un texto de dominio públic
 # carpeta de biblioteca -> (clase, nota)
 BIBLIOTECA={
  'rv':('dp','Reina-Valera 1909, dominio público; texto digital BibleAquifer (CC0).'),
+ 'ta':('dp','Torres Amat, reimpresión de París de 1836, de dominio público; transcripción del proyecto desde el escaneo de Internet Archive.'),
  'heb':('dp','Hebreo del Códice de Leningrado según UXLC (Tanach.us), de libre copia.'),
  'grc':('dp','Nestle 1904, dominio público; datos digitales CC0.'),
  'lxx':('cc-by-sa','Septuaginta de Swete (dominio público) en la transcripción de First1KGreek, CC BY-SA 4.0.'),

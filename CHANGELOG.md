@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## v0.6.33 · 2026-12-13 · Tres deuterocanónicos completos en la Biblioteca
+
+- Sabiduría (19 capítulos), Eclesiástico (51) y 2 Macabeos (15), completos, en la versión de Félix Torres Amat (reimpresión de París, 1836, de dominio público), con la ortografía original y la numeración de la Vulgata. Nueva obra en la estantería de «La Biblia», con su introducción.
+- Transcripción del proyecto desde el escaneo de Internet Archive: separación de versículos y notas al pie, corrección automática de erratas de lectura con un segundo escaneo (edición de 1884) y revisión a mano de los pasajes citados en las fichas. La introducción advierte de las erratas que puedan quedar.
+- Las fuentes Sabiduría, Ben Sira y 2 Macabeos enlazan con el texto completo; los pasajes citados en las fichas llevan «Leer el capítulo completo».
+
 ## v0.6.32 · 2026-12-13 · /biblioteca/ redirige; la comprobación de datos, reparada
 
 - La dirección /biblioteca/ (antes un error 404: la carpeta solo guarda los JSON de los textos) lleva ahora a la lista de textos (/textos/), con enlace canónico y sin indexarse.

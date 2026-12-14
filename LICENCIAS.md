@@ -61,6 +61,7 @@ Dominio público o CC0: sin restricciones.
 | `biblioteca/rv/` | Reina-Valera 1909, dominio público; texto digital BibleAquifer (CC0). |
 | `biblioteca/sah/` | Texto castellano del siglo XVI (edición de 1829), dominio público. |
 | `biblioteca/san/` | Sánscrito de la Bhagavad Gita, dominio público; datos de gita/gita (Unlicense). |
+| `biblioteca/ta/` | Torres Amat, reimpresión de París de 1836, de dominio público; transcripción del proyecto desde el escaneo de Internet Archive. |
 | `datos/mapa-base.json` | Contornos de tierra derivados de Natural Earth (dominio público). |
 
 ## Obra del proyecto (CC BY 4.0)

@@ -356,6 +356,12 @@
    "edicion": "Shatapatha Brahmana (selección), traducción del proyecto desde la versión inglesa de J. Eggeling en los «Sacred Books of the East», vol. 12 (1882) para 1.8.1 y vol. 44 (1900) para 11.1.6",
    "licencia_original": "Texto inglés de dominio público (Eggeling murió en 1918). Se traducen la parte narrativa de 1.8.1 (párrafos 1–11) y de 11.1.6 (párrafos 1–13); se omite la parte ritual que sigue. Traducción del proyecto, revisable"
   },
+  "ta": {
+   "clase": "dp",
+   "nota": "Torres Amat, reimpresión de París de 1836, de dominio público; transcripción del proyecto desde el escaneo de Internet Archive.",
+   "edicion": "Deuterocanónicos de Torres Amat; Sabiduría, Eclesiástico y 2 Macabeos en «La Sagrada Biblia, nuevamente traducida al español, é ilustrada con notas» de Félix Torres Amat, edición reimpresa de la segunda de Madrid (París, 1836), tomos VIII y XII",
+   "licencia_original": "Dominio público. Transcripción del proyecto desde el escaneo de Internet Archive, con la ortografía original y la numeración de la Vulgata; se omiten las notas al pie del traductor"
+  },
   "tal": {
    "clase": "nc",
    "nota": "Traducción del proyecto desde la versión inglesa de Steinsaltz (William Davidson Edition, Koren), CC BY-NC 4.0: la traducción derivada es también no comercial.",
