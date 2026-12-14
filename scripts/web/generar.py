@@ -609,8 +609,13 @@ pagina('buscar/', 'Buscar en el atlas', desc, cuerpo, [{'@type': 'SearchResultsP
 
 # ---------- sitemap ----------
 urls = [('', '1.0')] + PAGINAS
-SALIDA['sitemap.xml'] = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(
-    '<url><loc>%s/%s</loc><lastmod>%s</lastmod></url>\n' % (BASE, r, FMOD(r) if r else FECHA) for r, p in urls) + '</urlset>\n'
+# Imágenes de cada URL para el sitemap: las escenas de la portada (leídas de index.html) y la ilustración de cada camino.
+IMGS = {'': [BASE + '/img/secciones/' + k + '.webp' for k in re.findall(r'img/secciones/([a-z]+)\.webp" width', open(os.path.join(RAIZ, 'index.html'), encoding='utf-8').read())]}
+for c in CAMINOS:
+    if c.get('img'): IMGS['caminos/' + SK[c['id']] + '/'] = [BASE + '/img/caminos/' + c['img']['f'] + '-1280.webp']
+def imgs_xml(r): return ''.join('<image:image><image:loc>%s</image:loc></image:image>' % u for u in IMGS.get(r, []))
+SALIDA['sitemap.xml'] = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n' + ''.join(
+    '<url><loc>%s/%s</loc><lastmod>%s</lastmod>%s</url>\n' % (BASE, r, FMOD(r) if r else FECHA, imgs_xml(r)) for r, p in urls) + '</urlset>\n'
 SALIDA['scripts/web/fechas.json'] = json.dumps(dict(sorted(REG_NUEVO.items())), ensure_ascii=False, indent=0) + '\n'
 
 # ---------- robots.txt ----------

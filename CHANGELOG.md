@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## v0.6.30 · 2026-12-13 · las escenas, descritas para los buscadores
+
+- Cada escena de la portada lleva ahora un texto alternativo que describe lo que muestra y a qué sección pertenece (por ejemplo, «Changó, orisha del trueno en la tradición yoruba, con su hacha doble…»). Los lectores de pantalla las siguen saltando, porque son decorativas; los buscadores sí las leen.
+- Los datos estructurados de la portada declaran una página (WebPage) con su imagen principal y las dieciséis escenas como ImageObject: dirección, tamaño, descripción, autor (Ernesto Cisneros Cino), aviso de derechos y licencia CC BY 4.0.
+- El mapa del sitio incluye las imágenes: las escenas de la portada y la ilustración de cada camino, con el formato de sitemap de imágenes de Google.
+
 ## v0.6.29 · 2026-12-13 · «Cómo se construye», la escena tras las tarjetas
 
 - En «Cómo se construye y qué falta», la escena de las herramientas baja hasta que su parte inferior queda detrás de las tarjetas de «Criterios de rigor» (por la derecha, tras «Paralelo no es préstamo»), en pantallas medianas y grandes.
