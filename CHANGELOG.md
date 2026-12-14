@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## v0.6.16 · 2026-12-13 · «Hipótesis y contraejemplos» plegada
+
+- La sección «Hipótesis y contraejemplos» de la portada muestra ahora solo su título y su explicación; los estados, las hipótesis y la nota sobre el sesgo de selección quedan dentro de un bloque plegado («Ver las 5 hipótesis… Abrir»), como el recuadro del estado del trabajo y las fichas de las fuentes. Es material de trabajo y cortaba el recorrido de la página. Un enlace que apunte dentro del bloque lo abre solo.
+
 ## v0.6.15 · 2026-12-13 · tarjetas de caminos sin miniatura
 
 - Se retiran las miniaturas de las tarjetas de los caminos (portada y página de caminos): cargaban demasiado la vista general. La ilustración queda solo dentro de cada camino, al abrirlo, y como imagen para compartir la página en redes (og:image).
