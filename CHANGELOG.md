@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## v0.6.21 · 2026-12-13 · nueva escena para «Los que vinieron a enseñar»
+
+- «Los que vinieron a enseñar» cambia de escena: un sabio con báculo, recortado contra el sol, llega a un valle donde unos primeros humanos lo miran desde las rocas. Muestra mejor la idea de la sección, el saber que llega desde fuera, que el lazo con objetos del saber de antes.
+
 ## v0.6.20 · 2026-12-13 · la escena del pensamiento, alineada
 
 - En «Historia del pensamiento», la escena baja hasta que su línea de puntos dorados coincide con la fila de botones de épocas, en pantallas medianas y grandes. La posición se recalcula si cambia el ancho de la ventana o el alto del texto.
