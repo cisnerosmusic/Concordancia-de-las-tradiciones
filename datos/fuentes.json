@@ -2485,6 +2485,18 @@
   "tx": "Edda poética, trad. H. A. Bellows (1923), dominio público. Edda en prosa: versión inglesa de R. B. Anderson (1880), dominio público; en la Biblioteca, traducidos por el proyecto, todos los poemas de dioses de la Edda poética (la Völuspá y el Hávamál con el nórdico) y una selección del Gylfaginning."
  },
  {
+  "id": "kebra",
+  "n": "Kebra Nagast",
+  "l": "cri",
+  "a": 1314,
+  "b": 1322,
+  "pre": 950,
+  "lg": "Ge’ez",
+  "au": "Según el colofón, traducido del árabe por Yeshaq de Aksum y otros clérigos en tiempos del rey Amda Seyon; muchos lo tienen por una compilación etíope del siglo XIV sobre tradiciones más antiguas.",
+  "cx": "La reina de Saba (Makeda) y Salomón; su hijo Menelik lleva el Arca de la Alianza a Etiopía. Libro nacional de Etiopía y fundamento de la dinastía salomónica.",
+  "tx": "Selección de 38 capítulos en la Biblioteca, traducida por el proyecto desde la versión inglesa de E. A. W. Budge (1922), de dominio público."
+ },
+ {
   "id": "kalev",
   "n": "Kalevala",
   "l": "nor",

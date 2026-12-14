@@ -73,6 +73,7 @@ BIBLIOTECA={
  'hav':('proyecto','Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Bellows (1923), de dominio público.'),
  'edp':('proyecto','Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Bellows (1923), de dominio público.'),
  'non':('cc-by-sa','Textos nórdicos de Wikisource en islandés (CC BY-SA 4.0): la Völuspá de Bugge (1867) normalizada y el Hávamál en ortografía moderna; los poemas son de dominio público.'),
+ 'keb':('proyecto','Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Budge (1922), de dominio público.'),
  'edda':('proyecto','Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Anderson (1880), de dominio público.'),
  'hes':('proyecto','Traducción del proyecto (CC BY 4.0) desde el griego (dominio público); codificación de Perseus (CC BY-SA).'),
  'zhu':('nc','Texto chino antiguo (siglos IV y III a. C.), de dominio público por su antigüedad, en la transcripción digital del Kanseki Repository (Kanripo), que no declara licencia: el proyecto no la relicencia; la cita como fuente y quien quiera reutilizar esa transcripción debe consultar a Kanripo. La traducción española, obra del proyecto, se publica bajo CC BY-NC-SA 4.0 por decisión del autor.'),
