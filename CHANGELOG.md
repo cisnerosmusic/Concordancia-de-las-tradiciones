@@ -1,5 +1,10 @@
 # Registro de cambios
 
+## v0.6.36 · 2026-12-14 · Camino «El primer dios»
+
+- Nuevo camino para curiosos: «¿Cuál fue el primer dios de los hombres?». Recorre el Hombre león de Hohlenstein-Stadel, la Venus de Willendorf, el «Hechicero» de Trois-Frères, Göbekli Tepe y los cráneos de Jericó; presenta las teorías de Tylor, Schmidt y Gimbutas y la ciencia cognitiva; termina con *Dyēus ph₂tēr, el «padre cielo» reconstruido, y las preguntas del Rigveda. Cierra con un balance: lo que sabemos, lo que se supone y lo que no sabremos.
+- Es el primero de ocho caminos nuevos. La portada ya lo muestra; con los tres siguientes la sección quedará en doce.
+
 ## v0.6.35 · 2026-12-14 · Las Enseñanzas de Ptahhotep en la Biblioteca
 
 - Las Enseñanzas de Ptahhotep completas (prólogo, máximas y epílogo), traducidas por el proyecto desde la versión inglesa de Battiscombe Gunn (1906, de dominio público). Nueva obra en la estantería de Egipto, junto al Libro de los Muertos, con su introducción.
