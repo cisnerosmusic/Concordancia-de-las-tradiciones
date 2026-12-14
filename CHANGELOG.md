@@ -1,5 +1,10 @@
 # Registro de cambios
 
+## v0.6.39 · 2026-12-14 · Camino «Un solo dios»
+
+- Nuevo camino para curiosos: «¿Cuándo empezó a haber un solo dios?». De los dioses supremos (Marduk y sus cincuenta nombres, la reunión de los dioses del Salmo 82) a Akenatón y Atón, el Ahura Mazda de Zaratustra, las inscripciones de Kuntillet Ajrud («Yahvé y su asherá»), la reforma de Josías y el «no hay Dios fuera de mí» de Isaías 45. Sigue con el dios de los filósofos (Jenófanes, Aristóteles, Plotino) y tres maneras de decir uno: la Trinidad, el tawhid y el Ik Onkar sij. Cierra con el balance.
+- Con él, la sección de caminos de la portada llega a doce, de cuatro en cuatro.
+
 ## v0.6.38 · 2026-12-14 · Camino «La biografía del diablo»
 
 - Nuevo camino para curiosos: «¿Quién inventó el diablo?». Sigue la figura desde el Acusador de Job y el censo de David (contado primero con Dios y luego con Satanás) hasta los dos espíritus de Zaratustra, los Vigilantes de 1 Enoc, Mastema y Belial, la serpiente que se vuelve diablo en la Sabiduría y el Apocalipsis, la negativa de Satán y de Iblís a postrarse ante Adán, el Lucifer de Isaías y la tentación de Jesús comparada con Mara. Termina con la iconografía, del ángel azul de Rávena a Dante y Milton, y el balance de lo que sabemos.
