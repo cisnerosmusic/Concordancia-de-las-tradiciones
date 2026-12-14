@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## v0.6.22 · 2026-12-13 · escena para «Las Marías de cada lugar»
+
+- «Las Marías de cada lugar» abre con su escena: María sola, con su corona de estrellas, sobre las montañas y las nubes. Una sola figura, como dice la sección: las advocaciones son títulos de una misma María, no diosas distintas.
+
 ## v0.6.21 · 2026-12-13 · nueva escena para «Los que vinieron a enseñar»
 
 - «Los que vinieron a enseñar» cambia de escena: un sabio con báculo, recortado contra el sol, llega a un valle donde unos primeros humanos lo miran desde las rocas. Muestra mejor la idea de la sección, el saber que llega desde fuera, que el lazo con objetos del saber de antes.
