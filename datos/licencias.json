@@ -194,6 +194,12 @@
    "edicion": "Nuevo Testamento griego de Eberhard Nestle (Stuttgart y Londres, 1904), según la transcripción digital de biblicalhumanities.org",
    "licencia_original": "Texto de dominio público (edición de 1904); datos digitales con licencia CC0"
   },
+  "grey": {
+   "clase": "proyecto",
+   "nota": "Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Grey (1855), de dominio público.",
+   "edicion": "George Grey, Polynesian Mythology and Ancient Traditional History of the New Zealand Race, as Furnished by Their Priests and Chiefs (Londres, John Murray, 1855), relatos 1 a 7 (el ciclo mítico); traducción del proyecto desde ese texto inglés (Internet Archive, ejemplar de la Universidad de Toronto, polynesianmythol00greyuoft)",
+   "licencia_original": "Versión inglesa de dominio público. Traducción del proyecto (CC BY 4.0), revisable; no se ha cotejado con el texto maorí"
+  },
   "hamm": {
    "clase": "proyecto",
    "nota": "Traducción del proyecto (CC BY 4.0) desde un texto de dominio público.",

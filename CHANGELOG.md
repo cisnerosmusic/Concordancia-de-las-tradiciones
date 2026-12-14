@@ -1,5 +1,12 @@
 # Registro de cambios
 
+## v0.6.48 · 2026-12-14 · Mitología polinesia (ciclo mítico maorí)
+
+- Nuevo estante «Oceanía» en la Biblioteca, con el ciclo mítico maorí de George Grey, Polynesian Mythology (Londres, 1855), en traducción del proyecto desde el inglés: unas 25.700 palabras en siete relatos completos.
+- Los relatos: los hijos del Cielo y de la Tierra (Tane separa a Rangi y Papa; la guerra de Tawhiri-ma-tea); Maui (el sol atrapado con un lazo, la pesca de la tierra, el robo del fuego de Mahuika, Irawaru convertido en perro, la muerte ante Hine-nui-te-po); Tawhaki (los Ponaturi, la esposa celeste, la subida al cielo); Hinauri y Rupe; Kae y la ballena Tutunui; Tuwhakararo y la venganza de Whakatau; Rata y su canoa, con la segunda versión de Whakatau que Grey añade.
+- Quedan fuera los relatos sobre las migraciones desde Hawaiki y la historia de las tribus. La introducción de ocho campos explica cómo reunió Grey los textos, el papel de Te Rangikāheke y lo que Grey abrevió o reescribió; no se ha cotejado con el texto maorí.
+- La fuente «George Grey, Polynesian Mythology» se añade al catálogo y enlaza con la Biblioteca.
+
 ## v0.6.47 · 2026-12-14 · El Popol Vuh, completo
 
 - El Popol Vuh pasa de seis capítulos escogidos a estar completo en la Biblioteca: unas 34.000 palabras en el castellano de fray Francisco Ximénez, según la edición de Scherzer (Viena, 1857), divididas por el proyecto en treinta y un capítulos con título.

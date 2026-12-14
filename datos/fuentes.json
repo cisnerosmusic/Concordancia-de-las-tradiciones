@@ -687,6 +687,18 @@
   "tx": "E. W. Gifford, Tongan Myths and Tales (1924); se parafrasea."
  },
  {
+  "id": "grey",
+  "n": "George Grey, Polynesian Mythology",
+  "l": "oce",
+  "a": 1855,
+  "b": 1855,
+  "pre": 1300,
+  "lg": "Maorí (en traducción inglesa)",
+  "au": "Relatos dictados o escritos por jefes y sacerdotes maoríes, sobre todo Wiremu Maihi Te Rangikāheke (Te Arawa); reunidos, ordenados y traducidos por George Grey.",
+  "cx": "El ciclo mítico maorí: la separación del Cielo y la Tierra, las hazañas de Maui, el ascenso de Tawhaki al cielo.",
+  "tx": "Los siete relatos del ciclo mítico, completos en la Biblioteca (traducción del proyecto desde el inglés de 1855)."
+ },
+ {
   "id": "dcp",
   "n": "Dhammacakkappavattana Sutta (SN 56.11)",
   "l": "ind",

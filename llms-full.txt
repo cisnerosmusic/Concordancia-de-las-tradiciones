@@ -1,6 +1,6 @@
 # Atlas Comparado de las Culturas: texto completo
 
-Versión 0.6.47 (2026-12-13). Autor: Ernesto Cisneros Cino. Licencia de la obra del proyecto: CC BY 4.0. Fuente: https://concordancia.ernestocisneros.art
+Versión 0.6.48 (2026-12-13). Autor: Ernesto Cisneros Cino. Licencia de la obra del proyecto: CC BY 4.0. Fuente: https://concordancia.ernestocisneros.art
 
 Este archivo reúne solo la obra del proyecto (fichas, fuentes, escuelas, preguntas y comparaciones): no reproduce los textos de terceros de uso no comercial. Las menciones del Talmud, el Documento de Damasco o el Zhuangzi que aparecen aquí son referencias y resúmenes del proyecto, no esos textos.
 
@@ -4490,6 +4490,15 @@ Cautela: Cuatro contextos sin relación entre sí; Maquiavelo y Hobbes no conoci
 - Autoría: Pío IX, bula Ineffabilis Deus (8 de diciembre de 1854); Pío XII, constitución Munificentissimus Deus (1 de noviembre de 1950).
 - Contexto: Definen la Inmaculada Concepción (María fue preservada del pecado original desde su concepción) y la Asunción (al final de su vida fue llevada al cielo en cuerpo y alma). Son exclusivos de la Iglesia católica. Los ortodoxos celebran la Dormición sin definición dogmática y no aceptan la Inmaculada en la forma católica; los protestantes rechazan ambos.
 - Texto: Textos oficiales en vatican.va.
+
+## George Grey, Polynesian Mythology
+
+- Tradición: Oceanía
+- Fecha: c. 1855 d. C.
+- Lengua: Maorí (en traducción inglesa)
+- Autoría: Relatos dictados o escritos por jefes y sacerdotes maoríes, sobre todo Wiremu Maihi Te Rangikāheke (Te Arawa); reunidos, ordenados y traducidos por George Grey.
+- Contexto: El ciclo mítico maorí: la separación del Cielo y la Tierra, las hazañas de Maui, el ascenso de Tawhaki al cielo.
+- Texto: Los siete relatos del ciclo mítico, completos en la Biblioteca (traducción del proyecto desde el inglés de 1855).
 
 ## Ahmadía
 

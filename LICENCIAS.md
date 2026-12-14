@@ -95,6 +95,7 @@ CC BY 4.0 (obra del proyecto): uso libre, incluso comercial, citando la autoría
 | `biblioteca/gat/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
 | `biblioteca/gil/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
 | `biblioteca/git/` | Traducción del proyecto (CC BY 4.0) directa del sánscrito (dominio público). |
+| `biblioteca/grey/` | Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Grey (1855), de dominio público. |
 | `biblioteca/hamm/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
 | `biblioteca/hes/` | Traducción del proyecto (CC BY 4.0) desde el griego (dominio público); codificación de Perseus (CC BY-SA). |
 | `biblioteca/hho/` | Traducción del proyecto (CC BY 4.0) desde el griego (dominio público); codificación de Perseus (CC BY-SA). |
