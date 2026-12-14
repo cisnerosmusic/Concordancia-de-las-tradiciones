@@ -572,6 +572,12 @@
    "edicion": "Vendidad, selección (fargards 1, 2 y 19), traducción del proyecto desde la versión inglesa de James Darmesteter (Sacred Books of the East 4, 2.ª ed., 1895). Los otros diecinueve fargards no se incluyen: son casi todo ley de pureza ritual (cadáveres, impurezas, purificaciones, penas y expiaciones) y no aportan cruces con las fichas del atlas",
    "licencia_original": "Texto inglés de Darmesteter, de dominio público, tomado de sacred-texts.com. Traducción del proyecto, revisable"
   },
+  "yij": {
+   "clase": "nc",
+   "nota": "Texto chino antiguo, de dominio público por su antigüedad, en la transcripción digital del Kanseki Repository (Kanripo), que no declara licencia: el proyecto no la relicencia; la cita como fuente y quien quiera reutilizar esa transcripción debe consultar a Kanripo. La traducción española, del proyecto desde la versión inglesa de Legge (1882), se publica bajo CC BY 4.0.",
+   "edicion": "Yijing (Zhouyi), selección: hexagramas 1, 2, 11, 12, 63 y 64 con sus dictámenes y líneas (y, en los dos primeros, el comentario a la decisión y la gran imagen); capítulos 1, 4, 5, 9 y 11 de la primera parte del Gran Comentario (Xici) y capítulo 2 de la segunda; capítulos 1 a 10 del Comentario sobre los trigramas (Shuogua). Traducción del proyecto desde la versión inglesa de James Legge, The Yi King (Sacred Books of the East, vol. 16, Oxford, 1882), con la numeración de párrafos de Legge. Texto chino según el Kanseki Repository (Kanripo)",
+   "licencia_original": "Texto chino antiguo, de dominio público por su antigüedad, en la transcripción digital de Kanripo, que no declara licencia; el proyecto no la relicencia y la cita como fuente. Versión inglesa de Legge de dominio público. Traducción española del proyecto (CC BY 4.0), revisable"
+  },
   "yor": {
    "clase": "proyecto",
    "nota": "Traducción del proyecto (CC BY 4.0) desde el texto inglés de Samuel Johnson (1921), de dominio público.",

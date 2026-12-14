@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## v0.6.60 · 2026-12-14 · Yijing (selección)
+
+- En el estante «China», una selección del Yijing, el Libro de los Cambios, traducida por el proyecto desde la versión inglesa de James Legge (1882), con el texto chino al lado de cada párrafo: los hexagramas 1, 2, 11, 12, 63 y 64; los capítulos 1, 4, 5, 9 y 11 de la primera parte del Gran Comentario y el capítulo 2 de la segunda; los capítulos 1 a 10 del Comentario sobre los trigramas.
+- Notas del proyecto con los términos chinos que Legge evita (yin, yang, Dao, Taiji), el método de los tallos de milenrama, el Hetu y el Luoshu y la lectura binaria de Leibniz.
+- La fuente «Yijing» se añade al catálogo.
+
 ## v0.6.59 · 2026-12-14 · Historia de los yorubas (selección)
 
 - Nuevo estante «África occidental» en la Biblioteca, con una selección de The History of the Yorubas de Samuel Johnson (1921), traducida por el proyecto: unas 16.800 palabras en cuatro capítulos (origen e historia antigua; la religión; los fundadores de la nación yoruba; los funerales).

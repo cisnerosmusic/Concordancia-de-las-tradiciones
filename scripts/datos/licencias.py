@@ -73,6 +73,7 @@ BIBLIOTECA={
  'hav':('proyecto','Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Bellows (1923), de dominio público.'),
  'edp':('proyecto','Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Bellows (1923), de dominio público.'),
  'non':('cc-by-sa','Textos nórdicos de Wikisource en islandés (CC BY-SA 4.0): la Völuspá de Bugge (1867) normalizada y el Hávamál en ortografía moderna; los poemas son de dominio público.'),
+ 'yij':('nc','Texto chino antiguo, de dominio público por su antigüedad, en la transcripción digital del Kanseki Repository (Kanripo), que no declara licencia: el proyecto no la relicencia; la cita como fuente y quien quiera reutilizar esa transcripción debe consultar a Kanripo. La traducción española, del proyecto desde la versión inglesa de Legge (1882), se publica bajo CC BY 4.0.'),
  'yor':('proyecto','Traducción del proyecto (CC BY 4.0) desde el texto inglés de Samuel Johnson (1921), de dominio público.'),
  'cul':('proyecto','Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Lady Charlotte Guest (1838–1849), de dominio público.'),
  'mab':('proyecto','Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Lady Charlotte Guest (1838–1849), de dominio público.'),

@@ -1,6 +1,6 @@
 # Atlas Comparado de las Culturas: texto completo
 
-Versión 0.6.59 (2026-12-13). Autor: Ernesto Cisneros Cino. Licencia de la obra del proyecto: CC BY 4.0. Fuente: https://concordancia.ernestocisneros.art
+Versión 0.6.60 (2026-12-13). Autor: Ernesto Cisneros Cino. Licencia de la obra del proyecto: CC BY 4.0. Fuente: https://concordancia.ernestocisneros.art
 
 Este archivo reúne solo la obra del proyecto (fichas, fuentes, escuelas, preguntas y comparaciones): no reproduce los textos de terceros de uso no comercial. Las menciones del Talmud, el Documento de Damasco o el Zhuangzi que aparecen aquí son referencias y resúmenes del proyecto, no esos textos.
 
@@ -3086,6 +3086,15 @@ Cautela: Cuatro contextos sin relación entre sí; Maquiavelo y Hobbes no conoci
 - Autoría: Atribuido a Vyāsa; compuesto y ampliado durante siglos.
 - Contexto: La epopeya de la guerra entre Pandavas y Kauravas; contiene la Bhagavad Gita (libro 6) y la muerte de Krishna (libro 16).
 - Texto: Se parafrasea.
+
+## Yijing (Libro de los Cambios)
+
+- Tradición: China
+- Fecha: c. 400–200 a. C.
+- Lengua: Chino arcaico y clásico
+- Autoría: Núcleo adivinatorio de la dinastía Zhou occidental (siglos IX y VIII a. C.), atribuido por la tradición a Fu Xi, al rey Wen y al duque de Zhou; comentarios (las Diez Alas) de los siglos IV a II a. C., atribuidos a Confucio.
+- Contexto: Sesenta y cuatro hexagramas de líneas yin y yang para la adivinación, convertidos por sus comentarios en una filosofía del cambio.
+- Texto: Selección en la Biblioteca (seis hexagramas, el Gran Comentario y el Comentario sobre los trigramas), traducida por el proyecto desde la versión inglesa de Legge (1882), con el texto chino.
 
 ## Platón (?), Alcibíades I
 

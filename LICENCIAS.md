@@ -14,6 +14,7 @@ SOLO USO NO COMERCIAL: material de terceros con licencia o permiso no comercial,
 | `biblioteca/gez/` | Ge’ez de Dillmann (dominio público) en la transcripción de Michal Jerabek (1995) y Ran HaCohen: solo uso no comercial; no puede venderse. El aviso va dentro del archivo. |
 | `biblioteca/tal/` | Traducción del proyecto desde la versión inglesa de Steinsaltz (William Davidson Edition, Koren), CC BY-NC 4.0: la traducción derivada es también no comercial. |
 | `biblioteca/tlm/` | Arameo vocalizado de la William Davidson Edition (Koren, vía Sefaria), CC BY-NC 4.0. |
+| `biblioteca/yij/` | Texto chino antiguo, de dominio público por su antigüedad, en la transcripción digital del Kanseki Repository (Kanripo), que no declara licencia: el proyecto no la relicencia; la cita como fuente y quien quiera reutilizar esa transcripción debe consultar a Kanripo. La traducción española, del proyecto desde la versión inglesa de Legge (1882), se publica bajo CC BY 4.0. |
 | `biblioteca/zhu/` | Texto chino antiguo (siglos IV y III a. C.), de dominio público por su antigüedad, en la transcripción digital del Kanseki Repository (Kanripo), que no declara licencia: el proyecto no la relicencia; la cita como fuente y quien quiera reutilizar esa transcripción debe consultar a Kanripo. La traducción española, obra del proyecto, se publica bajo CC BY-NC-SA 4.0 por decisión del autor. |
 
 ## CC BY-SA 4.0 de terceros

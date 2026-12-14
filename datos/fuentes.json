@@ -1857,6 +1857,18 @@
   "tx": "C. Field, «The Confessions of al-Ghazzali» (1909), dominio público; se parafrasea."
  },
  {
+  "id": "yijing",
+  "n": "Yijing (Libro de los Cambios)",
+  "l": "chn",
+  "a": -400,
+  "b": -200,
+  "pre": -900,
+  "lg": "Chino arcaico y clásico",
+  "au": "Núcleo adivinatorio de la dinastía Zhou occidental (siglos IX y VIII a. C.), atribuido por la tradición a Fu Xi, al rey Wen y al duque de Zhou; comentarios (las Diez Alas) de los siglos IV a II a. C., atribuidos a Confucio.",
+  "cx": "Sesenta y cuatro hexagramas de líneas yin y yang para la adivinación, convertidos por sus comentarios en una filosofía del cambio.",
+  "tx": "Selección en la Biblioteca (seis hexagramas, el Gran Comentario y el Comentario sobre los trigramas), traducida por el proyecto desde la versión inglesa de Legge (1882), con el texto chino."
+ },
+ {
   "id": "brup",
   "n": "Bṛhadāraṇyaka Upaniṣad",
   "l": "ind",
