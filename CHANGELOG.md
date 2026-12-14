@@ -1,5 +1,12 @@
 # Registro de cambios
 
+## v0.6.47 · 2026-12-14 · El Popol Vuh, completo
+
+- El Popol Vuh pasa de seis capítulos escogidos a estar completo en la Biblioteca: unas 34.000 palabras en el castellano de fray Francisco Ximénez, según la edición de Scherzer (Viena, 1857), divididas por el proyecto en treinta y un capítulos con título.
+- Se añaden los animales, el hombre de barro y los adivinos; la rebelión de las cosas contra los hombres de palo; Sipacua y los cuatrocientos muchachos; las pruebas completas de Xibalbá; la vista empañada de los primeros hombres; la salida de Tulán con Tohil, Avilix y Hacavitz; el primer amanecer; los sacrificios, las doncellas Xtah y Xpuch y la guerra de los pueblos; la muerte de los primeros padres; el viaje al Oriente; la fundación de Cumarcaah, la oración de los Señores y las generaciones de los reyes hasta la conquista.
+- El texto nuevo se fijó cotejando cuatro escaneos distintos de la edición de 1857; los capítulos que ya estaban se conservan con sus correcciones a mano. Se quitaron las notas a pie de página de Scherzer. La introducción explica el procedimiento y advierte de que pueden quedar erratas.
+- El camino «Las aguas que lo cubrieron todo» enlaza ahora con el capítulo del diluvio de los hombres de palo.
+
 ## v0.6.46 · 2026-12-14 · Upanishads (selección)
 
 - Entra en la Biblioteca, en el estante «India», una selección de Upanishads en traducción del proyecto desde la versión inglesa de R. E. Hume (1921): Isha, Kena, Katha, Mundaka y Mandukya completas; el libro 6 de la Chandogya (Uddalaka enseña a Shvetaketu: «tú eres eso»); también los pasajes 1.4 (la creación desde el Ser), 2.4 (Yajnavalkya y Maitreyi) y 4.4 (la muerte, el karma y la liberación) de la Brihadaranyaka.

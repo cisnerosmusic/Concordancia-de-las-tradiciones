@@ -1,6 +1,6 @@
 # Atlas Comparado de las Culturas: texto completo
 
-Versión 0.6.46 (2026-12-13). Autor: Ernesto Cisneros Cino. Licencia de la obra del proyecto: CC BY 4.0. Fuente: https://concordancia.ernestocisneros.art
+Versión 0.6.47 (2026-12-13). Autor: Ernesto Cisneros Cino. Licencia de la obra del proyecto: CC BY 4.0. Fuente: https://concordancia.ernestocisneros.art
 
 Este archivo reúne solo la obra del proyecto (fichas, fuentes, escuelas, preguntas y comparaciones): no reproduce los textos de terceros de uso no comercial. Las menciones del Talmud, el Documento de Damasco o el Zhuangzi que aparecen aquí son referencias y resúmenes del proyecto, no esos textos.
 
@@ -4381,7 +4381,7 @@ Cautela: Cuatro contextos sin relación entre sí; Maquiavelo y Hobbes no conoci
 - Lengua: Kʼicheʼ (maya), en alfabeto latino
 - Autoría: Autores kʼicheʼ anónimos que dicen escribir a partir de un «libro antiguo». Solo se conserva la copia del dominico Francisco Ximénez (1701–1703) con traducción española, hoy en la Biblioteca Newberry de Chicago.
 - Contexto: Escrito ya bajo dominio español, cuando las antiguas creencias estaban prohibidas. Narra la creación, las hazañas de los gemelos Hunahpú e Ixbalanqué y la historia de los linajes kʼicheʼ hasta 1550.
-- Texto: Creación y hombres de maíz en la biblioteca, en el castellano de Ximénez según la edición de Scherzer (1857), de dominio público.
+- Texto: Completo en la Biblioteca, en el castellano de Ximénez según la edición de Scherzer (1857), de dominio público.
 
 ## Leyenda de los Soles
 
