@@ -314,6 +314,12 @@
    "edicion": "Libro de los Muertos, capítulos 17, 30B, 110, 125 y 175; traducción del proyecto desde la versión inglesa de Peter Le Page Renouf y Édouard Naville, «The Egyptian Book of the Dead» (Londres: Society of Biblical Archaeology, 1904)",
    "licencia_original": "Texto egipcio antiguo; versión inglesa de dominio público (Project Gutenberg, n.º 69566). Traducción del proyecto (CC BY 4.0), revisable"
   },
+  "lok": {
+   "clase": "proyecto",
+   "nota": "Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Bellows (1923), de dominio público.",
+   "edicion": "Edda poética, Lokasenna (Las injurias de Loki), las 65 estrofas con la prosa del manuscrito (P1 a P7); traducción del proyecto desde la versión inglesa de Henry Adams Bellows, The Poetic Edda (Nueva York, American-Scandinavian Foundation, 1923; Proyecto Gutenberg 73533)",
+   "licencia_original": "Versión inglesa de dominio público. Traducción del proyecto (CC BY 4.0), revisable; sin texto nórdico en paralelo"
+  },
   "lxx": {
    "clase": "cc-by-sa",
    "nota": "Septuaginta de Swete (dominio público) en la transcripción de First1KGreek, CC BY-SA 4.0.",
@@ -427,6 +433,12 @@
    "nota": "Traducción del proyecto (CC BY 4.0) desde un texto de dominio público.",
    "edicion": "Shatapatha Brahmana (selección), traducción del proyecto desde la versión inglesa de J. Eggeling en los «Sacred Books of the East», vol. 12 (1882) para 1.8.1 y vol. 44 (1900) para 11.1.6",
    "licencia_original": "Texto inglés de dominio público (Eggeling murió en 1918). Se traducen la parte narrativa de 1.8.1 (párrafos 1–11) y de 11.1.6 (párrafos 1–13); se omite la parte ritual que sigue. Traducción del proyecto, revisable"
+  },
+  "ski": {
+   "clase": "proyecto",
+   "nota": "Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Bellows (1923), de dominio público.",
+   "edicion": "Edda poética, Skírnismál (El viaje de Skírnir), las 43 estrofas con la prosa del manuscrito (P1 a P3); traducción del proyecto desde la versión inglesa de Henry Adams Bellows, The Poetic Edda (Nueva York, American-Scandinavian Foundation, 1923; Proyecto Gutenberg 73533)",
+   "licencia_original": "Versión inglesa de dominio público. Traducción del proyecto (CC BY 4.0), revisable; sin texto nórdico en paralelo"
   },
   "ta": {
    "clase": "dp",

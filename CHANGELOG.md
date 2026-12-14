@@ -1,5 +1,10 @@
 # Registro de cambios
 
+## v0.6.54 · 2026-12-14 · Skírnismál y Lokasenna
+
+- Entran en la Biblioteca dos poemas completos más de la Edda poética, con la prosa del manuscrito, en traducción del proyecto desde la versión inglesa de Bellows (1923): el Skírnismál (43 estrofas: Skírnir corteja a la giganta Gerd para Freyr, con regalos y con una maldición rúnica) y la Lokasenna (65 estrofas: Loki injuria a todos los dioses en el banquete de Ægir hasta que llega Thor; la prosa final cuenta su castigo).
+- Cada poema con su introducción de ocho campos; van sin el texto nórdico en paralelo, como los anteriores. La traducción conserva la crudeza de los insultos de la Lokasenna y de la maldición del Skírnismál, que Bellows suaviza en algún verso.
+
 ## v0.6.53 · 2026-12-14 · Grímnismál
 
 - Entra en la Biblioteca el Grímnismál (El canto de Grímnir), de la Edda poética: las 54 estrofas con la prosa del manuscrito que las enmarca (marcada P1, P2 y P3), en traducción del proyecto desde la versión inglesa de Bellows (1923). Odín, torturado entre dos fuegos por el rey Geirröd, revela las moradas de los dioses, el fresno Yggdrasil, los ríos del mundo y sus propios nombres.
