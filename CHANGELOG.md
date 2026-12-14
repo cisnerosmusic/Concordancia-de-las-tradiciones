@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## v0.6.18 · 2026-12-13 · nueva escena para los temas transversales
+
+- «Los temas transversales en el tiempo» cambia de escena: un lazo infinito dorado que une la montaña, el templo y el árbol bajo el sol, en lugar de los rostros de las culturas.
+
 ## v0.6.17 · 2026-12-13 · escenas ilustradas en la portada
 
 - La cabecera, el pie y dieciséis secciones de la portada abren ahora con una escena ilustrada, preparada por Ernesto Cisneros Cino en el mismo grabado dorado de los caminos. La imagen ocupa la parte derecha y se funde con el fondo por la izquierda y por abajo; el título y la explicación de la sección quedan sobre la zona oscura, como en un rótulo de cine. Al acercarse, cada escena aparece despacio (sin movimiento si el sistema pide reducirlo).
