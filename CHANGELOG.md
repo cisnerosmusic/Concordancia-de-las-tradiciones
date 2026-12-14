@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## v0.6.42 · 2026-12-14 · Camino «Luces en la noche más larga»
+
+- Nuevo camino para curiosos: «¿Por qué hay fiestas de luz en pleno invierno?». El solsticio (Newgrange y el Inti Raymi del hemisferio sur), Janucá según 2 Macabeos 10 y el Evangelio de Juan, las Saturnales y el Sol Invicto, las dos hipótesis sobre el 25 de diciembre (el Cronógrafo de 354), la noche de Yalda y el Dongzhi chino, jól y Santa Lucía, y Diwali, que es de otoño. Cierra con el balance.
+
 ## v0.6.41 · 2026-12-14 · Camino «Siete días con nombre»
 
 - Nuevo camino para curiosos: «¿Por qué la semana tiene siete días?». Las fases de la luna y la luna del Enuma Elish; el sábado del Génesis, del Éxodo y del Deuteronomio; los siete astros de la astrología alejandrina y el cálculo de las horas planetarias que explica el orden de los días (Dión Casio); Pompeya, el día del Señor y la ley de Constantino de 321; los nombres de los días en castellano, inglés, portugués, árabe, griego, hindi y japonés; las semanas que fracasaron (la de diez días de la Revolución francesa, las soviéticas) y la reforma gregoriana de 1582, que no rompió la semana.
