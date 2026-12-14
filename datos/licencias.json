@@ -260,6 +260,12 @@
    "edicion": "Kojiki (Registro de las cosas antiguas), libro I y prefacio, selección; traducción del proyecto desde la versión inglesa de Basil Hall Chamberlain (1882; reimpresión de 1919, sacred-texts.com)",
    "licencia_original": "Versión inglesa de dominio público. Traducción del proyecto (CC BY 4.0), revisable; no se ha cotejado con el original japonés"
   },
+  "ldm": {
+   "clase": "proyecto",
+   "nota": "Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Renouf y Naville (1904), de dominio público.",
+   "edicion": "Libro de los Muertos, capítulos 17, 30B, 110, 125 y 175; traducción del proyecto desde la versión inglesa de Peter Le Page Renouf y Édouard Naville, «The Egyptian Book of the Dead» (Londres: Society of Biblical Archaeology, 1904)",
+   "licencia_original": "Texto egipcio antiguo; versión inglesa de dominio público (Project Gutenberg, n.º 69566). Traducción del proyecto (CC BY 4.0), revisable"
+  },
   "lxx": {
    "clase": "cc-by-sa",
    "nota": "Septuaginta de Swete (dominio público) en la transcripción de First1KGreek, CC BY-SA 4.0.",

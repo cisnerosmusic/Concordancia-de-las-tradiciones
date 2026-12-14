@@ -43,6 +43,7 @@ BIBLIOTECA={
  'bet':('dp','Texto castellano de 1551 (edición de 1880), dominio público; transcripción del Proyecto Gutenberg.'),
  'cie':('dp','Texto castellano de hacia 1550 (edición de 1880), dominio público; transcripción del Proyecto Gutenberg.'),
  'aton':('proyecto','Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Breasted (1912), de dominio público.'),
+ 'ldm':('proyecto','Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Renouf y Naville (1904), de dominio público.'),
  'hho':('proyecto','Traducción del proyecto (CC BY 4.0) desde el griego (dominio público); codificación de Perseus (CC BY-SA).'),
  'epic':('proyecto','Traducción del proyecto (CC BY 4.0) desde el griego (dominio público); codificación de Perseus (CC BY-SA).'),
  'eur':('proyecto','Traducción del proyecto (CC BY 4.0) desde el griego (dominio público); codificación de Perseus (CC BY-SA).'),

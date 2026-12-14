@@ -1,6 +1,6 @@
 # Atlas Comparado de las Culturas: texto completo
 
-Versión 0.6.33 (2026-12-13). Autor: Ernesto Cisneros Cino. Licencia de la obra del proyecto: CC BY 4.0. Fuente: https://concordancia.ernestocisneros.art
+Versión 0.6.34 (2026-12-13). Autor: Ernesto Cisneros Cino. Licencia de la obra del proyecto: CC BY 4.0. Fuente: https://concordancia.ernestocisneros.art
 
 Este archivo reúne solo la obra del proyecto (fichas, fuentes, escuelas, preguntas y comparaciones): no reproduce los textos de terceros de uso no comercial. Las menciones del Talmud, el Documento de Damasco o el Zhuangzi que aparecen aquí son referencias y resúmenes del proyecto, no esos textos.
 
@@ -2671,7 +2671,7 @@ Cautela: Cuatro contextos sin relación entre sí; Maquiavelo y Hobbes no conoci
 - Lengua: Egipcio (jeroglífico y hierático)
 - Autoría: Recopilación anónima de fórmulas funerarias, copiadas en papiros para cada difunto.
 - Contexto: Heredero de los Textos de las Pirámides y de los Sarcófagos. El capítulo 125, el juicio del difunto con el pesaje del corazón, se conoce desde el reinado de Hatshepsut y Tutmosis III (c. 1475 a. C.) y aparece en casi todas las copias.
-- Texto: Traducción de E. A. W. Budge (1895), dominio público.
+- Texto: Traducción de E. A. W. Budge (1895), dominio público. En la Biblioteca, los capítulos 17, 30B, 110, 125 y 175, traducidos por el proyecto desde la versión de Renouf y Naville (1904), de dominio público.
 
 ## Mito de Adapa
 

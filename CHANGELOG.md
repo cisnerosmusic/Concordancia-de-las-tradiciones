@@ -1,5 +1,10 @@
 # Registro de cambios
 
+## v0.6.34 · 2026-12-13 · El Libro de los Muertos en la Biblioteca
+
+- Cinco capítulos del Libro de los Muertos egipcio, traducidos por el proyecto desde la versión inglesa de Renouf y Naville (1904, de dominio público): el 17 (el creador, con sus glosas antiguas), el 30B (la súplica al corazón), el 110 (el Campo de Aaru), el 125 (el juicio ante Osiris, con la confesión negativa completa) y el 175 (Atum anuncia que el mundo volverá a ser agua). Nueva obra en la estantería de Egipto, con su introducción.
+- La fuente «Libro de los Muertos» enlaza con el capítulo 125.
+
 ## v0.6.33 · 2026-12-13 · Tres deuterocanónicos completos en la Biblioteca
 
 - Sabiduría (19 capítulos), Eclesiástico (51) y 2 Macabeos (15), completos, en la versión de Félix Torres Amat (reimpresión de París, 1836, de dominio público), con la ortografía original y la numeración de la Vulgata. Nueva obra en la estantería de «La Biblia», con su introducción.
