@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## v0.6.41 · 2026-12-14 · Camino «Siete días con nombre»
+
+- Nuevo camino para curiosos: «¿Por qué la semana tiene siete días?». Las fases de la luna y la luna del Enuma Elish; el sábado del Génesis, del Éxodo y del Deuteronomio; los siete astros de la astrología alejandrina y el cálculo de las horas planetarias que explica el orden de los días (Dión Casio); Pompeya, el día del Señor y la ley de Constantino de 321; los nombres de los días en castellano, inglés, portugués, árabe, griego, hindi y japonés; las semanas que fracasaron (la de diez días de la Revolución francesa, las soviéticas) y la reforma gregoriana de 1582, que no rompió la semana.
+
 ## v0.6.40 · 2026-12-14 · Camino «El mapa del más allá»
 
 - Nuevo camino para curiosos: «¿Adónde vamos al morir?». De la tierra sin retorno de Ishtar, el Sheol y el Hades al viaje del alma egipcia, el puente Chinvat, el renacimiento de las Upanishads y del budismo, la resurrección de Daniel y de los mártires de 2 Macabeos, el origen persa de la palabra paraíso y del nombre Gehena, y los muertos que se quedan (Mictlan, los antepasados chinos, los egungun yorubas, el Día de Muertos). Cierra con el balance.
