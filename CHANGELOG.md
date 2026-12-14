@@ -1,5 +1,10 @@
 # Registro de cambios
 
+## v0.6.28 · 2026-12-13 · los temas transversales, alineados; el canon, sin escena
+
+- En «Los temas transversales en el tiempo», la escena baja hasta terminar justo encima de la fila de años de la tabla, en pantallas medianas y grandes.
+- «Qué libros cuenta cada iglesia» queda sin escena: repetía la figura del reformador que ya aparece en la del cristianismo, justo encima.
+
 ## v0.6.27 · 2026-12-13 · las capas del tiempo, alineadas
 
 - En «Las capas del tiempo», la escena baja hasta que su línea dorada coincide con las pestañas de familias (Figuras, Motivos míticos… Saber y memoria), como ya se hizo con los botones de épocas en la historia del pensamiento. Solo en pantallas medianas y grandes.
