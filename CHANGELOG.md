@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## v0.6.51 · 2026-12-14 · Hávamál
+
+- Entra en la Biblioteca el Hávamál (Las palabras del Altísimo), el segundo poema de la Edda poética: las 165 estrofas en traducción del proyecto desde la versión inglesa de Bellows (1923), revisada contra el nórdico. Consejos de vida, los consejos a Loddfáfnir, Odín con la hija de Billing y con Gunnlöd, el sacrificio de Odín en el árbol para obtener las runas y los dieciocho conjuros.
+- El texto nórdico de Wikisource en islandés (ortografía moderna) va en paralelo estrofa por estrofa, ordenado según la numeración de Bellows; una nota explica las diferencias.
+- Introducción de ocho campos. Los versos que Bellows tiene por añadidos van entre paréntesis; los perdidos, con «(…)».
+
 ## v0.6.50 · 2026-12-14 · Völuspá
 
 - Entra en la Biblioteca, en el estante «Escandinavia y Finlandia», la Völuspá (La profecía de la vidente), el primer poema de la Edda poética: las 66 estrofas en traducción del proyecto desde la versión inglesa de Bellows (1923), revisada contra el nórdico.

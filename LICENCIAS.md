@@ -24,7 +24,7 @@ CC BY-SA 4.0 de terceros: uso libre citando a sus autores; lo derivado debe comp
 |---|---|
 | `biblioteca/kum/` | Versión china de Kumarajiva (402), de dominio público; transcripción de Wikisource en chino (CC BY-SA 4.0). |
 | `biblioteca/lxx/` | Septuaginta de Swete (dominio público) en la transcripción de First1KGreek, CC BY-SA 4.0. |
-| `biblioteca/non/` | Texto nórdico de Bugge (1867), de dominio público, en la normalización de Wikisource en islandés (CC BY-SA 4.0). |
+| `biblioteca/non/` | Textos nórdicos de Wikisource en islandés (CC BY-SA 4.0): la Völuspá de Bugge (1867) normalizada y el Hávamál en ortografía moderna; los poemas son de dominio público. |
 | `biblioteca/upn/` | Sánscrito de Wikisource en sánscrito (CC BY-SA 4.0), numerado por vedicscriptures/upanishads; el texto antiguo es de dominio público. |
 
 ## CC BY 4.0 de terceros (citar a sus autores)
@@ -100,6 +100,7 @@ CC BY 4.0 (obra del proyecto): uso libre, incluso comercial, citando la autoría
 | `biblioteca/git/` | Traducción del proyecto (CC BY 4.0) directa del sánscrito (dominio público). |
 | `biblioteca/grey/` | Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Grey (1855), de dominio público. |
 | `biblioteca/hamm/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
+| `biblioteca/hav/` | Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Bellows (1923), de dominio público. |
 | `biblioteca/hes/` | Traducción del proyecto (CC BY 4.0) desde el griego (dominio público); codificación de Perseus (CC BY-SA). |
 | `biblioteca/hho/` | Traducción del proyecto (CC BY 4.0) desde el griego (dominio público); codificación de Perseus (CC BY-SA). |
 | `biblioteca/isht/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
