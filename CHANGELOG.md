@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## v0.6.38 · 2026-12-14 · Camino «La biografía del diablo»
+
+- Nuevo camino para curiosos: «¿Quién inventó el diablo?». Sigue la figura desde el Acusador de Job y el censo de David (contado primero con Dios y luego con Satanás) hasta los dos espíritus de Zaratustra, los Vigilantes de 1 Enoc, Mastema y Belial, la serpiente que se vuelve diablo en la Sabiduría y el Apocalipsis, la negativa de Satán y de Iblís a postrarse ante Adán, el Lucifer de Isaías y la tentación de Jesús comparada con Mara. Termina con la iconografía, del ángel azul de Rávena a Dante y Milton, y el balance de lo que sabemos.
+
 ## v0.6.37 · 2026-12-14 · Camino «Las aguas que lo cubrieron todo»
 
 - Nuevo camino para curiosos: «¿Por qué tantos pueblos cuentan un diluvio?». Desde la tablilla que George Smith leyó en 1872 hasta Atrahasis, la Tablilla del Arca, las dos versiones entrelazadas del Génesis, Manu y el pez, Deucalión y Pirra, los hombres de madera del Popol Vuh, Nüwa y Yu el Grande. Revisa las hipótesis geológicas (Ur, el mar Negro, el río Amarillo, la subida del mar tras la glaciación) y cierra con el balance de lo que sabemos, lo que se supone y lo que no sabremos. Enlaza con los textos de la Biblioteca.

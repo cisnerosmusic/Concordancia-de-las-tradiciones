@@ -1772,6 +1772,243 @@
     "Nunn, P. D. y N. J. Reid. «Aboriginal Memories of Inundation of the Australian Coast Dating from More than 7000 Years Ago». <i>Australian Geographer</i> 47, 1 (2016), pp. 11–47.",
     "Dundes, A. (ed.). <i>The Flood Myth</i>. Berkeley: University of California Press, 1988."
    ]
+  },
+  {
+   "id": "diablo",
+   "t": "La biografía del diablo",
+   "q": "¿Quién inventó el diablo?",
+   "intro": "El diablo parece tan viejo como el mundo, pero tiene historia. Se puede seguir en los textos. Empezó siendo un cargo en la corte del cielo, no un nombre propio. Fue cambiando a lo largo de siglos, al pasar por Persia, por los apocalipsis judíos, por los evangelios y por el Corán, hasta convertirse en el ángel rebelde con cuernos que todos reconocemos. Este camino cuenta esa biografía paso a paso, con sus textos.",
+   "etapas": [
+    {
+     "t": "Un fiscal en la corte del cielo",
+     "p": [
+      "En hebreo, satán es una palabra corriente: significa «adversario», «el que se opone» o «el que acusa». En el libro de los Números, un ángel de Dios se planta en el camino del profeta Balaam «como satán», es decir, para cerrarle el paso. En Job aparece ha-satán, «el Acusador», con artículo, como un cargo: es uno de los «hijos de Dios» que se presentan ante el Señor y pide permiso para poner a prueba a Job. No es enemigo de Dios; trabaja para él.",
+      "Hay una pista de cómo cambió la idea. El segundo libro de Samuel cuenta que «volvió el furor de Jehová a encenderse contra Israel», que «incitó a David» a hacer un censo, que luego castiga. Siglos después, el libro de las Crónicas, escrito en época persa, cuenta la misma historia, pero dice: «Satanás se levantó contra Israel». Lo que antes hacía Dios lo hace ahora otro."
+     ],
+     "cautela": "Hay quien lee el satán de Crónicas como un adversario humano o como el mismo acusador de Job, no como el diablo posterior. El cambio de Samuel a Crónicas es claro; su sentido se discute.",
+     "ver": [
+      [
+       "lib",
+       "JOB-1",
+       "Leer Job 1: el Acusador ante Dios"
+      ],
+      [
+       "lib",
+       "2SA-24",
+       "Leer 2 Samuel 24: Dios incita a David"
+      ],
+      [
+       "lib",
+       "1CH-21",
+       "Leer 1 Crónicas 21: Satán incita a David"
+      ],
+      [
+       "lib",
+       "NUM-22",
+       "Leer Números 22: el ángel que cierra el paso"
+      ]
+     ]
+    },
+    {
+     "t": "Dos espíritus gemelos",
+     "p": [
+      "En Irán, los Gathas atribuidos a Zaratustra hablan de dos espíritus primordiales, «como una pareja»: uno elige el bien y la verdad; el otro, el mal y la mentira. Cada persona debe elegir entre ellos. En la tradición posterior el espíritu malo se llama Angra Mainyu, Ahriman: un enemigo que ataca la creación buena de Ohrmazd y será vencido al final de los tiempos.",
+      "Los judíos vivieron bajo el Imperio persa desde el 539 a. C. Muchos estudiosos piensan que ese contacto ayudó a que el Acusador al servicio de Dios se convirtiera en un enemigo con su propio reino, aunque el judaísmo nunca aceptó dos dioses iguales."
+     ],
+     "cautela": "La influencia persa es una hipótesis muy extendida, no un hecho demostrado: los textos persas que describen a Ahriman con detalle, como el Bundahishn, se escribieron muy tarde, en la Edad Media.",
+     "ver": [
+      [
+       "lib",
+       "GAT-30",
+       "Leer los Gathas, Yasna 30: los dos espíritus"
+      ],
+      [
+       "lib",
+       "BUN-1",
+       "Leer el Bundahishn: Ohrmazd y Ahriman"
+      ],
+      [
+       "ficha",
+       "zaratustra",
+       "Zaratustra"
+      ]
+     ]
+    },
+    {
+     "t": "Los ángeles que bajaron",
+     "p": [
+      "Entre los siglos III y I a. C., los apocalipsis judíos se llenan de seres malignos. El Libro de los Vigilantes (1 Enoc 6–16) cuenta que doscientos ángeles bajaron a la tierra, se unieron a mujeres humanas y enseñaron a los hombres las armas, la magia y los adornos; de ellos nacieron gigantes. Sus jefes se llaman Shemihaza y Azazel. El mal viene, aquí, de una rebelión en el cielo.",
+      "El libro de los Jubileos presenta a Mastema, «el jefe de los espíritus», que pide a Dios que le deje una décima parte de los demonios para poner a prueba a los hombres. En Qumrán, la Regla de la Comunidad enseña que hay dos espíritus, el de la verdad y el de la falsedad: un Príncipe de la luz y un Ángel de las tinieblas, también llamado Belial."
+     ],
+     "ver": [
+      [
+       "lib",
+       "EN1-6",
+       "Leer 1 Enoc 6: la caída de los Vigilantes"
+      ],
+      [
+       "lib",
+       "JUB-10",
+       "Leer Jubileos 10: Mastema"
+      ],
+      [
+       "fuente",
+       "qum",
+       "La Regla de la Comunidad de Qumrán"
+      ]
+     ]
+    },
+    {
+     "t": "La serpiente cambia de nombre",
+     "p": [
+      "En el Génesis, la serpiente del Edén solo es «astuta, más que todos los animales del campo». No se dice que sea un espíritu ni un enemigo de Dios. Cuando los judíos de Alejandría tradujeron la Biblia al griego, vertieron satán por diábolos, «el calumniador»: de ahí vienen «diablo» y diabolus.",
+      "El libro de la Sabiduría, escrito en griego, da el paso decisivo: «por la envidia del diablo entró la muerte en el mundo». La serpiente del Génesis empieza a leerse como el diablo disfrazado. El Apocalipsis de Juan lo dice sin rodeos: «la serpiente antigua, que se llama Diablo y Satanás»."
+     ],
+     "ver": [
+      [
+       "lib",
+       "GEN-3",
+       "Leer Génesis 3: la serpiente"
+      ],
+      [
+       "lib",
+       "SAB-2",
+       "Leer Sabiduría 2: la envidia del diablo"
+      ],
+      [
+       "lib",
+       "REV-12",
+       "Leer Apocalipsis 12: la serpiente antigua"
+      ],
+      [
+       "ficha",
+       "adan",
+       "Adán y Eva"
+      ]
+     ]
+    },
+    {
+     "t": "El que no quiso postrarse",
+     "p": [
+      "La Vida de Adán y Eva, un relato judío de los primeros siglos de nuestra era, explica por qué cayó el diablo. Cuando Dios crea a Adán, el arcángel Miguel ordena a todos los ángeles adorarlo como imagen de Dios. Satán se niega: «No tengo por qué adorar a Adán». No piensa adorar «a un ser inferior y más joven». Por su orgullo es expulsado del cielo y, por envidia, engaña a Eva.",
+      "El Corán cuenta la misma escena varias veces. Dios ordena a los ángeles postrarse ante Adán; todos lo hacen menos Iblís, que responde: «Yo soy mejor que él: a mí me creaste de fuego y a él lo creaste de barro». Desde entonces Iblís pide permiso para tentar a los hombres hasta el día del juicio. Algunos místicos sufíes, como al-Hallaj en el siglo X, leyeron la escena de otro modo: Iblís se habría negado porque solo quería adorar a Dios."
+     ],
+     "ver": [
+      [
+       "lib",
+       "VAE-14",
+       "Leer la Vida de Adán y Eva 14: «No tengo por qué adorar a Adán»"
+      ],
+      [
+       "lib",
+       "COR-7",
+       "Leer el Corán, sura 7: Iblís se niega"
+      ],
+      [
+       "ficha",
+       "satan",
+       "Satán, Iblís y las figuras del mal"
+      ]
+     ]
+    },
+    {
+     "t": "Lucero de la mañana",
+     "p": [
+      "El nombre Lucifer viene de un poema contra el rey de Babilonia en Isaías 14: «¡Cómo caíste del cielo, oh Lucero, hijo de la mañana!». El profeta se burla de un rey soberbio que quiso subir hasta las estrellas. En latín, san Jerónimo tradujo ese «lucero» por Lucifer, «el que lleva la luz». En el evangelio de Lucas, Jesús dice: «Yo veía a Satanás, como un rayo, que caía del cielo». Autores cristianos como Orígenes unieron los dos textos: el rey de Babilonia se convirtió en el ángel caído.",
+      "En los evangelios el diablo tienta a Jesús en el desierto: le ofrece pan, poder y prodigios. Una escena parecida aparece en el budismo: Mara, señor de la muerte y del deseo, tienta a Siddhartha bajo el árbol de la iluminación. Pero Mara no es un ángel rebelde ni el enemigo de un dios creador: es la fuerza que ata a los seres al ciclo de nacer y morir."
+     ],
+     "ver": [
+      [
+       "lib",
+       "ISA-14",
+       "Leer Isaías 14: el lucero caído"
+      ],
+      [
+       "lib",
+       "LUK-10",
+       "Leer Lucas 10: Satanás cae como un rayo"
+      ],
+      [
+       "lib",
+       "MAT-4",
+       "Leer Mateo 4: las tentaciones"
+      ],
+      [
+       "lib",
+       "PAD-1",
+       "Leer el Padhana Sutta: Mara tienta al Buda"
+      ]
+     ]
+    },
+    {
+     "t": "Cuernos, rabo y tridente",
+     "p": [
+      "Durante siglos el diablo no tuvo cara fija. En la basílica de San Apolinar el Nuevo, en Rávena, un mosaico de hacia el año 520 muestra a Cristo separando las ovejas de las cabras; a su izquierda, junto a las cabras, hay un ángel de color azul. Muchos lo consideran la imagen más antigua conservada del diablo: un ángel hermoso, no un monstruo.",
+      "Más tarde, en la Edad Media, el diablo se volvió bestial: cuernos, pezuñas, alas de murciélago, rabo, piel oscura. Dante lo puso en el fondo del Infierno, atrapado en el hielo, con tres caras que mastican a Judas, a Bruto y a Casio. En 1667, John Milton le devolvió la grandeza en El paraíso perdido: un rebelde orgulloso que prefiere «reinar en el infierno que servir en el cielo»."
+     ],
+     "cautela": "Se suele decir que los cuernos y las pezuñas vienen del dios griego Pan y de los sátiros. Es posible; las imágenes medievales del diablo bebieron de muchas fuentes y no hay una sola explicación.",
+     "ver": [
+      [
+       "ficha",
+       "imagen",
+       "La imagen sagrada y su prohibición"
+      ],
+      [
+       "ficha",
+       "embaucador",
+       "El embaucador y transgresor"
+      ],
+      [
+       "ficha",
+       "monstruo",
+       "El combate contra el monstruo"
+      ]
+     ]
+    },
+    {
+     "t": "Lo que sabemos, lo que se supone y lo que no sabremos",
+     "p": [
+      "Lo que sabemos. En la Biblia hebrea, satán es un oficio o un adversario, no el gran enemigo de Dios. El diablo como ángel rebelde, tentador y señor de los demonios se forma entre los siglos III a. C. y I d. C., en los apocalipsis judíos y en el Nuevo Testamento. El Corán y la tradición cristiana posterior desarrollaron esa figura; su aspecto físico es una creación del arte medieval.",
+      "Lo que se supone. Que el dualismo persa influyó en ese cambio; que el diablo creció para explicar el mal sin culpar a Dios. Son hipótesis serias, discutidas en los detalles.",
+      "Lo que probablemente no sabremos nunca. Qué creía la gente corriente, que no escribió libros, sobre los espíritus malignos antes de que los textos les dieran nombre. Tampoco hay una respuesta histórica a la pregunta que importa a los creyentes: si el diablo existe. Eso queda fuera de la historia."
+     ]
+    }
+   ],
+   "preguntas": [
+    "¿Por qué crees que el Cronista prefirió que fuera Satán y no Dios quien incitara a David?",
+    "Iblís se niega por orgullo; para al-Hallaj, por amor a Dios. ¿Cómo cambia una historia cuando se cuenta desde el punto de vista del que cae?",
+    "¿Necesitamos una figura del mal para explicar el mal que hacemos?"
+   ],
+   "sigue": [
+    [
+     "ficha",
+     "satan",
+     "Satán, Iblís y las figuras del mal"
+    ],
+    [
+     "pregunta",
+     "bienmal",
+     "¿Qué es el bien y qué es el mal?"
+    ],
+    [
+     "ficha",
+     "sufrimiento",
+     "El origen del sufrimiento"
+    ],
+    [
+     "camino",
+     "primerdios",
+     "El primer dios"
+    ]
+   ],
+   "bib": [
+    "Pagels, E. <i>The Origin of Satan</i>. Nueva York: Random House, 1995.",
+    "Russell, J. B. <i>The Devil: Perceptions of Evil from Antiquity to Primitive Christianity</i>. Ithaca: Cornell University Press, 1977.",
+    "Day, P. L. <i>An Adversary in Heaven: śāṭān in the Hebrew Bible</i>. Atlanta: Scholars Press, 1988.",
+    "Jonker, L. J. «“Satan Made Him Do It!” The Development of a Satan Figure as Social-Theological Diagnostic Strategy from the late Persian Imperial Era to Early Christianity». <i>Old Testament Essays</i> 30, 2 (2017), pp. 348–366.",
+    "Awn, P. J. <i>Satan's Tragedy and Redemption: Iblīs in Sufi Psychology</i>. Leiden: Brill, 1983.",
+    "Muchembled, R. <i>Une histoire du diable: XIIe–XXe siècle</i>. París: Seuil, 2000."
+   ]
   }
  ],
  "proximos": []
