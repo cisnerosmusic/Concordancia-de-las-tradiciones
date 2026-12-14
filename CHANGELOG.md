@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## v0.6.20 · 2026-12-13 · la escena del pensamiento, alineada
+
+- En «Historia del pensamiento», la escena baja hasta que su línea de puntos dorados coincide con la fila de botones de épocas, en pantallas medianas y grandes. La posición se recalcula si cambia el ancho de la ventana o el alto del texto.
+
 ## v0.6.19 · 2026-12-13 · el mapa y la ficha del tema, sin escena
 
 - «El mundo en el tiempo» vuelve a abrir sin escena ilustrada: el mapa ya es la imagen de la sección.
