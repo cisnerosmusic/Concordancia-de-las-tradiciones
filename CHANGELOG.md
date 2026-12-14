@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## v0.6.25 · 2026-12-13 · el pie sobre la Tierra
+
+- En pantallas medianas y grandes, la escena del pie baja hasta quedar detrás de los enlaces finales. La imagen solo brilla a la derecha, donde amanece sobre la Tierra; hacia la izquierda se oscurece poco a poco hasta casi el negro, para que el texto se lea bien. El texto del pie ocupa ahora una columna más estrecha a la izquierda, para dejar libre la zona del amanecer. En el móvil la escena sigue encima de los enlaces.
+
 ## v0.6.24 · 2026-12-13 · nuevo horizonte para el pie
 
 - El pie de la portada cambia de escena: una franja de cielo estrellado con la curva de la Tierra al amanecer, más baja y despejada. Queda por encima de los enlaces finales, que ya no se escriben sobre la imagen.
