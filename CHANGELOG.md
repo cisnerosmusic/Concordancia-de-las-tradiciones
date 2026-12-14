@@ -1,5 +1,10 @@
 # Registro de cambios
 
+## v0.6.31 · 2026-12-13 · icono nuevo e imagen para compartir la portada
+
+- Icono nuevo del atlas, tomado de la cabecera: una estrella dorada de ocho puntas sobre la curva de la Tierra al amanecer. Se sirve como SVG para los navegadores modernos, como favicon.ico (16, 32 y 48 píxeles) para los antiguos y para los buscadores, y en PNG para iPhone (180) y para instalar la web como aplicación (192 y 512).
+- Al compartir la portada (https://concordancia.ernestocisneros.art) se muestra ahora la escena de la cabecera con el nombre del atlas («og-portada.jpg», 1200 × 630). Las demás páginas mantienen su imagen; los caminos, la suya.
+
 ## v0.6.30 · 2026-12-13 · las escenas, descritas para los buscadores
 
 - Cada escena de la portada lleva ahora un texto alternativo que describe lo que muestra y a qué sección pertenece (por ejemplo, «Changó, orisha del trueno en la tradición yoruba, con su hacha doble…»). Los lectores de pantalla las siguen saltando, porque son decorativas; los buscadores sí las leen.
