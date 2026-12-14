@@ -1,6 +1,6 @@
 # Atlas Comparado de las Culturas: texto completo
 
-Versión 0.6.56 (2026-12-13). Autor: Ernesto Cisneros Cino. Licencia de la obra del proyecto: CC BY 4.0. Fuente: https://concordancia.ernestocisneros.art
+Versión 0.6.57 (2026-12-13). Autor: Ernesto Cisneros Cino. Licencia de la obra del proyecto: CC BY 4.0. Fuente: https://concordancia.ernestocisneros.art
 
 Este archivo reúne solo la obra del proyecto (fichas, fuentes, escuelas, preguntas y comparaciones): no reproduce los textos de terceros de uso no comercial. Las menciones del Talmud, el Documento de Damasco o el Zhuangzi que aparecen aquí son referencias y resúmenes del proyecto, no esos textos.
 
@@ -376,7 +376,7 @@ Un dios o un héroe vence a una serpiente, un dragón o un ser de las aguas; con
 - **Zamyad Yasht (Yasht 19)** (Irán, c. 500–200 a. C.), Zamyad Yasht 37–40: Thraētaona abate a Aži Dahāka, el dragón de tres cabezas; Kərəsāspa mata a la serpiente Sruuara, devoradora de caballos y de hombres. [Paralelo; Verificado] Nota: En la tradición persa posterior, Dahak queda encadenado en el monte Damavand hasta el final de los tiempos.
 - **Apocalipsis de Juan** (Cristianismo, c. 90–96 d. C.), Ap 12:9; 20:2: El gran dragón, «la serpiente antigua, que se llama Diablo y Satanás», es arrojado del cielo por Miguel y atado mil años. [Influencia probable; Verificado] Nota: El monstruo del mar se ha convertido en el adversario personal de Dios; véase la ficha de Satán.
 - **Kojiki** (Japón, c. 712 d. C.), Kojiki XVIII: Susanoo, desterrado del cielo, emborracha con sake a Yamata-no-Orochi, la serpiente de ocho cabezas y ocho colas; luego la despedaza; en una cola encuentra la espada Kusanagi, una de las insignias imperiales. [Paralelo; Verificado] Nota: Como en el mito hitita, el monstruo cae emborrachado. Es un paralelo de motivo: no hay contacto conocido.
-- **Eddas (poética y de Snorri)** (Escandinavia, c. 1220–1270 d. C.), Gylfaginning 49; 56: Thor pesca a la Serpiente de Midgard (Jörmungandr) con una cabeza de buey como cebo; en el Ragnarök se matan el uno al otro: Thor da nueve pasos y cae envenenado. [Paralelo; Verificado] Nota: El héroe no sobrevive al monstruo: el combate final destruye a los dos.
+- **Eddas (poética y de Snorri)** (Europa del norte, c. 1220–1270 d. C.), Gylfaginning 49; 56: Thor pesca a la Serpiente de Midgard (Jörmungandr) con una cabeza de buey como cebo; en el Ragnarök se matan el uno al otro: Thor da nueve pasos y cae envenenado. [Paralelo; Verificado] Nota: El héroe no sobrevive al monstruo: el combate final destruye a los dos.
 
 ## Los seres que descienden del cielo
 
@@ -510,7 +510,7 @@ No hay una creación sino muchas. Cada pueblo tuvo la suya, a veces cada ciudad:
 - **Corán** (Islam, c. 610–650 d. C.), 9:36–37: El número de los meses ante Dios es de doce, «desde el día en que creó los cielos y la tierra»; cuatro son sagrados. Se prohíbe el aplazamiento o intercalación (nasīʾ). [Paralelo; Verificado] Nota: Como el Libro astronómico de 1 Enoc (72–82) y Jubileos 6, funda el calendario en la creación misma (Gn 1:14), pero con resultado opuesto: Enoc defiende un año solar de 364 días; el Corán, al prohibir la intercalación, fija un año puramente lunar.
 - **Corán** (Islam, c. 610–650 d. C.), 7:54; 21:30; 41:9–12; 50:38; 2:117; 15:26–29: Dios creó los cielos y la tierra en seis días y no lo tocó la fatiga. Cielos y tierra estaban unidos y él los separó; del agua hizo todo lo vivo. Cuando decide algo, le dice «Sé» y es (kun fa-yakūn). Creó al hombre de barro sonoro. [Misma figura; Verificado] Nota: La frase «no lo tocó la fatiga» se lee como corrección del descanso del sábado. En 41:9–12 la suma de días (2 + 4 + 2) da ocho: los exegetas clásicos explican que los cuatro días incluyen los dos primeros.
 - **Bundahishn** (Irán, c. 800–900 d. C.), Bundahishn 1:23–28; 25:1: Durante el aturdimiento de Ahriman, Ohrmazd crea el mundo en orden: primero el cielo; luego el agua, la tierra, las plantas, los animales y, sexto, el género humano. Las criaturas quedan «completas en trescientos sesenta y cinco días», en los seis periodos de las fiestas Gahambar. [Paralelo; Verificado] Nota: Seis etapas con el ser humano al final, como en Gn 1:1–2:3, pero repartidas a lo largo de un año y ligadas al calendario litúrgico. Compilado en el siglo IX d. C. Los nombres de las seis fiestas ya figuran en el Avesta (Visperad 1); su vínculo con las seis creaciones se lee en textos pahlavis. Paralelo, no fuente.
-- **Eddas (poética y de Snorri)** (Escandinavia, c. 1220–1270 d. C.), Gylfaginning 4–8: Al principio había un abismo vacío, Ginnungagap, entre el hielo y el fuego. Del deshielo nace el gigante Ymir. Odín y sus hermanos lo matan: de su carne hacen la tierra, de su sangre el mar, de sus huesos las rocas, de su cráneo el cielo. [Paralelo; Verificado] Nota: Mundo hecho del cuerpo de un ser primordial, como Tiamat, Púrusha y Pangu. Se ha propuesto un mito indoeuropeo común. Snorri escribe en una Islandia cristiana: parte puede ser síntesis suya.
+- **Eddas (poética y de Snorri)** (Europa del norte, c. 1220–1270 d. C.), Gylfaginning 4–8: Al principio había un abismo vacío, Ginnungagap, entre el hielo y el fuego. Del deshielo nace el gigante Ymir. Odín y sus hermanos lo matan: de su carne hacen la tierra, de su sangre el mar, de sus huesos las rocas, de su cráneo el cielo. [Paralelo; Verificado] Nota: Mundo hecho del cuerpo de un ser primordial, como Tiamat, Púrusha y Pangu. Se ha propuesto un mito indoeuropeo común. Snorri escribe en una Islandia cristiana: parte puede ser síntesis suya.
 - **Ramón Pané, Relación acerca de las antigüedades de los indios** (América indígena, c. 1496–1498 d. C.), Pané, caps. I–XI: Los taínos salieron de dos cuevas de un monte de La Española, Cacibajagua y Amayaúna. El sol y la luna salieron de otra cueva. El mar nació de una calabaza donde Yaya guardó los huesos de su hijo: se convirtieron en peces y, al romperse la calabaza, el agua cubrió la tierra. [Paralelo; Verificado] Nota: No es creación del mundo desde la nada sino origen de los pueblos y de las cosas. Es el único testimonio directo de los mitos taínos, el pueblo de Cuba y La Española. La Biblioteca traduce del italiano de Ulloa, que escribe Cacibagiagua, Amaiauua y Giaia.
 - **Historia de los mexicanos por sus pinturas** (América indígena, c. 1531–1534 d. C.), Historia de los mexicanos II–V: Quetzalcóatl y Huitzilopochtli hacen el fuego, medio sol y la primera pareja humana, a la que mandan labrar la tierra; los dioses hacen la tierra del gran pez Cipactli. Siguen cuatro soles, cada uno destruido: los gigantes devorados por jaguares, el viento que vuelve monos a los hombres, la lluvia de fuego, el diluvio que hace caer el cielo. [Paralelo; Verificado] Nota: Edades sucesivas de la humanidad, como en Hesíodo y en el Popol Vuh. La tierra hecha del cuerpo de un monstruo acuático recuerda a Tiamat. Es la versión escrita más antigua del mito de los soles (hacia 1531).
 - **Popol Vuh** (América indígena, c. 1554–1558 d. C.), Popol Vuh 1, 5–9; 6, 1–4: En el silencio, sobre el agua, los creadores Tepeu y Cucumatz dijeron «Tierra» y la tierra surgió. Quisieron seres que los nombraran: los de barro se deshicieron, los de madera no tenían corazón ni entendimiento y fueron destruidos; al fin hicieron a los primeros hombres de masa de maíz. [Paralelo; Verificado] Nota: Creación por la palabra y por ensayos sucesivos. El maíz como carne del hombre es el centro de la identidad maya. La edición moderna de referencia, con el texto kʼicheʼ, es la de Christenson (2003).
@@ -771,7 +771,7 @@ El personaje que engaña, roba, cambia de forma, rompe las reglas y se burla de 
 - **Torá (Pentateuco)** (Biblia hebrea, c. 900–400 a. C.), Gn 27:18–24: Jacob se hace pasar por Esaú ante su padre ciego: «La voz es la voz de Jacob, mas las manos, las manos de Esaú». [Hipótesis; Verificado] Nota: Varios estudiosos (Susan Niditch) leen a Jacob como un embaucador bíblico; el relato no lo condena expresamente.
 - **Hesíodo** (Grecia y Roma, c. 730–680 a. C.), Teogonía 535–616: Prometeo engaña a Zeus en el reparto del sacrificio y roba el fuego para los hombres; Zeus responde enviando a la primera mujer, Pandora. [Paralelo; Verificado]
 - **Himnos homéricos** (Grecia y Roma, c. 650–400 a. C.), Himno homérico a Hermes: El día en que nace, Hermes sale de la cuna, inventa la lira con una tortuga, roba las vacas de Apolo haciéndolas andar hacia atrás y jura ante Zeus que no sabe nada. [Misma figura; En parte] Nota: Apolo acaba encantado con la lira y los dos se reconcilian.
-- **Eddas (poética y de Snorri)** (Escandinavia, c. 1220–1270 d. C.), Gylfaginning 33; 50: Loki, hermoso y astuto, unas veces ayuda a los dioses y otras los pone en peligro; hace que el ciego Höd mate a Balder con una rama de muérdago. [Misma figura; Verificado] Nota: Aquí el embaucador se vuelve enemigo de los dioses y acaba encadenado.
+- **Eddas (poética y de Snorri)** (Europa del norte, c. 1220–1270 d. C.), Gylfaginning 33; 50: Loki, hermoso y astuto, unas veces ayuda a los dioses y otras los pone en peligro; hace que el ciego Höd mate a Balder con una rama de muérdago. [Misma figura; Verificado] Nota: Aquí el embaucador se vuelve enemigo de los dioses y acaba encadenado.
 - **Ramón Pané, Relación acerca de las antigüedades de los indios** (América indígena, c. 1496–1498 d. C.), Pané, caps. X–XI: Deminán Caracaracol descuelga la calabaza de Giaia; al caer se rompe y de ella sale el mar; después pide cazabe al viejo Bayamanaco. [Paralelo; Verificado] Nota: El mar nace de una travesura.
 - **Bernardino de Sahagún, Historia general de las cosas de Nueva España** (América indígena, c. 1547–1577 d. C.), Sahagún, libro 3, cap. V: Titlacaoan «se volvió y convirtió en un indio forastero y se llamó Tobeyo»; desnudo en el mercado, enamora a la hija del señor de Tula. [Misma figura; Verificado] Nota: Titlacaoan es Tezcatlipoca. Sus burlas acaban con Tula.
 - **Bernardino de Sahagún, Historia general de las cosas de Nueva España** (América indígena, c. 1547–1577 d. C.), Sahagún, libro 3, cap. IX: El hechicero «hacia bailar un muchachuelo en la palma de sus manos»; los toltecas se aplastan unos a otros para verlo. [Misma figura; Verificado]
@@ -894,7 +894,7 @@ Los animales llevan mensajes de los dioses, guían, alimentan o enseñan a los h
 - **Corán** (Islam, c. 610–650 d. C.), 27:18–28: Una hormiga avisa a las suyas del paso de Salomón; la abubilla trae noticias de la reina de Saba y lleva una carta. [Paralelo; Verificado]
 - **Corán** (Islam, c. 610–650 d. C.), 16:68–69: «Y tu Señor inspiró a la abeja: «Hazte casas en las montañas»». [Paralelo; Verificado] Nota: La sura 16 se llama «La abeja».
 - **Corán** (Islam, c. 610–650 d. C.), 5:31: «Dios envió un cuervo que escarbaba la tierra para mostrarle cómo ocultar el cadáver de su hermano.» [Paralelo; Verificado] Nota: El cuervo enseña a Caín a enterrar; la misma historia está en la tradición judía (Pirqé de Rabí Eliézer).
-- **Eddas (poética y de Snorri)** (Escandinavia, c. 1220–1270 d. C.), Gylfaginning 39: Dos cuervos, Hugin y Munin («pensamiento» y «memoria»), vuelan cada mañana por el mundo y vuelven a contarle a Odín lo que han visto. [Paralelo; Verificado]
+- **Eddas (poética y de Snorri)** (Europa del norte, c. 1220–1270 d. C.), Gylfaginning 39: Dos cuervos, Hugin y Munin («pensamiento» y «memoria»), vuelan cada mañana por el mundo y vuelven a contarle a Odín lo que han visto. [Paralelo; Verificado]
 - **Popol Vuh** (América indígena, c. 1554–1558 d. C.), Popol Vuh 4, 10: Un ratón atrapado por los gemelos les revela dónde está escondido el equipo de juego de pelota de su padre. [Paralelo; Verificado] Nota: En Xibalbá, los mensajes pasan de un piojo a un sapo, a una culebra y a un halcón (Popol Vuh 5, 1).
 
 ## El destino y el libre albedrío
@@ -1221,7 +1221,7 @@ Religiones que fueron las de imperios enteros y dejaron de practicarse: la de Eg
 - **Historia del maniqueísmo** (Irán, c. 240–1600 d. C.), Historia del maniqueísmo: La religión de Mani se extendió del Atlántico a China; fue religión oficial de los uigures en el siglo VIII y sobrevivió en el sur de China hasta el siglo XVI. [Paralelo; En parte] Nota: Sus libros se perdieron; se recuperaron en parte en el siglo XX en Turfán y en Egipto.
 - **Código Teodosiano, libro 16** (Cristianismo, c. 391–438 d. C.), Código Teodosiano 16.10.10–12 (391–392): Los emperadores prohíben los sacrificios, la entrada en los templos y el culto a las imágenes de los dioses en todo el Imperio. [Paralelo; En parte] Nota: El cierre de la Academia de Atenas en 529 se suele contar como el final del paganismo intelectual.
 - **Templo de Isis en Filae** (Egipto, c. 394–537 d. C.), Templo de Isis en Filae: La última inscripción jeroglífica conocida es de 394; el templo siguió abierto hasta que el emperador Justiniano lo cerró hacia 535–537. [Paralelo; En parte] Nota: Con él se perdió la lectura de los jeroglíficos, recuperada por Champollion en 1822.
-- **Ari Þorgilsson, Íslendingabók** (Escandinavia, c. 1122–1133 d. C.), Ari Þorgilsson, Íslendingabók (hacia 1125): Hacia el año 1000 la asamblea de Islandia decide que todos sean cristianos; se permite por un tiempo sacrificar en privado a los dioses antiguos. [Paralelo; En parte] Nota: La mitología nórdica se conservó porque cristianos islandeses del siglo XIII (Snorri) la pusieron por escrito.
+- **Ari Þorgilsson, Íslendingabók** (Europa del norte, c. 1122–1133 d. C.), Ari Þorgilsson, Íslendingabók (hacia 1125): Hacia el año 1000 la asamblea de Islandia decide que todos sean cristianos; se permite por un tiempo sacrificar en privado a los dioses antiguos. [Paralelo; En parte] Nota: La mitología nórdica se conservó porque cristianos islandeses del siglo XIII (Snorri) la pusieron por escrito.
 - **Ramón Pané, Relación acerca de las antigüedades de los indios** (América indígena, c. 1496–1498 d. C.), Pané, caps. I–XI: Lo que se sabe de la religión taína viene sobre todo de Pané, que la escribió por encargo de Colón; el pueblo taíno fue diezmado en pocas décadas. [Paralelo; Verificado]
 - **Bernardino de Sahagún, Historia general de las cosas de Nueva España** (América indígena, c. 1547–1577 d. C.), Sahagún, libro 3, cap. I: Sahagún recoge la historia de Huitzilopochtli para que los misioneros conozcan la religión que quieren extirpar; el dios es para él un «diablo». [Paralelo; Verificado] Nota: Paradoja: gracias a los que la combatieron se conserva buena parte de la religión mexica.
 - **Pedro Cieza de León, El señorío de los Incas** (América indígena, c. 1550–1553 d. C.), Cieza, El señorío de los Incas, cap. V: «vemos ya del todo profanados sus templos, y por todas partes la Cruz gloriosa puesta.» [Paralelo; Verificado] Nota: El cronista celebra el fin de la religión inca.
@@ -4241,7 +4241,7 @@ Cautela: Cuatro contextos sin relación entre sí; Maquiavelo y Hobbes no conoci
 
 ## Ari Þorgilsson, Íslendingabók
 
-- Tradición: Escandinavia
+- Tradición: Europa del norte
 - Fecha: c. 1122–1133 d. C.
 - Lengua: Nórdico antiguo
 - Autoría: Ari Þorgilsson el Sabio, sacerdote islandés.
@@ -4268,7 +4268,7 @@ Cautela: Cuatro contextos sin relación entre sí; Maquiavelo y Hobbes no conoci
 
 ## Eddas (poética y de Snorri)
 
-- Tradición: Escandinavia
+- Tradición: Europa del norte
 - Fecha: c. 1220–1270 d. C.
 - Lengua: Nórdico antiguo
 - Autoría: La Edda poética es una colección anónima conservada en el Codex Regius (c. 1270); la Völuspá se suele fechar a fines del siglo X. La Edda en prosa la escribió el islandés Snorri Sturluson hacia 1220.
@@ -4310,6 +4310,15 @@ Cautela: Cuatro contextos sin relación entre sí; Maquiavelo y Hobbes no conoci
 - Autoría: Según el colofón, traducido del árabe por Yeshaq de Aksum y otros clérigos en tiempos del rey Amda Seyon; muchos lo tienen por una compilación etíope del siglo XIV sobre tradiciones más antiguas.
 - Contexto: La reina de Saba (Makeda) y Salomón; su hijo Menelik lleva el Arca de la Alianza a Etiopía. Libro nacional de Etiopía y fundamento de la dinastía salomónica.
 - Texto: Selección de 38 capítulos en la Biblioteca, traducida por el proyecto desde la versión inglesa de E. A. W. Budge (1922), de dominio público.
+
+## Mabinogi (las Cuatro Ramas)
+
+- Tradición: Europa del norte
+- Fecha: c. 1350–1410 d. C.
+- Lengua: Galés medio
+- Autoría: Anónimo; redactado probablemente entre fines del siglo XI y comienzos del XII. Se conserva en el Libro Blanco de Rhydderch (hacia 1350) y el Libro Rojo de Hergest (hacia 1382–1410).
+- Contexto: Cuatro relatos enlazados de la Gales medieval: Pwyll y Rhiannon, Branwen y Bendigeidfran, el encantamiento de Dyfed, Gwydion, Lleu y Blodeuedd.
+- Texto: Las cuatro ramas completas en la Biblioteca, traducidas por el proyecto desde la versión inglesa de Lady Charlotte Guest, de dominio público.
 
 ## Jami, Yusuf y Zulaija
 
@@ -4493,7 +4502,7 @@ Cautela: Cuatro contextos sin relación entre sí; Maquiavelo y Hobbes no conoci
 
 ## Kalevala
 
-- Tradición: Escandinavia
+- Tradición: Europa del norte
 - Fecha: c. 1835–1849 d. C.
 - Lengua: Finés
 - Autoría: Compuesta por Elias Lönnrot con cantos populares que recogió en Carelia e Ingria; primera versión en 1835, definitiva en 1849.

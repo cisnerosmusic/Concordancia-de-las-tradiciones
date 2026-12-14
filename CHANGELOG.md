@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## v0.6.57 · 2026-12-14 · Mabinogi
+
+- Nuevo estante «Mundo celta» en la Biblioteca, con las Cuatro Ramas del Mabinogi completas (Pwyll, Branwen, Manawydan y Math) en traducción del proyecto desde la versión inglesa de Lady Charlotte Guest: unas 22.300 palabras, con los nombres en la grafía galesa moderna.
+- Notas del proyecto en los pasajes que Guest suprimió o suavizó (la escena del lecho en Annwfn, la violación de Goewin, el cambio de sexo de los hermanos castigados) y en los juegos de palabras de los nombres (Pryderi, Lleu, Blodeuedd).
+- La fuente «Mabinogi» se añade al catálogo. La línea de tiempo «Escandinavia» pasa a llamarse «Europa del norte», porque ya reúne textos nórdicos, fineses y galeses.
+
 ## v0.6.56 · 2026-12-14 · Kebra Nagast (selección)
 
 - Nuevo estante «Etiopía» en la Biblioteca, con una selección del Kebra Nagast (La gloria de los reyes) en traducción del proyecto desde la versión inglesa de Budge (1922): 38 capítulos y unas 18.500 palabras, con el relato principal. La reina Makeda viaja a Jerusalén, se convierte al Dios de Israel y concibe un hijo de Salomón; Menelik (Bayna-Lehkem) visita a su padre, es ungido rey y vuelve a Etiopía con los hijos de los nobles de Israel, que roban el Arca de la Alianza; Salomón descubre el robo y lo acepta como voluntad de Dios; Makeda entrega el reino a su hijo.

@@ -356,6 +356,12 @@
    "edicion": "Septuaginta según la edición de Henry Barclay Swete, «The Old Testament in Greek according to the Septuagint» (Cambridge, 1887–1894), en la transcripción digital del proyecto First1KGreek (Open Greek and Latin) preparada por nathans/lxx-swete",
    "licencia_original": "Edición de Swete de dominio público; transcripción digital con licencia CC BY-SA 4.0 (los archivos de la Septuaginta se comparten con esa misma licencia)"
   },
+  "mab": {
+   "clase": "proyecto",
+   "nota": "Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Lady Charlotte Guest (1838–1849), de dominio público.",
+   "edicion": "Las Cuatro Ramas del Mabinogi (Pwyll, Branwen, Manawydan, Math); traducción del proyecto desde la versión inglesa de Lady Charlotte Guest, The Mabinogion (1838–1849; texto de Project Gutenberg, n.º 5160), con los nombres en la grafía galesa moderna",
+   "licencia_original": "Versión inglesa de dominio público. Traducción del proyecto (CC BY 4.0), revisable; no se ha cotejado con el texto galés medio"
+  },
   "man": {
    "clase": "proyecto",
    "nota": "Traducción del proyecto (CC BY 4.0) desde un texto de dominio público.",

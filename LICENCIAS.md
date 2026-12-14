@@ -119,6 +119,7 @@ CC BY 4.0 (obra del proyecto): uso libre, incluso comercial, citando la autoría
 | `biblioteca/koj/` | Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Chamberlain (1882), de dominio público. |
 | `biblioteca/ldm/` | Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Renouf y Naville (1904), de dominio público. |
 | `biblioteca/lok/` | Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Bellows (1923), de dominio público. |
+| `biblioteca/mab/` | Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Lady Charlotte Guest (1838–1849), de dominio público. |
 | `biblioteca/man/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
 | `biblioteca/mara/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
 | `biblioteca/nuwa/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
