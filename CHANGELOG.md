@@ -3,7 +3,7 @@
 ## v0.6.56 · 2026-12-14 · Kebra Nagast (selección)
 
 - Nuevo estante «Etiopía» en la Biblioteca, con una selección del Kebra Nagast (La gloria de los reyes) en traducción del proyecto desde la versión inglesa de Budge (1922): 38 capítulos y unas 18.500 palabras, con el relato principal. La reina Makeda viaja a Jerusalén, se convierte al Dios de Israel y concibe un hijo de Salomón; Menelik (Bayna-Lehkem) visita a su padre, es ungido rey y vuelve a Etiopía con los hijos de los nobles de Israel, que roban el Arca de la Alianza; Salomón descubre el robo y lo acepta como voluntad de Dios; Makeda entrega el reino a su hijo.
-- Introducción de ocho campos: origen y fecha discutidos de la obra, su papel en la dinastía salomónica, en la Iglesia etíope y en el rastafarismo, y los pasajes polémicos contra los judíos, que se traducen tal como están.
+- Introducción de ocho campos: origen y fecha discutidos de la obra, su papel en la dinastía salomónica, en la Iglesia etíope y en el rastafarismo; también advierte de los pasajes polémicos contra los judíos, que se traducen tal como están.
 - La fuente «Kebra Nagast» se añade al catálogo y enlaza con la Biblioteca.
 
 ## v0.6.55 · 2026-12-14 · Los poemas de dioses de la Edda, completos
