@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## v0.6.29 · 2026-12-13 · «Cómo se construye», la escena tras las tarjetas
+
+- En «Cómo se construye y qué falta», la escena de las herramientas baja hasta que su parte inferior queda detrás de las tarjetas de «Criterios de rigor» (por la derecha, tras «Paralelo no es préstamo»), en pantallas medianas y grandes.
+
 ## v0.6.28 · 2026-12-13 · los temas transversales, alineados; el canon, sin escena
 
 - En «Los temas transversales en el tiempo», la escena baja hasta terminar justo encima de la fila de años de la tabla, en pantallas medianas y grandes.
