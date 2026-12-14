@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## v0.6.26 · 2026-12-13 · nueva escena para «Cómo se construye y qué falta»
+
+- «Cómo se construye y qué falta» cambia de escena: las herramientas de la obra (sillares, mazo, compás, regla, rollos y un plano de arcos) en lugar del edificio terminado. Cuenta mejor que el atlas está en construcción.
+
 ## v0.6.25 · 2026-12-13 · el pie sobre la Tierra
 
 - En pantallas medianas y grandes, la escena del pie baja hasta quedar detrás de los enlaces finales. La imagen solo brilla a la derecha, donde amanece sobre la Tierra; hacia la izquierda se oscurece poco a poco hasta casi el negro, para que el texto se lea bien. El texto del pie ocupa ahora una columna más estrecha a la izquierda, para dejar libre la zona del amanecer. En el móvil la escena sigue encima de los enlaces.
