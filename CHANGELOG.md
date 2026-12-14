@@ -1,5 +1,10 @@
 # Registro de cambios
 
+## v0.6.52 · 2026-12-14 · Tres poemas más de la Edda
+
+- Entran en la Biblioteca, en el estante «Escandinavia y Finlandia», tres poemas completos de la Edda poética, en traducción del proyecto desde la versión inglesa de Bellows (1923): el Vafthrúdnismál (55 estrofas: el certamen de sabiduría entre Odín y el gigante sobre el principio y el fin del mundo), la Thrymskvida (33 estrofas: Thor vestido de novia para recuperar su martillo) y los Sueños de Baldr (14 estrofas: Odín despierta a una vidente muerta para saber el destino de Baldr).
+- Cada poema con su introducción de ocho campos. Estos tres van sin el texto nórdico en paralelo: no se encontró una transcripción libre y fiable; se dice en cada introducción.
+
 ## v0.6.51 · 2026-12-14 · Hávamál
 
 - Entra en la Biblioteca el Hávamál (Las palabras del Altísimo), el segundo poema de la Edda poética: las 165 estrofas en traducción del proyecto desde la versión inglesa de Bellows (1923), revisada contra el nórdico. Consejos de vida, los consejos a Loddfáfnir, Odín con la hija de Billing y con Gunnlöd, el sacrificio de Odín en el árbol para obtener las runas y los dieciocho conjuros.

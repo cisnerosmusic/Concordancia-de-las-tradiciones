@@ -83,6 +83,7 @@ CC BY 4.0 (obra del proyecto): uso libre, incluso comercial, citando la autoría
 | `biblioteca/aton/` | Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Breasted (1912), de dominio público. |
 | `biblioteca/atr/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
 | `biblioteca/avo/` | Traducción del proyecto (CC BY 4.0) desde el hebreo de Vilna (dominio público); cotejo puntual con Kulp (CC BY). |
+| `biblioteca/bdr/` | Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Bellows (1923), de dominio público. |
 | `biblioteca/ber/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
 | `biblioteca/bun/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
 | `biblioteca/ciro/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
@@ -123,11 +124,13 @@ CC BY 4.0 (obra del proyecto): uso libre, incluso comercial, citando la autoría
 | `biblioteca/sarg/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
 | `biblioteca/sbr/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
 | `biblioteca/test/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
+| `biblioteca/thr/` | Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Bellows (1923), de dominio público. |
 | `biblioteca/tim/` | Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Bury (1929), de dominio público; digitalización de Perseus Digital Library (CC BY-SA 4.0). |
 | `biblioteca/tom/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
 | `biblioteca/ttc/` | Traducción del proyecto (CC BY 4.0) desde el chino de la recensión de Wang Bi (dominio público, transcripción de Wikisource), cotejada con Legge 1891 (dominio público). |
 | `biblioteca/upa/` | Traducción del proyecto (CC BY 4.0) desde la versión inglesa de R. E. Hume (1921), de dominio público. |
 | `biblioteca/vae/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
+| `biblioteca/vaf/` | Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Bellows (1923), de dominio público. |
 | `biblioteca/vaj/` | Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Max Müller (1894), de dominio público. |
 | `biblioteca/vnd/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
 | `biblioteca/zam/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |

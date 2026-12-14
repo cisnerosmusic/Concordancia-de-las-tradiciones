@@ -68,6 +68,12 @@
    "edicion": "Traducción del proyecto desde el hebreo de la Misná, tratado Avot, según la edición Romm (Vilna, 1913), de dominio público, vía Sefaria; cotejada en los pasajes dudosos con la versión inglesa de Joshua Kulp (Mishnah Yomit, CC BY)",
    "licencia_original": "Texto hebreo de dominio público. Traducción española del proyecto, revisable"
   },
+  "bdr": {
+   "clase": "proyecto",
+   "nota": "Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Bellows (1923), de dominio público.",
+   "edicion": "Edda poética, Baldrs draumar (Los sueños de Baldr), las 14 estrofas; traducción del proyecto desde la versión inglesa de Henry Adams Bellows, The Poetic Edda (Nueva York, American-Scandinavian Foundation, 1923; Proyecto Gutenberg 73533)",
+   "licencia_original": "Versión inglesa de dominio público. Traducción del proyecto (CC BY 4.0), revisable; sin texto nórdico en paralelo"
+  },
   "ber": {
    "clase": "proyecto",
    "nota": "Traducción del proyecto (CC BY 4.0) desde un texto de dominio público.",
@@ -434,6 +440,12 @@
    "edicion": "Testamentos de los Doce Patriarcas, traducción del proyecto desde la versión inglesa de R. Sinker («Ante-Nicene Fathers», vol. 8, 1886)",
    "licencia_original": "Texto inglés de dominio público, en la transcripción de New Advent. La edición de Sinker divide en capítulos sin versículos: cada capítulo se lee como un párrafo. Traducción del proyecto, revisable"
   },
+  "thr": {
+   "clase": "proyecto",
+   "nota": "Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Bellows (1923), de dominio público.",
+   "edicion": "Edda poética, Thrymskvida (El cantar de Thrym), las 33 estrofas; traducción del proyecto desde la versión inglesa de Henry Adams Bellows, The Poetic Edda (Nueva York, American-Scandinavian Foundation, 1923; Proyecto Gutenberg 73533)",
+   "licencia_original": "Versión inglesa de dominio público. Traducción del proyecto (CC BY 4.0), revisable; sin texto nórdico en paralelo"
+  },
   "tim": {
    "clase": "proyecto",
    "nota": "Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Bury (1929), de dominio público; digitalización de Perseus Digital Library (CC BY-SA 4.0).",
@@ -475,6 +487,12 @@
    "nota": "Traducción del proyecto (CC BY 4.0) desde un texto de dominio público.",
    "edicion": "Vida de Adán y Eva, versiones latina y griega, traducción del proyecto desde la versión inglesa de L. S. A. Wells en R. H. Charles («The Apocrypha and Pseudepigrapha of the Old Testament», vol. 2, 1913)",
    "licencia_original": "Texto inglés de dominio público, en la transcripción de pseudepigrapha.com. Algunos números de versículo se perdieron en esa transcripción y faltan en la numeración. Traducción del proyecto, revisable"
+  },
+  "vaf": {
+   "clase": "proyecto",
+   "nota": "Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Bellows (1923), de dominio público.",
+   "edicion": "Edda poética, Vafthrúdnismál (El diálogo de Vafthrúdnir), las 55 estrofas; traducción del proyecto desde la versión inglesa de Henry Adams Bellows, The Poetic Edda (Nueva York, American-Scandinavian Foundation, 1923; Proyecto Gutenberg 73533)",
+   "licencia_original": "Versión inglesa de dominio público. Traducción del proyecto (CC BY 4.0), revisable; sin texto nórdico en paralelo"
   },
   "vaj": {
    "clase": "proyecto",
