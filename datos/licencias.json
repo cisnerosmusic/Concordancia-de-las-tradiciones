@@ -260,6 +260,12 @@
    "edicion": "Kojiki (Registro de las cosas antiguas), libro I y prefacio, selección; traducción del proyecto desde la versión inglesa de Basil Hall Chamberlain (1882; reimpresión de 1919, sacred-texts.com)",
    "licencia_original": "Versión inglesa de dominio público. Traducción del proyecto (CC BY 4.0), revisable; no se ha cotejado con el original japonés"
   },
+  "kum": {
+   "clase": "dp",
+   "nota": "Versión china de Kumarajiva (402), de dominio público; transcripción de Wikisource en chino (CC BY-SA 4.0).",
+   "edicion": "Versión china de Kumarajiva (金剛般若波羅蜜經, 402 d. C.), según la edición de Jiang Weinong (basada en la copia de Liu Gongquan hallada en Dunhuang, con 62 caracteres añadidos de la versión de Bodhiruci), transcrita en Wikisource en chino",
+   "licencia_original": "Texto chino de dominio público. Transcripción de Wikisource en chino (CC BY-SA 4.0)"
+  },
   "ldm": {
    "clase": "proyecto",
    "nota": "Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Renouf y Naville (1904), de dominio público.",
@@ -421,6 +427,12 @@
    "nota": "Traducción del proyecto (CC BY 4.0) desde un texto de dominio público.",
    "edicion": "Vida de Adán y Eva, versiones latina y griega, traducción del proyecto desde la versión inglesa de L. S. A. Wells en R. H. Charles («The Apocrypha and Pseudepigrapha of the Old Testament», vol. 2, 1913)",
    "licencia_original": "Texto inglés de dominio público, en la transcripción de pseudepigrapha.com. Algunos números de versículo se perdieron en esa transcripción y faltan en la numeración. Traducción del proyecto, revisable"
+  },
+  "vaj": {
+   "clase": "proyecto",
+   "nota": "Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Max Müller (1894), de dominio público.",
+   "edicion": "Sutra del Diamante (Vajracchedikā Prajñāpāramitā), traducción del proyecto a partir de la versión inglesa de F. Max Müller, «The Vagrakkhedikâ or Diamond-Cutter», en «Buddhist Mahâyâna Texts» (Sacred Books of the East 49, Oxford, 1894), con la versión china de Kumarajiva en paralelo",
+   "licencia_original": "Versión inglesa de Müller de dominio público (escaneo de la Universidad de Toronto en Internet Archive). Traducción del proyecto (CC BY 4.0), revisable"
   },
   "vnd": {
    "clase": "proyecto",

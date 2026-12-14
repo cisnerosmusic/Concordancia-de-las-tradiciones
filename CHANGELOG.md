@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## v0.6.45 · 2026-12-14 · El Sutra del Diamante, completo
+
+- El Sutra del Diamante (Vajracchedikā Prajñāpāramitā) entra completo en la Biblioteca, en el estante «India»: sus 32 secciones en traducción del proyecto desde la versión inglesa de Max Müller (Sacred Books of the East 49, 1894), hecha sobre el sánscrito.
+- En paralelo, la versión china de Kumarajiva (402), la que se recita en Asia oriental y la del ejemplar impreso de Dunhuang de 868. La división en 32 secciones y sus títulos siguen la tradición china.
+- Introducción de contexto en ocho apartados, para la traducción y para el texto chino. Las notas del proyecto señalan los pasajes en que Müller dudaba y aquellos en que se sigue a Kumarajiva para aclarar el sentido.
+
 ## v0.6.44 · 2026-12-14 · El Timeo de Platón, completo
 
 - El Timeo entra completo en la Biblioteca (estante «Grecia y Roma»): las 364 secciones de Stephanus, de 17a a 92c, en traducción del proyecto desde la versión inglesa de R. G. Bury (Loeb, 1929), con el texto griego de Burnet (1902) en paralelo. Cada página de Stephanus es un capítulo; cada sección, un versículo.

@@ -46,6 +46,8 @@ BIBLIOTECA={
  'ldm':('proyecto','Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Renouf y Naville (1904), de dominio público.'),
  'pth':('proyecto','Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Gunn (1906), de dominio público.'),
  'tim':('proyecto','Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Bury (1929), de dominio público; digitalización de Perseus Digital Library (CC BY-SA 4.0).'),
+ 'vaj':('proyecto','Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Max Müller (1894), de dominio público.'),
+ 'kum':('dp','Versión china de Kumarajiva (402), de dominio público; transcripción de Wikisource en chino (CC BY-SA 4.0).'),
  'plt':('dp','Texto griego de Burnet (1902), de dominio público; digitalización de Perseus Digital Library (CC BY-SA 4.0).'),
  'hho':('proyecto','Traducción del proyecto (CC BY 4.0) desde el griego (dominio público); codificación de Perseus (CC BY-SA).'),
  'epic':('proyecto','Traducción del proyecto (CC BY 4.0) desde el griego (dominio público); codificación de Perseus (CC BY-SA).'),
