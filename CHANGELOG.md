@@ -1,5 +1,13 @@
 # Registro de cambios
 
+## v0.6.44 · 2026-12-14 · El Timeo de Platón, completo
+
+- El Timeo entra completo en la Biblioteca (estante «Grecia y Roma»): las 364 secciones de Stephanus, de 17a a 92c, en traducción del proyecto desde la versión inglesa de R. G. Bury (Loeb, 1929), con el texto griego de Burnet (1902) en paralelo. Cada página de Stephanus es un capítulo; cada sección, un versículo.
+- Incluye el relato de Solón y la Atlántida, el demiurgo y el modelo eterno, el alma del mundo y la escala pitagórica, el tiempo como imagen móvil de la eternidad, los triángulos y los sólidos platónicos, el receptáculo, la fisiología y las enfermedades, y la transformación de las almas.
+- Introducción de contexto en ocho apartados y algunas notas del proyecto (Venus y Mercurio, la escala musical, los poliedros, la epilepsia, la fisiología del útero).
+- La fuente «Platón, Timeo» del atlas enlaza ahora con la página 29 de la Biblioteca.
+- Corrección: el texto griego en paralelo (Nuevo Testamento de Nestle y Septuaginta) no se veía al activarlo, porque una regla de estilo del gráfico de relaciones lo ocultaba. Ahora se muestra, también el del Timeo.
+
 ## v0.6.43 · 2026-12-14 · Camino «Huevos, cuerpos y aguas» y rotación de caminos
 
 - Nuevo camino para curiosos: «¿Por qué el mundo nace de un huevo, de un cuerpo o de las aguas?». Recorre las formas de los relatos de creación con los textos de la Biblioteca: las aguas primordiales (Génesis, Enuma Elish, Shatapatha, Popol Vuh), el huevo (Pangu, Prajapati, Hiranyagarbha, el huevo órfico, el Kalevala), el cuerpo despiezado (Ymir, Pangu, Purusha, Tiamat), la separación del cielo y la tierra (Rangi y Papa, Shu, Urano), el buceador de tierra haudenosaunee, la palabra (Shabaka, Génesis, Popol Vuh, Juan, Corán) y la creación de la nada o sin principio (2 Macabeos 7:28, los jainas, el Rigveda 10.129).

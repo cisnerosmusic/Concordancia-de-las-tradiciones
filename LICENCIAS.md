@@ -57,6 +57,7 @@ Dominio público o CC0: sin restricciones.
 | `biblioteca/heb/` | Hebreo del Códice de Leningrado según UXLC (Tanach.us), de libre copia. |
 | `biblioteca/hmp/` | Texto castellano del siglo XVI, de dominio público. |
 | `biblioteca/pli/` | Pali del Kālāma Sutta y del Dhammapada (edición Mahāsaṅgīti) en SuttaCentral, CC0. |
+| `biblioteca/plt/` | Texto griego de Burnet (1902), de dominio público; digitalización de Perseus Digital Library (CC BY-SA 4.0). |
 | `biblioteca/popv/` | Texto castellano de dominio público (edición de 1857). |
 | `biblioteca/rv/` | Reina-Valera 1909, dominio público; texto digital BibleAquifer (CC0). |
 | `biblioteca/sah/` | Texto castellano del siglo XVI (edición de 1829), dominio público. |
@@ -114,6 +115,7 @@ CC BY 4.0 (obra del proyecto): uso libre, incluso comercial, citando la autoría
 | `biblioteca/sarg/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
 | `biblioteca/sbr/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
 | `biblioteca/test/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
+| `biblioteca/tim/` | Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Bury (1929), de dominio público; digitalización de Perseus Digital Library (CC BY-SA 4.0). |
 | `biblioteca/tom/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
 | `biblioteca/ttc/` | Traducción del proyecto (CC BY 4.0) desde el chino de la recensión de Wang Bi (dominio público, transcripción de Wikisource), cotejada con Legge 1891 (dominio público). |
 | `biblioteca/vae/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |

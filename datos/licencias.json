@@ -308,6 +308,12 @@
    "edicion": "Textos pali del canon según la edición Mahāsaṅgīti (Tipiṭaka del VI Concilio, revisado), en SuttaCentral: el Kālāma Sutta (Aṅguttara Nikāya 3.65) y el Dhammapada",
    "licencia_original": "CC0 (dominio público)"
   },
+  "plt": {
+   "clase": "dp",
+   "nota": "Texto griego de Burnet (1902), de dominio público; digitalización de Perseus Digital Library (CC BY-SA 4.0).",
+   "edicion": "Texto griego del Timeo según John Burnet, «Platonis Opera», tomo IV (Oxford, 1902), en la digitalización de Perseus Digital Library (Universidad de Tufts)",
+   "licencia_original": "Edición de Burnet de dominio público. Digitalización TEI de PerseusDL/canonical-greekLit, CC BY-SA 4.0: Perseus pide que se le cite con un enlace a https://www.perseus.tufts.edu/"
+  },
   "pmat": {
    "clase": "proyecto",
    "nota": "Traducción del proyecto (CC BY 4.0) desde un texto de dominio público.",
@@ -385,6 +391,12 @@
    "nota": "Traducción del proyecto (CC BY 4.0) desde un texto de dominio público.",
    "edicion": "Testamentos de los Doce Patriarcas, traducción del proyecto desde la versión inglesa de R. Sinker («Ante-Nicene Fathers», vol. 8, 1886)",
    "licencia_original": "Texto inglés de dominio público, en la transcripción de New Advent. La edición de Sinker divide en capítulos sin versículos: cada capítulo se lee como un párrafo. Traducción del proyecto, revisable"
+  },
+  "tim": {
+   "clase": "proyecto",
+   "nota": "Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Bury (1929), de dominio público; digitalización de Perseus Digital Library (CC BY-SA 4.0).",
+   "edicion": "Platón, Timeo, traducción del proyecto a partir de la versión inglesa de R. G. Bury (Loeb Classical Library 234, Londres y Nueva York, 1929), con el texto griego de J. Burnet (Oxford, 1902) en paralelo. Numeración de Stephanus (1578)",
+   "licencia_original": "Versión inglesa de Bury y texto griego de Burnet, de dominio público, en la digitalización de Perseus Digital Library (PerseusDL/canonical-greekLit, CC BY-SA 4.0, https://www.perseus.tufts.edu/). Traducción del proyecto (CC BY 4.0), revisable"
   },
   "tlm": {
    "clase": "nc",

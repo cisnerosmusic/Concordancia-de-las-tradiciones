@@ -1,6 +1,6 @@
 # Atlas Comparado de las Culturas: texto completo
 
-Versión 0.6.43 (2026-12-13). Autor: Ernesto Cisneros Cino. Licencia de la obra del proyecto: CC BY 4.0. Fuente: https://concordancia.ernestocisneros.art
+Versión 0.6.44 (2026-12-13). Autor: Ernesto Cisneros Cino. Licencia de la obra del proyecto: CC BY 4.0. Fuente: https://concordancia.ernestocisneros.art
 
 Este archivo reúne solo la obra del proyecto (fichas, fuentes, escuelas, preguntas y comparaciones): no reproduce los textos de terceros de uso no comercial. Las menciones del Talmud, el Documento de Damasco o el Zhuangzi que aparecen aquí son referencias y resúmenes del proyecto, no esos textos.
 
@@ -3130,7 +3130,7 @@ Cautela: Cuatro contextos sin relación entre sí; Maquiavelo y Hobbes no conoci
 - Lengua: Griego ático
 - Autoría: Platón de Atenas.
 - Contexto: Diálogo sobre la naturaleza. Un artesano divino (el demiurgo) ordena una materia ya existente mirando un modelo eterno. Influyó en Filón, en los gnósticos y en la teología cristiana de la creación.
-- Texto: Traducción de B. Jowett (1871), dominio público.
+- Texto: R. G. Bury (Loeb, 1929), dominio público, sobre el griego de Burnet (1902). Completo en la Biblioteca, en traducción del proyecto, con el griego en paralelo.
 
 ## Aristóteles, Metafísica
 
