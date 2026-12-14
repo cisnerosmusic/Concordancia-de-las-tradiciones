@@ -2851,6 +2851,248 @@
     "Hutton, R. <i>The Stations of the Sun: A History of the Ritual Year in Britain</i>. Oxford: Oxford University Press, 1996.",
     "Cronógrafo de 354 (Calendario de Filócalo y Depositio martyrum)."
    ]
+  },
+  {
+   "id": "huevo",
+   "t": "Huevos, cuerpos y aguas",
+   "q": "¿Por qué el mundo nace de un huevo, de un cuerpo o de las aguas?",
+   "intro": "Cada cultura contó a su manera cómo empezó todo, pero si se ponen sus relatos uno al lado del otro aparecen unas pocas formas que se repiten: el mundo sale de unas aguas primordiales, de un huevo, del cuerpo de un gigante, de la separación del cielo y la tierra, de un puñado de barro traído del fondo del mar o de una sola palabra. Este camino recorre esas formas con los textos de la Biblioteca y se pregunta por qué la imaginación humana vuelve una y otra vez a las mismas imágenes.",
+   "etapas": [
+    {
+     "t": "Al principio, agua",
+     "p": [
+      "El comienzo más extendido es un mar sin orillas. El Génesis dice que «las tinieblas estaban sobre la haz del abismo, y el Espíritu de Dios se movía sobre la haz de las aguas». En el poema babilonio de la creación, Apsu, el agua dulce, junto con Tiamat, el agua salada, «mezclaban juntas sus aguas» antes de que existiera nada más. En Egipto, todo surgía del Nun, un océano oscuro e inmóvil, del que emergía el primer montículo de tierra.",
+      "La India dice lo mismo en el Shatapatha Brahmana: «en el principio este universo era agua, nada más que un mar de agua». En el Popol Vuh, antes de todo, «solo estaba el cielo» y el mar en calma. Tales de Mileto, el primer filósofo griego, sostuvo que el principio de todas las cosas es el agua."
+     ],
+     "ver": [
+      [
+       "lib",
+       "GEN-1",
+       "Leer Génesis 1"
+      ],
+      [
+       "lib",
+       "ENU-1",
+       "Leer el Enuma Elish, tablilla I: Apsu y Tiamat"
+      ],
+      [
+       "lib",
+       "POP-1",
+       "Leer el Popol Vuh: la creación"
+      ],
+      [
+       "escuela",
+       "mileto",
+       "Los filósofos de Mileto"
+      ]
+     ]
+    },
+    {
+     "t": "Un huevo en la oscuridad",
+     "p": [
+      "En China, un texto del siglo III cuenta que el cielo y la tierra eran un caos indistinto, «como un huevo de gallina». Dentro nació Pangu. Al cabo de dieciocho mil años el huevo se abrió: lo claro, el yang, se hizo cielo; lo turbio, el yin, se hizo tierra. En la India, las aguas primordiales produjeron un huevo de oro del que nació Prajapati, el señor de las criaturas; un himno del Rigveda habla del «embrión de oro», Hiranyagarbha, que surgió en el principio.",
+      "Los griegos de los cultos órficos imaginaron un huevo cósmico del que nacía Fanes, un dios luminoso con alas de oro. En el Kalevala finlandés, el mundo nace de los huevos rotos de un pato que anida sobre la rodilla de la madre de las aguas. El huevo es la imagen perfecta de algo cerrado que contiene una vida que todavía no se ve."
+     ],
+     "ver": [
+      [
+       "lib",
+       "PAN-1",
+       "Leer a Pangu: el huevo cósmico"
+      ],
+      [
+       "lib",
+       "SB2-1",
+       "Leer el Shatapatha Brahmana: el huevo de oro"
+      ],
+      [
+       "lib",
+       "R10-121",
+       "Leer el Rigveda 10.121: el embrión de oro"
+      ]
+     ]
+    },
+    {
+     "t": "Un cuerpo hecho mundo",
+     "p": [
+      "Otros relatos son más violentos: el mundo es el cuerpo de un ser primordial. Según Snorri Sturluson, los dioses mataron al gigante Ymir y «de su sangre hicieron los mares y los lagos; de su carne se hizo la tierra»; de su cráneo, el cielo. En China, al morir Pangu, su aliento se hizo viento, su ojo izquierdo el sol y el derecho la luna, su sangre los ríos, su cabello las estrellas.",
+      "En el Rigveda, los dioses sacrifican a Purusha, el Hombre cósmico. De su cuerpo salen el sol, la luna y también los grupos sociales: de su boca, los sacerdotes; de sus pies, los servidores. En Babilonia, Marduk vence a Tiamat y la parte «en dos mitades, como una ostra»: con una hace el cielo y con la otra la tierra. Crear, en estos relatos, es despiezar."
+     ],
+     "cautela": "Algunos estudiosos ven en Ymir, Purusha y Pangu restos de un antiguo mito común indoeuropeo o de la difusión de una misma idea; otros, coincidencias. El relato de Pangu se escribió tarde y pudo recibir influencias de la India.",
+     "ver": [
+      [
+       "lib",
+       "GYL-8",
+       "Leer Gylfaginning 8: el mundo hecho de Ymir"
+      ],
+      [
+       "lib",
+       "PAN-2",
+       "Leer el cuerpo de Pangu"
+      ],
+      [
+       "lib",
+       "R10-90",
+       "Leer el Rigveda 10.90: Purusha"
+      ],
+      [
+       "lib",
+       "ENU-4",
+       "Leer el Enuma Elish, tablilla IV: Tiamat partida"
+      ]
+     ]
+    },
+    {
+     "t": "Separar el cielo de la tierra",
+     "p": [
+      "En muchos relatos, el cielo y la tierra estaban al principio abrazados, sin dejar sitio entre ellos. Para los maoríes de Nueva Zelanda, el padre cielo (Rangi) y la madre tierra (Papa) vivían unidos y sus hijos se ahogaban en la oscuridad entre los dos; el dios de los bosques, Tāne, los separó empujando al cielo con los pies. Desde entonces Rangi llora por Papa: sus lágrimas son la lluvia.",
+      "En Egipto, el dios del aire, Shu, separa a la diosa del cielo, Nut, del dios de la tierra, Geb. En la Teogonía de Hesíodo, el Cielo (Urano) cubre a la Tierra (Gea) sin dejar salir a sus hijos, hasta que Cronos lo hiere con una hoz. Hesíodo empieza de otro modo: «Antes que nada nació el Caos», que en griego significa la abertura, el vacío que se abre."
+     ],
+     "ver": [
+      [
+       "lib",
+       "TEO-1",
+       "Leer la Teogonía: el origen de los dioses"
+      ],
+      [
+       "escuela",
+       "maori",
+       "El pensamiento maorí"
+      ],
+      [
+       "ficha",
+       "tierra",
+       "La Tierra como madre"
+      ]
+     ]
+    },
+    {
+     "t": "El buceador de tierra",
+     "p": [
+      "En América del Norte se repite un relato muy distinto. Para los haudenosaunee (iroqueses), al principio solo había agua. Una mujer cayó del mundo del cielo; las aves la sostuvieron y una tortuga le ofreció su caparazón. Varios animales bucearon hasta el fondo para traer un poco de barro; solo la rata almizclera lo consiguió, muerta de cansancio. Puesto sobre la tortuga, el barro creció hasta formar la tierra: por eso muchos pueblos llaman a América la Isla de la Tortuga.",
+      "Este «buceador de tierra» aparece en América del Norte, en Siberia y en el este de Europa, donde a veces bucean Dios y el diablo. Su reparto en el mapa ha hecho pensar que el relato viajó con los primeros pobladores de América a través de Beringia, hace más de quince mil años."
+     ],
+     "cautela": "La antigüedad del mito del buceador y su viaje por Beringia son hipótesis basadas en la distribución geográfica de los relatos; no hay textos antiguos que lo prueben.",
+     "ver": [
+      [
+       "escuela",
+       "haud",
+       "El pensamiento haudenosaunee"
+      ],
+      [
+       "ficha",
+       "animales",
+       "Los animales como maestros y mensajeros"
+      ],
+      [
+       "camino",
+       "diluvio",
+       "Las aguas que lo cubrieron todo"
+      ]
+     ]
+    },
+    {
+     "t": "Una palabra basta",
+     "p": [
+      "La forma más abstracta de crear es hablar. En Egipto, una inscripción conocida como Piedra de Shabaka cuenta que el dios Ptah creó todas las cosas concibiéndolas en su corazón y nombrándolas con su lengua. En el Génesis, Dios dice «sea la luz» y la luz es. En el Popol Vuh, «de solo decirlo se hizo la tierra»: «Tierra!, dijeron, y luego al instante fué hecha».",
+      "El Evangelio de Juan empieza: «En el principio era el Verbo», la Palabra, el Logos de los filósofos griegos. El Corán resume la idea en una línea: «Su orden, cuando quiere algo, es solo decirle: “¡Sé!” y es». Quien crea con la palabra no necesita materiales: le basta la voluntad."
+     ],
+     "cautela": "La Piedra de Shabaka se grabó hacia el 710 a. C.; dice copiar un papiro antiguo, pero muchos especialistas creen que el texto es de esa misma época.",
+     "ver": [
+      [
+       "fuente",
+       "shab",
+       "La Piedra de Shabaka"
+      ],
+      [
+       "lib",
+       "JHN-1",
+       "Leer Juan 1: el Verbo"
+      ],
+      [
+       "lib",
+       "COR-36",
+       "Leer el Corán, sura 36: «¡Sé!» y es"
+      ],
+      [
+       "ficha",
+       "lengua",
+       "La lengua sagrada"
+      ]
+     ]
+    },
+    {
+     "t": "De la nada, o sin principio",
+     "p": [
+      "La idea de que Dios lo creó todo sin materia previa aparece por escrito muy tarde. En 2 Macabeos, la madre de los siete mártires dice a su hijo menor: «entiendas bien que Dios las ha criado todas de la nada». La teología judía, cristiana e islámica posterior desarrolló esa creación de la nada.",
+      "Otras tradiciones rechazan la pregunta. Para los jainas el universo no tiene principio ni creador: siempre ha existido. El Buda se negó a responder si el mundo es eterno o no, porque esa pregunta no ayuda a liberarse del sufrimiento. Y el himno de la creación del Rigveda termina con una duda que parece moderna: quizá ni siquiera el que vigila desde lo más alto del cielo sabe cómo empezó todo."
+     ],
+     "cautela": "Se discute si 2 Macabeos 7:28 enseña ya la creación de la nada en sentido filosófico o solo que el mundo no salió de cosas que existían antes.",
+     "ver": [
+      [
+       "lib",
+       "2MA-7",
+       "Leer 2 Macabeos 7: «de la nada»"
+      ],
+      [
+       "lib",
+       "R10-129",
+       "Leer el Rigveda 10.129: el himno de la creación"
+      ],
+      [
+       "escuela",
+       "jain",
+       "El jainismo"
+      ],
+      [
+       "ficha",
+       "sinrevelacion",
+       "La realidad sin un dios creador"
+      ]
+     ]
+    },
+    {
+     "t": "Lo que sabemos, lo que se supone y lo que no sabremos",
+     "p": [
+      "Lo que sabemos. Los relatos de creación se agrupan en unas pocas formas: aguas, huevo, cuerpo, separación, buceador, palabra, nada o ausencia de principio. Algunos dependen unos de otros (el Génesis conoce la tradición mesopotámica de las aguas); otros nacieron sin contacto, en continentes distintos.",
+      "Lo que se supone. Que las formas se repiten porque nacen de experiencias humanas comunes: el nacimiento a partir de un huevo o de un vientre, las aguas de las que surge la tierra, el habla que pone orden; que algunas, como el buceador, viajaron con las migraciones. Son hipótesis atractivas y difíciles de probar.",
+      "Lo que probablemente no sabremos nunca. Cuál fue el primer relato de creación contado por un ser humano. La ciencia tiene hoy su propio relato del origen, que empieza hace unos 13.800 millones de años; pero la pregunta de por qué hay algo y no más bien nada sigue abierta."
+     ]
+    }
+   ],
+   "preguntas": [
+    "¿Cuál de estas formas de crear te parece más poderosa: el huevo, el cuerpo, la separación o la palabra? ¿Por qué?",
+    "Si el mundo está hecho del cuerpo de un gigante, ¿cambia eso la forma de tratar la tierra?",
+    "¿En qué se parece el relato científico del origen a estos relatos? ¿En qué se diferencia?"
+   ],
+   "sigue": [
+    [
+     "ficha",
+     "creacion",
+     "La creación"
+    ],
+    [
+     "pregunta",
+     "creador",
+     "¿Hay un creador?"
+    ],
+    [
+     "camino",
+     "diluvio",
+     "Las aguas que lo cubrieron todo"
+    ],
+    [
+     "camino",
+     "primerdios",
+     "El primer dios"
+    ]
+   ],
+   "bib": [
+    "Long, C. H. <i>Alpha: The Myths of Creation</i>. Nueva York: George Braziller, 1963.",
+    "Leeming, D. A. <i>Creation Myths of the World: An Encyclopedia</i>. 2.ª ed. Santa Bárbara: ABC-CLIO, 2010.",
+    "Lincoln, B. <i>Myth, Cosmos, and Society: Indo-European Themes of Creation and Destruction</i>. Cambridge (Mass.): Harvard University Press, 1986.",
+    "Köngäs, E. K. «The Earth-Diver (Th. A 812)». <i>Ethnohistory</i> 7, 2 (1960), pp. 151–180.",
+    "May, G. <i>Creatio ex nihilo: The Doctrine of 'Creation out of Nothing' in Early Christian Thought</i>. Edimburgo: T&amp;T Clark, 1994."
+   ]
   }
  ],
  "proximos": []

@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## v0.6.43 · 2026-12-14 · Camino «Huevos, cuerpos y aguas» y rotación de caminos
+
+- Nuevo camino para curiosos: «¿Por qué el mundo nace de un huevo, de un cuerpo o de las aguas?». Recorre las formas de los relatos de creación con los textos de la Biblioteca: las aguas primordiales (Génesis, Enuma Elish, Shatapatha, Popol Vuh), el huevo (Pangu, Prajapati, Hiranyagarbha, el huevo órfico, el Kalevala), el cuerpo despiezado (Ymir, Pangu, Purusha, Tiamat), la separación del cielo y la tierra (Rangi y Papa, Shu, Urano), el buceador de tierra haudenosaunee, la palabra (Shabaka, Génesis, Popol Vuh, Juan, Corán) y la creación de la nada o sin principio (2 Macabeos 7:28, los jainas, el Rigveda 10.129).
+- Con él son dieciséis caminos en la portada, en cuatro filas de cuatro.
+- Rotación: la portada muestra como mucho dieciséis caminos. Si se añaden más, cada día avanza un grupo de cuatro; todos siguen enlazados en la página «Todos los caminos».
+
 ## v0.6.42 · 2026-12-14 · Camino «Luces en la noche más larga»
 
 - Nuevo camino para curiosos: «¿Por qué hay fiestas de luz en pleno invierno?». El solsticio (Newgrange y el Inti Raymi del hemisferio sur), Janucá según 2 Macabeos 10 y el Evangelio de Juan, las Saturnales y el Sol Invicto, las dos hipótesis sobre el 25 de diciembre (el Cronógrafo de 354), la noche de Yalda y el Dongzhi chino, jól y Santa Lucía, y Diwali, que es de otoño. Cierra con el balance.
