@@ -1,5 +1,12 @@
 # Registro de cambios
 
+## v0.6.49 · 2026-12-14 · Kalevala, runo 1
+
+- Entra en la Biblioteca el primer canto de la Kalevala de Elias Lönnrot (1849): el preludio del cantor, la creación del mundo a partir de los huevos rotos del pato sobre la rodilla de Ilmatar y el nacimiento de Väinämöinen. Los 344 versos, traducidos por el proyecto verso a verso desde el finés, con la versión inglesa de Kirby (1907) como apoyo.
+- El texto finés de 1849 va en paralelo, verso a verso, con la numeración habitual para citar.
+- El estante «Escandinavia» pasa a llamarse «Escandinavia y Finlandia». Introducción de ocho campos: advierte que la Kalevala es una composición de Lönnrot sobre cantos populares y que el papel de Ilmatar en este mito es suyo.
+- La fuente «Kalevala» se añade al catálogo y enlaza con la Biblioteca.
+
 ## v0.6.48 · 2026-12-14 · Mitología polinesia (ciclo mítico maorí)
 
 - Nuevo estante «Oceanía» en la Biblioteca, con el ciclo mítico maorí de George Grey, Polynesian Mythology (Londres, 1855), en traducción del proyecto desde el inglés: unas 25.700 palabras en siete relatos completos.

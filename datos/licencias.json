@@ -260,6 +260,18 @@
    "edicion": "Traducción del proyecto desde la versión inglesa de Bhikkhu Sujato (SuttaCentral, 2018), dedicada al dominio público (CC0), cotejada con el texto pali de la edición Mahāsaṅgīti",
    "licencia_original": "Texto inglés y texto pali: CC0 (dominio público). Traducción española del proyecto, revisable"
   },
+  "kalfi": {
+   "clase": "dp",
+   "nota": "Texto finés de la Kalevala de 1849 (Proyecto Gutenberg 7000), de dominio público.",
+   "edicion": "",
+   "licencia_original": ""
+  },
+  "kalv": {
+   "clase": "proyecto",
+   "nota": "Traducción del proyecto (CC BY 4.0) desde el finés de 1849, con la versión inglesa de Kirby (1907), ambos de dominio público.",
+   "edicion": "Elias Lönnrot, Kalevala (edición de 1849), runo 1, versos 1–344; traducción del proyecto línea a línea desde el texto finés, con la versión inglesa de W. F. Kirby, Kalevala, the Land of the Heroes (Londres, Everyman, 1907; Proyecto Gutenberg 25953) como apoyo",
+   "licencia_original": "Texto finés de 1849 y versión inglesa de Kirby, de dominio público. Traducción del proyecto (CC BY 4.0), revisable"
+  },
   "koj": {
    "clase": "proyecto",
    "nota": "Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Chamberlain (1882), de dominio público.",

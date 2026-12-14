@@ -2485,6 +2485,18 @@
   "tx": "Edda poética, trad. H. A. Bellows (1923), dominio público. Edda en prosa: versión inglesa de R. B. Anderson (1880), dominio público; selección del Gylfaginning traducida por el proyecto en la Biblioteca."
  },
  {
+  "id": "kalev",
+  "n": "Kalevala",
+  "l": "nor",
+  "a": 1835,
+  "b": 1849,
+  "pre": 1000,
+  "lg": "Finés",
+  "au": "Compuesta por Elias Lönnrot con cantos populares que recogió en Carelia e Ingria; primera versión en 1835, definitiva en 1849.",
+  "cx": "Epopeya nacional finlandesa. Los cantos que la forman son de antigüedad muy discutida; Lönnrot los unió, los ordenó y escribió algunos versos de enlace.",
+  "tx": "Runo 1 (la creación del mundo y el nacimiento de Väinämöinen) en la Biblioteca, traducido del finés de 1849, con el finés en paralelo."
+ },
+ {
   "id": "nuwa",
   "n": "Ying Shao, Fengsu tongyi",
   "l": "chn",

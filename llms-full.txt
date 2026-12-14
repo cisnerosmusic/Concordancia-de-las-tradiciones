@@ -1,6 +1,6 @@
 # Atlas Comparado de las Culturas: texto completo
 
-Versión 0.6.48 (2026-12-13). Autor: Ernesto Cisneros Cino. Licencia de la obra del proyecto: CC BY 4.0. Fuente: https://concordancia.ernestocisneros.art
+Versión 0.6.49 (2026-12-13). Autor: Ernesto Cisneros Cino. Licencia de la obra del proyecto: CC BY 4.0. Fuente: https://concordancia.ernestocisneros.art
 
 Este archivo reúne solo la obra del proyecto (fichas, fuentes, escuelas, preguntas y comparaciones): no reproduce los textos de terceros de uso no comercial. Las menciones del Talmud, el Documento de Damasco o el Zhuangzi que aparecen aquí son referencias y resúmenes del proyecto, no esos textos.
 
@@ -4481,6 +4481,15 @@ Cautela: Cuatro contextos sin relación entre sí; Maquiavelo y Hobbes no conoci
 - Autoría: Joseph Smith, fundador de la Iglesia de Jesucristo de los Santos de los Últimos Días; revelación de diciembre de 1830, incluida en la Perla de Gran Precio.
 - Contexto: Amplía los primeros capítulos del Génesis. Los capítulos 6–7 desarrollan la figura de Enoc como profeta y fundador de Sion.
 - Texto: Texto oficial publicado por la Iglesia.
+
+## Kalevala
+
+- Tradición: Escandinavia
+- Fecha: c. 1835–1849 d. C.
+- Lengua: Finés
+- Autoría: Compuesta por Elias Lönnrot con cantos populares que recogió en Carelia e Ingria; primera versión en 1835, definitiva en 1849.
+- Contexto: Epopeya nacional finlandesa. Los cantos que la forman son de antigüedad muy discutida; Lönnrot los unió, los ordenó y escribió algunos versos de enlace.
+- Texto: Runo 1 (la creación del mundo y el nacimiento de Väinämöinen) en la Biblioteca, traducido del finés de 1849, con el finés en paralelo.
 
 ## Dogmas marianos católicos
 

@@ -58,6 +58,7 @@ Dominio público o CC0: sin restricciones.
 | `biblioteca/grc/` | Nestle 1904, dominio público; datos digitales CC0. |
 | `biblioteca/heb/` | Hebreo del Códice de Leningrado según UXLC (Tanach.us), de libre copia. |
 | `biblioteca/hmp/` | Texto castellano del siglo XVI, de dominio público. |
+| `biblioteca/kalfi/` | Texto finés de la Kalevala de 1849 (Proyecto Gutenberg 7000), de dominio público. |
 | `biblioteca/pli/` | Pali del Kālāma Sutta y del Dhammapada (edición Mahāsaṅgīti) en SuttaCentral, CC0. |
 | `biblioteca/plt/` | Texto griego de Burnet (1902), de dominio público; digitalización de Perseus Digital Library (CC BY-SA 4.0). |
 | `biblioteca/popv/` | Texto castellano de dominio público (edición de 1857). |
@@ -104,6 +105,7 @@ CC BY 4.0 (obra del proyecto): uso libre, incluso comercial, citando la autoría
 | `biblioteca/jos/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
 | `biblioteca/jub/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
 | `biblioteca/kal/` | Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Bhikkhu Sujato (SuttaCentral, CC0), cotejada con el pali. |
+| `biblioteca/kalv/` | Traducción del proyecto (CC BY 4.0) desde el finés de 1849, con la versión inglesa de Kirby (1907), ambos de dominio público. |
 | `biblioteca/koj/` | Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Chamberlain (1882), de dominio público. |
 | `biblioteca/ldm/` | Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Renouf y Naville (1904), de dominio público. |
 | `biblioteca/man/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
