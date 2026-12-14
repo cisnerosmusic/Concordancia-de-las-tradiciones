@@ -109,6 +109,7 @@ CC BY 4.0 (obra del proyecto): uso libre, incluso comercial, citando la autoría
 | `biblioteca/pangu/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
 | `biblioteca/pmat/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
 | `biblioteca/prot/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
+| `biblioteca/pth/` | Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Gunn (1906), de dominio público. |
 | `biblioteca/rig/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
 | `biblioteca/sarg/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
 | `biblioteca/sbr/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |

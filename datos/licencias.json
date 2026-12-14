@@ -326,6 +326,12 @@
    "edicion": "Protoevangelio de Santiago, traducción del proyecto desde la versión inglesa de Alexander Walker, en Ante-Nicene Fathers, vol. 8 (1886)",
    "licencia_original": "Texto inglés de dominio público (New Advent). Walker no divide en versículos: cada capítulo se lee como un párrafo. Traducción del proyecto, revisable"
   },
+  "pth": {
+   "clase": "proyecto",
+   "nota": "Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Gunn (1906), de dominio público.",
+   "edicion": "Enseñanzas de Ptahhotep, traducción del proyecto a partir de la versión inglesa de Battiscombe Gunn, «The Instruction of Ptah-hotep and the Instruction of Ke'gemni» (Londres: John Murray, 1906)",
+   "licencia_original": "Texto egipcio antiguo; versión inglesa de 1906 de dominio público (Project Gutenberg, n.º 30508). Traducción del proyecto (CC BY 4.0), revisable"
+  },
   "rig": {
    "clase": "proyecto",
    "nota": "Traducción del proyecto (CC BY 4.0) desde un texto de dominio público.",

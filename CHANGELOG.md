@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## v0.6.35 · 2026-12-14 · Las Enseñanzas de Ptahhotep en la Biblioteca
+
+- Las Enseñanzas de Ptahhotep completas (prólogo, máximas y epílogo), traducidas por el proyecto desde la versión inglesa de Battiscombe Gunn (1906, de dominio público). Nueva obra en la estantería de Egipto, junto al Libro de los Muertos, con su introducción.
+
 ## v0.6.34 · 2026-12-13 · El Libro de los Muertos en la Biblioteca
 
 - Cinco capítulos del Libro de los Muertos egipcio, traducidos por el proyecto desde la versión inglesa de Renouf y Naville (1904, de dominio público): el 17 (el creador, con sus glosas antiguas), el 30B (la súplica al corazón), el 110 (el Campo de Aaru), el 125 (el juicio ante Osiris, con la confesión negativa completa) y el 175 (Atum anuncia que el mundo volverá a ser agua). Nueva obra en la estantería de Egipto, con su introducción.
