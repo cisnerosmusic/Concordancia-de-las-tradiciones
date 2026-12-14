@@ -1,6 +1,6 @@
 # Atlas Comparado de las Culturas: texto completo
 
-Versión 0.6.52 (2026-12-13). Autor: Ernesto Cisneros Cino. Licencia de la obra del proyecto: CC BY 4.0. Fuente: https://concordancia.ernestocisneros.art
+Versión 0.6.53 (2026-12-13). Autor: Ernesto Cisneros Cino. Licencia de la obra del proyecto: CC BY 4.0. Fuente: https://concordancia.ernestocisneros.art
 
 Este archivo reúne solo la obra del proyecto (fichas, fuentes, escuelas, preguntas y comparaciones): no reproduce los textos de terceros de uso no comercial. Las menciones del Talmud, el Documento de Damasco o el Zhuangzi que aparecen aquí son referencias y resúmenes del proyecto, no esos textos.
 
@@ -4273,7 +4273,7 @@ Cautela: Cuatro contextos sin relación entre sí; Maquiavelo y Hobbes no conoci
 - Lengua: Nórdico antiguo
 - Autoría: La Edda poética es una colección anónima conservada en el Codex Regius (c. 1270); la Völuspá se suele fechar a fines del siglo X. La Edda en prosa la escribió el islandés Snorri Sturluson hacia 1220.
 - Contexto: Escritas en Islandia ya cristiana, dos siglos después de la conversión. Snorri ordena y completa los poemas: hasta qué punto inventa es una discusión abierta.
-- Texto: Edda poética, trad. H. A. Bellows (1923), dominio público. Edda en prosa: versión inglesa de R. B. Anderson (1880), dominio público; en la Biblioteca, la Völuspá y el Hávamál completos (con el nórdico), el Vafthrúdnismál, la Thrymskvida y los Sueños de Baldr, y una selección del Gylfaginning, traducidas por el proyecto.
+- Texto: Edda poética, trad. H. A. Bellows (1923), dominio público. Edda en prosa: versión inglesa de R. B. Anderson (1880), dominio público; en la Biblioteca, la Völuspá y el Hávamál completos (con el nórdico), el Vafthrúdnismál, el Grímnismál, la Thrymskvida y los Sueños de Baldr, y una selección del Gylfaginning, traducidas por el proyecto.
 
 ## Francisco de Asís, Cántico de las criaturas
 

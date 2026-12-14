@@ -212,6 +212,12 @@
    "edicion": "George Grey, Polynesian Mythology and Ancient Traditional History of the New Zealand Race, as Furnished by Their Priests and Chiefs (Londres, John Murray, 1855), relatos 1 a 7 (el ciclo mítico); traducción del proyecto desde ese texto inglés (Internet Archive, ejemplar de la Universidad de Toronto, polynesianmythol00greyuoft)",
    "licencia_original": "Versión inglesa de dominio público. Traducción del proyecto (CC BY 4.0), revisable; no se ha cotejado con el texto maorí"
   },
+  "gri": {
+   "clase": "proyecto",
+   "nota": "Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Bellows (1923), de dominio público.",
+   "edicion": "Edda poética, Grímnismál (El canto de Grímnir), las 54 estrofas con la prosa del manuscrito que las enmarca; traducción del proyecto desde la versión inglesa de Henry Adams Bellows, The Poetic Edda (Nueva York, American-Scandinavian Foundation, 1923; Proyecto Gutenberg 73533)",
+   "licencia_original": "Versión inglesa de dominio público. Traducción del proyecto (CC BY 4.0), revisable; sin texto nórdico en paralelo"
+  },
   "hamm": {
    "clase": "proyecto",
    "nota": "Traducción del proyecto (CC BY 4.0) desde un texto de dominio público.",

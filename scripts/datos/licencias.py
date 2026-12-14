@@ -59,6 +59,7 @@ BIBLIOTECA={
  'grey':('proyecto','Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Grey (1855), de dominio público.'),
  'kalv':('proyecto','Traducción del proyecto (CC BY 4.0) desde el finés de 1849, con la versión inglesa de Kirby (1907), ambos de dominio público.'),
  'kalfi':('dp','Texto finés de la Kalevala de 1849 (Proyecto Gutenberg 7000), de dominio público.'),
+ 'gri':('proyecto','Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Bellows (1923), de dominio público.'),
  'vaf':('proyecto','Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Bellows (1923), de dominio público.'),
  'thr':('proyecto','Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Bellows (1923), de dominio público.'),
  'bdr':('proyecto','Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Bellows (1923), de dominio público.'),

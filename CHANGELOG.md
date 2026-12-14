@@ -1,5 +1,10 @@
 # Registro de cambios
 
+## v0.6.53 · 2026-12-14 · Grímnismál
+
+- Entra en la Biblioteca el Grímnismál (El canto de Grímnir), de la Edda poética: las 54 estrofas con la prosa del manuscrito que las enmarca (marcada P1, P2 y P3), en traducción del proyecto desde la versión inglesa de Bellows (1923). Odín, torturado entre dos fuegos por el rey Geirröd, revela las moradas de los dioses, el fresno Yggdrasil, los ríos del mundo y sus propios nombres.
+- Introducción de ocho campos. Va sin el texto nórdico en paralelo, como los tres poemas anteriores.
+
 ## v0.6.52 · 2026-12-14 · Tres poemas más de la Edda
 
 - Entran en la Biblioteca, en el estante «Escandinavia y Finlandia», tres poemas completos de la Edda poética, en traducción del proyecto desde la versión inglesa de Bellows (1923): el Vafthrúdnismál (55 estrofas: el certamen de sabiduría entre Odín y el gigante sobre el principio y el fin del mundo), la Thrymskvida (33 estrofas: Thor vestido de novia para recuperar su martillo) y los Sueños de Baldr (14 estrofas: Odín despierta a una vidente muerta para saber el destino de Baldr).
