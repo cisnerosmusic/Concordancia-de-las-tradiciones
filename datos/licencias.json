@@ -200,6 +200,12 @@
    "edicion": "Texto etiópico según August Dillmann, «Liber Henoch aethiopice» (Leipzig, 1851), en la digitalización de Michal Jerabek (Library of Ethiopic Texts, Praga, 1995), pasada a Unicode por Ran HaCohen (Universidad de Tel Aviv)",
    "licencia_original": "Edición de Dillmann de dominio público. Transcripción: «1995 Library of Ethiopian Texts, created and maintained by Michal Jerabek, Prague», con permiso de uso, copia y distribución solo para fines no comerciales; no puede venderse. El aviso completo acompaña al archivo de datos"
   },
+  "ghz": {
+   "clase": "proyecto",
+   "nota": "Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Field (1909), de dominio público.",
+   "edicion": "Al-Ghazali, al-Munqidh min al-dalal (El que libra del error), en la versión abreviada de Claud Field, The Confessions of al-Ghazzali (Wisdom of the East, Londres, 1909), hecha a su vez sobre la traducción francesa de Barbier de Meynard (1877). Traducción del proyecto desde el inglés de Field. Las partes, sus títulos y la numeración de los párrafos son del proyecto",
+   "licencia_original": "Versión inglesa de Field (1909), de dominio público. Traducción del proyecto (CC BY 4.0), revisable"
+  },
   "gil": {
    "clase": "proyecto",
    "nota": "Traducción del proyecto (CC BY 4.0) desde un texto de dominio público.",

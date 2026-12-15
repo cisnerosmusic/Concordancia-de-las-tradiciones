@@ -1,6 +1,6 @@
 # Atlas Comparado de las Culturas: texto completo
 
-Versión 0.6.64 (2026-12-13). Autor: Ernesto Cisneros Cino. Licencia de la obra del proyecto: CC BY 4.0. Fuente: https://concordancia.ernestocisneros.art
+Versión 0.6.65 (2026-12-13). Autor: Ernesto Cisneros Cino. Licencia de la obra del proyecto: CC BY 4.0. Fuente: https://concordancia.ernestocisneros.art
 
 Este archivo reúne solo la obra del proyecto (fichas, fuentes, escuelas, preguntas y comparaciones): no reproduce los textos de terceros de uso no comercial. Las menciones del Talmud, el Documento de Damasco o el Zhuangzi que aparecen aquí son referencias y resúmenes del proyecto, no esos textos.
 
@@ -4255,7 +4255,7 @@ Cautela: Cuatro contextos sin relación entre sí; Maquiavelo y Hobbes no conoci
 - Lengua: Árabe
 - Autoría: Abu Hamid al-Ghazali (1058–1111), teólogo y místico persa.
 - Contexto: Autobiografía intelectual: la crisis de la duda, el examen de los teólogos, los filósofos y los ismailíes; el camino de los sufíes.
-- Texto: C. Field, «The Confessions of al-Ghazzali» (1909), dominio público; se parafrasea.
+- Texto: C. Field, «The Confessions of al-Ghazzali» (1909), dominio público. En la Biblioteca, la versión de Field completa, traducida por el proyecto.
 
 ## Ari Þorgilsson, Íslendingabók
 

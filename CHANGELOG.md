@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## v0.6.65 · 2026-12-14 · Al-Ghazali, El que libra del error
+
+- En el estante «Islam», junto al Corán, El que libra del error (al-Munqidh min al-dalal) de al-Ghazali, traducido por el proyecto desde la versión inglesa abreviada de Claud Field (1909): la duda y la luz divina, la teología, la filosofía, la crisis de 1095 y el camino sufí, la profecía y el debilitamiento de la fe.
+- Notas del proyecto con los términos árabes, las citas del Corán localizadas y las omisiones de Field.
+- La fuente «Al-Ghazali» remite ahora a la Biblioteca.
+
 ## v0.6.64 · 2026-12-14 · Nihon Shoki, libro II
 
 - El libro II del Nihon Shoki, completo, en la misma obra que el libro I: la entrega del país de Izumo, la bajada de Ninigi con los tres tesoros, Ko-no-hana-saku-ya-hime y el origen de la vida breve, los hermanos del mar y de la montaña, el palacio del dios del mar y el linaje de Jinmu, con todas las variantes.
