@@ -1,5 +1,13 @@
 # Registro de cambios
 
+## v0.7.5 · 2026-12-15 · El mapa: silencios, enlaces directos, Corea y África
+
+- Mapa: botón «Silencios». Raya las celdas de tierra (de 5 grados) ya habitadas por Homo sapiens en las que, en el año elegido, el atlas no tiene ningún pueblo, reino, yacimiento ni acontecimiento; el panel dice cuántas son y advierte que no eran tierras vacías. La rejilla y las fechas aproximadas de llegada por regiones salen del nuevo script `scripts/mapa/silencios.py`.
+- Mapa: botón «Enlace a esta vista». Copia una dirección (`#mundo?a=año&…`) que abre el mapa en el mismo año, encuadre, selección y botones; sirve para compartir y para enlazar el mapa desde los caminos.
+- Mapa: Corea, con Gojoseon (con su fundación por Dangun como tradición), Goguryeo, Baekje, Silla, Silla unificada, Balhae, Goryeo y Joseon; el Jikji (1377) y el hangul (1446). Grupo nuevo, «Corea».
+- Mapa: África. Numidia, Mauretania, Kanem, Bornu, las ciudades hausa, el califato de Sokoto, el reino de Benín y la costa suajili; Ibn Battuta en Kilwa y las placas de bronce de Benín.
+- Hoja de ruta al día: salen de lo pendiente los silencios, los enlaces directos y las regiones ya cubiertas.
+
 ## v0.7.4 · 2026-12-15 · Datos siempre al día
 
 - Sitio: los archivos de datos (mapa, fichas, Biblioteca, pensamiento) se piden con la versión del sitio en la dirección. Antes, el navegador podía guardar hasta diez minutos los datos de la versión anterior y mostrarlos con la página nueva.
