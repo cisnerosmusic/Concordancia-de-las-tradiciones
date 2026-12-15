@@ -2,6 +2,7 @@
  "nota": "Catálogo de lenguas del atlas (serie 0.8). Fuente de verdad: se edita a mano y lo valida scripts/lenguas/validar.py. Esquema en docs/lenguas/esquema.md. Vacío hasta la entrega de los pilotos (0.8.1): ningún dato entra sin fuente verificada.",
  "fuentes": [],
  "geometrias": [],
+ "escrituras": [],
  "lenguas": [],
  "usos": [],
  "relaciones": [],

@@ -28,7 +28,8 @@ VOC = json.load(open(os.path.join(RAIZ, 'datos', 'lenguas', 'vocabulario.json'),
 ATLAS_FUENTES = {f['id'] for f in json.load(open(os.path.join(RAIZ, 'datos', 'fuentes.json'), encoding='utf-8'))}
 ATLAS_FICHAS = {n[:-5] for n in os.listdir(os.path.join(RAIZ, 'datos', 'fichas')) if n.endswith('.json')}
 ATLAS_OBRAS = set(json.load(open(os.path.join(RAIZ, 'biblioteca', 'rv', 'indice.json'), encoding='utf-8'))['obras'])
-TIPOS = ('fuentes', 'geometrias', 'lenguas', 'usos', 'relaciones', 'testimonios')
+TIPOS = ('fuentes', 'geometrias', 'escrituras', 'lenguas', 'usos', 'relaciones', 'testimonios')
+CAPAS_MAPA = {c[0] for c in json.load(open(os.path.join(RAIZ, 'datos', 'mapa-capas.json'), encoding='utf-8'))['C'] if c[1] == 'esc'}
 RE_ID = re.compile(r'^[a-z][a-z0-9-]{1,48}$')
 PADRE_OK = {'familia': set(), 'protolengua': {'familia', 'rama', 'protolengua'}, 'rama': {'familia', 'rama', 'protolengua'},
             'lengua': {'familia', 'rama', 'protolengua'}, 'variedad': {'lengua', 'variedad'}, 'aislada': set(), 'sin_clasificar': set()}
@@ -124,6 +125,16 @@ def validar(cat):
         if tp in ('punto', 'area'): vocab('geometria', r, 'precision', 'precision'); fuentes('geometria', r)
         intervalo('geometria', r, 'intervalo', opcional=True)
 
+    for r in ids['escrituras'].values():
+        campo('escritura', r, 'nombre'); vocab('escritura', r, 'tipo', 'escritura'); intervalo('escritura', r, 'intervalo'); fuentes('escritura', r)
+        ref('escritura', r, 'deriva_de', 'escrituras', opcional=True)
+        if r.get('capa_mapa') is not None and r['capa_mapa'] not in CAPAS_MAPA: e('E-REF', 'escritura %s: la capa del mapa %s no existe' % (r['id'], r['capa_mapa']))
+    for i in ids['escrituras']:  # ciclos de derivación
+        vistos, x = [], i
+        while x is not None and x in ids['escrituras']:
+            if x in vistos: e('E-CICLO', 'derivación circular de escrituras: %s' % ' → '.join(vistos[vistos.index(x):] + [x])); break
+            vistos.append(x); x = ids['escrituras'][x].get('deriva_de')
+
     for r in ids['lenguas'].values():
         campo('lengua', r, 'nombre')
         vocab('lengua', r, 'modalidad', 'modalidad')
@@ -152,7 +163,7 @@ def validar(cat):
     for r in ids['usos'].values():
         ref('uso', r, 'lengua', 'lenguas'); campo('uso', r, 'comunidad')
         vocab('uso', r, 'funcion', 'funcion'); vocab('uso', r, 'evidencia', 'evidencia'); vocab('uso', r, 'certeza', 'certeza')
-        ref('uso', r, 'lugar', 'geometrias'); intervalo('uso', r, 'intervalo')
+        ref('uso', r, 'lugar', 'geometrias'); intervalo('uso', r, 'intervalo'); ref('uso', r, 'escritura', 'escrituras', opcional=True)
         ref_atlas('uso', r, 'tradicion'); ref_atlas('uso', r, 'obra')
         if r.get('funcion') == 'otra' and not r.get('nota'): e('E-ESQUEMA', 'uso %s: la función «otra» necesita una nota' % r['id'])
         fuentes('uso', r)
@@ -164,7 +175,7 @@ def validar(cat):
 
     for r in ids['testimonios'].values():
         campo('testimonio', r, 'descripcion'); intervalo('testimonio', r, 'fecha'); ref('testimonio', r, 'lugar', 'geometrias')
-        campo('testimonio', r, 'soporte'); ref('testimonio', r, 'lengua', 'lenguas'); vocab('testimonio', r, 'acceso', 'acceso'); fuentes('testimonio', r)
+        campo('testimonio', r, 'soporte'); ref('testimonio', r, 'lengua', 'lenguas'); ref('testimonio', r, 'escritura', 'escrituras', opcional=True); vocab('testimonio', r, 'acceso', 'acceso'); fuentes('testimonio', r)
     return err
 
 def pruebas():

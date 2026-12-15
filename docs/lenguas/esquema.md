@@ -9,6 +9,7 @@ Esquema de la serie 0.8, entregado en la v0.8.0. Fuente de verdad: `datos/lengua
 - **Lo que no se sabe se declara.** Un dato que falta nunca se convierte en cero ni en la fecha actual: se escribe `{"desconocido": "motivo"}`; el motivo es obligatorio.
 - **Clase de evidencia y grado de certeza son cosas distintas.** Un manuscrito puede respaldar una afirmación discutida. Una grabación acredita una ejecución situada: su antigüedad tradicional exige argumentos aparte.
 - **Una coordenada es una localización de referencia, nunca un territorio.** Las áreas solo se usan con evidencia territorial. Los lugares sensibles se generalizan o se suprimen.
+- **Una escritura no es una lengua.** Cada sistema de escritura es un registro propio, que puede servir a varias lenguas (el cuneiforme sirvió al sumerio, al acadio y al hitita); una misma lengua puede escribirse con varios. El uso escrito de una lengua se indica en el uso o en el testimonio, con su escritura.
 - **Parentesco no es contacto.** La genealogía va en el campo `padre` de cada lengua. El contacto, el préstamo, la traducción, la transmisión oral, el uso ritual, la sustitución y la semejanza tipológica van como relaciones aparte, cada una con su justificación.
 
 ## Registros
@@ -19,10 +20,11 @@ Todos llevan un `id` local estable (minúsculas, cifras y guiones, de 2 a 49 car
 |---|---|---|
 | `fuentes` | `autoria`, `titulo`, `anio` (o desconocido), `licencia`, `consulta` (fecha de consulta) | `edicion`, `localizador`, `enlace`, `revision` |
 | `geometrias` | `tipo` (`punto`, `area` o `ninguna`); para punto y área: `coords`, `precision`, `fuentes` | `intervalo`, `condiciones` |
+| `escrituras` | `nombre`, `tipo` (logográfica, silabario, abyad, abugida, alfabeto, mixta o no descifrada), `intervalo`, `fuentes` | `deriva_de` (otra escritura), `capa_mapa` (el área de la capa «Escritura» del mapa general) |
 | `lenguas` | `nombre`, `modalidad`, `nivel`, `clasificacion` (`fuentes` y `version`); `padre` para ramas, lenguas y variedades | `alias`, `endonimo`, `externos` (`glottolog`, `iso639_3`) |
-| `usos` | `lengua`, `comunidad`, `funcion`, `lugar`, `intervalo`, `evidencia`, `certeza`, `fuentes` | `tradicion` y `obra` (enlaces al atlas: `ficha:…`, `obra:…`, `fuente:…`) |
+| `usos` | `lengua`, `comunidad`, `funcion`, `lugar`, `intervalo`, `evidencia`, `certeza`, `fuentes` | `escritura`, `tradicion` y `obra` (enlaces al atlas: `ficha:…`, `obra:…`, `fuente:…`) |
 | `relaciones` | `tipo`, `origen`, `destino`, `justificacion`, `certeza`, `intervalo`, `fuentes` | `alcance`, `alternativas` |
-| `testimonios` | `descripcion`, `fecha`, `lugar`, `soporte`, `lengua`, `acceso`, `fuentes` | `localizador` (pasaje o minuto) |
+| `testimonios` | `descripcion`, `fecha`, `lugar`, `soporte`, `lengua`, `acceso`, `fuentes` | `escritura`, `localizador` (pasaje o minuto) |
 
 Las fuentes pueden ser propias del catálogo o del catálogo general del atlas, con el prefijo `atlas:` (por ejemplo, `atlas:johnson`).
 
@@ -42,10 +44,10 @@ El `padre` de una rama, una lengua o una protolengua es una familia, una rama o 
 | `E-VOCAB` | Un valor no está en el vocabulario controlado |
 | `E-ID` | Identificador mal formado o repetido |
 | `E-REF` | Referencia a algo que no existe (en el catálogo o en el atlas) |
-| `E-CICLO` | Ciclo en la genealogía |
+| `E-CICLO` | Ciclo en la genealogía de las lenguas o en la derivación de las escrituras |
 | `E-JERARQUIA` | Nivel incompatible con el de su padre |
 | `E-INTERVALO` | Intervalo invertido o mal escrito |
 | `E-FUENTE` | Un hecho sin fuente |
 | `E-DESCONOCIDO` | Un valor desconocido sin su motivo |
 
-`python3 scripts/lenguas/validar.py --pruebas` ejecuta doce casos en `scripts/lenguas/pruebas/`. Usan datos ficticios, rotulados como tales y separados del catálogo. Comprueban, entre otras cosas, que una lengua admite dos funciones simultáneas (habla y culto) y que se detectan las referencias rotas, los ciclos genealógicos, los intervalos invertidos y los hechos sin fuente.
+`python3 scripts/lenguas/validar.py --pruebas` ejecuta catorce casos en `scripts/lenguas/pruebas/`. Usan datos ficticios, rotulados como tales y separados del catálogo. Comprueban, entre otras cosas, que una lengua admite dos funciones simultáneas (habla y culto) y que se detectan las referencias rotas, los ciclos genealógicos, los intervalos invertidos y los hechos sin fuente.

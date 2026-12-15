@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## v0.8.2 · 2026-12-15 · Lenguas: lugar del capítulo y escrituras
+
+- Lenguas: decisión de la dirección del proyecto. El capítulo trata las lenguas habladas y escritas. En la portada irá justo después de «Palabras que se pierden al traducir» y antes de la Biblioteca, donde la atención del lector suele decaer: el capítulo nuevo debe servir para recuperarla.
+- Esquema: nuevo registro «escrituras» (nombre, tipo, intervalo, fuentes, escritura de la que deriva, área de la capa «Escritura» del mapa general), con su vocabulario de tipos. Los usos y los testimonios pueden indicar con qué escritura se escribe la lengua. Una escritura no es una lengua: puede servir a varias.
+- Validador: comprueba las escrituras, sus referencias y los ciclos de derivación; dos casos de prueba más (catorce en total).
+
 ## v0.8.1 · 2026-12-15 · Lenguas: mapa propio y capítulo transversal
 
 - Lenguas: decisión de la dirección del proyecto. El mapa de lenguas será propio, separado de «El mundo en el tiempo», que no recibe capas ni parámetros de lenguas; los dos mapas se conectarán con enlaces de ida y vuelta. Las lenguas forman un capítulo nuevo, tratado como tema transversal, como «Historia del pensamiento»: sección propia en la portada (cuando se apruebe), páginas de consulta en `/lenguas/`, enlaces desde las fichas, la Biblioteca y los caminos.

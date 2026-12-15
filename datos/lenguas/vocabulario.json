@@ -68,5 +68,14 @@
   "exacta": "Lugar exacto",
   "aproximada": "Lugar aproximado",
   "generalizada": "Lugar generalizado a propósito, para proteger un sitio sensible"
+ },
+ "escritura": {
+  "logografica": "Cada signo representa sobre todo palabras o morfemas (con signos fonéticos de apoyo)",
+  "silabario": "Cada signo representa una sílaba",
+  "abyad": "Alfabeto de consonantes, con vocales opcionales",
+  "abugida": "Cada signo es una consonante con una vocal inherente, que se modifica con marcas",
+  "alfabeto": "Signos para consonantes y vocales",
+  "mixta": "Combina varios principios",
+  "no_descifrada": "Sistema sin descifrar; su tipo se discute"
  }
 }
