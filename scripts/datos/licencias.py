@@ -112,7 +112,7 @@ ARCHIVOS={
  'datos/cristianismo.json':('proyecto','Árbol del cristianismo.'),
  'datos/palabras.json':('proyecto','Palabras que se pierden al traducir.'),
  'datos/mapa.json':('proyecto','Eventos, zonas y rutas del mapa.'),
- 'datos/mapa-base.json':('dp','Contornos de tierra derivados de Natural Earth (dominio público).'),
+ 'datos/mapa-base.json':('dp','Contornos de tierra derivados de Natural Earth (dominio público); tierras emergidas del tiempo profundo calculadas con el relieve ETOPO5 de la NOAA (dominio público), en la copia a 20 minutos de arco del proyecto matplotlib/basemap.'),
  'datos/interlineal.json':('mixto','Lecturas palabra por palabra. Los versículos en ge’ez usan la transcripción de Jerabek (NO COMERCIAL); los avésticos, la de Peterson (CC BY 4.0); los lemas hebreos, Open Scriptures Hebrew Bible (CC BY 4.0). Glosas y análisis del proyecto.'),
  'datos/licencias.json':('proyecto','Este mismo inventario.'),
  'scripts/':('proyecto','Código del proyecto.'),

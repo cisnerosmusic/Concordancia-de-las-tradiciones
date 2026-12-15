@@ -718,7 +718,7 @@
   },
   "datos/mapa-base.json": {
    "clase": "dp",
-   "nota": "Contornos de tierra derivados de Natural Earth (dominio público)."
+   "nota": "Contornos de tierra derivados de Natural Earth (dominio público); tierras emergidas del tiempo profundo calculadas con el relieve ETOPO5 de la NOAA (dominio público), en la copia a 20 minutos de arco del proyecto matplotlib/basemap."
   },
   "datos/interlineal.json": {
    "clase": "mixto",
