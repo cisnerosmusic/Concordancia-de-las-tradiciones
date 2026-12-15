@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## v0.6.95 · 2026-12-15 · Antiguo Tahití, nuevos textos
+
+- Biblioteca: Antiguo Tahití suma la leyenda de Pu-na-au-ia (texto 62), contada por Peʻue de Fautauʻa: la princesa Pere-i-tai de Faʻaʻa y el plebeyo Te-muri, su muerte en el marae del dios Grillo, el viaje de la princesa y su hermano al Pō y la caracola que dio su nombre al distrito. Introducción, edición, ficha de la fuente y hoja de ruta al día.
+
 ## v0.6.94 · 2026-12-15 · Antiguo Tahití, nuevos textos
 
 - Biblioteca: Antiguo Tahití suma dos leyendas (textos 60 y 61): la de Pai, el niño nacido en un terrón y criado por Taʻaroa en el mundo de abajo, que venga a su padre en Tautira y salva con su lanza la península de Moʻorea que Hiro quería robar; luego la de Tepua y Maʻiruru, de Papeʻiha, con el lamento de Tepua. Introducción, edición, ficha de la fuente y hoja de ruta al día.
