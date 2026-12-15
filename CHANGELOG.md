@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## v0.6.68 · 2026-12-14 · Cómo empezó este atlas (ampliada)
+
+- La nota personal del autor suma un párrafo dirigido a quienes leen estos textos como sagrados.
+
 ## v0.6.67 · 2026-12-14 · Cómo empezó este atlas
 
 - Nueva página discreta, «Cómo empezó este atlas», con una nota personal del autor sobre el origen del proyecto; se enlaza solo desde «Acerca del atlas».
