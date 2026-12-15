@@ -29,6 +29,7 @@ BIBLIOTECA={
  'cdd':('nc','Traducción del proyecto desde R. H. Charles (1913, dominio público) en la transcripción del Wesley Center for Applied Theology, que solo permite uso personal o académico no comercial.'),
  'cop':('cc-by','Copto de Coptic SCRIPTORIUM (edición de Paul Dilley y otros), CC BY 4.0.'),
  'evtom':('cc-by','Traducción del proyecto (CC BY 4.0) desde el copto de Coptic SCRIPTORIUM (CC BY 4.0: citar a sus editores), cotejada con Mattison (dominio público).'),
+ 'tkh':('proyecto','Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Budge (1906), de dominio público.'),
  'cae':('proyecto','Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Malan (1882), de dominio público.'),
  'taw':('proyecto','Traducción del proyecto (CC BY 4.0) desde el texto árabe del siglo X, de dominio público.'),
  'att':('proyecto','Traducción del proyecto (CC BY 4.0) desde la versión francesa de Garcin de Tassy (1863), de dominio público.'),

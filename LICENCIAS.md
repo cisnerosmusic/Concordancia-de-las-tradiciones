@@ -147,6 +147,7 @@ CC BY 4.0 (obra del proyecto): uso libre, incluso comercial, citando la autoría
 | `biblioteca/test/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
 | `biblioteca/thr/` | Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Bellows (1923), de dominio público. |
 | `biblioteca/tim/` | Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Bury (1929), de dominio público; digitalización de Perseus Digital Library (CC BY-SA 4.0). |
+| `biblioteca/tkh/` | Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Budge (1906), de dominio público. |
 | `biblioteca/tom/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
 | `biblioteca/ttc/` | Traducción del proyecto (CC BY 4.0) desde el chino de la recensión de Wang Bi (dominio público, transcripción de Wikisource), cotejada con Legge 1891 (dominio público). |
 | `biblioteca/upa/` | Traducción del proyecto (CC BY 4.0) desde la versión inglesa de R. E. Hume (1921), de dominio público. |

@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## v0.6.72 · 2026-12-14 · Vida de Takla Haymanot (selección)
+
+- En el estante «Etiopía», diez capítulos de la Vida de Takla Haymanot (recensión de Dabra Libanos), traducidos por el proyecto desde la versión inglesa de E. A. W. Budge (1906): el linaje salomónico, Frumencio, la llamada de san Miguel, la vuelta del trono a Yekuno Amlak, el árbol de Katata, la genealogía monástica desde san Antonio, los siete años sobre una pierna, la muerte del santo.
+- Notas del proyecto con las citas bíblicas y el contexto histórico.
+- La fuente «Vida de Takla Haymanot» se añade al catálogo.
+
 ## v0.6.71 · 2026-12-14 · Combate de Adán y Eva contra Satanás (selección)
 
 - En el estante «Etiopía», catorce capítulos del Combate de Adán y Eva contra Satanás, traducidos por el proyecto desde la versión inglesa de S. C. Malan (1882): la Cueva de los Tesoros, la promesa de los cinco días y medio, el oro, el incienso y la mirra, la muerte de Abel, la muerte de Adán, Genun y la música, el cuerpo de Adán llevado por Sem y Melquisedec, los Magos.

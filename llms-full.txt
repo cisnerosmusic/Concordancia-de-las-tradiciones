@@ -1,6 +1,6 @@
 # Atlas Comparado de las Culturas: texto completo
 
-Versión 0.6.71 (2026-12-13). Autor: Ernesto Cisneros Cino. Licencia de la obra del proyecto: CC BY 4.0. Fuente: https://concordancia.ernestocisneros.art
+Versión 0.6.72 (2026-12-13). Autor: Ernesto Cisneros Cino. Licencia de la obra del proyecto: CC BY 4.0. Fuente: https://concordancia.ernestocisneros.art
 
 Este archivo reúne solo la obra del proyecto (fichas, fuentes, escuelas, preguntas y comparaciones): no reproduce los textos de terceros de uso no comercial. Las menciones del Talmud, el Documento de Damasco o el Zhuangzi que aparecen aquí son referencias y resúmenes del proyecto, no esos textos.
 
@@ -4346,6 +4346,15 @@ Cautela: Cuatro contextos sin relación entre sí; Maquiavelo y Hobbes no conoci
 - Autoría: Orden sufí fundada en Konya en torno a Yalal al-Din Rumi.
 - Contexto: Ceremonia del samāʿ con el giro de los derviches, la flauta de caña y los poemas de Rumi.
 - Texto: Se resume.
+
+## Vida de Takla Haymanot
+
+- Tradición: Cristianismo
+- Fecha: c. 1313–1620 d. C.
+- Lengua: Ge’ez
+- Autoría: Hagiografía etíope en varias recensiones; la de Dabra Libanos la redactó el monje Gabra Maskal, siglos después de la muerte del santo (hacia 1313, según la tradición).
+- Contexto: Vida del fundador de Dabra Libanos: su linaje desde el sacerdote del hijo de Salomón, su predicación en el sur de Etiopía, la vuelta del trono a la dinastía salomónica, su vida de ermitaño.
+- Texto: Selección en la Biblioteca, traducida por el proyecto desde la versión inglesa de E. A. W. Budge (1906), de dominio público.
 
 ## Kebra Nagast
 

@@ -572,6 +572,12 @@
    "edicion": "Platón, Timeo, traducción del proyecto a partir de la versión inglesa de R. G. Bury (Loeb Classical Library 234, Londres y Nueva York, 1929), con el texto griego de J. Burnet (Oxford, 1902) en paralelo. Numeración de Stephanus (1578)",
    "licencia_original": "Versión inglesa de Bury y texto griego de Burnet, de dominio público, en la digitalización de Perseus Digital Library (PerseusDL/canonical-greekLit, CC BY-SA 4.0, https://www.perseus.tufts.edu/). Traducción del proyecto (CC BY 4.0), revisable"
   },
+  "tkh": {
+   "clase": "proyecto",
+   "nota": "Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Budge (1906), de dominio público.",
+   "edicion": "Gadla Takla Haymanot (Vida de Takla Haymanot), recensión de Dabra Libanos, selección de diez capítulos. Traducción del proyecto desde la versión inglesa de E. A. Wallis Budge, The Life of Takla Haymanot in the Version of Dabra Libanos (Londres, 1906), hecha sobre el manuscrito Oriental 723 del Museo Británico, según el escaneo de Internet Archive. La numeración de los capítulos es la de Budge; los títulos son del proyecto",
+   "licencia_original": "Versión inglesa de Budge (1906), de dominio público. Traducción del proyecto (CC BY 4.0), revisable"
+  },
   "tlm": {
    "clase": "nc",
    "nota": "Arameo vocalizado de la William Davidson Edition (Koren, vía Sefaria), CC BY-NC 4.0.",

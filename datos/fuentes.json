@@ -2565,6 +2565,17 @@
   "tx": "Selección en la Biblioteca, traducida por el proyecto desde la versión inglesa de S. C. Malan (1882), de dominio público."
  },
  {
+  "id": "takla",
+  "n": "Vida de Takla Haymanot",
+  "l": "cri",
+  "a": 1313,
+  "b": 1620,
+  "lg": "Ge’ez",
+  "au": "Hagiografía etíope en varias recensiones; la de Dabra Libanos la redactó el monje Gabra Maskal, siglos después de la muerte del santo (hacia 1313, según la tradición).",
+  "cx": "Vida del fundador de Dabra Libanos: su linaje desde el sacerdote del hijo de Salomón, su predicación en el sur de Etiopía, la vuelta del trono a la dinastía salomónica, su vida de ermitaño.",
+  "tx": "Selección en la Biblioteca, traducida por el proyecto desde la versión inglesa de E. A. W. Budge (1906), de dominio público."
+ },
+ {
   "id": "kalev",
   "n": "Kalevala",
   "l": "nor",
