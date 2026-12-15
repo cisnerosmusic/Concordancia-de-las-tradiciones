@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## v0.6.94 · 2026-12-15 · Antiguo Tahití, nuevos textos
+
+- Biblioteca: Antiguo Tahití suma dos leyendas (textos 60 y 61): la de Pai, el niño nacido en un terrón y criado por Taʻaroa en el mundo de abajo, que venga a su padre en Tautira y salva con su lanza la península de Moʻorea que Hiro quería robar; luego la de Tepua y Maʻiruru, de Papeʻiha, con el lamento de Tepua. Introducción, edición, ficha de la fuente y hoja de ruta al día.
+
 ## v0.6.93 · 2026-12-15 · Antiguo Tahití, nuevos textos
 
 - Biblioteca: Antiguo Tahití suma la leyenda de Tafaʻi (texto 59), obtenida en 1855 del sacerdote Tamera y completada en 1890: No-na la caníbal y Monoʻi-here, Hema y la diosa del río, Tafaʻi que pesca las islas y arrastra Hawái, el descenso al Pō por su padre, la ava y el cerdo Moiri, el rescate del alma de Hina en Te-mehani. Se omiten los ensayos comparativos de Henry sobre Tafaʻi y sobre Pele (pp. 565–578). Introducción, edición, ficha de la fuente y hoja de ruta al día.
