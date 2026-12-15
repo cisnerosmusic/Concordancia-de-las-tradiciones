@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## v0.7.4 · 2026-12-15 · Datos siempre al día
+
+- Sitio: los archivos de datos (mapa, fichas, Biblioteca, pensamiento) se piden con la versión del sitio en la dirección. Antes, el navegador podía guardar hasta diez minutos los datos de la versión anterior y mostrarlos con la página nueva.
+
 ## v0.7.3 · 2026-12-15 · El mapa: lo documentado y lo inferido, rutas de África y América, pueblos de América del Norte
 
 - Mapa: cuarto grado de certeza, «Inferido», para lo que se reconstruye a partir de la genética o de las lenguas, o uniendo yacimientos muy alejados, sin una secuencia fechada que lo documente. Tiene trazo de raya y punto, etiqueta propia en las fichas y un botón, «Ocultar lo inferido». Pasan a inferidas las rutas de la salida de África, de los primeros americanos y de la expansión tupí-guaraní.
