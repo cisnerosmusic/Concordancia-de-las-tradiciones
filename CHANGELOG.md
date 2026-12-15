@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## v0.6.80 · 2026-12-14 · Antiguo Tahití: la creación y el diluvio
+
+- En el estante «Oceanía», cinco textos de Ancient Tahiti (Teuira Henry, sobre los materiales de J. M. Orsmond), traducidos por el proyecto desde la versión inglesa de 1928: dos versiones de la creación por Taʻaroa, el periodo caótico, el diluvio de Tahití, el diluvio de Raʻiatea.
+- Notas de Henry resumidas, con los nombres de los sacerdotes que dictaron cada canto.
+- La fuente «Teuira Henry, Ancient Tahiti» se añade al catálogo.
+
 ## v0.6.79 · 2026-12-14 · Kebra Nagast, texto completo
 
 - En la Biblioteca, los capítulos 107–117 del Kebra Nagast junto con el colofón, traducidos por el proyecto desde la versión inglesa de Budge (1922). La obra queda completa, con sus 117 capítulos.

@@ -143,6 +143,7 @@ CC BY 4.0 (obra del proyecto): uso libre, incluso comercial, citando la autoría
 | `biblioteca/sarg/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
 | `biblioteca/sbr/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
 | `biblioteca/ski/` | Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Bellows (1923), de dominio público. |
+| `biblioteca/tah/` | Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Teuira Henry (1928), de dominio público. |
 | `biblioteca/taw/` | Traducción del proyecto (CC BY 4.0) desde el texto árabe del siglo X, de dominio público. |
 | `biblioteca/test/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
 | `biblioteca/thr/` | Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Bellows (1923), de dominio público. |
