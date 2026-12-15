@@ -38,6 +38,7 @@ CC BY 4.0 de terceros: uso libre, incluso comercial, citando a sus autores.
 | `biblioteca/ave/` | Avéstico de Geldner (dominio público) en la transcripción de Joseph H. Peterson (avesta.org), CC BY 4.0. |
 | `biblioteca/cop/` | Copto de Coptic SCRIPTORIUM (edición de Paul Dilley y otros), CC BY 4.0. |
 | `biblioteca/evtom/` | Traducción del proyecto (CC BY 4.0) desde el copto de Coptic SCRIPTORIUM (CC BY 4.0: citar a sus editores), cotejada con Mattison (dominio público). |
+| `datos/lenguas/america.json` | Lenguas indígenas de América según Glottolog 5.4 (Hammarström, Forkel, Haspelmath y Bank; CLDF v5.4, CC BY 4.0): nombre, familia, punto de referencia, estado de peligro y años de documentación. Selección y traducción de nombres de familias, del proyecto. Generado por scripts/lenguas/america.py. |
 
 ## Archivos mixtos
 

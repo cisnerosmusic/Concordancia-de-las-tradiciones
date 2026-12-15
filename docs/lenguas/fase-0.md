@@ -45,6 +45,10 @@ Cuando se busque una fuente lingüística sobre el lucumí, hay que comprobar au
 
 Ocho lenguas con su vida por tramos, cada tramo con su fuente consultable en línea: geʽez, copto (Peust, 1999), siríaco clásico (Draguet, New Catholic Encyclopedia), hebreo (Academia de la Lengua Hebrea), avéstico (Skjærvø, Encyclopaedia Iranica, 2006; Cantera, 2022), pali (Von Hinüber, Encyclopedia of Buddhism), latín (Glottolog; Sacrosanctum Concilium, 1963) y eslavo eclesiástico (Columbia Encyclopedia; Encyclopedia of Ukraine). Seis usos fechados en el mapa del capítulo. El sánscrito entra con su clasificación, sin tramos: no se encontró una fuente académica consultable que los fije. Las fuentes se leyeron en línea, en resumen; no se han cotejado página a página y nada se marca como verificado.
 
+### Lenguas indígenas de América (v0.8.8)
+
+Petición de la dirección del proyecto: dar atención a las lenguas amerindias del norte, el centro y el sur. Dos capas: (1) las 1248 lenguas indígenas de Glottolog 5.4 como puntos de referencia por familia y estado de peligro (`datos/lenguas/america.json`, generado); (2) usos fechados con fuente primaria o institucional (náhuatl, kʼicheʼ, quechua, aimara, massachusett, cheroqui, guaraní). Pendiente: el maya clásico de las inscripciones, el mapudungun (Valdivia, 1606), el tupí de Anchieta (1595), las lenguas del Caribe (taíno), el navajo y las lenguas de Canadá (silabario cree), cada uno con su fuente.
+
 ### Piloto A · El lucumí (v0.8.7)
 
 Registros: `atlantico-congo` (atla1278), `lucumi-yoruba` (lucu1239), `yoruba` (yoru1245) y `lucumi` (lucu1238), con Glottolog 5.4. Fuentes: Villepastour (2021), Wirtz (2007, libro y artículo). Estado: viva hasta los años cuarenta del siglo XX a más tardar; solo para el rito desde entonces. El vocabulario Anagó de Lydia Cabrera (1957) sigue sin consultar: no se cita. Pendiente: la llegada de hablantes de yoruba a Cuba con una fuente propia (Eltis, «The diaspora of Yoruba speakers, 1650–1865», citado por Villepastour), el habla conga (palo) y el arará.

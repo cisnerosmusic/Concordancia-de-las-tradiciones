@@ -724,6 +724,10 @@
    "clase": "proyecto",
    "nota": "Vocabularios controlados de los datos de lenguas."
   },
+  "datos/lenguas/america.json": {
+   "clase": "cc-by",
+   "nota": "Lenguas indígenas de América según Glottolog 5.4 (Hammarström, Forkel, Haspelmath y Bank; CLDF v5.4, CC BY 4.0): nombre, familia, punto de referencia, estado de peligro y años de documentación. Selección y traducción de nombres de familias, del proyecto. Generado por scripts/lenguas/america.py."
+  },
   "datos/mapa-capas.json": {
    "clase": "mixto",
    "nota": "Capa de religiones del mapa: áreas aproximadas del proyecto (CC BY 4.0) recortadas con la costa de Natural Earth (dominio público)."

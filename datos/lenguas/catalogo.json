@@ -212,6 +212,105 @@
    "enlace": "https://benjamins.com/online/ebop/publications/45795",
    "licencia": "derechos reservados: se cita y se resume",
    "consulta": "2026-12-15"
+  },
+  {
+   "id": "loc-florentino",
+   "autoria": "Biblioteca del Congreso de los Estados Unidos",
+   "titulo": "General History of the Things of New Spain by Fray Bernardino de Sahagún: The Florentine Codex",
+   "edicion": "World Digital Library; original en la Biblioteca Medicea Laurenziana (Florencia)",
+   "anio": 1577,
+   "enlace": "https://www.loc.gov/item/2021667856",
+   "licencia": "sin restricciones conocidas según la Biblioteca del Congreso; se cita y se resume",
+   "consulta": "2026-12-15"
+  },
+  {
+   "id": "newberry-popolvuh",
+   "autoria": "Newberry Library",
+   "titulo": "Arte de las tres lenguas kakchiquel, quiché y tzutuhil (manuscrito de Francisco Ximénez, con el Popol Vuh)",
+   "edicion": "Newberry Library, colecciones digitales",
+   "anio": {
+    "desconocido": "el catálogo fecha el manuscrito «probablemente» entre 1700 y 1703"
+   },
+   "enlace": "https://collections.newberry.org/archive/-2KXJ8ZSQGH5XT.html",
+   "licencia": "acceso abierto de la Newberry Library; se cita y se resume",
+   "consulta": "2026-12-15"
+  },
+  {
+   "id": "jcb-doctrina1584",
+   "autoria": "John Carter Brown Library",
+   "titulo": "Doctrina christiana, y catecismo para instruccion de los indios (Lima: Antonio Ricardo, 1584)",
+   "edicion": "Indian Languages Database, registro 49",
+   "anio": 1584,
+   "enlace": "https://www.brown.edu/Facilities/John_Carter_Brown_Library/exhibitions/ildb/details.php?id=49",
+   "licencia": "derechos reservados: se cita y se resume",
+   "consulta": "2026-12-15"
+  },
+  {
+   "id": "loc-eliot",
+   "autoria": "Biblioteca del Congreso de los Estados Unidos",
+   "titulo": "Eliot’s Bible",
+   "edicion": "blog de la Biblioteca del Congreso, agosto de 2024",
+   "anio": 2024,
+   "enlace": "https://blogs.loc.gov/loc/2024/08/eliots-bible/",
+   "licencia": "derechos reservados: se cita y se resume",
+   "consulta": "2026-12-15"
+  },
+  {
+   "id": "nps-cheroqui",
+   "autoria": "National Park Service (Kennesaw Mountain)",
+   "titulo": "Cherokee Language",
+   "edicion": "sitio del Servicio de Parques Nacionales de los Estados Unidos",
+   "anio": {
+    "desconocido": "la página no da el año"
+   },
+   "enlace": "https://www.nps.gov/kemo/learn/historyculture/cherokeelanguage.htm",
+   "licencia": "obra del gobierno federal de los Estados Unidos; se cita y se resume",
+   "consulta": "2026-12-15"
+  },
+  {
+   "id": "wcu-cheroqui",
+   "autoria": "Hunter Library, Western Carolina University",
+   "titulo": "Cherokee Traditions: Language",
+   "edicion": "colecciones digitales de la biblioteca",
+   "anio": {
+    "desconocido": "la página no da el año"
+   },
+   "enlace": "https://www.wcu.edu/library/DigitalCollections/CherokeeTraditions/Language/",
+   "licencia": "derechos reservados: se cita y se resume",
+   "consulta": "2026-12-15"
+  },
+  {
+   "id": "constitucion-paraguay1992",
+   "autoria": "República del Paraguay",
+   "titulo": "Constitución de la República del Paraguay",
+   "edicion": "texto de 1992 con enmiendas hasta 2011, en Constitute Project",
+   "anio": 1992,
+   "localizador": "artículo 140, «De los idiomas»",
+   "enlace": "https://www.constituteproject.org/constitution/Paraguay_2011.html?lang=es",
+   "licencia": "texto legal; se cita y se resume",
+   "consulta": "2026-12-15"
+  },
+  {
+   "id": "veron2017",
+   "autoria": "Verón, Miguel Ángel",
+   "titulo": "Paraguay: una nación pluricultural con dos lenguas oficiales",
+   "edicion": "Revista de Llengua i Dret, n.º 67",
+   "anio": 2017,
+   "enlace": "https://raco.cat/index.php/RLD/article/download/10.2436-rld.i67.2017.2948/420657",
+   "licencia": "derechos reservados: se cita y se resume",
+   "consulta": "2026-12-15"
+  },
+  {
+   "id": "getty-florentino",
+   "autoria": "Getty Research Institute",
+   "titulo": "Competing Narratives on the Conquest of Mexico and the Fall of the Aztec Empire",
+   "edicion": "Getty News, con motivo del Digital Florentine Codex (ed. Kim N. Richter y Alicia Maria Houtrouw, 2023)",
+   "anio": {
+    "desconocido": "la página no da el año"
+   },
+   "enlace": "https://www.getty.edu/news/competing-narratives-about-the-conquest-of-mexico-and-the-fall-of-the-aztec-empire",
+   "licencia": "derechos reservados: se cita y se resume",
+   "consulta": "2026-12-15"
   }
  ],
  "geometrias": [
@@ -370,6 +469,85 @@
     "wirtz2007"
    ],
    "nota": "Santiago de Cuba, donde Wirtz hizo su trabajo de campo."
+  },
+  {
+   "id": "tlatelolco",
+   "tipo": "punto",
+   "coords": [
+    -99.14,
+    19.45
+   ],
+   "precision": "aproximada",
+   "fuentes": [
+    "loc-florentino"
+   ],
+   "nota": "Tlatelolco (Ciudad de México), donde Sahagún trabajó con sus colaboradores nahuas."
+  },
+  {
+   "id": "chichicastenango",
+   "tipo": "punto",
+   "coords": [
+    -91.11,
+    14.94
+   ],
+   "precision": "aproximada",
+   "fuentes": [
+    "newberry-popolvuh"
+   ],
+   "nota": "Santo Tomás Chichicastenango (Guatemala), la parroquia de Ximénez."
+  },
+  {
+   "id": "lima",
+   "tipo": "punto",
+   "coords": [
+    -77.03,
+    -12.05
+   ],
+   "precision": "aproximada",
+   "fuentes": [
+    "jcb-doctrina1584"
+   ],
+   "nota": "Lima, la Ciudad de los Reyes."
+  },
+  {
+   "id": "cambridge-ma",
+   "tipo": "punto",
+   "coords": [
+    -71.11,
+    42.37
+   ],
+   "precision": "aproximada",
+   "fuentes": [
+    "loc-eliot"
+   ],
+   "nota": "Cambridge (Massachusetts), donde se imprimió la Biblia de Eliot."
+  },
+  {
+   "id": "new-echota",
+   "tipo": "punto",
+   "coords": [
+    -84.91,
+    34.54
+   ],
+   "precision": "aproximada",
+   "fuentes": [
+    "nps-cheroqui",
+    "wcu-cheroqui"
+   ],
+   "nota": "New Echota (Georgia), entonces capital de la nación cheroqui."
+  },
+  {
+   "id": "asuncion",
+   "tipo": "punto",
+   "coords": [
+    -57.58,
+    -25.28
+   ],
+   "precision": "generalizada",
+   "fuentes": [
+    "constitucion-paraguay1992"
+   ],
+   "nota": "Paraguay; Asunción como referencia."
   }
  ],
  "escrituras": [],
@@ -1084,6 +1262,276 @@
     "mapa:cub"
    ],
    "nota": "Glottolog la marca como extinta y usada solo como segunda lengua. Fernando Ortiz la identificó con el yoruba en 1906 (Los negros brujos), según Villepastour."
+  },
+  {
+   "id": "yutoazteca",
+   "nombre": "Lenguas yutoaztecas",
+   "modalidad": "oral",
+   "nivel": "familia",
+   "padre": null,
+   "externos": {
+    "glottolog": "utoa1244"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
+   }
+  },
+  {
+   "id": "nahuatl-clasico",
+   "nombre": "Náhuatl clásico",
+   "modalidad": "oral",
+   "nivel": "lengua",
+   "padre": "yutoazteca",
+   "externos": {
+    "glottolog": "clas1250",
+    "iso639_3": "nci"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
+   },
+   "enlaces": [
+    "obra:sah",
+    "ficha:quetzalcoatl",
+    "mapa:mex",
+    "mapa:ten"
+   ],
+   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios."
+  },
+  {
+   "id": "mayas",
+   "nombre": "Lenguas mayas",
+   "modalidad": "oral",
+   "nivel": "familia",
+   "padre": null,
+   "externos": {
+    "glottolog": "maya1287"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
+   },
+   "enlaces": [
+    "mapa:may",
+    "mapa:tik"
+   ]
+  },
+  {
+   "id": "kiche",
+   "nombre": "Kʼicheʼ (quiché)",
+   "modalidad": "oral",
+   "nivel": "lengua",
+   "padre": "mayas",
+   "externos": {
+    "glottolog": "kich1262",
+    "iso639_3": "quc"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
+   },
+   "enlaces": [
+    "obra:popv",
+    "ficha:gemelos",
+    "ficha:creacion",
+    "mapa:mpos"
+   ],
+   "nota": "Lengua viva de Guatemala."
+  },
+  {
+   "id": "quechuas",
+   "nombre": "Lenguas quechuas",
+   "modalidad": "oral",
+   "nivel": "familia",
+   "padre": null,
+   "externos": {
+    "glottolog": "quec1387"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
+   },
+   "enlaces": [
+    "mapa:inca",
+    "ficha:viracocha",
+    "obra:bet",
+    "obra:cie"
+   ]
+  },
+  {
+   "id": "aimaras",
+   "nombre": "Lenguas aimaras",
+   "modalidad": "oral",
+   "nivel": "familia",
+   "padre": null,
+   "externos": {
+    "glottolog": "ayma1253"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
+   },
+   "enlaces": [
+    "mapa:inca"
+   ]
+  },
+  {
+   "id": "algicas",
+   "nombre": "Lenguas álgicas",
+   "modalidad": "oral",
+   "nivel": "familia",
+   "padre": null,
+   "externos": {
+    "glottolog": "algi1248"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
+   }
+  },
+  {
+   "id": "massachusett",
+   "nombre": "Massachusett (wampanoag, wôpanâak)",
+   "modalidad": "oral",
+   "nivel": "lengua",
+   "padre": "algicas",
+   "externos": {
+    "glottolog": "wamp1249",
+    "iso639_3": "wam"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
+   },
+   "estados": [
+    {
+     "estado": "viva",
+     "intervalo": {
+      "desconocido": "lengua de los pueblos del sur de Nueva Inglaterra antes de la llegada de los colonos ingleses"
+     },
+     "fuentes": [
+      "loc-eliot"
+     ]
+    },
+    {
+     "estado": "extinta",
+     "intervalo": {
+      "desconocido": "decae tras la llegada de los peregrinos del Mayflower y se extingue en el siglo XIX"
+     },
+     "fuentes": [
+      "loc-eliot"
+     ],
+     "nota": "Glottolog fecha su última documentación en 1875."
+    },
+    {
+     "estado": "revitalizada",
+     "intervalo": {
+      "desde": 1993,
+      "hasta": "hoy"
+     },
+     "fuentes": [
+      "loc-eliot"
+     ],
+     "nota": "En 1993 la lingüista Jessie Little Doe Baird funda el Wôpanâak Language Reclamation Project, que usa la Biblia de Eliot y documentos de archivo para devolver la lengua a los hogares wampanoag."
+    }
+   ],
+   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. La Biblia que se imprimió para evangelizar en esta lengua es hoy la herramienta principal para volver a hablarla."
+  },
+  {
+   "id": "iroquesas",
+   "nombre": "Lenguas iroquesas",
+   "modalidad": "oral",
+   "nivel": "familia",
+   "padre": null,
+   "externos": {
+    "glottolog": "iroq1247"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
+   }
+  },
+  {
+   "id": "cheroqui",
+   "nombre": "Cheroqui",
+   "modalidad": "oral",
+   "nivel": "lengua",
+   "padre": "iroquesas",
+   "externos": {
+    "glottolog": "cher1273",
+    "iso639_3": "chr"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
+   },
+   "endonimo": "ᏣᎳᎩ",
+   "enlaces": [
+    "mapa:seqy",
+    "mapa:pche",
+    "mapa:nsur"
+   ],
+   "nota": "Lengua viva."
+  },
+  {
+   "id": "tupies",
+   "nombre": "Lenguas tupíes",
+   "modalidad": "oral",
+   "nivel": "familia",
+   "padre": null,
+   "externos": {
+    "glottolog": "tupi1275"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
+   }
+  },
+  {
+   "id": "guarani-paraguayo",
+   "nombre": "Guaraní paraguayo",
+   "modalidad": "oral",
+   "nivel": "lengua",
+   "padre": "tupies",
+   "externos": {
+    "glottolog": "para1311",
+    "iso639_3": "gug"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
+   },
+   "endonimo": "avañeʼẽ",
+   "enlaces": [
+    "mapa:rjes",
+    "mapa:rpl2"
+   ],
+   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Lengua viva y oficial del Paraguay."
   }
  ],
  "usos": [
@@ -1368,6 +1816,169 @@
     "wirtz2007b"
    ],
    "nota": "En el habla ritual conviven dos registros marcados, el «lucumí» y el «bozal». Wirtz los estudia como una memoria hecha lenguaje: traen al presente la voz de los antepasados y de los orishas."
+  },
+  {
+   "id": "nahuatl-florentino",
+   "lengua": "nahuatl-clasico",
+   "comunidad": "Bernardino de Sahagún y sus colaboradores nahuas",
+   "funcion": "composicion",
+   "lugar": "tlatelolco",
+   "intervalo": {
+    "desde": 1577,
+    "hasta": 1577
+   },
+   "evidencia": "manuscrito",
+   "certeza": "h",
+   "obra": "obra:sah",
+   "enlaces": [
+    "mapa:mex",
+    "ficha:quetzalcoatl"
+   ],
+   "fuentes": [
+    "loc-florentino",
+    "getty-florentino"
+   ],
+   "nota": "El Códice Florentino, fechado en 1577 y conservado en Florencia. En cada página, el texto náhuatl va en una columna y la versión castellana de Sahagún, en la otra."
+  },
+  {
+   "id": "kiche-popolvuh",
+   "lengua": "kiche",
+   "comunidad": "Francisco Ximénez, párroco dominico de Chichicastenango",
+   "funcion": "traduccion",
+   "lugar": "chichicastenango",
+   "intervalo": {
+    "desde": 1700,
+    "hasta": 1703,
+    "aprox": true
+   },
+   "evidencia": "manuscrito",
+   "certeza": "h",
+   "obra": "obra:popv",
+   "enlaces": [
+    "ficha:gemelos",
+    "ficha:creacion"
+   ],
+   "fuentes": [
+    "newberry-popolvuh"
+   ],
+   "nota": "Copia en quiché y traducción al castellano del Popol Vuh: el manuscrito más antiguo que se conserva, junto con una gramática de tres lenguas mayas."
+  },
+  {
+   "id": "quechua-doctrina",
+   "lengua": "quechuas",
+   "comunidad": "Tercer Concilio de Lima",
+   "funcion": "ensenanza",
+   "lugar": "lima",
+   "intervalo": {
+    "desde": 1584,
+    "hasta": 1584
+   },
+   "evidencia": "impreso",
+   "certeza": "h",
+   "enlaces": [
+    "mapa:peru"
+   ],
+   "fuentes": [
+    "jcb-doctrina1584"
+   ],
+   "nota": "Doctrina christiana y catecismo, impresa por Antonio Ricardo: cada pasaje en castellano va seguido de su versión en quechua y en aimara, «las dos lenguas generales» del reino."
+  },
+  {
+   "id": "aimara-doctrina",
+   "lengua": "aimaras",
+   "comunidad": "Tercer Concilio de Lima",
+   "funcion": "ensenanza",
+   "lugar": "lima",
+   "intervalo": {
+    "desde": 1584,
+    "hasta": 1584
+   },
+   "evidencia": "impreso",
+   "certeza": "h",
+   "enlaces": [
+    "mapa:peru"
+   ],
+   "fuentes": [
+    "jcb-doctrina1584"
+   ],
+   "nota": "El mismo catecismo, en su columna aimara."
+  },
+  {
+   "id": "massachusett-eliot",
+   "lengua": "massachusett",
+   "comunidad": "John Eliot, misionero puritano",
+   "funcion": "traduccion",
+   "lugar": "cambridge-ma",
+   "intervalo": {
+    "desde": 1660,
+    "hasta": 1663
+   },
+   "evidencia": "impreso",
+   "certeza": "h",
+   "fuentes": [
+    "loc-eliot"
+   ],
+   "nota": "La Biblia de Eliot (Mamusse Wunneetupanatamwe Up-Biblum God), la primera Biblia impresa en América del Norte en cualquier lengua."
+  },
+  {
+   "id": "massachusett-reclamacion",
+   "lengua": "massachusett",
+   "comunidad": "Pueblo wampanoag (Wôpanâak Language Reclamation Project)",
+   "funcion": "ensenanza",
+   "lugar": "cambridge-ma",
+   "intervalo": {
+    "desde": 1993,
+    "hasta": "hoy"
+   },
+   "evidencia": "descripcion",
+   "certeza": "h",
+   "fuentes": [
+    "loc-eliot"
+   ],
+   "nota": "La lengua vuelve a enseñarse en las familias wampanoag a partir de la Biblia de Eliot y de documentos de archivo."
+  },
+  {
+   "id": "cheroqui-phoenix",
+   "lengua": "cheroqui",
+   "comunidad": "Nación cheroqui",
+   "funcion": "literatura",
+   "lugar": "new-echota",
+   "intervalo": {
+    "desde": 1821,
+    "hasta": 1828
+   },
+   "evidencia": "impreso",
+   "certeza": "h",
+   "enlaces": [
+    "mapa:seqy",
+    "mapa:pche"
+   ],
+   "fuentes": [
+    "nps-cheroqui",
+    "wcu-cheroqui"
+   ],
+   "nota": "Sequoyah completa en 1821 un silabario de 86 signos; el consejo cheroqui lo adopta oficialmente y en 1828 aparece en New Echota el Cherokee Phoenix, periódico bilingüe en cheroqui e inglés."
+  },
+  {
+   "id": "guarani-oficial",
+   "lengua": "guarani-paraguayo",
+   "comunidad": "República del Paraguay",
+   "funcion": "administracion",
+   "lugar": "asuncion",
+   "intervalo": {
+    "desde": 1992,
+    "hasta": "hoy"
+   },
+   "evidencia": "impreso",
+   "certeza": "h",
+   "enlaces": [
+    "mapa:rpl2"
+   ],
+   "fuentes": [
+    "constitucion-paraguay1992",
+    "veron2017"
+   ],
+   "nota": "La Constitución de 1992 declara al Paraguay país pluricultural y bilingüe: el guaraní es lengua oficial junto al castellano (artículo 140). Verón señala que en la práctica su uso oficial avanza despacio."
   }
  ],
  "relaciones": [
