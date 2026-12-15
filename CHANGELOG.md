@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## v0.6.93 · 2026-12-15 · Antiguo Tahití, nuevos textos
+
+- Biblioteca: Antiguo Tahití suma la leyenda de Tafaʻi (texto 59), obtenida en 1855 del sacerdote Tamera y completada en 1890: No-na la caníbal y Monoʻi-here, Hema y la diosa del río, Tafaʻi que pesca las islas y arrastra Hawái, el descenso al Pō por su padre, la ava y el cerdo Moiri, el rescate del alma de Hina en Te-mehani. Se omiten los ensayos comparativos de Henry sobre Tafaʻi y sobre Pele (pp. 565–578). Introducción, edición, ficha de la fuente y hoja de ruta al día.
+
 ## v0.6.92 · 2026-12-15 · Antiguo Tahití, nuevos textos
 
 - Biblioteca: Antiguo Tahití suma la leyenda de Hiro en dos textos (57 y 58), contada en 1818 por los sabios de Raʻiatea Ara-mouʻa y Vara: la escuela de ʻUporu, el cerdo Moʻiri, Tane-manu, las ninfas del bosque, Vai-tū-marie y Marama; luego la construcción de la gran canoa Hohoio con la madera del rey Puna, con el canto del bonote. Introducción, edición, ficha de la fuente y hoja de ruta al día.
