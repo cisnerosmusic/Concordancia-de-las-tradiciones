@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## v0.6.92 · 2026-12-15 · Antiguo Tahití, nuevos textos
+
+- Biblioteca: Antiguo Tahití suma la leyenda de Hiro en dos textos (57 y 58), contada en 1818 por los sabios de Raʻiatea Ara-mouʻa y Vara: la escuela de ʻUporu, el cerdo Moʻiri, Tane-manu, las ninfas del bosque, Vai-tū-marie y Marama; luego la construcción de la gran canoa Hohoio con la madera del rey Puna, con el canto del bonote. Introducción, edición, ficha de la fuente y hoja de ruta al día.
+
 ## v0.6.91 · 2026-12-15 · Antiguo Tahití, nuevos textos
 
 - Biblioteca: Antiguo Tahití suma la leyenda de Honoura en dos textos (55 y 56): la versión tuamotu, contada en 1896 por Taroi-nui (el gigante nacido de un terrón, la guerra contra Hiva y Ta-kume), junto con la versión mangaiana que Henry resume de Gill (ʻOno-kura y el toa de Vao-tere, con dos cantos). Se omiten las notas de Henry sobre Rarotonga (pp. 535–537). Introducción, edición, ficha de la fuente y hoja de ruta al día.
