@@ -59,7 +59,7 @@ Cuando se busque una fuente lingüística sobre el lucumí, hay que comprobar au
   - `act(y)` decide qué se ve en cada año; `setYear(y)` dibuja.
   - `panel(A)` escribe el panel; las capas añaden sus avisos al principio (`clima`, `silencio`, `capa`, `tema`).
   - `linkState()` y `applyLink()` leen y escriben los enlaces `#mundo?a=…`. Parámetros vigentes: `a`, `m`, `v`, `s`, `c`, `hc`, `ht`, `d`, `sil`, `k`, `cap`, `t`, `tr`, `int`. El mapa de lenguas **no** se integra aquí (decisión 6): el mapa general no cambia.
-  - El motor vive hoy dentro de `index.html`, atado a los elementos del mapa general (`#geo`, `#geoR`…). Para que el mapa de lenguas lo reutilice sin mezclarse, hay que separar el motor en un módulo propio, con su base geográfica (`mapa-base.json`), su línea del tiempo y su sistema de enlaces, y crear dos instancias con datos y prefijos distintos (`#mundo?…` y `#lenguas?…`).
+  - El motor vive hoy dentro de `index.html`, atado a los elementos del mapa general (`#geo`, `#geoR`…). Para que el mapa de lenguas lo reutilice sin mezclarse, hay que separar el motor en un módulo propio, con su base geográfica (`mapa-base.json`), su línea del tiempo y su sistema de enlaces; después se crean dos instancias con datos y prefijos distintos (`#mundo?…` y `#lenguas?…`).
   - `capaCarga()` es el modelo de datos que se descargan solo al pedirlos; las lenguas tendrán sus propios archivos.
 - **Carga versionada:** `fetchV()` añade la versión del sitio a cada petición de datos.
 - **Biblioteca:** el lector abre `#lib-CÓDIGO-capítulo`; las obras se describen en `biblioteca/rv/indice.json` (`obras`, con introducción `introL` de ocho campos).
