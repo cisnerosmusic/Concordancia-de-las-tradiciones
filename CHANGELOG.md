@@ -1,5 +1,13 @@
 # Registro de cambios
 
+## v0.7.3 · 2026-12-15 · El mapa: lo documentado y lo inferido, rutas de África y América, pueblos de América del Norte
+
+- Mapa: cuarto grado de certeza, «Inferido», para lo que se reconstruye a partir de la genética o de las lenguas, o uniendo yacimientos muy alejados, sin una secuencia fechada que lo documente. Tiene trazo de raya y punto, etiqueta propia en las fichas y un botón, «Ocultar lo inferido». Pasan a inferidas las rutas de la salida de África, de los primeros americanos y de la expansión tupí-guaraní.
+- Mapa: rutas inferidas desde el África temprana: la red panafricana en la que se forma la especie, las salidas tempranas al Levante por el Nilo y el Sinaí, por la Arabia verde, hacia el golfo Pérsico, hacia Siberia y el Ártico, hacia Beringia. Yacimientos nuevos: Florisbad, Omo Kibish, Apidima, Herto, Jebel Faya, Al Wusta, Yana, Mal’ta.
+- Mapa: rutas de América. Inferidas: la espera en Beringia, la expansión númica, la bajada de los atabascanos al Suroeste, la llegada del maíz a los bosques del este. Documentadas: los paleoinuit hasta Groenlandia, la llegada del maíz al Suroeste, los comanches hacia las llanuras del sur, los lakota hacia las Black Hills. Nuevo tipo de ruta, «Difusión de una técnica».
+- Mapa: los pueblos indígenas de América del Norte. Las diez áreas culturales de los etnógrafos (Ártico, Subártico, Costa Noroeste, Meseta, Gran Cuenca, California, Suroeste, Grandes Llanuras, bosques del noreste, Sureste), entre 1500 y 1850, con la advertencia de que son una clasificación moderna; treinta y dos pueblos como puntos, cada uno con su lengua y su historia; la cultura hohokam.
+- Mapa: nueva historia narrada, «Los pueblos de América del Norte»; «El viaje de Homo sapiens» y «Los primeros americanos» se amplían.
+
 ## v0.7.2 · 2026-12-15 · El mapa: la salida de África hacia Europa y Asia
 
 - Mapa: la salida de África tenía solo la ruta costera hacia Sahul. Se suman dos rutas: por el Levante hacia Europa (Bacho Kiro, Ranis; la entrada temprana de Mandrin, discutida) y por el interior hacia Asia central y China (Tianyuan, Ust-Ishim; la vía de entrada, discutida).
