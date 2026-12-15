@@ -2,7 +2,7 @@
 
 *Un estudio histórico de las semejanzas, diferencias y conexiones entre las tradiciones humanas*
 
-**Versión 0.8.2 · borrador en verificación · 15 de diciembre de 2026**
+**Versión 0.8.3 · borrador en verificación · 15 de diciembre de 2026**
 
 Consulta en línea: **https://concordancia.ernestocisneros.art**
 
@@ -16,7 +16,7 @@ Figuras, relatos y palabras que viajan de Mesopotamia, Egipto, Canaán e Irán a
 
 ## Qué hay en el sitio
 
-- **El mundo en el tiempo**: un mapa del mundo desde los primeros Homo sapiens, hace unos 315.000 años, hasta 1850. Tiene 294 pueblos y reinos, 332 acontecimientos y 88 rutas, cada uno con su grado de certeza (documentado, discutido, inferido o tradición). Incluye ocho historias narradas, doce temas y técnicas vistos de una vez, capas de escritura y religiones, paleoclima, costas antiguas, la capa de silencios, comparación de dos fechas, lupa temporal, enlaces directos a cada vista y descarga de la vista como imagen.
+- **El mundo en el tiempo**: un mapa del mundo desde los primeros Homo sapiens, hace unos 315.000 años, hasta 1850. Tiene 294 pueblos y reinos, 332 acontecimientos y 88 rutas, cada uno con su grado de certeza (documentado, discutido, inferido o tradición). Incluye ocho historias narradas, once temas y técnicas vistos de una vez, una capa de religiones, paleoclima, costas antiguas, la capa de silencios, comparación de dos fechas, lupa temporal, enlaces directos a cada vista y descarga de la vista como imagen.
 - **Las capas del tiempo**: 59 fichas temáticas en seis familias (figuras, motivos míticos, ideas, prácticas, poder y orden, saber y memoria), con sus referencias, notas de lengua y estado de verificación.
 - **Las fuentes y su contexto**: 245 fuentes con fecha, lengua, autoría y contexto.
 - **Historia del pensamiento**: 104 escuelas y tradiciones, grandes preguntas y comparaciones.
@@ -31,10 +31,10 @@ Figuras, relatos y palabras que viajan de Mesopotamia, Egipto, Canaán e Irán a
 - `datos/`: los datos en formatos abiertos.
   - `fichas/`: cada ficha en su propio archivo. **Es la fuente de verdad de las fichas.**
   - `caminos.json`: los caminos para curiosos. Es fuente de verdad y se edita a mano.
-  - `mapa.json`, `mapa-base.json` y `mapa-capas.json`: el mapa, su base geográfica y sus capas de escritura y religiones. Los generan los scripts de `scripts/mapa/` (no se editan a mano).
+  - `mapa.json`, `mapa-base.json` y `mapa-capas.json`: el mapa, su base geográfica y su capa de religiones. Los generan los scripts de `scripts/mapa/` (no se editan a mano).
   - `interlineal.json` e `interlineal-indice.json`: la lectura palabra por palabra, generada por `scripts/interlineal/`.
   - `fuentes.json`, `fuentes.csv`, `figuras.json`, `filas.csv`, `temas.json`, `cristianismo.json`, `palabras.json`, `pensamiento.json` y `licencias.json`: los generan `index.html` y `scripts/datos/exportar.py`.
-- `datos/lenguas/`: el catálogo de lenguas de la serie 0.8 (`catalogo.json`) y sus vocabularios (`vocabulario.json`). Es fuente de verdad, se edita a mano y lo valida `scripts/lenguas/validar.py`; el esquema está en `docs/lenguas/esquema.md`.
+- `datos/lenguas/`: el catálogo de lenguas de la serie 0.8 (`catalogo.json`) y sus vocabularios (`vocabulario.json`), fuente de verdad que se edita a mano y valida `scripts/lenguas/validar.py`; el esquema está en `docs/lenguas/esquema.md`. `escrituras-mapa.json`, con las áreas de las escrituras para el mapa de lenguas, lo genera `scripts/mapa/datos.py`.
 - `lenguas/`: las páginas del capítulo de lenguas habladas y escritas, un tema transversal con su propio mapa, separado del mapa general. En preparación, sin enlazar ni indexar hasta su aprobación.
 - `fichas/`, `fuentes/`, `pensamiento/`, `textos/`, `palabras/`, `caminos/`, `buscar/`, `acerca/`, `sitemap.xml`, `robots.txt`, `llms.txt`, `llms-full.txt`, `humans.txt`: las páginas de consulta y los archivos para buscadores y asistentes de IA. Los genera `scripts/web/generar.py`.
 - `fonts/`: las tipografías, alojadas en el propio dominio (licencia OFL); las genera `scripts/web/tipografias.py`.
@@ -107,4 +107,4 @@ Las correcciones son bienvenidas, sobre todo de especialistas. Abre un *issue* i
 
 El material de terceros conserva su licencia; no todo admite uso comercial. El detalle, carpeta por carpeta, está en [LICENCIAS.md](LICENCIAS.md) y en `datos/licencias.json`, que genera `scripts/datos/exportar.py`.
 
-Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 0.8.2 (borrador), 2026. https://concordancia.ernestocisneros.art
+Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 0.8.3 (borrador), 2026. https://concordancia.ernestocisneros.art

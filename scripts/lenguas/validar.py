@@ -29,7 +29,11 @@ ATLAS_FUENTES = {f['id'] for f in json.load(open(os.path.join(RAIZ, 'datos', 'fu
 ATLAS_FICHAS = {n[:-5] for n in os.listdir(os.path.join(RAIZ, 'datos', 'fichas')) if n.endswith('.json')}
 ATLAS_OBRAS = set(json.load(open(os.path.join(RAIZ, 'biblioteca', 'rv', 'indice.json'), encoding='utf-8'))['obras'])
 TIPOS = ('fuentes', 'geometrias', 'escrituras', 'lenguas', 'usos', 'relaciones', 'testimonios')
-CAPAS_MAPA = {c[0] for c in json.load(open(os.path.join(RAIZ, 'datos', 'mapa-capas.json'), encoding='utf-8'))['C'] if c[1] == 'esc'}
+AREAS_ESC = {c[0] for c in json.load(open(os.path.join(RAIZ, 'datos', 'lenguas', 'escrituras-mapa.json'), encoding='utf-8'))['C']}
+_M = json.load(open(os.path.join(RAIZ, 'datos', 'mapa.json'), encoding='utf-8'))
+ATLAS_MAPA = {x[0] for x in _M['Z'] + _M['E'] + _M['R']}
+ATLAS_ESCUELAS = {x['id'] for x in json.load(open(os.path.join(RAIZ, 'datos', 'pensamiento.json'), encoding='utf-8'))['escuelas']}
+ATLAS_CAMINOS = {x['id'] for x in json.load(open(os.path.join(RAIZ, 'datos', 'caminos.json'), encoding='utf-8'))['caminos']}
 RE_ID = re.compile(r'^[a-z][a-z0-9-]{1,48}$')
 PADRE_OK = {'familia': set(), 'protolengua': {'familia', 'rama', 'protolengua'}, 'rama': {'familia', 'rama', 'protolengua'},
             'lengua': {'familia', 'rama', 'protolengua'}, 'variedad': {'lengua', 'variedad'}, 'aislada': set(), 'sin_clasificar': set()}
@@ -101,12 +105,18 @@ def validar(cat):
         if v not in ids[destino]: e('E-REF', '%s %s: «%s» apunta a %s, que no existe en «%s»' % (t, r['id'], k, v, destino)); return None
         return v
 
-    def ref_atlas(t, r, k):
-        v = r.get(k)
+    ATLAS = {'ficha': ATLAS_FICHAS, 'obra': ATLAS_OBRAS, 'fuente': ATLAS_FUENTES, 'mapa': ATLAS_MAPA, 'escuela': ATLAS_ESCUELAS, 'camino': ATLAS_CAMINOS}
+    def ref_atlas(t, r, k, v=None):
+        v = r.get(k) if v is None else v
         if v is None: return
         pref, _, x = str(v).partition(':')
-        ok = (pref == 'ficha' and x in ATLAS_FICHAS) or (pref == 'obra' and x in ATLAS_OBRAS) or (pref == 'fuente' and x in ATLAS_FUENTES)
-        if not ok: e('E-REF', '%s %s: «%s» = %r no existe en el atlas (use ficha:, obra: o fuente:)' % (t, r['id'], k, v))
+        if pref not in ATLAS or x not in ATLAS[pref]: e('E-REF', '%s %s: «%s» = %r no existe en el atlas (use %s)' % (t, r['id'], k, v, ', '.join(p + ':' for p in ATLAS)))
+
+    def enlaces(t, r):  # conexiones con lo que ya muestra el atlas: fichas, obras, fuentes, pueblos del mapa, escuelas, caminos
+        v = r.get('enlaces')
+        if v is None: return
+        if not isinstance(v, list): e('E-ESQUEMA', '%s %s: «enlaces» debe ser una lista' % (t, r['id'])); return
+        for x in v: ref_atlas(t, r, 'enlaces', x)
 
     for r in ids['fuentes'].values():
         for k in ('autoria', 'titulo', 'licencia', 'consulta'): campo('fuente', r, k)
@@ -128,7 +138,8 @@ def validar(cat):
     for r in ids['escrituras'].values():
         campo('escritura', r, 'nombre'); vocab('escritura', r, 'tipo', 'escritura'); intervalo('escritura', r, 'intervalo'); fuentes('escritura', r)
         ref('escritura', r, 'deriva_de', 'escrituras', opcional=True)
-        if r.get('capa_mapa') is not None and r['capa_mapa'] not in CAPAS_MAPA: e('E-REF', 'escritura %s: la capa del mapa %s no existe' % (r['id'], r['capa_mapa']))
+        if r.get('area_mapa') is not None and r['area_mapa'] not in AREAS_ESC: e('E-REF', 'escritura %s: el área %s no existe en datos/lenguas/escrituras-mapa.json' % (r['id'], r['area_mapa']))
+        enlaces('escritura', r)
     for i in ids['escrituras']:  # ciclos de derivación
         vistos, x = [], i
         while x is not None and x in ids['escrituras']:
@@ -151,6 +162,19 @@ def validar(cat):
             if p not in ids['lenguas']: e('E-REF', 'lengua %s: el padre %s no existe' % (r['id'], p))
             elif niv in PADRE_OK and ids['lenguas'][p].get('nivel') not in PADRE_OK[niv]:
                 e('E-JERARQUIA', 'lengua %s (%s) no puede depender de %s (%s)' % (r['id'], niv, p, ids['lenguas'][p].get('nivel')))
+        enlaces('lengua', r)
+        est = r.get('estados')
+        if est is not None:
+            if not isinstance(est, list): e('E-ESQUEMA', 'lengua %s: «estados» debe ser una lista' % r['id'])
+            else:
+                prev = None
+                for n, x in enumerate(est):
+                    xr = dict(x, id='%s/estado %d' % (r['id'], n + 1)) if isinstance(x, dict) else {'id': '%s/estado %d' % (r['id'], n + 1)}
+                    vocab('lengua', xr, 'estado', 'estado'); intervalo('lengua', xr, 'intervalo'); fuentes('lengua', xr)
+                    iv = x.get('intervalo') if isinstance(x, dict) else None
+                    if isinstance(iv, dict) and isinstance(iv.get('desde'), int):
+                        if prev is not None and prev != 'hoy' and iv['desde'] < prev: e('E-INTERVALO', 'lengua %s: los estados se solapan o no van en orden (%s)' % (r['id'], xr['id']))
+                        prev = iv.get('hasta')
         ex = r.get('externos', {})
         if ex.get('glottolog') and not re.match(r'^[a-z0-9]{4}[0-9]{4}$', ex['glottolog']): e('E-ID', 'lengua %s: código de Glottolog mal formado' % r['id'])
         if ex.get('iso639_3') and not re.match(r'^[a-z]{3}$', ex['iso639_3']): e('E-ID', 'lengua %s: código ISO 639-3 mal formado' % r['id'])
@@ -164,7 +188,7 @@ def validar(cat):
         ref('uso', r, 'lengua', 'lenguas'); campo('uso', r, 'comunidad')
         vocab('uso', r, 'funcion', 'funcion'); vocab('uso', r, 'evidencia', 'evidencia'); vocab('uso', r, 'certeza', 'certeza')
         ref('uso', r, 'lugar', 'geometrias'); intervalo('uso', r, 'intervalo'); ref('uso', r, 'escritura', 'escrituras', opcional=True)
-        ref_atlas('uso', r, 'tradicion'); ref_atlas('uso', r, 'obra')
+        ref_atlas('uso', r, 'tradicion'); ref_atlas('uso', r, 'obra'); ref_atlas('uso', r, 'pueblo'); enlaces('uso', r)
         if r.get('funcion') == 'otra' and not r.get('nota'): e('E-ESQUEMA', 'uso %s: la función «otra» necesita una nota' % r['id'])
         fuentes('uso', r)
 

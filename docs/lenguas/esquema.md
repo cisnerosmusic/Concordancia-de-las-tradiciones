@@ -20,13 +20,21 @@ Todos llevan un `id` local estable (minúsculas, cifras y guiones, de 2 a 49 car
 |---|---|---|
 | `fuentes` | `autoria`, `titulo`, `anio` (o desconocido), `licencia`, `consulta` (fecha de consulta) | `edicion`, `localizador`, `enlace`, `revision` |
 | `geometrias` | `tipo` (`punto`, `area` o `ninguna`); para punto y área: `coords`, `precision`, `fuentes` | `intervalo`, `condiciones` |
-| `escrituras` | `nombre`, `tipo` (logográfica, silabario, abyad, abugida, alfabeto, mixta o no descifrada), `intervalo`, `fuentes` | `deriva_de` (otra escritura), `capa_mapa` (el área de la capa «Escritura» del mapa general) |
-| `lenguas` | `nombre`, `modalidad`, `nivel`, `clasificacion` (`fuentes` y `version`); `padre` para ramas, lenguas y variedades | `alias`, `endonimo`, `externos` (`glottolog`, `iso639_3`) |
-| `usos` | `lengua`, `comunidad`, `funcion`, `lugar`, `intervalo`, `evidencia`, `certeza`, `fuentes` | `escritura`, `tradicion` y `obra` (enlaces al atlas: `ficha:…`, `obra:…`, `fuente:…`) |
+| `escrituras` | `nombre`, `tipo` (logográfica, silabario, abyad, abugida, alfabeto, mixta o no descifrada), `intervalo`, `fuentes` | `deriva_de` (otra escritura), `area_mapa` (su área en el mapa de lenguas, de `datos/lenguas/escrituras-mapa.json`), `enlaces` |
+| `lenguas` | `nombre`, `modalidad`, `nivel`, `clasificacion` (`fuentes` y `version`); `padre` para ramas, lenguas y variedades | `alias`, `endonimo`, `externos` (`glottolog`, `iso639_3`), `estados`, `enlaces` |
+| `usos` | `lengua`, `comunidad`, `funcion`, `lugar`, `intervalo`, `evidencia`, `certeza`, `fuentes` | `escritura`, `tradicion`, `obra`, `pueblo`, `enlaces` (enlaces al atlas: `ficha:…`, `obra:…`, `fuente:…`) |
 | `relaciones` | `tipo`, `origen`, `destino`, `justificacion`, `certeza`, `intervalo`, `fuentes` | `alcance`, `alternativas` |
 | `testimonios` | `descripcion`, `fecha`, `lugar`, `soporte`, `lengua`, `acceso`, `fuentes` | `escritura`, `localizador` (pasaje o minuto) |
 
 Las fuentes pueden ser propias del catálogo o del catálogo general del atlas, con el prefijo `atlas:` (por ejemplo, `atlas:johnson`).
+
+### Conexiones con el atlas
+
+El capítulo de lenguas es un prisma nuevo sobre lo que el atlas ya muestra: cada registro puede enlazar con ello. `tradicion`, `obra` y `pueblo` (en los usos) y la lista `enlaces` (en lenguas, usos y escrituras) admiten `ficha:…`, `obra:…` (Biblioteca), `fuente:…`, `mapa:…` (un pueblo, reino, acontecimiento o ruta de «El mundo en el tiempo»), `escuela:…` (Historia del pensamiento) y `camino:…`. El validador comprueba que cada destino existe.
+
+### Estados de una lengua
+
+La lista `estados` cuenta la vida de una lengua en orden, sin solapes, con fuente para cada tramo: `viva`, `solo_ritual` (ya nadie la habla en casa; se conserva en el culto), `culta` (sin hablantes nativos, pero viva como lengua escrita de cultura), `extinta`, `revitalizada`. Es la base de la zona «Lenguas de lo sagrado» del capítulo: las lenguas que sirvieron a las religiones, quedaron después solo para el rito y a veces desaparecieron o pasaron a ser lenguas muertas.
 
 ### Intervalos
 
@@ -50,4 +58,4 @@ El `padre` de una rama, una lengua o una protolengua es una familia, una rama o 
 | `E-FUENTE` | Un hecho sin fuente |
 | `E-DESCONOCIDO` | Un valor desconocido sin su motivo |
 
-`python3 scripts/lenguas/validar.py --pruebas` ejecuta catorce casos en `scripts/lenguas/pruebas/`. Usan datos ficticios, rotulados como tales y separados del catálogo. Comprueban, entre otras cosas, que una lengua admite dos funciones simultáneas (habla y culto) y que se detectan las referencias rotas, los ciclos genealógicos, los intervalos invertidos y los hechos sin fuente.
+`python3 scripts/lenguas/validar.py --pruebas` ejecuta dieciocho casos en `scripts/lenguas/pruebas/`. Usan datos ficticios, rotulados como tales y separados del catálogo. Comprueban, entre otras cosas, que una lengua admite dos funciones simultáneas (habla y culto), que puede pasar de viva a solo ritual y a extinta; también que se detectan las referencias rotas, los ciclos genealógicos, los intervalos invertidos y los hechos sin fuente.

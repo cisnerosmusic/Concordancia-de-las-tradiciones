@@ -1,5 +1,5 @@
 {
- "que": "una lengua escrita con un sistema de escritura enlazado a la capa del mapa",
+ "que": "una lengua escrita con un sistema de escritura enlazado a su área del mapa de lenguas",
  "espera": [],
  "datos": {
   "fuentes": [
@@ -105,7 +105,7 @@
     "fuentes": [
      "prueba-fuente"
     ],
-    "capa_mapa": "lt2"
+    "area_mapa": "lt2"
    }
   ]
  }

@@ -826,7 +826,7 @@ N = [
  ['vie','La formación de Vietnam',[[-2879,'hung','La tradición pone el origen en 2879 a. C.: los reyes Hùng de Văn Lang.'],[-1700,'phng','La arqueología: en el curso medio del río Rojo, aldeas de arroz y los primeros bronces.'],[-400,'dong','La cultura de Đông Sơn y sus grandes tambores de bronce.'],[-257,'colo','Âu Lạc y la ciudadela de Cổ Loa, según la tradición.'],[-150,'nany','Zhao Tuo funda Nanyue, que incluye el delta.'],[40,'trng','Bajo dominio Han, las hermanas Trưng se levantan.'],[544,'vxua','Lý Bí funda Vạn Xuân, que dura medio siglo.'],[938,'bdan','En el río Bạch Đằng, Ngô Quyền pone fin al dominio chino.'],[1100,'dvie','El reino de Đại Việt crece hacia el sur a costa de Champa.'],[1810,'kieu','Nguyễn Du escribe el Cuento de Kiều.'],[1840,'dnam','Los Nguyễn reinan sobre todo el Vietnam actual, hasta 1945.']]],
  ['isl','La expansión del islam',[[622,'hej','Mahoma emigra a Medina: comienza el calendario islámico.'],[680,'isl','En un siglo, los califas dominan de la península ibérica al Indo.'],[700,'ome','El califato omeya, con capital en Damasco.'],[800,'aba','Los abasíes trasladan la capital a Bagdad.']]],
 ]
-# Capas superpuestas de escritura y religiones: [id, capa, nombre, desde, hasta, certeza, nota]. Las áreas son aproximadas
+# Capas superpuestas: religiones (mapa general) y escrituras (mapa de lenguas, desde la versión 0.8.3): [id, capa, nombre, desde, hasta, certeza, nota]. Las áreas son aproximadas
 # y marcan dónde se usaba o predominaba, nunca que todos los habitantes escribieran así o compartieran esa religión.
 C = [
  ['cun','esc','Cuneiforme',-3200,75,'h','Signos en cuña sobre arcilla, creados en Sumer; sirvieron para lenguas sin parentesco entre sí: sumerio, acadio, elamita, hitita, urartio. La última tablilla fechada es del año 75.'],
@@ -882,7 +882,6 @@ T = [
  ['agr','tec','Agricultura','','Al menos cinco centros independientes domesticaron plantas: el Creciente Fértil, el norte y el sur de China, Mesoamérica, los Andes y Nueva Guinea. Después, las plantas viajan con la gente.',[['trig','p'],['mijo','p'],['arro','p'],['maiz','p'],['ppaq','p'],['kuk','p'],['arrz','t'],['mzs','t'],['mze','t']]],
  ['met','tec','Metalurgia','','Del cobre al bronce y al hierro. Si la metalurgia se inventó una vez o varias se discute; en África occidental la cuestión sigue abierta.',[['cobr','o'],['bron','t'],['hier','t'],['hiaf',''],['tru',''],['igu',''],['bbro','']]],
  ['rue','tec','La rueda y el caballo','','La rueda aparece casi a la vez en Europa central y en Mesopotamia; el caballo doméstico sale de la estepa y llega a América solo con los europeos.',[['rued','o'],['cabl','o'],['radi','t'],['tru',''],['coma','t'],['lako','t']]],
- ['esc','tec','Escritura','','Inventada de forma independiente al menos en Mesopotamia, Egipto, China y Mesoamérica; muchos sistemas posteriores son adaptaciones. El silabario cheroqui es una invención por estímulo: Sequoyah conocía la existencia de la escritura, no sus reglas.',[['cun','o'],['ora','p'],['hang','p'],['seqy','p']]],
  ['imp','tec','Papel e imprenta','','La imprenta de Gutenberg fue, según la mayoría de los historiadores, una invención independiente de los tipos móviles de China y Corea.',[['papl','o'],['xilo','t'],['jikj','t'],['gut','p']]],
  ['ind','tec','La industria','','La máquina de vapor y el ferrocarril inauguran la Revolución Industrial.',[['wat','o'],['fer','t']]],
 ]
@@ -914,7 +913,10 @@ for n in N:
     for st in n[2]: assert st[1] in _ids, st
 C=[c+[ZJ['C_'+c[0]]['d'],ZJ['C_'+c[0]]['lab']] for c in C]
 out = {'v':2,'Z':Z,'E':E,'R':R,'ERAS':ERAS,'GR':GR,'N':N,'K':K,'T':T}
-open(RAIZ_+'/datos/mapa-capas.json','w').write(json.dumps({'v':1,'C':C},ensure_ascii=False,separators=(',',':')))
+# La escritura pertenece al capítulo de lenguas (versión 0.8.3): sus áreas van a su propio archivo, para el mapa de lenguas;
+# el mapa general solo conserva la capa de religiones.
+open(RAIZ_+'/datos/mapa-capas.json','w').write(json.dumps({'v':2,'C':[c for c in C if c[1]!='esc']},ensure_ascii=False,separators=(',',':')))
+open(RAIZ_+'/datos/lenguas/escrituras-mapa.json','w').write(json.dumps({'v':1,'nota':'Generado por scripts/mapa/datos.py: áreas aproximadas de los sistemas de escritura, para el mapa del capítulo de lenguas. No se edita a mano.','C':[c for c in C if c[1]=='esc']},ensure_ascii=False,separators=(',',':')))
 txt = json.dumps(out, ensure_ascii=False, separators=(',',':'))
 assert '—' not in txt
 for m in re.finditer(r', y ', txt): print('Y', txt[max(0,m.start()-60):m.end()+20])

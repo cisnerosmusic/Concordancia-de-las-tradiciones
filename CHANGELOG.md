@@ -1,5 +1,12 @@
 # Registro de cambios
 
+## v0.8.3 · 2026-12-15 · Lenguas: la escritura sale del mapa general; lenguas de lo sagrado
+
+- Mapa general: decisión de la dirección del proyecto. La capa «Escritura» y el tema «Escritura» de «Temas y técnicas» salen de «El mundo en el tiempo»: todo lo que es escritura y lenguas, habladas o escritas, se concentra en el mapa del capítulo de lenguas. Sus áreas se conservan en `datos/lenguas/escrituras-mapa.json`, que genera `scripts/mapa/datos.py`. Los acontecimientos fechados de la historia de la escritura siguen en el mapa general. El enlace de un camino a la capa de escritura se retira.
+- Lenguas: el capítulo conecta con lo que ya muestra el atlas. Lenguas, usos y escrituras pueden enlazar con fichas, obras de la Biblioteca, fuentes, pueblos y acontecimientos del mapa general, escuelas de pensamiento y caminos; el validador comprueba cada enlace.
+- Lenguas: estados de una lengua (viva, solo ritual, culta, extinta, revitalizada), en orden y con fuente para cada tramo. Son la base de una zona propia del capítulo, «Lenguas de lo sagrado»: las lenguas que sirvieron a las religiones, quedaron después solo para el rito y a veces desaparecieron o pasaron a ser lenguas muertas.
+- Validador: dieciocho casos de prueba.
+
 ## v0.8.2 · 2026-12-15 · Lenguas: lugar del capítulo y escrituras
 
 - Lenguas: decisión de la dirección del proyecto. El capítulo trata las lenguas habladas y escritas. En la portada irá justo después de «Palabras que se pierden al traducir» y antes de la Biblioteca, donde la atención del lector suele decaer: el capítulo nuevo debe servir para recuperarla.

@@ -77,5 +77,12 @@
   "alfabeto": "Signos para consonantes y vocales",
   "mixta": "Combina varios principios",
   "no_descifrada": "Sistema sin descifrar; su tipo se discute"
+ },
+ "estado": {
+  "viva": "Con hablantes que la aprenden desde la infancia",
+  "solo_ritual": "Ya nadie la habla en casa: se conserva en el culto (rezo, canto, recitación)",
+  "culta": "Sin hablantes nativos, pero viva como lengua escrita de cultura, saber o administración",
+  "extinta": "Sin hablantes ni uso conocido",
+  "revitalizada": "Vuelve a tener hablantes tras un periodo sin ellos"
  }
 }

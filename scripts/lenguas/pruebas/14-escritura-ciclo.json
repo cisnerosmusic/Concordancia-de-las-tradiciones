@@ -106,7 +106,7 @@
     "fuentes": [
      "prueba-fuente"
     ],
-    "capa_mapa": "lt2",
+    "area_mapa": "lt2",
     "deriva_de": "prueba-esc-b"
    },
    {
@@ -120,7 +120,7 @@
     "fuentes": [
      "prueba-fuente"
     ],
-    "capa_mapa": "lt2",
+    "area_mapa": "lt2",
     "deriva_de": "prueba-esc-a"
    }
   ]

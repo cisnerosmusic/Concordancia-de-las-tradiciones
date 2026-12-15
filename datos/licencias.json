@@ -726,7 +726,11 @@
   },
   "datos/mapa-capas.json": {
    "clase": "mixto",
-   "nota": "Capas de escritura y religiones del mapa: áreas aproximadas del proyecto (CC BY 4.0) recortadas con la costa de Natural Earth (dominio público)."
+   "nota": "Capa de religiones del mapa: áreas aproximadas del proyecto (CC BY 4.0) recortadas con la costa de Natural Earth (dominio público)."
+  },
+  "datos/lenguas/escrituras-mapa.json": {
+   "clase": "mixto",
+   "nota": "Áreas aproximadas de los sistemas de escritura para el mapa de lenguas: obra del proyecto (CC BY 4.0) recortada con la costa de Natural Earth (dominio público). Generado por scripts/mapa/datos.py."
   },
   "datos/mapa-base.json": {
    "clase": "dp",
