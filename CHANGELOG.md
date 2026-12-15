@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## v0.6.90 · 2026-12-15 · Antiguo Tahití, nuevos textos
+
+- Biblioteca: Antiguo Tahití suma la versión tuamotu de la leyenda de Rata (texto 54), contada en 1893 por Taroi: la abuela ʻUi-ʻura, los duendes de Toʻa-hiti, el pájaro Matutu-taʻotaʻo, el rey ogro Puna de Hiti-marama, la madre rescatada. Se omiten las notas comparativas de Henry que siguen (pp. 512–516). Introducción, edición, ficha de la fuente y hoja de ruta al día.
+
 ## v0.6.89 · 2026-12-15 · Antiguo Tahití, nuevos textos
 
 - Biblioteca: Antiguo Tahití suma la versión tahitiana de la leyenda de Rata en tres textos (51 a 53): Tū-i-hiti y Hau-vanaʻa, los viajes de Tumu-nui con sus hermanos, los viajes de Rata (el árbol de Ihu-ata, los duendes constructores, la canoa Vaʻa-i-ama, la Tridacna vencida, el pájaro de Puna). Introducción, edición, ficha de la fuente y hoja de ruta al día.
