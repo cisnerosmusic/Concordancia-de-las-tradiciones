@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## v0.8.4 · 2026-12-15 · El mundo en lenguajes, publicado en construcción
+
+- Portada: nuevo capítulo «El mundo en lenguajes», justo después de «Palabras que se pierden al traducir». Abre con la pregunta del capítulo y una escena ilustrativa, marcada como tal. Tiene su propio mapa, independiente del mapa general: las escrituras del mundo en el tiempo (21 sistemas, de los signos cuneiformes a los quipus), con línea del tiempo, reproducción y enlace a cada vista. Siguen un pequeño glosario (lengua, variedad, familia, protolengua, lengua franca, lengua litúrgica, escritura), la presentación de la zona «Lenguas de lo sagrado» y los enlaces a lo que ya está en el atlas.
+- Sitio: `/lenguas/` se enlaza desde la portada y desde las páginas de consulta, entra en el mapa del sitio y se indexa.
+- Decisión de la dirección del proyecto: publicar el capítulo en construcción (sustituye a la publicación controlada prevista en la fase 0).
+
 ## v0.8.3 · 2026-12-15 · Lenguas: la escritura sale del mapa general; lenguas de lo sagrado
 
 - Mapa general: decisión de la dirección del proyecto. La capa «Escritura» y el tema «Escritura» de «Temas y técnicas» salen de «El mundo en el tiempo»: todo lo que es escritura y lenguas, habladas o escritas, se concentra en el mapa del capítulo de lenguas. Sus áreas se conservan en `datos/lenguas/escrituras-mapa.json`, que genera `scripts/mapa/datos.py`. Los acontecimientos fechados de la historia de la escritura siguen en el mapa general. El enlace de un camino a la capa de escritura se retira.

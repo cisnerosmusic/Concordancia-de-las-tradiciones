@@ -2,7 +2,7 @@
 
 *Un estudio histórico de las semejanzas, diferencias y conexiones entre las tradiciones humanas*
 
-**Versión 0.8.3 · borrador en verificación · 15 de diciembre de 2026**
+**Versión 0.8.4 · borrador en verificación · 15 de diciembre de 2026**
 
 Consulta en línea: **https://concordancia.ernestocisneros.art**
 
@@ -21,6 +21,7 @@ Figuras, relatos y palabras que viajan de Mesopotamia, Egipto, Canaán e Irán a
 - **Las fuentes y su contexto**: 245 fuentes con fecha, lengua, autoría y contexto.
 - **Historia del pensamiento**: 104 escuelas y tradiciones, grandes preguntas y comparaciones.
 - **La Biblioteca**: 106 obras en español, la mayoría traducidas por el proyecto desde ediciones de dominio público, muchas con su lengua original en paralelo (hebreo, arameo, griego, árabe, avéstico, ge’ez, copto, sánscrito, pali, chino clásico, nórdico antiguo y otras). Cada obra lleva una introducción de contexto.
+- **El mundo en lenguajes** (en construcción): las lenguas habladas y escritas, con su propio mapa de las escrituras del mundo en el tiempo.
 - **Caminos para curiosos**: 16 recorridos guiados que parten de una pregunta.
 - **El buscador** (`buscar/`) y las páginas de consulta de cada ficha, fuente, escuela, obra y camino.
 
@@ -35,7 +36,7 @@ Figuras, relatos y palabras que viajan de Mesopotamia, Egipto, Canaán e Irán a
   - `interlineal.json` e `interlineal-indice.json`: la lectura palabra por palabra, generada por `scripts/interlineal/`.
   - `fuentes.json`, `fuentes.csv`, `figuras.json`, `filas.csv`, `temas.json`, `cristianismo.json`, `palabras.json`, `pensamiento.json` y `licencias.json`: los generan `index.html` y `scripts/datos/exportar.py`.
 - `datos/lenguas/`: el catálogo de lenguas de la serie 0.8 (`catalogo.json`) y sus vocabularios (`vocabulario.json`), fuente de verdad que se edita a mano y valida `scripts/lenguas/validar.py`; el esquema está en `docs/lenguas/esquema.md`. `escrituras-mapa.json`, con las áreas de las escrituras para el mapa de lenguas, lo genera `scripts/mapa/datos.py`.
-- `lenguas/`: las páginas del capítulo de lenguas habladas y escritas, un tema transversal con su propio mapa, separado del mapa general. En preparación, sin enlazar ni indexar hasta su aprobación.
+- `lenguas/`: la página del capítulo «El mundo en lenguajes», sobre las lenguas habladas y escritas: un tema transversal con su propio mapa, separado del mapa general. Publicado en construcción; su sección de la portada va después de «Palabras que se pierden al traducir».
 - `fichas/`, `fuentes/`, `pensamiento/`, `textos/`, `palabras/`, `caminos/`, `buscar/`, `acerca/`, `sitemap.xml`, `robots.txt`, `llms.txt`, `llms-full.txt`, `humans.txt`: las páginas de consulta y los archivos para buscadores y asistentes de IA. Los genera `scripts/web/generar.py`.
 - `fonts/`: las tipografías, alojadas en el propio dominio (licencia OFL); las genera `scripts/web/tipografias.py`.
 
@@ -107,4 +108,4 @@ Las correcciones son bienvenidas, sobre todo de especialistas. Abre un *issue* i
 
 El material de terceros conserva su licencia; no todo admite uso comercial. El detalle, carpeta por carpeta, está en [LICENCIAS.md](LICENCIAS.md) y en `datos/licencias.json`, que genera `scripts/datos/exportar.py`.
 
-Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 0.8.3 (borrador), 2026. https://concordancia.ernestocisneros.art
+Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 0.8.4 (borrador), 2026. https://concordancia.ernestocisneros.art

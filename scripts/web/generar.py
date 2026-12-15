@@ -177,7 +177,7 @@ def pagina(ruta, titulo, desc, cuerpo, ld=None, crumbs=(), prio='0.6', tipo='art
 <body>
 <a class="salta" href="#contenido">Saltar al contenido</a>
 <header class="cab"><div class="in"><a class="marca" href="{rel}">{SITIO}</a>
-<nav aria-label="Secciones"><a href="{rel}caminos/">Caminos</a><a href="{rel}fichas/">Fichas</a><a href="{rel}pensamiento/">Historia del pensamiento</a><a href="{rel}fuentes/">Fuentes</a><a href="{rel}textos/">Textos</a><a href="{rel}palabras/">Palabras</a><a href="{rel}acerca/">Acerca</a><a href="{rel}buscar/">Buscar</a></nav></div></header>
+<nav aria-label="Secciones"><a href="{rel}caminos/">Caminos</a><a href="{rel}fichas/">Fichas</a><a href="{rel}pensamiento/">Historia del pensamiento</a><a href="{rel}fuentes/">Fuentes</a><a href="{rel}textos/">Textos</a><a href="{rel}palabras/">Palabras</a><a href="{rel}lenguas/">Lenguas</a><a href="{rel}acerca/">Acerca</a><a href="{rel}buscar/">Buscar</a></nav></div></header>
 <main id="contenido" class="in">
 <nav class="migas" aria-label="Ruta">{nav}</nav>
 {cuerpo}
@@ -375,22 +375,22 @@ desc = 'Nota personal de Ernesto Cisneros Cino sobre cómo nació y fue creciend
 pagina('acerca/como-empezo/', _ce_tit, desc, cuerpo, [{'@type': 'Article', 'headline': _ce_tit, 'url': BASE + '/acerca/como-empezo/', 'inLanguage': 'es', 'author': {'@id': BASE + '/acerca/#autor'}, 'dateModified': FECHA}],
        [('Acerca', 'acerca/'), (_ce_tit, 'acerca/como-empezo/')], '0.4')
 
-# ---------- lenguas: sección en preparación (serie 0.8), sin enlazar ni indexar hasta su aprobación ----------
+# ---------- lenguas: el capítulo «El mundo en lenguajes» (serie 0.8), publicado en construcción desde la 0.8.4 ----------
 LCAT = jl('datos/lenguas/catalogo.json')
 _lt = 'Lenguas del mundo a través del tiempo'
 _ln = ', '.join('%d %s' % (len(LCAT.get(k, [])), n) for k, n in (('lenguas', 'lenguas y variedades'), ('usos', 'usos'), ('relaciones', 'relaciones'), ('testimonios', 'testimonios'), ('fuentes', 'fuentes propias')))
-cuerpo = ('<article><p class="kick">Sección en preparación · versión 0.8</p><h1>%s</h1>'
+cuerpo = ('<article><p class="kick">Capítulo en construcción · versión 0.8</p><h1>%s</h1>'
           '<p class="cq">¿Cuántas veces cambió de lengua una historia antes de llegar a nosotros?</p>'
           '<p>Un capítulo nuevo del atlas, tratado como tema transversal: la historia de las lenguas habladas y escritas, desde las reconstrucciones defendibles hasta hoy, ligada a las culturas, tradiciones, fichas y obras del atlas. Tendrá su propio mapa, separado de «El mundo en el tiempo», con cuatro lecturas (comunidades y familias, expansión y contacto, lenguas y religiones, evidencia y silencios); una genealogía navegable sin raíz universal, tablas comparativas, un ensayo y caminos de lectura. Los dos mapas se conectan con enlaces de ida y vuelta. En la portada, el capítulo irá justo después de «Palabras que se pierden al traducir».</p>'
-          '<p><b>Estado.</b> Esta página no está enlazada desde el atlas ni la indexan los buscadores: se construye a la vista, pero no se publica hasta que la dirección del proyecto la apruebe. Al principio, solo texto; el sonido vendrá en una fase posterior, con los permisos de cada grabación.</p>'
+          '<p><b>Estado.</b> El capítulo está publicado en construcción: su sección de la portada, justo después de «Palabras que se pierden al traducir», ya muestra su propio mapa, el de las escrituras del mundo en el tiempo, con el texto de presentación. Las lenguas habladas entrarán con los pilotos, cada dato con su fuente. Al principio, solo texto; el sonido vendrá en una fase posterior, con los permisos de cada grabación.</p><p class="abrir"><a class="btn" href="../#lenguas">Abrir el capítulo y su mapa</a></p>'
           '<h2>Hecho</h2><ul><li>Fase 0 (versión 0.7.12): inventario del repositorio, entidades reales de los pilotos y puntos de integración.</li>'
-          '<li>Fase 1 (versión 0.8.0): esquema de datos, vocabularios controlados y validador, con doce casos de prueba. El validador detecta referencias rotas, ciclos en la genealogía, intervalos invertidos, hechos sin fuente y datos desconocidos sin motivo.</li><li>Versión 0.8.1: el mapa de lenguas será propio, separado del mapa general; las lenguas, un capítulo transversal.</li><li>Versión 0.8.2: las escrituras, como registros propios del esquema.</li><li>Versión 0.8.3: la escritura sale del mapa general y se concentra en el mapa del capítulo; cada registro puede enlazar con fichas, obras, pueblos del mapa, escuelas y caminos; cada lengua puede contar sus estados (viva, solo ritual, culta, extinta, revitalizada). Dieciocho casos de prueba.</li></ul>'
+          '<li>Fase 1 (versión 0.8.0): esquema de datos, vocabularios controlados y validador, con doce casos de prueba. El validador detecta referencias rotas, ciclos en la genealogía, intervalos invertidos, hechos sin fuente y datos desconocidos sin motivo.</li><li>Versión 0.8.1: el mapa de lenguas será propio, separado del mapa general; las lenguas, un capítulo transversal.</li><li>Versión 0.8.2: las escrituras, como registros propios del esquema.</li><li>Versión 0.8.4: el capítulo se publica en la portada, en construcción, con su mapa de las escrituras.</li><li>Versión 0.8.3: la escritura sale del mapa general y se concentra en el mapa del capítulo; cada registro puede enlazar con fichas, obras, pueblos del mapa, escuelas y caminos; cada lengua puede contar sus estados (viva, solo ritual, culta, extinta, revitalizada). Dieciocho casos de prueba.</li></ul>'
           '<p>Catálogo actual: %s. Está vacío a propósito: ningún dato entra sin una fuente verificada.</p>'
           '<h2>Lenguas de lo sagrado</h2><p>Una zona propia del capítulo: las lenguas que sirvieron a las religiones, las que después quedaron solo para el rito, las que desaparecieron o pasaron a ser lenguas muertas y las que volvieron a hablarse. Un prisma nuevo sobre el atlas, desde la perspectiva del habla humana.</p>'
           '<h2>Próximo</h2><ul><li>Piloto A, de África occidental al Caribe: qué se canta o se recita en lengua lucumí, qué se sabe de su relación con el yoruba de África occidental y con qué fuentes.</li>'
           '<li>Piloto B, ¿en qué lengua leemos a Enoc?: arameo, griego y geʽez, sin dibujar una cadena lineal solo porque se conservan materiales en varias lenguas.</li></ul>'
           '<p>Documentación: <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones/blob/main/docs/lenguas/fase-0.md">fase 0</a> · <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones/blob/main/docs/lenguas/esquema.md">esquema de datos</a>.</p></article>') % (_lt, _ln)
-pagina('lenguas/', _lt, 'Sección en preparación del atlas sobre la historia de las lenguas habladas.', cuerpo, None, [(_lt, 'lenguas/')], '0.1', 'website', oculta=True)
+pagina('lenguas/', _lt, 'El mundo en lenguajes: capítulo del atlas, en construcción, sobre la historia de las lenguas habladas y escritas, con su propio mapa de las escrituras.', cuerpo, None, [(_lt, 'lenguas/')], '0.5', 'website')
 
 # ---------- acerca ----------
 cuerpo = f'''<article><h1>Acerca del atlas</h1>

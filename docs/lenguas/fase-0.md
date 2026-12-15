@@ -100,6 +100,8 @@ Cuando se busque una fuente lingüística sobre el lucumí, hay que comprobar au
 10. **El capítulo conecta con lo que ya muestra el atlas.** Cada lengua, uso o escritura puede enlazar con fichas, obras de la Biblioteca, fuentes, pueblos y acontecimientos del mapa general, escuelas de pensamiento y caminos; el validador comprueba esos enlaces. Es un prisma nuevo sobre el mismo atlas, desde la perspectiva del habla humana.
 11. **Una zona propia: «Lenguas de lo sagrado».** Dentro del capítulo, las lenguas que sirvieron a las religiones: las que después quedaron solo para el rito; las que desaparecieron o pasaron a ser lenguas muertas; también las que volvieron a hablarse. Se apoya en los estados de cada lengua (viva, solo ritual, culta, extinta, revitalizada), cada tramo con su fuente.
 
+12. **Publicación en construcción** (decisión de la dirección del proyecto, 15 de diciembre de 2026). Desde la versión 0.8.4 el capítulo está en la portada, después de «Palabras que se pierden al traducir», con su mapa propio de las escrituras y su texto de presentación; `/lenguas/` se enlaza y se indexa. Sustituye a la decisión 1 (publicación controlada).
+
 ## 7. Próxima tarea
 
 Fase 1 (0.8.0): esquema de datos, vocabularios controlados, procedencia y validador, con datos de prueba separados del catálogo. Condición de cierre: una lengua admite dos funciones simultáneas; la prueba detecta referencias rotas, ciclos genealógicos, intervalos invertidos y hechos sin fuente.
