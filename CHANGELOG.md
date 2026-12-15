@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## v0.6.96 · 2026-12-15 · Antiguo Tahití, nuevos textos
+
+- Biblioteca: Antiguo Tahití suma dos leyendas (textos 63 y 64): la de Huri-i-te-monoʻi, la princesa de Mangareva suplantada por su doncella y rescatada del vientre del tiburón; luego la de la anguila del lago Vaihiria, de cuya cabeza nació el cocotero, con su variante. Introducción, edición, ficha de la fuente y hoja de ruta al día.
+
 ## v0.6.95 · 2026-12-15 · Antiguo Tahití, nuevos textos
 
 - Biblioteca: Antiguo Tahití suma la leyenda de Pu-na-au-ia (texto 62), contada por Peʻue de Fautauʻa: la princesa Pere-i-tai de Faʻaʻa y el plebeyo Te-muri, su muerte en el marae del dios Grillo, el viaje de la princesa y su hermano al Pō y la caracola que dio su nombre al distrito. Introducción, edición, ficha de la fuente y hoja de ruta al día.

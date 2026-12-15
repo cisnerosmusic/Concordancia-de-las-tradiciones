@@ -1,6 +1,6 @@
 # Atlas Comparado de las Culturas: texto completo
 
-Versión 0.6.95 (2026-12-13). Autor: Ernesto Cisneros Cino. Licencia de la obra del proyecto: CC BY 4.0. Fuente: https://concordancia.ernestocisneros.art
+Versión 0.6.96 (2026-12-13). Autor: Ernesto Cisneros Cino. Licencia de la obra del proyecto: CC BY 4.0. Fuente: https://concordancia.ernestocisneros.art
 
 Este archivo reúne solo la obra del proyecto (fichas, fuentes, escuelas, preguntas y comparaciones): no reproduce los textos de terceros de uso no comercial. Las menciones del Talmud, el Documento de Damasco o el Zhuangzi que aparecen aquí son referencias y resúmenes del proyecto, no esos textos.
 
@@ -4570,7 +4570,7 @@ Cautela: Cuatro contextos sin relación entre sí; Maquiavelo y Hobbes no conoci
 - Lengua: Tahitiano (en traducción inglesa)
 - Autoría: Cantos y relatos dictados entre 1822 y 1835 por sacerdotes de las islas de la Sociedad al misionero J. M. Orsmond; reconstruidos y traducidos por su nieta Teuira Henry, publicados en 1928.
 - Contexto: La creación por Taʻaroa, que sale de su concha en la noche y hace del propio cuerpo el mundo; el periodo caótico; los diluvios de Tahití y de Raʻiatea.
-- Texto: Sesenta y dos textos en la Biblioteca, traducidos por el proyecto desde la versión inglesa de Henry (1928), de dominio público.
+- Texto: Sesenta y cuatro textos en la Biblioteca, traducidos por el proyecto desde la versión inglesa de Henry (1928), de dominio público.
 
 ## Libro de Moisés (SUD)
 
