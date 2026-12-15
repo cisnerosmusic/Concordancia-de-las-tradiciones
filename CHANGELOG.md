@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## v0.6.69 · 2026-12-14 · Attar, El lenguaje de los pájaros (selección)
+
+- En el estante «Islam», una selección del Mantiq al-tayr de Farid al-Din Attar, traducida por el proyecto desde la versión francesa de J. H. Garcin de Tassy (1863): la convocatoria de la abubilla, la pluma del Simurg, las excusas del ruiseñor y del loro, la elección del guía, los siete valles con las mariposas y la vela, los treinta pájaros ante el Simurg.
+- Notas de Garcin de Tassy resumidas; notas del proyecto con las citas del Corán y los cortes señalados.
+- La fuente «Farid al-Din Attar, El lenguaje de los pájaros» se añade al catálogo.
+
 ## v0.6.68 · 2026-12-14 · Cómo empezó este atlas (ampliada)
 
 - La nota personal del autor suma un párrafo dirigido a quienes leen estos textos como sagrados.

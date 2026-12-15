@@ -85,6 +85,7 @@ CC BY 4.0 (obra del proyecto): uso libre, incluso comercial, citando la autoría
 | `biblioteca/arinf/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
 | `biblioteca/aton/` | Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Breasted (1912), de dominio público. |
 | `biblioteca/atr/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
+| `biblioteca/att/` | Traducción del proyecto (CC BY 4.0) desde la versión francesa de Garcin de Tassy (1863), de dominio público. |
 | `biblioteca/avo/` | Traducción del proyecto (CC BY 4.0) desde el hebreo de Vilna (dominio público); cotejo puntual con Kulp (CC BY). |
 | `biblioteca/bdr/` | Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Bellows (1923), de dominio público. |
 | `biblioteca/ber/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |

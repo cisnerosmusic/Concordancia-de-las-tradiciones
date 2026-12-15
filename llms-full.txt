@@ -1,6 +1,6 @@
 # Atlas Comparado de las Culturas: texto completo
 
-Versión 0.6.68 (2026-12-13). Autor: Ernesto Cisneros Cino. Licencia de la obra del proyecto: CC BY 4.0. Fuente: https://concordancia.ernestocisneros.art
+Versión 0.6.69 (2026-12-13). Autor: Ernesto Cisneros Cino. Licencia de la obra del proyecto: CC BY 4.0. Fuente: https://concordancia.ernestocisneros.art
 
 Este archivo reúne solo la obra del proyecto (fichas, fuentes, escuelas, preguntas y comparaciones): no reproduce los textos de terceros de uso no comercial. Las menciones del Talmud, el Documento de Damasco o el Zhuangzi que aparecen aquí son referencias y resúmenes del proyecto, no esos textos.
 
@@ -4283,6 +4283,15 @@ Cautela: Cuatro contextos sin relación entre sí; Maquiavelo y Hobbes no conoci
 - Autoría: Tradición oral atribuida al Pacificador (Deganawida) y a Hiawatha; puesta por escrito a fines del siglo XIX.
 - Contexto: Constitución de la confederación de las Cinco (luego Seis) Naciones iroquesas.
 - Texto: Se resume según Parker (1916), dominio público.
+
+## Farid al-Din Attar, El lenguaje de los pájaros (Mantiq al-tayr)
+
+- Tradición: Islam
+- Fecha: c. 1177 d. C.
+- Lengua: Persa
+- Autoría: Farid al-Din Attar (hacia 1145–1221), poeta sufí de Nishapur, en el Jorasán.
+- Contexto: Poema alegórico en pareados: los pájaros, guiados por la abubilla, buscan a su rey, el Simurg, a través de siete valles; solo treinta llegan y descubren que ellos mismos son el Simurg.
+- Texto: Selección en la Biblioteca, traducida por el proyecto desde la versión francesa de J. H. Garcin de Tassy (1863), dominio público.
 
 ## Eddas (poética y de Snorri)
 

@@ -56,6 +56,12 @@
    "edicion": "Atrahasis, fragmentos A, B y C, traducción del proyecto desde la versión inglesa de A. T. Clay, «A Hebrew Deluge Story in Cuneiform» (Yale, 1922)",
    "licencia_original": "Texto inglés de dominio público (obra de 1922). Capítulo 1: tablilla A (Pierpont Morgan); 2: tablilla B (Museo Británico); 3: fragmento asirio C. Numeración de Clay. Traducción del proyecto, revisable"
   },
+  "att": {
+   "clase": "proyecto",
+   "nota": "Traducción del proyecto (CC BY 4.0) desde la versión francesa de Garcin de Tassy (1863), de dominio público.",
+   "edicion": "Farid al-Din Attar, Mantiq al-tayr (El lenguaje de los pájaros), selección. Traducción del proyecto desde la versión francesa en prosa de J. H. Garcin de Tassy, Mantic uttaïr ou le langage des oiseaux, poëme de philosophie religieuse, traduit du persan (París, Imprimerie impériale, 1863), según el escaneo de Internet Archive. Las partes y sus títulos son del proyecto; los subtítulos de las dos anécdotas incluidas son de Garcin de Tassy",
+   "licencia_original": "Versión francesa de Garcin de Tassy (1863), de dominio público. Traducción del proyecto (CC BY 4.0), revisable"
+  },
   "ave": {
    "clase": "cc-by",
    "nota": "Avéstico de Geldner (dominio público) en la transcripción de Joseph H. Peterson (avesta.org), CC BY 4.0.",
