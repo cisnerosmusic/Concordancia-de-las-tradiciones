@@ -1,6 +1,6 @@
 # Atlas Comparado de las Culturas: texto completo
 
-Versión 0.6.69 (2026-12-13). Autor: Ernesto Cisneros Cino. Licencia de la obra del proyecto: CC BY 4.0. Fuente: https://concordancia.ernestocisneros.art
+Versión 0.6.70 (2026-12-13). Autor: Ernesto Cisneros Cino. Licencia de la obra del proyecto: CC BY 4.0. Fuente: https://concordancia.ernestocisneros.art
 
 Este archivo reúne solo la obra del proyecto (fichas, fuentes, escuelas, preguntas y comparaciones): no reproduce los textos de terceros de uso no comercial. Las menciones del Talmud, el Documento de Damasco o el Zhuangzi que aparecen aquí son referencias y resúmenes del proyecto, no esos textos.
 
@@ -4219,7 +4219,7 @@ Cautela: Cuatro contextos sin relación entre sí; Maquiavelo y Hobbes no conoci
 - Lengua: Árabe y persa
 - Autoría: Al-Husayn ibn Mansur al-Hallaj (c. 858–922), ejecutado en Bagdad; Ahmad Ghazali (c. 1061–1123 o 1126), hermano del teólogo Abu Hamid al-Ghazali.
 - Contexto: Una corriente mística reinterpreta a Iblís como el monoteísta absoluto que no quiso postrarse ante nadie más que Dios: un amante trágico. Es una posición minoritaria y discutida dentro del islam.
-- Texto: Pendiente: traducción del Kitab al-Tawasin de al-Hallaj.
+- Texto: Del Kitab al-Tawasin de al-Hallaj, tres capítulos en la Biblioteca, traducidos por el proyecto desde el árabe; entre ellos, el de Iblis.
 
 ## Toledot Yeshu
 

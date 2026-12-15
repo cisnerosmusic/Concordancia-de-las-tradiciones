@@ -542,6 +542,12 @@
    "edicion": "Selección del proyecto: 83 segmentos de seis tratados del Talmud de Babilonia, traducidos al español desde la versión inglesa del rabino Adin Even-Israel Steinsaltz (Koren Noé Talmud, William Davidson Edition) publicada en Sefaria",
    "licencia_original": "Versión inglesa de Steinsaltz y texto arameo vocalizado: © Koren Publishers, licencia CC BY-NC 4.0, vía Sefaria. Traducción española del proyecto, de uso no comercial, revisable"
   },
+  "taw": {
+   "clase": "proyecto",
+   "nota": "Traducción del proyecto (CC BY 4.0) desde el texto árabe del siglo X, de dominio público.",
+   "edicion": "Al-Husayn ibn Mansur al-Hallaj, Kitab al-Tawasin (El libro de las Ta-Sin), capítulos 1, 2 y 6. Traducción del proyecto desde el árabe, según una edición árabe moderna sin datos editoriales en el escaneo de Internet Archive (pp. 161–194), que sigue la edición de Louis Massignon (París, 1913) y la coteja con una edición egipcia. Los títulos de los capítulos traducen los árabes",
+   "licencia_original": "Texto árabe del siglo X, de dominio público. Traducción del proyecto (CC BY 4.0), revisable. No se usó la traducción francesa de Massignon (1913), que sigue protegida en Europa"
+  },
   "test": {
    "clase": "proyecto",
    "nota": "Traducción del proyecto (CC BY 4.0) desde un texto de dominio público.",

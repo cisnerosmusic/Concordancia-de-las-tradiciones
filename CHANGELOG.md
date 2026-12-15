@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## v0.6.70 · 2026-12-14 · Al-Hallaj, Kitab al-Tawasin (selección)
+
+- En el estante «Islam», tres capítulos del Kitab al-Tawasin de al-Hallaj traducidos por el proyecto desde el árabe: la lámpara, la comprensión (la mariposa y la llama), la eternidad y el equívoco (Iblis que no se prosterna).
+- Notas del proyecto con las citas del Corán; las adiciones del editor árabe moderno y los pasajes omitidos se señalan.
+- La fuente «Sufismo» enlaza ahora con el capítulo de Iblis.
+
 ## v0.6.69 · 2026-12-14 · Attar, El lenguaje de los pájaros (selección)
 
 - En el estante «Islam», una selección del Mantiq al-tayr de Farid al-Din Attar, traducida por el proyecto desde la versión francesa de J. H. Garcin de Tassy (1863): la convocatoria de la abubilla, la pluma del Simurg, las excusas del ruiseñor y del loro, la elección del guía, los siete valles con las mariposas y la vela, los treinta pájaros ante el Simurg.
