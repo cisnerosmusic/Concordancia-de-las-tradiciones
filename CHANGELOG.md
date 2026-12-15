@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## v0.6.86 · 2026-12-15 · Antiguo Tahití, nuevos textos
+
+- En la Biblioteca, siete textos más de Ancient Tahiti (Teuira Henry, 1928): después de levantado el cielo; el desorden disipado; la división de los bienes; el hombre como origen de las plantas; dos leyendas del cocotero; la leyenda raiateana del árbol del pan; la primera casa de los dioses, hecha con el cuerpo de Taʻaroa.
+
 ## v0.6.85 · 2026-12-15 · Antiguo Tahití, nuevos textos
 
 - En la Biblioteca, seis textos más de Ancient Tahiti (Teuira Henry, 1928): la creación del hombre, Tiʻi, junto con la primera mujer, Hina de dos caras; el hermoso tiburón de Taʻaroa; el descontento de los dioses en la oscuridad; el intento de levantar el cielo, que ningún artesano se atreve a tocar; el nacimiento de los semidioses, entre ellos Maui de ocho cabezas; el levantamiento del cielo de Rumia por Rū, Maui y Tane.
