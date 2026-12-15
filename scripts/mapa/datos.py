@@ -768,6 +768,49 @@ N = [
  ['vie','La formación de Vietnam',[[-2879,'hung','La tradición pone el origen en 2879 a. C.: los reyes Hùng de Văn Lang.'],[-1700,'phng','La arqueología: en el curso medio del río Rojo, aldeas de arroz y los primeros bronces.'],[-400,'dong','La cultura de Đông Sơn y sus grandes tambores de bronce.'],[-257,'colo','Âu Lạc y la ciudadela de Cổ Loa, según la tradición.'],[-150,'nany','Zhao Tuo funda Nanyue, que incluye el delta.'],[40,'trng','Bajo dominio Han, las hermanas Trưng se levantan.'],[544,'vxua','Lý Bí funda Vạn Xuân, que dura medio siglo.'],[938,'bdan','En el río Bạch Đằng, Ngô Quyền pone fin al dominio chino.'],[1100,'dvie','El reino de Đại Việt crece hacia el sur a costa de Champa.'],[1810,'kieu','Nguyễn Du escribe el Cuento de Kiều.'],[1840,'dnam','Los Nguyễn reinan sobre todo el Vietnam actual, hasta 1945.']]],
  ['isl','La expansión del islam',[[622,'hej','Mahoma emigra a Medina: comienza el calendario islámico.'],[680,'isl','En un siglo, los califas dominan de la península ibérica al Indo.'],[700,'ome','El califato omeya, con capital en Damasco.'],[800,'aba','Los abasíes trasladan la capital a Bagdad.']]],
 ]
+# Capas superpuestas de escritura y religiones: [id, capa, nombre, desde, hasta, certeza, nota]. Las áreas son aproximadas
+# y marcan dónde se usaba o predominaba, nunca que todos los habitantes escribieran así o compartieran esa religión.
+C = [
+ ['cun','esc','Cuneiforme',-3200,75,'h','Signos en cuña sobre arcilla, creados en Sumer; sirvieron para lenguas sin parentesco entre sí: sumerio, acadio, elamita, hitita, urartio. La última tablilla fechada es del año 75.'],
+ ['jer','esc','Jeroglíficos egipcios y sus cursivas',-3200,394,'h','Escritura monumental con sus formas cursivas (hierático, demótico). La última inscripción jeroglífica conocida, en File, es de 394.'],
+ ['ind','esc','Signos del Indo',-2600,-1900,'d','Inscripciones breves en sellos de las ciudades del Indo. No se han descifrado; si representan una lengua se discute.'],
+ ['egeo','esc','Escrituras egeas (jeroglífico cretense, lineal A, lineal B)',-1900,-1200,'h','En Creta y en los palacios micénicos. Solo el lineal B está descifrado: anota una forma antigua de griego.'],
+ ['ch1','esc','Escritura china (primeros siglos)',-1250,-221,'h','Los huesos oraculares de Anyang, hacia 1250 a. C., son los primeros textos chinos conocidos; en tiempos de los Zhou se escribe también sobre bronce y bambú.'],
+ ['ch2','esc','Escritura china y su área',-221,1850,'h','Unificada por los Qin; la usan también Corea y Vietnam para escribir en chino literario y, con adaptaciones, sus propias lenguas.'],
+ ['jpk','esc','Escritura china en Japón y los kana',400,1850,'h','Japón adopta los caracteres chinos en los siglos IV y V; en el IX nacen los silabarios kana.'],
+ ['mesa','esc','Escrituras de Mesoamérica',-600,1600,'d','Zapoteca, epiolmeca, maya, mixteca y azteca. La maya, desde el siglo III a. C., es la única plenamente descifrada; las fechas más tempranas se discuten.'],
+ ['sem','esc','Alfabetos semíticos del Levante',-1800,-550,'h','Del protosinaítico, hacia 1800 a. C., nace el alfabeto fenicio, del que descienden el hebreo, el arameo, el griego y, por ellos, casi todos los alfabetos del mundo.'],
+ ['arm','esc','Arameo imperial',-550,-330,'h','Lengua y alfabeto de la administración del imperio persa, del Egipto al Indo.'],
+ ['grie','esc','Alfabeto griego',-800,1850,'h','Adaptado del fenicio hacia el siglo VIII a. C., con letras para las vocales; de él salen el alfabeto latino, el copto y el cirílico.'],
+ ['lt1','esc','Alfabeto latino en Italia',-600,-50,'h','Adaptado del etrusco, que a su vez lo tomó del griego.'],
+ ['lt2','esc','Alfabeto latino',-50,1850,'h','Se extiende con Roma y con la Iglesia occidental; desde 1500 llega a América con la colonización.'],
+ ['bra1','esc','Brahmi',-260,400,'h','Los edictos de Ashoka, hacia 260 a. C., son sus primeros textos fechados con seguridad (algunos defienden fechas anteriores en Sri Lanka).'],
+ ['bra2','esc','Escrituras de origen brahmi',400,1850,'h','De la brahmi descienden las escrituras de la India, del Tíbet y del Sudeste asiático (jemer, tailandesa, birmana, javanesa).'],
+ ['arab','esc','Escritura árabe',650,1850,'h','Se extiende con el islam; la usan también el persa, el turco otomano, el urdu y otras lenguas. En al-Ándalus y en el Sahel, en épocas que el mapa no dibuja aquí.'],
+ ['gez','esc','Escritura etiópica (geʽez)',330,1850,'h','Silabario derivado de la escritura sudarábiga; las inscripciones vocalizadas más antiguas son del rey Ezana, en el siglo IV.'],
+ ['run','esc','Runas',150,1400,'h','Alfabeto de los pueblos germánicos, sobre piedra, madera y metal; las inscripciones más antiguas son del siglo II.'],
+ ['ogm','esc','Ogam',350,700,'h','Trazos sobre las aristas de piedras verticales, en Irlanda y el oeste de Britania, para escribir irlandés antiguo.'],
+ ['cir','esc','Alfabeto cirílico',900,1850,'h','Creado en Bulgaria a fines del siglo IX, a partir del griego, para las lenguas eslavas.'],
+ ['qui','esc','Quipus andinos',600,1600,'d','Cordeles anudados de los wari y los incas para registrar cantidades y quizá relatos. Si registraban lenguaje se discute.'],
+ ['rmes','rel','Religión mesopotámica',-3500,100,'h','Dioses de ciudad como Anu, Enlil, Inanna (Ishtar) y Marduk, con templos, adivinación y astrología.'],
+ ['regi','rel','Religión egipcia',-3100,400,'h','Dioses como Ra, Osiris, Isis y Amón; culto en los templos y ritos funerarios para la vida tras la muerte.'],
+ ['rgr','rel','Religiones griega y romana',-800,400,'h','Dioses olímpicos, cultos cívicos y misterios; conviven con los cultos de Isis, Mitra o Cibeles hasta el triunfo del cristianismo.'],
+ ['zor','rel','Zoroastrismo',-550,650,'d','Religión de los Sasánidas, que la hicieron oficial; si los Aqueménidas eran zoroastrianos se discute. Tras la conquista árabe se vuelve minoría.'],
+ ['hin','rel','Tradiciones hindúes',-500,1850,'h','Tradiciones brahmánicas, shivaítas y vishnuitas, con los Vedas, las Upanishads y las grandes epopeyas.'],
+ ['hse','rel','Tradiciones hindúes en el Sudeste asiático',300,1300,'h','Reinos como Funán, Champa, Angkor y los de Java adoptan dioses y ritos de la India, a menudo junto al budismo.'],
+ ['bu1','rel','Budismo (comienzos)',-400,-250,'d','Comunidades de monjes en el valle del Ganges; la fecha de la vida del Buda se discute.'],
+ ['bu2','rel','Budismo en la India',-250,200,'h','Ashoka lo protege y lo difunde; llega a Sri Lanka y al noroeste.'],
+ ['bu3','rel','Budismo en Asia',200,1000,'h','Por la Ruta de la Seda y por mar llega a Asia central, China, Corea, Japón y el Sudeste asiático.'],
+ ['bu4','rel','Budismo después del año 1000',1000,1850,'h','Casi desaparece de la India; arraiga en Sri Lanka, el Sudeste asiático, el Tíbet y Mongolia; en China, Corea y Japón convive con otras tradiciones.'],
+ ['tchi','rel','Tradiciones chinas',-500,1850,'h','Culto a los antepasados, confucianismo y taoísmo, que conviven con el budismo.'],
+ ['cr1','rel','Cristianismo en el Imperio romano',313,650,'h','Desde el edicto de Milán (313) se vuelve la religión del imperio; también Armenia y el reino de Aksum lo adoptan en el siglo IV.'],
+ ['cr2','rel','Cristianismo (650–1000)',650,1000,'h','Tras la expansión del islam queda en Europa, en Etiopía y en comunidades de Asia occidental.'],
+ ['cr3','rel','Cristianismo (1000–1500)',1000,1500,'h','Llega a la Rus (988) y a Escandinavia; desde 1054 se separan las iglesias latina y griega.'],
+ ['cr4','rel','Cristianismo (1500–1850)',1500,1850,'h','Reformas en Europa; misiones y colonias llevan el cristianismo a América y a Filipinas, aunque buena parte del interior americano siguió fuera de su alcance.'],
+ ['is1','rel','Islam (primer siglo)',632,750,'h','De Arabia al Magreb y a Irán en un siglo; también al-Ándalus, desde 711.'],
+ ['is2','rel','Islam (750–1500)',750,1500,'h','Se extiende por Asia central, el Sahel y la costa suajili; las poblaciones conquistadas se islamizan despacio, durante siglos.'],
+ ['is3','rel','Islam (1500–1850)',1500,1850,'h','Con los otomanos, los safávidas y los mogoles; en Indonesia y Malasia se vuelve mayoritario.'],
+]
 # Fases del clima: [desde, hasta, nombre, explicación]. Pueden solaparse.
 K = [
  [-128000,-113000,'Último interglacial','Más cálido que hoy; el mar está varios metros más alto y el Sahara y Arabia reverdecen.'],
@@ -791,7 +834,9 @@ K = [
 _ids={x[0] for x in Z+E+R}
 for n in N:
     for st in n[2]: assert st[1] in _ids, st
+C=[c+[ZJ['C_'+c[0]]['d'],ZJ['C_'+c[0]]['lab']] for c in C]
 out = {'v':2,'Z':Z,'E':E,'R':R,'ERAS':ERAS,'GR':GR,'N':N,'K':K}
+open('/home/claude/concordancia/datos/mapa-capas.json','w').write(json.dumps({'v':1,'C':C},ensure_ascii=False,separators=(',',':')))
 txt = json.dumps(out, ensure_ascii=False, separators=(',',':'))
 assert '—' not in txt
 for m in re.finditer(r', y ', txt): print('Y', txt[max(0,m.start()-60):m.end()+20])

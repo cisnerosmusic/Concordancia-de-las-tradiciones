@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## v0.7.8 · 2026-12-15 · El mapa: capas de escritura y religiones
+
+- Mapa: capas «Escritura» y «Religiones», que se superponen a los pueblos y reinos (atenuados debajo). Escritura: cuneiforme, jeroglíficos egipcios, signos del Indo, escrituras egeas, china (y su uso en Corea, Vietnam y Japón), mesoamericanas, alfabetos semíticos, arameo imperial, griego, latino, brahmi y sus descendientes, árabe, geʽez, runas, ogam, cirílico, quipus. Religiones: mesopotámica, egipcia, griega y romana, zoroastrismo, tradiciones hindúes (también en el Sudeste asiático), budismo en cuatro etapas, tradiciones chinas, cristianismo e islam por épocas. Cada área es aproximada y lo dice; el panel explica cada una con su grado de certeza. Las capas viven en un archivo aparte, `datos/mapa-capas.json`, que solo se descarga al activarlas.
+
 ## v0.7.7 · 2026-12-15 · El mapa: paleoclima
 
 - Mapa: botón «Clima», activado de inicio. Dibuja los mantos de hielo del último máximo glacial (entre hace unos 28.000 y 18.000 años) y el Sahara verde del periodo húmedo africano, con contornos esquemáticos del proyecto según Ehlers y Gibbard (2007), Dyke (2004), Hughes y colegas (2016) y deMenocal y colegas (2000). El panel explica la fase climática de cada fecha, del último interglacial a la Pequeña Edad de Hielo. Nuevo script `scripts/mapa/clima.py`.
