@@ -1,5 +1,15 @@
 # Registro de cambios
 
+## v0.7.11 · 2026-12-15 · El mapa: Asia central, la India medieval, el Tíbet, Etiopía y la Amazonía
+
+- Mapa: Asia central entre los escitas y los mongoles: el reino grecobactriano, el imperio kushán, Sogdiana, los heftalitas, el kaganato uigur, los samánidas, los karajánidas, los gaznávidas, el imperio selyúcida, Jorasmia, el Iljanato, los timúridas, el kanato kazajo, el kanato de Bujará.
+- Mapa: la India entre los Gupta y los mogoles, que estaba vacía: Harsha, los pala, los rashtrakutas, los chola, el sultanato de Delhi, Vijayanagara; Nalanda.
+- Mapa: el Tíbet, en grupo propio: el imperio tibetano, el Tíbet de los Sakya, el de los dalái lamas; el origen del título de dalái lama (1578).
+- Mapa: Etiopía después de Aksum: la dinastía zagüe, las iglesias de Lalibela, el sultanato de Adal, la guerra de Ahmad Gragn, la fundación de Gondar.
+- Mapa: la Amazonía: la cultura marajoara, Santarém, las aldeas del alto Xingu, el valle del Upano, las tierras negras; el viaje de Orellana (1541–1542).
+- Mapa: botón «Intensidad según la certeza», que satura lo documentado y desvanece lo discutido, lo inferido y la tradición.
+- Hoja de ruta: el plan del mapa de la versión 0.7 queda completo; las familias de lenguas pasan a la 0.8.
+
 ## v0.7.10 · 2026-12-15 · El mapa: lupa temporal, imagen descargable y caminos enlazados
 
 - Mapa: «Lupa temporal». Una segunda línea del tiempo recorre de cerca un siglo alrededor de la fecha elegida (cinco siglos en la Prehistoria reciente, diez milenios en el tiempo profundo).
