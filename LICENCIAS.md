@@ -127,6 +127,7 @@ CC BY 4.0 (obra del proyecto): uso libre, incluso comercial, citando la autoría
 | `biblioteca/mab/` | Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Lady Charlotte Guest (1838–1849), de dominio público. |
 | `biblioteca/man/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
 | `biblioteca/mara/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
+| `biblioteca/nsk/` | Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Aston (1896), de dominio público, en la transcripción de Wikisource (CC BY-SA 4.0). |
 | `biblioteca/nuwa/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
 | `biblioteca/pane/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
 | `biblioteca/pangu/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |

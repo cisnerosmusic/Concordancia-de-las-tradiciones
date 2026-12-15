@@ -57,6 +57,7 @@ BIBLIOTECA={
  'epic':('proyecto','Traducción del proyecto (CC BY 4.0) desde el griego (dominio público); codificación de Perseus (CC BY-SA).'),
  'eur':('proyecto','Traducción del proyecto (CC BY 4.0) desde el griego (dominio público); codificación de Perseus (CC BY-SA).'),
  'apul':('proyecto','Traducción del proyecto (CC BY 4.0) desde el latín (dominio público); codificación de Perseus (CC BY-SA).'),
+ 'nsk':('proyecto','Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Aston (1896), de dominio público, en la transcripción de Wikisource (CC BY-SA 4.0).'),
  'koj':('proyecto','Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Chamberlain (1882), de dominio público.'),
  'kml':('proyecto','Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Liliʻuokalani (1897), de dominio público.'),
  'grey':('proyecto','Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Grey (1855), de dominio público.'),

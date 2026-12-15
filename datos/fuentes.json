@@ -653,6 +653,17 @@
   "tx": "Versión inglesa de B. H. Chamberlain (1882), dominio público; selección traducida por el proyecto en la Biblioteca."
  },
  {
+  "id": "nihon",
+  "n": "Nihon Shoki (Crónicas del Japón)",
+  "l": "jap",
+  "a": 720,
+  "b": 720,
+  "lg": "Chino clásico",
+  "au": "Compilado por encargo de la corte bajo la dirección del príncipe Toneri; terminado en 720.",
+  "cx": "Historia oficial del Japón en treinta libros, desde la edad de los dioses hasta el año 697; en los mitos copia junto al relato principal las variantes de otras fuentes.",
+  "tx": "Versión inglesa de W. G. Aston (1896), dominio público; el libro I completo, traducido por el proyecto, en la Biblioteca."
+ },
+ {
   "id": "illu",
   "n": "Mito hitita de Illuyanka",
   "l": "mes",

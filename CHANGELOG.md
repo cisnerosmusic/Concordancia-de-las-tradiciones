@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## v0.6.63 · 2026-12-14 · Nihon Shoki, libro I
+
+- En el estante «Japón», el libro I del Nihon Shoki (720), completo, traducido por el proyecto desde la versión inglesa de W. G. Aston (1896): la edad de los dioses desde el huevo cósmico hasta Ō-kuni-nushi, con todas las variantes («un escrito dice») que el Kojiki no recoge.
+- Notas del proyecto sobre los nombres de lugares, los tres tesoros imperiales, el primer poema japonés y los paralelos tipológicos.
+- La fuente «Nihon Shoki» se añade al catálogo.
+
 ## v0.6.62 · 2026-12-14 · Kumulipo (eras 1 a 8)
 
 - En el estante «Oceanía», las ocho primeras eras del Kumulipo, el canto hawaiano de la creación, traducidas por el proyecto desde la versión inglesa de la reina Liliʻuokalani (1897): la noche primordial, el nacimiento por parejas de los seres del mar y de la tierra, los dioses Kāne y Kanaloa, los primeros humanos y el día.

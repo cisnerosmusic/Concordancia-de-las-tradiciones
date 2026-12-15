@@ -1,6 +1,6 @@
 # Atlas Comparado de las Culturas: texto completo
 
-Versión 0.6.62 (2026-12-13). Autor: Ernesto Cisneros Cino. Licencia de la obra del proyecto: CC BY 4.0. Fuente: https://concordancia.ernestocisneros.art
+Versión 0.6.63 (2026-12-13). Autor: Ernesto Cisneros Cino. Licencia de la obra del proyecto: CC BY 4.0. Fuente: https://concordancia.ernestocisneros.art
 
 Este archivo reúne solo la obra del proyecto (fichas, fuentes, escuelas, preguntas y comparaciones): no reproduce los textos de terceros de uso no comercial. Las menciones del Talmud, el Documento de Damasco o el Zhuangzi que aparecen aquí son referencias y resúmenes del proyecto, no esos textos.
 
@@ -4112,6 +4112,15 @@ Cautela: Cuatro contextos sin relación entre sí; Maquiavelo y Hobbes no conoci
 - Autoría: Compilado por Ō no Yasumaro a partir de la recitación de Hieda no Are, por encargo de la corte.
 - Contexto: La crónica más antigua del Japón: mitos de los dioses (Izanagi e Izanami, Amaterasu, Susanoo), la bajada de Ninigi y la historia de los emperadores hasta el siglo VII. Legitima a la dinastía imperial como descendiente de la diosa del sol.
 - Texto: Versión inglesa de B. H. Chamberlain (1882), dominio público; selección traducida por el proyecto en la Biblioteca.
+
+## Nihon Shoki (Crónicas del Japón)
+
+- Tradición: Japón
+- Fecha: c. 720 d. C.
+- Lengua: Chino clásico
+- Autoría: Compilado por encargo de la corte bajo la dirección del príncipe Toneri; terminado en 720.
+- Contexto: Historia oficial del Japón en treinta libros, desde la edad de los dioses hasta el año 697; en los mitos copia junto al relato principal las variantes de otras fuentes.
+- Texto: Versión inglesa de W. G. Aston (1896), dominio público; el libro I completo, traducido por el proyecto, en la Biblioteca.
 
 ## Ibn Ishaq, Vida del Profeta (Sīra)
 
