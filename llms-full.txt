@@ -1,6 +1,6 @@
 # Atlas Comparado de las Culturas: texto completo
 
-Versión 0.6.63 (2026-12-13). Autor: Ernesto Cisneros Cino. Licencia de la obra del proyecto: CC BY 4.0. Fuente: https://concordancia.ernestocisneros.art
+Versión 0.6.64 (2026-12-13). Autor: Ernesto Cisneros Cino. Licencia de la obra del proyecto: CC BY 4.0. Fuente: https://concordancia.ernestocisneros.art
 
 Este archivo reúne solo la obra del proyecto (fichas, fuentes, escuelas, preguntas y comparaciones): no reproduce los textos de terceros de uso no comercial. Las menciones del Talmud, el Documento de Damasco o el Zhuangzi que aparecen aquí son referencias y resúmenes del proyecto, no esos textos.
 
@@ -4120,7 +4120,7 @@ Cautela: Cuatro contextos sin relación entre sí; Maquiavelo y Hobbes no conoci
 - Lengua: Chino clásico
 - Autoría: Compilado por encargo de la corte bajo la dirección del príncipe Toneri; terminado en 720.
 - Contexto: Historia oficial del Japón en treinta libros, desde la edad de los dioses hasta el año 697; en los mitos copia junto al relato principal las variantes de otras fuentes.
-- Texto: Versión inglesa de W. G. Aston (1896), dominio público; el libro I completo, traducido por el proyecto, en la Biblioteca.
+- Texto: Versión inglesa de W. G. Aston (1896), dominio público; los libros I y II completos, traducidos por el proyecto, en la Biblioteca.
 
 ## Ibn Ishaq, Vida del Profeta (Sīra)
 

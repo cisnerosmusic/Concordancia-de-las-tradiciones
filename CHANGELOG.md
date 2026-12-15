@@ -1,5 +1,10 @@
 # Registro de cambios
 
+## v0.6.64 · 2026-12-14 · Nihon Shoki, libro II
+
+- El libro II del Nihon Shoki, completo, en la misma obra que el libro I: la entrega del país de Izumo, la bajada de Ninigi con los tres tesoros, Ko-no-hana-saku-ya-hime y el origen de la vida breve, los hermanos del mar y de la montaña, el palacio del dios del mar y el linaje de Jinmu, con todas las variantes.
+- La introducción y la ficha de la fuente se actualizan.
+
 ## v0.6.63 · 2026-12-14 · Nihon Shoki, libro I
 
 - En el estante «Japón», el libro I del Nihon Shoki (720), completo, traducido por el proyecto desde la versión inglesa de W. G. Aston (1896): la edad de los dioses desde el huevo cósmico hasta Ō-kuni-nushi, con todas las variantes («un escrito dice») que el Kojiki no recoge.
