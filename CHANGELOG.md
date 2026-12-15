@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## v0.6.84 · 2026-12-15 · Antiguo Tahití, nuevos textos
+
+- En la Biblioteca, seis textos más de Ancient Tahiti (Teuira Henry, 1928): las encarnaciones de los dioses en piedras, árboles, animales y vientos; el orden por fin establecido, diálogo de Tane con Tumu-nui sobre qué árboles, aves y gentes ocuparán el mundo; Taʻaroa enaltece a Tane; el nacimiento de nuevas tierras, canto que hace surgir del mar las islas desde Raʻiatea hasta Hawái; el canto tuamotu de la creación; el relato tuamotu de Tane y de Maui, que Henry intercala antes de la lucha entre el cielo y la tierra.
+
 ## v0.6.83 · 2026-12-15 · Antiguo Tahití, nuevos textos
 
 - En la Biblioteca, cuatro textos más de Ancient Tahiti (Teuira Henry, 1928): el intercambio de sexos entre Atea y Faʻahotu, el nacimiento de más dioses (ʻOro, los dioses de las estaciones, del luto, de los caminos de las almas), el nacimiento de los insectos con la llegada de los fantasmas, el nacimiento de la tortuga, la gallina y el cerdo.
