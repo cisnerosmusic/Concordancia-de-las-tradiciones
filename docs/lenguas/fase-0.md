@@ -43,6 +43,8 @@ Cuando se busque una fuente lingüística sobre el lucumí, hay que comprobar au
 
 ### Piloto B · ¿En qué lengua leemos a Enoc?
 
+**Primera entrega en la v0.8.5:** 10 registros de lengua (con la clasificación de Glottolog 5.4), 5 usos, 2 relaciones de traducción y 3 testimonios, con 7 fuentes. También la vida del geʽez por tramos (Tropper y Hasselbach-Andee, 2021). Sigue pendiente comprobar si la transcripción de la Septuaginta incluye el texto griego de Enoc y fechar cada manuscrito etíope de la edición de Dillmann.
+
 | Dónde | Entidad | Estado |
 |---|---|---|
 | Biblioteca | `en1`: 1 Enoc completo, traducción del proyecto desde R. H. Charles (1917) | Existe |

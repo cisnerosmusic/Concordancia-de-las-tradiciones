@@ -1,5 +1,10 @@
 # Registro de cambios
 
+## v0.8.5 · 2026-12-15 · El mundo en lenguajes: 1 Enoc en tres lenguas
+
+- Lenguas (piloto B): primer caso real del catálogo. 1 Enoc en arameo, griego y geʽez: 10 registros de lengua con la clasificación de Glottolog 5.4 (árboles simplificados, como dice cada nota), 5 usos (composición, copias de Qumrán, traducción griega, traducción al geʽez, canon de la Iglesia etíope), 2 relaciones de traducción marcadas como discutidas, 3 testimonios (los fragmentos arameos de Qumrán, el códice griego de Panópolis, los manuscritos de la edición de Dillmann) y 7 fuentes. Lo que no se sabe se declara con su motivo.
+- Capítulo: los usos aparecen como puntos de referencia en el mapa del capítulo (nunca como territorios), con la lista «Lenguas en esta fecha»; la tabla «Una historia, varias voces: 1 Enoc», con cada paso, su grado de certeza y sus fuentes; la primera línea de vida de «Lenguas de lo sagrado»: el geʽez, que deja de hablarse hacia el año 1000 según Tropper y Hasselbach-Andee (2021) y sigue como lengua culta y litúrgica.
+
 ## v0.8.4 · 2026-12-15 · El mundo en lenguajes, publicado en construcción
 
 - Portada: nuevo capítulo «El mundo en lenguajes», justo después de «Palabras que se pierden al traducir». Abre con la pregunta del capítulo y una escena ilustrativa, marcada como tal. Tiene su propio mapa, independiente del mapa general: las escrituras del mundo en el tiempo (21 sistemas, de los signos cuneiformes a los quipus), con línea del tiempo, reproducción y enlace a cada vista. Siguen un pequeño glosario (lengua, variedad, familia, protolengua, lengua franca, lengua litúrgica, escritura), la presentación de la zona «Lenguas de lo sagrado» y los enlaces a lo que ya está en el atlas.

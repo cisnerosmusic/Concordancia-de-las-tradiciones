@@ -1,10 +1,538 @@
 {
- "nota": "Catálogo de lenguas del atlas (serie 0.8). Fuente de verdad: se edita a mano y lo valida scripts/lenguas/validar.py. Esquema en docs/lenguas/esquema.md. Vacío hasta la entrega de los pilotos (0.8.1): ningún dato entra sin fuente verificada.",
- "fuentes": [],
- "geometrias": [],
+ "nota": "Catálogo de lenguas del atlas (serie 0.8). Fuente de verdad: se edita a mano y lo valida scripts/lenguas/validar.py. Esquema en docs/lenguas/esquema.md. Cada dato lleva su fuente; los árboles se simplifican respecto a Glottolog (se omiten niveles intermedios) y así se indica en cada nota.",
+ "fuentes": [
+  {
+   "id": "glottolog",
+   "autoria": "Hammarström, Harald; Forkel, Robert; Haspelmath, Martin; Bank, Sebastian",
+   "titulo": "Glottolog",
+   "edicion": "5.4",
+   "anio": {
+    "desconocido": "la página no da el año de la versión 5.4"
+   },
+   "enlace": "https://glottolog.org",
+   "licencia": "CC BY 4.0",
+   "consulta": "2026-12-15"
+  },
+  {
+   "id": "nickelsburg2001",
+   "autoria": "Nickelsburg, George W. E.",
+   "titulo": "1 Enoch 1: A Commentary on the Book of 1 Enoch, Chapters 1–36; 81–108",
+   "edicion": "Hermeneia. Minneapolis: Fortress Press",
+   "anio": 2001,
+   "licencia": "derechos reservados: se cita y se resume",
+   "consulta": "2026-12-15"
+  },
+  {
+   "id": "milik1976",
+   "autoria": "Milik, J. T. (con la colaboración de Matthew Black)",
+   "titulo": "The Books of Enoch: Aramaic Fragments of Qumrân Cave 4",
+   "edicion": "Oxford: Clarendon Press",
+   "anio": 1976,
+   "licencia": "derechos reservados: se cita y se resume",
+   "consulta": "2026-12-15"
+  },
+  {
+   "id": "bouriant1892",
+   "autoria": "Bouriant, Urbain",
+   "titulo": "Fragments grecs du livre d'Énoch",
+   "edicion": "Mémoires publiés par les membres de la Mission archéologique française au Caire, IX, 1. París: Leroux",
+   "anio": 1892,
+   "licencia": "dominio público",
+   "consulta": "2026-12-15"
+  },
+  {
+   "id": "charles1912",
+   "autoria": "Charles, R. H.",
+   "titulo": "The Book of Enoch or 1 Enoch",
+   "edicion": "Oxford: Clarendon Press",
+   "anio": 1912,
+   "licencia": "dominio público",
+   "consulta": "2026-12-15"
+  },
+  {
+   "id": "dillmann1851",
+   "autoria": "Dillmann, August",
+   "titulo": "Liber Henoch aethiopice",
+   "edicion": "Leipzig: Vogel",
+   "anio": 1851,
+   "licencia": "dominio público (la transcripción digital que usa la Biblioteca es de uso no comercial)",
+   "consulta": "2026-12-15"
+  },
+  {
+   "id": "tropper2021",
+   "autoria": "Tropper, Josef; Hasselbach-Andee, Rebecca",
+   "titulo": "Classical Ethiopic: A Grammar of Gəʿəz",
+   "edicion": "University Park (Pensilvania): Eisenbrauns",
+   "anio": 2021,
+   "localizador": "capítulo 1, «Introduction»",
+   "licencia": "derechos reservados: se cita y se resume",
+   "consulta": "2026-12-15"
+  }
+ ],
+ "geometrias": [
+  {
+   "id": "judea",
+   "tipo": "punto",
+   "coords": [
+    35.23,
+    31.78
+   ],
+   "precision": "aproximada",
+   "fuentes": [
+    "nickelsburg2001"
+   ],
+   "nota": "Judea, como referencia: el lugar exacto de composición de los libros de Enoc no se conoce."
+  },
+  {
+   "id": "qumran",
+   "tipo": "punto",
+   "coords": [
+    35.459,
+    31.741
+   ],
+   "precision": "exacta",
+   "fuentes": [
+    "milik1976"
+   ],
+   "nota": "Cueva 4 de Qumrán, junto al mar Muerto."
+  },
+  {
+   "id": "panopolis",
+   "tipo": "punto",
+   "coords": [
+    31.75,
+    26.56
+   ],
+   "precision": "exacta",
+   "fuentes": [
+    "bouriant1892"
+   ],
+   "nota": "Ajmim (Panópolis), en el Alto Egipto, donde se halló el códice griego."
+  },
+  {
+   "id": "aksum",
+   "tipo": "punto",
+   "coords": [
+    38.72,
+    14.13
+   ],
+   "precision": "aproximada",
+   "fuentes": [
+    "tropper2021"
+   ],
+   "nota": "La región de Aksum, como referencia para el norte de Etiopía."
+  }
+ ],
  "escrituras": [],
- "lenguas": [],
- "usos": [],
- "relaciones": [],
- "testimonios": []
+ "lenguas": [
+  {
+   "id": "afroasiatica",
+   "nombre": "Lenguas afroasiáticas",
+   "modalidad": "oral",
+   "nivel": "familia",
+   "padre": null,
+   "externos": {
+    "glottolog": "afro1255"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
+   }
+  },
+  {
+   "id": "semitica",
+   "nombre": "Lenguas semíticas",
+   "modalidad": "oral",
+   "nivel": "rama",
+   "padre": "afroasiatica",
+   "externos": {
+    "glottolog": "semi1276"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
+   }
+  },
+  {
+   "id": "semitica-occidental",
+   "nombre": "Semítico occidental",
+   "modalidad": "oral",
+   "nivel": "rama",
+   "padre": "semitica",
+   "externos": {
+    "glottolog": "west2786"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
+   }
+  },
+  {
+   "id": "etiopica",
+   "nombre": "Lenguas etiópicas",
+   "modalidad": "oral",
+   "nivel": "rama",
+   "padre": "semitica-occidental",
+   "externos": {
+    "glottolog": "ethi1244"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
+   }
+  },
+  {
+   "id": "geez",
+   "nombre": "Geʽez",
+   "alias": [
+    "etiópico clásico"
+   ],
+   "endonimo": "ግዕዝ",
+   "modalidad": "oral",
+   "nivel": "lengua",
+   "padre": "etiopica",
+   "externos": {
+    "glottolog": "geez1241",
+    "iso639_3": "gez"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
+   },
+   "estados": [
+    {
+     "estado": "viva",
+     "intervalo": {
+      "desconocido": "se escribe desde la Antigüedad tardía; no se sabe desde cuándo se hablaba"
+     },
+     "fuentes": [
+      "tropper2021"
+     ]
+    },
+    {
+     "estado": "culta",
+     "intervalo": {
+      "desde": 1000,
+      "hasta": "hoy",
+      "aprox": true
+     },
+     "fuentes": [
+      "tropper2021"
+     ],
+     "nota": "Deja de hablarse hacia el año 1000, según Tropper y Hasselbach-Andee; otros autores lo adelantan al final de Aksum. Sigue siendo la lengua de la literatura cristiana etíope durante siglos; hoy es, sobre todo, la lengua de la liturgia de las iglesias de Etiopía y Eritrea."
+    }
+   ],
+   "enlaces": [
+    "obra:gez",
+    "ficha:enoc",
+    "mapa:aks",
+    "mapa:eti"
+   ],
+   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Glottolog la marca como extinta."
+  },
+  {
+   "id": "aramea",
+   "nombre": "Lenguas arameas",
+   "modalidad": "oral",
+   "nivel": "rama",
+   "padre": "semitica-occidental",
+   "externos": {
+    "glottolog": "aram1259"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
+   },
+   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios."
+  },
+  {
+   "id": "arameo-qumran",
+   "nombre": "Arameo de los manuscritos de Qumrán",
+   "modalidad": "oral",
+   "nivel": "lengua",
+   "padre": "aramea",
+   "clasificacion": {
+    "fuentes": [
+     "glottolog",
+     "milik1976"
+    ],
+    "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
+   },
+   "nota": "Glottolog trata el arameo como una familia y no da un código propio para esta variedad literaria.",
+   "enlaces": [
+    "mapa:qum",
+    "ficha:enoc"
+   ]
+  },
+  {
+   "id": "indoeuropea",
+   "nombre": "Lenguas indoeuropeas",
+   "modalidad": "oral",
+   "nivel": "familia",
+   "padre": null,
+   "externos": {
+    "glottolog": "indo1319"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
+   }
+  },
+  {
+   "id": "griega",
+   "nombre": "Lenguas griegas",
+   "modalidad": "oral",
+   "nivel": "rama",
+   "padre": "indoeuropea",
+   "externos": {
+    "glottolog": "gree1276"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
+   },
+   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios."
+  },
+  {
+   "id": "griego-antiguo",
+   "nombre": "Griego antiguo (jónico-ático y koiné)",
+   "modalidad": "oral",
+   "nivel": "lengua",
+   "padre": "griega",
+   "externos": {
+    "glottolog": "anci1242",
+    "iso639_3": "grc"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
+   },
+   "nota": "Glottolog incluye la koiné bajo el griego antiguo jónico-ático.",
+   "enlaces": [
+    "obra:lxx",
+    "obra:grc"
+   ]
+  }
+ ],
+ "usos": [
+  {
+   "id": "enoc-composicion",
+   "lengua": "arameo-qumran",
+   "comunidad": "Círculos judíos de la época del Segundo Templo de los que salió la literatura de Enoc",
+   "funcion": "composicion",
+   "lugar": "judea",
+   "intervalo": {
+    "desde": -300,
+    "hasta": -1,
+    "aprox": true
+   },
+   "evidencia": "investigacion",
+   "certeza": "d",
+   "obra": "obra:en1",
+   "enlaces": [
+    "ficha:enoc"
+   ],
+   "fuentes": [
+    "nickelsburg2001",
+    "milik1976"
+   ],
+   "nota": "1 Enoc reúne cinco libros de épocas distintas; el más antiguo, el Libro de los Vigilantes, es del siglo III a. C. La mayoría de los especialistas cree que se compusieron en arameo; para algunas partes se ha propuesto el hebreo."
+  },
+  {
+   "id": "enoc-qumran",
+   "lengua": "arameo-qumran",
+   "comunidad": "Comunidad de Qumrán",
+   "funcion": "literatura",
+   "lugar": "qumran",
+   "intervalo": {
+    "desde": -200,
+    "hasta": -1,
+    "aprox": true
+   },
+   "evidencia": "manuscrito",
+   "certeza": "h",
+   "pueblo": "mapa:qum",
+   "enlaces": [
+    "ficha:enoc"
+   ],
+   "fuentes": [
+    "milik1976"
+   ],
+   "nota": "Copias arameas de cuatro de los cinco libros; falta el de las Parábolas."
+  },
+  {
+   "id": "enoc-griego",
+   "lengua": "griego-antiguo",
+   "comunidad": "Lectores judíos y cristianos de lengua griega",
+   "funcion": "traduccion",
+   "lugar": {
+    "desconocido": "no se sabe dónde se hizo la traducción griega"
+   },
+   "intervalo": {
+    "desconocido": "la fecha de la traducción griega se discute"
+   },
+   "evidencia": "manuscrito",
+   "certeza": "h",
+   "enlaces": [
+    "ficha:enoc"
+   ],
+   "fuentes": [
+    "charles1912",
+    "bouriant1892"
+   ],
+   "nota": "Se conserva en parte: el códice de Panópolis trae los capítulos 1 a 32."
+  },
+  {
+   "id": "enoc-geez",
+   "lengua": "geez",
+   "comunidad": "Cristianos del reino de Aksum",
+   "funcion": "traduccion",
+   "lugar": "aksum",
+   "intervalo": {
+    "desde": 400,
+    "hasta": 600,
+    "aprox": true
+   },
+   "evidencia": "investigacion",
+   "certeza": "d",
+   "obra": "obra:gez",
+   "enlaces": [
+    "ficha:enoc",
+    "mapa:aks"
+   ],
+   "fuentes": [
+    "nickelsburg2001",
+    "charles1912"
+   ],
+   "nota": "Traducción hecha probablemente desde el griego; su fecha se discute. Es la única lengua en que el libro se conserva completo."
+  },
+  {
+   "id": "enoc-canon",
+   "lengua": "geez",
+   "comunidad": "Iglesia ortodoxa etíope Tewahedo",
+   "funcion": "otra",
+   "lugar": "aksum",
+   "intervalo": {
+    "desconocido": "no se sabe desde cuándo forma parte del canon; lo forma hoy"
+   },
+   "evidencia": "descripcion",
+   "certeza": "h",
+   "obra": "obra:gez",
+   "enlaces": [
+    "ficha:enoc",
+    "mapa:eti"
+   ],
+   "fuentes": [
+    "charles1912",
+    "nickelsburg2001"
+   ],
+   "nota": "Libro del canon bíblico de la Iglesia etíope, que lo ha conservado y copiado en geʽez."
+  }
+ ],
+ "relaciones": [
+  {
+   "id": "enoc-arameo-griego",
+   "tipo": "traduccion",
+   "origen": "arameo-qumran",
+   "destino": "griego-antiguo",
+   "alcance": "1 Enoc (al menos los libros conservados en griego)",
+   "intervalo": {
+    "desconocido": "la fecha de la traducción griega se discute"
+   },
+   "justificacion": "El griego conservado corresponde a los fragmentos arameos de Qumrán allí donde ambos se superponen; por eso se tiene por traducción del arameo. Que algunas partes procedan del hebreo se ha propuesto.",
+   "certeza": "d",
+   "fuentes": [
+    "nickelsburg2001",
+    "milik1976"
+   ]
+  },
+  {
+   "id": "enoc-griego-geez",
+   "tipo": "traduccion",
+   "origen": "griego-antiguo",
+   "destino": "geez",
+   "alcance": "1 Enoc completo",
+   "intervalo": {
+    "desde": 400,
+    "hasta": 600,
+    "aprox": true
+   },
+   "justificacion": "La versión etiópica se considera hecha desde el griego; se discute si hubo también influencia directa del arameo.",
+   "certeza": "d",
+   "fuentes": [
+    "nickelsburg2001",
+    "charles1912"
+   ]
+  }
+ ],
+ "testimonios": [
+  {
+   "id": "qumran-4q201-212",
+   "descripcion": "Fragmentos arameos de los libros de Enoc hallados en la cueva 4 de Qumrán (4Q201–212)",
+   "fecha": {
+    "desde": -200,
+    "hasta": -1,
+    "aprox": true
+   },
+   "lugar": "qumran",
+   "soporte": "rollos de cuero, fragmentarios",
+   "lengua": "arameo-qumran",
+   "acceso": "cita",
+   "fuentes": [
+    "milik1976"
+   ]
+  },
+  {
+   "id": "panopolitano",
+   "descripcion": "Códice de Panópolis (Ajmim): texto griego de 1 Enoc 1–32, hallado en una tumba en 1886–1887",
+   "fecha": {
+    "desde": 400,
+    "hasta": 600,
+    "aprox": true
+   },
+   "lugar": "panopolis",
+   "soporte": "códice de pergamino",
+   "lengua": "griego-antiguo",
+   "acceso": "libre",
+   "fuentes": [
+    "bouriant1892",
+    "charles1912"
+   ],
+   "nota": "Datación paleográfica aproximada (siglos V y VI); se discute."
+  },
+  {
+   "id": "mss-etiopes",
+   "descripcion": "Manuscritos etíopes en que se basa la edición de Dillmann, la que usa la Biblioteca del atlas",
+   "fecha": {
+    "desconocido": "Dillmann trabajó con varios manuscritos de fechas distintas; queda por verificar cada una"
+   },
+   "lugar": {
+    "desconocido": "los manuscritos proceden de distintos monasterios de Etiopía"
+   },
+   "soporte": "códices de pergamino",
+   "lengua": "geez",
+   "acceso": "libre",
+   "fuentes": [
+    "dillmann1851"
+   ]
+  }
+ ]
 }
