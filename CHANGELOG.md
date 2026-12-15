@@ -5,6 +5,7 @@
 - Mapa: cinco zonas nuevas. Las culturas de Phùng Nguyên, Đồng Đậu y Gò Mun (raíz de Đông Sơn), la cultura de Sa Huỳnh en la costa central, el reino de Nanyue, el milenio de dominio chino (Giao Chỉ, Annam) y el Vietnam de los Nguyễn (1802–1945). Contornos aproximados.
 - Mapa: seis acontecimientos nuevos: los reyes Hùng de Văn Lang (tradición), la ciudadela de Cổ Loa, el levantamiento de las hermanas Trưng (40–43), el reino de Vạn Xuân de Lý Bí (544), la batalla del río Bạch Đằng (938) y el Cuento de Kiều de Nguyễn Du (fecha discutida).
 - Mapa: nueva historia narrada, «La formación de Vietnam», en once pasos.
+- Hoja de ruta: la versión 0.6 se cierra en la 0.6.99. Se abre la entrada de la 0.7 con lo hecho en la 0.7.0 y la 0.7.1, con todo lo pendiente: la revisión de las fichas por especialistas, que viene de la 0.6, más lo que falta del plan del mapa.
 
 ## v0.7.0 · 2026-12-15 · El mapa: historias narradas, comparar fechas, estepa y Sudeste asiático
 
