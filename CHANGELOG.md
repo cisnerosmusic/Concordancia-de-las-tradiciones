@@ -1,5 +1,10 @@
 # Registro de cambios
 
+## v0.8.1 · 2026-12-15 · Lenguas: mapa propio y capítulo transversal
+
+- Lenguas: decisión de la dirección del proyecto. El mapa de lenguas será propio, separado de «El mundo en el tiempo», que no recibe capas ni parámetros de lenguas; los dos mapas se conectarán con enlaces de ida y vuelta. Las lenguas forman un capítulo nuevo, tratado como tema transversal, como «Historia del pensamiento»: sección propia en la portada (cuando se apruebe), páginas de consulta en `/lenguas/`, enlaces desde las fichas, la Biblioteca y los caminos.
+- Plan técnico: para reutilizar el motor del mapa sin mezclar los dos, hay que separarlo de `index.html` en un módulo con dos instancias. Queda anotado en `docs/lenguas/fase-0.md`, junto con las decisiones 6 y 7; la hoja de ruta, la página `/lenguas/` y el README, al día.
+
 ## v0.8.0 · 2026-12-15 · Lenguas: esquema de datos y validador
 
 - Lenguas (fase 1 del plan de la 0.8): esquema de datos con seis registros (fuentes, lugares, lenguas, usos, relaciones y testimonios), explicado en `docs/lenguas/esquema.md`. Vocabularios controlados en `datos/lenguas/vocabulario.json`: niveles de clasificación, funciones de una lengua, clases de evidencia, grados de certeza, tipos de relación, condiciones de acceso y tipos de lugar.

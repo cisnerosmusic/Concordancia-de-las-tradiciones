@@ -58,8 +58,9 @@ Cuando se busque una fuente lingüística sobre el lucumí, hay que comprobar au
 - **Motor del mapa** (`index.html`):
   - `act(y)` decide qué se ve en cada año; `setYear(y)` dibuja.
   - `panel(A)` escribe el panel; las capas añaden sus avisos al principio (`clima`, `silencio`, `capa`, `tema`).
-  - `linkState()` y `applyLink()` leen y escriben los enlaces `#mundo?a=…`. Parámetros vigentes: `a`, `m`, `v`, `s`, `c`, `hc`, `ht`, `d`, `sil`, `k`, `cap`, `t`, `tr`, `int`. Un modo de lenguas debe añadir parámetros nuevos sin cambiar estos.
-  - `capaCarga()` es el modelo de capa que se descarga solo al pedirla. Las lenguas deberían seguirlo, con su propio archivo.
+  - `linkState()` y `applyLink()` leen y escriben los enlaces `#mundo?a=…`. Parámetros vigentes: `a`, `m`, `v`, `s`, `c`, `hc`, `ht`, `d`, `sil`, `k`, `cap`, `t`, `tr`, `int`. El mapa de lenguas **no** se integra aquí (decisión 6): el mapa general no cambia.
+  - El motor vive hoy dentro de `index.html`, atado a los elementos del mapa general (`#geo`, `#geoR`…). Para que el mapa de lenguas lo reutilice sin mezclarse, hay que separar el motor en un módulo propio, con su base geográfica (`mapa-base.json`), su línea del tiempo y su sistema de enlaces, y crear dos instancias con datos y prefijos distintos (`#mundo?…` y `#lenguas?…`).
+  - `capaCarga()` es el modelo de datos que se descargan solo al pedirlos; las lenguas tendrán sus propios archivos.
 - **Carga versionada:** `fetchV()` añade la versión del sitio a cada petición de datos.
 - **Biblioteca:** el lector abre `#lib-CÓDIGO-capítulo`; las obras se describen en `biblioteca/rv/indice.json` (`obras`, con introducción `introL` de ocho campos).
 - **Páginas generadas:** `scripts/web/generar.py`. La función `enlace()` define los tipos de enlace de los caminos (`ficha`, `fuente`, `lib`, `mapa`…); una página `/lenguas/` y un tipo de enlace `lengua` irían aquí.
@@ -91,6 +92,8 @@ Cuando se busque una fuente lingüística sobre el lucumí, hay que comprobar au
 3. **Numeración:** 0.8.0, 0.8.1… según la convención vigente, en lugar de 0.8.001.
 4. **Fuente de verdad:** `datos/lenguas/`, editada a mano, con un validador `scripts/lenguas/validar.py` que entre en las comprobaciones.
 5. **Licencias de bases externas:** Glottolog, WALS, Grambank y D-PLACE son CC BY 4.0. PHOIBLE es CC BY-SA, así que lo derivado de ella se registra por separado.
+6. **Un mapa propio, separado del mapa general** (decisión de la dirección del proyecto, 15 de diciembre de 2026). Las cuatro lecturas del plan (comunidades y familias, expansión y contacto, lenguas y religiones, evidencia y silencios) viven en el mapa de lenguas; «El mundo en el tiempo» no recibe capas ni parámetros de lenguas. Los dos mapas se conectan solo con enlaces de ida y vuelta (de un pueblo del mapa general a sus lenguas, de una lengua al mapa general en su época).
+7. **Un capítulo nuevo, tratado como tema transversal** (misma decisión). Las lenguas forman un capítulo propio, como «Historia del pensamiento»: su sección en la portada, junto a los demás temas transversales, con el mapa de lenguas, la genealogía, las tablas y el ensayo; sus páginas de consulta en `/lenguas/`; enlaces desde las fichas, las obras de la Biblioteca y los caminos. Hasta su aprobación, la sección de la portada no se publica y `/lenguas/` sigue sin enlazar.
 
 ## 7. Próxima tarea
 
