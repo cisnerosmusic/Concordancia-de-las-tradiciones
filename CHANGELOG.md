@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## v0.7.2 · 2026-12-15 · El mapa: la salida de África hacia Europa y Asia
+
+- Mapa: la salida de África tenía solo la ruta costera hacia Sahul. Se suman dos rutas: por el Levante hacia Europa (Bacho Kiro, Ranis; la entrada temprana de Mandrin, discutida) y por el interior hacia Asia central y China (Tianyuan, Ust-Ishim; la vía de entrada, discutida).
+- Mapa: dos yacimientos de salidas tempranas sin continuidad conocida: Misliya (hace unos 180.000 años) y Skhul y Qafzeh (hace unos 120.000 a 90.000).
+- Mapa: nueva historia narrada, «El viaje de Homo sapiens», en ocho pasos.
+
 ## v0.7.1 · 2026-12-15 · El mapa: la historia de Vietnam
 
 - Mapa: cinco zonas nuevas. Las culturas de Phùng Nguyên, Đồng Đậu y Gò Mun (raíz de Đông Sơn), la cultura de Sa Huỳnh en la costa central, el reino de Nanyue, el milenio de dominio chino (Giao Chỉ, Annam) y el Vietnam de los Nguyễn (1802–1945). Contornos aproximados.
