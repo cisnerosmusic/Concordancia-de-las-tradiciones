@@ -1,5 +1,12 @@
 # Registro de cambios
 
+## v0.8.7 · 2026-12-15 · El mundo en lenguajes: el lucumí
+
+- Lenguas (piloto A): el lucumí de la Regla de Ocha entra en «Lenguas de lo sagrado». Clasificación de Glottolog 5.4 (lucu1238), en la misma rama que el yoruba (lucu1239); los dos con su registro. Línea de vida: lengua de africanos llegados a Cuba, perdida como lengua a más tardar en los años cuarenta del siglo XX; desde entonces, léxico memorizado para hablar con los orishas (Villepastour, 2021). Una relación de transmisión del yoruba al lucumí, con el debate sobre si es una variedad del yoruba o un léxico ritual. Dos usos en el mapa del capítulo: la Regla de Ocha en Cuba y el habla ritual de los santeros de Santiago de Cuba (Wirtz, 2007).
+- Fuentes nuevas: Villepastour, «The legacy of Ortiz’s Yorubization of Lucumí» (HAU, 2021); Wirtz, Ritual, Discourse, and Community in Cuban Santería (2007) y «Enregistered memory and Afro-Cuban historicity in Santería’s ritual speech» (Language & Communication, 2007). La candidata anterior, el vocabulario Anagó de Lydia Cabrera (1957), no se ha consultado y no se cita.
+- Mapa del capítulo: la línea del tiempo llega hasta hoy (antes acababa en 1850), para que se vean los usos del siglo XX. Las áreas de escritura terminan en 1850, como en el mapa general; después se muestran como estaban entonces, con un aviso junto al año. Las funciones de cada uso salen en castellano (antes, «recitacion»).
+- Capítulo: la tarjeta «Sobre lo sagrado y la lengua» cuenta el caso del lucumí. «Los orishas cruzan el Atlántico» y el capítulo de lenguas se enlazan en los dos sentidos.
+
 ## v0.8.6 · 2026-12-15 · Lenguas de lo sagrado: ocho lenguas
 
 - Lenguas: «Lenguas de lo sagrado» pasa de una a ocho lenguas con su vida por tramos: geʽez, copto, siríaco clásico, hebreo (con su renacimiento como lengua hablada), avéstico, pali, latín y eslavo eclesiástico. Clasificación y códigos de Glottolog 5.4; cada tramo con su fuente, consultada en línea: Peust (1999), Skjærvø (Encyclopaedia Iranica, 2006), Cantera (Oral Tradition, 2022), Draguet (New Catholic Encyclopedia), Von Hinüber (Encyclopedia of Buddhism), la Columbia Encyclopedia, la Encyclopedia of Ukraine, la Academia de la Lengua Hebrea y la constitución Sacrosanctum Concilium (1963). Lo discutido se dice: cuándo dejó de hablarse el copto, si el hebreo misnaico fue lengua hablada, cuándo el latín dejó de ser lengua materna. El sánscrito entra con su clasificación y sin tramos, a falta de una fuente académica consultable que los fije.

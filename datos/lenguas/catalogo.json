@@ -182,6 +182,36 @@
    "enlace": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19631204_sacrosanctum-concilium_en.html",
    "licencia": "documento oficial de la Santa Sede: se cita y se resume",
    "consulta": "2026-12-15"
+  },
+  {
+   "id": "villepastour2021",
+   "autoria": "Villepastour, Amanda",
+   "titulo": "The legacy of Ortiz’s Yorubization of Lucumí: Translation as transculturation",
+   "edicion": "HAU: Journal of Ethnographic Theory, vol. 11, n.º 1, pp. 153–173",
+   "anio": 2021,
+   "enlace": "https://orca.cardiff.ac.uk/141943/",
+   "licencia": "derechos reservados: se cita y se resume; copia del autor en el repositorio de la Universidad de Cardiff",
+   "consulta": "2026-12-15"
+  },
+  {
+   "id": "wirtz2007",
+   "autoria": "Wirtz, Kristina",
+   "titulo": "Ritual, Discourse, and Community in Cuban Santería: Speaking a Sacred World",
+   "edicion": "Gainesville: University Press of Florida (Contemporary Cuba)",
+   "anio": 2007,
+   "enlace": "https://scholarworks.wmich.edu/books/207",
+   "licencia": "derechos reservados: se cita y se resume",
+   "consulta": "2026-12-15"
+  },
+  {
+   "id": "wirtz2007b",
+   "autoria": "Wirtz, Kristina",
+   "titulo": "Enregistered memory and Afro-Cuban historicity in Santería’s ritual speech",
+   "edicion": "Language & Communication, vol. 27, n.º 3, pp. 245–257",
+   "anio": 2007,
+   "enlace": "https://benjamins.com/online/ebop/publications/45795",
+   "licencia": "derechos reservados: se cita y se resume",
+   "consulta": "2026-12-15"
   }
  ],
  "geometrias": [
@@ -314,6 +344,32 @@
     "sacrosanctum1963"
    ],
    "nota": "Roma, Ciudad del Vaticano."
+  },
+  {
+   "id": "la-habana",
+   "tipo": "punto",
+   "coords": [
+    -82.38,
+    23.13
+   ],
+   "precision": "generalizada",
+   "fuentes": [
+    "villepastour2021"
+   ],
+   "nota": "Cuba; La Habana como referencia: la Regla de Ocha se practica en toda la isla y en su diáspora."
+  },
+  {
+   "id": "santiago-de-cuba",
+   "tipo": "punto",
+   "coords": [
+    -75.82,
+    20.02
+   ],
+   "precision": "aproximada",
+   "fuentes": [
+    "wirtz2007"
+   ],
+   "nota": "Santiago de Cuba, donde Wirtz hizo su trabajo de campo."
   }
  ],
  "escrituras": [],
@@ -918,6 +974,116 @@
     "mapa:rus"
    ],
    "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Glottolog lo marca como extinto y usado solo como segunda lengua."
+  },
+  {
+   "id": "atlantico-congo",
+   "nombre": "Lenguas atlántico-congo",
+   "modalidad": "oral",
+   "nivel": "familia",
+   "padre": null,
+   "externos": {
+    "glottolog": "atla1278"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
+   }
+  },
+  {
+   "id": "lucumi-yoruba",
+   "nombre": "Lucumí-yoruba",
+   "modalidad": "oral",
+   "nivel": "rama",
+   "padre": "atlantico-congo",
+   "externos": {
+    "glottolog": "lucu1239"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
+   },
+   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios."
+  },
+  {
+   "id": "yoruba",
+   "nombre": "Yoruba",
+   "endonimo": "Èdè Yorùbá",
+   "modalidad": "oral",
+   "nivel": "lengua",
+   "padre": "lucumi-yoruba",
+   "externos": {
+    "glottolog": "yoru1245",
+    "iso639_3": "yor"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
+   },
+   "enlaces": [
+    "obra:yor",
+    "ficha:orunmila",
+    "ficha:adivinacion",
+    "mapa:ife"
+   ],
+   "nota": "Lengua viva del suroeste de Nigeria y del sur de Benín; Glottolog no la considera en peligro."
+  },
+  {
+   "id": "lucumi",
+   "nombre": "Lucumí",
+   "alias": [
+    "anagó"
+   ],
+   "modalidad": "oral",
+   "nivel": "lengua",
+   "padre": "lucumi-yoruba",
+   "externos": {
+    "glottolog": "lucu1238",
+    "iso639_3": "luq"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
+   },
+   "estados": [
+    {
+     "estado": "viva",
+     "intervalo": {
+      "desconocido": "la hablaban africanos llegados a Cuba; a más tardar en los años cuarenta del siglo XX ya se había perdido como lengua"
+     },
+     "fuentes": [
+      "villepastour2021"
+     ]
+    },
+    {
+     "estado": "solo_ritual",
+     "intervalo": {
+      "desde": 1940,
+      "hasta": "hoy",
+      "aprox": true
+     },
+     "fuentes": [
+      "villepastour2021",
+      "wirtz2007b"
+     ],
+     "nota": "Queda como un léxico memorizado para hablar con los orishas en rezos, cantos y ensalmos; casi nunca sirve para hablar con otras personas. Villepastour discute que se la describa como un dialecto del yoruba hablado en Cuba."
+    }
+   ],
+   "enlaces": [
+    "ficha:orunmila",
+    "ficha:adivinacion",
+    "ficha:musica",
+    "mapa:cab",
+    "mapa:cub"
+   ],
+   "nota": "Glottolog la marca como extinta y usada solo como segunda lengua. Fernando Ortiz la identificó con el yoruba en 1906 (Los negros brujos), según Villepastour."
   }
  ],
  "usos": [
@@ -1160,6 +1326,48 @@
     "sacrosanctum1963"
    ],
    "nota": "Desde la constitución Sacrosanctum Concilium (4 de diciembre de 1963), el latín se conserva en los ritos latinos y la lengua materna gana espacio en la misa."
+  },
+  {
+   "id": "lucumi-ocha",
+   "lengua": "lucumi",
+   "comunidad": "Practicantes de la Regla de Ocha (santería)",
+   "funcion": "culto",
+   "lugar": "la-habana",
+   "intervalo": {
+    "desde": 1940,
+    "hasta": "hoy",
+    "aprox": true
+   },
+   "evidencia": "investigacion",
+   "certeza": "h",
+   "enlaces": [
+    "ficha:orunmila",
+    "mapa:cub"
+   ],
+   "fuentes": [
+    "villepastour2021"
+   ],
+   "nota": "Rezos, cantos y ensalmos dirigidos a los orishas."
+  },
+  {
+   "id": "lucumi-santiago",
+   "lengua": "lucumi",
+   "comunidad": "Santeros de Santiago de Cuba",
+   "funcion": "culto",
+   "lugar": "santiago-de-cuba",
+   "intervalo": {
+    "desconocido": "observado en el trabajo de campo de Wirtz, publicado en 2007"
+   },
+   "evidencia": "investigacion",
+   "certeza": "h",
+   "enlaces": [
+    "ficha:musica"
+   ],
+   "fuentes": [
+    "wirtz2007",
+    "wirtz2007b"
+   ],
+   "nota": "En el habla ritual conviven dos registros marcados, el «lucumí» y el «bozal». Wirtz los estudia como una memoria hecha lenguaje: traen al presente la voz de los antepasados y de los orishas."
   }
  ],
  "relaciones": [
@@ -1195,6 +1403,21 @@
    "fuentes": [
     "nickelsburg2001",
     "charles1912"
+   ]
+  },
+  {
+   "id": "yoruba-lucumi",
+   "tipo": "transmision_oral",
+   "origen": "yoruba",
+   "destino": "lucumi",
+   "alcance": "léxico ritual de la Regla de Ocha",
+   "intervalo": {
+    "desconocido": "la llegada de hablantes de yoruba a Cuba se extiende durante la trata; aquí no se fija"
+   },
+   "justificacion": "El léxico lucumí procede del yoruba, como estableció Fernando Ortiz en 1906; Villepastour sostiene que hoy es un léxico memorizado y no una variedad del yoruba hablada en Cuba.",
+   "certeza": "h",
+   "fuentes": [
+    "villepastour2021"
    ]
   }
  ],

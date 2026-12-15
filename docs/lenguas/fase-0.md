@@ -45,6 +45,10 @@ Cuando se busque una fuente lingüística sobre el lucumí, hay que comprobar au
 
 Ocho lenguas con su vida por tramos, cada tramo con su fuente consultable en línea: geʽez, copto (Peust, 1999), siríaco clásico (Draguet, New Catholic Encyclopedia), hebreo (Academia de la Lengua Hebrea), avéstico (Skjærvø, Encyclopaedia Iranica, 2006; Cantera, 2022), pali (Von Hinüber, Encyclopedia of Buddhism), latín (Glottolog; Sacrosanctum Concilium, 1963) y eslavo eclesiástico (Columbia Encyclopedia; Encyclopedia of Ukraine). Seis usos fechados en el mapa del capítulo. El sánscrito entra con su clasificación, sin tramos: no se encontró una fuente académica consultable que los fije. Las fuentes se leyeron en línea, en resumen; no se han cotejado página a página y nada se marca como verificado.
 
+### Piloto A · El lucumí (v0.8.7)
+
+Registros: `atlantico-congo` (atla1278), `lucumi-yoruba` (lucu1239), `yoruba` (yoru1245) y `lucumi` (lucu1238), con Glottolog 5.4. Fuentes: Villepastour (2021), Wirtz (2007, libro y artículo). Estado: viva hasta los años cuarenta del siglo XX a más tardar; solo para el rito desde entonces. El vocabulario Anagó de Lydia Cabrera (1957) sigue sin consultar: no se cita. Pendiente: la llegada de hablantes de yoruba a Cuba con una fuente propia (Eltis, «The diaspora of Yoruba speakers, 1650–1865», citado por Villepastour), el habla conga (palo) y el arará.
+
 ### Piloto B · ¿En qué lengua leemos a Enoc?
 
 **Primera entrega en la v0.8.5:** 10 registros de lengua (con la clasificación de Glottolog 5.4), 5 usos, 2 relaciones de traducción y 3 testimonios, con 7 fuentes. También la vida del geʽez por tramos (Tropper y Hasselbach-Andee, 2021). En la v0.8.6 se comprobó que la Septuaginta de `biblioteca/lxx/` no trae el texto griego de Enoc: son 38 libros del canon hebreo, sin los apéndices de Swete. Sigue pendiente fechar cada manuscrito etíope de la edición de Dillmann.
