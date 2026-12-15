@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## v0.6.85 · 2026-12-15 · Antiguo Tahití, nuevos textos
+
+- En la Biblioteca, seis textos más de Ancient Tahiti (Teuira Henry, 1928): la creación del hombre, Tiʻi, junto con la primera mujer, Hina de dos caras; el hermoso tiburón de Taʻaroa; el descontento de los dioses en la oscuridad; el intento de levantar el cielo, que ningún artesano se atreve a tocar; el nacimiento de los semidioses, entre ellos Maui de ocho cabezas; el levantamiento del cielo de Rumia por Rū, Maui y Tane.
+
 ## v0.6.84 · 2026-12-15 · Antiguo Tahití, nuevos textos
 
 - En la Biblioteca, seis textos más de Ancient Tahiti (Teuira Henry, 1928): las encarnaciones de los dioses en piedras, árboles, animales y vientos; el orden por fin establecido, diálogo de Tane con Tumu-nui sobre qué árboles, aves y gentes ocuparán el mundo; Taʻaroa enaltece a Tane; el nacimiento de nuevas tierras, canto que hace surgir del mar las islas desde Raʻiatea hasta Hawái; el canto tuamotu de la creación; el relato tuamotu de Tane y de Maui, que Henry intercala antes de la lucha entre el cielo y la tierra.
