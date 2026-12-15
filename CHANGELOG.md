@@ -1,5 +1,10 @@
 # Registro de cambios
 
+## v0.7.9 · 2026-12-15 · El mapa: temas y técnicas
+
+- Mapa: selector «Temas y técnicas». Muestra a la vez, sin importar la fecha, los casos de un tema del atlas (el diluvio, la creación, el combate contra el monstruo, el Sol, las Marías, los orishas) o de una técnica (agricultura, metalurgia, la rueda y el caballo, escritura, papel e imprenta, industria). Cada caso se marca como origen, transmisión documentada, paralelo independiente o sin clasificar, con botones para ver solo transmisiones o solo paralelos. El panel los ordena por fecha y enlaza la ficha del tema.
+- Mapa: nuevo tipo de acontecimiento, «Técnicas», con diecisiete hitos: la cerámica de Xianrendong, el trigo, el mijo, el arroz, el maíz, la papa y la quinua, el cobre de Belovode, la rueda de Liubliana, el bronce, el caballo doméstico, los carros de Sintashta, el hierro en Anatolia y en África occidental, el papel, el Sutra del Diamante, la pólvora y la aguja magnética.
+
 ## v0.7.8 · 2026-12-15 · El mapa: capas de escritura y religiones
 
 - Mapa: capas «Escritura» y «Religiones», que se superponen a los pueblos y reinos (atenuados debajo). Escritura: cuneiforme, jeroglíficos egipcios, signos del Indo, escrituras egeas, china (y su uso en Corea, Vietnam y Japón), mesoamericanas, alfabetos semíticos, arameo imperial, griego, latino, brahmi y sus descendientes, árabe, geʽez, runas, ogam, cirílico, quipus. Religiones: mesopotámica, egipcia, griega y romana, zoroastrismo, tradiciones hindúes (también en el Sudeste asiático), budismo en cuatro etapas, tradiciones chinas, cristianismo e islam por épocas. Cada área es aproximada y lo dice; el panel explica cada una con su grado de certeza. Las capas viven en un archivo aparte, `datos/mapa-capas.json`, que solo se descarga al activarlas.

@@ -724,6 +724,23 @@ E += [
  ['toba',-72000,None,'Erupción del Toba','catastrofe',98.83,2.68,'h','Hace unos 74.000 años, en Sumatra, la mayor erupción volcánica de los últimos dos millones de años; sus cenizas llegan a la India y a África. Si provocó un invierno volcánico que diezmó a los humanos se discute: varios yacimientos de la India y de Sudáfrica muestran que la vida siguió.',[]],
  ['l536',536,540,'El año sin sol','catastrofe',28.98,41.01,'h','Procopio describe en Constantinopla un sol sin brillo durante un año entero. Los anillos de los árboles y el hielo de Groenlandia confirman un enfriamiento brusco del hemisferio norte por dos erupciones volcánicas, en 536 y en 540.',[]],
  ['tamb',1815,1816,'Erupción del Tambora','catastrofe',118.0,-8.25,'h','La erupción de abril de 1815, en Indonesia, la mayor de la historia escrita, enfría el planeta: 1816 es el «año sin verano» en Europa y Norteamérica, con heladas en julio y hambrunas.',[]],
+ ['cerm',-18000,None,'Cerámica de Xianrendong','tecnica',117.2,28.7,'h','Fragmentos de vasijas de hace unos 20.000 años en el sur de China: la cerámica más antigua conocida, hecha por cazadores y recolectores mucho antes de la agricultura.',[]],
+ ['trig',-9500,None,'Trigo y cebada domésticos','tecnica',38.5,37.3,'h','En el Creciente Fértil aparecen, hacia 9500 a. C., las primeras formas domésticas de trigo y cebada. La domesticación fue lenta: llevó siglos o milenios.',[]],
+ ['mijo',-8000,None,'Mijo en el norte de China','tecnica',114.2,36.6,'h','En Cishan, fosas de almacenamiento con mijo de hace unos 10.000 años: uno de los centros independientes de la agricultura.',[]],
+ ['arro',-7000,None,'Arroz en el bajo Yangtsé','tecnica',119.9,29.45,'d','Se cultiva arroz desde hace unos 9.000 años; las formas plenamente domésticas tardan milenios en imponerse. El ritmo del proceso se discute.',[]],
+ ['maiz',-6700,None,'Maíz en el valle del Balsas','tecnica',-99.5,18.3,'h','Granos de almidón de maíz de hace unos 8.700 años en Xihuatoxtla (Guerrero, México): el maíz se domesticó a partir del teosinte en esta región.',[]],
+ ['ppaq',-6000,None,'Papa y quinua en los Andes','tecnica',-69.8,-15.8,'d','En torno al lago Titicaca se domestican la papa y la quinua entre hace unos 10.000 y 7.000 años; las fechas exactas se discuten.',[]],
+ ['cobr',-5000,None,'Fundición de cobre en Belovode','tecnica',21.6,44.3,'h','Escorias de hace unos 7.000 años en Serbia: de las pruebas más antiguas de que se fundía mineral para obtener cobre.',[]],
+ ['rued',-3150,None,'La rueda de las marismas de Liubliana','tecnica',14.5,46.0,'h','La rueda de madera con eje más antigua conservada, de hace unos 5.150 años. Por las mismas fechas hay carros dibujados en Polonia y en Mesopotamia: dónde nació la rueda se discute.',[]],
+ ['bron',-3000,None,'El bronce de estaño','tecnica',44.0,33.5,'h','Hacia 3000 a. C., en Mesopotamia y Anatolia, se alea el cobre con estaño. El estaño venía de lejos, lo que obligó a crear redes de comercio enormes.',[]],
+ ['cabl',-2200,None,'El caballo doméstico moderno','tecnica',41.0,49.0,'h','El ADN antiguo sitúa el origen de los caballos domésticos actuales en la estepa del bajo Volga y el Don hacia 2200 a. C.; en pocos siglos se extienden por Eurasia (Librado y colegas, 2021). Los caballos de Botai, más antiguos, son de otro linaje.',[]],
+ ['radi',-2000,None,'Los carros de radios de Sintashta','tecnica',61.9,52.5,'h','En tumbas de la estepa del sur de los Urales, hacia 2000 a. C., los carros ligeros de ruedas con radios más antiguos conocidos.',[]],
+ ['hier',-1200,None,'Se generaliza el hierro','tecnica',35.0,39.0,'h','El hierro fundido se conocía antes en Anatolia, pero se generaliza en el Mediterráneo oriental entre 1200 y 1000 a. C.',[]],
+ ['hiaf',-500,None,'Hierro en África occidental','tecnica',8.0,9.5,'d','En Nok y otros lugares se funde hierro hacia 500 a. C. Fechas más antiguas en el Níger se discuten, como también si fue una invención propia o llegó del norte.',[]],
+ ['papl',105,None,'Cai Lun presenta el papel','tecnica',112.45,34.62,'h','Según la Historia de los Han posteriores, en 105 el eunuco Cai Lun presenta al emperador un papel de corteza, trapos y redes. La arqueología ha encontrado papel más antiguo; Cai Lun perfeccionó la técnica.',[]],
+ ['xilo',868,None,'El Sutra del Diamante de Dunhuang','tecnica',94.8,40.04,'h','El libro impreso más antiguo que lleva fecha, hecho con planchas de madera grabada. Está en la Biblioteca Británica.',[]],
+ ['polv',1044,None,'Primeras fórmulas de la pólvora','tecnica',114.3,34.8,'h','El Wujing Zongyao, un manual militar de la corte Song, da en 1044 las primeras fórmulas escritas de la pólvora.',[]],
+ ['brju',1088,None,'La aguja magnética de Shen Kuo','tecnica',119.4,32.2,'h','Shen Kuo describe en sus Ensayos del Estanque de los Sueños la aguja imantada que señala el sur; poco después se usa en la navegación.',[]],
  ['bsla',-250,None,'El budismo llega a Sri Lanka','religion',80.4,8.35,'t','Según las crónicas de la isla (Dipavamsa y Mahavamsa), Mahinda, hijo de Ashoka, convierte al rey Devanampiya Tissa en Anuradhapura.',[]],
  ['bchi',148,None,'Primeros traductores budistas en China','religion',112.45,34.62,'h','El monje parto An Shigao llega a Luoyang, capital de los Han; traduce al chino los primeros sutras.',[]],
  ['bkor',372,None,'El budismo llega a Corea','religion',126.18,41.12,'h','El monje Sundo llega con imágenes y sutras al reino de Goguryeo, enviado desde el norte de China; lo registra el Samguk sagi.',[]],
@@ -811,6 +828,26 @@ C = [
  ['is2','rel','Islam (750–1500)',750,1500,'h','Se extiende por Asia central, el Sahel y la costa suajili; las poblaciones conquistadas se islamizan despacio, durante siglos.'],
  ['is3','rel','Islam (1500–1850)',1500,1850,'h','Con los otomanos, los safávidas y los mogoles; en Indonesia y Malasia se vuelve mayoritario.'],
 ]
+# Temas: [id, clase ('mit' tema del atlas, 'tec' técnica), nombre, ficha o enlace, nota, [[id, relación], ...]].
+# Relación: 'o' origen o testimonio más antiguo del grupo, 't' transmisión documentada desde otro miembro,
+# 'p' paralelo independiente, '' sin clasificar. Ninguna relación se afirma sin la cautela de la ficha correspondiente.
+T = [
+ ['dil','mit','El diluvio','#noe','Los relatos mesopotámicos, Beroso, la Biblia y 1 Enoc forman una cadena de transmisión documentada; los de la India, China y América son paralelos sin contacto probado. El diluvio de Gilgamesh (tablilla XI) pertenece a la versión estándar, hacia 1200 a. C., y lo toma de Atrahasis: el punto marca los primeros poemas sumerios, que no lo traen.',[['atr','o'],['gil','t'],['ber','t'],['lxx','t'],['qum','t'],['sbr','p'],['hua','p'],['pop','p'],['hmp','p']]],
+ ['cre','mit','La creación del mundo','#creacion','Relatos de origen de muchas culturas. La relación entre el Enuma Elish y el Génesis se discute; los demás son paralelos sin contacto conocido.',[['enu','o'],['pir','p'],['rig','p'],['sbr','p'],['hua','p'],['pan','p'],['bun','p'],['kjk','p'],['pop','p'],['hmp','p']]],
+ ['mon','mit','El combate contra el monstruo','#monstruo','El dios que vence al mar o a la serpiente: Marduk contra Tiamat, Baal contra Yam. Los ecos bíblicos del Leviatán derivan de la tradición cananea; la relación con Mesopotamia se discute.',[['enu','o'],['baa','p']]],
+ ['sol','mit','El Sol','#sol','Monumentos y cultos orientados al Sol en culturas sin contacto entre sí: paralelos, no préstamos.',[['nwg','p'],['sth','p'],['tru','p'],['ato','p'],['twk','p'],['hopw','p'],['chco','p']]],
+ ['mar','mit','Las Marías de cada lugar','#maria','La Madre de Dios definida en Éfeso y sus advocaciones americanas, ligadas a tradiciones locales.',[['efe','o'],['gua','t'],['cob','t']]],
+ ['ori','mit','Los orishas cruzan el Atlántico','#orishas','De los reinos yorubas a Cuba y Brasil por la trata atlántica: una transmisión documentada por las fuentes de la época.',[['ifh','o'],['oyo_','o'],['tra1','t'],['cab','t'],['male','t'],['abo','t']]],
+ ['agr','tec','Agricultura','','Al menos cinco centros independientes domesticaron plantas: el Creciente Fértil, el norte y el sur de China, Mesoamérica, los Andes y Nueva Guinea. Después, las plantas viajan con la gente.',[['trig','p'],['mijo','p'],['arro','p'],['maiz','p'],['ppaq','p'],['kuk','p'],['arrz','t'],['mzs','t'],['mze','t']]],
+ ['met','tec','Metalurgia','','Del cobre al bronce y al hierro. Si la metalurgia se inventó una vez o varias se discute; en África occidental la cuestión sigue abierta.',[['cobr','o'],['bron','t'],['hier','t'],['hiaf',''],['tru',''],['igu',''],['bbro','']]],
+ ['rue','tec','La rueda y el caballo','','La rueda aparece casi a la vez en Europa central y en Mesopotamia; el caballo doméstico sale de la estepa y llega a América solo con los europeos.',[['rued','o'],['cabl','o'],['radi','t'],['tru',''],['coma','t'],['lako','t']]],
+ ['esc','tec','Escritura','','Inventada de forma independiente al menos en Mesopotamia, Egipto, China y Mesoamérica; muchos sistemas posteriores son adaptaciones. El silabario cheroqui es una invención por estímulo: Sequoyah conocía la existencia de la escritura, no sus reglas.',[['cun','o'],['ora','p'],['hang','p'],['seqy','p']]],
+ ['imp','tec','Papel e imprenta','','La imprenta de Gutenberg fue, según la mayoría de los historiadores, una invención independiente de los tipos móviles de China y Corea.',[['papl','o'],['xilo','t'],['jikj','t'],['gut','p']]],
+ ['ind','tec','La industria','','La máquina de vapor y el ferrocarril inauguran la Revolución Industrial.',[['wat','o'],['fer','t']]],
+]
+_tid={x[0] for x in Z+E+R}
+for t in T:
+    for i,_ in t[5]: assert i in _tid, (t[0],i)
 # Fases del clima: [desde, hasta, nombre, explicación]. Pueden solaparse.
 K = [
  [-128000,-113000,'Último interglacial','Más cálido que hoy; el mar está varios metros más alto y el Sahara y Arabia reverdecen.'],
@@ -835,7 +872,7 @@ _ids={x[0] for x in Z+E+R}
 for n in N:
     for st in n[2]: assert st[1] in _ids, st
 C=[c+[ZJ['C_'+c[0]]['d'],ZJ['C_'+c[0]]['lab']] for c in C]
-out = {'v':2,'Z':Z,'E':E,'R':R,'ERAS':ERAS,'GR':GR,'N':N,'K':K}
+out = {'v':2,'Z':Z,'E':E,'R':R,'ERAS':ERAS,'GR':GR,'N':N,'K':K,'T':T}
 open('/home/claude/concordancia/datos/mapa-capas.json','w').write(json.dumps({'v':1,'C':C},ensure_ascii=False,separators=(',',':')))
 txt = json.dumps(out, ensure_ascii=False, separators=(',',':'))
 assert '—' not in txt
