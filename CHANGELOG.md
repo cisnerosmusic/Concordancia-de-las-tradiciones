@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## v0.6.98 · 2026-12-15 · Antiguo Tahití, notas sobre incongruencias
+
+- Biblioteca: Antiguo Tahití suma quince notas del proyecto sobre incongruencias del original de Henry, comprobadas en el escaneo: nombres escritos de dos maneras (el ave ʻOtuʻu-haʻamana, la lanza de Honoʻura, su esposa, el espíritu Vero-huti, el guardián Taruʻi-hau, los pescadores de Hiro, el primo de Tafaʻi, la casa de Rehia, la princesa Huri-i-te-monoʻi, el rey Teriʻi-tau-mata-tini), el nombre Arihi-nui-apua dado a dos personajes, el jefe Aʻu-roa con el nombre del dios pez, como también la invitación de Honoʻura a ver a una mujer ya muerta.
+
 ## v0.6.97 · 2026-12-15 · Antiguo Tahití, nuevos textos
 
 - Biblioteca: Antiguo Tahití suma las tres últimas leyendas del libro (textos 65 a 67): el gran moʻo de Fautauʻa, Moʻo-tua-raha y Taruia de Tahití. Se completa así la sección «Chants and legends» de Teuira Henry, de la creación del mundo a Taruia (pp. 336–632), en sesenta y siete textos. Introducción, edición, ficha de la fuente y hoja de ruta al día.
