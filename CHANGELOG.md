@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## v0.6.71 · 2026-12-14 · Combate de Adán y Eva contra Satanás (selección)
+
+- En el estante «Etiopía», catorce capítulos del Combate de Adán y Eva contra Satanás, traducidos por el proyecto desde la versión inglesa de S. C. Malan (1882): la Cueva de los Tesoros, la promesa de los cinco días y medio, el oro, el incienso y la mirra, la muerte de Abel, la muerte de Adán, Genun y la música, el cuerpo de Adán llevado por Sem y Melquisedec, los Magos.
+- Notas del proyecto con las citas bíblicas; la polémica antijudía del libro IV se señala.
+- La fuente «Combate de Adán y Eva contra Satanás» se añade al catálogo.
+
 ## v0.6.70 · 2026-12-14 · Al-Hallaj, Kitab al-Tawasin (selección)
 
 - En el estante «Islam», tres capítulos del Kitab al-Tawasin de al-Hallaj traducidos por el proyecto desde el árabe: la lámpara, la comprensión (la mariposa y la llama), la eternidad y el equívoco (Iblis que no se prosterna).

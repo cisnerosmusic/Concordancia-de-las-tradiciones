@@ -1,6 +1,6 @@
 # Atlas Comparado de las Culturas: texto completo
 
-Versión 0.6.70 (2026-12-13). Autor: Ernesto Cisneros Cino. Licencia de la obra del proyecto: CC BY 4.0. Fuente: https://concordancia.ernestocisneros.art
+Versión 0.6.71 (2026-12-13). Autor: Ernesto Cisneros Cino. Licencia de la obra del proyecto: CC BY 4.0. Fuente: https://concordancia.ernestocisneros.art
 
 Este archivo reúne solo la obra del proyecto (fichas, fuentes, escuelas, preguntas y comparaciones): no reproduce los textos de terceros de uso no comercial. Las menciones del Talmud, el Documento de Damasco o el Zhuangzi que aparecen aquí son referencias y resúmenes del proyecto, no esos textos.
 
@@ -4013,6 +4013,15 @@ Cautela: Cuatro contextos sin relación entre sí; Maquiavelo y Hobbes no conoci
 - Autoría: Anónimo.
 - Contexto: Reúne milagros de Jesús niño tomados del Protoevangelio, de Tomás y del Pseudo-Mateo. Podría remontarse a una fuente siríaca del siglo VI, pero los dos únicos manuscritos árabes son de 1299 y de los siglos XV–XVI; muestran influencia del Corán. No es seguro que existiera antes del islam.
 - Texto: Traducción de 1697 (H. Sike), dominio público. En la Biblioteca, completo en traducción del proyecto desde A. Walker (1886), con introducción de contexto.
+
+## Combate de Adán y Eva contra Satanás
+
+- Tradición: Cristianismo
+- Fecha: c. 500–600 d. C.
+- Lengua: Ge’ez (traducido del árabe)
+- Autoría: Obra cristiana anónima, quizá escrita en Egipto; se conserva en la Iglesia de Etiopía.
+- Contexto: Historia del mundo de Adán a Cristo: la Cueva de los Tesoros, las apariciones de Satanás, la promesa de los cinco mil quinientos años, el cuerpo de Adán enterrado en el Gólgota por Sem y Melquisedec.
+- Texto: Selección en la Biblioteca, traducida por el proyecto desde la versión inglesa de S. C. Malan (1882), de dominio público.
 
 ## Targum Pseudo-Jonatán
 

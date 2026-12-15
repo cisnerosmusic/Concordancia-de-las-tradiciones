@@ -104,6 +104,12 @@
    "edicion": "Bundahishn, traducción del proyecto desde la versión inglesa de E. W. West (Sacred Books of the East 5, 1880)",
    "licencia_original": "Texto inglés de West, de dominio público, según la transcripción digital de Joseph H. Peterson (avesta.org). Traducción del proyecto, revisable"
   },
+  "cae": {
+   "clase": "proyecto",
+   "nota": "Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Malan (1882), de dominio público.",
+   "edicion": "El libro de Adán y Eva, también llamado Combate de Adán y Eva contra Satanás, selección de catorce capítulos de los cuatro libros. Traducción del proyecto desde la versión inglesa de S. C. Malan, The Book of Adam and Eve, also called the Conflict of Adam and Eve with Satan (Londres, 1882), hecha sobre la edición etíope de E. Trumpp, según el escaneo de Internet Archive. La división en libros y capítulos es de Malan; los títulos de los capítulos son del proyecto",
+   "licencia_original": "Versión inglesa de Malan (1882), de dominio público. Traducción del proyecto (CC BY 4.0), revisable"
+  },
   "cdd": {
    "clase": "nc",
    "nota": "Traducción del proyecto desde R. H. Charles (1913, dominio público) en la transcripción del Wesley Center for Applied Theology, que solo permite uso personal o académico no comercial.",

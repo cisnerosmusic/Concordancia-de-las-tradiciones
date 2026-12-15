@@ -2554,6 +2554,17 @@
   "tx": "Selección de 38 capítulos en la Biblioteca, traducida por el proyecto desde la versión inglesa de E. A. W. Budge (1922), de dominio público."
  },
  {
+  "id": "combate",
+  "n": "Combate de Adán y Eva contra Satanás",
+  "l": "cri",
+  "a": 500,
+  "b": 600,
+  "lg": "Ge’ez (traducido del árabe)",
+  "au": "Obra cristiana anónima, quizá escrita en Egipto; se conserva en la Iglesia de Etiopía.",
+  "cx": "Historia del mundo de Adán a Cristo: la Cueva de los Tesoros, las apariciones de Satanás, la promesa de los cinco mil quinientos años, el cuerpo de Adán enterrado en el Gólgota por Sem y Melquisedec.",
+  "tx": "Selección en la Biblioteca, traducida por el proyecto desde la versión inglesa de S. C. Malan (1882), de dominio público."
+ },
+ {
   "id": "kalev",
   "n": "Kalevala",
   "l": "nor",

@@ -90,6 +90,7 @@ CC BY 4.0 (obra del proyecto): uso libre, incluso comercial, citando la autoría
 | `biblioteca/bdr/` | Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Bellows (1923), de dominio público. |
 | `biblioteca/ber/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
 | `biblioteca/bun/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
+| `biblioteca/cae/` | Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Malan (1882), de dominio público. |
 | `biblioteca/ciro/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
 | `biblioteca/cor/` | Traducción del proyecto desde textos de dominio público (vía fawazahmed0/quran-api, Unlicense). |
 | `biblioteca/cul/` | Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Lady Charlotte Guest (1838–1849), de dominio público. |
