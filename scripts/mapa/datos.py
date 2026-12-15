@@ -552,6 +552,18 @@ Z += [
  ['tiwa','Tiwanaku',500,1000,0,0,0,0,'ame','h','Ciudad y estado del altiplano junto al lago Titicaca, con apogeo entre 500 y 900. Su influencia llegó al desierto de Atacama; los incas tuvieron sus ruinas por lugar sagrado de origen.'],
  ['casr','Cultura Casarabe',500,1400,0,0,0,0,'ame','h','En los Llanos de Mojos (Bolivia), asentamientos con plataformas, pirámides de tierra, calzadas y canales, revelados con lídar en 2022: un urbanismo de baja densidad en plena Amazonía.'],
  ['chim','Reino chimú',900,1470,0,0,0,0,'ame','h','Reino de la costa norte de Perú con capital en Chan Chan, la mayor ciudad de barro de la América prehispánica. Los incas lo conquistan hacia 1470.'],
+ ['vald','Cultura Valdivia',-3800,-1500,0,0,0,0,'ame','h','Aldeas de la costa de Ecuador (Santa Elena y Manabí) con una de las cerámicas más antiguas de América y figurillas femeninas de piedra y barro. Contorno aproximado.'],
+ ['para','Paracas',-800,100,0,0,0,0,'ame','h','Cultura de la costa sur de Perú, conocida por sus necrópolis con fardos funerarios envueltos en mantos bordados; Nasca es su heredera. Fechas aproximadas; contorno aproximado.'],
+ ['chch','Chachapoyas',800,1470,0,0,0,0,'ame','h','Pueblos de los bosques nublados del noreste de Perú, con la fortaleza de Kuélap y sarcófagos en acantilados. Los incas los someten hacia 1470. Contorno aproximado.'],
+ ['sagu','Cultura de San Agustín',1,900,0,0,0,0,'ame','d','Estatuas de piedra y montículos funerarios en el alto Magdalena (Colombia); las fechas de su apogeo se discuten. Contorno aproximado.'],
+ ['muis','Muiscas',600,1537,0,0,0,0,'ame','h','Cacicazgos del altiplano de Bogotá y Tunja, unidos en dos grandes confederaciones (el zipa y el zaque). Su rito de la laguna de Guatavita dio origen a la leyenda de El Dorado. Conquistados por Jiménez de Quesada en 1537. Contorno aproximado.'],
+ ['tair','Taironas',900,1600,0,0,0,0,'ame','h','Pueblos de la Sierra Nevada de Santa Marta (Colombia), con ciudades de terrazas de piedra como Ciudad Perdida; los koguis, arhuacos y wiwas actuales son sus descendientes. Contorno aproximado.'],
+ ['mpre','Maya preclásico',-1000,250,0,0,0,0,'ame','h','Primeras ciudades mayas de la cuenca del Mirador (Petén), como Nakbé y El Mirador, con grandes pirámides y calzadas antes de la época clásica. Contorno aproximado.'],
+ ['mpos','Maya posclásico del norte',950,1546,0,0,0,0,'ame','h','Chichén Itzá y luego Mayapán dominan el norte de Yucatán; tras la caída de Mayapán (hacia 1441) la península se reparte en provincias hasta la conquista española (1527 a 1546). Contorno aproximado.'],
+ ['zapo','Zapotecas (Monte Albán)',-500,850,0,0,0,0,'ame','h','Estado del valle de Oaxaca con capital en Monte Albán, una de las primeras ciudades de Mesoamérica, con inscripciones en escritura zapoteca. Contorno aproximado.'],
+ ['mixt','Señoríos mixtecos',900,1522,0,0,0,0,'ame','h','Reinos de la Mixteca, como Tilantongo, cuyos códices pintados narran genealogías y hazañas, entre ellas las del señor Ocho Venado. Contorno aproximado.'],
+ ['tolt','Toltecas (Tula)',900,1150,0,0,0,0,'ame','d','Estado con capital en Tula (Hidalgo). Los mexicas los recordaron como modelo de civilización; su extensión real se discute. Contorno aproximado.'],
+ ['pure','Purépechas (reino tarasco)',1300,1530,0,0,0,0,'ame','h','Reino de Michoacán con capital en Tzintzuntzan, rival que los mexicas nunca vencieron; cae ante los españoles hacia 1530. Contorno aproximado.'],
 ]
 
 E += [
@@ -611,12 +623,15 @@ OCE_E={'himk','dsnk','budj','kjk','nhs','xav','kkr','shk','carl','chvh','nzl','t
 OCE_R={'kfm','arw','tupg','tupn','thlr','trt','aus','lap','pol1','pol2','pol3','pol4','amp'}
 E=[e+[0.5] if e[0] in OCE_E else e for e in E]
 R=[r+[0.5] if r[0] in OCE_R else r for r in R]
-ERAS = [[-320000,-10000,'Paleolítico · costas actuales: el mar estaba más bajo'],[-10000,-3500,'Holoceno: primeras cerámicas, ganado y cultivos'],[-3500,-2000,'Bronce antiguo'],[-2000,-1550,'Bronce medio'],[-1550,-1150,'Bronce reciente'],[-1150,-1000,'Hierro I'],[-1000,-586,'Hierro II: Asiria y Babilonia, la India védica, los Zhou'],[-586,-332,'Imperio persa; el Buda y Confucio'],[-332,-63,'Época helenística; los Maurya y los Han'],[-63,330,'Roma, los Kushán y los Han'],[330,632,'Antigüedad tardía'],[632,1450,'Califatos y Edad Media'],[1450,1760,'Imperios oceánicos y de la pólvora; Reforma'],[1760,1851,'Revolución Industrial']]
+ERAS = [[-320000,-10000,'Paleolítico'],[-10000,-3500,'Holoceno: primeras cerámicas, ganado y cultivos'],[-3500,-2000,'Bronce antiguo'],[-2000,-1550,'Bronce medio'],[-1550,-1150,'Bronce reciente'],[-1150,-1000,'Hierro I'],[-1000,-586,'Hierro II: Asiria y Babilonia, la India védica, los Zhou'],[-586,-332,'Imperio persa; el Buda y Confucio'],[-332,-63,'Época helenística; los Maurya y los Han'],[-63,330,'Roma, los Kushán y los Han'],[330,632,'Antigüedad tardía'],[632,1450,'Califatos y Edad Media'],[1450,1760,'Imperios oceánicos y de la pólvora; Reforma'],[1760,1851,'Revolución Industrial']]
 
 GR = {'mes':'Mesopotamia','egi':'Egipto y Nubia','lev':'Levante: Canaán, Israel y Judá','ana':'Anatolia','ira':'Irán','gre':'Grecia y Roma','ara':'Arabia e islam','ind':'India','chi':'China y Asia central','ame':'América','eur':'Europa','nor':'Europa atlántica, celta y nórdica','rus':'Rusia','col':'Colonias europeas','afr':'África','oce':'Oceanía','jap':'Japón'}
 
+# Tipo de zona: 'p' estado o entidad política; 'c' cultura arqueológica o pueblo sin estado centralizado
+CULT={'isr0','ind','ved','olm','tai','meg','bno','hal','lat','gal','bri','bri2','gae','pic','ger1','ger2','vik','sapm','tich','nok','urew','djen','abor','ngui','tosa','socy','hawi','rapn','maor','pvp','adhw','misi','chac','cara','chav','nasc','moch','casr','jomn','yayo','epij','sats','ainu','vald','para','chch','sagu','muis','tair','mpre'}
 ZJ=json.load(open('/home/claude/mapbuild/zonas.json'))
-Z=[[z[0],z[1],z[2],z[3],ZJ[z[0]]['lab'][0],ZJ[z[0]]['lab'][1],ZJ[z[0]]['d'],ZJ[z[0]]['bb'],z[8],z[9],z[10]] for z in Z]
+assert CULT<={z[0] for z in Z}, CULT-{z[0] for z in Z}
+Z=[[z[0],z[1],z[2],z[3],ZJ[z[0]]['lab'][0],ZJ[z[0]]['lab'][1],ZJ[z[0]]['d'],ZJ[z[0]]['bb'],z[8],z[9],z[10],'c' if z[0] in CULT else 'p'] for z in Z]
 out = {'v':2,'Z':Z,'E':E,'R':R,'ERAS':ERAS,'GR':GR}
 txt = json.dumps(out, ensure_ascii=False, separators=(',',':'))
 assert '—' not in txt
