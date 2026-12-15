@@ -1,5 +1,12 @@
 # Registro de cambios
 
+## v0.6.79 · 2026-12-14 · Kebra Nagast, texto completo
+
+- En la Biblioteca, los capítulos 107–117 del Kebra Nagast junto con el colofón, traducidos por el proyecto desde la versión inglesa de Budge (1922). La obra queda completa, con sus 117 capítulos.
+- La introducción describe ahora también la segunda mitad del libro; el estante pasa a llamarse «Kebra Nagast».
+- En los capítulos 96–106 se quitan los corchetes de Budge, que la introducción dice integrar en la frase sin marcarlos.
+- En el capítulo 42 se restituye el comienzo del mandamiento sobre el falso juramento, que faltaba en el texto extraído (la versión 0.6.78 ya lo corrigió).
+
 ## v0.6.78 · 2026-12-14 · Kebra Nagast, nuevos capítulos
 
 - En la Biblioteca, los capítulos 96–106 del Kebra Nagast, traducidos por el proyecto desde la versión inglesa de Budge (1922). La obra queda con 106 de sus 117 capítulos.
