@@ -119,6 +119,7 @@ CC BY 4.0 (obra del proyecto): uso libre, incluso comercial, citando la autoría
 | `biblioteca/kal/` | Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Bhikkhu Sujato (SuttaCentral, CC0), cotejada con el pali. |
 | `biblioteca/kalv/` | Traducción del proyecto (CC BY 4.0) desde el finés de 1849, con la versión inglesa de Kirby (1907), ambos de dominio público. |
 | `biblioteca/keb/` | Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Budge (1922), de dominio público. |
+| `biblioteca/kml/` | Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Liliʻuokalani (1897), de dominio público. |
 | `biblioteca/koj/` | Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Chamberlain (1882), de dominio público. |
 | `biblioteca/ldm/` | Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Renouf y Naville (1904), de dominio público. |
 | `biblioteca/lok/` | Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Bellows (1923), de dominio público. |

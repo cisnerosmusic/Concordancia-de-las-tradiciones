@@ -58,6 +58,7 @@ BIBLIOTECA={
  'eur':('proyecto','Traducción del proyecto (CC BY 4.0) desde el griego (dominio público); codificación de Perseus (CC BY-SA).'),
  'apul':('proyecto','Traducción del proyecto (CC BY 4.0) desde el latín (dominio público); codificación de Perseus (CC BY-SA).'),
  'koj':('proyecto','Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Chamberlain (1882), de dominio público.'),
+ 'kml':('proyecto','Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Liliʻuokalani (1897), de dominio público.'),
  'grey':('proyecto','Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Grey (1855), de dominio público.'),
  'kalv':('proyecto','Traducción del proyecto (CC BY 4.0) desde el finés de 1849, con la versión inglesa de Kirby (1907), ambos de dominio público.'),
  'kalfi':('dp','Texto finés de la Kalevala de 1849 (Proyecto Gutenberg 7000), de dominio público.'),

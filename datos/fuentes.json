@@ -699,6 +699,18 @@
   "tx": "Los siete relatos del ciclo mítico, completos en la Biblioteca (traducción del proyecto desde el inglés de 1855)."
  },
  {
+  "id": "kumul",
+  "n": "Kumulipo",
+  "l": "oce",
+  "a": 1700,
+  "b": 1897,
+  "pre": 1700,
+  "lg": "Hawaiano",
+  "au": "Canto genealógico atribuido al bardo Keaulumoku, compuesto hacia 1700 para el jefe Kaʻīʻīmamao; impreso en 1889 por el rey Kalākaua y traducido al inglés en 1897 por la reina Liliʻuokalani.",
+  "cx": "La creación hawaiana: de la noche primordial nacen por parejas los seres del mar, de la tierra y del aire, después los dioses Kāne y Kanaloa y los primeros humanos; siguen las genealogías de los jefes.",
+  "tx": "Las eras 1 a 8 en la Biblioteca, traducidas por el proyecto desde la versión inglesa de Liliʻuokalani (1897)."
+ },
+ {
   "id": "dcp",
   "n": "Dhammacakkappavattana Sutta (SN 56.11)",
   "l": "ind",

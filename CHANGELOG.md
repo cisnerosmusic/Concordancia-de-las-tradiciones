@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## v0.6.62 · 2026-12-14 · Kumulipo (eras 1 a 8)
+
+- En el estante «Oceanía», las ocho primeras eras del Kumulipo, el canto hawaiano de la creación, traducidas por el proyecto desde la versión inglesa de la reina Liliʻuokalani (1897): la noche primordial, el nacimiento por parejas de los seres del mar y de la tierra, los dioses Kāne y Kanaloa, los primeros humanos y el día.
+- Notas del proyecto sobre los nombres hawaianos, los juegos de palabras del canto y las equivalencias dudosas de la traducción inglesa.
+- La fuente «Kumulipo» se añade al catálogo.
+
 ## v0.6.61 · 2026-12-14 · Lucrecio, libros I y V
 
 - En el estante «Grecia y Roma», los libros I y V de De la naturaleza de las cosas de Lucrecio, completos, traducidos por el proyecto desde el latín con ayuda de la versión inglesa de Munro, con el texto latino de Wikisource en paralelo: los átomos, el vacío y el universo infinito; el nacimiento del mundo, de la vida y de la civilización.
