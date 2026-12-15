@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## v0.6.88 · 2026-12-15 · Antiguo Tahití, nuevos textos
+
+- En la Biblioteca, siete textos más de Ancient Tahiti (Teuira Henry, 1928): los templos que funda Rua-hatu después del diluvio; el viaje de Tane y su lucha con Atea; la canoa de Tumu-nui; Ru y Hina exploran la tierra; el canto sagrado de la canoa de Ru; Hina, que entra en la luna; el circuito tahitiano de navegación.
+
 ## v0.6.87 · 2026-12-15 · Antiguo Tahití, nuevos textos
 
 - En la Biblioteca, nueve textos más de Ancient Tahiti (Teuira Henry, 1928): el descubrimiento del fuego por fricción; Maui, sumo sacerdote y profeta; el lazo de Maui al sol; Tahití el pez, con el pregón de sus partes y las pullas entre tahitianos y raiateanos; la partida del pez desde Raʻiatea; el corte de sus tendones por Tafaʻi; la versión tuamotu; la migración de los dioses a Moʻorea y Tahití.
