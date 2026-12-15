@@ -1,5 +1,12 @@
 # Registro de cambios
 
+## v0.7.0 · 2026-12-15 · El mapa: historias narradas, comparar fechas, estepa y Sudeste asiático
+
+- Mapa: «Narrar» recorre cinco historias paso a paso, con texto, fecha y encuadre en cada etapa: el poblamiento del Pacífico, los primeros americanos, la expansión bantú, el camino del budismo y la expansión del islam. Se definen en `scripts/mapa/datos.py` (lista `N`), que comprueba que cada paso apunte a una zona, un acontecimiento o una ruta existentes.
+- Mapa: «Comparar fechas» fija el año visible; al mover la línea del tiempo, las zonas de ese año que ya no están se dibujan con línea de puntos, mientras el panel enumera lo que solo existe en cada una de las dos fechas.
+- Mapa: dos grupos nuevos. Estepa euroasiática: Yamnaya, Andrónovo, escitas, xiongnu, kaganato túrquico, Horda de Oro. Sudeste asiático: Đông Sơn, Funán, Chenla, Angkor, Champa, reino vietnamita, Pagan, Srivijaya, Majapahit, Ayutthaya. En Oceanía, la cultura lapita. Contornos aproximados, como dicen sus fichas.
+- Mapa: cuatro etapas nuevas del budismo: Sri Lanka (según sus crónicas), An Shigao en Luoyang (148), Corea (372) y el Tíbet (tradición del siglo VII).
+
 ## v0.6.99 · 2026-12-15 · El mapa: estados y culturas, Mesoamérica y los Andes, costas antiguas
 
 - Mapa: botones «Todo», «Estados» y «Culturas». Cada zona lleva ahora su tipo (estado o entidad política; cultura arqueológica o pueblo sin estado centralizado), que se fija en `scripts/mapa/datos.py`.
