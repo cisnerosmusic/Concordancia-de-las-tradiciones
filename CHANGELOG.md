@@ -1,5 +1,13 @@
 # Registro de cambios
 
+## v0.8.6 · 2026-12-15 · Lenguas de lo sagrado: ocho lenguas
+
+- Lenguas: «Lenguas de lo sagrado» pasa de una a ocho lenguas con su vida por tramos: geʽez, copto, siríaco clásico, hebreo (con su renacimiento como lengua hablada), avéstico, pali, latín y eslavo eclesiástico. Clasificación y códigos de Glottolog 5.4; cada tramo con su fuente, consultada en línea: Peust (1999), Skjærvø (Encyclopaedia Iranica, 2006), Cantera (Oral Tradition, 2022), Draguet (New Catholic Encyclopedia), Von Hinüber (Encyclopedia of Buddhism), la Columbia Encyclopedia, la Encyclopedia of Ukraine, la Academia de la Lengua Hebrea y la constitución Sacrosanctum Concilium (1963). Lo discutido se dice: cuándo dejó de hablarse el copto, si el hebreo misnaico fue lengua hablada, cuándo el latín dejó de ser lengua materna. El sánscrito entra con su clasificación y sin tramos, a falta de una fuente académica consultable que los fije.
+- Mapa del capítulo: seis usos nuevos como puntos de referencia (la liturgia copta, el siríaco de Edesa, la misión de Cirilo y Metodio en Moravia, la puesta por escrito del canon pali según la tradición theravāda, la recitación del Yasna por los parsis de la India, el latín tras el Concilio Vaticano II).
+- Líneas de vida: cada tramo se coloca en su fecha (antes se encadenaban desde el principio de la escala), la escala empieza en el 1600 a. C. y los tramos sin fechas seguras se reparten el hueco que les corresponde, rayados.
+- Capítulo: nueva ilustración de cabecera, dos personas que se hablan y unos hilos dorados que recorren el globo; también en la imagen de respaldo de todas las cabeceras.
+- Septuaginta: se comprobó que `biblioteca/lxx/` no trae el texto griego de Enoc (38 libros del canon hebreo, sin los apéndices de Swete).
+
 ## v0.8.5 · 2026-12-15 · El mundo en lenguajes: 1 Enoc en tres lenguas
 
 - Lenguas (piloto B): primer caso real del catálogo. 1 Enoc en arameo, griego y geʽez: 10 registros de lengua con la clasificación de Glottolog 5.4 (árboles simplificados, como dice cada nota), 5 usos (composición, copias de Qumrán, traducción griega, traducción al geʽez, canon de la Iglesia etíope), 2 relaciones de traducción marcadas como discutidas, 3 testimonios (los fragmentos arameos de Qumrán, el códice griego de Panópolis, los manuscritos de la edición de Dillmann) y 7 fuentes. Lo que no se sabe se declara con su motivo.

@@ -67,6 +67,121 @@
    "localizador": "capítulo 1, «Introduction»",
    "licencia": "derechos reservados: se cita y se resume",
    "consulta": "2026-12-15"
+  },
+  {
+   "id": "peust1999",
+   "autoria": "Peust, Carsten",
+   "titulo": "Egyptian Phonology: An Introduction to the Phonology of a Dead Language",
+   "edicion": "Gotinga: Peust & Gutschmidt (Monographien zur Ägyptischen Sprache 2)",
+   "anio": 1999,
+   "localizador": "§ 2.1.6 (cuadro de lenguas por época) y § 2.2 («Late Coptic»)",
+   "enlace": "https://digi.ub.uni-heidelberg.de/diglit/peust1999",
+   "licencia": "derechos reservados: se cita y se resume; consultable en línea en la biblioteca digital de Heidelberg",
+   "consulta": "2026-12-15"
+  },
+  {
+   "id": "skjaervo2006",
+   "autoria": "Skjærvø, Prods Oktor",
+   "titulo": "Iran vi. Iranian languages and scripts (1) Earliest evidence",
+   "edicion": "Encyclopaedia Iranica, vol. XIII, fasc. 4, pp. 345–348",
+   "anio": 2006,
+   "enlace": "https://www.iranicaonline.org/?p=3811",
+   "licencia": "derechos reservados: se cita y se resume",
+   "consulta": "2026-12-15"
+  },
+  {
+   "id": "cantera2022",
+   "autoria": "Cantera, Alberto",
+   "titulo": "On the Edge between Literacy and Orality: Manuscripts and Performance of the Zoroastrian Long Liturgy",
+   "edicion": "Oral Tradition, vol. 35, n.º 2, pp. 211–250",
+   "anio": 2022,
+   "localizador": "sección 1, pp. 211–212",
+   "enlace": "https://oraltradition.org/?p=11049",
+   "licencia": "derechos reservados: se cita y se resume",
+   "consulta": "2026-12-15"
+  },
+  {
+   "id": "draguet-nce",
+   "autoria": "Draguet, R.",
+   "titulo": "Syriac Language and Literature",
+   "edicion": "New Catholic Encyclopedia, en Encyclopedia.com",
+   "anio": {
+    "desconocido": "la página no da la edición ni el año"
+   },
+   "enlace": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/syriac-language-and-literature",
+   "licencia": "derechos reservados: se cita y se resume",
+   "consulta": "2026-12-15"
+  },
+  {
+   "id": "columbia-eslavo",
+   "autoria": "The Columbia Encyclopedia",
+   "titulo": "Church Slavonic",
+   "edicion": "The Columbia Encyclopedia, 6.ª ed., Columbia University Press, en Encyclopedia.com",
+   "anio": {
+    "desconocido": "la página no da el año de la edición; indica una actualización el 24 de agosto de 2016"
+   },
+   "enlace": "https://www.encyclopedia.com/literature-and-arts/language-linguistics-and-literary-terms/language-and-linguistics/church",
+   "licencia": "derechos reservados: se cita y se resume",
+   "consulta": "2026-12-15"
+  },
+  {
+   "id": "eu-eslavo",
+   "autoria": "Encyclopedia of Ukraine",
+   "titulo": "Church Slavonic",
+   "edicion": "Internet Encyclopedia of Ukraine",
+   "anio": {
+    "desconocido": "la página no da el año"
+   },
+   "enlace": "https://www.encyclopediaofukraine.com/pages/C/H/ChurchSlavonic.htm",
+   "licencia": "derechos reservados: se cita y se resume",
+   "consulta": "2026-12-15"
+  },
+  {
+   "id": "hinuber-pali",
+   "autoria": "Hinüber, Oskar von",
+   "titulo": "Pali, Buddhist Literature in",
+   "edicion": "Encyclopedia of Buddhism, en Encyclopedia.com",
+   "anio": {
+    "desconocido": "la página no da el año ni la edición"
+   },
+   "enlace": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/pali-buddhist-literature",
+   "licencia": "derechos reservados: se cita y se resume",
+   "consulta": "2026-12-15"
+  },
+  {
+   "id": "academia-hebreo-misnico",
+   "autoria": "Academia de la Lengua Hebrea",
+   "titulo": "Mishnaic Hebrew",
+   "edicion": "sitio de la Academia de la Lengua Hebrea (en inglés)",
+   "anio": {
+    "desconocido": "la página no da el año"
+   },
+   "enlace": "https://en.hebrew-academy.org.il/?p=129",
+   "licencia": "derechos reservados: se cita y se resume",
+   "consulta": "2026-12-15"
+  },
+  {
+   "id": "academia-ben-yehuda",
+   "autoria": "Academia de la Lengua Hebrea",
+   "titulo": "Eliezer Ben-Yehuda",
+   "edicion": "sitio de la Academia de la Lengua Hebrea (en inglés)",
+   "anio": {
+    "desconocido": "la página no da el año"
+   },
+   "enlace": "https://en.hebrew-academy.org.il/?p=85",
+   "licencia": "derechos reservados: se cita y se resume",
+   "consulta": "2026-12-15"
+  },
+  {
+   "id": "sacrosanctum1963",
+   "autoria": "Concilio Vaticano II",
+   "titulo": "Sacrosanctum Concilium. Constitución sobre la sagrada liturgia",
+   "edicion": "texto en el sitio de la Santa Sede",
+   "anio": 1963,
+   "localizador": "artículos 36 y 54",
+   "enlace": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19631204_sacrosanctum-concilium_en.html",
+   "licencia": "documento oficial de la Santa Sede: se cita y se resume",
+   "consulta": "2026-12-15"
   }
  ],
  "geometrias": [
@@ -121,6 +236,84 @@
     "tropper2021"
    ],
    "nota": "La región de Aksum, como referencia para el norte de Etiopía."
+  },
+  {
+   "id": "egipto",
+   "tipo": "punto",
+   "coords": [
+    31.2,
+    27.0
+   ],
+   "precision": "generalizada",
+   "fuentes": [
+    "peust1999"
+   ],
+   "nota": "Egipto, como referencia general: la liturgia copta se celebra en todo el país."
+  },
+  {
+   "id": "edesa",
+   "tipo": "punto",
+   "coords": [
+    38.79,
+    37.15
+   ],
+   "precision": "aproximada",
+   "fuentes": [
+    "draguet-nce"
+   ],
+   "nota": "Edesa (hoy Şanlıurfa, Turquía), capital de Osroene."
+  },
+  {
+   "id": "moravia",
+   "tipo": "punto",
+   "coords": [
+    17.4,
+    49.1
+   ],
+   "precision": "generalizada",
+   "fuentes": [
+    "eu-eslavo"
+   ],
+   "nota": "Gran Moravia, como referencia: no se sabe en qué lugar exacto se tradujeron los textos."
+  },
+  {
+   "id": "anuradhapura",
+   "tipo": "punto",
+   "coords": [
+    80.4,
+    8.35
+   ],
+   "precision": "generalizada",
+   "fuentes": [
+    "hinuber-pali"
+   ],
+   "nota": "Sri Lanka; Anuradhapura, la capital de entonces, como referencia."
+  },
+  {
+   "id": "bombay",
+   "tipo": "punto",
+   "coords": [
+    72.88,
+    19.08
+   ],
+   "precision": "generalizada",
+   "fuentes": [
+    "cantera2022"
+   ],
+   "nota": "India, donde viven los parsis; Bombay (Mumbai) como referencia."
+  },
+  {
+   "id": "roma",
+   "tipo": "punto",
+   "coords": [
+    12.45,
+    41.9
+   ],
+   "precision": "aproximada",
+   "fuentes": [
+    "sacrosanctum1963"
+   ],
+   "nota": "Roma, Ciudad del Vaticano."
   }
  ],
  "escrituras": [],
@@ -330,6 +523,401 @@
     "obra:lxx",
     "obra:grc"
    ]
+  },
+  {
+   "id": "egipcia",
+   "nombre": "Lengua egipcia",
+   "modalidad": "oral",
+   "nivel": "rama",
+   "padre": "afroasiatica",
+   "externos": {
+    "glottolog": "egyp1245"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
+   },
+   "enlaces": [
+    "mapa:egi"
+   ]
+  },
+  {
+   "id": "copto",
+   "nombre": "Copto",
+   "modalidad": "oral",
+   "nivel": "lengua",
+   "padre": "egipcia",
+   "externos": {
+    "glottolog": "copt1239",
+    "iso639_3": "cop"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
+   },
+   "endonimo": "ⲙⲉⲧⲣⲉⲙⲛ̀ⲭⲏⲙⲓ",
+   "estados": [
+    {
+     "estado": "viva",
+     "intervalo": {
+      "desde": 250,
+      "hasta": 1400,
+      "aprox": true
+     },
+     "fuentes": [
+      "peust1999"
+     ],
+     "nota": "Lengua hablada preferida de Egipto entre 250 y 700, según el cuadro de Peust; desde 700 convive con el árabe hablado. Cuándo dejó de hablarse es discutido: O'Leary lo sitúa en los siglos XIII y XIV; testimonios de fiabilidad dudosa lo alargan hasta el XVII en el Alto Egipto."
+    },
+    {
+     "estado": "solo_ritual",
+     "intervalo": {
+      "desde": 1400,
+      "hasta": "hoy",
+      "aprox": true
+     },
+     "fuentes": [
+      "peust1999"
+     ],
+     "nota": "Se extingue como lengua hablada y sigue hasta hoy como lengua litúrgica de la Iglesia copta; Peust compara su papel con el del latín en la Iglesia católica."
+    }
+   ],
+   "enlaces": [
+    "obra:cop",
+    "ficha:lengua",
+    "mapa:egi"
+   ],
+   "nota": "Última etapa de la lengua egipcia, escrita con un alfabeto tomado del griego. Glottolog la marca como extinta."
+  },
+  {
+   "id": "siriaco",
+   "nombre": "Siríaco clásico",
+   "modalidad": "oral",
+   "nivel": "lengua",
+   "padre": "aramea",
+   "externos": {
+    "glottolog": "clas1252",
+    "iso639_3": "syc"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
+   },
+   "endonimo": "ܠܫܢܐ ܣܘܪܝܝܐ",
+   "estados": [
+    {
+     "estado": "viva",
+     "intervalo": {
+      "desde": 1,
+      "hasta": 900,
+      "aprox": true
+     },
+     "fuentes": [
+      "draguet-nce"
+     ],
+     "nota": "Surge como dialecto arameo propio de Edesa a comienzos del siglo I; en el siglo IX el árabe empieza a sustituirlo en el habla popular."
+    },
+    {
+     "estado": "culta",
+     "intervalo": {
+      "desde": 900,
+      "hasta": "hoy",
+      "aprox": true
+     },
+     "fuentes": [
+      "draguet-nce"
+     ],
+     "nota": "Su papel se reduce poco a poco al de lengua litúrgica y de estudio. Otras variedades arameas se siguen hablando, pero no son el siríaco clásico."
+    }
+   ],
+   "enlaces": [
+    "ficha:lengua"
+   ],
+   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Glottolog lo marca como extinto y usado solo como segunda lengua."
+  },
+  {
+   "id": "hebrea",
+   "nombre": "Hebreo",
+   "modalidad": "oral",
+   "nivel": "lengua",
+   "padre": "semitica-occidental",
+   "externos": {
+    "glottolog": "hebr1246"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
+   },
+   "estados": [
+    {
+     "estado": "viva",
+     "intervalo": {
+      "desconocido": "se habla desde la Antigüedad; las cartas de la revuelta de Bar Kojba (132–135) aún muestran el hebreo misnaico como lengua hablada"
+     },
+     "fuentes": [
+      "academia-hebreo-misnico"
+     ]
+    },
+    {
+     "estado": "culta",
+     "intervalo": {
+      "desde": 135,
+      "hasta": 1880,
+      "aprox": true
+     },
+     "fuentes": [
+      "academia-hebreo-misnico",
+      "academia-ben-yehuda"
+     ],
+     "nota": "Tras la derrota de la revuelta de Bar Kojba, el hebreo misnaico queda solo como lengua literaria; sigue siendo la lengua de la oración y del estudio. Si el hebreo misnaico llegó a hablarse es una cuestión debatida: Abraham Geiger sostuvo que fue siempre una lengua artificial."
+    },
+    {
+     "estado": "revitalizada",
+     "intervalo": {
+      "desde": 1880,
+      "hasta": "hoy",
+      "aprox": true
+     },
+     "fuentes": [
+      "academia-ben-yehuda"
+     ],
+     "nota": "Vuelve a hablarse entre finales del siglo XIX y comienzos del XX, con Eliezer Ben-Yehuda (1858–1922) como pionero; hoy es la lengua oficial de Israel."
+    }
+   ],
+   "enlaces": [
+    "obra:heb",
+    "ficha:lengua"
+   ],
+   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Glottolog separa el hebreo antiguo del moderno (hebr1245)."
+  },
+  {
+   "id": "indoiranias",
+   "nombre": "Lenguas indoiranias",
+   "modalidad": "oral",
+   "nivel": "rama",
+   "padre": "indoeuropea",
+   "externos": {
+    "glottolog": "indo1320"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
+   },
+   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios."
+  },
+  {
+   "id": "avestico",
+   "nombre": "Avéstico",
+   "modalidad": "oral",
+   "nivel": "lengua",
+   "padre": "indoiranias",
+   "externos": {
+    "glottolog": "aves1237",
+    "iso639_3": "ave"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
+   },
+   "estados": [
+    {
+     "estado": "viva",
+     "intervalo": {
+      "desde": -1500,
+      "hasta": -500,
+      "aprox": true
+     },
+     "fuentes": [
+      "skjaervo2006"
+     ],
+     "nota": "El avéstico antiguo de los Gathas se fecha, probablemente, hacia la época de los himnos védicos más antiguos (mediados del II milenio a. C.); el avéstico reciente se hablaría en la primera mitad del I milenio a. C. Los textos no contienen alusiones históricas: no pueden fecharse con exactitud."
+    },
+    {
+     "estado": "solo_ritual",
+     "intervalo": {
+      "desconocido": "no se sabe cuándo dejó de hablarse; hoy se recita en la liturgia"
+     },
+     "fuentes": [
+      "cantera2022"
+     ],
+     "nota": "En la India, los sacerdotes zoroastrianos (parsis) siguen celebrando el Yasna con regularidad y recitan sus textos de memoria."
+    }
+   ],
+   "enlaces": [
+    "obra:ave",
+    "obra:gat",
+    "ficha:zaratustra",
+    "ficha:lengua"
+   ],
+   "nota": "Glottolog lo marca como extinto y usado solo como segunda lengua."
+  },
+  {
+   "id": "sanscrito",
+   "nombre": "Sánscrito",
+   "modalidad": "oral",
+   "nivel": "lengua",
+   "padre": "indoiranias",
+   "externos": {
+    "glottolog": "sans1269",
+    "iso639_3": "san"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
+   },
+   "endonimo": "संस्कृतम्",
+   "enlaces": [
+    "obra:san",
+    "obra:rig",
+    "ficha:lengua",
+    "mapa:ved"
+   ],
+   "nota": "Sin línea de vida por ahora: falta una fuente académica consultable para fechar sus tramos. Glottolog lo marca como extinto."
+  },
+  {
+   "id": "pali",
+   "nombre": "Pali",
+   "modalidad": "oral",
+   "nivel": "lengua",
+   "padre": "indoiranias",
+   "externos": {
+    "glottolog": "pali1273",
+    "iso639_3": "pli"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
+   },
+   "estados": [
+    {
+     "estado": "culta",
+     "intervalo": {
+      "desde": -100,
+      "hasta": "hoy",
+      "aprox": true
+     },
+     "fuentes": [
+      "hinuber-pali"
+     ],
+     "nota": "Según Von Hinüber, el pali es una lengua artificial que nunca fue la lengua hablada de ninguna región de la India, aunque no es una lengua «muerta». La tradición theravāda sitúa la puesta por escrito del canon en Sri Lanka en el siglo I a. C. Hoy lo usa la escuela theravāda en Sri Lanka y el Sudeste Asiático."
+    }
+   ],
+   "enlaces": [
+    "obra:pli",
+    "obra:dhp",
+    "ficha:buda",
+    "mapa:bsla"
+   ],
+   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Glottolog la marca como extinta y usada solo como segunda lengua."
+  },
+  {
+   "id": "latin",
+   "nombre": "Latín",
+   "modalidad": "oral",
+   "nivel": "lengua",
+   "padre": "indoeuropea",
+   "externos": {
+    "glottolog": "lati1261",
+    "iso639_3": "lat"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
+   },
+   "estados": [
+    {
+     "estado": "viva",
+     "intervalo": {
+      "desconocido": "la lengua de Roma se transformó poco a poco en las lenguas romances; cuándo dejó de ser lengua materna es discutido"
+     },
+     "fuentes": [
+      "glottolog"
+     ]
+    },
+    {
+     "estado": "culta",
+     "intervalo": {
+      "desconocido": "no se fija aquí desde cuándo; sigue hoy como lengua de trabajo de la Santa Sede"
+     },
+     "fuentes": [
+      "glottolog",
+      "sacrosanctum1963"
+     ],
+     "nota": "En 1963 el Concilio Vaticano II ordena conservar el latín en los ritos latinos y permite dar más espacio a la lengua materna en la misa y los sacramentos (artículos 36 y 54)."
+    }
+   ],
+   "enlaces": [
+    "ficha:lengua",
+    "mapa:rom"
+   ],
+   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Glottolog lo marca como extinto; lengua de trabajo de los documentos oficiales de la Santa Sede."
+  },
+  {
+   "id": "eslavo-eclesiastico",
+   "nombre": "Eslavo eclesiástico",
+   "modalidad": "oral",
+   "nivel": "lengua",
+   "padre": "indoeuropea",
+   "externos": {
+    "glottolog": "chur1257",
+    "iso639_3": "chu"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
+   },
+   "estados": [
+    {
+     "estado": "culta",
+     "intervalo": {
+      "desde": 863,
+      "hasta": 1700,
+      "aprox": true
+     },
+     "fuentes": [
+      "columbia-eslavo",
+      "eu-eslavo"
+     ],
+     "nota": "Lo crean Cirilo y Metodio en el siglo IX para traducir los textos de la liturgia; el año 1100 separa por convención el eslavo eclesiástico antiguo del posterior, lengua literaria de varios pueblos eslavos hasta el siglo XVIII. Nunca fue una lengua hablada."
+    },
+    {
+     "estado": "solo_ritual",
+     "intervalo": {
+      "desde": 1700,
+      "hasta": "hoy",
+      "aprox": true
+     },
+     "fuentes": [
+      "columbia-eslavo"
+     ],
+     "nota": "Sigue siendo la lengua litúrgica de la mayoría de las iglesias ortodoxas eslavas."
+    }
+   ],
+   "enlaces": [
+    "ficha:lengua",
+    "mapa:rus"
+   ],
+   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Glottolog lo marca como extinto y usado solo como segunda lengua."
   }
  ],
  "usos": [
@@ -445,6 +1033,133 @@
     "nickelsburg2001"
    ],
    "nota": "Libro del canon bíblico de la Iglesia etíope, que lo ha conservado y copiado en geʽez."
+  },
+  {
+   "id": "copto-liturgia",
+   "lengua": "copto",
+   "comunidad": "Iglesia ortodoxa copta",
+   "funcion": "culto",
+   "lugar": "egipto",
+   "intervalo": {
+    "desde": 1400,
+    "hasta": "hoy",
+    "aprox": true
+   },
+   "evidencia": "investigacion",
+   "certeza": "h",
+   "obra": "obra:cop",
+   "enlaces": [
+    "mapa:egi"
+   ],
+   "fuentes": [
+    "peust1999"
+   ],
+   "nota": "Lengua de la liturgia; la mayoría de los fieles entiende poco o nada de los textos."
+  },
+  {
+   "id": "siriaco-edesa",
+   "lengua": "siriaco",
+   "comunidad": "Cristianos de Edesa y Osroene",
+   "funcion": "literatura",
+   "lugar": "edesa",
+   "intervalo": {
+    "desde": 1,
+    "hasta": 900,
+    "aprox": true
+   },
+   "evidencia": "manuscrito",
+   "certeza": "h",
+   "enlaces": [
+    "ficha:lengua"
+   ],
+   "fuentes": [
+    "draguet-nce"
+   ],
+   "nota": "El dialecto de Edesa, que ya tenía carácter literario, se convierte en la lengua litúrgica y literaria de los cristianos de lengua aramea."
+  },
+  {
+   "id": "eslavo-moravia",
+   "lengua": "eslavo-eclesiastico",
+   "comunidad": "Misión de Cirilo y Metodio",
+   "funcion": "traduccion",
+   "lugar": "moravia",
+   "intervalo": {
+    "desde": 863,
+    "hasta": 869
+   },
+   "evidencia": "descripcion",
+   "certeza": "h",
+   "enlaces": [
+    "ficha:lengua"
+   ],
+   "fuentes": [
+    "eu-eslavo",
+    "columbia-eslavo"
+   ],
+   "nota": "En 863 el príncipe Rastislav pide misioneros a Bizancio; Cirilo crea un alfabeto (el glagolítico) y empieza a traducir textos litúrgicos. Muere en 869; Metodio continúa la obra."
+  },
+  {
+   "id": "pali-canon",
+   "lengua": "pali",
+   "comunidad": "Monjes theravāda de Sri Lanka",
+   "funcion": "composicion",
+   "lugar": "anuradhapura",
+   "intervalo": {
+    "desde": -100,
+    "hasta": -1,
+    "aprox": true
+   },
+   "evidencia": "descripcion",
+   "certeza": "t",
+   "obra": "obra:pli",
+   "enlaces": [
+    "ficha:buda",
+    "mapa:bsla"
+   ],
+   "fuentes": [
+    "hinuber-pali"
+   ],
+   "nota": "Según la tradición theravāda, el canon se pone por escrito cuando desastres diezmaron a los monjes y amenazaban la transmisión oral."
+  },
+  {
+   "id": "avestico-yasna",
+   "lengua": "avestico",
+   "comunidad": "Sacerdotes zoroastrianos (parsis) de la India",
+   "funcion": "recitacion",
+   "lugar": "bombay",
+   "intervalo": {
+    "desconocido": "se observa hoy; no se sabe desde cuándo se recita así"
+   },
+   "evidencia": "investigacion",
+   "certeza": "h",
+   "obra": "obra:ave",
+   "enlaces": [
+    "ficha:zaratustra"
+   ],
+   "fuentes": [
+    "cantera2022"
+   ],
+   "nota": "El Yasna y el Vīdēvdād se siguen celebrando con regularidad; los textos se recitan de memoria dentro del rito, no se leen de un libro."
+  },
+  {
+   "id": "latin-concilio",
+   "lengua": "latin",
+   "comunidad": "Iglesia católica de rito latino",
+   "funcion": "culto",
+   "lugar": "roma",
+   "intervalo": {
+    "desde": 1963,
+    "hasta": "hoy"
+   },
+   "evidencia": "impreso",
+   "certeza": "h",
+   "enlaces": [
+    "mapa:rom"
+   ],
+   "fuentes": [
+    "sacrosanctum1963"
+   ],
+   "nota": "Desde la constitución Sacrosanctum Concilium (4 de diciembre de 1963), el latín se conserva en los ritos latinos y la lengua materna gana espacio en la misa."
   }
  ],
  "relaciones": [
