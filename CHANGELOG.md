@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## v0.6.73 · 2026-12-14 · Kebra Nagast, nuevos capítulos
+
+- En la Biblioteca, los capítulos 1 a 18 del Kebra Nagast, de la creación a David, traducidos por el proyecto desde la versión inglesa de Budge (1922). La obra queda con 56 de sus 117 capítulos.
+
 ## v0.6.72 · 2026-12-14 · Vida de Takla Haymanot (selección)
 
 - En el estante «Etiopía», diez capítulos de la Vida de Takla Haymanot (recensión de Dabra Libanos), traducidos por el proyecto desde la versión inglesa de E. A. W. Budge (1906): el linaje salomónico, Frumencio, la llamada de san Miguel, la vuelta del trono a Yekuno Amlak, el árbol de Katata, la genealogía monástica desde san Antonio, los siete años sobre una pierna, la muerte del santo.
