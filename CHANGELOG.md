@@ -1,5 +1,10 @@
 # Registro de cambios
 
+## v0.7.6 · 2026-12-15 · El mapa: niveles de detalle, filtros y rutas animadas
+
+- Mapa: «Filtros y detalle», bajo la línea del tiempo. Tres niveles de detalle: General (solo pueblos, reinos y rutas), Intermedio (más los acontecimientos principales) y Completo. Se puede mostrar u ocultar cada tipo de acontecimiento, cada tipo de ruta y cada grado de certeza; así se ve, por ejemplo, solo lo que viene de la arqueología (los yacimientos) o solo lo documentado. Los filtros viajan en el enlace a la vista.
+- Mapa: las rutas activas se animan con un punto que las recorre en su sentido. No se anima nada si el sistema pide reducir el movimiento.
+
 ## v0.7.5 · 2026-12-15 · El mapa: silencios, enlaces directos, Corea y África
 
 - Mapa: botón «Silencios». Raya las celdas de tierra (de 5 grados) ya habitadas por Homo sapiens en las que, en el año elegido, el atlas no tiene ningún pueblo, reino, yacimiento ni acontecimiento; el panel dice cuántas son y advierte que no eran tierras vacías. La rejilla y las fechas aproximadas de llegada por regiones salen del nuevo script `scripts/mapa/silencios.py`.
