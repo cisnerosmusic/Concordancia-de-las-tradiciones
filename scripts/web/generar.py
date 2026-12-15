@@ -431,6 +431,13 @@ def enlace(tipo, ref, rel):
             if ref.split('-')[0] not in LIBCOD: raise KeyError(ref)
             return rel + '#lib-' + ref
         if tipo == 'sec': return rel + '#' + ref
+        if tipo == 'mapa':
+            from urllib.parse import parse_qs
+            q = parse_qs(ref)
+            if 'a' not in q: raise KeyError(ref)
+            if 's' in q and q['s'][0] not in MAPA_IDS: raise KeyError(ref)
+            if 't' in q and q['t'][0] not in MAPA_TEMAS: raise KeyError(ref)
+            return rel + '#mundo?' + ref
         if tipo == 'ext': return ref
     except KeyError: pass
     sys.exit('caminos: enlace roto %s «%s»' % (tipo, ref))
@@ -438,7 +445,8 @@ def palabras_camino(c):
     t = ' '.join([c['q'], c['intro']] + [x for e in c['etapas'] for x in e['p'] + [e['t'], e.get('cautela', '')]] + c['preguntas'])
     return len(re.findall(r'\w+', t))
 def minutos(c): return max(3, -(-palabras_camino(c) // 180))
-TIPO_VER = {'ficha': 'Ficha', 'fuente': 'Fuente', 'escuela': 'Pensamiento', 'pregunta': 'Gran pregunta', 'comparacion': 'Comparación', 'texto': 'Biblioteca', 'lib': 'Leer', 'sec': 'Atlas interactivo', 'camino': 'Otro camino', 'ext': 'Fuera del atlas'}
+_M = jl('datos/mapa.json'); MAPA_IDS = {x[0] for x in _M['Z'] + _M['E'] + _M['R']}; MAPA_TEMAS = {t[0] for t in _M.get('T', [])}
+TIPO_VER = {'mapa': 'En el mapa', 'ficha': 'Ficha', 'fuente': 'Fuente', 'escuela': 'Pensamiento', 'pregunta': 'Gran pregunta', 'comparacion': 'Comparación', 'texto': 'Biblioteca', 'lib': 'Leer', 'sec': 'Atlas interactivo', 'camino': 'Otro camino', 'ext': 'Fuera del atlas'}
 CAMINO_JS = r"""<script>
 (()=>{const es=[...document.querySelectorAll('.etapa,#destino')],bar=document.getElementById('cprog');if(!bar||!('IntersectionObserver' in window))return;
 const txt=bar.querySelector('span'),fill=bar.querySelector('i'),pa=bar.querySelector('.pa'),T=es.length-1;

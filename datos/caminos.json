@@ -1,5 +1,5 @@
 {
- "nota": "Caminos para curiosos: recorridos guiados por el atlas. Fuente de verdad de los caminos (se edita a mano). Enlaces: [tipo, referencia, etiqueta]; tipos: ficha, fuente, escuela, pregunta, comparacion, texto (carpeta de la Biblioteca), lib (libro-capítulo del lector), sec (sección de la página interactiva), camino, ext (dirección externa).",
+ "nota": "Caminos para curiosos: recorridos guiados por el atlas. Fuente de verdad de los caminos (se edita a mano). Enlaces: [tipo, referencia, etiqueta]; tipos: ficha, fuente, escuela, pregunta, comparacion, texto (carpeta de la Biblioteca), lib (libro-capítulo del lector), sec (sección de la página interactiva), camino, mapa (vista del mapa: parámetros de #mundo?, como a=-1640&t=dil), ext (dirección externa).",
  "caminos": [
   {
    "id": "biblia",
@@ -418,14 +418,19 @@
      ],
      "ver": [
       [
-       "sec",
-       "mundo",
-       "El nacimiento de la escritura en el mapa del atlas"
-      ],
-      [
        "ficha",
        "numeros",
        "Los números y la geometría sagrada"
+      ],
+      [
+       "mapa",
+       "a=-3400&s=cun",
+       "Uruk, donde nace la escritura"
+      ],
+      [
+       "mapa",
+       "a=-500&cap=esc",
+       "Las escrituras del mundo hacia 500 a. C."
       ]
      ]
     },
@@ -644,9 +649,9 @@
      "cautela": "Se ha propuesto que algunos huesos perforados de época neandertal, como el de Divje Babe en Eslovenia, eran flautas; para la mayoría de los especialistas no hay pruebas firmes y los agujeros podrían ser mordiscos de animales.",
      "ver": [
       [
-       "sec",
-       "mundo",
-       "El mundo en el tiempo: la Edad del Hielo"
+       "mapa",
+       "a=-20000",
+       "El mundo en la Edad del Hielo"
       ]
      ]
     },
@@ -750,14 +755,14 @@
      ],
      "ver": [
       [
-       "sec",
-       "mundo",
-       "Newgrange y Stonehenge en el mapa del atlas"
-      ],
-      [
        "ficha",
        "calendario",
        "Los calendarios y la medición del tiempo"
+      ],
+      [
+       "mapa",
+       "a=-3200&s=nwg",
+       "Newgrange en el mapa"
       ]
      ]
     },
@@ -832,9 +837,9 @@
      ],
      "ver": [
       [
-       "sec",
-       "mundo",
-       "El Pacífico en el mapa del atlas"
+       "mapa",
+       "a=1240&s=pol2",
+       "El viaje a Hawái en el mapa"
       ]
      ]
     },
@@ -1060,9 +1065,9 @@
      ],
      "ver": [
       [
-       "sec",
-       "mundo",
-       "El mundo en el tiempo: de Jebel Irhoud a Uruk"
+       "mapa",
+       "a=-313000&s=jir",
+       "Jebel Irhoud, el principio del mapa"
       ]
      ]
     },
@@ -1132,8 +1137,8 @@
      ],
      "ver": [
       [
-       "sec",
-       "mundo",
+       "mapa",
+       "a=-2600&s=carl",
        "Caral en el mapa"
       ]
      ]
@@ -1441,14 +1446,14 @@
      "cautela": "Excavaciones posteriores han encontrado casas, cisternas y restos de vida cotidiana. Hoy muchos piensan que Göbekli Tepe era un poblado con edificios llenos de símbolos, no un templo aislado. Tampoco sabemos quiénes son las figuras de los pilares: ¿dioses, antepasados, espíritus?",
      "ver": [
       [
-       "sec",
-       "mundo",
-       "Göbekli Tepe en el mapa del atlas"
-      ],
-      [
        "ficha",
        "sacrificio",
        "El sacrificio y la ofrenda"
+      ],
+      [
+       "mapa",
+       "a=-9500&s=gobk",
+       "Göbekli Tepe en el mapa"
       ]
      ]
     },
@@ -1614,6 +1619,11 @@
        "lib",
        "BER-1",
        "Leer a Beroso: Xisutros y el diluvio"
+      ],
+      [
+       "mapa",
+       "a=-1640&s=atr",
+       "Atrahasis en el mapa"
       ]
      ]
     },
@@ -1723,6 +1733,11 @@
        "ficha",
        "oral",
        "La tradición oral como biblioteca"
+      ],
+      [
+       "mapa",
+       "a=-1640&t=dil",
+       "El diluvio en el mapa: transmisiones y paralelos"
       ]
      ]
     },
@@ -2067,6 +2082,11 @@
        "ficha",
        "sol",
        "El Sol como divinidad"
+      ],
+      [
+       "mapa",
+       "a=-1353&s=ato",
+       "Akenatón en el mapa"
       ]
      ]
     },
@@ -2884,6 +2904,11 @@
        "escuela",
        "mileto",
        "Los filósofos de Mileto"
+      ],
+      [
+       "mapa",
+       "a=-1100&t=cre",
+       "Los relatos de la creación en el mapa"
       ]
      ]
     },

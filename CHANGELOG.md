@@ -1,5 +1,14 @@
 # Registro de cambios
 
+## v0.7.10 · 2026-12-15 · El mapa: lupa temporal, imagen descargable y caminos enlazados
+
+- Mapa: «Lupa temporal». Una segunda línea del tiempo recorre de cerca un siglo alrededor de la fecha elegida (cinco siglos en la Prehistoria reciente, diez milenios en el tiempo profundo).
+- Mapa: «Descargar imagen». Guarda la vista actual en PNG, con la fecha, la época, la versión y el enlace que la reproduce.
+- Caminos: nuevo tipo de enlace, «En el mapa», que abre una vista concreta (año, selección, tema o capa). Once etapas de nueve caminos lo usan ya, en lugar de remitir al mapa en general: Uruk, Jebel Irhoud, Caral, Newgrange, Akenatón, Göbekli Tepe, el viaje a Hawái, la Edad del Hielo, la capa de escritura, el diluvio y la creación como temas.
+- Mapa: Göbekli Tepe, que un camino citaba y el mapa no tenía.
+- Mapa: las explicaciones de los botones pasan a una «Guía de los botones» plegable; los enlaces a una vista llevan directamente al mapa (con tantos botones nuevos, el mapa había quedado demasiado abajo y un enlace directo no llegaba a cargarlo).
+- Correcciones de estilo en dos textos del mapa.
+
 ## v0.7.9 · 2026-12-15 · El mapa: temas y técnicas
 
 - Mapa: selector «Temas y técnicas». Muestra a la vez, sin importar la fecha, los casos de un tema del atlas (el diluvio, la creación, el combate contra el monstruo, el Sol, las Marías, los orishas) o de una técnica (agricultura, metalurgia, la rueda y el caballo, escritura, papel e imprenta, industria). Cada caso se marca como origen, transmisión documentada, paralelo independiente o sin clasificar, con botones para ver solo transmisiones o solo paralelos. El panel los ordena por fecha y enlaza la ficha del tema.
