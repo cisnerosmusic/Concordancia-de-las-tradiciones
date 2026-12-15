@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## v0.6.82 · 2026-12-15 · Antiguo Tahití, nuevos textos
+
+- En la Biblioteca, dos textos más de Ancient Tahiti (Teuira Henry, 1928): Tane, el dios hombre, al que Atea da forma pieza a pieza porque los artesanos de los dioses no se atreven a tocarlo, junto con Roʻo, el mensajero nacido de una nube.
+
 ## v0.6.81 · 2026-12-15 · Antiguo Tahití, nuevos textos
 
 - En la Biblioteca, cuatro textos más de Ancient Tahiti (Teuira Henry, 1928), traducidos por el proyecto: la lucha y la reconciliación entre el cielo y la tierra, las genealogías de los dioses, el nacimiento de los cuerpos celestes (con las identificaciones de estrellas de Henry), el nacimiento de los vientos.
