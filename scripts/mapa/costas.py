@@ -20,7 +20,7 @@ from shapely.validation import make_valid
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
 RAIZ = os.path.normpath(os.path.join(AQUI, '..', '..'))
-EXT = '/home/claude/ext'
+EXT = os.environ.get('ATLAS_EXT', os.path.join(RAIZ, '..', 'ext'))  # Natural Earth y ETOPO, descargados aparte
 
 # nivel (m), desde, hasta (años en la escala del mapa: negativos = antes de Cristo), rótulo
 NIVELES = [

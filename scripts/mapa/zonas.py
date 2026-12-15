@@ -3,6 +3,10 @@ Cada zona se dibuja como uno o varios polígonos en grados (lon, lat), trazados 
 de los mapas de atlas históricos de referencia, y se recortan con la línea de costa de
 Natural Earth para que las fronteras marítimas sigan la costa real."""
 import json, math
+import os as _os
+RAIZ_=_os.path.normpath(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)),'..','..'))  # raíz del repositorio
+EXT_=_os.environ.get('ATLAS_EXT',_os.path.join(RAIZ_,'..','ext'))  # Natural Earth y ETOPO, descargados aparte
+TMP_=_os.environ.get('ATLAS_TMP',_os.path.join(RAIZ_,'..','mapbuild'));_os.makedirs(TMP_,exist_ok=True)  # intermedios
 from shapely.geometry import shape, Polygon, MultiPolygon
 from shapely.ops import unary_union
 from shapely.validation import make_valid
@@ -441,9 +445,9 @@ def proj(lon,lat):
     y=p*(1.007226+p2*(0.015085+p4*(-0.044475+0.028874*p2-0.005916*p4)))
     return ((x+2.7355)*S,(1.3-y)*S)
 
-land=json.load(open('/home/claude/ext/ne/ne_50m_land.geojson'))
+land=json.load(open(EXT_+'/ne/ne_50m_land.geojson'))
 LAND=unary_union([make_valid(shape(f['geometry'])) for f in land['features']])
-lk=json.load(open('/home/claude/ext/ne/ne_10m_lakes.geojson'))
+lk=json.load(open(EXT_+'/ne/ne_10m_lakes.geojson'))
 LAKES=unary_union([make_valid(shape(f['geometry'])) for f in lk['features'] if f['properties'].get('name') in ('Dead Sea','Sea of Galilee','Lake Van','Lake Urmia')])
 
 def polys(g):
@@ -483,5 +487,5 @@ for zid,parts in P.items():
     xs=[proj(x,y) for p in ps for x,y in p.exterior.coords]
     bb=[round(min(v[0] for v in xs),1),round(min(v[1] for v in xs),1),round(max(v[0] for v in xs),1),round(max(v[1] for v in xs),1)]
     OUT[zid]={'d':' '.join(d),'bb':bb,'lab':[round(lab.x,2),round(lab.y,2)]}
-json.dump(OUT,open('/home/claude/mapbuild/zonas.json','w'))
+json.dump(OUT,open(TMP_+'/zonas.json','w'))
 print(len(OUT),'zonas',sum(len(v['d']) for v in OUT.values())//1024,'KB')

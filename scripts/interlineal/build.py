@@ -1,5 +1,7 @@
 import json,re,sys
-sys.path.insert(0,'/home/claude/interlin')
+import os
+_AQUI=os.path.dirname(os.path.abspath(__file__));RAIZ_=os.path.normpath(os.path.join(_AQUI,'..','..'))
+sys.path.insert(0,_AQUI)
 from oshb import verse,lex
 from morph import dec
 from entries import E,PAL
@@ -8,7 +10,7 @@ import gk
 L=lex()
 SRC='Texto hebreo y arameo: Códice de Leningrado (Westminster Leningrad Codex, dominio público). Lemas y morfología: Open Scriptures Hebrew Bible (CC BY 4.0). Glosas y traducción literal del proyecto, a partir de las definiciones de Brown-Driver-Briggs y de Strong (dominio público).'
 BK={'Gen':'GEN','Exod':'EXO','Isa':'ISA','Job':'JOB','Dan':'DAN','Lev':'LEV','Ps':'PSA','Song':'SNG','Jer':'JER','Neh':'NEH'}
-B='/home/claude/concordancia/biblioteca/'
+B=RAIZ_+'/biblioteca/'
 out=[]
 for e in E:
     vs=verse(e['b'],str(e['c']),str(e['v']))
@@ -55,7 +57,7 @@ for e in P:
         toks=[[o,t,g,m,l] for o,t,g,m,l in zip(sc,tl,e['gl'],e['m'],e['lem'])]
         rv=[x for x in json.load(open(B+f'{code.lower()}/{code}.json'))['c'][c] if x[0]==v][0][1];bk=code;lab=RVL[code]
     out.append(dict(id=e['id'],lg=e['lg'],ref=e['ref'],bk=bk,c=int(c),v=v,key=e['key'],t=toks,lit=e['lit'],rv=rv,rvl=lab,breve=e['breve'],nota=e['nota'],fig=e['fig'],pal=[]))
-json.dump(dict(v=4,src={'heb':SRC,'grc':SRCG,**SRCX},I=out),open('/home/claude/concordancia/datos/interlineal.json','w'),ensure_ascii=False,separators=(',',':'))
+json.dump(dict(v=4,src={'heb':SRC,'grc':SRCG,**SRCX},I=out),open(RAIZ_+'/datos/interlineal.json','w'),ensure_ascii=False,separators=(',',':'))
 print(len(out),'entradas',sum(len(o['t']) for o in out),'palabras')
 for o in out:
     for k in ('lit','breve','nota'):

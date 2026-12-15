@@ -1,0 +1,108 @@
+# Atlas Comparado de las Culturas
+
+*Un estudio histórico de las semejanzas, diferencias y conexiones entre las tradiciones humanas*
+
+**Versión 0.7.12 · borrador en verificación · 15 de diciembre de 2026**
+
+Consulta en línea: **https://concordancia.ernestocisneros.art**
+
+> **Licencias.** La obra del proyecto es CC BY 4.0, pero el repositorio incluye textos de terceros con otras licencias. Algunos son **solo para uso no comercial** (`biblioteca/cdd/`, `gez/`, `tal/`, `tlm/`, `yij/`, `zhu/` y partes de `pasajes.json` y `datos/interlineal.json`); otros son CC BY-SA 4.0 (`biblioteca/kum/`, `lat/`, `lxx/`, `non/`, `upn/`). Consulta [LICENCIAS.md](LICENCIAS.md) antes de reutilizar nada.
+
+**Proyecto en construcción y abierto.** Es una investigación en borrador, en verificación continua. Quien quiera colaborar de buena fe (ideas, fuentes, correcciones, información) es bienvenido: lee [CONTRIBUTING.md](CONTRIBUTING.md). Los agentes de IA que trabajen en el repositorio deben seguir [AGENTS.md](AGENTS.md). El método y el significado de cada campo están en [METODOLOGIA.md](METODOLOGIA.md); la historia de cada versión, en [CHANGELOG.md](CHANGELOG.md).
+
+El proyecto se llamó antes «Concordancia de las tradiciones»; el dominio y el nombre del repositorio se conservan.
+
+Figuras, relatos y palabras que viajan de Mesopotamia, Egipto, Canaán e Irán a la Biblia hebrea, el Libro de Enoc, los evangelios y el Corán. Junto a ese núcleo, paralelos de otras culturas (Grecia, la India, China, el mundo nórdico, África, América y Oceanía) que se comparan sin suponer contacto. Cada conexión indica dónde está, quién la escribió, en qué contexto y con qué grado de certeza. El proyecto describe la posición de la fe y la de la crítica histórica sin decidir entre ellas.
+
+## Qué hay en el sitio
+
+- **El mundo en el tiempo**: un mapa del mundo desde los primeros Homo sapiens, hace unos 315.000 años, hasta 1850. Tiene 294 pueblos y reinos, 332 acontecimientos y 88 rutas, cada uno con su grado de certeza (documentado, discutido, inferido o tradición). Incluye ocho historias narradas, doce temas y técnicas vistos de una vez, capas de escritura y religiones, paleoclima, costas antiguas, la capa de silencios, comparación de dos fechas, lupa temporal, enlaces directos a cada vista y descarga de la vista como imagen.
+- **Las capas del tiempo**: 59 fichas temáticas en seis familias (figuras, motivos míticos, ideas, prácticas, poder y orden, saber y memoria), con sus referencias, notas de lengua y estado de verificación.
+- **Las fuentes y su contexto**: 245 fuentes con fecha, lengua, autoría y contexto.
+- **Historia del pensamiento**: 104 escuelas y tradiciones, grandes preguntas y comparaciones.
+- **La Biblioteca**: 106 obras en español, la mayoría traducidas por el proyecto desde ediciones de dominio público, muchas con su lengua original en paralelo (hebreo, arameo, griego, árabe, avéstico, ge’ez, copto, sánscrito, pali, chino clásico, nórdico antiguo y otras). Cada obra lleva una introducción de contexto.
+- **Caminos para curiosos**: 16 recorridos guiados que parten de una pregunta.
+- **El buscador** (`buscar/`) y las páginas de consulta de cada ficha, fuente, escuela, obra y camino.
+
+## Estructura del repositorio
+
+- `index.html`: la página interactiva. Contiene el texto de las secciones, el catálogo de fuentes, el índice de las fichas y el código del mapa. Lo demás se carga solo cuando hace falta, con la versión del sitio en la dirección para que el navegador no mezcle versiones.
+- `biblioteca/`: los textos completos, una carpeta por obra; el índice, las introducciones y las ediciones están en `biblioteca/rv/indice.json`.
+- `datos/`: los datos en formatos abiertos.
+  - `fichas/`: cada ficha en su propio archivo. **Es la fuente de verdad de las fichas.**
+  - `caminos.json`: los caminos para curiosos. Es fuente de verdad y se edita a mano.
+  - `mapa.json`, `mapa-base.json` y `mapa-capas.json`: el mapa, su base geográfica y sus capas de escritura y religiones. Los generan los scripts de `scripts/mapa/` (no se editan a mano).
+  - `interlineal.json` e `interlineal-indice.json`: la lectura palabra por palabra, generada por `scripts/interlineal/`.
+  - `fuentes.json`, `fuentes.csv`, `figuras.json`, `filas.csv`, `temas.json`, `cristianismo.json`, `palabras.json`, `pensamiento.json` y `licencias.json`: los generan `index.html` y `scripts/datos/exportar.py`.
+- `fichas/`, `fuentes/`, `pensamiento/`, `textos/`, `palabras/`, `caminos/`, `buscar/`, `acerca/`, `sitemap.xml`, `robots.txt`, `llms.txt`, `llms-full.txt`, `humans.txt`: las páginas de consulta y los archivos para buscadores y asistentes de IA. Los genera `scripts/web/generar.py`.
+- `fonts/`: las tipografías, alojadas en el propio dominio (licencia OFL); las genera `scripts/web/tipografias.py`.
+
+## Cómo regenerar y comprobar
+
+```bash
+python3 scripts/web/generar.py
+python3 scripts/datos/exportar.py --raiz .
+python3 scripts/web/generar.py
+# comprobaciones, obligatorias antes de publicar
+python3 scripts/web/generar.py --comprobar
+python3 scripts/datos/exportar.py --raiz . --comprobar
+python3 scripts/datos/integridad.py
+```
+
+### El mapa
+
+Los datos del mapa salen de `scripts/mapa/`:
+
+- `zonas.py`: los contornos de los pueblos, reinos y capas, recortados con la costa. Deja un archivo intermedio en `ATLAS_TMP`.
+- `datos.py`: las zonas, los acontecimientos, las rutas, las historias, los temas y el clima. Escribe `datos/mapa.json` y `datos/mapa-capas.json`.
+- `base.py`, `costas.py`, `silencios.py` y `clima.py`, en ese orden, escriben `datos/mapa-base.json`.
+
+Necesitan, fuera del repositorio, las descargas de [Natural Earth](https://www.naturalearthdata.com/) (`ne_50m_land`, `ne_10m_rivers_lake_centerlines`, `ne_10m_lakes`, en GeoJSON, dentro de `ne/`) y el relieve ETOPO20 que distribuye el proyecto matplotlib/basemap (`etopo20data.gz`, `etopo20lons.gz`, `etopo20lats.gz`, dentro de `etopo/`). Por defecto se buscan en `../ext`; otra carpeta se indica con la variable `ATLAS_EXT`. Los intermedios van a `../mapbuild` o a `ATLAS_TMP`.
+
+```bash
+python3 scripts/mapa/zonas.py && python3 scripts/mapa/datos.py
+python3 scripts/mapa/base.py && python3 scripts/mapa/costas.py && python3 scripts/mapa/silencios.py && python3 scripts/mapa/clima.py
+```
+
+Con las mismas entradas, los archivos salen idénticos byte a byte.
+
+## Códigos
+
+Relación de cada fila con la figura:
+
+| Código | Significado |
+|---|---|
+| `m` | Misma figura: la tradición reconoce al mismo personaje |
+| `i` | Influencia probable: amplio acuerdo académico |
+| `p` | Paralelo: motivo semejante sin dependencia demostrada |
+| `h` | Hipótesis: conexión debatida o tradicional |
+
+Verificación:
+
+| Código | Significado |
+|---|---|
+| `v` | Contrastado con fuentes secundarias fiables y, cuando se indica, con una edición |
+| `p` | En parte: falta el cotejo con la edición |
+| `n` | Sin verificar |
+
+Certeza en el mapa: `h` documentado (fuentes de la época, fósiles o arqueología fechada), `d` discutido, `i` inferido (reconstruido a partir de la genética o de las lenguas, sin secuencia fechada que lo documente), `t` tradición (relato sin confirmación independiente).
+
+Ninguna ficha ha sido revisada todavía por especialistas. Las citas que no proceden de una edición española publicada (Reina-Valera 1909, Torres Amat) son traducciones del proyecto y así se marcan en la página.
+
+## Criterios
+
+1. **Texto, consenso, hipótesis e inferencia del proyecto** se distinguen siempre.
+2. **Paralelo no es préstamo.** Para hablar de influencia se exigen cronología compatible, una vía de contacto plausible y coincidencias de detalle.
+3. **Trazabilidad.** Cada ficha lleva su registro de correcciones y su bibliografía; cada cambio, su versión en el registro de cambios.
+
+## Cómo contribuir
+
+Las correcciones son bienvenidas, sobre todo de especialistas. Abre un *issue* indicando la ficha, la fila, el problema y la fuente que lo respalda. Las normas completas están en [CONTRIBUTING.md](CONTRIBUTING.md) y las de convivencia en [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md).
+
+## Licencia
+
+© 2026 Ernesto Cisneros Cino. La obra del proyecto (textos, traducciones propias de textos de dominio público, fichas, datos y código) se publica con licencia [Creative Commons Atribución 4.0 Internacional (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.es): puedes copiarla, adaptarla y redistribuirla, incluso con fines comerciales, citando la autoría.
+
+El material de terceros conserva su licencia; no todo admite uso comercial. El detalle, carpeta por carpeta, está en [LICENCIAS.md](LICENCIAS.md) y en `datos/licencias.json`, que genera `scripts/datos/exportar.py`.
+
+Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 0.7.12 (borrador), 2026. https://concordancia.ernestocisneros.art

@@ -1,3 +1,7 @@
+import os as _os
+RAIZ_=_os.path.normpath(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)),'..','..'))  # raíz del repositorio
+EXT_=_os.environ.get('ATLAS_EXT',_os.path.join(RAIZ_,'..','ext'))  # Natural Earth y ETOPO, descargados aparte
+TMP_=_os.environ.get('ATLAS_TMP',_os.path.join(RAIZ_,'..','mapbuild'));_os.makedirs(TMP_,exist_ok=True)  # intermedios
 import json,math
 S=360.0
 def proj(lon,lat):
@@ -39,7 +43,7 @@ def polys(geom):
 def lines(geom):
     t=geom['type'];c=geom['coordinates']
     return [c] if t=='LineString' else c if t=='MultiLineString' else []
-land=json.load(open('/home/claude/ext/ne/ne_50m_land.geojson'))
+land=json.load(open(EXT_+'/ne/ne_50m_land.geojson'))
 D=[]
 for f in land['features']:
     for poly in polys(f['geometry']):
@@ -47,7 +51,7 @@ for f in land['features']:
             d=ring_d(ring,0.35)
             if d: D.append(d)
 RIV={'Nile','Tigris','Euphrates','Jordan','Indus','Ganges','Huang','Yangtze','Danube','Amu  Darya','Syr  Darya','Usumacinta','Mississippi','Yamuna','Rhine','Volga','Niger'}
-riv=json.load(open('/home/claude/ext/ne/ne_10m_rivers_lake_centerlines.geojson'))
+riv=json.load(open(EXT_+'/ne/ne_10m_rivers_lake_centerlines.geojson'))
 R=[]
 for f in riv['features']:
     n=f['properties'].get('name')
@@ -55,7 +59,7 @@ for f in riv['features']:
         for ln in lines(f['geometry']):
             d=ring_d(ln,0.25,closed=False,minpts=2)
             if d: R.append(d)
-lk=json.load(open('/home/claude/ext/ne/ne_10m_lakes.geojson'))
+lk=json.load(open(EXT_+'/ne/ne_10m_lakes.geojson'))
 LK=[]
 for f in lk['features']:
     n=f['properties'].get('name')
@@ -66,6 +70,6 @@ for f in lk['features']:
 x0,y0=proj(-180,0);x1,_=proj(180,0);_,yb=proj(0,-58);_,yt=proj(0,84)
 out={'v':1,'w':round(x1-x0+2),'h':round(yb-yt+2),'ox':0,'oy':round(yt),'land':' '.join(D),'riv':' '.join(R),'lake':' '.join(LK),
  'src':'Natural Earth (dominio público): tierras 1:50m, ríos y lagos 1:10m. Proyección Natural Earth I.'}
-import os;os.makedirs('/home/claude/concordancia/datos',exist_ok=True)
-json.dump(out,open('/home/claude/concordancia/datos/mapa-base.json','w'),ensure_ascii=False,separators=(',',':'))
+
+json.dump(out,open(RAIZ_+'/datos/mapa-base.json','w'),ensure_ascii=False,separators=(',',':'))
 print(out['w'],out['h'],out['oy'],len(out['land'])//1024,'KB land',len(out['riv'])//1024,'KB riv',len(LK))

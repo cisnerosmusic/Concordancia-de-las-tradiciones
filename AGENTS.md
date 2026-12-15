@@ -27,6 +27,7 @@ El **Atlas Comparado de las Culturas** (https://concordancia.ernestocisneros.art
 
 - `index.html` es la página interactiva y contiene el catálogo; `datos/fichas/*.json` es la fuente de verdad de las fichas.
 - `datos/` se regenera con `python3 scripts/datos/exportar.py`; las páginas de consulta, el mapa del sitio, `robots.txt`, `llms.txt`, `llms-full.txt` y `humans.txt`, con `python3 scripts/web/generar.py`. **No edites a mano** los archivos generados: el CI falla.
+- El mapa «El mundo en el tiempo» se genera con los scripts de `scripts/mapa/` (orden y requisitos en el README); `datos/mapa*.json` no se editan a mano. `scripts/pruebas/mapa.py` lo prueba en un navegador.
 - Las tipografías se generan con `python3 scripts/web/tipografias.py` (no uses Google Fonts ni otros servicios externos).
 - Antes de terminar, ejecuta:
 

@@ -1,4 +1,8 @@
 import json, re
+import os as _os
+RAIZ_=_os.path.normpath(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)),'..','..'))  # raíz del repositorio
+EXT_=_os.environ.get('ATLAS_EXT',_os.path.join(RAIZ_,'..','ext'))  # Natural Earth y ETOPO, descargados aparte
+TMP_=_os.environ.get('ATLAS_TMP',_os.path.join(RAIZ_,'..','mapbuild'));_os.makedirs(TMP_,exist_ok=True)  # intermedios
 
 # Zonas: [id, nombre, desde, hasta, lon, lat, rx, ry (grados), grupo, certeza, nota]
 Z = [
@@ -808,7 +812,7 @@ GR = {'mes':'Mesopotamia','egi':'Egipto y Nubia','lev':'Levante: Canaán, Israel
 
 # Tipo de zona: 'p' estado o entidad política; 'c' cultura arqueológica o pueblo sin estado centralizado
 CULT={'isr0','ind','ved','olm','tai','meg','bno','hal','lat','gal','bri','bri2','gae','pic','ger1','ger2','vik','sapm','tich','nok','urew','djen','abor','ngui','tosa','socy','hawi','rapn','maor','pvp','adhw','misi','chac','cara','chav','nasc','moch','casr','jomn','yayo','epij','sats','ainu','vald','para','chch','sagu','muis','tair','mpre','yamn','andr','esci','dong','lapi','phng','sahu','hoho','nart','nsub','ncno','nmes','ngcu','ncal','nsuo','nlla','nnor','nsur','suaj','marj','sant','xing','upan'}
-ZJ=json.load(open('/home/claude/mapbuild/zonas.json'))
+ZJ=json.load(open(TMP_+'/zonas.json'))
 assert CULT<={z[0] for z in Z}, CULT-{z[0] for z in Z}
 Z=[[z[0],z[1],z[2],z[3],ZJ[z[0]]['lab'][0],ZJ[z[0]]['lab'][1],ZJ[z[0]]['d'],ZJ[z[0]]['bb'],z[8],z[9],z[10],'c' if z[0] in CULT else 'p'] for z in Z]
 # Historias narradas: [id, título, [[año, id de zona, acontecimiento o ruta, texto], ...]]
@@ -910,10 +914,10 @@ for n in N:
     for st in n[2]: assert st[1] in _ids, st
 C=[c+[ZJ['C_'+c[0]]['d'],ZJ['C_'+c[0]]['lab']] for c in C]
 out = {'v':2,'Z':Z,'E':E,'R':R,'ERAS':ERAS,'GR':GR,'N':N,'K':K,'T':T}
-open('/home/claude/concordancia/datos/mapa-capas.json','w').write(json.dumps({'v':1,'C':C},ensure_ascii=False,separators=(',',':')))
+open(RAIZ_+'/datos/mapa-capas.json','w').write(json.dumps({'v':1,'C':C},ensure_ascii=False,separators=(',',':')))
 txt = json.dumps(out, ensure_ascii=False, separators=(',',':'))
 assert '—' not in txt
 for m in re.finditer(r', y ', txt): print('Y', txt[max(0,m.start()-60):m.end()+20])
 ids=[x[0] for x in Z+E+R]; assert len(ids)==len(set(ids)), [i for i in ids if ids.count(i)>1]
-open('/home/claude/concordancia/datos/mapa.json','w').write(txt)
+open(RAIZ_+'/datos/mapa.json','w').write(txt)
 print(len(Z),'zonas',len(E),'acontecimientos',len(R),'rutas',len(txt)//1024,'KB')

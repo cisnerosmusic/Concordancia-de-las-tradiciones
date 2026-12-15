@@ -1,5 +1,15 @@
 # Registro de cambios
 
+## v0.7.12 · 2026-12-15 · Cierre de la 0.7: preparación de las lenguas, scripts portables, README
+
+- Cierre de la versión 0.7.
+- Lenguas (fase 0 del plan de la 0.8): inventario del repositorio, entidades reales de los dos pilotos, puntos de integración, medición de carga y decisiones pendientes, en `docs/lenguas/fase-0.md`.
+- Scripts: los del mapa y de la lectura palabra por palabra ya no dependen de rutas fijas de una máquina; los datos externos se buscan en `ATLAS_EXT` y los intermedios van a `ATLAS_TMP`. Con las mismas entradas, el mapa se regenera idéntico byte a byte.
+- Nueva prueba de humo del mapa en un navegador: `scripts/pruebas/mapa.py` (15 comprobaciones).
+- README restaurado: se había vaciado por accidente en la 0.6.45. Queda al día, con la estructura del repositorio, la regeneración del mapa y sus requisitos; la versión se actualiza en cada entrega.
+- AGENTS.md: nota sobre los scripts del mapa y su prueba.
+- Hoja de ruta: la 0.7 se cierra en la 0.7.12; se abre la entrada de la 0.8, «El mundo en lenguajes».
+
 ## v0.7.11 · 2026-12-15 · El mapa: Asia central, la India medieval, el Tíbet, Etiopía y la Amazonía
 
 - Mapa: Asia central entre los escitas y los mongoles: el reino grecobactriano, el imperio kushán, Sogdiana, los heftalitas, el kaganato uigur, los samánidas, los karajánidas, los gaznávidas, el imperio selyúcida, Jorasmia, el Iljanato, los timúridas, el kanato kazajo, el kanato de Bujará.

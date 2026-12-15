@@ -14,6 +14,7 @@ from shapely.validation import make_valid
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
 RAIZ = os.path.normpath(os.path.join(AQUI, '..', '..'))
+EXT = os.environ.get('ATLAS_EXT', os.path.join(RAIZ, '..', 'ext'))  # Natural Earth, descargado aparte
 S = 360.0
 def proj(lon, lat):
     l = math.radians(lon); p = math.radians(lat); p2 = p*p; p4 = p2*p2
@@ -39,7 +40,7 @@ def path(rings):
     return ' '.join(out)
 
 def main():
-    land = json.load(open('/home/claude/ext/ne/ne_50m_land.geojson'))
+    land = json.load(open(EXT+'/ne/ne_50m_land.geojson'))
     LAND = unary_union([make_valid(shape(f['geometry'])) for f in land['features']])
     g = Polygon(SAHARA).intersection(LAND)
     geoms = getattr(g, 'geoms', [g])
