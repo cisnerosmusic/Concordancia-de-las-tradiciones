@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## v0.6.91 · 2026-12-15 · Antiguo Tahití, nuevos textos
+
+- Biblioteca: Antiguo Tahití suma la leyenda de Honoura en dos textos (55 y 56): la versión tuamotu, contada en 1896 por Taroi-nui (el gigante nacido de un terrón, la guerra contra Hiva y Ta-kume), junto con la versión mangaiana que Henry resume de Gill (ʻOno-kura y el toa de Vao-tere, con dos cantos). Se omiten las notas de Henry sobre Rarotonga (pp. 535–537). Introducción, edición, ficha de la fuente y hoja de ruta al día.
+
 ## v0.6.90 · 2026-12-15 · Antiguo Tahití, nuevos textos
 
 - Biblioteca: Antiguo Tahití suma la versión tuamotu de la leyenda de Rata (texto 54), contada en 1893 por Taroi: la abuela ʻUi-ʻura, los duendes de Toʻa-hiti, el pájaro Matutu-taʻotaʻo, el rey ogro Puna de Hiti-marama, la madre rescatada. Se omiten las notas comparativas de Henry que siguen (pp. 512–516). Introducción, edición, ficha de la fuente y hoja de ruta al día.
