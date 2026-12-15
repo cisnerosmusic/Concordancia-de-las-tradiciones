@@ -69,7 +69,7 @@ Dominio público o CC0: sin restricciones.
 | `biblioteca/sah/` | Texto castellano del siglo XVI (edición de 1829), dominio público. |
 | `biblioteca/san/` | Sánscrito de la Bhagavad Gita, dominio público; datos de gita/gita (Unlicense). |
 | `biblioteca/ta/` | Torres Amat, reimpresión de París de 1836, de dominio público; transcripción del proyecto desde el escaneo de Internet Archive. |
-| `datos/mapa-base.json` | Contornos de tierra derivados de Natural Earth (dominio público); tierras emergidas del tiempo profundo calculadas con el relieve ETOPO5 de la NOAA (dominio público), en la copia a 20 minutos de arco del proyecto matplotlib/basemap. |
+| `datos/mapa-base.json` | Contornos de tierra derivados de Natural Earth (dominio público); tierras emergidas del tiempo profundo calculadas con el relieve ETOPO5 de la NOAA (dominio público), en la copia a 20 minutos de arco del proyecto matplotlib/basemap. Los contornos de los hielos glaciales y del Sahara verde son esquemas del proyecto (CC BY 4.0), según la bibliografía citada en scripts/mapa/clima.py. |
 
 ## Obra del proyecto (CC BY 4.0)
 

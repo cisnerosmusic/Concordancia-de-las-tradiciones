@@ -721,6 +721,9 @@ E += [
  ['hang',1446,None,'El alfabeto hangul','texto',126.98,37.58,'h','El rey Sejong promulga el Hunminjeongeum, «los sonidos correctos para instruir al pueblo»: un alfabeto creado a propósito, con letras que dibujan la posición de la boca al pronunciar.',[]],
  ['kilw',1331,None,'Ibn Battuta en Kilwa','ciudad',39.51,-8.96,'h','El viajero marroquí visita Kilwa en 1331 y la describe como una de las ciudades más hermosas y mejor construidas del mundo. Allí se alzan la Gran Mezquita y el palacio de Husuni Kubwa.',[]],
  ['bbro',1520,None,'Las placas de bronce de Benín','religion',5.63,6.34,'h','Los fundidores de la corte del oba hacen, en los siglos XVI y XVII, cientos de placas de latón que decoran el palacio con escenas de la corte y de los portugueses. Los británicos las saquearon en 1897; parte se devuelve hoy a Nigeria.',[]],
+ ['toba',-72000,None,'Erupción del Toba','catastrofe',98.83,2.68,'h','Hace unos 74.000 años, en Sumatra, la mayor erupción volcánica de los últimos dos millones de años; sus cenizas llegan a la India y a África. Si provocó un invierno volcánico que diezmó a los humanos se discute: varios yacimientos de la India y de Sudáfrica muestran que la vida siguió.',[]],
+ ['l536',536,540,'El año sin sol','catastrofe',28.98,41.01,'h','Procopio describe en Constantinopla un sol sin brillo durante un año entero. Los anillos de los árboles y el hielo de Groenlandia confirman un enfriamiento brusco del hemisferio norte por dos erupciones volcánicas, en 536 y en 540.',[]],
+ ['tamb',1815,1816,'Erupción del Tambora','catastrofe',118.0,-8.25,'h','La erupción de abril de 1815, en Indonesia, la mayor de la historia escrita, enfría el planeta: 1816 es el «año sin verano» en Europa y Norteamérica, con heladas en julio y hambrunas.',[]],
  ['bsla',-250,None,'El budismo llega a Sri Lanka','religion',80.4,8.35,'t','Según las crónicas de la isla (Dipavamsa y Mahavamsa), Mahinda, hijo de Ashoka, convierte al rey Devanampiya Tissa en Anuradhapura.',[]],
  ['bchi',148,None,'Primeros traductores budistas en China','religion',112.45,34.62,'h','El monje parto An Shigao llega a Luoyang, capital de los Han; traduce al chino los primeros sutras.',[]],
  ['bkor',372,None,'El budismo llega a Corea','religion',126.18,41.12,'h','El monje Sundo llega con imágenes y sutras al reino de Goguryeo, enviado desde el norte de China; lo registra el Samguk sagi.',[]],
@@ -765,10 +768,30 @@ N = [
  ['vie','La formación de Vietnam',[[-2879,'hung','La tradición pone el origen en 2879 a. C.: los reyes Hùng de Văn Lang.'],[-1700,'phng','La arqueología: en el curso medio del río Rojo, aldeas de arroz y los primeros bronces.'],[-400,'dong','La cultura de Đông Sơn y sus grandes tambores de bronce.'],[-257,'colo','Âu Lạc y la ciudadela de Cổ Loa, según la tradición.'],[-150,'nany','Zhao Tuo funda Nanyue, que incluye el delta.'],[40,'trng','Bajo dominio Han, las hermanas Trưng se levantan.'],[544,'vxua','Lý Bí funda Vạn Xuân, que dura medio siglo.'],[938,'bdan','En el río Bạch Đằng, Ngô Quyền pone fin al dominio chino.'],[1100,'dvie','El reino de Đại Việt crece hacia el sur a costa de Champa.'],[1810,'kieu','Nguyễn Du escribe el Cuento de Kiều.'],[1840,'dnam','Los Nguyễn reinan sobre todo el Vietnam actual, hasta 1945.']]],
  ['isl','La expansión del islam',[[622,'hej','Mahoma emigra a Medina: comienza el calendario islámico.'],[680,'isl','En un siglo, los califas dominan de la península ibérica al Indo.'],[700,'ome','El califato omeya, con capital en Damasco.'],[800,'aba','Los abasíes trasladan la capital a Bagdad.']]],
 ]
+# Fases del clima: [desde, hasta, nombre, explicación]. Pueden solaparse.
+K = [
+ [-128000,-113000,'Último interglacial','Más cálido que hoy; el mar está varios metros más alto y el Sahara y Arabia reverdecen.'],
+ [-113000,-24500,'Última glaciación','Clima frío y muy variable, con oscilaciones bruscas; el mar está más bajo que hoy.'],
+ [-24500,-17000,'Último máximo glacial','Los hielos cubren el norte de América y de Europa; el mar está unos 120 m más bajo y Beringia une Asia con América.'],
+ [-17000,-12700,'Deglaciación','Los hielos retroceden y el mar empieza a subir.'],
+ [-12700,-10900,'Bølling-Allerød','Un calentamiento rápido.'],
+ [-10900,-9700,'Dryas Reciente','Vuelta brusca al frío durante unos 1.200 años.'],
+ [-9700,-6250,'Holoceno temprano','Clima templado y estable, en el que nacen las primeras agriculturas.'],
+ [-6250,-6050,'Evento de hace 8.200 años','Enfriamiento brusco de unos dos siglos, por el vaciado de un gran lago glaciar en Norteamérica.'],
+ [-6050,-2200,'Holoceno medio','Templado; los monzones llegan más al norte que hoy.'],
+ [-12500,-3500,'Periodo húmedo africano','El Sahara es una sabana con lagos y ríos, habitada por pastores y cazadores; se seca de forma gradual o brusca según las regiones.'],
+ [-2200,-1900,'Evento de hace 4.200 años','Sequía en buena parte de Asia occidental, Egipto y la India; su papel en la caída del imperio acadio y del Reino Antiguo egipcio se discute.'],
+ [-1900,535,'Holoceno tardío','Clima parecido al actual, con variaciones regionales.'],
+ [536,660,'Pequeña Edad de Hielo de la Antigüedad tardía','Erupciones en 536 y 540 enfrían el hemisferio norte durante más de un siglo (Büntgen y colegas, 2016).'],
+ [660,950,'Holoceno tardío','Clima parecido al actual, con variaciones regionales.'],
+ [950,1250,'Anomalía climática medieval','Más cálido en el Atlántico norte, cuando los nórdicos se asientan en Groenlandia; largas sequías en el oeste de Norteamérica.'],
+ [1250,1300,'Holoceno tardío','Transición hacia un clima más frío.'],
+ [1300,1850,'Pequeña Edad de Hielo','Inviernos más fríos en Europa y en otras regiones, glaciares en avance. Su comienzo y su intensidad varían según la región.'],
+]
 _ids={x[0] for x in Z+E+R}
 for n in N:
     for st in n[2]: assert st[1] in _ids, st
-out = {'v':2,'Z':Z,'E':E,'R':R,'ERAS':ERAS,'GR':GR,'N':N}
+out = {'v':2,'Z':Z,'E':E,'R':R,'ERAS':ERAS,'GR':GR,'N':N,'K':K}
 txt = json.dumps(out, ensure_ascii=False, separators=(',',':'))
 assert '—' not in txt
 for m in re.finditer(r', y ', txt): print('Y', txt[max(0,m.start()-60):m.end()+20])

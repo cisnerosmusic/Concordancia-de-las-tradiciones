@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## v0.7.7 · 2026-12-15 · El mapa: paleoclima
+
+- Mapa: botón «Clima», activado de inicio. Dibuja los mantos de hielo del último máximo glacial (entre hace unos 28.000 y 18.000 años) y el Sahara verde del periodo húmedo africano, con contornos esquemáticos del proyecto según Ehlers y Gibbard (2007), Dyke (2004), Hughes y colegas (2016) y deMenocal y colegas (2000). El panel explica la fase climática de cada fecha, del último interglacial a la Pequeña Edad de Hielo. Nuevo script `scripts/mapa/clima.py`.
+- Mapa: tres catástrofes climáticas: la erupción del Toba (hace unos 74.000 años, con su efecto sobre los humanos en debate), el año sin sol de 536 y la erupción del Tambora (1815).
+- Mapa: solo se animan las rutas documentadas o discutidas; las inferidas y las de tradición quedan quietas, para no sugerir un movimiento que nadie ha visto.
+
 ## v0.7.6 · 2026-12-15 · El mapa: niveles de detalle, filtros y rutas animadas
 
 - Mapa: «Filtros y detalle», bajo la línea del tiempo. Tres niveles de detalle: General (solo pueblos, reinos y rutas), Intermedio (más los acontecimientos principales) y Completo. Se puede mostrar u ocultar cada tipo de acontecimiento, cada tipo de ruta y cada grado de certeza; así se ve, por ejemplo, solo lo que viene de la arqueología (los yacimientos) o solo lo documentado. Los filtros viajan en el enlace a la vista.
