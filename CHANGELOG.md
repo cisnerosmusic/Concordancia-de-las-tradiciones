@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## v0.6.75 · 2026-12-14 · Kebra Nagast, nuevos capítulos
+
+- En la Biblioteca, los capítulos 64–70 del Kebra Nagast, traducidos por el proyecto desde la versión inglesa de Budge (1922). La obra queda con 74 de sus 117 capítulos.
+
 ## v0.6.74 · 2026-12-14 · Kebra Nagast, nuevos capítulos
 
 - En la Biblioteca, los capítulos 40–44, 50–51, 54–55 y 60–61 del Kebra Nagast, traducidos por el proyecto desde la versión inglesa de Budge (1922). La obra queda con 67 de sus 117 capítulos.
