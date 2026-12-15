@@ -1418,6 +1418,17 @@
   "tx": "Se resume."
  },
  {
+  "id": "rumi",
+  "n": "Yalal al-Din Rumi, Masnavi",
+  "l": "isl",
+  "a": 1258,
+  "b": 1273,
+  "lg": "Persa",
+  "au": "Yalal al-Din Rumi (1207–1273), maestro sufí de Konya, que lo dictó a su discípulo Husam al-Din Chalabi.",
+  "cx": "Poema místico en seis libros de pareados: historias, parábolas y comentarios del Corán sobre el anhelo del alma por Dios y el camino del amor.",
+  "tx": "Selección en la Biblioteca, traducida por el proyecto desde la versión inglesa de E. H. Whinfield (1887), dominio público."
+ },
+ {
   "id": "eliade",
   "n": "Mircea Eliade, El chamanismo",
   "l": "gre",

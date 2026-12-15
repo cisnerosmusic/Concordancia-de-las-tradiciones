@@ -137,6 +137,7 @@ CC BY 4.0 (obra del proyecto): uso libre, incluso comercial, citando la autoría
 | `biblioteca/pth/` | Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Gunn (1906), de dominio público. |
 | `biblioteca/rgs/` | Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Bellows (1923), de dominio público. |
 | `biblioteca/rig/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
+| `biblioteca/rum/` | Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Whinfield (1887), de dominio público. |
 | `biblioteca/sarg/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
 | `biblioteca/sbr/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
 | `biblioteca/ski/` | Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Bellows (1923), de dominio público. |

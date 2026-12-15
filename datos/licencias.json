@@ -482,6 +482,12 @@
    "edicion": "Rigveda (selección), traducción del proyecto desde la versión inglesa de R. T. H. Griffith, «The Hymns of the Rigveda» (2.ª edición, Benarés, 1896)",
    "licencia_original": "Texto inglés de dominio público (Griffith murió en 1906). Himnos por libro (mandala) y número; estrofas numeradas como en el original. Traducción del proyecto, revisable"
   },
+  "rum": {
+   "clase": "proyecto",
+   "nota": "Traducción del proyecto (CC BY 4.0) desde la versión inglesa de Whinfield (1887), de dominio público.",
+   "edicion": "Yalal al-Din Rumi, Masnavi-yi ma‘navi (Pareados espirituales), selección de los libros I a III. Traducción del proyecto desde la versión inglesa abreviada de E. H. Whinfield, Masnavi i Ma‘navi: The Spiritual Couplets of Maulána Jalálu-’d-Dín Muhammad i Rúmí (Londres, 1887), hecha sobre la edición de Bulaq. Las partes y sus títulos son del proyecto; los subtítulos dentro de cada parte son de Whinfield",
+   "licencia_original": "Versión inglesa de Whinfield (1887), de dominio público. Traducción del proyecto (CC BY 4.0), revisable"
+  },
   "rv": {
    "clase": "dp",
    "nota": "Reina-Valera 1909, dominio público; texto digital BibleAquifer (CC0).",

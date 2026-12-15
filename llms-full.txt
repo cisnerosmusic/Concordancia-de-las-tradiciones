@@ -1,6 +1,6 @@
 # Atlas Comparado de las Culturas: texto completo
 
-Versión 0.6.65 (2026-12-13). Autor: Ernesto Cisneros Cino. Licencia de la obra del proyecto: CC BY 4.0. Fuente: https://concordancia.ernestocisneros.art
+Versión 0.6.66 (2026-12-13). Autor: Ernesto Cisneros Cino. Licencia de la obra del proyecto: CC BY 4.0. Fuente: https://concordancia.ernestocisneros.art
 
 Este archivo reúne solo la obra del proyecto (fichas, fuentes, escuelas, preguntas y comparaciones): no reproduce los textos de terceros de uso no comercial. Las menciones del Talmud, el Documento de Damasco o el Zhuangzi que aparecen aquí son referencias y resúmenes del proyecto, no esos textos.
 
@@ -4310,6 +4310,15 @@ Cautela: Cuatro contextos sin relación entre sí; Maquiavelo y Hobbes no conoci
 - Autoría: Griots (jeli) de la tradición mandinga, de generación en generación.
 - Contexto: La historia de Sundiata Keita, fundador del imperio de Malí en el siglo XIII.
 - Texto: Se resume según la versión de D. T. Niane (1960).
+
+## Yalal al-Din Rumi, Masnavi
+
+- Tradición: Islam
+- Fecha: c. 1258–1273 d. C.
+- Lengua: Persa
+- Autoría: Yalal al-Din Rumi (1207–1273), maestro sufí de Konya, que lo dictó a su discípulo Husam al-Din Chalabi.
+- Contexto: Poema místico en seis libros de pareados: historias, parábolas y comentarios del Corán sobre el anhelo del alma por Dios y el camino del amor.
+- Texto: Selección en la Biblioteca, traducida por el proyecto desde la versión inglesa de E. H. Whinfield (1887), dominio público.
 
 ## Orden mevleví
 

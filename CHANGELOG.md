@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## v0.6.66 · 2026-12-14 · Rumi, Masnavi (selección)
+
+- En el estante «Islam», una selección del Masnavi de Yalal al-Din Rumi, traducida por el proyecto desde la versión inglesa de E. H. Whinfield (1887): el prólogo de la flauta de caña, el amor y Shams de Tabriz, el tendero y su loro, el mercader y su loro, el himno «por el amor», Moisés y el pastor, el elefante en la habitación oscura con Noé y su hijo.
+- Notas del proyecto con las citas del Corán y los paralelos con al-Ghazali y con la India.
+- La fuente «Rumi, Masnavi» se añade al catálogo.
+
 ## v0.6.65 · 2026-12-14 · Al-Ghazali, El que libra del error
 
 - En el estante «Islam», junto al Corán, El que libra del error (al-Munqidh min al-dalal) de al-Ghazali, traducido por el proyecto desde la versión inglesa abreviada de Claud Field (1909): la duda y la luz divina, la teología, la filosofía, la crisis de 1095 y el camino sufí, la profecía y el debilitamiento de la fe.
