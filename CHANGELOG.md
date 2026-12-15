@@ -1,5 +1,10 @@
 # Registro de cambios
 
+## v0.8.9 · 2026-12-15 · El mundo en lenguajes: más lenguas de América
+
+- Lenguas: seis lenguas o grupos de América con su uso fechado y su fuente. El maya epigráfico de las inscripciones clásicas (200–900, según Glottolog; Houston, Robertson y Stuart, 2000). El mapudungun de la gramática de Luis de Valdivia (1606; Memoria Chilena). El tupinambá de la gramática de José de Anchieta (Coimbra, 1595; Rodrigues), documentado por Glottolog entre 1524 y 1798. El silabario cree de Norway House (1840–1841), con el debate sobre su origen: la historia lo atribuyó al misionero James Evans y las comunidades cree tienen sus propios relatos (The Canadian Encyclopedia; Victoria University; CBC). El taíno y la palabra «canoa», primera voz americana de un diccionario, en el Vocabulario de Nebrija, de fecha discutida (Sánchez Salor, 2019). El navajo del código de los marines (1942–1945; Archivos Nacionales, Cuerpo de Marines, Marina de los Estados Unidos). Familias nuevas: araucana, atabascana-eyak-tlingit y arawak.
+- Capítulo: las líneas de vida se reparten en dos bloques. «Lenguas de lo sagrado» se queda con las lenguas de culto (geʽez, copto, siríaco, hebreo, avéstico, pali, latín, eslavo eclesiástico, lucumí, massachusett); las demás (el maya epigráfico, el tupinambá, el taíno) pasan a «Otras lenguas, otras vidas».
+
 ## v0.8.8 · 2026-12-15 · El mundo en lenguajes: las lenguas indígenas de América
 
 - Mapa del capítulo: nuevo botón «Lenguas de América». Acerca el mapa al continente y muestra las 1248 lenguas indígenas que registra Glottolog 5.4, cada una en su punto de referencia (nunca un territorio), con el color de su familia; las extintas (423) van como círculo vacío. Una leyenda resume cada región (Norteamérica, México y Centroamérica, el Caribe, Sudamérica: lenguas, familias o grupos, extintas) y permite resaltar una familia. El enlace a la vista guarda el modo (`#lenguas?a=…&m=am`).

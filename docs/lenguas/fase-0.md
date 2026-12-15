@@ -47,7 +47,7 @@ Ocho lenguas con su vida por tramos, cada tramo con su fuente consultable en lí
 
 ### Lenguas indígenas de América (v0.8.8)
 
-Petición de la dirección del proyecto: dar atención a las lenguas amerindias del norte, el centro y el sur. Dos capas: (1) las 1248 lenguas indígenas de Glottolog 5.4 como puntos de referencia por familia y estado de peligro (`datos/lenguas/america.json`, generado); (2) usos fechados con fuente primaria o institucional (náhuatl, kʼicheʼ, quechua, aimara, massachusett, cheroqui, guaraní). Pendiente: el maya clásico de las inscripciones, el mapudungun (Valdivia, 1606), el tupí de Anchieta (1595), las lenguas del Caribe (taíno), el navajo y las lenguas de Canadá (silabario cree), cada uno con su fuente.
+Petición de la dirección del proyecto: dar atención a las lenguas amerindias del norte, el centro y el sur. Dos capas: (1) las 1248 lenguas indígenas de Glottolog 5.4 como puntos de referencia por familia y estado de peligro (`datos/lenguas/america.json`, generado); (2) usos fechados con fuente primaria o institucional (náhuatl, kʼicheʼ, quechua, aimara, massachusett, cheroqui, guaraní). En la v0.8.9 entran el maya epigráfico, el mapudungun (Valdivia, 1606), el tupinambá (Anchieta, 1595), el taíno («canoa» en Nebrija), el navajo (código de los marines) y el cree (silabario de Norway House, de origen discutido). Pendiente: el náhuatl y el quechua de hoy, las lenguas de la Amazonia con fuentes etnográficas, el inuktitut y las lenguas que se recuperan hoy además del wampanoag.
 
 ### Piloto A · El lucumí (v0.8.7)
 

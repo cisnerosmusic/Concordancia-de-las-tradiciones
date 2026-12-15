@@ -311,6 +311,120 @@
    "enlace": "https://www.getty.edu/news/competing-narratives-about-the-conquest-of-mexico-and-the-fall-of-the-aztec-empire",
    "licencia": "derechos reservados: se cita y se resume",
    "consulta": "2026-12-15"
+  },
+  {
+   "id": "hrs2000",
+   "autoria": "Houston, Stephen; Robertson, John; Stuart, David",
+   "titulo": "The Language of Classic Maya Inscriptions",
+   "edicion": "Current Anthropology, vol. 41, pp. 321–356",
+   "anio": 2000,
+   "enlace": "https://www.journals.uchicago.edu/doi/10.1086/300142",
+   "licencia": "derechos reservados: se cita y se resume",
+   "consulta": "2026-12-15"
+  },
+  {
+   "id": "memoriachilena-mapuche",
+   "autoria": "Biblioteca Nacional de Chile, Memoria Chilena",
+   "titulo": "Lengua mapuche",
+   "edicion": "sitio Memoria Chilena",
+   "anio": {
+    "desconocido": "la página no da el año"
+   },
+   "enlace": "https://www.memoriachilena.gob.cl/602/w3-article-96289.html",
+   "licencia": "derechos reservados: se cita y se resume",
+   "consulta": "2026-12-15"
+  },
+  {
+   "id": "rodrigues-anchieta",
+   "autoria": "Rodrigues, Aryon D.",
+   "titulo": "Descripción del tupinambá en el período colonial: el Arte de José de Anchieta",
+   "edicion": "copia en CORE",
+   "anio": {
+    "desconocido": "la copia consultada no da el año ni la revista"
+   },
+   "enlace": "https://core.ac.uk/download/304708079.pdf",
+   "licencia": "derechos reservados: se cita y se resume",
+   "consulta": "2026-12-15"
+  },
+  {
+   "id": "canenc-evans",
+   "autoria": "The Canadian Encyclopedia",
+   "titulo": "James Evans",
+   "edicion": "The Canadian Encyclopedia (Historica Canada)",
+   "anio": {
+    "desconocido": "la página no da el año"
+   },
+   "enlace": "https://www.thecanadianencyclopedia.ca/en/article/james-evans",
+   "licencia": "derechos reservados: se cita y se resume",
+   "consulta": "2026-12-15"
+  },
+  {
+   "id": "vic-silabario",
+   "autoria": "Shepherd, Leslie",
+   "titulo": "Who really invented the Cree writing system?",
+   "edicion": "Victoria University in the University of Toronto, noticias",
+   "anio": {
+    "desconocido": "la página no da el año"
+   },
+   "enlace": "https://vicu.utoronto.ca/news/who-really-invented-the-cree-writing-system",
+   "licencia": "derechos reservados: se cita y se resume",
+   "consulta": "2026-12-15"
+  },
+  {
+   "id": "cbc-silabario",
+   "autoria": "CBC News",
+   "titulo": "A question of legacy: Cree writing and the origin of the syllabics",
+   "edicion": "CBC News Interactives, 2 de junio de 2020",
+   "anio": 2020,
+   "enlace": "https://newsinteractives.cbc.ca/longform/a-question-of-legacy-cree-writing-and-the-origin-of-the-syllabics",
+   "licencia": "derechos reservados: se cita y se resume",
+   "consulta": "2026-12-15"
+  },
+  {
+   "id": "sanchezsalor2019",
+   "autoria": "Sánchez Salor, Eustaquio",
+   "titulo": "La controvertida datación del Vocabulario español-latino de Nebrija. A propósito del término «canoa»",
+   "edicion": "Boletín de la Sociedad Española de Historiografía Lingüística, n.º 13, pp. 123–137",
+   "anio": 2019,
+   "enlace": "https://dialnet.unirioja.es/descarga/articulo/7288962.pdf",
+   "licencia": "derechos reservados: se cita y se resume",
+   "consulta": "2026-12-15"
+  },
+  {
+   "id": "nara-navajo",
+   "autoria": "National Archives at Riverside",
+   "titulo": "Navajo Code Talkers",
+   "edicion": "Archivos Nacionales de los Estados Unidos, documentos destacados",
+   "anio": {
+    "desconocido": "la página no da el año"
+   },
+   "enlace": "https://www.archives.gov/riverside/highlights/navajo-code-talkers",
+   "licencia": "obra del gobierno federal de los Estados Unidos; se cita y se resume",
+   "consulta": "2026-12-15"
+  },
+  {
+   "id": "usmc-navajo",
+   "autoria": "Marine Corps History Division",
+   "titulo": "Navajo Code Talkers in World War II",
+   "edicion": "Marine Corps University",
+   "anio": {
+    "desconocido": "la página no da el año"
+   },
+   "enlace": "https://www.usmcu.edu/Research/Marine-Corps-History-Division/People/Navajo-Code-Talkers-in-WWII/",
+   "licencia": "obra del gobierno federal de los Estados Unidos; se cita y se resume",
+   "consulta": "2026-12-15"
+  },
+  {
+   "id": "navy-navajo",
+   "autoria": "U.S. Navy",
+   "titulo": "One of the last Navajo Code Talkers shares their stories, part I",
+   "edicion": "blog de la Marina de los Estados Unidos",
+   "anio": {
+    "desconocido": "la página no da el año"
+   },
+   "enlace": "https://www.navy.mil/Resources/Blogs/Detail/Article/2829088/one-of-the-last-navajo-code-talkers-shares-their-stories-part-i/",
+   "licencia": "obra del gobierno federal de los Estados Unidos; se cita y se resume",
+   "consulta": "2026-12-15"
   }
  ],
  "geometrias": [
@@ -548,6 +662,84 @@
     "constitucion-paraguay1992"
    ],
    "nota": "Paraguay; Asunción como referencia."
+  },
+  {
+   "id": "tikal",
+   "tipo": "punto",
+   "coords": [
+    -89.62,
+    17.22
+   ],
+   "precision": "generalizada",
+   "fuentes": [
+    "hrs2000"
+   ],
+   "nota": "Tierras bajas mayas; Tikal como referencia."
+  },
+  {
+   "id": "araucania",
+   "tipo": "punto",
+   "coords": [
+    -72.6,
+    -38.7
+   ],
+   "precision": "generalizada",
+   "fuentes": [
+    "memoriachilena-mapuche"
+   ],
+   "nota": "La Araucanía, destino de los misioneros para los que se escribió la gramática."
+  },
+  {
+   "id": "costa-brasil",
+   "tipo": "punto",
+   "coords": [
+    -38.5,
+    -12.97
+   ],
+   "precision": "generalizada",
+   "fuentes": [
+    "rodrigues-anchieta"
+   ],
+   "nota": "La costa del Brasil, como referencia (Salvador); el libro se imprimió en Coimbra."
+  },
+  {
+   "id": "norway-house",
+   "tipo": "punto",
+   "coords": [
+    -97.84,
+    53.99
+   ],
+   "precision": "aproximada",
+   "fuentes": [
+    "canenc-evans"
+   ],
+   "nota": "Norway House (Manitoba), puesto de la Compañía de la Bahía de Hudson."
+  },
+  {
+   "id": "fort-wingate",
+   "tipo": "punto",
+   "coords": [
+    -108.54,
+    35.47
+   ],
+   "precision": "aproximada",
+   "fuentes": [
+    "nara-navajo"
+   ],
+   "nota": "Fort Wingate (Nuevo México), donde juraron los primeros 29 reclutas navajos."
+  },
+  {
+   "id": "la-espanola",
+   "tipo": "punto",
+   "coords": [
+    -70.5,
+    19.0
+   ],
+   "precision": "generalizada",
+   "fuentes": [
+    "sanchezsalor2019"
+   ],
+   "nota": "La Española, como referencia del mundo taíno."
   }
  ],
  "escrituras": [],
@@ -1532,6 +1724,239 @@
     "mapa:rpl2"
    ],
    "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Lengua viva y oficial del Paraguay."
+  },
+  {
+   "id": "maya-epigrafico",
+   "nombre": "Maya epigráfico (maya clásico)",
+   "modalidad": "oral",
+   "nivel": "lengua",
+   "padre": "mayas",
+   "externos": {
+    "glottolog": "epig1241",
+    "iso639_3": "emy"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
+   },
+   "estados": [
+    {
+     "estado": "culta",
+     "intervalo": {
+      "desde": 200,
+      "hasta": 900
+     },
+     "fuentes": [
+      "glottolog",
+      "hrs2000"
+     ],
+     "nota": "Glottolog fecha su documentación entre el 200 y el 900. Según Houston, Robertson y Stuart, casi todas las inscripciones están escritas en una sola lengua de prestigio de la rama chʼol."
+    },
+    {
+     "estado": "extinta",
+     "intervalo": {
+      "desde": 900,
+      "hasta": "hoy",
+      "aprox": true
+     },
+     "fuentes": [
+      "glottolog"
+     ]
+    }
+   ],
+   "enlaces": [
+    "mapa:may",
+    "mapa:tik"
+   ],
+   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios."
+  },
+  {
+   "id": "araucanas",
+   "nombre": "Lenguas araucanas",
+   "modalidad": "oral",
+   "nivel": "familia",
+   "padre": null,
+   "externos": {
+    "glottolog": "arau1255"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
+   }
+  },
+  {
+   "id": "mapudungun",
+   "nombre": "Mapudungun",
+   "modalidad": "oral",
+   "nivel": "lengua",
+   "padre": "araucanas",
+   "externos": {
+    "glottolog": "mapu1245",
+    "iso639_3": "arn"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
+   },
+   "enlaces": [],
+   "nota": "Lengua viva del pueblo mapuche, en Chile y la Argentina."
+  },
+  {
+   "id": "tupinamba",
+   "nombre": "Tupinambá (tupí antiguo)",
+   "modalidad": "oral",
+   "nivel": "lengua",
+   "padre": "tupies",
+   "externos": {
+    "glottolog": "tupi1273",
+    "iso639_3": "tpn"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
+   },
+   "estados": [
+    {
+     "estado": "viva",
+     "intervalo": {
+      "desde": 1524,
+      "hasta": 1798
+     },
+     "fuentes": [
+      "glottolog"
+     ],
+     "nota": "Años en que Glottolog la documenta; la lengua es anterior a 1524."
+    },
+    {
+     "estado": "extinta",
+     "intervalo": {
+      "desde": 1798,
+      "hasta": "hoy",
+      "aprox": true
+     },
+     "fuentes": [
+      "glottolog"
+     ]
+    }
+   ],
+   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios."
+  },
+  {
+   "id": "atabascanas",
+   "nombre": "Lenguas atabascanas-eyak-tlingit",
+   "modalidad": "oral",
+   "nivel": "familia",
+   "padre": null,
+   "externos": {
+    "glottolog": "atha1245"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
+   }
+  },
+  {
+   "id": "navajo",
+   "nombre": "Navajo (diné bizaad)",
+   "modalidad": "oral",
+   "nivel": "lengua",
+   "padre": "atabascanas",
+   "externos": {
+    "glottolog": "nava1243",
+    "iso639_3": "nav"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
+   },
+   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Lengua viva del pueblo navajo (diné)."
+  },
+  {
+   "id": "cree",
+   "nombre": "Cree",
+   "modalidad": "oral",
+   "nivel": "rama",
+   "padre": "algicas",
+   "externos": {
+    "glottolog": "cree1272",
+    "iso639_3": "cre"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
+   },
+   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Glottolog trata el cree como un grupo de variedades."
+  },
+  {
+   "id": "arawak",
+   "nombre": "Lenguas arawak",
+   "modalidad": "oral",
+   "nivel": "familia",
+   "padre": null,
+   "externos": {
+    "glottolog": "araw1281"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
+   }
+  },
+  {
+   "id": "taino",
+   "nombre": "Taíno",
+   "modalidad": "oral",
+   "nivel": "lengua",
+   "padre": "arawak",
+   "externos": {
+    "glottolog": "tain1254",
+    "iso639_3": "tnq"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
+   },
+   "estados": [
+    {
+     "estado": "viva",
+     "intervalo": {
+      "desconocido": "la hablaban los taínos de las Antillas Mayores a la llegada de los europeos"
+     },
+     "fuentes": [
+      "glottolog"
+     ]
+    },
+    {
+     "estado": "extinta",
+     "intervalo": {
+      "desconocido": "Glottolog la da por extinta; registra su última documentación en 1875"
+     },
+     "fuentes": [
+      "glottolog"
+     ]
+    }
+   ],
+   "enlaces": [
+    "mapa:cub"
+   ],
+   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios."
   }
  ],
  "usos": [
@@ -1979,6 +2404,117 @@
     "veron2017"
    ],
    "nota": "La Constitución de 1992 declara al Paraguay país pluricultural y bilingüe: el guaraní es lengua oficial junto al castellano (artículo 140). Verón señala que en la práctica su uso oficial avanza despacio."
+  },
+  {
+   "id": "maya-inscripciones",
+   "lengua": "maya-epigrafico",
+   "comunidad": "Escribas de las cortes mayas",
+   "funcion": "literatura",
+   "lugar": "tikal",
+   "intervalo": {
+    "desde": 200,
+    "hasta": 900
+   },
+   "evidencia": "inscripcion",
+   "certeza": "h",
+   "enlaces": [
+    "mapa:may",
+    "mapa:tik"
+   ],
+   "fuentes": [
+    "glottolog",
+    "hrs2000"
+   ],
+   "nota": "Inscripciones en la lengua de prestigio de los textos clásicos."
+  },
+  {
+   "id": "mapudungun-valdivia",
+   "lengua": "mapudungun",
+   "comunidad": "Luis de Valdivia, misionero jesuita",
+   "funcion": "ensenanza",
+   "lugar": "araucania",
+   "intervalo": {
+    "desde": 1606,
+    "hasta": 1606
+   },
+   "evidencia": "impreso",
+   "certeza": "h",
+   "fuentes": [
+    "memoriachilena-mapuche"
+   ],
+   "nota": "Arte y gramatica general de la lengua que corre en todo el Reyno de Chile, con un vocabulario y un confesionario en mapudungun para los misioneros de la Araucanía; reeditada en 1684."
+  },
+  {
+   "id": "tupi-anchieta",
+   "lengua": "tupinamba",
+   "comunidad": "José de Anchieta, jesuita",
+   "funcion": "ensenanza",
+   "lugar": "costa-brasil",
+   "intervalo": {
+    "desde": 1595,
+    "hasta": 1595
+   },
+   "evidencia": "impreso",
+   "certeza": "h",
+   "fuentes": [
+    "rodrigues-anchieta"
+   ],
+   "nota": "Arte de grammatica da lingoa mais usada na costa do Brasil (Coimbra, 1595): la única gramática publicada en el Brasil colonial durante el siglo XVI, según Rodrigues."
+  },
+  {
+   "id": "cree-silabario",
+   "lengua": "cree",
+   "comunidad": "Misión metodista de Norway House y comunidades cree",
+   "funcion": "culto",
+   "lugar": "norway-house",
+   "intervalo": {
+    "desde": 1840,
+    "hasta": 1841
+   },
+   "evidencia": "impreso",
+   "certeza": "d",
+   "fuentes": [
+    "canenc-evans",
+    "vic-silabario",
+    "cbc-silabario"
+   ],
+   "nota": "Himnos cristianos impresos en silabario cree. La historia ha atribuido el silabario al misionero James Evans; las comunidades cree tienen sus propios relatos de su origen y hoy se investiga el papel de quienes trabajaron con él."
+  },
+  {
+   "id": "taino-canoa",
+   "lengua": "taino",
+   "comunidad": "Antonio de Nebrija, lexicógrafo",
+   "funcion": "otra",
+   "lugar": "la-espanola",
+   "intervalo": {
+    "desde": 1492,
+    "hasta": 1495
+   },
+   "evidencia": "impreso",
+   "certeza": "d",
+   "fuentes": [
+    "sanchezsalor2019"
+   ],
+   "nota": "«Canoa», palabra taína, entra en el Vocabulario español-latino de Nebrija: la primera voz americana de un diccionario. La fecha del Vocabulario se discute (1492, o 1494–1495)."
+  },
+  {
+   "id": "navajo-codigo",
+   "lengua": "navajo",
+   "comunidad": "Marines navajos (Code Talkers)",
+   "funcion": "otra",
+   "lugar": "fort-wingate",
+   "intervalo": {
+    "desde": 1942,
+    "hasta": 1945
+   },
+   "evidencia": "descripcion",
+   "certeza": "h",
+   "fuentes": [
+    "nara-navajo",
+    "usmc-navajo",
+    "navy-navajo"
+   ],
+   "nota": "El 4 de mayo de 1942 juran en Fort Wingate los primeros 29 reclutas navajos; el programa de código en navajo del Cuerpo de Marines se crea en septiembre de 1942. Al acabar la guerra, en 1945, los code talkers navajos pasaban de 400."
   }
  ],
  "relaciones": [
