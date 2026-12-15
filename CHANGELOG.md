@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## v0.6.67 · 2026-12-14 · Cómo empezó este atlas
+
+- Nueva página discreta, «Cómo empezó este atlas», con una nota personal del autor sobre el origen del proyecto; se enlaza solo desde «Acerca del atlas».
+
 ## v0.6.66 · 2026-12-14 · Rumi, Masnavi (selección)
 
 - En el estante «Islam», una selección del Masnavi de Yalal al-Din Rumi, traducida por el proyecto desde la versión inglesa de E. H. Whinfield (1887): el prólogo de la flauta de caña, el amor y Shams de Tabriz, el tendero y su loro, el mercader y su loro, el himno «por el amor», Moisés y el pastor, el elefante en la habitación oscura con Noé y su hijo.

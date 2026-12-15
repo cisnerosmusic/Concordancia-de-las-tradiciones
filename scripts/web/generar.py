@@ -366,6 +366,15 @@ ld = [{'@type': 'DefinedTermSet', '@id': BASE + '/palabras/#set', 'name': 'Palab
        'hasDefinedTerm': [{'@type': 'DefinedTerm', 'name': w[1], 'alternateName': w[0], 'description': w[4], 'url': BASE + '/palabras/#' + slug(w[1])} for w in PAL]}]
 pagina('palabras/', 'Palabras que se pierden al traducir', desc, '<h1>Palabras que se pierden</h1><p class="resp">%s</p><dl class="lex">%s</dl>' % (E(desc), li), ld, [('Palabras', 'palabras/')], '0.7', abrir=('#palabras', 'Ver en el atlas interactivo'))
 
+# ---------- acerca: nota personal del autor ----------
+_ce = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'textos', 'como-empezo.txt'), encoding='utf-8').read().strip().split('\n')
+_ce_tit = _ce[0].strip()
+_ce_par = [x.strip() for x in _ce[1:] if x.strip()]
+cuerpo = '<article><h1>%s</h1>\n%s\n<p><i>%s</i></p>\n<p><a href="../">Volver a «Acerca del atlas»</a></p></article>' % (E(_ce_tit), '\n'.join('<p>%s</p>' % E(x) for x in _ce_par), E(AUTOR))
+desc = 'Nota personal de Ernesto Cisneros Cino sobre cómo nació y fue creciendo el Atlas Comparado de las Culturas.'
+pagina('acerca/como-empezo/', _ce_tit, desc, cuerpo, [{'@type': 'Article', 'headline': _ce_tit, 'url': BASE + '/acerca/como-empezo/', 'inLanguage': 'es', 'author': {'@id': BASE + '/acerca/#autor'}, 'dateModified': FECHA}],
+       [('Acerca', 'acerca/'), (_ce_tit, 'acerca/como-empezo/')], '0.4')
+
 # ---------- acerca ----------
 cuerpo = f'''<article><h1>Acerca del atlas</h1>
 <p class="resp">El {SITIO} es un proyecto de investigación independiente de {AUTOR}, compositor, artista multidisciplinar e investigador cubano radicado en Miami. Compara figuras, mitos, ideas y prácticas en las fuentes escritas y orales de las culturas del mundo, con la fecha y la autoría de cada fuente y su grado de certeza.</p>
@@ -378,6 +387,7 @@ cuerpo = f'''<article><h1>Acerca del atlas</h1>
 <ul><li><a href="../fichas/">{len(FIG)} fichas temáticas</a> con sus fuentes.</li><li><a href="../fuentes/">{len(FUENTES)} fuentes</a> con fecha, lengua, autoría y contexto.</li><li><a href="../pensamiento/">{len(ESC)} escuelas de pensamiento</a>, <a href="../pensamiento/preguntas/">{len(PZ['preguntas'])} grandes preguntas</a> y <a href="../pensamiento/comparaciones/">{len(PZ['coincidencias'])} comparaciones</a>.</li><li><a href="../textos/">{len(OBRAS)} obras en la Biblioteca</a>.</li><li>Un mapa del mundo en el tiempo, desde hace 315.000 años, en la <a href="../">página interactiva</a>.</li></ul>
 <h2>Autor</h2>
 <p>{AUTOR} (La Habana, 1971) es compositor y productor musical; ha musicalizado largometrajes, telenovelas, documentales y teatro. Escribe ensayo y es investigador independiente (<a href="https://orcid.org/0009-0002-2833-1787">ORCID 0009-0002-2833-1787</a>). Más en <a href="https://ernestocisneros.art">ernestocisneros.art</a>.</p>
+<p>Una nota personal del autor: <a href="como-empezo/">cómo empezó este atlas</a>.</p>
 <h2>Cómo citar</h2>
 <p>Cisneros Cino, Ernesto. <i>{SITIO}</i>, versión {VERSION} (borrador), {FECHA[:4]}. {BASE}</p>
 <p>Cada página de consulta lleva al final su propia forma de cita, con su fecha de actualización. Los metadatos de cita del repositorio están en <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones/blob/main/CITATION.cff">CITATION.cff</a>.</p>
