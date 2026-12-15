@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## v0.6.97 · 2026-12-15 · Antiguo Tahití, nuevos textos
+
+- Biblioteca: Antiguo Tahití suma las tres últimas leyendas del libro (textos 65 a 67): el gran moʻo de Fautauʻa, Moʻo-tua-raha y Taruia de Tahití. Se completa así la sección «Chants and legends» de Teuira Henry, de la creación del mundo a Taruia (pp. 336–632), en sesenta y siete textos. Introducción, edición, ficha de la fuente y hoja de ruta al día.
+
 ## v0.6.96 · 2026-12-15 · Antiguo Tahití, nuevos textos
 
 - Biblioteca: Antiguo Tahití suma dos leyendas (textos 63 y 64): la de Huri-i-te-monoʻi, la princesa de Mangareva suplantada por su doncella y rescatada del vientre del tiburón; luego la de la anguila del lago Vaihiria, de cuya cabeza nació el cocotero, con su variante. Introducción, edición, ficha de la fuente y hoja de ruta al día.
