@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## v0.7.1 · 2026-12-15 · El mapa: la historia de Vietnam
+
+- Mapa: cinco zonas nuevas. Las culturas de Phùng Nguyên, Đồng Đậu y Gò Mun (raíz de Đông Sơn), la cultura de Sa Huỳnh en la costa central, el reino de Nanyue, el milenio de dominio chino (Giao Chỉ, Annam) y el Vietnam de los Nguyễn (1802–1945). Contornos aproximados.
+- Mapa: seis acontecimientos nuevos: los reyes Hùng de Văn Lang (tradición), la ciudadela de Cổ Loa, el levantamiento de las hermanas Trưng (40–43), el reino de Vạn Xuân de Lý Bí (544), la batalla del río Bạch Đằng (938) y el Cuento de Kiều de Nguyễn Du (fecha discutida).
+- Mapa: nueva historia narrada, «La formación de Vietnam», en once pasos.
+
 ## v0.7.0 · 2026-12-15 · El mapa: historias narradas, comparar fechas, estepa y Sudeste asiático
 
 - Mapa: «Narrar» recorre cinco historias paso a paso, con texto, fecha y encuadre en cada etapa: el poblamiento del Pacífico, los primeros americanos, la expansión bantú, el camino del budismo y la expansión del islam. Se definen en `scripts/mapa/datos.py` (lista `N`), que comprueba que cada paso apunte a una zona, un acontecimiento o una ruta existentes.
