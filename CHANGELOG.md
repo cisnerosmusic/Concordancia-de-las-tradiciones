@@ -1,5 +1,12 @@
 # Registro de cambios
 
+## v0.8.0 · 2026-12-15 · Lenguas: esquema de datos y validador
+
+- Lenguas (fase 1 del plan de la 0.8): esquema de datos con seis registros (fuentes, lugares, lenguas, usos, relaciones y testimonios), explicado en `docs/lenguas/esquema.md`. Vocabularios controlados en `datos/lenguas/vocabulario.json`: niveles de clasificación, funciones de una lengua, clases de evidencia, grados de certeza, tipos de relación, condiciones de acceso y tipos de lugar.
+- Lenguas: catálogo `datos/lenguas/catalogo.json`, vacío a propósito hasta los pilotos; ningún dato entra sin una fuente verificada.
+- Lenguas: validador `scripts/lenguas/validar.py`, con doce casos de prueba de datos ficticios. Detecta referencias rotas, ciclos en la genealogía, niveles incompatibles, intervalos invertidos, hechos sin fuente, valores fuera del vocabulario y datos desconocidos sin motivo; comprueba que una lengua admite dos funciones a la vez. `scripts/datos/integridad.py` lo ejecuta, de modo que la integración continua falla si algo no cuadra.
+- Sitio: sección `/lenguas/`, en preparación, sin enlazar desde el atlas, fuera del mapa del sitio y con `noindex`.
+
 ## v0.7.12 · 2026-12-15 · Cierre de la 0.7: preparación de las lenguas, scripts portables, README
 
 - Cierre de la versión 0.7.

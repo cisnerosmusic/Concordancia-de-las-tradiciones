@@ -94,4 +94,4 @@ Cuando se busque una fuente lingüística sobre el lucumí, hay que comprobar au
 
 ## 7. Próxima tarea
 
-Fase 1 (0.8.0): esquema de datos, vocabularios controlados, procedencia y validador, con datos de prueba separados del catálogo. Condición de cierre: una lengua admite dos funciones simultáneas, y la prueba detecta referencias rotas, ciclos genealógicos, intervalos invertidos y hechos sin fuente.
+Fase 1 (0.8.0): esquema de datos, vocabularios controlados, procedencia y validador, con datos de prueba separados del catálogo. Condición de cierre: una lengua admite dos funciones simultáneas; la prueba detecta referencias rotas, ciclos genealógicos, intervalos invertidos y hechos sin fuente.

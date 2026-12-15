@@ -2,7 +2,7 @@
 
 *Un estudio histórico de las semejanzas, diferencias y conexiones entre las tradiciones humanas*
 
-**Versión 0.7.12 · borrador en verificación · 15 de diciembre de 2026**
+**Versión 0.8.0 · borrador en verificación · 15 de diciembre de 2026**
 
 Consulta en línea: **https://concordancia.ernestocisneros.art**
 
@@ -34,6 +34,8 @@ Figuras, relatos y palabras que viajan de Mesopotamia, Egipto, Canaán e Irán a
   - `mapa.json`, `mapa-base.json` y `mapa-capas.json`: el mapa, su base geográfica y sus capas de escritura y religiones. Los generan los scripts de `scripts/mapa/` (no se editan a mano).
   - `interlineal.json` e `interlineal-indice.json`: la lectura palabra por palabra, generada por `scripts/interlineal/`.
   - `fuentes.json`, `fuentes.csv`, `figuras.json`, `filas.csv`, `temas.json`, `cristianismo.json`, `palabras.json`, `pensamiento.json` y `licencias.json`: los generan `index.html` y `scripts/datos/exportar.py`.
+- `datos/lenguas/`: el catálogo de lenguas de la serie 0.8 (`catalogo.json`) y sus vocabularios (`vocabulario.json`). Es fuente de verdad, se edita a mano y lo valida `scripts/lenguas/validar.py`; el esquema está en `docs/lenguas/esquema.md`.
+- `lenguas/`: la sección de lenguas, en preparación, sin enlazar ni indexar hasta su aprobación.
 - `fichas/`, `fuentes/`, `pensamiento/`, `textos/`, `palabras/`, `caminos/`, `buscar/`, `acerca/`, `sitemap.xml`, `robots.txt`, `llms.txt`, `llms-full.txt`, `humans.txt`: las páginas de consulta y los archivos para buscadores y asistentes de IA. Los genera `scripts/web/generar.py`.
 - `fonts/`: las tipografías, alojadas en el propio dominio (licencia OFL); las genera `scripts/web/tipografias.py`.
 
@@ -46,7 +48,7 @@ python3 scripts/web/generar.py
 # comprobaciones, obligatorias antes de publicar
 python3 scripts/web/generar.py --comprobar
 python3 scripts/datos/exportar.py --raiz . --comprobar
-python3 scripts/datos/integridad.py
+python3 scripts/datos/integridad.py   # incluye el validador de lenguas y sus casos de prueba
 ```
 
 ### El mapa
@@ -105,4 +107,4 @@ Las correcciones son bienvenidas, sobre todo de especialistas. Abre un *issue* i
 
 El material de terceros conserva su licencia; no todo admite uso comercial. El detalle, carpeta por carpeta, está en [LICENCIAS.md](LICENCIAS.md) y en `datos/licencias.json`, que genera `scripts/datos/exportar.py`.
 
-Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 0.7.12 (borrador), 2026. https://concordancia.ernestocisneros.art
+Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 0.8.0 (borrador), 2026. https://concordancia.ernestocisneros.art

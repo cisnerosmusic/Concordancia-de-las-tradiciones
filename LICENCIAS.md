@@ -170,5 +170,7 @@ CC BY 4.0 (obra del proyecto): uso libre, incluso comercial, citando la autoría
 | `datos/cristianismo.json` | Árbol del cristianismo. |
 | `datos/palabras.json` | Palabras que se pierden al traducir. |
 | `datos/mapa.json` | Eventos, zonas y rutas del mapa. |
+| `datos/lenguas/catalogo.json` | Catálogo de lenguas del atlas (serie 0.8): lenguas, usos, relaciones, testimonios, lugares y fuentes. |
+| `datos/lenguas/vocabulario.json` | Vocabularios controlados de los datos de lenguas. |
 | `datos/licencias.json` | Este mismo inventario. |
 | `scripts/` | Código del proyecto. |

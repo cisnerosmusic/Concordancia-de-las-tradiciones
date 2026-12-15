@@ -716,6 +716,14 @@
    "clase": "proyecto",
    "nota": "Eventos, zonas y rutas del mapa."
   },
+  "datos/lenguas/catalogo.json": {
+   "clase": "proyecto",
+   "nota": "Catálogo de lenguas del atlas (serie 0.8): lenguas, usos, relaciones, testimonios, lugares y fuentes."
+  },
+  "datos/lenguas/vocabulario.json": {
+   "clase": "proyecto",
+   "nota": "Vocabularios controlados de los datos de lenguas."
+  },
   "datos/mapa-capas.json": {
    "clase": "mixto",
    "nota": "Capas de escritura y religiones del mapa: áreas aproximadas del proyecto (CC BY 4.0) recortadas con la costa de Natural Earth (dominio público)."

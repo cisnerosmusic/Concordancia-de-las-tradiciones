@@ -1,0 +1,72 @@
+{
+ "nota": "Vocabularios controlados de los datos de lenguas (serie 0.8). Fuente de verdad: se edita a mano. Cada valor lleva su explicación; el validador (scripts/lenguas/validar.py) rechaza cualquier valor que no esté aquí.",
+ "nivel": {
+  "familia": "Familia de lenguas emparentadas por un origen común demostrado con el método comparativo",
+  "rama": "Subgrupo dentro de una familia",
+  "lengua": "Lengua",
+  "variedad": "Variedad de una lengua (dialecto, registro histórico, lengua de una comunidad concreta)",
+  "aislada": "Lengua sin parientes conocidos",
+  "sin_clasificar": "Lengua de la que no hay datos suficientes para clasificarla",
+  "protolengua": "Lengua reconstruida, sin testimonio directo"
+ },
+ "modalidad": {
+  "oral": "Lengua hablada",
+  "senas": "Lengua de señas (lengua plena, con metodología propia; ampliación prevista)"
+ },
+ "funcion": {
+  "conversacion": "Habla cotidiana",
+  "culto": "Lengua del culto o de la liturgia",
+  "recitacion": "Recitación memorizada de un texto fijo",
+  "canto": "Canto, en el culto o fuera de él",
+  "ensenanza": "Enseñanza y estudio",
+  "comentario": "Comentario o interpretación de un texto",
+  "traduccion": "Lengua a la que se traduce un texto",
+  "composicion": "Lengua en que se compone una obra",
+  "administracion": "Gobierno y administración",
+  "comercio": "Comercio o lengua franca",
+  "literatura": "Literatura escrita",
+  "otra": "Otra función, explicada en la nota"
+ },
+ "evidencia": {
+  "inscripcion": "Inscripción sobre piedra, arcilla, metal u otro soporte",
+  "manuscrito": "Manuscrito conservado",
+  "impreso": "Libro o documento impreso",
+  "grabacion": "Grabación de audio o vídeo (acredita una ejecución situada, no la antigüedad de lo ejecutado)",
+  "descripcion": "Descripción de un observador de la época",
+  "tradicion_oral": "Tradición oral documentada por escrito o en grabación",
+  "reconstruccion": "Reconstrucción por el método comparativo",
+  "indirecta": "Evidencia indirecta: préstamos, topónimos, nombres propios",
+  "investigacion": "Conclusión de la investigación moderna, citada con su autoría"
+ },
+ "certeza": {
+  "h": "Documentado",
+  "d": "Discutido",
+  "i": "Inferido",
+  "t": "Tradición"
+ },
+ "relacion": {
+  "contacto": "Contacto prolongado entre lenguas",
+  "prestamo": "Préstamo de palabras, sonidos o estructuras",
+  "traduccion": "Traducción de una obra de una lengua a otra",
+  "transmision_oral": "Transmisión oral de un repertorio",
+  "uso_ritual": "Una lengua se conserva en el culto de comunidades que hablan otra",
+  "sustitucion": "Una comunidad deja de hablar una lengua y adopta otra",
+  "tipologica": "Semejanza tipológica, sin parentesco ni contacto"
+ },
+ "acceso": {
+  "libre": "Acceso y reproducción libres",
+  "cita": "Se puede citar y resumir, no reproducir",
+  "restringido": "Acceso o circulación restringidos por la comunidad o el archivo",
+  "desconocido": "Condiciones no averiguadas todavía"
+ },
+ "geometria": {
+  "punto": "Localización de referencia (nunca un territorio)",
+  "area": "Área, solo cuando hay evidencia territorial",
+  "ninguna": "Registro sin geometría"
+ },
+ "precision": {
+  "exacta": "Lugar exacto",
+  "aproximada": "Lugar aproximado",
+  "generalizada": "Lugar generalizado a propósito, para proteger un sitio sensible"
+ }
+}

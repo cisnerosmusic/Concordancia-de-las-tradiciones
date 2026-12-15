@@ -112,6 +112,8 @@ ARCHIVOS={
  'datos/cristianismo.json':('proyecto','Árbol del cristianismo.'),
  'datos/palabras.json':('proyecto','Palabras que se pierden al traducir.'),
  'datos/mapa.json':('proyecto','Eventos, zonas y rutas del mapa.'),
+ 'datos/lenguas/catalogo.json':('proyecto','Catálogo de lenguas del atlas (serie 0.8): lenguas, usos, relaciones, testimonios, lugares y fuentes.'),
+ 'datos/lenguas/vocabulario.json':('proyecto','Vocabularios controlados de los datos de lenguas.'),
  'datos/mapa-capas.json':('mixto','Capas de escritura y religiones del mapa: áreas aproximadas del proyecto (CC BY 4.0) recortadas con la costa de Natural Earth (dominio público).'),
  'datos/mapa-base.json':('dp','Contornos de tierra derivados de Natural Earth (dominio público); tierras emergidas del tiempo profundo calculadas con el relieve ETOPO5 de la NOAA (dominio público), en la copia a 20 minutos de arco del proyecto matplotlib/basemap. Los contornos de los hielos glaciales y del Sahara verde son esquemas del proyecto (CC BY 4.0), según la bibliografía citada en scripts/mapa/clima.py.'),
  'datos/interlineal.json':('mixto','Lecturas palabra por palabra. Los versículos en ge’ez usan la transcripción de Jerabek (NO COMERCIAL); los avésticos, la de Peterson (CC BY 4.0); los lemas hebreos, Open Scriptures Hebrew Bible (CC BY 4.0). Glosas y análisis del proyecto.'),

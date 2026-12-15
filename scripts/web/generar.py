@@ -15,7 +15,7 @@ BASE = 'https://concordancia.ernestocisneros.art'
 SITIO = 'Atlas Comparado de las Culturas'
 AUTOR = 'Ernesto Cisneros Cino'
 MESES = {m: i + 1 for i, m in enumerate('enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre'.split())}
-GENERADAS = ['caminos', 'fichas', 'fuentes', 'pensamiento', 'textos', 'palabras', 'acerca', 'buscar']
+GENERADAS = ['caminos', 'fichas', 'fuentes', 'pensamiento', 'textos', 'palabras', 'acerca', 'buscar', 'lenguas']
 
 def leer(p): return open(os.path.join(RAIZ, p), encoding='utf-8').read()
 def jl(p): return json.loads(leer(p))
@@ -121,7 +121,7 @@ PAGINAS = []  # (ruta, prioridad)
 def migas(c):
     return {'@type': 'BreadcrumbList', 'itemListElement': [{'@type': 'ListItem', 'position': i + 1, 'name': n, 'item': BASE + '/' + r} for i, (n, r) in enumerate(c)]}
 
-def pagina(ruta, titulo, desc, cuerpo, ld=None, crumbs=(), prio='0.6', tipo='article', abrir=None, og=None):
+def pagina(ruta, titulo, desc, cuerpo, ld=None, crumbs=(), prio='0.6', tipo='article', abrir=None, og=None, oculta=False):  # oculta: sin indexar ni entrar en el mapa del sitio
     ogu, ogw, ogh, oga = og or (BASE + '/og.png', 1200, 630, SITIO)
     prof = ruta.count('/'); rel = '../' * prof
     canon = BASE + '/' + ruta
@@ -144,7 +144,7 @@ def pagina(ruta, titulo, desc, cuerpo, ld=None, crumbs=(), prio='0.6', tipo='art
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{E(tcompleto)}</title>
 <meta name="description" content="{E(desc)}">
-<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="robots" content="{"noindex, nofollow" if oculta else "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"}">
 <meta name="author" content="{E(AUTOR)}">
 <link rel="canonical" href="{canon}">
 <link rel="alternate" hreflang="es" href="{canon}">
@@ -189,7 +189,7 @@ def pagina(ruta, titulo, desc, cuerpo, ld=None, crumbs=(), prio='0.6', tipo='art
 </html>
 '''
     SALIDA[os.path.join(ruta, 'index.html') if ruta else '404.html'] = doc
-    if ruta: PAGINAS.append((ruta, prio))
+    if ruta and not oculta: PAGINAS.append((ruta, prio))
 
 # fechas de cada página: se publica el día en que aparece y se modifica el día en que cambia su contenido
 REG_P = os.path.join(RAIZ, 'scripts', 'web', 'fechas.json')
@@ -374,6 +374,22 @@ cuerpo = '<article><h1>%s</h1>\n%s\n<p><i>%s</i></p>\n<p><a href="../">Volver a 
 desc = 'Nota personal de Ernesto Cisneros Cino sobre cómo nació y fue creciendo el Atlas Comparado de las Culturas.'
 pagina('acerca/como-empezo/', _ce_tit, desc, cuerpo, [{'@type': 'Article', 'headline': _ce_tit, 'url': BASE + '/acerca/como-empezo/', 'inLanguage': 'es', 'author': {'@id': BASE + '/acerca/#autor'}, 'dateModified': FECHA}],
        [('Acerca', 'acerca/'), (_ce_tit, 'acerca/como-empezo/')], '0.4')
+
+# ---------- lenguas: sección en preparación (serie 0.8), sin enlazar ni indexar hasta su aprobación ----------
+LCAT = jl('datos/lenguas/catalogo.json')
+_lt = 'Lenguas del mundo a través del tiempo'
+_ln = ', '.join('%d %s' % (len(LCAT.get(k, [])), n) for k, n in (('lenguas', 'lenguas y variedades'), ('usos', 'usos'), ('relaciones', 'relaciones'), ('testimonios', 'testimonios'), ('fuentes', 'fuentes propias')))
+cuerpo = ('<article><p class="kick">Sección en preparación · versión 0.8</p><h1>%s</h1>'
+          '<p class="cq">¿Cuántas veces cambió de lengua una historia antes de llegar a nosotros?</p>'
+          '<p>Esta sección recorrerá la historia de las lenguas habladas, desde las reconstrucciones defendibles hasta hoy, ligada a las culturas, tradiciones, fichas y obras del atlas: un mapa con cuatro lecturas (comunidades y familias, expansión y contacto, lenguas y religiones, evidencia y silencios), una genealogía navegable sin raíz universal, tablas comparativas y caminos de lectura.</p>'
+          '<p><b>Estado.</b> Esta página no está enlazada desde el atlas ni la indexan los buscadores: se construye a la vista, pero no se publica hasta que la dirección del proyecto la apruebe. Al principio, solo texto; el sonido vendrá en una fase posterior, con los permisos de cada grabación.</p>'
+          '<h2>Hecho</h2><ul><li>Fase 0 (versión 0.7.12): inventario del repositorio, entidades reales de los pilotos y puntos de integración.</li>'
+          '<li>Fase 1 (versión 0.8.0): esquema de datos, vocabularios controlados y validador, con doce casos de prueba. El validador detecta referencias rotas, ciclos en la genealogía, intervalos invertidos, hechos sin fuente y datos desconocidos sin motivo.</li></ul>'
+          '<p>Catálogo actual: %s. Está vacío a propósito: ningún dato entra sin una fuente verificada.</p>'
+          '<h2>Próximo</h2><ul><li>Piloto A, de África occidental al Caribe: qué se canta o se recita en lengua lucumí, qué se sabe de su relación con el yoruba de África occidental y con qué fuentes.</li>'
+          '<li>Piloto B, ¿en qué lengua leemos a Enoc?: arameo, griego y geʽez, sin dibujar una cadena lineal solo porque se conservan materiales en varias lenguas.</li></ul>'
+          '<p>Documentación: <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones/blob/main/docs/lenguas/fase-0.md">fase 0</a> · <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones/blob/main/docs/lenguas/esquema.md">esquema de datos</a>.</p></article>') % (_lt, _ln)
+pagina('lenguas/', _lt, 'Sección en preparación del atlas sobre la historia de las lenguas habladas.', cuerpo, None, [(_lt, 'lenguas/')], '0.1', 'website', oculta=True)
 
 # ---------- acerca ----------
 cuerpo = f'''<article><h1>Acerca del atlas</h1>

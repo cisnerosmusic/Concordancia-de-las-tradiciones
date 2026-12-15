@@ -1,0 +1,97 @@
+{
+ "que": "un intervalo cuyo comienzo es posterior a su final",
+ "espera": [
+  "E-INTERVALO"
+ ],
+ "datos": {
+  "fuentes": [
+   {
+    "id": "prueba-fuente",
+    "autoria": "Fuente ficticia",
+    "titulo": "Fuente de prueba: no es una obra real",
+    "anio": 2026,
+    "licencia": "no aplica",
+    "consulta": "2026-12-15"
+   }
+  ],
+  "geometrias": [
+   {
+    "id": "prueba-lugar",
+    "tipo": "punto",
+    "coords": [
+     0.0,
+     0.0
+    ],
+    "precision": "aproximada",
+    "fuentes": [
+     "prueba-fuente"
+    ]
+   }
+  ],
+  "lenguas": [
+   {
+    "id": "prueba-familia",
+    "nombre": "Familia de prueba",
+    "modalidad": "oral",
+    "nivel": "familia",
+    "padre": null,
+    "clasificacion": {
+     "fuentes": [
+      "prueba-fuente"
+     ],
+     "version": "prueba"
+    }
+   },
+   {
+    "id": "prueba-lengua",
+    "nombre": "Lengua de prueba",
+    "modalidad": "oral",
+    "nivel": "lengua",
+    "padre": "prueba-familia",
+    "clasificacion": {
+     "fuentes": [
+      "prueba-fuente"
+     ],
+     "version": "prueba"
+    }
+   }
+  ],
+  "usos": [
+   {
+    "id": "prueba-uso-habla",
+    "lengua": "prueba-lengua",
+    "comunidad": "Comunidad de prueba",
+    "funcion": "conversacion",
+    "lugar": "prueba-lugar",
+    "intervalo": {
+     "desde": 1800,
+     "hasta": 1500
+    },
+    "evidencia": "descripcion",
+    "certeza": "h",
+    "fuentes": [
+     "prueba-fuente"
+    ]
+   },
+   {
+    "id": "prueba-uso-culto",
+    "lengua": "prueba-lengua",
+    "comunidad": "Comunidad de prueba",
+    "funcion": "culto",
+    "lugar": "prueba-lugar",
+    "intervalo": {
+     "desde": 1600,
+     "hasta": "hoy"
+    },
+    "evidencia": "descripcion",
+    "certeza": "h",
+    "fuentes": [
+     "prueba-fuente"
+    ],
+    "tradicion": "ficha:orunmila"
+   }
+  ],
+  "relaciones": [],
+  "testimonios": []
+ }
+}

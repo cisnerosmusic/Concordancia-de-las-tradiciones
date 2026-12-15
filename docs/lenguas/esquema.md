@@ -1,0 +1,51 @@
+# Lenguas del mundo a través del tiempo · Esquema de datos (fase 1)
+
+Esquema de la serie 0.8, entregado en la v0.8.0. Fuente de verdad: `datos/lenguas/catalogo.json`, que se edita a mano; los valores admitidos están en `datos/lenguas/vocabulario.json`. El validador es `scripts/lenguas/validar.py`. Lo ejecuta también `scripts/datos/integridad.py`, de modo que la integración continua falla si el catálogo tiene un error.
+
+## Principios
+
+- **Cada afirmación es un registro propio.** Una lengua puede tener muchos usos en muchos lugares; una tradición puede recibir varias lenguas en una sola localidad. Los enlaces inversos (de la tradición a sus lenguas, de la lengua a sus usos) se generan a partir de una única relación; no se escriben dos veces.
+- **Ningún hecho sin fuente.** Usos, relaciones, testimonios, lugares y clasificaciones exigen al menos una fuente.
+- **Lo que no se sabe se declara.** Un dato que falta nunca se convierte en cero ni en la fecha actual: se escribe `{"desconocido": "motivo"}`; el motivo es obligatorio.
+- **Clase de evidencia y grado de certeza son cosas distintas.** Un manuscrito puede respaldar una afirmación discutida. Una grabación acredita una ejecución situada: su antigüedad tradicional exige argumentos aparte.
+- **Una coordenada es una localización de referencia, nunca un territorio.** Las áreas solo se usan con evidencia territorial. Los lugares sensibles se generalizan o se suprimen.
+- **Parentesco no es contacto.** La genealogía va en el campo `padre` de cada lengua. El contacto, el préstamo, la traducción, la transmisión oral, el uso ritual, la sustitución y la semejanza tipológica van como relaciones aparte, cada una con su justificación.
+
+## Registros
+
+Todos llevan un `id` local estable (minúsculas, cifras y guiones, de 2 a 49 caracteres) y pueden llevar una `nota`.
+
+| Registro | Campos obligatorios | Opcionales |
+|---|---|---|
+| `fuentes` | `autoria`, `titulo`, `anio` (o desconocido), `licencia`, `consulta` (fecha de consulta) | `edicion`, `localizador`, `enlace`, `revision` |
+| `geometrias` | `tipo` (`punto`, `area` o `ninguna`); para punto y área: `coords`, `precision`, `fuentes` | `intervalo`, `condiciones` |
+| `lenguas` | `nombre`, `modalidad`, `nivel`, `clasificacion` (`fuentes` y `version`); `padre` para ramas, lenguas y variedades | `alias`, `endonimo`, `externos` (`glottolog`, `iso639_3`) |
+| `usos` | `lengua`, `comunidad`, `funcion`, `lugar`, `intervalo`, `evidencia`, `certeza`, `fuentes` | `tradicion` y `obra` (enlaces al atlas: `ficha:…`, `obra:…`, `fuente:…`) |
+| `relaciones` | `tipo`, `origen`, `destino`, `justificacion`, `certeza`, `intervalo`, `fuentes` | `alcance`, `alternativas` |
+| `testimonios` | `descripcion`, `fecha`, `lugar`, `soporte`, `lengua`, `acceso`, `fuentes` | `localizador` (pasaje o minuto) |
+
+Las fuentes pueden ser propias del catálogo o del catálogo general del atlas, con el prefijo `atlas:` (por ejemplo, `atlas:johnson`).
+
+### Intervalos
+
+`{"desde": -500, "hasta": 300, "aprox": true}`. Los años negativos son antes de Cristo, como en el mapa; `"hasta": "hoy"` indica un uso vigente.
+
+### Genealogía
+
+El `padre` de una rama, una lengua o una protolengua es una familia, una rama o una protolengua; el de una variedad, una lengua o una variedad. Las familias, las lenguas aisladas y las lenguas sin clasificar no tienen padre. Hay varios árboles independientes, sin raíz universal; la profundidad del árbol no mide antigüedad.
+
+## Errores que detecta el validador
+
+| Código | Qué detecta |
+|---|---|
+| `E-ESQUEMA` | Falta un campo obligatorio o tiene un tipo incorrecto |
+| `E-VOCAB` | Un valor no está en el vocabulario controlado |
+| `E-ID` | Identificador mal formado o repetido |
+| `E-REF` | Referencia a algo que no existe (en el catálogo o en el atlas) |
+| `E-CICLO` | Ciclo en la genealogía |
+| `E-JERARQUIA` | Nivel incompatible con el de su padre |
+| `E-INTERVALO` | Intervalo invertido o mal escrito |
+| `E-FUENTE` | Un hecho sin fuente |
+| `E-DESCONOCIDO` | Un valor desconocido sin su motivo |
+
+`python3 scripts/lenguas/validar.py --pruebas` ejecuta doce casos en `scripts/lenguas/pruebas/`. Usan datos ficticios, rotulados como tales y separados del catálogo. Comprueban, entre otras cosas, que una lengua admite dos funciones simultáneas (habla y culto) y que se detectan las referencias rotas, los ciclos genealógicos, los intervalos invertidos y los hechos sin fuente.

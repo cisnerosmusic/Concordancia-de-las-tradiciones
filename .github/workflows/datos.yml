@@ -8,7 +8,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '20'
-      - name: Comprobar la integridad referencial de los datos
+      - name: Comprobar la integridad referencial de los datos (incluye el validador de lenguas)
         run: python3 scripts/datos/integridad.py
       - name: Comprobar que datos/ y LICENCIAS.md coinciden con index.html
         run: python3 scripts/datos/exportar.py --comprobar

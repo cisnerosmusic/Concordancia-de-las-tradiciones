@@ -74,6 +74,15 @@ for c in CAM['caminos']:
     if not 3 <= len(c.get('etapas', [])) <= 8: mal('camino %s: debe tener entre 3 y 8 etapas' % c.get('id'))
     if 'caminos/%s/' % _slug(c['t']) not in IDX: mal('camino %s: no aparece en index.html (sección «Caminos para curiosos»)' % c['id'])
 
+# Datos de lenguas (serie 0.8): el catálogo y los casos de prueba del validador
+sys.path.insert(0, os.path.join(RAIZ, 'scripts', 'lenguas'))
+import validar as _vl
+for c, m in _vl.validar(jl('datos/lenguas/catalogo.json')): mal('lenguas: %s %s' % (c, m))
+import io, contextlib
+with contextlib.redirect_stdout(io.StringIO()) as _out:
+    _ok = _vl.pruebas()
+if not _ok: mal('lenguas: falla algún caso de prueba del validador:\n' + _out.getvalue())
+
 if errores:
     print('Integridad: %d problemas' % len(errores))
     for e in errores[:60]: print(' -', e)
