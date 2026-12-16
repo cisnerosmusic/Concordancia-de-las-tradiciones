@@ -3735,7 +3735,10 @@
      "glottolog"
     ],
     "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
-   }
+   },
+   "enlaces": [
+    "mapa:mapu"
+   ]
   },
   {
    "id": "mapudungun",
@@ -3754,12 +3757,11 @@
     "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
    },
    "enlaces": [
-    "mapa:chi_"
+    "mapa:chi_",
+    "mapa:mapu",
+    "mapa:qlin"
    ],
-   "nota": "Lengua viva del pueblo mapuche, en Chile y la Argentina.",
-   "pendiente_atlas": [
-    "El pueblo mapuche (Araucanía)"
-   ]
+   "nota": "Lengua viva del pueblo mapuche, en Chile y la Argentina."
   },
   {
    "id": "tupinamba",
@@ -3967,8 +3969,8 @@
    },
    "endonimo": "ꕙꔤ",
    "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Lengua viva de Liberia y Sierra Leona.",
-   "pendiente_atlas": [
-    "El pueblo vai de Liberia y Sierra Leona"
+   "enlaces": [
+    "mapa:vais"
    ]
   },
   {
@@ -4008,8 +4010,9 @@
     "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
    },
    "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios.",
-   "pendiente_atlas": [
-    "El reino bamum (Foumban)"
+   "enlaces": [
+    "mapa:bamu",
+    "mapa:foum"
    ]
   },
   {
@@ -4049,8 +4052,8 @@
     ],
     "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
    },
-   "pendiente_atlas": [
-    "Los pueblos san del sur de África"
+   "enlaces": [
+    "mapa:pxam"
    ]
   },
   {
@@ -4093,8 +4096,8 @@
      "nota": "Glottolog fecha su última documentación en 1915. La Universidad de Ciudad del Cabo habla de la lengua perdida de un pueblo |xam destruido."
     }
    ],
-   "pendiente_atlas": [
-    "Los |xam, pueblo san del Cabo"
+   "enlaces": [
+    "mapa:pxam"
    ]
   },
   {
@@ -4135,8 +4138,10 @@
     "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
    },
    "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios.",
-   "pendiente_atlas": [
-    "Los reinos wolof (Jolof)"
+   "enlaces": [
+    "mapa:jolo",
+    "mapa:jol2",
+    "mapa:dank"
    ]
   },
   {
@@ -4296,8 +4301,8 @@
     "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
    },
    "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios.",
-   "pendiente_atlas": [
-    "Los tuareg del Sahara central"
+   "enlaces": [
+    "mapa:agad"
    ]
   },
   {
@@ -4332,8 +4337,9 @@
     }
    ],
    "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Glottolog lo clasifica entre las lenguas indoeuropeas; cómo se formó se discute (Jiménez Sanabria repasa los modelos monogenético y poligenético).",
-   "pendiente_atlas": [
-    "Cabo Verde colonial"
+   "enlaces": [
+    "mapa:cver",
+    "mapa:ribg"
    ]
   },
   {
@@ -4377,7 +4383,10 @@
     ],
     "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
    },
-   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios."
+   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios.",
+   "enlaces": [
+    "mapa:mlg"
+   ]
   },
   {
    "id": "maanyan",
@@ -4396,8 +4405,8 @@
     "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
    },
    "nota": "Lengua del sur de Borneo (Indonesia), la pariente más cercana del malgache.",
-   "pendiente_atlas": [
-    "Los ma'anyan del sureste de Borneo"
+   "enlaces": [
+    "mapa:mlg"
    ]
   },
   {
@@ -4417,8 +4426,10 @@
     "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
    },
    "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Glottolog registra aquí el malgache de la meseta, base del estándar.",
-   "pendiente_atlas": [
-    "Madagascar (el reino merina)"
+   "enlaces": [
+    "mapa:meri",
+    "mapa:amba",
+    "mapa:mlg"
    ]
   },
   {
@@ -4438,8 +4449,9 @@
     "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
    },
    "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios.",
-   "pendiente_atlas": [
-    "La Colonia del Cabo"
+   "enlaces": [
+    "mapa:caps",
+    "mapa:ctwn"
    ]
   },
   {
@@ -4474,8 +4486,8 @@
     }
    ],
    "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Su principal lengua de base es el ngbandi.",
-   "pendiente_atlas": [
-    "El valle del Ubangui"
+   "enlaces": [
+    "mapa:pubg"
    ]
   },
   {
@@ -4496,7 +4508,7 @@
    },
    "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Glottolog registra aquí el lingala de Kinshasa.",
    "pendiente_atlas": [
-    "El Congo belga y el Zaire"
+    "El Congo belga y el Zaire: posteriores a 1850, fuera del rango del mapa general, que termina en ese año"
    ]
   },
   {
@@ -4558,8 +4570,9 @@
     "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
    },
    "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios.",
-   "pendiente_atlas": [
-    "El pueblo xhosa"
+   "enlaces": [
+    "mapa:pxho",
+    "mapa:lovd"
    ]
   },
   {
@@ -4579,8 +4592,8 @@
     "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
    },
    "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Arndt sostiene que los misioneros, al traducir la Biblia con ayuda de intermediarios africanos, contribuyeron a separar el zulú y el xhosa como lenguas distintas.",
-   "pendiente_atlas": [
-    "El reino zulú"
+   "enlaces": [
+    "mapa:zulu"
    ]
   },
   {
@@ -4621,8 +4634,9 @@
     "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
    },
    "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios.",
-   "pendiente_atlas": [
-    "Los pueblos tswana"
+   "enlaces": [
+    "mapa:ptsw",
+    "mapa:kuru"
    ]
   },
   {
@@ -4642,8 +4656,9 @@
     "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
    },
    "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios.",
-   "pendiente_atlas": [
-    "El reino de Lesoto (basotho)"
+   "enlaces": [
+    "mapa:leso",
+    "mapa:thab"
    ]
   },
   {
@@ -4663,8 +4678,9 @@
     "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
    },
    "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios.",
-   "pendiente_atlas": [
-    "El pueblo igbo (Nri)"
+   "enlaces": [
+    "mapa:nri",
+    "mapa:igu"
    ]
   },
   {
@@ -4684,8 +4700,8 @@
     "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
    },
    "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Variedad de referencia del oromo escrito en Etiopía.",
-   "pendiente_atlas": [
-    "El pueblo oromo"
+   "enlaces": [
+    "mapa:poro"
    ]
   },
   {
@@ -4726,8 +4742,8 @@
     "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
    },
    "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios.",
-   "pendiente_atlas": [
-    "Old Calabar (efik)"
+   "enlaces": [
+    "mapa:calb"
    ]
   },
   {
@@ -4748,7 +4764,7 @@
    },
    "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Glottolog la sitúa dentro del grupo kikongo. Mufwene la trata como lengua de contacto surgida de variedades del kikongo; el nombre kikongo ya leta significa «el kikongo de la administración».",
    "pendiente_atlas": [
-    "El Congo belga y el Zaire"
+    "El Congo belga y el Zaire: posteriores a 1850, fuera del rango del mapa general, que termina en ese año"
    ]
   }
  ],

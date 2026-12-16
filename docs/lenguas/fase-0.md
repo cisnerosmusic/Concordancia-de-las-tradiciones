@@ -143,3 +143,5 @@ Pendiente, con lo que se sabe hoy:
 - Lenguas con fechas pendientes en el catálogo: el sánscrito y el latín no tienen tramos fechados de su vida (la tabla toma para el latín la fecha de Sacrosanctum Concilium); el árabe, el sánscrito y otras escrituras no tienen fecha de comienzo en las fuentes usadas.
 - El proyecto está abierto a revisión y colaboración: cualquier corrección con su fuente se puede proponer en el repositorio.
 
+En la v0.8.23, 19 de las 21 lenguas con su cultura pendiente quedan enlazadas con el mapa general, que gana 10 zonas, 17 acontecimientos y una ruta (de Borneo a Madagascar). Siguen pendientes el lingala y el kituba: su contexto, el Congo belga y el Zaire, es posterior a 1850, el año en que termina el mapa general.
+

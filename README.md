@@ -2,7 +2,7 @@
 
 *Un estudio histórico de las semejanzas, diferencias y conexiones entre las tradiciones humanas*
 
-**Versión 0.8.22 · borrador en verificación · 16 de diciembre de 2026**
+**Versión 0.8.23 · borrador en verificación · 16 de diciembre de 2026**
 
 Consulta en línea: **https://concordancia.ernestocisneros.art**
 
@@ -16,14 +16,47 @@ Figuras, relatos y palabras que viajan de Mesopotamia, Egipto, Canaán e Irán a
 
 ## Qué hay en el sitio
 
-- **El mundo en el tiempo**: un mapa del mundo desde los primeros Homo sapiens, hace unos 315.000 años, hasta 1850. Tiene 294 pueblos y reinos, 332 acontecimientos y 88 rutas, cada uno con su grado de certeza (documentado, discutido, inferido o tradición). Incluye ocho historias narradas, once temas y técnicas vistos de una vez, una capa de religiones, paleoclima, costas antiguas, la capa de silencios, comparación de dos fechas, lupa temporal, enlaces directos a cada vista y descarga de la vista como imagen.
+- **El mundo en el tiempo**: un mapa del mundo desde los primeros Homo sapiens, hace unos 315.000 años, hasta 1850. Tiene 304 pueblos y reinos, 349 acontecimientos y 89 rutas, cada uno con su grado de certeza (documentado, discutido, inferido o tradición). Incluye ocho historias narradas, once temas y técnicas vistos de una vez, una capa de religiones, paleoclima, costas antiguas, la capa de silencios, comparación de dos fechas, lupa temporal, enlaces directos a cada vista y descarga de la vista como imagen.
 - **Las capas del tiempo**: 59 fichas temáticas en seis familias (figuras, motivos míticos, ideas, prácticas, poder y orden, saber y memoria), con sus referencias, notas de lengua y estado de verificación.
 - **Las fuentes y su contexto**: 245 fuentes con fecha, lengua, autoría y contexto.
 - **Historia del pensamiento**: 104 escuelas y tradiciones, grandes preguntas y comparaciones.
 - **La Biblioteca**: 106 obras en español, la mayoría traducidas por el proyecto desde ediciones de dominio público, muchas con su lengua original en paralelo (hebreo, arameo, griego, árabe, avéstico, ge’ez, copto, sánscrito, pali, chino clásico, nórdico antiguo y otras). Cada obra lleva una introducción de contexto.
-- **El mundo en lenguajes** (en construcción): las lenguas habladas y escritas, con su propio mapa de las escrituras del mundo en el tiempo.
+- **El mundo en lenguajes** (en construcción): las lenguas habladas y escritas, con su propio mapa en cuatro lecturas (escrituras y usos, lenguas habladas por familias, expansión y contacto, evidencia y silencios) y lupa temporal. Reúne 80 registros de lenguas, ramas y familias, 63 usos fechados con su fuente, 39 escrituras con su árbol de derivación, las vidas de las lenguas de lo sagrado, las 7828 lenguas habladas de Glottolog 5.4 con su árbol y los hablantes de 1668 según Wikidata. Incluye una tabla comparativa de 56 lenguas. Cada lengua enlaza los pueblos y reinos del mapa general donde se habló.
 - **Caminos para curiosos**: 16 recorridos guiados que parten de una pregunta.
 - **El buscador** (`buscar/`) y las páginas de consulta de cada ficha, fuente, escuela, obra y camino.
+
+## Estado y hoja de ruta
+
+El detalle de cada versión está en [CHANGELOG.md](CHANGELOG.md) y la hoja de ruta completa, en la portada del sitio. La revisión por especialistas es externa y difícil de conseguir: el proyecto está abierto a revisión y colaboración. Mientras tanto, cada dato se apoya en fuentes públicas citadas.
+
+**Terminado**
+
+- 0.1: las trece figuras verificadas y tres temas transversales.
+- 0.2: el texto completo en español en la Biblioteca (la Reina-Valera 1909, 1 Enoc, el Corán traducido desde el árabe y textos del mundo iranio, entre otros).
+- 0.3: los originales en paralelo (hebreo masorético, griego del Nuevo Testamento y de la Septuaginta, entre otros).
+- 0.4: el mapa del mundo entero, desde los primeros Homo sapiens hasta 1850.
+- 0.5: de 14 a unas 60 fichas, en seis familias.
+- 0.6: la Historia del pensamiento y la ampliación de la Biblioteca.
+- 0.7: el mapa como atlas cultural del mundo en el tiempo, con historias narradas paso a paso y estados y culturas por separado.
+- 0.8.0 a 0.8.23, «El mundo en lenguajes»:
+  - el esquema de datos, el validador y el capítulo con su propio mapa;
+  - los dos pilotos (1 Enoc en tres lenguas; el lucumí de la Regla de Ocha) y las lenguas de lo sagrado;
+  - 63 usos fechados, con fuentes, sobre todo de América y de África;
+  - las 7828 lenguas habladas de Glottolog 5.4, con su árbol y los hablantes según Wikidata;
+  - páginas de consulta para cada lengua y región, enlazadas en los dos sentidos con fichas, fuentes, textos y escuelas;
+  - las cuatro lecturas del mapa y la lupa temporal;
+  - 39 escrituras con sus fuentes y su árbol de derivación;
+  - la conexión de cada lengua con los pueblos y reinos del mapa general; 18 culturas que faltaban (Jolof, Cabo Verde, la Colonia del Cabo, Imerina, el reino zulú, el de Moshoeshoe, Nri, Bamum, Old Calabar, Agadez, la Araucanía, los xhosa, los tswana, los |xam, los oromo, el Ubangui, el silabario vai y la ruta de Borneo a Madagascar);
+  - la tabla comparativa de 56 lenguas y un ensayo de divulgación para redes sociales.
+
+**Pendiente**
+
+- El Congo belga y el Zaire (lingala, kituba): posteriores a 1850, fuera del rango del mapa general.
+- Escrituras sin registro hasta tener una fuente citable: los signos del Indo, los quipus, el tibetano (fecha por cotejar), el kharoshthi, el ugarítico y el persa antiguo.
+- Tramos fechados de la vida del sánscrito y del latín; fecha de comienzo de varias escrituras (la árabe, la devanagari, la hebrea cuadrada).
+- Una segunda vuelta por África y por América. Los manuscritos de Enoc.
+- La genealogía navegable sin raíz universal, los caminos de lectura del capítulo y las lenguas de señas, con su método.
+- La revisión de las fichas y del capítulo por especialistas.
 
 ## Estructura del repositorio
 
@@ -35,8 +68,8 @@ Figuras, relatos y palabras que viajan de Mesopotamia, Egipto, Canaán e Irán a
   - `mapa.json`, `mapa-base.json` y `mapa-capas.json`: el mapa, su base geográfica y su capa de religiones. Los generan los scripts de `scripts/mapa/` (no se editan a mano).
   - `interlineal.json` e `interlineal-indice.json`: la lectura palabra por palabra, generada por `scripts/interlineal/`.
   - `fuentes.json`, `fuentes.csv`, `figuras.json`, `filas.csv`, `temas.json`, `cristianismo.json`, `palabras.json`, `pensamiento.json` y `licencias.json`: los generan `index.html` y `scripts/datos/exportar.py`.
-- `datos/lenguas/`: el catálogo de lenguas de la serie 0.8 (`catalogo.json`) y sus vocabularios (`vocabulario.json`), fuente de verdad que se edita a mano y valida `scripts/lenguas/validar.py`; el esquema está en `docs/lenguas/esquema.md`. `escrituras-mapa.json`, con las áreas de las escrituras para el mapa de lenguas, lo genera `scripts/mapa/datos.py`. `habladas/*.json`, con las lenguas habladas del mundo por regiones según Glottolog 5.4, y `arbol.json`, con su árbol de clasificación, los genera `scripts/lenguas/habladas.py` a partir de la descarga CLDF v5.4 de Glottolog (`git clone --depth 1 --branch v5.4 https://github.com/glottolog/glottolog-cldf ../ext/glottolog/g54`). `hablantes.json`, con las cifras de hablantes y los nombres en español de esas lenguas según Wikidata (CC0), lo genera `scripts/lenguas/hablantes.py` (con `--descargar` consulta de nuevo Wikidata; la copia cruda queda en `../ext/wikidata`).
-- `lenguas/`: las páginas de consulta del capítulo «El mundo en lenguajes»: la portada del capítulo, una página por cada lengua, rama o familia del catálogo (`lenguas/<id>/`) y las lenguas habladas del mundo región por región (`lenguas/habladas/`), cada una con su ancla (el glottocode). Las genera `scripts/web/generar.py`, como el resto. La sección de la portada interactiva va después de «Palabras que se pierden al traducir».
+- `datos/lenguas/`: el catálogo de lenguas de la serie 0.8 (`catalogo.json`) y sus vocabularios (`vocabulario.json`), fuente de verdad que se edita a mano y valida `scripts/lenguas/validar.py`; el esquema está en `docs/lenguas/esquema.md`. `escrituras-mapa.json`, con las áreas de las escrituras para el mapa de lenguas, lo genera `scripts/mapa/datos.py`. `habladas/*.json`, con las lenguas habladas del mundo por regiones según Glottolog 5.4, como `arbol.json`, con su árbol de clasificación, los genera `scripts/lenguas/habladas.py` a partir de la descarga CLDF v5.4 de Glottolog (`git clone --depth 1 --branch v5.4 https://github.com/glottolog/glottolog-cldf ../ext/glottolog/g54`). `hablantes.json`, con las cifras de hablantes y los nombres en español de esas lenguas según Wikidata (CC0), lo genera `scripts/lenguas/hablantes.py` (con `--descargar` consulta de nuevo Wikidata; la copia cruda queda en `../ext/wikidata`).
+- `lenguas/`: las páginas de consulta del capítulo «El mundo en lenguajes»: la portada del capítulo, una página por cada lengua, rama o familia del catálogo (`lenguas/<id>/`), las escrituras (`lenguas/escrituras/`), la tabla comparativa (`lenguas/tabla/`, con sus datos en `tabla.json`) y las lenguas habladas del mundo región por región (`lenguas/habladas/`), cada una con su ancla (el glottocode). Las genera `scripts/web/generar.py`, como el resto. La sección de la portada interactiva va después de «Palabras que se pierden al traducir».
 - `fichas/`, `fuentes/`, `pensamiento/`, `textos/`, `palabras/`, `caminos/`, `buscar/`, `acerca/`, `sitemap.xml`, `robots.txt`, `llms.txt`, `llms-full.txt`, `humans.txt`: las páginas de consulta y los archivos para buscadores y asistentes de IA. Los genera `scripts/web/generar.py`.
 - `fonts/`: las tipografías, alojadas en el propio dominio (licencia OFL); las genera `scripts/web/tipografias.py`.
 
@@ -108,4 +141,4 @@ Las correcciones son bienvenidas, sobre todo de especialistas. Abre un *issue* i
 
 El material de terceros conserva su licencia; no todo admite uso comercial. El detalle, carpeta por carpeta, está en [LICENCIAS.md](LICENCIAS.md) y en `datos/licencias.json`, que genera `scripts/datos/exportar.py`.
 
-Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 0.8.22 (borrador), 2026. https://concordancia.ernestocisneros.art
+Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 0.8.23 (borrador), 2026. https://concordancia.ernestocisneros.art

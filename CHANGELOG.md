@@ -1,5 +1,12 @@
 # Registro de cambios
 
+## v0.8.23 · 2026-12-16 · Las culturas pendientes entran en el mapa; hoja de ruta y README al día
+
+- Mapa general («El mundo en el tiempo»): 10 zonas nuevas con su contorno aproximado (Imperio de Jolof, 1350–1549, y reinos wolof hasta 1850; Cabo Verde portugués desde 1462; Colonia del Cabo desde 1652; reino merina de Imerina; reino zulú desde 1816; reino basotho de Moshoeshoe desde 1824; reino de Nri, con fechas discutidas; reino bamum, fundado en 1394 según la tradición real; territorio mapuche al sur del Biobío desde 1599), 17 acontecimientos (la batalla de Danki, Ribeira Grande, Ciudad del Cabo, Ambohimanga, Thaba Bosiu, Foumban, Old Calabar, Agadez y el sultanato del Aïr, el silabario vai, la prensa de Kuruman, el primer impreso en xhosa, el parlamento de Quilín y los pueblos xhosa, tswana, |xam, oromo y los comerciantes del Ubangui) y una ruta, «De Borneo a Madagascar», que también aparece en la lectura «Expansión y contacto» del capítulo de lenguas. Ahora son 304 zonas, 349 acontecimientos y 89 rutas.
+- Fuentes consultadas para las fechas (algunas se nombran en la nota de cada elemento): la UNESCO (Cidade Velha, Ambohimanga, Agadez, el gadaa), South African History Online, Memoria Chilena, World History Encyclopedia, los estudios sobre el diario de Antera Duke, el archivo Bleek-Lloyd y las fuentes ya citadas en el catálogo de lenguas. Los datos discutidos se marcan como tales (Nri, Bamum, Quilín, el sango, la ruta a Madagascar).
+- Catálogo de lenguas: 19 de las 21 lenguas pendientes enlazan ya sus culturas en el mapa general; quedan el lingala y el kituba, cuyo contexto (el Congo belga y el Zaire) es posterior a 1850, el año en que termina el mapa.
+- Hoja de ruta de la v0.8 reorganizada en «Hecho» y «Pendiente»; el README gana la sección «Estado y hoja de ruta» y sus cifras se actualizan.
+
 ## v0.8.22 · 2026-12-16 · Dos lecturas nuevas del mapa, escrituras, conexiones con el atlas y tabla comparativa
 
 El proyecto está abierto a revisión y colaboración; mientras llega la revisión de especialistas, cada dato se apoya en fuentes públicas citadas.
