@@ -1,5 +1,12 @@
 # Registro de cambios
 
+## v0.8.16 · 2026-12-15 · El mundo en lenguajes: Biblias del sur y alfabetos del este
+
+- Setsuana: el Nuevo Testamento de Moffat (1840) y la Biblia completa impresa en Kuruman (1857), que Lubbe considera la primera en una lengua africana al sur del Sahara.
+- Sesoto del sur: Marcos y Juan (1839), el estudio de Casalis (1841) y la Biblia completa, terminada en 1878 e impresa por partes en Morija y Masitisi (Bible Society of South Africa).
+- Igbo: la Biblia en igbo unión de T. J. Dennis (1913) y el largo debate sobre la norma escrita (Igwe y Obiakor, 2015).
+- Oromo: el qubee, alfabeto latino adoptado como oficial en 1991, con antecedentes en la década de 1840 y en 1972 (Gemeda).
+
 ## v0.8.15 · 2026-12-15 · El mundo en lenguajes: África, del Kongo a Somalia
 
 - Kikongo: la Doutrina Christã de 1624, bilingüe portugués-kikongo línea a línea (Macedo, 2013). También el diccionario latín-español-kikongo de mediados del siglo XVII, en el que el congoleño Roboredo puso el equivalente kikongo de cada palabra (Thornton).

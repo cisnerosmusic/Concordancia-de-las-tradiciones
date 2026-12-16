@@ -900,6 +900,74 @@
    "enlace": "https://open.bu.edu/items/51a0f2b9-709d-4d28-a215-217265e94574",
    "licencia": "derechos reservados: se cita y se resume",
    "consulta": "2026-12-15"
+  },
+  {
+   "id": "lubbe-moffat",
+   "autoria": "Lubbe, J. J.",
+   "titulo": "«By patience, labour and prayer. The voice of the unseen God in the language of the Bechuana nation.» A reflection on the history of Robert Moffat's Setswana Bible (1857)",
+   "edicion": "Acta Theologica, n.º 12, pp. 16–32 (ponencia de 2007)",
+   "anio": {
+    "desconocido": "la página de la revista no da el año del número"
+   },
+   "enlace": "https://doi.org/10.38140/at.v0i12.2281",
+   "licencia": "derechos reservados: se cita y se resume",
+   "consulta": "2026-12-15"
+  },
+  {
+   "id": "bu-moffat",
+   "autoria": "Boston University School of Theology, History of Missiology",
+   "titulo": "Moffat, Robert (1795–1883)",
+   "edicion": "ficha biográfica en línea",
+   "anio": {
+    "desconocido": "la ficha no da el año"
+   },
+   "enlace": "https://www.bu.edu/missiology/missionary-biography/l-m/moffat-robert-1795-1883/",
+   "licencia": "derechos reservados: se cita y se resume",
+   "consulta": "2026-12-15"
+  },
+  {
+   "id": "bsa-sesotho",
+   "autoria": "Bible Society of South Africa",
+   "titulo": "The Bible in Sesotho",
+   "edicion": "página institucional",
+   "anio": {
+    "desconocido": "la página no da el año"
+   },
+   "enlace": "https://biblesa.co.za/resources/about-bible-translation/bible-translations/the-bible-in-sesotho",
+   "licencia": "derechos reservados: se cita y se resume",
+   "consulta": "2026-12-15"
+  },
+  {
+   "id": "casalis1841",
+   "autoria": "Casalis, Eugène",
+   "titulo": "Études sur la langue séchuana",
+   "edicion": "Paris, Imprimerie royale (ficha bibliográfica en Glottolog)",
+   "anio": 1841,
+   "enlace": "https://glottolog.org/resource/reference/id/49127",
+   "licencia": "dominio público (obra de 1841)",
+   "consulta": "2026-12-15"
+  },
+  {
+   "id": "igwe2015",
+   "autoria": "Igwe, Austine Uchechukwu; Obiakor, Nwachukwu",
+   "titulo": "The historical emergence of 'Union Igbo Bible' and its impact on Igbo language development in the twentieth century",
+   "edicion": "International Journal of Multidisciplinary Research and Development, vol. 2, n.º 1, pp. 70–75",
+   "anio": 2015,
+   "enlace": "https://nigerianjournalsonline.com/index.php/published_Articles/article/view/2810",
+   "licencia": "derechos reservados: se cita y se resume",
+   "consulta": "2026-12-15"
+  },
+  {
+   "id": "gemeda-qubee",
+   "autoria": "Gemeda, Guluma",
+   "titulo": "The History and Politics of the Qubee Alphabet",
+   "edicion": "ensayo en Curate Oromia",
+   "anio": {
+    "desconocido": "la página no da el año"
+   },
+   "enlace": "https://curateoromia.com/the-history-and-politics-of-the-qubee-alphabet/",
+   "licencia": "derechos reservados: se cita y se resume",
+   "consulta": "2026-12-15"
   }
  ],
  "geometrias": [
@@ -1501,6 +1569,58 @@
     "unicode-osmanya"
    ],
    "nota": "Somalia; Mogadiscio como referencia."
+  },
+  {
+   "id": "kuruman",
+   "tipo": "punto",
+   "coords": [
+    23.43,
+    -27.46
+   ],
+   "precision": "aproximada",
+   "fuentes": [
+    "lubbe-moffat"
+   ],
+   "nota": "Misión de Kuruman, en la actual provincia del Cabo Septentrional."
+  },
+  {
+   "id": "morija",
+   "tipo": "punto",
+   "coords": [
+    27.48,
+    -29.63
+   ],
+   "precision": "aproximada",
+   "fuentes": [
+    "bsa-sesotho"
+   ],
+   "nota": "Morija, en el actual Lesoto, sede de la imprenta misionera."
+  },
+  {
+   "id": "onitsha",
+   "tipo": "punto",
+   "coords": [
+    6.79,
+    6.14
+   ],
+   "precision": "aproximada",
+   "fuentes": [
+    "igwe2015"
+   ],
+   "nota": "Onitsha, a orillas del Níger, centro de la misión anglicana."
+  },
+  {
+   "id": "oromia",
+   "tipo": "punto",
+   "coords": [
+    39.27,
+    8.54
+   ],
+   "precision": "generalizada",
+   "fuentes": [
+    "gemeda-qubee"
+   ],
+   "nota": "Oromía; Adama como referencia."
   }
  ],
  "escrituras": [],
@@ -3310,6 +3430,78 @@
     "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
    },
    "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios."
+  },
+  {
+   "id": "setswana",
+   "nombre": "Setsuana",
+   "modalidad": "oral",
+   "nivel": "lengua",
+   "padre": "atlantico-congo",
+   "externos": {
+    "glottolog": "tswa1253",
+    "iso639_3": "tsn"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
+   },
+   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios."
+  },
+  {
+   "id": "sesotho",
+   "nombre": "Sesoto del sur",
+   "modalidad": "oral",
+   "nivel": "lengua",
+   "padre": "atlantico-congo",
+   "externos": {
+    "glottolog": "sout2807",
+    "iso639_3": "sot"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
+   },
+   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios."
+  },
+  {
+   "id": "igbo",
+   "nombre": "Igbo",
+   "modalidad": "oral",
+   "nivel": "lengua",
+   "padre": "atlantico-congo",
+   "externos": {
+    "glottolog": "nucl1417",
+    "iso639_3": "ibo"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
+   },
+   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios."
+  },
+  {
+   "id": "oromo",
+   "nombre": "Oromo central y occidental",
+   "modalidad": "oral",
+   "nivel": "lengua",
+   "padre": "afroasiatica",
+   "externos": {
+    "glottolog": "west2721",
+    "iso639_3": "gaz"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
+   },
+   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Variedad de referencia del oromo escrito en Etiopía."
   }
  ],
  "usos": [
@@ -4366,6 +4558,76 @@
     "unicode-osmanya"
    ],
    "nota": "La osmanya, escritura propia del somalí, creada entre 1920 y 1922; tuvo reconocimiento oficial entre 1961 y 1973 y se abandonó en 1973 a favor del alfabeto latino."
+  },
+  {
+   "id": "setswana-biblia",
+   "lengua": "setswana",
+   "comunidad": "Robert Moffat y la misión de Kuruman",
+   "funcion": "traduccion",
+   "lugar": "kuruman",
+   "intervalo": {
+    "desde": 1840,
+    "hasta": 1857
+   },
+   "evidencia": "impreso",
+   "certeza": "h",
+   "fuentes": [
+    "bu-moffat",
+    "lubbe-moffat"
+   ],
+   "nota": "El Nuevo Testamento completo en setsuana sale en 1840. La Biblia entera se imprime en 1857 en la prensa de la misión: según Lubbe, la primera Biblia en una lengua africana al sur del Sahara y la primera impresa allí."
+  },
+  {
+   "id": "sesotho-morija",
+   "lengua": "sesotho",
+   "comunidad": "Misioneros de la Sociedad de Misiones Evangélicas de París",
+   "funcion": "traduccion",
+   "lugar": "morija",
+   "intervalo": {
+    "desde": 1839,
+    "hasta": 1883
+   },
+   "evidencia": "impreso",
+   "certeza": "h",
+   "fuentes": [
+    "bsa-sesotho",
+    "casalis1841"
+   ],
+   "nota": "Los evangelios de Marcos y Juan salen en 1839. Casalis publica en 1841 su estudio de la lengua. La traducción completa se termina en 1878 y se imprime por partes en Morija y Masitisi; la edición en un solo tomo, impresa en Inglaterra en 1881, llega a los basotos en 1883 a causa de las guerras."
+  },
+  {
+   "id": "igbo-union",
+   "lengua": "igbo",
+   "comunidad": "Misión anglicana (CMS) y el archidiácono T. J. Dennis",
+   "funcion": "traduccion",
+   "lugar": "onitsha",
+   "intervalo": {
+    "desde": 1913,
+    "hasta": 1913
+   },
+   "evidencia": "impreso",
+   "certeza": "h",
+   "fuentes": [
+    "igwe2015"
+   ],
+   "nota": "La Biblia en «igbo unión», primer intento de unificar la lengua escrita. Abrió un debate sobre la norma y la ortografía que duró gran parte del siglo XX."
+  },
+  {
+   "id": "oromo-qubee",
+   "lengua": "oromo",
+   "comunidad": "Escuelas de Oromía y comunidades oromo de la diáspora",
+   "funcion": "ensenanza",
+   "lugar": "oromia",
+   "intervalo": {
+    "desde": 1991,
+    "hasta": "hoy"
+   },
+   "evidencia": "investigacion",
+   "certeza": "h",
+   "fuentes": [
+    "gemeda-qubee"
+   ],
+   "nota": "El qubee, alfabeto latino del oromo. Según Gemeda ya se usó a comienzos de la década de 1840 para traducir partes de la Biblia; estudiantes oromo en Europa lo retomaron en 1972 y en 1991 se adoptó como oficial. Su elección frente a la escritura etiópica sigue siendo un debate político."
   }
  ],
  "relaciones": [
