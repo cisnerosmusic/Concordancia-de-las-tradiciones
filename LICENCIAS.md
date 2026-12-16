@@ -45,6 +45,7 @@ CC BY 4.0 de terceros: uso libre, incluso comercial, citando a sus autores.
 | `datos/lenguas/habladas/eurasia.json` | Lenguas habladas (eurasia) según Glottolog 5.4 (Hammarström, Forkel, Haspelmath y Bank; CLDF v5.4, CC BY 4.0): nombre, rama, punto de referencia, estado de peligro y años de documentación. Selección, agrupación por ramas y traducción de nombres, del proyecto. Generado por scripts/lenguas/habladas.py. |
 | `datos/lenguas/habladas/papunesia.json` | Lenguas habladas (papunesia) según Glottolog 5.4 (Hammarström, Forkel, Haspelmath y Bank; CLDF v5.4, CC BY 4.0): nombre, rama, punto de referencia, estado de peligro y años de documentación. Selección, agrupación por ramas y traducción de nombres, del proyecto. Generado por scripts/lenguas/habladas.py. |
 | `datos/lenguas/habladas/australia.json` | Lenguas habladas (australia) según Glottolog 5.4 (Hammarström, Forkel, Haspelmath y Bank; CLDF v5.4, CC BY 4.0): nombre, rama, punto de referencia, estado de peligro y años de documentación. Selección, agrupación por ramas y traducción de nombres, del proyecto. Generado por scripts/lenguas/habladas.py. |
+| `datos/lenguas/arbol.json` | Árbol de clasificación de las lenguas habladas según Glottolog 5.4 (Hammarström, Forkel, Haspelmath y Bank; CLDF v5.4, CC BY 4.0): de cada familia a sus ramas y lenguas. Selección, grupos de lenguas aisladas, no clasificadas y no atestiguadas, y traducción de nombres, del proyecto. Generado por scripts/lenguas/habladas.py. |
 
 ## Archivos mixtos
 

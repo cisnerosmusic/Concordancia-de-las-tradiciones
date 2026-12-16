@@ -775,6 +775,10 @@
   "datos/lenguas/habladas/australia.json": {
    "clase": "cc-by",
    "nota": "Lenguas habladas (australia) según Glottolog 5.4 (Hammarström, Forkel, Haspelmath y Bank; CLDF v5.4, CC BY 4.0): nombre, rama, punto de referencia, estado de peligro y años de documentación. Selección, agrupación por ramas y traducción de nombres, del proyecto. Generado por scripts/lenguas/habladas.py."
+  },
+  "datos/lenguas/arbol.json": {
+   "clase": "cc-by",
+   "nota": "Árbol de clasificación de las lenguas habladas según Glottolog 5.4 (Hammarström, Forkel, Haspelmath y Bank; CLDF v5.4, CC BY 4.0): de cada familia a sus ramas y lenguas. Selección, grupos de lenguas aisladas, no clasificadas y no atestiguadas, y traducción de nombres, del proyecto. Generado por scripts/lenguas/habladas.py."
   }
  }
 }

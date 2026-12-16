@@ -1,5 +1,12 @@
 # Registro de cambios
 
+## v0.8.19 · 2026-12-15 · Cada lengua, con su nombre
+
+- Lista de lenguas por región bajo el mapa de «Lenguas habladas»: ordenada por familias y ramas, con buscador por nombre, código ISO o glottocode. Al tocar una lengua se señala en el mapa. Incluye las 87 lenguas sin coordenadas, que no se dibujan.
+- «El árbol de las lenguas»: un gráfico circular con las familias del mundo por número de lenguas (de dentro hacia fuera, familia y ramas) y un árbol navegable con las 7829 lenguas, de la familia a la lengua, con buscador. Desde el árbol, cada lengua se abre en el mapa. Cada familia es un árbol aparte, como en Glottolog; las macrofamilias propuestas no se dibujan.
+- Enlace directo a una lengua: `#lenguas?m=africa&l=yoru1245`.
+- Datos: `datos/lenguas/arbol.json` (nuevo, CC BY 4.0) y el campo «S» en `datos/lenguas/habladas/*.json`, ambos generados por `scripts/lenguas/habladas.py`.
+
 ## v0.8.18 · 2026-12-15 · Los evangelios en tigriña (1866)
 
 - Tigriña: los cuatro evangelios del debtera Matteos, revisados por Isenberg e impresos en St. Chrischona (Basilea) en 1866 a costa de la British and Foreign Bible Society, con la ficha de la Biblioteca Nacional de Israel como fuente. La portada llama a la lengua «Tigre»; una nota lo distingue del tigré.

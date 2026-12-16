@@ -123,3 +123,4 @@ ARCHIVOS={
 }
 for _r in ('norteamerica','mesoamerica','sudamerica','africa','eurasia','papunesia','australia'):
     ARCHIVOS['datos/lenguas/habladas/%s.json'%_r]=('cc-by','Lenguas habladas (%s) según Glottolog 5.4 (Hammarström, Forkel, Haspelmath y Bank; CLDF v5.4, CC BY 4.0): nombre, rama, punto de referencia, estado de peligro y años de documentación. Selección, agrupación por ramas y traducción de nombres, del proyecto. Generado por scripts/lenguas/habladas.py.'%_r)
+ARCHIVOS['datos/lenguas/arbol.json']=('cc-by','Árbol de clasificación de las lenguas habladas según Glottolog 5.4 (Hammarström, Forkel, Haspelmath y Bank; CLDF v5.4, CC BY 4.0): de cada familia a sus ramas y lenguas. Selección, grupos de lenguas aisladas, no clasificadas y no atestiguadas, y traducción de nombres, del proyecto. Generado por scripts/lenguas/habladas.py.')

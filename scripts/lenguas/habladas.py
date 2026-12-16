@@ -21,6 +21,17 @@ las lenguas de la región; los doce grupos mayores llevan color.
 Glottolog no fecha el origen de las lenguas: solo da, para algunas, el
 primer y el último año de documentación. Así se dice en el mapa.
 
+Las lenguas sin coordenadas en Glottolog no se dibujan, pero van en el campo
+«S» de su región para que aparezcan en la lista del capítulo.
+
+Además escribe datos/lenguas/arbol.json: el árbol de clasificación de
+Glottolog para todas esas lenguas, de la familia a la lengua. Cada familia es
+un árbol aparte: Glottolog no une las familias entre sí. Las lenguas aisladas,
+las no clasificadas y las no atestiguadas van en tres grupos que no son
+familias. Formato: «R» son las regiones; «N» son los nodos, en orden tal que
+cada padre va antes que sus hijos: [glottocode, nombre, padre] para los grupos
+y [glottocode, nombre, padre, región, aes] para las lenguas (padre -1 = raíz).
+
 Uso: python3 scripts/lenguas/habladas.py
 """
 import csv, json, os, sys, collections
@@ -144,13 +155,14 @@ def main():
             ruta[r['ID']] = tuple((V[r['ID']].get('classification') or r['Family_ID']).split('/'))
         if not r['Latitude']:
             sin_coord[reg] += 1
-            continue
         por_region[reg].append(r)
     os.makedirs(SALIDA, exist_ok=True)
     resumen = []
     for reg, titulo in REGIONES.items():
-        filas = sorted(por_region[reg], key=lambda r: r['ID'])
-        grupos = agrupar([r['ID'] for r in filas], ruta)
+        todas = sorted(por_region[reg], key=lambda r: r['ID'])
+        filas = [r for r in todas if r['Latitude']]
+        sin = [r for r in todas if not r['Latitude']]
+        grupos = agrupar([r['ID'] for r in todas], ruta)
         orden = sorted(grupos, key=lambda k: (k[0] in NOMBRE_PSEUDO, -len(grupos[k]), k))
         idx = {}
         for i, k in enumerate(orden):
@@ -171,6 +183,10 @@ def main():
                    int(V[r['ID']]['aes']) if V[r['ID']].get('aes') else 0, r['ISO639P3code'] or '',
                    int(r['First_Year_Of_Documentation']) if r['First_Year_Of_Documentation'] else None,
                    int(r['Last_Year_Of_Documentation']) if r['Last_Year_Of_Documentation'] else None] for r in filas],
+            'S': [[r['ID'], r['Name'], idx[r['ID']], int(V[r['ID']]['aes']) if V[r['ID']].get('aes') else 0,
+                   r['ISO639P3code'] or '',
+                   int(r['First_Year_Of_Documentation']) if r['First_Year_Of_Documentation'] else None,
+                   int(r['Last_Year_Of_Documentation']) if r['Last_Year_Of_Documentation'] else None] for r in sin],
         }
         with open(os.path.join(SALIDA, reg + '.json'), 'w', encoding='utf-8') as f:
             json.dump(out, f, ensure_ascii=False, separators=(',', ':'))
@@ -180,6 +196,33 @@ def main():
         resumen.append('%s: %d lenguas, %d grupos, %d extintas, %d con año, %d sin coordenadas'
                        % (reg, len(filas), len(orden), ext, anio, sin_coord[reg]))
     print('\n'.join(resumen))
+    arbol(L, V, ruta, por_region, nombre)
+
+
+def arbol(L, V, ruta, por_region, nombre):
+    regs = list(REGIONES)
+    N, pos = [], {}
+    def nodo(clave, gc, nom, padre):
+        if clave not in pos:
+            pos[clave] = len(N)
+            N.append([gc, nom, padre])
+        return pos[clave]
+    hojas = sorted(((reg, r) for reg in regs for r in por_region[reg]), key=lambda t: ruta[t[1]['ID']])
+    for reg, r in hojas:
+        camino = ruta[r['ID']]
+        padre = -1
+        if camino[0] in NOMBRE_PSEUDO:
+            padre = nodo((camino[0],), '', NOMBRE_PSEUDO[camino[0]], -1)
+            camino = ()
+        for i, gc in enumerate(camino):
+            padre = nodo(tuple(camino[:i + 1]), gc, nombre(gc), padre)
+        N.append([r['ID'], r['Name'], padre, regs.index(reg), int(V[r['ID']]['aes']) if V[r['ID']].get('aes') else 0])
+    out = {'v': 1, 'fuente': 'Glottolog 5.4 (Hammarström, Forkel, Haspelmath y Bank), descarga CLDF v5.4, CC BY 4.0',
+           'R': [[k, REGIONES[k]] for k in regs], 'aes': AES, 'N': N}
+    with open(os.path.join(RAIZ, 'datos', 'lenguas', 'arbol.json'), 'w', encoding='utf-8') as f:
+        json.dump(out, f, ensure_ascii=False, separators=(',', ':'))
+        f.write('\n')
+    print('árbol: %d nodos, %d lenguas' % (len(N), sum(1 for x in N if len(x) == 5)))
 
 
 if __name__ == '__main__':
