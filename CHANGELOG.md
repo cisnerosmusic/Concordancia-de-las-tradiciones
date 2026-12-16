@@ -1,5 +1,17 @@
 # Registro de cambios
 
+## v0.8.11 · 2026-12-15 · El mundo en lenguajes: África se escribe
+
+- Lenguas de África con usos fechados en el mapa del capítulo, cada uno con fuente académica o de archivo:
+  - el silabario vai de Momolu Duwalu Bukele (Liberia, hacia 1833), el más antiguo de los silabarios mande (SAPIENS; propuesta Unicode de Everson, Riley y Rivera, 2005), con la pregunta de su relación con el silabario cheroqui (Tuchscherer y Hair, 2002);
+  - el suajili en letras árabes, con el debate sobre su manuscrito más antiguo: la Hamziyya de 1652 según Samsom, o cartas de 1711–1724 conservadas en Goa según Biersteker (2021);
+  - el archivo del palacio de los reyes bamum en Foumban, en la escritura del rey Njoya (hacia 1896–1975; British Library, EAP051);
+  - el |xam dictado por narradores |xam a Wilhelm Bleek y Lucy Lloyd desde 1870 (Universidad de Ciudad del Cabo), hoy en el registro Memoria del Mundo de la UNESCO; el |xam entra en «Otras lenguas, otras vidas» (extinto, última documentación en 1915 según Glottolog);
+  - el vocabulario yoruba de Samuel Crowther (Londres, 1843; SOAS);
+  - el alfabeto N’Ko de Solomana Kanté (Bingerville, 14 de abril de 1949; Oyler, 1997).
+- Familias y lenguas nuevas con Glottolog 5.4: mande, tuu; vai, manding, bamum, suajili, |xam.
+- Corrección: la nota del uso litúrgico del copto decía, sin fuente, que la mayoría de los fieles entiende poco o nada de los textos; se quita.
+
 ## v0.8.10 · 2026-12-15 · Lenguas habladas del mundo; el lucumí, en su tiempo
 
 - Mapa del capítulo: «Lenguas de América» pasa a ser «Lenguas habladas», con siete regiones: Norteamérica, México, Centroamérica y el Caribe, Sudamérica, África, Eurasia, Nueva Guinea con el Sudeste Asiático insular y el Pacífico, Australia. Son 7742 lenguas de Glottolog 5.4 con punto en el mapa (otras 87 no tienen coordenadas y se cuentan aparte). Los colores se reparten ahora entre las familias y ramas de cada región: en Norteamérica, las algonquinas, atabascanas, salish, siux, yutoaztecas, iroquesas o esquimo-aleutianas, que antes salían grises; en África, las ramas bantúes, volta-congo, kwa, mande, afroasiáticas, nilóticas. El enlace a la vista guarda la región (`&m=africa`, etc.).

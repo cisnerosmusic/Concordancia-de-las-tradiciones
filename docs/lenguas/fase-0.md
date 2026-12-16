@@ -45,6 +45,10 @@ Cuando se busque una fuente lingüística sobre el lucumí, hay que comprobar au
 
 Ocho lenguas con su vida por tramos, cada tramo con su fuente consultable en línea: geʽez, copto (Peust, 1999), siríaco clásico (Draguet, New Catholic Encyclopedia), hebreo (Academia de la Lengua Hebrea), avéstico (Skjærvø, Encyclopaedia Iranica, 2006; Cantera, 2022), pali (Von Hinüber, Encyclopedia of Buddhism), latín (Glottolog; Sacrosanctum Concilium, 1963) y eslavo eclesiástico (Columbia Encyclopedia; Encyclopedia of Ukraine). Seis usos fechados en el mapa del capítulo. El sánscrito entra con su clasificación, sin tramos: no se encontró una fuente académica consultable que los fije. Las fuentes se leyeron en línea, en resumen; no se han cotejado página a página y nada se marca como verificado.
 
+### África se escribe (v0.8.11)
+
+Usos fechados para lenguas africanas: vai, suajili, bamum, |xam, yoruba, manding (N’Ko). Pendiente: el ajami del hausa, el fulfulde y el wolof (manuscritos de Tombuctú y de Senegal), el tifinagh y las inscripciones líbico-bereberes, el meroítico, el amárico de hoy, las lenguas criollas de África occidental.
+
 ### Lenguas habladas del mundo (v0.8.10)
 
 Petición de la dirección del proyecto: dar importancia a las lenguas habladas, también en África, aunque no se sepa desde cuándo se hablan. Decisión: la capa muestra todas las lenguas de Glottolog 5.4 por regiones y ramas, sin fecha; cuenta cuántas tienen un año de primera documentación (muy pocas) y lo dice. Corrección del director: el lucumí es posterior a la llegada de los africanos esclavizados; se fecha con Lovejoy (2012). Regla nueva: un uso sin fecha no se dibuja en el mapa (va a una lista aparte) y un tramo de vida sin comienzo conocido no se alarga hacia atrás.

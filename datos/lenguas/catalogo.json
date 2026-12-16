@@ -436,6 +436,114 @@
    "enlace": "https://escholarship.org/uc/item/5md66554",
    "licencia": "derechos reservados: se cita y se resume",
    "consulta": "2026-12-15"
+  },
+  {
+   "id": "sapiens-vai",
+   "autoria": "SAPIENS",
+   "titulo": "Vai script evolution",
+   "edicion": "revista SAPIENS (Wenner-Gren Foundation)",
+   "anio": {
+    "desconocido": "la página consultada no da el año"
+   },
+   "enlace": "https://sapiens.org/language/vai-script-evolution",
+   "licencia": "derechos reservados: se cita y se resume",
+   "consulta": "2026-12-15"
+  },
+  {
+   "id": "unicode-vai",
+   "autoria": "Everson, Michael; Riley, Charles; Rivera, José",
+   "titulo": "Proposal to encode the Vai script (documento L2/05-053R)",
+   "edicion": "Unicode Technical Committee",
+   "anio": 2005,
+   "localizador": "«Origins of the Vai Script», p. 4",
+   "enlace": "https://www.unicode.org/L2/L2005/05053r-vai-chart.pdf",
+   "licencia": "documento técnico público; se cita y se resume",
+   "consulta": "2026-12-15"
+  },
+  {
+   "id": "tuchscherer-hair2002",
+   "autoria": "Tuchscherer, Konrad; Hair, P. E. H.",
+   "titulo": "Cherokee in West Africa: Examining the Origins of the Vai Script",
+   "edicion": "History in Africa, vol. 29, pp. 427–486",
+   "anio": 2002,
+   "enlace": "https://www.cambridge.org/core/journals/history-in-africa",
+   "licencia": "derechos reservados: se cita y se resume",
+   "consulta": "2026-12-15"
+  },
+  {
+   "id": "eap051",
+   "autoria": "British Library, Endangered Archives Programme",
+   "titulo": "Bamum script and archives project: saving Africa's written heritage (EAP051)",
+   "edicion": "catálogo de la British Library; «Modern Archives of the Archives du Palais des Rois Bamoun [c1896-1975]»",
+   "anio": {
+    "desconocido": "la página del proyecto no da el año"
+   },
+   "enlace": "https://eap.bl.uk/project/EAP051",
+   "licencia": "derechos reservados: se cita y se resume",
+   "consulta": "2026-12-15"
+  },
+  {
+   "id": "oyler1997",
+   "autoria": "Oyler, Dianne White",
+   "titulo": "The N'ko Alphabet as a Vehicle of Indigenist Historiography",
+   "edicion": "History in Africa, vol. 24, pp. 239–256",
+   "anio": 1997,
+   "enlace": "https://www.cambridge.org/core/journals/history-in-africa/article/abs/nko-alphabet-as-a-vehicle-of-indigenist-historiography1/D095250EBB95F2CF3F237D12A7AB6710",
+   "licencia": "derechos reservados: se cita y se resume",
+   "consulta": "2026-12-15"
+  },
+  {
+   "id": "samsom-swahili",
+   "autoria": "Samsom, Ridder",
+   "titulo": "Swahili Manuscript Culture / Die Swahili-Manuskriptkultur",
+   "edicion": "manuscript cultures (Centre for the Study of Manuscript Cultures, Hamburgo), pp. 68–77",
+   "anio": {
+    "desconocido": "la copia consultada no da el número ni el año"
+   },
+   "enlace": "https://www.csmc.uni-hamburg.de/publications/mc/files/articles/mc04-samson.pdf",
+   "licencia": "derechos reservados: se cita y se resume",
+   "consulta": "2026-12-15"
+  },
+  {
+   "id": "biersteker2021",
+   "autoria": "Biersteker, Ann",
+   "titulo": "Writing in Swahili on Stone and on Paper",
+   "edicion": "manuscript cultures, n.º 17, pp. 13–27 (ed. Ridder H. Samsom y Clarissa Vierke)",
+   "anio": 2021,
+   "localizador": "nota 11",
+   "enlace": "https://www.csmc.uni-hamburg.de/publications/mc/files/articles/mc17-biersteker.pdf",
+   "licencia": "derechos reservados: se cita y se resume",
+   "consulta": "2026-12-15"
+  },
+  {
+   "id": "uct-bleek",
+   "autoria": "University of Cape Town",
+   "titulo": "Reflections on history",
+   "edicion": "UCT News, 28 de septiembre de 2015",
+   "anio": 2015,
+   "enlace": "https://www.news.uct.ac.za/article/-2015-09-28-reflections-on-history",
+   "licencia": "derechos reservados: se cita y se resume",
+   "consulta": "2026-12-15"
+  },
+  {
+   "id": "uct-bleek2003",
+   "autoria": "University of Cape Town",
+   "titulo": "Jewel in UCT's crown to be digitised for world's scholars",
+   "edicion": "UCT News, 4 de abril de 2003",
+   "anio": 2003,
+   "enlace": "https://www.news.uct.ac.za/article/-2003-04-04-jewel-in-ucts-crown-to-be-digitised-for-worlds-scholars",
+   "licencia": "derechos reservados: se cita y se resume",
+   "consulta": "2026-12-15"
+  },
+  {
+   "id": "soas-crowther",
+   "autoria": "SOAS University of London, colecciones digitales",
+   "titulo": "Vocabulary of the Yoruba language (Samuel Crowther; Londres: Church Missionary Society, 1843)",
+   "edicion": "SOAS Digital Collections, Yoruba language resources",
+   "anio": 1843,
+   "enlace": "https://digital.soas.ac.uk/YORUBA",
+   "licencia": "obra de 1843 en dominio público; ficha de catálogo de SOAS",
+   "consulta": "2026-12-15"
   }
  ],
  "geometrias": [
@@ -751,6 +859,84 @@
     "sanchezsalor2019"
    ],
    "nota": "La Española, como referencia del mundo taíno."
+  },
+  {
+   "id": "cabo-mount",
+   "tipo": "punto",
+   "coords": [
+    -11.2,
+    6.8
+   ],
+   "precision": "generalizada",
+   "fuentes": [
+    "unicode-vai"
+   ],
+   "nota": "Condado de Grand Cape Mount (Liberia), tierra vai, como referencia."
+  },
+  {
+   "id": "foumban",
+   "tipo": "punto",
+   "coords": [
+    10.9,
+    5.73
+   ],
+   "precision": "aproximada",
+   "fuentes": [
+    "eap051"
+   ],
+   "nota": "Foumban (Camerún), capital del reino bamum."
+  },
+  {
+   "id": "bingerville",
+   "tipo": "punto",
+   "coords": [
+    -3.89,
+    5.36
+   ],
+   "precision": "aproximada",
+   "fuentes": [
+    "oyler1997"
+   ],
+   "nota": "Bingerville (Costa de Marfil), donde apareció el alfabeto N'Ko."
+  },
+  {
+   "id": "pate",
+   "tipo": "punto",
+   "coords": [
+    41.0,
+    -2.1
+   ],
+   "precision": "generalizada",
+   "fuentes": [
+    "samsom-swahili"
+   ],
+   "nota": "Costa suajili; el archipiélago de Lamu y Pate como referencia."
+  },
+  {
+   "id": "ciudad-del-cabo",
+   "tipo": "punto",
+   "coords": [
+    18.47,
+    -33.95
+   ],
+   "precision": "aproximada",
+   "fuentes": [
+    "uct-bleek"
+   ],
+   "nota": "Mowbray, Ciudad del Cabo, casa de Wilhelm Bleek."
+  },
+  {
+   "id": "pais-yoruba",
+   "tipo": "punto",
+   "coords": [
+    3.9,
+    7.4
+   ],
+   "precision": "generalizada",
+   "fuentes": [
+    "soas-crowther"
+   ],
+   "nota": "País yoruba, como referencia; el libro se imprimió en Londres."
   }
  ],
  "escrituras": [],
@@ -1972,6 +2158,155 @@
     "mapa:cub"
    ],
    "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios."
+  },
+  {
+   "id": "mande",
+   "nombre": "Lenguas mande",
+   "modalidad": "oral",
+   "nivel": "familia",
+   "padre": null,
+   "externos": {
+    "glottolog": "mand1469"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
+   }
+  },
+  {
+   "id": "vai",
+   "nombre": "Vai",
+   "modalidad": "oral",
+   "nivel": "lengua",
+   "padre": "mande",
+   "externos": {
+    "glottolog": "vaii1241",
+    "iso639_3": "vai"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
+   },
+   "endonimo": "ꕙꔤ",
+   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Lengua viva de Liberia y Sierra Leona."
+  },
+  {
+   "id": "manding",
+   "nombre": "Manding (mandinga, maninka, bambara, diula)",
+   "modalidad": "oral",
+   "nivel": "rama",
+   "padre": "mande",
+   "externos": {
+    "glottolog": "mand1435"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
+   },
+   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Continuo de variedades que Kanté llamó, como a su alfabeto, N'Ko."
+  },
+  {
+   "id": "bamum",
+   "nombre": "Bamum (shüpamom)",
+   "modalidad": "oral",
+   "nivel": "lengua",
+   "padre": "atlantico-congo",
+   "externos": {
+    "glottolog": "bamu1253",
+    "iso639_3": "bax"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
+   },
+   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios."
+  },
+  {
+   "id": "suajili",
+   "nombre": "Suajili",
+   "modalidad": "oral",
+   "nivel": "lengua",
+   "padre": "atlantico-congo",
+   "externos": {
+    "glottolog": "swah1253",
+    "iso639_3": "swh"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
+   },
+   "endonimo": "Kiswahili",
+   "enlaces": [
+    "mapa:kilw"
+   ],
+   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Lengua bantú de la costa de África oriental."
+  },
+  {
+   "id": "tuu",
+   "nombre": "Lenguas tuu",
+   "modalidad": "oral",
+   "nivel": "familia",
+   "padre": null,
+   "externos": {
+    "glottolog": "tuuu1241"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
+   }
+  },
+  {
+   "id": "xam",
+   "nombre": "|xam",
+   "modalidad": "oral",
+   "nivel": "lengua",
+   "padre": "tuu",
+   "externos": {
+    "glottolog": "xamm1241",
+    "iso639_3": "xam"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
+   },
+   "estados": [
+    {
+     "estado": "viva",
+     "intervalo": {
+      "desconocido": "lengua de los |xam, originarios de lo que hoy es el Cabo Norte (Sudáfrica)"
+     },
+     "fuentes": [
+      "uct-bleek"
+     ]
+    },
+    {
+     "estado": "extinta",
+     "intervalo": {
+      "desde": 1915,
+      "hasta": "hoy",
+      "aprox": true
+     },
+     "fuentes": [
+      "glottolog",
+      "uct-bleek2003"
+     ],
+     "nota": "Glottolog fecha su última documentación en 1915. La Universidad de Ciudad del Cabo habla de la lengua perdida de un pueblo |xam destruido."
+    }
+   ]
   }
  ],
  "usos": [
@@ -2108,7 +2443,7 @@
    "fuentes": [
     "peust1999"
    ],
-   "nota": "Lengua de la liturgia; la mayoría de los fieles entiende poco o nada de los textos."
+   "nota": "Lengua de la liturgia."
   },
   {
    "id": "siriaco-edesa",
@@ -2551,6 +2886,125 @@
     "lovejoy2012"
    ],
    "nota": "Llegada masiva de hablantes de yoruba a Cuba durante el hundimiento del imperio de Oyo, que reforzó una cultura lucumí ya asentada desde el siglo XVIII."
+  },
+  {
+   "id": "vai-silabario",
+   "lengua": "vai",
+   "comunidad": "Momolu Duwalu Bukele y otros vai",
+   "funcion": "literatura",
+   "lugar": "cabo-mount",
+   "intervalo": {
+    "desde": 1833,
+    "hasta": "hoy",
+    "aprox": true
+   },
+   "evidencia": "manuscrito",
+   "certeza": "h",
+   "enlaces": [
+    "mapa:seqy"
+   ],
+   "fuentes": [
+    "sapiens-vai",
+    "unicode-vai",
+    "tuchscherer-hair2002"
+   ],
+   "nota": "Hacia 1833 Bukele crea un silabario para el vai; contaba que le llegó en un sueño. Es el más antiguo de los silabarios mande; hay documentos en vai casi año por año desde la década de 1830. Tuchscherer y Hair estudian su posible relación con el silabario cheroqui."
+  },
+  {
+   "id": "bamum-palacio",
+   "lengua": "bamum",
+   "comunidad": "Rey Ibrahim Njoya y los escribas del palacio",
+   "funcion": "administracion",
+   "lugar": "foumban",
+   "intervalo": {
+    "desde": 1896,
+    "hasta": 1975,
+    "aprox": true
+   },
+   "evidencia": "manuscrito",
+   "certeza": "h",
+   "fuentes": [
+    "eap051"
+   ],
+   "nota": "Los archivos del palacio de los reyes bamum (hacia 1896–1975), en la escritura propia del reino: historia, censos, sentencias del rey, cartas, recetas de plantas medicinales y mapas del reino con sus nombres de lugar. El proyecto de la British Library que los digitalizó despertó también el interés por volver a aprender la escritura."
+  },
+  {
+   "id": "nko-alfabeto",
+   "lengua": "manding",
+   "comunidad": "Solomana Kanté, de Kankan",
+   "funcion": "literatura",
+   "lugar": "bingerville",
+   "intervalo": {
+    "desde": 1949,
+    "hasta": "hoy"
+   },
+   "evidencia": "impreso",
+   "certeza": "h",
+   "fuentes": [
+    "oyler1997"
+   ],
+   "nota": "El alfabeto N'Ko aparece en Bingerville el 14 de abril de 1949: una escritura propia para las lenguas mande, que un movimiento de alfabetización lleva desde Gambia hasta Nigeria."
+  },
+  {
+   "id": "suajili-manuscritos",
+   "lengua": "suajili",
+   "comunidad": "Letrados musulmanes de la costa suajili",
+   "funcion": "literatura",
+   "lugar": "pate",
+   "intervalo": {
+    "desde": 1652,
+    "hasta": "hoy",
+    "aprox": true
+   },
+   "evidencia": "manuscrito",
+   "certeza": "d",
+   "enlaces": [
+    "mapa:kilw"
+   ],
+   "fuentes": [
+    "samsom-swahili",
+    "biersteker2021"
+   ],
+   "nota": "Suajili escrito con letras árabes. Samsom da como manuscrito más antiguo la Hamziyya, fechada en 1652, traducción interlineal de un poema árabe; Biersteker sostiene que esa fecha se discute y que lo más antiguo confirmado en papel son cartas de 1711–1724, conservadas en los archivos portugueses de Goa."
+  },
+  {
+   "id": "xam-bleek-lloyd",
+   "lengua": "xam",
+   "comunidad": "Narradores |xam con Wilhelm Bleek y Lucy Lloyd",
+   "funcion": "otra",
+   "lugar": "ciudad-del-cabo",
+   "intervalo": {
+    "desde": 1870,
+    "hasta": 1884,
+    "aprox": true
+   },
+   "evidencia": "manuscrito",
+   "certeza": "h",
+   "fuentes": [
+    "uct-bleek",
+    "uct-bleek2003"
+   ],
+   "nota": "Desde 1870, prisioneros |xam que vivieron en casa de Bleek dictan su lengua y sus relatos; con Lucy Lloyd reúnen unas 14 000 páginas, hoy en el registro Memoria del Mundo de la UNESCO."
+  },
+  {
+   "id": "yoruba-crowther",
+   "lengua": "yoruba",
+   "comunidad": "Samuel Ajayi Crowther, misionero yoruba",
+   "funcion": "ensenanza",
+   "lugar": "pais-yoruba",
+   "intervalo": {
+    "desde": 1843,
+    "hasta": 1843
+   },
+   "evidencia": "impreso",
+   "certeza": "h",
+   "enlaces": [
+    "ficha:orunmila"
+   ],
+   "fuentes": [
+    "soas-crowther"
+   ],
+   "nota": "Vocabulary of the Yoruba language (Londres, Church Missionary Society, 1843), de Samuel Crowther, misionero yoruba."
   }
  ],
  "relaciones": [
