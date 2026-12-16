@@ -829,7 +829,7 @@ N = [
 # Capas superpuestas: religiones (mapa general) y escrituras (mapa de lenguas, desde la versión 0.8.3): [id, capa, nombre, desde, hasta, certeza, nota]. Las áreas son aproximadas
 # y marcan dónde se usaba o predominaba, nunca que todos los habitantes escribieran así o compartieran esa religión.
 C = [
- ['cun','esc','Cuneiforme',-3200,75,'h','Signos en cuña sobre arcilla, creados en Sumer; sirvieron para lenguas sin parentesco entre sí: sumerio, acadio, elamita, hitita, urartio. La última tablilla fechada es del año 75.'],
+ ['cun','esc','Cuneiforme',-3200,80,'h','Signos en cuña sobre arcilla, creados en Sumer; sirvieron para lenguas sin parentesco entre sí: sumerio, acadio, elamita, hitita, urartio. La última tablilla fechable, un almanaque de Uruk, es del año 79/80 (Hunger y de Jong, 2014).'],
  ['jer','esc','Jeroglíficos egipcios y sus cursivas',-3200,394,'h','Escritura monumental con sus formas cursivas (hierático, demótico). La última inscripción jeroglífica conocida, en File, es de 394.'],
  ['ind','esc','Signos del Indo',-2600,-1900,'d','Inscripciones breves en sellos de las ciudades del Indo. No se han descifrado; si representan una lengua se discute.'],
  ['egeo','esc','Escrituras egeas (jeroglífico cretense, lineal A, lineal B)',-1900,-1200,'h','En Creta y en los palacios micénicos. Solo el lineal B está descifrado: anota una forma antigua de griego.'],

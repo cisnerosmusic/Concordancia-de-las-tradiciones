@@ -1044,6 +1044,127 @@
    "enlace": "https://www.nli.org.il/en/books/NNL_ALEPH990029466170205171/NLI",
    "licencia": "dominio público (obra de 1866); la ficha se cita",
    "consulta": "2026-12-15"
+  },
+  {
+   "id": "unicode16-c7",
+   "autoria": "The Unicode Consortium",
+   "titulo": "The Unicode Standard, Version 16.0. Core Specification, capítulo 7: Europe-I",
+   "edicion": "versión 16.0",
+   "anio": 2024,
+   "enlace": "https://www.unicode.org/versions/Unicode16.0.0/core-spec/chapter-7/",
+   "licencia": "documento técnico público; se cita y se resume",
+   "consulta": "2026-12-16"
+  },
+  {
+   "id": "unicode16-c8",
+   "autoria": "The Unicode Consortium",
+   "titulo": "The Unicode Standard, Version 16.0. Core Specification, capítulo 8: Europe-II",
+   "edicion": "versión 16.0",
+   "anio": 2024,
+   "enlace": "https://www.unicode.org/versions/Unicode16.0.0/core-spec/chapter-8/",
+   "licencia": "documento técnico público; se cita y se resume",
+   "consulta": "2026-12-16"
+  },
+  {
+   "id": "unicode16-c9",
+   "autoria": "The Unicode Consortium",
+   "titulo": "The Unicode Standard, Version 16.0. Core Specification, capítulo 9: Middle East-I",
+   "edicion": "versión 16.0",
+   "anio": 2024,
+   "enlace": "https://www.unicode.org/versions/Unicode16.0.0/core-spec/chapter-9/",
+   "licencia": "documento técnico público; se cita y se resume",
+   "consulta": "2026-12-16"
+  },
+  {
+   "id": "unicode16-c10",
+   "autoria": "The Unicode Consortium",
+   "titulo": "The Unicode Standard, Version 16.0. Core Specification, capítulo 10: Middle East-II",
+   "edicion": "versión 16.0",
+   "anio": 2024,
+   "enlace": "https://www.unicode.org/versions/Unicode16.0.0/core-spec/chapter-10/",
+   "licencia": "documento técnico público; se cita y se resume",
+   "consulta": "2026-12-16"
+  },
+  {
+   "id": "unicode16-c11",
+   "autoria": "The Unicode Consortium",
+   "titulo": "The Unicode Standard, Version 16.0. Core Specification, capítulo 11: Cuneiform and Hieroglyphs",
+   "edicion": "versión 16.0",
+   "anio": 2024,
+   "enlace": "https://www.unicode.org/versions/Unicode16.0.0/core-spec/chapter-11/",
+   "licencia": "documento técnico público; se cita y se resume",
+   "consulta": "2026-12-16"
+  },
+  {
+   "id": "unicode16-c12",
+   "autoria": "The Unicode Consortium",
+   "titulo": "The Unicode Standard, Version 16.0. Core Specification, capítulo 12: South and Central Asia-I",
+   "edicion": "versión 16.0",
+   "anio": 2024,
+   "enlace": "https://www.unicode.org/versions/Unicode16.0.0/core-spec/chapter-12/",
+   "licencia": "documento técnico público; se cita y se resume",
+   "consulta": "2026-12-16"
+  },
+  {
+   "id": "unicode16-c18",
+   "autoria": "The Unicode Consortium",
+   "titulo": "The Unicode Standard, Version 16.0. Core Specification, capítulo 18: East Asia",
+   "edicion": "versión 16.0",
+   "anio": 2024,
+   "enlace": "https://www.unicode.org/versions/Unicode16.0.0/core-spec/chapter-18/",
+   "licencia": "documento técnico público; se cita y se resume",
+   "consulta": "2026-12-16"
+  },
+  {
+   "id": "unicode16-c19",
+   "autoria": "The Unicode Consortium",
+   "titulo": "The Unicode Standard, Version 16.0. Core Specification, capítulo 19: Africa",
+   "edicion": "versión 16.0",
+   "anio": 2024,
+   "enlace": "https://www.unicode.org/versions/Unicode16.0.0/core-spec/chapter-19/",
+   "licencia": "documento técnico público; se cita y se resume",
+   "consulta": "2026-12-16"
+  },
+  {
+   "id": "hunger-dejong2014",
+   "autoria": "Hunger, Hermann; de Jong, Teije",
+   "titulo": "Almanac W22340a From Uruk: The Latest Datable Cuneiform Tablet",
+   "edicion": "Zeitschrift für Assyriologie und vorderasiatische Archäologie 104 (2), pp. 182–194",
+   "anio": 2014,
+   "enlace": "https://doi.org/10.1515/za-2014-0015",
+   "licencia": "artículo científico; se cita y se resume",
+   "consulta": "2026-12-16"
+  },
+  {
+   "id": "unesco-yinxu",
+   "autoria": "UNESCO, Centro del Patrimonio Mundial",
+   "titulo": "Yin Xu (ficha 1114 de la Lista del Patrimonio Mundial)",
+   "anio": 2006,
+   "enlace": "https://whc.unesco.org/en/list/1114/",
+   "licencia": "página institucional pública; se cita y se resume",
+   "consulta": "2026-12-16",
+   "localizador": "el año es el de la inscripción del sitio en la Lista"
+  },
+  {
+   "id": "unesco-hunmin",
+   "autoria": "República de Corea (formulario de candidatura al registro Memoria del Mundo de la UNESCO)",
+   "titulo": "Hunmin Chongum (National Treasure No. 70)",
+   "anio": {
+    "desconocido": "el formulario no da el año; el registro es de 1997"
+   },
+   "enlace": "https://media.unesco.org/sites/default/files/webform/mow001/republic_of_korea_hunmin_chongum.pdf",
+   "licencia": "documento institucional público; se cita y se resume",
+   "consulta": "2026-12-16"
+  },
+  {
+   "id": "saturno2006",
+   "autoria": "Saturno, William A.; Stuart, David; Beltrán, Boris",
+   "titulo": "Early Maya Writing at San Bartolo, Guatemala",
+   "edicion": "Science 311, pp. 1281–1283",
+   "anio": 2006,
+   "enlace": "https://doi.org/10.1126/science.1121745",
+   "licencia": "artículo científico; se cita y se resume",
+   "consulta": "2026-12-16"
   }
  ],
  "geometrias": [
@@ -1751,7 +1872,769 @@
    "nota": "St. Chrischona, junto a Basilea, sede de la imprenta misionera."
   }
  ],
- "escrituras": [],
+ "escrituras": [
+  {
+   "id": "cuneiforme",
+   "nombre": "Cuneiforme sumerio-acadio",
+   "tipo": "logografica",
+   "intervalo": {
+    "desde": -3300,
+    "hasta": 80,
+    "aprox": true
+   },
+   "area_mapa": "cun",
+   "fuentes": [
+    "unicode16-c11",
+    "hunger-dejong2014"
+   ],
+   "enlaces": [
+    "mapa:cun",
+    "mapa:sum",
+    "mapa:bab1",
+    "mapa:babm",
+    "mapa:aqu"
+   ],
+   "nota": "Primera escritura completa conocida: aparece en Uruk en el período Uruk IV (hacia 3500–3200 a. C.) con unos 700 signos; Unicode la describe como logográfica con un fuerte componente silábico. Sirvió a lenguas sin parentesco entre sí (sumerio, acadio, hitita y otras). La última tablilla fechable es un almanaque astronómico de Uruk, W22340a, del año 79/80 d. C., según Hunger y de Jong."
+  },
+  {
+   "id": "jeroglificos-egipcios",
+   "nombre": "Jeroglíficos egipcios (con el hierático y el demótico)",
+   "tipo": "mixta",
+   "intervalo": {
+    "desde": -3200,
+    "hasta": 394,
+    "aprox": true
+   },
+   "area_mapa": "jer",
+   "fuentes": [
+    "unicode16-c11"
+   ],
+   "lenguas": [
+    "egipcia"
+   ],
+   "enlaces": [
+    "mapa:egi"
+   ],
+   "nota": "En uso durante más de tres mil años desde finales del IV milenio a. C. Combinan signos de palabra, signos de sonido y determinativos. Unicode recoge una inscripción fechada el 24 de agosto de 394 en la puerta de Adriano, en Filé, entre los últimos ejemplos de escritura jeroglífica."
+  },
+  {
+   "id": "lineal-a",
+   "nombre": "Lineal A",
+   "tipo": "no_descifrada",
+   "intervalo": {
+    "desde": -1700,
+    "hasta": -1450,
+    "aprox": true
+   },
+   "area_mapa": "egeo",
+   "fuentes": [
+    "unicode16-c8"
+   ],
+   "enlaces": [
+    "mapa:min"
+   ],
+   "nota": "Escritura de Creta y su entorno. No se ha descifrado: se desconoce la lengua que anota."
+  },
+  {
+   "id": "lineal-b",
+   "nombre": "Lineal B",
+   "tipo": "silabario",
+   "intervalo": {
+    "desconocido": "Unicode la describe como la más antigua de las dos escrituras silábicas del griego, pero no da las fechas de su uso"
+   },
+   "area_mapa": "egeo",
+   "fuentes": [
+    "unicode16-c8"
+   ],
+   "lenguas": [
+    "griego-antiguo"
+   ],
+   "enlaces": [
+    "mapa:mic"
+   ],
+   "nota": "Silabario de los palacios micénicos; anota una forma antigua del griego."
+  },
+  {
+   "id": "silabario-chipriota",
+   "nombre": "Silabario chipriota",
+   "tipo": "silabario",
+   "intervalo": {
+    "desde": -800,
+    "hasta": -200,
+    "aprox": true
+   },
+   "fuentes": [
+    "unicode16-c8"
+   ],
+   "lenguas": [
+    "griego-antiguo"
+   ],
+   "nota": "Otro silabario para el griego, en Chipre. Unicode recoge que quizá desciende del chipro-minoico, que a su vez quizá desciende del lineal B."
+  },
+  {
+   "id": "fenicio",
+   "nombre": "Alfabeto fenicio (y púnico)",
+   "tipo": "abyad",
+   "intervalo": {
+    "desde": -1200,
+    "hasta": 250,
+    "aprox": true
+   },
+   "area_mapa": "sem",
+   "fuentes": [
+    "unicode16-c10"
+   ],
+   "enlaces": [
+    "mapa:fen",
+    "mapa:crtg"
+   ],
+   "nota": "Evoluciona desde hacia el siglo XII a. C. hasta el II a. C.; las últimas inscripciones neopúnicas llegan al siglo III d. C. Anota solo consonantes. Unicode agrupa bajo él el paleohebreo, el arameo antiguo, el moabita y el púnico."
+  },
+  {
+   "id": "arameo-imperial",
+   "nombre": "Arameo imperial",
+   "tipo": "abyad",
+   "deriva_de": "fenicio",
+   "intervalo": {
+    "desconocido": "Unicode la da en uso desde el siglo VIII a. C., pero no fija su final"
+   },
+   "area_mapa": "arm",
+   "fuentes": [
+    "unicode16-c10"
+   ],
+   "lenguas": [
+    "aramea"
+   ],
+   "enlaces": [
+    "mapa:aqu"
+   ],
+   "nota": "Escritura de la administración asiria y luego lengua oficial del imperio persa aqueménida. De ella salen el hebreo cuadrado, el nabateo (y por él el árabe), los alfabetos pahlavi y el avéstico."
+  },
+  {
+   "id": "hebrea-cuadrada",
+   "nombre": "Escritura hebrea cuadrada",
+   "tipo": "abyad",
+   "deriva_de": "arameo-imperial",
+   "intervalo": {
+    "desconocido": "la fuente explica su origen pero no lo fecha"
+   },
+   "fuentes": [
+    "unicode16-c9",
+    "unicode16-c10"
+   ],
+   "lenguas": [
+    "hebrea"
+   ],
+   "nota": "La escritura hebrea asociada al judaísmo es más reciente que el paleohebreo y deriva del arameo imperial. Hoy escribe el hebreo y lenguas de la diáspora."
+  },
+  {
+   "id": "siriaca",
+   "nombre": "Escritura siríaca",
+   "tipo": "abyad",
+   "intervalo": {
+    "desde": 6,
+    "hasta": "hoy"
+   },
+   "fuentes": [
+    "unicode16-c9"
+   ],
+   "lenguas": [
+    "siriaco"
+   ],
+   "nota": "La escritura siríaca datable más antigua es del año 6 d. C. Sigue escribiendo el siríaco litúrgico y otras lenguas de Oriente Medio."
+  },
+  {
+   "id": "nabatea",
+   "nombre": "Escritura nabatea",
+   "tipo": "abyad",
+   "deriva_de": "arameo-imperial",
+   "intervalo": {
+    "desconocido": "Unicode no fecha su comienzo"
+   },
+   "fuentes": [
+    "unicode16-c10"
+   ],
+   "enlaces": [
+    "mapa:nab"
+   ],
+   "nota": "Escritura del reino nabateo, desarrollada a partir del arameo. Se la considera precursora de la árabe: la inscripción de Namara, del siglo IV d. C., uno de los textos árabes más antiguos, está escrita en letras nabateas."
+  },
+  {
+   "id": "arabe",
+   "nombre": "Escritura árabe",
+   "tipo": "abyad",
+   "deriva_de": "nabatea",
+   "intervalo": {
+    "desconocido": "Unicode no fecha su comienzo; la inscripción de Namara (siglo IV), en letras nabateas, la precede"
+   },
+   "area_mapa": "arab",
+   "fuentes": [
+    "unicode16-c9",
+    "unicode16-c10"
+   ],
+   "lenguas": [
+    "arabe-egipcio",
+    "suajili",
+    "hausa",
+    "fula",
+    "wolof",
+    "malgache",
+    "afrikaans"
+   ],
+   "nota": "Escribe el árabe y se ha ampliado al persa, el urdu, el pastún y muchas lenguas africanas (el llamado ajami). Algunas lenguas que la usaban, como el malayo o el turco, pasaron al latino o al cirílico."
+  },
+  {
+   "id": "avestica",
+   "nombre": "Escritura avéstica",
+   "tipo": "alfabeto",
+   "deriva_de": "arameo-imperial",
+   "intervalo": {
+    "desconocido": "Unicode la sitúa hacia el siglo V d. C.; no se fija su final"
+   },
+   "fuentes": [
+    "unicode16-c10"
+   ],
+   "lenguas": [
+    "avestico"
+   ],
+   "enlaces": [
+    "mapa:aqu"
+   ],
+   "nota": "Creada hacia el siglo V d. C. para poner por escrito el Avesta, que hasta entonces se transmitía de memoria en una lengua ya solo litúrgica. Unicode la cuenta entre las escrituras derivadas del arameo imperial."
+  },
+  {
+   "id": "sudarabiga",
+   "nombre": "Escritura sudarábiga antigua",
+   "tipo": "abyad",
+   "intervalo": {
+    "desde": -800,
+    "hasta": 600,
+    "aprox": true
+   },
+   "fuentes": [
+    "unicode16-c10"
+   ],
+   "enlaces": [
+    "mapa:sab"
+   ],
+   "nota": "Usada en el suroeste de Arabia (sobre todo el actual Yemen) unos 1.200 años; después la sustituye la árabe. Llevada al oeste, se adaptó al geʽez y es la raíz de la escritura etiópica."
+  },
+  {
+   "id": "etiopica",
+   "nombre": "Escritura etiópica (fidäl)",
+   "tipo": "abugida",
+   "deriva_de": "sudarabiga",
+   "intervalo": {
+    "desconocido": "Unicode explica su origen sudarábigo pero no la fecha"
+   },
+   "area_mapa": "gez",
+   "fuentes": [
+    "unicode16-c10",
+    "unicode16-c19"
+   ],
+   "lenguas": [
+    "geez",
+    "amarico",
+    "tigrina",
+    "oromo"
+   ],
+   "enlaces": [
+    "mapa:aks",
+    "mapa:eti",
+    "obra:gez"
+   ],
+   "nota": "Nació para el geʽez, hoy lengua litúrgica; se ha adoptado para el amárico, el tigré, el oromo y otras lenguas. Cada signo es una consonante con su vocal: Unicode la organiza en una tabla de 43 consonantes por 8 vocales."
+  },
+  {
+   "id": "griega",
+   "nombre": "Alfabeto griego",
+   "tipo": "alfabeto",
+   "deriva_de": "fenicio",
+   "intervalo": {
+    "desde": -800,
+    "hasta": "hoy",
+    "aprox": true
+   },
+   "area_mapa": "grie",
+   "fuentes": [
+    "unicode16-c7",
+    "unicode16-c8"
+   ],
+   "lenguas": [
+    "griego-antiguo",
+    "copto"
+   ],
+   "enlaces": [
+    "mapa:gre"
+   ],
+   "nota": "Adaptación del fenicio con letras propias para las vocales y escritura de izquierda a derecha. El intervalo parte del griego eubeo del siglo VIII a. C., del que salen los alfabetos de Italia. De él derivan el latino (por el etrusco), el cirílico y el copto."
+  },
+  {
+   "id": "italica-antigua",
+   "nombre": "Alfabetos itálicos (etrusco)",
+   "tipo": "alfabeto",
+   "deriva_de": "griega",
+   "intervalo": {
+    "desconocido": "las inscripciones etruscas se remontan al siglo VII a. C.; Unicode no fija el final de estos alfabetos"
+   },
+   "area_mapa": "lt1",
+   "fuentes": [
+    "unicode16-c8"
+   ],
+   "nota": "Salen del griego eubeo usado en Ischia y Cumas en el siglo VIII a. C. El etrusco es el más conocido; uno de los alfabetos itálicos del norte quizá influyó en las runas."
+  },
+  {
+   "id": "latina",
+   "nombre": "Alfabeto latino",
+   "tipo": "alfabeto",
+   "deriva_de": "italica-antigua",
+   "intervalo": {
+    "desconocido": "Unicode explica su origen etrusco pero no lo fecha"
+   },
+   "area_mapa": "lt2",
+   "fuentes": [
+    "unicode16-c7"
+   ],
+   "lenguas": [
+    "latin",
+    "nahuatl-clasico",
+    "kiche",
+    "quechuas",
+    "aimaras",
+    "massachusett",
+    "guarani-paraguayo",
+    "mapudungun",
+    "tupinamba",
+    "yoruba",
+    "kikongo",
+    "xhosa",
+    "zulu",
+    "setswana",
+    "sesotho",
+    "igbo",
+    "efik",
+    "oromo",
+    "somali"
+   ],
+   "enlaces": [
+    "mapa:rep",
+    "mapa:pop"
+   ],
+   "nota": "Deriva del alfabeto de los etruscos, que habían tomado una variante occidental del griego. Con letras nuevas, dígrafos y diacríticos se ha ampliado a cientos de lenguas: en este capítulo, la mayoría de las lenguas de América y de África se escriben hoy con él."
+  },
+  {
+   "id": "runica",
+   "nombre": "Runas",
+   "tipo": "alfabeto",
+   "intervalo": {
+    "desde": 1,
+    "hasta": 1850,
+    "aprox": true
+   },
+   "area_mapa": "run",
+   "fuentes": [
+    "unicode16-c8"
+   ],
+   "enlaces": [
+    "mapa:ger2",
+    "mapa:vik"
+   ],
+   "nota": "Escritura de los pueblos germánicos, de trazos angulosos para tallar en piedra y madera; su uso va del siglo I al XIX. Hacia el siglo VIII aparece en Escandinavia el futhark reciente. Quizá influyó en su origen el rético u otro alfabeto itálico del norte."
+  },
+  {
+   "id": "ogam",
+   "nombre": "Ogam",
+   "tipo": "alfabeto",
+   "intervalo": {
+    "desde": 400,
+    "hasta": 1600,
+    "aprox": true
+   },
+   "area_mapa": "ogm",
+   "fuentes": [
+    "unicode16-c8"
+   ],
+   "enlaces": [
+    "mapa:gae"
+   ],
+   "nota": "Escritura propia de Irlanda, ajustada a la fonología del irlandés primitivo; sus autores quizá conocían el latín o el griego. Se usó en notas de manuscritos hasta el siglo XVI."
+  },
+  {
+   "id": "armenia",
+   "nombre": "Alfabeto armenio",
+   "tipo": "alfabeto",
+   "intervalo": {
+    "desde": 406,
+    "hasta": "hoy",
+    "aprox": true
+   },
+   "fuentes": [
+    "unicode16-c7"
+   ],
+   "nota": "Creado hacia 406 por Mesrop Maštocʽ para dar a los armenios acceso a las escrituras y la liturgia cristianas, que solo tenían en griego y en siríaco. El armenio no figura aún en el catálogo de lenguas."
+  },
+  {
+   "id": "georgiana",
+   "nombre": "Alfabeto georgiano",
+   "tipo": "alfabeto",
+   "intervalo": {
+    "desde": 400,
+    "hasta": "hoy",
+    "aprox": true
+   },
+   "fuentes": [
+    "unicode16-c7"
+   ],
+   "nota": "Ideado en el siglo V con influencia del griego, como el armenio. El georgiano no figura aún en el catálogo de lenguas."
+  },
+  {
+   "id": "copta",
+   "nombre": "Alfabeto copto",
+   "tipo": "alfabeto",
+   "deriva_de": "griega",
+   "intervalo": {
+    "desde": 300,
+    "hasta": "hoy",
+    "aprox": true
+   },
+   "fuentes": [
+    "unicode16-c7"
+   ],
+   "lenguas": [
+    "copto"
+   ],
+   "enlaces": [
+    "mapa:egi"
+   ],
+   "nota": "Última etapa de la escritura egipcia: letras griegas más algunas tomadas del demótico. Se usó sobre todo entre los siglos IV y X; hoy sigue en la liturgia."
+  },
+  {
+   "id": "glagolitica",
+   "nombre": "Alfabeto glagolítico",
+   "tipo": "alfabeto",
+   "intervalo": {
+    "desde": 863,
+    "hasta": "hoy",
+    "aprox": true
+   },
+   "fuentes": [
+    "eu-eslavo",
+    "columbia-eslavo",
+    "unicode16-c7"
+   ],
+   "lenguas": [
+    "eslavo-eclesiastico"
+   ],
+   "nota": "El alfabeto que Cirilo creó para la misión a Moravia de 863. Muy usado en los Balcanes, fue desapareciendo; donde más duró fue en Croacia, y aún tiene algún uso litúrgico."
+  },
+  {
+   "id": "cirilica",
+   "nombre": "Alfabeto cirílico",
+   "tipo": "alfabeto",
+   "deriva_de": "griega",
+   "intervalo": {
+    "desde": 900,
+    "hasta": "hoy",
+    "aprox": true
+   },
+   "area_mapa": "cir",
+   "fuentes": [
+    "unicode16-c7"
+   ],
+   "lenguas": [
+    "eslavo-eclesiastico"
+   ],
+   "enlaces": [
+    "mapa:rus1"
+   ],
+   "nota": "Desarrollado en el siglo IX a partir del griego; los testimonios más antiguos son manuscritos en eslavo eclesiástico antiguo del siglo X."
+  },
+  {
+   "id": "brahmi",
+   "nombre": "Brahmi",
+   "tipo": "abugida",
+   "intervalo": {
+    "desconocido": "los edictos de Ashoka, del siglo III a. C., son sus textos largos más antiguos; Unicode no fija su final"
+   },
+   "area_mapa": "bra1",
+   "fuentes": [
+    "unicode16-c12"
+   ],
+   "lenguas": [
+    "pali",
+    "sanscrito"
+   ],
+   "enlaces": [
+    "mapa:aso"
+   ],
+   "nota": "Madre de casi todas las escrituras del sur de Asia, del Tíbet a Sri Lanka y de Pakistán a Indonesia, incluidas las del Sudeste asiático. Los edictos de Ashoka se escribieron en ella y en kharoshthi."
+  },
+  {
+   "id": "devanagari",
+   "nombre": "Devanagari",
+   "tipo": "abugida",
+   "deriva_de": "brahmi",
+   "intervalo": {
+    "desconocido": "Unicode solo dice que hacia el siglo XI ya predomina como escritura del sánscrito"
+   },
+   "area_mapa": "bra2",
+   "fuentes": [
+    "unicode16-c12"
+   ],
+   "lenguas": [
+    "sanscrito"
+   ],
+   "nota": "Escritura del sánscrito clásico y del hindi, además de muchas otras lenguas de la India y de Nepal."
+  },
+  {
+   "id": "china",
+   "nombre": "Escritura china",
+   "tipo": "logografica",
+   "intervalo": {
+    "desde": -1300,
+    "hasta": "hoy",
+    "aprox": true
+   },
+   "area_mapa": "ch1",
+   "fuentes": [
+    "unesco-yinxu",
+    "unicode16-c18"
+   ],
+   "enlaces": [
+    "mapa:ora",
+    "mapa:sha",
+    "mapa:zho"
+   ],
+   "nota": "Las inscripciones en huesos oraculares de Yin Xu, capital de los últimos Shang (1300–1046 a. C. según la UNESCO), son el testimonio más antiguo de la escritura china madura. Japón, Corea y Vietnam la adoptaron y la combinaron con escrituras propias."
+  },
+  {
+   "id": "kana",
+   "nombre": "Kana (hiragana y katakana)",
+   "tipo": "silabario",
+   "deriva_de": "china",
+   "intervalo": {
+    "desconocido": "Unicode explica su origen pero no lo fecha"
+   },
+   "area_mapa": "jpk",
+   "fuentes": [
+    "unicode16-c18"
+   ],
+   "enlaces": [
+    "mapa:nara"
+   ],
+   "nota": "Dos silabarios japoneses cuyas formas simplifican o estilizan caracteres chinos. Se escriben junto a los kanji."
+  },
+  {
+   "id": "hangul",
+   "nombre": "Hangul",
+   "tipo": "alfabeto",
+   "intervalo": {
+    "desde": 1446,
+    "hasta": "hoy"
+   },
+   "fuentes": [
+    "unesco-hunmin",
+    "unicode16-c18"
+   ],
+   "enlaces": [
+    "mapa:hang",
+    "mapa:jose"
+   ],
+   "nota": "El manuscrito Hunmin Chongum, «los sonidos correctos para instruir al pueblo», publicado en el noveno mes lunar de 1446, recoge la promulgación del alfabeto por el rey Sejong. Unicode la considera una escritura silábica «de rasgos» (featural). El coreano no figura aún en el catálogo de lenguas."
+  },
+  {
+   "id": "maya",
+   "nombre": "Escritura jeroglífica maya",
+   "tipo": "mixta",
+   "intervalo": {
+    "desconocido": "San Bartolo fija su testimonio más antiguo (300–200 a. C.); el final no se fija aquí"
+   },
+   "area_mapa": "mesa",
+   "fuentes": [
+    "saturno2006",
+    "hrs2000"
+   ],
+   "lenguas": [
+    "maya-epigrafico"
+   ],
+   "enlaces": [
+    "mapa:may",
+    "mapa:tik"
+   ],
+   "nota": "Combina signos de palabra y signos silábicos. Los textos más antiguos conocidos, en los muros de San Bartolo (Guatemala), son de entre 300 y 200 a. C., según Saturno, Stuart y Beltrán. Las inscripciones clásicas se escriben en una lengua de prestigio."
+  },
+  {
+   "id": "libico-bereber",
+   "nombre": "Líbico-bereber y tifinagh",
+   "tipo": "alfabeto",
+   "intervalo": {
+    "desconocido": "la inscripción bilingüe de Dougga (139 a. C.) es la única líbica fechada con bastante seguridad; no se sabe desde cuándo se escribe"
+   },
+   "fuentes": [
+    "unicode16-c19",
+    "casajus-viena",
+    "casajus-libico"
+   ],
+   "lenguas": [
+    "numidio",
+    "tuareg",
+    "bereberes"
+   ],
+   "enlaces": [
+    "mapa:maur"
+   ],
+   "nota": "La variedad más antigua es la líbica; la oriental, el tifinagh antiguo, anotaba el tuareg antiguo. Hoy el tifinagh escribe lenguas bereberes (amazigh) y se enseña en escuelas de Marruecos."
+  },
+  {
+   "id": "meroitica",
+   "nombre": "Escrituras meroíticas (jeroglífica y cursiva)",
+   "tipo": "abugida",
+   "deriva_de": "jeroglificos-egipcios",
+   "intervalo": {
+    "desde": -200,
+    "hasta": 400,
+    "aprox": true
+   },
+   "fuentes": [
+    "unicode16-c11",
+    "rilly2016"
+   ],
+   "lenguas": [
+    "meroitico"
+   ],
+   "enlaces": [
+    "mapa:kus"
+   ],
+   "nota": "Dos formas para la lengua del reino de Kush (Meroe): la jeroglífica para los textos de los templos y la cursiva, basada en el demótico egipcio, para el uso general."
+  },
+  {
+   "id": "vai",
+   "nombre": "Silabario vai",
+   "tipo": "silabario",
+   "intervalo": {
+    "desde": 1833,
+    "hasta": "hoy",
+    "aprox": true
+   },
+   "fuentes": [
+    "unicode16-c19",
+    "unicode-vai"
+   ],
+   "lenguas": [
+    "vai"
+   ],
+   "nota": "Creado a comienzos de la década de 1830 sobre todo por Momolu Duwalu Bukele, que contaba haberlo recibido en un sueño. El silabario normalizado se publicó en 1962."
+  },
+  {
+   "id": "bamum",
+   "nombre": "Escritura bamum",
+   "tipo": "silabario",
+   "intervalo": {
+    "desde": 1896,
+    "hasta": 1975,
+    "aprox": true
+   },
+   "fuentes": [
+    "unicode16-c19",
+    "eap051"
+   ],
+   "lenguas": [
+    "bamum"
+   ],
+   "nota": "Desarrollada entre 1896 y 1910, sobre todo por el rey Ibrahim Njoya. El intervalo llega hasta el final de los archivos del palacio."
+  },
+  {
+   "id": "nko",
+   "nombre": "N'Ko",
+   "tipo": "alfabeto",
+   "intervalo": {
+    "desde": 1949,
+    "hasta": "hoy"
+   },
+   "fuentes": [
+    "unicode16-c19",
+    "oyler1997"
+   ],
+   "lenguas": [
+    "manding"
+   ],
+   "nota": "Alfabeto de derecha a izquierda creado en 1949 por Solomana Kante para las lenguas mande."
+  },
+  {
+   "id": "osmanya",
+   "nombre": "Osmanya",
+   "tipo": "alfabeto",
+   "intervalo": {
+    "desde": 1920,
+    "hasta": 1973
+   },
+   "fuentes": [
+    "unicode16-c19",
+    "unicode-osmanya"
+   ],
+   "lenguas": [
+    "somali"
+   ],
+   "nota": "Creada entre 1920 y 1922 por Cismaan Yuusuf Keenadiid para el somalí; en 1973 se adoptó la ortografía latina."
+  },
+  {
+   "id": "adlam",
+   "nombre": "Adlam",
+   "tipo": "alfabeto",
+   "intervalo": {
+    "desde": 1987,
+    "hasta": "hoy",
+    "aprox": true
+   },
+   "fuentes": [
+    "unicode16-c19"
+   ],
+   "lenguas": [
+    "fula"
+   ],
+   "nota": "Ideada a finales de la década de 1980 por los hermanos Ibrahima y Abdoulaye Barry para el fula; se ha extendido mucho y se enseña en escuelas."
+  },
+  {
+   "id": "silabario-cheroqui",
+   "nombre": "Silabario cheroqui",
+   "tipo": "silabario",
+   "intervalo": {
+    "desde": 1821,
+    "hasta": "hoy"
+   },
+   "fuentes": [
+    "nps-cheroqui",
+    "wcu-cheroqui"
+   ],
+   "lenguas": [
+    "cheroqui"
+   ],
+   "enlaces": [
+    "mapa:seqy",
+    "mapa:pche"
+   ],
+   "nota": "Sequoyah lo completa en 1821 con 86 signos; en 1828 aparece el periódico Cherokee Phoenix."
+  },
+  {
+   "id": "silabico-cree",
+   "nombre": "Silabario cree (silábico canadiense)",
+   "tipo": "abugida",
+   "intervalo": {
+    "desde": 1840,
+    "hasta": "hoy",
+    "aprox": true
+   },
+   "fuentes": [
+    "canenc-evans",
+    "vic-silabario",
+    "cbc-silabario"
+   ],
+   "lenguas": [
+    "cree"
+   ],
+   "nota": "Tradicionalmente atribuido al misionero James Evans hacia 1840; su autoría se discute y hay tradiciones cree que lo reclaman como propio."
+  }
+ ],
  "lenguas": [
   {
    "id": "afroasiatica",
@@ -1864,7 +2747,8 @@
     "obra:gez",
     "ficha:enoc",
     "mapa:aks",
-    "mapa:eti"
+    "mapa:eti",
+    "mapa:zagw"
    ],
    "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Glottolog la marca como extinta."
   },
@@ -1883,7 +2767,11 @@
     ],
     "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
    },
-   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios."
+   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios.",
+   "enlaces": [
+    "mapa:ara",
+    "mapa:aqu"
+   ]
   },
   {
    "id": "arameo-qumran",
@@ -1956,7 +2844,12 @@
    "nota": "Glottolog incluye la koiné bajo el griego antiguo jónico-ático.",
    "enlaces": [
     "obra:lxx",
-    "obra:grc"
+    "obra:grc",
+    "mapa:gre",
+    "mapa:ale",
+    "mapa:pto",
+    "mapa:sel",
+    "mapa:biz1"
    ]
   },
   {
@@ -2072,7 +2965,10 @@
     }
    ],
    "enlaces": [
-    "ficha:lengua"
+    "ficha:lengua",
+    "mapa:rom",
+    "mapa:biz1",
+    "mapa:sas"
    ],
    "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Glottolog lo marca como extinto y usado solo como segunda lengua."
   },
@@ -2129,7 +3025,11 @@
    ],
    "enlaces": [
     "obra:heb",
-    "ficha:lengua"
+    "ficha:lengua",
+    "mapa:isr",
+    "mapa:jud",
+    "mapa:yeh",
+    "mapa:asm2"
    ],
    "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Glottolog separa el hebreo antiguo del moderno (hebr1245)."
   },
@@ -2194,7 +3094,8 @@
     "obra:ave",
     "obra:gat",
     "ficha:zaratustra",
-    "ficha:lengua"
+    "ficha:lengua",
+    "mapa:sas"
    ],
    "nota": "Glottolog lo marca como extinto y usado solo como segunda lengua."
   },
@@ -2219,7 +3120,8 @@
     "obra:san",
     "obra:rig",
     "ficha:lengua",
-    "mapa:ved"
+    "mapa:ved",
+    "mapa:gup"
    ],
    "nota": "Sin línea de vida por ahora: falta una fuente académica consultable para fechar sus tramos. Glottolog lo marca como extinto."
   },
@@ -2257,7 +3159,9 @@
     "obra:pli",
     "obra:dhp",
     "ficha:buda",
-    "mapa:bsla"
+    "mapa:bsla",
+    "mapa:paga",
+    "mapa:ayut"
    ],
    "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Glottolog la marca como extinta y usada solo como segunda lengua."
   },
@@ -2301,7 +3205,10 @@
    ],
    "enlaces": [
     "ficha:lengua",
-    "mapa:rom"
+    "mapa:rom",
+    "mapa:rep",
+    "mapa:romoc",
+    "mapa:carol"
    ],
    "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Glottolog lo marca como extinto; lengua de trabajo de los documentos oficiales de la Santa Sede."
   },
@@ -2350,7 +3257,8 @@
    ],
    "enlaces": [
     "ficha:lengua",
-    "mapa:rus"
+    "mapa:rus",
+    "mapa:rus1"
    ],
    "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Glottolog lo marca como extinto y usado solo como segunda lengua."
   },
@@ -2368,7 +3276,12 @@
      "glottolog"
     ],
     "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
-   }
+   },
+   "enlaces": [
+    "mapa:kon",
+    "mapa:oyo",
+    "mapa:ife"
+   ]
   },
   {
    "id": "lucumi-yoruba",
@@ -2408,7 +3321,8 @@
     "obra:yor",
     "ficha:orunmila",
     "ficha:adivinacion",
-    "mapa:ife"
+    "mapa:ife",
+    "mapa:oyo"
    ],
    "nota": "Lengua viva del suroeste de Nigeria y del sur de Benín; Glottolog no la considera en peligro."
   },
@@ -2482,7 +3396,12 @@
      "glottolog"
     ],
     "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
-   }
+   },
+   "enlaces": [
+    "mapa:mex",
+    "mapa:ngcu",
+    "mapa:nsuo"
+   ]
   },
   {
    "id": "nahuatl-clasico",
@@ -2504,7 +3423,8 @@
     "obra:sah",
     "ficha:quetzalcoatl",
     "mapa:mex",
-    "mapa:ten"
+    "mapa:ten",
+    "mapa:nesp"
    ],
    "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios."
   },
@@ -2525,7 +3445,9 @@
    },
    "enlaces": [
     "mapa:may",
-    "mapa:tik"
+    "mapa:tik",
+    "mapa:mpre",
+    "mapa:mpos"
    ]
   },
   {
@@ -2548,7 +3470,8 @@
     "obra:popv",
     "ficha:gemelos",
     "ficha:creacion",
-    "mapa:mpos"
+    "mapa:mpos",
+    "mapa:kic"
    ],
    "nota": "Lengua viva de Guatemala."
   },
@@ -2571,7 +3494,8 @@
     "mapa:inca",
     "ficha:viracocha",
     "obra:bet",
-    "obra:cie"
+    "obra:cie",
+    "mapa:peru"
    ]
   },
   {
@@ -2590,7 +3514,8 @@
     "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
    },
    "enlaces": [
-    "mapa:inca"
+    "mapa:inca",
+    "mapa:peru"
    ]
   },
   {
@@ -2607,7 +3532,11 @@
      "glottolog"
     ],
     "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
-   }
+   },
+   "enlaces": [
+    "mapa:nnor",
+    "mapa:nsub"
+   ]
   },
   {
    "id": "massachusett",
@@ -2657,7 +3586,10 @@
      "nota": "En 1993 la lingüista Jessie Little Doe Baird funda el Wôpanâak Language Reclamation Project, que usa la Biblia de Eliot y documentos de archivo para devolver la lengua a los hogares wampanoag."
     }
    ],
-   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. La Biblia que se imprimió para evangelizar en esta lengua es hoy la herramienta principal para volver a hablarla."
+   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. La Biblia que se imprimió para evangelizar en esta lengua es hoy la herramienta principal para volver a hablarla.",
+   "enlaces": [
+    "mapa:nnor"
+   ]
   },
   {
    "id": "iroquesas",
@@ -2673,7 +3605,11 @@
      "glottolog"
     ],
     "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
-   }
+   },
+   "enlaces": [
+    "mapa:haud",
+    "mapa:nnor"
+   ]
   },
   {
    "id": "cheroqui",
@@ -2817,8 +3753,13 @@
     ],
     "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
    },
-   "enlaces": [],
-   "nota": "Lengua viva del pueblo mapuche, en Chile y la Argentina."
+   "enlaces": [
+    "mapa:chi_"
+   ],
+   "nota": "Lengua viva del pueblo mapuche, en Chile y la Argentina.",
+   "pendiente_atlas": [
+    "El pueblo mapuche (Araucanía)"
+   ]
   },
   {
    "id": "tupinamba",
@@ -2860,7 +3801,10 @@
      ]
     }
    ],
-   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios."
+   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios.",
+   "enlaces": [
+    "mapa:bra1"
+   ]
   },
   {
    "id": "atabascanas",
@@ -2876,7 +3820,11 @@
      "glottolog"
     ],
     "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
-   }
+   },
+   "enlaces": [
+    "mapa:nsuo",
+    "mapa:nsub"
+   ]
   },
   {
    "id": "navajo",
@@ -2894,7 +3842,10 @@
     ],
     "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
    },
-   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Lengua viva del pueblo navajo (diné)."
+   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Lengua viva del pueblo navajo (diné).",
+   "enlaces": [
+    "mapa:nsuo"
+   ]
   },
   {
    "id": "cree",
@@ -2912,7 +3863,10 @@
     ],
     "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
    },
-   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Glottolog trata el cree como un grupo de variedades."
+   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Glottolog trata el cree como un grupo de variedades.",
+   "enlaces": [
+    "mapa:nsub"
+   ]
   },
   {
    "id": "arawak",
@@ -2928,7 +3882,10 @@
      "glottolog"
     ],
     "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
-   }
+   },
+   "enlaces": [
+    "mapa:tai"
+   ]
   },
   {
    "id": "taino",
@@ -2967,7 +3924,8 @@
     }
    ],
    "enlaces": [
-    "mapa:cub"
+    "mapa:cub",
+    "mapa:tai"
    ],
    "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios."
   },
@@ -2985,7 +3943,11 @@
      "glottolog"
     ],
     "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
-   }
+   },
+   "enlaces": [
+    "mapa:mal",
+    "mapa:ghan"
+   ]
   },
   {
    "id": "vai",
@@ -3004,7 +3966,10 @@
     "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
    },
    "endonimo": "ꕙꔤ",
-   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Lengua viva de Liberia y Sierra Leona."
+   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Lengua viva de Liberia y Sierra Leona.",
+   "pendiente_atlas": [
+    "El pueblo vai de Liberia y Sierra Leona"
+   ]
   },
   {
    "id": "manding",
@@ -3021,7 +3986,10 @@
     ],
     "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
    },
-   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Continuo de variedades que Kanté llamó, como a su alfabeto, N'Ko."
+   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Continuo de variedades que Kanté llamó, como a su alfabeto, N'Ko.",
+   "enlaces": [
+    "mapa:mal"
+   ]
   },
   {
    "id": "bamum",
@@ -3039,7 +4007,10 @@
     ],
     "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
    },
-   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios."
+   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios.",
+   "pendiente_atlas": [
+    "El reino bamum (Foumban)"
+   ]
   },
   {
    "id": "suajili",
@@ -3077,7 +4048,10 @@
      "glottolog"
     ],
     "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
-   }
+   },
+   "pendiente_atlas": [
+    "Los pueblos san del sur de África"
+   ]
   },
   {
    "id": "xam",
@@ -3118,6 +4092,9 @@
      ],
      "nota": "Glottolog fecha su última documentación en 1915. La Universidad de Ciudad del Cabo habla de la lengua perdida de un pueblo |xam destruido."
     }
+   ],
+   "pendiente_atlas": [
+    "Los |xam, pueblo san del Cabo"
    ]
   },
   {
@@ -3136,7 +4113,10 @@
     ],
     "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
    },
-   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios."
+   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios.",
+   "enlaces": [
+    "mapa:soko"
+   ]
   },
   {
    "id": "wolof",
@@ -3154,7 +4134,10 @@
     ],
     "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
    },
-   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios."
+   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios.",
+   "pendiente_atlas": [
+    "Los reinos wolof (Jolof)"
+   ]
   },
   {
    "id": "bereberes",
@@ -3170,7 +4153,11 @@
      "glottolog"
     ],
     "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
-   }
+   },
+   "enlaces": [
+    "mapa:nmda",
+    "mapa:maur"
+   ]
   },
   {
    "id": "numidio",
@@ -3188,7 +4175,10 @@
     ],
     "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
    },
-   "nota": "Glottolog lo deja sin clasificar. Se escribía con el alfabeto líbico-bereber; si era una forma antigua de bereber o su antecesora se discute."
+   "nota": "Glottolog lo deja sin clasificar. Se escribía con el alfabeto líbico-bereber; si era una forma antigua de bereber o su antecesora se discute.",
+   "enlaces": [
+    "mapa:nmda"
+   ]
   },
   {
    "id": "meroitico",
@@ -3241,7 +4231,10 @@
      ]
     }
    ],
-   "nota": "Glottolog no la asigna a ninguna familia; según Rilly, la familia a la que pertenece se discutió hasta hace poco."
+   "nota": "Glottolog no la asigna a ninguna familia; según Rilly, la familia a la que pertenece se discutió hasta hace poco.",
+   "enlaces": [
+    "mapa:kus"
+   ]
   },
   {
    "id": "amarico",
@@ -3259,7 +4252,9 @@
     ],
     "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
    },
-   "enlaces": [],
+   "enlaces": [
+    "mapa:eti"
+   ],
    "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Lengua de la corte etíope (lǝssāna nǝguś, «lengua del rey»); hoy, lengua de comunicación de Etiopía."
   },
   {
@@ -3278,7 +4273,11 @@
     ],
     "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
    },
-   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios."
+   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios.",
+   "enlaces": [
+    "mapa:haus",
+    "mapa:soko"
+   ]
   },
   {
    "id": "tuareg",
@@ -3296,7 +4295,10 @@
     ],
     "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
    },
-   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios."
+   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios.",
+   "pendiente_atlas": [
+    "Los tuareg del Sahara central"
+   ]
   },
   {
    "id": "kabuverdianu",
@@ -3329,7 +4331,10 @@
      "nota": "Nace en las islas de Santiago y Fogo a finales del siglo XV o comienzos del XVI, del contacto entre portugueses y africanos esclavizados; según Jiménez Sanabria, un pidgin que en el siglo XVII ya era una lengua propia. Es uno de los pocos casos en que se puede fechar, aproximadamente, el nacimiento de una lengua hablada."
     }
    ],
-   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Glottolog lo clasifica entre las lenguas indoeuropeas; cómo se formó se discute (Jiménez Sanabria repasa los modelos monogenético y poligenético)."
+   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Glottolog lo clasifica entre las lenguas indoeuropeas; cómo se formó se discute (Jiménez Sanabria repasa los modelos monogenético y poligenético).",
+   "pendiente_atlas": [
+    "Cabo Verde colonial"
+   ]
   },
   {
    "id": "austronesia",
@@ -3345,7 +4350,17 @@
      "glottolog"
     ],
     "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
-   }
+   },
+   "enlaces": [
+    "mapa:lapi",
+    "mapa:tosa",
+    "mapa:socy",
+    "mapa:hawi",
+    "mapa:rapn",
+    "mapa:maor",
+    "mapa:sriv",
+    "mapa:maja"
+   ]
   },
   {
    "id": "barito-sudeste",
@@ -3380,7 +4395,10 @@
     ],
     "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
    },
-   "nota": "Lengua del sur de Borneo (Indonesia), la pariente más cercana del malgache."
+   "nota": "Lengua del sur de Borneo (Indonesia), la pariente más cercana del malgache.",
+   "pendiente_atlas": [
+    "Los ma'anyan del sureste de Borneo"
+   ]
   },
   {
    "id": "malgache",
@@ -3398,7 +4416,10 @@
     ],
     "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
    },
-   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Glottolog registra aquí el malgache de la meseta, base del estándar."
+   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Glottolog registra aquí el malgache de la meseta, base del estándar.",
+   "pendiente_atlas": [
+    "Madagascar (el reino merina)"
+   ]
   },
   {
    "id": "afrikaans",
@@ -3416,7 +4437,10 @@
     ],
     "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
    },
-   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios."
+   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios.",
+   "pendiente_atlas": [
+    "La Colonia del Cabo"
+   ]
   },
   {
    "id": "sango",
@@ -3449,7 +4473,10 @@
      "nota": "Según el comentario de Glottolog, nace a comienzos del siglo XIX como lengua de intercambio de los comerciantes del río Ubangui. Se discute: Morrill sostiene que ya era lengua vehicular antes de la colonización; Samarin, que surge como pidgin con la llegada de los colonizadores. Desde 1964 es lengua nacional y desde 1991, oficial junto al francés."
     }
    ],
-   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Su principal lengua de base es el ngbandi."
+   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Su principal lengua de base es el ngbandi.",
+   "pendiente_atlas": [
+    "El valle del Ubangui"
+   ]
   },
   {
    "id": "lingala",
@@ -3467,7 +4494,10 @@
     ],
     "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
    },
-   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Glottolog registra aquí el lingala de Kinshasa."
+   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Glottolog registra aquí el lingala de Kinshasa.",
+   "pendiente_atlas": [
+    "El Congo belga y el Zaire"
+   ]
   },
   {
    "id": "arabe-egipcio",
@@ -3485,7 +4515,10 @@
     ],
     "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
    },
-   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios."
+   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios.",
+   "enlaces": [
+    "mapa:mam"
+   ]
   },
   {
    "id": "kikongo",
@@ -3503,7 +4536,10 @@
     ],
     "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
    },
-   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Variedad de la antigua capital del reino del Kongo."
+   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Variedad de la antigua capital del reino del Kongo.",
+   "enlaces": [
+    "mapa:kon"
+   ]
   },
   {
    "id": "xhosa",
@@ -3521,7 +4557,10 @@
     ],
     "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
    },
-   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios."
+   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios.",
+   "pendiente_atlas": [
+    "El pueblo xhosa"
+   ]
   },
   {
    "id": "zulu",
@@ -3539,7 +4578,10 @@
     ],
     "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
    },
-   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Arndt sostiene que los misioneros, al traducir la Biblia con ayuda de intermediarios africanos, contribuyeron a separar el zulú y el xhosa como lenguas distintas."
+   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Arndt sostiene que los misioneros, al traducir la Biblia con ayuda de intermediarios africanos, contribuyeron a separar el zulú y el xhosa como lenguas distintas.",
+   "pendiente_atlas": [
+    "El reino zulú"
+   ]
   },
   {
    "id": "somali",
@@ -3557,7 +4599,10 @@
     ],
     "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
    },
-   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios."
+   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios.",
+   "enlaces": [
+    "mapa:adal"
+   ]
   },
   {
    "id": "setswana",
@@ -3575,7 +4620,10 @@
     ],
     "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
    },
-   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios."
+   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios.",
+   "pendiente_atlas": [
+    "Los pueblos tswana"
+   ]
   },
   {
    "id": "sesotho",
@@ -3593,7 +4641,10 @@
     ],
     "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
    },
-   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios."
+   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios.",
+   "pendiente_atlas": [
+    "El reino de Lesoto (basotho)"
+   ]
   },
   {
    "id": "igbo",
@@ -3611,7 +4662,10 @@
     ],
     "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
    },
-   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios."
+   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios.",
+   "pendiente_atlas": [
+    "El pueblo igbo (Nri)"
+   ]
   },
   {
    "id": "oromo",
@@ -3629,7 +4683,10 @@
     ],
     "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
    },
-   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Variedad de referencia del oromo escrito en Etiopía."
+   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Variedad de referencia del oromo escrito en Etiopía.",
+   "pendiente_atlas": [
+    "El pueblo oromo"
+   ]
   },
   {
    "id": "tigrina",
@@ -3647,7 +4704,10 @@
     ],
     "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
    },
-   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios."
+   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios.",
+   "enlaces": [
+    "mapa:eti"
+   ]
   },
   {
    "id": "efik",
@@ -3665,7 +4725,10 @@
     ],
     "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
    },
-   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios."
+   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios.",
+   "pendiente_atlas": [
+    "Old Calabar (efik)"
+   ]
   },
   {
    "id": "kituba",
@@ -3683,7 +4746,10 @@
     ],
     "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
    },
-   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Glottolog la sitúa dentro del grupo kikongo. Mufwene la trata como lengua de contacto surgida de variedades del kikongo; el nombre kikongo ya leta significa «el kikongo de la administración»."
+   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Glottolog la sitúa dentro del grupo kikongo. Mufwene la trata como lengua de contacto surgida de variedades del kikongo; el nombre kikongo ya leta significa «el kikongo de la administración».",
+   "pendiente_atlas": [
+    "El Congo belga y el Zaire"
+   ]
   }
  ],
  "usos": [
@@ -3752,7 +4818,8 @@
     "charles1912",
     "bouriant1892"
    ],
-   "nota": "Se conserva en parte: el códice de Panópolis trae los capítulos 1 a 32."
+   "nota": "Se conserva en parte: el códice de Panópolis trae los capítulos 1 a 32.",
+   "escritura": "griega"
   },
   {
    "id": "enoc-geez",
@@ -3776,7 +4843,8 @@
     "nickelsburg2001",
     "charles1912"
    ],
-   "nota": "Traducción hecha probablemente desde el griego; su fecha se discute. Es la única lengua en que el libro se conserva completo."
+   "nota": "Traducción hecha probablemente desde el griego; su fecha se discute. Es la única lengua en que el libro se conserva completo.",
+   "escritura": "etiopica"
   },
   {
    "id": "enoc-canon",
@@ -3798,7 +4866,8 @@
     "charles1912",
     "nickelsburg2001"
    ],
-   "nota": "Libro del canon bíblico de la Iglesia etíope, que lo ha conservado y copiado en geʽez."
+   "nota": "Libro del canon bíblico de la Iglesia etíope, que lo ha conservado y copiado en geʽez.",
+   "escritura": "etiopica"
   },
   {
    "id": "copto-liturgia",
@@ -3862,7 +4931,8 @@
     "eu-eslavo",
     "columbia-eslavo"
    ],
-   "nota": "En 863 el príncipe Rastislav pide misioneros a Bizancio; Cirilo crea un alfabeto (el glagolítico) y empieza a traducir textos litúrgicos. Muere en 869; Metodio continúa la obra."
+   "nota": "En 863 el príncipe Rastislav pide misioneros a Bizancio; Cirilo crea un alfabeto (el glagolítico) y empieza a traducir textos litúrgicos. Muere en 869; Metodio continúa la obra.",
+   "escritura": "glagolitica"
   },
   {
    "id": "pali-canon",
@@ -3990,7 +5060,8 @@
     "loc-florentino",
     "getty-florentino"
    ],
-   "nota": "El Códice Florentino, fechado en 1577 y conservado en Florencia. En cada página, el texto náhuatl va en una columna y la versión castellana de Sahagún, en la otra."
+   "nota": "El Códice Florentino, fechado en 1577 y conservado en Florencia. En cada página, el texto náhuatl va en una columna y la versión castellana de Sahagún, en la otra.",
+   "escritura": "latina"
   },
   {
    "id": "kiche-popolvuh",
@@ -4013,7 +5084,8 @@
    "fuentes": [
     "newberry-popolvuh"
    ],
-   "nota": "Copia en quiché y traducción al castellano del Popol Vuh: el manuscrito más antiguo que se conserva, junto con una gramática de tres lenguas mayas."
+   "nota": "Copia en quiché y traducción al castellano del Popol Vuh: el manuscrito más antiguo que se conserva, junto con una gramática de tres lenguas mayas.",
+   "escritura": "latina"
   },
   {
    "id": "quechua-doctrina",
@@ -4070,7 +5142,8 @@
    "fuentes": [
     "loc-eliot"
    ],
-   "nota": "La Biblia de Eliot (Mamusse Wunneetupanatamwe Up-Biblum God), la primera Biblia impresa en América del Norte en cualquier lengua."
+   "nota": "La Biblia de Eliot (Mamusse Wunneetupanatamwe Up-Biblum God), la primera Biblia impresa en América del Norte en cualquier lengua.",
+   "escritura": "latina"
   },
   {
    "id": "massachusett-reclamacion",
@@ -4109,7 +5182,8 @@
     "nps-cheroqui",
     "wcu-cheroqui"
    ],
-   "nota": "Sequoyah completa en 1821 un silabario de 86 signos; el consejo cheroqui lo adopta oficialmente y en 1828 aparece en New Echota el Cherokee Phoenix, periódico bilingüe en cheroqui e inglés."
+   "nota": "Sequoyah completa en 1821 un silabario de 86 signos; el consejo cheroqui lo adopta oficialmente y en 1828 aparece en New Echota el Cherokee Phoenix, periódico bilingüe en cheroqui e inglés.",
+   "escritura": "silabario-cheroqui"
   },
   {
    "id": "guarani-oficial",
@@ -4152,7 +5226,8 @@
     "glottolog",
     "hrs2000"
    ],
-   "nota": "Inscripciones en la lengua de prestigio de los textos clásicos."
+   "nota": "Inscripciones en la lengua de prestigio de los textos clásicos.",
+   "escritura": "maya"
   },
   {
    "id": "mapudungun-valdivia",
@@ -4205,7 +5280,8 @@
     "vic-silabario",
     "cbc-silabario"
    ],
-   "nota": "Himnos cristianos impresos en silabario cree. La historia ha atribuido el silabario al misionero James Evans; las comunidades cree tienen sus propios relatos de su origen y hoy se investiga el papel de quienes trabajaron con él."
+   "nota": "Himnos cristianos impresos en silabario cree. La historia ha atribuido el silabario al misionero James Evans; las comunidades cree tienen sus propios relatos de su origen y hoy se investiga el papel de quienes trabajaron con él.",
+   "escritura": "silabico-cree"
   },
   {
    "id": "taino-canoa",
@@ -4285,7 +5361,8 @@
     "unicode-vai",
     "tuchscherer-hair2002"
    ],
-   "nota": "Hacia 1833 Bukele crea un silabario para el vai; contaba que le llegó en un sueño. Es el más antiguo de los silabarios mande; hay documentos en vai casi año por año desde la década de 1830. Tuchscherer y Hair estudian su posible relación con el silabario cheroqui."
+   "nota": "Hacia 1833 Bukele crea un silabario para el vai; contaba que le llegó en un sueño. Es el más antiguo de los silabarios mande; hay documentos en vai casi año por año desde la década de 1830. Tuchscherer y Hair estudian su posible relación con el silabario cheroqui.",
+   "escritura": "vai"
   },
   {
    "id": "bamum-palacio",
@@ -4303,7 +5380,8 @@
    "fuentes": [
     "eap051"
    ],
-   "nota": "Los archivos del palacio de los reyes bamum (hacia 1896–1975), en la escritura propia del reino: historia, censos, sentencias del rey, cartas, recetas de plantas medicinales y mapas del reino con sus nombres de lugar. El proyecto de la British Library que los digitalizó despertó también el interés por volver a aprender la escritura."
+   "nota": "Los archivos del palacio de los reyes bamum (hacia 1896–1975), en la escritura propia del reino: historia, censos, sentencias del rey, cartas, recetas de plantas medicinales y mapas del reino con sus nombres de lugar. El proyecto de la British Library que los digitalizó despertó también el interés por volver a aprender la escritura.",
+   "escritura": "bamum"
   },
   {
    "id": "nko-alfabeto",
@@ -4320,7 +5398,8 @@
    "fuentes": [
     "oyler1997"
    ],
-   "nota": "El alfabeto N'Ko aparece en Bingerville el 14 de abril de 1949: una escritura propia para las lenguas mande, que un movimiento de alfabetización lleva desde Gambia hasta Nigeria."
+   "nota": "El alfabeto N'Ko aparece en Bingerville el 14 de abril de 1949: una escritura propia para las lenguas mande, que un movimiento de alfabetización lleva desde Gambia hasta Nigeria.",
+   "escritura": "nko"
   },
   {
    "id": "suajili-manuscritos",
@@ -4342,7 +5421,8 @@
     "samsom-swahili",
     "biersteker2021"
    ],
-   "nota": "Suajili escrito con letras árabes. Samsom da como manuscrito más antiguo la Hamziyya, fechada en 1652, traducción interlineal de un poema árabe; Biersteker sostiene que esa fecha se discute y que lo más antiguo confirmado en papel son cartas de 1711–1724, conservadas en los archivos portugueses de Goa."
+   "nota": "Suajili escrito con letras árabes. Samsom da como manuscrito más antiguo la Hamziyya, fechada en 1652, traducción interlineal de un poema árabe; Biersteker sostiene que esa fecha se discute y que lo más antiguo confirmado en papel son cartas de 1711–1724, conservadas en los archivos portugueses de Goa.",
+   "escritura": "arabe"
   },
   {
    "id": "xam-bleek-lloyd",
@@ -4397,7 +5477,8 @@
    "fuentes": [
     "hmml-haidara"
    ],
-   "nota": "Ajami: lenguas africanas escritas con letras árabes. En la biblioteca hay poemas en fulfulde en alabanza del Profeta y glosas en tamasheq, bambara y songhay."
+   "nota": "Ajami: lenguas africanas escritas con letras árabes. En la biblioteca hay poemas en fulfulde en alabanza del Profeta y glosas en tamasheq, bambara y songhay.",
+   "escritura": "arabe"
   },
   {
    "id": "wolofal-touba",
@@ -4415,7 +5496,8 @@
     "ngom-wolofal",
     "ngom-wolof"
    ],
-   "nota": "Poema de la mezquita de Touba: 1647 versos en wolofal (wolof en letras árabes), escritos entre 1932 y 1963 por el poeta más prolífico de la lengua. La mayor parte de lo que se conoce en wolofal lo escribieron miembros de la cofradía sufí de la Muridiyya."
+   "nota": "Poema de la mezquita de Touba: 1647 versos en wolofal (wolof en letras árabes), escritos entre 1932 y 1963 por el poeta más prolífico de la lengua. La mayor parte de lo que se conoce en wolofal lo escribieron miembros de la cofradía sufí de la Muridiyya.",
+   "escritura": "arabe"
   },
   {
    "id": "libico-dougga",
@@ -4434,7 +5516,8 @@
     "casajus-viena",
     "casajus-libico"
    ],
-   "nota": "Inscripción bilingüe en líbico y púnico: la única inscripción líbica fechada con bastante seguridad (139 a. C.). Gracias a las dos bilingües de Dougga se ha descifrado en parte una de las variantes del alfabeto líbico-bereber, del que derivan los tifinagh que los tuaregs siguen usando."
+   "nota": "Inscripción bilingüe en líbico y púnico: la única inscripción líbica fechada con bastante seguridad (139 a. C.). Gracias a las dos bilingües de Dougga se ha descifrado en parte una de las variantes del alfabeto líbico-bereber, del que derivan los tifinagh que los tuaregs siguen usando.",
+   "escritura": "libico-bereber"
   },
   {
    "id": "meroitico-inscripciones",
@@ -4453,7 +5536,8 @@
     "rilly2016",
     "rilly-devoogt2012"
    ],
-   "nota": "Inscripciones en las dos escrituras meroíticas; la jeroglífica se creó para los textos religiosos de los templos."
+   "nota": "Inscripciones en las dos escrituras meroíticas; la jeroglífica se creó para los textos religiosos de los templos.",
+   "escritura": "meroitica"
   },
   {
    "id": "amarico-cantos",
@@ -4471,7 +5555,8 @@
    "fuentes": [
     "nosnitsin2020"
    ],
-   "nota": "Los «cantos reales» en amárico antiguo, copiados en un manuscrito de finales del siglo XVI o comienzos del XVII (Oxford, Bodleian, Bruce 88). Según Nosnitsin, los textos en amárico se atestiguan desde hacia el siglo XVI; se conocen unos catorce anteriores al XVIII. Cuándo se compusieron esos cantos, que alaban a reyes anteriores, es otra pregunta."
+   "nota": "Los «cantos reales» en amárico antiguo, copiados en un manuscrito de finales del siglo XVI o comienzos del XVII (Oxford, Bodleian, Bruce 88). Según Nosnitsin, los textos en amárico se atestiguan desde hacia el siglo XVI; se conocen unos catorce anteriores al XVIII. Cuándo se compusieron esos cantos, que alaban a reyes anteriores, es otra pregunta.",
+   "escritura": "etiopica"
   },
   {
    "id": "hausa-asmau",
@@ -4492,7 +5577,8 @@
     "boyd-mack1997",
     "ufahamu-asmau"
    ],
-   "nota": "El hausa se escribe con letras árabes desde el siglo XVIII; el movimiento de reforma de Usman ɗan Fodio y el califato de Sokoto lo extienden en el XIX. Su hija Nana Asmaʼu escribe en fulfulde, hausa y árabe, adapta metros de la poesía árabe al hausa y traduce al hausa obras de su padre. Sus manuscritos los conserva la familia Fodiyo en Sokoto."
+   "nota": "El hausa se escribe con letras árabes desde el siglo XVIII; el movimiento de reforma de Usman ɗan Fodio y el califato de Sokoto lo extienden en el XIX. Su hija Nana Asmaʼu escribe en fulfulde, hausa y árabe, adapta metros de la poesía árabe al hausa y traduce al hausa obras de su padre. Sus manuscritos los conserva la familia Fodiyo en Sokoto.",
+   "escritura": "arabe"
   },
   {
    "id": "tifinagh-hoy",
@@ -4509,7 +5595,8 @@
     "casajus-reformadores",
     "casajus-viena"
    ],
-   "nota": "Los tifinagh, herederos del alfabeto líbico, se usan solo para textos cortos: mensajes a los parientes, grafitos en árboles, rocas y utensilios. Algunos intelectuales crean versiones modernizadas (neo-tifinagh), con una idea de la escritura muy distinta de la tradicional."
+   "nota": "Los tifinagh, herederos del alfabeto líbico, se usan solo para textos cortos: mensajes a los parientes, grafitos en árboles, rocas y utensilios. Algunos intelectuales crean versiones modernizadas (neo-tifinagh), con una idea de la escritura muy distinta de la tradicional.",
+   "escritura": "libico-bereber"
   },
   {
    "id": "kabuverdianu-santiago",
@@ -4563,7 +5650,8 @@
    "fuentes": [
     "anu-barito"
    ],
-   "nota": "El sorabe, malgache escrito con letras árabes adaptadas; sus rasgos indican que la idea de escribir llegó con gente del Sudeste Asiático, probablemente javaneses."
+   "nota": "El sorabe, malgache escrito con letras árabes adaptadas; sus rasgos indican que la idea de escribir llegó con gente del Sudeste Asiático, probablemente javaneses.",
+   "escritura": "arabe"
   },
   {
    "id": "afrikaans-bayan",
@@ -4580,7 +5668,8 @@
    "fuentes": [
     "kotze2012"
    ],
-   "nota": "El Bayān al-Dīn, publicado en 1877: según Kotzé, el texto más antiguo que se conserva en afrikáans escrito con letras árabes, que además fijó su ortografía."
+   "nota": "El Bayān al-Dīn, publicado en 1877: según Kotzé, el texto más antiguo que se conserva en afrikáans escrito con letras árabes, que además fijó su ortografía.",
+   "escritura": "arabe"
   },
   {
    "id": "sango-ubangui",
@@ -4739,7 +5828,8 @@
    "fuentes": [
     "unicode-osmanya"
    ],
-   "nota": "La osmanya, escritura propia del somalí, creada entre 1920 y 1922; tuvo reconocimiento oficial entre 1961 y 1973 y se abandonó en 1973 a favor del alfabeto latino."
+   "nota": "La osmanya, escritura propia del somalí, creada entre 1920 y 1922; tuvo reconocimiento oficial entre 1961 y 1973 y se abandonó en 1973 a favor del alfabeto latino.",
+   "escritura": "osmanya"
   },
   {
    "id": "setswana-biblia",
@@ -4809,7 +5899,8 @@
    "fuentes": [
     "gemeda-qubee"
    ],
-   "nota": "El qubee, alfabeto latino del oromo. Según Gemeda ya se usó a comienzos de la década de 1840 para traducir partes de la Biblia; estudiantes oromo en Europa lo retomaron en 1972 y en 1991 se adoptó como oficial. Su elección frente a la escritura etiópica sigue siendo un debate político."
+   "nota": "El qubee, alfabeto latino del oromo. Según Gemeda ya se usó a comienzos de la década de 1840 para traducir partes de la Biblia; estudiantes oromo en Europa lo retomaron en 1972 y en 1991 se adoptó como oficial. Su elección frente a la escritura etiópica sigue siendo un debate político.",
+   "escritura": "latina"
   },
   {
    "id": "tigrina-leyes",
@@ -4827,7 +5918,8 @@
    "fuentes": [
     "negash-tigrinya"
    ],
-   "nota": "Según Negash, el ejemplo escrito más antiguo del tigriña es un texto de leyes consuetudinarias locales del siglo XIII. (Nota del proyecto: no hemos visto una edición del texto ni su datación; se marca como dudoso hasta cotejarlo.)"
+   "nota": "Según Negash, el ejemplo escrito más antiguo del tigriña es un texto de leyes consuetudinarias locales del siglo XIII. (Nota del proyecto: no hemos visto una edición del texto ni su datación; se marca como dudoso hasta cotejarlo.)",
+   "escritura": "etiopica"
   },
   {
    "id": "tigrina-eritrea",
@@ -4898,7 +5990,8 @@
    "fuentes": [
     "nli-tigrinya1866"
    ],
-   "nota": "Los cuatro evangelios traducidos por el debtera etíope Matteos y revisados por Isenberg, que había muerto antes de la impresión. (Nota del proyecto: la portada llama a la lengua «Tigre», nombre que entonces se daba al tigriña; no debe confundirse con el tigré, otra lengua etiópica. La identificación como tigriña la dan fuentes secundarias que no hemos cotejado con el texto.)"
+   "nota": "Los cuatro evangelios traducidos por el debtera etíope Matteos y revisados por Isenberg, que había muerto antes de la impresión. (Nota del proyecto: la portada llama a la lengua «Tigre», nombre que entonces se daba al tigriña; no debe confundirse con el tigré, otra lengua etiópica. La identificación como tigriña la dan fuentes secundarias que no hemos cotejado con el texto.)",
+   "escritura": "etiopica"
   }
  ],
  "relaciones": [

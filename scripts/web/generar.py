@@ -567,7 +567,7 @@ def hablantes_txt(h, larga=True):
     return t + (' (%s)' % ', '.join(extra) if extra else '')
 def lfu(fid, rel):  # una fuente del catálogo de lenguas, como referencia bibliográfica
     f = LFU[fid]; an = f['anio'] if isinstance(f['anio'], int) else 's. f.'
-    t = '%s, «%s», %s, %s.' % (E(f['autoria']), E(f['titulo']), E(f['edicion']), an)
+    t = '%s, «%s», %s%s.' % (E(f['autoria']), E(f['titulo']), (E(f['edicion']) + ', ') if f.get('edicion') else '', an)
     return t + (' <a href="%s">Enlace</a>' % E(f['enlace']) if f.get('enlace') else '')
 def fu_corta(ids): return ', '.join(E(LFU[i]['autoria'].split(',')[0].split(';')[0]) + (' %s' % LFU[i]['anio'] if isinstance(LFU[i]['anio'], int) else '') for i in ids if i in LFU)
 # nodos del árbol de Glottolog: lenguas que cuelgan de cada uno
@@ -590,6 +590,28 @@ for r in LCAT['relaciones']:
     REL_DE.setdefault(r['origen'], []).append(r); REL_DE.setdefault(r['destino'], []).append(r)
 TES_DE = {}
 for t in LCAT['testimonios']: TES_DE.setdefault(t['lengua'], []).append(t)
+# el mapa general («El mundo en el tiempo»): para enlazar cada lengua con sus pueblos, reinos y rutas
+_MG = jl('datos/mapa.json')
+MG = {x[0]: (x[1], x[2], x[3]) for x in _MG['Z']}
+MG.update({x[0]: (x[3], x[1], x[2]) for x in _MG['E'] + _MG['R']})
+def url_mundo(i, rel):  # el pueblo, reino o ruta en el mapa general, en su primer año
+    return '%s#mundo?a=%d&amp;s=%s' % (rel, MG[i][1], i)
+def mundo_txt(i):
+    n, a, b = MG[i]
+    return '%s <small>(%s)</small>' % (E(n), E(yr(a) if b in (None, a) else '%s–%s' % (yr(a), yr(b))))
+# las escrituras del catálogo: cuáles anotan cada lengua (por la lista de la escritura o por sus usos)
+ESCI = {x['id']: x for x in LCAT['escrituras']}
+ESC_DE = {}
+for x in LCAT['escrituras']:
+    for lid in x.get('lenguas', []): ESC_DE.setdefault(lid, []).append(x['id'])
+for u in LCAT['usos']:
+    if u.get('escritura') and u['escritura'] not in ESC_DE.get(u['lengua'], []): ESC_DE.setdefault(u['lengua'], []).append(u['escritura'])
+LEN_DE_ESC = {}
+for lid, es in ESC_DE.items():
+    for x in es: LEN_DE_ESC.setdefault(x, []).append(lid)
+TIPO_ESC = {'logografica': 'logográfica', 'silabario': 'silabario', 'abyad': 'abyad (solo consonantes)', 'abugida': 'abugida (consonante con su vocal)',
+            'alfabeto': 'alfabeto', 'mixta': 'mixta (signos de palabra y de sonido)', 'no_descifrada': 'no descifrada'}
+def esc_link(x, rel): return '<a href="%slenguas/escrituras/#%s">%s</a>' % (rel, x, E(ESCI[x]['nombre']))
 
 for l in LCAT['lenguas']:
     lid = l['id']; ruta = 'lenguas/%s/' % lid; rel = '../../'
@@ -631,6 +653,15 @@ for l in LCAT['lenguas']:
     if ts:
         h += '<h2>Testimonios</h2><ul>%s</ul>' % ''.join('<li>%s, %s; %s. <small>Fuentes: %s.</small></li>' % (E(t['descripcion']), E(intervalo(t['fecha'])), E(t['soporte']), fu_corta(t['fuentes'])) for t in ts)
         for t in ts: usados.update(t['fuentes'])
+    es_ = ESC_DE.get(lid, [])
+    if es_:
+        h += '<h2>Escritura</h2><ul>%s</ul>' % ''.join('<li>%s: %s, %s. <small>Fuentes: %s.</small></li>' % (esc_link(x, rel), E(TIPO_ESC[ESCI[x]['tipo']]), E(intervalo(ESCI[x]['intervalo'])), fu_corta(ESCI[x]['fuentes'])) for x in es_)
+        for x in es_: usados.update(ESCI[x]['fuentes'])
+    mg = [v for t, v in LEN_ENL.get(lid, []) if t == 'mapa' and v in MG]
+    if mg: h += '<h2>En el mapa del mundo</h2><p class="nota">Pueblos, reinos y acontecimientos de «El mundo en el tiempo» donde se habló o se escribió esta lengua. Cada enlace abre el mapa general en ese lugar y su época.</p><ul class="cols">%s</ul>' % ''.join(
+        '<li><a href="%s">%s</a></li>' % (url_mundo(v, rel), mundo_txt(v)) for v in sorted(mg, key=lambda v: MG[v][1]))
+    if l.get('pendiente_atlas'):
+        h += '<h2>Pendiente en el atlas</h2><p>El mapa general todavía no muestra la cultura de esta lengua. Queda anotado para incluirla: %s.</p>' % E('; '.join(l['pendiente_atlas']))
     hj = HIJOS.get(lid, [])
     if hj: h += '<h2>%s</h2><ul class="cols">%s</ul>' % ('Ramas y lenguas en el capítulo' if l['nivel'] in ('familia', 'rama') else 'Variedades', li_lenguas(hj, rel))
     # el resto del atlas
@@ -656,6 +687,82 @@ for l in LCAT['lenguas']:
     pagina(ruta, l['nombre'] + ': historia y usos de la lengua' if l['nivel'] in ('lengua', 'sin_clasificar') else l['nombre'] + ': lenguas del capítulo', desc, cuerpo,
            [articulo(l['nombre'], desc, ruta, sobre)], [('El mundo en lenguajes', 'lenguas/')] + [(x['nombre'], 'lenguas/%s/' % x['id']) for x in cad] + [(l['nombre'], ruta)], '0.6',
            abrir=('#lenguas', 'Abrir el capítulo interactivo'))
+
+# las escrituras del catálogo: una página con todas, cada una con su ancla
+def _esc_ord(x): i = ESCI[x]['intervalo']; return (i['desde'] if 'desde' in i else 99999, x)
+_hijos_esc = {}
+for x in LCAT['escrituras']:
+    if x.get('deriva_de'): _hijos_esc.setdefault(x['deriva_de'], []).append(x['id'])
+def _arbol_esc(ids):
+    return '<ul>%s</ul>' % ''.join('<li><a href="#%s">%s</a>%s</li>' % (i, E(ESCI[i]['nombre']), _arbol_esc(sorted(_hijos_esc[i], key=_esc_ord)) if i in _hijos_esc else '') for i in ids)
+_usadas = set(); _secs = ''
+for x in sorted(ESCI, key=_esc_ord):
+    r = ESCI[x]; rel = '../../'
+    dl = '<dt>Tipo</dt><dd>%s</dd><dt>Fechas</dt><dd>%s</dd>' % (E(TIPO_ESC[r['tipo']]), E(intervalo(r['intervalo'])))
+    if r.get('deriva_de'): dl += '<dt>Deriva de</dt><dd><a href="#%s">%s</a></dd>' % (r['deriva_de'], E(ESCI[r['deriva_de']]['nombre']))
+    if x in _hijos_esc: dl += '<dt>De ella derivan</dt><dd>%s</dd>' % ', '.join('<a href="#%s">%s</a>' % (h_, E(ESCI[h_]['nombre'])) for h_ in sorted(_hijos_esc[x], key=_esc_ord))
+    ls = LEN_DE_ESC.get(x, [])
+    if ls: dl += '<dt>Lenguas del capítulo</dt><dd>%s</dd>' % ', '.join('<a href="%slenguas/%s/">%s</a>' % (rel, i, E(LI[i]['nombre'])) for i in ls)
+    mg = [e[5:] for e in r.get('enlaces', []) if e.startswith('mapa:') and e[5:] in MG]
+    if mg: dl += '<dt>En el mapa del mundo</dt><dd>%s</dd>' % ', '.join('<a href="%s">%s</a>' % (url_mundo(v, rel), mundo_txt(v)) for v in mg)
+    if r.get('area_mapa'): dl += '<dt>En el mapa de lenguas</dt><dd><a href="%s#lenguas?a=%d">su área, en el capítulo interactivo</a></dd>' % (rel, r['intervalo'].get('desde', 0) if 'desde' in r['intervalo'] else 0)
+    _usadas.update(r['fuentes'])
+    _secs += '<section id="%s"><h2>%s</h2><p>%s</p><dl class="ficha">%s</dl><p class="nota">Fuentes: %s.</p></section>' % (x, E(r['nombre']), E(r.get('nota', '')), dl, fu_corta(r['fuentes']))
+_raiz_esc = sorted([x for x in ESCI if not ESCI[x].get('deriva_de')], key=_esc_ord)
+desc = 'Las %d escrituras del capítulo «El mundo en lenguajes»: de qué escritura deriva cada una, desde cuándo se usa, qué lenguas anota y con qué fuentes.' % len(ESCI)
+cuerpo = ('<article><p class="kick">El mundo en lenguajes · escrituras</p><h1>Las escrituras del mundo</h1><p class="resp">%s Una escritura no es una lengua: el cuneiforme sirvió a lenguas sin parentesco entre sí y una misma lengua puede escribirse de varias maneras.</p>'
+          '<p class="nota">Fechas y datos según el estándar Unicode 16.0 (sus capítulos describen la historia de cada escritura) y las fuentes que se indican en cada caso. Cuando una fuente no fecha el comienzo o el final, se dice; no se completa con otras sin citarlas.</p>'
+          '<h2>Árbol de derivación</h2><p>Qué escritura nace de cuál, según las fuentes. Las que no derivan de otra del catálogo encabezan su rama.</p><div class="arbcat">%s</div>%s'
+          '<h2>Fuentes de esta página</h2><ul class="bib">%s</ul></article>') % (
+    E(desc), _arbol_esc(_raiz_esc), _secs, ''.join('<li>%s</li>' % lfu(f, '../../') for f in sorted(_usadas, key=lambda f: (LFU[f]['autoria'], f))))
+pagina('lenguas/escrituras/', 'Las escrituras del mundo: derivación, fechas y lenguas', desc, cuerpo,
+       [articulo('Las escrituras del mundo', desc, 'lenguas/escrituras/', {'@type': 'Thing', 'name': 'Sistemas de escritura'})],
+       [('El mundo en lenguajes', 'lenguas/'), ('Escrituras', 'lenguas/escrituras/')], '0.6', abrir=('#lenguas', 'Ver las escrituras en el mapa del capítulo'))
+
+# tabla comparativa de las lenguas del catálogo
+def _familia(l):
+    c = cadena(l); f = [x for x in c if x['nivel'] == 'familia']
+    return f[0] if f else (l if l['nivel'] == 'familia' else None)
+def _primer(lid):  # la fecha más antigua del catálogo: estados, usos y testimonios
+    c = [(e['intervalo']['desde'], {'nota': '%s. %s' % (ESTADO.get(e['estado'], e['estado']), e.get('nota', ''))}) for e in LI[lid].get('estados', []) if 'desde' in e['intervalo']]
+    c += [(u['intervalo']['desde'], u) for u in USOS_DE.get(lid, []) if 'desde' in u['intervalo']]
+    c += [(t['fecha']['desde'], t) for t in TES_DE.get(lid, []) if 'desde' in t.get('fecha', {})]
+    return min(c, key=lambda z: z[0]) if c else None
+SAG_FUN = {'culto', 'recitacion'}
+TABLA = []
+for l in LCAT['lenguas']:
+    if l['nivel'] not in ('lengua', 'variedad', 'sin_clasificar') and not USOS_DE.get(l['id']): continue
+    lid = l['id']; gc = l.get('externos', {}).get('glottolog')
+    fa = _familia(l); pr = _primer(lid)
+    est = l['estados'][-1]['estado'] if l.get('estados') else None
+    if not est and gc in AHOJA and AN[AHOJA[gc]][4]: est = 'g:' + ARB['aes'][str(AN[AHOJA[gc]][4])]
+    sag = lid in SAGRADAS or any(u['funcion'] in SAG_FUN for u in USOS_DE.get(lid, []))
+    mg = [v for t, v in LEN_ENL.get(lid, []) if t == 'mapa' and v in MG]
+    TABLA.append({'id': lid, 'n': l['nombre'], 'f': fa['nombre'] if fa else '', 'fi': fa['id'] if fa else '',
+                  'e': [[x, ESCI[x]['nombre']] for x in ESC_DE.get(lid, [])],
+                  'p': [pr[0], pr[1].get('nota') or pr[1].get('descripcion', '')] if pr else None,
+                  's': est, 'r': sag, 'h': HABL['H'][gc][:3] if gc in HABL['H'] else None,
+                  'm': len(mg), 'pa': l.get('pendiente_atlas', [])})
+TABLA.sort(key=lambda t: (t['f'] or 'zzz', t['p'][0] if t['p'] else 99999, t['n']))
+SALIDA['lenguas/tabla/tabla.json'] = json.dumps({'v': VERSION, 'L': TABLA}, ensure_ascii=False, separators=(',', ':')) + '\n'
+def _est_txt(s): return '' if not s else (s[2:] + ' (Glottolog)') if s.startswith('g:') else ESTADO.get(s, s)
+_filas = ''.join('<tr><td><a href="../%s/">%s</a></td><td>%s</td><td>%s</td><td data-v="%s">%s</td><td>%s</td><td>%s</td><td data-v="%s">%s</td><td>%s</td></tr>' % (
+    t['id'], E(t['n']), ('<a href="../%s/">%s</a>' % (t['fi'], E(t['f']))) if t['fi'] else '<small>aislada o sin clasificar</small>', ', '.join('<a href="../escrituras/#%s">%s</a>' % (x, E(n)) for x, n in t['e']) or '<small>sin escritura en el catálogo</small>',
+    t['p'][0] if t['p'] else 99999, ('%s <small>%s</small>' % (E(yr(t['p'][0])), E(recorta(t['p'][1], 90)))) if t['p'] else '<small>sin fecha</small>',
+    E(_est_txt(t['s'])), 'sí' if t['r'] else 'no', t['h'][0] if t['h'] else -1, E(hablantes_txt(t['h'], False)) if t['h'] else '<small>sin cifra</small>',
+    ('%d lugares' % t['m'] if t['m'] > 1 else '1 lugar' if t['m'] else '') + ((' · pendiente: ' if t['m'] else 'pendiente: ') + E('; '.join(t['pa'])) if t['pa'] else '') or '<small>sin enlace</small>') for t in TABLA)
+_npend = sum(1 for t in TABLA if t['pa'])
+desc = 'Tabla comparativa de las %d lenguas del capítulo «El mundo en lenguajes»: familia, escritura, primer uso fechado, estado, uso religioso, hablantes y presencia en el mapa del atlas.' % len(TABLA)
+cuerpo = ('<article><p class="kick">El mundo en lenguajes · tabla comparativa</p><h1>Las lenguas del capítulo, comparadas</h1><p class="resp">%s</p>'
+          '<p class="nota">Cómo leerla: la familia es la de Glottolog 5.4. La primera fecha es la más antigua que el catálogo tiene con su fuente (un estado de la lengua, un uso o un testimonio), no el nacimiento de la lengua. El estado es el último que registra el catálogo o, si no lo hay, el de Glottolog. «Uso religioso» marca las lenguas de lo sagrado y las que tienen usos de culto, recitación o canto. Los hablantes son la cifra de Wikidata. La última columna cuenta los pueblos, reinos y acontecimientos del mapa general enlazados con la lengua; «pendiente» señala las culturas que el atlas aún debe incluir (%d lenguas). Pulse una cabecera para ordenar.</p>'
+          '<div class="tabla"><table id="tcomp"><thead><tr><th>Lengua</th><th>Familia</th><th>Escritura</th><th>Primera fecha</th><th>Estado</th><th>Uso religioso</th><th>Hablantes</th><th>En el atlas</th></tr></thead><tbody>%s</tbody></table></div>'
+          '<p class="nota">Los datos de la tabla, en <a href="tabla.json">tabla.json</a>. Las mismas cifras están en <a href="../../#lenguas">el capítulo interactivo</a>.</p></article>'
+          '<script>(function(){var t=document.getElementById("tcomp");t.querySelectorAll("th").forEach(function(th,i){th.style.cursor="pointer";var asc=1;th.addEventListener("click",function(){var b=t.tBodies[0],r=[].slice.call(b.rows);'
+          'r.sort(function(x,y){var a=x.cells[i],c=y.cells[i],va=a.dataset.v,vc=c.dataset.v;if(va!==undefined)return asc*(va-vc);return asc*a.textContent.localeCompare(c.textContent,"es")});asc=-asc;r.forEach(function(z){b.appendChild(z)})})})})();</script>') % (
+    E(desc), _npend, _filas)
+pagina('lenguas/tabla/', 'Tabla comparativa de las lenguas del capítulo', desc, cuerpo,
+       [articulo('Tabla comparativa de las lenguas', desc, 'lenguas/tabla/')],
+       [('El mundo en lenguajes', 'lenguas/'), ('Tabla comparativa', 'lenguas/tabla/')], '0.6', abrir=('#lenguas', 'Abrir el capítulo interactivo'))
 
 # las lenguas habladas del mundo, región por región
 HRES = []
@@ -708,9 +815,12 @@ cuerpo = ('<article><p class="kick">Capítulo transversal · en construcción</p
           '<p class="abrir"><a class="btn" href="../#lenguas">Abrir el capítulo interactivo</a></p>'
           '<h2>Lenguas de lo sagrado</h2><p>Las lenguas que sirvieron a las religiones: las que después quedaron solo para el rito, las que se dejaron de hablar y las que volvieron a hablarse.</p><ul class="cols">%s</ul>'
           '<h2>Las lenguas del capítulo</h2><p>%d lenguas, con sus ramas y familias según Glottolog 5.4. Cada página reúne su historia, sus usos fechados con su fuente y lo que el atlas tiene de ellas: fichas, textos de la Biblioteca y fuentes escritas en esa lengua.</p><div class="arbcat">%s</div>'
+          '<h2>Escrituras y tabla comparativa</h2><p><a href="escrituras/">Las %d escrituras del capítulo</a>, con su árbol de derivación y sus fuentes, y <a href="tabla/">una tabla que compara las %d lenguas</a> por familia, escritura, primera fecha, estado, uso religioso y hablantes.</p>'
+          '<h2>Pendiente en el atlas</h2><p>Lenguas del capítulo cuya cultura aún no aparece en el mapa general «El mundo en el tiempo». Quedan anotadas para incluirlas:</p><ul class="cols">%s</ul>'
           '<h2>Las lenguas habladas del mundo</h2><p>%d lenguas según Glottolog 5.4, con el número de hablantes según Wikidata cuando consta: <a href="habladas/">todas, región por región</a>.</p><ul class="cols">%s</ul>'
           '<p class="nota">Documentación: <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones/blob/main/docs/lenguas/fase-0.md">fase 0 y registro de lo hecho</a> · <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones/blob/main/docs/lenguas/esquema.md">esquema de datos</a>.</p></article>') % (
-    _lt, li_lenguas([i for i in SAGRADAS if i in LI], '../'), _nl, arbol_cat(_raices, '../'), _tot,
+    _lt, li_lenguas([i for i in SAGRADAS if i in LI], '../'), _nl, arbol_cat(_raices, '../'), len(ESCI), len(TABLA),
+    ''.join('<li><a href="%s/">%s</a> <small>%s</small></li>' % (l['id'], E(l['nombre']), E('; '.join(l['pendiente_atlas']))) for l in LCAT['lenguas'] if l.get('pendiente_atlas')), _tot,
     ''.join('<li><a href="habladas/%s/">%s</a> <small>%d lenguas</small></li>' % (r, E(n), c) for r, n, c, h in HRES))
 pagina('lenguas/', _lt + ': lenguas habladas y escritas', desc, cuerpo, [{'@type': 'CollectionPage', 'name': _lt, 'url': BASE + '/lenguas/', 'inLanguage': 'es', 'isPartOf': {'@id': BASE + '/#website'}}],
        [(_lt, 'lenguas/')], '0.8', 'website')
@@ -877,6 +987,11 @@ for l in LCAT['lenguas']:
     cad = cadena(l)
     doc('l', l['nombre'], 'El mundo en lenguajes · %s%s' % (NIVEL.get(l['nivel'], ''), (' · ' + cad[-1]['nombre']) if cad else ''), txt,
         [en if isinstance(en, str) else ' '.join(en)] + l.get('alias', []) + [l.get('externos', {}).get('iso639_3', ''), gc, AN[AHOJA[gc]][1] if gc in AHOJA else ''], 'lenguas/%s/' % lid)
+for x in sorted(ESCI):
+    r = ESCI[x]
+    doc('l', r['nombre'], 'El mundo en lenguajes · escritura · %s' % TIPO_ESC[r['tipo']], r.get('nota', ''), [LI[i]['nombre'] for i in LEN_DE_ESC.get(x, [])], 'lenguas/escrituras/#' + x)
+doc('l', 'Las escrituras del mundo', 'El mundo en lenguajes · escrituras', 'Las %d escrituras del capítulo: derivación, fechas, lenguas que anotan y fuentes.' % len(ESCI), ['alfabeto', 'silabario', 'abugida', 'abyad'], 'lenguas/escrituras/')
+doc('l', 'Tabla comparativa de las lenguas', 'El mundo en lenguajes · tabla', 'Familia, escritura, primera fecha, estado, uso religioso, hablantes y presencia en el atlas de las %d lenguas del capítulo.' % len(TABLA), ['comparar lenguas'], 'lenguas/tabla/')
 for r, n, c, h in HRES:
     doc('l', 'Lenguas de %s' % n, 'El mundo en lenguajes · lenguas habladas', '%d lenguas habladas según Glottolog 5.4, por familias y ramas; %d con cifra de hablantes en Wikidata.' % (c, h), [], 'lenguas/habladas/%s/' % r)
 for w in PAL:
@@ -1086,6 +1201,8 @@ L = [f'# {SITIO}', '', f'> Atlas de religiones, mitos y pensamiento comparados, 
      '- ' + md_link('Textos de la Biblioteca', 'textos/') + ': obras con introducción y edición libre de derechos.',
      '- ' + md_link('Palabras que se pierden', 'palabras/') + ': términos que no caben en una sola palabra española.',
      '- ' + md_link('El mundo en lenguajes', 'lenguas/') + ': las lenguas habladas y escritas, con la historia y los usos fechados de cada lengua del capítulo.',
+     '- ' + md_link('Las escrituras del mundo', 'lenguas/escrituras/') + ': las %d escrituras del capítulo, con su derivación, sus fechas y sus fuentes (Unicode 16.0 y otras).' % len(ESCI),
+     '- ' + md_link('Tabla comparativa de las lenguas', 'lenguas/tabla/') + ': familia, escritura, primera fecha, estado, uso religioso, hablantes y presencia en el atlas de %d lenguas.' % len(TABLA),
      '- ' + md_link('Lenguas habladas del mundo', 'lenguas/habladas/') + ': %d lenguas según Glottolog 5.4, región por región, con hablantes según Wikidata.' % _tot,
      '- ' + md_link('Acerca', 'acerca/') + ': método, autor, cómo citar y licencias.', '', '## Fichas', '']
 for k, n in FAM:

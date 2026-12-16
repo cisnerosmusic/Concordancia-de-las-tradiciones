@@ -1,5 +1,20 @@
 # Registro de cambios
 
+## v0.8.22 · 2026-12-16 · Dos lecturas nuevas del mapa, escrituras, conexiones con el atlas y tabla comparativa
+
+El proyecto está abierto a revisión y colaboración; mientras llega la revisión de especialistas, cada dato se apoya en fuentes públicas citadas.
+
+- Mapa del capítulo, lectura «Expansión y contacto»: 23 rutas de «El mundo en el tiempo» por las que viajaron lenguas o escrituras (bantú, austronesia, lapita, Polinesia, indoarios, númica, atabascanos, arawak, tupí-guaraní, Alejandro, el islam, las caravanas del Sahara, la trata atlántica, la escritura en Japón), con su certeza (trazo continuo o discontinuo), y las relaciones del catálogo entre lenguas (traducción, transmisión oral, sustitución) trazadas entre los lugares de sus usos. Una lista reúne todas, con su fecha, su nota y un botón para llevar el mapa a su comienzo.
+- Lectura «Evidencia y silencios»: en la fecha elegida, las 7741 lenguas de Glottolog con coordenadas se pintan en tres grupos (ya documentadas según Glottolog; dentro de un área donde se escribía; silencio), con el porcentaje de tierras emergidas bajo alguna escritura, calculado sobre el mapa, y las advertencias de lectura.
+- Lupa temporal en el mapa del capítulo, como en el mapa general (pasos de 500, 100 o 50 años según la época). El enlace de la vista guarda la lectura (`&v=c` o `&v=v`).
+- Escrituras: 39 registros en el catálogo (antes 0), con tipo, fechas, derivación, lenguas que anotan, área del mapa y enlaces al atlas. Fuentes: los capítulos 7 a 12, 18 y 19 del estándar Unicode 16.0, Hunger y de Jong (2014) para la última tablilla cuneiforme, la UNESCO para Yin Xu y el Hunmin Chongum, Saturno, Stuart y Beltrán (2006) para San Bartolo, y fuentes ya citadas del catálogo. Cuando una fuente no fecha el comienzo o el final de una escritura, se dice. Página nueva: `lenguas/escrituras/`, con el árbol de derivación. 27 usos indican ya su escritura.
+- El final del cuneiforme en el mapa pasa del año 75 al 79/80 (almanaque W22340a de Uruk, según Hunger y de Jong).
+- Lenguas y culturas del atlas: cada lengua enlaza los pueblos, reinos y acontecimientos del mapa general donde se habló o se escribió (sección «En el mapa del mundo», con enlace al mapa en ese lugar y su época); en el mapa general, al elegir un pueblo o un acontecimiento se ven sus lenguas. Campo nuevo `pendiente_atlas`: 21 lenguas cuya cultura aún no está en el mapa general (vai, bamum, |xam, wolof, tuareg, Cabo Verde, Madagascar, Colonia del Cabo, Ubangui, Congo belga, xhosa, zulú, tswana, basotho, igbo, Old Calabar, oromo, mapuche y otras), listadas en la portada del capítulo y en la página de cada lengua.
+- Tabla comparativa de 56 lenguas (familia, escritura, primera fecha con fuente, estado, uso religioso, hablantes, presencia en el atlas), ordenable, en el capítulo y en `lenguas/tabla/`, con sus datos en `lenguas/tabla/tabla.json`.
+- Buscador y llms.txt: las escrituras, su página y la tabla.
+- Validador: comprueba `lenguas` en las escrituras y `pendiente_atlas` en las lenguas. Esquema actualizado.
+- Arreglo: en el mapa general, al tocar un pueblo, su ficha ya no sustituye la nota de la capa activa.
+
 ## v0.8.21 · 2026-12-16 · Auditoría: todo indexable, todo enlazado
 
 Auditoría de las páginas de consulta (enlaces internos, anclas, mapa del sitio, títulos, descripciones y enlaces entrantes de cada página) y del buscador. Antes: 554 páginas, sin enlaces rotos ni huérfanas, pero 112 con un solo enlace entrante (81 de los 93 textos de la Biblioteca), el capítulo de lenguas con una sola página desactualizada y ninguna lengua en el buscador. Después: 655 páginas, 3 con un solo enlace entrante.

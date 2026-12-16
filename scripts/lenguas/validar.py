@@ -140,6 +140,12 @@ def validar(cat):
         ref('escritura', r, 'deriva_de', 'escrituras', opcional=True)
         if r.get('area_mapa') is not None and r['area_mapa'] not in AREAS_ESC: e('E-REF', 'escritura %s: el área %s no existe en datos/lenguas/escrituras-mapa.json' % (r['id'], r['area_mapa']))
         enlaces('escritura', r)
+        v = r.get('lenguas')  # lenguas que la escritura anota en el catálogo (opcional)
+        if v is not None:
+            if not isinstance(v, list): e('E-ESQUEMA', 'escritura %s: «lenguas» debe ser una lista' % r['id'])
+            else:
+                for x in v:
+                    if x not in ids['lenguas']: e('E-REF', 'escritura %s: la lengua %s no existe' % (r['id'], x))
     for i in ids['escrituras']:  # ciclos de derivación
         vistos, x = [], i
         while x is not None and x in ids['escrituras']:
@@ -163,6 +169,9 @@ def validar(cat):
             elif niv in PADRE_OK and ids['lenguas'][p].get('nivel') not in PADRE_OK[niv]:
                 e('E-JERARQUIA', 'lengua %s (%s) no puede depender de %s (%s)' % (r['id'], niv, p, ids['lenguas'][p].get('nivel')))
         enlaces('lengua', r)
+        v = r.get('pendiente_atlas')  # culturas que el atlas aún no muestra y deberían incluirse (opcional)
+        if v is not None and not (isinstance(v, list) and v and all(isinstance(x, str) and x.strip() for x in v)):
+            e('E-ESQUEMA', 'lengua %s: «pendiente_atlas» debe ser una lista de textos' % r['id'])
         est = r.get('estados')
         if est is not None:
             if not isinstance(est, list): e('E-ESQUEMA', 'lengua %s: «estados» debe ser una lista' % r['id'])

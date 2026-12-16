@@ -133,3 +133,13 @@ En la v0.8.19, las lenguas de la capa «Lenguas habladas» dejan de ser solo pun
 En la v0.8.20 entran las cifras de hablantes, desde Wikidata (CC0), en `datos/lenguas/hablantes.json`. Glottolog no da hablantes; Ethnologue sí, pero no es abierto, así que no se consulta directamente: muchas cifras de Wikidata lo citan, y así se indica en cada una. Las cifras son estimaciones de años y fuentes distintas.
 
 En la v0.8.21 el capítulo pasa a tener páginas de consulta propias (una por lengua del catálogo y siete por regiones para las lenguas habladas) y queda enlazado en los dos sentidos con fichas, fuentes, textos y escuelas. La lengua de cada fuente se toma del campo «Lengua» de su ficha con una tabla de equivalencias de `scripts/web/generar.py` (`LG_CLAVE`).
+
+En la v0.8.22 el mapa del capítulo completa sus cuatro lecturas: a «Escrituras y usos», las lenguas habladas por región y las lenguas de lo sagrado se suman «Expansión y contacto» y «Evidencia y silencios», con una lupa temporal. Las escrituras entran en el catálogo (39 registros) con fuentes públicas, sobre todo el estándar Unicode 16.0, cuyos capítulos resumen la historia de cada escritura. Cada lengua se conecta con los pueblos y reinos del mapa general; las culturas que faltan quedan en `pendiente_atlas` y en la portada del capítulo. Una tabla comparativa reúne las 56 lenguas.
+
+Pendiente, con lo que se sabe hoy:
+
+- Escrituras sin registro todavía por falta de una fuente citable revisada: los signos del Indo y los quipus (sus áreas del mapa no tienen ficha), el tibetano (Unicode sitúa su creación en el siglo VI, por decreto de Songtsen Gampo; queda sin registro hasta cotejar la fecha), el kharoshthi, el ugarítico y el persa antiguo (Unicode no da su intervalo completo).
+- Culturas que el mapa general debe incluir: las 21 de `pendiente_atlas`.
+- Lenguas con fechas pendientes en el catálogo: el sánscrito y el latín no tienen tramos fechados de su vida (la tabla toma para el latín la fecha de Sacrosanctum Concilium); el árabe, el sánscrito y otras escrituras no tienen fecha de comienzo en las fuentes usadas.
+- El proyecto está abierto a revisión y colaboración: cualquier corrección con su fuente se puede proponer en el repositorio.
+

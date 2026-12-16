@@ -20,8 +20,8 @@ Todos llevan un `id` local estable (minúsculas, cifras y guiones, de 2 a 49 car
 |---|---|---|
 | `fuentes` | `autoria`, `titulo`, `anio` (o desconocido), `licencia`, `consulta` (fecha de consulta) | `edicion`, `localizador`, `enlace`, `revision` |
 | `geometrias` | `tipo` (`punto`, `area` o `ninguna`); para punto y área: `coords`, `precision`, `fuentes` | `intervalo`, `condiciones` |
-| `escrituras` | `nombre`, `tipo` (logográfica, silabario, abyad, abugida, alfabeto, mixta o no descifrada), `intervalo`, `fuentes` | `deriva_de` (otra escritura), `area_mapa` (su área en el mapa de lenguas, de `datos/lenguas/escrituras-mapa.json`), `enlaces` |
-| `lenguas` | `nombre`, `modalidad`, `nivel`, `clasificacion` (`fuentes` y `version`); `padre` para ramas, lenguas y variedades | `alias`, `endonimo`, `externos` (`glottolog`, `iso639_3`), `estados`, `enlaces` |
+| `escrituras` | `nombre`, `tipo` (logográfica, silabario, abyad, abugida, alfabeto, mixta o no descifrada), `intervalo`, `fuentes` | `deriva_de` (otra escritura), `area_mapa` (su área en el mapa de lenguas, de `datos/lenguas/escrituras-mapa.json`), `lenguas` (lenguas del catálogo que anota), `enlaces` |
+| `lenguas` | `nombre`, `modalidad`, `nivel`, `clasificacion` (`fuentes` y `version`); `padre` para ramas, lenguas y variedades | `alias`, `endonimo`, `externos` (`glottolog`, `iso639_3`), `estados`, `enlaces`, `pendiente_atlas` (culturas que el atlas aún no muestra; lista de textos) |
 | `usos` | `lengua`, `comunidad`, `funcion`, `lugar`, `intervalo`, `evidencia`, `certeza`, `fuentes` | `escritura`, `tradicion`, `obra`, `pueblo`, `enlaces` (enlaces al atlas: `ficha:…`, `obra:…`, `fuente:…`) |
 | `relaciones` | `tipo`, `origen`, `destino`, `justificacion`, `certeza`, `intervalo`, `fuentes` | `alcance`, `alternativas` |
 | `testimonios` | `descripcion`, `fecha`, `lugar`, `soporte`, `lengua`, `acceso`, `fuentes` | `escritura`, `localizador` (pasaje o minuto) |
