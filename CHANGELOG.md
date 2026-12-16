@@ -1,5 +1,13 @@
 # Registro de cambios
 
+## v0.8.13 · 2026-12-15 · El mundo en lenguajes: África, de Sokoto a Madagascar
+
+- Hausa en ajami: la obra de Nana Asmaʼu (1793–1864) en Sokoto, en fulfulde, hausa y árabe; el hausa se escribe con letras árabes desde el siglo XVIII y se extiende con el califato de Sokoto (Hausa Ajami Reader, Boston University; Boyd y Mack, 1997; reseña en Ufahamu).
+- Tifinagh: su uso tuareg de hoy, para textos cortos, y los neo-tifinagh de los reformadores (Casajus). Sin fecha: va a la lista de usos sin fecha.
+- Criollo caboverdiano: nace en Santiago y Fogo a finales del siglo XV o comienzos del XVI y en el XVII ya es una lengua propia (Observatório da Língua Portuguesa; Jiménez Sanabria, Arbor). Es uno de los pocos casos en que se puede fechar el nacimiento de una lengua hablada; entra en «Otras lenguas, otras vidas».
+- Malgache: lengua austronesia del barito del sudeste, cuyas hermanas se hablan en Borneo; llegada a Madagascar hacia el siglo V según Dahl, al menos dos siglos después según un capítulo de ANU Press; los maʼanyan, los más cercanos por la lengua, no muestran una relación genética clara con los malgaches (Scientific Reports). El sorabe, malgache en letras árabes, va a la lista de usos sin fecha.
+- Familias y lenguas nuevas con Glottolog 5.4: hausa, lenguas tuaregs, kabuverdianu, austronesias, barito del sudeste, maʼanyan, malgache.
+
 ## v0.8.12 · 2026-12-15 · El mundo en lenguajes: más África
 
 - Ajami (lenguas africanas en letras árabes): poemas en fulfulde y glosas en tamasheq, bambara y songhay de la biblioteca Mamma Haidara de Tombuctú (Hill Museum & Manuscript Library, 2024; sin fecha, va a la lista de usos sin fecha); el poema de la mezquita de Touba en wolofal, 1647 versos escritos entre 1932 y 1963 por Serigne Moussa Ka (African Ajami Library, Boston University, dir. Fallou Ngom).

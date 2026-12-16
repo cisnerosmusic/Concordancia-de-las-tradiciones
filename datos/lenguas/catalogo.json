@@ -642,6 +642,98 @@
    "enlace": "https://www.aai.uni-hamburg.de/en/ethiostudies/team/nosnitsin/publications/amharic-2020.pdf",
    "licencia": "derechos reservados: se cita y se resume",
    "consulta": "2026-12-15"
+  },
+  {
+   "id": "bu-hausa",
+   "autoria": "Ngom, Fallou y otros",
+   "titulo": "Hausa Ajami Reader (introducción)",
+   "edicion": "Readers in Ajami, Boston University",
+   "anio": 2025,
+   "enlace": "https://sites.bu.edu/ria/files/2025/04/Hausa-Ajami-Reader1.pdf",
+   "licencia": "derechos reservados: se cita y se resume",
+   "consulta": "2026-12-15"
+  },
+  {
+   "id": "boyd-mack1997",
+   "autoria": "Boyd, Jean; Mack, Beverly B. (eds.)",
+   "titulo": "Collected Works of Nana Asma'u, Daughter of Usman 'dan Fodiyo (1793–1864)",
+   "edicion": "East Lansing: Michigan State University Press (ficha y extracto en OpenBU, Boston University)",
+   "anio": 1997,
+   "enlace": "https://open.bu.edu/items/2397dd01-c7a2-447c-b675-e793e5b9751a",
+   "licencia": "derechos reservados: se cita y se resume",
+   "consulta": "2026-12-15"
+  },
+  {
+   "id": "ufahamu-asmau",
+   "autoria": "Ufahamu: A Journal of African Studies",
+   "titulo": "Reseña de Jean Boyd y Beverly B. Mack (eds.), Collected Works of Nana Asma'u",
+   "edicion": "Ufahamu (UCLA), en eScholarship",
+   "anio": {
+    "desconocido": "la página no da el año"
+   },
+   "enlace": "https://escholarship.org/uc/item/9v05z3nc",
+   "licencia": "derechos reservados: se cita y se resume",
+   "consulta": "2026-12-15"
+  },
+  {
+   "id": "casajus-reformadores",
+   "autoria": "Casajus, Dominique",
+   "titulo": "L’alphabet touareg et ses réformateurs : l’aveuglement des militants",
+   "edicion": "HAL-SHS, halshs-03141530 (resumen en inglés)",
+   "anio": {
+    "desconocido": "la página consultada no da el año"
+   },
+   "enlace": "https://hal-supelec.archives-ouvertes.fr/CEMAF/halshs-03141530v1",
+   "licencia": "derechos reservados: se cita y se resume",
+   "consulta": "2026-12-15"
+  },
+  {
+   "id": "jimenez-sanabria",
+   "autoria": "Jiménez Sanabria, Juan Antonio",
+   "titulo": "El criollo caboverdiano: de la marginalización colonial a la legitimidad cultural",
+   "edicion": "Arbor (CSIC)",
+   "anio": {
+    "desconocido": "la copia consultada no da el año"
+   },
+   "enlace": "https://arbor.revistas.csic.es/index.php/arbor/article/download/3038/4281/12543",
+   "licencia": "derechos reservados: se cita y se resume",
+   "consulta": "2026-12-15"
+  },
+  {
+   "id": "olp-criollos",
+   "autoria": "Observatório da Língua Portuguesa",
+   "titulo": "Portuguese-based languages",
+   "edicion": "Google Arts & Culture",
+   "anio": {
+    "desconocido": "la página no da el año"
+   },
+   "enlace": "https://artsandculture.google.com/story/portuguese-based-languages-observatorio-da-lingua-portuguesa/swVxrwDZv0O_LQ?hl=en",
+   "licencia": "derechos reservados: se cita y se resume",
+   "consulta": "2026-12-15"
+  },
+  {
+   "id": "anu-barito",
+   "autoria": "ANU Press (autoría no indicada en la página consultada)",
+   "titulo": "Borneo as a Cross-Roads for Comparative Austronesian Linguistics, apartado «East Barito: Who Were the Malayo-Polynesian Migrants to Madagascar?»",
+   "edicion": "ANU Press, capítulo 4",
+   "anio": {
+    "desconocido": "la página no da el año"
+   },
+   "enlace": "https://press-files.anu.edu.au/downloads/press/p69411/html/ch04s02.html",
+   "licencia": "derechos reservados: se cita y se resume",
+   "consulta": "2026-12-15"
+  },
+  {
+   "id": "scirep-maanyan",
+   "autoria": "Scientific Reports (artículo sobre los ma'anyan de Borneo)",
+   "titulo": "Estudio genómico de 211 individuos ma'anyan y de grupos vecinos del sur de Borneo",
+   "edicion": "Scientific Reports, doi 10.1038/srep26066",
+   "anio": {
+    "desconocido": "la página consultada no da el año"
+   },
+   "enlace": "https://link.springer.com/10.1038/srep26066",
+   "licencia": "derechos reservados: se cita y se resume",
+   "consulta": "2026-12-15"
   }
  ],
  "geometrias": [
@@ -1100,6 +1192,58 @@
     "nosnitsin2020"
    ],
    "nota": "Tierras altas de Etiopía, como referencia de la corte itinerante."
+  },
+  {
+   "id": "sokoto",
+   "tipo": "punto",
+   "coords": [
+    5.24,
+    13.06
+   ],
+   "precision": "aproximada",
+   "fuentes": [
+    "boyd-mack1997"
+   ],
+   "nota": "Sokoto (Nigeria), capital del califato."
+  },
+  {
+   "id": "sahara-tuareg",
+   "tipo": "punto",
+   "coords": [
+    5.5,
+    22.8
+   ],
+   "precision": "generalizada",
+   "fuentes": [
+    "casajus-reformadores"
+   ],
+   "nota": "Sáhara central, país tuareg, como referencia."
+  },
+  {
+   "id": "santiago-cv",
+   "tipo": "punto",
+   "coords": [
+    -23.6,
+    15.07
+   ],
+   "precision": "generalizada",
+   "fuentes": [
+    "olp-criollos"
+   ],
+   "nota": "Isla de Santiago (Cabo Verde)."
+  },
+  {
+   "id": "madagascar",
+   "tipo": "punto",
+   "coords": [
+    47.0,
+    -19.0
+   ],
+   "precision": "generalizada",
+   "fuentes": [
+    "anu-barito"
+   ],
+   "nota": "Madagascar, como referencia."
   }
  ],
  "escrituras": [],
@@ -2612,6 +2756,144 @@
    },
    "enlaces": [],
    "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Lengua de la corte etíope (lǝssāna nǝguś, «lengua del rey»); hoy, lengua de comunicación de Etiopía."
+  },
+  {
+   "id": "hausa",
+   "nombre": "Hausa",
+   "modalidad": "oral",
+   "nivel": "lengua",
+   "padre": "afroasiatica",
+   "externos": {
+    "glottolog": "haus1257",
+    "iso639_3": "hau"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
+   },
+   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios."
+  },
+  {
+   "id": "tuareg",
+   "nombre": "Lenguas tuaregs (tamasheq y afines)",
+   "modalidad": "oral",
+   "nivel": "rama",
+   "padre": "bereberes",
+   "externos": {
+    "glottolog": "tuar1240",
+    "iso639_3": "tmh"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
+   },
+   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios."
+  },
+  {
+   "id": "kabuverdianu",
+   "nombre": "Criollo caboverdiano (kabuverdianu)",
+   "modalidad": "oral",
+   "nivel": "lengua",
+   "padre": "indoeuropea",
+   "externos": {
+    "glottolog": "kabu1256",
+    "iso639_3": "kea"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
+   },
+   "estados": [
+    {
+     "estado": "viva",
+     "intervalo": {
+      "desde": 1500,
+      "hasta": "hoy",
+      "aprox": true
+     },
+     "fuentes": [
+      "olp-criollos",
+      "jimenez-sanabria"
+     ],
+     "nota": "Nace en las islas de Santiago y Fogo a finales del siglo XV o comienzos del XVI, del contacto entre portugueses y africanos esclavizados; según Jiménez Sanabria, un pidgin que en el siglo XVII ya era una lengua propia. Es uno de los pocos casos en que se puede fechar, aproximadamente, el nacimiento de una lengua hablada."
+    }
+   ],
+   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Glottolog lo clasifica entre las lenguas indoeuropeas; cómo se formó se discute (Jiménez Sanabria repasa los modelos monogenético y poligenético)."
+  },
+  {
+   "id": "austronesia",
+   "nombre": "Lenguas austronesias",
+   "modalidad": "oral",
+   "nivel": "familia",
+   "padre": null,
+   "externos": {
+    "glottolog": "aust1307"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
+   }
+  },
+  {
+   "id": "barito-sudeste",
+   "nombre": "Barito del sudeste",
+   "modalidad": "oral",
+   "nivel": "rama",
+   "padre": "austronesia",
+   "externos": {
+    "glottolog": "sout2919"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
+   },
+   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios."
+  },
+  {
+   "id": "maanyan",
+   "nombre": "Maʼanyan",
+   "modalidad": "oral",
+   "nivel": "lengua",
+   "padre": "barito-sudeste",
+   "externos": {
+    "glottolog": "maan1238",
+    "iso639_3": "mhy"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
+   },
+   "nota": "Lengua del sur de Borneo (Indonesia), la pariente más cercana del malgache."
+  },
+  {
+   "id": "malgache",
+   "nombre": "Malgache",
+   "modalidad": "oral",
+   "nivel": "lengua",
+   "padre": "barito-sudeste",
+   "externos": {
+    "glottolog": "plat1254",
+    "iso639_3": "plt"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
+   },
+   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Glottolog registra aquí el malgache de la meseta, base del estándar."
   }
  ],
  "usos": [
@@ -3400,6 +3682,98 @@
     "nosnitsin2020"
    ],
    "nota": "Los «cantos reales» en amárico antiguo, copiados en un manuscrito de finales del siglo XVI o comienzos del XVII (Oxford, Bodleian, Bruce 88). Según Nosnitsin, los textos en amárico se atestiguan desde hacia el siglo XVI; se conocen unos catorce anteriores al XVIII. Cuándo se compusieron esos cantos, que alaban a reyes anteriores, es otra pregunta."
+  },
+  {
+   "id": "hausa-asmau",
+   "lengua": "hausa",
+   "comunidad": "Nana Asmaʼu (1793–1864) y los letrados del califato de Sokoto",
+   "funcion": "literatura",
+   "lugar": "sokoto",
+   "intervalo": {
+    "desde": 1804,
+    "hasta": 1864,
+    "aprox": true
+   },
+   "evidencia": "manuscrito",
+   "certeza": "h",
+   "enlaces": [],
+   "fuentes": [
+    "bu-hausa",
+    "boyd-mack1997",
+    "ufahamu-asmau"
+   ],
+   "nota": "El hausa se escribe con letras árabes desde el siglo XVIII; el movimiento de reforma de Usman ɗan Fodio y el califato de Sokoto lo extienden en el XIX. Su hija Nana Asmaʼu escribe en fulfulde, hausa y árabe, adapta metros de la poesía árabe al hausa y traduce al hausa obras de su padre. Sus manuscritos los conserva la familia Fodiyo en Sokoto."
+  },
+  {
+   "id": "tifinagh-hoy",
+   "lengua": "tuareg",
+   "comunidad": "Tuaregs del Sáhara",
+   "funcion": "otra",
+   "lugar": "sahara-tuareg",
+   "intervalo": {
+    "desconocido": "uso actual descrito por Casajus; no se fija desde cuándo"
+   },
+   "evidencia": "descripcion",
+   "certeza": "h",
+   "fuentes": [
+    "casajus-reformadores",
+    "casajus-viena"
+   ],
+   "nota": "Los tifinagh, herederos del alfabeto líbico, se usan solo para textos cortos: mensajes a los parientes, grafitos en árboles, rocas y utensilios. Algunos intelectuales crean versiones modernizadas (neo-tifinagh), con una idea de la escritura muy distinta de la tradicional."
+  },
+  {
+   "id": "kabuverdianu-santiago",
+   "lengua": "kabuverdianu",
+   "comunidad": "Portugueses y africanos esclavizados en Santiago y Fogo",
+   "funcion": "conversacion",
+   "lugar": "santiago-cv",
+   "intervalo": {
+    "desde": 1480,
+    "hasta": 1530,
+    "aprox": true
+   },
+   "evidencia": "investigacion",
+   "certeza": "d",
+   "fuentes": [
+    "olp-criollos",
+    "jimenez-sanabria"
+   ],
+   "nota": "Formación del criollo, uno de los más antiguos de base portuguesa."
+  },
+  {
+   "id": "malgache-llegada",
+   "lengua": "malgache",
+   "comunidad": "Navegantes del sur de Borneo",
+   "funcion": "conversacion",
+   "lugar": "madagascar",
+   "intervalo": {
+    "desde": 400,
+    "hasta": 800,
+    "aprox": true
+   },
+   "evidencia": "investigacion",
+   "certeza": "d",
+   "fuentes": [
+    "anu-barito",
+    "scirep-maanyan"
+   ],
+   "nota": "El malgache pertenece al barito del sudeste, cuyas lenguas hermanas se hablan en el sureste de Borneo. Dahl situó la migración hacia el siglo V; el capítulo de ANU Press la retrasa al menos dos siglos. La genética complica la historia: los maʼanyan, los más cercanos por la lengua, no muestran una relación genética clara con los malgaches."
+  },
+  {
+   "id": "malgache-sorabe",
+   "lengua": "malgache",
+   "comunidad": "Escribas malgaches",
+   "funcion": "literatura",
+   "lugar": "madagascar",
+   "intervalo": {
+    "desconocido": "escritura anterior a la colonización; la fuente no la fecha"
+   },
+   "evidencia": "descripcion",
+   "certeza": "d",
+   "fuentes": [
+    "anu-barito"
+   ],
+   "nota": "El sorabe, malgache escrito con letras árabes adaptadas; sus rasgos indican que la idea de escribir llegó con gente del Sudeste Asiático, probablemente javaneses."
   }
  ],
  "relaciones": [
