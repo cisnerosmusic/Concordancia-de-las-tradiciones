@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## v0.8.18 · 2026-12-15 · Los evangelios en tigriña (1866)
+
+- Tigriña: los cuatro evangelios del debtera Matteos, revisados por Isenberg e impresos en St. Chrischona (Basilea) en 1866 a costa de la British and Foreign Bible Society, con la ficha de la Biblioteca Nacional de Israel como fuente. La portada llama a la lengua «Tigre»; una nota lo distingue del tigré.
+
 ## v0.8.17 · 2026-12-15 · El mundo en lenguajes: tigriña, efik y kituba
 
 - Tigriña: según Negash, su texto escrito más antiguo son unas leyes consuetudinarias del siglo XIII en Logo Sarda (marcado como dudoso hasta ver una edición). En 1993, con la independencia de Eritrea, vuelve a ser lengua de trabajo.

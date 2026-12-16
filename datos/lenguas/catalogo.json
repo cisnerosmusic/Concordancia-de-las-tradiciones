@@ -1034,6 +1034,16 @@
    "enlace": "https://apics-online.info/surveys/58",
    "licencia": "CC BY 4.0",
    "consulta": "2026-12-15"
+  },
+  {
+   "id": "nli-tigrinya1866",
+   "autoria": "Biblioteca Nacional de Israel (registro bibliográfico)",
+   "titulo": "The Four Gospels of Our Lord and Saviour Jesus Christ, translated into the Tigre-language by the Abyssinian Debtera Matteos, and rev. by the deceased Rev. Mr. Isenberg",
+   "edicion": "Basilea, Mission-Press on St. Chrishona, a petición y costa de la British and Foreign Bible Society",
+   "anio": 1866,
+   "enlace": "https://www.nli.org.il/en/books/NNL_ALEPH990029466170205171/NLI",
+   "licencia": "dominio público (obra de 1866); la ficha se cita",
+   "consulta": "2026-12-15"
   }
  ],
  "geometrias": [
@@ -1726,6 +1736,19 @@
     "mufwene-apics"
    ],
    "nota": "Matadi, extremo atlántico del ferrocarril que lleva a Kinshasa."
+  },
+  {
+   "id": "st-chrischona",
+   "tipo": "punto",
+   "coords": [
+    7.68,
+    47.57
+   ],
+   "precision": "aproximada",
+   "fuentes": [
+    "nli-tigrinya1866"
+   ],
+   "nota": "St. Chrischona, junto a Basilea, sede de la imprenta misionera."
   }
  ],
  "escrituras": [],
@@ -4859,6 +4882,23 @@
     "mufwene-apics"
    ],
    "nota": "Para construir la línea entre Kinshasa y el Atlántico se trajeron obreros del este del Congo, porque los bakongo resistían el trabajo forzado. Esos obreros adoptaron el kimanyanga como lengua común, que luego pasó a las primeras oficinas coloniales al oeste, sur y este de Kinshasa."
+  },
+  {
+   "id": "tigrina-evangelios",
+   "lengua": "tigrina",
+   "comunidad": "El debtera Matteos, Karl Wilhelm Isenberg y la British and Foreign Bible Society",
+   "funcion": "traduccion",
+   "lugar": "st-chrischona",
+   "intervalo": {
+    "desde": 1866,
+    "hasta": 1866
+   },
+   "evidencia": "impreso",
+   "certeza": "h",
+   "fuentes": [
+    "nli-tigrinya1866"
+   ],
+   "nota": "Los cuatro evangelios traducidos por el debtera etíope Matteos y revisados por Isenberg, que había muerto antes de la impresión. (Nota del proyecto: la portada llama a la lengua «Tigre», nombre que entonces se daba al tigriña; no debe confundirse con el tigré, otra lengua etiópica. La identificación como tigriña la dan fuentes secundarias que no hemos cotejado con el texto.)"
   }
  ],
  "relaciones": [
