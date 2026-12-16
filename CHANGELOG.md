@@ -1,5 +1,13 @@
 # Registro de cambios
 
+## v0.8.12 · 2026-12-15 · El mundo en lenguajes: más África
+
+- Ajami (lenguas africanas en letras árabes): poemas en fulfulde y glosas en tamasheq, bambara y songhay de la biblioteca Mamma Haidara de Tombuctú (Hill Museum & Manuscript Library, 2024; sin fecha, va a la lista de usos sin fecha); el poema de la mezquita de Touba en wolofal, 1647 versos escritos entre 1932 y 1963 por Serigne Moussa Ka (African Ajami Library, Boston University, dir. Fallou Ngom).
+- Líbico: la inscripción bilingüe líbico-púnica de Dougga, la única inscripción líbica fechada con bastante seguridad (139 a. C.), clave para descifrar en parte el alfabeto líbico-bereber, del que vienen los tifinagh tuaregs (Casajus). El númida queda sin clasificar, como en Glottolog.
+- Meroítico: lengua del reino de Kush, escrita en dos escrituras propias entre el siglo III a. C. y el IV d. C.; más de dos mil inscripciones que se leen, aunque la lengua solo se entiende en parte (Rilly, 2016 y 2021; Rilly y de Voogt). Entra en «Otras lenguas, otras vidas».
+- Amárico: los «cantos reales» en amárico antiguo, copiados a finales del siglo XVI o comienzos del XVII; los textos en amárico se atestiguan desde hacia el siglo XVI (Nosnitsin, Universidad de Hamburgo, 2020). Cuándo se compusieron esos cantos queda como pregunta abierta.
+- Familias y lenguas nuevas con Glottolog 5.4: fula, wolof, bereberes, númida, meroítico, amárico.
+
 ## v0.8.11 · 2026-12-15 · El mundo en lenguajes: África se escribe
 
 - Lenguas de África con usos fechados en el mapa del capítulo, cada uno con fuente académica o de archivo:

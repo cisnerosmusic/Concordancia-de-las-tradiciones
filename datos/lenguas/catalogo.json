@@ -544,6 +544,104 @@
    "enlace": "https://digital.soas.ac.uk/YORUBA",
    "licencia": "obra de 1843 en dominio público; ficha de catálogo de SOAS",
    "consulta": "2026-12-15"
+  },
+  {
+   "id": "hmml-haidara",
+   "autoria": "Hill Museum & Manuscript Library",
+   "titulo": "Cataloging progress on the Mamma Haidara Library, in Tombouctou, Mali",
+   "edicion": "HMML, noticias de colecciones, 18 de marzo de 2024",
+   "anio": 2024,
+   "enlace": "https://hmml.org/collections/news/cataloging-progress-on-the-mamma-haidara-library-in-tombouctou-mali/",
+   "licencia": "derechos reservados: se cita y se resume",
+   "consulta": "2026-12-15"
+  },
+  {
+   "id": "ngom-wolofal",
+   "autoria": "Ngom, Fallou (dir.)",
+   "titulo": "Poem of the Mosque of Touba (Wolofalu Jumaa ji), de Serigne Moussa Ka",
+   "edicion": "African Ajami Library, Boston University (EAP 334, Endangered Archives Programme)",
+   "anio": {
+    "desconocido": "la ficha no da el año de publicación en línea"
+   },
+   "enlace": "https://sites.bu.edu/nehajami/the-four-languages/wolof/wolof-manuscripts/wolofalu-jumaa-ji",
+   "licencia": "derechos reservados: se cita y se resume",
+   "consulta": "2026-12-15"
+  },
+  {
+   "id": "ngom-wolof",
+   "autoria": "Ngom, Fallou (dir.)",
+   "titulo": "Wolof",
+   "edicion": "African Ajami Library, Boston University",
+   "anio": {
+    "desconocido": "la página no da el año"
+   },
+   "enlace": "https://sites.bu.edu/nehajami/the-four-languages/wolof",
+   "licencia": "derechos reservados: se cita y se resume",
+   "consulta": "2026-12-15"
+  },
+  {
+   "id": "casajus-libico",
+   "autoria": "Casajus, Dominique",
+   "titulo": "Déchiffrages. Quelques réflexions sur l'écriture libyco-berbère",
+   "edicion": "HAL-SHS, halshs-00560045 (resumen en inglés)",
+   "anio": {
+    "desconocido": "la página de HAL consultada no da el año de la publicación original"
+   },
+   "enlace": "https://halshs.archives-ouvertes.fr/halshs-00560045",
+   "licencia": "derechos reservados: se cita y se resume",
+   "consulta": "2026-12-15"
+  },
+  {
+   "id": "casajus-viena",
+   "autoria": "Casajus, Dominique",
+   "titulo": "Resumen de su conferencia en la Universidad de Viena (programa del 24 de mayo de 2018)",
+   "edicion": "Universität Wien, Institut für Kultur- und Sozialanthropologie",
+   "anio": 2018,
+   "enlace": "https://mc.univie.ac.at/fileadmin/user_upload/i_ksa/PDFs/Veranstaltungen/Programm_Casajus.pdf",
+   "licencia": "derechos reservados: se cita y se resume",
+   "consulta": "2026-12-15"
+  },
+  {
+   "id": "rilly2016",
+   "autoria": "Rilly, Claude",
+   "titulo": "Meroitic",
+   "edicion": "UCLA Encyclopedia of Egyptology (ed. Julie Stauder-Porchet, Andréas Stauder y Willeke Wendrich)",
+   "anio": 2016,
+   "enlace": "https://escholarship.org/uc/item/3128r3sw",
+   "licencia": "derechos reservados: se cita y se resume",
+   "consulta": "2026-12-15"
+  },
+  {
+   "id": "rilly-devoogt2012",
+   "autoria": "Rilly, Claude; de Voogt, Alex",
+   "titulo": "The Meroitic Language and Writing System",
+   "edicion": "Cambridge: Cambridge University Press (extracto del capítulo 1)",
+   "anio": {
+    "desconocido": "el extracto consultado no da el año"
+   },
+   "enlace": "https://assets.cambridge.org/97811070/08663/excerpt/9781107008663_excerpt.pdf",
+   "licencia": "derechos reservados: se cita y se resume",
+   "consulta": "2026-12-15"
+  },
+  {
+   "id": "rilly2021",
+   "autoria": "Rilly, Claude",
+   "titulo": "Meroitic Language and Script",
+   "edicion": "HAL-SHS (ficha en isidore.science)",
+   "anio": 2021,
+   "enlace": "https://isidore.science/document/10670/1.qrl8u3",
+   "licencia": "derechos reservados: se cita y se resume",
+   "consulta": "2026-12-15"
+  },
+  {
+   "id": "nosnitsin2020",
+   "autoria": "Nosnitsin, Denis",
+   "titulo": "Amharic (diapositivas de la Hamburg Summer School in Ethiopian and Eritrean Studies)",
+   "edicion": "Universität Hamburg, Asien-Afrika-Institut, 24 de septiembre de 2020",
+   "anio": 2020,
+   "enlace": "https://www.aai.uni-hamburg.de/en/ethiostudies/team/nosnitsin/publications/amharic-2020.pdf",
+   "licencia": "derechos reservados: se cita y se resume",
+   "consulta": "2026-12-15"
   }
  ],
  "geometrias": [
@@ -937,6 +1035,71 @@
     "soas-crowther"
    ],
    "nota": "País yoruba, como referencia; el libro se imprimió en Londres."
+  },
+  {
+   "id": "tombuctu",
+   "tipo": "punto",
+   "coords": [
+    -3.0,
+    16.77
+   ],
+   "precision": "aproximada",
+   "fuentes": [
+    "hmml-haidara"
+   ],
+   "nota": "Tombuctú (Malí)."
+  },
+  {
+   "id": "touba",
+   "tipo": "punto",
+   "coords": [
+    -15.88,
+    14.86
+   ],
+   "precision": "aproximada",
+   "fuentes": [
+    "ngom-wolofal"
+   ],
+   "nota": "Touba (Senegal), ciudad santa de la Muridiyya."
+  },
+  {
+   "id": "dougga",
+   "tipo": "punto",
+   "coords": [
+    9.22,
+    36.42
+   ],
+   "precision": "aproximada",
+   "fuentes": [
+    "casajus-viena"
+   ],
+   "nota": "Dougga (Thugga, Túnez)."
+  },
+  {
+   "id": "meroe",
+   "tipo": "punto",
+   "coords": [
+    33.73,
+    16.93
+   ],
+   "precision": "aproximada",
+   "fuentes": [
+    "rilly2016"
+   ],
+   "nota": "Meroe (Sudán), capital del reino de Kush; las inscripciones aparecen en todo el norte del Sudán."
+  },
+  {
+   "id": "corte-etiope",
+   "tipo": "punto",
+   "coords": [
+    39.5,
+    11.7
+   ],
+   "precision": "generalizada",
+   "fuentes": [
+    "nosnitsin2020"
+   ],
+   "nota": "Tierras altas de Etiopía, como referencia de la corte itinerante."
   }
  ],
  "escrituras": [],
@@ -2307,6 +2470,148 @@
      "nota": "Glottolog fecha su última documentación en 1915. La Universidad de Ciudad del Cabo habla de la lengua perdida de un pueblo |xam destruido."
     }
    ]
+  },
+  {
+   "id": "fula",
+   "nombre": "Fula (fulfulde, pulaar)",
+   "modalidad": "oral",
+   "nivel": "rama",
+   "padre": "atlantico-congo",
+   "externos": {
+    "glottolog": "fula1264",
+    "iso639_3": "ful"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
+   },
+   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios."
+  },
+  {
+   "id": "wolof",
+   "nombre": "Wolof",
+   "modalidad": "oral",
+   "nivel": "lengua",
+   "padre": "atlantico-congo",
+   "externos": {
+    "glottolog": "nucl1347",
+    "iso639_3": "wol"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
+   },
+   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios."
+  },
+  {
+   "id": "bereberes",
+   "nombre": "Lenguas bereberes",
+   "modalidad": "oral",
+   "nivel": "rama",
+   "padre": "afroasiatica",
+   "externos": {
+    "glottolog": "berb1260"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
+   }
+  },
+  {
+   "id": "numidio",
+   "nombre": "Númida (líbico antiguo)",
+   "modalidad": "oral",
+   "nivel": "sin_clasificar",
+   "padre": null,
+   "externos": {
+    "glottolog": "numi1241",
+    "iso639_3": "nxm"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
+   },
+   "nota": "Glottolog lo deja sin clasificar. Se escribía con el alfabeto líbico-bereber; si era una forma antigua de bereber o su antecesora se discute."
+  },
+  {
+   "id": "meroitico",
+   "nombre": "Meroítico",
+   "modalidad": "oral",
+   "nivel": "sin_clasificar",
+   "padre": null,
+   "externos": {
+    "glottolog": "mero1237",
+    "iso639_3": "xmr"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
+   },
+   "estados": [
+    {
+     "estado": "viva",
+     "intervalo": {
+      "desconocido": "según Rilly, fue la lengua de la élite en los tres reinos sucesivos de Kush desde hacia el 2000 a. C., mucho antes de escribirse"
+     },
+     "fuentes": [
+      "rilly2021"
+     ]
+    },
+    {
+     "estado": "culta",
+     "intervalo": {
+      "desde": -250,
+      "hasta": 350,
+      "aprox": true
+     },
+     "fuentes": [
+      "rilly2016",
+      "rilly-devoogt2012"
+     ],
+     "nota": "Se escribe desde la segunda mitad del siglo III a. C. hasta el siglo IV d. C., en dos escrituras propias: una cursiva y otra jeroglífica, esta para sustituir a los jeroglíficos egipcios en los templos. Se conocen más de dos mil inscripciones; se leen los signos, pero la lengua solo se entiende en parte."
+    },
+    {
+     "estado": "extinta",
+     "intervalo": {
+      "desde": 450,
+      "hasta": "hoy",
+      "aprox": true
+     },
+     "fuentes": [
+      "rilly2021"
+     ]
+    }
+   ],
+   "nota": "Glottolog no la asigna a ninguna familia; según Rilly, la familia a la que pertenece se discutió hasta hace poco."
+  },
+  {
+   "id": "amarico",
+   "nombre": "Amárico",
+   "modalidad": "oral",
+   "nivel": "lengua",
+   "padre": "etiopica",
+   "externos": {
+    "glottolog": "amha1245",
+    "iso639_3": "amh"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
+   },
+   "enlaces": [],
+   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Lengua de la corte etíope (lǝssāna nǝguś, «lengua del rey»); hoy, lengua de comunicación de Etiopía."
   }
  ],
  "usos": [
@@ -3005,6 +3310,96 @@
     "soas-crowther"
    ],
    "nota": "Vocabulary of the Yoruba language (Londres, Church Missionary Society, 1843), de Samuel Crowther, misionero yoruba."
+  },
+  {
+   "id": "ajami-tombuctu",
+   "lengua": "fula",
+   "comunidad": "Letrados de Tombuctú (biblioteca Mamma Haidara)",
+   "funcion": "culto",
+   "lugar": "tombuctu",
+   "intervalo": {
+    "desconocido": "la fuente no fecha estos manuscritos"
+   },
+   "evidencia": "manuscrito",
+   "certeza": "h",
+   "fuentes": [
+    "hmml-haidara"
+   ],
+   "nota": "Ajami: lenguas africanas escritas con letras árabes. En la biblioteca hay poemas en fulfulde en alabanza del Profeta y glosas en tamasheq, bambara y songhay."
+  },
+  {
+   "id": "wolofal-touba",
+   "lengua": "wolof",
+   "comunidad": "Serigne Moussa Ka, poeta de la Muridiyya",
+   "funcion": "literatura",
+   "lugar": "touba",
+   "intervalo": {
+    "desde": 1932,
+    "hasta": 1963
+   },
+   "evidencia": "manuscrito",
+   "certeza": "h",
+   "fuentes": [
+    "ngom-wolofal",
+    "ngom-wolof"
+   ],
+   "nota": "Poema de la mezquita de Touba: 1647 versos en wolofal (wolof en letras árabes), escritos entre 1932 y 1963 por el poeta más prolífico de la lengua. La mayor parte de lo que se conoce en wolofal lo escribieron miembros de la cofradía sufí de la Muridiyya."
+  },
+  {
+   "id": "libico-dougga",
+   "lengua": "numidio",
+   "comunidad": "Habitantes de Dougga",
+   "funcion": "otra",
+   "lugar": "dougga",
+   "intervalo": {
+    "desde": -139,
+    "hasta": -139,
+    "aprox": true
+   },
+   "evidencia": "inscripcion",
+   "certeza": "h",
+   "fuentes": [
+    "casajus-viena",
+    "casajus-libico"
+   ],
+   "nota": "Inscripción bilingüe en líbico y púnico: la única inscripción líbica fechada con bastante seguridad (139 a. C.). Gracias a las dos bilingües de Dougga se ha descifrado en parte una de las variantes del alfabeto líbico-bereber, del que derivan los tifinagh que los tuaregs siguen usando."
+  },
+  {
+   "id": "meroitico-inscripciones",
+   "lengua": "meroitico",
+   "comunidad": "Reyes, sacerdotes y escribas de Kush",
+   "funcion": "culto",
+   "lugar": "meroe",
+   "intervalo": {
+    "desde": -250,
+    "hasta": 350,
+    "aprox": true
+   },
+   "evidencia": "inscripcion",
+   "certeza": "h",
+   "fuentes": [
+    "rilly2016",
+    "rilly-devoogt2012"
+   ],
+   "nota": "Inscripciones en las dos escrituras meroíticas; la jeroglífica se creó para los textos religiosos de los templos."
+  },
+  {
+   "id": "amarico-cantos",
+   "lengua": "amarico",
+   "comunidad": "Corte real etíope",
+   "funcion": "canto",
+   "lugar": "corte-etiope",
+   "intervalo": {
+    "desde": 1580,
+    "hasta": 1620,
+    "aprox": true
+   },
+   "evidencia": "manuscrito",
+   "certeza": "d",
+   "fuentes": [
+    "nosnitsin2020"
+   ],
+   "nota": "Los «cantos reales» en amárico antiguo, copiados en un manuscrito de finales del siglo XVI o comienzos del XVII (Oxford, Bodleian, Bruce 88). Según Nosnitsin, los textos en amárico se atestiguan desde hacia el siglo XVI; se conocen unos catorce anteriores al XVIII. Cuándo se compusieron esos cantos, que alaban a reyes anteriores, es otra pregunta."
   }
  ],
  "relaciones": [

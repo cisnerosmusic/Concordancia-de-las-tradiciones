@@ -47,7 +47,7 @@ Ocho lenguas con su vida por tramos, cada tramo con su fuente consultable en lí
 
 ### África se escribe (v0.8.11)
 
-Usos fechados para lenguas africanas: vai, suajili, bamum, |xam, yoruba, manding (N’Ko). Pendiente: el ajami del hausa, el fulfulde y el wolof (manuscritos de Tombuctú y de Senegal), el tifinagh y las inscripciones líbico-bereberes, el meroítico, el amárico de hoy, las lenguas criollas de África occidental.
+Usos fechados para lenguas africanas: vai, suajili, bamum, |xam, yoruba, manding (N’Ko). En la v0.8.12 entran el ajami (fulfulde en Tombuctú, wolof en Touba), el líbico de Dougga, el meroítico y el amárico antiguo. Pendiente: el hausa en ajami (Sokoto), el tifinagh tuareg de hoy con fuente etnográfica, las lenguas criollas de África occidental, el malgache.
 
 ### Lenguas habladas del mundo (v0.8.10)
 
