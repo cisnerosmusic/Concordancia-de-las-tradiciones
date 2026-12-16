@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Buscar en el atlas · Atlas Comparado de las Culturas</title>
-<meta name="description" content="Buscador del atlas: fichas, filas de cada ficha, fuentes, escuelas de pensamiento, preguntas, textos de la Biblioteca, palabras y temas transversales.">
+<meta name="description" content="Buscador del atlas: fichas, filas de cada ficha, fuentes, escuelas de pensamiento, preguntas, textos de la Biblioteca, palabras, lenguas y temas transversales.">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 <meta name="author" content="Ernesto Cisneros Cino">
 <link rel="canonical" href="https://concordancia.ernestocisneros.art/buscar/">
@@ -20,7 +20,7 @@
 <meta property="og:site_name" content="Atlas Comparado de las Culturas">
 <meta property="og:locale" content="es_ES">
 <meta property="og:title" content="Buscar en el atlas">
-<meta property="og:description" content="Buscador del atlas: fichas, filas de cada ficha, fuentes, escuelas de pensamiento, preguntas, textos de la Biblioteca, palabras y temas transversales.">
+<meta property="og:description" content="Buscador del atlas: fichas, filas de cada ficha, fuentes, escuelas de pensamiento, preguntas, textos de la Biblioteca, palabras, lenguas y temas transversales.">
 <meta property="og:url" content="https://concordancia.ernestocisneros.art/buscar/">
 <meta property="og:image" content="https://concordancia.ernestocisneros.art/og.png">
 <meta property="og:image:width" content="1200">
@@ -28,7 +28,7 @@
 <meta property="og:image:alt" content="Atlas Comparado de las Culturas">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Buscar en el atlas">
-<meta name="twitter:description" content="Buscador del atlas: fichas, filas de cada ficha, fuentes, escuelas de pensamiento, preguntas, textos de la Biblioteca, palabras y temas transversales.">
+<meta name="twitter:description" content="Buscador del atlas: fichas, filas de cada ficha, fuentes, escuelas de pensamiento, preguntas, textos de la Biblioteca, palabras, lenguas y temas transversales.">
 <meta name="twitter:image" content="https://concordancia.ernestocisneros.art/og.png">
 <link rel="preload" href="../fonts/spectral-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../fonts/tipografias.css">
@@ -50,14 +50,14 @@
 #res{list-style:none;padding:0}#res li{border-top:1px solid var(--p2);padding:14px 0 10px;margin:0}#res h3{font-size:21px;margin:2px 0 4px}#res h3 a{text-decoration:none}
 #res p{margin:0;font-size:16px}#res li>p:last-child{color:var(--mute)}mark{background:color-mix(in srgb,#B08D57 38%,transparent);color:var(--ink);border-radius:3px;padding:0 1px}
 </style><h1>Buscar en el atlas</h1>
-<p class="resp">Busca a la vez en las 59 fichas y sus filas, las 245 fuentes, las 104 escuelas de pensamiento, la Biblioteca, las palabras y los temas transversales. No distingue mayúsculas ni tildes.</p>
+<p class="resp">Busca a la vez en las 59 fichas y sus filas, las 245 fuentes, las 104 escuelas de pensamiento, la Biblioteca, las palabras, los temas transversales y las lenguas: las 80 del capítulo «El mundo en lenguajes» y las 7828 lenguas habladas del mundo. No distingue mayúsculas ni tildes.</p>
 <form id="fb" role="search" action="./" method="get"><label for="q" class="salta">Buscar</label><input id="q" name="q" type="search" autocomplete="off" spellcheck="false" placeholder="Diluvio, Ziusudra, Gn 6:14, karma…" autofocus><button type="submit">Buscar</button></form>
 <p id="est" role="status" aria-live="polite"></p><div id="flt" role="group" aria-label="Filtrar por tipo" hidden></div><ol id="res"></ol>
 <noscript><p class="nota">El buscador necesita JavaScript. Sin él puedes recorrer las <a href="../fichas/">fichas</a>, las <a href="../fuentes/">fuentes</a> o el <a href="../llms-full.txt">texto completo</a>.</p></noscript>
 <script>
 (()=>{
-const TIPOS={k:'Caminos',f:'Fichas',r:'En las fichas',s:'Fuentes',e:'Pensamiento',q:'Preguntas',c:'Comparaciones',o:'Biblioteca',w:'Palabras',t:'Temas'};
-const PESO={k:6,f:6,e:4,s:4,q:3,c:3,o:3,w:3,t:2,r:1};
+const TIPOS={k:'Caminos',f:'Fichas',r:'En las fichas',s:'Fuentes',e:'Pensamiento',q:'Preguntas',c:'Comparaciones',o:'Biblioteca',w:'Palabras',l:'Lenguas',h:'Lenguas del mundo',t:'Temas'};
+const PESO={k:6,f:6,l:12,e:4,s:4,q:3,c:3,o:3,w:3,t:2,r:1,h:1};
 const $=s=>document.querySelector(s),inp=$('#q'),out=$('#res'),est=$('#est'),flt=$('#flt');
 // minúsculas, sin tildes ni puntos vocálicos; el resultado conserva la longitud del original para poder resaltar
 const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f\u0591-\u05c7\u0610-\u061a\u064b-\u065f\u0670\u02be\u02bf\u02bc\u2019\u02b9]/g,'').toLowerCase();
@@ -86,12 +86,21 @@ function puntua(d,toks){
     else if(re.test(d.S))v=3;
     else if(re.test(d.X))v=2;
     else if(d.N.includes(t)||d.K.includes(t)||d.S.includes(t)||d.X.includes(t))v=0.3;
-    if(!v)return 0;p+=v}
-  return p+PESO[d.t]*0.5}
+    if(!v||(d.t==='h'&&v<8))return 0;p+=v}
+  return (p+PESO[d.t]*0.5)*(d.t==='h'?.8:1)}
+// las 7828 lenguas habladas del mundo se cargan aparte, la primera vez que se busca algo
+let MUNDO=null,GCAT=new Set();
+function mundo(){if(MUNDO)return;MUNDO=[];
+  Promise.all([fetch('../datos/lenguas/arbol.json').then(r=>r.json()),fetch('../datos/lenguas/hablantes.json').then(r=>r.json())]).then(([A,H])=>{
+    const N=A.N,raiz=i=>{while(N[i][2]>=0)i=N[i][2];return i},cifra=n=>n>=1e6?(n/1e6).toLocaleString('es',{maximumFractionDigits:n>=1e8?0:1})+' millones de hablantes':n.toLocaleString('es')+' hablantes';
+    N.forEach((x,i)=>{if(x.length!==5||GCAT.has(x[0]))return;const es=H.E[x[0]],h=H.H[x[0]],n=es||x[1],s=A.R[x[3]][1]+' · '+N[raiz(i)][1],t=(es&&es!==x[1]?'Glottolog: '+x[1]+'. ':'')+(x[4]?A.aes[x[4]]+'. ':'')+(h?(h[0]?'≈ '+cifra(h[0]):'ningún hablante')+(h[1]?' ('+h[1]+')':'')+'.':'');
+      MUNDO.push({t:'h',n,s,x:t,u:'lenguas/habladas/'+A.R[x[3]][0]+'/#'+x[0],N:norm(n),S:norm(s),X:'',K:norm(x[1]+' '+x[0])})});
+    D=D.concat(MUNDO);if(inp.value.trim())buscar()}).catch(()=>{})}
 function buscar(){
   const q=inp.value.trim(),toks=norm(q).split(/[\s,;()«»"]+/).filter(t=>t.length>0);
   const u=new URL(location);if(q)u.searchParams.set('q',q);else u.searchParams.delete('q');history.replaceState(null,'',u);
-  if(!toks.length){out.innerHTML='';est.textContent='Escribe un nombre, una palabra o una referencia (por ejemplo «diluvio», «Ziusudra», «Gn 6:14» o «karma»).';flt.hidden=true;return}
+  if(!toks.length){out.innerHTML='';est.textContent='Escribe un nombre, una palabra o una referencia (por ejemplo «diluvio», «Ziusudra», «Gn 6:14», «karma» o «quechua»).';flt.hidden=true;return}
+  mundo();
   const r=[],cuenta={};
   for(const d of D){const p=puntua(d,toks);if(p){r.push([p,d]);cuenta[d.t]=(cuenta[d.t]||0)+1}}
   r.sort((a,b)=>b[0]-a[0]);
@@ -107,14 +116,14 @@ $('#fb').addEventListener('submit',e=>{e.preventDefault();buscar()});
 const q0=new URLSearchParams(location.search).get('q');if(q0)inp.value=q0;
 est.textContent='Cargando el índice…';
 fetch('../buscador.json').then(r=>r.json()).then(j=>{
-  D=j.d.map(([t,n,s,x,k,u])=>({t,n,s,x,u,N:norm(n),S:norm(s),X:norm(x),K:norm(k)}));buscar()})
+  D=j.d.map(([t,n,s,x,k,u])=>({t,n,s,x,u,N:norm(n),S:norm(s),X:norm(x),K:norm(k)}));GCAT=new Set(j.g||[]);buscar()})
  .catch(()=>{est.textContent='No se pudo cargar el índice de búsqueda.'});
 document.addEventListener('keydown',e=>{if(e.key==='/'&&document.activeElement!==inp){e.preventDefault();inp.focus()}});
 })();
 </script>
 
 </main>
-<footer class="pie"><div class="in"><p>Atlas Comparado de las Culturas · v0.8.20 · borrador en verificación · actualizado el <time datetime="2026-12-15">15 de diciembre de 2026</time>.</p>
+<footer class="pie"><div class="in"><p>Atlas Comparado de las Culturas · v0.8.21 · borrador en verificación · actualizado el <time datetime="2026-12-15">15 de diciembre de 2026</time>.</p>
 <p>© 2026 <a href="../acerca/">Ernesto Cisneros Cino</a> · <a href="https://creativecommons.org/licenses/by/4.0/deed.es" rel="license">CC BY 4.0</a> (obra del proyecto; algunos textos de terceros solo admiten uso no comercial: <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones/blob/main/LICENCIAS.md">licencias</a>) · <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones">Repositorio</a> · <a href="../llms.txt">llms.txt</a></p></div></footer>
 </body>
 </html>

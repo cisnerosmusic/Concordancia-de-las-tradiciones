@@ -1,6 +1,6 @@
 # Atlas Comparado de las Culturas: texto completo
 
-Versión 0.8.20 (2026-12-15). Autor: Ernesto Cisneros Cino. Licencia de la obra del proyecto: CC BY 4.0. Fuente: https://concordancia.ernestocisneros.art
+Versión 0.8.21 (2026-12-15). Autor: Ernesto Cisneros Cino. Licencia de la obra del proyecto: CC BY 4.0. Fuente: https://concordancia.ernestocisneros.art
 
 Este archivo reúne solo la obra del proyecto (fichas, fuentes, escuelas, preguntas y comparaciones): no reproduce los textos de terceros de uso no comercial. Las menciones del Talmud, el Documento de Damasco o el Zhuangzi que aparecen aquí son referencias y resúmenes del proyecto, no esos textos.
 
@@ -2508,6 +2508,449 @@ Cautela: No es la misma «verdad»: unas son conocimiento racional, otras revela
 Han Fei, Maquiavelo, Ibn Jaldún y Hobbes analizan el poder sin idealizarlo: sus mecanismos, su conservación y sus fundamentos sociales.
 
 Cautela: Cuatro contextos sin relación entre sí; Maquiavelo y Hobbes no conocieron a los otros dos.
+
+# El mundo en lenguajes
+
+Clasificación según Glottolog 5.4; cada tramo y cada uso lleva su fuente. Certeza: documentado, discutido, inferido o tradición.
+
+## Geʽez
+
+URL: https://concordancia.ernestocisneros.art/lenguas/geez/
+
+Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Glottolog la marca como extinta.
+
+- Viva, fecha sin precisar (se escribe desde la Antigüedad tardía; no se sabe desde cuándo se hablaba).
+- Lengua culta o escrita, hacia 1000–hoy. Deja de hablarse hacia el año 1000, según Tropper y Hasselbach-Andee; otros autores lo adelantan al final de Aksum. Sigue siendo la lengua de la literatura cristiana etíope durante siglos; hoy es, sobre todo, la lengua de la liturgia de las iglesias de Etiopía y Eritrea.
+- hacia 400–600 (traducción, Cristianos del reino de Aksum): Traducción hecha probablemente desde el griego; su fecha se discute. Es la única lengua en que el libro se conserva completo. Nickelsburg 2001, Charles 1912 [discutido]
+- fecha sin precisar (no se sabe desde cuándo forma parte del canon; lo forma hoy) (otra, Iglesia ortodoxa etíope Tewahedo): Libro del canon bíblico de la Iglesia etíope, que lo ha conservado y copiado en geʽez. Charles 1912, Nickelsburg 2001 [documentado]
+
+## Arameo de los manuscritos de Qumrán
+
+URL: https://concordancia.ernestocisneros.art/lenguas/arameo-qumran/
+
+Glottolog trata el arameo como una familia y no da un código propio para esta variedad literaria.
+
+- hacia 300 a. C.–1 a. C. (composición, Círculos judíos de la época del Segundo Templo de los que salió la literatura de Enoc): 1 Enoc reúne cinco libros de épocas distintas; el más antiguo, el Libro de los Vigilantes, es del siglo III a. C. La mayoría de los especialistas cree que se compusieron en arameo; para algunas partes se ha propuesto el hebreo. Nickelsburg 2001, Milik 1976 [discutido]
+- hacia 200 a. C.–1 a. C. (lectura y copia, Comunidad de Qumrán): Copias arameas de cuatro de los cinco libros; falta el de las Parábolas. Milik 1976 [documentado]
+
+## Griego antiguo (jónico-ático y koiné)
+
+URL: https://concordancia.ernestocisneros.art/lenguas/griego-antiguo/
+
+Glottolog incluye la koiné bajo el griego antiguo jónico-ático.
+
+- fecha sin precisar (la fecha de la traducción griega se discute) (traducción, Lectores judíos y cristianos de lengua griega): Se conserva en parte: el códice de Panópolis trae los capítulos 1 a 32. Charles 1912, Bouriant 1892 [documentado]
+
+## Copto
+
+URL: https://concordancia.ernestocisneros.art/lenguas/copto/
+
+Última etapa de la lengua egipcia, escrita con un alfabeto tomado del griego. Glottolog la marca como extinta.
+
+- Viva, hacia 250–1400. Lengua hablada preferida de Egipto entre 250 y 700, según el cuadro de Peust; desde 700 convive con el árabe hablado. Cuándo dejó de hablarse es discutido: O'Leary lo sitúa en los siglos XIII y XIV; testimonios de fiabilidad dudosa lo alargan hasta el XVII en el Alto Egipto.
+- Solo para el rito, hacia 1400–hoy. Se extingue como lengua hablada y sigue hasta hoy como lengua litúrgica de la Iglesia copta; Peust compara su papel con el del latín en la Iglesia católica.
+- hacia 1400–hoy (culto, Iglesia ortodoxa copta): Lengua de la liturgia. Peust 1999 [documentado]
+
+## Siríaco clásico
+
+URL: https://concordancia.ernestocisneros.art/lenguas/siriaco/
+
+Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Glottolog lo marca como extinto y usado solo como segunda lengua.
+
+- Viva, hacia 1–900. Surge como dialecto arameo propio de Edesa a comienzos del siglo I; en el siglo IX el árabe empieza a sustituirlo en el habla popular.
+- Lengua culta o escrita, hacia 900–hoy. Su papel se reduce poco a poco al de lengua litúrgica y de estudio. Otras variedades arameas se siguen hablando, pero no son el siríaco clásico.
+- hacia 1–900 (lectura y copia, Cristianos de Edesa y Osroene): El dialecto de Edesa, que ya tenía carácter literario, se convierte en la lengua litúrgica y literaria de los cristianos de lengua aramea. Draguet [documentado]
+
+## Hebreo
+
+URL: https://concordancia.ernestocisneros.art/lenguas/hebrea/
+
+Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Glottolog separa el hebreo antiguo del moderno (hebr1245).
+
+- Viva, fecha sin precisar (se habla desde la Antigüedad; las cartas de la revuelta de Bar Kojba (132–135) aún muestran el hebreo misnaico como lengua hablada).
+- Lengua culta o escrita, hacia 135–1880. Tras la derrota de la revuelta de Bar Kojba, el hebreo misnaico queda solo como lengua literaria; sigue siendo la lengua de la oración y del estudio. Si el hebreo misnaico llegó a hablarse es una cuestión debatida: Abraham Geiger sostuvo que fue siempre una lengua artificial.
+- Revitalizada, hacia 1880–hoy. Vuelve a hablarse entre finales del siglo XIX y comienzos del XX, con Eliezer Ben-Yehuda (1858–1922) como pionero; hoy es la lengua oficial de Israel.
+
+## Avéstico
+
+URL: https://concordancia.ernestocisneros.art/lenguas/avestico/
+
+Glottolog lo marca como extinto y usado solo como segunda lengua.
+
+- Viva, hacia 1500 a. C.–500 a. C.. El avéstico antiguo de los Gathas se fecha, probablemente, hacia la época de los himnos védicos más antiguos (mediados del II milenio a. C.); el avéstico reciente se hablaría en la primera mitad del I milenio a. C. Los textos no contienen alusiones históricas: no pueden fecharse con exactitud.
+- Solo para el rito, fecha sin precisar (no se sabe cuándo dejó de hablarse; hoy se recita en la liturgia). En la India, los sacerdotes zoroastrianos (parsis) siguen celebrando el Yasna con regularidad y recitan sus textos de memoria.
+- fecha sin precisar (se observa hoy; no se sabe desde cuándo se recita así) (recitación, Sacerdotes zoroastrianos (parsis) de la India): El Yasna y el Vīdēvdād se siguen celebrando con regularidad; los textos se recitan de memoria dentro del rito, no se leen de un libro. Cantera 2022 [documentado]
+
+## Sánscrito
+
+URL: https://concordancia.ernestocisneros.art/lenguas/sanscrito/
+
+Sin línea de vida por ahora: falta una fuente académica consultable para fechar sus tramos. Glottolog lo marca como extinto.
+
+
+## Pali
+
+URL: https://concordancia.ernestocisneros.art/lenguas/pali/
+
+Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Glottolog la marca como extinta y usada solo como segunda lengua.
+
+- Lengua culta o escrita, hacia 100 a. C.–hoy. Según Von Hinüber, el pali es una lengua artificial que nunca fue la lengua hablada de ninguna región de la India, aunque no es una lengua «muerta». La tradición theravāda sitúa la puesta por escrito del canon en Sri Lanka en el siglo I a. C. Hoy lo usa la escuela theravāda en Sri Lanka y el Sudeste Asiático.
+- hacia 100 a. C.–1 a. C. (composición, Monjes theravāda de Sri Lanka): Según la tradición theravāda, el canon se pone por escrito cuando desastres diezmaron a los monjes y amenazaban la transmisión oral. Hinüber [tradición]
+
+## Latín
+
+URL: https://concordancia.ernestocisneros.art/lenguas/latin/
+
+Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Glottolog lo marca como extinto; lengua de trabajo de los documentos oficiales de la Santa Sede.
+
+- Viva, fecha sin precisar (la lengua de Roma se transformó poco a poco en las lenguas romances; cuándo dejó de ser lengua materna es discutido).
+- Lengua culta o escrita, fecha sin precisar (no se fija aquí desde cuándo; sigue hoy como lengua de trabajo de la Santa Sede). En 1963 el Concilio Vaticano II ordena conservar el latín en los ritos latinos y permite dar más espacio a la lengua materna en la misa y los sacramentos (artículos 36 y 54).
+- 1963–hoy (culto, Iglesia católica de rito latino): Desde la constitución Sacrosanctum Concilium (4 de diciembre de 1963), el latín se conserva en los ritos latinos y la lengua materna gana espacio en la misa. Concilio Vaticano II 1963 [documentado]
+
+## Eslavo eclesiástico
+
+URL: https://concordancia.ernestocisneros.art/lenguas/eslavo-eclesiastico/
+
+Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Glottolog lo marca como extinto y usado solo como segunda lengua.
+
+- Lengua culta o escrita, hacia 863–1700. Lo crean Cirilo y Metodio en el siglo IX para traducir los textos de la liturgia; el año 1100 separa por convención el eslavo eclesiástico antiguo del posterior, lengua literaria de varios pueblos eslavos hasta el siglo XVIII. Nunca fue una lengua hablada.
+- Solo para el rito, hacia 1700–hoy. Sigue siendo la lengua litúrgica de la mayoría de las iglesias ortodoxas eslavas.
+- 863–869 (traducción, Misión de Cirilo y Metodio): En 863 el príncipe Rastislav pide misioneros a Bizancio; Cirilo crea un alfabeto (el glagolítico) y empieza a traducir textos litúrgicos. Muere en 869; Metodio continúa la obra. Encyclopedia of Ukraine, The Columbia Encyclopedia [documentado]
+
+## Yoruba
+
+URL: https://concordancia.ernestocisneros.art/lenguas/yoruba/
+
+Lengua viva del suroeste de Nigeria y del sur de Benín; Glottolog no la considera en peligro.
+
+- 1843 (enseñanza, Samuel Ajayi Crowther, misionero yoruba): Vocabulary of the Yoruba language (Londres, Church Missionary Society, 1843), de Samuel Crowther, misionero yoruba. SOAS University of London 1843 [documentado]
+
+## Lucumí
+
+URL: https://concordancia.ernestocisneros.art/lenguas/lucumi/
+
+Glottolog la marca como extinta y usada solo como segunda lengua. Fernando Ortiz la identificó con el yoruba en 1906 (Los negros brujos), según Villepastour.
+
+- Viva, hacia 1750–1940. Lengua de africanos esclavizados llegados a Cuba, no antes. Según Lovejoy, los rasgos básicos de la cultura lucumí se asientan en Cuba a mediados y finales del siglo XVIII y se refuerzan con la llegada masiva de hablantes de yoruba durante el hundimiento del imperio de Oyo (hacia 1817–1836). A más tardar en los años cuarenta del siglo XX ya no se hablaba (Villepastour).
+- Solo para el rito, hacia 1940–hoy. Queda como un léxico memorizado para hablar con los orishas en rezos, cantos y ensalmos; casi nunca sirve para hablar con otras personas. Villepastour discute que se la describa como un dialecto del yoruba hablado en Cuba.
+- hacia 1817–1836 (conversación, Africanos esclavizados de habla yoruba (lucumíes)): Llegada masiva de hablantes de yoruba a Cuba durante el hundimiento del imperio de Oyo, que reforzó una cultura lucumí ya asentada desde el siglo XVIII. Lovejoy 2012 [documentado]
+- hacia 1940–hoy (culto, Practicantes de la Regla de Ocha (santería)): Rezos, cantos y ensalmos dirigidos a los orishas. Villepastour 2021 [documentado]
+- fecha sin precisar (observado en el trabajo de campo de Wirtz, publicado en 2007) (culto, Santeros de Santiago de Cuba): En el habla ritual conviven dos registros marcados, el «lucumí» y el «bozal». Wirtz los estudia como una memoria hecha lenguaje: traen al presente la voz de los antepasados y de los orishas. Wirtz 2007, Wirtz 2007 [documentado]
+
+## Náhuatl clásico
+
+URL: https://concordancia.ernestocisneros.art/lenguas/nahuatl-clasico/
+
+Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios.
+
+- 1577 (composición, Bernardino de Sahagún y sus colaboradores nahuas): El Códice Florentino, fechado en 1577 y conservado en Florencia. En cada página, el texto náhuatl va en una columna y la versión castellana de Sahagún, en la otra. Biblioteca del Congreso de los Estados Unidos 1577, Getty Research Institute [documentado]
+
+## Kʼicheʼ (quiché)
+
+URL: https://concordancia.ernestocisneros.art/lenguas/kiche/
+
+Lengua viva de Guatemala.
+
+- hacia 1700–1703 (traducción, Francisco Ximénez, párroco dominico de Chichicastenango): Copia en quiché y traducción al castellano del Popol Vuh: el manuscrito más antiguo que se conserva, junto con una gramática de tres lenguas mayas. Newberry Library [documentado]
+
+## Massachusett (wampanoag, wôpanâak)
+
+URL: https://concordancia.ernestocisneros.art/lenguas/massachusett/
+
+Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. La Biblia que se imprimió para evangelizar en esta lengua es hoy la herramienta principal para volver a hablarla.
+
+- Viva, fecha sin precisar (lengua de los pueblos del sur de Nueva Inglaterra antes de la llegada de los colonos ingleses).
+- Extinta, fecha sin precisar (decae tras la llegada de los peregrinos del Mayflower y se extingue en el siglo XIX). Glottolog fecha su última documentación en 1875.
+- Revitalizada, 1993–hoy. En 1993 la lingüista Jessie Little Doe Baird funda el Wôpanâak Language Reclamation Project, que usa la Biblia de Eliot y documentos de archivo para devolver la lengua a los hogares wampanoag.
+- 1660–1663 (traducción, John Eliot, misionero puritano): La Biblia de Eliot (Mamusse Wunneetupanatamwe Up-Biblum God), la primera Biblia impresa en América del Norte en cualquier lengua. Biblioteca del Congreso de los Estados Unidos 2024 [documentado]
+- 1993–hoy (enseñanza, Pueblo wampanoag (Wôpanâak Language Reclamation Project)): La lengua vuelve a enseñarse en las familias wampanoag a partir de la Biblia de Eliot y de documentos de archivo. Biblioteca del Congreso de los Estados Unidos 2024 [documentado]
+
+## Cheroqui
+
+URL: https://concordancia.ernestocisneros.art/lenguas/cheroqui/
+
+Lengua viva.
+
+- 1821–1828 (lectura y copia, Nación cheroqui): Sequoyah completa en 1821 un silabario de 86 signos; el consejo cheroqui lo adopta oficialmente y en 1828 aparece en New Echota el Cherokee Phoenix, periódico bilingüe en cheroqui e inglés. National Park Service (Kennesaw Mountain), Hunter Library [documentado]
+
+## Guaraní paraguayo
+
+URL: https://concordancia.ernestocisneros.art/lenguas/guarani-paraguayo/
+
+Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Lengua viva y oficial del Paraguay.
+
+- 1992–hoy (administración, República del Paraguay): La Constitución de 1992 declara al Paraguay país pluricultural y bilingüe: el guaraní es lengua oficial junto al castellano (artículo 140). Verón señala que en la práctica su uso oficial avanza despacio. República del Paraguay 1992, Verón 2017 [documentado]
+
+## Maya epigráfico (maya clásico)
+
+URL: https://concordancia.ernestocisneros.art/lenguas/maya-epigrafico/
+
+Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios.
+
+- Lengua culta o escrita, 200–900. Glottolog fecha su documentación entre el 200 y el 900. Según Houston, Robertson y Stuart, casi todas las inscripciones están escritas en una sola lengua de prestigio de la rama chʼol.
+- Extinta, hacia 900–hoy.
+- 200–900 (lectura y copia, Escribas de las cortes mayas): Inscripciones en la lengua de prestigio de los textos clásicos. Hammarström, Houston 2000 [documentado]
+
+## Mapudungun
+
+URL: https://concordancia.ernestocisneros.art/lenguas/mapudungun/
+
+Lengua viva del pueblo mapuche, en Chile y la Argentina.
+
+- 1606 (enseñanza, Luis de Valdivia, misionero jesuita): Arte y gramatica general de la lengua que corre en todo el Reyno de Chile, con un vocabulario y un confesionario en mapudungun para los misioneros de la Araucanía; reeditada en 1684. Biblioteca Nacional de Chile [documentado]
+
+## Tupinambá (tupí antiguo)
+
+URL: https://concordancia.ernestocisneros.art/lenguas/tupinamba/
+
+Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios.
+
+- Viva, 1524–1798. Años en que Glottolog la documenta; la lengua es anterior a 1524.
+- Extinta, hacia 1798–hoy.
+- 1595 (enseñanza, José de Anchieta, jesuita): Arte de grammatica da lingoa mais usada na costa do Brasil (Coimbra, 1595): la única gramática publicada en el Brasil colonial durante el siglo XVI, según Rodrigues. Rodrigues [documentado]
+
+## Navajo (diné bizaad)
+
+URL: https://concordancia.ernestocisneros.art/lenguas/navajo/
+
+Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Lengua viva del pueblo navajo (diné).
+
+- 1942–1945 (otra, Marines navajos (Code Talkers)): El 4 de mayo de 1942 juran en Fort Wingate los primeros 29 reclutas navajos; el programa de código en navajo del Cuerpo de Marines se crea en septiembre de 1942. Al acabar la guerra, en 1945, los code talkers navajos pasaban de 400. National Archives at Riverside, Marine Corps History Division, U.S. Navy [documentado]
+
+## Taíno
+
+URL: https://concordancia.ernestocisneros.art/lenguas/taino/
+
+Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios.
+
+- Viva, fecha sin precisar (la hablaban los taínos de las Antillas Mayores a la llegada de los europeos).
+- Extinta, fecha sin precisar (Glottolog la da por extinta; registra su última documentación en 1875).
+- 1492–1495 (otra, Antonio de Nebrija, lexicógrafo): «Canoa», palabra taína, entra en el Vocabulario español-latino de Nebrija: la primera voz americana de un diccionario. La fecha del Vocabulario se discute (1492, o 1494–1495). Sánchez Salor 2019 [discutido]
+
+## Vai
+
+URL: https://concordancia.ernestocisneros.art/lenguas/vai/
+
+Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Lengua viva de Liberia y Sierra Leona.
+
+- hacia 1833–hoy (lectura y copia, Momolu Duwalu Bukele y otros vai): Hacia 1833 Bukele crea un silabario para el vai; contaba que le llegó en un sueño. Es el más antiguo de los silabarios mande; hay documentos en vai casi año por año desde la década de 1830. Tuchscherer y Hair estudian su posible relación con el silabario cheroqui. SAPIENS, Everson 2005, Tuchscherer 2002 [documentado]
+
+## Bamum (shüpamom)
+
+URL: https://concordancia.ernestocisneros.art/lenguas/bamum/
+
+Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios.
+
+- hacia 1896–1975 (administración, Rey Ibrahim Njoya y los escribas del palacio): Los archivos del palacio de los reyes bamum (hacia 1896–1975), en la escritura propia del reino: historia, censos, sentencias del rey, cartas, recetas de plantas medicinales y mapas del reino con sus nombres de lugar. El proyecto de la British Library que los digitalizó despertó también el interés por volver a aprender la escritura. British Library [documentado]
+
+## Suajili
+
+URL: https://concordancia.ernestocisneros.art/lenguas/suajili/
+
+Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Lengua bantú de la costa de África oriental.
+
+- hacia 1652–hoy (lectura y copia, Letrados musulmanes de la costa suajili): Suajili escrito con letras árabes. Samsom da como manuscrito más antiguo la Hamziyya, fechada en 1652, traducción interlineal de un poema árabe; Biersteker sostiene que esa fecha se discute y que lo más antiguo confirmado en papel son cartas de 1711–1724, conservadas en los archivos portugueses de Goa. Samsom, Biersteker 2021 [discutido]
+
+## |xam
+
+URL: https://concordancia.ernestocisneros.art/lenguas/xam/
+
+- Viva, fecha sin precisar (lengua de los |xam, originarios de lo que hoy es el Cabo Norte (Sudáfrica)).
+- Extinta, hacia 1915–hoy. Glottolog fecha su última documentación en 1915. La Universidad de Ciudad del Cabo habla de la lengua perdida de un pueblo |xam destruido.
+- hacia 1870–1884 (otra, Narradores |xam con Wilhelm Bleek y Lucy Lloyd): Desde 1870, prisioneros |xam que vivieron en casa de Bleek dictan su lengua y sus relatos; con Lucy Lloyd reúnen unas 14 000 páginas, hoy en el registro Memoria del Mundo de la UNESCO. University of Cape Town 2015, University of Cape Town 2003 [documentado]
+
+## Wolof
+
+URL: https://concordancia.ernestocisneros.art/lenguas/wolof/
+
+Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios.
+
+- 1932–1963 (lectura y copia, Serigne Moussa Ka, poeta de la Muridiyya): Poema de la mezquita de Touba: 1647 versos en wolofal (wolof en letras árabes), escritos entre 1932 y 1963 por el poeta más prolífico de la lengua. La mayor parte de lo que se conoce en wolofal lo escribieron miembros de la cofradía sufí de la Muridiyya. Ngom, Ngom [documentado]
+
+## Númida (líbico antiguo)
+
+URL: https://concordancia.ernestocisneros.art/lenguas/numidio/
+
+Glottolog lo deja sin clasificar. Se escribía con el alfabeto líbico-bereber; si era una forma antigua de bereber o su antecesora se discute.
+
+- hacia 139 a. C. (otra, Habitantes de Dougga): Inscripción bilingüe en líbico y púnico: la única inscripción líbica fechada con bastante seguridad (139 a. C.). Gracias a las dos bilingües de Dougga se ha descifrado en parte una de las variantes del alfabeto líbico-bereber, del que derivan los tifinagh que los tuaregs siguen usando. Casajus 2018, Casajus [documentado]
+
+## Meroítico
+
+URL: https://concordancia.ernestocisneros.art/lenguas/meroitico/
+
+Glottolog no la asigna a ninguna familia; según Rilly, la familia a la que pertenece se discutió hasta hace poco.
+
+- Viva, fecha sin precisar (según Rilly, fue la lengua de la élite en los tres reinos sucesivos de Kush desde hacia el 2000 a. C., mucho antes de escribirse).
+- Lengua culta o escrita, hacia 250 a. C.–350. Se escribe desde la segunda mitad del siglo III a. C. hasta el siglo IV d. C., en dos escrituras propias: una cursiva y otra jeroglífica, esta para sustituir a los jeroglíficos egipcios en los templos. Se conocen más de dos mil inscripciones; se leen los signos, pero la lengua solo se entiende en parte.
+- Extinta, hacia 450–hoy.
+- hacia 250 a. C.–350 (culto, Reyes, sacerdotes y escribas de Kush): Inscripciones en las dos escrituras meroíticas; la jeroglífica se creó para los textos religiosos de los templos. Rilly 2016, Rilly [documentado]
+
+## Amárico
+
+URL: https://concordancia.ernestocisneros.art/lenguas/amarico/
+
+Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Lengua de la corte etíope (lǝssāna nǝguś, «lengua del rey»); hoy, lengua de comunicación de Etiopía.
+
+- hacia 1580–1620 (canto, Corte real etíope): Los «cantos reales» en amárico antiguo, copiados en un manuscrito de finales del siglo XVI o comienzos del XVII (Oxford, Bodleian, Bruce 88). Según Nosnitsin, los textos en amárico se atestiguan desde hacia el siglo XVI; se conocen unos catorce anteriores al XVIII. Cuándo se compusieron esos cantos, que alaban a reyes anteriores, es otra pregunta. Nosnitsin 2020 [discutido]
+
+## Hausa
+
+URL: https://concordancia.ernestocisneros.art/lenguas/hausa/
+
+Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios.
+
+- hacia 1804–1864 (lectura y copia, Nana Asmaʼu (1793–1864) y los letrados del califato de Sokoto): El hausa se escribe con letras árabes desde el siglo XVIII; el movimiento de reforma de Usman ɗan Fodio y el califato de Sokoto lo extienden en el XIX. Su hija Nana Asmaʼu escribe en fulfulde, hausa y árabe, adapta metros de la poesía árabe al hausa y traduce al hausa obras de su padre. Sus manuscritos los conserva la familia Fodiyo en Sokoto. Ngom 2025, Boyd 1997, Ufahamu: A Journal of African Studies [documentado]
+
+## Criollo caboverdiano (kabuverdianu)
+
+URL: https://concordancia.ernestocisneros.art/lenguas/kabuverdianu/
+
+Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Glottolog lo clasifica entre las lenguas indoeuropeas; cómo se formó se discute (Jiménez Sanabria repasa los modelos monogenético y poligenético).
+
+- Viva, hacia 1500–hoy. Nace en las islas de Santiago y Fogo a finales del siglo XV o comienzos del XVI, del contacto entre portugueses y africanos esclavizados; según Jiménez Sanabria, un pidgin que en el siglo XVII ya era una lengua propia. Es uno de los pocos casos en que se puede fechar, aproximadamente, el nacimiento de una lengua hablada.
+- hacia 1480–1530 (conversación, Portugueses y africanos esclavizados en Santiago y Fogo): Formación del criollo, uno de los más antiguos de base portuguesa. Observatório da Língua Portuguesa, Jiménez Sanabria [discutido]
+
+## Maʼanyan
+
+URL: https://concordancia.ernestocisneros.art/lenguas/maanyan/
+
+Lengua del sur de Borneo (Indonesia), la pariente más cercana del malgache.
+
+
+## Malgache
+
+URL: https://concordancia.ernestocisneros.art/lenguas/malgache/
+
+Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Glottolog registra aquí el malgache de la meseta, base del estándar.
+
+- hacia 400–800 (conversación, Navegantes del sur de Borneo): El malgache pertenece al barito del sudeste, cuyas lenguas hermanas se hablan en el sureste de Borneo. Dahl situó la migración hacia el siglo V; el capítulo de ANU Press la retrasa al menos dos siglos. La genética complica la historia: los maʼanyan, los más cercanos por la lengua, no muestran una relación genética clara con los malgaches. ANU Press (autoría no indicada en la página consultada), Scientific Reports (artículo sobre los ma&#x27;anyan de Borneo) [discutido]
+- fecha sin precisar (escritura anterior a la colonización; la fuente no la fecha) (lectura y copia, Escribas malgaches): El sorabe, malgache escrito con letras árabes adaptadas; sus rasgos indican que la idea de escribir llegó con gente del Sudeste Asiático, probablemente javaneses. ANU Press (autoría no indicada en la página consultada) [discutido]
+
+## Afrikáans
+
+URL: https://concordancia.ernestocisneros.art/lenguas/afrikaans/
+
+Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios.
+
+- 1877 (enseñanza, Abu Bakr Effendi y la comunidad musulmana del Cabo): El Bayān al-Dīn, publicado en 1877: según Kotzé, el texto más antiguo que se conserva en afrikáans escrito con letras árabes, que además fijó su ortografía. Kotzé 2012 [documentado]
+
+## Sango
+
+URL: https://concordancia.ernestocisneros.art/lenguas/sango/
+
+Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Su principal lengua de base es el ngbandi.
+
+- Viva, hacia 1800–hoy. Según el comentario de Glottolog, nace a comienzos del siglo XIX como lengua de intercambio de los comerciantes del río Ubangui. Se discute: Morrill sostiene que ya era lengua vehicular antes de la colonización; Samarin, que surge como pidgin con la llegada de los colonizadores. Desde 1964 es lengua nacional y desde 1991, oficial junto al francés.
+- hacia 1800–1900 (comercio, Comerciantes del río Ubangui): Lengua de intercambio a lo largo del Ubangui; su origen precolonial o colonial se discute. Glottolog 5.4, Samarin [discutido]
+- 1991–hoy (administración, República Centroafricana): Lengua nacional desde 1964 y cooficial con el francés desde abril de 1991. Según Samarin, el sango sigue siendo la lengua hablada del país; el francés, la escrita. Samarin [documentado]
+
+## Lingala
+
+URL: https://concordancia.ernestocisneros.art/lenguas/lingala/
+
+Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Glottolog registra aquí el lingala de Kinshasa.
+
+- hacia 1930–1960 (canto, Músicos de Léopoldville y Brazzaville): La «rumba lingala», inventada en las grandes ciudades de los dos Congos en los años treinta, cuarenta y cincuenta, cuando se acercaba la independencia; Wheeler estudia su relación con la política y la nacionalidad. Wheeler 2002 [documentado]
+- 1965–1997 (administración, Régimen de Mobutu Sese Seko): El lingala, lengua del ejército en la época colonial belga, pasa a ser la «lengua del poder»: mítines, consignas, canciones y discursos de Mobutu. Castillo, con cientos de entrevistas orales, muestra que unió y a la vez dividió al país. Castillo 2023, Castillo 2025, Castillo [documentado]
+
+## Árabe egipcio
+
+URL: https://concordancia.ernestocisneros.art/lenguas/arabe-egipcio/
+
+Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios.
+
+
+## Kikongo de San Salvador
+
+URL: https://concordancia.ernestocisneros.art/lenguas/kikongo/
+
+Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Variedad de la antigua capital del reino del Kongo.
+
+- 1624 (enseñanza, Jesuitas y fieles del reino del Kongo): La Doutrina Christã del jesuita Marcos Jorge, adaptada al kikongo y publicada en 1624 en edición bilingüe: portugués y kikongo alternan línea a línea en 133 folios. Se conserva en la Biblioteca Nacional de Portugal. Macedo 2013 [documentado]
+- hacia 1645–1660 (traducción, Capuchinos y su colaborador congoleño Roboredo): Diccionario latín-español-kikongo de mediados del siglo XVII, redescubierto en Roma en 1912: Roboredo, que hablaba latín y portugués, puso el equivalente kikongo de cada palabra. Los capuchinos querían aprender la lengua para no depender de intérpretes. Thornton [documentado]
+
+## Xhosa
+
+URL: https://concordancia.ernestocisneros.art/lenguas/xhosa/
+
+Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios.
+
+- 1823 (enseñanza, Misión del valle del Tyhume (Lovedale)): Según Peires, quizá el primer impreso en xhosa: una vaca con la leyenda «Todo el ganado viene de Dios» (1823). Peires [discutido]
+
+## Zulú
+
+URL: https://concordancia.ernestocisneros.art/lenguas/zulu/
+
+Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Arndt sostiene que los misioneros, al traducir la Biblia con ayuda de intermediarios africanos, contribuyeron a separar el zulú y el xhosa como lenguas distintas.
+
+- 1848 (traducción, Newton Adams, de la American Board Mission): Lo que se considera el primer zulú impreso. En 1849 J. C. Bryant publica la que fue probablemente la primera descripción gramatical; la ortografía se normaliza por primera vez en 1934. Wilkes [documentado]
+
+## Somalí
+
+URL: https://concordancia.ernestocisneros.art/lenguas/somali/
+
+Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios.
+
+- 1920–1973 (lectura y copia, Osman Yusuf Kenadid y sus lectores): La osmanya, escritura propia del somalí, creada entre 1920 y 1922; tuvo reconocimiento oficial entre 1961 y 1973 y se abandonó en 1973 a favor del alfabeto latino. Everson [documentado]
+
+## Setsuana
+
+URL: https://concordancia.ernestocisneros.art/lenguas/setswana/
+
+Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios.
+
+- 1840–1857 (traducción, Robert Moffat y la misión de Kuruman): El Nuevo Testamento completo en setsuana sale en 1840. La Biblia entera se imprime en 1857 en la prensa de la misión: según Lubbe, la primera Biblia en una lengua africana al sur del Sahara y la primera impresa allí. Boston University School of Theology, Lubbe [documentado]
+
+## Sesoto del sur
+
+URL: https://concordancia.ernestocisneros.art/lenguas/sesotho/
+
+Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios.
+
+- 1839–1883 (traducción, Misioneros de la Sociedad de Misiones Evangélicas de París): Los evangelios de Marcos y Juan salen en 1839. Casalis publica en 1841 su estudio de la lengua. La traducción completa se termina en 1878 y se imprime por partes en Morija y Masitisi; la edición en un solo tomo, impresa en Inglaterra en 1881, llega a los basotos en 1883 a causa de las guerras. Bible Society of South Africa, Casalis 1841 [documentado]
+
+## Igbo
+
+URL: https://concordancia.ernestocisneros.art/lenguas/igbo/
+
+Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios.
+
+- 1913 (traducción, Misión anglicana (CMS) y el archidiácono T. J. Dennis): La Biblia en «igbo unión», primer intento de unificar la lengua escrita. Abrió un debate sobre la norma y la ortografía que duró gran parte del siglo XX. Igwe 2015 [documentado]
+
+## Oromo central y occidental
+
+URL: https://concordancia.ernestocisneros.art/lenguas/oromo/
+
+Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Variedad de referencia del oromo escrito en Etiopía.
+
+- 1991–hoy (enseñanza, Escuelas de Oromía y comunidades oromo de la diáspora): El qubee, alfabeto latino del oromo. Según Gemeda ya se usó a comienzos de la década de 1840 para traducir partes de la Biblia; estudiantes oromo en Europa lo retomaron en 1972 y en 1991 se adoptó como oficial. Su elección frente a la escritura etiópica sigue siendo un debate político. Gemeda [documentado]
+
+## Tigriña
+
+URL: https://concordancia.ernestocisneros.art/lenguas/tigrina/
+
+Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios.
+
+- hacia 1200–1300 (administración, Comunidades del distrito de Logo Sarda): Según Negash, el ejemplo escrito más antiguo del tigriña es un texto de leyes consuetudinarias locales del siglo XIII. (Nota del proyecto: no hemos visto una edición del texto ni su datación; se marca como dudoso hasta cotejarlo.) Negash [discutido]
+- 1866 (traducción, El debtera Matteos, Karl Wilhelm Isenberg y la British and Foreign Bible Society): Los cuatro evangelios traducidos por el debtera etíope Matteos y revisados por Isenberg, que había muerto antes de la impresión. (Nota del proyecto: la portada llama a la lengua «Tigre», nombre que entonces se daba al tigriña; no debe confundirse con el tigré, otra lengua etiópica. La identificación como tigriña la dan fuentes secundarias que no hemos cotejado con el texto.) Biblioteca Nacional de Israel (registro bibliográfico) 1866 [documentado]
+- 1993–hoy (administración, Estado de Eritrea): Con la independencia de Eritrea, ratificada por referéndum en 1993, el tigriña recupera su estatus de lengua de trabajo. Negash [documentado]
+
+## Efik
+
+URL: https://concordancia.ernestocisneros.art/lenguas/efik/
+
+Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios.
+
+- 1849–1874 (enseñanza, Misión presbiteriana de Calabar y lectores efik): La misión llega a Old Calabar en 1846. Siguen el vocabulario de Waddell con oraciones y lecciones (2.ª ed. 1849), la gramática de Goldie impresa en la propia prensa de la misión (1857) y su diccionario efik-inglés (1874). University of Edinburgh, Waddell 1849, Goldie 1857, Goldie 1874 [documentado]
+
+## Kituba (kikongo ya leta)
+
+URL: https://concordancia.ernestocisneros.art/lenguas/kituba/
+
+Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Glottolog la sitúa dentro del grupo kikongo. Mufwene la trata como lengua de contacto surgida de variedades del kikongo; el nombre kikongo ya leta significa «el kikongo de la administración».
+
+- 1891–1898 (conversación, Obreros del ferrocarril Matadi-Kinshasa): Para construir la línea entre Kinshasa y el Atlántico se trajeron obreros del este del Congo, porque los bakongo resistían el trabajo forzado. Esos obreros adoptaron el kimanyanga como lengua común, que luego pasó a las primeras oficinas coloniales al oeste, sur y este de Kinshasa. Mufwene [documentado]
 
 # Fuentes
 

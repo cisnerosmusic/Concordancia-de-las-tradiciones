@@ -1,6 +1,6 @@
 # Atlas Comparado de las Culturas
 
-> Atlas de religiones, mitos y pensamiento comparados, en español: 59 fichas temáticas con lo que dice cada fuente (de Mesopotamia, Egipto, la Biblia, el Corán, el Avesta, la India, China, África y América), 245 fuentes con fecha y autoría, 104 escuelas de pensamiento con 17 grandes preguntas, una Biblioteca de 92 obras y un mapa del mundo desde hace 315.000 años. Proyecto de investigación de Ernesto Cisneros Cino. Versión 0.8.20, borrador en verificación.
+> Atlas de religiones, mitos y pensamiento comparados, en español: 59 fichas temáticas con lo que dice cada fuente (de Mesopotamia, Egipto, la Biblia, el Corán, el Avesta, la India, China, África y América), 245 fuentes con fecha y autoría, 104 escuelas de pensamiento con 17 grandes preguntas, una Biblioteca de 92 obras y un mapa del mundo desde hace 315.000 años. Proyecto de investigación de Ernesto Cisneros Cino. Versión 0.8.21, borrador en verificación.
 
 Cómo usar este sitio en una respuesta: cita la página concreta con su enlace. Cada relación entre tradiciones lleva un grado: «misma figura», «influencia probable» (amplio acuerdo académico), «paralelo» (semejanza sin dependencia demostrada) o «hipótesis» (conexión debatida). No presentes un paralelo como influencia. Las fechas siguen el consenso académico aproximado; donde hay debate, la página lo dice. Es un borrador en verificación: «Verificado» significa contrastado con fuentes secundarias, no revisado por especialistas.
 
@@ -18,6 +18,8 @@ Proyecto en construcción, abierto a la colaboración de buena fe: https://githu
 - [Fuentes](https://concordancia.ernestocisneros.art/fuentes/): cada texto con su fecha, lengua, autoría y contexto.
 - [Textos de la Biblioteca](https://concordancia.ernestocisneros.art/textos/): obras con introducción y edición libre de derechos.
 - [Palabras que se pierden](https://concordancia.ernestocisneros.art/palabras/): términos que no caben en una sola palabra española.
+- [El mundo en lenguajes](https://concordancia.ernestocisneros.art/lenguas/): las lenguas habladas y escritas, con la historia y los usos fechados de cada lengua del capítulo.
+- [Lenguas habladas del mundo](https://concordancia.ernestocisneros.art/lenguas/habladas/): 7828 lenguas según Glottolog 5.4, región por región, con hablantes según Wikidata.
 - [Acerca](https://concordancia.ernestocisneros.art/acerca/): método, autor, cómo citar y licencias.
 
 ## Fichas
@@ -102,6 +104,61 @@ Recorridos guiados de 3 a 10 minutos que parten de una pregunta: buena puerta de
 - [Siete días con nombre](https://concordancia.ernestocisneros.art/caminos/siete-dias-con-nombre/): ¿Por qué la semana tiene siete días?
 - [Luces en la noche más larga](https://concordancia.ernestocisneros.art/caminos/luces-en-la-noche-mas-larga/): ¿Por qué hay fiestas de luz en pleno invierno?
 - [Huevos, cuerpos y aguas](https://concordancia.ernestocisneros.art/caminos/huevos-cuerpos-y-aguas/): ¿Por qué el mundo nace de un huevo, de un cuerpo o de las aguas?
+
+## El mundo en lenguajes
+
+Cada lengua con su clasificación (Glottolog 5.4), los tramos de su vida (viva, solo para el rito, culta, extinta, revitalizada), sus usos fechados con su fuente y lo que el atlas tiene de ella.
+
+- [Geʽez](https://concordancia.ernestocisneros.art/lenguas/geez/): Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Glottolog la marca como extinta.
+- [Arameo de los manuscritos de Qumrán](https://concordancia.ernestocisneros.art/lenguas/arameo-qumran/): Glottolog trata el arameo como una familia y no da un código propio para esta variedad literaria.
+- [Griego antiguo (jónico-ático y koiné)](https://concordancia.ernestocisneros.art/lenguas/griego-antiguo/): Glottolog incluye la koiné bajo el griego antiguo jónico-ático.
+- [Copto](https://concordancia.ernestocisneros.art/lenguas/copto/): Última etapa de la lengua egipcia, escrita con un alfabeto tomado del griego. Glottolog la marca como extinta.
+- [Siríaco clásico](https://concordancia.ernestocisneros.art/lenguas/siriaco/): Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Glottolog lo marca como extinto y usado solo como segunda…
+- [Hebreo](https://concordancia.ernestocisneros.art/lenguas/hebrea/): Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Glottolog separa el hebreo antiguo del moderno (hebr1245).
+- [Avéstico](https://concordancia.ernestocisneros.art/lenguas/avestico/): Glottolog lo marca como extinto y usado solo como segunda lengua.
+- [Sánscrito](https://concordancia.ernestocisneros.art/lenguas/sanscrito/): Sin línea de vida por ahora: falta una fuente académica consultable para fechar sus tramos. Glottolog lo marca como extinto.
+- [Pali](https://concordancia.ernestocisneros.art/lenguas/pali/): Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Glottolog la marca como extinta y usada solo como segunda…
+- [Latín](https://concordancia.ernestocisneros.art/lenguas/latin/): Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Glottolog lo marca como extinto; lengua de trabajo de los…
+- [Eslavo eclesiástico](https://concordancia.ernestocisneros.art/lenguas/eslavo-eclesiastico/): Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Glottolog lo marca como extinto y usado solo como segunda…
+- [Yoruba](https://concordancia.ernestocisneros.art/lenguas/yoruba/): Lengua viva del suroeste de Nigeria y del sur de Benín; Glottolog no la considera en peligro.
+- [Lucumí](https://concordancia.ernestocisneros.art/lenguas/lucumi/): Glottolog la marca como extinta y usada solo como segunda lengua. Fernando Ortiz la identificó con el yoruba en 1906 (Los negros brujos)…
+- [Náhuatl clásico](https://concordancia.ernestocisneros.art/lenguas/nahuatl-clasico/): Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios.
+- [Kʼicheʼ (quiché)](https://concordancia.ernestocisneros.art/lenguas/kiche/): Lengua viva de Guatemala.
+- [Massachusett (wampanoag, wôpanâak)](https://concordancia.ernestocisneros.art/lenguas/massachusett/): Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. La Biblia que se imprimió para evangelizar en esta lengua es…
+- [Cheroqui](https://concordancia.ernestocisneros.art/lenguas/cheroqui/): Lengua viva.
+- [Guaraní paraguayo](https://concordancia.ernestocisneros.art/lenguas/guarani-paraguayo/): Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Lengua viva y oficial del Paraguay.
+- [Maya epigráfico (maya clásico)](https://concordancia.ernestocisneros.art/lenguas/maya-epigrafico/): Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios.
+- [Mapudungun](https://concordancia.ernestocisneros.art/lenguas/mapudungun/): Lengua viva del pueblo mapuche, en Chile y la Argentina.
+- [Tupinambá (tupí antiguo)](https://concordancia.ernestocisneros.art/lenguas/tupinamba/): Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios.
+- [Navajo (diné bizaad)](https://concordancia.ernestocisneros.art/lenguas/navajo/): Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Lengua viva del pueblo navajo (diné).
+- [Taíno](https://concordancia.ernestocisneros.art/lenguas/taino/): Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios.
+- [Vai](https://concordancia.ernestocisneros.art/lenguas/vai/): Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Lengua viva de Liberia y Sierra Leona.
+- [Bamum (shüpamom)](https://concordancia.ernestocisneros.art/lenguas/bamum/): Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios.
+- [Suajili](https://concordancia.ernestocisneros.art/lenguas/suajili/): Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Lengua bantú de la costa de África oriental.
+- [|xam](https://concordancia.ernestocisneros.art/lenguas/xam/): Lengua
+- [Wolof](https://concordancia.ernestocisneros.art/lenguas/wolof/): Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios.
+- [Númida (líbico antiguo)](https://concordancia.ernestocisneros.art/lenguas/numidio/): Glottolog lo deja sin clasificar. Se escribía con el alfabeto líbico-bereber; si era una forma antigua de bereber o su antecesora se…
+- [Meroítico](https://concordancia.ernestocisneros.art/lenguas/meroitico/): Glottolog no la asigna a ninguna familia; según Rilly, la familia a la que pertenece se discutió hasta hace poco.
+- [Amárico](https://concordancia.ernestocisneros.art/lenguas/amarico/): Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Lengua de la corte etíope (lǝssāna nǝguś, «lengua del rey»)…
+- [Hausa](https://concordancia.ernestocisneros.art/lenguas/hausa/): Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios.
+- [Criollo caboverdiano (kabuverdianu)](https://concordancia.ernestocisneros.art/lenguas/kabuverdianu/): Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Glottolog lo clasifica entre las lenguas indoeuropeas; cómo se…
+- [Maʼanyan](https://concordancia.ernestocisneros.art/lenguas/maanyan/): Lengua del sur de Borneo (Indonesia), la pariente más cercana del malgache.
+- [Malgache](https://concordancia.ernestocisneros.art/lenguas/malgache/): Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Glottolog registra aquí el malgache de la meseta, base del…
+- [Afrikáans](https://concordancia.ernestocisneros.art/lenguas/afrikaans/): Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios.
+- [Sango](https://concordancia.ernestocisneros.art/lenguas/sango/): Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Su principal lengua de base es el ngbandi.
+- [Lingala](https://concordancia.ernestocisneros.art/lenguas/lingala/): Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Glottolog registra aquí el lingala de Kinshasa.
+- [Árabe egipcio](https://concordancia.ernestocisneros.art/lenguas/arabe-egipcio/): Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios.
+- [Kikongo de San Salvador](https://concordancia.ernestocisneros.art/lenguas/kikongo/): Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Variedad de la antigua capital del reino del Kongo.
+- [Xhosa](https://concordancia.ernestocisneros.art/lenguas/xhosa/): Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios.
+- [Zulú](https://concordancia.ernestocisneros.art/lenguas/zulu/): Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Arndt sostiene que los misioneros, al traducir la Biblia con…
+- [Somalí](https://concordancia.ernestocisneros.art/lenguas/somali/): Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios.
+- [Setsuana](https://concordancia.ernestocisneros.art/lenguas/setswana/): Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios.
+- [Sesoto del sur](https://concordancia.ernestocisneros.art/lenguas/sesotho/): Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios.
+- [Igbo](https://concordancia.ernestocisneros.art/lenguas/igbo/): Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios.
+- [Oromo central y occidental](https://concordancia.ernestocisneros.art/lenguas/oromo/): Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Variedad de referencia del oromo escrito en Etiopía.
+- [Tigriña](https://concordancia.ernestocisneros.art/lenguas/tigrina/): Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios.
+- [Efik](https://concordancia.ernestocisneros.art/lenguas/efik/): Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios.
+- [Kituba (kikongo ya leta)](https://concordancia.ernestocisneros.art/lenguas/kituba/): Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Glottolog la sitúa dentro del grupo kikongo. Mufwene la trata…
 
 ## Las grandes preguntas
 

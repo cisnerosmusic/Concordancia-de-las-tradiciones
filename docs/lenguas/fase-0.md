@@ -131,3 +131,5 @@ Fase 1 (0.8.0): esquema de datos, vocabularios controlados, procedencia y valida
 En la v0.8.19, las lenguas de la capa «Lenguas habladas» dejan de ser solo puntos: cada región tiene su lista con buscador, y el capítulo suma «El árbol de las lenguas» (gráfico circular de familias y árbol navegable), generado desde Glottolog 5.4 en `datos/lenguas/arbol.json`.
 
 En la v0.8.20 entran las cifras de hablantes, desde Wikidata (CC0), en `datos/lenguas/hablantes.json`. Glottolog no da hablantes; Ethnologue sí, pero no es abierto, así que no se consulta directamente: muchas cifras de Wikidata lo citan, y así se indica en cada una. Las cifras son estimaciones de años y fuentes distintas.
+
+En la v0.8.21 el capítulo pasa a tener páginas de consulta propias (una por lengua del catálogo y siete por regiones para las lenguas habladas) y queda enlazado en los dos sentidos con fichas, fuentes, textos y escuelas. La lengua de cada fuente se toma del campo «Lengua» de su ficha con una tabla de equivalencias de `scripts/web/generar.py` (`LG_CLAVE`).

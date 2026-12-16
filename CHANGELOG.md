@@ -1,5 +1,22 @@
 # Registro de cambios
 
+## v0.8.21 · 2026-12-16 · Auditoría: todo indexable, todo enlazado
+
+Auditoría de las páginas de consulta (enlaces internos, anclas, mapa del sitio, títulos, descripciones y enlaces entrantes de cada página) y del buscador. Antes: 554 páginas, sin enlaces rotos ni huérfanas, pero 112 con un solo enlace entrante (81 de los 93 textos de la Biblioteca), el capítulo de lenguas con una sola página desactualizada y ninguna lengua en el buscador. Después: 655 páginas, 3 con un solo enlace entrante.
+
+- Lenguas: una página por cada registro del catálogo (50 lenguas, sus ramas y familias), con la clasificación, la vida de la lengua, los usos fechados, las relaciones, los testimonios, las fuentes de cada dato y lo que el atlas tiene de ella (fichas, textos de la Biblioteca y fuentes escritas en esa lengua). La portada del capítulo, reescrita.
+- Lenguas habladas del mundo: siete páginas, una por región, con las 7828 lenguas de Glottolog 5.4 por familias y ramas; cada lengua con su ancla (el glottocode), su estado, su cifra de hablantes, el enlace al mapa y, si la hay, su página en el capítulo y las fuentes del atlas en esa lengua.
+- Fuentes y Biblioteca, en los dos sentidos: la página de cada fuente enlaza su texto en la Biblioteca y la página de cada texto enlaza su fuente, las fichas que la citan, las escuelas de pensamiento que lo leen y su lengua. La tabla del índice interactivo (LIBSRC) solo daba la primera obra de cada fuente: se completa con 31 correspondencias seguras (el Dhammapada, las Analectas, cada poema de la Edda…).
+- Textos en lengua original: 13 páginas nuevas (el geʽez de 1 Enoc, el Códice de Leningrado, el Nuevo Testamento griego, la Septuaginta, el copto de Tomás, el pali, el sánscrito, el avéstico, el chino de Kumarajiva, el Talmud, el hebreo de Avot, el griego del Timeo), enlazadas con su traducción y su lengua.
+- La lengua de cada fuente: 232 de las 245 fuentes enlazan con su lengua, según la que declara su ficha (identificación del proyecto; las demás, como el persa o el prácrito, quedan sin enlace hasta tener una página fiable).
+- Fichas: cada ficha enlaza los textos de la Biblioteca de sus fuentes y las lenguas del capítulo que la tratan.
+- Escuelas de pensamiento: cada una enlaza las seis escuelas de su región más cercanas en el tiempo, con la advertencia de que estar cerca no significa haberse influido.
+- Buscador: las lenguas del capítulo y las páginas por región entran en el índice; las 7828 lenguas del mundo se buscan aparte, cargadas solo la primera vez que hace falta, para no hacer más pesado el índice.
+- `llms.txt` y `llms-full.txt`: sección nueva «El mundo en lenguajes».
+- El capítulo interactivo enlaza cada línea de vida, cada lengua de la tabla de 1 Enoc y cada lengua del árbol y de la lista que tiene página propia.
+- Corrección: el inglés aparecía en la región de África porque Glottolog le da varias macroáreas y se tomaba la primera por orden alfabético. Ahora, cuando hay varias, se elige la que corresponde al punto de la lengua. El inglés y el soqotri pasan a Eurasia; el achinés, a Papunesia; el francés cajún sale de la capa (está en América, donde solo se cuentan las lenguas indígenas). Total: 7828 lenguas.
+- Corrección: el generador de páginas daba resultados distintos según el orden interno de Python en las bibliografías de las lenguas; ahora es determinista.
+
 ## v0.8.20 · 2026-12-16 · Cuántas personas hablan cada lengua
 
 - Cifras de hablantes de Wikidata (CC0, propiedad P1098) para 1668 de las 7829 lenguas del árbol, con su año y su fuente cuando constan. Una cifra por lengua, elegida con una regla fija y documentada en `scripts/lenguas/hablantes.py`: rango preferido, después «lengua materna», después la más reciente. La segunda lengua va aparte y no se suma. Los años futuros (proyecciones) o anteriores a 1500 (errores de carga) no cuentan como año.

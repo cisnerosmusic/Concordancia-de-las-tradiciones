@@ -96,8 +96,22 @@ MAX_PARTE = 0.15
 COLORES = 12
 
 
+# Si Glottolog da varias macroáreas (el inglés figura en «Africa;Eurasia;South America»), se toma la que corresponde al punto
+# de referencia de la lengua según unas zonas simples; antes se tomaba la primera por orden alfabético y el inglés caía en África.
+def zona(lon, lat):
+    if lon < -30: return 'South America' if lat < 12 else 'North America'
+    if -20 <= lon <= 52 and lat < 37 and not (lon > 34 and lat > 12): return 'Africa'
+    if 110 <= lon <= 155 and lat <= -10: return 'Australia'
+    if lon >= 95 and lat < 20: return 'Papunesia'
+    return 'Eurasia'
+
+
 def region(r):
-    m = r['Macroarea'].split(';')[0]
+    ms = [m for m in r['Macroarea'].split(';') if m]
+    m = ms[0] if ms else ''
+    if len(ms) > 1 and r['Latitude']:
+        z = zona(float(r['Longitude']), float(r['Latitude']))
+        if z in ms: m = z
     if m == 'North America':
         return 'norteamerica' if (r['Countries'] or '').split(';')[0] in NORTE else 'mesoamerica'
     return {'South America': 'sudamerica', 'Africa': 'africa', 'Eurasia': 'eurasia',
