@@ -114,7 +114,6 @@ ARCHIVOS={
  'datos/mapa.json':('proyecto','Eventos, zonas y rutas del mapa.'),
  'datos/lenguas/catalogo.json':('proyecto','Catálogo de lenguas del atlas (serie 0.8): lenguas, usos, relaciones, testimonios, lugares y fuentes.'),
  'datos/lenguas/vocabulario.json':('proyecto','Vocabularios controlados de los datos de lenguas.'),
- 'datos/lenguas/america.json':('cc-by','Lenguas indígenas de América según Glottolog 5.4 (Hammarström, Forkel, Haspelmath y Bank; CLDF v5.4, CC BY 4.0): nombre, familia, punto de referencia, estado de peligro y años de documentación. Selección y traducción de nombres de familias, del proyecto. Generado por scripts/lenguas/america.py.'),
  'datos/mapa-capas.json':('mixto','Capa de religiones del mapa: áreas aproximadas del proyecto (CC BY 4.0) recortadas con la costa de Natural Earth (dominio público).'),
  'datos/lenguas/escrituras-mapa.json':('mixto','Áreas aproximadas de los sistemas de escritura para el mapa de lenguas: obra del proyecto (CC BY 4.0) recortada con la costa de Natural Earth (dominio público). Generado por scripts/mapa/datos.py.'),
  'datos/mapa-base.json':('dp','Contornos de tierra derivados de Natural Earth (dominio público); tierras emergidas del tiempo profundo calculadas con el relieve ETOPO5 de la NOAA (dominio público), en la copia a 20 minutos de arco del proyecto matplotlib/basemap. Los contornos de los hielos glaciales y del Sahara verde son esquemas del proyecto (CC BY 4.0), según la bibliografía citada en scripts/mapa/clima.py.'),
@@ -122,3 +121,5 @@ ARCHIVOS={
  'datos/licencias.json':('proyecto','Este mismo inventario.'),
  'scripts/':('proyecto','Código del proyecto.'),
 }
+for _r in ('norteamerica','mesoamerica','sudamerica','africa','eurasia','papunesia','australia'):
+    ARCHIVOS['datos/lenguas/habladas/%s.json'%_r]=('cc-by','Lenguas habladas (%s) según Glottolog 5.4 (Hammarström, Forkel, Haspelmath y Bank; CLDF v5.4, CC BY 4.0): nombre, rama, punto de referencia, estado de peligro y años de documentación. Selección, agrupación por ramas y traducción de nombres, del proyecto. Generado por scripts/lenguas/habladas.py.'%_r)

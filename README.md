@@ -2,7 +2,7 @@
 
 *Un estudio histórico de las semejanzas, diferencias y conexiones entre las tradiciones humanas*
 
-**Versión 0.8.9 · borrador en verificación · 15 de diciembre de 2026**
+**Versión 0.8.10 · borrador en verificación · 15 de diciembre de 2026**
 
 Consulta en línea: **https://concordancia.ernestocisneros.art**
 
@@ -35,7 +35,7 @@ Figuras, relatos y palabras que viajan de Mesopotamia, Egipto, Canaán e Irán a
   - `mapa.json`, `mapa-base.json` y `mapa-capas.json`: el mapa, su base geográfica y su capa de religiones. Los generan los scripts de `scripts/mapa/` (no se editan a mano).
   - `interlineal.json` e `interlineal-indice.json`: la lectura palabra por palabra, generada por `scripts/interlineal/`.
   - `fuentes.json`, `fuentes.csv`, `figuras.json`, `filas.csv`, `temas.json`, `cristianismo.json`, `palabras.json`, `pensamiento.json` y `licencias.json`: los generan `index.html` y `scripts/datos/exportar.py`.
-- `datos/lenguas/`: el catálogo de lenguas de la serie 0.8 (`catalogo.json`) y sus vocabularios (`vocabulario.json`), fuente de verdad que se edita a mano y valida `scripts/lenguas/validar.py`; el esquema está en `docs/lenguas/esquema.md`. `escrituras-mapa.json`, con las áreas de las escrituras para el mapa de lenguas, lo genera `scripts/mapa/datos.py`. `america.json`, con las lenguas indígenas de América según Glottolog 5.4, lo genera `scripts/lenguas/america.py` a partir de la descarga CLDF v5.4 de Glottolog (`git clone --depth 1 --branch v5.4 https://github.com/glottolog/glottolog-cldf ../ext/glottolog/g54`).
+- `datos/lenguas/`: el catálogo de lenguas de la serie 0.8 (`catalogo.json`) y sus vocabularios (`vocabulario.json`), fuente de verdad que se edita a mano y valida `scripts/lenguas/validar.py`; el esquema está en `docs/lenguas/esquema.md`. `escrituras-mapa.json`, con las áreas de las escrituras para el mapa de lenguas, lo genera `scripts/mapa/datos.py`. `habladas/*.json`, con las lenguas habladas del mundo por regiones según Glottolog 5.4, lo genera `scripts/lenguas/habladas.py` a partir de la descarga CLDF v5.4 de Glottolog (`git clone --depth 1 --branch v5.4 https://github.com/glottolog/glottolog-cldf ../ext/glottolog/g54`).
 - `lenguas/`: la página del capítulo «El mundo en lenguajes», sobre las lenguas habladas y escritas: un tema transversal con su propio mapa, separado del mapa general. Publicado en construcción; su sección de la portada va después de «Palabras que se pierden al traducir».
 - `fichas/`, `fuentes/`, `pensamiento/`, `textos/`, `palabras/`, `caminos/`, `buscar/`, `acerca/`, `sitemap.xml`, `robots.txt`, `llms.txt`, `llms-full.txt`, `humans.txt`: las páginas de consulta y los archivos para buscadores y asistentes de IA. Los genera `scripts/web/generar.py`.
 - `fonts/`: las tipografías, alojadas en el propio dominio (licencia OFL); las genera `scripts/web/tipografias.py`.
@@ -108,4 +108,4 @@ Las correcciones son bienvenidas, sobre todo de especialistas. Abre un *issue* i
 
 El material de terceros conserva su licencia; no todo admite uso comercial. El detalle, carpeta por carpeta, está en [LICENCIAS.md](LICENCIAS.md) y en `datos/licencias.json`, que genera `scripts/datos/exportar.py`.
 
-Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 0.8.9 (borrador), 2026. https://concordancia.ernestocisneros.art
+Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 0.8.10 (borrador), 2026. https://concordancia.ernestocisneros.art
