@@ -129,3 +129,5 @@ Registros: `atlantico-congo` (atla1278), `lucumi-yoruba` (lucu1239), `yoruba` (y
 Fase 1 (0.8.0): esquema de datos, vocabularios controlados, procedencia y validador, con datos de prueba separados del catálogo. Condición de cierre: una lengua admite dos funciones simultáneas; la prueba detecta referencias rotas, ciclos genealógicos, intervalos invertidos y hechos sin fuente.
 
 En la v0.8.19, las lenguas de la capa «Lenguas habladas» dejan de ser solo puntos: cada región tiene su lista con buscador, y el capítulo suma «El árbol de las lenguas» (gráfico circular de familias y árbol navegable), generado desde Glottolog 5.4 en `datos/lenguas/arbol.json`.
+
+En la v0.8.20 entran las cifras de hablantes, desde Wikidata (CC0), en `datos/lenguas/hablantes.json`. Glottolog no da hablantes; Ethnologue sí, pero no es abierto, así que no se consulta directamente: muchas cifras de Wikidata lo citan, y así se indica en cada una. Las cifras son estimaciones de años y fuentes distintas.

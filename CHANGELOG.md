@@ -1,5 +1,14 @@
 # Registro de cambios
 
+## v0.8.20 · 2026-12-16 · Cuántas personas hablan cada lengua
+
+- Cifras de hablantes de Wikidata (CC0, propiedad P1098) para 1668 de las 7829 lenguas del árbol, con su año y su fuente cuando constan. Una cifra por lengua, elegida con una regla fija y documentada en `scripts/lenguas/hablantes.py`: rango preferido, después «lengua materna», después la más reciente. La segunda lengua va aparte y no se suma. Los años futuros (proyecciones) o anteriores a 1500 (errores de carga) no cuentan como año.
+- Las cifras aparecen en la etiqueta de cada punto del mapa, en la lista de cada región y en el árbol, donde cada familia y rama muestra la suma de sus lenguas con cifra.
+- El gráfico circular del árbol puede medir por número de lenguas o por número de hablantes.
+- Apartado nuevo «¿Cuántas personas las hablan?»: cobertura de los datos, reparto de las lenguas por tamaño, concentración de hablantes y las veinte lenguas con más hablantes de primera lengua. Se señalan las 50 lenguas que Glottolog da por extintas y a las que Wikidata atribuye hablantes.
+- Nombres en español, tomados de las etiquetas de Wikidata, para 2486 lenguas; el nombre de Glottolog queda a la vista y se puede buscar por los dos.
+- Datos: `datos/lenguas/hablantes.json` (nuevo, CC0).
+
 ## v0.8.19 · 2026-12-15 · Cada lengua, con su nombre
 
 - Lista de lenguas por región bajo el mapa de «Lenguas habladas»: ordenada por familias y ramas, con buscador por nombre, código ISO o glottocode. Al tocar una lengua se señala en el mapa. Incluye las 87 lenguas sin coordenadas, que no se dibujan.
