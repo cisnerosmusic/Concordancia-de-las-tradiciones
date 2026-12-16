@@ -734,6 +734,72 @@
    "enlace": "https://link.springer.com/10.1038/srep26066",
    "licencia": "derechos reservados: se cita y se resume",
    "consulta": "2026-12-15"
+  },
+  {
+   "id": "kotze2012",
+   "autoria": "Kotzé, Ernst",
+   "titulo": "Arabic Afrikaans: early standardisation of Afrikaans orthography. A discussion of The Afrikaans of the Cape Muslims by Achmat Davids",
+   "edicion": "Southern African Linguistics and Applied Language Studies, vol. 30, n.º 3, pp. 413–427 (copia en South African History Online)",
+   "anio": 2012,
+   "enlace": "https://sahistory.org.za/sites/default/files/archive_files/Arabic%20Afrikaans%20%E2%80%93%20early%20standardisation%20of%20Afrikaans%20orthography%20by%20AchmatDavids.pdf",
+   "licencia": "derechos reservados: se cita y se resume",
+   "consulta": "2026-12-15"
+  },
+  {
+   "id": "glottolog-sango",
+   "autoria": "Glottolog 5.4",
+   "titulo": "Sango (sang1328), comentario de la ficha",
+   "edicion": "Glottolog",
+   "anio": {
+    "desconocido": "la ficha no da el año del comentario"
+   },
+   "enlace": "https://glottolog.org/resource/languoid/id/sang1328",
+   "licencia": "CC BY 4.0",
+   "consulta": "2026-12-15"
+  },
+  {
+   "id": "apics-sango",
+   "autoria": "Samarin, William J.",
+   "titulo": "Sango (survey)",
+   "edicion": "Atlas of Pidgin and Creole Language Structures Online (APICS), survey 59",
+   "anio": {
+    "desconocido": "la página no da el año"
+   },
+   "enlace": "https://apics-online.info/surveys/59",
+   "licencia": "CC BY 3.0 (APICS); se cita y se resume",
+   "consulta": "2026-12-15"
+  },
+  {
+   "id": "samarin-morrill",
+   "autoria": "Samarin, William J.",
+   "titulo": "A different view of Sango",
+   "edicion": "Journal des Africanistes (OpenEdition), reseña crítica de Morrill (1997)",
+   "anio": {
+    "desconocido": "la página consultada no da el año"
+   },
+   "enlace": "https://journals.openedition.org/africanistes/2748",
+   "licencia": "derechos reservados: se cita y se resume",
+   "consulta": "2026-12-15"
+  },
+  {
+   "id": "wheeler2002",
+   "autoria": "Wheeler, Jesse Samba",
+   "titulo": "Rumba Lingala e a revolução na nacionalidade / Rumba Lingala and the revolution of nationality",
+   "edicion": "Em Pauta, vol. 13, n.º 21",
+   "anio": 2002,
+   "enlace": "https://core.ac.uk/download/303962754.pdf",
+   "licencia": "derechos reservados: se cita y se resume",
+   "consulta": "2026-12-15"
+  },
+  {
+   "id": "papaconstantinou2012",
+   "autoria": "Papaconstantinou, Arietta",
+   "titulo": "Why did Coptic fail where Aramaic succeeded? Linguistic developments in Egypt and the Near East after the Arab conquest",
+   "edicion": "capítulo de libro; versión publicada en CentAUR, Universidad de Reading",
+   "anio": 2012,
+   "enlace": "https://centaur.reading.ac.uk/32803/",
+   "licencia": "derechos reservados: se cita y se resume",
+   "consulta": "2026-12-15"
   }
  ],
  "geometrias": [
@@ -1244,6 +1310,45 @@
     "anu-barito"
    ],
    "nota": "Madagascar, como referencia."
+  },
+  {
+   "id": "ciudad-del-cabo-bokaap",
+   "tipo": "punto",
+   "coords": [
+    18.41,
+    -33.92
+   ],
+   "precision": "aproximada",
+   "fuentes": [
+    "kotze2012"
+   ],
+   "nota": "Ciudad del Cabo, comunidad musulmana del Cabo."
+  },
+  {
+   "id": "bangui",
+   "tipo": "punto",
+   "coords": [
+    18.56,
+    4.36
+   ],
+   "precision": "aproximada",
+   "fuentes": [
+    "apics-sango"
+   ],
+   "nota": "Bangui, a orillas del Ubangui (República Centroafricana)."
+  },
+  {
+   "id": "kinshasa",
+   "tipo": "punto",
+   "coords": [
+    15.31,
+    -4.32
+   ],
+   "precision": "aproximada",
+   "fuentes": [
+    "wheeler2002"
+   ],
+   "nota": "Léopoldville (hoy Kinshasa), frente a Brazzaville."
   }
  ],
  "escrituras": [],
@@ -2894,6 +2999,93 @@
     "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
    },
    "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Glottolog registra aquí el malgache de la meseta, base del estándar."
+  },
+  {
+   "id": "afrikaans",
+   "nombre": "Afrikáans",
+   "modalidad": "oral",
+   "nivel": "lengua",
+   "padre": "indoeuropea",
+   "externos": {
+    "glottolog": "afri1274",
+    "iso639_3": "afr"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
+   },
+   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios."
+  },
+  {
+   "id": "sango",
+   "nombre": "Sango",
+   "modalidad": "oral",
+   "nivel": "lengua",
+   "padre": "atlantico-congo",
+   "externos": {
+    "glottolog": "sang1328",
+    "iso639_3": "sag"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
+   },
+   "estados": [
+    {
+     "estado": "viva",
+     "intervalo": {
+      "desde": 1800,
+      "hasta": "hoy",
+      "aprox": true
+     },
+     "fuentes": [
+      "glottolog-sango",
+      "samarin-morrill"
+     ],
+     "nota": "Según el comentario de Glottolog, nace a comienzos del siglo XIX como lengua de intercambio de los comerciantes del río Ubangui. Se discute: Morrill sostiene que ya era lengua vehicular antes de la colonización; Samarin, que surge como pidgin con la llegada de los colonizadores. Desde 1964 es lengua nacional y desde 1991, oficial junto al francés."
+    }
+   ],
+   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Su principal lengua de base es el ngbandi."
+  },
+  {
+   "id": "lingala",
+   "nombre": "Lingala",
+   "modalidad": "oral",
+   "nivel": "lengua",
+   "padre": "atlantico-congo",
+   "externos": {
+    "glottolog": "ling1263",
+    "iso639_3": "lin"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
+   },
+   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Glottolog registra aquí el lingala de Kinshasa."
+  },
+  {
+   "id": "arabe-egipcio",
+   "nombre": "Árabe egipcio",
+   "modalidad": "oral",
+   "nivel": "lengua",
+   "padre": "semitica",
+   "externos": {
+    "glottolog": "egyp1253",
+    "iso639_3": "arz"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
+   },
+   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios."
   }
  ],
  "usos": [
@@ -3774,6 +3966,77 @@
     "anu-barito"
    ],
    "nota": "El sorabe, malgache escrito con letras árabes adaptadas; sus rasgos indican que la idea de escribir llegó con gente del Sudeste Asiático, probablemente javaneses."
+  },
+  {
+   "id": "afrikaans-bayan",
+   "lengua": "afrikaans",
+   "comunidad": "Abu Bakr Effendi y la comunidad musulmana del Cabo",
+   "funcion": "ensenanza",
+   "lugar": "ciudad-del-cabo-bokaap",
+   "intervalo": {
+    "desde": 1877,
+    "hasta": 1877
+   },
+   "evidencia": "impreso",
+   "certeza": "h",
+   "fuentes": [
+    "kotze2012"
+   ],
+   "nota": "El Bayān al-Dīn, publicado en 1877: según Kotzé, el texto más antiguo que se conserva en afrikáans escrito con letras árabes, que además fijó su ortografía."
+  },
+  {
+   "id": "sango-ubangui",
+   "lengua": "sango",
+   "comunidad": "Comerciantes del río Ubangui",
+   "funcion": "comercio",
+   "lugar": "bangui",
+   "intervalo": {
+    "desde": 1800,
+    "hasta": 1900,
+    "aprox": true
+   },
+   "evidencia": "investigacion",
+   "certeza": "d",
+   "fuentes": [
+    "glottolog-sango",
+    "samarin-morrill"
+   ],
+   "nota": "Lengua de intercambio a lo largo del Ubangui; su origen precolonial o colonial se discute."
+  },
+  {
+   "id": "sango-oficial",
+   "lengua": "sango",
+   "comunidad": "República Centroafricana",
+   "funcion": "administracion",
+   "lugar": "bangui",
+   "intervalo": {
+    "desde": 1991,
+    "hasta": "hoy"
+   },
+   "evidencia": "impreso",
+   "certeza": "h",
+   "fuentes": [
+    "apics-sango"
+   ],
+   "nota": "Lengua nacional desde 1964 y cooficial con el francés desde abril de 1991. Según Samarin, el sango sigue siendo la lengua hablada del país; el francés, la escrita."
+  },
+  {
+   "id": "lingala-rumba",
+   "lengua": "lingala",
+   "comunidad": "Músicos de Léopoldville y Brazzaville",
+   "funcion": "canto",
+   "lugar": "kinshasa",
+   "intervalo": {
+    "desde": 1930,
+    "hasta": 1960,
+    "aprox": true
+   },
+   "evidencia": "investigacion",
+   "certeza": "h",
+   "fuentes": [
+    "wheeler2002"
+   ],
+   "nota": "La «rumba lingala», inventada en las grandes ciudades de los dos Congos en los años treinta, cuarenta y cincuenta, cuando se acercaba la independencia; Wheeler estudia su relación con la política y la nacionalidad."
   }
  ],
  "relaciones": [
@@ -3818,12 +4081,33 @@
    "destino": "lucumi",
    "alcance": "léxico ritual de la Regla de Ocha",
    "intervalo": {
-    "desconocido": "la llegada de hablantes de yoruba a Cuba se extiende durante la trata; aquí no se fija"
+    "desde": 1750,
+    "hasta": 1940,
+    "aprox": true
    },
    "justificacion": "El léxico lucumí procede del yoruba, como estableció Fernando Ortiz en 1906; Villepastour sostiene que hoy es un léxico memorizado y no una variedad del yoruba hablada en Cuba.",
    "certeza": "h",
    "fuentes": [
+    "lovejoy2012",
     "villepastour2021"
+   ]
+  },
+  {
+   "id": "copto-arabe",
+   "tipo": "sustitucion",
+   "origen": "copto",
+   "destino": "arabe-egipcio",
+   "alcance": "lengua hablada y escrita de los cristianos de Egipto",
+   "intervalo": {
+    "desde": 950,
+    "hasta": 1300,
+    "aprox": true
+   },
+   "justificacion": "Según Papaconstantinou, el copto siguió siendo la única lengua escrita de los cristianos egipcios hasta el siglo X. Desde entonces sus hablantes lo abandonaron poco a poco en favor del árabe; en algún momento de la Baja Edad Media se extinguió del todo. Quedó en la liturgia.",
+   "certeza": "h",
+   "fuentes": [
+    "papaconstantinou2012",
+    "peust1999"
    ]
   }
  ],

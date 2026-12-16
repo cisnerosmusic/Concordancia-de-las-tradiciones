@@ -47,7 +47,7 @@ Ocho lenguas con su vida por tramos, cada tramo con su fuente consultable en lí
 
 ### África se escribe (v0.8.11)
 
-Usos fechados para lenguas africanas: vai, suajili, bamum, |xam, yoruba, manding (N’Ko). En la v0.8.12 entran el ajami (fulfulde en Tombuctú, wolof en Touba), el líbico de Dougga, el meroítico y el amárico antiguo. En la v0.8.13 entran el hausa en ajami (Nana Asmaʼu), el tifinagh tuareg de hoy (Casajus), el criollo caboverdiano y el malgache. Pendiente en África: el copto y el árabe en Egipto tras la conquista, las lenguas de signos, el afrikáans, el sango, el lingala como lengua de la música.
+Usos fechados para lenguas africanas: vai, suajili, bamum, |xam, yoruba, manding (N’Ko). En la v0.8.12 entran el ajami (fulfulde en Tombuctú, wolof en Touba), el líbico de Dougga, el meroítico y el amárico antiguo. En la v0.8.13 entran el hausa en ajami (Nana Asmaʼu), el tifinagh tuareg de hoy (Casajus), el criollo caboverdiano y el malgache. En la v0.8.14 entran el afrikáans en letras árabes, el sango, el lingala de la rumba y la sustitución del copto por el árabe. Pendiente en África: el lingala como lengua del poder bajo Mobutu, el kikongo y el kituba, el zulú y el xhosa escritos por misioneros, el somalí y su escritura osmanya.
 
 ### Lenguas habladas del mundo (v0.8.10)
 

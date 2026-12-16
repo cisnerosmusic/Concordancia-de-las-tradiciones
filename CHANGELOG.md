@@ -1,5 +1,15 @@
 # Registro de cambios
 
+## v0.8.14 · 2026-12-15 · El mundo en lenguajes: África, del Cabo al Congo
+
+- Afrikáans: el Bayān al-Dīn de Abu Bakr Effendi (1877), el texto más antiguo que se conserva en afrikáans escrito con letras árabes, que fijó su ortografía (Kotzé, 2012, sobre la obra de Achmat Davids).
+- Sango: lengua de intercambio de los comerciantes del Ubangui desde comienzos del siglo XIX según Glottolog, con el debate entre Morrill (vehicular ya antes de la colonización) y Samarin (pidgin colonial); nacional desde 1964 y oficial desde 1991 (APICS). Entra en «Otras lenguas, otras vidas».
+- Lingala: la «rumba lingala» de Léopoldville y Brazzaville entre los años treinta y cincuenta (Wheeler, 2002).
+- Del copto al árabe: relación de sustitución, con el copto como única lengua escrita de los cristianos de Egipto hasta el siglo X y su abandono después (Papaconstantinou, 2012).
+- Las líneas de vida muestran ahora las relaciones del catálogo en que interviene cada lengua (antes no se veían en la página).
+- Lenguas nuevas con Glottolog 5.4: afrikáans, sango, lingala, árabe egipcio.
+- Lucumí: la relación de transmisión del yoruba al lucumí se fecha ahora entre hacia 1750 y hacia 1940, con Lovejoy (2012).
+
 ## v0.8.13 · 2026-12-15 · El mundo en lenguajes: África, de Sokoto a Madagascar
 
 - Hausa en ajami: la obra de Nana Asmaʼu (1793–1864) en Sokoto, en fulfulde, hausa y árabe; el hausa se escribe con letras árabes desde el siglo XVIII y se extiende con el califato de Sokoto (Hausa Ajami Reader, Boston University; Boyd y Mack, 1997; reseña en Ufahamu).
