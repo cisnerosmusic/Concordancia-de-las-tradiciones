@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## v0.8.17 · 2026-12-15 · El mundo en lenguajes: tigriña, efik y kituba
+
+- Tigriña: según Negash, su texto escrito más antiguo son unas leyes consuetudinarias del siglo XIII en Logo Sarda (marcado como dudoso hasta ver una edición). En 1993, con la independencia de Eritrea, vuelve a ser lengua de trabajo.
+- Efik: la misión presbiteriana llega a Old Calabar en 1846. Siguen el vocabulario de Waddell (1849), la gramática de Goldie impresa en Calabar (1857) y su diccionario (1874).
+- Kituba (kikongo ya leta): nace como lengua común de los obreros del ferrocarril Matadi-Kinshasa (1891–1898) y pasa a la administración colonial (Mufwene, APiCS, CC BY 4.0).
+
 ## v0.8.16 · 2026-12-15 · El mundo en lenguajes: Biblias del sur y alfabetos del este
 
 - Setsuana: el Nuevo Testamento de Moffat (1840) y la Biblia completa impresa en Kuruman (1857), que Lubbe considera la primera en una lengua africana al sur del Sahara.

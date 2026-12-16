@@ -968,6 +968,72 @@
    "enlace": "https://curateoromia.com/the-history-and-politics-of-the-qubee-alphabet/",
    "licencia": "derechos reservados: se cita y se resume",
    "consulta": "2026-12-15"
+  },
+  {
+   "id": "negash-tigrinya",
+   "autoria": "Negash, Abraham",
+   "titulo": "The Origin and Development of Tigrinya Language Publications (1886–)",
+   "edicion": "Santa Clara University, Scholar Commons (ficha y resumen)",
+   "anio": {
+    "desconocido": "la ficha consultada no da el año"
+   },
+   "enlace": "https://scholarcommons.scu.edu/library/131",
+   "licencia": "derechos reservados: se cita y se resume",
+   "consulta": "2026-12-15"
+  },
+  {
+   "id": "edimburgo-calabar",
+   "autoria": "University of Edinburgh, Centre for Research Collections",
+   "titulo": "Records of the Calabar Mission",
+   "edicion": "descripción de archivo",
+   "anio": {
+    "desconocido": "la ficha no da el año"
+   },
+   "enlace": "https://archives.collections.ed.ac.uk/repositories/5/resources/85272",
+   "licencia": "derechos reservados: se cita y se resume",
+   "consulta": "2026-12-15"
+  },
+  {
+   "id": "waddell1849",
+   "autoria": "Waddell, Hope",
+   "titulo": "A vocabulary of the Efik or Old Calabar language, with prayers and lessons",
+   "edicion": "2.ª ed., Edinburgh, Grant & Taylor (ficha bibliográfica en Glottolog)",
+   "anio": 1849,
+   "enlace": "https://glottolog.org/resource/reference/id/134369",
+   "licencia": "dominio público (obra de 1849)",
+   "consulta": "2026-12-15"
+  },
+  {
+   "id": "goldie1857",
+   "autoria": "Goldie, Hugh",
+   "titulo": "Principles of Efik grammar, with specimens of the language",
+   "edicion": "Calabar Mission Press (ficha bibliográfica en Glottolog)",
+   "anio": 1857,
+   "enlace": "https://glottolog.org/resource/reference/id/69462",
+   "licencia": "dominio público (obra de 1857)",
+   "consulta": "2026-12-15"
+  },
+  {
+   "id": "goldie1874",
+   "autoria": "Goldie, Hugh",
+   "titulo": "Dictionary of the Efik language in two parts: Efik and English, English and Efik",
+   "edicion": "Glasgow, Dunn & Wright (ficha bibliográfica en Glottolog)",
+   "anio": 1874,
+   "enlace": "https://glottolog.org/resource/reference/id/19147",
+   "licencia": "dominio público (obra de 1874)",
+   "consulta": "2026-12-15"
+  },
+  {
+   "id": "mufwene-apics",
+   "autoria": "Mufwene, Salikoko S.",
+   "titulo": "Survey chapter: Kikongo-Kituba",
+   "edicion": "Atlas of Pidgin and Creole Language Structures Online (APiCS)",
+   "anio": {
+    "desconocido": "la página no da el año de la edición"
+   },
+   "enlace": "https://apics-online.info/surveys/58",
+   "licencia": "CC BY 4.0",
+   "consulta": "2026-12-15"
   }
  ],
  "geometrias": [
@@ -1621,6 +1687,45 @@
     "gemeda-qubee"
    ],
    "nota": "Oromía; Adama como referencia."
+  },
+  {
+   "id": "akele-guzai",
+   "tipo": "punto",
+   "coords": [
+    39.2,
+    14.9
+   ],
+   "precision": "generalizada",
+   "fuentes": [
+    "negash-tigrinya"
+   ],
+   "nota": "Akele Guzai, en el sur de Eritrea, como referencia del distrito de Logo Sarda."
+  },
+  {
+   "id": "calabar",
+   "tipo": "punto",
+   "coords": [
+    8.32,
+    4.96
+   ],
+   "precision": "aproximada",
+   "fuentes": [
+    "edimburgo-calabar"
+   ],
+   "nota": "Old Calabar (Calabar), en el sudeste de Nigeria."
+  },
+  {
+   "id": "matadi",
+   "tipo": "punto",
+   "coords": [
+    13.46,
+    -5.82
+   ],
+   "precision": "aproximada",
+   "fuentes": [
+    "mufwene-apics"
+   ],
+   "nota": "Matadi, extremo atlántico del ferrocarril que lleva a Kinshasa."
   }
  ],
  "escrituras": [],
@@ -3502,6 +3607,60 @@
     "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
    },
    "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Variedad de referencia del oromo escrito en Etiopía."
+  },
+  {
+   "id": "tigrina",
+   "nombre": "Tigriña",
+   "modalidad": "oral",
+   "nivel": "lengua",
+   "padre": "etiopica",
+   "externos": {
+    "glottolog": "tigr1271",
+    "iso639_3": "tir"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
+   },
+   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios."
+  },
+  {
+   "id": "efik",
+   "nombre": "Efik",
+   "modalidad": "oral",
+   "nivel": "lengua",
+   "padre": "atlantico-congo",
+   "externos": {
+    "glottolog": "efik1245",
+    "iso639_3": "efi"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
+   },
+   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios."
+  },
+  {
+   "id": "kituba",
+   "nombre": "Kituba (kikongo ya leta)",
+   "modalidad": "oral",
+   "nivel": "lengua",
+   "padre": "atlantico-congo",
+   "externos": {
+    "glottolog": "kitu1246",
+    "iso639_3": "ktu"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
+   },
+   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Glottolog la sitúa dentro del grupo kikongo. Mufwene la trata como lengua de contacto surgida de variedades del kikongo; el nombre kikongo ya leta significa «el kikongo de la administración»."
   }
  ],
  "usos": [
@@ -4628,6 +4787,78 @@
     "gemeda-qubee"
    ],
    "nota": "El qubee, alfabeto latino del oromo. Según Gemeda ya se usó a comienzos de la década de 1840 para traducir partes de la Biblia; estudiantes oromo en Europa lo retomaron en 1972 y en 1991 se adoptó como oficial. Su elección frente a la escritura etiópica sigue siendo un debate político."
+  },
+  {
+   "id": "tigrina-leyes",
+   "lengua": "tigrina",
+   "comunidad": "Comunidades del distrito de Logo Sarda",
+   "funcion": "administracion",
+   "lugar": "akele-guzai",
+   "intervalo": {
+    "desde": 1200,
+    "hasta": 1300,
+    "aprox": true
+   },
+   "evidencia": "manuscrito",
+   "certeza": "d",
+   "fuentes": [
+    "negash-tigrinya"
+   ],
+   "nota": "Según Negash, el ejemplo escrito más antiguo del tigriña es un texto de leyes consuetudinarias locales del siglo XIII. (Nota del proyecto: no hemos visto una edición del texto ni su datación; se marca como dudoso hasta cotejarlo.)"
+  },
+  {
+   "id": "tigrina-eritrea",
+   "lengua": "tigrina",
+   "comunidad": "Estado de Eritrea",
+   "funcion": "administracion",
+   "lugar": "akele-guzai",
+   "intervalo": {
+    "desde": 1993,
+    "hasta": "hoy"
+   },
+   "evidencia": "investigacion",
+   "certeza": "h",
+   "fuentes": [
+    "negash-tigrinya"
+   ],
+   "nota": "Con la independencia de Eritrea, ratificada por referéndum en 1993, el tigriña recupera su estatus de lengua de trabajo."
+  },
+  {
+   "id": "efik-calabar",
+   "lengua": "efik",
+   "comunidad": "Misión presbiteriana de Calabar y lectores efik",
+   "funcion": "ensenanza",
+   "lugar": "calabar",
+   "intervalo": {
+    "desde": 1849,
+    "hasta": 1874
+   },
+   "evidencia": "impreso",
+   "certeza": "h",
+   "fuentes": [
+    "edimburgo-calabar",
+    "waddell1849",
+    "goldie1857",
+    "goldie1874"
+   ],
+   "nota": "La misión llega a Old Calabar en 1846. Siguen el vocabulario de Waddell con oraciones y lecciones (2.ª ed. 1849), la gramática de Goldie impresa en la propia prensa de la misión (1857) y su diccionario efik-inglés (1874)."
+  },
+  {
+   "id": "kituba-ferrocarril",
+   "lengua": "kituba",
+   "comunidad": "Obreros del ferrocarril Matadi-Kinshasa",
+   "funcion": "conversacion",
+   "lugar": "matadi",
+   "intervalo": {
+    "desde": 1891,
+    "hasta": 1898
+   },
+   "evidencia": "investigacion",
+   "certeza": "h",
+   "fuentes": [
+    "mufwene-apics"
+   ],
+   "nota": "Para construir la línea entre Kinshasa y el Atlántico se trajeron obreros del este del Congo, porque los bakongo resistían el trabajo forzado. Esos obreros adoptaron el kimanyanga como lengua común, que luego pasó a las primeras oficinas coloniales al oeste, sur y este de Kinshasa."
   }
  ],
  "relaciones": [
