@@ -800,6 +800,106 @@
    "enlace": "https://centaur.reading.ac.uk/32803/",
    "licencia": "derechos reservados: se cita y se resume",
    "consulta": "2026-12-15"
+  },
+  {
+   "id": "macedo2013",
+   "autoria": "Macedo, José Rivair",
+   "titulo": "Escrita e conversão na África Central do século XVII: o catecismo kikongo de 1624",
+   "edicion": "artículo (copia en Dialnet; ficha en el repositorio LUME de la UFRGS)",
+   "anio": 2013,
+   "enlace": "https://lume.ufrgs.br/handle/10183/97475",
+   "licencia": "derechos reservados: se cita y se resume",
+   "consulta": "2026-12-15"
+  },
+  {
+   "id": "thornton-roboredo",
+   "autoria": "Thornton, John K.",
+   "titulo": "Roboredo Kikongo Sermon (introducción)",
+   "edicion": "Boston University, African American and Black Diaspora Studies",
+   "anio": {
+    "desconocido": "la página no da el año"
+   },
+   "enlace": "https://www.bu.edu/afam/people/faculty/john-thornton/roboredo-kikongo-sermon/",
+   "licencia": "derechos reservados: se cita y se resume",
+   "consulta": "2026-12-15"
+  },
+  {
+   "id": "castillo2023",
+   "autoria": "Castillo, Joshua",
+   "titulo": "The Power of Language and the Language of Power: Sociolinguistic Methods and Social Histories of Language and Political Power in Mobutu's Congo-Zaire (1965–1997)",
+   "edicion": "History in Africa, vol. 50, pp. 7–39",
+   "anio": 2023,
+   "enlace": "https://doi.org/10.1017/hia.2022.13",
+   "licencia": "CC BY 4.0",
+   "consulta": "2026-12-15"
+  },
+  {
+   "id": "castillo2025",
+   "autoria": "Castillo, Joshua",
+   "titulo": "Navigating Lingala: Linguistic Change, Political Power, and Everyday Authoritarianism in Congo-Zaire, 1965–97",
+   "edicion": "The Journal of African History",
+   "anio": 2025,
+   "enlace": "https://doi.org/10.1017/S0021853724000471",
+   "licencia": "acceso abierto (Cambridge University Press)",
+   "consulta": "2026-12-15"
+  },
+  {
+   "id": "peires-lovedale",
+   "autoria": "Peires, Jeffrey",
+   "titulo": "Lovedale Press: Literature for the Bantu Revisited",
+   "edicion": "History in Africa (Cambridge University Press)",
+   "anio": {
+    "desconocido": "la página consultada no da el año"
+   },
+   "enlace": "https://www.cambridge.org/core/journals/history-in-africa/article/lovedale-press-literature-for-the-bantu-revisited/E2FA2F77B2C24B457D80AB596A18C8D2",
+   "licencia": "derechos reservados: se cita y se resume",
+   "consulta": "2026-12-15"
+  },
+  {
+   "id": "wilkes-zulu",
+   "autoria": "Wilkes, Arnett",
+   "titulo": "The History and Development of Zulu as a Literary Medium",
+   "edicion": "Tydskrif vir Taalonderrig / Journal for Language Teaching, vol. 34, n.º 3 (repositorio de la Universidad de Pretoria)",
+   "anio": {
+    "desconocido": "la copia no da el año; cita fuentes de 1994"
+   },
+   "enlace": "https://repository.up.ac.za/bitstreams/1a73b3a8-b815-4d2f-9d6d-ddb856be10f0/download",
+   "licencia": "derechos reservados: se cita y se resume",
+   "consulta": "2026-12-15"
+  },
+  {
+   "id": "arndt2016",
+   "autoria": "Arndt, Jochen S.",
+   "titulo": "Missionaries, Africans and the Emergence of Xhosa and Zulu as Distinct Languages in South Africa, 1800–54",
+   "edicion": "tesis doctoral, University of Illinois Chicago",
+   "anio": 2016,
+   "enlace": "https://indigo.uic.edu/articles/thesis/Missionaries_Africans_and_the_Emergence_of_Xhosa_and_Zulu_as_Distinct_Languages_in_South_Africa_1800-54/10904630",
+   "licencia": "derechos reservados: se cita y se resume",
+   "consulta": "2026-12-15"
+  },
+  {
+   "id": "unicode-osmanya",
+   "autoria": "Everson, Michael",
+   "titulo": "Proposal to encode the Osmanya script (documento WG2 N2361)",
+   "edicion": "ISO/IEC JTC1/SC2/WG2",
+   "anio": {
+    "desconocido": "la copia consultada no da el año"
+   },
+   "enlace": "https://unicode.org/wg2/docs/n2361.pdf",
+   "licencia": "documento técnico público; se cita y se resume",
+   "consulta": "2026-12-15"
+  },
+  {
+   "id": "castillo2024",
+   "autoria": "Castillo, Joshua",
+   "titulo": "Lingala Franca: experiencing and navigating language and political power in Congo-Zaire, 1965-1997",
+   "edicion": "tesis doctoral, Boston University (OpenBU, resumen)",
+   "anio": {
+    "desconocido": "la ficha consultada no da el año"
+   },
+   "enlace": "https://open.bu.edu/items/51a0f2b9-709d-4d28-a215-217265e94574",
+   "licencia": "derechos reservados: se cita y se resume",
+   "consulta": "2026-12-15"
   }
  ],
  "geometrias": [
@@ -1349,6 +1449,58 @@
     "wheeler2002"
    ],
    "nota": "Léopoldville (hoy Kinshasa), frente a Brazzaville."
+  },
+  {
+   "id": "mbanza-kongo",
+   "tipo": "punto",
+   "coords": [
+    14.24,
+    -6.27
+   ],
+   "precision": "aproximada",
+   "fuentes": [
+    "macedo2013"
+   ],
+   "nota": "Mbanza Kongo (São Salvador), capital del reino del Kongo; el catecismo se imprimió en Lisboa."
+  },
+  {
+   "id": "lovedale",
+   "tipo": "punto",
+   "coords": [
+    26.83,
+    -32.79
+   ],
+   "precision": "aproximada",
+   "fuentes": [
+    "peires-lovedale"
+   ],
+   "nota": "Valle del Tyhume (Lovedale), en la actual provincia del Cabo Oriental."
+  },
+  {
+   "id": "natal",
+   "tipo": "punto",
+   "coords": [
+    30.9,
+    -29.8
+   ],
+   "precision": "generalizada",
+   "fuentes": [
+    "wilkes-zulu"
+   ],
+   "nota": "Natal, misión de la American Board, como referencia."
+  },
+  {
+   "id": "somalia",
+   "tipo": "punto",
+   "coords": [
+    45.34,
+    2.04
+   ],
+   "precision": "generalizada",
+   "fuentes": [
+    "unicode-osmanya"
+   ],
+   "nota": "Somalia; Mogadiscio como referencia."
   }
  ],
  "escrituras": [],
@@ -3086,6 +3238,78 @@
     "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
    },
    "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios."
+  },
+  {
+   "id": "kikongo",
+   "nombre": "Kikongo de San Salvador",
+   "modalidad": "oral",
+   "nivel": "lengua",
+   "padre": "atlantico-congo",
+   "externos": {
+    "glottolog": "sans1272",
+    "iso639_3": "kwy"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
+   },
+   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Variedad de la antigua capital del reino del Kongo."
+  },
+  {
+   "id": "xhosa",
+   "nombre": "Xhosa",
+   "modalidad": "oral",
+   "nivel": "lengua",
+   "padre": "atlantico-congo",
+   "externos": {
+    "glottolog": "xhos1239",
+    "iso639_3": "xho"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
+   },
+   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios."
+  },
+  {
+   "id": "zulu",
+   "nombre": "Zulú",
+   "modalidad": "oral",
+   "nivel": "lengua",
+   "padre": "atlantico-congo",
+   "externos": {
+    "glottolog": "zulu1248",
+    "iso639_3": "zul"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
+   },
+   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Arndt sostiene que los misioneros, al traducir la Biblia con ayuda de intermediarios africanos, contribuyeron a separar el zulú y el xhosa como lenguas distintas."
+  },
+  {
+   "id": "somali",
+   "nombre": "Somalí",
+   "modalidad": "oral",
+   "nivel": "lengua",
+   "padre": "afroasiatica",
+   "externos": {
+    "glottolog": "soma1255",
+    "iso639_3": "som"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 15 de diciembre de 2026)"
+   },
+   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios."
   }
  ],
  "usos": [
@@ -4037,6 +4261,111 @@
     "wheeler2002"
    ],
    "nota": "La «rumba lingala», inventada en las grandes ciudades de los dos Congos en los años treinta, cuarenta y cincuenta, cuando se acercaba la independencia; Wheeler estudia su relación con la política y la nacionalidad."
+  },
+  {
+   "id": "kikongo-catecismo",
+   "lengua": "kikongo",
+   "comunidad": "Jesuitas y fieles del reino del Kongo",
+   "funcion": "ensenanza",
+   "lugar": "mbanza-kongo",
+   "intervalo": {
+    "desde": 1624,
+    "hasta": 1624
+   },
+   "evidencia": "impreso",
+   "certeza": "h",
+   "fuentes": [
+    "macedo2013"
+   ],
+   "nota": "La Doutrina Christã del jesuita Marcos Jorge, adaptada al kikongo y publicada en 1624 en edición bilingüe: portugués y kikongo alternan línea a línea en 133 folios. Se conserva en la Biblioteca Nacional de Portugal."
+  },
+  {
+   "id": "kikongo-diccionario",
+   "lengua": "kikongo",
+   "comunidad": "Capuchinos y su colaborador congoleño Roboredo",
+   "funcion": "traduccion",
+   "lugar": "mbanza-kongo",
+   "intervalo": {
+    "desde": 1645,
+    "hasta": 1660,
+    "aprox": true
+   },
+   "evidencia": "manuscrito",
+   "certeza": "h",
+   "fuentes": [
+    "thornton-roboredo"
+   ],
+   "nota": "Diccionario latín-español-kikongo de mediados del siglo XVII, redescubierto en Roma en 1912: Roboredo, que hablaba latín y portugués, puso el equivalente kikongo de cada palabra. Los capuchinos querían aprender la lengua para no depender de intérpretes."
+  },
+  {
+   "id": "lingala-mobutu",
+   "lengua": "lingala",
+   "comunidad": "Régimen de Mobutu Sese Seko",
+   "funcion": "administracion",
+   "lugar": "kinshasa",
+   "intervalo": {
+    "desde": 1965,
+    "hasta": 1997
+   },
+   "evidencia": "investigacion",
+   "certeza": "h",
+   "fuentes": [
+    "castillo2023",
+    "castillo2025",
+    "castillo2024"
+   ],
+   "nota": "El lingala, lengua del ejército en la época colonial belga, pasa a ser la «lengua del poder»: mítines, consignas, canciones y discursos de Mobutu. Castillo, con cientos de entrevistas orales, muestra que unió y a la vez dividió al país."
+  },
+  {
+   "id": "xhosa-lovedale",
+   "lengua": "xhosa",
+   "comunidad": "Misión del valle del Tyhume (Lovedale)",
+   "funcion": "ensenanza",
+   "lugar": "lovedale",
+   "intervalo": {
+    "desde": 1823,
+    "hasta": 1823
+   },
+   "evidencia": "impreso",
+   "certeza": "d",
+   "fuentes": [
+    "peires-lovedale"
+   ],
+   "nota": "Según Peires, quizá el primer impreso en xhosa: una vaca con la leyenda «Todo el ganado viene de Dios» (1823)."
+  },
+  {
+   "id": "zulu-adams",
+   "lengua": "zulu",
+   "comunidad": "Newton Adams, de la American Board Mission",
+   "funcion": "traduccion",
+   "lugar": "natal",
+   "intervalo": {
+    "desde": 1848,
+    "hasta": 1848
+   },
+   "evidencia": "impreso",
+   "certeza": "h",
+   "fuentes": [
+    "wilkes-zulu"
+   ],
+   "nota": "Lo que se considera el primer zulú impreso. En 1849 J. C. Bryant publica la que fue probablemente la primera descripción gramatical; la ortografía se normaliza por primera vez en 1934."
+  },
+  {
+   "id": "somali-osmanya",
+   "lengua": "somali",
+   "comunidad": "Osman Yusuf Kenadid y sus lectores",
+   "funcion": "literatura",
+   "lugar": "somalia",
+   "intervalo": {
+    "desde": 1920,
+    "hasta": 1973
+   },
+   "evidencia": "impreso",
+   "certeza": "h",
+   "fuentes": [
+    "unicode-osmanya"
+   ],
+   "nota": "La osmanya, escritura propia del somalí, creada entre 1920 y 1922; tuvo reconocimiento oficial entre 1961 y 1973 y se abandonó en 1973 a favor del alfabeto latino."
   }
  ],
  "relaciones": [

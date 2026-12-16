@@ -1,5 +1,13 @@
 # Registro de cambios
 
+## v0.8.15 · 2026-12-15 · El mundo en lenguajes: África, del Kongo a Somalia
+
+- Kikongo: la Doutrina Christã de 1624, bilingüe portugués-kikongo línea a línea (Macedo, 2013). También el diccionario latín-español-kikongo de mediados del siglo XVII, en el que el congoleño Roboredo puso el equivalente kikongo de cada palabra (Thornton).
+- Lingala, lengua del poder: el régimen de Mobutu (1965–1997) impone el lingala en mítines, consignas, canciones y discursos; une y a la vez divide al país (Castillo, 2023 y 2025, en acceso abierto; tesis doctoral).
+- Xhosa y zulú: quizá el primer impreso en xhosa (1823, Peires); el primer zulú impreso (1848, Newton Adams) y su primera gramática (1849, Bryant), con la ortografía normalizada en 1934 (Wilkes). Arndt (2016) sostiene que la traducción misionera de la Biblia ayudó a separarlos como lenguas distintas.
+- Somalí: la osmanya, escritura propia creada en 1920–1922, oficial entre 1961 y 1973 y abandonada por el alfabeto latino (propuesta Unicode de Everson).
+- Lenguas nuevas con Glottolog 5.4: kikongo de San Salvador, xhosa, zulú, somalí.
+
 ## v0.8.14 · 2026-12-15 · El mundo en lenguajes: África, del Cabo al Congo
 
 - Afrikáans: el Bayān al-Dīn de Abu Bakr Effendi (1877), el texto más antiguo que se conserva en afrikáans escrito con letras árabes, que fijó su ortografía (Kotzé, 2012, sobre la obra de Achmat Davids).
