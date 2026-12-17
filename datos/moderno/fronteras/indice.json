@@ -23,5 +23,12 @@
   1994,
   2000,
   2010
- ]
+ ],
+ "avisos": {
+  "1783": "En los mapas de 1783 a 1815 la fuente dibuja a veces un imperio y sus colonias como una sola pieza: entonces la colonia sale con el tono pleno de la metrópoli.",
+  "1800": "En los mapas de 1783 a 1815 la fuente dibuja a veces un imperio y sus colonias como una sola pieza: entonces la colonia sale con el tono pleno de la metrópoli.",
+  "1815": "En los mapas de 1783 a 1815 la fuente dibuja a veces un imperio y sus colonias como una sola pieza: entonces la colonia sale con el tono pleno de la metrópoli.",
+  "1880": "El mapa de 1880 de la fuente indica la potencia de pocos territorios: buena parte de los dominios coloniales sale en gris.",
+  "1900": "El mapa de 1900 de la fuente casi no indica la potencia colonial de cada territorio: casi toda África sale en gris, aunque ya estaba repartida. Algunos territorios conservan la potencia de un mapa anterior (Cuba, por ejemplo, sigue como española)."
+ }
 }

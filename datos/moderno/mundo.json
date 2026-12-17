@@ -842,6 +842,81 @@
    "enlace": "https://www.nasa.gov/image-article/oct-4-1957-sputnik-dawn-of-space-age",
    "licencia": "página pública; se cita y se resume",
    "consulta": "2026-12-16"
+  },
+  {
+   "id": "wp-potencias-centrales",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Central Powers",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Central_Powers",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-aliados-1gm",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Allies of World War I",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Allies_of_World_War_I",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "cwm-1gm",
+   "autoria": "Museo Canadiense de la Guerra",
+   "titulo": "The Road to War: Causes of tension",
+   "anio": {
+    "desconocido": "s. f."
+   },
+   "enlace": "https://www.warmuseum.ca/firstworldwar/?p=23",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "ushmm-eje",
+   "autoria": "United States Holocaust Memorial Museum, Holocaust Encyclopedia",
+   "titulo": "Axis Powers in World War II",
+   "anio": {
+    "desconocido": "s. f."
+   },
+   "enlace": "https://encyclopedia.ushmm.org/content/en/article/axis-powers-in-world-war-ii",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "ushmm-alianzas",
+   "autoria": "United States Holocaust Memorial Museum, Holocaust Encyclopedia",
+   "titulo": "Axis Alliance in World War II",
+   "anio": {
+    "desconocido": "s. f."
+   },
+   "enlace": "https://encyclopedia.ushmm.org/content/en/article/axis-alliance-in-world-war-ii",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "nato-miembros",
+   "autoria": "OTAN",
+   "titulo": "NATO member countries",
+   "anio": 2024,
+   "enlace": "https://www.nato.int/cps/en/natohq/topics_52044.htm",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "ebsco-pc",
+   "autoria": "EBSCO Research Starters",
+   "titulo": "Central Powers",
+   "anio": {
+    "desconocido": "s. f."
+   },
+   "enlace": "https://www.ebsco.com/research-starters/military-history-and-science/central-powers",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
   }
  ],
  "elementos": [
@@ -2984,6 +3059,566 @@
    "desde": 1991,
    "hasta": 2026,
    "nombre": "Actualidad"
+  }
+ ],
+ "bandos": [
+  {
+   "id": "1gm",
+   "nombre": "Primera Guerra Mundial",
+   "desde": "1914-07-28",
+   "hasta": "1918-11-11",
+   "colonias": true,
+   "fuentes": [
+    "wp-potencias-centrales",
+    "wp-aliados-1gm",
+    "cwm-1gm",
+    "ebsco-pc"
+   ],
+   "nota": "Las colonias y los dominios se colorean con su metrópoli, porque también fueron arrastrados a la guerra. El mapa usa años completos: un país aparece en su bando desde el año en que entra.",
+   "lados": [
+    {
+     "nombre": "Aliados (Entente)",
+     "color": "#4F7CAC",
+     "miembros": [
+      {
+       "pais": "Serbia",
+       "nombres": [
+        "Serbia"
+       ],
+       "desde": "1914-07-28"
+      },
+      {
+       "pais": "Rusia",
+       "nombres": [
+        "Russian Empire",
+        "Russia",
+        "USSR"
+       ],
+       "desde": "1914-08-01",
+       "hasta": "1918-03-03",
+       "nota": "Sale de la guerra con la paz de Brest-Litovsk."
+      },
+      {
+       "pais": "Francia",
+       "nombres": [
+        "France"
+       ],
+       "desde": "1914-08-03"
+      },
+      {
+       "pais": "Reino Unido",
+       "nombres": [
+        "United Kingdom of Great Britain and Ireland",
+        "United Kingdom",
+        "UK",
+        "Great Britain"
+       ],
+       "desde": "1914-08-04"
+      },
+      {
+       "pais": "Bélgica",
+       "nombres": [
+        "Belgium"
+       ],
+       "desde": "1914-08-04"
+      },
+      {
+       "pais": "Montenegro",
+       "nombres": [
+        "Montenegro"
+       ],
+       "desde": "1914-08"
+      },
+      {
+       "pais": "Japón",
+       "nombres": [
+        "Empire of Japan",
+        "Japan"
+       ],
+       "desde": "1914-08"
+      },
+      {
+       "pais": "Italia",
+       "nombres": [
+        "Kingdom of Italy",
+        "Italy"
+       ],
+       "desde": "1915-05-23"
+      },
+      {
+       "pais": "Portugal",
+       "nombres": [
+        "Portugal"
+       ],
+       "desde": "1916-03"
+      },
+      {
+       "pais": "Rumanía",
+       "nombres": [
+        "Romania"
+       ],
+       "desde": "1916-08"
+      },
+      {
+       "pais": "Estados Unidos",
+       "nombres": [
+        "United States",
+        "USA"
+       ],
+       "desde": "1917-04-06",
+       "hasta": "1918-11-11",
+       "nota": "Como «potencia asociada», no como aliado formal."
+      },
+      {
+       "pais": "Grecia",
+       "nombres": [
+        "Greece"
+       ],
+       "desde": "1917-06"
+      },
+      {
+       "pais": "Canadá",
+       "nombres": [
+        "Canada"
+       ],
+       "desde": "1914-08-04",
+       "hasta": "1918-11-11",
+       "nota": "Dominio británico."
+      },
+      {
+       "pais": "Australia",
+       "nombres": [
+        "Australia"
+       ],
+       "desde": "1914-08-04",
+       "hasta": "1918-11-11",
+       "nota": "Dominio británico."
+      },
+      {
+       "pais": "Nueva Zelanda",
+       "nombres": [
+        "New Zealand"
+       ],
+       "desde": "1914-08-04",
+       "hasta": "1918-11-11",
+       "nota": "Dominio británico."
+      }
+     ]
+    },
+    {
+     "nombre": "Potencias centrales",
+     "color": "#B5524B",
+     "miembros": [
+      {
+       "pais": "Austria-Hungría",
+       "nombres": [
+        "Austro-Hungarian Empire",
+        "Austria Hungary"
+       ],
+       "desde": "1914-07-28"
+      },
+      {
+       "pais": "Alemania",
+       "nombres": [
+        "German Empire"
+       ],
+       "desde": "1914-08-01"
+      },
+      {
+       "pais": "Imperio otomano",
+       "nombres": [
+        "Ottoman Empire"
+       ],
+       "desde": "1914-10-29"
+      },
+      {
+       "pais": "Bulgaria",
+       "nombres": [
+        "Bulgaria"
+       ],
+       "desde": "1915-10-14"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "2gm",
+   "nombre": "Segunda Guerra Mundial",
+   "desde": "1939-09-01",
+   "hasta": "1945-09-02",
+   "colonias": true,
+   "fuentes": [
+    "ushmm-eje",
+    "ushmm-alianzas",
+    "ushmm-guerra-1939",
+    "nasm-ww2"
+   ],
+   "nota": "Solo los principales miembros de cada bando; veintiún Estados más declararon la guerra a Alemania y firmaron la Declaración de las Naciones Unidas antes de marzo de 1945. El mapa político de 1938, que se usa hasta 1944, no muestra las ocupaciones ni los cambios de frontera de la guerra. China no aparece coloreada porque el mapa de 1938 no la dibuja como un solo Estado.",
+   "lados": [
+    {
+     "nombre": "Aliados",
+     "color": "#4F7CAC",
+     "miembros": [
+      {
+       "pais": "Polonia",
+       "nombres": [
+        "Poland"
+       ],
+       "desde": "1939-09-01"
+      },
+      {
+       "pais": "Reino Unido",
+       "nombres": [
+        "United Kingdom of Great Britain and Ireland",
+        "United Kingdom",
+        "UK",
+        "Great Britain"
+       ],
+       "desde": "1939-09-03"
+      },
+      {
+       "pais": "Francia",
+       "nombres": [
+        "France"
+       ],
+       "desde": "1939-09-03",
+       "nota": "Ocupada desde junio de 1940; la Francia Libre siguió en el bando aliado."
+      },
+      {
+       "pais": "Canadá",
+       "nombres": [
+        "Canada"
+       ],
+       "desde": "1939-09"
+      },
+      {
+       "pais": "Australia",
+       "nombres": [
+        "Australia"
+       ],
+       "desde": "1939-09"
+      },
+      {
+       "pais": "Nueva Zelanda",
+       "nombres": [
+        "New Zealand"
+       ],
+       "desde": "1939-09"
+      },
+      {
+       "pais": "Sudáfrica",
+       "nombres": [
+        "Union of South Africa",
+        "South Africa"
+       ],
+       "desde": "1939-09"
+      },
+      {
+       "pais": "Unión Soviética",
+       "nombres": [
+        "Russian Empire",
+        "Russia",
+        "USSR"
+       ],
+       "desde": "1941-06-22"
+      },
+      {
+       "pais": "Estados Unidos",
+       "nombres": [
+        "United States",
+        "USA"
+       ],
+       "desde": "1941-12-08"
+      },
+      {
+       "pais": "China",
+       "nombres": [
+        "China"
+       ],
+       "desde": "1941-12"
+      }
+     ]
+    },
+    {
+     "nombre": "Eje",
+     "color": "#B5524B",
+     "miembros": [
+      {
+       "pais": "Alemania",
+       "nombres": [
+        "Germany"
+       ],
+       "desde": "1939-09-01",
+       "hasta": "1945-05-08"
+      },
+      {
+       "pais": "Italia",
+       "nombres": [
+        "Kingdom of Italy",
+        "Italy"
+       ],
+       "desde": "1940-06-10",
+       "hasta": "1943-09-08",
+       "nota": "Firma el armisticio con los Aliados en septiembre de 1943."
+      },
+      {
+       "pais": "Japón",
+       "nombres": [
+        "Empire of Japan",
+        "Japan"
+       ],
+       "desde": "1940-09-27",
+       "hasta": "1945-09-02"
+      },
+      {
+       "pais": "Hungría",
+       "nombres": [
+        "Hungary"
+       ],
+       "desde": "1940-11-20",
+       "hasta": "1945-05-08"
+      },
+      {
+       "pais": "Rumanía",
+       "nombres": [
+        "Romania"
+       ],
+       "desde": "1940-11-23",
+       "hasta": "1944-08",
+       "nota": "Cambia de bando en agosto de 1944."
+      },
+      {
+       "pais": "Eslovaquia",
+       "nombres": [
+        "Slovakia"
+       ],
+       "desde": "1940-11-24",
+       "hasta": "1945-05-08"
+      },
+      {
+       "pais": "Bulgaria",
+       "nombres": [
+        "Bulgaria"
+       ],
+       "desde": "1941-03-01",
+       "hasta": "1944-09",
+       "nota": "Cambia de bando en septiembre de 1944."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gf",
+   "nombre": "Guerra Fría",
+   "desde": "1949-04-04",
+   "hasta": "1991-12-25",
+   "colonias": false,
+   "fuentes": [
+    "nato-miembros",
+    "nato-tratado",
+    "oh-varsovia"
+   ],
+   "nota": "Solo los dos bloques militares de Europa y América del Norte. Las colonias no se colorean: el tratado de la OTAN no cubre todos los territorios de ultramar de sus miembros. Muchos países fueron no alineados o cambiaron de alianza.",
+   "lados": [
+    {
+     "nombre": "OTAN",
+     "color": "#4F7CAC",
+     "miembros": [
+      {
+       "pais": "Bélgica",
+       "nombres": [
+        "Belgium"
+       ],
+       "desde": "1949-04-04"
+      },
+      {
+       "pais": "Canadá",
+       "nombres": [
+        "Canada"
+       ],
+       "desde": "1949-04-04"
+      },
+      {
+       "pais": "Dinamarca",
+       "nombres": [
+        "Denmark"
+       ],
+       "desde": "1949-04-04"
+      },
+      {
+       "pais": "Francia",
+       "nombres": [
+        "France"
+       ],
+       "desde": "1949-04-04"
+      },
+      {
+       "pais": "Islandia",
+       "nombres": [
+        "Iceland"
+       ],
+       "desde": "1949-04-04"
+      },
+      {
+       "pais": "Italia",
+       "nombres": [
+        "Kingdom of Italy",
+        "Italy"
+       ],
+       "desde": "1949-04-04"
+      },
+      {
+       "pais": "Luxemburgo",
+       "nombres": [
+        "Luxembourg"
+       ],
+       "desde": "1949-04-04"
+      },
+      {
+       "pais": "Países Bajos",
+       "nombres": [
+        "Netherlands"
+       ],
+       "desde": "1949-04-04"
+      },
+      {
+       "pais": "Noruega",
+       "nombres": [
+        "Norway"
+       ],
+       "desde": "1949-04-04"
+      },
+      {
+       "pais": "Portugal",
+       "nombres": [
+        "Portugal"
+       ],
+       "desde": "1949-04-04"
+      },
+      {
+       "pais": "Reino Unido",
+       "nombres": [
+        "United Kingdom of Great Britain and Ireland",
+        "United Kingdom",
+        "UK",
+        "Great Britain"
+       ],
+       "desde": "1949-04-04"
+      },
+      {
+       "pais": "Estados Unidos",
+       "nombres": [
+        "United States",
+        "USA"
+       ],
+       "desde": "1949-04-04"
+      },
+      {
+       "pais": "Grecia",
+       "nombres": [
+        "Greece"
+       ],
+       "desde": "1952"
+      },
+      {
+       "pais": "Turquía",
+       "nombres": [
+        "Turkey"
+       ],
+       "desde": "1952"
+      },
+      {
+       "pais": "Alemania Occidental",
+       "nombres": [
+        "West Germany"
+       ],
+       "desde": "1955-05"
+      },
+      {
+       "pais": "España",
+       "nombres": [
+        "Spain"
+       ],
+       "desde": "1982"
+      }
+     ]
+    },
+    {
+     "nombre": "Pacto de Varsovia",
+     "color": "#B5524B",
+     "miembros": [
+      {
+       "pais": "Unión Soviética",
+       "nombres": [
+        "Russian Empire",
+        "Russia",
+        "USSR"
+       ],
+       "desde": "1955-05-14",
+       "hasta": "1991-07"
+      },
+      {
+       "pais": "Polonia",
+       "nombres": [
+        "Poland"
+       ],
+       "desde": "1955-05-14",
+       "hasta": "1991-07"
+      },
+      {
+       "pais": "Checoslovaquia",
+       "nombres": [
+        "Czechoslovakia"
+       ],
+       "desde": "1955-05-14",
+       "hasta": "1991-07"
+      },
+      {
+       "pais": "Hungría",
+       "nombres": [
+        "Hungary"
+       ],
+       "desde": "1955-05-14",
+       "hasta": "1991-07"
+      },
+      {
+       "pais": "Rumanía",
+       "nombres": [
+        "Romania"
+       ],
+       "desde": "1955-05-14",
+       "hasta": "1991-07"
+      },
+      {
+       "pais": "Bulgaria",
+       "nombres": [
+        "Bulgaria"
+       ],
+       "desde": "1955-05-14",
+       "hasta": "1991-07"
+      },
+      {
+       "pais": "Alemania Oriental",
+       "nombres": [
+        "East Germany"
+       ],
+       "desde": "1955-05-14",
+       "hasta": "1991-07"
+      },
+      {
+       "pais": "Albania",
+       "nombres": [
+        "Albania"
+       ],
+       "desde": "1955-05-14",
+       "hasta": "1968",
+       "nota": "Se retira en 1968."
+      }
+     ]
+    }
+   ]
   }
  ]
 }

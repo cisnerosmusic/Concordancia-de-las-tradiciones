@@ -1,5 +1,12 @@
 # Registro de cambios
 
+## v0.9.5 · 2026-12-17 · Imperios y bandos en el mapa político
+
+- El mapa político de «El mundo moderno» se colorea de cuatro maneras: por imperios (España, Portugal, Francia, el Reino Unido, los Países Bajos, Bélgica, Alemania, Italia, Rusia y la URSS, el Imperio otomano, Japón, los Estados Unidos, Dinamarca, Austria y la China Qing; las colonias en tono claro), por bandos, por países o en automático (bandos durante las guerras, imperios el resto del tiempo). Una leyenda bajo el mapa explica cada color.
+- Bandos con fecha de entrada y salida de cada país, notas y fuentes: Aliados y potencias centrales en la Primera Guerra Mundial (Wikipedia, Museo Canadiense de la Guerra, EBSCO); Aliados y Eje en la Segunda (Museo del Holocausto de los Estados Unidos); OTAN y Pacto de Varsovia en la Guerra Fría (OTAN, Office of the Historian). Nuevo bloque `bandos` en `mundo.json`, validado.
+- Avisos honestos sobre la fuente de las fronteras: en 1880 y 1900 apenas indica la potencia colonial; de 1783 a 1815 a veces dibuja un imperio y sus colonias como una sola pieza.
+- Hoja de ruta: las independencias de cada país como hitos y una tabla de países conectada con el mapa y su línea del tiempo.
+
 ## v0.9.4 · 2026-12-17 · El mapa político del mundo moderno
 
 - El mapa de «El mundo moderno» dibuja de fondo las fronteras políticas aproximadas de cada época: 14 mapas (1783, 1800, 1815, 1880, 1900, 1914, 1920, 1930, 1938, 1945, 1960, 1994, 2000 y 2010); cada año muestra el más cercano por detrás. Al pasar sobre un país se ve su nombre y la potencia de la que depende; las colonias comparten color con su metrópoli y la línea discontinua marca las fronteras aproximadas. Un botón «Fronteras» las apaga y un rótulo dice de qué año es el mapa.

@@ -61,7 +61,12 @@ def main(src):
         open(os.path.join(dst, '%d.json' % a), 'w', encoding='utf-8').write(txt + '\n'); total += len(txt)
     idx = {'nota': 'Fronteras políticas aproximadas, derivadas de historical-basemaps (André Ourednik), proyectadas y simplificadas por scripts/moderno/fronteras.py. Cada entidad: [nombre, potencia de la que depende, precisión de la frontera (1 aproximada, 2 bastante precisa, 3 fijada por el derecho internacional), trazado]. Los nombres están en inglés, como en el original. El propio proyecto de origen advierte que es un trabajo en curso que conviene cotejar con otras fuentes.',
            'fuente': {'autoria': 'Ourednik, André', 'titulo': 'historical-basemaps: Historical boundaries of world countries and cultural regions', 'enlace': 'https://github.com/aourednik/historical-basemaps', 'commit': commit[0] if commit else '', 'fecha_commit': commit[1] if len(commit) > 1 else '', 'licencia': 'GPL-3.0'},
-           'anios': ANIOS}
+           'anios': ANIOS,
+           'avisos': {'1783': 'En los mapas de 1783 a 1815 la fuente dibuja a veces un imperio y sus colonias como una sola pieza: entonces la colonia sale con el tono pleno de la metrópoli.',
+                      '1800': 'En los mapas de 1783 a 1815 la fuente dibuja a veces un imperio y sus colonias como una sola pieza: entonces la colonia sale con el tono pleno de la metrópoli.',
+                      '1815': 'En los mapas de 1783 a 1815 la fuente dibuja a veces un imperio y sus colonias como una sola pieza: entonces la colonia sale con el tono pleno de la metrópoli.',
+                      '1880': 'El mapa de 1880 de la fuente indica la potencia de pocos territorios: buena parte de los dominios coloniales sale en gris.',
+                      '1900': 'El mapa de 1900 de la fuente casi no indica la potencia colonial de cada territorio: casi toda África sale en gris, aunque ya estaba repartida. Algunos territorios conservan la potencia de un mapa anterior (Cuba, por ejemplo, sigue como española).'}}
     open(os.path.join(dst, 'indice.json'), 'w', encoding='utf-8').write(json.dumps(idx, ensure_ascii=False, indent=1) + '\n')
     print('fronteras: %d años, %d KB' % (len(ANIOS), total // 1024))
 

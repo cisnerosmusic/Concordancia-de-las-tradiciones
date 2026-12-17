@@ -1,6 +1,6 @@
 # El mundo moderno: plan del capítulo (serie 0.9)
 
-Versión 0.9.4 · 17 de diciembre de 2026
+Versión 0.9.5 · 17 de diciembre de 2026
 
 ## Por qué un capítulo propio
 
@@ -36,7 +36,12 @@ Periodización del proyecto, a petición del autor (en lugar de una etiqueta de 
 
 ## Mapa político (0.9.4)
 
-De fondo, las fronteras aproximadas de cada época, de historical-basemaps (GPL-3.0). Pendiente: colorear los bandos de cada guerra con fuentes, mostrar las ocupaciones de la Segunda Guerra Mundial y traducir los nombres de los países.
+De fondo, las fronteras aproximadas de cada época, de historical-basemaps (GPL-3.0). Desde la 0.9.5 se colorea por imperios o por bandos (`bandos` en `mundo.json`). Pendiente: las ocupaciones de la Segunda Guerra Mundial, los nombres en español y la potencia colonial donde la fuente no la da (1880, 1900).
+
+## Pedidos del autor para después (17 de diciembre de 2026)
+
+- Marcar como hito la independencia de cada país.
+- Una tabla de países (bandera, idiomas, síntesis histórica, rasgos culturales, religiones y otros datos) conectada con el mapa, con la misma línea del tiempo de 1760 a 2026, para que las dos herramientas se respondan.
 
 ## Reglas
 

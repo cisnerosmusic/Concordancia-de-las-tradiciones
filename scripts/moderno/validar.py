@@ -73,6 +73,22 @@ def validar(D, raiz=RAIZ):
         if not r.get('nombre') or not isinstance(r.get('desde'), int) or not isinstance(r.get('hasta'), int) or r['hasta'] <= r['desde']: e('era no válida: %r' % r)
         elif prev is not None and r['desde'] != prev: e('las eras deben ser contiguas: %s empieza en %s y la anterior termina en %s' % (r['nombre'], r['desde'], prev))
         else: prev = r['hasta']
+    for b in D.get('bandos', []):
+        bi = b.get('id', '?')
+        for k in ('nombre', 'nota', 'lados', 'fuentes'):
+            if not b.get(k): e('bando %s: falta «%s»' % (bi, k))
+        for k in ('desde', 'hasta'):
+            if not (isinstance(b.get(k), str) and RE_FECHA.match(b[k])): e('bando %s: «%s» no válido' % (bi, k))
+        for f in b.get('fuentes', []):
+            if f not in fu: e('bando %s: la fuente %s no existe' % (bi, f))
+            usadas.add(f)
+        for l in b.get('lados', []):
+            if not l.get('nombre') or not re.match(r'^#[0-9A-Fa-f]{6}$', l.get('color', '')): e('bando %s: lado sin nombre o color' % bi)
+            for m in l.get('miembros', []):
+                if not m.get('pais') or not m.get('nombres') or not (isinstance(m.get('desde'), str) and RE_FECHA.match(m['desde'])): e('bando %s: miembro no válido %r' % (bi, m.get('pais')))
+                if m.get('hasta') and not RE_FECHA.match(m['hasta']): e('bando %s: «hasta» no válido en %s' % (bi, m['pais']))
+        for k, v in b.items():
+            if isinstance(v, str) and (', y ' in v or '\u2014' in v): e('bando %s: «%s» usa «, y» o raya' % (bi, k))
     for f in fu:
         if f not in usadas: e('fuente %s: no la usa ningún elemento' % f)
     fx = os.path.join(raiz, 'datos', 'moderno', 'fronteras', 'indice.json')

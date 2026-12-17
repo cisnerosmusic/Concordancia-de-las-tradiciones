@@ -14,6 +14,10 @@ Lista de `{id, autoria, titulo, anio, enlace, licencia, consulta}` y, si hace fa
 
 Lista de `{desde, hasta, nombre}` con años enteros, contiguas: son las etapas que el mapa muestra bajo el año y en la franja de la línea del tiempo.
 
+## `bandos`
+
+Lista de conflictos con `{id, nombre, desde, hasta, colonias, nota, fuentes, lados}`. Cada lado es `{nombre, color, miembros}` y cada miembro `{pais, nombres, desde, hasta?, nota?}`: `nombres` son los nombres que usa el mapa de fronteras para ese país en los distintos años. Si `colonias` es verdadero, las colonias y dependencias de un miembro se colorean con su bando en tono claro.
+
 ## `elementos`
 
 | Campo | Obligatorio | Valores |
