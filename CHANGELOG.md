@@ -1,5 +1,12 @@
 # Registro de cambios
 
+## v0.9.20 · 2026-12-17 · El mapa político, en español
+
+- Las entidades del mapa político (historical-basemaps nombra 867 en sus 14 mapas, de 1783 a 2010) se muestran en español. Nuevo `datos/moderno/fronteras-es.json` (del proyecto, CC BY 4.0): 423 nombres de Estados, colonias, virreinatos, protectorados y regiones, más las potencias que la fuente pone entre paréntesis («Algeria (FR)» → «Argelia (Francia)»). Con ellos cambian 342 de los 867 nombres.
+- Los etnónimos de pueblos indígenas sin forma española establecida (sobre todo de Australia y de Norteamérica) quedan como en la fuente; los que la tienen se traducen (Navajo, Pies Negros, Maorí, Zulú, Polinesios, Papúes).
+- Tres nombres con erratas en la fuente («Cyraneica (UK Lybia)», «Tripolitana (UK Lybia)», «Fezzan (Frech Lybia)») se traducen corregidos.
+- Los datos de las fronteras no cambian (siguen en inglés, como en la fuente, y los bandos de las guerras se cotejan con esos nombres): la traducción solo afecta a lo que se muestra.
+
 ## v0.9.19 · 2026-12-17 · El Patrimonio Mundial, de la UNESCO y en español
 
 - Los sitios del Patrimonio Mundial de la tabla de países ya no vienen del World Factbook (una selección, en inglés y sin las inscripciones de 2025 y 2026) sino de la lista de la UNESCO: conjunto de datos abiertos «World Heritage List» (whc001), CC BY-SA 4.0, con datos al 13 de diciembre de 2026. Son 1.273 sitios con su nombre oficial en español, su categoría, su año de inscripción y si están en la Lista del Patrimonio Mundial en Peligro; en cada país, el total y los sitios por orden de inscripción.

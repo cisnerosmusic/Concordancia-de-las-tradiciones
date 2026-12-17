@@ -1,5 +1,5 @@
 {
- "nota": "Fronteras políticas aproximadas, derivadas de historical-basemaps (André Ourednik), proyectadas y simplificadas por scripts/moderno/fronteras.py. Cada entidad: [nombre, potencia de la que depende, precisión de la frontera (1 aproximada, 2 bastante precisa, 3 fijada por el derecho internacional), trazado]. Los nombres están en inglés, como en el original. El propio proyecto de origen advierte que es un trabajo en curso que conviene cotejar con otras fuentes.",
+ "nota": "Fronteras políticas aproximadas, derivadas de historical-basemaps (André Ourednik), proyectadas y simplificadas por scripts/moderno/fronteras.py. Cada entidad: [nombre, potencia de la que depende, precisión de la frontera (1 aproximada, 2 bastante precisa, 3 fijada por el derecho internacional), trazado]. Los nombres están en inglés, como en el original; el mapa los muestra en español con datos/moderno/fronteras-es.json. El propio proyecto de origen advierte que es un trabajo en curso que conviene cotejar con otras fuentes.",
  "fuente": {
   "autoria": "Ourednik, André",
   "titulo": "historical-basemaps: Historical boundaries of world countries and cultural regions",

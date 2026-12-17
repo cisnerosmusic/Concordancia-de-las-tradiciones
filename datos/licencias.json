@@ -737,6 +737,10 @@
    "clase": "proyecto",
    "nota": "Traducción al español, hecha por el proyecto (CC BY 4.0), de campos del World Factbook de la CIA (dominio público): capital, idiomas, religiones, símbolos, colores, himno, síntesis histórica y descripción de la bandera, con las notas del proyecto y su tipo («avisos»)."
   },
+  "datos/moderno/fronteras-es.json": {
+   "clase": "proyecto",
+   "nota": "Nombres en español, traducidos por el proyecto (CC BY 4.0), de las entidades del mapa político de historical-basemaps."
+  },
   "datos/moderno/patrimonio.json": {
    "clase": "cc-by-sa",
    "nota": "Lista del Patrimonio Mundial de la UNESCO (conjunto de datos abiertos «World Heritage List», whc001), CC BY-SA 4.0: número, nombres oficiales en español e inglés, países, categoría, año de inscripción y peligro; cuatro erratas tipográficas corregidas y marcadas. Generado por scripts/moderno/patrimonio.py."
