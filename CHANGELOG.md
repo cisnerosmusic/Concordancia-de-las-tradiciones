@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## v0.9.15 · 2026-12-17 · La historia y la bandera de Asia oriental y Oceanía, en español
+
+- La síntesis histórica y la descripción de la bandera de 32 países (17 de Asia oriental y del sudeste, con Papúa Nueva Guinea, y 15 de Oceanía) pasan al español. Van 143 de 197.
+- Notas del proyecto sobre erratas de la fuente: Mongolia (el Factbook fecha en 1989 el hundimiento de la Unión Soviética); Australia (atribuye a Abel Tasman el desembarco neerlandés de 1606); Nueva Zelanda (llama Auckland a la capital).
+- Sigue: África, en una o dos versiones.
+
 ## v0.9.14 · 2026-12-17 · La historia y la bandera de Oriente Próximo, Asia central y Asia del sur, en español
 
 - La síntesis histórica y la descripción de la bandera de 31 países (14 de Oriente Próximo, 9 de Asia central y el Cáucaso, con Rusia, y 8 de Asia del sur) pasan al español. Van 111 de 197.
