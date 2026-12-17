@@ -36,3 +36,7 @@ Lista de `{desde, hasta, nombre}` con años enteros, contiguas: son las etapas q
 - En el mapa, un hecho puntual se marca el año en que ocurre y queda atenuado cinco años más; los periodos, territorios y recorridos se dibujan mientras duran. Un territorio que termina un año en que empieza otro se deja de dibujar ese año.
 - Enlace profundo: `#moderno?a=AÑO&c=capa1,capa2&s=id`.
 - `scripts/web/generar.py` crea `moderno/` (todas las capas, cada elemento con su ancla) y añade los elementos al buscador, a `llms.txt` y a `llms-full.txt`. Las páginas de las lenguas enlazadas muestran «En el mundo moderno».
+
+## Fronteras políticas (desde la 0.9.4)
+
+`datos/moderno/fronteras/` guarda un archivo por año (1783, 1800, 1815, 1880, 1900, 1914, 1920, 1930, 1938, 1945, 1960, 1994, 2000 y 2010) y `indice.json`. Cada entidad es `[nombre, potencia de la que depende, precisión de la frontera (1 aproximada, 2 bastante precisa, 3 fijada por el derecho internacional), trazado SVG ya proyectado]`. Derivan de historical-basemaps (André Ourednik, GPL-3.0) y siguen bajo GPL-3.0 (véase `LICENCIA.txt` en la carpeta). No se editan a mano: se regeneran con `python3 scripts/moderno/fronteras.py RUTA/historical-basemaps`, que registra el commit de origen. El mapa muestra, para cada año, el mapa disponible más cercano por detrás (antes de 1783, el de 1783); el color sale de la potencia, de modo que una colonia comparte tono con su metrópoli; la línea discontinua marca las fronteras aproximadas.

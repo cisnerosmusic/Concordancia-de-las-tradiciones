@@ -86,8 +86,8 @@ def generar():
     out['LICENCIAS.md']=md(lic)
     return out
 
-ORDEN=['nc','cc-by-sa','cc-by','mixto','dp','proyecto']
-TIT={'nc':'Solo uso no comercial','cc-by-sa':'CC BY-SA 4.0 de terceros','cc-by':'CC BY 4.0 de terceros (citar a sus autores)','mixto':'Archivos mixtos','dp':'Dominio público o CC0','proyecto':'Obra del proyecto (CC BY 4.0)'}
+ORDEN=['nc','gpl','cc-by-sa','cc-by','mixto','dp','proyecto']
+TIT={'nc':'Solo uso no comercial','gpl':'GPL-3.0 de terceros','cc-by-sa':'CC BY-SA 4.0 de terceros','cc-by':'CC BY 4.0 de terceros (citar a sus autores)','mixto':'Archivos mixtos','dp':'Dominio público o CC0','proyecto':'Obra del proyecto (CC BY 4.0)'}
 def md(lic):
     L=['# Licencias','',
        'Este archivo se genera con `scripts/datos/exportar.py`; no lo edites a mano.','',

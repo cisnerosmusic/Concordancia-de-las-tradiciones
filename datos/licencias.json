@@ -4,6 +4,7 @@
   "dp": "Dominio público o CC0: sin restricciones.",
   "cc-by": "CC BY 4.0 de terceros: uso libre, incluso comercial, citando a sus autores.",
   "cc-by-sa": "CC BY-SA 4.0 de terceros: uso libre citando a sus autores; lo derivado debe compartirse con la misma licencia.",
+  "gpl": "GPL-3.0 de terceros: uso libre, incluso comercial, citando a sus autores; lo derivado debe distribuirse con la misma licencia y con acceso a su fuente.",
   "nc": "SOLO USO NO COMERCIAL: material de terceros con licencia o permiso no comercial, o traducción derivada de él.",
   "mixto": "Reúne material de varias clases: véase la nota."
  },
@@ -719,6 +720,10 @@
   "datos/lenguas/catalogo.json": {
    "clase": "proyecto",
    "nota": "Catálogo de lenguas del atlas (serie 0.8): lenguas, usos, relaciones, testimonios, lugares y fuentes."
+  },
+  "datos/moderno/fronteras/": {
+   "clase": "gpl",
+   "nota": "Fronteras políticas aproximadas de 1783 a 2010, derivadas de historical-basemaps (André Ourednik, GPL-3.0, https://github.com/aourednik/historical-basemaps): proyectadas y simplificadas por scripts/moderno/fronteras.py, que es el código para regenerarlas. Siguen bajo GPL-3.0."
   },
   "datos/moderno/mundo.json": {
    "clase": "proyecto",

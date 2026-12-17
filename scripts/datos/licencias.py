@@ -4,6 +4,7 @@
 #   dp           dominio público o CC0: sin restricciones
 #   cc-by        material de terceros CC BY 4.0: uso libre, citando a sus autores
 #   cc-by-sa     material de terceros CC BY-SA 4.0: uso libre, citando y compartiendo igual
+#   gpl          material de terceros GPL-3.0: uso libre; lo derivado debe distribuirse con la misma licencia
 #   nc           material de terceros o derivado con restricción NO COMERCIAL
 #   mixto        archivo que reúne material de varias clases (se indica cuál)
 CLASES={
@@ -11,6 +12,7 @@ CLASES={
  'dp':'Dominio público o CC0: sin restricciones.',
  'cc-by':'CC BY 4.0 de terceros: uso libre, incluso comercial, citando a sus autores.',
  'cc-by-sa':'CC BY-SA 4.0 de terceros: uso libre citando a sus autores; lo derivado debe compartirse con la misma licencia.',
+ 'gpl':'GPL-3.0 de terceros: uso libre, incluso comercial, citando a sus autores; lo derivado debe distribuirse con la misma licencia y con acceso a su fuente.',
  'nc':'SOLO USO NO COMERCIAL: material de terceros con licencia o permiso no comercial, o traducción derivada de él.',
  'mixto':'Reúne material de varias clases: véase la nota.',
 }
@@ -113,6 +115,7 @@ ARCHIVOS={
  'datos/palabras.json':('proyecto','Palabras que se pierden al traducir.'),
  'datos/mapa.json':('proyecto','Eventos, zonas y rutas del mapa.'),
  'datos/lenguas/catalogo.json':('proyecto','Catálogo de lenguas del atlas (serie 0.8): lenguas, usos, relaciones, testimonios, lugares y fuentes.'),
+ 'datos/moderno/fronteras/':('gpl','Fronteras políticas aproximadas de 1783 a 2010, derivadas de historical-basemaps (André Ourednik, GPL-3.0, https://github.com/aourednik/historical-basemaps): proyectadas y simplificadas por scripts/moderno/fronteras.py, que es el código para regenerarlas. Siguen bajo GPL-3.0.'),
  'datos/moderno/mundo.json':('proyecto','Capítulo «El mundo moderno» (serie 0.9): capas, hechos con fecha, lugar, certeza y fuentes, de la Revolución industrial a hoy.'),
  'datos/lenguas/vocabulario.json':('proyecto','Vocabularios controlados de los datos de lenguas.'),
  'datos/mapa-capas.json':('mixto','Capa de religiones del mapa: áreas aproximadas del proyecto (CC BY 4.0) recortadas con la costa de Natural Earth (dominio público).'),

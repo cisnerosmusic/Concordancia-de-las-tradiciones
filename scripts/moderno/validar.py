@@ -75,6 +75,12 @@ def validar(D, raiz=RAIZ):
         else: prev = r['hasta']
     for f in fu:
         if f not in usadas: e('fuente %s: no la usa ningún elemento' % f)
+    fx = os.path.join(raiz, 'datos', 'moderno', 'fronteras', 'indice.json')
+    if os.path.exists(fx):
+        I = json.load(open(fx, encoding='utf-8'))
+        for a in I.get('anios', []):
+            if not os.path.exists(os.path.join(raiz, 'datos', 'moderno', 'fronteras', '%d.json' % a)): e('fronteras: falta el año %d' % a)
+        if not I.get('fuente', {}).get('commit'): e('fronteras: el índice no registra el commit de origen')
     return err
 
 if __name__ == '__main__':

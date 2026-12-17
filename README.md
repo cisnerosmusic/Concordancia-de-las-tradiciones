@@ -2,7 +2,7 @@
 
 *Un estudio histórico de las semejanzas, diferencias y conexiones entre las tradiciones humanas*
 
-**Versión 0.9.3 · borrador en verificación · 16 de diciembre de 2026**
+**Versión 0.9.4 · borrador en verificación · 16 de diciembre de 2026**
 
 Consulta en línea: **https://concordancia.ernestocisneros.art**
 
@@ -52,12 +52,13 @@ El detalle de cada versión está en [CHANGELOG.md](CHANGELOG.md) y la hoja de r
   - la tabla comparativa de 56 lenguas y un ensayo de divulgación para redes sociales.
 - 0.9.0, «El mundo moderno» (primer lote): el capítulo con su mapa por capas de 1760 a hoy, su página de consulta y sus datos; las capas de la Revolución industrial, las revoluciones e independencias, Napoleón y el Congo. El mapa general vuelve a terminar en 1850.
 - 0.9.1: la capa de las guerras mundiales (de Sarajevo a la rendición de Japón, con el Holocausto, Hiroshima y Nagasaki y la Carta de las Naciones Unidas) y las cuatro etapas de la línea del tiempo.
+- 0.9.4: el mapa político de fondo en «El mundo moderno»: fronteras aproximadas de cada país según la fecha (14 mapas, de 1783 a 2010), derivadas de historical-basemaps (GPL-3.0) en `datos/moderno/fronteras/`, regenerables con `scripts/moderno/fronteras.py`.
 - 0.9.3: «El mundo moderno» pasa a ser el epílogo del atlas, antes de la Biblioteca: «Hasta ahora hemos hablado del surgimiento de las cosas. A partir de ahora vienen las consecuencias.»
 - 0.9.2: la capa de la Guerra Fría, de la proclamación del Estado de Israel y los refugiados palestinos de 1948 al fin de la Unión Soviética, con Berlín, Corea, Cuba, el Sputnik, Vietnam y la perestroika.
 
 **Pendiente**
 
-- «El mundo moderno», por lotes: otras guerras de la Guerra Fría, la ciencia y la técnica, la economía (bolsas, crisis de 1873, 1929, 1973 y 2008, Bretton Woods), la actualidad, las religiones en la época moderna y el resto de los imperios coloniales. También los orígenes medievales de fenómenos contemporáneos, enlazando los dos mapas.
+- «El mundo moderno», por lotes: los bandos de cada guerra coloreados en el mapa político, las ocupaciones de la Segunda Guerra Mundial y los nombres de los países en español; otras guerras de la Guerra Fría, la ciencia y la técnica, la economía (bolsas, crisis de 1873, 1929, 1973 y 2008, Bretton Woods), la actualidad, las religiones en la época moderna y el resto de los imperios coloniales. También los orígenes medievales de fenómenos contemporáneos, enlazando los dos mapas.
 - Ideas para la 1.0: un capítulo de historia de las matemáticas, de Grecia a las redes neuronales; y el dinero, como capítulo o tema transversal, de los pagos con sal a las criptomonedas (criptografía, computación, cadenas de bloques, contratos inteligentes, DAO, criptografía cuántica). Plan en [docs/moderno/plan.md](docs/moderno/plan.md).
 - Escrituras sin registro hasta tener una fuente citable: los signos del Indo, los quipus, el tibetano (fecha por cotejar), el kharoshthi, el ugarítico y el persa antiguo.
 - Tramos fechados de la vida del sánscrito y del latín; fecha de comienzo de varias escrituras (la árabe, la devanagari, la hebrea cuadrada).
@@ -150,4 +151,4 @@ Las correcciones son bienvenidas, sobre todo de especialistas. Abre un *issue* i
 
 El material de terceros conserva su licencia; no todo admite uso comercial. El detalle, carpeta por carpeta, está en [LICENCIAS.md](LICENCIAS.md) y en `datos/licencias.json`, que genera `scripts/datos/exportar.py`.
 
-Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 0.9.3 (borrador), 2026. https://concordancia.ernestocisneros.art
+Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 0.9.4 (borrador), 2026. https://concordancia.ernestocisneros.art

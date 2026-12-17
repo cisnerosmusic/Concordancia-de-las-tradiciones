@@ -1,6 +1,6 @@
 # El mundo moderno: plan del capítulo (serie 0.9)
 
-Versión 0.9.3 · 17 de diciembre de 2026
+Versión 0.9.4 · 17 de diciembre de 2026
 
 ## Por qué un capítulo propio
 
@@ -33,6 +33,10 @@ Periodización del proyecto, a petición del autor (en lugar de una etiqueta de 
 
 - La historia de las matemáticas, de Grecia a las redes neuronales.
 - El dinero, como capítulo o tema transversal: de los pagos con sal a las criptomonedas, con la criptografía, la computación, las cadenas de bloques, los contratos inteligentes, las DAO, las tecnologías de la información y la criptografía cuántica.
+
+## Mapa político (0.9.4)
+
+De fondo, las fronteras aproximadas de cada época, de historical-basemaps (GPL-3.0). Pendiente: colorear los bandos de cada guerra con fuentes, mostrar las ocupaciones de la Segunda Guerra Mundial y traducir los nombres de los países.
 
 ## Reglas
 

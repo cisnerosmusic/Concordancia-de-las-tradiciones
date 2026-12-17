@@ -17,6 +17,14 @@ SOLO USO NO COMERCIAL: material de terceros con licencia o permiso no comercial,
 | `biblioteca/yij/` | Texto chino antiguo, de dominio público por su antigüedad, en la transcripción digital del Kanseki Repository (Kanripo), que no declara licencia: el proyecto no la relicencia; la cita como fuente y quien quiera reutilizar esa transcripción debe consultar a Kanripo. La traducción española, del proyecto desde la versión inglesa de Legge (1882), se publica bajo CC BY 4.0. |
 | `biblioteca/zhu/` | Texto chino antiguo (siglos IV y III a. C.), de dominio público por su antigüedad, en la transcripción digital del Kanseki Repository (Kanripo), que no declara licencia: el proyecto no la relicencia; la cita como fuente y quien quiera reutilizar esa transcripción debe consultar a Kanripo. La traducción española, obra del proyecto, se publica bajo CC BY-NC-SA 4.0 por decisión del autor. |
 
+## GPL-3.0 de terceros
+
+GPL-3.0 de terceros: uso libre, incluso comercial, citando a sus autores; lo derivado debe distribuirse con la misma licencia y con acceso a su fuente.
+
+| Ruta | Nota |
+|---|---|
+| `datos/moderno/fronteras/` | Fronteras políticas aproximadas de 1783 a 2010, derivadas de historical-basemaps (André Ourednik, GPL-3.0, https://github.com/aourednik/historical-basemaps): proyectadas y simplificadas por scripts/moderno/fronteras.py, que es el código para regenerarlas. Siguen bajo GPL-3.0. |
+
 ## CC BY-SA 4.0 de terceros
 
 CC BY-SA 4.0 de terceros: uso libre citando a sus autores; lo derivado debe compartirse con la misma licencia.

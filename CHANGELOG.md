@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## v0.9.4 · 2026-12-17 · El mapa político del mundo moderno
+
+- El mapa de «El mundo moderno» dibuja de fondo las fronteras políticas aproximadas de cada época: 14 mapas (1783, 1800, 1815, 1880, 1900, 1914, 1920, 1930, 1938, 1945, 1960, 1994, 2000 y 2010); cada año muestra el más cercano por detrás. Al pasar sobre un país se ve su nombre y la potencia de la que depende; las colonias comparten color con su metrópoli y la línea discontinua marca las fronteras aproximadas. Un botón «Fronteras» las apaga y un rótulo dice de qué año es el mapa.
+- Origen: historical-basemaps, de André Ourednik (GPL-3.0). `scripts/moderno/fronteras.py` los proyecta, los simplifica y registra el commit de origen; los derivados están en `datos/moderno/fronteras/`, con su licencia en `LICENCIA.txt`. Clase de licencia nueva «GPL-3.0 de terceros» en `licencias.py`; el validador del capítulo comprueba los archivos.
+- Pendiente en la hoja de ruta: colorear los bandos de cada guerra, mostrar las ocupaciones de la Segunda Guerra Mundial y traducir los nombres de los países, que hoy están en inglés como en el original.
+
 ## v0.9.3 · 2026-12-17 · «El mundo moderno», epílogo del atlas
 
 - La sección de «El mundo moderno» pasa de estar después de «El mundo en el tiempo» a cerrar el contenido de la portada, después de «El mundo en lenguajes» y antes de la Biblioteca. La navegación sigue el mismo orden.
