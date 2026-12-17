@@ -1,6 +1,6 @@
 # El mundo moderno: plan del capítulo (serie 0.9)
 
-Versión 0.9.2 · 16 de diciembre de 2026
+Versión 0.9.3 · 17 de diciembre de 2026
 
 ## Por qué un capítulo propio
 
@@ -8,7 +8,7 @@ Desde la Revolución industrial los acontecimientos se multiplican (revoluciones
 
 ## Decisiones tomadas (16 de diciembre de 2026)
 
-- Capítulo nuevo de la portada (sección `#moderno`), con su mapa, su página de consulta (`moderno/`) y sus datos (`datos/moderno/mundo.json`), enlazado con el resto del atlas.
+- Capítulo nuevo de la portada (sección `#moderno`). Desde la 0.9.3 va al final del contenido, después de «El mundo en lenguajes» y antes de la Biblioteca: el atlas mira primero al surgimiento de las cosas y este capítulo, a sus consecuencias. Tiene con su mapa, su página de consulta (`moderno/`) y sus datos (`datos/moderno/mundo.json`), enlazado con el resto del atlas.
 - Los dos mapas se solapan entre 1760 y 1850: «El mundo en el tiempo» termina en 1850, como antes de la 0.8.24; «El mundo moderno» empieza hacia 1760 y llega hasta hoy (2026).
 - Lo que la 0.8.24 había puesto en el mapa general después de 1850 (el Congo, de 1885 a 2000) pasa al capítulo nuevo, en la capa «Colonias y descolonización». Las lenguas que lo enlazaban (lingala, kituba, sango, kikongo) usan ahora `moderno:<id>`.
 - Lo reciente se marca como abierto o discutido mientras lo esté.

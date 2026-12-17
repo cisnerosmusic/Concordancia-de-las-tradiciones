@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## v0.9.3 · 2026-12-17 · «El mundo moderno», epílogo del atlas
+
+- La sección de «El mundo moderno» pasa de estar después de «El mundo en el tiempo» a cerrar el contenido de la portada, después de «El mundo en lenguajes» y antes de la Biblioteca. La navegación sigue el mismo orden.
+- Su introducción (en la portada y en la página de consulta) empieza ahora así: «Hasta ahora hemos hablado del surgimiento de las cosas. A partir de ahora vienen las consecuencias.»
+- Hoja de ruta, README y plan del capítulo al día.
+
 ## v0.9.2 · 2026-12-16 · La Guerra Fría
 
 - Capa nueva «Guerra Fría» en «El mundo moderno», con 15 elementos y 22 fuentes públicas (Office of the Historian y Archivos Nacionales de los Estados Unidos, Naciones Unidas, OTAN, NASA, Imperial War Museums, Biblioteca del Congreso, Biblioteca Kennedy, entre otras): la proclamación del Estado de Israel y la guerra de 1948; los refugiados palestinos (de 750.000 a 900.000 según las Naciones Unidas, marcado como discutido); el bloqueo de Berlín; el Tratado del Atlántico Norte; la República Popular China; la guerra de Corea; el Pacto de Varsovia; el Sputnik; el triunfo de la Revolución cubana; el muro de Berlín (1961–1989); la crisis de los misiles; la caída de Saigón; la perestroika; la caída del muro; el fin de la Unión Soviética.

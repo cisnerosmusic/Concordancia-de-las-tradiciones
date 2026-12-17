@@ -2,7 +2,7 @@
 
 *Un estudio histórico de las semejanzas, diferencias y conexiones entre las tradiciones humanas*
 
-**Versión 0.9.2 · borrador en verificación · 16 de diciembre de 2026**
+**Versión 0.9.3 · borrador en verificación · 16 de diciembre de 2026**
 
 Consulta en línea: **https://concordancia.ernestocisneros.art**
 
@@ -52,6 +52,7 @@ El detalle de cada versión está en [CHANGELOG.md](CHANGELOG.md) y la hoja de r
   - la tabla comparativa de 56 lenguas y un ensayo de divulgación para redes sociales.
 - 0.9.0, «El mundo moderno» (primer lote): el capítulo con su mapa por capas de 1760 a hoy, su página de consulta y sus datos; las capas de la Revolución industrial, las revoluciones e independencias, Napoleón y el Congo. El mapa general vuelve a terminar en 1850.
 - 0.9.1: la capa de las guerras mundiales (de Sarajevo a la rendición de Japón, con el Holocausto, Hiroshima y Nagasaki y la Carta de las Naciones Unidas) y las cuatro etapas de la línea del tiempo.
+- 0.9.3: «El mundo moderno» pasa a ser el epílogo del atlas, antes de la Biblioteca: «Hasta ahora hemos hablado del surgimiento de las cosas. A partir de ahora vienen las consecuencias.»
 - 0.9.2: la capa de la Guerra Fría, de la proclamación del Estado de Israel y los refugiados palestinos de 1948 al fin de la Unión Soviética, con Berlín, Corea, Cuba, el Sputnik, Vietnam y la perestroika.
 
 **Pendiente**
@@ -77,7 +78,7 @@ El detalle de cada versión está en [CHANGELOG.md](CHANGELOG.md) y la hoja de r
 - `datos/lenguas/`: el catálogo de lenguas de la serie 0.8 (`catalogo.json`) y sus vocabularios (`vocabulario.json`), fuente de verdad que se edita a mano y valida `scripts/lenguas/validar.py`; el esquema está en `docs/lenguas/esquema.md`. `escrituras-mapa.json`, con las áreas de las escrituras para el mapa de lenguas, lo genera `scripts/mapa/datos.py`. `habladas/*.json`, con las lenguas habladas del mundo por regiones según Glottolog 5.4, como `arbol.json`, con su árbol de clasificación, los genera `scripts/lenguas/habladas.py` a partir de la descarga CLDF v5.4 de Glottolog (`git clone --depth 1 --branch v5.4 https://github.com/glottolog/glottolog-cldf ../ext/glottolog/g54`). `hablantes.json`, con las cifras de hablantes y los nombres en español de esas lenguas según Wikidata (CC0), lo genera `scripts/lenguas/hablantes.py` (con `--descargar` consulta de nuevo Wikidata; la copia cruda queda en `../ext/wikidata`).
 - `datos/moderno/mundo.json`: el capítulo «El mundo moderno» (serie 0.9): capas, fuentes y elementos con fecha, lugar, certeza y fuentes. Es fuente de verdad, se edita a mano y lo valida `scripts/moderno/validar.py`; el esquema y el plan están en `docs/moderno/`.
 - `lenguas/`: las páginas de consulta del capítulo «El mundo en lenguajes»: la portada del capítulo, una página por cada lengua, rama o familia del catálogo (`lenguas/<id>/`), las escrituras (`lenguas/escrituras/`), la tabla comparativa (`lenguas/tabla/`, con sus datos en `tabla.json`) y las lenguas habladas del mundo región por región (`lenguas/habladas/`), cada una con su ancla (el glottocode). Las genera `scripts/web/generar.py`, como el resto. La sección de la portada interactiva va después de «Palabras que se pierden al traducir».
-- `moderno/`: la página de consulta del capítulo «El mundo moderno», con cada elemento en su ancla. La genera `scripts/web/generar.py`; la sección interactiva va en la portada justo después de «El mundo en el tiempo».
+- `moderno/`: la página de consulta del capítulo «El mundo moderno», con cada elemento en su ancla. La genera `scripts/web/generar.py`; la sección interactiva va en la portada después de «El mundo en lenguajes» y antes de la Biblioteca: es el epílogo del atlas.
 - `fichas/`, `fuentes/`, `pensamiento/`, `textos/`, `palabras/`, `caminos/`, `buscar/`, `acerca/`, `sitemap.xml`, `robots.txt`, `llms.txt`, `llms-full.txt`, `humans.txt`: las páginas de consulta y los archivos para buscadores y asistentes de IA. Los genera `scripts/web/generar.py`.
 - `fonts/`: las tipografías, alojadas en el propio dominio (licencia OFL); las genera `scripts/web/tipografias.py`.
 
@@ -149,4 +150,4 @@ Las correcciones son bienvenidas, sobre todo de especialistas. Abre un *issue* i
 
 El material de terceros conserva su licencia; no todo admite uso comercial. El detalle, carpeta por carpeta, está en [LICENCIAS.md](LICENCIAS.md) y en `datos/licencias.json`, que genera `scripts/datos/exportar.py`.
 
-Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 0.9.2 (borrador), 2026. https://concordancia.ernestocisneros.art
+Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 0.9.3 (borrador), 2026. https://concordancia.ernestocisneros.art

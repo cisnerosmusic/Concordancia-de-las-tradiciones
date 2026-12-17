@@ -763,6 +763,7 @@ for c in MODD['capas']:
     _secs += '<section id="capa-%s"><h2>%s</h2><p>%s</p><ul class="lista">%s</ul></section>' % (c['id'], E(c['nombre']), E(c['descripcion']), li)
 desc = 'El mundo moderno, de la máquina de vapor a hoy: un mapa por capas con %d hechos fechados, cada uno con su lugar, su grado de certeza y sus fuentes.' % len(MODI)
 cuerpo = ('<article><p class="kick">Capítulo nuevo · en construcción</p><h1>El mundo moderno</h1><p class="resp">%s</p>'
+          '<p><strong>Hasta ahora hemos hablado del surgimiento de las cosas. A partir de ahora vienen las consecuencias.</strong> El atlas mira a cómo nació lo que somos; este capítulo, su epílogo, al mundo que resulta de ello.</p>'
           '<p>Desde la Revolución industrial los acontecimientos se multiplican y la documentación también: por eso esta etapa tiene su propio mapa, separado de «El mundo en el tiempo», que llega a 1850. Los dos se solapan entre 1760 y 1850. El mapa nuevo se organiza por capas que se pueden encender y apagar; esta página las reúne todas, en orden cronológico.</p>'
           '<p>La línea del tiempo se divide en cuatro etapas: %s.</p><p><a href="../#moderno">Abrir el mapa interactivo</a></p>%s'
           '<h2>Próximas capas</h2><ul>%s</ul>'
