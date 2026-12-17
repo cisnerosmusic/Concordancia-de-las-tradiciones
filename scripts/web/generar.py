@@ -747,9 +747,9 @@ pagina('lenguas/escrituras/', 'Las escrituras del mundo: derivación, fechas y l
        [('El mundo en lenguajes', 'lenguas/'), ('Escrituras', 'lenguas/escrituras/')], '0.6', abrir=('#lenguas', 'Ver las escrituras en el mapa del capítulo'))
 
 # ---- El mundo moderno: la página del capítulo ----
-PROXIMAS = ['Otras guerras de la Guerra Fría: Oriente Próximo, África, América Latina, Afganistán.',
+PROXIMAS = ['Más guerras y más actualidad: Corea del Norte, Camboya, Biafra, las Malvinas, los Balcanes, el Cáucaso; Asia y América Latina desde 1991.',
             'Más ciencia, técnica y economía: medicina, química, energía; el patrón oro del siglo XIX, las crisis de deuda y las asiáticas; Asia y América Latina.',
-            'Más adelante: la actualidad; las religiones en la época moderna; el resto de los imperios coloniales y de las independencias; los orígenes medievales de fenómenos contemporáneos.']
+            'Más adelante: las religiones en la época moderna; el resto de los imperios coloniales y de las independencias; los orígenes medievales de fenómenos contemporáneos.']
 _secs = ''; _usadas = set()
 for c in MODD['capas']:
     xs = sorted([x for x in MODD['elementos'] if x['capa'] == c['id']], key=lambda x: (x['desde'], x['id']))

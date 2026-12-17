@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## v0.9.10 · 2026-12-17 · La actualidad y las otras guerras de la Guerra Fría
+
+- Capa nueva «Actualidad» en «El mundo moderno», desde 1991, con 16 hechos: la guerra del Golfo, el Tratado de Maastricht, el genocidio contra los tutsis en Ruanda, las primeras elecciones democráticas de Sudáfrica, el genocidio de Srebrenica, el 11 de septiembre, las guerras de Afganistán (2001–2021) e Irak (2003–2011), la Primavera Árabe, la guerra de Siria (2011–2024), la resolución de la ONU sobre Crimea, el Acuerdo de París, el brexit, la pandemia de COVID-19, la invasión rusa de Ucrania y el 7 de octubre con la guerra de Gaza. Lo que sigue abierto se dice en la nota.
+- La Guerra Fría suma once guerras y golpes: Guatemala (1954), Suez (1956), Playa Girón (1961), el golfo de Tonkín (1964), los Seis Días (1967), Chile (1973), Yom Kipur (1973), Angola (1975–2002), la intervención soviética en Afganistán (1979–1989), Irán e Irak (1980–1988) y Centroamérica (1981–1991). La guerra de Argelia (1954–1962) entra en «Colonias y descolonización».
+- 60 fuentes nuevas, casi todas institucionales o documentales: Office of the Historian y FRUS, National Archives, National Security Archive, Biblioteca Kennedy, ONU (Asamblea General, OMS, Operaciones de Paz, CMNUCC, IRMCT), CVCE, Gobierno de Sudáfrica, Parlamento británico, Eurostat, BCE y otras. Se señalan los hechos discutidos (el segundo incidente de Tonkín) y los recientes con cifras en revisión (Gaza).
+
 ## v0.9.9 · 2026-12-17 · Ciencia y técnica; economía
 
 - Capa nueva «Ciencia y técnica» en «El mundo moderno», con 26 hitos: la vacuna de Jenner (1796), la pila de Volta, el ferrocarril de Stockton a Darlington, el telégrafo de Morse, El origen de las especies, la tabla periódica, la vacuna contra la rabia, la patente del teléfono, la central de Pearl Street, los rayos X, el vuelo de los Wright, el año milagroso de Einstein, la penicilina, la fisión, Chicago Pile-1, ENIAC, el transistor, la doble hélice, el Apolo 11, ARPANET, la erradicación de la viruela, la web, el genoma humano, CRISPR, el bosón de Higgs y ChatGPT.

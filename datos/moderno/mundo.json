@@ -23,7 +23,7 @@
    "id": "col",
    "nombre": "Colonias y descolonización",
    "color": "#7FA35B",
-   "descripcion": "Imperios coloniales e independencias. Por ahora, el Congo: de Leopoldo II a la República Democrática del Congo."
+   "descripcion": "Imperios coloniales e independencias: el Congo, de Leopoldo II a la República Democrática del Congo; también la guerra de Argelia."
   },
   {
    "id": "gm",
@@ -35,7 +35,7 @@
    "id": "gf",
    "nombre": "Guerra Fría",
    "color": "#5FA8D3",
-   "descripcion": "De la posguerra a la caída del muro de Berlín y el fin de la Unión Soviética: bloques, crisis, guerras y la carrera espacial. Incluye la creación del Estado de Israel y la guerra de 1948."
+   "descripcion": "De la posguerra a la caída del muro de Berlín y el fin de la Unión Soviética: bloques, crisis, la carrera espacial y las guerras de cada continente (Corea, Suez, Vietnam, Oriente Próximo, Angola, Afganistán, Centroamérica). Incluye la creación del Estado de Israel y la guerra de 1948."
   },
   {
    "id": "cien",
@@ -48,6 +48,12 @@
    "nombre": "Economía",
    "color": "#D46FA8",
    "descripcion": "De La riqueza de las naciones a la Gran Recesión: bolsas de valores, bancos centrales, crisis (1873, 1929, 1973, 2008), Bretton Woods, el fin del patrón oro, el Mercado Común y el euro."
+  },
+  {
+   "id": "act",
+   "nombre": "Actualidad",
+   "color": "#C9B79C",
+   "descripcion": "Desde el fin de la Guerra Fría: la guerra del Golfo, la Unión Europea, Ruanda, Sudáfrica, Srebrenica, el 11 de septiembre, Afganistán e Irak, la Primavera Árabe, Siria, Crimea, el clima, el brexit, la pandemia, Ucrania y Gaza."
   },
   {
    "id": "indp",
@@ -1940,6 +1946,621 @@
    "titulo": "The Fed and Lehman Brothers: Introduction and Summary (documento de trabajo 22410)",
    "anio": 2016,
    "enlace": "https://www.nber.org/papers/w22410.pdf",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "oh-suez",
+   "autoria": "Office of the Historian (Departamento de Estado de EE. UU.)",
+   "titulo": "The Suez Crisis, 1956",
+   "anio": {
+    "desconocido": "la página no da el año"
+   },
+   "enlace": "https://history.state.gov/milestones/1953-1960/suez",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "frus-suez",
+   "autoria": "Office of the Historian, FRUS 1955–1957, vol. XVI",
+   "titulo": "Suez Crisis, July 26–December 31, 1956 (índice del volumen)",
+   "anio": {
+    "desconocido": "la página no da el año"
+   },
+   "enlace": "https://history.state.gov/historicaldocuments/frus1955-57v16/toc",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "frus-1967",
+   "autoria": "Office of the Historian, FRUS 1964–1968, vol. XIX",
+   "titulo": "Arab-Israeli Crisis and War, 1967 (índice del volumen)",
+   "anio": {
+    "desconocido": "la página no da el año"
+   },
+   "enlace": "https://history.state.gov/historicaldocuments/frus1964-68v19/comp1",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "osu-1967",
+   "autoria": "Origins (Ohio State University)",
+   "titulo": "The Long Shadow of the June 1967 War",
+   "anio": 2017,
+   "enlace": "https://origins.osu.edu/milestones/june-2017-long-shadow-june-1967-war",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "oh-1973",
+   "autoria": "Office of the Historian (Departamento de Estado de EE. UU.)",
+   "titulo": "The 1973 Arab-Israeli War",
+   "anio": {
+    "desconocido": "la página no da el año"
+   },
+   "enlace": "https://history.state.gov/milestones/1969-1976/arab-israeli-war-1973",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "hist-1973",
+   "autoria": "HISTORY.com",
+   "titulo": "Yom Kippur War",
+   "anio": {
+    "desconocido": "la página no da el año"
+   },
+   "enlace": "https://www.history.com/articles/yom-kippur-war",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "un-uniimog",
+   "autoria": "Naciones Unidas, Operaciones de Paz",
+   "titulo": "Iran-Iraq: UNIIMOG, Background",
+   "anio": {
+    "desconocido": "la página no da el año"
+   },
+   "enlace": "https://peacekeeping.un.org/mission/past/uniimogbackgr.html",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "bpb-golfo1",
+   "autoria": "Bundeszentrale für politische Bildung",
+   "titulo": "Der Erste Golfkrieg 1980–1988",
+   "anio": {
+    "desconocido": "la página no da el año"
+   },
+   "enlace": "https://www.bpb.de/kurz-knapp/hintergrund-aktuell/212301/der-erste-golfkrieg-1980-1988/",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "oh-afgan",
+   "autoria": "Office of the Historian (Departamento de Estado de EE. UU.)",
+   "titulo": "The Soviet Invasion of Afghanistan and the U.S. Response, 1978–1980",
+   "anio": {
+    "desconocido": "la página no da el año"
+   },
+   "enlace": "https://history.state.gov/milestones/1977-1980/soviet-invasion-afghanistan",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "gmu-afgan",
+   "autoria": "Roy Rosenzweig Center for History and New Media (George Mason University), Making the History of 1989",
+   "titulo": "The Soviet withdrawal from Afghanistan",
+   "anio": {
+    "desconocido": "la página no da el año"
+   },
+   "enlace": "https://chnm.gmu.edu/1989/items/show/137.html",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "frus-guate",
+   "autoria": "Office of the Historian, FRUS 1950–1955, The Intelligence Community",
+   "titulo": "154. Editorial Note",
+   "anio": {
+    "desconocido": "la página no da el año"
+   },
+   "enlace": "https://history.state.gov/historicaldocuments/frus1950-55Intel/d154",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "nara-guate",
+   "autoria": "Clingerman, Jason (National Archives, The Text Message)",
+   "titulo": "The CIA in Guatemala",
+   "anio": 2012,
+   "enlace": "https://text-message.blogs.archives.gov/2012/02/13/the-cia-in-guatemala/",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "oh-giron",
+   "autoria": "Office of the Historian (Departamento de Estado de EE. UU.)",
+   "titulo": "The Bay of Pigs Invasion and its Aftermath, April 1961–October 1962",
+   "anio": {
+    "desconocido": "la página no da el año"
+   },
+   "enlace": "https://history.state.gov/milestones/1961-1968/bay-of-pigs",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "jfk-giron",
+   "autoria": "John F. Kennedy Presidential Library and Museum",
+   "titulo": "The Bay of Pigs",
+   "anio": {
+    "desconocido": "la página no da el año"
+   },
+   "enlace": "https://www.jfklibrary.org/learn/about-jfk/jfk-in-history/the-bay-of-pigs",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "nsa-chile",
+   "autoria": "Kornbluh, Peter (National Security Archive, Electronic Briefing Book 8)",
+   "titulo": "Chile and the United States: Declassified Documents Relating to the Military Coup, September 11, 1973",
+   "anio": 1998,
+   "enlace": "https://nsarchive2.gwu.edu/NSAEBB/NSAEBB8/nsaebb8.htm",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "nsa-chile50",
+   "autoria": "National Security Archive",
+   "titulo": "Chile: The Secrets the US Government Continues to Hide",
+   "anio": 2023,
+   "enlace": "https://nsarchive.gwu.edu/media/chile-secrets-us-government-continues-hide",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "oh-centroam",
+   "autoria": "Office of the Historian (Departamento de Estado de EE. UU.)",
+   "titulo": "Central America, 1981–1993",
+   "anio": {
+    "desconocido": "la página no da el año"
+   },
+   "enlace": "https://history.state.gov/milestones/1981-1988/central-america",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "doj-contra",
+   "autoria": "Oficina del Inspector General, Departamento de Justicia de EE. UU.",
+   "titulo": "Appendix A: Background on United States Funding of the Contras",
+   "anio": 1997,
+   "enlace": "https://oig.justice.gov/special/9712/appa.htm",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "sah-angola",
+   "autoria": "South African History Online",
+   "titulo": "The Angolan Civil War (1975-2002): A Brief History",
+   "anio": {
+    "desconocido": "la página no da el año"
+   },
+   "enlace": "https://sahistory.org.za/article/angolan-civil-war-1975-2002-brief-history",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "uca-angola",
+   "autoria": "University of Central Arkansas, Dynamic Analysis of Dispute Management Project",
+   "titulo": "Angola (1975-present)",
+   "anio": {
+    "desconocido": "la página no da el año"
+   },
+   "enlace": "https://uca.edu/politicalscience/dadm-project/sub-saharan-africa-region/angola-1975-present",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-angola",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Angolan Civil War",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Angolan_Civil_War",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17",
+   "localizador": "se usa para los apoyos exteriores de cada bando"
+  },
+  {
+   "id": "cvce-argelia",
+   "autoria": "CVCE (Universidad de Luxemburgo)",
+   "titulo": "Chronology of events in Algeria (1954–1962)",
+   "anio": 1999,
+   "enlace": "https://www.cvce.eu/content/publication/1999/6/9/b0fbcd19-ae1a-444e-ac80-2ad8fcfe913c/publishable_en.pdf",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "cdm-argelia",
+   "autoria": "Ministerio de las Fuerzas Armadas de Francia, Chemins de mémoire",
+   "titulo": "1962: the end of the war in Algeria",
+   "anio": {
+    "desconocido": "la página no da el año"
+   },
+   "enlace": "https://www.cheminsdememoire.gouv.fr/en/revue/revue-a-la-une",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "jvl-1967",
+   "autoria": "Jewish Virtual Library (resumen del Departamento de Estado de EE. UU.)",
+   "titulo": "The Six-Day War: U.S. State Department Summary of the War",
+   "anio": {
+    "desconocido": "la página no da el año"
+   },
+   "enlace": "https://jewishvirtuallibrary.org/history-wing/israeli-history/six-day-war-international-reactions-and-resolutions/u-s-state-department-summary-of-the-six-day-war",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "nsa-chile-pdb",
+   "autoria": "National Security Archive",
+   "titulo": "Prensa sobre la desclasificación de los informes diarios de la CIA al presidente Nixon (8 y 11 de septiembre de 1973)",
+   "anio": 2023,
+   "enlace": "https://nsarchive.gwu.edu/media/30590/ocr",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "unn-sreb04",
+   "autoria": "Noticias ONU",
+   "titulo": "Srebrenica: el tribunal de apelación confirma que hubo genocidio (abril de 2004)",
+   "anio": 2004,
+   "enlace": "https://news.un.org/en/story/2004/04/100662",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "oh-tonkin",
+   "autoria": "Office of the Historian (Departamento de Estado de EE. UU.)",
+   "titulo": "U.S. Involvement in the Vietnam War: the Gulf of Tonkin and Escalation, 1964",
+   "anio": {
+    "desconocido": "la página no da el año"
+   },
+   "enlace": "https://history.state.gov/milestones/1961-1968/gulf-of-tonkin",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "nara-tonkin",
+   "autoria": "National Archives",
+   "titulo": "Milestone Documents: Tonkin Gulf Resolution (1964)",
+   "anio": {
+    "desconocido": "la página no da el año"
+   },
+   "enlace": "https://www.archives.gov/milestone-documents/tonkin-gulf-resolution",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "neh-tonkin",
+   "autoria": "EDSITEment (National Endowment for the Humanities)",
+   "titulo": "The Gulf of Tonkin Resolution and Escalation of the Vietnam War",
+   "anio": {
+    "desconocido": "la página no da el año"
+   },
+   "enlace": "https://edsitement.neh.gov/lesson-plan/gulf-tonkin-resolution-and-escalation-vietnam-war",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "oh-golfo",
+   "autoria": "Office of the Historian (Departamento de Estado de EE. UU.)",
+   "titulo": "The Gulf War, 1991",
+   "anio": {
+    "desconocido": "la página no da el año"
+   },
+   "enlace": "https://history.state.gov/milestones/1989-1992/gulf-war",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "eurostat-tue",
+   "autoria": "Eurostat",
+   "titulo": "Glossary: Treaty on European Union",
+   "anio": {
+    "desconocido": "la página no da el año"
+   },
+   "enlace": "https://ec.europa.eu/eurostat/statistics-explained/index.php/Glossary:Treaty_on_European_Union",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "ecb-maas",
+   "autoria": "Banco Central Europeo",
+   "titulo": "The Maastricht Treaty (explicador)",
+   "anio": {
+    "desconocido": "la página no da el año"
+   },
+   "enlace": "https://www.ecb.europa.eu/ecb-and-you/explainers/tell-me-more/html/maastricht_treaty.en.html",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "irmct-sreb",
+   "autoria": "Mecanismo Residual Internacional de los Tribunales Penales (IRMCT)",
+   "titulo": "About the 1995 Genocide in Srebrenica",
+   "anio": {
+    "desconocido": "la página no da el año"
+   },
+   "enlace": "https://www.irmct.org/srebrenica/en/",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "irmct-sreb20",
+   "autoria": "Mecanismo Residual Internacional de los Tribunales Penales (IRMCT)",
+   "titulo": "Srebrenica 20 (dossier del tribunal)",
+   "anio": {
+    "desconocido": "la página no da el año"
+   },
+   "enlace": "https://www.irmct.org/specials/srebrenica20",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "un-ruanda",
+   "autoria": "Naciones Unidas, Programa de divulgación sobre el genocidio de 1994 contra los tutsis en Ruanda",
+   "titulo": "Outreach Programme on the 1994 Genocide against the Tutsi in Rwanda and the United Nations",
+   "anio": {
+    "desconocido": "la página no da el año"
+   },
+   "enlace": "https://www.un.org/en/preventgenocide/rwanda",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "un-ruanda-sg",
+   "autoria": "Guterres, António (Naciones Unidas)",
+   "titulo": "Secretary-General’s Message for 2024 (30.º aniversario del genocidio)",
+   "anio": 2024,
+   "enlace": "https://static.un.org/en/preventgenocide/rwanda/commemorations-2024-sg-message.shtml",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "gov-sa",
+   "autoria": "Gobierno de Sudáfrica",
+   "titulo": "Milestones of 20 Years of Freedom",
+   "anio": {
+    "desconocido": "la página no da el año"
+   },
+   "enlace": "https://www.gov.za/issues/milestones-20-years-freedom",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "vuk-mandela",
+   "autoria": "Vuk’uzenzele (Gobierno de Sudáfrica)",
+   "titulo": "This month in history: Madiba inaugurated to lead SA",
+   "anio": 2018,
+   "enlace": "https://www.vukuzenzele.gov.za/month-history-9",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "mem-911",
+   "autoria": "National September 11 Memorial & Museum",
+   "titulo": "The Memorial",
+   "anio": {
+    "desconocido": "la página no da el año"
+   },
+   "enlace": "https://www.911memorial.org/visit/memorial",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "cfr-afgan",
+   "autoria": "Council on Foreign Relations",
+   "titulo": "The U.S. War in Afghanistan (cronología)",
+   "anio": {
+    "desconocido": "la página no da el año"
+   },
+   "enlace": "https://www.cfr.org/timeline/us-war-afghanistan",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "hist-afgan",
+   "autoria": "HISTORY.com",
+   "titulo": "U.S.-led attack on Afghanistan begins",
+   "anio": {
+    "desconocido": "la página no da el año"
+   },
+   "enlace": "https://www.history.com/this-day-in-history/october-7/u-s-led-attack-on-afghanistan-begins",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "pbs-irak",
+   "autoria": "PBS NewsHour",
+   "titulo": "A timeline of the Iraq War",
+   "anio": {
+    "desconocido": "la página no da el año"
+   },
+   "enlace": "https://www.pbs.org/newshour/world/a-timeline-of-the-iraq-war",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "npr-irak",
+   "autoria": "NPR",
+   "titulo": "Timeline: The U.S. And The War In Iraq",
+   "anio": 2011,
+   "enlace": "https://www.npr.org/2011/12/14/143669643/timeline-the-u-s-and-the-war-in-iraq",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wilson-tunez",
+   "autoria": "Wilson Center",
+   "titulo": "Chronology: Tunisia",
+   "anio": {
+    "desconocido": "la página no da el año"
+   },
+   "enlace": "https://www.wilsoncenter.org/article/islamists/chronology-tunisia",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "aj-primavera",
+   "autoria": "Al Jazeera",
+   "titulo": "What is the Arab Spring, and how did it start?",
+   "anio": 2020,
+   "enlace": "https://www.aljazeera.com/news/2020/12/17/what-is-the-arab-spring-and-how-did-it-start",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "ung-siria",
+   "autoria": "Naciones Unidas, Ginebra",
+   "titulo": "‘Time for bold moves’: UN urges inclusive transition as Syria marks 14 years",
+   "anio": 2025,
+   "enlace": "https://ungeneva.org/en/news-media/news/2025/03/104410/time-bold-moves-un-urges-inclusive-transition-syria-marks-14-years",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "unn-siria",
+   "autoria": "Noticias ONU",
+   "titulo": "Siria: resumen de 2024 y caída del régimen de Asad",
+   "anio": 2024,
+   "enlace": "https://news.un.org/en/story/2024/12/1158021",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "un-crimea",
+   "autoria": "Naciones Unidas, Cobertura de reuniones",
+   "titulo": "General Assembly Adopts Resolution Calling upon States Not to Recognize Changes in Status of Crimea Region (GA/11493)",
+   "anio": 2014,
+   "enlace": "https://press.un.org/en/node/170363",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "loc-crimea",
+   "autoria": "Library of Congress, Global Legal Monitor",
+   "titulo": "United Nations Resolution Declares Crimea Referendum Invalid",
+   "anio": 2014,
+   "enlace": "https://www.loc.gov/item/global-legal-monitor/2014-04-02/united-nations-resolution-declares-crimea-referendum-invalid/",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "unfccc-paris",
+   "autoria": "CMNUCC (ONU Cambio Climático)",
+   "titulo": "Key aspects of the Paris Agreement",
+   "anio": {
+    "desconocido": "la página no da el año"
+   },
+   "enlace": "https://unfccc.int/most-requested/key-aspects-of-the-paris-agreement",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "unlegal-paris",
+   "autoria": "Bodansky, Daniel (Biblioteca Audiovisual de Derecho Internacional de la ONU)",
+   "titulo": "Paris Agreement: Introductory Note",
+   "anio": {
+    "desconocido": "la página no da el año"
+   },
+   "enlace": "https://legal.un.org/avl/ha/pa/pa.html",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "pcl-brexit",
+   "autoria": "Biblioteca de la Cámara de los Comunes (Parlamento del Reino Unido)",
+   "titulo": "Background to the UK’s EU referendum 2016",
+   "anio": {
+    "desconocido": "la página no da el año"
+   },
+   "enlace": "https://webtest.parliament.uk/business/publications/research/eu-referendum/background-uk-eu-referendum-2016",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "hf-brexit",
+   "autoria": "The Health Foundation, Policy Navigator",
+   "titulo": "2016 UK EU membership referendum",
+   "anio": {
+    "desconocido": "la página no da el año"
+   },
+   "enlace": "https://navigator.health.org.uk/theme/2016-uk-eu-membership-referendum",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "who-pandemia",
+   "autoria": "Tedros Adhanom Ghebreyesus (Organización Mundial de la Salud)",
+   "titulo": "WHO Director-General’s opening remarks at the media briefing on COVID-19, 11 March 2020",
+   "anio": 2020,
+   "enlace": "https://www.who.int/news-room/speeches/item/who-director-general-s-opening-remarks-at-the-media-briefing-on-covid-19---11-march-2020",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "npr-pandemia",
+   "autoria": "NPR",
+   "titulo": "Coronavirus: COVID-19 Is Now Officially A Pandemic, WHO Says",
+   "anio": 2020,
+   "enlace": "https://www.npr.org/sections/goatsandsoda/2020/03/11/814474930/COVID-19-COVID-19-is-now-officially",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "un-es111",
+   "autoria": "Asamblea General de las Naciones Unidas",
+   "titulo": "Resolución A/RES/ES-11/1, Agresión contra Ucrania",
+   "anio": 2022,
+   "enlace": "https://digitallibrary.un.org/record/3965290/files/A_RES_ES-11_1-ES.pdf",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "eeas-ukr",
+   "autoria": "Servicio Europeo de Acción Exterior",
+   "titulo": "UN General Assembly demands Russian Federation withdraw all military forces from the territory of Ukraine",
+   "anio": 2022,
+   "enlace": "https://www.eeas.europa.eu/eeas/un-general-assembly-demands-russian-federation-withdraw-all-military-forces-territory-ukraine_und_hr",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "ung-7oct",
+   "autoria": "Naciones Unidas, Ginebra",
+   "titulo": "Rueda de prensa del 7 de octubre de 2025 (mensaje del secretario general)",
+   "anio": 2025,
+   "enlace": "https://www.ungeneva.org/ru/news-media/press-briefing/2025/10/united-nations-geneva-press-briefing",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "unn-gaza2",
+   "autoria": "Noticias ONU",
+   "titulo": "Two years of Gaza-Israel war bring ‘indescribable’ pain, warn aid agencies",
+   "anio": 2025,
+   "enlace": "https://news.un.org/en/story/2025/10/1166045",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "unispal-oct25",
+   "autoria": "Naciones Unidas, UNISPAL",
+   "titulo": "October 2025 Monthly Bulletin (Gaza war hits two-year mark as ceasefire is finally reached)",
+   "anio": 2025,
+   "enlace": "https://www.un.org/unispal/document/october-2025-monthly-bulletin/",
    "licencia": "página pública; se cita y se resume",
    "consulta": "2026-12-17"
   }
@@ -4776,6 +5397,501 @@
    "nota": "Tras el auge y la caída del mercado inmobiliario, Estados Unidos entra en recesión en diciembre de 2007. Dura dieciocho meses y es la más profunda desde la Segunda Guerra Mundial: el producto cae un 4,3 %. Le sigue una recuperación larga y lenta. (Nota del proyecto: el punto marca Estados Unidos en general; la crisis fue mundial.)",
    "fuentes": [
     "frh-gran-rec"
+   ]
+  },
+  {
+   "id": "guat",
+   "capa": "gf",
+   "tipo": "evento",
+   "nombre": "El golpe de Guatemala",
+   "desde": "1954-06-27",
+   "lugar": [
+    -90.51,
+    14.64
+   ],
+   "certeza": "h",
+   "nota": "El presidente Jacobo Árbenz dimite tras la invasión del coronel exiliado Carlos Castillo Armas, en una operación orquestada por la CIA (PBSUCCESS). Su reforma agraria afectaba a empresas estadounidenses. Los documentos de la CIA se desclasificaron en parte en 1997 y 2003.",
+   "fuentes": [
+    "frus-guate",
+    "nara-guate"
+   ]
+  },
+  {
+   "id": "arge",
+   "capa": "col",
+   "tipo": "periodo",
+   "nombre": "La guerra de Argelia",
+   "desde": "1954-11-01",
+   "hasta": "1962-03-19",
+   "lugar": [
+    3.06,
+    36.75
+   ],
+   "certeza": "h",
+   "nota": "El Frente de Liberación Nacional (FLN) se alza contra el dominio francés en varios puntos de Argelia, empezando por los montes Aurès. En plena guerra, en 1958, vuelve al poder en Francia el general de Gaulle. Termina con los Acuerdos de Évian del 18 de marzo de 1962 y el alto el fuego del día 19; en julio, un referéndum aprueba la independencia.",
+   "fuentes": [
+    "cvce-argelia",
+    "cdm-argelia"
+   ]
+  },
+  {
+   "id": "suez",
+   "capa": "gf",
+   "tipo": "periodo",
+   "nombre": "La crisis de Suez",
+   "desde": "1956-07-26",
+   "hasta": "1956-12",
+   "lugar": [
+    32.55,
+    30.6
+   ],
+   "certeza": "h",
+   "nota": "El presidente egipcio Gamal Abdel Nasser nacionaliza la Compañía del Canal de Suez, de capital británico y francés. El 29 de octubre Israel ataca el Sinaí y en noviembre desembarcan tropas británicas y francesas. Estados Unidos y la URSS presionan por la retirada; el alto el fuego llega el 6 de noviembre y las tropas se retiran antes de fin de año.",
+   "fuentes": [
+    "oh-suez",
+    "frus-suez"
+   ]
+  },
+  {
+   "id": "giro",
+   "capa": "gf",
+   "tipo": "evento",
+   "nombre": "Playa Girón (bahía de Cochinos)",
+   "desde": "1961-04-17",
+   "lugar": [
+    -81.09,
+    22.07
+   ],
+   "certeza": "h",
+   "nota": "Unos 1.400 exiliados cubanos de la Brigada 2506, entrenados y financiados por la CIA y salidos de Guatemala, desembarcan en la bahía de Cochinos para derribar a Fidel Castro. Las fuerzas armadas cubanas, al mando directo de Castro, los derrotan en dos días.",
+   "fuentes": [
+    "oh-giron",
+    "jfk-giron"
+   ]
+  },
+  {
+   "id": "tonk",
+   "capa": "gf",
+   "tipo": "evento",
+   "nombre": "El golfo de Tonkín y la guerra de Vietnam",
+   "desde": "1964-08-07",
+   "lugar": [
+    107.5,
+    19.5
+   ],
+   "certeza": "h",
+   "nota": "Tras informes de ataques norvietnamitas contra dos destructores estadounidenses, el Congreso aprueba la Resolución del Golfo de Tonkín, base legal de la escalada de Estados Unidos en Vietnam. Muchos historiadores creen hoy que el segundo incidente, el del 4 de agosto, no ocurrió como se contó. (La caída de Saigón, en 1975, cierra esta guerra en el mapa.)",
+   "fuentes": [
+    "oh-tonkin",
+    "nara-tonkin",
+    "neh-tonkin"
+   ]
+  },
+  {
+   "id": "seis",
+   "capa": "gf",
+   "tipo": "periodo",
+   "nombre": "La guerra de los Seis Días",
+   "desde": "1967-06-05",
+   "hasta": "1967-06-10",
+   "lugar": [
+    35.22,
+    31.78
+   ],
+   "certeza": "h",
+   "nota": "Israel ataca a Egipto de forma preventiva y combate también contra Jordania y Siria. En seis días ocupa el Sinaí, Gaza, Jerusalén Este, Cisjordania y los altos del Golán. En noviembre, la resolución 242 del Consejo de Seguridad pide la retirada de los territorios ocupados y el reconocimiento de Israel.",
+   "fuentes": [
+    "frus-1967",
+    "osu-1967",
+    "jvl-1967"
+   ]
+  },
+  {
+   "id": "chil",
+   "capa": "gf",
+   "tipo": "evento",
+   "nombre": "El golpe de Estado en Chile",
+   "desde": "1973-09-11",
+   "lugar": [
+    -70.654,
+    -33.443
+   ],
+   "certeza": "h",
+   "nota": "Las fuerzas armadas, encabezadas por el general Augusto Pinochet, derrocan al gobierno democráticamente elegido del socialista Salvador Allende. Empieza una dictadura que dura hasta 1990. Documentos desclasificados de Estados Unidos, reunidos por el National Security Archive, muestran el apoyo de Washington a los golpistas.",
+   "fuentes": [
+    "nsa-chile",
+    "nsa-chile50",
+    "nsa-chile-pdb"
+   ]
+  },
+  {
+   "id": "yomk",
+   "capa": "gf",
+   "tipo": "periodo",
+   "nombre": "La guerra de Yom Kipur",
+   "desde": "1973-10-06",
+   "hasta": "1973-10-25",
+   "lugar": [
+    32.6,
+    30.3
+   ],
+   "certeza": "h",
+   "nota": "Egipto y Siria atacan a las fuerzas israelíes en el Sinaí y los altos del Golán. Tras los primeros avances árabes, Israel cruza el canal de Suez el 16 de octubre. El alto el fuego, negociado entre Estados Unidos y la URSS, entra en vigor el 25. (El embargo del petróleo de esos días está en la capa de economía.)",
+   "fuentes": [
+    "oh-1973",
+    "hist-1973"
+   ]
+  },
+  {
+   "id": "ango",
+   "capa": "gf",
+   "tipo": "periodo",
+   "nombre": "La guerra civil de Angola",
+   "desde": "1975-11",
+   "hasta": "2002",
+   "lugar": [
+    13.23,
+    -8.84
+   ],
+   "certeza": "h",
+   "nota": "Con la independencia de Portugal estalla la guerra entre el MPLA (en el gobierno) y sus rivales, la UNITA y el FNLA. En la Guerra Fría, la URSS y Cuba (con decenas de miles de soldados) apoyan al MPLA; Estados Unidos y Sudáfrica, a la UNITA y el FNLA. En 1988 la ONU crea una misión para verificar la retirada de cubanos y sudafricanos. La guerra dura, con treguas, hasta 2002.",
+   "fuentes": [
+    "sah-angola",
+    "uca-angola",
+    "wp-angola"
+   ]
+  },
+  {
+   "id": "afgs",
+   "capa": "gf",
+   "tipo": "periodo",
+   "nombre": "La intervención soviética en Afganistán",
+   "desde": "1979-12",
+   "hasta": "1989-02-15",
+   "lugar": [
+    69.17,
+    34.53
+   ],
+   "certeza": "h",
+   "nota": "A finales de diciembre de 1979 miles de soldados soviéticos entran en Afganistán y toman el control de Kabul para sostener al gobierno comunista frente a la insurgencia de los muyahidines. La retirada empieza en mayo de 1988 y termina el 15 de febrero de 1989.",
+   "fuentes": [
+    "oh-afgan",
+    "gmu-afgan"
+   ]
+  },
+  {
+   "id": "irir",
+   "capa": "gf",
+   "tipo": "periodo",
+   "nombre": "La guerra entre Irán e Irak",
+   "desde": "1980-09-22",
+   "hasta": "1988-08-20",
+   "lugar": [
+    48.7,
+    31.3
+   ],
+   "certeza": "h",
+   "nota": "Irak ataca a Irán: empieza una guerra de casi ocho años, con alrededor de un millón de muertos según la Agencia Federal de Educación Cívica alemana. El Consejo de Seguridad aprueba en 1987 la resolución 598; el alto el fuego entra en vigor el 20 de agosto de 1988.",
+   "fuentes": [
+    "un-uniimog",
+    "bpb-golfo1"
+   ]
+  },
+  {
+   "id": "cent",
+   "capa": "gf",
+   "tipo": "periodo",
+   "nombre": "Las guerras de Centroamérica",
+   "desde": "1981",
+   "hasta": "1991",
+   "lugar": [
+    -86.27,
+    12.13
+   ],
+   "certeza": "h",
+   "nota": "Estados Unidos financia a la Contra contra el gobierno sandinista de Nicaragua y apoya al gobierno de El Salvador contra la guerrilla del FMLN. Tras centenares de miles de muertos y una década de ruina económica, Nicaragua celebra elecciones supervisadas en 1990 y El Salvador firma la paz en 1991.",
+   "fuentes": [
+    "oh-centroam",
+    "doj-contra"
+   ]
+  },
+  {
+   "id": "golf",
+   "capa": "act",
+   "tipo": "periodo",
+   "nombre": "La guerra del Golfo",
+   "desde": "1990-08-02",
+   "hasta": "1991-02-28",
+   "lugar": [
+    47.98,
+    29.37
+   ],
+   "certeza": "h",
+   "nota": "Cien mil soldados iraquíes invaden Kuwait y lo ocupan en unas horas. Tras el embargo de la ONU, una coalición dirigida por Estados Unidos ataca el 16 de enero de 1991; el 28 de febrero Irak, derrotado, se retira de Kuwait.",
+   "fuentes": [
+    "oh-golfo"
+   ]
+  },
+  {
+   "id": "maas",
+   "capa": "act",
+   "tipo": "evento",
+   "nombre": "El Tratado de Maastricht: nace la Unión Europea",
+   "desde": "1992-02-07",
+   "lugar": [
+    5.69,
+    50.85
+   ],
+   "certeza": "h",
+   "nota": "Doce países firman en Maastricht el Tratado de la Unión Europea, que entra en vigor el 1 de noviembre de 1993. Crea la ciudadanía europea, refuerza el Parlamento Europeo y pone en marcha la unión económica y monetaria que dará el euro.",
+   "fuentes": [
+    "eurostat-tue",
+    "ecb-maas"
+   ]
+  },
+  {
+   "id": "ruan",
+   "capa": "act",
+   "tipo": "periodo",
+   "nombre": "El genocidio contra los tutsis en Ruanda",
+   "desde": "1994-04-07",
+   "hasta": "1994-07",
+   "lugar": [
+    30.06,
+    -1.95
+   ],
+   "certeza": "h",
+   "nota": "Durante unos cien días, a partir del 7 de abril de 1994, un millón de tutsis son asesinados por otros ruandeses, según el secretario general de la ONU; también mueren hutus y otros que se oponían al genocidio. La ONU conmemora cada 7 de abril.",
+   "fuentes": [
+    "un-ruanda",
+    "un-ruanda-sg"
+   ]
+  },
+  {
+   "id": "sudf",
+   "capa": "act",
+   "tipo": "evento",
+   "nombre": "Sudáfrica: las primeras elecciones democráticas",
+   "desde": "1994-04-27",
+   "lugar": [
+    28.19,
+    -25.74
+   ],
+   "certeza": "h",
+   "nota": "Por primera vez votan todos los sudafricanos mayores de 18 años, sin distinción de raza: es el fin del apartheid. El 10 de mayo Nelson Mandela, que pasó 27 años preso, jura como primer presidente democrático del país. El 27 de abril es hoy el Día de la Libertad.",
+   "fuentes": [
+    "gov-sa",
+    "vuk-mandela"
+   ]
+  },
+  {
+   "id": "sreb",
+   "capa": "act",
+   "tipo": "evento",
+   "nombre": "El genocidio de Srebrenica",
+   "desde": "1995-07-11",
+   "lugar": [
+    19.3,
+    44.1
+   ],
+   "certeza": "h",
+   "nota": "Durante la guerra de Bosnia y Herzegovina (1992-1995), las fuerzas serbobosnias del general Ratko Mladić toman Srebrenica (zona protegida por la ONU) y ejecutan a más de 7.000 hombres y niños musulmanes bosnios. El Tribunal Penal Internacional para la ex Yugoslavia y la Corte Internacional de Justicia lo calificaron de genocidio.",
+   "fuentes": [
+    "irmct-sreb",
+    "irmct-sreb20",
+    "unn-sreb04"
+   ]
+  },
+  {
+   "id": "s11",
+   "capa": "act",
+   "tipo": "evento",
+   "nombre": "Los atentados del 11 de septiembre",
+   "desde": "2001-09-11",
+   "lugar": [
+    -74.013,
+    40.711
+   ],
+   "certeza": "h",
+   "nota": "Terroristas de Al Qaeda secuestran cuatro aviones y los estrellan contra las Torres Gemelas de Nueva York, el Pentágono y un campo cerca de Shanksville (Pensilvania): mueren 2.977 personas. (Nota del proyecto: la autoría de Al Qaeda la recogen las cronologías de la guerra de Afganistán citadas en el elemento siguiente.)",
+   "fuentes": [
+    "mem-911",
+    "cfr-afgan"
+   ]
+  },
+  {
+   "id": "afg2",
+   "capa": "act",
+   "tipo": "periodo",
+   "nombre": "La guerra de Afganistán",
+   "desde": "2001-10-07",
+   "hasta": "2021-08",
+   "lugar": [
+    69.17,
+    34.53
+   ],
+   "certeza": "h",
+   "nota": "Estados Unidos y el Reino Unido empiezan a bombardear a los talibanes y a Al Qaeda en Afganistán: es la operación Libertad Duradera. Veinte años después, mientras las tropas estadounidenses se retiran, los talibanes toman Kabul el 15 de agosto de 2021 y el presidente Ashraf Ghani huye; a finales de agosto se van los últimos soldados estadounidenses.",
+   "fuentes": [
+    "hist-afgan",
+    "cfr-afgan"
+   ]
+  },
+  {
+   "id": "irak",
+   "capa": "act",
+   "tipo": "periodo",
+   "nombre": "La guerra de Irak",
+   "desde": "2003-03-20",
+   "hasta": "2011-12",
+   "lugar": [
+    44.37,
+    33.31
+   ],
+   "certeza": "h",
+   "nota": "Una coalición dirigida por Estados Unidos invade Irak para destruir unas armas de destrucción masiva que no aparecieron y derribar a Sadam Husein. Sigue una insurgencia violenta. Las últimas tropas estadounidenses salen en diciembre de 2011.",
+   "fuentes": [
+    "pbs-irak",
+    "npr-irak"
+   ]
+  },
+  {
+   "id": "prim",
+   "capa": "act",
+   "tipo": "evento",
+   "nombre": "La Primavera Árabe",
+   "desde": "2010-12-17",
+   "lugar": [
+    9.48,
+    35.04
+   ],
+   "certeza": "h",
+   "nota": "En Sidi Bouzid (Túnez), el vendedor ambulante Mohamed Bouazizi se prende fuego en protesta contra el acoso de la policía. Las protestas se extienden por el país y el 14 de enero de 2011 el presidente Ben Ali huye a Arabia Saudí: es el primer gobernante árabe derribado por la calle. La ola de protestas se extiende por el mundo árabe.",
+   "fuentes": [
+    "wilson-tunez",
+    "aj-primavera"
+   ]
+  },
+  {
+   "id": "siri",
+   "capa": "act",
+   "tipo": "periodo",
+   "nombre": "La guerra de Siria",
+   "desde": "2011-03-15",
+   "hasta": "2024-12-08",
+   "lugar": [
+    36.29,
+    33.51
+   ],
+   "certeza": "h",
+   "nota": "Las protestas pacíficas por la democracia contra Bashar al Asad son reprimidas con brutalidad y el país se hunde en una guerra de casi catorce años. El 8 de diciembre de 2024 cae el régimen de Asad; la ONU lo llama una oportunidad histórica, con mucha incertidumbre por delante.",
+   "fuentes": [
+    "ung-siria",
+    "unn-siria"
+   ]
+  },
+  {
+   "id": "crim",
+   "capa": "act",
+   "tipo": "evento",
+   "nombre": "Crimea",
+   "desde": "2014-03-27",
+   "lugar": [
+    34.1,
+    44.95
+   ],
+   "certeza": "h",
+   "nota": "La Asamblea General de la ONU declara inválido el referéndum del 16 de marzo con el que Crimea y Sebastopol se separaban de Ucrania y pide no reconocer ningún cambio en su estatus. La resolución 68/262 obtiene 100 votos a favor, 11 en contra y 58 abstenciones.",
+   "fuentes": [
+    "un-crimea",
+    "loc-crimea"
+   ]
+  },
+  {
+   "id": "pari",
+   "capa": "act",
+   "tipo": "evento",
+   "nombre": "El Acuerdo de París sobre el clima",
+   "desde": "2015-12-12",
+   "lugar": [
+    2.43,
+    48.93
+   ],
+   "certeza": "h",
+   "nota": "En la COP21 de París, los países de la Convención Marco de la ONU sobre el Cambio Climático adoptan un acuerdo para reducir las emisiones y limitar el calentamiento global. Entra en vigor el 4 de noviembre de 2016.",
+   "fuentes": [
+    "unfccc-paris",
+    "unlegal-paris"
+   ]
+  },
+  {
+   "id": "brex",
+   "capa": "act",
+   "tipo": "evento",
+   "nombre": "El brexit",
+   "desde": "2016-06-23",
+   "lugar": [
+    -0.1276,
+    51.5072
+   ],
+   "certeza": "h",
+   "nota": "En referéndum, el 51,9 % de los votantes del Reino Unido elige salir de la Unión Europea (participación del 72 %). El país sale el 31 de enero de 2020; el periodo de transición termina a fines de ese año.",
+   "fuentes": [
+    "pcl-brexit",
+    "hf-brexit"
+   ]
+  },
+  {
+   "id": "covi",
+   "capa": "act",
+   "tipo": "evento",
+   "nombre": "La pandemia de COVID-19",
+   "desde": "2020-03-11",
+   "lugar": [
+    6.13,
+    46.23
+   ],
+   "certeza": "h",
+   "nota": "En Ginebra, el director general de la OMS anuncia que la COVID-19 «puede caracterizarse como una pandemia»: en dos semanas los casos fuera de China se han multiplicado por trece y hay más de 118.000 en 114 países. Es la primera pandemia causada por un coronavirus.",
+   "fuentes": [
+    "who-pandemia",
+    "npr-pandemia"
+   ]
+  },
+  {
+   "id": "ucra",
+   "capa": "act",
+   "tipo": "evento",
+   "nombre": "La invasión rusa de Ucrania",
+   "desde": "2022-02-24",
+   "lugar": [
+    30.52,
+    50.45
+   ],
+   "certeza": "h",
+   "nota": "Rusia lanza lo que llama una «operación militar especial» contra Ucrania. El 2 de marzo la Asamblea General de la ONU deplora la agresión y exige la retirada de las tropas rusas, por 141 votos a favor, 5 en contra y 35 abstenciones. (Nota del proyecto: la guerra sigue abierta; el mapa marca solo su comienzo.)",
+   "fuentes": [
+    "un-es111",
+    "eeas-ukr"
+   ]
+  },
+  {
+   "id": "gaza",
+   "capa": "act",
+   "tipo": "periodo",
+   "nombre": "El 7 de octubre y la guerra de Gaza",
+   "desde": "2023-10-07",
+   "hasta": "2025-10",
+   "lugar": [
+    34.45,
+    31.5
+   ],
+   "certeza": "h",
+   "nota": "Hamás y otros grupos armados palestinos atacan Israel y matan a más de 1.250 israelíes y extranjeros (según el secretario general de la ONU) y se llevan rehenes. Empieza una guerra en Gaza en la que mueren decenas de miles de palestinos y cientos de miles padecen hambre y desplazamiento, según la ONU. En octubre de 2025 se alcanza un alto el fuego. (Nota del proyecto: hecho reciente y discutido; las cifras siguen revisándose.)",
+   "fuentes": [
+    "ung-7oct",
+    "unn-gaza2",
+    "unispal-oct25"
    ]
   }
  ],
