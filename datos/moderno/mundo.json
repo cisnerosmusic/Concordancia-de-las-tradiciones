@@ -38,6 +38,18 @@
    "descripcion": "De la posguerra a la caída del muro de Berlín y el fin de la Unión Soviética: bloques, crisis, guerras y la carrera espacial. Incluye la creación del Estado de Israel y la guerra de 1948."
   },
   {
+   "id": "cien",
+   "nombre": "Ciencia y técnica",
+   "color": "#3FBFB0",
+   "descripcion": "Del telégrafo a la inteligencia artificial: vacunas, electricidad, evolución, rayos X, aviación, relatividad, antibióticos, energía nuclear, computación, ADN, la Luna, internet y la web."
+  },
+  {
+   "id": "eco",
+   "nombre": "Economía",
+   "color": "#D46FA8",
+   "descripcion": "De La riqueza de las naciones a la Gran Recesión: bolsas de valores, bancos centrales, crisis (1873, 1929, 1973, 2008), Bretton Woods, el fin del patrón oro, el Mercado Común y el euro."
+  },
+  {
    "id": "indp",
    "nombre": "Independencias",
    "color": "#E8C547",
@@ -1072,6 +1084,862 @@
     "desconocido": "s. f."
    },
    "enlace": "https://www.upn.gov.sk/data/files/upn_letak_os_RVHP_EN_verzia.pdf",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "hv-jenner",
+   "autoria": "History of Vaccines (Colegio de Médicos de Filadelfia)",
+   "titulo": "Edward Jenner, FRS FRCPE: The Father of Vaccination (cronología)",
+   "anio": {
+    "desconocido": "la página no da el año"
+   },
+   "enlace": "https://historyofvaccines.org/history/edward-jenner-frs-frcpe/timeline/",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "smg-phipps",
+   "autoria": "Science Museum Group",
+   "titulo": "James Phipps 1788-1853",
+   "anio": {
+    "desconocido": "la página no da el año"
+   },
+   "enlace": "https://collection.sciencemuseumgroup.org.uk/people/cp166975/james-phipps",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "rs-volta",
+   "autoria": "Royal Society (archivo), Making Science",
+   "titulo": "Letter, «Account of electricity excited by contact…» from Alessandro Volta to Joseph Banks (L&P/11/137)",
+   "anio": {
+    "desconocido": "la página no da el año"
+   },
+   "enlace": "https://makingscience.royalsociety.org/items/l-and-p_11_137",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "aps-volta",
+   "autoria": "Tretkoff, Ernie (APS News)",
+   "titulo": "March 20, 1800: Volta describes the Electric Battery",
+   "anio": 2006,
+   "enlace": "https://www.aps.org/apsnews/2006/03/this-month-in-physics-history",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "ice-sdr",
+   "autoria": "Institution of Civil Engineers",
+   "titulo": "Stockton and Darlington Railway",
+   "anio": {
+    "desconocido": "la página no da el año"
+   },
+   "enlace": "https://www.ice.org.uk/what-is-civil-engineering/infrastructure-projects/stockton-and-darlington-railway",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "smg-locomotion",
+   "autoria": "Science Museum Group",
+   "titulo": "Steam locomotive No. 1 «Locomotion», Stockton & Darlington Railway",
+   "anio": {
+    "desconocido": "la página no da el año"
+   },
+   "enlace": "https://collection.sciencemuseumgroup.org.uk/objects/co205767",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "loc-morse",
+   "autoria": "Library of Congress",
+   "titulo": "What Hath God Wrought? (Today in History: May 24)",
+   "anio": {
+    "desconocido": "la página no da el año"
+   },
+   "enlace": "https://www.loc.gov/item/today-in-history/may-24/",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "loc-morse-cinta",
+   "autoria": "Library of Congress, Samuel F. B. Morse Papers",
+   "titulo": "First telegraphic message, 24 May 1844",
+   "anio": {
+    "desconocido": "la página no da el año"
+   },
+   "enlace": "https://www.loc.gov/item/mmorse000107",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "nls-darwin",
+   "autoria": "National Library of Scotland (John Murray Archive)",
+   "titulo": "Charles Darwin",
+   "anio": {
+    "desconocido": "la página no da el año"
+   },
+   "enlace": "https://www.nls.uk/collections/john-murray/authors/charles-darwin",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "dcp-origin",
+   "autoria": "Darwin Correspondence Project (Universidad de Cambridge)",
+   "titulo": "The «wicked book»: Origin at 157",
+   "anio": 2016,
+   "enlace": "https://darwinproject.ac.uk/wicked-book-origin-157",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17",
+   "localizador": "el año se deduce del título: 157 años después de 1859"
+  },
+  {
+   "id": "rsta-mendeleev",
+   "autoria": "Philosophical Transactions of the Royal Society A (PMC)",
+   "titulo": "Mendeleev and the periodic table (número temático)",
+   "anio": 2020,
+   "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7435142",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17",
+   "localizador": "el año es el del número temático"
+  },
+  {
+   "id": "sn-mendeleev",
+   "autoria": "Science News",
+   "titulo": "How the periodic table went from a sketch to an enduring masterpiece",
+   "anio": 2019,
+   "enlace": "https://www.sciencenews.org/article/periodic-table-history-chemical-elements-150-anniversary",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "ip-meister",
+   "autoria": "Institut Pasteur",
+   "titulo": "The final years 1877-1887",
+   "anio": {
+    "desconocido": "la página no da el año"
+   },
+   "enlace": "https://www.pasteur.fr/en/node/1686",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "ip-rabia",
+   "autoria": "Institut Pasteur",
+   "titulo": "The history of the first rabies vaccination in 1885",
+   "anio": {
+    "desconocido": "la página no da el año"
+   },
+   "enlace": "https://www.pasteur.fr/en/research-journal/news/history-first-rabies-vaccination-1885",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "nara-bell",
+   "autoria": "National Archives (DocsTeach)",
+   "titulo": "Drawing for Improvements in Telegraphy (patente de Bell, 7 de marzo de 1876)",
+   "anio": {
+    "desconocido": "la página no da el año"
+   },
+   "enlace": "https://docsteach.org/documents/document/drawing-for-improvements-in-telegraphy",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "amacad-bell",
+   "autoria": "American Academy of Arts and Sciences",
+   "titulo": "Alexander Graham Bell: Researches in Telephony",
+   "anio": 2004,
+   "enlace": "https://www.amacad.org/news/alexander-graham-bell-researches-telephony",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "ieee-pearl",
+   "autoria": "IEEE, Engineering and Technology History Wiki",
+   "titulo": "Milestones: Pearl Street Station, 1882",
+   "anio": 2011,
+   "enlace": "https://ethw.org/Milestones:Pearl_Street_Station,_1882",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17",
+   "localizador": "el año es el de la dedicación del hito"
+  },
+  {
+   "id": "census-pearl",
+   "autoria": "U.S. Census Bureau",
+   "titulo": "History and the Census: Electricity",
+   "anio": 2026,
+   "enlace": "https://www.census.gov/about/history/stories/monthly/2026/september-2026.html",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "nobel-rontgen",
+   "autoria": "Nobel Prize Outreach",
+   "titulo": "Perspectives: A helping hand from the media (Física 1901)",
+   "anio": {
+    "desconocido": "la página no da el año"
+   },
+   "enlace": "https://www.nobelprize.org/prizes/physics/1901/perspectives/",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "dpma-rontgen",
+   "autoria": "Deutsches Patent- und Markenamt",
+   "titulo": "A picture that changed the world (Röntgen’s X-rays)",
+   "anio": 2026,
+   "enlace": "https://www.dpma.de/en/explore/milestones/inventions-that-made-history/roentgens-x-rays",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17",
+   "localizador": "el año es el de la última actualización de la página"
+  },
+  {
+   "id": "nps-wright",
+   "autoria": "National Park Service",
+   "titulo": "First Flights: December 17, 1903",
+   "anio": 2025,
+   "enlace": "https://www.nps.gov/places/6-first-flights-december-17-1903.htm",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17",
+   "localizador": "el año es el de la última actualización de la página"
+  },
+  {
+   "id": "nasa-wright",
+   "autoria": "NASA",
+   "titulo": "120 Years Ago: The First Powered Flight at Kitty Hawk",
+   "anio": 2023,
+   "enlace": "https://www.nasa.gov/history/120-years-ago-the-first-powered-flight-at-kitty-hawk/",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "ias-einstein",
+   "autoria": "Institute for Advanced Study",
+   "titulo": "Albert Einstein: The Great Works",
+   "anio": {
+    "desconocido": "la página no da el año"
+   },
+   "enlace": "https://www.ias.edu/albert-einstein-great-works",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "pw-einstein",
+   "autoria": "Chalmers, Matthew (Physics World)",
+   "titulo": "Five papers that shook the world",
+   "anio": {
+    "desconocido": "la página no da el año"
+   },
+   "enlace": "https://physicsworld.com/a/five-papers-that-shook-the-world/",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "acs-penicilina",
+   "autoria": "American Chemical Society",
+   "titulo": "Discovery and Development of Penicillin (International Historic Chemical Landmark)",
+   "anio": {
+    "desconocido": "la página no da el año"
+   },
+   "enlace": "https://www.acs.org/education/whatischemistry/landmarks/flemingpenicillin.html",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "whe-penicilina",
+   "autoria": "World History Encyclopedia",
+   "titulo": "Discovery of Penicillin",
+   "anio": {
+    "desconocido": "la página no da el año"
+   },
+   "enlace": "https://www.worldhistory.org/article/2490/discovery_of_penicillin/",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "aps-fision",
+   "autoria": "Chodos, Alan (APS News)",
+   "titulo": "December 1938: Discovery of Nuclear Fission",
+   "anio": 2007,
+   "enlace": "https://www.aps.org/apsnews/2007/12/december-1938-discovery-nuclear-fission",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "osti-fision",
+   "autoria": "U.S. Department of Energy, OSTI (The Manhattan Project: An Interactive History)",
+   "titulo": "The Discovery of Fission",
+   "anio": {
+    "desconocido": "la página no da el año"
+   },
+   "enlace": "https://www.osti.gov/opennet/manhattan-project-history/Events/1890s-1939/discovery_fission.htm",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "osti-cp1",
+   "autoria": "U.S. Department of Energy, OSTI (The Manhattan Project: An Interactive History)",
+   "titulo": "CP-1 Goes Critical",
+   "anio": {
+    "desconocido": "la página no da el año"
+   },
+   "enlace": "https://www.osti.gov/opennet/manhattan-project-history/Events/1942-1944_pu/cp-1_critical.htm",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "uchicago-cp1",
+   "autoria": "University of Chicago News",
+   "titulo": "The first nuclear reactor, explained",
+   "anio": {
+    "desconocido": "la página no da el año"
+   },
+   "enlace": "https://news.uchicago.edu/explainer/first-nuclear-reactor-explained",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "penn-eniac",
+   "autoria": "Penn Engineering (Universidad de Pensilvania)",
+   "titulo": "Celebrating Penn Engineering History: ENIAC",
+   "anio": {
+    "desconocido": "la página no da el año"
+   },
+   "enlace": "https://www.seas.upenn.edu/about/history-heritage/eniac/",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "chm-eniac",
+   "autoria": "Computer History Museum",
+   "titulo": "Birth of the Computer: ENIAC",
+   "anio": {
+    "desconocido": "la página no da el año"
+   },
+   "enlace": "https://www.computerhistory.org/revolution/birth-of-the-computer/4/78h",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "chm-transistor",
+   "autoria": "Computer History Museum",
+   "titulo": "1947: Invention of the Point-Contact Transistor",
+   "anio": {
+    "desconocido": "la página no da el año"
+   },
+   "enlace": "https://www.computerhistory.org/siliconengine/invention-of-the-point-contact-transistor/",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "ieee-transistor",
+   "autoria": "IEEE, Engineering and Technology History Wiki",
+   "titulo": "Bell Demonstrates Transistor",
+   "anio": {
+    "desconocido": "la página no da el año"
+   },
+   "enlace": "https://ethw.org/Bell_Demonstrates_Transistor",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "nlm-adn",
+   "autoria": "National Library of Medicine (Profiles in Science)",
+   "titulo": "The Discovery of the Double Helix, 1951-1953",
+   "anio": {
+    "desconocido": "la página no da el año"
+   },
+   "enlace": "https://profiles.nlm.nih.gov/spotlight/sc/feature/doublehelix",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "nature-adn",
+   "autoria": "Nature",
+   "titulo": "The double helix (aniversario del artículo de 1953)",
+   "anio": 2019,
+   "enlace": "https://www.nature.com/articles/d41586-019-02554-z",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "nasa-apolo",
+   "autoria": "NASA",
+   "titulo": "Apollo 11 Mission Overview",
+   "anio": {
+    "desconocido": "la página no da el año"
+   },
+   "enlace": "https://www.nasa.gov/missions/apollo/apollo-11-mission-overview/",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "nasa-apolo-lanz",
+   "autoria": "NASA",
+   "titulo": "Apollo 11 Launch",
+   "anio": {
+    "desconocido": "la página no da el año"
+   },
+   "enlace": "https://www.nasa.gov/image-article/apollo-11-launch",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "ucla-lo",
+   "autoria": "Kleinrock, Leonard (UCLA)",
+   "titulo": "The Day the Infant Internet Uttered its First Words",
+   "anio": {
+    "desconocido": "la página no da el año"
+   },
+   "enlace": "https://www.lk.cs.ucla.edu/internet_first_words.html",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "icann-lo",
+   "autoria": "Kleinrock, Leonard (ICANN Blogs)",
+   "titulo": "The First Message Transmission",
+   "anio": 2019,
+   "enlace": "https://www.icann.org/en/blogs/details/the-first-message-transmission-29-10-2019-en",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "who-viruela",
+   "autoria": "Organización Mundial de la Salud",
+   "titulo": "Commemorating Smallpox Eradication: a legacy of hope, for COVID-19 and other diseases",
+   "anio": 2020,
+   "enlace": "https://www.who.int/news/item/08-05-2020-commemorating-smallpox-eradication-a-legacy-of-hope-for-covid-19-and-other-diseases",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "who-viruela-hist",
+   "autoria": "Organización Mundial de la Salud",
+   "titulo": "The only human disease to be eradicated so far (historia de la vacunación contra la viruela)",
+   "anio": {
+    "desconocido": "la página no da el año"
+   },
+   "enlace": "https://who.int/news-room/spotlight/history-of-vaccination/history-of-smallpox-vaccination",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "cern-web",
+   "autoria": "CERN",
+   "titulo": "A short history of the Web",
+   "anio": {
+    "desconocido": "la página no da el año"
+   },
+   "enlace": "https://home.cern/science/computing/the-birth-of-the-web/short-history-web/",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "cern-web35",
+   "autoria": "CERN",
+   "titulo": "World Wide Web at 35",
+   "anio": 2024,
+   "enlace": "https://home.cern/news/news/computing/world-wide-web-35",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "nhgri-2003",
+   "autoria": "National Human Genome Research Institute",
+   "titulo": "International Consortium Completes Human Genome Project (nota de prensa)",
+   "anio": 2003,
+   "enlace": "https://www.genome.gov/11006929",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "nhgri-hgp",
+   "autoria": "National Human Genome Research Institute",
+   "titulo": "The Human Genome Project",
+   "anio": 2024,
+   "enlace": "https://www.genome.gov/human-genome-project",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17",
+   "localizador": "el año es el de la última actualización de la página"
+  },
+  {
+   "id": "cern-higgs",
+   "autoria": "CERN",
+   "titulo": "CERN experiments observe particle consistent with long-sought Higgs boson (nota de prensa)",
+   "anio": 2012,
+   "enlace": "https://home.cern/news/press-release/cern/cern-experiments-observe-particle-consistent-long-sought-higgs-boson",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "cern-higgs70",
+   "autoria": "CERN",
+   "titulo": "CERN70: Announcing the Higgs boson discovery",
+   "anio": 2024,
+   "enlace": "https://home.cern/news/series/cern70/cern70-announcing-higgs-boson-discovery",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "nobel-crispr",
+   "autoria": "Real Academia Sueca de Ciencias (Nobel Prize Outreach)",
+   "titulo": "Press release: The Nobel Prize in Chemistry 2020",
+   "anio": 2020,
+   "enlace": "https://www.nobelprize.org/prizes/chemistry/2020/press-release/",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "openai-chatgpt",
+   "autoria": "OpenAI",
+   "titulo": "Introducing ChatGPT",
+   "anio": 2022,
+   "enlace": "https://openai.com/index/chatgpt/",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "hist-chatgpt",
+   "autoria": "HISTORY.com",
+   "titulo": "ChatGPT, the generative AI chatbot, is released",
+   "anio": 2025,
+   "enlace": "https://www.history.com/this-day-in-history/november-30/chatgpt-released-openai",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "econlib-smith",
+   "autoria": "Rae, John (Econlib)",
+   "titulo": "Life of Adam Smith, capítulo XVIII: «The Wealth of Nations»",
+   "anio": 1895,
+   "enlace": "https://www.econlib.org/book-chapters/chapter-chapter-18/",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17",
+   "edicion": "Londres, Macmillan, 1895; texto en Econlib"
+  },
+  {
+   "id": "oll-smith",
+   "autoria": "Online Library of Liberty",
+   "titulo": "Rae on the publication of the Wealth of Nations (1776)",
+   "anio": {
+    "desconocido": "la página no da el año"
+   },
+   "enlace": "https://oll.libertyfund.org/page/rae-on-the-publication-of-the-wealth-of-nations-1776",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "ah-bell",
+   "autoria": "American Heritage",
+   "titulo": "The Pluck Heard Round the World",
+   "anio": {
+    "desconocido": "la página no da el año"
+   },
+   "enlace": "https://www.americanheritage.com/pluck-heard-round-world",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "dt-marshall",
+   "autoria": "National Archives (DocsTeach)",
+   "titulo": "Law Establishing the Marshall Plan",
+   "anio": {
+    "desconocido": "la página no da el año"
+   },
+   "enlace": "https://www.docsteach.org/documents/document/marshall-plan",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "nyse-historia",
+   "autoria": "New York Stock Exchange",
+   "titulo": "The History of NYSE",
+   "anio": {
+    "desconocido": "la página no da el año"
+   },
+   "enlace": "https://www.nyse.com/history-of-nyse",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "loc-nyse",
+   "autoria": "Terrell, Ellen (Library of Congress, Business Reference Services)",
+   "titulo": "History of the New York Stock Exchange",
+   "anio": 2007,
+   "enlace": "https://webarchive.library.unt.edu/eot2008/20090111054738/http:/www.loc.gov/rr/business/hottopic/stock_market.html",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17",
+   "localizador": "copia archivada por la UNT; actualizada en mayo de 2007"
+  },
+  {
+   "id": "hoi-kapital",
+   "autoria": "HistoryofInformation.com",
+   "titulo": "Marx’s «Das Kapital» is Published",
+   "anio": {
+    "desconocido": "la página no da el año"
+   },
+   "enlace": "https://www.historyofinformation.com/detail.php?id=2654",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "ghdi-kapital",
+   "autoria": "German History in Documents and Images (GHI)",
+   "titulo": "Karl Marx, Das Kapital, vol. 1, cubierta de la primera edición (1867)",
+   "anio": {
+    "desconocido": "la página no da el año"
+   },
+   "enlace": "https://germanhistorydocs.org/forging-an-empire-bismarckian-germany-1866-1890/karl-marx-capital-das-kapital-cover-of-the-1st-edition-1867",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "habs-1873",
+   "autoria": "Habsburger.net (Schloß Schönbrunn Kultur- und Betriebsges.)",
+   "titulo": "The Stock Exchange crash of 1873",
+   "anio": {
+    "desconocido": "la página no da el año"
+   },
+   "enlace": "https://habsburger.net/en/events/stock-exchange-crash-1873",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "lse-1873",
+   "autoria": "Rieder, Kilian (LSE, seminario de Historia Económica Global)",
+   "titulo": "A Historic(al) Run on Repo?",
+   "anio": 2016,
+   "enlace": "https://www.lse.ac.uk/Economic-History/Assets/Documents/Seminars/GEH/Papers2016-17/Rieder.pdf",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17",
+   "localizador": "el año es el del curso del seminario (2016-17)"
+  },
+  {
+   "id": "frh-ley1913",
+   "autoria": "Federal Reserve History",
+   "titulo": "Federal Reserve Act Signed into Law",
+   "anio": {
+    "desconocido": "la página no da el año"
+   },
+   "enlace": "https://www.federalreservehistory.org/essays/federal-reserve-act-signed",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "senado-1913",
+   "autoria": "Senado de Estados Unidos",
+   "titulo": "The Senate Passes the Federal Reserve Act",
+   "anio": {
+    "desconocido": "la página no da el año"
+   },
+   "enlace": "https://www.senate.gov/artandhistory/history/minute/Senate_Passes_the_Federal_Reserve_Act.htm",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "frh-1929",
+   "autoria": "Federal Reserve History",
+   "titulo": "Stock Market Crash of 1929",
+   "anio": {
+    "desconocido": "la página no da el año"
+   },
+   "enlace": "https://www.federalreservehistory.org/essays/stock-market-crash-of-1929",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "nps-1929",
+   "autoria": "National Park Service",
+   "titulo": "The Wall Street Crash of 1929",
+   "anio": {
+    "desconocido": "la página no da el año"
+   },
+   "enlace": "https://www.nps.gov/features/shen/2019/ccc/lesson-1/timeline/1929-2.html",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "frh-depresion",
+   "autoria": "Richardson, Gary (Federal Reserve History)",
+   "titulo": "The Great Depression",
+   "anio": {
+    "desconocido": "la página no da el año"
+   },
+   "enlace": "https://federalreservehistory.org/essays/great-depression",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wb-bw",
+   "autoria": "Archivos del Grupo Banco Mundial",
+   "titulo": "Bretton Woods Monetary Conference, July 1-22, 1944",
+   "anio": {
+    "desconocido": "la página no da el año"
+   },
+   "enlace": "https://www.worldbank.org/en/about/archives/history/exhibits/bretton-woods-monetary-conference",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "frh-bw",
+   "autoria": "Federal Reserve History",
+   "titulo": "Creation of the Bretton Woods System",
+   "anio": {
+    "desconocido": "la página no da el año"
+   },
+   "enlace": "https://www.federalreservehistory.org/essays/bretton_woods_created",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "nara-marshall",
+   "autoria": "National Archives",
+   "titulo": "Milestone Documents: Marshall Plan (1948)",
+   "anio": {
+    "desconocido": "la página no da el año"
+   },
+   "enlace": "https://www.archives.gov/milestone-documents/marshall-plan",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "eurlex-roma",
+   "autoria": "EUR-Lex (Unión Europea)",
+   "titulo": "60 Years of the Rome Treaties",
+   "anio": 2017,
+   "enlace": "https://eur-lex.europa.eu/content/news/treaty_rome.html",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17",
+   "localizador": "el año se deduce del título: 60 años después de 1957"
+  },
+  {
+   "id": "eurostat-roma",
+   "autoria": "Eurostat",
+   "titulo": "Glossary: Treaties of Rome",
+   "anio": {
+    "desconocido": "la página no da el año"
+   },
+   "enlace": "https://ec.europa.eu/eurostat/statistics-explained/index.php/Glossary:Treaties_of_Rome",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "frh-nixon",
+   "autoria": "Ghizoni, Sandra Kollen (Federal Reserve History)",
+   "titulo": "Nixon Ends Convertibility of U.S. Dollars to Gold and Announces Wage/Price Controls",
+   "anio": {
+    "desconocido": "la página no da el año"
+   },
+   "enlace": "https://www.federalreservehistory.org/essays/gold-convertibility-ends",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "oh-nixon",
+   "autoria": "Office of the Historian (Departamento de Estado de EE. UU.)",
+   "titulo": "Nixon and the End of the Bretton Woods System, 1971–1973",
+   "anio": {
+    "desconocido": "la página no da el año"
+   },
+   "enlace": "https://history.state.gov/milestones/1969-1976/nixon-shock",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "oh-petroleo",
+   "autoria": "Office of the Historian (Departamento de Estado de EE. UU.)",
+   "titulo": "Oil Embargo, 1973–1974",
+   "anio": {
+    "desconocido": "la página no da el año"
+   },
+   "enlace": "https://history.state.gov/milestones/1969-1976/oil-embargo",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "frus-petroleo",
+   "autoria": "Office of the Historian, Foreign Relations of the United States 1969–1976, vol. XXV",
+   "titulo": "200. Editorial Note",
+   "anio": {
+    "desconocido": "la página no da el año"
+   },
+   "enlace": "https://history.state.gov/historicaldocuments/frus1969-76v25/d200",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "bde-euro",
+   "autoria": "Banco de España",
+   "titulo": "The introduction of the euro",
+   "anio": {
+    "desconocido": "la página no da el año"
+   },
+   "enlace": "https://www.bde.es/wbe/en/sobre-banco/actividad-europea/eurosistema-sebc/historia-eurosistema/euro/introduccion-euro/",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "ecb-euro2002",
+   "autoria": "Banco Central Europeo",
+   "titulo": "The 2002 cash changeover",
+   "anio": {
+    "desconocido": "la página no da el año"
+   },
+   "enlace": "https://ecb.europa.eu/euro/changeover/2002/html/index.en.html",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wto-china",
+   "autoria": "Organización Mundial del Comercio",
+   "titulo": "Accessions: China",
+   "anio": {
+    "desconocido": "la página no da el año"
+   },
+   "enlace": "https://www.wto.org/English/thewto_e/acc_e/a1_chine_e.htm",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wto-china20",
+   "autoria": "Organización Mundial del Comercio",
+   "titulo": "20 años de la adhesión de China (noticia)",
+   "anio": 2021,
+   "enlace": "https://www.wto.org/english/news_e/news21_e/acc_10dec21_e.htm",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "frh-gran-rec",
+   "autoria": "Federal Reserve History",
+   "titulo": "The Great Recession and Its Aftermath",
+   "anio": {
+    "desconocido": "la página no da el año"
+   },
+   "enlace": "https://www.federalreservehistory.org/essays/great-recession-and-its-aftermath",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "hbs-lehman",
+   "autoria": "Baker Library, Harvard Business School",
+   "titulo": "Global Impact of the Collapse (exposición sobre Lehman Brothers)",
+   "anio": {
+    "desconocido": "la página no da el año"
+   },
+   "enlace": "https://www.library.hbs.edu/hc/lehman/Exhibition/Global-Impact-of-the-Collapse",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "nber-lehman",
+   "autoria": "Ball, Laurence (NBER)",
+   "titulo": "The Fed and Lehman Brothers: Introduction and Summary (documento de trabajo 22410)",
+   "anio": 2016,
+   "enlace": "https://www.nber.org/papers/w22410.pdf",
    "licencia": "página pública; se cita y se resume",
    "consulta": "2026-12-17"
   }
@@ -3193,6 +4061,721 @@
    "fuentes": [
     "tah-urss",
     "osu-urss"
+   ]
+  },
+  {
+   "id": "jenn",
+   "capa": "cien",
+   "tipo": "evento",
+   "nombre": "La primera vacuna",
+   "desde": "1796-05-14",
+   "lugar": [
+    -2.457,
+    51.691
+   ],
+   "certeza": "h",
+   "nota": "En Berkeley (Gloucestershire), el médico Edward Jenner toma materia de una pústula de viruela bovina de la mano de la ordeñadora Sarah Nelmes y se la inocula a James Phipps, el hijo de ocho años de su jardinero. En julio lo expone a la viruela humana y el niño no enferma.",
+   "fuentes": [
+    "hv-jenner",
+    "smg-phipps"
+   ]
+  },
+  {
+   "id": "volt",
+   "capa": "cien",
+   "tipo": "evento",
+   "nombre": "La pila de Volta",
+   "desde": "1800-03-20",
+   "lugar": [
+    9.158,
+    45.186
+   ],
+   "certeza": "h",
+   "nota": "Alessandro Volta, profesor de filosofía natural en Pavía, describe en una carta a Joseph Banks, presidente de la Royal Society de Londres, una pila de discos de dos metales separados por paños empapados en salmuera: la primera fuente de corriente eléctrica continua. La carta se lee en la Royal Society el 26 de junio de 1800. (Nota del proyecto: el punto marca Pavía, su universidad; la fuente no dice desde dónde escribió.)",
+   "fuentes": [
+    "rs-volta",
+    "aps-volta"
+   ]
+  },
+  {
+   "id": "sdr",
+   "capa": "cien",
+   "tipo": "evento",
+   "nombre": "El primer ferrocarril público con locomotoras de vapor",
+   "desde": "1825-09-27",
+   "lugar": [
+    -1.556,
+    54.524
+   ],
+   "certeza": "h",
+   "nota": "Se inaugura el ferrocarril de Stockton a Darlington, en el nordeste de Inglaterra. Une las minas de carbón de Shildon con Darlington. La locomotora Locomotion n.º 1, construida por Robert Stephenson y Compañía en Newcastle, arrastra el primer tren. (La máquina de vapor de Watt está en la capa de la Revolución industrial.)",
+   "fuentes": [
+    "ice-sdr",
+    "smg-locomotion"
+   ]
+  },
+  {
+   "id": "mors",
+   "capa": "cien",
+   "tipo": "evento",
+   "nombre": "«What hath God wrought?»: el telégrafo de Morse",
+   "desde": "1844-05-24",
+   "lugar": [
+    -77.009,
+    38.89
+   ],
+   "certeza": "h",
+   "nota": "Samuel F. B. Morse envía el primer mensaje telegráfico por una línea experimental de Washington a Baltimore. Las palabras son «What hath God wrought?» («¿Qué ha hecho Dios?»). La cinta de papel con el mensaje en código Morse se conserva en la Biblioteca del Congreso.",
+   "fuentes": [
+    "loc-morse",
+    "loc-morse-cinta"
+   ]
+  },
+  {
+   "id": "darw",
+   "capa": "cien",
+   "tipo": "evento",
+   "nombre": "El origen de las especies",
+   "desde": "1859-11-24",
+   "lugar": [
+    -0.142,
+    51.509
+   ],
+   "certeza": "h",
+   "nota": "El editor londinense John Murray publica On the Origin of Species de Charles Darwin, la base de la biología evolutiva. La primera edición de 1.250 ejemplares se agota enseguida y en enero de 1860 sale una segunda, corregida, de 3.000.",
+   "fuentes": [
+    "nls-darwin",
+    "dcp-origin"
+   ]
+  },
+  {
+   "id": "mend",
+   "capa": "cien",
+   "tipo": "evento",
+   "nombre": "La tabla periódica de Mendeléiev",
+   "desde": "1869-03",
+   "lugar": [
+    30.3,
+    59.94
+   ],
+   "certeza": "h",
+   "nota": "En San Petersburgo, Dmitri Mendeléiev ordena los elementos químicos conocidos por su peso atómico y ve que sus propiedades se repiten de forma periódica; deja huecos para elementos aún no descubiertos. En marzo de 1869 su colega Nikolái Menshutkin lee el trabajo en la Sociedad Química Rusa (el día 6, según el número de la Royal Society; Rusia usaba entonces el calendario juliano). (Nota del proyecto: la leyenda de que la concibió en un solo día, el 1 de marzo, es probablemente una exageración, según Science News.)",
+   "fuentes": [
+    "rsta-mendeleev",
+    "sn-mendeleev"
+   ]
+  },
+  {
+   "id": "pasr",
+   "capa": "cien",
+   "tipo": "evento",
+   "nombre": "La vacuna contra la rabia",
+   "desde": "1885-07-06",
+   "lugar": [
+    2.35,
+    48.85
+   ],
+   "certeza": "h",
+   "nota": "En París, Joseph Meister, un niño alsaciano de nueve años mordido catorce veces por un perro rabioso, recibe la vacuna de Louis Pasteur. Como Pasteur no era médico, las inyecciones las pone el doctor Grancher a lo largo de diez días, con médula de conejo rabioso cada vez más virulenta (trece, según una página del Instituto Pasteur; doce, según otra). El niño no desarrolla la rabia. De ese éxito nacerá el Instituto Pasteur, inaugurado en 1888.",
+   "fuentes": [
+    "ip-meister",
+    "ip-rabia"
+   ]
+  },
+  {
+   "id": "bell",
+   "capa": "cien",
+   "tipo": "evento",
+   "nombre": "La patente del teléfono",
+   "desde": "1876-03-07",
+   "lugar": [
+    -77.02,
+    38.9
+   ],
+   "certeza": "h",
+   "nota": "La Oficina de Patentes de Estados Unidos concede a Alexander Graham Bell la patente 174.465, «Improvements in Telegraphy», solicitada el 14 de febrero. Ese mismo día Elisha Gray había presentado un aviso de su propio teléfono. Tres días después de recibir la patente, el aparato de Bell transmite por fin palabras inteligibles. (Nota del proyecto: el punto marca Washington, sede de la Oficina de Patentes.)",
+   "fuentes": [
+    "nara-bell",
+    "amacad-bell",
+    "ah-bell"
+   ]
+  },
+  {
+   "id": "edis",
+   "capa": "cien",
+   "tipo": "evento",
+   "nombre": "La central eléctrica de Pearl Street",
+   "desde": "1882-09-04",
+   "lugar": [
+    -74.003,
+    40.707
+   ],
+   "certeza": "h",
+   "nota": "La estación de Thomas Edison en el 257 de Pearl Street, en Manhattan, empieza a dar corriente continua a los clientes de un distrito de un cuarto de milla cuadrada. Es la precursora de todas las centrales eléctricas: el comienzo de la era eléctrica.",
+   "fuentes": [
+    "ieee-pearl",
+    "census-pearl"
+   ]
+  },
+  {
+   "id": "rong",
+   "capa": "cien",
+   "tipo": "evento",
+   "nombre": "Los rayos X",
+   "desde": "1895-11-08",
+   "lugar": [
+    9.93,
+    49.79
+   ],
+   "certeza": "h",
+   "nota": "En su laboratorio de la Universidad de Wurzburgo, Wilhelm Conrad Röntgen ve brillar una pantalla fluorescente demasiado lejos del tubo de rayos catódicos que estudia: son unos rayos desconocidos, que llama X. El 28 de diciembre entrega su artículo «Sobre una nueva clase de rayos». Recibirá el primer premio Nobel de Física (1901).",
+   "fuentes": [
+    "nobel-rontgen",
+    "dpma-rontgen"
+   ]
+  },
+  {
+   "id": "wrig",
+   "capa": "cien",
+   "tipo": "evento",
+   "nombre": "El primer vuelo de los hermanos Wright",
+   "desde": "1903-12-17",
+   "lugar": [
+    -75.668,
+    36.014
+   ],
+   "certeza": "h",
+   "nota": "En Kill Devil Hills, cerca de Kitty Hawk (Carolina del Norte), Orville y Wilbur Wright logran los primeros vuelos controlados de un aparato a motor más pesado que el aire.",
+   "fuentes": [
+    "nps-wright",
+    "nasa-wright"
+   ]
+  },
+  {
+   "id": "eins",
+   "capa": "cien",
+   "tipo": "evento",
+   "nombre": "El año milagroso de Einstein",
+   "desde": "1905",
+   "lugar": [
+    7.447,
+    46.948
+   ],
+   "certeza": "h",
+   "nota": "Albert Einstein, empleado de la Oficina de Patentes de Berna, envía a Annalen der Physik varios artículos que cambian la física: en marzo, uno sobre la naturaleza de la luz (el cuanto de luz); en mayo, otro sobre el movimiento de los átomos; en junio, el que funda la relatividad especial.",
+   "fuentes": [
+    "ias-einstein",
+    "pw-einstein"
+   ]
+  },
+  {
+   "id": "flem",
+   "capa": "cien",
+   "tipo": "evento",
+   "nombre": "La penicilina",
+   "desde": "1928-09",
+   "lugar": [
+    -0.174,
+    51.517
+   ],
+   "certeza": "h",
+   "nota": "En el hospital de St Mary, en Londres, Alexander Fleming ve que un moho (Penicillium) impide crecer a las bacterias de un cultivo. Lo llama penicilina en 1929. Años después la convierten en medicamento Howard Florey y su equipo en Oxford; con ella empieza la era de los antibióticos.",
+   "fuentes": [
+    "acs-penicilina",
+    "whe-penicilina"
+   ]
+  },
+  {
+   "id": "fisi",
+   "capa": "cien",
+   "tipo": "evento",
+   "nombre": "La fisión nuclear",
+   "desde": "1938-12",
+   "lugar": [
+    13.28,
+    52.45
+   ],
+   "certeza": "h",
+   "nota": "En el Instituto Kaiser Guillermo de Química de Berlín, Otto Hahn y Fritz Strassmann encuentran bario entre los productos del uranio bombardeado con neutrones. Lise Meitner (que había huido de los nazis a Suecia) y su sobrino Otto Frisch entienden que el núcleo se ha partido en dos y llaman al proceso fisión. Hahn recibe el Nobel de Química de 1944; el papel de Meitner nunca se reconoció con ese premio.",
+   "fuentes": [
+    "aps-fision",
+    "osti-fision"
+   ]
+  },
+  {
+   "id": "cp1",
+   "capa": "cien",
+   "tipo": "evento",
+   "nombre": "La primera reacción nuclear en cadena",
+   "desde": "1942-12-02",
+   "lugar": [
+    -87.601,
+    41.7925
+   ],
+   "certeza": "h",
+   "nota": "Bajo las gradas del estadio Stagg Field de la Universidad de Chicago, el equipo de Enrico Fermi consigue en el reactor Chicago Pile-1 la primera reacción en cadena controlada y autosostenida. Es parte del Proyecto Manhattan: el camino hacia la bomba atómica y hacia la energía nuclear. (Hiroshima y Nagasaki están en la capa de las guerras mundiales.)",
+   "fuentes": [
+    "osti-cp1",
+    "uchicago-cp1"
+   ]
+  },
+  {
+   "id": "enia",
+   "capa": "cien",
+   "tipo": "evento",
+   "nombre": "ENIAC, la primera computadora electrónica de uso general",
+   "desde": "1946-02-14",
+   "lugar": [
+    -75.1906,
+    39.9523
+   ],
+   "certeza": "h",
+   "nota": "La Universidad de Pensilvania presenta en público ENIAC, construida en secreto para el ejército en la Escuela Moore de Ingeniería Eléctrica. Dos de las seis mujeres que la programaron prepararon la demostración. Al día siguiente la noticia sale en primera plana del New York Times.",
+   "fuentes": [
+    "penn-eniac",
+    "chm-eniac"
+   ]
+  },
+  {
+   "id": "tran",
+   "capa": "cien",
+   "tipo": "evento",
+   "nombre": "El transistor",
+   "desde": "1947-12-16",
+   "lugar": [
+    -74.4,
+    40.68
+   ],
+   "certeza": "h",
+   "nota": "En los Laboratorios Bell de Murray Hill (Nueva Jersey), John Bardeen y Walter Brattain amplifican por primera vez una señal eléctrica con un dispositivo de estado sólido: un trozo de germanio con dos contactos de oro. El 23 de diciembre se lo muestran a la dirección. Lo bautizan «transistor»; con él empieza la electrónica moderna.",
+   "fuentes": [
+    "chm-transistor",
+    "ieee-transistor"
+   ]
+  },
+  {
+   "id": "adn",
+   "capa": "cien",
+   "tipo": "evento",
+   "nombre": "La doble hélice del ADN",
+   "desde": "1953-04-25",
+   "lugar": [
+    0.12,
+    52.2
+   ],
+   "certeza": "h",
+   "nota": "James Watson y Francis Crick, del laboratorio Cavendish de Cambridge, publican en Nature el modelo de doble hélice del ADN. Se apoyaron en las imágenes de difracción de rayos X de Rosalind Franklin y Maurice Wilkins, del King’s College de Londres.",
+   "fuentes": [
+    "nlm-adn",
+    "nature-adn"
+   ]
+  },
+  {
+   "id": "apol",
+   "capa": "cien",
+   "tipo": "evento",
+   "nombre": "Apolo 11: el primer viaje tripulado a la Luna",
+   "desde": "1969-07-16",
+   "lugar": [
+    -80.604,
+    28.608
+   ],
+   "certeza": "h",
+   "nota": "Desde el Centro Espacial Kennedy (Florida) despega el Apolo 11 con Neil Armstrong, Michael Collins y Edwin Aldrin. El 20 de julio Armstrong y Aldrin pisan la Luna. (El Sputnik, primer satélite artificial, está en la capa de la Guerra Fría.)",
+   "fuentes": [
+    "nasa-apolo",
+    "nasa-apolo-lanz"
+   ]
+  },
+  {
+   "id": "arpa",
+   "capa": "cien",
+   "tipo": "evento",
+   "nombre": "El primer mensaje de ARPANET",
+   "desde": "1969-10-29",
+   "lugar": [
+    -118.445,
+    34.069
+   ],
+   "certeza": "h",
+   "nota": "A las 22:30, desde la Universidad de California en Los Ángeles, el equipo de Leonard Kleinrock intenta enviar la palabra «login» a un ordenador del Instituto de Investigación de Stanford. Llegan la «l» y la «o» y el sistema se cae: «lo» es el primer mensaje de la red de la que saldrá internet.",
+   "fuentes": [
+    "ucla-lo",
+    "icann-lo"
+   ]
+  },
+  {
+   "id": "virh",
+   "capa": "cien",
+   "tipo": "evento",
+   "nombre": "La viruela, erradicada",
+   "desde": "1980-05-08",
+   "lugar": [
+    6.14,
+    46.22
+   ],
+   "certeza": "h",
+   "nota": "En Ginebra, la 33.ª Asamblea Mundial de la Salud declara que «el mundo y todos sus pueblos se han liberado de la viruela». Es la única enfermedad humana erradicada hasta hoy, casi dos siglos después de la vacuna de Jenner.",
+   "fuentes": [
+    "who-viruela",
+    "who-viruela-hist"
+   ]
+  },
+  {
+   "id": "www",
+   "capa": "cien",
+   "tipo": "evento",
+   "nombre": "La World Wide Web",
+   "desde": "1989-03",
+   "lugar": [
+    6.055,
+    46.234
+   ],
+   "certeza": "h",
+   "nota": "En el CERN, cerca de Ginebra, Tim Berners-Lee propone un sistema de hipertexto para compartir información entre ordenadores. A fines de 1990 funcionan el primer servidor, el primer navegador y la primera página web. El 30 de abril de 1993 el CERN pone el software en el dominio público: cualquiera puede usarlo.",
+   "fuentes": [
+    "cern-web",
+    "cern-web35"
+   ]
+  },
+  {
+   "id": "geno",
+   "capa": "cien",
+   "tipo": "evento",
+   "nombre": "El genoma humano",
+   "desde": "2003-04-14",
+   "lugar": [
+    -77.1,
+    38.98
+   ],
+   "certeza": "h",
+   "nota": "El consorcio internacional del Proyecto Genoma Humano, empezado en 1990, anuncia que ha terminado la secuencia de referencia del genoma humano, más de dos años antes de lo previsto. Su nueva visión de la investigación genómica se publica en Nature coincidiendo con los cincuenta años del artículo de Watson y Crick.",
+   "fuentes": [
+    "nhgri-2003",
+    "nhgri-hgp"
+   ]
+  },
+  {
+   "id": "crsp",
+   "capa": "cien",
+   "tipo": "evento",
+   "nombre": "CRISPR-Cas9, las tijeras genéticas",
+   "desde": "2012",
+   "lugar": [
+    -122.26,
+    37.87
+   ],
+   "certeza": "h",
+   "nota": "Emmanuelle Charpentier y Jennifer Doudna convierten un mecanismo de defensa de las bacterias en una herramienta para cortar y reescribir el ADN de animales, plantas y microorganismos con gran precisión. Reciben el Nobel de Química de 2020. (Nota del proyecto: el punto marca Berkeley, la universidad de Doudna.)",
+   "fuentes": [
+    "nobel-crispr"
+   ]
+  },
+  {
+   "id": "higg",
+   "capa": "cien",
+   "tipo": "evento",
+   "nombre": "El bosón de Higgs",
+   "desde": "2012-07-04",
+   "lugar": [
+    6.055,
+    46.234
+   ],
+   "certeza": "h",
+   "nota": "En un seminario en el CERN, los experimentos ATLAS y CMS del Gran Colisionador de Hadrones anuncian una partícula nueva, de unos 125 GeV, compatible con el bosón de Higgs: la última partícula elemental que predecía el modelo estándar.",
+   "fuentes": [
+    "cern-higgs",
+    "cern-higgs70"
+   ]
+  },
+  {
+   "id": "chat",
+   "capa": "cien",
+   "tipo": "evento",
+   "nombre": "ChatGPT y los grandes modelos de lenguaje",
+   "desde": "2022-11-30",
+   "lugar": [
+    -122.42,
+    37.77
+   ],
+   "certeza": "h",
+   "nota": "OpenAI abre al público, gratis como vista previa de investigación, ChatGPT: un modelo de lenguaje que conversa, entrenado también con retroalimentación humana. Según su director, tuvo un millón de usuarios en cinco días. (Nota del proyecto: el punto marca San Francisco, sede de OpenAI. La historia de las redes neuronales irá en el capítulo de las matemáticas.)",
+   "fuentes": [
+    "openai-chatgpt",
+    "hist-chatgpt"
+   ]
+  },
+  {
+   "id": "smit",
+   "capa": "eco",
+   "tipo": "evento",
+   "nombre": "La riqueza de las naciones",
+   "desde": "1776-03-09",
+   "lugar": [
+    -0.12,
+    51.51
+   ],
+   "certeza": "h",
+   "nota": "Los editores William Strahan y Thomas Cadell publican en Londres, en dos volúmenes, la Investigación sobre la naturaleza y causas de la riqueza de las naciones de Adam Smith. Le había llevado unos doce años escribirlo; la primera edición se agotó.",
+   "fuentes": [
+    "econlib-smith",
+    "oll-smith"
+   ]
+  },
+  {
+   "id": "bttn",
+   "capa": "eco",
+   "tipo": "evento",
+   "nombre": "El acuerdo de Buttonwood: nace la Bolsa de Nueva York",
+   "desde": "1792-05-17",
+   "lugar": [
+    -74.008,
+    40.7055
+   ],
+   "certeza": "h",
+   "nota": "Veinticuatro corredores y comerciantes firman en Wall Street un acuerdo para negociar valores entre ellos con comisiones fijas, después de la primera crisis financiera del país. La Bolsa de Nueva York lo celebra como su fundación. Según la tradición, lo firmaron bajo un sicomoro (buttonwood).",
+   "fuentes": [
+    "nyse-historia",
+    "loc-nyse"
+   ]
+  },
+  {
+   "id": "kapi",
+   "capa": "eco",
+   "tipo": "evento",
+   "nombre": "El capital de Marx",
+   "desde": "1867-09-14",
+   "lugar": [
+    9.99,
+    53.55
+   ],
+   "certeza": "h",
+   "nota": "El editor Otto Meissner pone a la venta en Hamburgo el primer tomo de El capital de Karl Marx, la crítica del modo de producción capitalista. Es el único tomo que salió en vida de Marx: el segundo (1885) y el tercero (1894) fueron póstumos.",
+   "fuentes": [
+    "hoi-kapital",
+    "ghdi-kapital"
+   ]
+  },
+  {
+   "id": "vi73",
+   "capa": "eco",
+   "tipo": "evento",
+   "nombre": "El crac de Viena de 1873",
+   "desde": "1873-05-09",
+   "lugar": [
+    16.37,
+    48.21
+   ],
+   "certeza": "h",
+   "nota": "El «viernes negro», tras años de especulación, se hunde la Bolsa de Viena y cunde el pánico: la cotización llega a detenerse por completo. El crac acaba con el auge económico de la monarquía austrohúngara y abre una larga etapa de crecimiento lento; si en las tierras de los Habsburgo fue una verdadera «Larga Depresión» es un debate académico.",
+   "fuentes": [
+    "habs-1873",
+    "lse-1873"
+   ]
+  },
+  {
+   "id": "fed",
+   "capa": "eco",
+   "tipo": "evento",
+   "nombre": "La Reserva Federal",
+   "desde": "1913-12-23",
+   "lugar": [
+    -77.0365,
+    38.8977
+   ],
+   "certeza": "h",
+   "nota": "El presidente Woodrow Wilson firma la Ley de la Reserva Federal, que crea el banco central de Estados Unidos tras tres años de debate. El Senado la había aprobado ese mismo día.",
+   "fuentes": [
+    "frh-ley1913",
+    "senado-1913"
+   ]
+  },
+  {
+   "id": "crac",
+   "capa": "eco",
+   "tipo": "evento",
+   "nombre": "El crac de 1929",
+   "desde": "1929-10-24",
+   "lugar": [
+    -74.011,
+    40.7069
+   ],
+   "certeza": "h",
+   "nota": "Se hunde la Bolsa de Nueva York: el «jueves negro» (24 de octubre) empiezan las ventas masivas; el lunes 28 el índice Dow Jones cae casi un 13 % y el martes 29 casi un 12 %. A mediados de noviembre había perdido casi la mitad de su valor.",
+   "fuentes": [
+    "frh-1929",
+    "nps-1929"
+   ]
+  },
+  {
+   "id": "dep",
+   "capa": "eco",
+   "tipo": "periodo",
+   "nombre": "La Gran Depresión",
+   "desde": "1929",
+   "hasta": "1941",
+   "lugar": [
+    -98.0,
+    39.0
+   ],
+   "certeza": "h",
+   "nota": "La recesión más larga y profunda de la economía industrial moderna: empieza en Estados Unidos en 1929 y no termina hasta la Segunda Guerra Mundial, en 1941. En 2002 Ben Bernanke, entonces miembro de la Junta de la Reserva Federal, reconoció que los errores del banco central contribuyeron a ella. (Nota del proyecto: el punto marca Estados Unidos en general; la depresión fue mundial.)",
+   "fuentes": [
+    "frh-depresion"
+   ]
+  },
+  {
+   "id": "brwo",
+   "capa": "eco",
+   "tipo": "evento",
+   "nombre": "Los acuerdos de Bretton Woods",
+   "desde": "1944-07-01",
+   "lugar": [
+    -71.44,
+    44.258
+   ],
+   "certeza": "h",
+   "nota": "Mientras sigue la guerra, 730 delegados de 44 países se reúnen en el hotel Mount Washington de Bretton Woods (Nuevo Hampshire). El 22 de julio firman los estatutos del Fondo Monetario Internacional y del Banco Internacional de Reconstrucción y Fomento (el Banco Mundial). El sistema de convertibilidad de monedas que nace allí dura hasta 1971.",
+   "fuentes": [
+    "wb-bw",
+    "frh-bw"
+   ]
+  },
+  {
+   "id": "mars",
+   "capa": "eco",
+   "tipo": "evento",
+   "nombre": "El Plan Marshall",
+   "desde": "1948-04-03",
+   "lugar": [
+    -77.009,
+    38.89
+   ],
+   "certeza": "h",
+   "nota": "El presidente Truman firma la ley de ayuda a la recuperación de Europa que propuso en 1947 el secretario de Estado George Marshall. En cuatro años, el Congreso aprobará 13.300 millones de dólares para reconstruir las economías europeas.",
+   "fuentes": [
+    "nara-marshall",
+    "dt-marshall"
+   ]
+  },
+  {
+   "id": "roma",
+   "capa": "eco",
+   "tipo": "evento",
+   "nombre": "Los Tratados de Roma",
+   "desde": "1957-03-25",
+   "lugar": [
+    12.483,
+    41.893
+   ],
+   "certeza": "h",
+   "nota": "Bélgica, Francia, Italia, Luxemburgo, los Países Bajos y la República Federal de Alemania firman en Roma el tratado de la Comunidad Económica Europea (el Mercado Común) y el de Euratom. Entran en vigor el 1 de enero de 1958. Son la base de la actual Unión Europea.",
+   "fuentes": [
+    "eurlex-roma",
+    "eurostat-roma"
+   ]
+  },
+  {
+   "id": "nixn",
+   "capa": "eco",
+   "tipo": "evento",
+   "nombre": "El fin de la convertibilidad del dólar en oro",
+   "desde": "1971-08-15",
+   "lugar": [
+    -77.0365,
+    38.8977
+   ],
+   "certeza": "h",
+   "nota": "El presidente Nixon anuncia que el dólar deja de poder cambiarse por oro y congela salarios y precios. Es el principio del fin del sistema de Bretton Woods, que se deshace del todo en 1973.",
+   "fuentes": [
+    "frh-nixon",
+    "oh-nixon"
+   ]
+  },
+  {
+   "id": "petr",
+   "capa": "eco",
+   "tipo": "periodo",
+   "nombre": "El embargo del petróleo de 1973",
+   "desde": "1973-10-17",
+   "hasta": "1974",
+   "lugar": [
+    48.0,
+    27.0
+   ],
+   "certeza": "h",
+   "nota": "En plena guerra árabe-israelí, los once miembros de la Organización de Países Árabes Exportadores de Petróleo recortan su producción y, poco después, dejan de vender petróleo a Estados Unidos y a otros países que apoyan a Israel. El embargo golpea a una economía estadounidense cada vez más dependiente del petróleo extranjero. (Nota del proyecto: el punto marca, sin más precisión, el golfo Pérsico.)",
+   "fuentes": [
+    "oh-petroleo",
+    "frus-petroleo"
+   ]
+  },
+  {
+   "id": "euro",
+   "capa": "eco",
+   "tipo": "evento",
+   "nombre": "El euro",
+   "desde": "1999-01-01",
+   "lugar": [
+    8.68,
+    50.11
+   ],
+   "certeza": "h",
+   "nota": "Nace el euro como moneda de varios países de la Unión Europea, por ahora solo en las cuentas y los mercados financieros. El Eurosistema (el Banco Central Europeo con los bancos centrales nacionales) dirige su política monetaria. El 1 de enero de 2002 llegan los billetes y las monedas a doce países. (Nota del proyecto: el punto marca Fráncfort, sede del Banco Central Europeo.)",
+   "fuentes": [
+    "bde-euro",
+    "ecb-euro2002"
+   ]
+  },
+  {
+   "id": "omcc",
+   "capa": "eco",
+   "tipo": "evento",
+   "nombre": "China entra en la Organización Mundial del Comercio",
+   "desde": "2001-12-11",
+   "lugar": [
+    116.4,
+    39.9
+   ],
+   "certeza": "h",
+   "nota": "Tras quince años de negociaciones, China se convierte en el miembro 143 de la OMC y abre su mercado de bienes y servicios. La directora general de la OMC lo llamó, veinte años después, un acontecimiento clave del sistema multilateral de comercio.",
+   "fuentes": [
+    "wto-china",
+    "wto-china20"
+   ]
+  },
+  {
+   "id": "lehm",
+   "capa": "eco",
+   "tipo": "evento",
+   "nombre": "La quiebra de Lehman Brothers",
+   "desde": "2008-09-15",
+   "lugar": [
+    -73.983,
+    40.761
+   ],
+   "certeza": "h",
+   "nota": "El banco de inversión Lehman Brothers se declara en quiebra en Nueva York: unos veintiséis mil empleados pierden su trabajo. Muchos economistas creen que su caída agravó mucho la crisis. Por qué la Reserva Federal no lo rescató sigue discutiéndose.",
+   "fuentes": [
+    "hbs-lehman",
+    "nber-lehman"
+   ]
+  },
+  {
+   "id": "grec",
+   "capa": "eco",
+   "tipo": "periodo",
+   "nombre": "La Gran Recesión",
+   "desde": "2007-12",
+   "hasta": "2009-06",
+   "lugar": [
+    -98.0,
+    39.0
+   ],
+   "certeza": "h",
+   "nota": "Tras el auge y la caída del mercado inmobiliario, Estados Unidos entra en recesión en diciembre de 2007. Dura dieciocho meses y es la más profunda desde la Segunda Guerra Mundial: el producto cae un 4,3 %. Le sigue una recuperación larga y lenta. (Nota del proyecto: el punto marca Estados Unidos en general; la crisis fue mundial.)",
+   "fuentes": [
+    "frh-gran-rec"
    ]
   }
  ],

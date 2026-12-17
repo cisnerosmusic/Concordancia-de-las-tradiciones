@@ -1,5 +1,12 @@
 # Registro de cambios
 
+## v0.9.9 · 2026-12-17 · Ciencia y técnica; economía
+
+- Capa nueva «Ciencia y técnica» en «El mundo moderno», con 26 hitos: la vacuna de Jenner (1796), la pila de Volta, el ferrocarril de Stockton a Darlington, el telégrafo de Morse, El origen de las especies, la tabla periódica, la vacuna contra la rabia, la patente del teléfono, la central de Pearl Street, los rayos X, el vuelo de los Wright, el año milagroso de Einstein, la penicilina, la fisión, Chicago Pile-1, ENIAC, el transistor, la doble hélice, el Apolo 11, ARPANET, la erradicación de la viruela, la web, el genoma humano, CRISPR, el bosón de Higgs y ChatGPT.
+- Capa nueva «Economía», con 16: La riqueza de las naciones, el acuerdo de Buttonwood, El capital, el crac de Viena de 1873, la Reserva Federal, el crac de 1929, la Gran Depresión (1929–1941), Bretton Woods, el Plan Marshall, los Tratados de Roma, el fin de la convertibilidad del dólar en oro, el embargo del petróleo (1973–1974), el euro, China en la OMC, la quiebra de Lehman Brothers y la Gran Recesión (2007–2009).
+- 82 fuentes nuevas, casi todas primarias o institucionales: Royal Society, Biblioteca del Congreso, Archivos Nacionales de EE. UU., Instituto Pasteur, IEEE, Nobel, NASA, CERN, OMS, NHGRI, Federal Reserve History, Office of the Historian, Banco Mundial, BCE, Banco de España, OMC, EUR-Lex, Eurostat y otras. Se señalan las discrepancias (las inyecciones de Joseph Meister, el día de la tabla periódica) y los debates (la «Larga Depresión», el caso Lehman).
+- Sin duplicados con otras capas: la máquina de Watt sigue en la Revolución industrial, el Sputnik en la Guerra Fría, Hiroshima en las guerras mundiales. Bitcoin queda para el capítulo del dinero.
+
 ## v0.9.8 · 2026-12-17 · Estados desaparecidos y países no alineados
 
 - La tabla de países suma quince Estados desaparecidos, marcados con ⌛, en los años en que existieron: el Imperio ruso, el Imperio otomano, Austria-Hungría, la Gran Colombia, las Provincias Unidas del Centro de América, la Unión Soviética, Yugoslavia, la República Federal de Yugoslavia (Serbia y Montenegro), Checoslovaquia, las dos Alemanias, Vietnam del Sur, los dos Yemen y Rodesia. Cada uno con su periodo, su nota, sus fuentes y los países de hoy que ocupan su territorio (enlazados a sus fichas). Un clic en su territorio del mapa abre su ficha. Fechas discutidas marcadas (Gran Colombia, Centroamérica, Rodesia).

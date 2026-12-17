@@ -748,8 +748,7 @@ pagina('lenguas/escrituras/', 'Las escrituras del mundo: derivación, fechas y l
 
 # ---- El mundo moderno: la página del capítulo ----
 PROXIMAS = ['Otras guerras de la Guerra Fría: Oriente Próximo, África, América Latina, Afganistán.',
-            'Ciencia y técnica: electricidad, evolución, relatividad, antibióticos, ADN, computación y exploración espacial.',
-            'Economía: bolsas de valores, crisis y recesiones (1873, 1929, 1973, 2008), patrón oro y Bretton Woods.',
+            'Más ciencia, técnica y economía: medicina, química, energía; el patrón oro del siglo XIX, las crisis de deuda y las asiáticas; Asia y América Latina.',
             'Más adelante: la actualidad; las religiones en la época moderna; el resto de los imperios coloniales y de las independencias; los orígenes medievales de fenómenos contemporáneos.']
 _secs = ''; _usadas = set()
 for c in MODD['capas']:
