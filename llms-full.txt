@@ -1,6 +1,6 @@
 # Atlas Comparado de las Culturas: texto completo
 
-Versión 0.9.1 (2026-12-16). Autor: Ernesto Cisneros Cino. Licencia de la obra del proyecto: CC BY 4.0. Fuente: https://concordancia.ernestocisneros.art
+Versión 0.9.2 (2026-12-16). Autor: Ernesto Cisneros Cino. Licencia de la obra del proyecto: CC BY 4.0. Fuente: https://concordancia.ernestocisneros.art
 
 Este archivo reúne solo la obra del proyecto (fichas, fuentes, escuelas, preguntas y comparaciones): no reproduce los textos de terceros de uso no comercial. Las menciones del Talmud, el Documento de Damasco o el Zhuangzi que aparecen aquí son referencias y resúmenes del proyecto, no esos textos.
 
@@ -3023,6 +3023,26 @@ La Primera y la Segunda Guerra Mundial, el Holocausto, Hiroshima y Nagasaki y la
 - **La bomba atómica de Hiroshima** (6 de agosto de 1945): Hacia las 8.15 de la mañana, el bombardero estadounidense Enola Gay lanza sobre Hiroshima la bomba «Little Boy»: es la primera vez que se usa un arma atómica en una guerra. [National Archives Museum, Imperial War Museums; documentado]
 - **La bomba atómica de Nagasaki** (9 de agosto de 1945): Tres días después de Hiroshima, poco después de las once de la mañana, la bomba «Fat Man» estalla sobre Nagasaki. Mueren entre 35.000 y 40.000 personas más. Es, hasta hoy, el último uso de un arma atómica en una guerra. [National Archives Museum, Imperial War Museums; documentado]
 - **La rendición de Japón** (2 de septiembre de 1945): A bordo del acorazado estadounidense Missouri, en la bahía de Tokio, Japón firma la rendición: termina la guerra del Pacífico y, con ella, la Segunda Guerra Mundial. [National Park Service 2025, Smithsonian National Air and Space Museum; documentado]
+
+## Guerra Fría
+
+De la posguerra a la caída del muro de Berlín y el fin de la Unión Soviética: bloques, crisis, guerras y la carrera espacial. Incluye la creación del Estado de Israel y la guerra de 1948.
+
+- **Los refugiados palestinos de 1948** (noviembre de 1947 – julio de 1949): La guerra, de noviembre de 1947 a julio de 1949, provoca la huida o la expulsión de entre 750.000 y 900.000 personas de Palestina, en su gran mayoría árabes, según un estudio de las Naciones Unidas. Para atenderlas, la Asamblea General crea la UNRWA el 8 de diciembre de 1949; al empezar a trabajar, en 1950, atiende a unos 750.000 refugiados. Las cifras y las causas se discuten. [Naciones Unidas, Naciones Unidas; discutido]
+- **La proclamación del Estado de Israel** (14 de mayo de 1948): En Tel Aviv, el día en que termina el mandato británico sobre Palestina, David Ben-Gurión, jefe de la Agencia Judía, proclama el Estado de Israel. El presidente estadounidense Truman lo reconoce ese mismo día. Al día siguiente los ejércitos de varios países árabes entran en el territorio: empieza la guerra árabe-israelí de 1948. [Office of the Historian, National Archives; documentado]
+- **El bloqueo de Berlín** (24 de junio de 1948 – 12 de mayo de 1949): Stalin corta los accesos terrestres a Berlín Occidental. Los Estados Unidos y el Reino Unido abastecen la ciudad por aire, con comida y combustible, hasta que el bloqueo se levanta el 12 de mayo de 1949. La crisis afianza la división de Europa. [Imperial War Museums, Office of the Historian; documentado]
+- **El Tratado del Atlántico Norte** (4 de abril de 1949): Doce países firman en Washington el tratado que funda la OTAN. [OTAN 2022, Office of the Historian; documentado]
+- **La proclamación de la República Popular China** (1 de octubre de 1949): Mao Zedong, dirigente comunista, proclama en Pekín la República Popular China: termina la guerra civil entre comunistas y nacionalistas, que se repliegan a Taiwán. [Office of the Historian; documentado]
+- **La guerra de Corea** (25 de junio de 1950 – 27 de julio de 1953): El ejército de Corea del Norte cruza el paralelo 38 e invade Corea del Sur. Tras dos años de negociaciones, el armisticio se firma en Panmunjom el 27 de julio de 1953. [National Archives 2003; documentado]
+- **El Pacto de Varsovia** (14 de mayo de 1955): La Unión Soviética y varios países de Europa del Este forman una alianza política y militar, días después de que la República Federal de Alemania entre en la OTAN. Se disuelve en 1991. [Office of the Historian; documentado]
+- **El Sputnik** (4 de octubre de 1957): La Unión Soviética pone en órbita el Sputnik 1, el primer satélite artificial, lanzado desde el cosmódromo de Baikonur, en Kazajistán: empieza la era espacial. [NASA, NASA; documentado]
+- **El triunfo de la Revolución cubana** (1 de enero de 1959): Ante el avance de las fuerzas del Movimiento 26 de Julio, encabezado por Fidel Castro, Fulgencio Batista, que gobernaba desde el golpe de Estado de 1952, huye de Cuba y su régimen se derrumba. [Office of the Historian, HISTORY.com 2025; documentado]
+- **El muro de Berlín** (13 de agosto de 1961 – 9 de noviembre de 1989): La República Democrática Alemana cierra de madrugada la frontera entre las dos mitades de Berlín y levanta una barrera para impedir el paso hacia Berlín Occidental. El muro divide la ciudad hasta 1989. [Imperial War Museums, Library of Congress 2019; documentado]
+- **La crisis de los misiles** (16 de octubre de 1962 – 28 de octubre de 1962): Durante trece días, del 16 al 28 de octubre de 1962, después de descubrirse rampas de misiles soviéticos en construcción en Cuba, el mundo está al borde de una guerra nuclear. Termina cuando Jruschov acepta retirarlos. [John F. Kennedy Presidential Library and Museum, Miller Center; documentado]
+- **La caída de Saigón** (30 de abril de 1975): El ejército de Vietnam del Norte entra en Saigón, la capital de Vietnam del Sur: termina en la práctica la guerra de Vietnam. En los días anteriores, las fuerzas estadounidenses evacuan a miles de estadounidenses y survietnamitas. [Departamento de Estado; documentado]
+- **La perestroika** (1985 – 25 de diciembre de 1991): Mijaíl Gorbachov, al frente de la Unión Soviética, lanza una fórmula de reformas: perestroika (reestructuración), glásnost (apertura) y democratización. Seis años después el sistema soviético se derrumba. [Hoffmann; documentado]
+- **La caída del muro de Berlín** (9 de noviembre de 1989): Tras semanas de protestas, el Gobierno de la República Democrática Alemana anuncia en una rueda de prensa que sus ciudadanos pueden cruzar la frontera. Esa noche se abre el muro, después de 28 años; en menos de un año Alemania se reunifica. [Library of Congress 2019, deutschland.de; documentado]
+- **El fin de la Unión Soviética** (25 de diciembre de 1991): Rusia, Ucrania y Bielorrusia declaran el 8 de diciembre que la Unión Soviética deja de existir. Sin país que gobernar, Gorbachov dimite el 25 de diciembre; el imperio soviético se divide en quince países independientes. Con él termina la Guerra Fría. [Teaching American History, Hoffmann; documentado]
 
 # Fuentes
 

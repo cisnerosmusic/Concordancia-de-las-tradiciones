@@ -2,7 +2,7 @@
 
 *Un estudio histórico de las semejanzas, diferencias y conexiones entre las tradiciones humanas*
 
-**Versión 0.9.1 · borrador en verificación · 16 de diciembre de 2026**
+**Versión 0.9.2 · borrador en verificación · 16 de diciembre de 2026**
 
 Consulta en línea: **https://concordancia.ernestocisneros.art**
 
@@ -22,7 +22,7 @@ Figuras, relatos y palabras que viajan de Mesopotamia, Egipto, Canaán e Irán a
 - **Historia del pensamiento**: 104 escuelas y tradiciones, grandes preguntas y comparaciones.
 - **La Biblioteca**: 106 obras en español, la mayoría traducidas por el proyecto desde ediciones de dominio público, muchas con su lengua original en paralelo (hebreo, arameo, griego, árabe, avéstico, ge’ez, copto, sánscrito, pali, chino clásico, nórdico antiguo y otras). Cada obra lleva una introducción de contexto.
 - **El mundo en lenguajes** (en construcción): las lenguas habladas y escritas, con su propio mapa en cuatro lecturas (escrituras y usos, lenguas habladas por familias, expansión y contacto, evidencia y silencios) y lupa temporal. Reúne 80 registros de lenguas, ramas y familias, 63 usos fechados con su fuente, 39 escrituras con su árbol de derivación, las vidas de las lenguas de lo sagrado, las 7828 lenguas habladas de Glottolog 5.4 con su árbol y los hablantes de 1668 según Wikidata. Incluye una tabla comparativa de 56 lenguas. Cada lengua enlaza los pueblos y reinos del mapa general donde se habló.
-- **El mundo moderno** (nuevo en la 0.9.0, en construcción): de la máquina de vapor a hoy, con su propio mapa por capas (Revolución industrial; revoluciones e independencias; Napoleón; guerras mundiales; colonias y descolonización, por ahora el Congo) y una página de consulta. La línea del tiempo se divide en Modernidad, Guerras mundiales, Guerra Fría y Actualidad. Son 43 hechos, periodos, territorios y recorridos, cada uno con su fecha, su lugar, su certeza y sus fuentes. Se solapa con «El mundo en el tiempo» entre 1760 y 1850.
+- **El mundo moderno** (nuevo en la 0.9.0, en construcción): de la máquina de vapor a hoy, con su propio mapa por capas (Revolución industrial; revoluciones e independencias; Napoleón; guerras mundiales; Guerra Fría; colonias y descolonización, por ahora el Congo) y una página de consulta. La línea del tiempo se divide en Modernidad, Guerras mundiales, Guerra Fría y Actualidad. Son 58 hechos, periodos, territorios y recorridos, cada uno con su fecha, su lugar, su certeza y sus fuentes. Se solapa con «El mundo en el tiempo» entre 1760 y 1850.
 - **Caminos para curiosos**: 16 recorridos guiados que parten de una pregunta.
 - **El buscador** (`buscar/`) y las páginas de consulta de cada ficha, fuente, escuela, obra y camino.
 
@@ -52,10 +52,11 @@ El detalle de cada versión está en [CHANGELOG.md](CHANGELOG.md) y la hoja de r
   - la tabla comparativa de 56 lenguas y un ensayo de divulgación para redes sociales.
 - 0.9.0, «El mundo moderno» (primer lote): el capítulo con su mapa por capas de 1760 a hoy, su página de consulta y sus datos; las capas de la Revolución industrial, las revoluciones e independencias, Napoleón y el Congo. El mapa general vuelve a terminar en 1850.
 - 0.9.1: la capa de las guerras mundiales (de Sarajevo a la rendición de Japón, con el Holocausto, Hiroshima y Nagasaki y la Carta de las Naciones Unidas) y las cuatro etapas de la línea del tiempo.
+- 0.9.2: la capa de la Guerra Fría, de la proclamación del Estado de Israel y los refugiados palestinos de 1948 al fin de la Unión Soviética, con Berlín, Corea, Cuba, el Sputnik, Vietnam y la perestroika.
 
 **Pendiente**
 
-- «El mundo moderno», por lotes: la Guerra Fría hasta la caída del muro de Berlín y la perestroika (con la creación del Estado de Israel y otras guerras), la ciencia y la técnica, la economía (bolsas, crisis de 1873, 1929, 1973 y 2008, Bretton Woods), la actualidad, las religiones en la época moderna y el resto de los imperios coloniales. También los orígenes medievales de fenómenos contemporáneos, enlazando los dos mapas.
+- «El mundo moderno», por lotes: otras guerras de la Guerra Fría, la ciencia y la técnica, la economía (bolsas, crisis de 1873, 1929, 1973 y 2008, Bretton Woods), la actualidad, las religiones en la época moderna y el resto de los imperios coloniales. También los orígenes medievales de fenómenos contemporáneos, enlazando los dos mapas.
 - Ideas para la 1.0: un capítulo de historia de las matemáticas, de Grecia a las redes neuronales; y el dinero, como capítulo o tema transversal, de los pagos con sal a las criptomonedas (criptografía, computación, cadenas de bloques, contratos inteligentes, DAO, criptografía cuántica). Plan en [docs/moderno/plan.md](docs/moderno/plan.md).
 - Escrituras sin registro hasta tener una fuente citable: los signos del Indo, los quipus, el tibetano (fecha por cotejar), el kharoshthi, el ugarítico y el persa antiguo.
 - Tramos fechados de la vida del sánscrito y del latín; fecha de comienzo de varias escrituras (la árabe, la devanagari, la hebrea cuadrada).
@@ -148,4 +149,4 @@ Las correcciones son bienvenidas, sobre todo de especialistas. Abre un *issue* i
 
 El material de terceros conserva su licencia; no todo admite uso comercial. El detalle, carpeta por carpeta, está en [LICENCIAS.md](LICENCIAS.md) y en `datos/licencias.json`, que genera `scripts/datos/exportar.py`.
 
-Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 0.9.1 (borrador), 2026. https://concordancia.ernestocisneros.art
+Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 0.9.2 (borrador), 2026. https://concordancia.ernestocisneros.art

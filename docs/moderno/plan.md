@@ -1,6 +1,6 @@
 # El mundo moderno: plan del capítulo (serie 0.9)
 
-Versión 0.9.1 · 16 de diciembre de 2026
+Versión 0.9.2 · 16 de diciembre de 2026
 
 ## Por qué un capítulo propio
 
@@ -20,7 +20,7 @@ Desde la Revolución industrial los acontecimientos se multiplican (revoluciones
 |---|---|---|
 | 1 | 0.9.0 | Revolución industrial; Revoluciones e independencias; Napoleón; Colonias y descolonización (el Congo) |
 | 2 | 0.9.1 | Guerras mundiales: la Primera y la Segunda Guerra Mundial, el Holocausto, Hiroshima y Nagasaki, la fundación de la ONU |
-| 3 | pendiente | Guerra Fría, hasta la caída del muro de Berlín y la perestroika; la creación del Estado de Israel y otras guerras |
+| 3 | 0.9.2 | Guerra Fría, hasta la caída del muro de Berlín y la perestroika; la creación del Estado de Israel y otras guerras |
 | 4 | pendiente | Ciencia y técnica |
 | 5 | pendiente | Economía: bolsas de valores, crisis y recesiones (1873, 1929, 1973, 2008), patrón oro y Bretton Woods |
 | más adelante | pendiente | La actualidad; las religiones en la época moderna; el resto de los imperios coloniales y de las independencias; los orígenes medievales de fenómenos contemporáneos |

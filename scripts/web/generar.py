@@ -746,7 +746,7 @@ pagina('lenguas/escrituras/', 'Las escrituras del mundo: derivación, fechas y l
        [('El mundo en lenguajes', 'lenguas/'), ('Escrituras', 'lenguas/escrituras/')], '0.6', abrir=('#lenguas', 'Ver las escrituras en el mapa del capítulo'))
 
 # ---- El mundo moderno: la página del capítulo ----
-PROXIMAS = ['La Guerra Fría, hasta la caída del muro de Berlín y la perestroika, con la creación del Estado de Israel y otras guerras.',
+PROXIMAS = ['Otras guerras de la Guerra Fría: Oriente Próximo, África, América Latina, Afganistán.',
             'Ciencia y técnica: electricidad, evolución, relatividad, antibióticos, ADN, computación y exploración espacial.',
             'Economía: bolsas de valores, crisis y recesiones (1873, 1929, 1973, 2008), patrón oro y Bretton Woods.',
             'Más adelante: la actualidad; las religiones en la época moderna; el resto de los imperios coloniales y de las independencias; los orígenes medievales de fenómenos contemporáneos.']

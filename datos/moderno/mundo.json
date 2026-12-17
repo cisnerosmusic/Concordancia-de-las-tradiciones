@@ -30,6 +30,12 @@
    "nombre": "Guerras mundiales",
    "color": "#B07AA1",
    "descripcion": "La Primera y la Segunda Guerra Mundial, el Holocausto, Hiroshima y Nagasaki y la fundación de las Naciones Unidas."
+  },
+  {
+   "id": "gf",
+   "nombre": "Guerra Fría",
+   "color": "#5FA8D3",
+   "descripcion": "De la posguerra a la caída del muro de Berlín y el fin de la Unión Soviética: bloques, crisis, guerras y la carrera espacial. Incluye la creación del Estado de Israel y la guerra de 1948."
   }
  ],
  "fuentes": [
@@ -600,6 +606,240 @@
     "desconocido": "s. f."
    },
    "enlace": "https://www.un.org/en/node/129681",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-16"
+  },
+  {
+   "id": "oh-israel",
+   "autoria": "Office of the Historian, Departamento de Estado (Estados Unidos)",
+   "titulo": "Creation of Israel, 1948",
+   "anio": {
+    "desconocido": "s. f."
+   },
+   "enlace": "https://history.state.gov/milestones/1945-1952/creation-israel",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-16"
+  },
+  {
+   "id": "nara-israel",
+   "autoria": "National Archives (Estados Unidos)",
+   "titulo": "Press Release Announcing U.S. Recognition of Israel (1948)",
+   "anio": {
+    "desconocido": "s. f."
+   },
+   "enlace": "https://www.archives.gov/milestone-documents/press-release-announcing-us-recognition-of-Israel",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-16"
+  },
+  {
+   "id": "un-refugiados",
+   "autoria": "Naciones Unidas, UNISPAL",
+   "titulo": "State of the World's Refugees (capítulo sobre los refugiados palestinos)",
+   "anio": {
+    "desconocido": "s. f."
+   },
+   "enlace": "https://www.un.org/unispal/document/auto-insert-204463",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-16"
+  },
+  {
+   "id": "un-unrwa",
+   "autoria": "Naciones Unidas, fotografía",
+   "titulo": "What UNRWA Built",
+   "anio": {
+    "desconocido": "s. f."
+   },
+   "enlace": "https://media.un.org/photo/en/photo-essays/what-unrwa-built",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-16"
+  },
+  {
+   "id": "iwm-bloqueo",
+   "autoria": "Imperial War Museums",
+   "titulo": "Berlin Blockade",
+   "anio": {
+    "desconocido": "s. f."
+   },
+   "enlace": "https://www.iwm.org.uk/history/cold-war/germany/berlin-blockade",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-16"
+  },
+  {
+   "id": "oh-berlin",
+   "autoria": "Office of the Historian, Departamento de Estado (Estados Unidos)",
+   "titulo": "The Berlin Airlift, 1948–1949",
+   "anio": {
+    "desconocido": "s. f."
+   },
+   "enlace": "https://history.state.gov/milestones/1945-1952/berlin-airlift",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-16"
+  },
+  {
+   "id": "nato-tratado",
+   "autoria": "OTAN",
+   "titulo": "Founding treaty",
+   "anio": 2022,
+   "enlace": "https://www.nato.int/cps/en/natohq/topics_67656.htm",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-16"
+  },
+  {
+   "id": "oh-china",
+   "autoria": "Office of the Historian, Departamento de Estado (Estados Unidos)",
+   "titulo": "The Chinese Revolution of 1949",
+   "anio": {
+    "desconocido": "s. f."
+   },
+   "enlace": "https://history.state.gov/milestones/1945-1952/chinese-rev",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-16"
+  },
+  {
+   "id": "nara-corea",
+   "autoria": "National Archives (Estados Unidos), revista Prologue",
+   "titulo": "Korean War Armistice Agreement, 1953",
+   "anio": 2003,
+   "enlace": "https://www.archives.gov/publications/prologue/2003/summer/korean-war-armistice",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-16"
+  },
+  {
+   "id": "oh-varsovia",
+   "autoria": "Office of the Historian, Departamento de Estado (Estados Unidos)",
+   "titulo": "The Warsaw Treaty Organization, 1955",
+   "anio": {
+    "desconocido": "s. f."
+   },
+   "enlace": "https://history.state.gov/milestones/1953-1960/warsaw-treaty",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-16"
+  },
+  {
+   "id": "nasa-sputnik",
+   "autoria": "NASA",
+   "titulo": "Sputnik and the Dawn of the Space Age",
+   "anio": {
+    "desconocido": "s. f."
+   },
+   "enlace": "https://www.nasa.gov/history/sputnik/index.html",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-16"
+  },
+  {
+   "id": "frus-cuba",
+   "autoria": "Office of the Historian, Departamento de Estado (Estados Unidos), Foreign Relations of the United States 1958–1960, vol. VI",
+   "titulo": "Documento 265: despacho de la embajada en Cuba",
+   "anio": {
+    "desconocido": "s. f."
+   },
+   "enlace": "https://history.state.gov//historicaldocuments/frus1958-60v06/d265",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-16"
+  },
+  {
+   "id": "hist-cuba",
+   "autoria": "HISTORY.com (A&E Television Networks)",
+   "titulo": "Batista forced out by Castro-led revolution",
+   "anio": 2025,
+   "enlace": "https://www.history.com/this-day-in-history/january-1/batista-forced-out-by-castro-led-revolution",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-16"
+  },
+  {
+   "id": "iwm-muro",
+   "autoria": "Imperial War Museums",
+   "titulo": "The Berlin Wall",
+   "anio": {
+    "desconocido": "s. f."
+   },
+   "enlace": "https://www.iwm.org.uk/history/the-berlin-wall",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-16"
+  },
+  {
+   "id": "loc-muro",
+   "autoria": "Library of Congress, blog de colecciones internacionales",
+   "titulo": "The Rise and Fall of the Berlin Wall",
+   "anio": 2019,
+   "enlace": "https://blogs.loc.gov/international-collections/2019/11/the-rise-and-fall-of-the-berlin-wall/",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-16"
+  },
+  {
+   "id": "jfk-crisis",
+   "autoria": "John F. Kennedy Presidential Library and Museum",
+   "titulo": "Cuban Missile Crisis October 16-28, 1962",
+   "anio": {
+    "desconocido": "s. f."
+   },
+   "enlace": "https://jfk.artifacts.archives.gov/collections/13194/cuban-missile-crisis-october-1628-1962",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-16"
+  },
+  {
+   "id": "miller-crisis",
+   "autoria": "Miller Center, Universidad de Virginia",
+   "titulo": "JFK and the Cuban Missile Crisis",
+   "anio": {
+    "desconocido": "s. f."
+   },
+   "enlace": "https://millercenter.org/the-presidency/educational-resources/jfk-and-cuban-missile-crisis",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-16"
+  },
+  {
+   "id": "dos-saigon",
+   "autoria": "Departamento de Estado (Estados Unidos), Story of Diplomacy",
+   "titulo": "The Fall of Saigon (1975): The Bravery of American Diplomats and Refugees",
+   "anio": {
+    "desconocido": "s. f."
+   },
+   "enlace": "https://diplomacy.state.gov/stories/fall-of-saigon-1975-american-diplomats-refugees/",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-16"
+  },
+  {
+   "id": "osu-urss",
+   "autoria": "Hoffmann, David (Origins, Universidad Estatal de Ohio)",
+   "titulo": "The Soviet Collapse",
+   "anio": {
+    "desconocido": "s. f."
+   },
+   "enlace": "https://origins.osu.edu/article/soviet-collapse-yeltsin-putin-gorbachev-russia",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-16"
+  },
+  {
+   "id": "tah-urss",
+   "autoria": "Teaching American History",
+   "titulo": "The Collapse of the Soviet Union in December 1991",
+   "anio": {
+    "desconocido": "s. f."
+   },
+   "enlace": "https://teachingamericanhistory.org/blog/the-collapse-of-the-soviet-union-in-december-1991/",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-16"
+  },
+  {
+   "id": "dde-muro",
+   "autoria": "deutschland.de",
+   "titulo": "Fall of the Berlin Wall 1989",
+   "anio": {
+    "desconocido": "s. f."
+   },
+   "enlace": "https://www.deutschland.de/en/fall-of-the-berlin-wall-1989",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-16"
+  },
+  {
+   "id": "nasa-baikonur",
+   "autoria": "NASA",
+   "titulo": "Oct. 4, 1957 – Sputnik, the Dawn of the Space Age",
+   "anio": {
+    "desconocido": "s. f."
+   },
+   "enlace": "https://www.nasa.gov/image-article/oct-4-1957-sputnik-dawn-of-space-age",
    "licencia": "página pública; se cita y se resume",
    "consulta": "2026-12-16"
   }
@@ -2465,6 +2705,262 @@
    "fuentes": [
     "nps-pacifico",
     "nasm-ww2"
+   ]
+  },
+  {
+   "id": "isra",
+   "capa": "gf",
+   "tipo": "evento",
+   "nombre": "La proclamación del Estado de Israel",
+   "desde": "1948-05-14",
+   "lugar": [
+    34.77,
+    32.07
+   ],
+   "certeza": "h",
+   "nota": "En Tel Aviv, el día en que termina el mandato británico sobre Palestina, David Ben-Gurión, jefe de la Agencia Judía, proclama el Estado de Israel. El presidente estadounidense Truman lo reconoce ese mismo día. Al día siguiente los ejércitos de varios países árabes entran en el territorio: empieza la guerra árabe-israelí de 1948.",
+   "fuentes": [
+    "oh-israel",
+    "nara-israel"
+   ]
+  },
+  {
+   "id": "refu",
+   "capa": "gf",
+   "tipo": "periodo",
+   "nombre": "Los refugiados palestinos de 1948",
+   "desde": "1947-11",
+   "hasta": "1949-07",
+   "lugar": [
+    35.2,
+    31.8
+   ],
+   "certeza": "d",
+   "nota": "La guerra, de noviembre de 1947 a julio de 1949, provoca la huida o la expulsión de entre 750.000 y 900.000 personas de Palestina, en su gran mayoría árabes, según un estudio de las Naciones Unidas. Para atenderlas, la Asamblea General crea la UNRWA el 8 de diciembre de 1949; al empezar a trabajar, en 1950, atiende a unos 750.000 refugiados. Las cifras y las causas se discuten.",
+   "fuentes": [
+    "un-refugiados",
+    "un-unrwa"
+   ]
+  },
+  {
+   "id": "blqo",
+   "capa": "gf",
+   "tipo": "periodo",
+   "nombre": "El bloqueo de Berlín",
+   "desde": "1948-06-24",
+   "hasta": "1949-05-12",
+   "lugar": [
+    13.4,
+    52.52
+   ],
+   "certeza": "h",
+   "nota": "Stalin corta los accesos terrestres a Berlín Occidental. Los Estados Unidos y el Reino Unido abastecen la ciudad por aire, con comida y combustible, hasta que el bloqueo se levanta el 12 de mayo de 1949. La crisis afianza la división de Europa.",
+   "fuentes": [
+    "iwm-bloqueo",
+    "oh-berlin"
+   ]
+  },
+  {
+   "id": "otan",
+   "capa": "gf",
+   "tipo": "evento",
+   "nombre": "El Tratado del Atlántico Norte",
+   "desde": "1949-04-04",
+   "lugar": [
+    -77.04,
+    38.89
+   ],
+   "certeza": "h",
+   "nota": "Doce países firman en Washington el tratado que funda la OTAN.",
+   "fuentes": [
+    "nato-tratado",
+    "oh-berlin"
+   ]
+  },
+  {
+   "id": "chin",
+   "capa": "gf",
+   "tipo": "evento",
+   "nombre": "La proclamación de la República Popular China",
+   "desde": "1949-10-01",
+   "lugar": [
+    116.39,
+    39.9
+   ],
+   "certeza": "h",
+   "nota": "Mao Zedong, dirigente comunista, proclama en Pekín la República Popular China: termina la guerra civil entre comunistas y nacionalistas, que se repliegan a Taiwán.",
+   "fuentes": [
+    "oh-china"
+   ]
+  },
+  {
+   "id": "core",
+   "capa": "gf",
+   "tipo": "periodo",
+   "nombre": "La guerra de Corea",
+   "desde": "1950-06-25",
+   "hasta": "1953-07-27",
+   "lugar": [
+    126.68,
+    37.96
+   ],
+   "certeza": "h",
+   "nota": "El ejército de Corea del Norte cruza el paralelo 38 e invade Corea del Sur. Tras dos años de negociaciones, el armisticio se firma en Panmunjom el 27 de julio de 1953.",
+   "fuentes": [
+    "nara-corea"
+   ]
+  },
+  {
+   "id": "vars",
+   "capa": "gf",
+   "tipo": "evento",
+   "nombre": "El Pacto de Varsovia",
+   "desde": "1955-05-14",
+   "lugar": [
+    21.01,
+    52.23
+   ],
+   "certeza": "h",
+   "nota": "La Unión Soviética y varios países de Europa del Este forman una alianza política y militar, días después de que la República Federal de Alemania entre en la OTAN. Se disuelve en 1991.",
+   "fuentes": [
+    "oh-varsovia"
+   ]
+  },
+  {
+   "id": "sput",
+   "capa": "gf",
+   "tipo": "evento",
+   "nombre": "El Sputnik",
+   "desde": "1957-10-04",
+   "lugar": [
+    63.34,
+    45.92
+   ],
+   "certeza": "h",
+   "nota": "La Unión Soviética pone en órbita el Sputnik 1, el primer satélite artificial, lanzado desde el cosmódromo de Baikonur, en Kazajistán: empieza la era espacial.",
+   "fuentes": [
+    "nasa-sputnik",
+    "nasa-baikonur"
+   ]
+  },
+  {
+   "id": "cuba",
+   "capa": "gf",
+   "tipo": "evento",
+   "nombre": "El triunfo de la Revolución cubana",
+   "desde": "1959-01-01",
+   "lugar": [
+    -82.37,
+    23.13
+   ],
+   "certeza": "h",
+   "nota": "Ante el avance de las fuerzas del Movimiento 26 de Julio, encabezado por Fidel Castro, Fulgencio Batista, que gobernaba desde el golpe de Estado de 1952, huye de Cuba y su régimen se derrumba.",
+   "fuentes": [
+    "frus-cuba",
+    "hist-cuba"
+   ]
+  },
+  {
+   "id": "muro",
+   "capa": "gf",
+   "tipo": "periodo",
+   "nombre": "El muro de Berlín",
+   "desde": "1961-08-13",
+   "hasta": "1989-11-09",
+   "lugar": [
+    13.38,
+    52.51
+   ],
+   "certeza": "h",
+   "nota": "La República Democrática Alemana cierra de madrugada la frontera entre las dos mitades de Berlín y levanta una barrera para impedir el paso hacia Berlín Occidental. El muro divide la ciudad hasta 1989.",
+   "fuentes": [
+    "iwm-muro",
+    "loc-muro"
+   ]
+  },
+  {
+   "id": "misi",
+   "capa": "gf",
+   "tipo": "periodo",
+   "nombre": "La crisis de los misiles",
+   "desde": "1962-10-16",
+   "hasta": "1962-10-28",
+   "lugar": [
+    -83.0,
+    22.75
+   ],
+   "certeza": "h",
+   "nota": "Durante trece días, del 16 al 28 de octubre de 1962, después de descubrirse rampas de misiles soviéticos en construcción en Cuba, el mundo está al borde de una guerra nuclear. Termina cuando Jruschov acepta retirarlos.",
+   "fuentes": [
+    "jfk-crisis",
+    "miller-crisis"
+   ]
+  },
+  {
+   "id": "saig",
+   "capa": "gf",
+   "tipo": "evento",
+   "nombre": "La caída de Saigón",
+   "desde": "1975-04-30",
+   "lugar": [
+    106.7,
+    10.78
+   ],
+   "certeza": "h",
+   "nota": "El ejército de Vietnam del Norte entra en Saigón, la capital de Vietnam del Sur: termina en la práctica la guerra de Vietnam. En los días anteriores, las fuerzas estadounidenses evacuan a miles de estadounidenses y survietnamitas.",
+   "fuentes": [
+    "dos-saigon"
+   ]
+  },
+  {
+   "id": "pere",
+   "capa": "gf",
+   "tipo": "periodo",
+   "nombre": "La perestroika",
+   "desde": "1985",
+   "hasta": "1991-12-25",
+   "lugar": [
+    37.62,
+    55.75
+   ],
+   "certeza": "h",
+   "nota": "Mijaíl Gorbachov, al frente de la Unión Soviética, lanza una fórmula de reformas: perestroika (reestructuración), glásnost (apertura) y democratización. Seis años después el sistema soviético se derrumba.",
+   "fuentes": [
+    "osu-urss"
+   ]
+  },
+  {
+   "id": "caid",
+   "capa": "gf",
+   "tipo": "evento",
+   "nombre": "La caída del muro de Berlín",
+   "desde": "1989-11-09",
+   "lugar": [
+    13.38,
+    52.51
+   ],
+   "certeza": "h",
+   "nota": "Tras semanas de protestas, el Gobierno de la República Democrática Alemana anuncia en una rueda de prensa que sus ciudadanos pueden cruzar la frontera. Esa noche se abre el muro, después de 28 años; en menos de un año Alemania se reunifica.",
+   "fuentes": [
+    "loc-muro",
+    "dde-muro"
+   ]
+  },
+  {
+   "id": "urss",
+   "capa": "gf",
+   "tipo": "evento",
+   "nombre": "El fin de la Unión Soviética",
+   "desde": "1991-12-25",
+   "lugar": [
+    37.62,
+    55.75
+   ],
+   "certeza": "h",
+   "nota": "Rusia, Ucrania y Bielorrusia declaran el 8 de diciembre que la Unión Soviética deja de existir. Sin país que gobernar, Gorbachov dimite el 25 de diciembre; el imperio soviético se divide en quince países independientes. Con él termina la Guerra Fría.",
+   "fuentes": [
+    "tah-urss",
+    "osu-urss"
    ]
   }
  ],
