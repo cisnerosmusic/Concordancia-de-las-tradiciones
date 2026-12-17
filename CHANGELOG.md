@@ -1,5 +1,13 @@
 # Registro de cambios
 
+## v0.9.7 · 2026-12-17 · La tabla de países
+
+- Bajo el mapa de «El mundo moderno», una tabla de 197 países con su bandera, capital, independencia (o fecha nacional), idiomas y religiones; se busca, se ordena por nombre, capital o independencia y, con la casilla marcada, muestra solo los países ya independientes en el año del mapa. Al elegir un país se abre su ficha (población, bandera descrita, síntesis histórica) con dos botones: verlo en el mapa e ir al año de su independencia. Al pulsar un país en el mapa político se abre su ficha en la tabla.
+- Datos del World Factbook de la CIA (dominio público; copia abierta factbook.json, CC0), generados por `scripts/moderno/paises.py` en `datos/moderno/paises.json`. Por ahora en inglés, como en el original, salvo el nombre del país y la independencia.
+- Página de consulta nueva `moderno/paises/`, con una sección por país; los países entran en el buscador, en `llms.txt` y en el mapa del sitio.
+- Corrección: `independencias.py` ya no puede leer archivos del Factbook que no sean de un país.
+- Hoja de ruta: traducir la tabla, añadir rasgos culturales y sumar los Estados desaparecidos.
+
 ## v0.9.6 · 2026-12-17 · Las independencias
 
 - Capa nueva «Independencias» en «El mundo moderno»: 184 países, cada uno en su capital, con la fecha en que se independiza desde 1760 (163) o, cuando no se separó de otra potencia en ese tiempo, su primera fecha nacional desde entonces (como la unificación alemana o la República Popular China). El punto lleva el color de la metrópoli de la que se separa, el mismo de la vista de imperios.

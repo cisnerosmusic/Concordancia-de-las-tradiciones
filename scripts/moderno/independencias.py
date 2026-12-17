@@ -40,6 +40,7 @@ def main(src):
     out, fuera = [], []
     for f in sorted(glob.glob(os.path.join(src, '*', '*.json'))):
         cod = os.path.basename(f)[:2]
+        if len(os.path.basename(f)) != 7: continue
         if cod in EXCLUIR: continue
         g = json.load(open(f, encoding='utf-8')).get('Government', {})
         t = re.sub(r'\s+', ' ', g.get('Independence', {}).get('text', '')).strip()

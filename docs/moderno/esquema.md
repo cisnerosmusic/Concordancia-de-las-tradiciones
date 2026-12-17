@@ -48,3 +48,7 @@ Lista de conflictos con `{id, nombre, desde, hasta, colonias, nota, fuentes, lad
 ## Independencias (desde la 0.9.6)
 
 `datos/moderno/independencias.json` se genera con `python3 scripts/moderno/independencias.py RUTA/factbook.json` desde la copia abierta del World Factbook de la CIA (https://github.com/factbook/factbook.json). Toma del campo «Independence» la primera fecha desde 1760 y su aclaración; si dice de qué potencia se separa el país, el elemento se llama «Independencia de…» y lleva `metropoli` (clave del color del imperio); si no, «Fecha nacional de…». El lugar es la capital actual. Cada nota cita el texto original del Factbook. El mapa, la página de consulta y el validador lo suman a los `elementos` de `mundo.json`, en la capa `indp`.
+
+## Países (desde la 0.9.7)
+
+`datos/moderno/paises.json` se genera con `python3 scripts/moderno/paises.py RUTA/factbook.json` (después de `independencias.py`). Cada país: `id` (código del Factbook), `nombre` (en español), `en` (nombre corto en inglés), `iso2` (del dominio de internet, para la bandera), `mapa` (nombres con que lo dibujan los mapas de fronteras), `capital`, `lugar`, `idiomas`, `religiones`, `poblacion`, `bandera`, `historia` (en inglés, del Factbook) e `independencia` (`id` del hito, `desde`, `nombre`, `propia`: verdadero si es una independencia de otra potencia). La tabla del mapa muestra, con la casilla marcada, los países sin independencia propia posterior al año elegido.

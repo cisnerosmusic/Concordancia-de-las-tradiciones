@@ -773,6 +773,21 @@ cuerpo = ('<article><p class="kick">Capítulo nuevo · en construcción</p><h1>E
 pagina('moderno/', 'El mundo moderno: de la máquina de vapor a hoy', desc, cuerpo,
        [articulo('El mundo moderno', desc, 'moderno/')], [('El mundo moderno', 'moderno/')], '0.7', abrir=('#moderno', 'Abrir el mapa interactivo'))
 
+# ---- la tabla de países del mundo moderno (World Factbook) ----
+PAD = jl('datos/moderno/paises.json')
+def _flag(i): return ''.join(chr(127397 + ord(c)) for c in i) if re.fullmatch(r'[A-Z]{2}', i or '') else ''
+_pl = ''
+for p in PAD['paises']:
+    ind = p.get('independencia')
+    t = (E(ind['nombre']) + ': ' + E(fecha_es(ind['desde'])) + ('. <a href="%s">Ver en el mapa</a>' % url_moderno(ind['id'], '../../') if ind['id'] in MODI else '') + '.') if ind else 'Independiente desde antes de 1760.'
+    _pl += ('<section id="%s"><h2>%s %s</h2><p>%s</p><dl class="ddl"><dt>Capital</dt><dd>%s</dd><dt>Población</dt><dd lang="en">%s</dd><dt>Idiomas</dt><dd lang="en">%s</dd><dt>Religiones</dt><dd lang="en">%s</dd>'
+            '<dt>Bandera</dt><dd lang="en">%s</dd><dt>Historia</dt><dd lang="en">%s</dd></dl></section>') % (p['id'], _flag(p['iso2']), E(p['nombre']), t, E(p['capital']), E(p['poblacion']), E(p['idiomas']), E(p['religiones']), E(p['bandera']), E(p['historia']))
+_pdesc = 'Los %d países del mundo moderno: capital, idiomas, religiones, población, bandera, síntesis histórica e independencia, con datos del World Factbook de la CIA.' % len(PAD['paises'])
+pagina('moderno/paises/', 'Los países del mundo moderno', _pdesc,
+       '<article><p class="kick">El mundo moderno · tabla de países</p><h1>Los países</h1><p class="resp">%s</p><p>Los datos vienen del World Factbook de la CIA (dominio público), en su copia abierta <a href="https://github.com/factbook/factbook.json">factbook.json</a>; por ahora se muestran en inglés, como en el original, salvo el nombre del país y su independencia. En el <a href="../../#moderno">mapa interactivo</a> la tabla se filtra por año y se conecta con el mapa.</p><p>%s</p>%s</article>' % (
+           E(_pdesc), ' · '.join('<a href="#%s">%s</a>' % (p['id'], E(p['nombre'])) for p in PAD['paises']), _pl),
+       [articulo('Los países del mundo moderno', _pdesc, 'moderno/paises/')], [('El mundo moderno', 'moderno/'), ('Los países', 'moderno/paises/')], '0.5', abrir=('#moderno', 'Abrir el mapa interactivo'))
+
 # tabla comparativa de las lenguas del catálogo
 def _familia(l):
     c = cadena(l); f = [x for x in c if x['nivel'] == 'familia']
@@ -1044,6 +1059,8 @@ for l in LCAT['lenguas']:
 for x in sorted(ESCI):
     r = ESCI[x]
     doc('l', r['nombre'], 'El mundo en lenguajes · escritura · %s' % TIPO_ESC[r['tipo']], r.get('nota', ''), [LI[i]['nombre'] for i in LEN_DE_ESC.get(x, [])], 'lenguas/escrituras/#' + x)
+for p in PAD['paises']:
+    doc('t', p['nombre'], 'El mundo moderno · país', (p['en'] + '. ' + p['historia'])[:300], [p['en'], p['capital']], 'moderno/paises/#' + p['id'])
 for x in MODD['elementos']:
     doc('t', x['nombre'], 'El mundo moderno · %s · %s' % (MODC[x['capa']]['nombre'], fechas_mod(x)), x['nota'], [MODC[x['capa']]['nombre']], 'moderno/#' + x['id'])
 doc('t', 'El mundo moderno', 'Capítulo · de la máquina de vapor a hoy', 'Mapa por capas desde 1760: ' + ', '.join(c['nombre'] for c in MODD['capas']) + '.', ['Revolución industrial', 'Napoleón', 'siglo XIX', 'siglo XX'], 'moderno/')
@@ -1261,6 +1278,7 @@ L = [f'# {SITIO}', '', f'> Atlas de religiones, mitos y pensamiento comparados, 
      '- ' + md_link('Las escrituras del mundo', 'lenguas/escrituras/') + ': las %d escrituras del capítulo, con su derivación, sus fechas y sus fuentes (Unicode 16.0 y otras).' % len(ESCI),
      '- ' + md_link('Tabla comparativa de las lenguas', 'lenguas/tabla/') + ': familia, escritura, primera fecha, estado, uso religioso, hablantes y presencia en el atlas de %d lenguas.' % len(TABLA),
      '- ' + md_link('Lenguas habladas del mundo', 'lenguas/habladas/') + ': %d lenguas según Glottolog 5.4, región por región, con hablantes según Wikidata.' % _tot,
+     '- ' + md_link('Los países del mundo moderno', 'moderno/paises/') + ': %d países con capital, idiomas, religiones, población, bandera, síntesis histórica e independencia (World Factbook de la CIA).' % len(PAD['paises']),
      '- ' + md_link('El mundo moderno', 'moderno/') + ': de la máquina de vapor a hoy, por capas (%s); %d hechos fechados con lugar, certeza y fuentes.' % (', '.join(c['nombre'] for c in MODD['capas']), len(MODI)),
      '- ' + md_link('Acerca', 'acerca/') + ': método, autor, cómo citar y licencias.', '', '## Fichas', '']
 for k, n in FAM:

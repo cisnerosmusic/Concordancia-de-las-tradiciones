@@ -2,7 +2,7 @@
 
 *Un estudio histórico de las semejanzas, diferencias y conexiones entre las tradiciones humanas*
 
-**Versión 0.9.6 · borrador en verificación · 16 de diciembre de 2026**
+**Versión 0.9.7 · borrador en verificación · 16 de diciembre de 2026**
 
 Consulta en línea: **https://concordancia.ernestocisneros.art**
 
@@ -52,6 +52,7 @@ El detalle de cada versión está en [CHANGELOG.md](CHANGELOG.md) y la hoja de r
   - la tabla comparativa de 56 lenguas y un ensayo de divulgación para redes sociales.
 - 0.9.0, «El mundo moderno» (primer lote): el capítulo con su mapa por capas de 1760 a hoy, su página de consulta y sus datos; las capas de la Revolución industrial, las revoluciones e independencias, Napoleón y el Congo. El mapa general vuelve a terminar en 1850.
 - 0.9.1: la capa de las guerras mundiales (de Sarajevo a la rendición de Japón, con el Holocausto, Hiroshima y Nagasaki y la Carta de las Naciones Unidas) y las cuatro etapas de la línea del tiempo.
+- 0.9.7: la tabla de países (197, con bandera, capital, idiomas, religiones, población, síntesis histórica e independencia), conectada con el mapa y filtrada por año; datos del World Factbook en `datos/moderno/paises.json`, generados por `scripts/moderno/paises.py`; página `moderno/paises/`.
 - 0.9.6: la capa de las independencias, 184 países desde 1760, generada desde el World Factbook de la CIA (dominio público) por `scripts/moderno/independencias.py` en `datos/moderno/independencias.json`.
 - 0.9.5: el mapa político se colorea por imperios (con las colonias de cada potencia) o por bandos (Primera y Segunda Guerra Mundial y Guerra Fría), con fechas de entrada y salida y fuentes en `bandos` de `datos/moderno/mundo.json`.
 - 0.9.4: el mapa político de fondo en «El mundo moderno»: fronteras aproximadas de cada país según la fecha (14 mapas, de 1783 a 2010), derivadas de historical-basemaps (GPL-3.0) en `datos/moderno/fronteras/`, regenerables con `scripts/moderno/fronteras.py`.
@@ -60,7 +61,7 @@ El detalle de cada versión está en [CHANGELOG.md](CHANGELOG.md) y la hoja de r
 
 **Pendiente**
 
-- «El mundo moderno», por lotes: una tabla de países (bandera, idiomas, síntesis histórica, cultura, religiones) conectada con el mapa y su línea del tiempo de 1760 a 2026; las ocupaciones de la Segunda Guerra Mundial y los nombres de los países en español; otras guerras de la Guerra Fría, la ciencia y la técnica, la economía (bolsas, crisis de 1873, 1929, 1973 y 2008, Bretton Woods), la actualidad, las religiones en la época moderna y el resto de los imperios coloniales. También los orígenes medievales de fenómenos contemporáneos, enlazando los dos mapas.
+- «El mundo moderno», por lotes: la traducción al español de la tabla de países, sus rasgos culturales y los Estados desaparecidos; las ocupaciones de la Segunda Guerra Mundial y los nombres de los países en español; otras guerras de la Guerra Fría, la ciencia y la técnica, la economía (bolsas, crisis de 1873, 1929, 1973 y 2008, Bretton Woods), la actualidad, las religiones en la época moderna y el resto de los imperios coloniales. También los orígenes medievales de fenómenos contemporáneos, enlazando los dos mapas.
 - Ideas para la 1.0: un capítulo de historia de las matemáticas, de Grecia a las redes neuronales; y el dinero, como capítulo o tema transversal, de los pagos con sal a las criptomonedas (criptografía, computación, cadenas de bloques, contratos inteligentes, DAO, criptografía cuántica). Plan en [docs/moderno/plan.md](docs/moderno/plan.md).
 - Escrituras sin registro hasta tener una fuente citable: los signos del Indo, los quipus, el tibetano (fecha por cotejar), el kharoshthi, el ugarítico y el persa antiguo.
 - Tramos fechados de la vida del sánscrito y del latín; fecha de comienzo de varias escrituras (la árabe, la devanagari, la hebrea cuadrada).
@@ -153,4 +154,4 @@ Las correcciones son bienvenidas, sobre todo de especialistas. Abre un *issue* i
 
 El material de terceros conserva su licencia; no todo admite uso comercial. El detalle, carpeta por carpeta, está en [LICENCIAS.md](LICENCIAS.md) y en `datos/licencias.json`, que genera `scripts/datos/exportar.py`.
 
-Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 0.9.6 (borrador), 2026. https://concordancia.ernestocisneros.art
+Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 0.9.7 (borrador), 2026. https://concordancia.ernestocisneros.art

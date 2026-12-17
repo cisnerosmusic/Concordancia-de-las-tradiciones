@@ -729,6 +729,10 @@
    "clase": "dp",
    "nota": "Independencias y fechas nacionales de los países desde 1760, del campo «Independence» del World Factbook de la CIA (dominio público; copia abierta factbook.json, CC0). Las frases en español las genera scripts/moderno/independencias.py."
   },
+  "datos/moderno/paises.json": {
+   "clase": "dp",
+   "nota": "Tabla de países (capital, idiomas, religiones, población, bandera, síntesis histórica) del World Factbook de la CIA (dominio público; copia abierta factbook.json, CC0), enlazada con las independencias por scripts/moderno/paises.py."
+  },
   "datos/moderno/mundo.json": {
    "clase": "proyecto",
    "nota": "Capítulo «El mundo moderno» (serie 0.9): capas, hechos con fecha, lugar, certeza y fuentes, de la Revolución industrial a hoy."
