@@ -747,7 +747,7 @@ pagina('lenguas/escrituras/', 'Las escrituras del mundo: derivación, fechas y l
        [('El mundo en lenguajes', 'lenguas/'), ('Escrituras', 'lenguas/escrituras/')], '0.6', abrir=('#lenguas', 'Ver las escrituras en el mapa del capítulo'))
 
 # ---- El mundo moderno: la página del capítulo ----
-PROXIMAS = ['La tabla de países: la síntesis histórica y la bandera en español, por regiones.',
+PROXIMAS = ['La tabla de países: la síntesis histórica y la bandera en español del resto de regiones (América ya está).',
             'Más guerras y más actualidad: Corea del Norte, Camboya, Biafra, las Malvinas, los Balcanes, el Cáucaso; Asia y América Latina desde 1991.',
             'Más ciencia, técnica y economía: medicina, química, energía; el patrón oro del siglo XIX, las crisis de deuda y las asiáticas; Asia y América Latina.',
             'Más adelante: las religiones en la época moderna; el resto de los imperios coloniales y de las independencias; los orígenes medievales de fenómenos contemporáneos.']
@@ -785,7 +785,8 @@ for p in PAD['paises']:
               + ('<dt>Himno</dt><dd>%s%s%s</dd>' % (E(h['titulo']), ' <small>(letra/música: %s)</small>' % E(h['autores']) if h.get('autores') else '', '. %s.' % E(h['historia'][:1].upper() + h['historia'][1:]) if h.get('historia') else '') if h.get('titulo') else '')
               + ('<dt>Sitios del Patrimonio Mundial</dt><dd>%s%s</dd>' % (E(pt['total']), '. <span lang="en">%s</span>' % E(pt['sitios']) if pt.get('sitios') else '') if pt.get('total') else ''))
     _pl += ('<section id="%s"><h2>%s %s</h2><p>%s</p><dl class="ddl"><dt>Capital</dt><dd>%s</dd><dt>Población</dt><dd>%s</dd><dt>Idiomas</dt><dd>%s</dd><dt>Religiones</dt><dd>%s</dd>%s'
-            '<dt>Bandera</dt><dd lang="en">%s</dd><dt>Historia</dt><dd lang="en">%s</dd></dl></section>') % (p['id'], _flag(p['iso2']), E(p['nombre']), t, E(p['capital']), E(p['poblacion']), E(p['idiomas']), E(p['religiones']), rasgos, E(p['bandera']), E(p['historia']))
+            '<dt>Bandera</dt><dd%s>%s</dd><dt>Historia</dt><dd%s>%s</dd></dl></section>') % (p['id'], _flag(p['iso2']), E(p['nombre']), t, E(p['capital']), E(p['poblacion']), E(p['idiomas']), E(p['religiones']), rasgos,
+            '' if 'bandera' in p.get('traducido', []) else ' lang="en"', E(p['bandera']), '' if 'historia' in p.get('traducido', []) else ' lang="en"', E(p['historia']))
 _PN = {p['id']: p['nombre'] for p in PAD['paises']}
 _pl += '<h2 id="desaparecidos">Estados desaparecidos</h2><p>Estados que existieron entre 1760 y hoy y ya no existen, con los países actuales que ocupan su territorio.</p>'
 for x in MODD.get('estados', []):
@@ -794,7 +795,7 @@ for x in MODD.get('estados', []):
         ', '.join('<a href="#%s">%s</a>' % (c, E(_PN[c])) for c in x['sucesores'] if c in _PN) or 'no consta', mfu_corta(x['fuentes']))
 _pdesc = 'Los %d países del mundo moderno (capital, idiomas, religiones, rasgos culturales, población, bandera, síntesis histórica e independencia, con datos del World Factbook de la CIA) y %d Estados desaparecidos desde 1760.' % (len(PAD['paises']), len(MODD.get('estados', [])))
 pagina('moderno/paises/', 'Los países del mundo moderno', _pdesc,
-       '<article><p class="kick">El mundo moderno · tabla de países</p><h1>Los países</h1><p class="resp">%s</p><p>Los datos vienen del World Factbook de la CIA (dominio público), en su copia abierta <a href="https://github.com/factbook/factbook.json">factbook.json</a>; la capital, los idiomas, las religiones y los rasgos culturales (símbolos, colores, himno y patrimonio mundial) van traducidos por el proyecto; la descripción de la bandera, la síntesis histórica y los nombres de los sitios del Patrimonio siguen en inglés como en el original; se traducirán por regiones. En el <a href="../../#moderno">mapa interactivo</a> la tabla se filtra por año y se conecta con el mapa.</p><p>%s</p>%s</article>' % (
+       '<article><p class="kick">El mundo moderno · tabla de países</p><h1>Los países</h1><p class="resp">%s</p><p>Los datos vienen del World Factbook de la CIA (dominio público), en su copia abierta <a href="https://github.com/factbook/factbook.json">factbook.json</a>; la capital, los idiomas, las religiones y los rasgos culturales (símbolos, colores, himno y patrimonio mundial) van traducidos por el proyecto; la síntesis histórica y la descripción de la bandera se traducen por regiones (ya están las de América); las demás, y los nombres de los sitios del Patrimonio, siguen en inglés como en el original. La síntesis histórica es la del Factbook, publicación del gobierno de los Estados Unidos: sus juicios y su selección de hechos son los de la fuente, no del proyecto. En el <a href="../../#moderno">mapa interactivo</a> la tabla se filtra por año y se conecta con el mapa.</p><p>%s</p>%s</article>' % (
            E(_pdesc), ' · '.join('<a href="#%s">%s</a>' % (p['id'], E(p['nombre'])) for p in PAD['paises']), _pl),
        [articulo('Los países del mundo moderno', _pdesc, 'moderno/paises/')], [('El mundo moderno', 'moderno/'), ('Los países', 'moderno/paises/')], '0.5', abrir=('#moderno', 'Abrir el mapa interactivo'))
 

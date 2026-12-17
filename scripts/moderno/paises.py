@@ -35,6 +35,8 @@ def traducir(x):
     if x['himno']: x['himno'].update(titulo=t.get('himno_titulo', x['himno']['titulo']), historia=t.get('himno_historia', x['himno']['historia']))
     if x['patrimonio'] and 'patrimonio' in t: x['patrimonio']['total'] = t['patrimonio']
     x['traducido'] = ['idiomas', 'religiones', 'rasgos']
+    for k in ('historia', 'bandera'):
+        if k in t: x[k] = t[k]; x['traducido'].append(k)
 
 INDE = {x['id'][3:]: x for x in json.load(open(os.path.join(RAIZ, 'datos', 'moderno', 'independencias.json'), encoding='utf-8'))['elementos']}
 
@@ -76,7 +78,7 @@ def main(src):
         if ie: x['independencia'] = {'id': ie['id'], 'desde': ie['desde'], 'nombre': ie['nombre'], 'propia': ie['nombre'].startswith('Independencia')}
         out.append(x)
     out.sort(key=lambda x: x['nombre'])
-    D = {'nota': 'Países soberanos (y algunos Estados en libre asociación) con datos del CIA World Factbook, en su copia abierta factbook.json (CC0; los textos del Factbook son de dominio público). Idiomas, religiones, símbolos, colores, himno y número de sitios del Patrimonio Mundial van traducidos al español por el proyecto (datos/moderno/paises-es.json); los autores del himno y los nombres de los sitios del Patrimonio, tal como los da la fuente. La bandera y la síntesis histórica siguen en inglés, como en el original: se traducen por regiones en versiones posteriores. Generado por scripts/moderno/paises.py; no se edita a mano.',
+    D = {'nota': 'Países soberanos (y algunos Estados en libre asociación) con datos del CIA World Factbook, en su copia abierta factbook.json (CC0; los textos del Factbook son de dominio público). Idiomas, religiones, símbolos, colores, himno y número de sitios del Patrimonio Mundial van traducidos al español por el proyecto (datos/moderno/paises-es.json); los autores del himno y los nombres de los sitios del Patrimonio, tal como los da la fuente. La bandera y la síntesis histórica se traducen por regiones (el campo «traducido» dice cuáles lo están); las que faltan siguen en inglés, como en el original. La síntesis histórica es la del Factbook, publicación del gobierno de los Estados Unidos: sus juicios son los de la fuente. Generado por scripts/moderno/paises.py; no se edita a mano.',
          'fuente': {'commit': commit[0] if commit else '', 'fecha_commit': commit[1] if len(commit) > 1 else ''}, 'paises': out}
     open(os.path.join(RAIZ, 'datos', 'moderno', 'paises.json'), 'w', encoding='utf-8').write(json.dumps(D, ensure_ascii=False, indent=1) + '\n')
     print('países: %d (%d con independencia o fecha nacional enlazada)' % (len(out), sum(1 for x in out if 'independencia' in x)))

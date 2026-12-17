@@ -1,5 +1,12 @@
 # Registro de cambios
 
+## v0.9.12 · 2026-12-17 · La historia y la bandera de los países de América, en español
+
+- La síntesis histórica y la descripción de la bandera de los 35 países de América (Norteamérica, Centroamérica y el Caribe, Sudamérica) pasan al español en `datos/moderno/paises-es.json`; `paises.json` marca en el campo «traducido» qué textos lo están, y la ficha y la página de cada país dejan de marcarlos como inglés.
+- La ficha y la página de países advierten de que la síntesis histórica es la del Factbook, publicación del gobierno de los Estados Unidos: sus juicios y su selección de hechos son los de la fuente, no del proyecto. Se traduce con fidelidad, sin suavizar ni añadir.
+- Los apellidos, que el Factbook escribe en mayúsculas, se escriben con mayúscula inicial y con las tildes del español.
+- Plan para las versiones siguientes: Europa; Oriente Próximo, Asia central y Asia del sur; Asia oriental y Oceanía; África.
+
 ## v0.9.11 · 2026-12-17 · La tabla de países en español; más Estados desaparecidos y No Alineados
 
 - La tabla de países de «El mundo moderno» pasa al español en la capital, los idiomas, las religiones y la población (formato español), traducidas a mano del World Factbook en el archivo nuevo `datos/moderno/paises-es.json`, que `scripts/moderno/paises.py` aplica al generar `paises.json`. Las notas del proyecto señalan erratas o cifras que no cuadran en la fuente (Panamá repite las cifras de Honduras; Líbano y Vanuatu suman más de 100; Arabia Saudí; la República Democrática del Congo).
