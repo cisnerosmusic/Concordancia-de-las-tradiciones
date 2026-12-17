@@ -16,7 +16,11 @@ Lista de `{desde, hasta, nombre}` con años enteros, contiguas: son las etapas q
 
 ## `bandos`
 
-Lista de conflictos con `{id, nombre, desde, hasta, colonias, nota, fuentes, lados}`. Cada lado es `{nombre, color, miembros}` y cada miembro `{pais, nombres, desde, hasta?, nota?}`: `nombres` son los nombres que usa el mapa de fronteras para ese país en los distintos años. Si `colonias` es verdadero, las colonias y dependencias de un miembro se colorean con su bando en tono claro.
+Lista de conflictos con `{id, nombre, desde, hasta, colonias, nota, fuentes, lados}`. Cada lado es `{nombre, color, miembros}` y cada miembro `{pais, nombres, desde, hasta?, nota?}`: `nombres` son los nombres que usa el mapa de fronteras para ese país en los distintos años. Si `colonias` es verdadero, las colonias y dependencias de un miembro se colorean con su bando en tono claro. Cuando un país está en dos lados a la vez, gana el que va después en la lista (por eso los No Alineados van primero en la Guerra Fría) y el mapa lo dice con «también».
+
+## `estados`
+
+Estados desaparecidos desde 1760: `{id, nombre, desde, hasta, antes_de_1760?, lugar, mapa, sucesores, certeza, nota, fuentes}`. `mapa` son los nombres con que los dibujan los mapas de fronteras; `sucesores`, los códigos de la tabla de países que ocupan hoy su territorio. La tabla del mapa los muestra (con ⌛) en los años en que existieron; un clic en su territorio del mapa abre su ficha.
 
 ## `elementos`
 

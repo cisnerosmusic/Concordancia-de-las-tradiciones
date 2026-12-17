@@ -89,6 +89,23 @@ def validar(D, raiz=RAIZ):
                 if m.get('hasta') and not RE_FECHA.match(m['hasta']): e('bando %s: «hasta» no válido en %s' % (bi, m['pais']))
         for k, v in b.items():
             if isinstance(v, str) and (', y ' in v or '\u2014' in v): e('bando %s: «%s» usa «, y» o raya' % (bi, k))
+    PAI = set()
+    pp = os.path.join(raiz, 'datos', 'moderno', 'paises.json')
+    if os.path.exists(pp): PAI = {x['id'] for x in json.load(open(pp, encoding='utf-8'))['paises']}
+    for x in D.get('estados', []):
+        i = x.get('id', '?')
+        for k in ('nombre', 'nota', 'fuentes', 'lugar'):
+            if not x.get(k): e('estado %s: falta «%s»' % (i, k))
+        for k in ('desde', 'hasta'):
+            if not (isinstance(x.get(k), str) and RE_FECHA.match(x[k])): e('estado %s: «%s» no válido' % (i, k))
+        if x.get('certeza') not in CERTEZA: e('estado %s: certeza no válida' % i)
+        for f in x.get('fuentes', []):
+            if f not in fu: e('estado %s: la fuente %s no existe' % (i, f))
+            usadas.add(f)
+        for c in x.get('sucesores', []):
+            if PAI and c not in PAI: e('estado %s: el sucesor %s no está en la tabla de países' % (i, c))
+        for k, v in x.items():
+            if isinstance(v, str) and (', y ' in v or '\u2014' in v): e('estado %s: «%s» usa «, y» o raya' % (i, k))
     for f in fu:
         if f not in usadas: e('fuente %s: no la usa ningún elemento' % f)
     fx = os.path.join(raiz, 'datos', 'moderno', 'fronteras', 'indice.json')

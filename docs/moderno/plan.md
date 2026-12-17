@@ -1,6 +1,6 @@
 # El mundo moderno: plan del capítulo (serie 0.9)
 
-Versión 0.9.7 · 17 de diciembre de 2026
+Versión 0.9.8 · 17 de diciembre de 2026
 
 ## Por qué un capítulo propio
 
@@ -41,7 +41,8 @@ De fondo, las fronteras aproximadas de cada época, de historical-basemaps (GPL-
 ## Pedidos del autor para después (17 de diciembre de 2026)
 
 - Marcar como hito la independencia de cada país (hecho en la 0.9.6, desde el World Factbook).
-- Una tabla de países (bandera, idiomas, síntesis histórica, rasgos culturales, religiones y otros datos) conectada con el mapa, con la misma línea del tiempo de 1760 a 2026, para que las dos herramientas se respondan (hecho en la 0.9.7 con el World Factbook; falta traducir sus textos, añadir rasgos culturales y los Estados desaparecidos).
+- Una tabla de países (bandera, idiomas, síntesis histórica, rasgos culturales, religiones y otros datos) conectada con el mapa, con la misma línea del tiempo de 1760 a 2026, para que las dos herramientas se respondan (hecho en la 0.9.7 con el World Factbook; falta traducir sus textos y añadir rasgos culturales; los Estados desaparecidos entran en la 0.9.8).
+- En la Guerra Fría, distinguir a los no alineados y, entre ellos, a los que tenían una tendencia (hecho en la 0.9.8: fundadores de Belgrado, OTASE, Pacto de Bagdad y Comecon).
 
 ## Reglas
 

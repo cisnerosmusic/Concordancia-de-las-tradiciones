@@ -933,6 +933,147 @@
    "licencia": "dominio público (gobierno de los Estados Unidos); la copia JSON es CC0",
    "consulta": "2026-12-17",
    "localizador": "el Factbook dejó de publicarse en 2026; la copia abierta conserva su última versión"
+  },
+  {
+   "id": "loc-urss",
+   "autoria": "Biblioteca del Congreso (Estados Unidos), blog In Custodia Legis",
+   "titulo": "Treaty on the Creation of the Soviet Union: Signed, Sealed, and Delivered?",
+   "anio": 2013,
+   "enlace": "https://blogs.loc.gov/law/2013/01/treaty-on-the-creation-of-the-soviet-union-signed-sealed-and-delivered/",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-gran-colombia",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Gran Colombia",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Gran_Colombia",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "enc-gran-colombia",
+   "autoria": "Encyclopedia.com (Encyclopedia of Latin American History and Culture)",
+   "titulo": "Gran Colombia",
+   "anio": {
+    "desconocido": "s. f."
+   },
+   "enlace": "https://encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/gran-colombia",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-centroamerica",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Federal Republic of Central America",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://www.wikipedia.org/wiki/Federal_Republic_of_Central_America",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-belgrado-1961",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "1st Summit of the Non-Aligned Movement",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/1st_Summit_of_the_Non-Aligned_Movement",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "nam-historia",
+   "autoria": "Movimiento de Países No Alineados (presidencia de Uganda)",
+   "titulo": "History",
+   "anio": {
+    "desconocido": "s. f."
+   },
+   "enlace": "https://nam.go.ug/history",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "gs-nam",
+   "autoria": "GlobalSecurity.org",
+   "titulo": "Non-Aligned Movement",
+   "anio": {
+    "desconocido": "s. f."
+   },
+   "enlace": "https://www.globalsecurity.org/military/world/int/nam.htm",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "oh-seato",
+   "autoria": "Office of the Historian, Departamento de Estado (Estados Unidos)",
+   "titulo": "Southeast Asia Treaty Organization (SEATO), 1954",
+   "anio": {
+    "desconocido": "s. f."
+   },
+   "enlace": "https://history.state.gov/milestones/1953-1960/seato",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-seato",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Southeast Asia Treaty Organization",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Southeast_Asia_Treaty_Organization",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "oh-cento",
+   "autoria": "Office of the Historian, Departamento de Estado (Estados Unidos), copia archivada",
+   "titulo": "The Baghdad Pact (1955) and the Central Treaty Organization (CENTO)",
+   "anio": {
+    "desconocido": "s. f."
+   },
+   "enlace": "https://webarchive.library.unt.edu/web/20130221102154/http://history.state.gov/milestones/1953-1960/CENTO",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "enc-bagdad",
+   "autoria": "Encyclopedia.com",
+   "titulo": "Baghdad Pact",
+   "anio": {
+    "desconocido": "s. f."
+   },
+   "enlace": "https://encyclopedia.com/politics/dictionaries-thesauruses-pictures-and-press-releases/baghdad-pact",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "uia-comecon",
+   "autoria": "Union of International Associations",
+   "titulo": "Council for Mutual Economic Assistance (CMEA)",
+   "anio": {
+    "desconocido": "s. f."
+   },
+   "enlace": "https://uia.org/s/or/en/1100010694",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "upn-comecon",
+   "autoria": "Ústav pamäti národa (Eslovaquia)",
+   "titulo": "Council for Mutual Economic Assistance (1949–1991)",
+   "anio": {
+    "desconocido": "s. f."
+   },
+   "enlace": "https://www.upn.gov.sk/data/files/upn_letak_os_RVHP_EN_verzia.pdf",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
   }
  ],
  "elementos": [
@@ -3434,10 +3575,207 @@
    "fuentes": [
     "nato-miembros",
     "nato-tratado",
-    "oh-varsovia"
+    "oh-varsovia",
+    "wp-belgrado-1961",
+    "nam-historia",
+    "gs-nam",
+    "oh-seato",
+    "wp-seato",
+    "oh-cento",
+    "enc-bagdad",
+    "uia-comecon",
+    "upn-comecon"
    ],
-   "nota": "Solo los dos bloques militares de Europa y América del Norte. Las colonias no se colorean: el tratado de la OTAN no cubre todos los territorios de ultramar de sus miembros. Muchos países fueron no alineados o cambiaron de alianza.",
+   "nota": "Los dos bloques militares, sus otras alianzas (la OTASE, el Pacto de Bagdad y el Comecon) y los 25 fundadores del Movimiento de Países No Alineados (Belgrado, 1961), que después creció hasta más de cien miembros. Un país en dos grupos se pinta con el más comprometido y la leyenda lo dice: Cuba, no alineada desde 1961, entra en el Comecon en 1972. Las colonias no se colorean. Faltan los tratados bilaterales (Japón, Corea del Sur, Taiwán) y los miembros posteriores de los No Alineados.",
    "lados": [
+    {
+     "nombre": "No alineados (fundadores, 1961)",
+     "color": "#5FA55A",
+     "miembros": [
+      {
+       "pais": "Afganistán",
+       "nombres": [
+        "Afghanistan"
+       ],
+       "desde": "1961-09-01"
+      },
+      {
+       "pais": "Argelia",
+       "nombres": [
+        "Algeria"
+       ],
+       "desde": "1962-07-05",
+       "hasta": "1991-12-25",
+       "nota": "Participó en Belgrado con su gobierno provisional, antes de la independencia de julio de 1962."
+      },
+      {
+       "pais": "Birmania",
+       "nombres": [
+        "Burma"
+       ],
+       "desde": "1961-09-01"
+      },
+      {
+       "pais": "Camboya",
+       "nombres": [
+        "Cambodia"
+       ],
+       "desde": "1961-09-01"
+      },
+      {
+       "pais": "Ceilán (Sri Lanka)",
+       "nombres": [
+        "Sri Lanka",
+        "Ceylon"
+       ],
+       "desde": "1961-09-01"
+      },
+      {
+       "pais": "Congo (Léopoldville)",
+       "nombres": [
+        "Zaire"
+       ],
+       "desde": "1961-09-01"
+      },
+      {
+       "pais": "Cuba",
+       "nombres": [
+        "Cuba"
+       ],
+       "desde": "1961-09-01",
+       "nota": "Fundadora de los No Alineados y, desde 1972, miembro del Comecon: no alineada con tendencia soviética."
+      },
+      {
+       "pais": "Chipre",
+       "nombres": [
+        "Cyprus"
+       ],
+       "desde": "1961-09-01"
+      },
+      {
+       "pais": "Etiopía",
+       "nombres": [
+        "Ethiopia"
+       ],
+       "desde": "1961-09-01"
+      },
+      {
+       "pais": "Ghana",
+       "nombres": [
+        "Ghana"
+       ],
+       "desde": "1961-09-01"
+      },
+      {
+       "pais": "Guinea",
+       "nombres": [
+        "Guinea"
+       ],
+       "desde": "1961-09-01"
+      },
+      {
+       "pais": "India",
+       "nombres": [
+        "India"
+       ],
+       "desde": "1961-09-01"
+      },
+      {
+       "pais": "Indonesia",
+       "nombres": [
+        "Indonesia"
+       ],
+       "desde": "1961-09-01"
+      },
+      {
+       "pais": "Irak",
+       "nombres": [
+        "Iraq"
+       ],
+       "desde": "1961-09-01",
+       "nota": "Miembro del Pacto de Bagdad hasta 1959; después, no alineado."
+      },
+      {
+       "pais": "Líbano",
+       "nombres": [
+        "Lebanon"
+       ],
+       "desde": "1961-09-01"
+      },
+      {
+       "pais": "Malí",
+       "nombres": [
+        "Mali"
+       ],
+       "desde": "1961-09-01"
+      },
+      {
+       "pais": "Marruecos",
+       "nombres": [
+        "Morocco"
+       ],
+       "desde": "1961-09-01"
+      },
+      {
+       "pais": "Nepal",
+       "nombres": [
+        "Nepal"
+       ],
+       "desde": "1961-09-01"
+      },
+      {
+       "pais": "Arabia Saudí",
+       "nombres": [
+        "Saudi Arabia"
+       ],
+       "desde": "1961-09-01"
+      },
+      {
+       "pais": "Somalia",
+       "nombres": [
+        "Somalia"
+       ],
+       "desde": "1961-09-01"
+      },
+      {
+       "pais": "Sudán",
+       "nombres": [
+        "Sudan"
+       ],
+       "desde": "1961-09-01"
+      },
+      {
+       "pais": "Túnez",
+       "nombres": [
+        "Tunisia"
+       ],
+       "desde": "1961-09-01"
+      },
+      {
+       "pais": "República Árabe Unida (Egipto)",
+       "nombres": [
+        "Egypt",
+        "United Arab Republic"
+       ],
+       "desde": "1961-09-01"
+      },
+      {
+       "pais": "Yemen",
+       "nombres": [
+        "Yemen"
+       ],
+       "desde": "1961-09-01"
+      },
+      {
+       "pais": "Yugoslavia",
+       "nombres": [
+        "Yugoslavia"
+       ],
+       "desde": "1961-09-01",
+       "nota": "Estado comunista que rompió con la esfera soviética en 1948; anfitriona de la cumbre fundadora."
+      }
+     ]
+    },
     {
      "nombre": "OTAN",
      "color": "#4F7CAC",
@@ -3562,6 +3900,75 @@
      ]
     },
     {
+     "nombre": "Otros aliados de Occidente (OTASE y Pacto de Bagdad)",
+     "color": "#9EC1E3",
+     "miembros": [
+      {
+       "pais": "Australia",
+       "nombres": [
+        "Australia"
+       ],
+       "desde": "1954-09-08",
+       "hasta": "1977-06-30",
+       "nota": "OTASE (SEATO)."
+      },
+      {
+       "pais": "Nueva Zelanda",
+       "nombres": [
+        "New Zealand"
+       ],
+       "desde": "1954-09-08",
+       "hasta": "1977-06-30",
+       "nota": "OTASE (SEATO)."
+      },
+      {
+       "pais": "Filipinas",
+       "nombres": [
+        "Philippines"
+       ],
+       "desde": "1954-09-08",
+       "hasta": "1977-06-30",
+       "nota": "OTASE (SEATO)."
+      },
+      {
+       "pais": "Tailandia",
+       "nombres": [
+        "Thailand"
+       ],
+       "desde": "1954-09-08",
+       "hasta": "1977-06-30",
+       "nota": "OTASE (SEATO)."
+      },
+      {
+       "pais": "Pakistán",
+       "nombres": [
+        "Pakistan"
+       ],
+       "desde": "1954-09-08",
+       "hasta": "1979-03",
+       "nota": "OTASE (SEATO) y Pacto de Bagdad (CENTO)."
+      },
+      {
+       "pais": "Irán",
+       "nombres": [
+        "Iran"
+       ],
+       "desde": "1955-11",
+       "hasta": "1979-03",
+       "nota": "Pacto de Bagdad (CENTO); lo abandona tras la revolución de 1979."
+      },
+      {
+       "pais": "Irak",
+       "nombres": [
+        "Iraq"
+       ],
+       "desde": "1955-02-24",
+       "hasta": "1959-03",
+       "nota": "Pacto de Bagdad, hasta su retirada en 1959."
+      }
+     ]
+    },
+    {
      "nombre": "Pacto de Varsovia",
      "color": "#B5524B",
      "miembros": [
@@ -3633,7 +4040,386 @@
        "nota": "Se retira en 1968."
       }
      ]
+    },
+    {
+     "nombre": "Órbita soviética fuera del Pacto (Comecon)",
+     "color": "#E39B91",
+     "miembros": [
+      {
+       "pais": "Mongolia",
+       "nombres": [
+        "Mongolia"
+       ],
+       "desde": "1962-06",
+       "hasta": "1991-06"
+      },
+      {
+       "pais": "Cuba",
+       "nombres": [
+        "Cuba"
+       ],
+       "desde": "1972-07-12",
+       "hasta": "1991-06",
+       "nota": "También fundadora de los No Alineados."
+      },
+      {
+       "pais": "Vietnam",
+       "nombres": [
+        "Vietnam"
+       ],
+       "desde": "1978-06",
+       "hasta": "1991-06"
+      }
+     ]
     }
+   ]
+  }
+ ],
+ "estados": [
+  {
+   "id": "rusi",
+   "nombre": "Imperio ruso",
+   "desde": "1760",
+   "hasta": "1917",
+   "lugar": [
+    30.32,
+    59.94
+   ],
+   "mapa": [
+    "Russian Empire"
+   ],
+   "sucesores": [
+    "rs"
+   ],
+   "certeza": "h",
+   "nota": "Con Pedro I (1682–1725) el país pasa a llamarse Imperio ruso y llega al Báltico; en el siglo XIX se extiende por Europa y Asia. Cae con la revolución de 1917. Capital en San Petersburgo.",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "antes_de_1760": true
+  },
+  {
+   "id": "otom",
+   "nombre": "Imperio otomano",
+   "desde": "1760",
+   "hasta": "1923",
+   "lugar": [
+    28.98,
+    41.01
+   ],
+   "mapa": [
+    "Ottoman Empire",
+    "Ottoman Sultanate"
+   ],
+   "sucesores": [
+    "tu"
+   ],
+   "certeza": "h",
+   "nota": "Existía desde mucho antes de 1760. De sus restos nace en 1923 la Turquía moderna. Capital en Constantinopla (Estambul).",
+   "fuentes": [
+    "cia-factbook",
+    "wp-potencias-centrales"
+   ],
+   "antes_de_1760": true
+  },
+  {
+   "id": "auhu",
+   "nombre": "Austria-Hungría",
+   "desde": "1867-03-30",
+   "hasta": "1918",
+   "lugar": [
+    16.37,
+    48.21
+   ],
+   "mapa": [
+    "Austria Hungary",
+    "Austro-Hungarian Empire"
+   ],
+   "sucesores": [
+    "au",
+    "hu",
+    "ez",
+    "lo"
+   ],
+   "certeza": "h",
+   "nota": "Monarquía dual desde 1867; derrotada en la Primera Guerra Mundial, se deshace en 1918: Austria queda reducida a una pequeña república y checos y eslovacos forman Checoslovaquia.",
+   "fuentes": [
+    "cia-factbook"
+   ]
+  },
+  {
+   "id": "gcol",
+   "nombre": "Gran Colombia",
+   "desde": "1819-12",
+   "hasta": "1831",
+   "lugar": [
+    -74.07,
+    4.71
+   ],
+   "mapa": [],
+   "sucesores": [
+    "co",
+    "ve",
+    "ec",
+    "pm"
+   ],
+   "certeza": "d",
+   "nota": "La República de Colombia (hoy llamada Gran Colombia) se proclama en el Congreso de Angostura en 1819 y une la Nueva Granada, Venezuela y Quito. Se disuelve entre 1830 y 1831 en Venezuela, Ecuador y la Nueva Granada (de la que más tarde se separa Panamá).",
+   "fuentes": [
+    "wp-gran-colombia",
+    "enc-gran-colombia",
+    "cia-factbook"
+   ]
+  },
+  {
+   "id": "fca",
+   "nombre": "Provincias Unidas del Centro de América",
+   "desde": "1823-07-01",
+   "hasta": "1841",
+   "lugar": [
+    -90.53,
+    14.63
+   ],
+   "mapa": [],
+   "sucesores": [
+    "gt",
+    "es",
+    "ho",
+    "nu",
+    "cs"
+   ],
+   "certeza": "d",
+   "nota": "Federación de Costa Rica, El Salvador, Guatemala, Honduras y Nicaragua tras separarse del Imperio mexicano. Se disuelve en 1839, aunque El Salvador no declara su independencia hasta 1841.",
+   "fuentes": [
+    "wp-centroamerica"
+   ]
+  },
+  {
+   "id": "urss",
+   "nombre": "Unión Soviética",
+   "desde": "1922-12-30",
+   "hasta": "1991-12",
+   "lugar": [
+    37.62,
+    55.75
+   ],
+   "mapa": [
+    "USSR"
+   ],
+   "sucesores": [
+    "rs",
+    "up",
+    "bo",
+    "kz",
+    "uz",
+    "tx",
+    "kg",
+    "ti",
+    "aj",
+    "am",
+    "gg",
+    "md",
+    "lh",
+    "lg",
+    "en"
+   ],
+   "certeza": "h",
+   "nota": "La Unión de Repúblicas Socialistas Soviéticas nace el 30 de diciembre de 1922 de la unión de Rusia, Ucrania, Bielorrusia y Transcaucasia. Rival principal de los Estados Unidos en la Guerra Fría, se disuelve en diciembre de 1991 en Rusia y otros catorce Estados independientes.",
+   "fuentes": [
+    "loc-urss",
+    "cia-factbook",
+    "tah-urss"
+   ]
+  },
+  {
+   "id": "yugo",
+   "nombre": "Yugoslavia",
+   "desde": "1918",
+   "hasta": "1992",
+   "lugar": [
+    20.46,
+    44.82
+   ],
+   "mapa": [
+    "Yugoslavia"
+   ],
+   "sucesores": [
+    "si",
+    "hr",
+    "bk",
+    "mk",
+    "ri",
+    "mj",
+    "kv"
+   ],
+   "certeza": "h",
+   "nota": "Croatas, serbios y eslovenos forman en 1918 un reino que desde 1929 se llama Yugoslavia. Desde 1945, República Federativa Socialista de Yugoslavia, con Tito al frente; fundadora de los No Alineados. Se rompe con violencia a partir de 1991.",
+   "fuentes": [
+    "cia-factbook",
+    "gs-nam"
+   ]
+  },
+  {
+   "id": "fryu",
+   "nombre": "República Federal de Yugoslavia (Serbia y Montenegro)",
+   "desde": "1992",
+   "hasta": "2006",
+   "lugar": [
+    20.46,
+    44.82
+   ],
+   "mapa": [],
+   "sucesores": [
+    "ri",
+    "mj",
+    "kv"
+   ],
+   "certeza": "h",
+   "nota": "Serbia y Montenegro forman en 1992 la República Federal de Yugoslavia, que en 2003 pasa a llamarse Serbia y Montenegro. En 2006 Montenegro se independiza.",
+   "fuentes": [
+    "cia-factbook"
+   ]
+  },
+  {
+   "id": "chec",
+   "nombre": "Checoslovaquia",
+   "desde": "1918",
+   "hasta": "1992-12-31",
+   "lugar": [
+    14.42,
+    50.09
+   ],
+   "mapa": [
+    "Czechoslovakia"
+   ],
+   "sucesores": [
+    "ez",
+    "lo"
+   ],
+   "certeza": "h",
+   "nota": "Nace al final de la Primera Guerra Mundial de checos y eslovacos del antiguo Imperio austrohúngaro. Desde el golpe comunista de 1948, en la esfera soviética. El 1 de enero de 1993 se separa sin violencia («divorcio de terciopelo») en la República Checa y Eslovaquia.",
+   "fuentes": [
+    "cia-factbook"
+   ]
+  },
+  {
+   "id": "rfa",
+   "nombre": "Alemania Occidental (República Federal de Alemania)",
+   "desde": "1949",
+   "hasta": "1990",
+   "lugar": [
+    7.1,
+    50.73
+   ],
+   "mapa": [
+    "West Germany"
+   ],
+   "sucesores": [
+    "gm"
+   ],
+   "certeza": "h",
+   "nota": "Uno de los dos Estados alemanes formados en 1949. En 1990 se reunifica con la República Democrática Alemana; la Alemania de hoy es su continuación. Capital en Bonn.",
+   "fuentes": [
+    "cia-factbook"
+   ]
+  },
+  {
+   "id": "rda",
+   "nombre": "Alemania Oriental (República Democrática Alemana)",
+   "desde": "1949",
+   "hasta": "1990",
+   "lugar": [
+    13.4,
+    52.52
+   ],
+   "mapa": [
+    "East Germany"
+   ],
+   "sucesores": [
+    "gm"
+   ],
+   "certeza": "h",
+   "nota": "El Estado alemán del este, formado en 1949 en la zona de ocupación soviética; miembro del Pacto de Varsovia. Desaparece con la reunificación de 1990. Capital en Berlín Oriental.",
+   "fuentes": [
+    "cia-factbook",
+    "oh-varsovia"
+   ]
+  },
+  {
+   "id": "vsur",
+   "nombre": "Vietnam del Sur",
+   "desde": "1955",
+   "hasta": "1975-04-30",
+   "lugar": [
+    106.7,
+    10.78
+   ],
+   "mapa": [],
+   "sucesores": [
+    "vm"
+   ],
+   "certeza": "h",
+   "nota": "Los acuerdos de Ginebra de 1954 dividen Vietnam en un norte comunista y un sur anticomunista. La guerra de 1955 a 1975 termina con la caída de Saigón y la unificación bajo el norte.",
+   "fuentes": [
+    "cia-factbook",
+    "dos-saigon"
+   ]
+  },
+  {
+   "id": "ynor",
+   "nombre": "Yemen del Norte",
+   "desde": "1918",
+   "hasta": "1990",
+   "lugar": [
+    44.21,
+    15.35
+   ],
+   "mapa": [],
+   "sucesores": [
+    "ym"
+   ],
+   "certeza": "h",
+   "nota": "El Reino de Yemen se independiza del Imperio otomano en 1918; desde 1962, República Árabe del Yemen. Se une en 1990 con Yemen del Sur.",
+   "fuentes": [
+    "cia-factbook"
+   ]
+  },
+  {
+   "id": "ysur",
+   "nombre": "Yemen del Sur",
+   "desde": "1967",
+   "hasta": "1990",
+   "lugar": [
+    45.03,
+    12.79
+   ],
+   "mapa": [],
+   "sucesores": [
+    "ym"
+   ],
+   "certeza": "h",
+   "nota": "Los británicos se retiran en 1967 de Adén y su protectorado, que se convierten en la República Popular del Yemen del Sur. Se une en 1990 con Yemen del Norte.",
+   "fuentes": [
+    "cia-factbook"
+   ]
+  },
+  {
+   "id": "rhod",
+   "nombre": "Rodesia",
+   "desde": "1965",
+   "hasta": "1980",
+   "lugar": [
+    31.05,
+    -17.83
+   ],
+   "mapa": [],
+   "sucesores": [
+    "zi"
+   ],
+   "certeza": "d",
+   "nota": "El gobierno de la minoría blanca de Ian Smith declara la independencia de la colonia de Rodesia del Sur en 1965, sin reconocimiento del Reino Unido. Tras una insurrección y elecciones birraciales en 1979, el país se independiza como Zimbabue en 1980.",
+   "fuentes": [
+    "cia-factbook"
    ]
   }
  ]

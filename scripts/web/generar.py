@@ -782,7 +782,13 @@ for p in PAD['paises']:
     t = (E(ind['nombre']) + ': ' + E(fecha_es(ind['desde'])) + ('. <a href="%s">Ver en el mapa</a>' % url_moderno(ind['id'], '../../') if ind['id'] in MODI else '') + '.') if ind else 'Independiente desde antes de 1760.'
     _pl += ('<section id="%s"><h2>%s %s</h2><p>%s</p><dl class="ddl"><dt>Capital</dt><dd>%s</dd><dt>Población</dt><dd lang="en">%s</dd><dt>Idiomas</dt><dd lang="en">%s</dd><dt>Religiones</dt><dd lang="en">%s</dd>'
             '<dt>Bandera</dt><dd lang="en">%s</dd><dt>Historia</dt><dd lang="en">%s</dd></dl></section>') % (p['id'], _flag(p['iso2']), E(p['nombre']), t, E(p['capital']), E(p['poblacion']), E(p['idiomas']), E(p['religiones']), E(p['bandera']), E(p['historia']))
-_pdesc = 'Los %d países del mundo moderno: capital, idiomas, religiones, población, bandera, síntesis histórica e independencia, con datos del World Factbook de la CIA.' % len(PAD['paises'])
+_PN = {p['id']: p['nombre'] for p in PAD['paises']}
+_pl += '<h2 id="desaparecidos">Estados desaparecidos</h2><p>Estados que existieron entre 1760 y hoy y ya no existen, con los países actuales que ocupan su territorio.</p>'
+for x in MODD.get('estados', []):
+    _pl += ('<section id="x-%s"><h3>⌛ %s</h3><p><b>%s – %s</b>%s</p><p>%s</p><p>Estados de hoy en su territorio: %s.</p><p class="nota">Fuentes: %s.</p></section>') % (
+        x['id'], E(x['nombre']), 'antes de 1760' if x.get('antes_de_1760') else E(fecha_es(x['desde'])), E(fecha_es(x['hasta'])), ' (fechas discutidas)' if x['certeza'] == 'd' else '', E(x['nota']),
+        ', '.join('<a href="#%s">%s</a>' % (c, E(_PN[c])) for c in x['sucesores'] if c in _PN) or 'no consta', mfu_corta(x['fuentes']))
+_pdesc = 'Los %d países del mundo moderno (capital, idiomas, religiones, población, bandera, síntesis histórica e independencia, con datos del World Factbook de la CIA) y %d Estados desaparecidos desde 1760.' % (len(PAD['paises']), len(MODD.get('estados', [])))
 pagina('moderno/paises/', 'Los países del mundo moderno', _pdesc,
        '<article><p class="kick">El mundo moderno · tabla de países</p><h1>Los países</h1><p class="resp">%s</p><p>Los datos vienen del World Factbook de la CIA (dominio público), en su copia abierta <a href="https://github.com/factbook/factbook.json">factbook.json</a>; por ahora se muestran en inglés, como en el original, salvo el nombre del país y su independencia. En el <a href="../../#moderno">mapa interactivo</a> la tabla se filtra por año y se conecta con el mapa.</p><p>%s</p>%s</article>' % (
            E(_pdesc), ' · '.join('<a href="#%s">%s</a>' % (p['id'], E(p['nombre'])) for p in PAD['paises']), _pl),
@@ -1059,6 +1065,8 @@ for l in LCAT['lenguas']:
 for x in sorted(ESCI):
     r = ESCI[x]
     doc('l', r['nombre'], 'El mundo en lenguajes · escritura · %s' % TIPO_ESC[r['tipo']], r.get('nota', ''), [LI[i]['nombre'] for i in LEN_DE_ESC.get(x, [])], 'lenguas/escrituras/#' + x)
+for x in MODD.get('estados', []):
+    doc('t', x['nombre'], 'El mundo moderno · Estado desaparecido', x['nota'], [], 'moderno/paises/#x-' + x['id'])
 for p in PAD['paises']:
     doc('t', p['nombre'], 'El mundo moderno · país', (p['en'] + '. ' + p['historia'])[:300], [p['en'], p['capital']], 'moderno/paises/#' + p['id'])
 for x in MODD['elementos']:

@@ -1,5 +1,12 @@
 # Registro de cambios
 
+## v0.9.8 · 2026-12-17 · Estados desaparecidos y países no alineados
+
+- La tabla de países suma quince Estados desaparecidos, marcados con ⌛, en los años en que existieron: el Imperio ruso, el Imperio otomano, Austria-Hungría, la Gran Colombia, las Provincias Unidas del Centro de América, la Unión Soviética, Yugoslavia, la República Federal de Yugoslavia (Serbia y Montenegro), Checoslovaquia, las dos Alemanias, Vietnam del Sur, los dos Yemen y Rodesia. Cada uno con su periodo, su nota, sus fuentes y los países de hoy que ocupan su territorio (enlazados a sus fichas). Un clic en su territorio del mapa abre su ficha. Fechas discutidas marcadas (Gran Colombia, Centroamérica, Rodesia).
+- La Guerra Fría distingue ahora cinco grupos: la OTAN; otros aliados de Occidente (la OTASE y el Pacto de Bagdad); el Pacto de Varsovia; la órbita soviética fuera del Pacto (el Comecon: Mongolia, Cuba y Vietnam); los 25 fundadores del Movimiento de Países No Alineados (Belgrado, 1961). Un país en dos grupos se pinta con el más comprometido y el mapa dice «también»: Cuba, fundadora de los No Alineados, entra en el Comecon en 1972. Notas para Yugoslavia, Irak y Argelia.
+- Fuentes nuevas: Office of the Historian (OTASE, Pacto de Bagdad), Biblioteca del Congreso (creación de la URSS), Union of International Associations y Ústav pamäti národa (Comecon), Movimiento de Países No Alineados, Encyclopedia.com, GlobalSecurity, Wikipedia y el World Factbook.
+- El validador del capítulo comprueba los Estados y que sus sucesores estén en la tabla. La página `moderno/paises/` tiene una sección de Estados desaparecidos y el buscador los encuentra.
+
 ## v0.9.7 · 2026-12-17 · La tabla de países
 
 - Bajo el mapa de «El mundo moderno», una tabla de 197 países con su bandera, capital, independencia (o fecha nacional), idiomas y religiones; se busca, se ordena por nombre, capital o independencia y, con la casilla marcada, muestra solo los países ya independientes en el año del mapa. Al elegir un país se abre su ficha (población, bandera descrita, síntesis histórica) con dos botones: verlo en el mapa e ir al año de su independencia. Al pulsar un país en el mapa político se abre su ficha en la tabla.
