@@ -1,5 +1,12 @@
 # Registro de cambios
 
+## v0.9.19 · 2026-12-17 · El Patrimonio Mundial, de la UNESCO y en español
+
+- Los sitios del Patrimonio Mundial de la tabla de países ya no vienen del World Factbook (una selección, en inglés y sin las inscripciones de 2025 y 2026) sino de la lista de la UNESCO: conjunto de datos abiertos «World Heritage List» (whc001), CC BY-SA 4.0, con datos al 13 de diciembre de 2026. Son 1.273 sitios con su nombre oficial en español, su categoría, su año de inscripción y si están en la Lista del Patrimonio Mundial en Peligro; en cada país, el total y los sitios por orden de inscripción.
+- Nuevo `scripts/moderno/patrimonio.py`, que escribe `datos/moderno/patrimonio.json` (licencia CC BY-SA 4.0, declarada en LICENCIAS.md). Seis sitios que la UNESCO solo nombra en inglés quedan en inglés, marcados; cuatro erratas tipográficas de sus nombres en español (espacios que faltan, «caféen») se corrigen y quedan marcadas, con el original en «es_unesco».
+- Kosovo: la UNESCO inscribe los «Monumentos medievales en Kosovo» a nombre de Serbia; la ficha lo dice. La Ciudad Vieja de Jerusalén, inscrita sin Estado parte, no se asigna a ningún país.
+- Sale de `paises-es.json` la traducción del total del Factbook, con su nota (Arabia Saudí); las notas del proyecto quedan en 54.
+
 ## v0.9.18 · 2026-12-17 · Erratas y hechos que la fuente no recoge; aviso del atlas
 
 - Nueva página `moderno/paises/avisos/`: las 55 notas del proyecto sobre la tabla de países, clasificadas en erratas del World Factbook (24), hechos posteriores que no recoge (28) y aclaraciones (3), cada una con su país y su campo. Las cuatro notas que mezclaban una errata y un hecho posterior (Libia, Gabón, Sudán del Sur, Zimbabue) se separan en dos.

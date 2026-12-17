@@ -747,8 +747,7 @@ pagina('lenguas/escrituras/', 'Las escrituras del mundo: derivación, fechas y l
        [('El mundo en lenguajes', 'lenguas/'), ('Escrituras', 'lenguas/escrituras/')], '0.6', abrir=('#lenguas', 'Ver las escrituras en el mapa del capítulo'))
 
 # ---- El mundo moderno: la página del capítulo ----
-PROXIMAS = ['La tabla de países: los nombres de los sitios del Patrimonio Mundial en español.',
-            'Más guerras y más actualidad: Corea del Norte, Camboya, Biafra, las Malvinas, los Balcanes, el Cáucaso; Asia y América Latina desde 1991.',
+PROXIMAS = ['Más guerras y más actualidad: Corea del Norte, Camboya, Biafra, las Malvinas, los Balcanes, el Cáucaso; Asia y América Latina desde 1991.',
             'Más ciencia, técnica y economía: medicina, química, energía; el patrón oro del siglo XIX, las crisis de deuda y las asiáticas; Asia y América Latina.',
             'Más adelante: las religiones en la época moderna; el resto de los imperios coloniales y de las independencias; los orígenes medievales de fenómenos contemporáneos.']
 _secs = ''; _usadas = set()
@@ -775,6 +774,7 @@ pagina('moderno/', 'El mundo moderno: de la máquina de vapor a hoy', desc, cuer
 
 # ---- la tabla de países del mundo moderno (World Factbook) ----
 PAD = jl('datos/moderno/paises.json')
+PATD = jl('datos/moderno/patrimonio.json')
 def _flag(i): return ''.join(chr(127397 + ord(c)) for c in i) if re.fullmatch(r'[A-Z]{2}', i or '') else ''
 _pl = ''
 for p in PAD['paises']:
@@ -783,7 +783,9 @@ for p in PAD['paises']:
     h = p.get('himno') or {}; pt = p.get('patrimonio') or {}
     rasgos = (('<dt>Símbolos nacionales</dt><dd>%s</dd>' % E(p['simbolos']) if p.get('simbolos') else '') + ('<dt>Colores nacionales</dt><dd>%s</dd>' % E(p['colores']) if p.get('colores') else '')
               + ('<dt>Himno</dt><dd>%s%s%s</dd>' % (E(h['titulo']), ' <small>(letra/música: %s)</small>' % E(h['autores']) if h.get('autores') else '', '. %s.' % E(h['historia'][:1].upper() + h['historia'][1:]) if h.get('historia') else '') if h.get('titulo') else '')
-              + ('<dt>Sitios del Patrimonio Mundial</dt><dd>%s%s</dd>' % (E(pt['total']), '. <span lang="en">%s</span>' % E(pt['sitios']) if pt.get('sitios') else '') if pt.get('total') else ''))
+              + ('<dt>Sitios del Patrimonio Mundial</dt><dd>%s%s%s</dd>' % ('Ninguno' if pt['total'] == '0' else E(pt['total']),
+                 ('. ' + '; '.join(('<span lang="en">%s</span>' if z.get('en') else '%s') % E(z['nombre']) + ' (%d%s)' % (z['anio'], ', en peligro' if z.get('peligro') else '') for z in pt['sitios'])) if pt['sitios'] else '',
+                 '. ' + E(pt['nota']) if pt.get('nota') else '') if pt else ''))
     _pl += ('<section id="%s"><h2>%s %s</h2><p>%s</p><dl class="ddl"><dt>Capital</dt><dd>%s</dd><dt>Población</dt><dd>%s</dd><dt>Idiomas</dt><dd>%s</dd><dt>Religiones</dt><dd>%s</dd>%s'
             '<dt>Bandera</dt><dd%s>%s</dd><dt>Historia</dt><dd%s>%s</dd></dl></section>') % (p['id'], _flag(p['iso2']), E(p['nombre']), t, E(p['capital']), E(p['poblacion']), E(p['idiomas']), E(p['religiones']), rasgos,
             '' if 'bandera' in p.get('traducido', []) else ' lang="en"', E(p['bandera']), '' if 'historia' in p.get('traducido', []) else ' lang="en"', E(p['historia']))
@@ -793,9 +795,9 @@ for x in MODD.get('estados', []):
     _pl += ('<section id="x-%s"><h3>⌛ %s</h3><p><b>%s – %s</b>%s</p><p>%s</p><p>Estados de hoy en su territorio: %s.</p><p class="nota">Fuentes: %s.</p></section>') % (
         x['id'], E(x['nombre']), 'antes de 1760' if x.get('antes_de_1760') else E(fecha_es(x['desde'])), E(fecha_es(x['hasta'])), ' (fechas discutidas)' if x['certeza'] == 'd' else '', E(x['nota']),
         ', '.join('<a href="#%s">%s</a>' % (c, E(_PN[c])) for c in x['sucesores'] if c in _PN) or 'no consta', mfu_corta(x['fuentes']))
-_pdesc = 'Los %d países del mundo moderno (capital, idiomas, religiones, rasgos culturales, población, bandera, síntesis histórica e independencia, con datos del World Factbook de la CIA) y %d Estados desaparecidos desde 1760.' % (len(PAD['paises']), len(MODD.get('estados', [])))
+_pdesc = 'Los %d países del mundo moderno (capital, idiomas, religiones, rasgos culturales, población, bandera, síntesis histórica e independencia, con datos del World Factbook de la CIA, y sus sitios del Patrimonio Mundial según la UNESCO) y %d Estados desaparecidos desde 1760.' % (len(PAD['paises']), len(MODD.get('estados', [])))
 pagina('moderno/paises/', 'Los países del mundo moderno', _pdesc,
-       '<article><p class="kick">El mundo moderno · tabla de países</p><h1>Los países</h1><p class="resp">%s</p><p>Los datos vienen del World Factbook de la CIA (dominio público), en su copia abierta <a href="https://github.com/factbook/factbook.json">factbook.json</a>; la capital, los idiomas, las religiones y los rasgos culturales (símbolos, colores, himno y patrimonio mundial) van traducidos por el proyecto; la síntesis histórica y la descripción de la bandera también, por regiones, de la 0.9.12 a la 0.9.17; los nombres de los sitios del Patrimonio siguen en inglés como en el original. Las erratas de la fuente y los hechos que no recoge se señalan en notas del proyecto, reunidas en <a href="avisos/">erratas y hechos que la fuente no recoge</a>. La síntesis histórica es la del Factbook, publicación del gobierno de los Estados Unidos: sus juicios y su selección de hechos son los de la fuente, no del proyecto. En el <a href="../../#moderno">mapa interactivo</a> la tabla se filtra por año y se conecta con el mapa.</p><p>%s</p>%s</article>' % (
+       ('<article><p class="kick">El mundo moderno · tabla de países</p><h1>Los países</h1><p class="resp">%s</p><p>Los datos vienen del World Factbook de la CIA (dominio público), en su copia abierta <a href="https://github.com/factbook/factbook.json">factbook.json</a>; la capital, los idiomas, las religiones y los rasgos culturales (símbolos, colores e himno) van traducidos por el proyecto; la síntesis histórica y la descripción de la bandera también, por regiones, de la 0.9.12 a la 0.9.17; los sitios del Patrimonio Mundial vienen de la lista de la UNESCO (<a href="https://data.unesco.org/explore/dataset/whc001/">datos abiertos</a>, CC BY-SA 4.0, al ' + E(fecha_es(PATD['fuente']['datos_al'])) + '), con sus nombres oficiales en español, ordenados por año de inscripción; ' + str(sum(1 for z in PATD['sitios'] if not z['es'])) + ' que la UNESCO solo nombra en inglés quedan en inglés, y ' + str(sum(1 for z in PATD['sitios'] if z.get('corregido'))) + ' erratas tipográficas de sus nombres están corregidas y marcadas en los datos. Las erratas del Factbook y los hechos que no recoge se señalan en notas del proyecto, reunidas en <a href="avisos/">erratas y hechos que la fuente no recoge</a>. La síntesis histórica es la del Factbook, publicación del gobierno de los Estados Unidos: sus juicios y su selección de hechos son los de la fuente, no del proyecto. En el <a href="../../#moderno">mapa interactivo</a> la tabla se filtra por año y se conecta con el mapa.</p><p>%s</p>%s</article>') % (
            E(_pdesc), ' · '.join('<a href="#%s">%s</a>' % (p['id'], E(p['nombre'])) for p in PAD['paises']), _pl),
        [articulo('Los países del mundo moderno', _pdesc, 'moderno/paises/')], [('El mundo moderno', 'moderno/'), ('Los países', 'moderno/paises/')], '0.5', abrir=('#moderno', 'Abrir el mapa interactivo'))
 

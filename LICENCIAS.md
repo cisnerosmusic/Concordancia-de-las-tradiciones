@@ -36,6 +36,7 @@ CC BY-SA 4.0 de terceros: uso libre citando a sus autores; lo derivado debe comp
 | `biblioteca/lxx/` | Septuaginta de Swete (dominio público) en la transcripción de First1KGreek, CC BY-SA 4.0. |
 | `biblioteca/non/` | Textos nórdicos de Wikisource en islandés (CC BY-SA 4.0): la Völuspá de Bugge (1867) normalizada y el Hávamál en ortografía moderna; los poemas son de dominio público. |
 | `biblioteca/upn/` | Sánscrito de Wikisource en sánscrito (CC BY-SA 4.0), numerado por vedicscriptures/upanishads; el texto antiguo es de dominio público. |
+| `datos/moderno/patrimonio.json` | Lista del Patrimonio Mundial de la UNESCO (conjunto de datos abiertos «World Heritage List», whc001), CC BY-SA 4.0: número, nombres oficiales en español e inglés, países, categoría, año de inscripción y peligro; cuatro erratas tipográficas corregidas y marcadas. Generado por scripts/moderno/patrimonio.py. |
 
 ## CC BY 4.0 de terceros (citar a sus autores)
 
@@ -63,7 +64,7 @@ Reúne material de varias clases: véase la nota.
 |---|---|
 | `pasajes.json` | Pasajes de la Biblioteca citados en las fichas. Cada pasaje indica su edición: los que vienen de tal (Talmud), cdd (Documento de Damasco) y zhu (Zhuangzi) son NO COMERCIALES; los de lxx, CC BY-SA; los de evtom y ave, CC BY; el resto, del proyecto o de dominio público. |
 | `pasajes/` | El mismo contenido de pasajes.json repartido en 16 archivos para cargarlo por partes; misma licencia que pasajes.json. |
-| `datos/moderno/paises.json` | Tabla de países (capital, idiomas, religiones, símbolos, colores, himno, patrimonio mundial, población, bandera, síntesis histórica) del World Factbook de la CIA (dominio público; copia abierta factbook.json, CC0), enlazada con las independencias y traducida en parte por scripts/moderno/paises.py. Los textos del Factbook son de dominio público; las traducciones del proyecto (de datos/moderno/paises-es.json), CC BY 4.0. |
+| `datos/moderno/paises.json` | Tabla de países (capital, idiomas, religiones, símbolos, colores, himno, población, bandera, síntesis histórica) del World Factbook de la CIA (dominio público; copia abierta factbook.json, CC0), enlazada con las independencias y traducida por scripts/moderno/paises.py. Los textos del Factbook son de dominio público; las traducciones del proyecto (de datos/moderno/paises-es.json), CC BY 4.0. Los sitios del Patrimonio Mundial de cada país vienen de la lista de la UNESCO (datos/moderno/patrimonio.json), CC BY-SA 4.0: quien reutilice ese campo debe citar a la UNESCO y compartir igual. |
 | `datos/mapa-capas.json` | Capa de religiones del mapa: áreas aproximadas del proyecto (CC BY 4.0) recortadas con la costa de Natural Earth (dominio público). |
 | `datos/lenguas/escrituras-mapa.json` | Áreas aproximadas de los sistemas de escritura para el mapa de lenguas: obra del proyecto (CC BY 4.0) recortada con la costa de Natural Earth (dominio público). Generado por scripts/mapa/datos.py. |
 | `datos/interlineal.json` | Lecturas palabra por palabra. Los versículos en ge’ez usan la transcripción de Jerabek (NO COMERCIAL); los avésticos, la de Peterson (CC BY 4.0); los lemas hebreos, Open Scriptures Hebrew Bible (CC BY 4.0). Glosas y análisis del proyecto. |
@@ -191,7 +192,7 @@ CC BY 4.0 (obra del proyecto): uso libre, incluso comercial, citando la autoría
 | `datos/palabras.json` | Palabras que se pierden al traducir. |
 | `datos/mapa.json` | Eventos, zonas y rutas del mapa. |
 | `datos/lenguas/catalogo.json` | Catálogo de lenguas del atlas (serie 0.8): lenguas, usos, relaciones, testimonios, lugares y fuentes. |
-| `datos/moderno/paises-es.json` | Traducción al español, hecha por el proyecto (CC BY 4.0), de campos del World Factbook de la CIA (dominio público): capital, idiomas, religiones, símbolos, colores, himno y número de sitios del Patrimonio Mundial. |
+| `datos/moderno/paises-es.json` | Traducción al español, hecha por el proyecto (CC BY 4.0), de campos del World Factbook de la CIA (dominio público): capital, idiomas, religiones, símbolos, colores, himno, síntesis histórica y descripción de la bandera, con las notas del proyecto y su tipo («avisos»). |
 | `datos/moderno/mundo.json` | Capítulo «El mundo moderno» (serie 0.9): capas, hechos con fecha, lugar, certeza y fuentes, de la Revolución industrial a hoy. |
 | `datos/lenguas/vocabulario.json` | Vocabularios controlados de los datos de lenguas. |
 | `datos/licencias.json` | Este mismo inventario. |

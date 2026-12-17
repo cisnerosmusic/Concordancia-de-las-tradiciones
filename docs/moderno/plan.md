@@ -1,6 +1,6 @@
 # El mundo moderno: plan del capítulo (serie 0.9)
 
-Versión 0.9.18 · 17 de diciembre de 2026
+Versión 0.9.19 · 17 de diciembre de 2026
 
 ## Por qué un capítulo propio
 
@@ -32,6 +32,7 @@ Desde la Revolución industrial los acontecimientos se multiplican (revoluciones
 | 12 | 0.9.16 | Historia y bandera de África del norte y del oeste |
 | 13 | 0.9.17 | Historia y bandera de África central, oriental y austral: la tabla, entera en español |
 | 14 | 0.9.18 | Erratas y hechos que la fuente no recoge (página propia); aviso general del atlas |
+| 15 | 0.9.19 | Patrimonio Mundial de la UNESCO, en español, en la tabla de países |
 | más adelante | pendiente | Más actualidad y más guerras; las religiones en la época moderna; el resto de los imperios coloniales y de las independencias; los orígenes medievales de fenómenos contemporáneos |
 
 ## Etapas de la línea del tiempo (0.9.1)

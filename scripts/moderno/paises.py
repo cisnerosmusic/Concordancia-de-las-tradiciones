@@ -3,7 +3,8 @@
 
 Lee del CIA World Factbook (copia abierta factbook.json, CC0; textos de dominio público) la capital,
 los idiomas, las religiones, la población, la bandera y la síntesis histórica de cada país soberano,
-los símbolos, colores e himno nacionales y el patrimonio mundial de cada país soberano, los enlaza con su
+los símbolos, colores e himno nacionales de cada país soberano, toma de la lista de la UNESCO
+(datos/moderno/patrimonio.json) sus sitios del Patrimonio Mundial, los enlaza con su
 independencia (datos/moderno/independencias.json) y con su nombre en los mapas de fronteras, aplica la
 traducción al español hecha a mano en datos/moderno/paises-es.json y escribe datos/moderno/paises.json.
 No se edita a mano.
@@ -23,7 +24,7 @@ MAPA = {'cf': ['Congo'], 'cg': ['Zaire', 'Democratic Republic of the Congo'], 't
 _ESD = json.load(open(os.path.join(RAIZ, 'datos', 'moderno', 'paises-es.json'), encoding='utf-8'))
 ES, AVT = _ESD['paises'], _ESD.get('avisos', {})
 CAMPO = {'capital': 'Capital', 'idiomas': 'Idiomas', 'religiones': 'Religiones', 'simbolos': 'Símbolos nacionales', 'colores': 'Colores nacionales',
-         'himno_titulo': 'Himno', 'himno_historia': 'Himno', 'patrimonio': 'Patrimonio Mundial', 'bandera': 'Bandera', 'historia': 'Historia'}
+         'himno_titulo': 'Himno', 'himno_historia': 'Himno', 'bandera': 'Bandera', 'historia': 'Historia'}
 NOTA = re.compile(r'\(Nota del proyecto: ((?:[^()]|\([^()]*\))*)\)')
 
 def avisos(i, t):
@@ -45,12 +46,29 @@ def traducir(x):
     for k in ('capital', 'idiomas', 'religiones', 'simbolos', 'colores'):
         if k in t: x[k] = t[k]
     if x['himno']: x['himno'].update(titulo=t.get('himno_titulo', x['himno']['titulo']), historia=t.get('himno_historia', x['himno']['historia']))
-    if x['patrimonio'] and 'patrimonio' in t: x['patrimonio']['total'] = t['patrimonio']
     x['traducido'] = ['idiomas', 'religiones', 'rasgos']
     for k in ('historia', 'bandera'):
         if k in t: x[k] = t[k]; x['traducido'].append(k)
     av = avisos(x['id'], t)
     if av: x['avisos'] = av
+
+PAT = json.load(open(os.path.join(RAIZ, 'datos', 'moderno', 'patrimonio.json'), encoding='utf-8'))['sitios']
+CATN = {'cultural': ('cultural', 'culturales'), 'natural': ('natural', 'naturales'), 'mixto': ('mixto', 'mixtos')}
+
+def patrimonio(iso):
+    # los sitios del Patrimonio Mundial del país, según la UNESCO (datos/moderno/patrimonio.json)
+    S = sorted((s for s in PAT if iso in s['paises']), key=lambda s: (s['inscrito'], s['id']))
+    n = {k: sum(1 for s in S if s['categoria'] == k) for k in CATN}
+    total = str(len(S))
+    if S: total += ' (%s)' % ', '.join('%d %s' % (v, CATN[k][v != 1]) for k, v in n.items() if v)
+    pel = sum(1 for s in S if s['peligro'])
+    if pel: total += '; %d en la Lista del Patrimonio Mundial en Peligro' % pel
+    out = {'total': total, 'sitios': [dict({'id': s['id'], 'nombre': s['es'] or s['en'], 'anio': s['inscrito']}, **({'en': True} if not s['es'] else {}), **({'peligro': True} if s['peligro'] else {}),
+                                           **({'compartido': len(s['paises'])} if len(s['paises']) > 1 else {})) for s in S]}
+    if iso == 'XK':
+        k = [s for s in PAT if 'Kosovo' in s['en']]
+        out['nota'] = ('Kosovo no es Estado parte de la Convención del Patrimonio Mundial; la UNESCO inscribe los «%s» (%d) a nombre de Serbia.' % (k[0]['es'], k[0]['inscrito'])) if k else ''
+    return out
 
 INDE = {x['id'][3:]: x for x in json.load(open(os.path.join(RAIZ, 'datos', 'moderno', 'independencias.json'), encoding='utf-8'))['elementos']}
 
@@ -82,17 +100,16 @@ def main(src):
              'bandera': limpio(g.get('Flag', {}).get('text') or g.get('Flag description', {}).get('text')),
              'historia': limpio(d.get('Introduction', {}).get('Background', {}).get('text'))}
         an = g.get('National anthem(s)') or g.get('National anthem') or {}
-        nh = g.get('National heritage', {})
         x.update({'simbolos': limpio(g.get('National symbol(s)', {}).get('text')), 'colores': limpio(g.get('National color(s)', {}).get('text')),
                   'himno': {k: limpio(an.get(f, {}).get('text')) for k, f in (('titulo', 'title'), ('autores', 'lyrics/music'), ('historia', 'history'))} if an else {},
-                  'patrimonio': {'total': limpio(nh.get('total World Heritage Sites', {}).get('text')), 'sitios': limpio(nh.get('selected World Heritage Site locales', {}).get('text'))} if nh else {}})
+                  'patrimonio': patrimonio(x['iso2'])})
         x['poblacion'] = poblacion(x['poblacion'])
         traducir(x)
         ie = INDE.get(c)
         if ie: x['independencia'] = {'id': ie['id'], 'desde': ie['desde'], 'nombre': ie['nombre'], 'propia': ie['nombre'].startswith('Independencia')}
         out.append(x)
     out.sort(key=lambda x: x['nombre'])
-    D = {'nota': 'Países soberanos (y algunos Estados en libre asociación) con datos del CIA World Factbook, en su copia abierta factbook.json (CC0; los textos del Factbook son de dominio público). Idiomas, religiones, símbolos, colores, himno y número de sitios del Patrimonio Mundial van traducidos al español por el proyecto (datos/moderno/paises-es.json); los autores del himno y los nombres de los sitios del Patrimonio, tal como los da la fuente. La bandera y la síntesis histórica también están traducidas (el campo «traducido» dice qué campos lo están). El campo «avisos» reúne las notas del proyecto de cada país: erratas de la fuente, hechos posteriores que no recoge y aclaraciones. La síntesis histórica es la del Factbook, publicación del gobierno de los Estados Unidos: sus juicios son los de la fuente. Generado por scripts/moderno/paises.py; no se edita a mano.',
+    D = {'nota': 'Países soberanos (y algunos Estados en libre asociación) con datos del CIA World Factbook, en su copia abierta factbook.json (CC0; los textos del Factbook son de dominio público). Idiomas, religiones, símbolos, colores e himno van traducidos al español por el proyecto (datos/moderno/paises-es.json); los autores del himno, tal como los da la fuente. Los sitios del Patrimonio Mundial no vienen del Factbook sino de la lista de la UNESCO (datos/moderno/patrimonio.json, CC BY-SA 4.0), con sus nombres oficiales en español. La bandera y la síntesis histórica también están traducidas (el campo «traducido» dice qué campos lo están). El campo «avisos» reúne las notas del proyecto de cada país: erratas de la fuente, hechos posteriores que no recoge y aclaraciones. La síntesis histórica es la del Factbook, publicación del gobierno de los Estados Unidos: sus juicios son los de la fuente. Generado por scripts/moderno/paises.py; no se edita a mano.',
          'fuente': {'commit': commit[0] if commit else '', 'fecha_commit': commit[1] if len(commit) > 1 else ''}, 'paises': out}
     open(os.path.join(RAIZ, 'datos', 'moderno', 'paises.json'), 'w', encoding='utf-8').write(json.dumps(D, ensure_ascii=False, indent=1) + '\n')
     print('países: %d (%d con independencia o fecha nacional enlazada)' % (len(out), sum(1 for x in out if 'independencia' in x)))
