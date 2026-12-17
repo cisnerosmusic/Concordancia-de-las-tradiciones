@@ -101,6 +101,7 @@ def validar(D, raiz=RAIZ):
 
 if __name__ == '__main__':
     D = json.load(open(os.path.join(RAIZ, 'datos', 'moderno', 'mundo.json'), encoding='utf-8'))
+    D['elementos'] += json.load(open(os.path.join(RAIZ, 'datos', 'moderno', 'independencias.json'), encoding='utf-8'))['elementos']
     err = validar(D)
     for m in err: print('ERROR', m)
     if err: sys.exit(1)

@@ -77,7 +77,8 @@ for c in CAM['caminos']:
 # Datos del mundo moderno (serie 0.9)
 import importlib.util as _iu
 _sp = _iu.spec_from_file_location('validar_moderno', os.path.join(RAIZ, 'scripts', 'moderno', 'validar.py')); _vm = _iu.module_from_spec(_sp); _sp.loader.exec_module(_vm)
-for m in _vm.validar(jl('datos/moderno/mundo.json'), RAIZ): mal('moderno: %s' % m)
+_MD = jl('datos/moderno/mundo.json'); _MD['elementos'] += jl('datos/moderno/independencias.json')['elementos']
+for m in _vm.validar(_MD, RAIZ): mal('moderno: %s' % m)
 # Datos de lenguas (serie 0.8): el catálogo y los casos de prueba del validador
 sys.path.insert(0, os.path.join(RAIZ, 'scripts', 'lenguas'))
 import validar as _vl

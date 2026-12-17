@@ -36,6 +36,12 @@
    "nombre": "Guerra Fría",
    "color": "#5FA8D3",
    "descripcion": "De la posguerra a la caída del muro de Berlín y el fin de la Unión Soviética: bloques, crisis, guerras y la carrera espacial. Incluye la creación del Estado de Israel y la guerra de 1948."
+  },
+  {
+   "id": "indp",
+   "nombre": "Independencias",
+   "color": "#E8C547",
+   "descripcion": "La independencia de cada país (o su fecha nacional, cuando no se independizó de otra potencia) desde 1760, según el World Factbook de la CIA. El punto lleva el color de la metrópoli de la que se separa."
   }
  ],
  "fuentes": [
@@ -917,6 +923,16 @@
    "enlace": "https://www.ebsco.com/research-starters/military-history-and-science/central-powers",
    "licencia": "página pública; se cita y se resume",
    "consulta": "2026-12-17"
+  },
+  {
+   "id": "cia-factbook",
+   "autoria": "Central Intelligence Agency (Estados Unidos)",
+   "titulo": "The World Factbook, campo «Independence» y capitales (copia abierta factbook.json)",
+   "anio": 2026,
+   "enlace": "https://github.com/factbook/factbook.json",
+   "licencia": "dominio público (gobierno de los Estados Unidos); la copia JSON es CC0",
+   "consulta": "2026-12-17",
+   "localizador": "el Factbook dejó de publicarse en 2026; la copia abierta conserva su última versión"
   }
  ],
  "elementos": [

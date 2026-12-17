@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## v0.9.6 · 2026-12-17 · Las independencias
+
+- Capa nueva «Independencias» en «El mundo moderno»: 184 países, cada uno en su capital, con la fecha en que se independiza desde 1760 (163) o, cuando no se separó de otra potencia en ese tiempo, su primera fecha nacional desde entonces (como la unificación alemana o la República Popular China). El punto lleva el color de la metrópoli de la que se separa, el mismo de la vista de imperios.
+- Fuente: el campo «Independence» del World Factbook de la CIA (dominio público), en su copia abierta factbook.json (CC0), cuyo commit queda registrado. Cada nota en español cita el texto original del Factbook, que a veces da más de una fecha (Cuba, México, los Estados Unidos). Generado por `scripts/moderno/independencias.py` en `datos/moderno/independencias.json`; el validador, la página de consulta y el buscador lo incluyen.
+- Hoja de ruta: queda la tabla de países conectada con el mapa.
+
 ## v0.9.5 · 2026-12-17 · Imperios y bandos en el mapa político
 
 - El mapa político de «El mundo moderno» se colorea de cuatro maneras: por imperios (España, Portugal, Francia, el Reino Unido, los Países Bajos, Bélgica, Alemania, Italia, Rusia y la URSS, el Imperio otomano, Japón, los Estados Unidos, Dinamarca, Austria y la China Qing; las colonias en tono claro), por bandos, por países o en automático (bandos durante las guerras, imperios el resto del tiempo). Una leyenda bajo el mapa explica cada color.

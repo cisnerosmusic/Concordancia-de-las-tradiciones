@@ -1,0 +1,3083 @@
+{
+ "nota": "Independencias y fechas nacionales de los países desde 1760, según el campo «Independence» del CIA World Factbook (copia abierta factbook.json, CC0). Generado por scripts/moderno/independencias.py; no se edita a mano. El lugar es la capital actual. Fuera, por no tener una fecha desde 1760 en ese campo: Nauru.",
+ "fuente": {
+  "commit": "144d6977b2b01ac1cbd220de754c0a005616760b",
+  "fecha_commit": "2026-09-11"
+ },
+ "elementos": [
+  {
+   "id": "in-np",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Fecha nacional de Nepal",
+   "desde": "1768",
+   "lugar": [
+    85.32,
+    27.72
+   ],
+   "certeza": "h",
+   "nota": "El World Factbook no da para Nepal una independencia de otra potencia después de 1760; su primera fecha desde entonces es 1768. Texto del Factbook: «1768 (unified by Prithvi Narayan SHAH)».",
+   "fuentes": [
+    "cia-factbook"
+   ]
+  },
+  {
+   "id": "in-us",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de los Estados Unidos",
+   "desde": "1776-07-04",
+   "lugar": [
+    -77.03,
+    38.88
+   ],
+   "certeza": "h",
+   "nota": "El 4 de julio de 1776 los Estados Unidos se independizan de Gran Bretaña. Texto del Factbook: «4 July 1776 (declared independence from Great Britain); 3 September 1783 (recognized by Great Britain)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "gb"
+  },
+  {
+   "id": "in-fr",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Fecha nacional de Francia",
+   "desde": "1789-07-14",
+   "lugar": [
+    2.33,
+    48.87
+   ],
+   "certeza": "h",
+   "nota": "El World Factbook no da para Francia una independencia de otra potencia después de 1760; su primera fecha desde entonces es el 14 de julio de 1789. Texto del Factbook (abreviado): «no official date of independence: 486 (Frankish tribes unified under Merovingian kingship); 10 August 843 (Western Francia established from the division of the Carolingian Empire); 14 July 1789 (French monarchy overth…».",
+   "fuentes": [
+    "cia-factbook"
+   ]
+  },
+  {
+   "id": "in-ha",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Haití",
+   "desde": "1804-01-01",
+   "lugar": [
+    -72.33,
+    18.53
+   ],
+   "certeza": "h",
+   "nota": "El 1 de enero de 1804 Haití se independiza de Francia. Texto del Factbook: «1 January 1804 (from France)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "fr"
+  },
+  {
+   "id": "in-au",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Fecha nacional de Austria",
+   "desde": "1804-08-11",
+   "lugar": [
+    16.37,
+    48.2
+   ],
+   "certeza": "h",
+   "nota": "El World Factbook no da para Austria una independencia de otra potencia después de 1760; su primera fecha desde entonces es el 11 de agosto de 1804. Texto del Factbook (abreviado): «no official date of independence: 976 (Margravate of Austria established); 17 September 1156 (Duchy of Austria founded); 6 January 1453 (Archduchy of Austria acknowledged); 11 August 1804 (Austrian Empire proclaimed);…».",
+   "fuentes": [
+    "cia-factbook"
+   ]
+  },
+  {
+   "id": "in-ls",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Liechtenstein",
+   "desde": "1806-07-12",
+   "lugar": [
+    9.52,
+    47.13
+   ],
+   "certeza": "h",
+   "nota": "El 12 de julio de 1806 Liechtenstein se independiza del Sacro Imperio Romano Germánico. Texto del Factbook: «23 January 1719 (Principality of Liechtenstein established); 12 July 1806 (independence from the Holy Roman Empire); 24 August 1866 (independence from the German Confederation)».",
+   "fuentes": [
+    "cia-factbook"
+   ]
+  },
+  {
+   "id": "in-co",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Colombia",
+   "desde": "1810-07-20",
+   "lugar": [
+    -74.08,
+    4.6
+   ],
+   "certeza": "h",
+   "nota": "El 20 de julio de 1810 Colombia se independiza de España. Texto del Factbook: «20 July 1810 (from Spain)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "es"
+  },
+  {
+   "id": "in-mx",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de México",
+   "desde": "1810-09-16",
+   "lugar": [
+    -99.13,
+    19.43
+   ],
+   "certeza": "h",
+   "nota": "El 16 de septiembre de 1810 México se independiza de España. Texto del Factbook: «16 September 1810 (declared independence from Spain); 27 September 1821 (recognized by Spain)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "es"
+  },
+  {
+   "id": "in-ci",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Chile",
+   "desde": "1810-09-18",
+   "lugar": [
+    -70.67,
+    -33.45
+   ],
+   "certeza": "h",
+   "nota": "El 18 de septiembre de 1810 Chile se independiza de España. Texto del Factbook: «18 September 1810 (from Spain)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "es"
+  },
+  {
+   "id": "in-pa",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Paraguay",
+   "desde": "1811-05-15",
+   "lugar": [
+    -57.67,
+    -25.27
+   ],
+   "certeza": "h",
+   "nota": "El 15 de mayo de 1811 Paraguay se independiza de España. Texto del Factbook: «14-15 May 1811 (from Spain)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "es"
+  },
+  {
+   "id": "in-ve",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Venezuela",
+   "desde": "1811-07-05",
+   "lugar": [
+    -66.87,
+    10.48
+   ],
+   "certeza": "h",
+   "nota": "El 5 de julio de 1811 Venezuela se independiza de España. Texto del Factbook: «5 July 1811 (from Spain)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "es"
+  },
+  {
+   "id": "in-ar",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Argentina",
+   "desde": "1816-07-09",
+   "lugar": [
+    -58.37,
+    -34.6
+   ],
+   "certeza": "h",
+   "nota": "El 9 de julio de 1816 Argentina se independiza de España. Texto del Factbook: «9 July 1816 (from Spain)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "es"
+  },
+  {
+   "id": "in-pe",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Perú",
+   "desde": "1821-07-28",
+   "lugar": [
+    -77.05,
+    -12.05
+   ],
+   "certeza": "h",
+   "nota": "El 28 de julio de 1821 Perú se independiza de España. Texto del Factbook: «28 July 1821 (from Spain)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "es"
+  },
+  {
+   "id": "in-cs",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Costa Rica",
+   "desde": "1821-09-15",
+   "lugar": [
+    -84.08,
+    9.93
+   ],
+   "certeza": "h",
+   "nota": "El 15 de septiembre de 1821 Costa Rica se independiza de España. Texto del Factbook: «15 September 1821 (from Spain)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "es"
+  },
+  {
+   "id": "in-es",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de El Salvador",
+   "desde": "1821-09-15",
+   "lugar": [
+    -89.2,
+    13.7
+   ],
+   "certeza": "h",
+   "nota": "El 15 de septiembre de 1821 El Salvador se independiza de España. Texto del Factbook: «15 September 1821 (from Spain)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "es"
+  },
+  {
+   "id": "in-gt",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Guatemala",
+   "desde": "1821-09-15",
+   "lugar": [
+    -90.52,
+    14.62
+   ],
+   "certeza": "h",
+   "nota": "El 15 de septiembre de 1821 Guatemala se independiza de España. Texto del Factbook: «15 September 1821 (from Spain)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "es"
+  },
+  {
+   "id": "in-ho",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Honduras",
+   "desde": "1821-09-15",
+   "lugar": [
+    -87.22,
+    14.1
+   ],
+   "certeza": "h",
+   "nota": "El 15 de septiembre de 1821 Honduras se independiza de España. Texto del Factbook: «15 September 1821 (from Spain)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "es"
+  },
+  {
+   "id": "in-nu",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Nicaragua",
+   "desde": "1821-09-15",
+   "lugar": [
+    -86.25,
+    12.13
+   ],
+   "certeza": "h",
+   "nota": "El 15 de septiembre de 1821 Nicaragua se independiza de España. Texto del Factbook: «15 September 1821 (from Spain)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "es"
+  },
+  {
+   "id": "in-ec",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Ecuador",
+   "desde": "1822-05-24",
+   "lugar": [
+    -78.5,
+    -0.22
+   ],
+   "certeza": "h",
+   "nota": "El 24 de mayo de 1822 Ecuador se independiza de España. Texto del Factbook: «24 May 1822 (from Spain)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "es"
+  },
+  {
+   "id": "in-br",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Brasil",
+   "desde": "1822-09-07",
+   "lugar": [
+    -47.92,
+    -15.78
+   ],
+   "certeza": "h",
+   "nota": "El 7 de septiembre de 1822 Brasil se independiza de Portugal. Texto del Factbook: «7 September 1822 (from Portugal)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "pt"
+  },
+  {
+   "id": "in-bl",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Bolivia",
+   "desde": "1825-08-06",
+   "lugar": [
+    -68.15,
+    -16.5
+   ],
+   "certeza": "h",
+   "nota": "El 6 de agosto de 1825 Bolivia se independiza de España. Texto del Factbook: «6 August 1825 (from Spain)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "es"
+  },
+  {
+   "id": "in-uy",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Uruguay",
+   "desde": "1825-08-25",
+   "lugar": [
+    -56.17,
+    -34.85
+   ],
+   "certeza": "h",
+   "nota": "El 25 de agosto de 1825 Uruguay se independiza de Brasil. Texto del Factbook: «25 August 1825 (from Brazil)».",
+   "fuentes": [
+    "cia-factbook"
+   ]
+  },
+  {
+   "id": "in-gr",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Grecia",
+   "desde": "1830-02-03",
+   "lugar": [
+    23.73,
+    37.98
+   ],
+   "certeza": "h",
+   "nota": "El 3 de febrero de 1830 Grecia se independiza del Imperio otomano. Texto del Factbook: «3 February 1830 (from the Ottoman Empire)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "ot"
+  },
+  {
+   "id": "in-be",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Bélgica",
+   "desde": "1830-10-04",
+   "lugar": [
+    4.58,
+    51.4
+   ],
+   "certeza": "h",
+   "nota": "El 4 de octubre de 1830 Bélgica se independiza de los Países Bajos. Texto del Factbook: «4 October 1830 (a provisional government declared independence from the Netherlands); 21 July 1831 (King LEOPOLD I ascended to the throne)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "nl"
+  },
+  {
+   "id": "in-lu",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Luxemburgo",
+   "desde": "1839",
+   "lugar": [
+    6.12,
+    49.6
+   ],
+   "certeza": "h",
+   "nota": "En 1839 Luxemburgo se independiza de los Países Bajos. Texto del Factbook: «1839 (from the Netherlands)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "nl"
+  },
+  {
+   "id": "in-dr",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de la República Dominicana",
+   "desde": "1844-02-27",
+   "lugar": [
+    -69.9,
+    18.47
+   ],
+   "certeza": "h",
+   "nota": "El 27 de febrero de 1844 la República Dominicana se independiza de Haití. Texto del Factbook: «27 February 1844 (from Haiti)».",
+   "fuentes": [
+    "cia-factbook"
+   ]
+  },
+  {
+   "id": "in-li",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Liberia",
+   "desde": "1847-07-26",
+   "lugar": [
+    -10.8,
+    6.3
+   ],
+   "certeza": "h",
+   "nota": "El World Factbook da como fecha de independencia de Liberia el 26 de julio de 1847. Texto del Factbook: «26 July 1847».",
+   "fuentes": [
+    "cia-factbook"
+   ]
+  },
+  {
+   "id": "in-da",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Fecha nacional de Dinamarca",
+   "desde": "1849-06-05",
+   "lugar": [
+    12.58,
+    55.67
+   ],
+   "certeza": "h",
+   "nota": "El World Factbook no da para Dinamarca una independencia de otra potencia después de 1760; su primera fecha desde entonces es el 5 de junio de 1849. Texto del Factbook: «ca. 965 (unified and Christianized under Harald I GORMSSON); 5 June 1849 (became a parliamentary constitutional monarchy)».",
+   "fuentes": [
+    "cia-factbook"
+   ]
+  },
+  {
+   "id": "in-it",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Italia",
+   "desde": "1861-03-17",
+   "lugar": [
+    12.48,
+    41.9
+   ],
+   "certeza": "h",
+   "nota": "El World Factbook da como fecha de independencia de Italia el 17 de marzo de 1861. Texto del Factbook: «17 March 1861».",
+   "fuentes": [
+    "cia-factbook"
+   ]
+  },
+  {
+   "id": "in-ca",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Fecha nacional de Canadá",
+   "desde": "1867-07-01",
+   "lugar": [
+    -75.7,
+    45.42
+   ],
+   "certeza": "h",
+   "nota": "El World Factbook no da para Canadá una independencia de otra potencia después de 1760; su primera fecha desde entonces es el 1 de julio de 1867. Texto del Factbook: «1 July 1867 (union of British North American colonies); 11 December 1931 (recognized by UK per Statute of Westminster)».",
+   "fuentes": [
+    "cia-factbook"
+   ]
+  },
+  {
+   "id": "in-gm",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Fecha nacional de Alemania",
+   "desde": "1871-01-18",
+   "lugar": [
+    13.4,
+    52.52
+   ],
+   "certeza": "h",
+   "nota": "El World Factbook no da para Alemania una independencia de otra potencia después de 1760; su primera fecha desde entonces es el 18 de enero de 1871. Texto del Factbook (abreviado): «18 January 1871 (establishment of the German Empire); divided into four zones of occupation (UK, US, USSR, and France) in 1945 after World War II; Federal Republic of Germany (FRG or West Germany) proclaimed on 23 May…».",
+   "fuentes": [
+    "cia-factbook"
+   ]
+  },
+  {
+   "id": "in-ro",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Rumanía",
+   "desde": "1877-05-09",
+   "lugar": [
+    26.1,
+    44.43
+   ],
+   "certeza": "h",
+   "nota": "El 9 de mayo de 1877 Rumanía se independiza del Imperio otomano. Texto del Factbook: «9 May 1877 (independence proclaimed from the Ottoman Empire; 13 July 1878 (independence recognized by the Treaty of Berlin); 26 March 1881 (kingdom proclaimed); 30 December 1947 (republic proclaimed)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "ot"
+  },
+  {
+   "id": "in-bu",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Fecha nacional de Bulgaria",
+   "desde": "1878-03-03",
+   "lugar": [
+    23.32,
+    42.68
+   ],
+   "certeza": "h",
+   "nota": "El World Factbook no da para Bulgaria una independencia de otra potencia después de 1760; su primera fecha desde entonces es el 3 de marzo de 1878. Texto del Factbook: «3 March 1878 (as an autonomous principality within the Ottoman Empire); 22 September 1908 (complete independence from the Ottoman Empire)».",
+   "fuentes": [
+    "cia-factbook"
+   ]
+  },
+  {
+   "id": "in-as",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Australia",
+   "desde": "1901-01-01",
+   "lugar": [
+    149.13,
+    -35.27
+   ],
+   "certeza": "h",
+   "nota": "El 1 de enero de 1901 Australia se independiza de la federación de colonias británicas. Texto del Factbook: «1 January 1901 (from the federation of UK colonies)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "gb"
+  },
+  {
+   "id": "in-cu",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Cuba",
+   "desde": "1902-05-20",
+   "lugar": [
+    -82.35,
+    23.12
+   ],
+   "certeza": "h",
+   "nota": "El 20 de mayo de 1902 Cuba se independiza de la administración estadounidense. Texto del Factbook: «20 May 1902 (from US administration); 10 December 1898 (from Spain); not acknowledged by the Cuban Government as days of independence».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "us"
+  },
+  {
+   "id": "in-pm",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Panamá",
+   "desde": "1903-11-03",
+   "lugar": [
+    -79.53,
+    8.97
+   ],
+   "certeza": "h",
+   "nota": "El 3 de noviembre de 1903 Panamá se independiza de Colombia. Texto del Factbook: «3 November 1903 (from Colombia); 28 November 1821 (from Spain)».",
+   "fuentes": [
+    "cia-factbook"
+   ]
+  },
+  {
+   "id": "in-no",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Noruega",
+   "desde": "1905-06-07",
+   "lugar": [
+    10.75,
+    59.92
+   ],
+   "certeza": "h",
+   "nota": "El 7 de junio de 1905 Noruega se independiza. Texto del Factbook (abreviado): «7 June 1905 (union with Sweden declared dissolved); 26 October 1905 (Sweden agreed to the repeal of the union); notable earlier dates: ca. 872 (traditional unification of Norwegian kingdoms by HARALD Fairhair); 1397 (…».",
+   "fuentes": [
+    "cia-factbook"
+   ]
+  },
+  {
+   "id": "in-nz",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Nueva Zelanda",
+   "desde": "1907-09-26",
+   "lugar": [
+    174.78,
+    -41.3
+   ],
+   "certeza": "h",
+   "nota": "El 26 de septiembre de 1907 Nueva Zelanda se independiza del Reino Unido. Texto del Factbook: «26 September 1907 (from the UK)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "gb"
+  },
+  {
+   "id": "in-bt",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Fecha nacional de Bután",
+   "desde": "1907-12-17",
+   "lugar": [
+    89.63,
+    27.47
+   ],
+   "certeza": "h",
+   "nota": "El World Factbook no da para Bután una independencia de otra potencia después de 1760; su primera fecha desde entonces es el 17 de diciembre de 1907. Texto del Factbook: «17 December 1907 (became a unified kingdom under its first hereditary king); 8 August 1949 (Treaty of Friendship with India maintains Bhutanese independence)».",
+   "fuentes": [
+    "cia-factbook"
+   ]
+  },
+  {
+   "id": "in-sf",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Sudáfrica",
+   "desde": "1910-05-31",
+   "lugar": [
+    28.22,
+    -25.7
+   ],
+   "certeza": "h",
+   "nota": "El 31 de mayo de 1910 Sudáfrica se independiza. Texto del Factbook (abreviado): «31 May 1910 (Union of South Africa formed from four British colonies: Cape Colony, Natal, Transvaal, and Orange Free State); 22 August 1934 (Status of the Union Act); 31 May 1961 (republic declared); 27 April 1994 (ma…».",
+   "fuentes": [
+    "cia-factbook"
+   ]
+  },
+  {
+   "id": "in-mg",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Mongolia",
+   "desde": "1911-12-29",
+   "lugar": [
+    106.92,
+    47.92
+   ],
+   "certeza": "h",
+   "nota": "El 29 de diciembre de 1911 Mongolia se independiza de China. Texto del Factbook: «29 December 1911 (independence declared from China; in actuality, autonomy attained); 11 July 1921 (from China)».",
+   "fuentes": [
+    "cia-factbook"
+   ]
+  },
+  {
+   "id": "in-al",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Albania",
+   "desde": "1912-11-28",
+   "lugar": [
+    19.82,
+    41.32
+   ],
+   "certeza": "h",
+   "nota": "El 28 de noviembre de 1912 Albania se independiza del Imperio otomano. Texto del Factbook: «28 November 1912 (from the Ottoman Empire)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "ot"
+  },
+  {
+   "id": "in-fi",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Finlandia",
+   "desde": "1917-12-06",
+   "lugar": [
+    24.93,
+    60.17
+   ],
+   "certeza": "h",
+   "nota": "El 6 de diciembre de 1917 Finlandia se independiza de Rusia. Texto del Factbook: «6 December 1917 (from Russia)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "ru"
+  },
+  {
+   "id": "in-lh",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Lituania",
+   "desde": "1918-02-16",
+   "lugar": [
+    25.32,
+    54.68
+   ],
+   "certeza": "h",
+   "nota": "El 16 de febrero de 1918 Lituania se independiza de la Rusia soviética y Alemania. Texto del Factbook (abreviado): «16 February 1918 (from Soviet Russia and Germany); 11 March 1990 (declared from the Soviet Union); 6 September 1991 (recognized by the Soviet Union); notable earlier dates: 6 July 1253 (coronation of MINDAUGAS, tradit…».",
+   "fuentes": [
+    "cia-factbook"
+   ]
+  },
+  {
+   "id": "in-en",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Estonia",
+   "desde": "1918-02-24",
+   "lugar": [
+    24.72,
+    59.43
+   ],
+   "certeza": "h",
+   "nota": "El 24 de febrero de 1918 Estonia se independiza de la Rusia soviética. Texto del Factbook: «24 February 1918 (from Soviet Russia); 20 August 1991 (declared from the Soviet Union); 6 September 1991 (recognized by the Soviet Union)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "ru"
+  },
+  {
+   "id": "in-pl",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Fecha nacional de Polonia",
+   "desde": "1918-11-11",
+   "lugar": [
+    21.0,
+    52.25
+   ],
+   "certeza": "h",
+   "nota": "El World Factbook no da para Polonia una independencia de otra potencia después de 1760; su primera fecha desde entonces es el 11 de noviembre de 1918. Texto del Factbook: «11 November 1918 (republic proclaimed); notable earlier dates: 14 April 966 (adoption of Christianity, traditional founding date), 1 July 1569 (Polish-Lithuanian Commonwealth created)».",
+   "fuentes": [
+    "cia-factbook"
+   ]
+  },
+  {
+   "id": "in-hu",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Fecha nacional de Hungría",
+   "desde": "1918-11-16",
+   "lugar": [
+    19.08,
+    47.5
+   ],
+   "certeza": "h",
+   "nota": "El World Factbook no da para Hungría una independencia de otra potencia después de 1760; su primera fecha desde entonces es el 16 de noviembre de 1918. Texto del Factbook: «16 November 1918 (republic proclaimed); notable earlier dates: 25 December 1000 (crowning of King STEPHEN I, traditional founding date); 30 March 1867 (Austro-Hungarian dual monarchy established)».",
+   "fuentes": [
+    "cia-factbook"
+   ]
+  },
+  {
+   "id": "in-lg",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Letonia",
+   "desde": "1918-11-18",
+   "lugar": [
+    24.1,
+    56.95
+   ],
+   "certeza": "h",
+   "nota": "El 18 de noviembre de 1918 Letonia se independiza de la Rusia soviética. Texto del Factbook: «18 November 1918 (from Soviet Russia); 4 May 1990 (declared from the Soviet Union); 6 September 1991 (recognized by the Soviet Union)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "ru"
+  },
+  {
+   "id": "in-ic",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Fecha nacional de Islandia",
+   "desde": "1918-12-01",
+   "lugar": [
+    -21.95,
+    64.15
+   ],
+   "certeza": "h",
+   "nota": "El World Factbook no da para Islandia una independencia de otra potencia después de 1760; su primera fecha desde entonces es el 1 de diciembre de 1918. Texto del Factbook: «1 December 1918 (became a sovereign state under the Danish Crown); 17 June 1944 (from Denmark; birthday of Jon SIGURDSSON, leader of Iceland's 19th-century independence movement)».",
+   "fuentes": [
+    "cia-factbook"
+   ]
+  },
+  {
+   "id": "in-af",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Afganistán",
+   "desde": "1919-08-19",
+   "lugar": [
+    69.18,
+    34.52
+   ],
+   "certeza": "h",
+   "nota": "El 19 de agosto de 1919 Afganistán se independiza del control británico de su política exterior. Texto del Factbook: «19 August 1919 (from UK control over Afghan foreign affairs)».",
+   "fuentes": [
+    "cia-factbook"
+   ]
+  },
+  {
+   "id": "in-ei",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Irlanda",
+   "desde": "1921-12-06",
+   "lugar": [
+    -6.23,
+    53.32
+   ],
+   "certeza": "h",
+   "nota": "El 6 de diciembre de 1921 Irlanda se independiza del Reino Unido. Texto del Factbook: «6 December 1921 (from the UK); 6 December 1922 (Irish Free State established); 18 April 1949 (Republic of Ireland Act enabled)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "gb"
+  },
+  {
+   "id": "in-eg",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Egipto",
+   "desde": "1922-02-28",
+   "lugar": [
+    31.25,
+    30.05
+   ],
+   "certeza": "h",
+   "nota": "El 28 de febrero de 1922 Egipto se independiza del protectorado británico. Texto del Factbook: «28 February 1922 (from UK protectorate status; the military-led revolution that began on 23 July 1952 led to a republic being declared on 18 June 1953 and all British troops withdrawn on 18 June 1956)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "gb"
+  },
+  {
+   "id": "in-tu",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Fecha nacional de Turquía",
+   "desde": "1923-10-29",
+   "lugar": [
+    32.87,
+    39.93
+   ],
+   "certeza": "h",
+   "nota": "El World Factbook no da para Turquía una independencia de otra potencia después de 1760; su primera fecha desde entonces es el 29 de octubre de 1923. Texto del Factbook: «29 October 1923 (republic proclaimed, succeeding the Ottoman Empire)».",
+   "fuentes": [
+    "cia-factbook"
+   ]
+  },
+  {
+   "id": "in-vt",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de la Ciudad del Vaticano",
+   "desde": "1929-02-11",
+   "lugar": [
+    12.45,
+    41.9
+   ],
+   "certeza": "h",
+   "nota": "El World Factbook da como fecha de independencia de la Ciudad del Vaticano el 11 de febrero de 1929. Texto del Factbook: «11 February 1929».",
+   "fuentes": [
+    "cia-factbook"
+   ]
+  },
+  {
+   "id": "in-sa",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Fecha nacional de Arabia Saudí",
+   "desde": "1932-09-23",
+   "lugar": [
+    46.7,
+    24.65
+   ],
+   "certeza": "h",
+   "nota": "El World Factbook no da para Arabia Saudí una independencia de otra potencia después de 1760; su primera fecha desde entonces es el 23 de septiembre de 1932. Texto del Factbook: «23 September 1932 (unification of the kingdom)».",
+   "fuentes": [
+    "cia-factbook"
+   ]
+  },
+  {
+   "id": "in-iz",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Irak",
+   "desde": "1932-10-03",
+   "lugar": [
+    44.4,
+    33.33
+   ],
+   "certeza": "h",
+   "nota": "El 3 de octubre de 1932 Irak se independiza del mandato británico de la Sociedad de Naciones. Texto del Factbook: «3 October 1932 (from League of Nations mandate under British administration)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "gb"
+  },
+  {
+   "id": "in-le",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Líbano",
+   "desde": "1943-11-22",
+   "lugar": [
+    35.5,
+    33.87
+   ],
+   "certeza": "h",
+   "nota": "El 22 de noviembre de 1943 Líbano se independiza del mandato francés de la Sociedad de Naciones. Texto del Factbook: «22 November 1943 (from League of Nations mandate under French administration)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "fr"
+  },
+  {
+   "id": "in-kn",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Corea del Norte",
+   "desde": "1945-08-15",
+   "lugar": [
+    125.75,
+    39.02
+   ],
+   "certeza": "h",
+   "nota": "El 15 de agosto de 1945 Corea del Norte se independiza de Japón. Texto del Factbook: «15 August 1945 (from Japan)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "jp"
+  },
+  {
+   "id": "in-ks",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Corea del Sur",
+   "desde": "1945-08-15",
+   "lugar": [
+    126.98,
+    37.55
+   ],
+   "certeza": "h",
+   "nota": "El 15 de agosto de 1945 Corea del Sur se independiza de Japón. Texto del Factbook: «15 August 1945 (from Japan)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "jp"
+  },
+  {
+   "id": "in-id",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Indonesia",
+   "desde": "1945-08-17",
+   "lugar": [
+    106.82,
+    -6.17
+   ],
+   "certeza": "h",
+   "nota": "El 17 de agosto de 1945 Indonesia se independiza de los Países Bajos. Texto del Factbook: «17 August 1945 (declared independence from the Netherlands)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "nl"
+  },
+  {
+   "id": "in-vm",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Vietnam",
+   "desde": "1945-09-02",
+   "lugar": [
+    105.85,
+    21.03
+   ],
+   "certeza": "h",
+   "nota": "El 2 de septiembre de 1945 Vietnam se independiza de Francia. Texto del Factbook: «2 September 1945 (from France)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "fr"
+  },
+  {
+   "id": "in-sy",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Siria",
+   "desde": "1946-04-17",
+   "lugar": [
+    36.3,
+    33.5
+   ],
+   "certeza": "h",
+   "nota": "El 17 de abril de 1946 Siria se independiza del mandato francés de la Sociedad de Naciones. Texto del Factbook: «17 April 1946 (from League of Nations mandate under French administration)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "fr"
+  },
+  {
+   "id": "in-jo",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Jordania",
+   "desde": "1946-05-25",
+   "lugar": [
+    35.93,
+    31.95
+   ],
+   "certeza": "h",
+   "nota": "El 25 de mayo de 1946 Jordania se independiza del mandato británico de la Sociedad de Naciones. Texto del Factbook: «25 May 1946 (from League of Nations mandate under British administration)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "gb"
+  },
+  {
+   "id": "in-rp",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Filipinas",
+   "desde": "1946-07-04",
+   "lugar": [
+    120.97,
+    14.6
+   ],
+   "certeza": "h",
+   "nota": "El 4 de julio de 1946 Filipinas se independiza de los Estados Unidos. Texto del Factbook: «4 July 1946 (from the US)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "us"
+  },
+  {
+   "id": "in-ja",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Fecha nacional de Japón",
+   "desde": "1947-05-03",
+   "lugar": [
+    139.75,
+    35.68
+   ],
+   "certeza": "h",
+   "nota": "El World Factbook no da para Japón una independencia de otra potencia después de 1760; su primera fecha desde entonces es el 3 de mayo de 1947. Texto del Factbook (abreviado): «3 May 1947 (current constitution adopted as amendment to Meiji Constitution); notable earlier dates: 11 February 660 B.C. (mythological date of Emperor JIMMU founding the nation); 29 November 1890 (Meiji Constitution…».",
+   "fuentes": [
+    "cia-factbook"
+   ]
+  },
+  {
+   "id": "in-pk",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Pakistán",
+   "desde": "1947-08-14",
+   "lugar": [
+    73.05,
+    33.68
+   ],
+   "certeza": "h",
+   "nota": "El 14 de agosto de 1947 Pakistán se independiza de la India británica. Texto del Factbook: «14 August 1947 (from British India)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "gb"
+  },
+  {
+   "id": "in-in",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de la India",
+   "desde": "1947-08-15",
+   "lugar": [
+    77.2,
+    28.6
+   ],
+   "certeza": "h",
+   "nota": "El 15 de agosto de 1947 la India se independiza del Reino Unido. Texto del Factbook: «15 August 1947 (from the UK)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "gb"
+  },
+  {
+   "id": "in-bm",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Birmania",
+   "desde": "1948-01-04",
+   "lugar": [
+    96.17,
+    16.8
+   ],
+   "certeza": "h",
+   "nota": "El 4 de enero de 1948 Birmania se independiza del Reino Unido. Texto del Factbook: «4 January 1948 (from the UK)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "gb"
+  },
+  {
+   "id": "in-ce",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Sri Lanka",
+   "desde": "1948-02-04",
+   "lugar": [
+    79.83,
+    6.92
+   ],
+   "certeza": "h",
+   "nota": "El 4 de febrero de 1948 Sri Lanka se independiza del Reino Unido. Texto del Factbook: «4 February 1948 (from the UK)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "gb"
+  },
+  {
+   "id": "in-is",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Fecha nacional de Israel",
+   "desde": "1948-05-14",
+   "lugar": [
+    35.23,
+    31.77
+   ],
+   "certeza": "h",
+   "nota": "El World Factbook no da para Israel una independencia de otra potencia después de 1760; su primera fecha desde entonces es el 14 de mayo de 1948. Texto del Factbook: «14 May 1948 (following League of Nations mandate under British administration)».",
+   "fuentes": [
+    "cia-factbook"
+   ]
+  },
+  {
+   "id": "in-la",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Laos",
+   "desde": "1949-07-19",
+   "lugar": [
+    102.6,
+    17.97
+   ],
+   "certeza": "h",
+   "nota": "El 19 de julio de 1949 Laos se independiza de Francia. Texto del Factbook: «19 July 1949 (from France); 22 October 1953 (Franco-Lao Treaty recognizes full independence)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "fr"
+  },
+  {
+   "id": "in-ch",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Fecha nacional de China",
+   "desde": "1949-10-01",
+   "lugar": [
+    116.38,
+    39.92
+   ],
+   "certeza": "h",
+   "nota": "El World Factbook no da para China una independencia de otra potencia después de 1760; su primera fecha desde entonces es el 1 de octubre de 1949. Texto del Factbook: «1 October 1949 (People's Republic of China established); notable earlier dates: 221 B.C. (unification under the Qin Dynasty); 1 January 1912 (Qing Dynasty replaced by the Republic of China)».",
+   "fuentes": [
+    "cia-factbook"
+   ]
+  },
+  {
+   "id": "in-ly",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Libia",
+   "desde": "1951-12-24",
+   "lugar": [
+    13.17,
+    32.88
+   ],
+   "certeza": "h",
+   "nota": "El 24 de diciembre de 1951 Libia se independiza de un fideicomiso de la ONU. Texto del Factbook: «24 December 1951 (from UN trusteeship)».",
+   "fuentes": [
+    "cia-factbook"
+   ]
+  },
+  {
+   "id": "in-cb",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Camboya",
+   "desde": "1953-11-09",
+   "lugar": [
+    104.92,
+    11.55
+   ],
+   "certeza": "h",
+   "nota": "El 9 de noviembre de 1953 Camboya se independiza de Francia. Texto del Factbook: «9 November 1953 (from France)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "fr"
+  },
+  {
+   "id": "in-su",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Sudán",
+   "desde": "1956-01-01",
+   "lugar": [
+    32.53,
+    15.6
+   ],
+   "certeza": "h",
+   "nota": "El 1 de enero de 1956 Sudán se independiza de Egipto y el Reino Unido. Texto del Factbook: «1 January 1956 (from Egypt and the UK)».",
+   "fuentes": [
+    "cia-factbook"
+   ]
+  },
+  {
+   "id": "in-mo",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Marruecos",
+   "desde": "1956-03-02",
+   "lugar": [
+    -6.82,
+    34.02
+   ],
+   "certeza": "h",
+   "nota": "El 2 de marzo de 1956 Marruecos se independiza de Francia. Texto del Factbook: «2 March 1956 (from France)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "fr"
+  },
+  {
+   "id": "in-ts",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Túnez",
+   "desde": "1956-03-20",
+   "lugar": [
+    10.18,
+    36.8
+   ],
+   "certeza": "h",
+   "nota": "El 20 de marzo de 1956 Túnez se independiza de Francia. Texto del Factbook: «20 March 1956 (from France)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "fr"
+  },
+  {
+   "id": "in-gh",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Ghana",
+   "desde": "1957-03-06",
+   "lugar": [
+    -0.22,
+    5.55
+   ],
+   "certeza": "h",
+   "nota": "El 6 de marzo de 1957 Ghana se independiza del Reino Unido. Texto del Factbook: «6 March 1957 (from the UK)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "gb"
+  },
+  {
+   "id": "in-my",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Malasia",
+   "desde": "1957-08-31",
+   "lugar": [
+    101.7,
+    3.17
+   ],
+   "certeza": "h",
+   "nota": "El 31 de agosto de 1957 Malasia se independiza del Reino Unido. Texto del Factbook: «31 August 1957 (from the UK)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "gb"
+  },
+  {
+   "id": "in-gv",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Guinea",
+   "desde": "1958-10-02",
+   "lugar": [
+    -13.7,
+    9.5
+   ],
+   "certeza": "h",
+   "nota": "El 2 de octubre de 1958 Guinea se independiza de Francia. Texto del Factbook: «2 October 1958 (from France)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "fr"
+  },
+  {
+   "id": "in-cm",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Camerún",
+   "desde": "1960-01-01",
+   "lugar": [
+    11.52,
+    3.87
+   ],
+   "certeza": "h",
+   "nota": "El 1 de enero de 1960 Camerún se independiza de un fideicomiso de la ONU administrado por Francia. Texto del Factbook: «1 January 1960 (from French-administered UN trusteeship)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "fr"
+  },
+  {
+   "id": "in-sg",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Senegal",
+   "desde": "1960-04-04",
+   "lugar": [
+    -17.63,
+    14.73
+   ],
+   "certeza": "h",
+   "nota": "El 4 de abril de 1960 Senegal se independiza de Francia. Texto del Factbook: «4 April 1960 (from France); 20 August 1960 (full independence after federation with Mali is dissolved)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "fr"
+  },
+  {
+   "id": "in-to",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Togo",
+   "desde": "1960-04-27",
+   "lugar": [
+    1.22,
+    6.12
+   ],
+   "certeza": "h",
+   "nota": "El 27 de abril de 1960 Togo se independiza de un fideicomiso de la ONU administrado por Francia. Texto del Factbook: «27 April 1960 (from French-administered UN trusteeship)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "fr"
+  },
+  {
+   "id": "in-ma",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Madagascar",
+   "desde": "1960-06-26",
+   "lugar": [
+    47.52,
+    -18.92
+   ],
+   "certeza": "h",
+   "nota": "El 26 de junio de 1960 Madagascar se independiza de Francia. Texto del Factbook: «26 June 1960 (from France)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "fr"
+  },
+  {
+   "id": "in-cg",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de la República Democrática del Congo",
+   "desde": "1960-06-30",
+   "lugar": [
+    15.3,
+    -4.32
+   ],
+   "certeza": "h",
+   "nota": "El 30 de junio de 1960 la República Democrática del Congo se independiza de Bélgica. Texto del Factbook: «30 June 1960 (from Belgium)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "be"
+  },
+  {
+   "id": "in-so",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Somalia",
+   "desde": "1960-07-01",
+   "lugar": [
+    45.33,
+    2.07
+   ],
+   "certeza": "h",
+   "nota": "El 1 de julio de 1960 Somalia se independiza. Texto del Factbook (abreviado): «1 July 1960 (from a merger of British Somaliland, which became independent from the UK on 26 June 1960, and Italian Somaliland, which became independent from the Italian-administered UN trusteeship on 1 July 1960 to f…».",
+   "fuentes": [
+    "cia-factbook"
+   ]
+  },
+  {
+   "id": "in-bn",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Benín",
+   "desde": "1960-08-01",
+   "lugar": [
+    2.62,
+    6.48
+   ],
+   "certeza": "h",
+   "nota": "El 1 de agosto de 1960 Benín se independiza de Francia. Texto del Factbook: «1 August 1960 (from France)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "fr"
+  },
+  {
+   "id": "in-ng",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Níger",
+   "desde": "1960-08-03",
+   "lugar": [
+    2.12,
+    13.52
+   ],
+   "certeza": "h",
+   "nota": "El 3 de agosto de 1960 Níger se independiza de Francia. Texto del Factbook: «3 August 1960 (from France)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "fr"
+  },
+  {
+   "id": "in-uv",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Burkina Faso",
+   "desde": "1960-08-05",
+   "lugar": [
+    -1.52,
+    12.37
+   ],
+   "certeza": "h",
+   "nota": "El 5 de agosto de 1960 Burkina Faso se independiza de Francia. Texto del Factbook: «5 August 1960 (from France)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "fr"
+  },
+  {
+   "id": "in-iv",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Costa de Marfil",
+   "desde": "1960-08-07",
+   "lugar": [
+    -5.27,
+    6.82
+   ],
+   "certeza": "h",
+   "nota": "El 7 de agosto de 1960 Costa de Marfil se independiza de Francia. Texto del Factbook: «7 August 1960 (from France)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "fr"
+  },
+  {
+   "id": "in-cd",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Chad",
+   "desde": "1960-08-11",
+   "lugar": [
+    15.03,
+    12.1
+   ],
+   "certeza": "h",
+   "nota": "El 11 de agosto de 1960 Chad se independiza de Francia. Texto del Factbook: «11 August 1960 (from France)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "fr"
+  },
+  {
+   "id": "in-ct",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de la República Centroafricana",
+   "desde": "1960-08-13",
+   "lugar": [
+    18.58,
+    4.37
+   ],
+   "certeza": "h",
+   "nota": "El 13 de agosto de 1960 la República Centroafricana se independiza de Francia. Texto del Factbook: «13 August 1960 (from France)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "fr"
+  },
+  {
+   "id": "in-cf",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia del Congo (Brazzaville)",
+   "desde": "1960-08-15",
+   "lugar": [
+    15.28,
+    -4.25
+   ],
+   "certeza": "h",
+   "nota": "El 15 de agosto de 1960 el Congo (Brazzaville) se independiza de Francia. Texto del Factbook: «15 August 1960 (from France)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "fr"
+  },
+  {
+   "id": "in-cy",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Chipre",
+   "desde": "1960-08-16",
+   "lugar": [
+    33.37,
+    35.17
+   ],
+   "certeza": "h",
+   "nota": "El 16 de agosto de 1960 Chipre se independiza del Reino Unido. Texto del Factbook: «16 August 1960 (from the UK)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "gb"
+  },
+  {
+   "id": "in-gb",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Gabón",
+   "desde": "1960-08-17",
+   "lugar": [
+    9.45,
+    0.38
+   ],
+   "certeza": "h",
+   "nota": "El 17 de agosto de 1960 Gabón se independiza de Francia. Texto del Factbook: «17 August 1960 (from France)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "fr"
+  },
+  {
+   "id": "in-ml",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Malí",
+   "desde": "1960-09-22",
+   "lugar": [
+    -8.0,
+    12.65
+   ],
+   "certeza": "h",
+   "nota": "El 22 de septiembre de 1960 Malí se independiza de Francia. Texto del Factbook: «22 September 1960 (from France)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "fr"
+  },
+  {
+   "id": "in-ni",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Nigeria",
+   "desde": "1960-10-01",
+   "lugar": [
+    7.53,
+    9.08
+   ],
+   "certeza": "h",
+   "nota": "El 1 de octubre de 1960 Nigeria se independiza del Reino Unido. Texto del Factbook: «1 October 1960 (from the UK)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "gb"
+  },
+  {
+   "id": "in-mr",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Mauritania",
+   "desde": "1960-11-28",
+   "lugar": [
+    -15.97,
+    18.07
+   ],
+   "certeza": "h",
+   "nota": "El 28 de noviembre de 1960 Mauritania se independiza de Francia. Texto del Factbook: «28 November 1960 (from France)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "fr"
+  },
+  {
+   "id": "in-sl",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Sierra Leona",
+   "desde": "1961-04-27",
+   "lugar": [
+    -13.23,
+    8.48
+   ],
+   "certeza": "h",
+   "nota": "El 27 de abril de 1961 Sierra Leona se independiza del Reino Unido. Texto del Factbook: «27 April 1961 (from the UK)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "gb"
+  },
+  {
+   "id": "in-ku",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Kuwait",
+   "desde": "1961-06-19",
+   "lugar": [
+    47.97,
+    29.37
+   ],
+   "certeza": "h",
+   "nota": "El 19 de junio de 1961 Kuwait se independiza del Reino Unido. Texto del Factbook: «19 June 1961 (from the UK)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "gb"
+  },
+  {
+   "id": "in-ws",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Samoa",
+   "desde": "1962-01-01",
+   "lugar": [
+    -171.77,
+    -13.82
+   ],
+   "certeza": "h",
+   "nota": "El 1 de enero de 1962 Samoa se independiza de un fideicomiso de la ONU administrado por Nueva Zelanda. Texto del Factbook: «1 January 1962 (from New Zealand-administered UN trusteeship)».",
+   "fuentes": [
+    "cia-factbook"
+   ]
+  },
+  {
+   "id": "in-by",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Burundi",
+   "desde": "1962-07-01",
+   "lugar": [
+    29.92,
+    -3.42
+   ],
+   "certeza": "h",
+   "nota": "El 1 de julio de 1962 Burundi se independiza de un fideicomiso de la ONU administrado por Bélgica. Texto del Factbook: «1 July 1962 (from UN trusteeship under Belgian administration)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "be"
+  },
+  {
+   "id": "in-rw",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Ruanda",
+   "desde": "1962-07-01",
+   "lugar": [
+    30.05,
+    -1.95
+   ],
+   "certeza": "h",
+   "nota": "El 1 de julio de 1962 Ruanda se independiza de un fideicomiso de la ONU administrado por Bélgica. Texto del Factbook: «1 July 1962 (from Belgium-administered UN trusteeship)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "be"
+  },
+  {
+   "id": "in-ag",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Argelia",
+   "desde": "1962-07-05",
+   "lugar": [
+    3.05,
+    36.75
+   ],
+   "certeza": "h",
+   "nota": "El 5 de julio de 1962 Argelia se independiza de Francia. Texto del Factbook: «5 July 1962 (from France)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "fr"
+  },
+  {
+   "id": "in-jm",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Jamaica",
+   "desde": "1962-08-06",
+   "lugar": [
+    -76.8,
+    18.0
+   ],
+   "certeza": "h",
+   "nota": "El 6 de agosto de 1962 Jamaica se independiza del Reino Unido. Texto del Factbook: «6 August 1962 (from the UK)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "gb"
+  },
+  {
+   "id": "in-td",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Trinidad y Tobago",
+   "desde": "1962-08-31",
+   "lugar": [
+    -61.52,
+    10.65
+   ],
+   "certeza": "h",
+   "nota": "El 31 de agosto de 1962 Trinidad y Tobago se independiza del Reino Unido. Texto del Factbook: «31 August 1962 (from the UK)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "gb"
+  },
+  {
+   "id": "in-ug",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Uganda",
+   "desde": "1962-10-09",
+   "lugar": [
+    32.55,
+    0.32
+   ],
+   "certeza": "h",
+   "nota": "El 9 de octubre de 1962 Uganda se independiza del Reino Unido. Texto del Factbook: «9 October 1962 (from the UK)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "gb"
+  },
+  {
+   "id": "in-ke",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Kenia",
+   "desde": "1963-12-12",
+   "lugar": [
+    36.82,
+    -1.28
+   ],
+   "certeza": "h",
+   "nota": "El 12 de diciembre de 1963 Kenia se independiza del Reino Unido. Texto del Factbook: «12 December 1963 (from the UK)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "gb"
+  },
+  {
+   "id": "in-tz",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Fecha nacional de Tanzania",
+   "desde": "1964-04-26",
+   "lugar": [
+    39.28,
+    -6.8
+   ],
+   "certeza": "h",
+   "nota": "El World Factbook no da para Tanzania una independencia de otra potencia después de 1760; su primera fecha desde entonces es el 26 de abril de 1964. Texto del Factbook (abreviado): «26 April 1964 (Tanganyika united with Zanzibar to form the United Republic of Tanganyika and Zanzibar); 29 October 1964 (renamed United Republic of Tanzania); notable earlier dates: 9 December 1961 (Tanganyika became…».",
+   "fuentes": [
+    "cia-factbook"
+   ]
+  },
+  {
+   "id": "in-mi",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Malaui",
+   "desde": "1964-07-06",
+   "lugar": [
+    33.78,
+    -13.97
+   ],
+   "certeza": "h",
+   "nota": "El 6 de julio de 1964 Malaui se independiza del Reino Unido. Texto del Factbook: «6 July 1964 (from the UK)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "gb"
+  },
+  {
+   "id": "in-mt",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Malta",
+   "desde": "1964-09-21",
+   "lugar": [
+    14.5,
+    35.88
+   ],
+   "certeza": "h",
+   "nota": "El 21 de septiembre de 1964 Malta se independiza del Reino Unido. Texto del Factbook: «21 September 1964 (from the UK)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "gb"
+  },
+  {
+   "id": "in-za",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Zambia",
+   "desde": "1964-10-24",
+   "lugar": [
+    28.28,
+    -15.42
+   ],
+   "certeza": "h",
+   "nota": "El 24 de octubre de 1964 Zambia se independiza del Reino Unido. Texto del Factbook: «24 October 1964 (from the UK)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "gb"
+  },
+  {
+   "id": "in-ga",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Gambia",
+   "desde": "1965-02-18",
+   "lugar": [
+    -16.57,
+    13.45
+   ],
+   "certeza": "h",
+   "nota": "El 18 de febrero de 1965 Gambia se independiza del Reino Unido. Texto del Factbook: «18 February 1965 (from the UK)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "gb"
+  },
+  {
+   "id": "in-mv",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Maldivas",
+   "desde": "1965-07-26",
+   "lugar": [
+    73.5,
+    4.17
+   ],
+   "certeza": "h",
+   "nota": "El 26 de julio de 1965 Maldivas se independiza del Reino Unido. Texto del Factbook: «26 July 1965 (from the UK)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "gb"
+  },
+  {
+   "id": "in-cw",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Fecha nacional de las Islas Cook",
+   "desde": "1965-08-04",
+   "lugar": [
+    -159.77,
+    -21.2
+   ],
+   "certeza": "h",
+   "nota": "El World Factbook no da para las Islas Cook una independencia de otra potencia después de 1760; su primera fecha desde entonces es el 4 de agosto de 1965. Texto del Factbook: «4 August 1965 (Cook Islands became self-governing state in free association with New Zealand)».",
+   "fuentes": [
+    "cia-factbook"
+   ]
+  },
+  {
+   "id": "in-sn",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Singapur",
+   "desde": "1965-08-09",
+   "lugar": [
+    103.85,
+    1.28
+   ],
+   "certeza": "h",
+   "nota": "El 9 de agosto de 1965 Singapur se independiza de la Federación de Malasia. Texto del Factbook: «9 August 1965 (from Malaysian Federation)».",
+   "fuentes": [
+    "cia-factbook"
+   ]
+  },
+  {
+   "id": "in-gy",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Guyana",
+   "desde": "1966-05-26",
+   "lugar": [
+    -58.15,
+    6.8
+   ],
+   "certeza": "h",
+   "nota": "El 26 de mayo de 1966 Guyana se independiza del Reino Unido. Texto del Factbook: «26 May 1966 (from the UK)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "gb"
+  },
+  {
+   "id": "in-bc",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Botsuana",
+   "desde": "1966-09-30",
+   "lugar": [
+    25.9,
+    -24.63
+   ],
+   "certeza": "h",
+   "nota": "El 30 de septiembre de 1966 Botsuana se independiza del Reino Unido. Texto del Factbook: «30 September 1966 (from the UK)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "gb"
+  },
+  {
+   "id": "in-lt",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Lesoto",
+   "desde": "1966-10-04",
+   "lugar": [
+    27.48,
+    -29.32
+   ],
+   "certeza": "h",
+   "nota": "El 4 de octubre de 1966 Lesoto se independiza del Reino Unido. Texto del Factbook: «4 October 1966 (from the UK)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "gb"
+  },
+  {
+   "id": "in-bb",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Barbados",
+   "desde": "1966-11-30",
+   "lugar": [
+    -59.62,
+    13.1
+   ],
+   "certeza": "h",
+   "nota": "El 30 de noviembre de 1966 Barbados se independiza del Reino Unido. Texto del Factbook: «30 November 1966 (from the UK)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "gb"
+  },
+  {
+   "id": "in-mp",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Mauricio",
+   "desde": "1968-03-12",
+   "lugar": [
+    57.48,
+    -20.15
+   ],
+   "certeza": "h",
+   "nota": "El 12 de marzo de 1968 Mauricio se independiza del Reino Unido. Texto del Factbook: «12 March 1968 (from the UK)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "gb"
+  },
+  {
+   "id": "in-wz",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Esuatini",
+   "desde": "1968-09-06",
+   "lugar": [
+    31.13,
+    -26.32
+   ],
+   "certeza": "h",
+   "nota": "El 6 de septiembre de 1968 Esuatini se independiza del Reino Unido. Texto del Factbook: «6 September 1968 (from the UK)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "gb"
+  },
+  {
+   "id": "in-ek",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Guinea Ecuatorial",
+   "desde": "1968-10-12",
+   "lugar": [
+    8.78,
+    3.75
+   ],
+   "certeza": "h",
+   "nota": "El 12 de octubre de 1968 Guinea Ecuatorial se independiza de España. Texto del Factbook: «12 October 1968 (from Spain)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "es"
+  },
+  {
+   "id": "in-tn",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Tonga",
+   "desde": "1970-06-04",
+   "lugar": [
+    -175.2,
+    -21.13
+   ],
+   "certeza": "h",
+   "nota": "El 4 de junio de 1970 Tonga se independiza del protectorado británico. Texto del Factbook: «4 June 1970 (from UK protectorate status)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "gb"
+  },
+  {
+   "id": "in-fj",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Fiyi",
+   "desde": "1970-10-10",
+   "lugar": [
+    178.42,
+    -18.13
+   ],
+   "certeza": "h",
+   "nota": "El 10 de octubre de 1970 Fiyi se independiza del Reino Unido. Texto del Factbook: «10 October 1970 (from the UK)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "gb"
+  },
+  {
+   "id": "in-ba",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Baréin",
+   "desde": "1971-08-15",
+   "lugar": [
+    50.57,
+    26.23
+   ],
+   "certeza": "h",
+   "nota": "El 15 de agosto de 1971 Baréin se independiza del Reino Unido. Texto del Factbook: «15 August 1971 (from the UK)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "gb"
+  },
+  {
+   "id": "in-qa",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Catar",
+   "desde": "1971-09-03",
+   "lugar": [
+    51.53,
+    25.28
+   ],
+   "certeza": "h",
+   "nota": "El 3 de septiembre de 1971 Catar se independiza del Reino Unido. Texto del Factbook: «3 September 1971 (from the UK)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "gb"
+  },
+  {
+   "id": "in-ae",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de los Emiratos Árabes Unidos",
+   "desde": "1971-12-02",
+   "lugar": [
+    54.37,
+    24.47
+   ],
+   "certeza": "h",
+   "nota": "El 2 de diciembre de 1971 los Emiratos Árabes Unidos se independizan del Reino Unido. Texto del Factbook: «2 December 1971 (from the UK)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "gb"
+  },
+  {
+   "id": "in-bg",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Bangladés",
+   "desde": "1971-12-16",
+   "lugar": [
+    90.4,
+    23.72
+   ],
+   "certeza": "h",
+   "nota": "El 16 de diciembre de 1971 Bangladés se independiza de Pakistán. Texto del Factbook: «16 December 1971 (from Pakistan)».",
+   "fuentes": [
+    "cia-factbook"
+   ]
+  },
+  {
+   "id": "in-bf",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de las Bahamas",
+   "desde": "1973-07-10",
+   "lugar": [
+    -77.35,
+    25.08
+   ],
+   "certeza": "h",
+   "nota": "El 10 de julio de 1973 las Bahamas se independizan del Reino Unido. Texto del Factbook: «10 July 1973 (from the UK)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "gb"
+  },
+  {
+   "id": "in-pu",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Guinea-Bisáu",
+   "desde": "1973-09-24",
+   "lugar": [
+    -15.58,
+    11.85
+   ],
+   "certeza": "h",
+   "nota": "El 24 de septiembre de 1973 Guinea-Bisáu se independiza. Texto del Factbook: «24 September 1973 (declared); 10 September 1974 (from Portugal)».",
+   "fuentes": [
+    "cia-factbook"
+   ]
+  },
+  {
+   "id": "in-gj",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Granada",
+   "desde": "1974-02-07",
+   "lugar": [
+    -61.75,
+    12.05
+   ],
+   "certeza": "h",
+   "nota": "El 7 de febrero de 1974 Granada se independiza del Reino Unido. Texto del Factbook: «7 February 1974 (from the UK)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "gb"
+  },
+  {
+   "id": "in-ne",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Fecha nacional de Niue",
+   "desde": "1974-10-19",
+   "lugar": [
+    -169.92,
+    -19.02
+   ],
+   "certeza": "h",
+   "nota": "El World Factbook no da para Niue una independencia de otra potencia después de 1760; su primera fecha desde entonces es el 19 de octubre de 1974. Texto del Factbook: «19 October 1974 (Niue became a self-governing state in free association with New Zealand)».",
+   "fuentes": [
+    "cia-factbook"
+   ]
+  },
+  {
+   "id": "in-mz",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Mozambique",
+   "desde": "1975-06-25",
+   "lugar": [
+    32.58,
+    -25.95
+   ],
+   "certeza": "h",
+   "nota": "El 25 de junio de 1975 Mozambique se independiza de Portugal. Texto del Factbook: «25 June 1975 (from Portugal)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "pt"
+  },
+  {
+   "id": "in-cv",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Cabo Verde",
+   "desde": "1975-07-05",
+   "lugar": [
+    -23.52,
+    14.92
+   ],
+   "certeza": "h",
+   "nota": "El 5 de julio de 1975 Cabo Verde se independiza de Portugal. Texto del Factbook: «5 July 1975 (from Portugal)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "pt"
+  },
+  {
+   "id": "in-cn",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Comoras",
+   "desde": "1975-07-06",
+   "lugar": [
+    43.23,
+    -11.7
+   ],
+   "certeza": "h",
+   "nota": "El 6 de julio de 1975 Comoras se independiza de Francia. Texto del Factbook: «6 July 1975 (from France)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "fr"
+  },
+  {
+   "id": "in-tp",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Santo Tomé y Príncipe",
+   "desde": "1975-07-12",
+   "lugar": [
+    6.73,
+    0.33
+   ],
+   "certeza": "h",
+   "nota": "El 12 de julio de 1975 Santo Tomé y Príncipe se independiza de Portugal. Texto del Factbook: «12 July 1975 (from Portugal)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "pt"
+  },
+  {
+   "id": "in-pp",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Papúa Nueva Guinea",
+   "desde": "1975-09-16",
+   "lugar": [
+    147.18,
+    -9.45
+   ],
+   "certeza": "h",
+   "nota": "El 16 de septiembre de 1975 Papúa Nueva Guinea se independiza de un fideicomiso de la ONU administrado por Australia. Texto del Factbook: «16 September 1975 (from the Australia-administered UN trusteeship)».",
+   "fuentes": [
+    "cia-factbook"
+   ]
+  },
+  {
+   "id": "in-ao",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Angola",
+   "desde": "1975-11-11",
+   "lugar": [
+    13.22,
+    -8.83
+   ],
+   "certeza": "h",
+   "nota": "El 11 de noviembre de 1975 Angola se independiza de Portugal. Texto del Factbook: «11 November 1975 (from Portugal)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "pt"
+  },
+  {
+   "id": "in-ns",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Surinam",
+   "desde": "1975-11-25",
+   "lugar": [
+    -55.17,
+    5.83
+   ],
+   "certeza": "h",
+   "nota": "El 25 de noviembre de 1975 Surinam se independiza de los Países Bajos. Texto del Factbook: «25 November 1975 (from the Netherlands)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "nl"
+  },
+  {
+   "id": "in-tt",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Timor Oriental",
+   "desde": "1975-11-28",
+   "lugar": [
+    125.6,
+    -8.58
+   ],
+   "certeza": "h",
+   "nota": "El 28 de noviembre de 1975 Timor Oriental se independiza de Portugal. Texto del Factbook: «28 November 1975 (from Portugal); 20 May 2002 (from Indonesia)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "pt"
+  },
+  {
+   "id": "in-se",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Seychelles",
+   "desde": "1976-06-29",
+   "lugar": [
+    55.45,
+    -4.62
+   ],
+   "certeza": "h",
+   "nota": "El 29 de junio de 1976 Seychelles se independiza del Reino Unido. Texto del Factbook: «29 June 1976 (from the UK)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "gb"
+  },
+  {
+   "id": "in-dj",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Yibuti",
+   "desde": "1977-06-27",
+   "lugar": [
+    43.15,
+    11.58
+   ],
+   "certeza": "h",
+   "nota": "El 27 de junio de 1977 Yibuti se independiza de Francia. Texto del Factbook: «27 June 1977 (from France)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "fr"
+  },
+  {
+   "id": "in-bp",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de las Islas Salomón",
+   "desde": "1978-07-07",
+   "lugar": [
+    159.95,
+    -9.43
+   ],
+   "certeza": "h",
+   "nota": "El 7 de julio de 1978 las Islas Salomón se independizan del Reino Unido. Texto del Factbook: «7 July 1978 (from the UK)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "gb"
+  },
+  {
+   "id": "in-tv",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Tuvalu",
+   "desde": "1978-10-01",
+   "lugar": [
+    179.22,
+    -8.52
+   ],
+   "certeza": "h",
+   "nota": "El 1 de octubre de 1978 Tuvalu se independiza del Reino Unido. Texto del Factbook: «1 October 1978 (from the UK)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "gb"
+  },
+  {
+   "id": "in-do",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Dominica",
+   "desde": "1978-11-03",
+   "lugar": [
+    -61.4,
+    15.3
+   ],
+   "certeza": "h",
+   "nota": "El 3 de noviembre de 1978 Dominica se independiza del Reino Unido. Texto del Factbook: «3 November 1978 (from the UK)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "gb"
+  },
+  {
+   "id": "in-st",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Santa Lucía",
+   "desde": "1979-02-22",
+   "lugar": [
+    -61.0,
+    14.0
+   ],
+   "certeza": "h",
+   "nota": "El 22 de febrero de 1979 Santa Lucía se independiza del Reino Unido. Texto del Factbook: «22 February 1979 (from the UK)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "gb"
+  },
+  {
+   "id": "in-ir",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Fecha nacional de Irán",
+   "desde": "1979-04-01",
+   "lugar": [
+    51.42,
+    35.7
+   ],
+   "certeza": "h",
+   "nota": "El World Factbook no da para Irán una independencia de otra potencia después de 1760; su primera fecha desde entonces es el 1 de abril de 1979. Texto del Factbook (abreviado): «1 April 1979 (Islamic Republic of Iran proclaimed); notable earlier dates: ca. 550 B.C. (Achaemenid or Persian Empire established); A.D. 1501 (Iran reunified under the Safavid dynasty); 1794 (beginning of Qajar dynast…».",
+   "fuentes": [
+    "cia-factbook"
+   ]
+  },
+  {
+   "id": "in-kr",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Kiribati",
+   "desde": "1979-07-12",
+   "lugar": [
+    173.03,
+    1.35
+   ],
+   "certeza": "h",
+   "nota": "El 12 de julio de 1979 Kiribati se independiza del Reino Unido. Texto del Factbook: «12 July 1979 (from the UK)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "gb"
+  },
+  {
+   "id": "in-vc",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de San Vicente y las Granadinas",
+   "desde": "1979-10-27",
+   "lugar": [
+    -61.22,
+    13.13
+   ],
+   "certeza": "h",
+   "nota": "El 27 de octubre de 1979 San Vicente y las Granadinas se independiza del Reino Unido. Texto del Factbook: «27 October 1979 (from the UK)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "gb"
+  },
+  {
+   "id": "in-zi",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Zimbabue",
+   "desde": "1980-04-18",
+   "lugar": [
+    31.03,
+    -17.82
+   ],
+   "certeza": "h",
+   "nota": "El 18 de abril de 1980 Zimbabue se independiza del Reino Unido. Texto del Factbook: «18 April 1980 (from the UK)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "gb"
+  },
+  {
+   "id": "in-nh",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Vanuatu",
+   "desde": "1980-07-30",
+   "lugar": [
+    168.32,
+    -17.73
+   ],
+   "certeza": "h",
+   "nota": "El 30 de julio de 1980 Vanuatu se independiza de Francia y el Reino Unido. Texto del Factbook: «30 July 1980 (from France and the UK)».",
+   "fuentes": [
+    "cia-factbook"
+   ]
+  },
+  {
+   "id": "in-bh",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Belice",
+   "desde": "1981-09-21",
+   "lugar": [
+    -88.77,
+    17.25
+   ],
+   "certeza": "h",
+   "nota": "El 21 de septiembre de 1981 Belice se independiza del Reino Unido. Texto del Factbook: «21 September 1981 (from the UK)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "gb"
+  },
+  {
+   "id": "in-ac",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Antigua y Barbuda",
+   "desde": "1981-11-01",
+   "lugar": [
+    -61.85,
+    17.12
+   ],
+   "certeza": "h",
+   "nota": "El 1 de noviembre de 1981 Antigua y Barbuda se independiza del Reino Unido. Texto del Factbook: «1 November 1981 (from the UK)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "gb"
+  },
+  {
+   "id": "in-sc",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de San Cristóbal y Nieves",
+   "desde": "1983-09-19",
+   "lugar": [
+    -62.72,
+    17.3
+   ],
+   "certeza": "h",
+   "nota": "El 19 de septiembre de 1983 San Cristóbal y Nieves se independiza del Reino Unido. Texto del Factbook: «19 September 1983 (from the UK)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "gb"
+  },
+  {
+   "id": "in-bx",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Brunéi",
+   "desde": "1984-01-01",
+   "lugar": [
+    114.93,
+    4.88
+   ],
+   "certeza": "h",
+   "nota": "El 1 de enero de 1984 Brunéi se independiza del Reino Unido. Texto del Factbook: «1 January 1984 (from the UK)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "gb"
+  },
+  {
+   "id": "in-rm",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de las Islas Marshall",
+   "desde": "1986-10-21",
+   "lugar": [
+    171.38,
+    7.1
+   ],
+   "certeza": "h",
+   "nota": "El 21 de octubre de 1986 las Islas Marshall se independizan de un fideicomiso de la ONU administrado por los Estados Unidos. Texto del Factbook: «21 October 1986 (from the US-administered UN trusteeship)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "us"
+  },
+  {
+   "id": "in-fm",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Micronesia",
+   "desde": "1986-11-03",
+   "lugar": [
+    158.15,
+    6.92
+   ],
+   "certeza": "h",
+   "nota": "El 3 de noviembre de 1986 Micronesia se independiza de un fideicomiso de la ONU administrado por los Estados Unidos. Texto del Factbook: «3 November 1986 (from the US-administered UN trusteeship)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "us"
+  },
+  {
+   "id": "in-wa",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Namibia",
+   "desde": "1990-03-21",
+   "lugar": [
+    17.08,
+    -22.57
+   ],
+   "certeza": "h",
+   "nota": "El 21 de marzo de 1990 Namibia se independiza del mandato sudafricano. Texto del Factbook: «21 March 1990 (from South African mandate)».",
+   "fuentes": [
+    "cia-factbook"
+   ]
+  },
+  {
+   "id": "in-ym",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Fecha nacional de Yemen",
+   "desde": "1990-05-22",
+   "lugar": [
+    44.2,
+    15.35
+   ],
+   "certeza": "h",
+   "nota": "El World Factbook no da para Yemen una independencia de otra potencia después de 1760; su primera fecha desde entonces es el 22 de mayo de 1990. Texto del Factbook (abreviado): «22 May 1990 (Republic of Yemen established with the merger of the Yemen Arab Republic [Yemen (Sanaa) or North Yemen] and the People's Democratic Republic of Yemen [Yemen (Aden) or South Yemen]); notable earlier dates:…».",
+   "fuentes": [
+    "cia-factbook"
+   ]
+  },
+  {
+   "id": "in-gg",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Georgia",
+   "desde": "1991-04-09",
+   "lugar": [
+    44.83,
+    41.68
+   ],
+   "certeza": "h",
+   "nota": "El 9 de abril de 1991 Georgia se independiza de la Unión Soviética. Texto del Factbook: «9 April 1991 (from the Soviet Union); notable earlier date: A.D. 1008 (Georgia unified under King BAGRAT III)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "ru"
+  },
+  {
+   "id": "in-hr",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Croacia",
+   "desde": "1991-06-25",
+   "lugar": [
+    16.0,
+    45.8
+   ],
+   "certeza": "h",
+   "nota": "El 25 de junio de 1991 Croacia se independiza de Yugoslavia. Texto del Factbook: «25 June 1991 (from Yugoslavia); notable earlier dates: ca. 925 (Kingdom of Croatia established), 1 December 1918 (Kingdom of Serbs, Croats, and Slovenes established, later became Yugoslavia)».",
+   "fuentes": [
+    "cia-factbook"
+   ]
+  },
+  {
+   "id": "in-si",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Eslovenia",
+   "desde": "1991-06-25",
+   "lugar": [
+    14.52,
+    46.05
+   ],
+   "certeza": "h",
+   "nota": "El 25 de junio de 1991 Eslovenia se independiza de Yugoslavia. Texto del Factbook: «25 June 1991 (from Yugoslavia)».",
+   "fuentes": [
+    "cia-factbook"
+   ]
+  },
+  {
+   "id": "in-up",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Ucrania",
+   "desde": "1991-08-24",
+   "lugar": [
+    30.52,
+    50.43
+   ],
+   "certeza": "h",
+   "nota": "El 24 de agosto de 1991 Ucrania se independiza de la Unión Soviética. Texto del Factbook (abreviado): «24 August 1991 (from the Soviet Union); notable earlier dates: ca. 982 (VOLODYMYR I consolidates Kyivan Rus); 1199 (Principality (later Kingdom) of Ruthenia formed); 1648 (establishment of the Cossack Hetmanate); 22 J…».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "ru"
+  },
+  {
+   "id": "in-bo",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Bielorrusia",
+   "desde": "1991-08-25",
+   "lugar": [
+    27.57,
+    53.9
+   ],
+   "certeza": "h",
+   "nota": "El 25 de agosto de 1991 Bielorrusia se independiza de la Unión Soviética. Texto del Factbook: «25 August 1991 (from the Soviet Union)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "ru"
+  },
+  {
+   "id": "in-md",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Moldavia",
+   "desde": "1991-08-27",
+   "lugar": [
+    28.85,
+    47.0
+   ],
+   "certeza": "h",
+   "nota": "El 27 de agosto de 1991 Moldavia se independiza de la Unión Soviética. Texto del Factbook: «27 August 1991 (from the Soviet Union)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "ru"
+  },
+  {
+   "id": "in-aj",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Azerbaiyán",
+   "desde": "1991-08-30",
+   "lugar": [
+    49.87,
+    40.38
+   ],
+   "certeza": "h",
+   "nota": "El 30 de agosto de 1991 Azerbaiyán se independiza de la Unión Soviética. Texto del Factbook: «30 August 1991 (declared from the Soviet Union); 18 October 1991 (adopted by the Supreme Council of Azerbaijan)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "ru"
+  },
+  {
+   "id": "in-kg",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Kirguistán",
+   "desde": "1991-08-31",
+   "lugar": [
+    74.6,
+    42.87
+   ],
+   "certeza": "h",
+   "nota": "El 31 de agosto de 1991 Kirguistán se independiza de la Unión Soviética. Texto del Factbook: «31 August 1991 (from the Soviet Union)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "ru"
+  },
+  {
+   "id": "in-uz",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Uzbekistán",
+   "desde": "1991-09-01",
+   "lugar": [
+    69.25,
+    41.32
+   ],
+   "certeza": "h",
+   "nota": "El 1 de septiembre de 1991 Uzbekistán se independiza de la Unión Soviética. Texto del Factbook: «1 September 1991 (from the Soviet Union)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "ru"
+  },
+  {
+   "id": "in-mk",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Macedonia del Norte",
+   "desde": "1991-09-08",
+   "lugar": [
+    21.43,
+    42.0
+   ],
+   "certeza": "h",
+   "nota": "El 8 de septiembre de 1991 Macedonia del Norte se independiza de Yugoslavia. Texto del Factbook: «8 September 1991 (referendum endorsed independence from Yugoslavia)».",
+   "fuentes": [
+    "cia-factbook"
+   ]
+  },
+  {
+   "id": "in-ti",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Tayikistán",
+   "desde": "1991-09-09",
+   "lugar": [
+    68.77,
+    38.55
+   ],
+   "certeza": "h",
+   "nota": "El 9 de septiembre de 1991 Tayikistán se independiza de la Unión Soviética. Texto del Factbook: «9 September 1991 (from the Soviet Union)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "ru"
+  },
+  {
+   "id": "in-am",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Armenia",
+   "desde": "1991-09-21",
+   "lugar": [
+    44.5,
+    40.17
+   ],
+   "certeza": "h",
+   "nota": "El 21 de septiembre de 1991 Armenia se independiza de la Unión Soviética. Texto del Factbook (abreviado): «21 September 1991 (from the Soviet Union); notable earlier dates: 321 B.C. (Kingdom of Armenia established under the Orontid Dynasty), A.D. 884 (Armenian Kingdom reestablished under the Bagratid Dynasty); 1198 (Cilici…».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "ru"
+  },
+  {
+   "id": "in-tx",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Turkmenistán",
+   "desde": "1991-10-27",
+   "lugar": [
+    58.38,
+    37.95
+   ],
+   "certeza": "h",
+   "nota": "El 27 de octubre de 1991 Turkmenistán se independiza de la Unión Soviética. Texto del Factbook: «27 October 1991 (from the Soviet Union)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "ru"
+  },
+  {
+   "id": "in-kz",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Kazajistán",
+   "desde": "1991-12-16",
+   "lugar": [
+    71.42,
+    51.17
+   ],
+   "certeza": "h",
+   "nota": "El 16 de diciembre de 1991 Kazajistán se independiza de la Unión Soviética. Texto del Factbook: «16 December 1991 (from the Soviet Union)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "ru"
+  },
+  {
+   "id": "in-rs",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Rusia",
+   "desde": "1991-12-25",
+   "lugar": [
+    37.6,
+    55.75
+   ],
+   "certeza": "h",
+   "nota": "El 25 de diciembre de 1991 Rusia se independiza de la Unión Soviética. Texto del Factbook (abreviado): «25 December 1991 (from the Soviet Union; Russian SFSR renamed Russian Federation); notable earlier dates: 1157 (Principality of Vladimir-Suzdal created); 16 January 1547 (Tsardom of Muscovy established); 22 October 17…».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "ru"
+  },
+  {
+   "id": "in-bk",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Bosnia y Herzegovina",
+   "desde": "1992-03-01",
+   "lugar": [
+    18.42,
+    43.87
+   ],
+   "certeza": "h",
+   "nota": "El 1 de marzo de 1992 Bosnia y Herzegovina se independiza de Yugoslavia. Texto del Factbook: «1 March 1992 (from Yugoslavia)».",
+   "fuentes": [
+    "cia-factbook"
+   ]
+  },
+  {
+   "id": "in-ez",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Chequia",
+   "desde": "1993-01-01",
+   "lugar": [
+    14.47,
+    50.08
+   ],
+   "certeza": "h",
+   "nota": "El 1 de enero de 1993 Chequia se independiza. Texto del Factbook: «1 January 1993 (Czechoslovakia split into the Czech Republic and Slovakia)».",
+   "fuentes": [
+    "cia-factbook"
+   ]
+  },
+  {
+   "id": "in-lo",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Eslovaquia",
+   "desde": "1993-01-01",
+   "lugar": [
+    17.12,
+    48.15
+   ],
+   "certeza": "h",
+   "nota": "El 1 de enero de 1993 Eslovaquia se independiza. Texto del Factbook: «1 January 1993 (Czechoslovakia split into the Czech Republic and Slovakia)».",
+   "fuentes": [
+    "cia-factbook"
+   ]
+  },
+  {
+   "id": "in-er",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Eritrea",
+   "desde": "1993-05-24",
+   "lugar": [
+    38.93,
+    15.33
+   ],
+   "certeza": "h",
+   "nota": "El 24 de mayo de 1993 Eritrea se independiza de Etiopía. Texto del Factbook: «24 May 1993 (from Ethiopia)».",
+   "fuentes": [
+    "cia-factbook"
+   ]
+  },
+  {
+   "id": "in-ps",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Palaos",
+   "desde": "1994-10-01",
+   "lugar": [
+    134.62,
+    7.5
+   ],
+   "certeza": "h",
+   "nota": "El 1 de octubre de 1994 Palaos se independiza de un fideicomiso de la ONU administrado por los Estados Unidos. Texto del Factbook: «1 October 1994 (from the US-administered UN trusteeship)».",
+   "fuentes": [
+    "cia-factbook"
+   ],
+   "metropoli": "us"
+  },
+  {
+   "id": "in-mj",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Montenegro",
+   "desde": "2006-06-03",
+   "lugar": [
+    19.27,
+    42.43
+   ],
+   "certeza": "h",
+   "nota": "El 3 de junio de 2006 Montenegro se independiza de la Unión de Serbia y Montenegro. Texto del Factbook (abreviado): «3 June 2006 (from the State Union of Serbia and Montenegro); notable earlier dates: 13 March 1852 (Principality of Montenegro established); 13 July 1878 (Congress of Berlin recognizes Montenegrin independence); 28 Aug…».",
+   "fuentes": [
+    "cia-factbook"
+   ]
+  },
+  {
+   "id": "in-ri",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Serbia",
+   "desde": "2006-06-05",
+   "lugar": [
+    20.5,
+    44.83
+   ],
+   "certeza": "h",
+   "nota": "El 5 de junio de 2006 Serbia se independiza de la Unión de Serbia y Montenegro. Texto del Factbook (abreviado): «5 June 2006 (from the State Union of Serbia and Montenegro); notable earlier dates: 1217 (Serbian Kingdom established); 16 April 1346 (Serbian Empire established); 13 July 1878 (Congress of Berlin recognizes Serbian i…».",
+   "fuentes": [
+    "cia-factbook"
+   ]
+  },
+  {
+   "id": "in-kv",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Kosovo",
+   "desde": "2008-02-17",
+   "lugar": [
+    21.17,
+    42.67
+   ],
+   "certeza": "h",
+   "nota": "El 17 de febrero de 2008 Kosovo se independiza de Serbia. Texto del Factbook: «17 February 2008 (from Serbia)».",
+   "fuentes": [
+    "cia-factbook"
+   ]
+  },
+  {
+   "id": "in-od",
+   "capa": "indp",
+   "tipo": "evento",
+   "nombre": "Independencia de Sudán del Sur",
+   "desde": "2011-07-09",
+   "lugar": [
+    31.62,
+    4.85
+   ],
+   "certeza": "h",
+   "nota": "El 9 de julio de 2011 Sudán del Sur se independiza de Sudán. Texto del Factbook: «9 July 2011 (from Sudan)».",
+   "fuentes": [
+    "cia-factbook"
+   ]
+  }
+ ]
+}

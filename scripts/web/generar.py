@@ -312,6 +312,7 @@ for u in LCAT['usos']:
 for lid in LEN_ENL: LEN_ENL[lid] = list(dict.fromkeys(LEN_ENL[lid]))
 # ---- El mundo moderno (serie 0.9): una página con las capas y sus hechos, cada uno con su ancla ----
 MODD = jl('datos/moderno/mundo.json')
+MODD['elementos'] += jl('datos/moderno/independencias.json')['elementos']
 MODI = {x['id']: x for x in MODD['elementos']}
 MODC = {c['id']: c for c in MODD['capas']}
 MFU = {f['id']: f for f in MODD['fuentes']}

@@ -116,6 +116,7 @@ ARCHIVOS={
  'datos/mapa.json':('proyecto','Eventos, zonas y rutas del mapa.'),
  'datos/lenguas/catalogo.json':('proyecto','Catálogo de lenguas del atlas (serie 0.8): lenguas, usos, relaciones, testimonios, lugares y fuentes.'),
  'datos/moderno/fronteras/':('gpl','Fronteras políticas aproximadas de 1783 a 2010, derivadas de historical-basemaps (André Ourednik, GPL-3.0, https://github.com/aourednik/historical-basemaps): proyectadas y simplificadas por scripts/moderno/fronteras.py, que es el código para regenerarlas. Siguen bajo GPL-3.0.'),
+ 'datos/moderno/independencias.json':('dp','Independencias y fechas nacionales de los países desde 1760, del campo «Independence» del World Factbook de la CIA (dominio público; copia abierta factbook.json, CC0). Las frases en español las genera scripts/moderno/independencias.py.'),
  'datos/moderno/mundo.json':('proyecto','Capítulo «El mundo moderno» (serie 0.9): capas, hechos con fecha, lugar, certeza y fuentes, de la Revolución industrial a hoy.'),
  'datos/lenguas/vocabulario.json':('proyecto','Vocabularios controlados de los datos de lenguas.'),
  'datos/mapa-capas.json':('mixto','Capa de religiones del mapa: áreas aproximadas del proyecto (CC BY 4.0) recortadas con la costa de Natural Earth (dominio público).'),

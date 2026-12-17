@@ -725,6 +725,10 @@
    "clase": "gpl",
    "nota": "Fronteras políticas aproximadas de 1783 a 2010, derivadas de historical-basemaps (André Ourednik, GPL-3.0, https://github.com/aourednik/historical-basemaps): proyectadas y simplificadas por scripts/moderno/fronteras.py, que es el código para regenerarlas. Siguen bajo GPL-3.0."
   },
+  "datos/moderno/independencias.json": {
+   "clase": "dp",
+   "nota": "Independencias y fechas nacionales de los países desde 1760, del campo «Independence» del World Factbook de la CIA (dominio público; copia abierta factbook.json, CC0). Las frases en español las genera scripts/moderno/independencias.py."
+  },
   "datos/moderno/mundo.json": {
    "clase": "proyecto",
    "nota": "Capítulo «El mundo moderno» (serie 0.9): capas, hechos con fecha, lugar, certeza y fuentes, de la Revolución industrial a hoy."
