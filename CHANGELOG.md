@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## v0.9.16 · 2026-12-17 · La historia y la bandera de África del norte y del oeste, en español
+
+- La síntesis histórica y la descripción de la bandera de 21 países (Argelia, Egipto, Libia, Marruecos y Túnez; Cabo Verde, Senegal, Gambia, Guinea-Bisáu, Guinea, Sierra Leona, Liberia, Costa de Marfil, Ghana, Togo, Benín, Burkina Faso, Malí, Níger, Nigeria y Mauritania) pasan al español. Van 164 de 197.
+- Notas del proyecto sobre erratas de la fuente (Sierra Leona: Kabbah era presidente, no primer ministro; Nigeria: en 1963 las regiones eran cuatro; Egipto: la reconquista persa suele fecharse en el 343 a. C.; Burkina Faso: fue colonia, no protectorado; Libia: «Osma» por Osama) y sobre hechos posteriores que la fuente no recoge (reelecciones en Argelia, Túnez, Mauritania y Costa de Marfil; la vuelta de Mahama en Ghana; el régimen parlamentario de Togo; la prórroga de la transición en Burkina Faso; la dimisión de Bathily en Libia).
+- Siguen África central, oriental y austral.
+
 ## v0.9.15 · 2026-12-17 · La historia y la bandera de Asia oriental y Oceanía, en español
 
 - La síntesis histórica y la descripción de la bandera de 32 países (17 de Asia oriental y del sudeste, con Papúa Nueva Guinea, y 15 de Oceanía) pasan al español. Van 143 de 197.
