@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## v0.9.17 · 2026-12-17 · La historia y la bandera de África central, oriental y austral, en español
+
+- La síntesis histórica y la descripción de la bandera de 33 países pasan al español: Chad, Camerún, República Centroafricana, los dos Congos, Gabón, Guinea Ecuatorial, Santo Tomé y Príncipe, Angola, Sudán, Sudán del Sur, Eritrea, Etiopía, Yibuti, Somalia, Kenia, Uganda, Ruanda, Burundi, Tanzania, Comoras, Seychelles, Mauricio, Madagascar, Malaui, Zambia, Mozambique, Zimbabue, Sudáfrica, Namibia, Botsuana, Lesoto y Esuatini. Con ellos, los 197 países de la tabla están en español.
+- Notas del proyecto sobre erratas de la fuente (Mauricio: no fue república hasta 1992; Uganda: la invasión de Kagera fue en 1978; Eritrea: 1941 no fue la independencia; Yibuti: 1862 es el tratado de Obock; la RDC: la MONUSCO se llamó MONUC hasta 2010; Gabón, Lesoto, Zimbabue) y sobre hechos que la fuente no recoge (la guerra de Sudán desde 2023; los cambios de gobierno en Botsuana, Namibia, Mozambique, Malaui, Seychelles, Mauricio, Madagascar y Santo Tomé; el gobierno de unidad nacional en Sudáfrica; las elecciones de Chad, Camerún, Gabón, Ruanda y Tanzania; la nueva prórroga de la transición en Sudán del Sur).
+- Siguen los nombres de los sitios del Patrimonio Mundial en español.
+
 ## v0.9.16 · 2026-12-17 · La historia y la bandera de África del norte y del oeste, en español
 
 - La síntesis histórica y la descripción de la bandera de 21 países (Argelia, Egipto, Libia, Marruecos y Túnez; Cabo Verde, Senegal, Gambia, Guinea-Bisáu, Guinea, Sierra Leona, Liberia, Costa de Marfil, Ghana, Togo, Benín, Burkina Faso, Malí, Níger, Nigeria y Mauritania) pasan al español. Van 164 de 197.
