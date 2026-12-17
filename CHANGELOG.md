@@ -1,5 +1,14 @@
 # Registro de cambios
 
+## v0.9.11 · 2026-12-17 · La tabla de países en español; más Estados desaparecidos y No Alineados
+
+- La tabla de países de «El mundo moderno» pasa al español en la capital, los idiomas, las religiones y la población (formato español), traducidas a mano del World Factbook en el archivo nuevo `datos/moderno/paises-es.json`, que `scripts/moderno/paises.py` aplica al generar `paises.json`. Las notas del proyecto señalan erratas o cifras que no cuadran en la fuente (Panamá repite las cifras de Honduras; Líbano y Vanuatu suman más de 100; Arabia Saudí; la República Democrática del Congo).
+- Rasgos culturales nuevos en la ficha de cada país y en su página: símbolos y colores nacionales, himno (título, autores e historia) y sitios del Patrimonio Mundial (número traducido; los nombres de los sitios, en inglés como en la fuente).
+- 16 Estados desaparecidos más, con fuentes: la República Árabe Unida (1958–1961), el Imperio alemán (1871–1918), el Imperio austríaco (1804–1867), el Reino de las Dos Sicilias, los Estados Pontificios, el Reino de Cerdeña, el Reino de Prusia (con la fecha de fin marcada como elección), el Reino de Hawái, el Estado Libre de Orange, la República Sudafricana (Transvaal), Terranova, Tanganica, Zanzíbar, la Federación de Malí, el Imperio Qing y la República de Texas.
+- Guerra Fría: 74 miembros posteriores de los No Alineados, cada uno desde su año de ingreso y en un verde más claro (Namibia y Zimbabue, admitidos antes de su independencia, se colorean desde ella). Los que entraron después de 1991, Palestina y los que salieron sin año en la fuente se explican en la nota del bando.
+- 30 fuentes nuevas (Naciones Unidas, Office of the Historian, Texas State Library, Heritage Newfoundland and Labrador, The Canadian Encyclopedia, National Army Museum, National Geographic, History.com y artículos de Wikipedia citados y resumidos).
+- Pendiente: la síntesis histórica y la descripción de la bandera, por regiones.
+
 ## v0.9.10 · 2026-12-17 · La actualidad y las otras guerras de la Guerra Fría
 
 - Capa nueva «Actualidad» en «El mundo moderno», desde 1991, con 16 hechos: la guerra del Golfo, el Tratado de Maastricht, el genocidio contra los tutsis en Ruanda, las primeras elecciones democráticas de Sudáfrica, el genocidio de Srebrenica, el 11 de septiembre, las guerras de Afganistán (2001–2021) e Irak (2003–2011), la Primavera Árabe, la guerra de Siria (2011–2024), la resolución de la ONU sobre Crimea, el Acuerdo de París, el brexit, la pandemia de COVID-19, la invasión rusa de Ucrania y el 7 de octubre con la guerra de Gaza. Lo que sigue abierto se dice en la nota.

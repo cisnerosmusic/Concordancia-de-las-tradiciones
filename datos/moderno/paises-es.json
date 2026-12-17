@@ -1,0 +1,1888 @@
+{
+ "nota": "Traducción al español, hecha por el proyecto, de los campos del World Factbook (CIA) que se muestran en la tabla de países: capital, idiomas, religiones, símbolos y colores nacionales, título e historia del himno, número de sitios del Patrimonio Mundial. Los nombres propios de los himnos se dejan en su lengua, con la traducción entre paréntesis. Las notas del proyecto señalan erratas o cifras que no cuadran en la fuente. La síntesis histórica y la descripción de la bandera se traducen por regiones en versiones posteriores.",
+ "fuente": "cia-factbook",
+ "paises": {
+  "ac": {
+   "idiomas": "inglés (oficial), criollo antiguano (un criollo de base inglesa)",
+   "religiones": "protestante 68,3 % (anglicana 17,6 %, adventista del séptimo día 12,4 %, pentecostal 12,2 %, morava 8,3 %, metodista 5,6 %, santidad wesleyana 4,5 %, Iglesia de Dios 4,1 %, bautista 3,6 %), católica romana 8,2 %, otras 12,2 %, sin especificar 5,5 %, ninguna 5,9 % (est. 2011)",
+   "simbolos": "gamo",
+   "colores": "rojo, blanco, azul, negro, amarillo",
+   "himno_titulo": "«God Save the King» (Dios salve al rey)",
+   "himno_historia": "himno real, como país de la Commonwealth",
+   "patrimonio": "1 (cultural)",
+   "capital": "Saint John's"
+  },
+  "ae": {
+   "idiomas": "árabe (oficial), inglés, hindi, malayalam, urdu, pastún, tagalo, persa",
+   "religiones": "musulmana 74,5 % (oficial) (suní 63,3 %, chií 6,7 %, otras 4,4 %), cristiana 12,9 %, hindú 6,2 %, budista 3,2 %, agnósticos 1,3 %, otras 1,9 % (est. 2020)",
+   "simbolos": "halcón dorado",
+   "colores": "verde, blanco, negro, rojo",
+   "himno_titulo": "«Nashid al-watani al-imarati» (Himno nacional de los Emiratos Árabes Unidos)",
+   "himno_historia": "música adoptada en 1971, letra adoptada en 1986; Mohamed Abdel Wahab compuso también la música de los himnos de Túnez y Libia",
+   "patrimonio": "2 (ambos culturales)",
+   "capital": "Abu Dabi"
+  },
+  "af": {
+   "idiomas": "persa afgano o darí (oficial, lengua franca) 77 %, pastún (oficial) 48 %, uzbeko 11 %, inglés 6 %, turcomano 3 %, urdu 3 %, pashai 1 %, nuristaní 1 %, árabe 1 %, baluchi 1 %, otras <1 % (est. 2020)",
+   "religiones": "musulmana 99,7 % (suní 84,7-89,7 %, chií 10-15 %), otras <0,3 % (est. 2009)",
+   "simbolos": "león",
+   "colores": "rojo, verde, negro",
+   "himno_titulo": "«Milli Surood» (Himno nacional)",
+   "himno_historia": "adoptado en 2006",
+   "patrimonio": "2 (ambos culturales)",
+   "capital": "Kabul"
+  },
+  "ag": {
+   "idiomas": "árabe (oficial), francés (lengua franca), tamazight (oficial) (sus dialectos incluyen el cabilio o taqbaylit, el chaui o tacawit, el mozabí y el tuareg o tamahaq)",
+   "religiones": "musulmana (oficial; mayoritariamente suní) 99 %, otras (incluye cristianos, judíos, musulmanes ahmadíes, chiíes e ibadíes) <1 % (est. 2012)",
+   "simbolos": "estrella de cinco puntas entre los cuernos de una media luna; fenec",
+   "colores": "verde, blanco, rojo",
+   "himno_titulo": "«Kassaman» (Juramos)",
+   "himno_historia": "adoptado en 1962; Zakaria escribió «Kassaman» como poema mientras estaba preso en Argel por las fuerzas coloniales francesas",
+   "patrimonio": "7 (6 culturales, 1 mixto)",
+   "capital": "Argel"
+  },
+  "aj": {
+   "idiomas": "azerí 96,1 %, otras 1,4 %; menos del 1 %: ruso, avar, talish, turco, tártaro, tsajur, tat, ucraniano, georgiano, hebreo (est. 2019)",
+   "religiones": "musulmana 97,3 % (mayoritariamente chií), cristiana 2,6 %, otras <0,1 %, sin afiliación <0,1 % (est. 2020)",
+   "simbolos": "llamas de fuego",
+   "colores": "azul, rojo, verde",
+   "himno_titulo": "«Azərbaycan Marşı» (Marcha de Azerbaiyán)",
+   "himno_historia": "adoptado en 1992; se escribió en 1919, durante un breve periodo de independencia, pero no fue himno oficial hasta la disolución de la Unión Soviética",
+   "patrimonio": "5 (4 culturales, 1 natural)",
+   "capital": "Bakú"
+  },
+  "al": {
+   "idiomas": "albanés 98,8 % (oficial, derivado del dialecto tosco), griego 0,5 %, otras 0,6 % (incluye macedonio, romaní, valaco, turco, italiano y serbocroata), sin especificar 0,1 % (est. 2011)",
+   "religiones": "musulmana 56,7 %, católica romana 10 %, ortodoxa 6,8 %, ateos 2,5 %, bektashi (una orden sufí) 2,1 %, otras 5,7 %, sin especificar 16,2 % (est. 2011)",
+   "simbolos": "águila negra bicéfala",
+   "colores": "rojo, negro",
+   "himno_titulo": "«Hymni i Flamurit» (Himno a la bandera)",
+   "himno_historia": "adoptado en 1912; del poema original solo se usan las dos primeras estrofas, con la segunda como coro",
+   "patrimonio": "4 (2 culturales, 1 natural, 1 mixto)",
+   "capital": "Tirana"
+  },
+  "am": {
+   "idiomas": "armenio 97,2 %, ruso 1,4 %, ezidí 1 %; menos del 1 %: otras, desconocido (2022)",
+   "religiones": "apostólica armenia 95,2 %, no declarada 1,7 %; menos del 1 %: católicos, sin religión, evangélicos, sharfadinianos, otras, ortodoxos armenios, testigos de Jehová, paganos, molokanes (est. 2022)",
+   "simbolos": "monte Ararat, águila, león",
+   "colores": "rojo, azul, naranja",
+   "himno_titulo": "«Mer Hayrenik» (Nuestra patria)",
+   "himno_historia": "adoptado en 1991; se basa en el himno de la República Democrática de Armenia (1918-1922), con otra letra",
+   "patrimonio": "3 (3 culturales)",
+   "capital": "Ereván"
+  },
+  "an": {
+   "idiomas": "catalán (oficial) 44,1 %, castellano 40,3 %, portugués 13,5 %, francés 10 %, inglés 3 %, otras 6,8 % (est. 2022)",
+   "religiones": "cristiana (sobre todo católica romana) 89,5 %, otras 8,8 %, sin afiliación 1,7 % (est. 2020)",
+   "simbolos": "vaca roja (raza sin especificar)",
+   "colores": "azul, amarillo, rojo",
+   "himno_titulo": "«El Gran Carlemany» (El gran Carlomagno)",
+   "himno_historia": "adoptado en 1921; el himno cuenta en primera persona una breve historia de Andorra",
+   "patrimonio": "1 (cultural)"
+  },
+  "ao": {
+   "idiomas": "portugués 71,2 % (oficial), umbundu 23 %, kikongo 8,2 %, kimbundu 7,8 %, chokwe 6,5 %, nhaneca 3,4 %, nganguela 3,1 %, fiote 2,4 %, kwanhama 2,3 %, muhumbi 2,1 %, luvale 1 %, otras 3,6 % (est. 2014)",
+   "religiones": "católica romana 41,1 %, protestante 38,1 %, otras 8,6 %, ninguna 12,3 % (est. 2014)",
+   "simbolos": "antílope sable negro gigante (palanca negra gigante)",
+   "colores": "rojo, negro, amarillo",
+   "himno_titulo": "«Angola Avante» (Adelante, Angola)",
+   "himno_historia": "adoptado en 1975",
+   "patrimonio": "1 (cultural)"
+  },
+  "ar": {
+   "idiomas": "español (oficial), italiano, inglés, alemán, francés, lenguas indígenas (quechua, guaraní, mapudungun)",
+   "religiones": "católica romana 62,9 %, evangélica 15,3 % (pentecostal 13 %, otras evangélicas 2,3 %), testigos de Jehová e Iglesia de Jesucristo 1,4 %, otras 1,2 % (incluye musulmanes y judíos), ninguna 18,9 % (incluye agnósticos y ateos), sin especificar 0,3 % (est. 2019)",
+   "simbolos": "Sol de Mayo (un sol con rostro)",
+   "colores": "celeste, blanco",
+   "himno_titulo": "«Himno Nacional Argentino»",
+   "himno_historia": "adoptado en 1813; Vicente López se inspiró para escribirlo al ver una obra de teatro sobre la Revolución de Mayo de 1810 contra España; un decreto presidencial de 1900 dispuso que solo la primera y la última estrofa fueran oficiales, en lugar de las nueve originales",
+   "patrimonio": "12 (7 culturales, 5 naturales)"
+  },
+  "as": {
+   "idiomas": "inglés 72 %, mandarín 2,7 %, árabe 1,4 %, vietnamita 1,3 %, cantonés 1,2 %, otras 15,7 %, sin especificar 5,7 % (est. 2021)",
+   "religiones": "católica romana 20 %, protestante 18,1 % (anglicana 9,8 %, Iglesia Unida 2,6 %, presbiteriana y reformada 1,6 %, bautista 1,4 %, pentecostal 1 %, otras protestantes 1,7 %), otras cristianas 3,5 %, musulmana 3,2 %, hindú 2,7 %, budista 2,4 %, ortodoxa 2,3 % (ortodoxa oriental 2,1 %, ortodoxa oriental no calcedonia 0,2 %), otras 2,1 %, ninguna 38,4 %, sin especificar 7,3 % (est. 2021)",
+   "simbolos": "estrella de la Commonwealth (estrella de la Federación, de siete puntas), acacia dorada (Acacia pycnantha), canguro, emú",
+   "colores": "verde, oro",
+   "himno_titulo": "«God Save the King» (Dios salve al rey)",
+   "himno_historia": "himno real, como país de la Commonwealth",
+   "patrimonio": "21 (5 culturales, 12 naturales, 4 mixtos)"
+  },
+  "au": {
+   "idiomas": "alemán (oficial en todo el país) 88,6 %, turco 2,3 %, serbio 2,2 %, croata (oficial en Burgenland) 1,6 %, otras (incluye el esloveno, oficial en el sur de Carintia, más el húngaro, oficial en Burgenland) 5,3 % (est. 2001)",
+   "religiones": "católica romana 55,2 %, musulmana 8,3 %, ortodoxa 4,9 %, cristiana evangélica 3,8 %, judía 0,1 %, otras 5,4 %, ninguna 22,4 % (est. 2021)",
+   "simbolos": "águila, edelweiss, genciana alpina",
+   "colores": "rojo, blanco",
+   "himno_titulo": "«Bundeshymne» (Himno federal)",
+   "himno_historia": "adoptado en 1947; tras la Segunda Guerra Mundial Austria adoptó un himno nuevo para sustituir el antiguo himno imperial compuesto por Franz Joseph Haydn, que Alemania había hecho suyo en 1922 y que después quedó asociado al régimen nazi; en 2012 la Asamblea Federal aprobó una versión de la letra con lenguaje neutro en cuanto al género",
+   "patrimonio": "12 (11 culturales, 1 natural)",
+   "capital": "Viena"
+  },
+  "ba": {
+   "idiomas": "árabe (oficial), inglés, persa, urdu",
+   "religiones": "musulmana 74,2 %, otras 25,9 % (est. 2020)",
+   "simbolos": "franja blanca dentada con cinco puntas blancas sobre campo rojo",
+   "colores": "rojo, blanco",
+   "himno_titulo": "«Bahrainona» (Nuestro Baréin)",
+   "himno_historia": "adoptado en 1971; Mohamed Sudqi Ayyash escribió la letra original, que se cambió en 2002, cuando Baréin pasó a ser un reino",
+   "patrimonio": "3 (todos culturales)",
+   "capital": "Manama"
+  },
+  "bb": {
+   "idiomas": "inglés (oficial), bajan (lengua criolla de base inglesa, muy hablada en el trato informal)",
+   "religiones": "protestante 66,4 % (incluye anglicana 23,9 %, otras pentecostales 19,5 %, adventista 5,9 %, metodista 4,2 %, wesleyana 3,4 %, nazarena 3,2 %, Iglesia de Dios 2,4 %, bautista 1,8 %, morava 1,2 %, otras protestantes 0,9 %), católica romana 3,8 %, otras cristianas 5,4 % (incluye testigos de Jehová 2 %, otras 3,4 %), rastafari 1 %, otras 1,5 %, ninguna 20,6 %, sin especificar 1,2 % (est. 2010)",
+   "simbolos": "tridente de Neptuno, pelícano, flor ave del paraíso roja (también llamada «orgullo de Barbados»)",
+   "colores": "azul, amarillo, negro",
+   "himno_titulo": "«The National Anthem of Barbados» (Himno Nacional de Barbados)",
+   "himno_historia": "adoptado en 1966",
+   "patrimonio": "1 (cultural)"
+  },
+  "bc": {
+   "idiomas": "setsuana 77,3 %, sekalanga 7,4 %, shekgalagadi 3,4 %, inglés (oficial) 2,8 %, zezuru o shona 2 %, sesarwa 1,7 %, sembukushu 1,6 %, ndebele 1 %, otras 2,8 % (est. 2011)",
+   "religiones": "cristiana 79,1 %, badimo 4,1 %, otras 1,4 % (incluye bahaíes, hindúes, musulmanes, rastafaris), ninguna 15,2 %, sin especificar 0,3 % (est. 2011)",
+   "simbolos": "cebra",
+   "colores": "azul claro, blanco, negro",
+   "himno_titulo": "«Fatshe leno la rona» (Nuestra tierra)",
+   "himno_historia": "adoptado en 1966",
+   "patrimonio": "2 (1 cultural, 1 natural)"
+  },
+  "be": {
+   "idiomas": "neerlandés (oficial) 60 %, francés (oficial) 40 %, alemán (oficial) menos del 1 %",
+   "religiones": "católica romana 57,1 %, protestante 2,3 %, otras cristianas 2,8 %, musulmana 6,8 %, otras 1,7 %, ateos 9,1 %, no creyentes o agnósticos 20,2 % (est. 2018)",
+   "simbolos": "león rampante dorado",
+   "colores": "rojo, negro, amarillo",
+   "himno_titulo": "«La Brabançonne» (La brabanzona)",
+   "himno_historia": "adoptado en 1830; según la leyenda, Louis-Alexandre Dechet, actor del teatro donde empezó la revolución contra los Países Bajos, escribió la letra con un grupo de jóvenes en un café de Bruselas",
+   "patrimonio": "16 (15 culturales, 1 natural)",
+   "capital": "Bruselas"
+  },
+  "bf": {
+   "idiomas": "inglés (oficial), criollo (entre los inmigrantes haitianos)",
+   "religiones": "protestante 69,9 % (incluye bautista 34,9 %, anglicana 13,7 %, pentecostal 8,9 %, adventista del séptimo día 4,4 %, metodista 3,6 %, Iglesia de Dios 1,9 %, Hermanos de Plymouth 1,6 %, otras protestantes 0,9 %), católica romana 12 %, otras cristianas 13 % (incluye testigos de Jehová 1,1 %), otras 0,6 %, ninguna 1,9 %, sin especificar 2,6 % (est. 2010)",
+   "simbolos": "marlín azul, flamenco, saúco amarillo",
+   "colores": "aguamarina, amarillo, negro",
+   "himno_titulo": "«God Save the King» (Dios salve al rey)",
+   "himno_historia": "himno real, como país de la Commonwealth"
+  },
+  "bg": {
+   "idiomas": "bangla 98,8 % (oficial, también llamado bengalí), otras 1,2 % (est. 2011)",
+   "religiones": "musulmana 91 %, hindú 8 %, otras 1 % (est. 2022)",
+   "simbolos": "tigre de Bengala, nenúfar",
+   "colores": "verde, rojo",
+   "himno_titulo": "«Amar Shonar Bangla» (Mi Bengala de oro)",
+   "himno_historia": "adoptado en 1971; Rabindranath Tagore, premio Nobel, escribió también el himno nacional de la India",
+   "patrimonio": "3 (2 culturales, 1 natural)",
+   "capital": "Daca"
+  },
+  "bh": {
+   "idiomas": "inglés 62,9 % (oficial), español 56,6 %, criollo 44,6 %, maya 10,5 %, alemán 3,2 %, garífuna 2,9 %, otras 1,8 %, desconocido 0,5 % (est. 2010)",
+   "religiones": "católica romana 40,1 %, protestante 31,5 % (incluye pentecostal 8,4 %, adventista del séptimo día 5,4 %, anglicana 4,7 %, menonita 3,7 %, bautista 3,6 %, metodista 2,9 %, nazarena 2,8 %), testigos de Jehová 1,7 %, otras 10,5 % (incluye bahaíes, budistas, hindúes, Iglesia de Jesucristo, musulmanes, rastafaris, Ejército de Salvación), sin especificar 0,6 %, ninguna 15,5 % (est. 2010)",
+   "simbolos": "tapir de Baird (un gran mamífero de la selva), tucán pico iris, orquídea negra",
+   "colores": "rojo, azul",
+   "himno_titulo": "«God Save the King» (Dios salve al rey)",
+   "himno_historia": "himno real, como país de la Commonwealth",
+   "patrimonio": "1 (natural)"
+  },
+  "bk": {
+   "idiomas": "bosnio (oficial) 52,9 %, serbio (oficial) 30,8 %, croata (oficial) 14,6 %, otras 1,6 %, sin respuesta 0,2 % (est. 2013)",
+   "religiones": "musulmana 50,7 %, ortodoxa 30,7 %, católica romana 15,2 %, ateos 0,8 %, agnósticos 0,3 %, otras 1,2 %, no declarada o sin respuesta 1,1 % (est. 2013)",
+   "simbolos": "lirio dorado",
+   "colores": "azul, amarillo, blanco",
+   "himno_titulo": "«Državna himna Bosne i Hercegovine» (Himno nacional de Bosnia y Herzegovina)",
+   "himno_historia": "música adoptada en 1999; la letra propuesta en 2009 fue aceptada por una comisión parlamentaria pero sigue pendiente de aprobación, de modo que el himno oficial no tiene letra",
+   "patrimonio": "5 (3 culturales, 2 naturales)",
+   "capital": "Sarajevo"
+  },
+  "bl": {
+   "idiomas": "español (oficial) 68,1 %, quechua (oficial) 17,2 %, aimara (oficial) 10,5 %, guaraní (oficial) 0,6 %, otras 1,5 %, sin especificar 2,1 %; nota: el español y todas las lenguas indígenas son oficiales (est. 2012)",
+   "religiones": "católica romana 65 %, protestante 19,6 % (evangélica sin especificar 11,9 %, evangélica bautista 2,1 %, evangélica pentecostal 1,8 %, evangélica metodista 0,7 %, adventista 2,8 %, protestante sin especificar 0,3 %), creyente sin iglesia 0,9 %, otras 4,8 %, ateos 1,7 %, agnósticos 0,6 %, ninguna 6,1 %, sin especificar 1,3 % (est. 2023)",
+   "simbolos": "llama, cóndor andino; dos flores nacionales, la cantuta y el patujú",
+   "colores": "rojo, amarillo, verde",
+   "himno_titulo": "«Canción Patriótica»",
+   "himno_historia": "adoptado en 1852",
+   "patrimonio": "7 (6 culturales, 1 natural)",
+   "capital": "La Paz (capital administrativa)"
+  },
+  "bm": {
+   "idiomas": "birmano (oficial)",
+   "religiones": "budista 87,9 %, cristiana 6,2 %, musulmana 4,3 %, animista 0,8 %, hindú 0,5 %, otras 0,2 %, ninguna 0,1 % (est. 2014)",
+   "simbolos": "chinthe (león mítico)",
+   "colores": "amarillo, verde, rojo, blanco",
+   "himno_titulo": "«Kaba Ma Kyei» (Hasta el fin del mundo)",
+   "himno_historia": "adoptado en 1948",
+   "patrimonio": "2 (ambos culturales)",
+   "capital": "Rangún (o Yangón; el gobierno de los Estados Unidos la sigue reconociendo como capital principal de Birmania)"
+  },
+  "bn": {
+   "idiomas": "55 lenguas; francés (oficial); fon (lengua gbe), yom (lengua gur) y yoruba son las lenguas indígenas más importantes en el sur; en el norte hay media docena de lenguas de importancia regional, entre ellas el bariba y el fulfulde",
+   "religiones": "musulmana 27,7 %, católica romana 25,5 %, protestante 13,5 % (Iglesia Celestial 6,7 %, metodista 3,4 %, otras protestantes 3,4 %), vudú 11,6 %, otras cristianas 9,5 %, otras religiones tradicionales 2,6 %, otras 2,6 %, ninguna 5,8 % (est. 2013)",
+   "simbolos": "leopardo",
+   "colores": "verde, amarillo, rojo",
+   "himno_titulo": "«L'Aube Nouvelle» (El alba de un nuevo día)",
+   "himno_historia": "adoptado en 1960",
+   "patrimonio": "3 (2 culturales, 1 natural)",
+   "capital": "Porto Novo (capital constitucional)"
+  },
+  "bo": {
+   "idiomas": "ruso (oficial) 71,4 %, bielorruso (oficial) 26 %, otras 0,3 % (incluye pequeñas minorías de habla polaca y ucraniana), sin especificar 2,3 % (est. 2019)",
+   "religiones": "ortodoxa 48,3 %, católica 7,1 %, otras 3,5 %, no creyentes 41,1 % (est. 2011)",
+   "simbolos": "no hay símbolo oficial; el símbolo tradicional es el caballero a caballo llamado Pahonia (el perseguidor)",
+   "colores": "verde, rojo, blanco",
+   "himno_titulo": "«My, Bielarusy» (Nosotros, los bielorrusos)",
+   "himno_historia": "música adoptada en 1955, letra adoptada en 2002; tras la caída de la Unión Soviética Bielorrusia conservó la música de su himno soviético con letra nueva; también se lo conoce como «Dziaržaŭny himn Respubliki Bielarus» (Himno estatal de la República de Bielorrusia)",
+   "patrimonio": "4 (3 culturales, 1 natural)"
+  },
+  "bp": {
+   "idiomas": "pidgin melanesio (lengua franca en gran parte del país), inglés (oficial, pero lo habla solo el 1-2 % de la población), 120 lenguas indígenas",
+   "religiones": "protestante 73,4 % (Iglesia de Melanesia 31,9 %, Evangélica de los Mares del Sur 17,1 %, adventista del séptimo día 11,7 %, Iglesia Unida 10,1 %, Christian Fellowship Church 2,5 %), católica romana 19,6 %, otras cristianas 2,9 %, otras 4 %, sin especificar 0,1 % (est. 2009)",
+   "simbolos": "",
+   "colores": "azul, amarillo, verde, blanco",
+   "himno_titulo": "«God Save the King» (Dios salve al rey)",
+   "himno_historia": "en uso desde 1745",
+   "patrimonio": "1 (natural)"
+  },
+  "br": {
+   "idiomas": "portugués (oficial y la lengua más hablada); lenguas menos habladas: español (zonas fronterizas y escuelas), alemán, italiano, japonés, inglés y muchas lenguas amerindias minoritarias",
+   "religiones": "católica romana 56,8 %, evangélica 26,9 %, ninguna 9,3 %, otras 4 %, espiritismo (espírita) 1,8 %, sin especificar 1,4 %, umbanda y candomblé 1,1 %, religiones indígenas 0,06 %, no declarada 0,2 % (2022)",
+   "simbolos": "constelación de la Cruz del Sur",
+   "colores": "verde, amarillo, azul",
+   "himno_titulo": "«Hino Nacional Brasileiro» (Himno Nacional Brasileño)",
+   "himno_historia": "música adoptada en 1890, letra adoptada en 1922; la música, compuesta en 1822, se usó de forma no oficial durante muchos años",
+   "patrimonio": "24 (15 culturales, 9 naturales, 1 mixto)",
+   "capital": "Brasilia"
+  },
+  "bt": {
+   "idiomas": "sharchopkha 28 %, dzongkha (oficial) 24 %, lhotshamkha 22 %, otras 26 % (incluye lenguas extranjeras) (est. 2005)",
+   "religiones": "budista lamaísta 75,3 %, hinduismo de influencia india y nepalí 22,1 %, otras 2,6 % (est. 2005)",
+   "simbolos": "dragón del trueno mítico (druk)",
+   "colores": "naranja, amarillo",
+   "himno_titulo": "«Druk tsendhen» (El reino del dragón del trueno)",
+   "himno_historia": "adoptado en 1953",
+   "capital": "Timbu"
+  },
+  "bu": {
+   "idiomas": "búlgaro (oficial) 77,3 %, turco 7,9 %, romaní 3,5 %, otras 1 %, sin especificar 10,4 % (est. 2021)",
+   "religiones": "cristiana 64,7 %, musulmana 9,8 %, otras 0,1 %, ninguna 4,7 %, sin especificar 20,7 % (est. 2021)",
+   "simbolos": "león",
+   "colores": "blanco, verde, rojo",
+   "himno_titulo": "«Mila Rodino» (Querida patria)",
+   "himno_historia": "adoptado en 1964; lo compuso en 1885 un estudiante que iba a combatir en la guerra serbo-búlgara",
+   "patrimonio": "10 (7 culturales, 3 naturales)",
+   "capital": "Sofía"
+  },
+  "bx": {
+   "idiomas": "malayo (bahasa melayu) (oficial), inglés, dialectos chinos",
+   "religiones": "musulmana (oficial) 82,1 %, cristiana 6,7 %, budista 6,3 %, otras 4,9 % (est. 2021)",
+   "simbolos": "parasol real",
+   "colores": "amarillo, blanco, negro",
+   "himno_titulo": "«Allah Peliharakan Sultan» (Dios bendiga a Su Majestad)",
+   "himno_historia": "adoptado en 1951"
+  },
+  "by": {
+   "idiomas": "kirundi (oficial), francés (oficial), inglés (oficial, el menos hablado), suajili (est. 2008)",
+   "religiones": "cristiana 93,9 % (católica romana 58,6 %, protestante 35,3 %, que incluye adventistas 2,7 % y otras protestantes 32,6 %), musulmana 3,4 %, otras 1,3 %, ninguna 1,3 % (est. 2016-17)",
+   "simbolos": "león",
+   "colores": "rojo, blanco, verde",
+   "himno_titulo": "«Burundi Bwacu» (Nuestro amado Burundi)",
+   "himno_historia": "adoptado en 1962",
+   "capital": "Gitega (capital política), Buyumbura (capital comercial)"
+  },
+  "ca": {
+   "idiomas": "inglés (oficial) 87,1 %, francés (oficial) 29,1 %, lenguas chinas 4,2 %, español 3,2 %, panyabí 2,6 %, árabe 2,4 %, tagalo 2,3 %, italiano 1,5 % (est. 2022)",
+   "religiones": "cristiana 53,3 %, musulmana 4,9 %, hindú 2,3 %, sij 2,1 %, budista 1 %, judía 0,9 %, tradicional (indígena norteamericana) 0,2 %, otras religiones y espiritualidades tradicionales 0,6 %, ninguna 34,6 % (est. 2021)",
+   "simbolos": "hoja de arce, castor",
+   "colores": "rojo, blanco",
+   "himno_titulo": "«God Save the King» (Dios salve al rey)",
+   "himno_historia": "himno real, como país de la Commonwealth",
+   "patrimonio": "22 (10 culturales, 11 naturales, 1 mixto) (2021)"
+  },
+  "cb": {
+   "idiomas": "jemer (oficial) 95,8 %, lenguas minoritarias 2,9 %, chino 0,6 %, vietnamita 0,5 %, otras 0,2 % (est. 2019)",
+   "religiones": "budista (oficial) 97,1 %, musulmana 2 %, cristiana 0,3 %, otras 0,5 % (est. 2019)",
+   "simbolos": "templo de Angkor Wat, kouprey (buey salvaje)",
+   "colores": "rojo, azul",
+   "himno_titulo": "«Nokoreach» (Reino real)",
+   "himno_historia": "adoptado en 1941, restablecido en 1993; el himno, basado en una melodía popular camboyana, se restableció tras la derrota del régimen comunista",
+   "patrimonio": "5 (todos culturales)",
+   "capital": "Nom Pen"
+  },
+  "cd": {
+   "idiomas": "francés (oficial), árabe (oficial), sara (en el sur), más de 120 lenguas y dialectos",
+   "religiones": "musulmana 52,1 %, protestante 23,9 %, católica romana 20 %, animista 0,3 %, otras cristianas 0,2 %, ninguna 2,8 %, sin especificar 0,7 % (est. 2014-15)",
+   "simbolos": "cabra (norte), león (sur)",
+   "colores": "azul, amarillo, rojo",
+   "himno_titulo": "«La Tchadienne» (La chadiana)",
+   "himno_historia": "adoptado en 1960",
+   "patrimonio": "2 (1 natural, 1 mixto)",
+   "capital": "Yamena"
+  },
+  "ce": {
+   "idiomas": "cingalés (oficial) 87 %, tamil (oficial) 28,5 %, inglés 23,8 % (est. 2012)",
+   "religiones": "budista (oficial) 70,2 %, hindú 12,6 %, musulmana 9,7 %, católica romana 6,1 %, otras cristianas 1,3 %, otras 0,05 % (est. 2012)",
+   "simbolos": "león, nenúfar",
+   "colores": "granate, amarillo",
+   "himno_titulo": "«Sri Lanka Matha» (Madre Sri Lanka)",
+   "himno_historia": "adoptado en 1951",
+   "patrimonio": "8 (6 culturales, 2 naturales)",
+   "capital": "Colombo (capital comercial)"
+  },
+  "cf": {
+   "idiomas": "francés (oficial), lingala y monokutuba (lenguas de intercambio), muchas lenguas y dialectos locales (el más extendido es el kikongo)",
+   "religiones": "católica romana 33,1 %, iglesias del Despertar o renovación cristiana 22,3 %, protestante 19,9 %, salutistas 2,2 %, musulmana 1,6 %, kimbanguista 1,5 %, otras 8,1 %, ninguna 11,3 % (est. 2007)",
+   "simbolos": "león, elefante",
+   "colores": "verde, amarillo, rojo",
+   "himno_titulo": "«La Congolaise» (La congoleña)",
+   "himno_historia": "adoptado en 1959, restablecido en 1991",
+   "patrimonio": "2 (naturales)"
+  },
+  "cg": {
+   "idiomas": "francés (oficial), lingala (lengua de intercambio), kingwana (un dialecto del kiswahili o suajili), kikongo, tshiluba",
+   "religiones": "cristiana 93,1 % (católica romana 29,9 %, protestante 26,7 %, otras cristianas 36,5 %), kimbanguista 2,8 %, musulmana 1,3 %, otras (incluye sectas sincréticas y creencias indígenas) 1,2 %, ninguna 1,3 %, sin especificar 0,2 % (est. 2014). (Nota del proyecto: la fuente escribe «93/1 %».)",
+   "simbolos": "leopardo",
+   "colores": "azul celeste, rojo, amarillo",
+   "himno_titulo": "«Debout Congolaise» (En pie, congoleños)",
+   "himno_historia": "adoptado en 1960; sustituido cuando el país se llamaba Zaire y readoptado en 1997",
+   "patrimonio": "5 (todos naturales)"
+  },
+  "ch": {
+   "idiomas": "chino estándar o mandarín (oficial; putonghua, basado en el dialecto de Pekín), yue (cantonés), wu (shanghainés), minbei (Fuzhou), minnan (hokkien-taiwanés), xiang, gan, dialectos hakka, lenguas minoritarias; nota: el zhuang es oficial en Guangxi Zhuang, el yue en Cantón, el mongol en Mongolia Interior, el uigur en Xinjiang Uigur, el kirguís en Xinjiang Uigur y el tibetano en Xizang (Tíbet)",
+   "religiones": "religión popular 21,9 %, budista 18,2 %, cristiana 5,1 %, musulmana 1,8 %, hindú <0,1 %, judía <0,1 %, otras 0,7 % (incluye taoístas), sin afiliación 52,1 % (est. 2021)",
+   "simbolos": "dragón, panda gigante",
+   "colores": "rojo, amarillo",
+   "himno_titulo": "«Yiyongjun Jinxingqu» (La marcha de los voluntarios)",
+   "himno_historia": "adoptado en 1982; el himno, prohibido durante la Revolución Cultural, se conoce más como «Zhongguo Guoge» (Canción nacional china)",
+   "patrimonio": "60 (41 culturales, 15 naturales, 4 mixtos)",
+   "capital": "Pekín"
+  },
+  "ci": {
+   "idiomas": "español 99,5 % (oficial), inglés 10,2 %, lenguas indígenas 1 % (incluye mapudungun, aimara, quechua, rapanui), otras 2,3 %, sin especificar 0,2 % (est. 2012)",
+   "religiones": "católica 57 %, ninguna 25,7 %, evangélica o protestante 16,2 %, otras cristianas y tradiciones relacionadas con Cristo 1,3 %; menos del 1 %: budistas, ortodoxos, Iglesia de Jesucristo de los Santos de los Últimos Días, islam, judaísmo, otras religiones, sin religión (2024)",
+   "simbolos": "huemul (ciervo andino), cóndor andino",
+   "colores": "rojo, blanco, azul",
+   "himno_titulo": "«Himno Nacional de Chile»",
+   "himno_historia": "música adoptada en 1828, letra original en 1818 y letra adaptada en 1847; durante el régimen militar de Augusto Pinochet se añadió una estrofa que glorificaba al ejército; algunos ciudadanos se negaban a cantarla en señal de protesta y se suprimió al volver la democracia en 1990",
+   "patrimonio": "7 (todos culturales)"
+  },
+  "cm": {
+   "idiomas": "24 grandes grupos de lenguas africanas, inglés (oficial), francés (oficial)",
+   "religiones": "católica romana 33,1 %, musulmana 30,6 %, protestante 27,1 %, otras cristianas 6,1 %, animista 1,3 %, otras 0,7 %, ninguna 1,2 % (est. 2022)",
+   "simbolos": "león",
+   "colores": "verde, rojo, amarillo",
+   "himno_titulo": "«O Cameroun, Berceau de Nos Ancêtres» (Oh Camerún, cuna de nuestros antepasados)",
+   "himno_historia": "adoptado en 1957; la letra se retocó ligeramente en 1978 hasta la versión actual",
+   "patrimonio": "3 (dos naturales y uno cultural)",
+   "capital": "Yaundé"
+  },
+  "cn": {
+   "idiomas": "árabe (oficial), francés (oficial), shikomoro (oficial; parecido al suajili), comorense",
+   "religiones": "musulmana 98,1 % (en su inmensa mayoría suní, con pequeñas poblaciones chiíes y ahmadíes), religiones étnicas 1,1 %, cristiana 0,6 %, otras 0,3 % (est. 2020)",
+   "simbolos": "cuatro estrellas de cinco puntas y media luna",
+   "colores": "verde, blanco",
+   "himno_titulo": "«Udzima wa ya Masiwa» (La unión de las grandes islas)",
+   "himno_historia": "adoptado en 1978",
+   "capital": "Moroni"
+  },
+  "co": {
+   "idiomas": "español (oficial) 98,9 %, lenguas indígenas 1 %, portugués 0,1 %; existen 65 lenguas indígenas (est. 2023)",
+   "religiones": "católica romana 63,6 %, protestante 17,2 % (evangélica 16,7 %, adventista 0,3 %, otras protestantes 0,2 %), testigos de Jehová 0,6 %, Iglesia de Jesucristo 0,1 %, otras 0,3 %, creyentes 0,2 %, agnósticos 1 %, ateos 1 %, ninguna 14,2 %, sin especificar 1,8 % (est. 2023)",
+   "simbolos": "cóndor andino",
+   "colores": "amarillo, azul, rojo",
+   "himno_titulo": "«Himno Nacional de la República de Colombia»",
+   "himno_historia": "adoptado en 1920; procede de un poema del presidente Rafael Núñez; siempre empieza por el coro",
+   "patrimonio": "9 (6 culturales, 2 naturales, 1 mixto)",
+   "capital": "Bogotá"
+  },
+  "cs": {
+   "idiomas": "español (oficial), inglés",
+   "religiones": "católica romana 47,5 %, evangélica y pentecostal 19,8 %, testigos de Jehová 1,4 %, otras protestantes 1,2 %, otras 3,1 %, ninguna 27 % (est. 2021)",
+   "simbolos": "yigüirro (zorzal pardo)",
+   "colores": "azul, blanco, rojo",
+   "himno_titulo": "«Himno Nacional de Costa Rica»",
+   "himno_historia": "adoptado en 1949; la música se escribió en 1852 para una ceremonia de bienvenida a las misiones diplomáticas de los Estados Unidos y el Reino Unido; la letra se añadió en 1900",
+   "patrimonio": "4 (1 cultural, 3 naturales)",
+   "capital": "San José"
+  },
+  "ct": {
+   "idiomas": "francés (oficial), sango (lengua franca y nacional), lenguas tribales",
+   "religiones": "católica romana 34,6 %, protestante 15,7 %, otras cristianas 22,9 %, musulmana 13,8 %, religiones étnicas 12 %, bahaí 0,2 %, agnósticos o ateos 0,7 % (est. 2020)",
+   "simbolos": "elefante",
+   "colores": "azul, blanco, verde, amarillo, rojo",
+   "himno_titulo": "«La Renaissance» (El renacimiento)",
+   "himno_historia": "adoptado en 1960; Boganda, autor de la letra, fue el primer primer ministro del territorio francés autónomo",
+   "patrimonio": "2 (naturales)",
+   "capital": "Bangui"
+  },
+  "cu": {
+   "idiomas": "español (oficial)",
+   "religiones": "cristiana 58,9 %, religión popular 17,6 %, budista <1 %, hindú <1 %, judía <1 %, musulmana <1 %, otras <1 %, ninguna 23,2 % (est. 2020)",
+   "simbolos": "palma real",
+   "colores": "rojo, blanco, azul",
+   "himno_titulo": "«La Bayamesa» (Himno de Bayamo)",
+   "himno_historia": "adoptado en 1940; Pedro Figueredo lo interpretó por primera vez en 1868, durante la guerra de los Diez Años contra España; figura destacada del alzamiento, Figueredo fue capturado en 1870 y fusilado; se dice que antes de morir gritó «Morir por la Patria es vivir», un verso del himno",
+   "patrimonio": "9 (7 culturales, 2 naturales)",
+   "capital": "La Habana"
+  },
+  "cv": {
+   "idiomas": "portugués (oficial), criollo (una lengua criolla de base portuguesa con dos dialectos principales)",
+   "religiones": "católica romana 72,5 %, protestante 4 % (incluye adventistas 1,9 %, nazarenos 1,8 %, Asamblea de Dios 0,2 %, Dios es Amor 0,1 %), racionalismo cristiano 1,7 %, musulmana 1,3 %, testigos de Jehová 1,2 %, Iglesia de Jesucristo 1 %, otras cristianas 1,3 %, otras 1,2 %, ninguna 15,6 %, sin respuesta 0,4 % (est. 2021)",
+   "simbolos": "diez estrellas amarillas de cinco puntas",
+   "colores": "azul, blanco, rojo, amarillo",
+   "himno_titulo": "«Cântico da Liberdade» (Canto de la libertad)",
+   "himno_historia": "adoptado en 1996",
+   "patrimonio": "1 (cultural)"
+  },
+  "cw": {
+   "idiomas": "inglés (oficial) 86,4 %, maorí de las Islas Cook (rarotongano) (oficial) 76,2 %, otras 8,3 % (est. 2011)",
+   "religiones": "protestante 55 % (Iglesia Cristiana de las Islas Cook 43,1 %, adventista del séptimo día 8,3 %, Asambleas de Dios 3,6 %), católica romana 16,7 %, Iglesia de Jesucristo 3,9 %, testigos de Jehová 2,2 %, Iglesia Apostólica 2,1 %, otras 4,5 %, ninguna o sin especificar 15,6 % (est. 2021)",
+   "simbolos": "un círculo de 15 estrellas blancas de cinco puntas sobre campo azul, flor tiare maorí (Gardenia taitensis)",
+   "colores": "verde, blanco",
+   "himno_titulo": "«God Save the King» (Dios salve al rey)",
+   "himno_historia": "himno real"
+  },
+  "cy": {
+   "idiomas": "griego (oficial) 80,9 %, turco (oficial) 0,2 %, inglés 4,1 %, rumano 2,9 %, ruso 2,5 %, búlgaro 2,2 %, árabe 1,2 %, filipino 1,1 %, otras 4,3 %, sin especificar 0,6 % (est. 2011)",
+   "religiones": "cristiana ortodoxa oriental 89,1 %, católica romana 2,9 %, protestante o anglicana 2 %, musulmana 1,8 %, budista 1 %, otras (incluye católicos maronitas, apostólicos armenios, hindúes) 1,4 %, desconocida 1,1 %, ninguna o ateos 0,6 % (est. 2011)",
+   "simbolos": "muflón chipriota (oveja salvaje), paloma blanca",
+   "colores": "azul, blanco",
+   "himno_titulo": "«Ýmnos eis tīn Eleutherían» (Himno a la libertad)",
+   "himno_historia": "adoptado en 1966; Chipre usa el himno nacional griego; la comunidad turcochipriota usa el de Turquía",
+   "patrimonio": "3 (todos culturales)",
+   "capital": "Nicosia (Lefkosia o Lefkoşa)"
+  },
+  "da": {
+   "idiomas": "danés, feroés, groenlandés (un dialecto inuit), alemán (pequeña minoría); nota: el inglés es la segunda lengua predominante",
+   "religiones": "evangélica luterana (oficial) 71,4 %, musulmana 4,3 %, otras, ninguna o sin especificar (entre ellas católicos romanos, testigos de Jehová, ortodoxos serbios, judíos, bautistas, budistas, Iglesia de Jesucristo, pentecostales y cristianos sin denominación) 24,3 % (est. 2024)",
+   "simbolos": "león, cisne vulgar",
+   "colores": "rojo, blanco",
+   "himno_titulo": "«Kong Christian stod ved højen mast» (El rey Cristián estaba junto al alto mástil)",
+   "himno_historia": "adoptado en 1780; uno de los himnos reales más antiguos del mundo; se usa en los actos con presencia de la familia real danesa y tiene el mismo rango que el himno nacional",
+   "patrimonio": "12 (8 culturales, 4 naturales)",
+   "capital": "Copenhague"
+  },
+  "dj": {
+   "idiomas": "francés (oficial), árabe (oficial), somalí, afar",
+   "religiones": "musulmana suní 94 % (casi todos los yibutianos), otras 6 % (sobre todo residentes nacidos en el extranjero: chiíes, cristianos, hindúes, judíos, bahaíes y ateos)",
+   "simbolos": "estrella roja",
+   "colores": "azul claro, verde, blanco, rojo",
+   "himno_titulo": "«Jabuuti» (Yibuti)",
+   "himno_historia": "adoptado en 1977",
+   "capital": "Yibuti"
+  },
+  "do": {
+   "idiomas": "inglés (oficial), patois francés",
+   "religiones": "católica romana 52,7 %, protestante 29,7 % (incluye adventista del séptimo día 6,7 %, pentecostal 6,1 %, bautista 5,2 %, Iglesia Unión Cristiana 3,9 %, metodista 2,6 %, Misión del Evangelio 2,1 %, otras protestantes 3,1 %), testigos de Jehová 1,3 %, rastafari 1,1 %, otras 4,3 %, ninguna 9,4 %, sin especificar 1,4 % (est. 2011)",
+   "simbolos": "loro sisserou, flor de bois caraïbe",
+   "colores": "verde, amarillo, negro, blanco, rojo",
+   "himno_titulo": "«Isle of Beauty» (Isla de belleza)",
+   "himno_historia": "adoptado en 1967"
+  },
+  "dr": {
+   "idiomas": "español (oficial)",
+   "religiones": "evangélica 50,2 %, católica romana 30,1 %, ninguna 18,5 %, sin especificar 1,2 % (est. 2023)",
+   "simbolos": "cigua palmera (ave)",
+   "colores": "rojo, blanco, azul",
+   "himno_titulo": "«Himno Nacional»",
+   "himno_historia": "adoptado en 1934; también conocido como «Quisqueyanos valientes»; el himno llama quisqueyanos a los dominicanos, por el nombre étnico de la isla",
+   "patrimonio": "1 (cultural)"
+  },
+  "ec": {
+   "idiomas": "español (castellano; oficial) 98,6 %, lenguas indígenas 3,9 % (quechua 3,2 %, otras 0,7 %), lenguas extranjeras 2,8 %, otras 0,6 % (incluye la lengua de señas ecuatoriana) (est. 2022)",
+   "religiones": "católica romana 68,2 %, protestante 19 % (evangélica 18,3 %, adventista 0,6 %, otras protestantes 0,2 %), testigos de Jehová 1,4 %, otras 2,3 %, ninguna 8,2 %, no sabe o no responde 1 % (est. 2023)",
+   "simbolos": "cóndor andino",
+   "colores": "amarillo, azul, rojo",
+   "himno_titulo": "«¡Salve, oh Patria!»",
+   "himno_historia": "adoptado en 1948; Mera escribió la letra en 1865; solo se cantan el coro y la segunda estrofa",
+   "patrimonio": "5 (3 culturales, 2 naturales)"
+  },
+  "eg": {
+   "idiomas": "árabe (oficial); el inglés y el francés los entienden mucho las clases instruidas",
+   "religiones": "musulmana (mayoritariamente suní) 90 %, cristiana (en su mayoría ortodoxos coptos; otros cristianos son apostólicos armenios, católicos, maronitas, ortodoxos y anglicanos) 10 %",
+   "simbolos": "águila real, loto blanco",
+   "colores": "rojo, blanco, negro",
+   "himno_titulo": "«Bilady, Bilady, Bilady» (Mi patria, mi patria, mi patria)",
+   "himno_historia": "adoptado en 1979; el himno actual se escribió tras el tratado de paz de 1979 con Israel; a su compositor se lo considera el padre de la música egipcia moderna; de sus tres estrofas solo se canta la primera, con el coro antes y después",
+   "patrimonio": "7 (6 culturales, 1 natural)",
+   "capital": "El Cairo"
+  },
+  "ei": {
+   "idiomas": "inglés (oficial, la lengua de uso general), irlandés (gaélico o gaeilge) (oficial, lo habla aproximadamente el 37,7 % de la población)",
+   "religiones": "católica romana 69,2 % (incluye no practicantes), protestante 3,7 % (Iglesia de Irlanda, de Inglaterra, anglicana o episcopaliana 2,5 %, otras protestantes 1,2 %), ortodoxa 2 %, otras cristianas 0,9 %, musulmana 1,6 %, otras 1,4 %, agnósticos o ateos 0,1 %, ninguna 14,5 %, sin especificar 6,7 % (est. 2022)",
+   "simbolos": "arpa, trébol",
+   "colores": "azul, verde",
+   "himno_titulo": "«Amhrán na bhFiann» (La canción del soldado)",
+   "himno_historia": "adoptado en 1926; en las competiciones deportivas en que Irlanda e Irlanda del Norte compiten como un solo equipo se usa a menudo como himno la canción «Ireland's Call»",
+   "patrimonio": "2 (ambos culturales)"
+  },
+  "ek": {
+   "idiomas": "español (oficial) 67,6 %, otras (incluye fang, bubi, portugués (oficial), francés (oficial) y el fa d'ambô de Annobón) 32,4 % (est. 1994)",
+   "religiones": "católica romana 88 %, protestante 5 %, musulmana 2 %, otras 5 % (animistas, bahaíes, judíos) (est. 2015)",
+   "simbolos": "ceiba",
+   "colores": "verde, blanco, rojo, azul",
+   "himno_titulo": "«Caminemos pisando la senda»",
+   "himno_historia": "adoptado en 1968"
+  },
+  "en": {
+   "idiomas": "estonio (oficial) 67,2 %, ruso 28,5 %, otras 3,7 %, sin especificar 0,6 % (est. 2021)",
+   "religiones": "ortodoxa 16,5 %, protestante 9,2 % (luterana 7,7 %, otras protestantes 1,5 %), otras 3 % (incluye católicos romanos, musulmanes, testigos de Jehová, pentecostales, budistas y creyentes de Taara), ninguna 58,4 %, sin especificar 12,9 % (est. 2021)",
+   "simbolos": "golondrina común, aciano",
+   "colores": "azul, negro, blanco",
+   "himno_titulo": "«Mu isamaa, mu õnn ja rõõm» (Mi patria, mi orgullo y mi alegría)",
+   "himno_historia": "adoptado en 1920 pero prohibido entre 1940 y 1990 bajo la ocupación soviética; en uso no oficial desde 1869; tiene la misma melodía que el himno de Finlandia con otra letra",
+   "patrimonio": "2 (ambos culturales)",
+   "capital": "Tallin"
+  },
+  "er": {
+   "idiomas": "tigriña (oficial), árabe (oficial), inglés (oficial), tigré, kunama, afar, otras lenguas cushitas",
+   "religiones": "ortodoxa eritrea, católica romana, evangélica luterana, musulmana suní",
+   "simbolos": "camello",
+   "colores": "verde, rojo, azul",
+   "himno_titulo": "«Ertra, Ertra, Ertra» (Eritrea, Eritrea, Eritrea)",
+   "himno_historia": "adoptado en 1993, tras la independencia de Etiopía",
+   "patrimonio": "1 (cultural)"
+  },
+  "es": {
+   "idiomas": "español (oficial), náhuat (entre algunos indígenas)",
+   "religiones": "católica romana 43,9 %, protestante 39,6 % (evangélica sin especificar 38,2 %, evangélica metodista 1,3 %, evangélica bautista 0,1 %), ninguna 16,3 %, sin especificar 0,2 % (est. 2023)",
+   "simbolos": "torogoz (ave)",
+   "colores": "azul, blanco",
+   "himno_titulo": "«Himno Nacional de El Salvador»",
+   "himno_historia": "adoptado oficialmente en 1953, en uso desde 1879; con cuatro minutos y veinte segundos es uno de los himnos más largos del mundo",
+   "patrimonio": "1 (cultural)"
+  },
+  "et": {
+   "idiomas": "oromo (lengua de trabajo regional oficial) 33,8 %, amárico (lengua nacional oficial) 29,3 %, somalí (lengua de trabajo regional oficial) 6,2 %, tigriña (lengua de trabajo regional oficial) 5,9 %, sidamo 4 %, wolaytta 2,2 %, gurage 2 %, afar (lengua de trabajo regional oficial) 1,7 %, hadiyya 1,7 %, gamo 1,5 %, gedeo 1,3 %, opuuo 1,2 %, kafa 1,1 %, otras 8,1 %, inglés (est. 2007)",
+   "religiones": "ortodoxa etíope 43,8 %, musulmana 31,3 %, protestante 22,8 %, católica 0,7 %, tradicional 0,6 %, otras 0,8 % (est. 2016)",
+   "simbolos": "león de Abisinia (tradicional), pentagrama amarillo con cinco rayos de luz sobre campo azul (promovido por el gobierno)",
+   "colores": "verde, amarillo, rojo",
+   "himno_titulo": "«Whedefit Gesgeshi Woud Enat Ethiopia» (Adelante, querida madre Etiopía)",
+   "himno_historia": "adoptado en 1992",
+   "patrimonio": "12 (10 culturales, 2 naturales)",
+   "capital": "Adís Abeba"
+  },
+  "ez": {
+   "idiomas": "checo (oficial) 88,4 %, eslovaco 1,5 %, otras 2,6 %, sin especificar 7,2 % (est. 2021)",
+   "religiones": "católica romana 7 %, otros creyentes pertenecientes a una iglesia o sociedad religiosa 6 % (incluye la Iglesia Evangélica de los Hermanos Unidos y la Iglesia Husita Checoslovaca), creyentes sin afiliación 9,1 %, ninguna 47,8 %, sin especificar 30,1 % (est. 2021)",
+   "simbolos": "león rampante de plata (o blanco) con dos colas",
+   "colores": "blanco, rojo, azul",
+   "himno_titulo": "«Kde domov můj?» (¿Dónde está mi hogar?)",
+   "himno_historia": "adoptado en 1993; se escribió como música incidental para la obra de teatro «Fidlovačka» (1834) y pronto se hizo popular como himno no oficial de la nación checa; su primera estrofa fue el himno oficial de Checoslovaquia desde 1918 y la segunda (en eslovaco) se suprimió al disolverse Checoslovaquia en 1993",
+   "patrimonio": "17 (16 culturales, 1 natural)",
+   "capital": "Praga"
+  },
+  "fi": {
+   "idiomas": "finés (oficial) 85,9 %, sueco (oficial) 5,2 %, ruso 1,7 %, otras 7,2 % (est. 2022)",
+   "religiones": "luterana 66,6 %, ortodoxa griega 1,1 %, otras 1,7 %, ninguna 30,6 % (est. 2022)",
+   "simbolos": "león",
+   "colores": "azul, blanco",
+   "himno_titulo": "«Maamme» (Nuestra tierra)",
+   "himno_historia": "en uso desde 1848; nunca se adoptó oficialmente, pero es popular desde que un grupo de estudiantes lo cantó por primera vez en 1848",
+   "patrimonio": "7 (6 culturales, 1 natural)"
+  },
+  "fj": {
+   "idiomas": "inglés (oficial), itaukei (oficial), hindi de Fiyi (oficial)",
+   "religiones": "protestante 45 % (metodista 34,6 %, Asamblea de Dios 5,7 %, adventista del séptimo día 3,9 %, anglicana 0,8 %), hindú 27,9 %, otras cristianas 10,4 %, católica romana 9,1 %, musulmana 6,3 %, sij 0,3 %, otras 0,3 %, ninguna 0,8 % (est. 2007)",
+   "simbolos": "canoa fiyiana",
+   "colores": "azul claro",
+   "himno_titulo": "«God Bless Fiji» (Dios bendiga a Fiyi)",
+   "himno_historia": "adoptado en 1970; en fiyiano se llama «Meda Dau Doka» (Mostremos orgullo); adaptado del himno religioso «Dwelling in Beulah Land»; se suele usar la letra inglesa, aunque su sentido difiere de la letra oficial en fiyiano",
+   "patrimonio": "1 (cultural)",
+   "capital": "Suva (en Viti Levu)"
+  },
+  "fm": {
+   "idiomas": "inglés (oficial y lengua común), chuukés, kosraeano, pohnpeiano, yapés, ulitiano, woleaiano, nukuoro, kapingamarangi",
+   "religiones": "católica romana 54,7 %, protestante 41,1 % (incluye congregacionalistas 38,5 %, bautistas 1,1 %, adventistas del séptimo día 0,8 %, Asamblea de Dios 0,7 %), Iglesia de Jesucristo 1,5 %, otras 1,9 %, ninguna 0,7 %, sin especificar 0,1 % (est. 2010)",
+   "simbolos": "cuatro estrellas blancas de cinco puntas sobre campo azul claro, flor de hibisco",
+   "colores": "azul claro, blanco",
+   "himno_titulo": "«Patriots of Micronesia» (Patriotas de Micronesia)",
+   "himno_historia": "adoptado en 1991",
+   "patrimonio": "1 (cultural)"
+  },
+  "fr": {
+   "idiomas": "francés (oficial) 100 %, dialectos y lenguas regionales en retroceso (provenzal, bretón, alsaciano, corso, catalán, vasco, flamenco, occitano, picardo)",
+   "religiones": "católica romana 47 %, musulmana 4 %, protestante 2 %, budista 2 %, ortodoxa 1 %, judía 1 %, otras 1 %, ninguna 33 %, sin especificar 9 % (est. 2021)",
+   "simbolos": "gallo galo, flor de lis, Marianne (personificación femenina del país)",
+   "colores": "azul, blanco, rojo",
+   "himno_titulo": "«La Marseillaise» (La Marsellesa)",
+   "himno_historia": "adoptado en 1795, restablecido en 1870; tomó su nombre cuando la Guardia Nacional de Marsella lo cantó al entrar en París en 1792, durante la Revolución francesa; es uno de los himnos más conocidos del mundo",
+   "patrimonio": "54 (46 culturales, 7 naturales, 1 mixto); nota: incluye un sitio en Nueva Caledonia y otro en la Polinesia Francesa",
+   "capital": "París"
+  },
+  "ga": {
+   "idiomas": "inglés (oficial), mandinga, wolof, fula, otras lenguas indígenas",
+   "religiones": "musulmana 96,4 %, cristiana 3,5 %, otras o ninguna 0,1 % (est. 2019-20)",
+   "simbolos": "león",
+   "colores": "rojo, azul, verde, blanco",
+   "himno_titulo": "«For The Gambia, Our Homeland» (Por Gambia, nuestra patria)",
+   "himno_historia": "adoptado en 1965; la música es una adaptación de la canción tradicional mandinga «Foday Kaba Dumbuya»",
+   "patrimonio": "2 (ambos culturales)",
+   "capital": "Banjul"
+  },
+  "gb": {
+   "idiomas": "francés (oficial), fang, myene, nzebi, bapounou o eschira, bandjabi",
+   "religiones": "protestante 46,4 % (Iglesia del Despertar 37 %, otras protestantes 9,4 %), católica romana 29,8 %, otras cristianas 4 %, musulmana 10,8 %, tradicional o animista 1,1 %, otras 0,9 %, ninguna 7 % (est. 2019-21)",
+   "simbolos": "pantera negra",
+   "colores": "verde, amarillo, azul",
+   "himno_titulo": "«La Concorde» (La concordia)",
+   "himno_historia": "adoptado en 1960",
+   "patrimonio": "2 (1 natural, 1 mixto)"
+  },
+  "gg": {
+   "idiomas": "georgiano (oficial) 87,6 %, azerí 6,2 %, armenio 3,9 %, ruso 1,2 %, otras 1 % (incluye el abjasio, lengua oficial en Abjasia) (est. 2014)",
+   "religiones": "cristiana ortodoxa oriental (oficial) 83,4 %, musulmana 10,7 %, cristiana apostólica armenia 2,9 %, otras 1,2 % (incluye cristianos católicos romanos, testigos de Jehová, yazidíes, cristianos protestantes, judíos), ninguna 0,5 %, sin especificar o sin respuesta 1,2 % (est. 2014)",
+   "simbolos": "San Jorge, león",
+   "colores": "rojo, blanco",
+   "himno_titulo": "«Tavisupleba» (Libertad)",
+   "himno_historia": "adoptado en 2004, tras la Revolución de las Rosas; se basa en música de las óperas «Abesalom da Eteri» y «Daisi»",
+   "patrimonio": "4 (3 culturales, 1 natural)",
+   "capital": "Tiflis"
+  },
+  "gh": {
+   "idiomas": "asante 16 %, ewe 14 %, fante 11,6 %, boron (brong) 4,9 %, dagomba 4,4 %, dangme 4,2 %, dagarte (dagaba) 3,9 %, kokomba 3,5 %, akyem 3,2 %, ga 3,1 %, otras 31,2 % (est. 2010)",
+   "religiones": "cristiana 71,3 % (pentecostal o carismática 31,6 %, protestante 17,4 %, católica 10 %, otras 12,3 %), musulmana 19,9 %, tradicional 3,2 %, otras 4,5 %, ninguna 1,1 % (est. 2021)",
+   "simbolos": "estrella negra, águila real",
+   "colores": "rojo, amarillo, verde, negro",
+   "himno_titulo": "«God Bless Our Homeland Ghana» (Dios bendiga a nuestra patria, Ghana)",
+   "himno_historia": "música adoptada en 1957, letra adoptada en 1966; la letra se cambió dos veces, en 1960 (al proclamarse la república) y tras un golpe de Estado en 1966",
+   "patrimonio": "2 (ambos culturales)",
+   "capital": "Acra"
+  },
+  "gj": {
+   "idiomas": "inglés (oficial), patois francés",
+   "religiones": "protestante 49,2 % (incluye pentecostal 17,2 %, adventista del séptimo día 13,2 %, anglicana 8,5 %, bautista 3,2 %, Iglesia de Dios 2,4 %, evangélica 1,9 %, metodista 1,6 %, otras 1,2 %), católica romana 36 %, testigos de Jehová 1,2 %, rastafari 1,2 %, otras 5,5 %, ninguna 5,7 %, sin especificar 1,3 % (est. 2011)",
+   "simbolos": "paloma de Granada, buganvilla",
+   "colores": "rojo, amarillo, verde",
+   "himno_titulo": "«God Save the King» (Dios salve al rey)",
+   "himno_historia": "himno real, como país de la Commonwealth",
+   "capital": "Saint George's"
+  },
+  "gm": {
+   "idiomas": "alemán (oficial); nota: el danés, el frisón, el sorabo y el romaní son lenguas oficiales de minorías; el bajo alemán, el danés, el frisón septentrional, el frisón de Saterland, el bajo sorabo, el alto sorabo y el romaní están reconocidos como lenguas regionales",
+   "religiones": "católica romana 24,8 %, protestante 22,6 %, musulmana 3,7 %, otras 5,1 %, ninguna 43,8 % (est. 2022)",
+   "simbolos": "águila",
+   "colores": "negro, rojo, amarillo",
+   "himno_titulo": "«Lied der Deutschen» (Canción de los alemanes)",
+   "himno_historia": "adoptado por primera vez en 1922; el himno, también llamado «Deutschlandlied» (Canción de Alemania), se eligió por su vínculo con la revolución liberal de marzo de 1848; los nazis se apropiaron después de la primera estrofa (en concreto de la frase «Deutschland, Deutschland über alles», Alemania, Alemania sobre todo) para fomentar el nacionalismo y el himno se prohibió tras 1945; en 1952 la Alemania Occidental adoptó la tercera estrofa como himno nacional, que en 1990 pasó a serlo de la Alemania reunificada",
+   "patrimonio": "56 (54 culturales, 2 naturales)",
+   "capital": "Berlín"
+  },
+  "gr": {
+   "idiomas": "griego (oficial) 99 %, otras (incluye inglés y francés) 1 %",
+   "religiones": "ortodoxa griega 81-90 %, musulmana 2 %, otras 3 %, ninguna 4-15 %, sin especificar 1 % (est. 2015)",
+   "simbolos": "cruz griega (cruz blanca sobre campo azul)",
+   "colores": "azul, blanco",
+   "himno_titulo": "«Ýmnos eis tīn Eleutherían» (Himno a la libertad)",
+   "himno_historia": "adoptado en 1864; se basa en un poema del mismo nombre, de 158 estrofas, inspirado en la revolución griega de 1821 contra los otomanos (solo se usan las dos primeras estrofas); Chipre también lo usa como himno",
+   "patrimonio": "20 (18 culturales, 2 mixtos)",
+   "capital": "Atenas"
+  },
+  "gt": {
+   "idiomas": "español (oficial) 69,9 %, lenguas mayas 29,7 % (q'eqchi' 8,3 %, k'iche' 7,8 %, mam 4,4 %, kaqchikel 3 %, q'anjob'al 1,2 %, poqomchi' 1 %, otras 4 %), otras 0,4 % (incluye xinca y garífuna) (est. 2018)",
+   "religiones": "evangélica 45,7 %, católica romana 42,4 %, ninguna 11 %, sin especificar 0,9 % (est. 2023)",
+   "simbolos": "quetzal (ave)",
+   "colores": "azul, blanco",
+   "himno_titulo": "«Himno Nacional de Guatemala»",
+   "himno_historia": "adoptado en 1897, con letra modificada en 1934; el poeta cubano José Joaquín Palma presentó la letra de forma anónima a un concurso público para elegir el himno y su autoría no se descubrió hasta 1911; tiene cuatro estrofas, cada una con su coro; todas son oficiales y en Guatemala el himno se canta completo",
+   "patrimonio": "4 (3 culturales, 1 mixto)",
+   "capital": "Ciudad de Guatemala"
+  },
+  "gv": {
+   "idiomas": "francés (oficial), pular, maninka, susu, otras lenguas nativas",
+   "religiones": "musulmana 85,2 %, cristiana 13,4 %, animista 0,2 %, ninguna 1,2 % (est. 2018)",
+   "simbolos": "elefante",
+   "colores": "rojo, amarillo, verde",
+   "himno_titulo": "«Liberté» (Libertad)",
+   "himno_historia": "adoptado en 1958",
+   "patrimonio": "1 (natural)",
+   "capital": "Conakri"
+  },
+  "gy": {
+   "idiomas": "inglés (oficial), criollo guyanés, lenguas amerindias (entre ellas lenguas caribes y arahuacas), lenguas de la India (entre ellas el hindustaní caribeño, un dialecto del hindi), chino (est. 2014)",
+   "religiones": "protestante 34,8 % (pentecostal 22,8 %, adventista del séptimo día 5,4 %, anglicana 5,2 %, metodista 1,4 %), hindú 24,8 %, otras cristianas 20,8 %, católica romana 7,1 %, musulmana 6,8 %, testigos de Jehová 1,3 %, rastafari 0,5 %, otras 0,9 %, ninguna 3,1 % (est. 2012)",
+   "simbolos": "faisán del Canje (hoacín), jaguar, nenúfar Victoria regia",
+   "colores": "rojo, amarillo, verde, negro, blanco",
+   "himno_titulo": "«Dear Land of Guyana, of Rivers and Plains» (Querida tierra de Guyana, de ríos y llanuras)",
+   "himno_historia": "adoptado en 1966"
+  },
+  "ha": {
+   "idiomas": "francés (oficial), criollo (oficial)",
+   "religiones": "católica 55 %, protestante 29 %, vudú 2,1 %, otras 4,6 %, ninguna 10 % (est. 2018)",
+   "simbolos": "trogón de La Española (ave), flor de hibisco",
+   "colores": "azul, rojo",
+   "himno_titulo": "«La Dessalinienne» (Canción de Dessalines)",
+   "himno_historia": "adoptado en 1904; lleva el nombre de Jean-Jacques Dessalines, fundador de Haití",
+   "patrimonio": "1 (cultural)",
+   "capital": "Puerto Príncipe"
+  },
+  "ho": {
+   "idiomas": "español (oficial), dialectos amerindios",
+   "religiones": "evangélica 55 %, católica romana 33,4 %, ninguna 10,1 %, sin especificar 1,5 % (est. 2023)",
+   "simbolos": "guacamaya roja, venado cola blanca",
+   "colores": "azul, blanco",
+   "himno_titulo": "«Himno Nacional de Honduras»",
+   "himno_historia": "adoptado en 1915; sus siete estrofas recorren la historia de Honduras; en los actos oficiales solo se cantan el coro y la última estrofa",
+   "patrimonio": "2 (1 cultural, 1 natural)"
+  },
+  "hr": {
+   "idiomas": "croata (oficial) 95,2 %, serbio 1,2 %, otras 3,1 % (incluye bosnio, romaní, albanés e italiano), sin especificar 0,5 % (est. 2021)",
+   "religiones": "católica romana 79 %, ortodoxa 3,3 %, protestante 0,3 %, otras cristianas 4,8 %, musulmana 1,3 %, otras 1,1 %, agnósticos 1,7 %, ninguna o ateos 4,7 %, sin especificar 3,9 % (est. 2021)",
+   "simbolos": "tablero ajedrezado rojo y blanco",
+   "colores": "rojo, blanco, azul",
+   "himno_titulo": "«Lijepa naša domovino» (Nuestra hermosa patria)",
+   "himno_historia": "adoptado en 1972, cuando todavía formaba parte de Yugoslavia; la letra se escribió en 1835 y desde 1891 sirvió como himno no oficial",
+   "patrimonio": "10 (8 culturales, 2 naturales)"
+  },
+  "hu": {
+   "idiomas": "húngaro (oficial) 98,8 %, inglés 25,3 %, alemán 12,6 %, ruso 2,1 %, francés 1,5 %, rumano 1,4 %, otras 5,1 % (est. 2022)",
+   "religiones": "católica 30,1 % (católica romana 27,5 %, grecocatólica 1,7 %, otras católicas 0,9 %), calvinista 9,8 %, luterana 1,8 %, otras cristianas (incluye ortodoxos) 1,6 %, otras 0,4 %, ninguna 16,1 %, sin respuesta 40,1 % (est. 2022)",
+   "simbolos": "Santa Corona de Hungría (corona de San Esteban)",
+   "colores": "rojo, blanco, verde",
+   "himno_titulo": "«Himnusz» (Himno)",
+   "himno_historia": "adoptado en 1844",
+   "patrimonio": "8 (7 culturales, 1 natural)"
+  },
+  "ic": {
+   "idiomas": "islandés, inglés, polaco, lenguas nórdicas, alemán",
+   "religiones": "Iglesia Evangélica Luterana de Islandia (oficial) 58,6 %, católica romana 3,8 %, Congregación Independiente de Reikiavik 2,6 %, Congregación Independiente de Hafnarfjörður 1,9 %, culto pagano 1,5 %, Asociación Humanista Ética de Islandia 1,4 %, otras (incluye zuistas y pentecostales) o sin especificar 18,7 %, ninguna 7,7 % (est. 2024)",
+   "simbolos": "halcón gerifalte",
+   "colores": "azul, blanco, rojo",
+   "himno_titulo": "«Lofsöngur» (Canto de alabanza)",
+   "himno_historia": "adoptado en 1918",
+   "patrimonio": "3 (1 cultural, 2 naturales)",
+   "capital": "Reikiavik"
+  },
+  "id": {
+   "idiomas": "indonesio (bahasa indonesia, oficial, forma modificada del malayo), inglés, neerlandés, dialectos locales (el más hablado es el javanés); nota: en Indonesia se usan más de 700 lenguas",
+   "religiones": "musulmana 87,4 %, protestante 7,5 %, católica romana 3,1 %, hindú 1,7 %, otras 0,8 % (incluye budistas y confucianos) (est. 2022)",
+   "simbolos": "garuda (ave mítica)",
+   "colores": "rojo, blanco",
+   "himno_titulo": "«Indonesia Raya» (Gran Indonesia)",
+   "himno_historia": "adoptado en 1945",
+   "patrimonio": "10 (6 culturales, 4 naturales)",
+   "capital": "Yakarta"
+  },
+  "in": {
+   "idiomas": "hindi 43,6 %, bengalí 8 %, maratí 6,9 %, telugu 6,7 %, tamil 5,7 %, guyaratí 4,6 %, urdu 4,2 %, canarés 3,6 %, odia 3,1 %, malayalam 2,9 %, panyabí 2,7 %, asamés 1,3 %, maithili 1,1 %, otras 5,6 %; el inglés es la lengua oficial subsidiaria, pero es la más importante para la comunicación nacional, política y comercial (est. 2011)",
+   "religiones": "hindú 79,8 %, musulmana 14,2 %, cristiana 2,3 %, sij 1,7 %, otras y sin especificar 2 % (est. 2011)",
+   "simbolos": "el capitel de los leones de Ashoka, con cuatro leones asiáticos espalda contra espalda sobre un ábaco circular (oficial); tigre de Bengala y flor de loto (tradicionales)",
+   "colores": "azafrán, blanco, verde",
+   "himno_titulo": "«Jana-Gana-Mana» (Tú eres el soberano de las mentes de todos)",
+   "himno_historia": "adoptado en 1950; Rabindranath Tagore, premio Nobel, escribió también el himno nacional de Bangladés",
+   "patrimonio": "44 (36 culturales, 7 naturales, 1 mixto)",
+   "capital": "Nueva Delhi"
+  },
+  "ir": {
+   "idiomas": "persa o farsi (oficial), azerí y otros dialectos túrquicos, kurdo, guilakí y mazandaraní, lurí, baluchi, árabe",
+   "religiones": "musulmana (oficial) 98,5 %, cristiana 0,7 %, bahaí 0,3 %, agnósticos 0,3 %, otras (incluye zoroastrianos, judíos, hindúes) 0,2 % (est. 2020)",
+   "simbolos": "león",
+   "colores": "verde, blanco, rojo",
+   "himno_titulo": "«Soroud-e Melli-ye Jomhouri-ye Eslami-ye Iran» (Himno nacional de la República Islámica de Irán)",
+   "himno_historia": "adoptado en 1990",
+   "patrimonio": "29 (27 culturales, 2 naturales)",
+   "capital": "Teherán"
+  },
+  "is": {
+   "idiomas": "hebreo (oficial), árabe (con un estatus especial según la ley israelí), inglés (la lengua extranjera más usada)",
+   "religiones": "judía 73,5 %, musulmana 18,1 %, cristiana 1,9 %, drusa 1,6 %, otras 4,9 % (est. 2022)",
+   "simbolos": "estrella de David (Magen David), menorá (candelabro de siete brazos)",
+   "colores": "azul, blanco",
+   "himno_titulo": "«Hatikvah» (La esperanza)",
+   "himno_historia": "adoptado en 2004, no oficial desde 1948; himno del movimiento sionista desde 1897; se cree que el arreglo de Samuel Cohen de 1888 se basa en la canción popular rumana «Carul cu boi» (El carro de bueyes)",
+   "patrimonio": "9 (todos culturales)",
+   "capital": "Jerusalén"
+  },
+  "it": {
+   "idiomas": "italiano (oficial), alemán (en partes de la región de Trentino-Alto Adigio, de mayoría germanohablante), francés (pequeña minoría francófona en el Valle de Aosta), esloveno (minoría eslovenohablante en la zona de Trieste y Gorizia), croata (en Molise)",
+   "religiones": "cristiana 80,8 % (en su inmensa mayoría católica romana, con grupos muy pequeños de testigos de Jehová y protestantes), musulmana 4,9 %, sin afiliación 13,4 %, otras 0,9 % (est. 2020)",
+   "simbolos": "estrella blanca de cinco puntas (Stella d'Italia)",
+   "colores": "rojo, blanco, verde",
+   "himno_titulo": "«Il Canto degli Italiani» (El canto de los italianos)",
+   "himno_historia": "adoptado en 2005; escrito en 1847, también se lo conoce como «L'Inno di Mameli» (Himno de Mameli) y «Fratelli d'Italia» (Hermanos de Italia)",
+   "patrimonio": "61 (55 culturales, 6 naturales)",
+   "capital": "Roma"
+  },
+  "iv": {
+   "idiomas": "francés (oficial), 60 dialectos nativos, de los que el más hablado es el diula",
+   "religiones": "musulmana 42,9 %, católica 17,2 %, evangélica 11,8 %, metodista 1,7 %, otras cristianas 3,2 %, animista 3,6 %, otras religiones 0,5 %, ninguna 19,1 % (est. 2014)",
+   "simbolos": "elefante",
+   "colores": "naranja, blanco, verde",
+   "himno_titulo": "«L'Abidjanaise» (Canción de Abiyán)",
+   "himno_historia": "adoptado en 1960; lleva el nombre de Abiyán, la antigua capital",
+   "patrimonio": "5 (2 culturales, 3 naturales)",
+   "capital": "Yamusukro (capital legislativa), Abiyán (capital administrativa y económica)"
+  },
+  "iz": {
+   "idiomas": "árabe (oficial), kurdo (oficial); el turcomano (un dialecto túrquico) y el siríaco (neoarameo) están reconocidos como lenguas oficiales donde viven hablantes nativos",
+   "religiones": "musulmana (oficial) 95-98 % (chií 61-64 %, suní 29-34 %), cristiana 1 % (incluye católicos, ortodoxos, protestantes, Iglesia Asiria del Oriente), otras 1-4 % (est. 2015)",
+   "simbolos": "águila real",
+   "colores": "rojo, blanco, negro",
+   "himno_titulo": "«Mawtini» (Mi patria)",
+   "himno_historia": "adoptado en 2004, tras la caída de Sadam Husein; canción popular árabe que sirve también como himno no oficial del pueblo palestino",
+   "patrimonio": "6 (5 culturales, 1 mixto)",
+   "capital": "Bagdad"
+  },
+  "ja": {
+   "idiomas": "japonés",
+   "religiones": "sintoísmo 48,6 %, budismo 46,4 %, cristianismo 1,1 %, otras 4 % (est. 2021)",
+   "simbolos": "disco solar rojo, crisantemo",
+   "colores": "rojo, blanco",
+   "himno_titulo": "«Kimigayo» (El reinado de Su Majestad)",
+   "himno_historia": "adoptado en 1999; himno nacional no oficial desde 1883; tiene la letra de himno más antigua del mundo, del siglo X o anterior; algunos se oponen a él por su asociación con el militarismo y el culto al emperador",
+   "patrimonio": "26 (21 culturales, 5 naturales)",
+   "capital": "Tokio"
+  },
+  "jm": {
+   "idiomas": "inglés, patois jamaicano",
+   "religiones": "protestante 64,8 % (incluye adventista del séptimo día 12 %, pentecostal 11 %, otras Iglesias de Dios 9,2 %, Iglesia de Dios del Nuevo Testamento 7,2 %, bautista 6,7 %, Iglesia de Dios en Jamaica 4,8 %, Iglesia de Dios de la Profecía 4,5 %, anglicana 2,8 %, Iglesia Unida 2,1 %, metodista 1,6 %, Revived 1,4 %, Hermanos 0,9 %, morava 0,7 %), católica romana 2,2 %, testigos de Jehová 1,9 %, rastafari 1,1 %, otras 6,5 %, ninguna 21,3 %, sin especificar 2,3 % (est. 2011)",
+   "simbolos": "colibrí portacintas de pico rojo (ave), guayacán (Guaiacum officinale)",
+   "colores": "verde, amarillo, negro",
+   "himno_titulo": "«Jamaica, Land We Love» (Jamaica, tierra que amamos)",
+   "himno_historia": "adoptado en 1962",
+   "patrimonio": "2 (1 mixto, 1 cultural)"
+  },
+  "jo": {
+   "idiomas": "árabe (oficial), inglés (muy comprendido entre las clases altas y medias)",
+   "religiones": "musulmana 97,1 % (oficial; mayoritariamente suní), cristiana 2,1 % (sobre todo ortodoxos griegos, con algunos grecocatólicos y católicos romanos, ortodoxos sirios, ortodoxos coptos, ortodoxos armenios y denominaciones protestantes), budista 0,4 %, hindú 0,1 %, judía <0,1 %, popular <0,1 %, otras <0,1 %, sin afiliación <0,1 % (est. 2020)",
+   "simbolos": "águila",
+   "colores": "negro, blanco, verde, rojo",
+   "himno_titulo": "«As-salam al-malaki al-urdoni» (Larga vida al rey de Jordania)",
+   "himno_historia": "adoptado en 1946; lo más común es usar la versión abreviada; la completa se reserva para ocasiones especiales",
+   "patrimonio": "7 (6 culturales, 1 mixto)",
+   "capital": "Amán"
+  },
+  "ke": {
+   "idiomas": "inglés (oficial), kiswahili (oficial), numerosas lenguas indígenas",
+   "religiones": "cristiana 85,5 % (protestante 33,4 %, católica 20,6 %, evangélica 20,4 %, iglesias africanas independientes 7 %, otras cristianas 4,1 %), musulmana 10,9 %, otras 1,8 %, ninguna 1,6 %, no sabe o no responde 0,2 % (est. 2019)",
+   "simbolos": "león",
+   "colores": "negro, rojo, verde, blanco",
+   "himno_titulo": "«Ee Mungu Nguvu Yetu» (Oh Dios de toda la creación)",
+   "himno_historia": "adoptado en 1963; se basa en una canción popular tradicional de Kenia",
+   "patrimonio": "8 (5 culturales, 3 naturales)"
+  },
+  "kg": {
+   "idiomas": "kirguís (lengua del Estado) 71,4 %, uzbeko 14,4 %, ruso (lengua oficial) 9 %, otras 5,2 % (est. 2009)",
+   "religiones": "musulmana 90 % (mayoritariamente suní), cristiana 7 % (ortodoxa rusa 3 %), otras 3 % (incluye judíos, budistas, bahaíes) (est. 2017)",
+   "simbolos": "halcón blanco",
+   "colores": "rojo, amarillo",
+   "himno_titulo": "«Kyrgyz Respublikasynyn Mamlekettik Gimni» (Himno nacional de la República Kirguisa)",
+   "himno_historia": "adoptado en 1992",
+   "patrimonio": "3 (2 culturales, 1 natural)",
+   "capital": "Biskek"
+  },
+  "kn": {
+   "idiomas": "coreano",
+   "religiones": "tradicionalmente budista y confuciana, con algunos cristianos y el sincrético chondogyo (religión del Camino Celestial)",
+   "simbolos": "estrella roja, chollima (caballo alado)",
+   "colores": "rojo, blanco, azul",
+   "himno_titulo": "«Aegukka» (Canción patriótica)",
+   "himno_historia": "adoptado en 1947; los himnos de Corea del Norte y Corea del Sur tienen el mismo nombre y una melodía parecida, pero distinta letra; el norcoreano también se conoce como «Ach'imŭn pinnara» (Que brille la mañana)",
+   "patrimonio": "2 (ambos culturales, uno mixto)",
+   "capital": "Pionyang"
+  },
+  "kr": {
+   "idiomas": "gilbertés, inglés (oficial)",
+   "religiones": "católica romana 58,9 %, Iglesia Unida de Kiribati 21,2 %, Iglesia Protestante de Kiribati 8,4 %, Iglesia de Jesucristo 5,6 %, adventista del séptimo día 2,1 %, bahaí 2,1 %, otras 1,7 % (est. 2020)",
+   "simbolos": "rabihorcado",
+   "colores": "rojo, blanco, azul, amarillo",
+   "himno_titulo": "«Teirake kaini Kiribati» (Levántate, Kiribati)",
+   "himno_historia": "adoptado en 1979",
+   "patrimonio": "1 (natural)"
+  },
+  "ks": {
+   "idiomas": "coreano, inglés",
+   "religiones": "protestante 17 %, budista 16 %, católica 6 %, ninguna 60 % (est. 2021)",
+   "simbolos": "taegeuk (símbolo del yin y el yang), rosa de Sharon (Hibiscus syriacus), tigre siberiano",
+   "colores": "rojo, blanco, azul, negro",
+   "himno_titulo": "«Aegukga» (Canción patriótica)",
+   "himno_historia": "adoptado en 1948, ya muy conocido hacia 1910; los himnos de Corea del Norte y Corea del Sur tienen el mismo nombre y una melodía parecida, pero distinta letra",
+   "patrimonio": "17 (15 culturales, 2 naturales)",
+   "capital": "Seúl"
+  },
+  "ku": {
+   "idiomas": "árabe (oficial), inglés muy hablado",
+   "religiones": "musulmana (oficial) 74,6 %, cristiana 18,2 %, otras y sin especificar 7,2 % (est. 2013)",
+   "simbolos": "halcón dorado",
+   "colores": "verde, blanco, rojo, negro",
+   "himno_titulo": "«Al-Nasheed Al-Watani» (Himno nacional)",
+   "himno_historia": "adoptado en 1978; solo se usa en actos formales",
+   "capital": "Ciudad de Kuwait"
+  },
+  "kv": {
+   "idiomas": "albanés (oficial) 94,5 %, bosnio 1,7 %, serbio (oficial) 1,6 %, turco 1,1 %, otras 0,9 % (incluye romaní), sin especificar 0,1 % (est. 2011)",
+   "religiones": "musulmana 95,6 %, católica romana 2,2 %, ortodoxa 1,5 %, otras 0,1 %, ninguna 0,1 %, sin especificar 0,6 % (est. 2011)",
+   "simbolos": "seis estrellas blancas de cinco puntas",
+   "colores": "azul, oro, blanco",
+   "himno_titulo": "«Europe» (Europa)",
+   "himno_historia": "adoptado en 2008; Kosovo decidió que su himno no tuviera letra para no ofender a sus minorías étnicas",
+   "patrimonio": "1 (cultural)",
+   "capital": "Pristina"
+  },
+  "kz": {
+   "idiomas": "kazajo (oficial, qazaq) 80,1 %, ruso 83,7 %, inglés 35,1 % (est. 2021)",
+   "religiones": "musulmana 69,3 %, cristiana 17,2 % (ortodoxa 17 %, otras 0,2 %), budismo 0,1 %, otras 0,1 %, no creyentes 2,3 %, sin especificar 11 % (est. 2021)",
+   "simbolos": "águila real",
+   "colores": "azul, amarillo",
+   "himno_titulo": "«Menin Qazaqstanim» (Mi Kazajistán)",
+   "himno_historia": "adoptado en 2006; el presidente Nursultán Nazarbáyev participó en la revisión de la letra",
+   "patrimonio": "6 (3 culturales, 3 naturales)",
+   "capital": "Astaná"
+  },
+  "la": {
+   "idiomas": "lao (oficial), francés, inglés, diversas lenguas étnicas",
+   "religiones": "budista 64,7 %, cristiana 1,7 %, ninguna 31,4 %, otras o no declarada 2,1 % (est. 2015)",
+   "simbolos": "elefante",
+   "colores": "rojo, blanco, azul",
+   "himno_titulo": "«Pheng Xat Lao» (Himno del pueblo lao)",
+   "himno_historia": "música adoptada en 1945, letra adoptada en 1975; la letra se cambió tras la revolución comunista que derrocó la monarquía en 1975",
+   "patrimonio": "3 (todos culturales)",
+   "capital": "Vientián"
+  },
+  "le": {
+   "idiomas": "árabe (oficial), francés, inglés, armenio",
+   "religiones": "musulmana 67,8 % (suní 31,9 %, chií 31,2 %, porcentajes menores de alauíes e ismailíes), cristiana 32,4 % (los católicos maronitas son el mayor grupo cristiano), drusa 4,5 %, cifras muy pequeñas de judíos, bahaíes, budistas e hindúes (est. 2020). (Nota del proyecto: así en la fuente; los porcentajes suman más de 100.)",
+   "simbolos": "cedro",
+   "colores": "rojo, blanco, verde",
+   "himno_titulo": "«Kulluna lil-watan» (Todos por la patria)",
+   "himno_historia": "adoptado en 1927",
+   "patrimonio": "6 (todos culturales)",
+   "capital": "Beirut"
+  },
+  "lg": {
+   "idiomas": "letón (oficial) 56,3 %, ruso 33,8 %, otras 0,6 % (incluye polaco, ucraniano y bielorruso), sin especificar 9,4 % (est. 2011)",
+   "religiones": "luterana 36,2 %, católica romana 19,5 %, ortodoxa 19,1 %, otras cristianas 1,6 %, otras 0,1 %, sin especificar o ninguna 23,5 % (est. 2017)",
+   "simbolos": "lavandera blanca (ave)",
+   "colores": "granate, blanco",
+   "himno_titulo": "«Dievs, svētī Latviju!» (Dios bendiga a Letonia)",
+   "himno_historia": "adoptado en 1920, restablecido en 1990; se interpretó por primera vez en 1873, cuando Letonia formaba parte de Rusia; prohibido durante la ocupación soviética, de 1940 a 1990",
+   "patrimonio": "3 (todos culturales)",
+   "capital": "Riga"
+  },
+  "lh": {
+   "idiomas": "lituano (oficial) 85,3 %, ruso 6,8 %, polaco 5,1 %, otras 1,1 %, dos lenguas maternas 1,7 % (est. 2021)",
+   "religiones": "católica romana 74,2 %, ortodoxa rusa 3,7 %, viejos creyentes 0,6 %, evangélica luterana 0,6 %, evangélica reformada 0,2 %, otras (incluye musulmanes suníes, judíos, grecocatólicos y caraítas) 0,9 %, ninguna 6,1 %, sin especificar 13,7 % (est. 2021)",
+   "simbolos": "caballero a caballo llamado Vytis (el perseguidor), cigüeña blanca",
+   "colores": "amarillo, verde, rojo",
+   "himno_titulo": "«Tautiška giesmė» (El canto nacional)",
+   "himno_historia": "adoptado en 1918, restablecido en 1990; escrito en 1898, cuando Lituania formaba parte de Rusia; prohibido durante la ocupación soviética, de 1940 a 1990",
+   "patrimonio": "5 (todos culturales)",
+   "capital": "Vilna"
+  },
+  "li": {
+   "idiomas": "inglés 20 % (oficial) y 27 lenguas indígenas, entre ellas variantes del inglés liberiano",
+   "religiones": "cristiana 84,9 %, musulmana 12 %, tradicional 0,5 %, otras 0,1 %, ninguna 2,6 % (est. 2022)",
+   "simbolos": "estrella blanca",
+   "colores": "rojo, blanco, azul",
+   "himno_titulo": "«All Hail, Liberia, Hail!» (¡Salve, Liberia, salve!)",
+   "himno_historia": "letra adoptada en 1847, música adoptada en 1860; su autor llegó a ser el tercer presidente de Liberia"
+  },
+  "lo": {
+   "idiomas": "eslovaco (oficial) 81,8 %, húngaro 8,5 %, romaní 1,8 %, otras 2,2 %, sin especificar 5,7 % (est. 2021)",
+   "religiones": "católica romana 55,8 %, Iglesia Evangélica de la Confesión de Augsburgo 5,3 %, grecocatólica 4 %, cristiana reformada 1,6 %, otras 3 %, ninguna 23,8 %, sin especificar 6,5 % (est. 2021)",
+   "simbolos": "cruz de doble travesaño (cruz de San Cirilo y San Metodio) sobre tres montes",
+   "colores": "blanco, azul, rojo",
+   "himno_titulo": "«Nad Tatrou sa blýska» (Tormenta sobre los Tatras)",
+   "himno_historia": "adoptado en 1993; la música se basa en una canción popular eslovaca de 1843, «Kopala studienku» (Cavaba un pozo)",
+   "patrimonio": "8 (6 culturales, 2 naturales)",
+   "capital": "Bratislava"
+  },
+  "ls": {
+   "idiomas": "alemán 91,5 % (oficial; el dialecto principal es el alemánico), italiano 1,5 %, turco 1,3 %, portugués 1,1 %, otras 4,6 % (est. 2015)",
+   "religiones": "católica romana (oficial) 73,4 %, protestante reformada 6,3 %, musulmana 5,9 %, cristiana ortodoxa 1,3 %, luterana 1,2 %, otras protestantes 0,7 %, otras cristianas 0,3 %, otras 0,8 %, ninguna 7 %, sin especificar 3,3 % (est. 2015)",
+   "simbolos": "sombrero principesco (corona)",
+   "colores": "azul, rojo",
+   "himno_titulo": "«Oben am jungen Rhein» (Sobre el joven Rin)",
+   "himno_historia": "adoptado en 1850, revisado en 1963; usa la melodía del himno del Reino Unido, «God Save the King»"
+  },
+  "lt": {
+   "idiomas": "sesoto (oficial), inglés (oficial), phuthi, xhosa, zulú",
+   "religiones": "protestante 47,8 % (pentecostal 23,1 %, evangélica de Lesoto 17,3 %, anglicana 7,4 %), católica romana 39,3 %, otras cristianas 9,1 %, no cristianas 1,4 %, ninguna 2,3 % (est. 2014)",
+   "simbolos": "mokorotlo (sombrero basoto)",
+   "colores": "azul, blanco, verde, negro",
+   "himno_titulo": "«Lesotho fatse la bo ntat'a rona» (Lesoto, tierra de nuestros padres)",
+   "himno_historia": "adoptado en 1967; la música procede de un cancionero suizo de 1823",
+   "patrimonio": "1 (mixto)"
+  },
+  "lu": {
+   "idiomas": "luxemburgués (lengua oficial administrativa, judicial y nacional) 48,9 %, portugués 15,4 %, francés (lengua oficial administrativa, judicial y legislativa) 14,9 %, italiano 3,6 %, inglés 3,6 %, alemán (lengua oficial administrativa y judicial) 2,9 %, otras 10,8 % (est. 2021)",
+   "religiones": "cristiana (sobre todo católica romana) 70,6 %, musulmana 2,3 %, otras (incluye budistas, religiones populares, hindúes, judíos) 0,4 %, sin afiliación 26,7 % (est. 2020)",
+   "simbolos": "león rampante rojo",
+   "colores": "rojo, blanco, azul claro",
+   "himno_titulo": "«De Wilhelmus» (El Guillermo)",
+   "himno_historia": "adoptado en 1919; himno real, para la entrada o salida de miembros de la familia granducal en una ceremonia en Luxemburgo",
+   "patrimonio": "1 (cultural)",
+   "capital": "Luxemburgo"
+  },
+  "ly": {
+   "idiomas": "árabe (oficial), italiano, inglés (todos muy comprendidos en las grandes ciudades); tamazight (nafusi, ghadamsi, sokna, awjila, tamasheq)",
+   "religiones": "musulmana (oficial; prácticamente toda suní) 96,6 %, cristiana 2,7 %, budista <1 %, hindú <1 %, judía <1 %, religión popular <1 %, otras <1 %, sin afiliación <1 % (est. 2020)",
+   "simbolos": "estrella y media luna, halcón",
+   "colores": "rojo, negro, verde",
+   "himno_titulo": "«Libya, Libya, Libya» (Libia, Libia, Libia)",
+   "himno_historia": "adoptado en 1951, sustituido en 1969 cuando Gadafi llegó al poder y readoptado en 2011 con algunos cambios en la letra; también conocido como «Ya Beladi» (Oh, mi país)",
+   "patrimonio": "5 (todos culturales)",
+   "capital": "Trípoli"
+  },
+  "ma": {
+   "idiomas": "malgache (oficial) 99,9 %, francés (oficial) 23,6 %, inglés 8,2 %, otras 0,6 % (est. 2018)",
+   "religiones": "Iglesia de Jesucristo en Madagascar, Iglesia Luterana Malgache e Iglesia Anglicana 34 %, católica romana 32,3 %, otras cristianas 8,1 %, tradicional o animista 1,7 %, musulmana 1,4 %, otras 0,6 %, ninguna 21,9 % (est. 2021)",
+   "simbolos": "árbol del viajero (ravenala), cebú",
+   "colores": "rojo, verde, blanco",
+   "himno_titulo": "«Ry Tanindrazanay malala ô» (Oh, nuestra amada patria)",
+   "himno_historia": "adoptado en 1959",
+   "patrimonio": "3 (1 cultural, 2 naturales)",
+   "capital": "Antananarivo"
+  },
+  "md": {
+   "idiomas": "moldavo o rumano 80,2 % (oficial) (moldavo 56,7 %; rumano 23,5 %), ruso 9,7 %, gagauzo 4,2 % (una lengua túrquica), ucraniano 3,9 %, búlgaro 1,5 %, romaní 0,3 %, otras 0,2 % (2014)",
+   "religiones": "ortodoxa 90,1 %, otras cristianas 2,6 %, otras 0,1 %, agnósticos <0,1 %, ateos 0,2 %, sin especificar 6,9 % (est. 2014)",
+   "simbolos": "uro (un bóvido salvaje)",
+   "colores": "azul, amarillo, rojo",
+   "himno_titulo": "«Limba noastră» (Nuestra lengua)",
+   "himno_historia": "adoptado en 1994; era un poema de doce estrofas, de las que el himno solo incluye la 1, 2, 5, 9 y 12",
+   "patrimonio": "1 (cultural)",
+   "capital": "Chisináu (en rumano; Kishiniov en ruso)"
+  },
+  "mg": {
+   "idiomas": "mongol 90 % (oficial, predomina el dialecto jalja), lenguas túrquicas, ruso (1999)",
+   "religiones": "budista 51,8 %, sin religión 40,6 %, musulmana 3,2 %, chamanista 2,5 %, cristiana 1,3 %, otras 0,6 % (est. 2020)",
+   "simbolos": "carácter soyombo (de la escritura soyombo)",
+   "colores": "rojo, azul, amarillo",
+   "himno_titulo": "«Mongol ulsyn töriin duulal» (Himno nacional de Mongolia)",
+   "himno_historia": "música adoptada en 1950, letra adoptada en 2006; la letra se ha modificado muchas veces",
+   "patrimonio": "6 (4 culturales, 2 naturales)",
+   "capital": "Ulán Bator"
+  },
+  "mi": {
+   "idiomas": "inglés (oficial), chewa (dominante), lambya, lomwe, ngoni, nkhonde, nyakyusa, nyanja, sena, tonga, tumbuka, yao",
+   "religiones": "protestante 33,5 % (incluye Iglesia Presbiteriana de África Central 14,2 %, adventistas del séptimo día y bautistas 9,4 %, pentecostales 7,6 %, anglicanos 2,3 %), católica romana 17,2 %, otras cristianas 26,6 %, musulmana 13,8 %, tradicional 1,1 %, otras 5,6 %, ninguna 2,1 % (est. 2018)",
+   "simbolos": "león",
+   "colores": "negro, rojo, verde",
+   "himno_titulo": "«Mulungu dalitsa Malawi» (Oh Dios, bendice nuestra tierra de Malaui)",
+   "himno_historia": "adoptado en 1964",
+   "patrimonio": "3 (2 culturales, 1 natural)"
+  },
+  "mj": {
+   "idiomas": "serbio 42,9 %, montenegrino (oficial) 37 %, bosnio 5,3 %, albanés 5,3 %, serbocroata 2 %, otras 3,5 %, sin especificar 4 % (est. 2011)",
+   "religiones": "ortodoxa 72,1 %, musulmana 19,1 %, católica 3,4 %, ateos 1,2 %, otras 1,5 %, sin especificar 2,6 % (est. 2011)",
+   "simbolos": "águila bicéfala",
+   "colores": "rojo, oro",
+   "himno_titulo": "«Oj, svijetla majska zoro» (Oh, luminosa aurora de mayo)",
+   "himno_historia": "adoptado en 2004; la música se basa en una canción popular montenegrina",
+   "patrimonio": "4 (3 culturales, 1 natural)"
+  },
+  "mk": {
+   "idiomas": "macedonio (oficial) 61,4 %, albanés (oficial) 24,3 %, turco 3,4 %, romaní 1,7 %, otras (incluye arrumano o valaco y bosnio) 2 %, sin especificar 7,2 % (est. 2021)",
+   "religiones": "ortodoxa 46,1 %, islam 32,2 %, cristiana 13,2 %, otras 7,2 %; menos del 1 %: ateos, católicos, otras religiones, no especificado, protestantes (est. 2021)",
+   "simbolos": "sol de ocho rayos",
+   "colores": "rojo, amarillo",
+   "himno_titulo": "«Denes nad Makedonija» (Hoy sobre Macedonia)",
+   "himno_historia": "escrito en 1943 y adoptado en 1991; antes fue el himno de la República Socialista de Macedonia, cuando formaba parte de Yugoslavia",
+   "patrimonio": "2 (ambos naturales)",
+   "capital": "Skopie"
+  },
+  "ml": {
+   "idiomas": "bambara (oficial), francés 17,2 %, peul o fulfulde 9,4 %, dogón 7,2 %, maraka o soninké 6,4 %, malinké 5,6 %, songhai o djerma 5,6 %, minianka 4,3 %, tamasheq 3,5 %, senufo 2,6 %, bobo 2,1 %, otras 6,3 %, sin especificar 0,7 % (est. 2009)",
+   "religiones": "musulmana 93,9 %, cristiana 2,8 %, animista 0,7 %, ninguna 2,5 % (est. 2018)",
+   "simbolos": "Gran Mezquita de Djenné",
+   "colores": "verde, amarillo, rojo",
+   "himno_titulo": "«Le Mali» (Malí)",
+   "himno_historia": "adoptado en 1962",
+   "patrimonio": "4 (3 culturales, 1 mixto)",
+   "capital": "Bamako"
+  },
+  "mn": {
+   "idiomas": "francés (oficial), inglés, italiano, monegasco",
+   "religiones": "católica romana 90 % (oficial), otras 10 %",
+   "simbolos": "losanges rojos y blancos (rombos)",
+   "colores": "rojo, blanco",
+   "himno_titulo": "«A Marcia de Muneghu» (La marcha de Mónaco)",
+   "himno_historia": "música adoptada en 1867, letra adoptada en 1931; solo la letra en monegasco es oficial; la versión francesa se conoce como «Hymne Monégasque» (Himno monegasco); la letra se suele cantar solo en actos oficiales",
+   "capital": "Mónaco"
+  },
+  "mo": {
+   "idiomas": "árabe (oficial), lenguas tamazight (tamazight (oficial), tashelhit, tarifit), francés (a menudo la lengua de los negocios, el gobierno y la diplomacia)",
+   "religiones": "musulmana 99 % (oficial; prácticamente toda suní, <0,1 % chií), otras 1 % (incluye cristianos, judíos y bahaíes); nota: hay unos 3.000-3.500 judíos (est. 2020)",
+   "simbolos": "pentáculo, león",
+   "colores": "rojo, verde",
+   "himno_titulo": "«Hymne Chérifien» (Himno jerifiano)",
+   "himno_historia": "música adoptada en 1956, letra adoptada en 1970",
+   "patrimonio": "9 (todos culturales)",
+   "capital": "Rabat"
+  },
+  "mp": {
+   "idiomas": "criollo 86,5 %, bhojpurí 5,3 %, francés 4,1 %, dos lenguas 1,4 %, otras 2,6 % (incluye el inglés, una de las dos lenguas oficiales de la Asamblea Nacional, que habla menos del 1 % de la población), sin especificar 0,1 % (est. 2011)",
+   "religiones": "hindú 48,5 %, católica romana 26,3 %, musulmana 17,3 %, otras cristianas 6,4 %, otras 0,6 %, ninguna 0,7 %, sin especificar 0,1 % (est. 2011)",
+   "simbolos": "dodo, flor del árbol pendiente (Trochetia boutoniana)",
+   "colores": "rojo, azul, amarillo, verde",
+   "himno_titulo": "«Motherland» (Madre patria)",
+   "himno_historia": "adoptado en 1968",
+   "patrimonio": "2 (ambos culturales)",
+   "capital": "Port Louis"
+  },
+  "mr": {
+   "idiomas": "árabe (oficial y nacional), pular, soninké, wolof (todas lenguas nacionales), francés",
+   "religiones": "musulmana (oficial) 100 %",
+   "simbolos": "estrella de cinco puntas entre los cuernos de una media luna horizontal",
+   "colores": "verde, amarillo",
+   "himno_titulo": "«National Anthem of Mauritania» (Himno nacional de Mauritania)",
+   "himno_historia": "adoptado en 2017",
+   "patrimonio": "2 (1 cultural, 1 natural)",
+   "capital": "Nuakchot"
+  },
+  "mt": {
+   "idiomas": "maltés (oficial) 90,1 %, inglés (oficial) 6 %, multilingües 3 %, otras 0,9 % (est. 2005)",
+   "religiones": "católica romana (oficial) más del 90 % (est. 2006)",
+   "simbolos": "cruz maltesa de ocho puntas",
+   "colores": "rojo, blanco",
+   "himno_titulo": "«L-Innu Malti» (El himno de Malta)",
+   "himno_historia": "adoptado en 1945; escrito en forma de oración para unir a los partidos políticos y al país",
+   "patrimonio": "3 (todos culturales)",
+   "capital": "La Valeta"
+  },
+  "mu": {
+   "idiomas": "árabe (oficial), inglés, baluchi, suajili, urdu, dialectos de la India",
+   "religiones": "musulmana 85,9 %, cristiana 6,4 %, hindú 5,7 %, otras y sin afiliación 2 % (est. 2020)",
+   "simbolos": "daga khanjar sobre dos espadas cruzadas",
+   "colores": "rojo, blanco, verde",
+   "himno_titulo": "«Nashid as-Salaam as-Sultani» (Himno del sultán)",
+   "himno_historia": "adoptado en 1932; la letra nueva se escribió cuando Qabús bin Said llegó al poder en 1970; lo interpretó por primera vez la banda del HMS Hawkins como saludo al sultán durante una visita a Mascate en 1932; el director de la banda hizo el arreglo",
+   "patrimonio": "5 (todos culturales)",
+   "capital": "Mascate"
+  },
+  "mv": {
+   "idiomas": "dhivehi (oficial, muy emparentado con el cingalés, con una escritura derivada del árabe), inglés (lo habla la mayoría de los funcionarios del gobierno)",
+   "religiones": "musulmana suní (oficial)",
+   "simbolos": "cocotero, atún de aleta amarilla",
+   "colores": "rojo, verde, blanco",
+   "himno_titulo": "«Gaumee Salaam» (Saludo nacional)",
+   "himno_historia": "letra adoptada en 1948, música adoptada en 1972; tiene siete estrofas, pero en general solo se usan las dos primeras",
+   "capital": "Malé"
+  },
+  "mx": {
+   "idiomas": "solo español 93,8 %, español y lenguas indígenas (entre ellas mayas, náhuatl y otras) 5,4 %, solo lenguas indígenas 0,6 %, sin especificar 0,2 % (est. 2020)",
+   "religiones": "católica 77,7 %, sin religión 10,6 %, otras iglesias evangélicas 7,5 %, testigos de Jehová 1,2 %; menos del 1 %: pentecostales, adventistas del séptimo día, iglesias históricas, no especificado, Santos de los Últimos Días, otras religiones (est. 2020)",
+   "simbolos": "águila real, dalia",
+   "colores": "verde, blanco, rojo",
+   "himno_titulo": "«Himno Nacional Mexicano»",
+   "himno_historia": "adoptado en 1943",
+   "patrimonio": "36 (28 culturales, 6 naturales, 2 mixtos)",
+   "capital": "Ciudad de México"
+  },
+  "my": {
+   "idiomas": "malayo (bahasa malaysia, oficial), inglés, chino (cantonés, mandarín, hokkien, hakka, hainanés, fuzhounés), tamil, telugu, malayalam, panyabí, tailandés",
+   "religiones": "musulmana (oficial) 63,5 %, budista 18,7 %, cristiana 9,1 %, hindú 6,1 %, otras (confucianismo, taoísmo y otras religiones tradicionales chinas) 0,9 %, ninguna o sin especificar 1,8 % (est. 2020)",
+   "simbolos": "tigre, hibisco",
+   "colores": "oro, negro",
+   "himno_titulo": "«Negaraku» (Mi país)",
+   "himno_historia": "adoptado en 1957; la versión completa solo se interpreta en presencia del rey; la corta, para la reina y autoridades de menor rango",
+   "patrimonio": "6 (4 culturales, 2 naturales)",
+   "capital": "Kuala Lumpur"
+  },
+  "mz": {
+   "idiomas": "makua 26,1 %, portugués (oficial) 16,6 %, tsonga 8,6 %, nyanja 8,1 %, sena 7,1 %, lomwe 7,1 %, chuwabo 4,7 %, ndau 3,8 %, tswa 3,8 %, otras lenguas mozambiqueñas 11,8 %, otras 0,5 %, sin especificar 1,8 % (est. 2017)",
+   "religiones": "católica 27,3 %, islam 19,1 %, pentecostal 16,7 %, sionista (zione) 16,3 %, sin religión 13,5 %, otras 4,3 %, anglicana 1,7 %, desconocida 1,2 % (est. 2017)",
+   "simbolos": "fusil, azada y libro",
+   "colores": "verde, negro, amarillo, blanco, rojo",
+   "himno_titulo": "«Pátria Amada» (Patria amada)",
+   "himno_historia": "adoptado en 2002; el himno nuevo refleja el nuevo sistema político pluripartidista",
+   "patrimonio": "1 (cultural)"
+  },
+  "ne": {
+   "idiomas": "niueano 46 % (oficial, lengua polinesia muy emparentada con el tongano y el samoano), niueano e inglés 32 %, inglés (oficial) 11 %, niueano y otras 5 %, otras 6 % (est. 2011)",
+   "religiones": "Ekalesia Niue 61,7 %, Santos de los Últimos Días 8,7 %, católica romana 8,4 %, otras 8,2 %, no declarada 5,1 %, ninguna 3,7 %, testigos de Jehová 2,7 %, adventista del séptimo día 1,4 % (est. 2017)",
+   "simbolos": "estrella amarilla de cinco puntas",
+   "colores": "amarillo",
+   "himno_titulo": "«God Save the King» (Dios salve al rey)",
+   "himno_historia": "en uso desde 1745"
+  },
+  "ng": {
+   "idiomas": "hausa, zarma, francés (oficial), fulfulde, tamasheq, kanuri, gurmancema, tagdal",
+   "religiones": "musulmana 95,5 %, religiones étnicas 4,1 %, cristiana 0,3 %, agnósticos y otras 0,1 % (est. 2020)",
+   "simbolos": "cebú",
+   "colores": "naranja, blanco, verde",
+   "himno_titulo": "«L'Honneur de la Patrie» (El honor de la patria)",
+   "himno_historia": "adoptado en 2023; sustituyó al himno anterior, «La Nigérienne» (La nigerina), adoptado en 1961",
+   "patrimonio": "3 (1 cultural, 2 naturales)",
+   "capital": "Niamey"
+  },
+  "nh": {
+   "idiomas": "lenguas indígenas (más de 100) 82,6 %, bislama (oficial; criollo) 14,5 %, inglés (oficial) 2,1 %, francés (oficial) 0,8 % (est. 2020)",
+   "religiones": "protestante 39,9 % (presbiteriana 27,2 %, adventista del séptimo día 14,8 %, anglicana 12 %, Iglesias de Cristo 5 %, Asambleas de Dios 4,9 %, Neil Thomas Ministry o Inner Life Ministry 3,2 %), católica romana 12,1 %, apostólica 2,3 %, Iglesia de Jesucristo 1,8 %, creencias tradicionales (incluye el culto cargo de John Frum) 3,1 %, otras 12 %, ninguna 1,4 %, sin especificar 0,1 % (est. 2020). (Nota del proyecto: así en la fuente; el desglose protestante suma más que el total.)",
+   "simbolos": "colmillo de jabalí con frondas de helecho cruzadas",
+   "colores": "rojo, negro, verde, amarillo",
+   "himno_titulo": "«Yumi, Yumi, Yumi» (Nosotros, nosotros, nosotros)",
+   "himno_historia": "adoptado en 1980; está escrito en bislama, la lengua del país",
+   "patrimonio": "1 (cultural)",
+   "capital": "Port Vila (en Efate)"
+  },
+  "ni": {
+   "idiomas": "inglés (oficial), hausa, yoruba, igbo, fulani, más de 500 lenguas indígenas más",
+   "religiones": "musulmana 53,5 %, católica romana 10,6 %, otras cristianas 35,3 %, otras 0,6 % (est. 2018)",
+   "simbolos": "águila",
+   "colores": "verde, blanco",
+   "himno_titulo": "«Nigeria, We Hail Thee» (Nigeria, te saludamos)",
+   "himno_historia": "adoptado en 2024",
+   "patrimonio": "2 (ambos culturales)",
+   "capital": "Abuya"
+  },
+  "nl": {
+   "idiomas": "neerlandés (oficial), frisón (oficial en la provincia de Frisia)",
+   "religiones": "católica romana 20,1 %, protestante 14,8 % (incluye reformados neerlandeses, Iglesia Protestante de los Países Bajos, calvinistas), musulmana 5 %, otras 5,9 % (incluye hindúes, budistas, judíos), ninguna 54,1 % (est. 2019)",
+   "simbolos": "león, margarita",
+   "colores": "naranja",
+   "himno_titulo": "«Het Wilhelmus» (El Guillermo)",
+   "himno_historia": "adoptado en 1932, en uso desde el siglo XVII",
+   "patrimonio": "13 (12 culturales, 1 natural)",
+   "capital": "Ámsterdam"
+  },
+  "no": {
+   "idiomas": "noruego bokmål (oficial), noruego nynorsk (oficial), pequeñas minorías de habla sami y finesa",
+   "religiones": "Iglesia de Noruega (evangélica luterana, oficial) 67,5 %, musulmana 3,1 %, católica romana 3,1 %, otras cristianas 3,8 %, otras 2,6 %, sin especificar 19,9 % (est. 2021)",
+   "simbolos": "león",
+   "colores": "rojo, blanco, azul",
+   "himno_titulo": "«Kongesangen» (Canción del rey)",
+   "himno_historia": "himno real; usa la melodía de «God Save the King», el himno del Reino Unido",
+   "patrimonio": "8 (7 culturales, 1 natural)"
+  },
+  "np": {
+   "idiomas": "nepalí (oficial) 44,9 %, maithili 11,1 %, bhojpurí 6,2 %, tharu 5,9 %, tamang 4,9 %, bajjika 3,9 %, avadhi 3 %, nepal bhasa (newarí) 3 %, magar dhut 2,8 %, doteli 1,7 %, urdu 1,4 %, yakthung o limbu 1,2 %, gurung 1,1 %, otras 8,9 % (est. 2021)",
+   "religiones": "hindú 81,2 %, budista 8,2 %, musulmana 5,1 %, kirat 3,2 %, cristiana 1,8 %; menos del 1 %: prakriti, bön, jainistas, sijs (est. 2021)",
+   "simbolos": "flor de rododendro",
+   "colores": "rojo",
+   "himno_titulo": "«Sayaun Thunga Phool Ka» (Cientos de flores)",
+   "himno_historia": "adoptado en 2007",
+   "patrimonio": "4 (2 culturales, 2 naturales)",
+   "capital": "Katmandú"
+  },
+  "nr": {
+   "idiomas": "nauruano 93 % (oficial, una lengua propia del Pacífico), inglés 2 % (muy comprendido y hablado; se usa en la mayor parte de los asuntos de gobierno y comercio), otras 5 % (incluye gilbertés 2 % y chino 2 %) (est. 2011)",
+   "religiones": "protestante 60,4 % (congregacionalista nauruana 34,7 %, Asambleas de Dios 11,6 %, Pacific Light House 6,3 %, Iglesia Independiente de Nauru 3,6 %, bautista 1,5 %, adventista del séptimo día 1,3 %, otras protestantes 1,4 %), católica romana 33,9 %, otras 4,2 %, ninguna 1,3 %, sin respuesta 0,3 % (est. 2021)",
+   "simbolos": "rabihorcado, flor de calophyllum",
+   "colores": "azul, amarillo, blanco",
+   "himno_titulo": "«Nauru Bwiema» (Nauru, nuestra patria)",
+   "himno_historia": "adoptado en 1968",
+   "capital": "sin capital oficial"
+  },
+  "ns": {
+   "idiomas": "neerlandés (oficial), inglés (muy hablado), sranan tongo (surinamés, a veces llamado taki-taki, lengua materna de los criollos y de gran parte de los jóvenes), hindustaní caribeño (un dialecto del hindi), javanés",
+   "religiones": "protestante 23,6 % (incluye evangélica 11,2 %, morava 11,2 %, reformada 0,7 %, luterana 0,5 %), hindú 22,3 %, católica romana 21,6 %, musulmana 13,8 %, otras cristianas 3,2 %, winti 1,8 %, testigos de Jehová 1,2 %, otras 1,7 %, ninguna 7,5 %, sin especificar 3,2 % (est. 2012)",
+   "simbolos": "palma real, faya lobi (flor)",
+   "colores": "verde, blanco, rojo, amarillo",
+   "himno_titulo": "«God zij met ons Suriname!» (Dios esté con nuestro Surinam)",
+   "himno_historia": "adoptado en 1959; adaptado de una canción de escuela dominical escrita en 1893; tiene letra en neerlandés y en sranan tongo",
+   "patrimonio": "3 (2 culturales, 1 natural)"
+  },
+  "nu": {
+   "idiomas": "español (oficial) 99,5 %, lenguas indígenas 0,3 %, portugués 0,1 %, otras 0,1 % (est. 2020)",
+   "religiones": "católica romana 44,9 %, protestante 38,7 % (evangélica 38,2 %, adventista 0,5 %), otras 1,2 % (incluye testigos de Jehová e Iglesia de Jesucristo), creyente sin iglesia 1 %, agnósticos o ateos 0,4 %, ninguna 13,7 %, sin especificar 0,2 % (est. 2020)",
+   "simbolos": "guardabarranco (ave)",
+   "colores": "azul, blanco",
+   "himno_titulo": "«Salve a ti, Nicaragua»",
+   "himno_historia": "la música se aprobó en 1918 y la letra en 1939",
+   "patrimonio": "2 (ambos culturales)"
+  },
+  "nz": {
+   "idiomas": "inglés (oficial de hecho) 95,4 %, maorí (oficial de derecho) 4 %, samoano 2,2 %, chino del norte 2 %, hindi 1,5 %, francés 1,2 %, yue 1,1 %, lengua de señas neozelandesa (oficial de derecho) 0,5 %, otras o no declarada 17,2 % (est. 2018)",
+   "religiones": "cristiana 37,3 % (católica 10,1 %, anglicana 6,8 %, presbiteriana y congregacional 5,2 %, pentecostal 1,8 %, metodista 1,6 %, Iglesia de Jesucristo 1,2 %, otras 10,7 %), hindú 2,7 %, maorí 1,3 %, musulmana 1,3 %, budista 1,1 %, otras religiones 1,6 % (incluye judaísmo, espiritismo y religiones de la Nueva Era, bahaíes, religiones asiáticas distintas del budismo), sin religión 48,6 %, se negó a responder 6,7 % (est. 2018)",
+   "simbolos": "constelación de la Cruz del Sur (cuatro estrellas de cinco puntas), kiwi (ave), helecho plateado",
+   "colores": "negro, blanco, rojo (ocre)",
+   "himno_titulo": "«God Save the King» (Dios salve al rey)",
+   "himno_historia": "himno real y uno de los dos himnos nacionales oficiales; en general solo se toca en presencia de un miembro de la familia real o de un representante, o en actos de lealtad a la corona",
+   "patrimonio": "3 (2 naturales, 1 mixto)"
+  },
+  "od": {
+   "idiomas": "inglés (oficial), árabe (incluye las variantes de Juba y de Sudán); entre las lenguas étnicas están el dinka, el nuer, el bari, el zande y el shilluk",
+   "religiones": "cristiana 60,5 %, religión popular 32,9 %, musulmana 6,2 %, otras <1 %, sin afiliación <1 % (est. 2020)",
+   "simbolos": "pigargo vocinglero",
+   "colores": "rojo, verde, azul, amarillo, negro, blanco",
+   "himno_titulo": "«South Sudan Oyee!» (¡Viva Sudán del Sur!)",
+   "himno_historia": "adoptado en 2011; elegido en un concurso nacional",
+   "capital": "Yuba"
+  },
+  "pa": {
+   "idiomas": "español (oficial) y guaraní (oficial) 46,3 %, solo guaraní 34 %, solo español 15,2 %, otras (incluye portugués, alemán y otras lenguas indígenas) 4,1 %, sin respuesta 0,4 % (est. 2012)",
+   "religiones": "católica romana 80,4 %, protestante 7 % (evangélica sin especificar 6,7 %, evangélica pentecostal <0,1 %, adventista <0,1 %, protestante sin especificar <0,1 %), creyente sin iglesia 5,7 %, otras 0,6 %, agnósticos <0,1 %, ninguna 0,2 %, sin especificar 6,2 % (est. 2023)",
+   "simbolos": "león",
+   "colores": "rojo, blanco, azul",
+   "himno_titulo": "«¡Paraguayos, República o muerte!»",
+   "himno_historia": "letra adoptada en 1846 y música en 1934",
+   "patrimonio": "1 (cultural)",
+   "capital": "Asunción"
+  },
+  "pe": {
+   "idiomas": "español (oficial) 82,9 %, quechua (oficial) 13,6 %, aimara (oficial) 1,6 %, asháninka 0,3 %, otras lenguas nativas (incluye muchas lenguas amazónicas minoritarias) 0,8 %, otras 0,2 %, ninguna 0,1 %, sin especificar 0,7 % (est. 2017)",
+   "religiones": "católica 76 %, cristiana evangélica 15,7 %, sin religión 5,1 %, otras religiones 3,2 % (est. 2017)",
+   "simbolos": "vicuña (un camélido emparentado con la llama)",
+   "colores": "rojo, blanco",
+   "himno_titulo": "«Himno Nacional del Perú»",
+   "himno_historia": "adoptado en 1821",
+   "patrimonio": "13 (9 culturales, 2 naturales, 2 mixtos)"
+  },
+  "pk": {
+   "idiomas": "panyabí 38,8 %, pastún 18,2 %, sindi 14,6 %, saraiki (una variante del panyabí) 12,2 %, urdu 7,1 %, baluchi 3 %, hindko 2,4 %, brahui 1,2 %, otras 2,4 %",
+   "religiones": "musulmana 96,4 %, hindú 1,6 %, cristiana 1,4 %; menos del 1 %: castas registradas, qadianíes o ahmadíes, otras, sijs (est. 2020)",
+   "simbolos": "estrella de cinco puntas entre los cuernos de una luna creciente, jazmín",
+   "colores": "verde, blanco",
+   "himno_titulo": "«Qaumi Tarana» (Himno nacional)",
+   "himno_historia": "adoptado en 1954; también se lo conoce como «Pak sarzamin shad bad» (Bendita sea la tierra sagrada)",
+   "patrimonio": "6 (todos culturales)"
+  },
+  "pl": {
+   "idiomas": "polaco (oficial) 98,2 %, silesio 1,4 %, otras 1,1 %, sin especificar 1,2 % (est. 2011)",
+   "religiones": "católica romana 70,7 %, se niega a responder 20,9 %, sin religión 6,9 %; menos del 1 %: ortodoxos, testigos de Jehová, evangélicos de la Confesión de Augsburgo, grecocatólicos, pentecostales, otros protestantes, no declarado, Iglesia católica mariavita, otros cristianos, islam, budistas, Iglesia católica polaca, otras, Unión Bautista de Polonia, paganos, adventistas del séptimo día, hindúes, otros católicos (est. 2021)",
+   "simbolos": "águila blanca coronada",
+   "colores": "blanco, rojo",
+   "himno_titulo": "«Mazurek Dąbrowskiego» (Mazurca de Dąbrowski)",
+   "himno_historia": "adoptado en 1927",
+   "patrimonio": "17 (15 culturales, 2 naturales)",
+   "capital": "Varsovia"
+  },
+  "pm": {
+   "idiomas": "español (oficial), lenguas indígenas (entre ellas ngäbere o guaymí, buglere, kuna, emberá, wounaan, naso o teribe y bribri), criollo inglés panameño (mezcla de inglés y español con elementos del ngäbere, también llamado guari guari y criollo de Colón), inglés, chino (yue y hakka), árabe, criollo francés, otras (ídish, hebreo, coreano, japonés)",
+   "religiones": "evangélica 55 %, católica romana 33,4 %, ninguna 10,1 %, sin especificar 1,5 % (est. 2023). (Nota del proyecto: estas cifras son idénticas a las que el Factbook da para Honduras; puede ser un error de la fuente.)",
+   "simbolos": "águila harpía",
+   "colores": "azul, blanco, rojo",
+   "himno_titulo": "«Himno Istmeño»",
+   "himno_historia": "adoptado en 1925",
+   "patrimonio": "6 (3 culturales, 3 naturales)",
+   "capital": "Ciudad de Panamá"
+  },
+  "po": {
+   "idiomas": "portugués (oficial), mirandés (oficial, pero de uso local)",
+   "religiones": "católica 68,1 %, no aplicable 12,9 %, sin religión 12 %, sin respuesta 2,2 %, protestante 1,8 %, otras 1 %; menos del 1 %: otros cristianos, ortodoxos, musulmanes (est. 2021)",
+   "simbolos": "esfera armilar (un astrolabio esférico para representar los objetos del cielo)",
+   "colores": "rojo, verde",
+   "himno_titulo": "«A Portuguesa» (La portuguesa)",
+   "himno_historia": "adoptado en 1911; se escribió como protesta por la aceptación de la monarquía portuguesa del ultimátum británico de 1890, que obligó a Portugal a renunciar a territorios en África",
+   "patrimonio": "17 (16 culturales, 1 natural)",
+   "capital": "Lisboa"
+  },
+  "pp": {
+   "idiomas": "tok pisin (oficial), inglés (oficial), hiri motu (oficial); se hablan unas 839 lenguas indígenas vivas (alrededor del 12 % del total mundial)",
+   "religiones": "protestante 64,3 % (evangélica luterana 18,4 %, adventista del séptimo día 12,9 %, pentecostal 10,4 %, Iglesia Unida 10,3 %, Alianza Evangélica 5,9 %, anglicana 3,2 %, bautista 2,8 %, Ejército de Salvación 0,4 %), católica romana 26 %, otras cristianas 5,3 %, no cristianas 1,4 %, sin especificar 3,1 % (est. 2011)",
+   "simbolos": "ave del paraíso",
+   "colores": "rojo, negro",
+   "himno_titulo": "«O Arise, All You Sons» (Levantaos, hijos todos)",
+   "himno_historia": "adoptado en 1975",
+   "patrimonio": "1 (cultural)",
+   "capital": "Port Moresby"
+  },
+  "ps": {
+   "idiomas": "palauano (oficial en la mayoría de las islas) 65,2 %, otras lenguas micronesias 1,9 %, inglés (oficial) 19,1 %, filipino 9,9 %, chino 1,2 %, otras 2,8 % (est. 2015)",
+   "religiones": "católica romana 46,9 %, protestante 30,9 % (evangélica 24,6 %, adventista del séptimo día 5 %, otras protestantes 1,4 %), modekngei 5,1 % (religión autóctona de Palaos), musulmana 4,9 %, otras 12,3 % (est. 2020)",
+   "simbolos": "bai (casa de reuniones tradicional)",
+   "colores": "azul, amarillo",
+   "himno_titulo": "«Belau rekid» (Nuestro Palaos)",
+   "himno_historia": "adoptado en 1980",
+   "patrimonio": "1 (mixto)"
+  },
+  "pu": {
+   "idiomas": "criollo de base portuguesa, portugués (oficial; usado sobre todo como segunda o tercera lengua), pular (una lengua fula), mandinga",
+   "religiones": "musulmana 46,1 %, religiones populares 30,6 %, cristiana 18,9 %, otras o sin afiliación 4,4 % (est. 2020)",
+   "simbolos": "estrella negra",
+   "colores": "rojo, amarillo, verde, negro",
+   "himno_titulo": "«Esta é a Nossa Pátria Bem Amada» (Esta es nuestra patria bien amada)",
+   "himno_historia": "adoptado en 1974; una delegación de la Guinea Portuguesa visitó China en 1963 y escuchó música de Xiao He; Amílcar Cabral, líder del movimiento de independencia de Guinea-Bisáu, pidió al compositor una pieza que animara a su pueblo a luchar por la independencia",
+   "patrimonio": "1 (natural)",
+   "capital": "Bisáu"
+  },
+  "qa": {
+   "idiomas": "árabe (oficial), inglés muy usado como segunda lengua",
+   "religiones": "musulmana 65,2 %, cristiana 13,7 %, hindú 15,9 %, budista 3,8 %, religión popular <0,1 %, judía <0,1 %, otras <1 %, sin afiliación <1 % (est. 2020)",
+   "simbolos": "franja blanca dentada con nueve puntas blancas sobre campo granate",
+   "colores": "granate, blanco",
+   "himno_titulo": "«Al-Salam Al-Amiri» (Paz al emir)",
+   "himno_historia": "adoptado en 1996",
+   "patrimonio": "1 (cultural)",
+   "capital": "Doha"
+  },
+  "ri": {
+   "idiomas": "serbio (oficial) 88,1 %, húngaro 3,4 %, bosnio 1,9 %, romaní 1,4 %, otras 3,4 %, no declarado o desconocido 1,8 % (est. 2011)",
+   "religiones": "ortodoxa serbia 81,1 %, desconocida 5,3 %, islam 4,2 %, católica 3,9 %, sin respuesta 2,5 %, ateos 1,1 %; menos del 1 %: otros cristianos, protestantes, agnósticos (2022)",
+   "simbolos": "águila blanca bicéfala",
+   "colores": "rojo, azul, blanco",
+   "himno_titulo": "«Bože pravde» (Dios de la justicia)",
+   "himno_historia": "adoptado en 1904; la canción se escribió en 1872 para una obra de teatro y el pueblo serbio la ha usado como himno en los siglos XX y XXI",
+   "patrimonio": "4 (todos culturales)",
+   "capital": "Belgrado"
+  },
+  "rm": {
+   "idiomas": "marshalés (oficial) 98,2 %, otras lenguas 1,8 % (1999)",
+   "religiones": "protestante 79,3 % (Iglesia Unida de Cristo 47,9 %, Asamblea de Dios 14,1 %, Evangelio Completo 5 %, Bukot Nan Jesus 3 %, Ejército de Salvación 2,3 %, Iglesia Congregacional Reformada 2,2 %, adventista del séptimo día 1,7 %, New Beginning Church 1,4 %, otras protestantes 1,6 %), católica romana 9,3 %, Iglesia de Jesucristo 5,7 %, testigos de Jehová 1,3 %, otras 3,3 %, ninguna 1,1 % (est. 2021)",
+   "simbolos": "una estrella de 24 rayos",
+   "colores": "azul, blanco, naranja",
+   "himno_titulo": "«Forever Marshall Islands» (Islas Marshall para siempre)",
+   "himno_historia": "adoptado en 1981; la letra y la música son del primer presidente de las Islas Marshall",
+   "patrimonio": "1 (cultural)"
+  },
+  "ro": {
+   "idiomas": "rumano (oficial) 91,6 %, húngaro 6,3 %, romaní 1,2 %, otras 0,7 % (est. 2021)",
+   "religiones": "ortodoxa rumana 85,3 %, católica romana 4,5 %, reformada 3 %, pentecostal 2,5 %, otras 4,7 % (est. 2021)",
+   "simbolos": "águila real",
+   "colores": "azul, amarillo, rojo",
+   "himno_titulo": "«Deșteaptă-te, române!» (¡Despierta, rumano!)",
+   "himno_historia": "adoptado en 1990; se escribió durante la revolución de 1848",
+   "patrimonio": "11 (9 culturales, 2 naturales)",
+   "capital": "Bucarest"
+  },
+  "rp": {
+   "idiomas": "tagalo 39,9 %, bisaya o binisaya 16 %, hiligainón o ilongo 7,3 %, ilocano 7,1 %, cebuano 6,5 %, bicolano 3,9 %, waray 2,6 %, pampango 2,4 %, maguindanao 1,4 %, pangasinense 1,3 %, otras lenguas o dialectos 11,2 %, sin especificar 0,4 % (est. 2020)",
+   "religiones": "católica romana 78,8 %, musulmana 6,4 %, Iglesia ni Cristo 2,6 %, otras cristianas 3,9 %, otras 8,2 %, ninguna o sin especificar <0,1 % (est. 2020)",
+   "simbolos": "tres estrellas y sol, águila filipina",
+   "colores": "rojo, blanco, azul, amarillo",
+   "himno_titulo": "«Lupang Hinirang» (Tierra elegida)",
+   "himno_historia": "música adoptada en 1898 y letra en 1956; solo se canta en tagalo",
+   "patrimonio": "6 (3 culturales, 3 naturales)",
+   "capital": "Manila"
+  },
+  "rs": {
+   "idiomas": "ruso (oficial) 85,7 %, tártaro 3,2 %, checheno 1 %, otras 10,1 % (est. 2010)",
+   "religiones": "ortodoxa rusa 15-20 %, musulmana 10-15 %, otras cristianas 2 % (est. 2006)",
+   "simbolos": "oso, águila bicéfala",
+   "colores": "blanco, azul, rojo",
+   "himno_titulo": "«Gosudarstvenny Gimn Rossiyskoy Federatsii» (Himno nacional de la Federación de Rusia)",
+   "himno_historia": "adoptado en 2000; Rusia adoptó la melodía del himno de la Unión Soviética (compuesta en 1939) con letra nueva; Mijalkov, autor de la letra nueva, también escribió la letra soviética en 1943",
+   "patrimonio": "33 (22 culturales, 11 naturales)",
+   "capital": "Moscú"
+  },
+  "rw": {
+   "idiomas": "kinyarwanda (oficial, lengua bantú común a todos) 93,2 %, francés (oficial) <0,1 %, inglés (oficial) <0,1 %, suajili o kiswahili (oficial, usado en los centros comerciales) <0,1 %, más de una lengua u otras 6,3 %, sin especificar 0,3 % (est. 2002)",
+   "religiones": "católica 39,9 %, pentecostal 21,3 %, protestante 14,6 %, adventista 12,2 %, otras cristianas 4,2 %, sin religión 3 %, musulmana 2 %, otras religiones 2 %; menos del 1 %: testigos de Jehová, no especificado, animistas (est. 2022)",
+   "simbolos": "cesta tradicional tejida con tapa puntiaguda",
+   "colores": "azul, amarillo, verde",
+   "himno_titulo": "«Rwanda nziza» (Ruanda, nuestro hermoso país)",
+   "himno_historia": "adoptado en 2001",
+   "patrimonio": "2 (1 cultural, 1 natural)"
+  },
+  "sa": {
+   "idiomas": "árabe (oficial)",
+   "religiones": "musulmana (oficial; los ciudadanos son suníes en un 85-90 % y chiíes en un 10-12 %), otras (incluye ortodoxos orientales, protestantes, católicos romanos, judíos, hindúes, budistas y sijs) (est. 2020)",
+   "simbolos": "palmera sobre dos espadas cruzadas",
+   "colores": "verde, blanco",
+   "himno_titulo": "«Aash Al Maleek» (Larga vida a nuestro amado rey)",
+   "himno_historia": "música adoptada en 1947, letra adoptada en 1984",
+   "patrimonio": "7 (7 culturales, 1 natural) (Nota del proyecto: así en la fuente; las cifras no cuadran.)",
+   "capital": "Riad"
+  },
+  "sc": {
+   "idiomas": "inglés (oficial)",
+   "religiones": "",
+   "simbolos": "pelícano pardo, flamboyán (árbol)",
+   "colores": "verde, amarillo, rojo, negro, blanco",
+   "himno_titulo": "«God Save the King» (Dios salve al rey)",
+   "himno_historia": "en uso desde 1745",
+   "patrimonio": "1 (cultural)"
+  },
+  "se": {
+   "idiomas": "criollo seychellense (oficial) 89,1 %, inglés (oficial) 5,1 %, francés (oficial) 0,7 %, otras 3,8 %, sin especificar 1,4 % (est. 2010)",
+   "religiones": "católica romana 76,2 %, protestante 10,5 % (anglicana 6,1 %, Asamblea Pentecostal 1,5 %, adventista del séptimo día 1,2 %, otras protestantes 1,7 %), otras cristianas 2,4 %, hindú 2,4 %, musulmana 1,6 %, otras no cristianas 1,1 %, sin especificar 4,8 %, ninguna 0,9 % (est. 2010)",
+   "simbolos": "coco de mar",
+   "colores": "azul, amarillo, rojo, blanco, verde",
+   "himno_titulo": "«Koste Seselwa» (Seychellenses, unidos)",
+   "himno_historia": "adoptado en 1996",
+   "patrimonio": "2 (ambos naturales)"
+  },
+  "sf": {
+   "idiomas": "isiZulu o zulú (oficial) 25,3 %, isiXhosa o xhosa (oficial) 14,8 %, afrikáans (oficial) 12,2 %, sepedi o pedi (oficial) 10,1 %, setsuana o tswana (oficial) 9,1 %, inglés (oficial) 8,1 %, sesoto o soto (oficial) 7,9 %, xitsonga o tsonga (oficial) 3,6 %, siSwati o suazi (oficial) 2,8 %, tshivenda o venda (oficial) 2,5 %, isiNdebele o ndebele (oficial) 1,6 %, otras (incluye la lengua de señas sudafricana (oficial) y las lenguas joi, joisán o joe) 2 % (est. 2018)",
+   "religiones": "cristiana 86 %, religiones africanas ancestrales, tribales, animistas u otras tradicionales 5,4 %, musulmana 1,9 %, otras 1,5 %, nada en particular 5,2 % (est. 2015)",
+   "simbolos": "springbok (antílope), protea rey",
+   "colores": "rojo, verde, azul, amarillo, negro, blanco",
+   "himno_titulo": "«National Anthem of South Africa» (Himno nacional de Sudáfrica)",
+   "himno_historia": "adoptado en 1997; combina «Nkosi Sikelel' iAfrika» (Dios bendiga a África) y «Die Stem van Suid-Afrika» (La llamada de Sudáfrica), que durante el apartheid eran los himnos de las comunidades no blanca y blanca; la letra oficial mezcla xhosa, zulú, sesoto, afrikáans e inglés (las cinco más habladas de las 11 lenguas oficiales del país)",
+   "patrimonio": "12 (7 culturales, 4 naturales, 1 mixto)",
+   "capital": "Pretoria (capital administrativa)"
+  },
+  "sg": {
+   "idiomas": "francés (oficial), wolof, pulaar, jola, mandinga, serer, soninké",
+   "religiones": "musulmana 97,2 % (la mayoría sigue una de las cuatro grandes cofradías sufíes), cristiana 2,7 % (sobre todo católica romana) (est. 2019)",
+   "simbolos": "león",
+   "colores": "verde, amarillo, rojo",
+   "himno_titulo": "«Pincez tous vos koras, frappez les balafons» (Pulsad vuestras koras, golpead los balafones)",
+   "himno_historia": "adoptado en 1960; la letra es de Léopold Sédar Senghor, primer presidente de Senegal; a veces se interpreta con las koras (instrumentos de cuerda parecidos al arpa) y los balafones (tipos de xilófono) que menciona el título",
+   "patrimonio": "7 (5 culturales, 2 naturales)",
+   "capital": "Dakar"
+  },
+  "si": {
+   "idiomas": "esloveno (oficial) 87,7 %, croata 2,8 %, serbocroata 1,8 %, bosnio 1,6 %, serbio 1,6 %, húngaro 0,4 % (oficial solo en los municipios donde residen ciudadanos de nacionalidad húngara), italiano 0,2 % (oficial solo en los municipios donde residen ciudadanos de nacionalidad italiana), otras o sin especificar 3,9 % (est. 2002)",
+   "religiones": "católica 69 %, ortodoxa 4 %, musulmana 3 %, cristiana 1 %, otras 3 %, ateos 14 %, no creyentes o agnósticos 4 %, se niega a responder 2 % (est. 2019)",
+   "simbolos": "monte Triglav",
+   "colores": "blanco, azul, rojo",
+   "himno_titulo": "«Zdravljica» (Un brindis)",
+   "himno_historia": "adoptado en 1989; escrito en 1848; como himno solo se usa la séptima estrofa del poema",
+   "patrimonio": "5 (3 culturales, 2 naturales)",
+   "capital": "Liubliana"
+  },
+  "sl": {
+   "idiomas": "inglés (oficial, de uso regular limitado a la minoría alfabetizada), mende (principal lengua vernácula en el sur), temne (principal lengua vernácula en el norte), krio (criollo de base inglesa que hablan los descendientes de esclavos jamaicanos liberados; primera lengua del 10 % de la población, pero la entiende el 95 %)",
+   "religiones": "musulmana 77,1 %, cristiana 22,9 % (est. 2019)",
+   "simbolos": "león",
+   "colores": "verde, blanco, azul",
+   "himno_titulo": "«High We Exalt Thee, Realm of the Free» (Te ensalzamos, reino de los libres)",
+   "himno_historia": "adoptado en 1961",
+   "patrimonio": "1 (natural)"
+  },
+  "sm": {
+   "idiomas": "italiano",
+   "religiones": "católica romana",
+   "simbolos": "tres montes, cada uno con una torre",
+   "colores": "blanco, azul",
+   "himno_titulo": "«Inno Nazionale della Repubblica» (Himno nacional de la República)",
+   "himno_historia": "adoptado en 1894; la música, sin letra, se basa en un coral del siglo X",
+   "patrimonio": "1 (cultural)",
+   "capital": "San Marino (ciudad)"
+  },
+  "sn": {
+   "idiomas": "inglés (oficial) 48,3 %, mandarín (oficial) 29,9 %, otros dialectos chinos (incluye hokkien, cantonés, teochew, hakka) 8,7 %, malayo (oficial) 9,2 %, tamil (oficial) 2,5 %, otras 1,4 % (est. 2020)",
+   "religiones": "budista 31,1 %, cristiana 18,9 %, musulmana 15,6 %, taoísta 8,8 %, hindú 5 %, otras 0,6 %, ninguna 20 % (est. 2020)",
+   "simbolos": "león, merlión (criatura mítica mitad león y mitad pez), orquídea",
+   "colores": "rojo, blanco",
+   "himno_titulo": "«Majulah Singapura» (Adelante, Singapur)",
+   "himno_historia": "adoptado en 1959; solo se canta en malayo; los cuatro primeros versos de la melodía se usan como saludo presidencial",
+   "patrimonio": "1 (cultural)",
+   "capital": "Singapur"
+  },
+  "so": {
+   "idiomas": "somalí (oficial), árabe (oficial), italiano, inglés",
+   "religiones": "musulmana 99,9 % (suní 98,1 %, chií 1,2 %, cismáticos islámicos 0,6 %), religiones étnicas 0,1 % (est. 2020)",
+   "simbolos": "leopardo",
+   "colores": "azul, blanco",
+   "himno_titulo": "«Qolobaa Calankeed» (Cada nación tiene su bandera)",
+   "himno_historia": "adoptado en 2012",
+   "capital": "Mogadiscio"
+  },
+  "sp": {
+   "idiomas": "castellano (oficial) 74 %, catalán (oficial en Cataluña, las Islas Baleares y la Comunidad Valenciana) 17 %, gallego (oficial en Galicia) 7 %, vasco (oficial en el País Vasco y Navarra) 2 %, aranés (oficial en una parte de Cataluña) menos de 5.000 hablantes",
+   "religiones": "católica romana 58,2 %, ateos 16,2 %, agnósticos 10,8 %, otras 2,7 %, no creyentes 10,5 %, sin especificar 1,7 % (est. 2021)",
+   "simbolos": "columnas de Hércules",
+   "colores": "rojo, amarillo",
+   "himno_titulo": "«Himno Nacional Español»",
+   "himno_historia": "adoptado en 1942; en uso oficial entre 1770 y 1931, restablecido en 1939; el español fue el primer himno adoptado oficialmente; apareció por primera vez en un libro de toques militares de 1761 y entre 1931 y 1939 lo sustituyó el «Himno de Riego»; la versión larga se usa para el rey y la corta para el príncipe, el presidente del Gobierno y ocasiones como las competiciones deportivas",
+   "patrimonio": "50 (44 culturales, 4 naturales, 2 mixtos)"
+  },
+  "st": {
+   "idiomas": "inglés (oficial), criollo santaluciano",
+   "religiones": "católica romana 61,5 %, protestante 25,5 % (incluye adventista del séptimo día 10,4 %, pentecostal 8,9 %, bautista 2,2 %, anglicana 1,6 %, Iglesia de Dios 1,5 %, otras protestantes 0,9 %), otras cristianas 3,4 % (incluye evangélica 2,3 % y testigos de Jehová 1,1 %), rastafari 1,9 %, otras 0,4 %, ninguna 5,9 %, sin especificar 1,4 % (est. 2010)",
+   "simbolos": "los Pitons gemelos (picos volcánicos), amazona de Santa Lucía (loro)",
+   "colores": "azul cerúleo, oro, negro, blanco",
+   "himno_titulo": "«God Save the King» (Dios salve al rey)",
+   "himno_historia": "en uso desde 1745",
+   "patrimonio": "1 (natural)"
+  },
+  "su": {
+   "idiomas": "árabe (oficial), inglés (oficial), nubio, beja (ta bedawie), fur",
+   "religiones": "musulmana suní, pequeña minoría cristiana",
+   "simbolos": "serpentario (ave secretario)",
+   "colores": "rojo, blanco, negro, verde",
+   "himno_titulo": "«Nahnu Djundulla Djundulwatan» (Somos el ejército de Dios y de nuestra tierra)",
+   "himno_historia": "adoptado en 1956; antes fue el himno del ejército sudanés",
+   "patrimonio": "3 (2 culturales, 1 natural)",
+   "capital": "Jartum"
+  },
+  "sw": {
+   "idiomas": "sueco (oficial)",
+   "religiones": "Iglesia de Suecia (luterana) 53,9 %, otras (incluye católicos romanos, ortodoxos, bautistas, musulmanes, judíos y budistas) 8,9 %, ninguna o sin especificar 37,2 % (est. 2021)",
+   "simbolos": "tres coronas, león",
+   "colores": "azul, amarillo",
+   "himno_titulo": "«Kungssången» (Canción real)",
+   "himno_historia": "adoptado en 1844 como himno real y usado también como himno nacional hasta 1893; si el monarca está presente solo se canta la primera estrofa",
+   "patrimonio": "15 (13 culturales, 1 natural, 1 mixto)",
+   "capital": "Estocolmo"
+  },
+  "sy": {
+   "idiomas": "árabe (oficial), kurdo, armenio, arameo, circasiano, francés, inglés",
+   "religiones": "musulmana 87 % (oficial; incluye suníes 74 % y alauíes, ismailíes y chiíes 13 %), cristiana 10 % (incluye ortodoxos, uniatas y nestorianos), drusa 3 %",
+   "simbolos": "ibis eremita",
+   "colores": "rojo, blanco, negro, verde",
+   "himno_titulo": "«Ḥumāt ad-Diyār» (Guardianes de la patria)",
+   "himno_historia": "adoptado en 1936, restablecido en 1961; entre 1958 y 1961, cuando Siria formaba parte de la República Árabe Unida, el país tuvo otro himno",
+   "patrimonio": "6 (todos culturales)",
+   "capital": "Damasco"
+  },
+  "sz": {
+   "idiomas": "alemán (o alemán suizo) (oficial) 62,1 %, francés (oficial) 22,8 %, italiano (oficial) 8 %, inglés 5,7 %, portugués 3,5 %, albanés 3,3 %, serbocroata 2,3 %, español 2,3 %, romanche (oficial) 0,5 %, otras 7,9 % (est. 2019)",
+   "religiones": "católica romana 34,4 %, protestante 22,5 %, otras cristianas 5,7 %, musulmana 5,4 %, otras 1,5 %, ninguna 29,4 %, sin especificar 1,1 % (est. 2020)",
+   "simbolos": "cruz suiza (cruz blanca sobre campo rojo)",
+   "colores": "rojo, blanco",
+   "himno_titulo": "el himno suizo tiene cuatro nombres: «Schweizerpsalm» (alemán), «Cantique suisse» (francés), «Salmo svizzero» (italiano), «Psalm svizzer» (romanche) (Salmo suizo)",
+   "himno_historia": "adoptado en 1981; las cuatro versiones (alemana, francesa, italiana y romanche) son oficiales",
+   "patrimonio": "13 (9 culturales, 4 naturales)",
+   "capital": "Berna"
+  },
+  "td": {
+   "idiomas": "inglés (oficial), inglés criollo trinitense, inglés criollo tobaguense, hindustaní caribeño (un dialecto del hindi), francés criollo trinitense, español, chino",
+   "religiones": "protestante 32,1 % (pentecostal, evangélica o del Evangelio completo 12 %, bautista 6,9 %, anglicana 5,7 %, adventista del séptimo día 4,1 %, presbiteriana o congregacional 2,5 %, otras protestantes 0,9 %), católica romana 21,6 %, hindú 18,2 %, musulmana 5 %, testigos de Jehová 1,5 %, otras 8,4 %, ninguna 2,2 %, sin especificar 11,1 % (est. 2011)",
+   "simbolos": "corocoro rojo (ave de Trinidad), cocrico (ave de Tobago), flor de chaconia",
+   "colores": "rojo, blanco, negro",
+   "himno_titulo": "«Forged From the Love of Liberty» (Forjados por el amor a la libertad)",
+   "himno_historia": "adoptado en 1962; se escribió como himno de la Federación de las Indias Occidentales; Trinidad y Tobago lo adoptó al disolverse la federación",
+   "capital": "Puerto España"
+  },
+  "th": {
+   "idiomas": "solo tailandés (oficial) 90,7 %, tailandés y otras lenguas 6,4 %, solo otras lenguas 2,9 % (incluye malayo y birmano); el inglés es segunda lengua entre la élite (est. 2010)",
+   "religiones": "budista 92,5 %, musulmana 5,4 %, cristiana 1,2 %, otras 0,9 % (incluye animistas, confucianos, hindúes, judíos, sijs y taoístas) (est. 2021)",
+   "simbolos": "garuda (figura mítica mitad hombre y mitad ave), elefante",
+   "colores": "rojo, blanco, azul",
+   "himno_titulo": "«Phleng Sanlasoen Phra Barami» (Saludo al monarca)",
+   "himno_historia": "himno real, que se interpreta en presencia de la familia real y en algunas ceremonias de Estado",
+   "patrimonio": "8 (5 culturales, 3 naturales)",
+   "capital": "Bangkok"
+  },
+  "ti": {
+   "idiomas": "tayiko (oficial) 84,4 %, uzbeko 11,9 %, kirguís 0,8 %, ruso 0,5 %, otras 2,4 % (est. 2010)",
+   "religiones": "musulmana 98 % (suní 95 %, chií 3 %), otras 2 % (est. 2014)",
+   "simbolos": "arco de siete estrellas de cinco puntas sobre una corona, oveja de Marco Polo",
+   "colores": "rojo, blanco, verde",
+   "himno_titulo": "«Surudi milli» (Himno nacional)",
+   "himno_historia": "adoptado en 1994; tras la caída de la Unión Soviética Tayikistán conservó la música de su himno soviético con letra nueva",
+   "patrimonio": "5 (3 culturales, 2 naturales)",
+   "capital": "Dusambé"
+  },
+  "tn": {
+   "idiomas": "solo tongano 85 %, tongano y otra lengua 13,9 %, no usa el tongano en casa 1,1 % (est. 2021)",
+   "religiones": "protestante 63,9 % (Iglesia Wesleyana Libre 34,2 %, Iglesia Libre de Tonga 11,3 %, Iglesia de Tonga 6,8 %, adventista del séptimo día 2,5 %, Asamblea de Dios 2,5 %, Tokaikolo o Maamafo'ou 1,5 %, Iglesia Constitucional de Tonga 1,2 %, otras protestantes 4 %), Iglesia de Jesucristo 19,7 %, católica romana 13,7 %, otras 2,1 %, ninguna 0,6 %, sin respuesta 0,1 % (est. 2021)",
+   "simbolos": "cruz roja sobre campo blanco",
+   "colores": "rojo, blanco",
+   "himno_titulo": "«Ko e fasi 'o e tu'i 'o e 'Otu Tonga» (Canción del rey de las Islas Tonga)",
+   "himno_historia": "en uso desde 1874; más conocido como «Fasi Fakafonua» (Canción nacional)",
+   "capital": "Nukualofa"
+  },
+  "to": {
+   "idiomas": "francés (oficial, lengua del comercio), ewe y mina (en el sur), kabiyé y dagomba (en el norte)",
+   "religiones": "cristiana 42,3 %, religión popular 36,9 %, musulmana 14 %, hindú <1 %, budista <1 %, judía <1 %, otras <1 %, ninguna 6,2 % (est. 2020)",
+   "simbolos": "león",
+   "colores": "verde, amarillo, rojo, blanco",
+   "himno_titulo": "«Salut à toi, pays de nos aïeux» (Salve, tierra de nuestros antepasados)",
+   "himno_historia": "adoptado en 1960, restablecido en 1992; fue sustituido durante el régimen de partido único, entre 1979 y 1992",
+   "patrimonio": "1 (cultural)",
+   "capital": "Lomé"
+  },
+  "tp": {
+   "idiomas": "portugués 98,4 % (oficial), forro 36,2 %, caboverdiano 8,5 %, francés 6,8 %, angolar 6,6 %, inglés 4,9 %, lunguie 1 %, otras (incluye lengua de señas) 2,4 %; también se hablan otros criollos de base portuguesa (est. 2012)",
+   "religiones": "católica 55,7 %, adventista 4,1 %, Asamblea de Dios 3,4 %, Nueva Apostólica 2,9 %, Mana 2,3 %, Iglesia Universal del Reino de Dios 2 %, testigos de Jehová 1,2 %, otras 6,2 %, ninguna 21,2 %, sin especificar 1 % (est. 2012)",
+   "simbolos": "palmera",
+   "colores": "verde, amarillo, rojo, negro",
+   "himno_titulo": "«Independência total» (Independencia total)",
+   "himno_historia": "adoptado en 1975",
+   "capital": "Santo Tomé"
+  },
+  "ts": {
+   "idiomas": "árabe (oficial, una de las lenguas del comercio), francés (comercio), tamazight",
+   "religiones": "musulmana (oficial; suní) 99 %, otras (incluye cristianos, judíos, chiíes y bahaíes) <1 %",
+   "simbolos": "media luna roja y estrella de cinco puntas en un círculo blanco",
+   "colores": "rojo, blanco",
+   "himno_titulo": "«Humat Al Hima» (Defensores de la patria)",
+   "himno_historia": "adoptado en 1957, sustituido en 1958 y restablecido en 1987; Mohamed Abdel Wahab compuso también la música del himno de los Emiratos Árabes Unidos",
+   "patrimonio": "9 (8 culturales, 1 natural)",
+   "capital": "Túnez"
+  },
+  "tt": {
+   "idiomas": "tetun prasa 30,6 %, mambai 16,6 %, makasae 10,5 %, tetun terik 6,1 %, baikenu 5,9 %, kemak 5,8 %, bunak 5,5 %, tokodede 4 %, fataluku 3,5 %, waima'a 1,8 %, galoli 1,4 %, naueti 1,4 %, idate 1,2 %, midiki 1,2 %, otras 4,5 % (est. 2015)",
+   "religiones": "católica 90,7 %, otras 7,1 %, protestante evangélica 1,9 %; menos del 1 %: islam, budistas, hindúes (est. 2022)",
+   "simbolos": "monte Ramelau",
+   "colores": "rojo, amarillo, negro, blanco",
+   "himno_titulo": "«Pátria» (Patria)",
+   "himno_historia": "adoptado en 2002; la canción se usó por primera vez como himno cuando Timor Oriental declaró su independencia de Portugal en 1975; su letrista, Francisco Borja da Costa, murió en la invasión indonesia pocos días después de la declaración",
+   "capital": "Dili"
+  },
+  "tu": {
+   "idiomas": "turco (oficial), kurdo, otras lenguas minoritarias",
+   "religiones": "musulmana 99,8 % (sobre todo suní), otras 0,2 % (sobre todo cristianos y judíos)",
+   "simbolos": "media luna vertical con una estrella de cinco puntas al lado",
+   "colores": "rojo, blanco",
+   "himno_titulo": "«İstiklal Marşı» (Marcha de la independencia)",
+   "himno_historia": "letra adoptada en 1921, música adoptada en 1932; la música original del himno se adoptó en 1924",
+   "patrimonio": "22 (20 culturales, 2 mixtos)",
+   "capital": "Ankara"
+  },
+  "tv": {
+   "idiomas": "tuvaluano (oficial), inglés (oficial), samoano, kiribatiano (en la isla de Nui)",
+   "religiones": "protestante 92,7 % (Iglesia Cristiana Congregacional de Tuvalu 85,9 %, Hermanos 2,8 %, adventista del séptimo día 2,5 %, Asambleas de Dios 1,5 %), bahaí 1,5 %, testigos de Jehová 1,5 %, otras 3,9 %, ninguna o se negó a responder 0,4 % (est. 2017)",
+   "simbolos": "maneapa (casa de reuniones tradicional)",
+   "colores": "azul claro, amarillo",
+   "himno_titulo": "«God Save the King» (Dios salve al rey)",
+   "himno_historia": "en uso desde 1745"
+  },
+  "tx": {
+   "idiomas": "turcomano (oficial) 72 %, ruso 12 %, uzbeko 9 %, otras 7 %",
+   "religiones": "musulmana 93 %, cristiana 6,4 %, budista <1 %, religión popular <1 %, judía <1 %, otras <1 %, sin especificar <1 % (est. 2020)",
+   "simbolos": "caballo ajal-teke",
+   "colores": "verde, blanco",
+   "himno_titulo": "«Garaşsyz, Bitarap Türkmenistanyň» (Himno estatal del Turkmenistán independiente y neutral)",
+   "himno_historia": "adoptado en 1997; la letra se revisó en 2008 para suprimir las referencias al presidente fallecido Saparmurat Niyázov",
+   "patrimonio": "5 (4 culturales, 1 natural)",
+   "capital": "Asjabad"
+  },
+  "tz": {
+   "idiomas": "kiswahili o suajili (oficial), kiunguja (nombre del suajili en Zanzíbar), inglés (oficial, principal lengua del comercio, la administración y la enseñanza superior), árabe, muchas lenguas locales",
+   "religiones": "cristiana 63,1 %, musulmana 34,1 %, religión popular 1,1 %, budista <1 %, hindú <1 %, judía <1 %, otras <1 %, sin especificar 1,6 % (est. 2020)",
+   "simbolos": "antorcha Uhuru (de la libertad), jirafa",
+   "colores": "verde, amarillo, azul, negro",
+   "himno_titulo": "«Mungu ibariki Afrika» (Dios bendiga a África)",
+   "himno_historia": "adoptado en 1961; el himno, que es también una canción muy popular en África, comparte la melodía del himno de Zambia y forma parte del de Sudáfrica",
+   "patrimonio": "7 (3 culturales, 3 naturales, 1 mixto)",
+   "capital": "Dodoma"
+  },
+  "ug": {
+   "idiomas": "inglés (oficial), ganda o luganda (la más usada de las lenguas nigerocongoleñas y la más hablada en la capital), otras lenguas nigerocongoleñas, lenguas nilosaharianas, suajili (oficial), árabe",
+   "religiones": "protestante 45,1 % (anglicana 32 %, pentecostal, renacida o evangélica 11,1 %, adventista del séptimo día 1,7 %, bautista 0,3 %), católica romana 39,3 %, musulmana 13,7 %, otras 1,6 %, ninguna 0,2 % (est. 2014)",
+   "simbolos": "grulla coronada cuelligrís",
+   "colores": "negro, amarillo, rojo",
+   "himno_titulo": "«O Uganda, Land of Beauty!» (¡Oh Uganda, tierra de belleza!)",
+   "himno_historia": "adoptado en 1962; uno de los himnos nacionales más cortos del mundo",
+   "patrimonio": "3 (1 cultural, 2 naturales)",
+   "capital": "Kampala"
+  },
+  "uk": {
+   "idiomas": "inglés",
+   "religiones": "cristiana (incluye anglicanos, católicos romanos, presbiterianos, metodistas) 59,5 %, musulmana 4,4 %, hindú 1,3 %, otras 2 %, sin especificar 7,2 %, ninguna 25,7 % (est. 2011)",
+   "simbolos": "león (toda Gran Bretaña); león, rosa Tudor, roble (Inglaterra); león, unicornio, cardo (Escocia); dragón, narciso, puerro (Gales); trébol, lino (Irlanda del Norte)",
+   "colores": "rojo, blanco, azul (toda Gran Bretaña); rojo, blanco (Inglaterra); azul, blanco (Escocia); rojo, blanco, verde (Gales)",
+   "himno_titulo": "«God Save the King» (Dios salve al rey)",
+   "himno_historia": "en uso desde 1745; por tradición es a la vez himno nacional y real; se llama «God Save the Queen» o «God Save the King» según el sexo del monarca reinante; también es el himno real de muchos países de la Commonwealth",
+   "patrimonio": "33 (28 culturales, 4 naturales, 1 mixto); nota: incluye un sitio en Bermudas",
+   "capital": "Londres"
+  },
+  "up": {
+   "idiomas": "ucraniano (oficial) 67,5 %, ruso (lengua regional) 29,6 %, otras (incluye tártaro de Crimea, moldavo o rumano y húngaro) 2,9 % (est. 2001)",
+   "religiones": "ortodoxa (incluye la Iglesia Ortodoxa de Ucrania, la Iglesia Ortodoxa Autocéfala Ucraniana y la Iglesia Ortodoxa Ucraniana del Patriarcado de Moscú), grecocatólica ucraniana, católica romana, protestante, musulmana, judía (est. 2013)",
+   "simbolos": "tryzub (tridente), girasol",
+   "colores": "azul, amarillo",
+   "himno_titulo": "«Shche ne vmerla Ukraina» (Ucrania aún no ha muerto)",
+   "himno_historia": "música adoptada en 1991, letra adoptada en 2003; la versión actual es la primera estrofa del poema de Chubynskyi más el coro",
+   "patrimonio": "8 (7 culturales, 1 natural)",
+   "capital": "Kiev (Kyiv en ucraniano)"
+  },
+  "us": {
+   "idiomas": "solo inglés (oficial) 78,2 %, español 13,4 %, chino 1,1 %, otras 7,3 % (est. 2017)",
+   "religiones": "protestante 46,5 %, católica romana 20,8 %, judía 1,9 %, Iglesia de Jesucristo 1,6 %, otras cristianas 0,9 %, musulmana 0,9 %, testigos de Jehová 0,8 %, budista 0,7 %, hindú 0,7 %, otras 1,8 %, sin afiliación 22,8 %, no sabe o se niega a responder 0,6 % (est. 2014)",
+   "simbolos": "pigargo americano (águila calva)",
+   "colores": "rojo, blanco, azul",
+   "himno_titulo": "«The Star-Spangled Banner» (La bandera tachonada de estrellas)",
+   "himno_historia": "adoptado en 1931; durante la guerra de 1812 Francis Scott Key presenció la defensa estadounidense del fuerte McHenry, en Baltimore, frente a un bombardeo naval británico y escribió un poema que se convertiría en el himno; la letra se ajustó a la melodía de «The Anacreontic Song»; tiene cuatro estrofas, pero solo se canta la primera",
+   "patrimonio": "26 (13 culturales, 12 naturales, 1 mixto); nota: incluye un sitio en Puerto Rico",
+   "capital": "Washington D. C."
+  },
+  "uv": {
+   "idiomas": "mossi 52,9 %, fula 7,8 %, gurmanché 6,8 %, diula 5,7 %, bissa 3,3 %, gurunsi 3,2 %, francés (oficial) 2,2 %, bwamu 2 %, dagara 2 %, san 1,7 %, marka 1,6 %, bobo 1,5 %, senufo 1,5 %, lobi 1,2 %, otras 6,6 % (est. 2019)",
+   "religiones": "musulmana 63,8 %, católica romana 20,1 %, animista 9 %, protestante 6,2 %, otras 0,2 %, ninguna 0,7 % (est. 2019)",
+   "simbolos": "semental blanco",
+   "colores": "rojo, amarillo, verde",
+   "himno_titulo": "«Le Ditanyè» (Himno de la victoria)",
+   "himno_historia": "adoptado en 1974; también conocido como «Une Seule Nuit» (Una sola noche); lo escribió un antiguo presidente del país, gran aficionado a la guitarra",
+   "patrimonio": "4 (3 culturales, 1 natural)",
+   "capital": "Uagadugú"
+  },
+  "uy": {
+   "idiomas": "español (oficial; el dialecto más hablado es el rioplatense)",
+   "religiones": "católica romana 36,5 %, protestante 5 % (evangélica sin especificar 4,6 %, adventista 0,2 %, protestante sin especificar 0,3 %), cultos afroamericanos y umbanda 2,8 %, testigos de Jehová 0,6 %, Iglesia de Jesucristo 0,2 %, otras 1 %, creyente sin iglesia 1,8 %, agnósticos 0,3 %, ateos 1,3 %, ninguna 47,3 %, sin especificar 3,4 % (est. 2023). (Nota del proyecto: el Factbook añade a continuación otra serie sin fecha: católica romana 42 %, protestante 15 %, otras 6 %, agnósticos 3 %, ateos 10 %, sin especificar 24 %.)",
+   "simbolos": "Sol de Mayo (un sol con rostro)",
+   "colores": "azul, blanco, amarillo",
+   "himno_titulo": "«Himno Nacional» (Himno Nacional del Uruguay)",
+   "himno_historia": "adoptado en 1848; también se lo conoce como «¡Orientales, la Patria o la tumba!»; por su música es el himno nacional más largo del mundo (105 compases, casi cinco minutos); en general solo se canta la primera estrofa con el coro",
+   "patrimonio": "3 (todos culturales)"
+  },
+  "uz": {
+   "idiomas": "uzbeko (oficial) 74,3 %, ruso 14,2 %, tayiko 4,4 %, otras 7,1 %",
+   "religiones": "musulmana 88 % (sobre todo suní), ortodoxa oriental 9 %, otras 3 %",
+   "simbolos": "humo (ave mítica)",
+   "colores": "azul, blanco, rojo, verde",
+   "himno_titulo": "«O'zbekiston Respublikasining Davlat Madhiyasi» (Himno nacional de la República de Uzbekistán)",
+   "himno_historia": "adoptado en 1992; tras la caída de la Unión Soviética Uzbekistán conservó la música de su himno soviético con letra nueva",
+   "patrimonio": "7 (5 culturales, 2 naturales)",
+   "capital": "Taskent"
+  },
+  "vc": {
+   "idiomas": "inglés, inglés criollo vicentino, patois francés",
+   "religiones": "protestante 75 % (pentecostal 27,6 %, anglicana 13,9 %, adventista del séptimo día 11,6 %, bautista 8,9 %, metodista 8,7 %, evangélica 3,8 %, Ejército de Salvación 0,3 %, presbiteriana o congregacional 0,3 %), católica romana 6,3 %, rastafari 1,1 %, testigos de Jehová 0,8 %, otras 4,7 %, ninguna 7,5 %, sin especificar 4,7 % (est. 2012)",
+   "simbolos": "amazona de San Vicente (loro)",
+   "colores": "azul, oro, verde",
+   "himno_titulo": "«God Save the King» (Dios salve al rey)",
+   "himno_historia": "en uso desde 1745"
+  },
+  "ve": {
+   "idiomas": "español (oficial) 98,2 %, lenguas indígenas 1,3 %, portugués 0,1 %, otras 0,4 % (est. 2023)",
+   "religiones": "católica romana 48,1 %, protestante 31,6 % (evangélica 31,4 %, adventista 0,2 %), testigos de Jehová 1,4 %, cultos afroamericanos y umbanda 0,7 %, otras 0,1 %, creyentes 3,5 %, agnósticos 0,1 %, ateos 0,4 %, ninguna 13,6 %, sin especificar 0,6 % (est. 2023)",
+   "simbolos": "turpial (ave)",
+   "colores": "amarillo, azul, rojo",
+   "himno_titulo": "«Gloria al bravo pueblo»",
+   "himno_historia": "adoptado en 1881; la letra se escribió en 1810; Salias y Landaeta fueron ejecutados en 1814 durante la guerra de independencia",
+   "patrimonio": "3 (2 culturales, 1 natural)"
+  },
+  "vm": {
+   "idiomas": "vietnamita (oficial); inglés (a menudo como segunda lengua); algo de francés, chino y jemer; lenguas de las zonas de montaña (entre ellas mon-jemer y malayo-polinesias)",
+   "religiones": "católica 6,1 %, budista 5,8 %, protestante 1 %, otras 0,8 %, ninguna 86,3 % (est. 2019)",
+   "simbolos": "estrella amarilla de cinco puntas sobre campo rojo, flor de loto",
+   "colores": "rojo, amarillo",
+   "himno_titulo": "«Tiến quân ca» (Canción de las tropas en marcha)",
+   "himno_historia": "adoptado como himno nacional de la República Democrática de Vietnam en 1945; en 1976 pasó a serlo de la República Socialista de Vietnam unificada; solo la primera estrofa es el himno oficial",
+   "patrimonio": "9 (6 culturales, 2 naturales, 1 mixto)",
+   "capital": "Hanói"
+  },
+  "vt": {
+   "idiomas": "italiano, latín, francés y otras lenguas",
+   "religiones": "católica romana",
+   "simbolos": "llaves cruzadas bajo una tiara papal",
+   "colores": "amarillo, blanco",
+   "himno_titulo": "«Hymnus Pontificius» (Himno pontificio)",
+   "himno_historia": "adoptado en 1949",
+   "patrimonio": "2 (ambos culturales)",
+   "capital": "Ciudad del Vaticano"
+  },
+  "wa": {
+   "idiomas": "lenguas oshiwambo 49,7 %, nama o damara 11 %, lenguas kavango 10,4 %, afrikáans 9,4 %, lenguas herero 9,2 %, lenguas del Zambeze 4,9 %, inglés (oficial) 2,3 %, otras lenguas africanas 1,5 %, otras lenguas europeas 0,7 %, otras 1 % (est. 2016)",
+   "religiones": "cristiana 97,5 %, otras 0,6 % (incluye musulmanes, bahaíes, judíos, budistas), sin afiliación 1,9 % (est. 2020)",
+   "simbolos": "órice (antílope)",
+   "colores": "azul, rojo, verde, blanco, amarillo",
+   "himno_titulo": "«Namibia, Land of the Brave» (Namibia, tierra de valientes)",
+   "himno_historia": "adoptado en 1991",
+   "patrimonio": "2 (1 cultural, 1 natural)"
+  },
+  "ws": {
+   "idiomas": "samoano (polinesio) (oficial) 91,1 %, samoano e inglés 6,7 %, inglés (oficial) 0,5 %, otras 0,2 %, sin especificar 1,6 % (est. 2006)",
+   "religiones": "protestante 54,9 % (congregacionalista 29 %, metodista 12,4 %, Asamblea de Dios 6,8 %, adventista del séptimo día 4,4 %, otras protestantes 2,3 %), católica romana 18,8 %, Iglesia de Jesucristo 16,9 %, Worship Centre 2,8 %, otras cristianas 3,6 %, otras 2,9 % (incluye bahaíes y musulmanes), ninguna 0,2 % (est. 2016)",
+   "simbolos": "constelación de la Cruz del Sur (cinco estrellas de cinco puntas)",
+   "colores": "rojo, blanco, azul",
+   "himno_titulo": "«O le Fu'a o le Sa'olotoga o Samoa» (El estandarte de la libertad)",
+   "himno_historia": "adoptado en 1962; también conocido como «Samoa Tula'i» (Levántate, Samoa)",
+   "capital": "Apia"
+  },
+  "wz": {
+   "idiomas": "inglés (oficial, usado en los asuntos de gobierno), siSwati (oficial)",
+   "religiones": "cristiana 90 % (sionista, una mezcla de cristianismo y religiones africanas tradicionales, 40 %; católica romana 20 %; otras cristianas 30 %, entre ellas anglicanos, metodistas, Iglesia de Jesucristo y testigos de Jehová), musulmana 2 %, otras 8 % (incluye bahaíes, budistas, hindúes, religiones indígenas, judíos) (est. 2015)",
+   "simbolos": "león, elefante",
+   "colores": "azul, amarillo, rojo",
+   "himno_titulo": "«Nkulunkulu Mnikati wetibusiso temaSwati» (Oh Dios, dador de bendiciones a los suazis)",
+   "himno_historia": "adoptado en 1968; combina elementos de la música étnica suazi y de la occidental",
+   "capital": "Mbabane (capital administrativa)"
+  },
+  "ym": {
+   "idiomas": "árabe (oficial)",
+   "religiones": "musulmana 99,1 % (oficial; prácticamente todos los ciudadanos, de los que se estima que el 65 % son suníes y el 35 % chiíes), otras 0,9 % (incluye judíos, bahaíes, hindúes y cristianos; muchos son refugiados o residentes extranjeros temporales) (est. 2020)",
+   "simbolos": "águila real",
+   "colores": "rojo, blanco, negro",
+   "himno_titulo": "«Al-qumhuriyatu l-muttahida» (República unida)",
+   "himno_historia": "adoptado en 1990; la música fue antes el himno de Yemen del Sur, hasta la unificación con Yemen del Norte en 1990",
+   "patrimonio": "5 (4 culturales, 1 natural)",
+   "capital": "Saná"
+  },
+  "za": {
+   "idiomas": "bemba 33,4 %, nyanja 14,7 %, tonga 11,4 %, lozi 5,5 %, chewa 4,5 %, nsenga 2,9 %, tumbuka 2,5 %, lunda (del noroeste) 1,9 %, kaonde 1,8 %, lala 1,8 %, lamba 1,8 %, inglés (oficial) 1,7 %, luvale 1,5 %, mambwe 1,3 %, namwanga 1,2 %, lenje 1,1 %, bisa 1 %, otras 9,7 %, sin especificar 0,2 % (est. 2010)",
+   "religiones": "protestante 75,3 %, católica romana 20,2 %, otras 2,7 % (incluye musulmanes, budistas, hindúes y bahaíes), ninguna 1,8 % (est. 2010)",
+   "simbolos": "pigargo vocinglero",
+   "colores": "verde, rojo, negro, naranja",
+   "himno_titulo": "«Lumbanyeni Zambia» (En pie y cantad a Zambia, orgullosa y libre)",
+   "himno_historia": "adoptado en 1964; la melodía procede de «God Bless Africa», canción e himno populares en el sur de África",
+   "patrimonio": "1 (natural)",
+   "capital": "Lusaka"
+  },
+  "zi": {
+   "idiomas": "shona (oficial, la más hablada) 80,9 %, ndebele (oficial, la segunda más hablada) 11,5 %, inglés (oficial, tradicionalmente usado en los asuntos oficiales) 0,3 %, 13 lenguas minoritarias (oficiales; entre ellas chewa, chibarwe, kalanga, koisan, nambya, ndau, shangani, lengua de señas, soto, tonga, tswana, venda y xhosa) 7 %, otras 0,3 % (est. 2022)",
+   "religiones": "secta apostólica 40,3 %, pentecostal 17 %, protestante 13,8 %, otras cristianas 7,8 %, católica romana 6,4 %, tradicional africana 5 %, otras 1,5 % (incluye musulmanes, judíos, hindúes), ninguna 8,3 % (est. 2022)",
+   "simbolos": "pájaro de Zimbabue, pigargo vocinglero, lirio llama",
+   "colores": "verde, amarillo, rojo, negro, blanco",
+   "himno_titulo": "«Kalibusiswe Ilizwe leZimbabwe» (ndebele), «Simudzai Mureza WeZimbabwe» (shona) (Bendita sea la tierra de Zimbabue)",
+   "himno_historia": "adoptado en 1994; la letra en las tres lenguas principales del país es del poeta y académico zimbabuense Mutswairo",
+   "patrimonio": "5 (3 culturales, 2 naturales)",
+   "capital": "Harare"
+  }
+ }
+}

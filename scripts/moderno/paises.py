@@ -3,8 +3,10 @@
 
 Lee del CIA World Factbook (copia abierta factbook.json, CC0; textos de dominio público) la capital,
 los idiomas, las religiones, la población, la bandera y la síntesis histórica de cada país soberano,
-los enlaza con su independencia (datos/moderno/independencias.json) y con su nombre en los mapas
-de fronteras, y escribe datos/moderno/paises.json. No se edita a mano.
+los símbolos, colores e himno nacionales y el patrimonio mundial de cada país soberano, los enlaza con su
+independencia (datos/moderno/independencias.json) y con su nombre en los mapas de fronteras, aplica la
+traducción al español hecha a mano en datos/moderno/paises-es.json y escribe datos/moderno/paises.json.
+No se edita a mano.
 
 Uso: python3 scripts/moderno/paises.py RUTA/factbook.json
 """
@@ -18,6 +20,22 @@ MAPA = {'cf': ['Congo'], 'cg': ['Zaire', 'Democratic Republic of the Congo'], 't
         'ks': ['Korea, Republic of'], 'iv': ['Ivory Coast'], 'ga': ['Gambia, The'], 'wz': ['Swaziland'], 'mk': ['Macedonia'], 'bf': ['Bahamas'], 'td': ['Trinidad'],
         'ez': ['Czech Republic'], 'uk': ['United Kingdom', 'UK', 'United Kingdom of Great Britain and Ireland'], 'us': ['United States', 'USA', 'United States of America'],
         'rs': ['Russia', 'Russian Federation'], 'bm': ['Burma', 'Myanmar'], 'vm': ['Vietnam', 'Viet Nam'], 'la': ['Laos'], 'bx': ['Brunei']}
+ES = json.load(open(os.path.join(RAIZ, 'datos', 'moderno', 'paises-es.json'), encoding='utf-8'))['paises']
+
+def poblacion(t):
+    # «49,474,805 (2025 est.)» → «49.474.805 (est. 2025)»
+    t = re.sub(r'(?<=\d),(?=\d{3})', '.', t)
+    return re.sub(r'\((\d{4}) est\.\)', r'(est. \1)', t)
+
+def traducir(x):
+    t = ES.get(x['id'])
+    if not t: return
+    for k in ('capital', 'idiomas', 'religiones', 'simbolos', 'colores'):
+        if k in t: x[k] = t[k]
+    if x['himno']: x['himno'].update(titulo=t.get('himno_titulo', x['himno']['titulo']), historia=t.get('himno_historia', x['himno']['historia']))
+    if x['patrimonio'] and 'patrimonio' in t: x['patrimonio']['total'] = t['patrimonio']
+    x['traducido'] = ['idiomas', 'religiones', 'rasgos']
+
 INDE = {x['id'][3:]: x for x in json.load(open(os.path.join(RAIZ, 'datos', 'moderno', 'independencias.json'), encoding='utf-8'))['elementos']}
 
 def limpio(t):
@@ -47,11 +65,18 @@ def main(src):
              'poblacion': limpio((ps.get('Population', {}).get('total') or ps.get('Population', {})).get('text')),
              'bandera': limpio(g.get('Flag', {}).get('text') or g.get('Flag description', {}).get('text')),
              'historia': limpio(d.get('Introduction', {}).get('Background', {}).get('text'))}
+        an = g.get('National anthem(s)') or g.get('National anthem') or {}
+        nh = g.get('National heritage', {})
+        x.update({'simbolos': limpio(g.get('National symbol(s)', {}).get('text')), 'colores': limpio(g.get('National color(s)', {}).get('text')),
+                  'himno': {k: limpio(an.get(f, {}).get('text')) for k, f in (('titulo', 'title'), ('autores', 'lyrics/music'), ('historia', 'history'))} if an else {},
+                  'patrimonio': {'total': limpio(nh.get('total World Heritage Sites', {}).get('text')), 'sitios': limpio(nh.get('selected World Heritage Site locales', {}).get('text'))} if nh else {}})
+        x['poblacion'] = poblacion(x['poblacion'])
+        traducir(x)
         ie = INDE.get(c)
         if ie: x['independencia'] = {'id': ie['id'], 'desde': ie['desde'], 'nombre': ie['nombre'], 'propia': ie['nombre'].startswith('Independencia')}
         out.append(x)
     out.sort(key=lambda x: x['nombre'])
-    D = {'nota': 'Países soberanos (y algunos Estados en libre asociación) con datos del CIA World Factbook, en su copia abierta factbook.json (CC0; los textos del Factbook son de dominio público). Los campos idiomas, religiones, población, bandera e historia están en inglés, como en el original: su traducción está pendiente. Generado por scripts/moderno/paises.py; no se edita a mano.',
+    D = {'nota': 'Países soberanos (y algunos Estados en libre asociación) con datos del CIA World Factbook, en su copia abierta factbook.json (CC0; los textos del Factbook son de dominio público). Idiomas, religiones, símbolos, colores, himno y número de sitios del Patrimonio Mundial van traducidos al español por el proyecto (datos/moderno/paises-es.json); los autores del himno y los nombres de los sitios del Patrimonio, tal como los da la fuente. La bandera y la síntesis histórica siguen en inglés, como en el original: se traducen por regiones en versiones posteriores. Generado por scripts/moderno/paises.py; no se edita a mano.',
          'fuente': {'commit': commit[0] if commit else '', 'fecha_commit': commit[1] if len(commit) > 1 else ''}, 'paises': out}
     open(os.path.join(RAIZ, 'datos', 'moderno', 'paises.json'), 'w', encoding='utf-8').write(json.dumps(D, ensure_ascii=False, indent=1) + '\n')
     print('países: %d (%d con independencia o fecha nacional enlazada)' % (len(out), sum(1 for x in out if 'independencia' in x)))

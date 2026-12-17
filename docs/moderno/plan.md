@@ -1,6 +1,6 @@
 # El mundo moderno: plan del capítulo (serie 0.9)
 
-Versión 0.9.10 · 17 de diciembre de 2026
+Versión 0.9.11 · 17 de diciembre de 2026
 
 ## Por qué un capítulo propio
 
@@ -24,6 +24,7 @@ Desde la Revolución industrial los acontecimientos se multiplican (revoluciones
 | 4 | 0.9.9 | Ciencia y técnica: de la primera vacuna (1796) a ChatGPT (2022) |
 | 5 | 0.9.9 | Economía: bolsas de valores, bancos centrales, crisis y recesiones (1873, 1929, 1973, 2008), Bretton Woods y el fin de la convertibilidad en oro |
 | 6 | 0.9.10 | Actualidad (desde 1991) y otras guerras de la Guerra Fría |
+| 7 | 0.9.11 | Tabla de países en español (sin la historia ni la bandera), rasgos culturales, más Estados desaparecidos, No Alineados posteriores |
 | más adelante | pendiente | Más actualidad y más guerras; las religiones en la época moderna; el resto de los imperios coloniales y de las independencias; los orígenes medievales de fenómenos contemporáneos |
 
 ## Etapas de la línea del tiempo (0.9.1)
