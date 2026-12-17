@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## v0.9.14 · 2026-12-17 · La historia y la bandera de Oriente Próximo, Asia central y Asia del sur, en español
+
+- La síntesis histórica y la descripción de la bandera de 31 países (14 de Oriente Próximo, 9 de Asia central y el Cáucaso, con Rusia, y 8 de Asia del sur) pasan al español. Van 111 de 197.
+- Notas del proyecto: en Israel, que la síntesis es la del Factbook, con sus juicios, y que la guerra de Gaza está en la capa «Actualidad»; en Bangladés, que la fuente no recoge la caída de Sheikh Hasina en agosto de 2024.
+- Siguen: Asia oriental y Oceanía; África.
+
 ## v0.9.13 · 2026-12-17 · La historia y la bandera de los países de Europa, en español
 
 - La síntesis histórica y la descripción de la bandera de los 45 países de Europa (de Albania al Vaticano, con Rusia en Asia central como en el Factbook) pasan al español en `datos/moderno/paises-es.json`. Van ya 80 de 197.

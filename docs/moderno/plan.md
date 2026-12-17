@@ -1,6 +1,6 @@
 # El mundo moderno: plan del capítulo (serie 0.9)
 
-Versión 0.9.13 · 17 de diciembre de 2026
+Versión 0.9.14 · 17 de diciembre de 2026
 
 ## Por qué un capítulo propio
 
@@ -26,7 +26,8 @@ Desde la Revolución industrial los acontecimientos se multiplican (revoluciones
 | 6 | 0.9.10 | Actualidad (desde 1991) y otras guerras de la Guerra Fría |
 | 7 | 0.9.11 | Tabla de países en español (sin la historia ni la bandera), rasgos culturales, más Estados desaparecidos, No Alineados posteriores |
 | 8 | 0.9.12 | Historia y bandera de los países de América en español |
-| 9 | 0.9.13 | Historia y bandera de los países de Europa en español (siguen Oriente Próximo y Asia central y del sur; Asia oriental y Oceanía; África) |
+| 9 | 0.9.13 | Historia y bandera de los países de Europa en español |
+| 10 | 0.9.14 | Historia y bandera de Oriente Próximo, Asia central y Asia del sur (siguen Asia oriental y Oceanía; África) |
 | más adelante | pendiente | Más actualidad y más guerras; las religiones en la época moderna; el resto de los imperios coloniales y de las independencias; los orígenes medievales de fenómenos contemporáneos |
 
 ## Etapas de la línea del tiempo (0.9.1)
