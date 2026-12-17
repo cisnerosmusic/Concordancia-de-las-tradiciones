@@ -94,7 +94,7 @@ button{font:inherit;color:inherit}:focus-visible{outline:2px solid var(--ver);ou
 .nav{display:flex;gap:18px;flex-wrap:wrap;margin-top:18px;font-size:15px}.nav a{color:#D9C7A3;text-underline-offset:4px}
 </style>
 <header class="band hd conban"><div class="sban" aria-hidden="true" style="--k:0"><img src="img/secciones/cabecera.webp" width="1440" height="480" alt="La Tierra vista desde el espacio al amanecer; sobre el horizonte brilla una estrella de ocho puntas en el centro de una rosa de los vientos de líneas doradas. Cabecera del Atlas Comparado de las Culturas." decoding="async"></div><div class="in">
-<span class="ver">v0.9.0 · borrador en verificación · 16 dic 2026</span>
+<span class="ver">v0.9.1 · borrador en verificación · 16 dic 2026</span>
 <h1>Atlas Comparado de las Culturas</h1>
 <p class="sub" style="font-size:20px;font-style:italic;line-height:1.35;max-width:52ch;margin:2px 0 16px;opacity:.92">Un estudio histórico de las semejanzas, diferencias y conexiones entre las tradiciones humanas</p>
 <p class="sub lema" style="font-size:18px;font-style:italic;line-height:1.4;max-width:52ch;margin:0 0 16px;opacity:.85">La humanidad no es una respuesta única, sino una extraordinaria diversidad de respuestas ante una realidad compartida.</p>
@@ -193,6 +193,8 @@ svg.intens .gz.c-h path{fill-opacity:.45}svg.intens .gz.c-d path{fill-opacity:.1
 .mdmap svg{width:100%;height:100%;display:block}
 .mdyr{position:absolute;left:14px;top:8px;font:400 clamp(26px,4vw,40px) Marcellus,serif;color:#F1E6CC;pointer-events:none;text-shadow:0 1px 4px #000}
 .mdtl{position:relative;margin:12px 0 24px}.mdtl input{width:100%;accent-color:var(--lap);height:28px}
+.mdyr small{display:block;font-size:.42em;letter-spacing:.04em;opacity:.85}
+.mder{position:relative;height:22px;margin:2px 0 4px;font-size:12px}.mder span{position:absolute;top:0;bottom:0;display:flex;align-items:center;justify-content:center;border-inline-start:1px solid var(--line);background:color-mix(in srgb,var(--lap) 10%,transparent);color:var(--mute);overflow:hidden;white-space:nowrap}
 .mdtk{position:relative;height:18px;font-size:12.5px;color:var(--mute)}.mdtk span{position:absolute;transform:translateX(-50%)}
 .mdz path{fill-opacity:.3;stroke-width:1.4;vector-effect:non-scaling-stroke}
 .mdpt circle{stroke:#0B0F0D;stroke-width:1.2;vector-effect:non-scaling-stroke}
@@ -208,10 +210,10 @@ svg.intens .gz.c-h path{fill-opacity:.45}svg.intens .gz.c-d path{fill-opacity:.1
 <p class="lead">Desde la máquina de vapor los acontecimientos se multiplican y la documentación también: las revoluciones, las guerras, los avances de la ciencia, las crisis económicas y los cambios religiosos se aceleran. Cada año deja más papeles que el anterior. Por eso esta etapa tiene su propio mapa. Empieza hacia 1760 con la Revolución industrial y llega hasta hoy; entre 1760 y 1850 se solapa con <a href="#mundo">El mundo en el tiempo</a>. Funciona por capas que se encienden y se apagan: cada capa es un hilo de la historia. Todas comparten la misma línea del tiempo.</p>
 <div class="geoctl"><button type="button" class="gbtn" id="mdPlay">▶ Reproducir</button><button type="button" class="gbtn" id="mdPrev" aria-label="Hecho anterior">‹ Anterior</button><button type="button" class="gbtn" id="mdNext" aria-label="Hecho siguiente">Siguiente ›</button><span class="gmode mdcap" id="mdCap" role="group" aria-label="Capas"></span><span class="gsp"></span><button type="button" class="gbtn" id="mdL">Enlace a esta vista</button><span class="gmode" role="group" aria-label="Encuadre"><button type="button" class="gbtn" data-rg="mundo">Mundo</button><button type="button" class="gbtn" data-rg="eur">Europa</button><button type="button" class="gbtn" data-rg="ame">América</button><button type="button" class="gbtn" data-rg="afr">África</button></span></div>
 <div class="mdmap" id="mdW"><svg id="mdSvg" role="img" aria-label="Mapa del mundo moderno con los hechos del año elegido; la lista de abajo los describe"></svg><div class="mdyr" id="mdYr" aria-hidden="true"></div></div>
-<div class="mdtl"><label class="sr" for="mdR">Año</label><input type="range" id="mdR" min="1760" max="2026" step="1" value="1769"><div class="mdtk" id="mdTk" aria-hidden="true"></div></div>
+<div class="mdtl"><label class="sr" for="mdR">Año</label><input type="range" id="mdR" min="1760" max="2026" step="1" value="1769"><div class="mder" id="mdEr" aria-hidden="true"></div><div class="mdtk" id="mdTk" aria-hidden="true"></div></div>
 <p class="hint" id="mdN" aria-live="polite"></p>
 <ul class="lglist mdlist" id="mdP" aria-live="polite"></ul>
-<p class="hint" style="max-width:80ch">Cada hecho lleva su fecha, su lugar, su grado de certeza y sus fuentes. Los hechos puntuales se marcan el año en que ocurren y quedan atenuados cinco años más; los periodos, territorios y recorridos se dibujan mientras duran. Los contornos de los territorios son aproximados. Lo más reciente se marca como abierto o discutido cuando todavía lo está. Las capas de esta versión son la Revolución industrial, las revoluciones e independencias, Napoleón y, por ahora solo con el Congo, las colonias y la descolonización. Vendrán las guerras mundiales, la ciencia y la técnica y la economía. Todo el capítulo, con sus fuentes, se puede leer también en <a href="moderno/">una página de consulta</a>.</p>
+<p class="hint" style="max-width:80ch">Cada hecho lleva su fecha, su lugar, su grado de certeza y sus fuentes. Los hechos puntuales se marcan el año en que ocurren y quedan atenuados cinco años más; los periodos, territorios y recorridos se dibujan mientras duran. Los contornos de los territorios son aproximados. Lo más reciente se marca como abierto o discutido cuando todavía lo está. La línea del tiempo se divide en cuatro etapas: Modernidad (desde 1760), Guerras mundiales (1914–1945), Guerra Fría (hasta la caída del muro de Berlín y el fin de la Unión Soviética) y Actualidad. Las capas de esta versión son la Revolución industrial, las revoluciones e independencias, Napoleón, las guerras mundiales y, por ahora solo con el Congo, las colonias y la descolonización. Vendrán la Guerra Fría, la ciencia y la técnica y la economía. Todo el capítulo, con sus fuentes, se puede leer también en <a href="moderno/">una página de consulta</a>.</p>
 <script>
 /* El mundo moderno: mapa propio del capítulo, por capas, de 1760 a hoy. Datos: datos/mapa-base.json (costas) y datos/moderno/mundo.json. */
 (()=>{const W=document.getElementById('mdW');if(!W)return;const $=i=>document.getElementById(i),svg=$('mdSvg'),R=$('mdR'),NS='http://www.w3.org/2000/svg';
@@ -224,13 +226,13 @@ const fd=x=>fe(x.desde)+(x.hasta==='2026'?' – hoy':x.hasta&&x.hasta!==x.desde?
 const yr=f=>+f.slice(0,4),Y0=+R.min,Y1=+R.max;
 const CE={h:'documentado',d:'discutido',i:'inferido',t:'tradición'},TI={evento:'hecho',periodo:'periodo',zona:'territorio',ruta:'recorrido'};
 const RG={eur:[-12,34,42,62],ame:[-125,-45,-30,50],afr:[-20,-36,52,38]};
-let C={},F={},LN={},X=[],ON=new Set(),year=+R.value,play=0,sel=null,VB=null,VB0=null,gL=null;
+let ER=[],C={},F={},LN={},X=[],ON=new Set(),year=+R.value,play=0,sel=null,VB=null,VB0=null,gL=null;
 function vb(b){VB=b;svg.setAttribute('viewBox',b.map(v=>Math.round(v*10)/10).join(' '));const k=b[2]/1971;X.forEach(x=>x.c&&x.c.forEach(c=>c.setAttribute('r',(c.dataset.r||7)*k)));lab()}
 function box(pts,pad){const P=pts.map(p=>PR(p[0],p[1]));let x0=Math.min(...P.map(p=>p[0])),x1=Math.max(...P.map(p=>p[0])),y0=Math.min(...P.map(p=>p[1])),y1=Math.max(...P.map(p=>p[1]));let w=Math.max(x1-x0,1)*(1+pad),h=Math.max(y1-y0,1)*(1+pad);const r=VB0[2]/VB0[3];if(w/h<r)w=h*r;else h=w/r;if(w<260){w=260;h=w/r}const cx=(x0+x1)/2,cy=(y0+y1)/2;return[cx-w/2,cy-h/2,w,h]}
 function pts(x){return x.tipo==='zona'?x.contorno:x.tipo==='ruta'?x.puntos:[x.lugar]}
 function st(x){if(!ON.has(x.capa))return'off';const a=yr(x.desde),b=x.hasta==='2026'?9999:x.hasta?yr(x.hasta):a;if(year>=a&&(year<b||year===b&&(x.tipo!=='zona'||a===b)))return'on';if(!x.hasta&&year>b&&year-b<=5)return'old';return'off'}
 function lab(){if(!gL)return;gL.innerHTML='';const k=VB[2]/1971,fs=24*k,pl=[];X.filter(x=>x.s==='on').sort((a,b)=>a.desde<b.desde?-1:1).forEach(x=>{const P=pts(x).map(p=>PR(p[0],p[1]));let cx,cy;if(x.tipo==='zona'){cx=P.reduce((s,p)=>s+p[0],0)/P.length;cy=P.reduce((s,p)=>s+p[1],0)/P.length}else{[cx,cy]=P[P.length-1];cx+=10*k;cy-=8*k}while(pl.some(q=>Math.abs(q[0]-cx)<fs*9&&Math.abs(q[1]-cy)<fs*1.1))cy+=fs*1.15;pl.push([cx,cy]);const t=el('text',{x:cx,y:cy,class:'mdlb','font-size':fs,'stroke-width':fs/7,'text-anchor':x.tipo==='zona'?'middle':'start'},gL);t.textContent=x.nombre})}
-function draw(){$('mdYr').textContent=year;let n=0;X.forEach(x=>{x.s=st(x);x.g.setAttribute('class','mdel '+x.s+(sel===x?' sel':''));if(x.s==='on')n++});
+function draw(){const er=ER.find((r,i)=>year<=r.hasta&&(year>r.desde||i===0));$('mdYr').innerHTML=year+(er?'<small>'+esc(er.nombre)+'</small>':'');let n=0;X.forEach(x=>{x.s=st(x);x.g.setAttribute('class','mdel '+x.s+(sel===x?' sel':''));if(x.s==='on')n++});
  const on=X.filter(x=>x.s==='on').sort((a,b)=>a.desde<b.desde?-1:1);
  $('mdN').textContent=n?`${n} ${n===1?'elemento':'elementos'} en ${year}. Pulsa uno para centrarlo en el mapa.`:`Nada en las capas encendidas en ${year}. Usa «Siguiente» para saltar al próximo hecho.`;
  $('mdP').innerHTML=on.map(x=>{const lg=(x.enlaces||[]).filter(v=>v.startsWith('lengua:')).map(v=>v.slice(7));return`<li data-id="${x.id}" style="--cc:${C[x.capa].color}"${sel===x?' class="sel"':''}><b>${esc(x.nombre)}</b> <small>· ${esc(fd(x))} · ${TI[x.tipo]} · ${CE[x.certeza]} · ${esc(C[x.capa].nombre)}</small><br>${esc(x.nota)}${lg.length?' Lenguas: '+lg.map(i=>`<a href="lenguas/${i}/">${esc(LN[i]||i)}</a>`).join(', ')+'.':''} <small>Fuentes: ${fu(x.fuentes)}. <a href="moderno/#${x.id}">Ficha</a>.</small></li>`}).join('');lab()}
@@ -247,10 +249,10 @@ async function init(){let B,D;try{[B,D]=await Promise.all([fetchV('datos/mapa-ba
  if(B.riv)el('path',{d:B.riv,fill:'none',stroke:'#2E4A5A','stroke-width':.6,'vector-effect':'non-scaling-stroke'},svg);
  const gZ=el('g',{class:'mdz'},svg),gR=el('g',{class:'mdr'},svg),gP=el('g',{class:'mdpt'},svg);gL=el('g',{},svg);
  D.capas.forEach(c=>{C[c.id]=c;ON.add(c.id);const b=document.createElement('button');b.type='button';b.className='chip';b.dataset.c=c.id;b.title=c.descripcion;b.innerHTML=`<i style="background:${c.color}"></i>${esc(c.nombre)}`;b.onclick=()=>{ON.has(c.id)?ON.delete(c.id):ON.add(c.id);caps();draw()};$('mdCap').appendChild(b)});caps();
- D.fuentes.forEach(f=>F[f.id]=f);
+ D.fuentes.forEach(f=>F[f.id]=f);ER=D.eras||[];$('mdEr').innerHTML=ER.map(r=>`<span style="left:${(r.desde-Y0)/(Y1-Y0)*100}%;width:${(r.hasta-r.desde)/(Y1-Y0)*100}%" title="${esc(r.nombre)}: ${r.desde}–${r.hasta===Y1?'hoy':r.hasta}">${esc(r.nombre)}</span>`).join('');
  X=D.elementos.map(x=>{const col=C[x.capa].color,P=pts(x).map(p=>PR(p[0],p[1]));let g;if(x.tipo==='zona'){g=el('g',{},gZ);el('path',{d:'M'+P.map(p=>p.map(v=>v.toFixed(1)).join(' ')).join('L')+'Z',fill:col,stroke:col,'stroke-dasharray':x.certeza==='h'?'':'5 4'},g);x.c=[]}else if(x.tipo==='ruta'){g=el('g',{},gR);el('polyline',{points:P.map(p=>p.join(',')).join(' '),stroke:col},g);x.c=[P[0],P[P.length-1]].map((p,i)=>{const c=el('circle',{cx:p[0],cy:p[1],r:5,fill:col},g);c.dataset.r=i?6:4;return c})}else{g=el('g',{},gP);const c=el('circle',{cx:P[0][0],cy:P[0][1],r:7,fill:col},g);x.c=[c]}
   el('title',{},g).textContent=x.nombre+' ('+fd(x)+')';g.addEventListener('click',()=>pick(x,false));x.g=g;return x});
- $('mdTk').innerHTML=[1760,1800,1850,1900,1950,2000].map(y=>`<span style="left:${(y-Y0)/(Y1-Y0)*100}%">${y}</span>`).join('');
+ $('mdTk').innerHTML=[1760,1800,1850,1914,1945,1991].map(y=>`<span style="left:${(y-Y0)/(Y1-Y0)*100}%">${y}</span>`).join('');
  R.addEventListener('input',()=>{year=+R.value;draw()});
  $('mdPlay').onclick=()=>{if(play){clearInterval(play);play=0;$('mdPlay').textContent='▶ Reproducir';return}if(year>=Y1)go(Y0);$('mdPlay').textContent='❚❚ Pausa';play=setInterval(()=>{if(year>=Y1){clearInterval(play);play=0;$('mdPlay').textContent='▶ Reproducir';return}go(year+1)},550)};
  $('mdNext').onclick=()=>{const y=stops().find(y=>y>year);if(y!=null)go(y)};$('mdPrev').onclick=()=>{const y=stops().reverse().find(y=>y<year);if(y!=null)go(y)};
@@ -562,7 +564,7 @@ footer .consulta{padding-top:14px;padding-bottom:4px;line-height:2}
 
 
 <div id="libR" class="libr" hidden role="dialog" aria-modal="true" aria-label="Sala de lectura">
-<header class="librh"><button type="button" class="librx" id="libX">← Biblioteca</button><nav class="crumb" id="libCrumb" aria-label="Ubicación"></nav><div class="librc" id="libNav"><button type="button" data-go="-1" aria-label="Capítulo anterior">‹</button><select id="libS" aria-label="Capítulo"></select><button type="button" data-go="1" aria-label="Capítulo siguiente">›</button></div><span class="libver">v0.9.0</span></header>
+<header class="librh"><button type="button" class="librx" id="libX">← Biblioteca</button><nav class="crumb" id="libCrumb" aria-label="Ubicación"></nav><div class="librc" id="libNav"><button type="button" data-go="-1" aria-label="Capítulo anterior">‹</button><select id="libS" aria-label="Capítulo"></select><button type="button" data-go="1" aria-label="Capítulo siguiente">›</button></div><span class="libver">v0.9.1</span></header>
 <div class="librb"><div id="libT" class="libbox" aria-live="polite"></div></div>
 </div>
 
@@ -715,27 +717,35 @@ footer{font-size:14px;color:var(--mute);padding:24px max(5vw,16px);border-top:1p
 <li>La revisión de las fichas y del capítulo por especialistas.</li>
 </ul></div></div>
 <div class="ph now"><b>v0.9 · en preparación</b><div><p style="margin:0">«El mundo moderno»: un capítulo nuevo, de la máquina de vapor a hoy, con su propio mapa por capas, su página de consulta y sus datos. Se solapa con «El mundo en el tiempo» entre 1760 y 1850; el mapa general vuelve a terminar en 1850. Avanza por lotes, una versión por lote (plan en <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones/blob/main/docs/moderno/plan.md">docs/moderno/plan.md</a>).</p>
-<p style="margin:.6em 0 0"><strong>Hecho en la 0.9.0.</strong></p>
+<p style="margin:.6em 0 0"><strong>Hecho, de la 0.9.0 a la 0.9.1.</strong></p>
 <ul style="margin:.3em 0 0">
 <li><strong>El capítulo y su mapa</strong>: línea del tiempo de 1760 a 2026, capas que se encienden y se apagan, «Anterior» y «Siguiente», encuadres (Mundo, Europa, América, África) y enlace a cada vista; página de consulta <a href="moderno/">moderno/</a>; datos con validador propio; buscador, llms.txt y mapa del sitio.</li>
 <li><strong>Revolución industrial</strong>: la patente de Watt (1769), la hilandería de Cromford (1771) y el puente de hierro de Coalbrookdale (1779).</li>
 <li><strong>Revoluciones e independencias</strong>: la Declaración de Independencia de los Estados Unidos, la toma de la Bastilla, la Declaración de los Derechos del Hombre, la abolición de 1794, la Revolución haitiana y la independencia de Haití, el Grito de Dolores, Tucumán y Ayacucho.</li>
 <li><strong>Napoleón</strong>: la coronación, Trafalgar, Austerlitz, la invasión de Rusia, el Congreso de Viena y Waterloo.</li>
 <li><strong>Colonias y descolonización</strong>: el Congo, de 1881 a hoy, traído del mapa general.</li>
+<li><strong>Guerras mundiales</strong> (0.9.1): Sarajevo, el armisticio de Compiègne, Versalles, la invasión de Polonia, Pearl Harbor, Wannsee, Stalingrado, Normandía, la liberación de Auschwitz, la rendición de Alemania, la Carta de las Naciones Unidas, Hiroshima, Nagasaki y la rendición de Japón.</li>
+<li><strong>Las etapas de la línea del tiempo</strong> (0.9.1): Modernidad (1760–1914), Guerras mundiales (1914–1945), Guerra Fría (1945–1991) y Actualidad, en lugar de una etiqueta de «imperialismo».</li>
 </ul>
 <p style="margin:.6em 0 0"><strong>Pendiente.</strong></p>
 <ul style="margin:.3em 0 0">
-<li>Guerras mundiales: la Primera y la Segunda Guerra Mundial, el Holocausto, Hiroshima y Nagasaki, la fundación de la ONU.</li>
+<li>La Guerra Fría, hasta la caída del muro de Berlín y la perestroika; la creación del Estado de Israel y otras guerras; después, la actualidad.</li>
 <li>Ciencia y técnica: los hitos científicos y técnicos, que son muchos.</li>
 <li>Economía: las bolsas de valores, las crisis y recesiones (1873, 1929, 1973, 2008), el patrón oro y Bretton Woods.</li>
-<li>La creación del Estado de Israel y otras guerras; las religiones en la época moderna; el resto de los imperios coloniales y las independencias.</li>
+<li>Las religiones en la época moderna; el resto de los imperios coloniales y de las independencias.</li>
+<li>Los orígenes medievales de fenómenos contemporáneos: muchas cosas de hoy nacen en la Edad Media y habrá que traerlas a colación, enlazando los dos mapas.</li>
+</ul></div></div>
+<div class="ph"><b>v1.0 · ideas</b><div><p style="margin:0">Dos capítulos nuevos, para después de la serie 0.9.</p>
+<ul style="margin:.3em 0 0">
+<li><strong>La historia de las matemáticas</strong>: de Grecia a las redes neuronales.</li>
+<li><strong>El dinero</strong>, como capítulo o tema transversal independiente: de los pagos con sal a las criptomonedas, con todo lo que conecta (la criptografía, la computación, las cadenas de bloques, los contratos inteligentes, las DAO, las tecnologías de la información y la criptografía cuántica).</li>
 </ul></div></div>
 </div>
 </div></section>
 
 </main>
 
-<footer class="conban pie"><div class="sban" aria-hidden="true" style="--k:16"><img src="img/secciones/pie.webp" width="1440" height="480" alt="La curva de la Tierra al amanecer vista desde el espacio, bajo un cielo estrellado con la Vía Láctea." loading="lazy" decoding="async"></div><nav class="consulta in" aria-label="Páginas de consulta"><b>Páginas de consulta:</b> <a href="caminos/">Caminos para curiosos</a> · <a href="fichas/">Fichas temáticas</a> · <a href="pensamiento/">Historia del pensamiento</a> · <a href="pensamiento/preguntas/">Las grandes preguntas</a> · <a href="pensamiento/comparaciones/">Comparaciones</a> · <a href="fuentes/">Fuentes</a> · <a href="textos/">Textos</a> · <a href="palabras/">Palabras</a> · <a href="lenguas/">El mundo en lenguajes</a> · <a href="acerca/">Acerca del atlas</a> · <a href="buscar/">Buscar</a></nav><div class="in">Atlas Comparado de las Culturas · v0.9.0 · borrador en verificación del 16 de diciembre de 2026 · Fechas y atribuciones según el consenso académico aproximado; donde hay debate se indica. © 2026 Ernesto Cisneros Cino · <a href="https://creativecommons.org/licenses/by/4.0/deed.es" rel="license">CC BY 4.0</a> (obra del proyecto; algunos textos de terceros solo admiten uso no comercial: <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones/blob/main/LICENCIAS.md">licencias</a>) · <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones">Repositorio</a></div></footer>
+<footer class="conban pie"><div class="sban" aria-hidden="true" style="--k:16"><img src="img/secciones/pie.webp" width="1440" height="480" alt="La curva de la Tierra al amanecer vista desde el espacio, bajo un cielo estrellado con la Vía Láctea." loading="lazy" decoding="async"></div><nav class="consulta in" aria-label="Páginas de consulta"><b>Páginas de consulta:</b> <a href="caminos/">Caminos para curiosos</a> · <a href="fichas/">Fichas temáticas</a> · <a href="pensamiento/">Historia del pensamiento</a> · <a href="pensamiento/preguntas/">Las grandes preguntas</a> · <a href="pensamiento/comparaciones/">Comparaciones</a> · <a href="fuentes/">Fuentes</a> · <a href="textos/">Textos</a> · <a href="palabras/">Palabras</a> · <a href="lenguas/">El mundo en lenguajes</a> · <a href="acerca/">Acerca del atlas</a> · <a href="buscar/">Buscar</a></nav><div class="in">Atlas Comparado de las Culturas · v0.9.1 · borrador en verificación del 16 de diciembre de 2026 · Fechas y atribuciones según el consenso académico aproximado; donde hay debate se indica. © 2026 Ernesto Cisneros Cino · <a href="https://creativecommons.org/licenses/by/4.0/deed.es" rel="license">CC BY 4.0</a> (obra del proyecto; algunos textos de terceros solo admiten uso no comercial: <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones/blob/main/LICENCIAS.md">licencias</a>) · <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones">Repositorio</a></div></footer>
 
 <script>
 {

@@ -68,6 +68,11 @@ def validar(D, raiz=RAIZ):
         for k, v in x.items():
             if isinstance(v, str) and '\u2014' in v: e('%s: «%s» contiene una raya (—)' % (i, k))
             if isinstance(v, str) and ', y ' in v: e('%s: «%s» usa «, y» (regla de estilo del proyecto)' % (i, k))
+    prev = None
+    for r in D.get('eras', []):
+        if not r.get('nombre') or not isinstance(r.get('desde'), int) or not isinstance(r.get('hasta'), int) or r['hasta'] <= r['desde']: e('era no válida: %r' % r)
+        elif prev is not None and r['desde'] != prev: e('las eras deben ser contiguas: %s empieza en %s y la anterior termina en %s' % (r['nombre'], r['desde'], prev))
+        else: prev = r['hasta']
     for f in fu:
         if f not in usadas: e('fuente %s: no la usa ningún elemento' % f)
     return err

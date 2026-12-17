@@ -1,6 +1,6 @@
 # Atlas Comparado de las Culturas: texto completo
 
-Versión 0.9.0 (2026-12-16). Autor: Ernesto Cisneros Cino. Licencia de la obra del proyecto: CC BY 4.0. Fuente: https://concordancia.ernestocisneros.art
+Versión 0.9.1 (2026-12-16). Autor: Ernesto Cisneros Cino. Licencia de la obra del proyecto: CC BY 4.0. Fuente: https://concordancia.ernestocisneros.art
 
 Este archivo reúne solo la obra del proyecto (fichas, fuentes, escuelas, preguntas y comparaciones): no reproduce los textos de terceros de uso no comercial. Las menciones del Talmud, el Documento de Damasco o el Zhuangzi que aparecen aquí son referencias y resúmenes del proyecto, no esos textos.
 
@@ -3004,6 +3004,25 @@ Imperios coloniales e independencias. Por ahora, el Congo: de Leopoldo II a la R
 - **Zaire** (27 de octubre de 1971 – 17 de mayo de 1997): Mobutu rebautiza el país como República del Zaire dentro de su política de «autenticidad». Su régimen cae en mayo de 1997 ante las fuerzas de Laurent-Désiré Kabila. Contorno aproximado. [Biblioteca Virtual de Defensa; documentado]
 - **El Congo pasa a llamarse Zaire** (27 de octubre de 1971): Mobutu rebautiza el país, el río y la moneda; el lingala, la lengua del ejército, se vuelve la lengua de sus mítines y consignas (Castillo). [Biblioteca Virtual de Defensa, Castillo 2023; documentado]
 - **República Democrática del Congo** (17 de mayo de 1997 – hoy): El país recupera ese nombre tras la caída de Mobutu. Contorno aproximado. [Biblioteca Virtual de Defensa, Ministerio de Asuntos Exteriores de Japón 1997; documentado]
+
+## Guerras mundiales
+
+La Primera y la Segunda Guerra Mundial, el Holocausto, Hiroshima y Nagasaki y la fundación de las Naciones Unidas.
+
+- **El atentado de Sarajevo** (28 de junio de 1914): Un nacionalista serbobosnio mata en Sarajevo al heredero del trono austrohúngaro, el archiduque Francisco Fernando, junto a su esposa. Por el juego de las alianzas, la crisis arrastra a las grandes potencias europeas. En agosto ya están en guerra: empieza la Primera Guerra Mundial (1914–1918). [Imperial War Museums, Cartwright; documentado]
+- **El armisticio de Compiègne** (11 de noviembre de 1918): En el vagón del mariscal Foch, en el bosque de Compiègne, a unos 70 kilómetros al norte de París, Alemania firma el armisticio a las cinco de la mañana. A las once termina la guerra. [Imperial War Museums, The National Archives; documentado]
+- **El Tratado de Versalles** (28 de junio de 1919): Alemania firma la paz en la Galería de los Espejos, donde se había proclamado el Imperio alemán en 1871. El tratado tiene 440 artículos, entra en vigor el 10 de enero de 1920 y crea la Sociedad de Naciones, impulsada sobre todo por el presidente estadounidense Woodrow Wilson. [Château de Versailles, 1914-1918-online. International Encyclopedia of the First World War 2021; documentado]
+- **La invasión de Polonia** (1 de septiembre de 1939): Alemania invade Polonia: empieza la Segunda Guerra Mundial en Europa. El Reino Unido y Francia, que habían garantizado sus fronteras, declaran la guerra a Alemania el 3 de septiembre. La Unión Soviética invade el este del país el 17 de septiembre; la última unidad polaca se rinde el 6 de octubre. [United States Holocaust Memorial Museum, United States Holocaust Memorial Museum; documentado]
+- **El ataque a Pearl Harbor** (7 de diciembre de 1941): Aviones japoneses atacan por sorpresa la base naval de Pearl Harbor, en Hawái. Al día siguiente los Estados Unidos declaran la guerra a Japón y entran en la Segunda Guerra Mundial. [Smithsonian National Air and Space Museum, National Park Service; documentado]
+- **La conferencia de Wannsee** (20 de enero de 1942): Quince altos cargos del Partido nazi y del Gobierno alemán se reúnen en una villa de Wannsee, en las afueras de Berlín, para coordinar lo que llaman la «Solución final de la cuestión judía»: el asesinato de los judíos de Europa. No marca el comienzo del Holocausto (los fusilamientos en masa ya habían empezado en la Unión Soviética ocupada) sino su organización a escala europea. [United States Holocaust Memorial Museum; documentado]
+- **La batalla de Stalingrado** (17 de julio de 1942 – 2 de febrero de 1943): Una de las batallas decisivas del frente oriental. El Imperial War Museum la hace empezar el 17 de julio de 1942; otros la fechan desde el 23 de agosto, cuando empieza el asalto a la ciudad. El VI Ejército alemán, rodeado, se rinde a comienzos de febrero de 1943; Alemania pierde en la campaña unos 500.000 hombres, 91.000 de ellos prisioneros. [Imperial War Museums, Wikipedia; discutido]
+- **El desembarco de Normandía** (6 de junio de 1944): El Día D, más de 150.000 soldados aliados desembarcan en las playas de Normandía: la mayor invasión por mar de la historia. Menos de un año después Alemania se rinde sin condiciones. [Library of Congress, Smithsonian National Air and Space Museum; documentado]
+- **La liberación de Auschwitz** (27 de enero de 1945): Soldados del Ejército Rojo abren las puertas de Auschwitz y liberan a unos 7.000 prisioneros en Auschwitz, Birkenau y Monowitz. [Memorial y Museo Auschwitz-Birkenau, United States Holocaust Memorial Museum; documentado]
+- **La rendición de Alemania** (7 de mayo de 1945): En Reims, los Aliados aceptan la rendición sin condiciones de la Alemania nazi. Al día siguiente, el 8 de mayo, el mundo celebra el Día de la Victoria en Europa. [National Park Service; documentado]
+- **La Carta de las Naciones Unidas** (26 de junio de 1945): Al terminar la conferencia de San Francisco, los representantes de 50 países firman la Carta de las Naciones Unidas. Entra en vigor el 24 de octubre de 1945, cuando la ratifican China, Francia, la Unión Soviética, el Reino Unido, los Estados Unidos y la mayoría de los demás firmantes: nace la ONU. [Naciones Unidas, Naciones Unidas; documentado]
+- **La bomba atómica de Hiroshima** (6 de agosto de 1945): Hacia las 8.15 de la mañana, el bombardero estadounidense Enola Gay lanza sobre Hiroshima la bomba «Little Boy»: es la primera vez que se usa un arma atómica en una guerra. [National Archives Museum, Imperial War Museums; documentado]
+- **La bomba atómica de Nagasaki** (9 de agosto de 1945): Tres días después de Hiroshima, poco después de las once de la mañana, la bomba «Fat Man» estalla sobre Nagasaki. Mueren entre 35.000 y 40.000 personas más. Es, hasta hoy, el último uso de un arma atómica en una guerra. [National Archives Museum, Imperial War Museums; documentado]
+- **La rendición de Japón** (2 de septiembre de 1945): A bordo del acorazado estadounidense Missouri, en la bahía de Tokio, Japón firma la rendición: termina la guerra del Pacífico y, con ella, la Segunda Guerra Mundial. [National Park Service 2025, Smithsonian National Air and Space Museum; documentado]
 
 # Fuentes
 

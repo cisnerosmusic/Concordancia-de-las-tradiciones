@@ -10,6 +10,10 @@ Lista de `{id, nombre, color, descripcion}`. El orden es el de los botones del m
 
 Lista de `{id, autoria, titulo, anio, enlace, licencia, consulta}` y, si hace falta, `edicion` y `localizador`. `anio` es un número o `{"desconocido": motivo}`. Toda fuente debe usarse en algún elemento.
 
+## `eras`
+
+Lista de `{desde, hasta, nombre}` con años enteros, contiguas: son las etapas que el mapa muestra bajo el año y en la franja de la línea del tiempo.
+
 ## `elementos`
 
 | Campo | Obligatorio | Valores |

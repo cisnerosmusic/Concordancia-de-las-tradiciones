@@ -746,10 +746,10 @@ pagina('lenguas/escrituras/', 'Las escrituras del mundo: derivación, fechas y l
        [('El mundo en lenguajes', 'lenguas/'), ('Escrituras', 'lenguas/escrituras/')], '0.6', abrir=('#lenguas', 'Ver las escrituras en el mapa del capítulo'))
 
 # ---- El mundo moderno: la página del capítulo ----
-PROXIMAS = ['Las guerras mundiales: la Primera y la Segunda Guerra Mundial, el Holocausto, Hiroshima y Nagasaki, la fundación de la ONU.',
+PROXIMAS = ['La Guerra Fría, hasta la caída del muro de Berlín y la perestroika, con la creación del Estado de Israel y otras guerras.',
             'Ciencia y técnica: electricidad, evolución, relatividad, antibióticos, ADN, computación y exploración espacial.',
             'Economía: bolsas de valores, crisis y recesiones (1873, 1929, 1973, 2008), patrón oro y Bretton Woods.',
-            'Más adelante: la creación del Estado de Israel y otras guerras, las religiones en la época moderna y el resto de los imperios coloniales y las independencias.']
+            'Más adelante: la actualidad; las religiones en la época moderna; el resto de los imperios coloniales y de las independencias; los orígenes medievales de fenómenos contemporáneos.']
 _secs = ''; _usadas = set()
 for c in MODD['capas']:
     xs = sorted([x for x in MODD['elementos'] if x['capa'] == c['id']], key=lambda x: (x['desde'], x['id']))
@@ -764,10 +764,10 @@ for c in MODD['capas']:
 desc = 'El mundo moderno, de la máquina de vapor a hoy: un mapa por capas con %d hechos fechados, cada uno con su lugar, su grado de certeza y sus fuentes.' % len(MODI)
 cuerpo = ('<article><p class="kick">Capítulo nuevo · en construcción</p><h1>El mundo moderno</h1><p class="resp">%s</p>'
           '<p>Desde la Revolución industrial los acontecimientos se multiplican y la documentación también: por eso esta etapa tiene su propio mapa, separado de «El mundo en el tiempo», que llega a 1850. Los dos se solapan entre 1760 y 1850. El mapa nuevo se organiza por capas que se pueden encender y apagar; esta página las reúne todas, en orden cronológico.</p>'
-          '<p><a href="../#moderno">Abrir el mapa interactivo</a></p>%s'
+          '<p>La línea del tiempo se divide en cuatro etapas: %s.</p><p><a href="../#moderno">Abrir el mapa interactivo</a></p>%s'
           '<h2>Próximas capas</h2><ul>%s</ul>'
           '<h2>Fuentes de esta página</h2><ul class="bib">%s</ul></article>') % (
-    E(desc), _secs, ''.join('<li>%s</li>' % E(t) for t in PROXIMAS), ''.join('<li>%s</li>' % mfu(f, '../') for f in sorted(_usadas, key=lambda f: (MFU[f]['autoria'], f))))
+    E(desc), '; '.join('%s (%s–%s)' % (E(r['nombre']), r['desde'], 'hoy' if r['hasta'] == 2026 else r['hasta']) for r in MODD.get('eras', [])), _secs, ''.join('<li>%s</li>' % E(t) for t in PROXIMAS), ''.join('<li>%s</li>' % mfu(f, '../') for f in sorted(_usadas, key=lambda f: (MFU[f]['autoria'], f))))
 pagina('moderno/', 'El mundo moderno: de la máquina de vapor a hoy', desc, cuerpo,
        [articulo('El mundo moderno', desc, 'moderno/')], [('El mundo moderno', 'moderno/')], '0.7', abrir=('#moderno', 'Abrir el mapa interactivo'))
 

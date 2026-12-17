@@ -1,5 +1,5 @@
 {
- "nota": "Datos del capítulo «El mundo moderno» (serie 0.9): capas, elementos con fecha, lugar y fuentes. Es fuente de verdad y se edita a mano; lo valida scripts/moderno/validar.py. Fechas en formato AAAA, AAAA-MM o AAAA-MM-DD; «hasta» falta en los hechos puntuales. Certeza: h documentado, d discutido.",
+ "nota": "Datos del capítulo «El mundo moderno» (serie 0.9): capas, elementos con fecha, lugar y fuentes. Es fuente de verdad y se edita a mano; lo valida scripts/moderno/validar.py. Fechas en formato AAAA, AAAA-MM o AAAA-MM-DD; «hasta» falta en los hechos puntuales. Certeza: h documentado, d discutido. «eras» es la periodización del proyecto para la línea del tiempo: Modernidad, Guerras mundiales, Guerra Fría (hasta la caída del muro de Berlín y la disolución de la Unión Soviética) y Actualidad.",
  "capas": [
   {
    "id": "ind",
@@ -24,6 +24,12 @@
    "nombre": "Colonias y descolonización",
    "color": "#7FA35B",
    "descripcion": "Imperios coloniales e independencias. Por ahora, el Congo: de Leopoldo II a la República Democrática del Congo."
+  },
+  {
+   "id": "gm",
+   "nombre": "Guerras mundiales",
+   "color": "#B07AA1",
+   "descripcion": "La Primera y la Segunda Guerra Mundial, el Holocausto, Hiroshima y Nagasaki y la fundación de las Naciones Unidas."
   }
  ],
  "fuentes": [
@@ -369,6 +375,233 @@
    "enlace": "https://apics-online.info/surveys/58",
    "licencia": "CC BY 4.0",
    "consulta": "2026-12-15"
+  },
+  {
+   "id": "iwm-causas",
+   "autoria": "Imperial War Museums",
+   "titulo": "The causes of the First World War",
+   "anio": {
+    "desconocido": "s. f."
+   },
+   "enlace": "https://www.iwm.org.uk/history/the-causes-of-the-first-world-war",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-16"
+  },
+  {
+   "id": "whe-ff",
+   "autoria": "Cartwright, Mark (World History Encyclopedia)",
+   "titulo": "Assassination of Archduke Franz Ferdinand",
+   "anio": {
+    "desconocido": "s. f."
+   },
+   "enlace": "https://www.worldhistory.org/article/2814/assassination-of-archduke-franz-ferdinand/",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-16"
+  },
+  {
+   "id": "iwm-armisticio",
+   "autoria": "Imperial War Museums",
+   "titulo": "Making peace",
+   "anio": {
+    "desconocido": "s. f."
+   },
+   "enlace": "https://www.iwm.org.uk/history/first-world-war/armistice/making-peace",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-16"
+  },
+  {
+   "id": "tna-armisticio",
+   "autoria": "The National Archives (Reino Unido), blog",
+   "titulo": "Milestones to Peace: the Armistice of Compiègne",
+   "anio": {
+    "desconocido": "s. f."
+   },
+   "enlace": "https://blog.nationalarchives.gov.uk/milestones-to-peace-armistice-compiegne",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-16"
+  },
+  {
+   "id": "versalles-1919",
+   "autoria": "Château de Versailles",
+   "titulo": "The Treaty of Versailles, 1919",
+   "anio": {
+    "desconocido": "s. f."
+   },
+   "enlace": "https://en.chateauversailles.fr/discover/history/key-dates/treaty-versailles-1919",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-16"
+  },
+  {
+   "id": "enc1914-versalles",
+   "autoria": "1914-1918-online. International Encyclopedia of the First World War",
+   "titulo": "Versailles, Treaty of",
+   "anio": 2021,
+   "enlace": "https://encyclopedia.1914-1918-online.net/article/versailles-treaty-of/",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-16"
+  },
+  {
+   "id": "ushmm-polonia",
+   "autoria": "United States Holocaust Memorial Museum, Holocaust Encyclopedia",
+   "titulo": "Invasion of Poland, Fall 1939",
+   "anio": {
+    "desconocido": "s. f."
+   },
+   "enlace": "https://encyclopedia.ushmm.org/content/en/article/invasion-of-poland-fall-1939",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-16"
+  },
+  {
+   "id": "ushmm-guerra-1939",
+   "autoria": "United States Holocaust Memorial Museum, Holocaust Encyclopedia",
+   "titulo": "Britain and France Declare War",
+   "anio": {
+    "desconocido": "s. f."
+   },
+   "enlace": "https://encyclopedia.ushmm.org/content/en/timeline-event/holocaust/1939-1941/britain-and-france-declare-war",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-16"
+  },
+  {
+   "id": "nasm-ww2",
+   "autoria": "Smithsonian National Air and Space Museum",
+   "titulo": "World War II",
+   "anio": {
+    "desconocido": "s. f."
+   },
+   "enlace": "https://airandspace.si.edu/explore/stories/world-war-ii",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-16"
+  },
+  {
+   "id": "nps-pacifico",
+   "autoria": "National Park Service, Pearl Harbor National Memorial",
+   "titulo": "Pacific Battles",
+   "anio": 2025,
+   "enlace": "https://www.nps.gov/perl/learn/historyculture/pacific-battles.htm",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-16"
+  },
+  {
+   "id": "ushmm-wannsee",
+   "autoria": "United States Holocaust Memorial Museum, Holocaust Encyclopedia",
+   "titulo": "Wannsee Conference and the \"Final Solution\"",
+   "anio": {
+    "desconocido": "s. f."
+   },
+   "enlace": "https://encyclopedia.ushmm.org/content/en/article/wannsee-conference-and-the-final-solution",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-16"
+  },
+  {
+   "id": "iwm-stalingrado",
+   "autoria": "Imperial War Museums",
+   "titulo": "What you need to know about the Battle of Stalingrad",
+   "anio": {
+    "desconocido": "s. f."
+   },
+   "enlace": "https://www.iwm.org.uk/history/second-world-war/eastern-front/what-you-need-to-know-about-the-battle-of-stalingrad",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-16"
+  },
+  {
+   "id": "wp-stalingrado",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Battle of Stalingrad",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Battle_of_Stalingrad",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-16"
+  },
+  {
+   "id": "loc-vhp",
+   "autoria": "Library of Congress, Veterans History Project",
+   "titulo": "Serving: Our Voices. World War II",
+   "anio": {
+    "desconocido": "s. f."
+   },
+   "enlace": "https://www.loc.gov/collections/veterans-history-project-collection/serving-our-voices/world-war-ii/",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-16"
+  },
+  {
+   "id": "auschwitz-liberacion",
+   "autoria": "Memorial y Museo Auschwitz-Birkenau",
+   "titulo": "Day of liberation",
+   "anio": {
+    "desconocido": "s. f."
+   },
+   "enlace": "https://www.auschwitz.org/en/history/liberation/day-of-liberation",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-16"
+  },
+  {
+   "id": "ushmm-auschwitz",
+   "autoria": "United States Holocaust Memorial Museum, Holocaust Encyclopedia",
+   "titulo": "Soviet Forces Liberate Auschwitz",
+   "anio": {
+    "desconocido": "s. f."
+   },
+   "enlace": "https://encyclopedia.ushmm.org/content/en/timeline-event/holocaust/1942-1945/soviet-forces-liberate-auschwitz",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-16"
+  },
+  {
+   "id": "nps-ww2",
+   "autoria": "National Park Service",
+   "titulo": "World War II stories",
+   "anio": {
+    "desconocido": "s. f."
+   },
+   "enlace": "https://www.nps.gov/wwii/learn/historyculture/stories.htm",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-16"
+  },
+  {
+   "id": "nara-atomica",
+   "autoria": "National Archives Museum (Estados Unidos)",
+   "titulo": "The Atomic Bombing of Hiroshima and Nagasaki",
+   "anio": {
+    "desconocido": "s. f."
+   },
+   "enlace": "https://visit.archives.gov/whats-on/explore-exhibits/atomic-bombing-hiroshima-and-nagasaki",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-16"
+  },
+  {
+   "id": "iwm-atomica",
+   "autoria": "Imperial War Museums",
+   "titulo": "The first atomic bomb at Hiroshima",
+   "anio": {
+    "desconocido": "s. f."
+   },
+   "enlace": "https://www.iwm.org.uk/history/second-world-war/victory/the-atomic-bombs-that-ended-the-second-world-war",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-16"
+  },
+  {
+   "id": "un-carta",
+   "autoria": "Naciones Unidas",
+   "titulo": "UN Charter",
+   "anio": {
+    "desconocido": "s. f."
+   },
+   "enlace": "https://un.org/en/charter-united-nations/index.html",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-16"
+  },
+  {
+   "id": "un-historia",
+   "autoria": "Naciones Unidas",
+   "titulo": "History of the United Nations",
+   "anio": {
+    "desconocido": "s. f."
+   },
+   "enlace": "https://www.un.org/en/node/129681",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-16"
   }
  ],
  "elementos": [
@@ -1996,6 +2229,265 @@
    "enlaces": [
     "lengua:lingala"
    ]
+  },
+  {
+   "id": "sara",
+   "capa": "gm",
+   "tipo": "evento",
+   "nombre": "El atentado de Sarajevo",
+   "desde": "1914-06-28",
+   "lugar": [
+    18.43,
+    43.86
+   ],
+   "certeza": "h",
+   "nota": "Un nacionalista serbobosnio mata en Sarajevo al heredero del trono austrohúngaro, el archiduque Francisco Fernando, junto a su esposa. Por el juego de las alianzas, la crisis arrastra a las grandes potencias europeas. En agosto ya están en guerra: empieza la Primera Guerra Mundial (1914–1918).",
+   "fuentes": [
+    "iwm-causas",
+    "whe-ff"
+   ]
+  },
+  {
+   "id": "armi",
+   "capa": "gm",
+   "tipo": "evento",
+   "nombre": "El armisticio de Compiègne",
+   "desde": "1918-11-11",
+   "lugar": [
+    2.906,
+    49.427
+   ],
+   "certeza": "h",
+   "nota": "En el vagón del mariscal Foch, en el bosque de Compiègne, a unos 70 kilómetros al norte de París, Alemania firma el armisticio a las cinco de la mañana. A las once termina la guerra.",
+   "fuentes": [
+    "iwm-armisticio",
+    "tna-armisticio"
+   ]
+  },
+  {
+   "id": "vers",
+   "capa": "gm",
+   "tipo": "evento",
+   "nombre": "El Tratado de Versalles",
+   "desde": "1919-06-28",
+   "lugar": [
+    2.12,
+    48.805
+   ],
+   "certeza": "h",
+   "nota": "Alemania firma la paz en la Galería de los Espejos, donde se había proclamado el Imperio alemán en 1871. El tratado tiene 440 artículos, entra en vigor el 10 de enero de 1920 y crea la Sociedad de Naciones, impulsada sobre todo por el presidente estadounidense Woodrow Wilson.",
+   "fuentes": [
+    "versalles-1919",
+    "enc1914-versalles"
+   ]
+  },
+  {
+   "id": "pola",
+   "capa": "gm",
+   "tipo": "evento",
+   "nombre": "La invasión de Polonia",
+   "desde": "1939-09-01",
+   "lugar": [
+    21.01,
+    52.23
+   ],
+   "certeza": "h",
+   "nota": "Alemania invade Polonia: empieza la Segunda Guerra Mundial en Europa. El Reino Unido y Francia, que habían garantizado sus fronteras, declaran la guerra a Alemania el 3 de septiembre. La Unión Soviética invade el este del país el 17 de septiembre; la última unidad polaca se rinde el 6 de octubre.",
+   "fuentes": [
+    "ushmm-polonia",
+    "ushmm-guerra-1939"
+   ]
+  },
+  {
+   "id": "pear",
+   "capa": "gm",
+   "tipo": "evento",
+   "nombre": "El ataque a Pearl Harbor",
+   "desde": "1941-12-07",
+   "lugar": [
+    -157.95,
+    21.36
+   ],
+   "certeza": "h",
+   "nota": "Aviones japoneses atacan por sorpresa la base naval de Pearl Harbor, en Hawái. Al día siguiente los Estados Unidos declaran la guerra a Japón y entran en la Segunda Guerra Mundial.",
+   "fuentes": [
+    "nasm-ww2",
+    "nps-ww2"
+   ]
+  },
+  {
+   "id": "wann",
+   "capa": "gm",
+   "tipo": "evento",
+   "nombre": "La conferencia de Wannsee",
+   "desde": "1942-01-20",
+   "lugar": [
+    13.166,
+    52.433
+   ],
+   "certeza": "h",
+   "nota": "Quince altos cargos del Partido nazi y del Gobierno alemán se reúnen en una villa de Wannsee, en las afueras de Berlín, para coordinar lo que llaman la «Solución final de la cuestión judía»: el asesinato de los judíos de Europa. No marca el comienzo del Holocausto (los fusilamientos en masa ya habían empezado en la Unión Soviética ocupada) sino su organización a escala europea.",
+   "fuentes": [
+    "ushmm-wannsee"
+   ]
+  },
+  {
+   "id": "stal",
+   "capa": "gm",
+   "tipo": "periodo",
+   "nombre": "La batalla de Stalingrado",
+   "desde": "1942-07-17",
+   "hasta": "1943-02-02",
+   "lugar": [
+    44.51,
+    48.71
+   ],
+   "certeza": "d",
+   "nota": "Una de las batallas decisivas del frente oriental. El Imperial War Museum la hace empezar el 17 de julio de 1942; otros la fechan desde el 23 de agosto, cuando empieza el asalto a la ciudad. El VI Ejército alemán, rodeado, se rinde a comienzos de febrero de 1943; Alemania pierde en la campaña unos 500.000 hombres, 91.000 de ellos prisioneros.",
+   "fuentes": [
+    "iwm-stalingrado",
+    "wp-stalingrado"
+   ]
+  },
+  {
+   "id": "dday",
+   "capa": "gm",
+   "tipo": "evento",
+   "nombre": "El desembarco de Normandía",
+   "desde": "1944-06-06",
+   "lugar": [
+    -0.85,
+    49.37
+   ],
+   "certeza": "h",
+   "nota": "El Día D, más de 150.000 soldados aliados desembarcan en las playas de Normandía: la mayor invasión por mar de la historia. Menos de un año después Alemania se rinde sin condiciones.",
+   "fuentes": [
+    "loc-vhp",
+    "nasm-ww2"
+   ]
+  },
+  {
+   "id": "ausc",
+   "capa": "gm",
+   "tipo": "evento",
+   "nombre": "La liberación de Auschwitz",
+   "desde": "1945-01-27",
+   "lugar": [
+    19.2,
+    50.03
+   ],
+   "certeza": "h",
+   "nota": "Soldados del Ejército Rojo abren las puertas de Auschwitz y liberan a unos 7.000 prisioneros en Auschwitz, Birkenau y Monowitz.",
+   "fuentes": [
+    "auschwitz-liberacion",
+    "ushmm-auschwitz"
+   ]
+  },
+  {
+   "id": "onu",
+   "capa": "gm",
+   "tipo": "evento",
+   "nombre": "La Carta de las Naciones Unidas",
+   "desde": "1945-06-26",
+   "lugar": [
+    -122.42,
+    37.78
+   ],
+   "certeza": "h",
+   "nota": "Al terminar la conferencia de San Francisco, los representantes de 50 países firman la Carta de las Naciones Unidas. Entra en vigor el 24 de octubre de 1945, cuando la ratifican China, Francia, la Unión Soviética, el Reino Unido, los Estados Unidos y la mayoría de los demás firmantes: nace la ONU.",
+   "fuentes": [
+    "un-carta",
+    "un-historia"
+   ]
+  },
+  {
+   "id": "reim",
+   "capa": "gm",
+   "tipo": "evento",
+   "nombre": "La rendición de Alemania",
+   "desde": "1945-05-07",
+   "lugar": [
+    4.03,
+    49.26
+   ],
+   "certeza": "h",
+   "nota": "En Reims, los Aliados aceptan la rendición sin condiciones de la Alemania nazi. Al día siguiente, el 8 de mayo, el mundo celebra el Día de la Victoria en Europa.",
+   "fuentes": [
+    "nps-ww2"
+   ]
+  },
+  {
+   "id": "hiro",
+   "capa": "gm",
+   "tipo": "evento",
+   "nombre": "La bomba atómica de Hiroshima",
+   "desde": "1945-08-06",
+   "lugar": [
+    132.455,
+    34.395
+   ],
+   "certeza": "h",
+   "nota": "Hacia las 8.15 de la mañana, el bombardero estadounidense Enola Gay lanza sobre Hiroshima la bomba «Little Boy»: es la primera vez que se usa un arma atómica en una guerra.",
+   "fuentes": [
+    "nara-atomica",
+    "iwm-atomica"
+   ]
+  },
+  {
+   "id": "naga",
+   "capa": "gm",
+   "tipo": "evento",
+   "nombre": "La bomba atómica de Nagasaki",
+   "desde": "1945-08-09",
+   "lugar": [
+    129.86,
+    32.77
+   ],
+   "certeza": "h",
+   "nota": "Tres días después de Hiroshima, poco después de las once de la mañana, la bomba «Fat Man» estalla sobre Nagasaki. Mueren entre 35.000 y 40.000 personas más. Es, hasta hoy, el último uso de un arma atómica en una guerra.",
+   "fuentes": [
+    "nara-atomica",
+    "iwm-atomica"
+   ]
+  },
+  {
+   "id": "japo",
+   "capa": "gm",
+   "tipo": "evento",
+   "nombre": "La rendición de Japón",
+   "desde": "1945-09-02",
+   "lugar": [
+    139.75,
+    35.35
+   ],
+   "certeza": "h",
+   "nota": "A bordo del acorazado estadounidense Missouri, en la bahía de Tokio, Japón firma la rendición: termina la guerra del Pacífico y, con ella, la Segunda Guerra Mundial.",
+   "fuentes": [
+    "nps-pacifico",
+    "nasm-ww2"
+   ]
+  }
+ ],
+ "eras": [
+  {
+   "desde": 1760,
+   "hasta": 1914,
+   "nombre": "Modernidad"
+  },
+  {
+   "desde": 1914,
+   "hasta": 1945,
+   "nombre": "Guerras mundiales"
+  },
+  {
+   "desde": 1945,
+   "hasta": 1991,
+   "nombre": "Guerra Fría"
+  },
+  {
+   "desde": 1991,
+   "hasta": 2026,
+   "nombre": "Actualidad"
   }
  ]
 }

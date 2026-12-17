@@ -1,6 +1,6 @@
 # El mundo moderno: plan del capítulo (serie 0.9)
 
-Versión 0.9.0 · 16 de diciembre de 2026
+Versión 0.9.1 · 16 de diciembre de 2026
 
 ## Por qué un capítulo propio
 
@@ -19,10 +19,20 @@ Desde la Revolución industrial los acontecimientos se multiplican (revoluciones
 | Lote | Versión | Capas |
 |---|---|---|
 | 1 | 0.9.0 | Revolución industrial; Revoluciones e independencias; Napoleón; Colonias y descolonización (el Congo) |
-| 2 | pendiente | Guerras mundiales: la Primera y la Segunda Guerra Mundial, el Holocausto, Hiroshima y Nagasaki, la fundación de la ONU |
-| 3 | pendiente | Ciencia y técnica |
-| 4 | pendiente | Economía: bolsas de valores, crisis y recesiones (1873, 1929, 1973, 2008), patrón oro y Bretton Woods |
-| más adelante | pendiente | La creación del Estado de Israel y otras guerras; las religiones en la época moderna; el resto de los imperios coloniales y las independencias |
+| 2 | 0.9.1 | Guerras mundiales: la Primera y la Segunda Guerra Mundial, el Holocausto, Hiroshima y Nagasaki, la fundación de la ONU |
+| 3 | pendiente | Guerra Fría, hasta la caída del muro de Berlín y la perestroika; la creación del Estado de Israel y otras guerras |
+| 4 | pendiente | Ciencia y técnica |
+| 5 | pendiente | Economía: bolsas de valores, crisis y recesiones (1873, 1929, 1973, 2008), patrón oro y Bretton Woods |
+| más adelante | pendiente | La actualidad; las religiones en la época moderna; el resto de los imperios coloniales y de las independencias; los orígenes medievales de fenómenos contemporáneos |
+
+## Etapas de la línea del tiempo (0.9.1)
+
+Periodización del proyecto, a petición del autor (en lugar de una etiqueta de «imperialismo»): Modernidad (1760–1914), Guerras mundiales (1914–1945), Guerra Fría (1945–1991, hasta la caída del muro de Berlín y la disolución de la Unión Soviética) y Actualidad (desde 1991). Están en `eras` de `datos/moderno/mundo.json`.
+
+## Después de la serie 0.9 (ideas para la 1.0)
+
+- La historia de las matemáticas, de Grecia a las redes neuronales.
+- El dinero, como capítulo o tema transversal: de los pagos con sal a las criptomonedas, con la criptografía, la computación, las cadenas de bloques, los contratos inteligentes, las DAO, las tecnologías de la información y la criptografía cuántica.
 
 ## Reglas
 

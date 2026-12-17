@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## v0.9.1 · 2026-12-16 · Las guerras mundiales y las etapas del mundo moderno
+
+- Capa nueva «Guerras mundiales» en «El mundo moderno», con 14 hechos y 21 fuentes públicas (Imperial War Museums, el Museo del Holocausto de los Estados Unidos, el Memorial de Auschwitz, las Naciones Unidas, los Archivos Nacionales de los Estados Unidos y del Reino Unido, el Smithsonian, el National Park Service, entre otras): Sarajevo (28 de junio de 1914), el armisticio de Compiègne, el Tratado de Versalles, la invasión de Polonia, Pearl Harbor, la conferencia de Wannsee, Stalingrado (con la fecha de inicio discutida), el desembarco de Normandía, la liberación de Auschwitz, la rendición de Alemania en Reims, la Carta de las Naciones Unidas, Hiroshima, Nagasaki y la rendición de Japón.
+- Etapas de la línea del tiempo, periodización del proyecto: Modernidad (1760–1914), Guerras mundiales (1914–1945), Guerra Fría (1945–1991) y Actualidad. El mapa muestra la etapa bajo el año y una franja con las cuatro sobre la línea del tiempo. Nada en el sitio usa ya «imperialismo» como nombre de etapa.
+- Hoja de ruta: la Guerra Fría hasta la caída del muro de Berlín y la perestroika como próximo lote; los orígenes medievales de fenómenos contemporáneos; y dos ideas para la 1.0, la historia de las matemáticas (de Grecia a las redes neuronales) y el dinero (de los pagos con sal a las criptomonedas). README y plan del capítulo al día.
+
 ## v0.9.0 · 2026-12-16 · Capítulo nuevo: «El mundo moderno», de la máquina de vapor a hoy
 
 - Capítulo nuevo en la portada (sección `#moderno`, justo después de «El mundo en el tiempo»), con su propio mapa por capas, de 1760 a 2026: línea del tiempo, «Reproducir», «Anterior» y «Siguiente», capas que se encienden y se apagan, encuadres (Mundo, Europa, América, África) y enlace a cada vista (`#moderno?a=AÑO&c=capas&s=id`). Los hechos puntuales se marcan su año y quedan atenuados cinco más; periodos, territorios y recorridos se dibujan mientras duran.
