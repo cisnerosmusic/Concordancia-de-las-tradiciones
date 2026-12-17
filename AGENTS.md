@@ -10,7 +10,7 @@ El **Atlas Comparado de las Culturas** (https://concordancia.ernestocisneros.art
 
 1. **No inventes.** Ni referencias, ni capítulos o versículos, ni ediciones, ni páginas, ni fechas, ni autores. Si no puedes localizar una fuente, dilo; no la completes de memoria.
 2. **Si no hay conexión, no la hay.** No fabriques relaciones entre tradiciones para completar una tabla. Un paralelo no es una influencia: para hablar de influencia hacen falta cronología compatible, una vía de contacto plausible y coincidencias de detalle.
-3. **No rellenes lagunas en silencio.** Si un texto o una traducción tiene huecos, se marcan. Los corchetes `[ ]` son solo para restituciones del editor; las notas del proyecto van como «(Nota del proyecto: …)».
+3. **No rellenes lagunas en silencio.** Si un texto o una traducción tiene huecos, se marcan. Los corchetes `[ ]` son solo para restituciones del editor; las notas del proyecto van como «(Nota del proyecto: …)». En la tabla de países (`datos/moderno/paises-es.json`), cada nota lleva además su tipo en la lista «avisos» del país, en el mismo orden (`errata`, `posterior` o `aclaracion`); `scripts/moderno/paises.py` se detiene si no cuadran, y la página «Erratas y hechos que la fuente no recoge» se genera a partir de ellos.
 4. **No declares verificado lo que no lo está.** Que otro sistema de IA esté de acuerdo no es una verificación. «Verificado» exige el cotejo con fuentes secundarias fiables y, cuando se indica, con una edición.
 5. **Distingue siempre** texto, consenso académico, hipótesis e inferencia del proyecto. Donde hay debate, se dice.
 6. **Respeta las licencias.** Consulta `LICENCIAS.md` antes de copiar, mover o reutilizar textos de terceros. Algunos son solo de uso no comercial. No relicencies material de terceros.

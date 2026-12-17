@@ -20,7 +20,19 @@ MAPA = {'cf': ['Congo'], 'cg': ['Zaire', 'Democratic Republic of the Congo'], 't
         'ks': ['Korea, Republic of'], 'iv': ['Ivory Coast'], 'ga': ['Gambia, The'], 'wz': ['Swaziland'], 'mk': ['Macedonia'], 'bf': ['Bahamas'], 'td': ['Trinidad'],
         'ez': ['Czech Republic'], 'uk': ['United Kingdom', 'UK', 'United Kingdom of Great Britain and Ireland'], 'us': ['United States', 'USA', 'United States of America'],
         'rs': ['Russia', 'Russian Federation'], 'bm': ['Burma', 'Myanmar'], 'vm': ['Vietnam', 'Viet Nam'], 'la': ['Laos'], 'bx': ['Brunei']}
-ES = json.load(open(os.path.join(RAIZ, 'datos', 'moderno', 'paises-es.json'), encoding='utf-8'))['paises']
+_ESD = json.load(open(os.path.join(RAIZ, 'datos', 'moderno', 'paises-es.json'), encoding='utf-8'))
+ES, AVT = _ESD['paises'], _ESD.get('avisos', {})
+CAMPO = {'capital': 'Capital', 'idiomas': 'Idiomas', 'religiones': 'Religiones', 'simbolos': 'Símbolos nacionales', 'colores': 'Colores nacionales',
+         'himno_titulo': 'Himno', 'himno_historia': 'Himno', 'patrimonio': 'Patrimonio Mundial', 'bandera': 'Bandera', 'historia': 'Historia'}
+NOTA = re.compile(r'\(Nota del proyecto: ((?:[^()]|\([^()]*\))*)\)')
+
+def avisos(i, t):
+    # las notas del proyecto de cada país, con su tipo (errata de la fuente, hecho posterior que no recoge, aclaración)
+    n = [(k, m.group(1).strip()) for k, v in t.items() if isinstance(v, str) for m in NOTA.finditer(v)]
+    tipos = AVT.get(i, [])
+    if len(n) != len(tipos): sys.exit('paises-es.json: %s tiene %d notas del proyecto y %d tipos en «avisos»' % (i, len(n), len(tipos)))
+    if any(x not in ('errata', 'posterior', 'aclaracion') for x in tipos): sys.exit('paises-es.json: tipo de aviso desconocido en %s' % i)
+    return [{'campo': CAMPO[k], 'tipo': y, 'texto': v[:1].upper() + v[1:].rstrip('.') + '.'} for (k, v), y in zip(n, tipos)]
 
 def poblacion(t):
     # «49,474,805 (2025 est.)» → «49.474.805 (est. 2025)»
@@ -37,6 +49,8 @@ def traducir(x):
     x['traducido'] = ['idiomas', 'religiones', 'rasgos']
     for k in ('historia', 'bandera'):
         if k in t: x[k] = t[k]; x['traducido'].append(k)
+    av = avisos(x['id'], t)
+    if av: x['avisos'] = av
 
 INDE = {x['id'][3:]: x for x in json.load(open(os.path.join(RAIZ, 'datos', 'moderno', 'independencias.json'), encoding='utf-8'))['elementos']}
 
@@ -78,7 +92,7 @@ def main(src):
         if ie: x['independencia'] = {'id': ie['id'], 'desde': ie['desde'], 'nombre': ie['nombre'], 'propia': ie['nombre'].startswith('Independencia')}
         out.append(x)
     out.sort(key=lambda x: x['nombre'])
-    D = {'nota': 'Países soberanos (y algunos Estados en libre asociación) con datos del CIA World Factbook, en su copia abierta factbook.json (CC0; los textos del Factbook son de dominio público). Idiomas, religiones, símbolos, colores, himno y número de sitios del Patrimonio Mundial van traducidos al español por el proyecto (datos/moderno/paises-es.json); los autores del himno y los nombres de los sitios del Patrimonio, tal como los da la fuente. La bandera y la síntesis histórica también están traducidas (el campo «traducido» dice qué campos lo están). La síntesis histórica es la del Factbook, publicación del gobierno de los Estados Unidos: sus juicios son los de la fuente. Generado por scripts/moderno/paises.py; no se edita a mano.',
+    D = {'nota': 'Países soberanos (y algunos Estados en libre asociación) con datos del CIA World Factbook, en su copia abierta factbook.json (CC0; los textos del Factbook son de dominio público). Idiomas, religiones, símbolos, colores, himno y número de sitios del Patrimonio Mundial van traducidos al español por el proyecto (datos/moderno/paises-es.json); los autores del himno y los nombres de los sitios del Patrimonio, tal como los da la fuente. La bandera y la síntesis histórica también están traducidas (el campo «traducido» dice qué campos lo están). El campo «avisos» reúne las notas del proyecto de cada país: erratas de la fuente, hechos posteriores que no recoge y aclaraciones. La síntesis histórica es la del Factbook, publicación del gobierno de los Estados Unidos: sus juicios son los de la fuente. Generado por scripts/moderno/paises.py; no se edita a mano.',
          'fuente': {'commit': commit[0] if commit else '', 'fecha_commit': commit[1] if len(commit) > 1 else ''}, 'paises': out}
     open(os.path.join(RAIZ, 'datos', 'moderno', 'paises.json'), 'w', encoding='utf-8').write(json.dumps(D, ensure_ascii=False, indent=1) + '\n')
     print('países: %d (%d con independencia o fecha nacional enlazada)' % (len(out), sum(1 for x in out if 'independencia' in x)))

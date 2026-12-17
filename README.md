@@ -2,7 +2,7 @@
 
 *Un estudio histórico de las semejanzas, diferencias y conexiones entre las tradiciones humanas*
 
-**Versión 0.9.17 · borrador en verificación · 17 de diciembre de 2026**
+**Versión 0.9.18 · borrador en verificación · 17 de diciembre de 2026**
 
 Consulta en línea: **https://concordancia.ernestocisneros.art**
 
@@ -52,6 +52,7 @@ El detalle de cada versión está en [CHANGELOG.md](CHANGELOG.md) y la hoja de r
   - la tabla comparativa de 56 lenguas y un ensayo de divulgación para redes sociales.
 - 0.9.0, «El mundo moderno» (primer lote): el capítulo con su mapa por capas de 1760 a hoy, su página de consulta y sus datos; las capas de la Revolución industrial, las revoluciones e independencias, Napoleón y el Congo. El mapa general vuelve a terminar en 1850.
 - 0.9.1: la capa de las guerras mundiales (de Sarajevo a la rendición de Japón, con el Holocausto, Hiroshima y Nagasaki y la Carta de las Naciones Unidas) y las cuatro etapas de la línea del tiempo.
+- 0.9.18: la página «Erratas y hechos que la fuente no recoge» (las 55 notas del proyecto sobre la tabla de países, clasificadas) y el aviso general del atlas en «Acerca».
 - 0.9.17: la síntesis histórica y la descripción de la bandera de los 33 países de África central, oriental y austral, en español; la tabla de países queda entera en español.
 - 0.9.16: la síntesis histórica y la descripción de la bandera de los 21 países de África del norte y del oeste, en español.
 - 0.9.15: la síntesis histórica y la descripción de la bandera de los 32 países de Asia oriental y Oceanía, en español.
@@ -164,4 +165,4 @@ Las correcciones son bienvenidas, sobre todo de especialistas. Abre un *issue* i
 
 El material de terceros conserva su licencia; no todo admite uso comercial. El detalle, carpeta por carpeta, está en [LICENCIAS.md](LICENCIAS.md) y en `datos/licencias.json`, que genera `scripts/datos/exportar.py`.
 
-Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 0.9.17 (borrador), 2026. https://concordancia.ernestocisneros.art
+Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 0.9.18 (borrador), 2026. https://concordancia.ernestocisneros.art

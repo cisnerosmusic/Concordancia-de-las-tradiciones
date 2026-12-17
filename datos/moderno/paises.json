@@ -1,5 +1,5 @@
 {
- "nota": "Países soberanos (y algunos Estados en libre asociación) con datos del CIA World Factbook, en su copia abierta factbook.json (CC0; los textos del Factbook son de dominio público). Idiomas, religiones, símbolos, colores, himno y número de sitios del Patrimonio Mundial van traducidos al español por el proyecto (datos/moderno/paises-es.json); los autores del himno y los nombres de los sitios del Patrimonio, tal como los da la fuente. La bandera y la síntesis histórica también están traducidas (el campo «traducido» dice qué campos lo están). La síntesis histórica es la del Factbook, publicación del gobierno de los Estados Unidos: sus juicios son los de la fuente. Generado por scripts/moderno/paises.py; no se edita a mano.",
+ "nota": "Países soberanos (y algunos Estados en libre asociación) con datos del CIA World Factbook, en su copia abierta factbook.json (CC0; los textos del Factbook son de dominio público). Idiomas, religiones, símbolos, colores, himno y número de sitios del Patrimonio Mundial van traducidos al español por el proyecto (datos/moderno/paises-es.json); los autores del himno y los nombres de los sitios del Patrimonio, tal como los da la fuente. La bandera y la síntesis histórica también están traducidas (el campo «traducido» dice qué campos lo están). El campo «avisos» reúne las notas del proyecto de cada país: erratas de la fuente, hechos posteriores que no recoge y aclaraciones. La síntesis histórica es la del Factbook, publicación del gobierno de los Estados Unidos: sus juicios son los de la fuente. Generado por scripts/moderno/paises.py; no se edita a mano.",
  "fuente": {
   "commit": "144d6977b2b01ac1cbd220de754c0a005616760b",
   "fecha_commit": "2026-09-11"
@@ -289,7 +289,7 @@
     "historia": "música adoptada en 1947, letra adoptada en 1984"
    },
    "patrimonio": {
-    "total": "7 (7 culturales, 1 natural) (Nota del proyecto: así en la fuente; las cifras no cuadran.)",
+    "total": "7 (7 culturales, 1 natural) (Nota del proyecto: así en la fuente; 7 culturales y 1 natural suman 8, no 7.)",
     "sitios": "Hegra Archaeological Site (al-Hijr / Madā ͐ in Ṣāliḥ) (c); At-Turaif District in ad-Dir'iyah (c); Historic Jeddah, the Gate to Makkah (c); Rock Art in the Hail Region of Saudi Arabia (c); Al-Ahsa Oasis, an Evolving Cultural Landscape (c); Ḥimā Cultural Area (c); ‘Uruq Bani Ma’arid (n);The Cultural Landscape of Al-Faw Archaeological Area (c)"
    },
    "traducido": [
@@ -298,6 +298,13 @@
     "rasgos",
     "historia",
     "bandera"
+   ],
+   "avisos": [
+    {
+     "campo": "Patrimonio Mundial",
+     "tipo": "errata",
+     "texto": "Así en la fuente; 7 culturales y 1 natural suman 8, no 7."
+    }
    ],
    "independencia": {
     "id": "in-sa",
@@ -342,6 +349,13 @@
     "rasgos",
     "historia",
     "bandera"
+   ],
+   "avisos": [
+    {
+     "campo": "Historia",
+     "tipo": "posterior",
+     "texto": "La fuente no recoge la reelección de Tebboune en septiembre de 2024."
+    }
    ],
    "independencia": {
     "id": "in-ag",
@@ -474,6 +488,13 @@
     "rasgos",
     "historia",
     "bandera"
+   ],
+   "avisos": [
+    {
+     "campo": "Historia",
+     "tipo": "errata",
+     "texto": "La fuente atribuye ese desembarco de 1606 a navegantes «dirigidos por Abel Tasman», que no llegó a la zona hasta 1642."
+    }
    ],
    "independencia": {
     "id": "in-as",
@@ -648,6 +669,13 @@
     "rasgos",
     "historia",
     "bandera"
+   ],
+   "avisos": [
+    {
+     "campo": "Historia",
+     "tipo": "posterior",
+     "texto": "La fuente no recoge la caída de Sheikh Hasina en agosto de 2024."
+    }
    ],
    "independencia": {
     "id": "in-bg",
@@ -1043,6 +1071,13 @@
     "historia",
     "bandera"
    ],
+   "avisos": [
+    {
+     "campo": "Historia",
+     "tipo": "posterior",
+     "texto": "En las elecciones de octubre de 2024 el Partido Democrático de Botsuana perdió el poder por primera vez y Duma Boko llegó a la presidencia."
+    }
+   ],
    "independencia": {
     "id": "in-bc",
     "desde": "1966-09-30",
@@ -1214,6 +1249,18 @@
     "rasgos",
     "historia",
     "bandera"
+   ],
+   "avisos": [
+    {
+     "campo": "Historia",
+     "tipo": "posterior",
+     "texto": "En mayo de 2024 la transición se prorrogó cinco años."
+    },
+    {
+     "campo": "Historia",
+     "tipo": "errata",
+     "texto": "La fuente habla de protectorado; el territorio fue colonia francesa, el Alto Volta."
+    }
    ],
    "independencia": {
     "id": "in-uv",
@@ -1473,6 +1520,13 @@
     "historia",
     "bandera"
    ],
+   "avisos": [
+    {
+     "campo": "Historia",
+     "tipo": "posterior",
+     "texto": "Biya obtuvo un octavo mandato en las presidenciales de octubre de 2025."
+    }
+   ],
    "independencia": {
     "id": "in-cm",
     "desde": "1960-01-01",
@@ -1603,6 +1657,13 @@
     "rasgos",
     "historia",
     "bandera"
+   ],
+   "avisos": [
+    {
+     "campo": "Historia",
+     "tipo": "posterior",
+     "texto": "Mahamat Déby fue elegido presidente en mayo de 2024."
+    }
    ],
    "independencia": {
     "id": "in-cd",
@@ -2133,6 +2194,13 @@
     "historia",
     "bandera"
    ],
+   "avisos": [
+    {
+     "campo": "Historia",
+     "tipo": "posterior",
+     "texto": "La fuente no recoge las presidenciales de octubre de 2025, en las que Ouattara obtuvo un cuarto mandato."
+    }
+   ],
    "independencia": {
     "id": "in-iv",
     "desde": "1960-08-07",
@@ -2394,6 +2462,13 @@
     "historia",
     "bandera"
    ],
+   "avisos": [
+    {
+     "campo": "Historia",
+     "tipo": "errata",
+     "texto": "La reconquista persa suele fecharse en el 343 a. C."
+    }
+   ],
    "independencia": {
     "id": "in-eg",
     "desde": "1922-02-28",
@@ -2524,6 +2599,13 @@
     "rasgos",
     "historia",
     "bandera"
+   ],
+   "avisos": [
+    {
+     "campo": "Historia",
+     "tipo": "errata",
+     "texto": "La fuente dice que «ganó la independencia» en 1941; lo que acabó ese año fue el dominio italiano, sustituido por la administración británica."
+    }
    ],
    "independencia": {
     "id": "in-er",
@@ -3021,7 +3103,7 @@
    "religiones": "protestante 46,4 % (Iglesia del Despertar 37 %, otras protestantes 9,4 %), católica romana 29,8 %, otras cristianas 4 %, musulmana 10,8 %, tradicional o animista 1,1 %, otras 0,9 %, ninguna 7 % (est. 2019-21)",
    "poblacion": "2.513.738 (est. 2025)",
    "bandera": "Descripción: tres franjas horizontales iguales, verde (arriba), amarilla y azul. Significado: el verde representa los bosques y los recursos naturales del país; el dorado, el ecuador y el sol; el azul, el mar.",
-   "historia": "Gabón, país poco poblado conocido por sus densas selvas y sus vastas reservas de petróleo, es uno de los países más prósperos y estables de África central. Están representados unos 40 grupos étnicos, el mayor de los cuales es el fang, que ocupa el tercio norte de Gabón y se extiende hacia el norte por Guinea Ecuatorial y Camerún. Desde hacia comienzos del siglo XIV surgieron en el actual Gabón y sus alrededores diversos reinos, entre ellos los de Loango y Orungu. Como la mayoría de las primeras lenguas bantúes de esos reinos no tenía forma escrita, buena parte de la historia antigua de Gabón se ha perdido. Los comerciantes portugueses que llegaron a mediados del siglo XV dieron a la zona el nombre de Gabón. Las redes comerciales indígenas empezaron entonces a tratar con los comerciantes europeos e intercambiar bienes como marfil y madera. Durante un siglo, desde la década de 1760, el comercio se centró sobre todo en personas esclavizadas. Aunque muchos grupos de Gabón participaron en la trata, los fang fueron una excepción notable. Cuando la trata decayó a finales del siglo XIX, Francia colonizó el país y dirigió una extracción generalizada de sus recursos. La retórica anticolonial de las élites instruidas gabonesas creció mucho a comienzos del siglo XX, pero no llegó a producirse una rebelión generalizada. La descolonización francesa tras la Segunda Guerra Mundial llevó a la independencia del país en 1960. Antes de cumplirse un año de la independencia, el gobierno pasó de un sistema parlamentario a uno presidencial y Léon M'Ba ganó las primeras presidenciales en 1961. El Hadj Omar Bongo Ondimba, vicepresidente de M'Ba, asumió la presidencia a su muerte en 1967. Bongo dominó la escena política durante cuatro décadas (1967-2009). En 1968 declaró Gabón Estado de partido único y creó el Partido Democrático Gabonés (PDG), aún dominante. A comienzos de los noventa reintrodujo el multipartidismo con una nueva constitución en respuesta a la creciente oposición. Fue reelegido por amplios márgenes en 1995, 1998, 2002 y 2005 frente a una oposición dividida y entre denuncias de fraude. Tras su muerte en 2009, unas nuevas elecciones llevaron al poder a su hijo, Ali Bongo Ondimba, reelegido en 2016. Ganó un tercer mandato en las elecciones de agosto de 2023, pero fue derrocado días después por un golpe militar. El general Brice Oligui Nguema encabezó un grupo militar llamado Comité para la Transición y la Restauración de las Instituciones, que detuvo a Bongo, anuló los resultados electorales y disolvió las instituciones del Estado. En septiembre de 2023 Oligui juró como presidente de transición de Gabón. (Nota del proyecto: la fuente da 1995 entre los años de reelección de Omar Bongo, cuando las presidenciales fueron en 1993; Oligui fue elegido presidente en abril de 2025.)",
+   "historia": "Gabón, país poco poblado conocido por sus densas selvas y sus vastas reservas de petróleo, es uno de los países más prósperos y estables de África central. Están representados unos 40 grupos étnicos, el mayor de los cuales es el fang, que ocupa el tercio norte de Gabón y se extiende hacia el norte por Guinea Ecuatorial y Camerún. Desde hacia comienzos del siglo XIV surgieron en el actual Gabón y sus alrededores diversos reinos, entre ellos los de Loango y Orungu. Como la mayoría de las primeras lenguas bantúes de esos reinos no tenía forma escrita, buena parte de la historia antigua de Gabón se ha perdido. Los comerciantes portugueses que llegaron a mediados del siglo XV dieron a la zona el nombre de Gabón. Las redes comerciales indígenas empezaron entonces a tratar con los comerciantes europeos e intercambiar bienes como marfil y madera. Durante un siglo, desde la década de 1760, el comercio se centró sobre todo en personas esclavizadas. Aunque muchos grupos de Gabón participaron en la trata, los fang fueron una excepción notable. Cuando la trata decayó a finales del siglo XIX, Francia colonizó el país y dirigió una extracción generalizada de sus recursos. La retórica anticolonial de las élites instruidas gabonesas creció mucho a comienzos del siglo XX, pero no llegó a producirse una rebelión generalizada. La descolonización francesa tras la Segunda Guerra Mundial llevó a la independencia del país en 1960. Antes de cumplirse un año de la independencia, el gobierno pasó de un sistema parlamentario a uno presidencial y Léon M'Ba ganó las primeras presidenciales en 1961. El Hadj Omar Bongo Ondimba, vicepresidente de M'Ba, asumió la presidencia a su muerte en 1967. Bongo dominó la escena política durante cuatro décadas (1967-2009). En 1968 declaró Gabón Estado de partido único y creó el Partido Democrático Gabonés (PDG), aún dominante. A comienzos de los noventa reintrodujo el multipartidismo con una nueva constitución en respuesta a la creciente oposición. Fue reelegido por amplios márgenes en 1995, 1998, 2002 y 2005 frente a una oposición dividida y entre denuncias de fraude. Tras su muerte en 2009, unas nuevas elecciones llevaron al poder a su hijo, Ali Bongo Ondimba, reelegido en 2016. Ganó un tercer mandato en las elecciones de agosto de 2023, pero fue derrocado días después por un golpe militar. El general Brice Oligui Nguema encabezó un grupo militar llamado Comité para la Transición y la Restauración de las Instituciones, que detuvo a Bongo, anuló los resultados electorales y disolvió las instituciones del Estado. En septiembre de 2023 Oligui juró como presidente de transición de Gabón. (Nota del proyecto: la fuente da 1995 entre los años de reelección de Omar Bongo, cuando las presidenciales fueron en 1993.) (Nota del proyecto: Oligui fue elegido presidente en abril de 2025.)",
    "simbolos": "pantera negra",
    "colores": "verde, amarillo, azul",
    "himno": {
@@ -3039,6 +3121,18 @@
     "rasgos",
     "historia",
     "bandera"
+   ],
+   "avisos": [
+    {
+     "campo": "Historia",
+     "tipo": "errata",
+     "texto": "La fuente da 1995 entre los años de reelección de Omar Bongo, cuando las presidenciales fueron en 1993."
+    },
+    {
+     "campo": "Historia",
+     "tipo": "posterior",
+     "texto": "Oligui fue elegido presidente en abril de 2025."
+    }
    ],
    "independencia": {
     "id": "in-gb",
@@ -3171,6 +3265,13 @@
     "rasgos",
     "historia",
     "bandera"
+   ],
+   "avisos": [
+    {
+     "campo": "Historia",
+     "tipo": "posterior",
+     "texto": "La fuente no recoge las presidenciales de diciembre de 2024, que devolvieron la presidencia a Mahama."
+    }
    ],
    "independencia": {
     "id": "in-gh",
@@ -3343,6 +3444,13 @@
     "rasgos",
     "historia",
     "bandera"
+   ],
+   "avisos": [
+    {
+     "campo": "Historia",
+     "tipo": "errata",
+     "texto": "La fuente traduce el CNRD como «Comité Nacional para la Reconciliación y el Desarrollo»; su nombre oficial francés es Comité national du rassemblement pour le développement."
+    }
    ],
    "independencia": {
     "id": "in-gv",
@@ -4034,6 +4142,13 @@
     "historia",
     "bandera"
    ],
+   "avisos": [
+    {
+     "campo": "Historia",
+     "tipo": "aclaracion",
+     "texto": "Es la síntesis del Factbook, con sus juicios; sobre la guerra de Gaza véase la capa «Actualidad» del mapa."
+    }
+   ],
    "independencia": {
     "id": "in-is",
     "desde": "1948-05-14",
@@ -4557,6 +4672,13 @@
     "historia",
     "bandera"
    ],
+   "avisos": [
+    {
+     "campo": "Historia",
+     "tipo": "errata",
+     "texto": "La fuente escribe «Moseketsi»; el nombre es Moeketsi."
+    }
+   ],
    "independencia": {
     "id": "in-lt",
     "desde": "1966-10-04",
@@ -4667,7 +4789,7 @@
    "religiones": "musulmana (oficial; prácticamente toda suní) 96,6 %, cristiana 2,7 %, budista <1 %, hindú <1 %, judía <1 %, religión popular <1 %, otras <1 %, sin afiliación <1 % (est. 2020)",
    "poblacion": "7.361.263 (est. 2024)",
    "bandera": "Descripción: tres franjas horizontales, roja (arriba), negra (de doble ancho) y verde, con una media luna y una estrella blancas en el centro de la franja negra. Significado: los colores representan las tres grandes regiones del país: el rojo, el Fezán; el negro, la Cirenaica; el verde, la Tripolitania; la media luna y la estrella representan el islam. Historia: el Consejo Nacional de Transición recuperó en 2011 este diseño del antiguo Reino de Libia (1951-1969) para sustituir la bandera toda verde del régimen de Gadafi.",
-   "historia": "Los bereberes habitan el centro del norte de África desde la Antigüedad, pero fenicios, griegos, cartagineses, persas, egipcios, romanos y vándalos se asentaron en la región y la gobernaron. En el siglo VII se extendió el islam. A mediados del siglo XVI empezó el dominio otomano; los italianos sustituyeron a los turcos en la zona de Trípoli en 1911 y la conservaron hasta 1943, cuando fueron derrotados en la Segunda Guerra Mundial. Libia pasó entonces a administración de la ONU y se independizó en 1951. El coronel Muamar el Gadafi tomó el poder con un golpe militar en 1969 y empezó a defender un sistema político que combinaba socialismo e islam. En los setenta usó los ingresos del petróleo para promover su ideología fuera de Libia y apoyó actividades subversivas y terroristas, entre ellas el derribo de dos aviones de pasajeros (uno sobre Escocia y otro en el norte de África) y un atentado con bomba en una discoteca de Berlín. Las sanciones de la ONU de 1992 aislaron política y económicamente a Gadafi; se levantaron en 2003, cuando Libia aceptó la responsabilidad de los atentados y acordó indemnizar a los demandantes. Gadafi aceptó además poner fin al programa libio de armas de destrucción masiva e hizo grandes avances en la normalización de relaciones con los países occidentales. Los disturbios que empezaron en 2010 en varios países de Oriente Próximo y el norte de África estallaron en las ciudades libias en 2011. La brutal represión de Gadafi contra los manifestantes provocó una guerra civil de ocho meses en la que surgió un Consejo Nacional de Transición (CNT), la ONU autorizó una intervención aérea y naval de la comunidad internacional y cayó el régimen de Gadafi. En 2012 el CNT entregó el poder a un parlamento elegido, el Congreso General Nacional, sustituido dos años después por la Cámara de Representantes. En 2015 la ONU medió el Acuerdo Político Libio entre una amplia gama de partidos y grupos sociales, que estableció un órgano ejecutivo interino. Sin embargo, los sectores intransigentes siguieron oponiéndose a su aplicación y la obstaculizaron, lo que dejó a Libia con gobiernos rivales en el este y el oeste. En 2018 la comunidad internacional apoyó un plan reajustado que buscaba romper el bloqueo político con una Conferencia Nacional en 2019. Esos planes descarrilaron cuando el autodenominado Ejército Nacional Libio (ENL), con base en el este, lanzó una ofensiva para tomar Trípoli. La ofensiva se hundió en 2020 y un alto el fuego posterior patrocinado por la ONU ayudó a formalizar la pausa en los combates entre los bandos rivales. En 2021 el Foro de Diálogo Político Libio, facilitado por la ONU, eligió un nuevo primer ministro para un gobierno interino (el Gobierno de Unidad Nacional, GUN) y un nuevo consejo presidencial encargados de preparar elecciones y unificar las instituciones del Estado. La Cámara de Representantes aprobó ese mismo año el GUN y su gabinete, lo que dio a Libia su primer gobierno unificado desde 2014, pero después aplazó sin fecha las elecciones presidenciales previstas. En 2022 la Cámara votó sustituir al primer ministro interino del GUN, Abdul Hamid Dbeiba, por otro gobierno encabezado por Fathi Bashagha. Las acusaciones del GUN de que la votación era ilegítima permitieron a Dbeiba seguir en el cargo y frenar los intentos de Bashagha de instalar su gobierno en Trípoli. En 2023 la Cámara votó sustituir a Bashagha por Osama Hamad. El representante especial del secretario general de la ONU para Libia, Abdoulaye Bathily, dirige los esfuerzos internacionales para convencer a los principales actores políticos libios de resolver las cuestiones de fondo que impiden las elecciones. (Nota del proyecto: la fuente escribe «Osma» por Osama y «Security-General» por secretario general; Bathily dimitió en abril de 2024, lo que la fuente no recoge.)",
+   "historia": "Los bereberes habitan el centro del norte de África desde la Antigüedad, pero fenicios, griegos, cartagineses, persas, egipcios, romanos y vándalos se asentaron en la región y la gobernaron. En el siglo VII se extendió el islam. A mediados del siglo XVI empezó el dominio otomano; los italianos sustituyeron a los turcos en la zona de Trípoli en 1911 y la conservaron hasta 1943, cuando fueron derrotados en la Segunda Guerra Mundial. Libia pasó entonces a administración de la ONU y se independizó en 1951. El coronel Muamar el Gadafi tomó el poder con un golpe militar en 1969 y empezó a defender un sistema político que combinaba socialismo e islam. En los setenta usó los ingresos del petróleo para promover su ideología fuera de Libia y apoyó actividades subversivas y terroristas, entre ellas el derribo de dos aviones de pasajeros (uno sobre Escocia y otro en el norte de África) y un atentado con bomba en una discoteca de Berlín. Las sanciones de la ONU de 1992 aislaron política y económicamente a Gadafi; se levantaron en 2003, cuando Libia aceptó la responsabilidad de los atentados y acordó indemnizar a los demandantes. Gadafi aceptó además poner fin al programa libio de armas de destrucción masiva e hizo grandes avances en la normalización de relaciones con los países occidentales. Los disturbios que empezaron en 2010 en varios países de Oriente Próximo y el norte de África estallaron en las ciudades libias en 2011. La brutal represión de Gadafi contra los manifestantes provocó una guerra civil de ocho meses en la que surgió un Consejo Nacional de Transición (CNT), la ONU autorizó una intervención aérea y naval de la comunidad internacional y cayó el régimen de Gadafi. En 2012 el CNT entregó el poder a un parlamento elegido, el Congreso General Nacional, sustituido dos años después por la Cámara de Representantes. En 2015 la ONU medió el Acuerdo Político Libio entre una amplia gama de partidos y grupos sociales, que estableció un órgano ejecutivo interino. Sin embargo, los sectores intransigentes siguieron oponiéndose a su aplicación y la obstaculizaron, lo que dejó a Libia con gobiernos rivales en el este y el oeste. En 2018 la comunidad internacional apoyó un plan reajustado que buscaba romper el bloqueo político con una Conferencia Nacional en 2019. Esos planes descarrilaron cuando el autodenominado Ejército Nacional Libio (ENL), con base en el este, lanzó una ofensiva para tomar Trípoli. La ofensiva se hundió en 2020 y un alto el fuego posterior patrocinado por la ONU ayudó a formalizar la pausa en los combates entre los bandos rivales. En 2021 el Foro de Diálogo Político Libio, facilitado por la ONU, eligió un nuevo primer ministro para un gobierno interino (el Gobierno de Unidad Nacional, GUN) y un nuevo consejo presidencial encargados de preparar elecciones y unificar las instituciones del Estado. La Cámara de Representantes aprobó ese mismo año el GUN y su gabinete, lo que dio a Libia su primer gobierno unificado desde 2014, pero después aplazó sin fecha las elecciones presidenciales previstas. En 2022 la Cámara votó sustituir al primer ministro interino del GUN, Abdul Hamid Dbeiba, por otro gobierno encabezado por Fathi Bashagha. Las acusaciones del GUN de que la votación era ilegítima permitieron a Dbeiba seguir en el cargo y frenar los intentos de Bashagha de instalar su gobierno en Trípoli. En 2023 la Cámara votó sustituir a Bashagha por Osama Hamad. El representante especial del secretario general de la ONU para Libia, Abdoulaye Bathily, dirige los esfuerzos internacionales para convencer a los principales actores políticos libios de resolver las cuestiones de fondo que impiden las elecciones. (Nota del proyecto: la fuente escribe «Osma» por Osama y «Security-General» por secretario general.) (Nota del proyecto: Bathily dimitió en abril de 2024, lo que la fuente no recoge.)",
    "simbolos": "estrella y media luna, halcón",
    "colores": "rojo, negro, verde",
    "himno": {
@@ -4685,6 +4807,18 @@
     "rasgos",
     "historia",
     "bandera"
+   ],
+   "avisos": [
+    {
+     "campo": "Historia",
+     "tipo": "errata",
+     "texto": "La fuente escribe «Osma» por Osama y «Security-General» por secretario general."
+    },
+    {
+     "campo": "Historia",
+     "tipo": "posterior",
+     "texto": "Bathily dimitió en abril de 2024, lo que la fuente no recoge."
+    }
    ],
    "independencia": {
     "id": "in-ly",
@@ -4859,6 +4993,13 @@
     "historia",
     "bandera"
    ],
+   "avisos": [
+    {
+     "campo": "Religiones",
+     "tipo": "errata",
+     "texto": "Así en la fuente; los porcentajes suman más de 100."
+    }
+   ],
    "independencia": {
     "id": "in-le",
     "desde": "1943-11-22",
@@ -4948,6 +5089,13 @@
     "historia",
     "bandera"
    ],
+   "avisos": [
+    {
+     "campo": "Historia",
+     "tipo": "posterior",
+     "texto": "En octubre de 2025, tras semanas de protestas, una unidad militar encabezada por el coronel Michael Randrianirina tomó el poder y Rajoelina salió del país."
+    }
+   ],
    "independencia": {
     "id": "in-ma",
     "desde": "1960-06-26",
@@ -5034,6 +5182,13 @@
     "rasgos",
     "historia",
     "bandera"
+   ],
+   "avisos": [
+    {
+     "campo": "Historia",
+     "tipo": "posterior",
+     "texto": "Peter Mutharika volvió a la presidencia tras ganar las elecciones de septiembre de 2025."
+    }
    ],
    "independencia": {
     "id": "in-mi",
@@ -5252,6 +5407,23 @@
     "historia",
     "bandera"
    ],
+   "avisos": [
+    {
+     "campo": "Historia",
+     "tipo": "errata",
+     "texto": "Mauricio se independizó en 1968 como monarquía dentro de la Commonwealth; se proclamó república en 1992."
+    },
+    {
+     "campo": "Historia",
+     "tipo": "errata",
+     "texto": "Seewoosagur Ramgoolam gobernó hasta 1982, no hasta 1976."
+    },
+    {
+     "campo": "Historia",
+     "tipo": "posterior",
+     "texto": "Navin Ramgoolam volvió a ser primer ministro tras las elecciones de noviembre de 2024; en mayo de 2025 el Reino Unido y Mauricio firmaron un tratado que reconoce la soberanía mauriciana sobre Chagos."
+    }
+   ],
    "independencia": {
     "id": "in-mp",
     "desde": "1968-03-12",
@@ -5277,7 +5449,7 @@
    "religiones": "musulmana (oficial) 100 %",
    "poblacion": "5.202.109 (est. 2025)",
    "bandera": "Descripción: verde con franjas rojas en los bordes superior e inferior; sobre el campo verde, una estrella amarilla de cinco puntas centrada sobre una media luna amarilla con los cuernos hacia arriba. Significado: la media luna, la estrella y el verde son símbolos tradicionales del islam; el verde representa también la esperanza en un futuro luminoso; el amarillo, las arenas del Sáhara; el rojo, la sangre derramada en la lucha por la independencia.",
-   "historia": "Los amaziges y los bafur estuvieron entre los primeros pobladores de lo que hoy es Mauritania y entre los primeros de la historia escrita en pasar de la vida nómada a la agrícola. Estos grupos suman cerca de un tercio de la composición étnica de Mauritania. El resto de los grupos étnicos procede de pueblos subsaharianos originarios sobre todo del valle del río Senegal, entre ellos descendientes de antiguos esclavizados. Los tres grupos se organizan según un estricto sistema de castas con hondas divisiones étnicas que afectan al acceso a los recursos y al reparto del poder. Antigua colonia francesa, Mauritania se independizó de Francia en 1960. Empezó como un régimen autoritario de partido único y vivió 49 años de dictaduras, elecciones viciadas, intentos fallidos de democracia y golpes militares. Uld Abdelaziz encabezó el último golpe, en 2008, fue elegido presidente en 2009 y reelegido en 2014. Mohamed Uld Ghazuani fue elegido presidente en 2019 y su investidura fue el primer traspaso pacífico del poder de un presidente elegido democráticamente a otro, lo que afianzó la condición del país como democracia emergente. Los observadores internacionales consideraron las elecciones relativamente libres y limpias. Ghazuani se presenta a la reelección en junio de 2024 para un segundo y último mandato de cinco años. (Nota del proyecto: fue reelegido en esas elecciones de junio de 2024.) El país trabaja para acabar con las prácticas residuales de esclavitud y sus efectos hereditarios. Mauritania abolió oficialmente la esclavitud en 1981, pero no la tipificó como delito hasta 2007. Entre 2005 y 2011 Al Qaeda en el Magreb Islámico (AQMI) lanzó una serie de ataques en los que mató a turistas y cooperantes occidentales, atacó instalaciones diplomáticas y gubernamentales y tendió emboscadas a soldados y gendarmes mauritanos. Aunque Mauritania no ha sufrido ningún ataque desde 2011, AQMI y grupos parecidos siguen activos en el Sahel.",
+   "historia": "Los amaziges y los bafur estuvieron entre los primeros pobladores de lo que hoy es Mauritania y entre los primeros de la historia escrita en pasar de la vida nómada a la agrícola. Estos grupos suman cerca de un tercio de la composición étnica de Mauritania. El resto de los grupos étnicos procede de pueblos subsaharianos originarios sobre todo del valle del río Senegal, entre ellos descendientes de antiguos esclavizados. Los tres grupos se organizan según un estricto sistema de castas con hondas divisiones étnicas que afectan al acceso a los recursos y al reparto del poder. Antigua colonia francesa, Mauritania se independizó de Francia en 1960. Empezó como un régimen autoritario de partido único y vivió 49 años de dictaduras, elecciones viciadas, intentos fallidos de democracia y golpes militares. Uld Abdelaziz encabezó el último golpe, en 2008, fue elegido presidente en 2009 y reelegido en 2014. Mohamed Uld Ghazuani fue elegido presidente en 2019 y su investidura fue el primer traspaso pacífico del poder de un presidente elegido democráticamente a otro, lo que afianzó la condición del país como democracia emergente. Los observadores internacionales consideraron las elecciones relativamente libres y limpias. Ghazuani se presenta a la reelección en junio de 2024 para un segundo y último mandato de cinco años. (Nota del proyecto: Ghazuani fue reelegido en esas elecciones de junio de 2024.) El país trabaja para acabar con las prácticas residuales de esclavitud y sus efectos hereditarios. Mauritania abolió oficialmente la esclavitud en 1981, pero no la tipificó como delito hasta 2007. Entre 2005 y 2011 Al Qaeda en el Magreb Islámico (AQMI) lanzó una serie de ataques en los que mató a turistas y cooperantes occidentales, atacó instalaciones diplomáticas y gubernamentales y tendió emboscadas a soldados y gendarmes mauritanos. Aunque Mauritania no ha sufrido ningún ataque desde 2011, AQMI y grupos parecidos siguen activos en el Sahel.",
    "simbolos": "estrella de cinco puntas entre los cuernos de una media luna horizontal",
    "colores": "verde, amarillo",
    "himno": {
@@ -5295,6 +5467,13 @@
     "rasgos",
     "historia",
     "bandera"
+   ],
+   "avisos": [
+    {
+     "campo": "Historia",
+     "tipo": "posterior",
+     "texto": "Ghazuani fue reelegido en esas elecciones de junio de 2024."
+    }
    ],
    "independencia": {
     "id": "in-mr",
@@ -5426,6 +5605,13 @@
     "historia",
     "bandera"
    ],
+   "avisos": [
+    {
+     "campo": "Historia",
+     "tipo": "errata",
+     "texto": "La fuente fecha en 1989 el hundimiento de la Unión Soviética, que se disolvió en diciembre de 1991."
+    }
+   ],
    "independencia": {
     "id": "in-mg",
     "desde": "1911-12-29",
@@ -5512,6 +5698,13 @@
     "rasgos",
     "historia",
     "bandera"
+   ],
+   "avisos": [
+    {
+     "campo": "Historia",
+     "tipo": "posterior",
+     "texto": "Daniel Chapo, del FRELIMO, ganó las presidenciales impugnadas de octubre de 2024 y sucedió a Nyusi en enero de 2025."
+    }
    ],
    "independencia": {
     "id": "in-mz",
@@ -5635,6 +5828,13 @@
     "rasgos",
     "historia",
     "bandera"
+   ],
+   "avisos": [
+    {
+     "campo": "Historia",
+     "tipo": "posterior",
+     "texto": "Geingob murió en febrero de 2024; Netumbo Nandi-Ndaitwah, de la SWAPO, ganó las presidenciales de noviembre de 2024 y es la primera mujer presidenta del país."
+    }
    ],
    "independencia": {
     "id": "in-wa",
@@ -5799,6 +5999,13 @@
     "historia",
     "bandera"
    ],
+   "avisos": [
+    {
+     "campo": "Historia",
+     "tipo": "errata",
+     "texto": "En 1963, con la creación de la región del Medio Oeste, las regiones eran cuatro."
+    }
+   ],
    "independencia": {
     "id": "in-ni",
     "desde": "1960-10-01",
@@ -5925,6 +6132,13 @@
     "rasgos",
     "historia",
     "bandera"
+   ],
+   "avisos": [
+    {
+     "campo": "Historia",
+     "tipo": "errata",
+     "texto": "La fuente escribe Auckland; la capital es Wellington."
+    }
    ],
    "independencia": {
     "id": "in-nz",
@@ -6139,6 +6353,13 @@
     "rasgos",
     "historia",
     "bandera"
+   ],
+   "avisos": [
+    {
+     "campo": "Religiones",
+     "tipo": "errata",
+     "texto": "Estas cifras son idénticas a las que el Factbook da para Honduras; puede ser un error de la fuente."
+    }
    ],
    "independencia": {
     "id": "in-pm",
@@ -6520,6 +6741,18 @@
     "historia",
     "bandera"
    ],
+   "avisos": [
+    {
+     "campo": "Religiones",
+     "tipo": "errata",
+     "texto": "La fuente escribe «93/1 %»."
+    },
+    {
+     "campo": "Historia",
+     "tipo": "errata",
+     "texto": "La MONUSCO tomó ese nombre en 2010; desde 1999 la misión se llamaba MONUC."
+    }
+   ],
    "independencia": {
     "id": "in-cg",
     "desde": "1960-06-30",
@@ -6607,6 +6840,13 @@
     "rasgos",
     "historia",
     "bandera"
+   ],
+   "avisos": [
+    {
+     "campo": "Historia",
+     "tipo": "posterior",
+     "texto": "Kagame fue reelegido en julio de 2024."
+    }
    ],
    "independencia": {
     "id": "in-rw",
@@ -6942,6 +7182,13 @@
     "historia",
     "bandera"
    ],
+   "avisos": [
+    {
+     "campo": "Historia",
+     "tipo": "posterior",
+     "texto": "El presidente Vila Nova destituyó a Trovoada en enero de 2025."
+    }
+   ],
    "independencia": {
     "id": "in-tp",
     "desde": "1975-07-12",
@@ -6967,7 +7214,7 @@
    "religiones": "musulmana 97,2 % (la mayoría sigue una de las cuatro grandes cofradías sufíes), cristiana 2,7 % (sobre todo católica romana) (est. 2019)",
    "poblacion": "18.847.519 (est. 2024)",
    "bandera": "Descripción: tres franjas verticales iguales, verde (a la izquierda), amarilla y roja, con una pequeña estrella verde de cinco puntas en el centro de la amarilla. Significado: el verde representa el islam, el progreso y la esperanza; el amarillo, la riqueza natural y el progreso; el rojo, el sacrificio y la determinación; la estrella, la unidad y la esperanza. Historia: usa los colores del movimiento panafricano.",
-   "historia": "Senegal es uno de los pocos países del mundo con pruebas de vida humana continua desde el Paleolítico hasta hoy. Entre los siglos XIV y XVI el Imperio yolof gobernó la mayor parte de Senegal. Desde el siglo XV Portugal, los Países Bajos, Francia y Gran Bretaña comerciaron a lo largo de la costa senegalesa. Su situación en el extremo occidental de África hizo de Senegal una base propicia para la trata europea de esclavos. Las potencias europeas usaron la isla de Gorea como base para comprar esclavos a las jefaturas enfrentadas del continente y en el apogeo de la trata en Senegal más de un tercio de la población senegalesa estaba esclavizada. En 1815 Francia abolió la esclavitud y empezó a expandirse hacia el interior. En la segunda mitad del siglo XIX Francia tomó posesión de Senegal como colonia. En 1959 las colonias francesas de Senegal y el Sudán francés se unieron y obtuvieron la independencia en 1960 como Federación de Malí. La unión se rompió a los pocos meses. En 1982 Senegal se unió con Gambia en la confederación nominal de Senegambia. La integración prevista de los dos países nunca se llevó a cabo y la unión se disolvió en 1989. Desde los ochenta el Movimiento de las Fuerzas Democráticas de Casamance, un movimiento separatista del sur de Senegal, mantiene una insurgencia de baja intensidad. Varios intentos de alcanzar un acuerdo de paz global han fracasado. Desde 2012, pese a incidentes esporádicos de violencia, ha seguido vigente en gran parte un alto el fuego oficioso. Senegal es una de las democracias más estables de África y tiene una larga trayectoria de participación en misiones internacionales de paz y en la mediación regional. El Partido Socialista de Senegal gobernó durante 40 años, hasta que Abdoulaye Wade fue elegido presidente en 2000 y reelegido en 2007. Wade reformó la constitución más de una docena de veces para aumentar el poder ejecutivo y debilitar a la oposición. En 2012 su decisión de optar a un tercer mandato provocó un rechazo popular que lo llevó a perder frente a Macky Sall (Nota del proyecto: la fuente lo llama todavía «actual presidente»). Un referéndum constitucional de 2016 limitó a los futuros presidentes a dos mandatos consecutivos de cinco años. El presidente Bassirou Diomaye Faye tomó posesión en abril de 2024.",
+   "historia": "Senegal es uno de los pocos países del mundo con pruebas de vida humana continua desde el Paleolítico hasta hoy. Entre los siglos XIV y XVI el Imperio yolof gobernó la mayor parte de Senegal. Desde el siglo XV Portugal, los Países Bajos, Francia y Gran Bretaña comerciaron a lo largo de la costa senegalesa. Su situación en el extremo occidental de África hizo de Senegal una base propicia para la trata europea de esclavos. Las potencias europeas usaron la isla de Gorea como base para comprar esclavos a las jefaturas enfrentadas del continente y en el apogeo de la trata en Senegal más de un tercio de la población senegalesa estaba esclavizada. En 1815 Francia abolió la esclavitud y empezó a expandirse hacia el interior. En la segunda mitad del siglo XIX Francia tomó posesión de Senegal como colonia. En 1959 las colonias francesas de Senegal y el Sudán francés se unieron y obtuvieron la independencia en 1960 como Federación de Malí. La unión se rompió a los pocos meses. En 1982 Senegal se unió con Gambia en la confederación nominal de Senegambia. La integración prevista de los dos países nunca se llevó a cabo y la unión se disolvió en 1989. Desde los ochenta el Movimiento de las Fuerzas Democráticas de Casamance, un movimiento separatista del sur de Senegal, mantiene una insurgencia de baja intensidad. Varios intentos de alcanzar un acuerdo de paz global han fracasado. Desde 2012, pese a incidentes esporádicos de violencia, ha seguido vigente en gran parte un alto el fuego oficioso. Senegal es una de las democracias más estables de África y tiene una larga trayectoria de participación en misiones internacionales de paz y en la mediación regional. El Partido Socialista de Senegal gobernó durante 40 años, hasta que Abdoulaye Wade fue elegido presidente en 2000 y reelegido en 2007. Wade reformó la constitución más de una docena de veces para aumentar el poder ejecutivo y debilitar a la oposición. En 2012 su decisión de optar a un tercer mandato provocó un rechazo popular que lo llevó a perder frente a Macky Sall (Nota del proyecto: la fuente llama todavía «actual presidente» a Macky Sall). Un referéndum constitucional de 2016 limitó a los futuros presidentes a dos mandatos consecutivos de cinco años. El presidente Bassirou Diomaye Faye tomó posesión en abril de 2024.",
    "simbolos": "león",
    "colores": "verde, amarillo, rojo",
    "himno": {
@@ -6985,6 +7232,13 @@
     "rasgos",
     "historia",
     "bandera"
+   ],
+   "avisos": [
+    {
+     "campo": "Historia",
+     "tipo": "posterior",
+     "texto": "La fuente llama todavía «actual presidente» a Macky Sall."
+    }
    ],
    "independencia": {
     "id": "in-sg",
@@ -7074,6 +7328,13 @@
     "historia",
     "bandera"
    ],
+   "avisos": [
+    {
+     "campo": "Historia",
+     "tipo": "posterior",
+     "texto": "En octubre de 2025 Patrick Herminie derrotó a Ramkalawan en la segunda vuelta."
+    }
+   ],
    "independencia": {
     "id": "in-se",
     "desde": "1976-06-29",
@@ -7117,6 +7378,18 @@
     "rasgos",
     "historia",
     "bandera"
+   ],
+   "avisos": [
+    {
+     "campo": "Historia",
+     "tipo": "errata",
+     "texto": "Kabbah era presidente, no primer ministro."
+    },
+    {
+     "campo": "Historia",
+     "tipo": "errata",
+     "texto": "La fuente sitúa el inicio de la guerra de 1991 contra el partido de Stevens, que había dejado el poder en 1985."
+    }
    ],
    "independencia": {
     "id": "in-sl",
@@ -7335,6 +7608,13 @@
     "historia",
     "bandera"
    ],
+   "avisos": [
+    {
+     "campo": "Historia",
+     "tipo": "posterior",
+     "texto": "En las elecciones de mayo de 2024 el CNA perdió por primera vez la mayoría absoluta; Ramaphosa fue reelegido presidente al frente de un gobierno de unidad nacional."
+    }
+   ],
    "independencia": {
     "id": "in-sf",
     "desde": "1910-05-31",
@@ -7379,6 +7659,13 @@
     "historia",
     "bandera"
    ],
+   "avisos": [
+    {
+     "campo": "Historia",
+     "tipo": "posterior",
+     "texto": "La síntesis de la fuente no menciona la guerra que enfrenta desde abril de 2023 a las Fuerzas Armadas Sudanesas con las Fuerzas de Apoyo Rápido; véase la capa «Actualidad»."
+    }
+   ],
    "independencia": {
     "id": "in-su",
     "desde": "1956-01-01",
@@ -7404,7 +7691,7 @@
    "religiones": "cristiana 60,5 %, religión popular 32,9 %, musulmana 6,2 %, otras <1 %, sin afiliación <1 % (est. 2020)",
    "poblacion": "12.703.714 (est. 2024)",
    "bandera": "Descripción: tres franjas horizontales iguales, negra (arriba), roja y verde; la roja está ribeteada de blanco; una estrella dorada de cinco puntas en el centro de un triángulo isósceles azul apoyado en el lado izquierdo. Significado: el negro representa al pueblo; el rojo, la sangre derramada en la lucha por la libertad; el verde, la tierra; el azul, el Nilo; la estrella dorada, la unidad de los estados del país.",
-   "historia": "Sudán del Sur, que se independizó de Sudán en 2011, es el país más reciente del mundo. Hogar de una variada gama de grupos etnolingüísticos, sobre todo nilóticos, que se asentaron en el territorio entre los siglos XV y XIX, la sociedad sursudanesa depende mucho de la migración estacional y de las variaciones estacionales de las lluvias. El actual Sudán del Sur fue conquistado primero por Egipto y gobernado después conjuntamente por administradores coloniales egipcios y británicos a finales del siglo XIX. Los misioneros cristianos ayudaron a difundir el inglés y el cristianismo en la zona, lo que creó grandes diferencias culturales con el norte de Sudán, donde dominan el árabe y el islam. Cuando Sudán se independizó en 1956, la región del sur recibió garantías de que participaría plenamente en el sistema político. Sin embargo, el gobierno árabe de Jartum incumplió sus promesas, lo que provocó dos periodos de guerra civil (1955-1972 y 1983-2005) en los que murieron hasta 2,5 millones de personas, en su mayoría civiles, sobre todo por el hambre y la sequía. La segunda guerra civil sudanesa fue una de las más mortíferas desde la Segunda Guerra Mundial y dejó devastada la sociedad del sur. Las conversaciones de paz dieron lugar en 2005 a un Acuerdo General de Paz respaldado por los Estados Unidos, que concedió al sur seis años de autonomía seguidos de un referéndum sobre su estatus definitivo. En ese referéndum, celebrado en 2011, el 98 % votó a favor de la secesión. Desde la independencia, Sudán del Sur ha tenido dificultades para formar un sistema de gobierno viable y lo han asolado la corrupción generalizada, el conflicto político y la violencia entre comunidades. En 2013 estalló un conflicto entre las fuerzas leales al presidente Salva Kiir, dinka y las leales al vicepresidente Riek Machar, nuer. El conflicto se extendió rápidamente por el país siguiendo líneas étnicas, mató a decenas de miles de personas y creó una crisis humanitaria con millones de desplazados. Kiir y Machar firmaron en 2015 un acuerdo de paz que creó al año siguiente un Gobierno de Transición de Unidad Nacional. Sin embargo, estallaron de nuevo combates en Yuba entre las fuerzas de Kiir y las de Machar, que devolvieron al país al conflicto y arrastraron a otros grupos armados de oposición. En 2018 se firmó un acuerdo de paz «revitalizado», que puso fin a la mayor parte de los combates y sentó las bases de un ejército nacional unificado, un gobierno de transición y elecciones. El gobierno de transición se formó en 2020, cuando Machar volvió a Yuba como vicepresidente primero. Desde 2020 la aplicación del acuerdo de paz está estancada por las disputas sobre el reparto del poder, lo que ha contribuido a un repunte de la violencia entre comunidades y a la peor crisis alimentaria desde la independencia, con 7 de los 11 millones de sursudaneses necesitados de ayuda humanitaria. En 2022 el periodo de transición se prorrogó dos años más, lo que llevó las elecciones a finales de 2024. (Nota del proyecto: en septiembre de 2024 la transición volvió a prorrogarse y las elecciones se aplazaron a diciembre de 2026; la fuente data la primera guerra civil en 1955-1972, aunque Sudán se independizó en 1956, porque el motín de Torit fue en 1955.)",
+   "historia": "Sudán del Sur, que se independizó de Sudán en 2011, es el país más reciente del mundo. Hogar de una variada gama de grupos etnolingüísticos, sobre todo nilóticos, que se asentaron en el territorio entre los siglos XV y XIX, la sociedad sursudanesa depende mucho de la migración estacional y de las variaciones estacionales de las lluvias. El actual Sudán del Sur fue conquistado primero por Egipto y gobernado después conjuntamente por administradores coloniales egipcios y británicos a finales del siglo XIX. Los misioneros cristianos ayudaron a difundir el inglés y el cristianismo en la zona, lo que creó grandes diferencias culturales con el norte de Sudán, donde dominan el árabe y el islam. Cuando Sudán se independizó en 1956, la región del sur recibió garantías de que participaría plenamente en el sistema político. Sin embargo, el gobierno árabe de Jartum incumplió sus promesas, lo que provocó dos periodos de guerra civil (1955-1972 y 1983-2005) en los que murieron hasta 2,5 millones de personas, en su mayoría civiles, sobre todo por el hambre y la sequía. La segunda guerra civil sudanesa fue una de las más mortíferas desde la Segunda Guerra Mundial y dejó devastada la sociedad del sur. Las conversaciones de paz dieron lugar en 2005 a un Acuerdo General de Paz respaldado por los Estados Unidos, que concedió al sur seis años de autonomía seguidos de un referéndum sobre su estatus definitivo. En ese referéndum, celebrado en 2011, el 98 % votó a favor de la secesión. Desde la independencia, Sudán del Sur ha tenido dificultades para formar un sistema de gobierno viable y lo han asolado la corrupción generalizada, el conflicto político y la violencia entre comunidades. En 2013 estalló un conflicto entre las fuerzas leales al presidente Salva Kiir, dinka y las leales al vicepresidente Riek Machar, nuer. El conflicto se extendió rápidamente por el país siguiendo líneas étnicas, mató a decenas de miles de personas y creó una crisis humanitaria con millones de desplazados. Kiir y Machar firmaron en 2015 un acuerdo de paz que creó al año siguiente un Gobierno de Transición de Unidad Nacional. Sin embargo, estallaron de nuevo combates en Yuba entre las fuerzas de Kiir y las de Machar, que devolvieron al país al conflicto y arrastraron a otros grupos armados de oposición. En 2018 se firmó un acuerdo de paz «revitalizado», que puso fin a la mayor parte de los combates y sentó las bases de un ejército nacional unificado, un gobierno de transición y elecciones. El gobierno de transición se formó en 2020, cuando Machar volvió a Yuba como vicepresidente primero. Desde 2020 la aplicación del acuerdo de paz está estancada por las disputas sobre el reparto del poder, lo que ha contribuido a un repunte de la violencia entre comunidades y a la peor crisis alimentaria desde la independencia, con 7 de los 11 millones de sursudaneses necesitados de ayuda humanitaria. En 2022 el periodo de transición se prorrogó dos años más, lo que llevó las elecciones a finales de 2024. (Nota del proyecto: en septiembre de 2024 la transición volvió a prorrogarse y las elecciones se aplazaron a diciembre de 2026.) (Nota del proyecto: la fuente data la primera guerra civil en 1955-1972, aunque Sudán se independizó en 1956, porque el motín de Torit fue en 1955.)",
    "simbolos": "pigargo vocinglero",
    "colores": "rojo, verde, azul, amarillo, negro, blanco",
    "himno": {
@@ -7419,6 +7706,18 @@
     "rasgos",
     "historia",
     "bandera"
+   ],
+   "avisos": [
+    {
+     "campo": "Historia",
+     "tipo": "posterior",
+     "texto": "En septiembre de 2024 la transición volvió a prorrogarse y las elecciones se aplazaron a diciembre de 2026."
+    },
+    {
+     "campo": "Historia",
+     "tipo": "aclaracion",
+     "texto": "La fuente data la primera guerra civil en 1955-1972, aunque Sudán se independizó en 1956, porque el motín de Torit fue en 1955."
+    }
    ],
    "independencia": {
     "id": "in-od",
@@ -7463,6 +7762,13 @@
     "rasgos",
     "historia",
     "bandera"
+   ],
+   "avisos": [
+    {
+     "campo": "Historia",
+     "tipo": "posterior",
+     "texto": "Suecia entró en la OTAN en marzo de 2024; la fuente no lo dice."
+    }
    ]
   },
   {
@@ -7623,6 +7929,13 @@
     "historia",
     "bandera"
    ],
+   "avisos": [
+    {
+     "campo": "Historia",
+     "tipo": "posterior",
+     "texto": "La fuente no recoge las presidenciales de octubre de 2025, en las que Samia Suluhu Hassan fue proclamada ganadora entre protestas reprimidas con violencia."
+    }
+   ],
    "independencia": {
     "id": "in-tz",
     "desde": "1964-04-26",
@@ -7751,6 +8064,13 @@
     "rasgos",
     "historia",
     "bandera"
+   ],
+   "avisos": [
+    {
+     "campo": "Historia",
+     "tipo": "posterior",
+     "texto": "La constitución de 2024 instauró un régimen parlamentario sin elección presidencial directa; en mayo de 2025 Gnassingbé asumió el nuevo cargo de presidente del Consejo de Ministros."
+    }
    ],
    "independencia": {
     "id": "in-to",
@@ -8006,6 +8326,13 @@
     "historia",
     "bandera"
    ],
+   "avisos": [
+    {
+     "campo": "Historia",
+     "tipo": "posterior",
+     "texto": "La fuente no recoge la reelección de Saied en octubre de 2024."
+    }
+   ],
    "independencia": {
     "id": "in-ts",
     "desde": "1956-03-20",
@@ -8093,6 +8420,13 @@
     "historia",
     "bandera"
    ],
+   "avisos": [
+    {
+     "campo": "Historia",
+     "tipo": "errata",
+     "texto": "La invasión ugandesa del saliente de Kagera fue en octubre de 1978; la contraofensiva tanzana llegó a Kampala en abril de 1979."
+    }
+   ],
    "independencia": {
     "id": "in-ug",
     "desde": "1962-10-09",
@@ -8136,6 +8470,13 @@
     "rasgos",
     "historia",
     "bandera"
+   ],
+   "avisos": [
+    {
+     "campo": "Religiones",
+     "tipo": "aclaracion",
+     "texto": "El Factbook añade a continuación otra serie sin fecha: católica romana 42 %, protestante 15 %, otras 6 %, agnósticos 3 %, ateos 10 %, sin especificar 24 %."
+    }
    ],
    "independencia": {
     "id": "in-uy",
@@ -8224,6 +8565,13 @@
     "rasgos",
     "historia",
     "bandera"
+   ],
+   "avisos": [
+    {
+     "campo": "Religiones",
+     "tipo": "errata",
+     "texto": "Así en la fuente; el desglose protestante suma más que el total."
+    }
    ],
    "independencia": {
     "id": "in-nh",
@@ -8399,6 +8747,13 @@
     "historia",
     "bandera"
    ],
+   "avisos": [
+    {
+     "campo": "Historia",
+     "tipo": "errata",
+     "texto": "La fecha de 1862 corresponde al tratado de compra de Obock; la colonia se organizó en las décadas siguientes."
+    }
+   ],
    "independencia": {
     "id": "in-dj",
     "desde": "1977-06-27",
@@ -8468,7 +8823,7 @@
    "religiones": "secta apostólica 40,3 %, pentecostal 17 %, protestante 13,8 %, otras cristianas 7,8 %, católica romana 6,4 %, tradicional africana 5 %, otras 1,5 % (incluye musulmanes, judíos, hindúes), ninguna 8,3 % (est. 2022)",
    "poblacion": "17.472.752 (est. 2025)",
    "bandera": "Descripción: siete franjas horizontales iguales, verde (arriba), amarilla, roja, negra, roja, amarilla y verde, con un triángulo isósceles blanco ribeteado de negro apoyado en el lado izquierdo; en el centro del triángulo, un pájaro amarillo sobre una estrella roja de cinco puntas. Significado: el pájaro representa la larga historia del país; el blanco, la paz; el verde, la agricultura; el amarillo, la riqueza mineral; el rojo, la sangre derramada por la independencia; el negro, al pueblo.",
-   "historia": "Los san, cazadores-recolectores, fueron los primeros habitantes de la zona que acabaría siendo Zimbabue. Comunidades agrícolas llegaron hacia el año 500 d. C. durante la expansión bantú y hacia el siglo IX empezaron a desarrollarse sociedades de lengua shona en el valle del Limpopo y las tierras altas zimbabuenses. Esas sociedades comerciaban con mercaderes árabes de la costa del océano Índico y se organizaron en el siglo XI en el reino de Mapungubwe. A Mapungubwe le sucedió una serie de poderosos Estados shona orientados al comercio, entre ellos el reino de Zimbabue (h. 1220-1450), el reino de Mutapa (h. 1450-1760) y el Imperio rozwi. El Imperio rozwi expulsó a los colonos portugueses de la meseta zimbabuense, pero el clan ndebele del rey zulú Mzilikazi acabó conquistando la zona en 1838, durante la época de conflictos y desplazamientos de población conocida como Mfecane. En la década de 1880 llegaron colonos con la Compañía Británica de Sudáfrica (BSAC) y obtuvieron del rey ndebele Lobengula una concesión escrita de derechos mineros. El rey desautorizó después la concesión y acusó de engaño a los agentes de la BSAC. La BSAC anexionó Mashonalandia y después conquistó Matabelelandia en la primera guerra matabele de 1893-1894, con lo que estableció el gobierno de la compañía sobre el territorio. En 1923 el Reino Unido anexionó las posesiones de la BSAC al sur del Zambeze, que pasaron a ser la colonia británica de Rodesia del Sur. La Ley de Reparto de Tierras de 1930 restringió la propiedad de la tierra de los negros y fijó normas que favorecerían a la minoría blanca durante décadas. Una nueva constitución en 1961 afianzó aún más el gobierno de la minoría blanca. En 1965 el gobierno del primer ministro blanco Ian Smith declaró unilateralmente la independencia del Reino Unido. Londres no reconoció la independencia de Rodesia y exigió más derechos de voto para la mayoría negra. La diplomacia internacional y un levantamiento de los zimbabuenses negros llevaron a elecciones birraciales en 1979 y a la independencia (como Zimbabue) en 1980. Robert Mugabe, que dirigió el levantamiento y fue el primer primer ministro, fue el único gobernante del país (como presidente desde 1987) desde la independencia hasta 2017. A mediados de los ochenta el gobierno torturó y mató a miles de civiles en una campaña de represión de la disidencia conocida como Gukurahundi. La mala gestión económica y la aplicación caótica de las políticas de redistribución de tierras hundieron periódicamente la economía. Las elecciones generales de 2002, 2008 y 2013 tuvieron graves irregularidades y fueron muy condenadas, pero permitieron a Mugabe seguir en la presidencia. En 2017 el vicepresidente Emmerson Mnangagwa llegó a la presidencia tras una intervención militar que obligó a Mugabe a dimitir y afianzó su poder apartando a su rival Grace Mugabe (esposa de Robert Mugabe). En 2018 Mnangagwa ganó las presidenciales y ha mantenido la vieja práctica del gobierno de disolver violentamente las protestas y politizar las instituciones. Las condiciones económicas siguen siendo pésimas con Mnangagwa. (Nota del proyecto: la fuente no menciona la reelección de Mnangagwa en agosto de 2023; las elecciones de 2002 fueron solo presidenciales.)",
+   "historia": "Los san, cazadores-recolectores, fueron los primeros habitantes de la zona que acabaría siendo Zimbabue. Comunidades agrícolas llegaron hacia el año 500 d. C. durante la expansión bantú y hacia el siglo IX empezaron a desarrollarse sociedades de lengua shona en el valle del Limpopo y las tierras altas zimbabuenses. Esas sociedades comerciaban con mercaderes árabes de la costa del océano Índico y se organizaron en el siglo XI en el reino de Mapungubwe. A Mapungubwe le sucedió una serie de poderosos Estados shona orientados al comercio, entre ellos el reino de Zimbabue (h. 1220-1450), el reino de Mutapa (h. 1450-1760) y el Imperio rozwi. El Imperio rozwi expulsó a los colonos portugueses de la meseta zimbabuense, pero el clan ndebele del rey zulú Mzilikazi acabó conquistando la zona en 1838, durante la época de conflictos y desplazamientos de población conocida como Mfecane. En la década de 1880 llegaron colonos con la Compañía Británica de Sudáfrica (BSAC) y obtuvieron del rey ndebele Lobengula una concesión escrita de derechos mineros. El rey desautorizó después la concesión y acusó de engaño a los agentes de la BSAC. La BSAC anexionó Mashonalandia y después conquistó Matabelelandia en la primera guerra matabele de 1893-1894, con lo que estableció el gobierno de la compañía sobre el territorio. En 1923 el Reino Unido anexionó las posesiones de la BSAC al sur del Zambeze, que pasaron a ser la colonia británica de Rodesia del Sur. La Ley de Reparto de Tierras de 1930 restringió la propiedad de la tierra de los negros y fijó normas que favorecerían a la minoría blanca durante décadas. Una nueva constitución en 1961 afianzó aún más el gobierno de la minoría blanca. En 1965 el gobierno del primer ministro blanco Ian Smith declaró unilateralmente la independencia del Reino Unido. Londres no reconoció la independencia de Rodesia y exigió más derechos de voto para la mayoría negra. La diplomacia internacional y un levantamiento de los zimbabuenses negros llevaron a elecciones birraciales en 1979 y a la independencia (como Zimbabue) en 1980. Robert Mugabe, que dirigió el levantamiento y fue el primer primer ministro, fue el único gobernante del país (como presidente desde 1987) desde la independencia hasta 2017. A mediados de los ochenta el gobierno torturó y mató a miles de civiles en una campaña de represión de la disidencia conocida como Gukurahundi. La mala gestión económica y la aplicación caótica de las políticas de redistribución de tierras hundieron periódicamente la economía. Las elecciones generales de 2002, 2008 y 2013 tuvieron graves irregularidades y fueron muy condenadas, pero permitieron a Mugabe seguir en la presidencia. En 2017 el vicepresidente Emmerson Mnangagwa llegó a la presidencia tras una intervención militar que obligó a Mugabe a dimitir y afianzó su poder apartando a su rival Grace Mugabe (esposa de Robert Mugabe). En 2018 Mnangagwa ganó las presidenciales y ha mantenido la vieja práctica del gobierno de disolver violentamente las protestas y politizar las instituciones. Las condiciones económicas siguen siendo pésimas con Mnangagwa. (Nota del proyecto: la fuente no menciona la reelección de Mnangagwa en agosto de 2023.) (Nota del proyecto: las elecciones de 2002 fueron solo presidenciales.)",
    "simbolos": "pájaro de Zimbabue, pigargo vocinglero, lirio llama",
    "colores": "verde, amarillo, rojo, negro, blanco",
    "himno": {
@@ -8486,6 +8841,18 @@
     "rasgos",
     "historia",
     "bandera"
+   ],
+   "avisos": [
+    {
+     "campo": "Historia",
+     "tipo": "posterior",
+     "texto": "La fuente no menciona la reelección de Mnangagwa en agosto de 2023."
+    },
+    {
+     "campo": "Historia",
+     "tipo": "errata",
+     "texto": "Las elecciones de 2002 fueron solo presidenciales."
+    }
    ],
    "independencia": {
     "id": "in-zi",

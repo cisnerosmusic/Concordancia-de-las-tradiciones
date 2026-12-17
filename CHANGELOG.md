@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## v0.9.18 · 2026-12-17 · Erratas y hechos que la fuente no recoge; aviso del atlas
+
+- Nueva página `moderno/paises/avisos/`: las 55 notas del proyecto sobre la tabla de países, clasificadas en erratas del World Factbook (24), hechos posteriores que no recoge (28) y aclaraciones (3), cada una con su país y su campo. Las cuatro notas que mezclaban una errata y un hecho posterior (Libia, Gabón, Sudán del Sur, Zimbabue) se separan en dos.
+- `datos/moderno/paises-es.json` lleva el tipo de cada nota en «avisos»; `scripts/moderno/paises.py` comprueba que cuadren y escribe el campo «avisos» en `paises.json`.
+- Aviso general del atlas en «Acerca» (`acerca/#aviso`): borrador sin revisión especializada, comparación no es juicio, fuentes de terceros con sus juicios, fronteras aproximadas sin posición sobre disputas, actualidad con fecha, imágenes ilustrativas, uso de IA, sin garantía. Enlazado desde el pie de todas las páginas.
+
 ## v0.9.17 · 2026-12-17 · La historia y la bandera de África central, oriental y austral, en español
 
 - La síntesis histórica y la descripción de la bandera de 33 países pasan al español: Chad, Camerún, República Centroafricana, los dos Congos, Gabón, Guinea Ecuatorial, Santo Tomé y Príncipe, Angola, Sudán, Sudán del Sur, Eritrea, Etiopía, Yibuti, Somalia, Kenia, Uganda, Ruanda, Burundi, Tanzania, Comoras, Seychelles, Mauricio, Madagascar, Malaui, Zambia, Mozambique, Zimbabue, Sudáfrica, Namibia, Botsuana, Lesoto y Esuatini. Con ellos, los 197 países de la tabla están en español.
