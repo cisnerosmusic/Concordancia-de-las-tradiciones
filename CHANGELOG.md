@@ -1,5 +1,13 @@
 # Registro de cambios
 
+## v0.8.24 · 2026-12-16 · El mapa general llega a 2000 con el Congo
+
+- La línea del tiempo de «El mundo en el tiempo» se alarga de 1850 a 2000 (nueva era: «Imperialismo, guerras mundiales y descolonización»; marca de 1950 en la regla). Después de 1850 el mapa está en construcción y lo avisa: por ahora solo muestra el Congo.
+- Cinco zonas con el contorno aproximado de las fronteras actuales: el Estado Libre del Congo (1885–1908), el Congo belga (del 15 de noviembre de 1908 al 30 de junio de 1960), la República del Congo (Léopoldville), 1960–1971, el Zaire (desde el 27 de octubre de 1971) y la República Democrática del Congo (desde el 17 de mayo de 1997).
+- Seis acontecimientos: Léopoldville, fundada por Stanley en 1881 (Kinshasa desde 1966); el ferrocarril Matadi–Léopoldville (1890–1898), donde nace el kituba según Mufwene; Bangui, fundada el 26 de junio de 1889, ciudad del sango; la rumba en lingala (Wheeler); la independencia (1960) y el cambio de nombre a Zaire (1971), con el lingala como lengua del poder de Mobutu (Castillo).
+- El lingala, el kituba, el sango y el kikongo enlazan esas zonas y acontecimientos: ninguna lengua del capítulo queda ya con su cultura pendiente en el atlas.
+- Ahora son 309 zonas, 355 acontecimientos y 89 rutas. Hoja de ruta y README al día.
+
 ## v0.8.23 · 2026-12-16 · Las culturas pendientes entran en el mapa; hoja de ruta y README al día
 
 - Mapa general («El mundo en el tiempo»): 10 zonas nuevas con su contorno aproximado (Imperio de Jolof, 1350–1549, y reinos wolof hasta 1850; Cabo Verde portugués desde 1462; Colonia del Cabo desde 1652; reino merina de Imerina; reino zulú desde 1816; reino basotho de Moshoeshoe desde 1824; reino de Nri, con fechas discutidas; reino bamum, fundado en 1394 según la tradición real; territorio mapuche al sur del Biobío desde 1599), 17 acontecimientos (la batalla de Danki, Ribeira Grande, Ciudad del Cabo, Ambohimanga, Thaba Bosiu, Foumban, Old Calabar, Agadez y el sultanato del Aïr, el silabario vai, la prensa de Kuruman, el primer impreso en xhosa, el parlamento de Quilín y los pueblos xhosa, tswana, |xam, oromo y los comerciantes del Ubangui) y una ruta, «De Borneo a Madagascar», que también aparece en la lectura «Expansión y contacto» del capítulo de lenguas. Ahora son 304 zonas, 349 acontecimientos y 89 rutas.
