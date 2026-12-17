@@ -1,0 +1,34 @@
+# El mundo moderno: esquema de datos
+
+Archivo: `datos/moderno/mundo.json` (fuente de verdad, se edita a mano). Lo valida `scripts/moderno/validar.py`, que también corre dentro de `scripts/datos/integridad.py`.
+
+## `capas`
+
+Lista de `{id, nombre, color, descripcion}`. El orden es el de los botones del mapa y el de la página de consulta.
+
+## `fuentes`
+
+Lista de `{id, autoria, titulo, anio, enlace, licencia, consulta}` y, si hace falta, `edicion` y `localizador`. `anio` es un número o `{"desconocido": motivo}`. Toda fuente debe usarse en algún elemento.
+
+## `elementos`
+
+| Campo | Obligatorio | Valores |
+|---|---|---|
+| `id` | sí | minúsculas, cifras y guiones; único |
+| `capa` | sí | id de una capa |
+| `tipo` | sí | `evento` (un hecho puntual), `periodo`, `zona` (territorio con contorno) o `ruta` (recorrido) |
+| `nombre`, `nota` | sí | texto; sin raya larga y sin «, y» |
+| `desde` | sí | `AAAA`, `AAAA-MM` o `AAAA-MM-DD` |
+| `hasta` | en periodos, zonas y rutas | igual que `desde`; `2026` significa «hasta hoy» |
+| `lugar` | en eventos y periodos | `[lon, lat]` |
+| `contorno` | en zonas | lista de `[lon, lat]` (al menos tres) |
+| `puntos` | en rutas | lista de `[lon, lat, nombre]` (al menos dos) |
+| `certeza` | sí | `h` documentado, `d` discutido, `i` inferido, `t` tradición |
+| `fuentes` | sí | ids de `fuentes` |
+| `enlaces` | no | `lengua:<id>`, `mapa:<id>` o `ficha:<id>`; el validador comprueba que el destino existe |
+
+## Cómo se muestra
+
+- En el mapa, un hecho puntual se marca el año en que ocurre y queda atenuado cinco años más; los periodos, territorios y recorridos se dibujan mientras duran. Un territorio que termina un año en que empieza otro se deja de dibujar ese año.
+- Enlace profundo: `#moderno?a=AÑO&c=capa1,capa2&s=id`.
+- `scripts/web/generar.py` crea `moderno/` (todas las capas, cada elemento con su ancla) y añade los elementos al buscador, a `llms.txt` y a `llms-full.txt`. Las páginas de las lenguas enlazadas muestran «En el mundo moderno».

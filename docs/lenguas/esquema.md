@@ -30,7 +30,7 @@ Las fuentes pueden ser propias del catálogo o del catálogo general del atlas, 
 
 ### Conexiones con el atlas
 
-El capítulo de lenguas es un prisma nuevo sobre lo que el atlas ya muestra: cada registro puede enlazar con ello. `tradicion`, `obra` y `pueblo` (en los usos) y la lista `enlaces` (en lenguas, usos y escrituras) admiten `ficha:…`, `obra:…` (Biblioteca), `fuente:…`, `mapa:…` (un pueblo, reino, acontecimiento o ruta de «El mundo en el tiempo»), `escuela:…` (Historia del pensamiento) y `camino:…`. El validador comprueba que cada destino existe.
+El capítulo de lenguas es un prisma nuevo sobre lo que el atlas ya muestra: cada registro puede enlazar con ello. `tradicion`, `obra` y `pueblo` (en los usos) y la lista `enlaces` (en lenguas, usos y escrituras) admiten `ficha:…`, `obra:…` (Biblioteca), `fuente:…`, `mapa:…` (un pueblo, reino, acontecimiento o ruta de «El mundo en el tiempo»), `moderno:…` (un elemento de «El mundo moderno», desde la 0.9.0), `escuela:…` (Historia del pensamiento) y `camino:…`. El validador comprueba que cada destino existe.
 
 ### Estados de una lengua
 

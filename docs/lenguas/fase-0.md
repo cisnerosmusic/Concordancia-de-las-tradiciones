@@ -146,3 +146,5 @@ Pendiente, con lo que se sabe hoy:
 En la v0.8.23, 19 de las 21 lenguas con su cultura pendiente quedan enlazadas con el mapa general, que gana 10 zonas, 17 acontecimientos y una ruta (de Borneo a Madagascar). Siguen pendientes el lingala y el kituba: su contexto, el Congo belga y el Zaire, es posterior a 1850, el año en que termina el mapa general.
 
 En la v0.8.24 el mapa general llega a 2000, por ahora solo con el Congo (del Estado Libre de Leopoldo II a la República Democrática del Congo). El lingala y el kituba enlazan ya su contexto: ninguna lengua del capítulo queda con su cultura pendiente. Queda pendiente completar el resto del mundo después de 1850.
+
+En la v0.9.0 el Congo pasa del mapa general, que vuelve a terminar en 1850, al capítulo nuevo «El mundo moderno». El lingala, el kituba, el sango y el kikongo lo enlazan con el prefijo `moderno:`, que el validador comprueba.

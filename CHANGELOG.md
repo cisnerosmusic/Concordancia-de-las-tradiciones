@@ -1,5 +1,14 @@
 # Registro de cambios
 
+## v0.9.0 · 2026-12-16 · Capítulo nuevo: «El mundo moderno», de la máquina de vapor a hoy
+
+- Capítulo nuevo en la portada (sección `#moderno`, justo después de «El mundo en el tiempo»), con su propio mapa por capas, de 1760 a 2026: línea del tiempo, «Reproducir», «Anterior» y «Siguiente», capas que se encienden y se apagan, encuadres (Mundo, Europa, América, África) y enlace a cada vista (`#moderno?a=AÑO&c=capas&s=id`). Los hechos puntuales se marcan su año y quedan atenuados cinco más; periodos, territorios y recorridos se dibujan mientras duran.
+- Datos nuevos: `datos/moderno/mundo.json` (fuente de verdad, se edita a mano), con validador propio (`scripts/moderno/validar.py`), que corre también en `integridad.py`; esquema y plan en `docs/moderno/`. Licencia registrada en `licencias.py`.
+- Página de consulta `moderno/`, con cada elemento en su ancla y la bibliografía; los elementos entran en el buscador, en `llms.txt`, en `llms-full.txt` y en el mapa del sitio. Enlaces «Mundo moderno» en la navegación.
+- Primer lote, 29 elementos con 32 fuentes públicas: Revolución industrial (la patente de Watt, 5 de enero de 1769; Cromford, 1771; el puente de hierro, 1779); revoluciones e independencias (4 de julio de 1776; la Bastilla y la Declaración de los Derechos del Hombre, 1789; la abolición del 4 de febrero de 1794; la Revolución haitiana, 1791–1804; el Grito de Dolores, 1810; Tucumán, 1816; Ayacucho, 1824); Napoleón (la coronación, Trafalgar y Austerlitz, la invasión de Rusia, el Congreso de Viena y Waterloo); colonias y descolonización (el Congo, de 1881 a hoy).
+- El mapa general («El mundo en el tiempo») vuelve a terminar en 1850, como antes de la 0.8.24, y remite al capítulo nuevo. El Congo pasa al mapa moderno, en la capa «Colonias y descolonización». El lingala, el kituba, el sango y el kikongo lo enlazan con el prefijo nuevo `moderno:`, que el validador de lenguas comprueba; sus páginas muestran «En el mundo moderno».
+- Mapa general: 304 zonas, 349 acontecimientos y 89 rutas. Hoja de ruta (bloque nuevo de la v0.9) y README al día.
+
 ## v0.8.24 · 2026-12-16 · El mapa general llega a 2000 con el Congo
 
 - La línea del tiempo de «El mundo en el tiempo» se alarga de 1850 a 2000 (nueva era: «Imperialismo, guerras mundiales y descolonización»; marca de 1950 en la regla). Después de 1850 el mapa está en construcción y lo avisa: por ahora solo muestra el Congo.

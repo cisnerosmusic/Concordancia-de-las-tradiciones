@@ -32,6 +32,7 @@ TIPOS = ('fuentes', 'geometrias', 'escrituras', 'lenguas', 'usos', 'relaciones',
 AREAS_ESC = {c[0] for c in json.load(open(os.path.join(RAIZ, 'datos', 'lenguas', 'escrituras-mapa.json'), encoding='utf-8'))['C']}
 _M = json.load(open(os.path.join(RAIZ, 'datos', 'mapa.json'), encoding='utf-8'))
 ATLAS_MAPA = {x[0] for x in _M['Z'] + _M['E'] + _M['R']}
+ATLAS_MODERNO = {x['id'] for x in json.load(open(os.path.join(RAIZ, 'datos', 'moderno', 'mundo.json'), encoding='utf-8'))['elementos']}
 ATLAS_ESCUELAS = {x['id'] for x in json.load(open(os.path.join(RAIZ, 'datos', 'pensamiento.json'), encoding='utf-8'))['escuelas']}
 ATLAS_CAMINOS = {x['id'] for x in json.load(open(os.path.join(RAIZ, 'datos', 'caminos.json'), encoding='utf-8'))['caminos']}
 RE_ID = re.compile(r'^[a-z][a-z0-9-]{1,48}$')
@@ -105,7 +106,7 @@ def validar(cat):
         if v not in ids[destino]: e('E-REF', '%s %s: «%s» apunta a %s, que no existe en «%s»' % (t, r['id'], k, v, destino)); return None
         return v
 
-    ATLAS = {'ficha': ATLAS_FICHAS, 'obra': ATLAS_OBRAS, 'fuente': ATLAS_FUENTES, 'mapa': ATLAS_MAPA, 'escuela': ATLAS_ESCUELAS, 'camino': ATLAS_CAMINOS}
+    ATLAS = {'ficha': ATLAS_FICHAS, 'obra': ATLAS_OBRAS, 'fuente': ATLAS_FUENTES, 'mapa': ATLAS_MAPA, 'moderno': ATLAS_MODERNO, 'escuela': ATLAS_ESCUELAS, 'camino': ATLAS_CAMINOS}
     def ref_atlas(t, r, k, v=None):
         v = r.get(k) if v is None else v
         if v is None: return

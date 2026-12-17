@@ -1,6 +1,6 @@
 # Atlas Comparado de las Culturas: texto completo
 
-Versión 0.8.24 (2026-12-16). Autor: Ernesto Cisneros Cino. Licencia de la obra del proyecto: CC BY 4.0. Fuente: https://concordancia.ernestocisneros.art
+Versión 0.9.0 (2026-12-16). Autor: Ernesto Cisneros Cino. Licencia de la obra del proyecto: CC BY 4.0. Fuente: https://concordancia.ernestocisneros.art
 
 Este archivo reúne solo la obra del proyecto (fichas, fuentes, escuelas, preguntas y comparaciones): no reproduce los textos de terceros de uso no comercial. Las menciones del Talmud, el Documento de Damasco o el Zhuangzi que aparecen aquí son referencias y resúmenes del proyecto, no esos textos.
 
@@ -2951,6 +2951,59 @@ URL: https://concordancia.ernestocisneros.art/lenguas/kituba/
 Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Glottolog la sitúa dentro del grupo kikongo. Mufwene la trata como lengua de contacto surgida de variedades del kikongo; el nombre kikongo ya leta significa «el kikongo de la administración».
 
 - 1891–1898 (conversación, Obreros del ferrocarril Matadi-Kinshasa): Para construir la línea entre Kinshasa y el Atlántico se trajeron obreros del este del Congo, porque los bakongo resistían el trabajo forzado. Esos obreros adoptaron el kimanyanga como lengua común, que luego pasó a las primeras oficinas coloniales al oeste, sur y este de Kinshasa. Mufwene [documentado]
+
+# El mundo moderno
+
+De la máquina de vapor a hoy, por capas. Certeza: documentado o discutido. URL: https://concordancia.ernestocisneros.art/moderno/
+
+## Revolución industrial
+
+Máquinas, fábricas, hierro y vapor: el cambio en la forma de producir que arranca en Gran Bretaña en el siglo XVIII.
+
+- **La patente del condensador de Watt** (5 de enero de 1769): James Watt patenta un condensador separado que hace que la máquina de vapor gaste dos tercios menos de carbón. Con él, la máquina de vapor podrá mover no solo las bombas de las minas: también fábricas, molinos y talleres. Watt era fabricante de instrumentos matemáticos de la Universidad de Glasgow cuando, en 1764, le encargaron reparar un modelo de máquina de Newcomen. [Science Museum, Cartwright; documentado]
+- **La hilandería de Arkwright en Cromford** (1771): Richard Arkwright construye en Cromford una hilandería movida por agua; en 1776–1777 levanta otra mayor. Según la UNESCO, allí nace el sistema de fábrica. El valle del Derwent es patrimonio mundial. [UNESCO 2001; documentado]
+- **El puente de hierro de Coalbrookdale** (1779): Abraham Darby III levanta sobre el Severn, con planos de Thomas Farnolls Pritchard, el primer puente de metal conocido: es de hierro. En Coalbrookdale, Abraham Darby I había empezado a fundir hierro con coque en 1709. [UNESCO 1986; documentado]
+
+## Revoluciones e independencias
+
+Las revoluciones de Estados Unidos, Francia y Haití y las independencias de América Latina.
+
+- **Declaración de Independencia de los Estados Unidos** (4 de julio de 1776): El Segundo Congreso Continental, reunido en Filadelfia, adopta la Declaración redactada por Thomas Jefferson: las trece colonias rompen con Gran Bretaña. [National Archives; documentado]
+- **La toma de la Bastilla** (14 de julio de 1789): Una multitud de París asalta la fortaleza y prisión de la Bastilla, símbolo del Antiguo Régimen. Es el estallido de la Revolución francesa (1789–1799). [Mark; documentado]
+- **Declaración de los Derechos del Hombre y del Ciudadano** (26 de agosto de 1789): La Asamblea Nacional Constituyente aprueba diecisiete artículos inspirados en la Ilustración, que serán el preámbulo de la Constitución de 1791. [Mark 2022, American Battlefield Trust; documentado]
+- **La Revolución haitiana** (agosto de 1791 – 1 de enero de 1804): En agosto de 1791 los esclavizados de Saint-Domingue se alzan cerca de Cap-Français. Tras más de doce años de guerra, con los colonos, con la invasión británica y al final contra Francia, nace Haití: la primera revolución de esclavos que triunfa en América. [Lex.dk, Florida International University; documentado]
+- **La Convención abole la esclavitud** (4 de febrero de 1794): Tras las emancipaciones de Saint-Domingue, la Convención Nacional decreta la abolición de la esclavitud en todas las colonias francesas. En menos de una década Napoleón la restablece; en Guadalupe, por la fuerza, en 1802. [CounterPunch 2026; documentado]
+- **Independencia de Haití** (1 de enero de 1804): Jean-Jacques Dessalines proclama en Gonaïves la independencia: Haití es la segunda nación independiente de América, después de los Estados Unidos. [Florida International University, Memoria Chilena, Wikipedia; documentado]
+- **El Grito de Dolores** (16 de septiembre de 1810): De madrugada, el cura Miguel Hidalgo toca la campana de la parroquia de Dolores y llama al pueblo a levantarse contra el dominio español: empieza la guerra de independencia de México, que se consuma en septiembre de 1821. [Comisión Nacional de los Derechos Humanos 2025; documentado]
+- **Independencia de las Provincias Unidas del Río de la Plata** (9 de julio de 1816): El Congreso de Tucumán proclama la independencia de lo que será la Argentina. [Memoria Chilena; documentado]
+- **La batalla de Ayacucho** (9 de diciembre de 1824): Antonio José de Sucre vence al ejército realista en el último gran combate de las guerras de independencia de América Latina. [Memoria Chilena, Irurozqui; documentado]
+
+## Napoleón
+
+Del golpe de Estado a la coronación, las guerras napoleónicas, Waterloo y el Congreso de Viena.
+
+- **Coronación de Napoleón** (2 de diciembre de 1804): En Notre-Dame de París, ante el papa Pío VII, Napoleón se corona emperador de los franceses: nace el Primer Imperio (1804–1814; 1815). [Mark; documentado]
+- **La batalla de Trafalgar** (21 de octubre de 1805): La flota británica vence a la francoespañola frente al cabo de Trafalgar. [World History Encyclopedia; documentado]
+- **La batalla de Austerlitz** (2 de diciembre de 1805): La Grande Armée de Napoleón aplasta a un ejército austrorruso, un año exacto después de la coronación. [World History Encyclopedia; documentado]
+- **La invasión de Rusia** (junio de 1812 – diciembre de 1812): En el verano de 1812 Napoleón entra en Rusia con un ejército de unos 600.000 hombres, más de la mitad reclutados fuera de Francia. Tras la sangrienta batalla de Borodinó llega a Moscú, abandonada e incendiada, pero no obtiene la victoria decisiva. En la retirada mueren al menos 400.000 hombres; solo unos 40.000 vuelven a Francia. [Brooks; documentado]
+- **El Congreso de Viena** (1814 – 9 de junio de 1815): Tras las guerras napoleónicas, las potencias europeas rehacen el mapa del continente y buscan un equilibrio entre ellas que dura más de medio siglo. El Acta final, de más de cien artículos, se firma el 9 de junio de 1815; es Memoria del Mundo de la UNESCO en Austria. [Comisión Austriaca para la UNESCO, Parlamento del Reino Unido; documentado]
+- **La batalla de Waterloo** (18 de junio de 1815): Último gran combate de las guerras napoleónicas: dos ejércitos de la Séptima Coalición vencen a Napoleón entre Mont-Saint-Jean y Waterloo, en la actual Bélgica. Fin de su carrera y del Primer Imperio. [Mark; documentado]
+
+## Colonias y descolonización
+
+Imperios coloniales e independencias. Por ahora, el Congo: de Leopoldo II a la República Democrática del Congo.
+
+- **Léopoldville (Kinshasa)** (1881 – hoy): Henry Morton Stanley funda un puesto comercial junto al Pool Malebo y lo llama Léopoldville por el rey Leopoldo II; capital de la colonia desde los años veinte, se llama Kinshasa desde 1966. [BlackPast; documentado]
+- **Estado Libre del Congo** (1885 – 15 de noviembre de 1908): Estado propiedad personal del rey Leopoldo II de Bélgica. La explotación del caucho con trabajo forzado causó un escándalo internacional. Bélgica lo anexó el 15 de noviembre de 1908. Contorno aproximado: el de las fronteras actuales. [Cartwright, Office of the Historian; documentado]
+- **Bangui** (26 de junio de 1889 – hoy): Puesto francés fundado en el alto Ubangui; hoy capital de la República Centroafricana, donde el sango, lengua de intercambio del río, es lengua nacional. [Wikipedia; documentado]
+- **El ferrocarril Matadi–Léopoldville** (1890 – 1898): Una línea de 366 km para salvar los rápidos del río Congo, construida entre 1890 y 1898. Según Mufwene, los obreros traídos del este hicieron del kimanyanga su lengua común: el origen del kituba. [Wikipedia, Mufwene; documentado]
+- **Congo belga** (15 de noviembre de 1908 – 30 de junio de 1960): Colonia de Bélgica hasta la independencia; capital en Boma y después en Léopoldville. Junto al francés oficial, el lingala, el kituba, el suajili y el tshiluba servían de lenguas comunes. Contorno aproximado. [Cartwright, University of Central Arkansas; documentado]
+- **La rumba en lingala** (1930 – 1960): En las grandes ciudades de los dos Congos nace una música popular cantada en lingala, ligada a la política y a la nación según Wheeler; el lingala se extiende con ella y con el ejército. [Wheeler 2002; documentado]
+- **República del Congo (Léopoldville)** (30 de junio de 1960 – 27 de octubre de 1971): El país independiente; Mobutu toma el poder en noviembre de 1965. Contorno aproximado. [University of Central Arkansas; documentado]
+- **Independencia del Congo** (30 de junio de 1960): El Congo belga se hace independiente; Joseph Kasavubu es su primer presidente. [University of Central Arkansas, Cartwright; documentado]
+- **Zaire** (27 de octubre de 1971 – 17 de mayo de 1997): Mobutu rebautiza el país como República del Zaire dentro de su política de «autenticidad». Su régimen cae en mayo de 1997 ante las fuerzas de Laurent-Désiré Kabila. Contorno aproximado. [Biblioteca Virtual de Defensa; documentado]
+- **El Congo pasa a llamarse Zaire** (27 de octubre de 1971): Mobutu rebautiza el país, el río y la moneda; el lingala, la lengua del ejército, se vuelve la lengua de sus mítines y consignas (Castillo). [Biblioteca Virtual de Defensa, Castillo 2023; documentado]
+- **República Democrática del Congo** (17 de mayo de 1997 – hoy): El país recupera ese nombre tras la caída de Mobutu. Contorno aproximado. [Biblioteca Virtual de Defensa, Ministerio de Asuntos Exteriores de Japón 1997; documentado]
 
 # Fuentes
 

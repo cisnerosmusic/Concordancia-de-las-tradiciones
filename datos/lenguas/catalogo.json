@@ -4488,7 +4488,7 @@
    "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Su principal lengua de base es el ngbandi.",
    "enlaces": [
     "mapa:pubg",
-    "mapa:bang"
+    "moderno:bang"
    ]
   },
   {
@@ -4509,13 +4509,13 @@
    },
    "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Glottolog registra aquí el lingala de Kinshasa.",
    "enlaces": [
-    "mapa:ceil",
-    "mapa:cbel",
-    "mapa:crep",
-    "mapa:zair",
-    "mapa:leop",
-    "mapa:rumb",
-    "mapa:zain"
+    "moderno:ceil",
+    "moderno:cbel",
+    "moderno:crep",
+    "moderno:rumb",
+    "moderno:zair",
+    "moderno:leop",
+    "moderno:zain"
    ]
   },
   {
@@ -4558,7 +4558,7 @@
    "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Variedad de la antigua capital del reino del Kongo.",
    "enlaces": [
     "mapa:kon",
-    "mapa:cbel"
+    "moderno:cbel"
    ]
   },
   {
@@ -4772,9 +4772,9 @@
    },
    "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Glottolog la sitúa dentro del grupo kikongo. Mufwene la trata como lengua de contacto surgida de variedades del kikongo; el nombre kikongo ya leta significa «el kikongo de la administración».",
    "enlaces": [
-    "mapa:fmat",
-    "mapa:ceil",
-    "mapa:cbel"
+    "moderno:fmat",
+    "moderno:ceil",
+    "moderno:cbel"
    ]
   }
  ],

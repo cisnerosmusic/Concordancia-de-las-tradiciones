@@ -74,6 +74,10 @@ for c in CAM['caminos']:
     if not 3 <= len(c.get('etapas', [])) <= 8: mal('camino %s: debe tener entre 3 y 8 etapas' % c.get('id'))
     if 'caminos/%s/' % _slug(c['t']) not in IDX: mal('camino %s: no aparece en index.html (sección «Caminos para curiosos»)' % c['id'])
 
+# Datos del mundo moderno (serie 0.9)
+import importlib.util as _iu
+_sp = _iu.spec_from_file_location('validar_moderno', os.path.join(RAIZ, 'scripts', 'moderno', 'validar.py')); _vm = _iu.module_from_spec(_sp); _sp.loader.exec_module(_vm)
+for m in _vm.validar(jl('datos/moderno/mundo.json'), RAIZ): mal('moderno: %s' % m)
 # Datos de lenguas (serie 0.8): el catálogo y los casos de prueba del validador
 sys.path.insert(0, os.path.join(RAIZ, 'scripts', 'lenguas'))
 import validar as _vl

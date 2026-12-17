@@ -834,22 +834,6 @@ E += [
 R += [
  ['mlg',400,800,'De Borneo a Madagascar','mig','d',[[115.0,-2.5,'Sureste de Borneo'],[106.0,-6.5,''],[90.0,-9.0,''],[70.0,-12.0,''],[55.0,-15.0,''],[47.0,-19.0,'Madagascar']],'El malgache es una lengua del barito del sudeste, emparentada con el maʼanyan de Borneo. Dahl situó la migración hacia el siglo V; otros autores la retrasan; la genética muestra una mezcla de ascendencias del Sudeste Asiático y de África. El camino exacto no se conoce: la línea marca solo el sentido del viaje.',[]],
 ]
-# Después de 1850 (versión 0.8.24): el mapa llega a 2000, por ahora solo con el Congo, contexto del lingala, el kituba y el sango.
-Z += [
- ['ceil','Estado Libre del Congo',1885,1908,0,0,0,0,'afr','h','Estado propiedad personal del rey Leopoldo II de Bélgica, creado en 1885, que lo gobernó desde Bruselas. La explotación del caucho y del marfil con trabajo forzado causó un escándalo internacional. Bélgica lo anexó el 15 de noviembre de 1908. Contorno aproximado: el de las fronteras actuales.'],
- ['cbel','Congo belga',1908,1960,0,0,0,0,'afr','h','Colonia de Bélgica desde la anexión del 15 de noviembre de 1908 hasta la independencia, el 30 de junio de 1960; capital en Boma y después en Léopoldville. La lengua oficial era el francés; junto a ella, el lingala, el kikongo (kituba), el suajili y el tshiluba servían de lenguas comunes. Contorno aproximado.'],
- ['crep','República del Congo (Léopoldville)',1960,1971,0,0,0,0,'afr','h','El país independiente desde el 30 de junio de 1960; República Democrática del Congo desde la Constitución de Luluabourg (1964). Mobutu toma el poder en noviembre de 1965. Contorno aproximado.'],
- ['zair','Zaire',1971,1997,0,0,0,0,'afr','h','Mobutu rebautiza el país como República del Zaire el 27 de octubre de 1971, dentro de su política de «autenticidad», que también cambia nombres de personas y lugares. Su régimen cae en mayo de 1997, ante las fuerzas de Laurent-Désiré Kabila. Contorno aproximado.'],
- ['rdc','República Democrática del Congo',1997,2000,0,0,0,0,'afr','h','El país recupera ese nombre el 17 de mayo de 1997, tras la caída de Mobutu. El mapa termina en 2000. Contorno aproximado.'],
-]
-E += [
- ['leop',1881,2000,'Léopoldville (Kinshasa)','ciudad',15.31,-4.32,'h','Henry Morton Stanley funda en 1881 un puesto comercial junto al Pool Malebo y lo llama Léopoldville por el rey Leopoldo II; capital de la colonia desde los años veinte, se llama Kinshasa desde 1966. Allí nace la rumba en lingala.',[]],
- ['fmat',1890,1898,'El ferrocarril Matadi–Léopoldville','tecnica',14.4,-5.2,'h','Una línea de 366 km para salvar los rápidos del río Congo entre el puerto de Matadi y el Pool Malebo, construida entre 1890 y 1898 con un alto coste en vidas. Según Mufwene, los obreros traídos del este hicieron del kimanyanga su lengua común: el origen del kituba.',[]],
- ['bang',1889,2000,'Bangui','ciudad',18.56,4.37,'h','Puesto francés fundado el 26 de junio de 1889 en el alto Ubangui; hoy capital de la República Centroafricana, donde el sango, lengua de intercambio del río, es lengua nacional.',[]],
- ['indc',1960,None,'Independencia del Congo','politica',15.31,-4.32,'h','El 30 de junio de 1960 el Congo belga se hace independiente; Joseph Kasavubu es su primer presidente.',[]],
- ['rumb',1930,1960,'La rumba en lingala','texto',15.32,-4.33,'h','En las grandes ciudades de los dos Congos nace una música popular cantada en lingala, ligada a la política y a la nación según Wheeler; el lingala se extiende con ella y con el ejército.',[]],
- ['zain',1971,None,'El Congo pasa a llamarse Zaire','politica',15.31,-4.32,'h','El 27 de octubre de 1971 Mobutu rebautiza el país, el río y la moneda; el lingala, la lengua del ejército, se vuelve la lengua de sus mítines y consignas (Castillo).',[]],
-]
 NOR_E={'tld','avr','tlt','nvs','svl','llu','cct','vsr','odo','clo','vou','tdr','boe','lmb','tol','isi','cov','poi','pip','aqg','crl','sgo','stb','vrd','clu','crn','nwg','skb','sth','tnm','tru','egt','hst','hoc','vix','ltn','gdp','tbg','bdc','tcg','hdw','pct','brx','sth2','bed','lnd','ken','gha','icel','oht','jel','ice','lam','hst2','upp','edd','shf','wst','als'}
 NOR_R={'vgr','vnr','atl','lmr','cim','got','asx','vkw','vka','vke','nmd'}
 E=[e+[0.5] if e[0] in NOR_E else e for e in E]
@@ -858,7 +842,7 @@ OCE_E={'himk','dsnk','budj','kjk','nhs','xav','kkr','shk','carl','chvh','nzl','t
 OCE_R={'kfm','arw','tupg','tupn','thlr','trt','aus','lap','pol1','pol2','pol3','pol4','amp'}
 E=[e+[0.5] if e[0] in OCE_E else e for e in E]
 R=[r+[0.5] if r[0] in OCE_R else r for r in R]
-ERAS = [[-320000,-10000,'Paleolítico'],[-10000,-3500,'Holoceno: primeras cerámicas, ganado y cultivos'],[-3500,-2000,'Bronce antiguo'],[-2000,-1550,'Bronce medio'],[-1550,-1150,'Bronce reciente'],[-1150,-1000,'Hierro I'],[-1000,-586,'Hierro II: Asiria y Babilonia, la India védica, los Zhou'],[-586,-332,'Imperio persa; el Buda y Confucio'],[-332,-63,'Época helenística; los Maurya y los Han'],[-63,330,'Roma, los Kushán y los Han'],[330,632,'Antigüedad tardía'],[632,1450,'Califatos y Edad Media'],[1450,1760,'Imperios oceánicos y de la pólvora; Reforma'],[1760,1851,'Revolución Industrial'],[1851,2001,'Imperialismo, guerras mundiales y descolonización']]
+ERAS = [[-320000,-10000,'Paleolítico'],[-10000,-3500,'Holoceno: primeras cerámicas, ganado y cultivos'],[-3500,-2000,'Bronce antiguo'],[-2000,-1550,'Bronce medio'],[-1550,-1150,'Bronce reciente'],[-1150,-1000,'Hierro I'],[-1000,-586,'Hierro II: Asiria y Babilonia, la India védica, los Zhou'],[-586,-332,'Imperio persa; el Buda y Confucio'],[-332,-63,'Época helenística; los Maurya y los Han'],[-63,330,'Roma, los Kushán y los Han'],[330,632,'Antigüedad tardía'],[632,1450,'Califatos y Edad Media'],[1450,1760,'Imperios oceánicos y de la pólvora; Reforma'],[1760,1851,'Revolución Industrial']]
 
 GR = {'mes':'Mesopotamia','egi':'Egipto y Nubia','lev':'Levante: Canaán, Israel y Judá','ana':'Anatolia','ira':'Irán','gre':'Grecia y Roma','ara':'Arabia e islam','ind':'India','chi':'China y Asia central','ame':'América','eur':'Europa','nor':'Europa atlántica, celta y nórdica','rus':'Rusia','col':'Colonias europeas','afr':'África','oce':'Oceanía','jap':'Japón','est':'Estepa euroasiática','sea':'Sudeste asiático','nam':'Pueblos indígenas de América del Norte','kor':'Corea','tib':'Tíbet'}
 

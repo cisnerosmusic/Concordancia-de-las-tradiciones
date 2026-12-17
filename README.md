@@ -2,7 +2,7 @@
 
 *Un estudio histórico de las semejanzas, diferencias y conexiones entre las tradiciones humanas*
 
-**Versión 0.8.24 · borrador en verificación · 16 de diciembre de 2026**
+**Versión 0.9.0 · borrador en verificación · 16 de diciembre de 2026**
 
 Consulta en línea: **https://concordancia.ernestocisneros.art**
 
@@ -16,12 +16,13 @@ Figuras, relatos y palabras que viajan de Mesopotamia, Egipto, Canaán e Irán a
 
 ## Qué hay en el sitio
 
-- **El mundo en el tiempo**: un mapa del mundo desde los primeros Homo sapiens, hace unos 315.000 años, hasta 1850; desde la versión 0.8.24 llega a 2000, por ahora solo con el Congo. Tiene 309 pueblos, reinos y Estados, 355 acontecimientos y 89 rutas, cada uno con su grado de certeza (documentado, discutido, inferido o tradición). Incluye ocho historias narradas, once temas y técnicas vistos de una vez, una capa de religiones, paleoclima, costas antiguas, la capa de silencios, comparación de dos fechas, lupa temporal, enlaces directos a cada vista y descarga de la vista como imagen.
+- **El mundo en el tiempo**: un mapa del mundo desde los primeros Homo sapiens, hace unos 315.000 años, hasta 1850; desde ahí sigue «El mundo moderno». Tiene 304 pueblos, reinos y Estados, 349 acontecimientos y 89 rutas, cada uno con su grado de certeza (documentado, discutido, inferido o tradición). Incluye ocho historias narradas, once temas y técnicas vistos de una vez, una capa de religiones, paleoclima, costas antiguas, la capa de silencios, comparación de dos fechas, lupa temporal, enlaces directos a cada vista y descarga de la vista como imagen.
 - **Las capas del tiempo**: 59 fichas temáticas en seis familias (figuras, motivos míticos, ideas, prácticas, poder y orden, saber y memoria), con sus referencias, notas de lengua y estado de verificación.
 - **Las fuentes y su contexto**: 245 fuentes con fecha, lengua, autoría y contexto.
 - **Historia del pensamiento**: 104 escuelas y tradiciones, grandes preguntas y comparaciones.
 - **La Biblioteca**: 106 obras en español, la mayoría traducidas por el proyecto desde ediciones de dominio público, muchas con su lengua original en paralelo (hebreo, arameo, griego, árabe, avéstico, ge’ez, copto, sánscrito, pali, chino clásico, nórdico antiguo y otras). Cada obra lleva una introducción de contexto.
 - **El mundo en lenguajes** (en construcción): las lenguas habladas y escritas, con su propio mapa en cuatro lecturas (escrituras y usos, lenguas habladas por familias, expansión y contacto, evidencia y silencios) y lupa temporal. Reúne 80 registros de lenguas, ramas y familias, 63 usos fechados con su fuente, 39 escrituras con su árbol de derivación, las vidas de las lenguas de lo sagrado, las 7828 lenguas habladas de Glottolog 5.4 con su árbol y los hablantes de 1668 según Wikidata. Incluye una tabla comparativa de 56 lenguas. Cada lengua enlaza los pueblos y reinos del mapa general donde se habló.
+- **El mundo moderno** (nuevo en la 0.9.0, en construcción): de la máquina de vapor a hoy, con su propio mapa por capas (Revolución industrial; revoluciones e independencias; Napoleón; colonias y descolonización, por ahora el Congo) y una página de consulta. Son 29 hechos, periodos, territorios y recorridos, cada uno con su fecha, su lugar, su certeza y sus fuentes. Se solapa con «El mundo en el tiempo» entre 1760 y 1850.
 - **Caminos para curiosos**: 16 recorridos guiados que parten de una pregunta.
 - **El buscador** (`buscar/`) y las páginas de consulta de cada ficha, fuente, escuela, obra y camino.
 
@@ -47,12 +48,13 @@ El detalle de cada versión está en [CHANGELOG.md](CHANGELOG.md) y la hoja de r
   - las cuatro lecturas del mapa y la lupa temporal;
   - 39 escrituras con sus fuentes y su árbol de derivación;
   - la conexión de cada lengua con los pueblos y reinos del mapa general; 18 culturas que faltaban (Jolof, Cabo Verde, la Colonia del Cabo, Imerina, el reino zulú, el de Moshoeshoe, Nri, Bamum, Old Calabar, Agadez, la Araucanía, los xhosa, los tswana, los |xam, los oromo, el Ubangui, el silabario vai y la ruta de Borneo a Madagascar);
-  - el mapa general llega a 2000 con el Congo: el Estado Libre (1885), el Congo belga (1908), la independencia (1960), el Zaire (1971) y la República Democrática del Congo (1997); todas las lenguas del capítulo tienen ya su cultura en el mapa;
+  - el Congo después de 1850: el Estado Libre (1885), el Congo belga (1908), la independencia (1960), el Zaire (1971) y la República Democrática del Congo (1997); todas las lenguas del capítulo tienen ya su cultura en el atlas (en la 0.9.0 pasa al capítulo «El mundo moderno»);
   - la tabla comparativa de 56 lenguas y un ensayo de divulgación para redes sociales.
+- 0.9.0, «El mundo moderno» (primer lote): el capítulo con su mapa por capas de 1760 a hoy, su página de consulta y sus datos; las capas de la Revolución industrial, las revoluciones e independencias, Napoleón y el Congo. El mapa general vuelve a terminar en 1850.
 
 **Pendiente**
 
-- El mapa general después de 1850: los pueblos, reinos y Estados del resto del mundo (hoy solo está el Congo).
+- «El mundo moderno», por lotes: las guerras mundiales (con el Holocausto, Hiroshima y Nagasaki y la fundación de la ONU), la ciencia y la técnica, la economía (bolsas, crisis de 1873, 1929, 1973 y 2008, Bretton Woods), la creación del Estado de Israel y otras guerras, las religiones en la época moderna y el resto de los imperios coloniales. Plan en [docs/moderno/plan.md](docs/moderno/plan.md).
 - Escrituras sin registro hasta tener una fuente citable: los signos del Indo, los quipus, el tibetano (fecha por cotejar), el kharoshthi, el ugarítico y el persa antiguo.
 - Tramos fechados de la vida del sánscrito y del latín; fecha de comienzo de varias escrituras (la árabe, la devanagari, la hebrea cuadrada).
 - Una segunda vuelta por África y por América. Los manuscritos de Enoc.
@@ -70,7 +72,9 @@ El detalle de cada versión está en [CHANGELOG.md](CHANGELOG.md) y la hoja de r
   - `interlineal.json` e `interlineal-indice.json`: la lectura palabra por palabra, generada por `scripts/interlineal/`.
   - `fuentes.json`, `fuentes.csv`, `figuras.json`, `filas.csv`, `temas.json`, `cristianismo.json`, `palabras.json`, `pensamiento.json` y `licencias.json`: los generan `index.html` y `scripts/datos/exportar.py`.
 - `datos/lenguas/`: el catálogo de lenguas de la serie 0.8 (`catalogo.json`) y sus vocabularios (`vocabulario.json`), fuente de verdad que se edita a mano y valida `scripts/lenguas/validar.py`; el esquema está en `docs/lenguas/esquema.md`. `escrituras-mapa.json`, con las áreas de las escrituras para el mapa de lenguas, lo genera `scripts/mapa/datos.py`. `habladas/*.json`, con las lenguas habladas del mundo por regiones según Glottolog 5.4, como `arbol.json`, con su árbol de clasificación, los genera `scripts/lenguas/habladas.py` a partir de la descarga CLDF v5.4 de Glottolog (`git clone --depth 1 --branch v5.4 https://github.com/glottolog/glottolog-cldf ../ext/glottolog/g54`). `hablantes.json`, con las cifras de hablantes y los nombres en español de esas lenguas según Wikidata (CC0), lo genera `scripts/lenguas/hablantes.py` (con `--descargar` consulta de nuevo Wikidata; la copia cruda queda en `../ext/wikidata`).
+- `datos/moderno/mundo.json`: el capítulo «El mundo moderno» (serie 0.9): capas, fuentes y elementos con fecha, lugar, certeza y fuentes. Es fuente de verdad, se edita a mano y lo valida `scripts/moderno/validar.py`; el esquema y el plan están en `docs/moderno/`.
 - `lenguas/`: las páginas de consulta del capítulo «El mundo en lenguajes»: la portada del capítulo, una página por cada lengua, rama o familia del catálogo (`lenguas/<id>/`), las escrituras (`lenguas/escrituras/`), la tabla comparativa (`lenguas/tabla/`, con sus datos en `tabla.json`) y las lenguas habladas del mundo región por región (`lenguas/habladas/`), cada una con su ancla (el glottocode). Las genera `scripts/web/generar.py`, como el resto. La sección de la portada interactiva va después de «Palabras que se pierden al traducir».
+- `moderno/`: la página de consulta del capítulo «El mundo moderno», con cada elemento en su ancla. La genera `scripts/web/generar.py`; la sección interactiva va en la portada justo después de «El mundo en el tiempo».
 - `fichas/`, `fuentes/`, `pensamiento/`, `textos/`, `palabras/`, `caminos/`, `buscar/`, `acerca/`, `sitemap.xml`, `robots.txt`, `llms.txt`, `llms-full.txt`, `humans.txt`: las páginas de consulta y los archivos para buscadores y asistentes de IA. Los genera `scripts/web/generar.py`.
 - `fonts/`: las tipografías, alojadas en el propio dominio (licencia OFL); las genera `scripts/web/tipografias.py`.
 
@@ -142,4 +146,4 @@ Las correcciones son bienvenidas, sobre todo de especialistas. Abre un *issue* i
 
 El material de terceros conserva su licencia; no todo admite uso comercial. El detalle, carpeta por carpeta, está en [LICENCIAS.md](LICENCIAS.md) y en `datos/licencias.json`, que genera `scripts/datos/exportar.py`.
 
-Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 0.8.24 (borrador), 2026. https://concordancia.ernestocisneros.art
+Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 0.9.0 (borrador), 2026. https://concordancia.ernestocisneros.art

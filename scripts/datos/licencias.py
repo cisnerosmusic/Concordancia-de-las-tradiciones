@@ -113,6 +113,7 @@ ARCHIVOS={
  'datos/palabras.json':('proyecto','Palabras que se pierden al traducir.'),
  'datos/mapa.json':('proyecto','Eventos, zonas y rutas del mapa.'),
  'datos/lenguas/catalogo.json':('proyecto','Catálogo de lenguas del atlas (serie 0.8): lenguas, usos, relaciones, testimonios, lugares y fuentes.'),
+ 'datos/moderno/mundo.json':('proyecto','Capítulo «El mundo moderno» (serie 0.9): capas, hechos con fecha, lugar, certeza y fuentes, de la Revolución industrial a hoy.'),
  'datos/lenguas/vocabulario.json':('proyecto','Vocabularios controlados de los datos de lenguas.'),
  'datos/mapa-capas.json':('mixto','Capa de religiones del mapa: áreas aproximadas del proyecto (CC BY 4.0) recortadas con la costa de Natural Earth (dominio público).'),
  'datos/lenguas/escrituras-mapa.json':('mixto','Áreas aproximadas de los sistemas de escritura para el mapa de lenguas: obra del proyecto (CC BY 4.0) recortada con la costa de Natural Earth (dominio público). Generado por scripts/mapa/datos.py.'),

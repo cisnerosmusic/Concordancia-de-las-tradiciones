@@ -720,6 +720,10 @@
    "clase": "proyecto",
    "nota": "Catálogo de lenguas del atlas (serie 0.8): lenguas, usos, relaciones, testimonios, lugares y fuentes."
   },
+  "datos/moderno/mundo.json": {
+   "clase": "proyecto",
+   "nota": "Capítulo «El mundo moderno» (serie 0.9): capas, hechos con fecha, lugar, certeza y fuentes, de la Revolución industrial a hoy."
+  },
   "datos/lenguas/vocabulario.json": {
    "clase": "proyecto",
    "nota": "Vocabularios controlados de los datos de lenguas."

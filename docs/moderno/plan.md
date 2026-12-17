@@ -1,0 +1,29 @@
+# El mundo moderno: plan del capítulo (serie 0.9)
+
+Versión 0.9.0 · 16 de diciembre de 2026
+
+## Por qué un capítulo propio
+
+Desde la Revolución industrial los acontecimientos se multiplican (revoluciones, guerras, ciencia, economía, cambios religiosos) y la documentación también. Meterlo todo en «El mundo en el tiempo» lo volvería ilegible. Por eso esta etapa tiene su propio mapa, que funciona por capas.
+
+## Decisiones tomadas (16 de diciembre de 2026)
+
+- Capítulo nuevo de la portada (sección `#moderno`), con su mapa, su página de consulta (`moderno/`) y sus datos (`datos/moderno/mundo.json`), enlazado con el resto del atlas.
+- Los dos mapas se solapan entre 1760 y 1850: «El mundo en el tiempo» termina en 1850, como antes de la 0.8.24; «El mundo moderno» empieza hacia 1760 y llega hasta hoy (2026).
+- Lo que la 0.8.24 había puesto en el mapa general después de 1850 (el Congo, de 1885 a 2000) pasa al capítulo nuevo, en la capa «Colonias y descolonización». Las lenguas que lo enlazaban (lingala, kituba, sango, kikongo) usan ahora `moderno:<id>`.
+- Lo reciente se marca como abierto o discutido mientras lo esté.
+- Se avanza por lotes, una versión por lote.
+
+## Capas
+
+| Lote | Versión | Capas |
+|---|---|---|
+| 1 | 0.9.0 | Revolución industrial; Revoluciones e independencias; Napoleón; Colonias y descolonización (el Congo) |
+| 2 | pendiente | Guerras mundiales: la Primera y la Segunda Guerra Mundial, el Holocausto, Hiroshima y Nagasaki, la fundación de la ONU |
+| 3 | pendiente | Ciencia y técnica |
+| 4 | pendiente | Economía: bolsas de valores, crisis y recesiones (1873, 1929, 1973, 2008), patrón oro y Bretton Woods |
+| más adelante | pendiente | La creación del Estado de Israel y otras guerras; las religiones en la época moderna; el resto de los imperios coloniales y las independencias |
+
+## Reglas
+
+Las del proyecto (AGENTS.md): ninguna fecha, cifra ni relación sin fuente pública citada; un paralelo no es una influencia; los debates se marcan; nada se marca como verificado sin cotejo real. Cuando una fuente no dice algo, la nota no lo dice.

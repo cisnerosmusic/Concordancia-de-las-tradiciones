@@ -1,0 +1,2001 @@
+{
+ "nota": "Datos del capítulo «El mundo moderno» (serie 0.9): capas, elementos con fecha, lugar y fuentes. Es fuente de verdad y se edita a mano; lo valida scripts/moderno/validar.py. Fechas en formato AAAA, AAAA-MM o AAAA-MM-DD; «hasta» falta en los hechos puntuales. Certeza: h documentado, d discutido.",
+ "capas": [
+  {
+   "id": "ind",
+   "nombre": "Revolución industrial",
+   "color": "#D9A441",
+   "descripcion": "Máquinas, fábricas, hierro y vapor: el cambio en la forma de producir que arranca en Gran Bretaña en el siglo XVIII."
+  },
+  {
+   "id": "rev",
+   "nombre": "Revoluciones e independencias",
+   "color": "#C8553D",
+   "descripcion": "Las revoluciones de Estados Unidos, Francia y Haití y las independencias de América Latina."
+  },
+  {
+   "id": "nap",
+   "nombre": "Napoleón",
+   "color": "#5B7DB1",
+   "descripcion": "Del golpe de Estado a la coronación, las guerras napoleónicas, Waterloo y el Congreso de Viena."
+  },
+  {
+   "id": "col",
+   "nombre": "Colonias y descolonización",
+   "color": "#7FA35B",
+   "descripcion": "Imperios coloniales e independencias. Por ahora, el Congo: de Leopoldo II a la República Democrática del Congo."
+  }
+ ],
+ "fuentes": [
+  {
+   "id": "sm-watt",
+   "autoria": "Science Museum (Londres)",
+   "titulo": "James Watt and the separate condenser",
+   "anio": {
+    "desconocido": "la entrada no da el año"
+   },
+   "enlace": "https://blog.sciencemuseum.org.uk/james-watt-and-the-separate-condenser",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-16"
+  },
+  {
+   "id": "whe-watt",
+   "autoria": "Cartwright, Mark (World History Encyclopedia)",
+   "titulo": "Watt Steam Engine",
+   "anio": {
+    "desconocido": "s. f."
+   },
+   "enlace": "https://www.worldhistory.org/Watt_Steam_Engine",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-16"
+  },
+  {
+   "id": "unesco-derwent",
+   "autoria": "UNESCO, Centro del Patrimonio Mundial",
+   "titulo": "Derwent Valley Mills (ficha 1030 de la Lista del Patrimonio Mundial)",
+   "anio": 2001,
+   "enlace": "https://whc.unesco.org/en/list/1030/",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-16",
+   "localizador": "el año es el de la inscripción en la Lista"
+  },
+  {
+   "id": "unesco-ironbridge",
+   "autoria": "UNESCO, Centro del Patrimonio Mundial",
+   "titulo": "Ironbridge Gorge (ficha 371 de la Lista del Patrimonio Mundial)",
+   "anio": 1986,
+   "enlace": "https://whc.unesco.org/en/list/371/",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-16",
+   "localizador": "el año es el de la inscripción en la Lista"
+  },
+  {
+   "id": "nara-declaracion",
+   "autoria": "National Archives (Estados Unidos)",
+   "titulo": "Declaration of Independence (1776)",
+   "anio": {
+    "desconocido": "s. f."
+   },
+   "enlace": "https://www.archives.gov/milestone-documents/declaration-of-independence",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-16"
+  },
+  {
+   "id": "whe-bastilla",
+   "autoria": "Mark, Harrison W. (World History Encyclopedia)",
+   "titulo": "Storming of the Bastille",
+   "anio": {
+    "desconocido": "s. f."
+   },
+   "enlace": "https://www.worldhistory.org/Storming_of_the_Bastille/",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-16"
+  },
+  {
+   "id": "whe-ddhc",
+   "autoria": "Mark, Harrison W. (World History Encyclopedia)",
+   "titulo": "Declaration of the Rights of Man and of the Citizen",
+   "anio": 2022,
+   "enlace": "https://www.worldhistory.org/article/2012/declaration-of-the-rights-of-man-and-of-the-citize/",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-16"
+  },
+  {
+   "id": "abt-ddhc",
+   "autoria": "American Battlefield Trust",
+   "titulo": "Declaration of the Rights of Man and of the Citizen (fuente primaria)",
+   "anio": {
+    "desconocido": "s. f."
+   },
+   "enlace": "https://www.battlefields.org/learn/primary-sources/declaration-rights-man-and-citizen",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-16"
+  },
+  {
+   "id": "cp-abolicion",
+   "autoria": "CounterPunch",
+   "titulo": "The First Emancipation: The Forgotten Story of Abolition in Revolutionary France",
+   "anio": 2026,
+   "enlace": "https://www.counterpunch.org/2026/06/26/the-first-emancipation-the-forgotten-story-of-abolition-in-revolutionary-france/",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-16"
+  },
+  {
+   "id": "lex-haiti",
+   "autoria": "Lex.dk (Den Store Danske)",
+   "titulo": "Den haitianske revolution",
+   "anio": {
+    "desconocido": "s. f."
+   },
+   "enlace": "https://lex.dk/Den_haitianske_revolution",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-16"
+  },
+  {
+   "id": "fiu-haiti",
+   "autoria": "Florida International University, Island Luminous",
+   "titulo": "II. 1789 to 1804",
+   "anio": {
+    "desconocido": "s. f."
+   },
+   "enlace": "https://islandluminous.fiu.edu/2.html",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-16"
+  },
+  {
+   "id": "wp-indep-haiti",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Independence of Haiti",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Independence_of_Haiti",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-16",
+   "localizador": "se usa solo para el lugar de la proclamación (Gonaïves)"
+  },
+  {
+   "id": "memch-oleadas",
+   "autoria": "Memoria Chilena (Biblioteca Nacional de Chile)",
+   "titulo": "Las oleadas independentistas en América",
+   "anio": {
+    "desconocido": "s. f."
+   },
+   "enlace": "https://www.memoriachilena.gob.cl/602/w3-article-100716.html",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-16"
+  },
+  {
+   "id": "cndh-dolores",
+   "autoria": "Comisión Nacional de los Derechos Humanos (México)",
+   "titulo": "Inicio de la Independencia de México de la Corona Española. 16 de septiembre de 1810",
+   "anio": 2025,
+   "enlace": "https://www.cndh.org.mx/sites/default/files/documentos/2025-09/FRN_SEP_16-1.pdf",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-16"
+  },
+  {
+   "id": "ri-ayacucho",
+   "autoria": "Irurozqui, Marta",
+   "titulo": "Presentación: En torno a Ayacucho. Trasfondos de una batalla en América del Sur y España",
+   "anio": {
+    "desconocido": "s. f."
+   },
+   "enlace": "https://revistadeindias.revistas.csic.es/index.php/revistadeindias/article/download/1704/1991/2995",
+   "licencia": "artículo científico; se cita y se resume",
+   "consulta": "2026-12-16",
+   "edicion": "Revista de Indias (CSIC)"
+  },
+  {
+   "id": "whe-coronacion",
+   "autoria": "Mark, Harrison W. (World History Encyclopedia)",
+   "titulo": "Coronation of Napoleon I",
+   "anio": {
+    "desconocido": "s. f."
+   },
+   "enlace": "https://www.worldhistory.org/article/2251/coronation-of-napoleon-i/",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-16"
+  },
+  {
+   "id": "whe-guerras-nap",
+   "autoria": "World History Encyclopedia",
+   "titulo": "Timeline: Napoleonic Wars",
+   "anio": {
+    "desconocido": "s. f."
+   },
+   "enlace": "https://www.worldhistory.org/timeline/Napoleonic_Wars/",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-16"
+  },
+  {
+   "id": "lt-rusia",
+   "autoria": "Brooks, Christopher (Humanities LibreTexts)",
+   "titulo": "Russia, Elba, and Waterloo",
+   "anio": {
+    "desconocido": "s. f."
+   },
+   "enlace": "https://human.libretexts.org/Bookshelves/History/World_History/Western_Civilization_1e_-_A_Concise_History_III_(Brooks)/01%3A_Napoleon/1.05%3A_Russia_Elba_and_Waterloo",
+   "licencia": "libro de texto abierto; se cita y se resume",
+   "consulta": "2026-12-16"
+  },
+  {
+   "id": "whe-waterloo",
+   "autoria": "Mark, Harrison W. (World History Encyclopedia)",
+   "titulo": "Battle of Waterloo",
+   "anio": {
+    "desconocido": "s. f."
+   },
+   "enlace": "https://www.worldhistory.org/article/2303/battle-of-waterloo",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-16"
+  },
+  {
+   "id": "unesco-at-viena",
+   "autoria": "Comisión Austriaca para la UNESCO",
+   "titulo": "Final Document of the Congress of Vienna 1815 (Memoria del Mundo en Austria)",
+   "anio": {
+    "desconocido": "s. f."
+   },
+   "enlace": "https://www.unesco.at/en/communication/documentary-heritage/memory-of-the-world-in-austria/final-document-of-the-congress-of-vienna-1815",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-16"
+  },
+  {
+   "id": "ukp-viena",
+   "autoria": "Parlamento del Reino Unido (UK Treaties Online)",
+   "titulo": "General Treaty Signed In Congress At Vienna, June 9, 1815",
+   "anio": {
+    "desconocido": "s. f."
+   },
+   "enlace": "https://api.parliament.uk/uk-treaties/treaties/12640",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-16"
+  },
+  {
+   "id": "whe-congo-belga",
+   "autoria": "Cartwright, Mark (World History Encyclopedia)",
+   "titulo": "Belgian Congo",
+   "anio": {
+    "desconocido": "s. f."
+   },
+   "enlace": "https://www.worldhistory.org/Belgian_Congo/",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-16"
+  },
+  {
+   "id": "dos-congo",
+   "autoria": "Office of the Historian, Departamento de Estado (Estados Unidos)",
+   "titulo": "Congo Free State",
+   "anio": {
+    "desconocido": "s. f."
+   },
+   "enlace": "https://history.state.gov/countries/congo-free-state",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-16"
+  },
+  {
+   "id": "uca-congo",
+   "autoria": "University of Central Arkansas, Dynamic Analysis of Dispute Management Project",
+   "titulo": "Belgian Congo (1908-1960)",
+   "anio": {
+    "desconocido": "s. f."
+   },
+   "enlace": "https://uca.edu/politicalscience/d-project/sub-saharan-africa-region/belgian-congo-1908-1960",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-16"
+  },
+  {
+   "id": "defensa-zaire",
+   "autoria": "Biblioteca Virtual de Defensa (España)",
+   "titulo": "Zaire (registro de autoridad)",
+   "anio": {
+    "desconocido": "s. f."
+   },
+   "enlace": "https://bibliotecavirtual.defensa.gob.es/BVMDefensa/es/consulta_aut/registro.do?id=148071",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-16"
+  },
+  {
+   "id": "mofa-rdc",
+   "autoria": "Ministerio de Asuntos Exteriores de Japón",
+   "titulo": "New Name of Democratic Republic of the Congo (former Republic of Zaire)",
+   "anio": 1997,
+   "enlace": "https://www.mofa.go.jp/announce/announce/archive_1/congo.html",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-16"
+  },
+  {
+   "id": "blackpast-kinshasa",
+   "autoria": "BlackPast",
+   "titulo": "Kinshasa, Democratic Republic of the Congo (1881- )",
+   "anio": {
+    "desconocido": "s. f."
+   },
+   "enlace": "https://blackpast.org/global-african-history/kinshasa-congo-1881",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-16"
+  },
+  {
+   "id": "wp-matadi",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Matadi–Kinshasa Railway",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Matadi-Kinshasa_Railway",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-16"
+  },
+  {
+   "id": "wp-bangui",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Bangui",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Bangui",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-16"
+  },
+  {
+   "id": "wheeler2002",
+   "autoria": "Wheeler, Jesse Samba",
+   "titulo": "Rumba Lingala e a revolução na nacionalidade / Rumba Lingala and the revolution of nationality",
+   "edicion": "Em Pauta, vol. 13, n.º 21",
+   "anio": 2002,
+   "enlace": "https://core.ac.uk/download/303962754.pdf",
+   "licencia": "derechos reservados: se cita y se resume",
+   "consulta": "2026-12-15"
+  },
+  {
+   "id": "castillo2023",
+   "autoria": "Castillo, Joshua",
+   "titulo": "The Power of Language and the Language of Power: Sociolinguistic Methods and Social Histories of Language and Political Power in Mobutu's Congo-Zaire (1965–1997)",
+   "edicion": "History in Africa, vol. 50, pp. 7–39",
+   "anio": 2023,
+   "enlace": "https://doi.org/10.1017/hia.2022.13",
+   "licencia": "CC BY 4.0",
+   "consulta": "2026-12-15"
+  },
+  {
+   "id": "mufwene-apics",
+   "autoria": "Mufwene, Salikoko S.",
+   "titulo": "Survey chapter: Kikongo-Kituba",
+   "edicion": "Atlas of Pidgin and Creole Language Structures Online (APiCS)",
+   "anio": {
+    "desconocido": "la página no da el año de la edición"
+   },
+   "enlace": "https://apics-online.info/surveys/58",
+   "licencia": "CC BY 4.0",
+   "consulta": "2026-12-15"
+  }
+ ],
+ "elementos": [
+  {
+   "id": "watt",
+   "capa": "ind",
+   "tipo": "evento",
+   "nombre": "La patente del condensador de Watt",
+   "desde": "1769-01-05",
+   "lugar": [
+    -4.29,
+    55.87
+   ],
+   "certeza": "h",
+   "nota": "James Watt patenta un condensador separado que hace que la máquina de vapor gaste dos tercios menos de carbón. Con él, la máquina de vapor podrá mover no solo las bombas de las minas: también fábricas, molinos y talleres. Watt era fabricante de instrumentos matemáticos de la Universidad de Glasgow cuando, en 1764, le encargaron reparar un modelo de máquina de Newcomen.",
+   "fuentes": [
+    "sm-watt",
+    "whe-watt"
+   ]
+  },
+  {
+   "id": "crom",
+   "capa": "ind",
+   "tipo": "evento",
+   "nombre": "La hilandería de Arkwright en Cromford",
+   "desde": "1771",
+   "lugar": [
+    -1.56,
+    53.11
+   ],
+   "certeza": "h",
+   "nota": "Richard Arkwright construye en Cromford una hilandería movida por agua; en 1776–1777 levanta otra mayor. Según la UNESCO, allí nace el sistema de fábrica. El valle del Derwent es patrimonio mundial.",
+   "fuentes": [
+    "unesco-derwent"
+   ]
+  },
+  {
+   "id": "iron",
+   "capa": "ind",
+   "tipo": "evento",
+   "nombre": "El puente de hierro de Coalbrookdale",
+   "desde": "1779",
+   "lugar": [
+    -2.485,
+    52.627
+   ],
+   "certeza": "h",
+   "nota": "Abraham Darby III levanta sobre el Severn, con planos de Thomas Farnolls Pritchard, el primer puente de metal conocido: es de hierro. En Coalbrookdale, Abraham Darby I había empezado a fundir hierro con coque en 1709.",
+   "fuentes": [
+    "unesco-ironbridge"
+   ]
+  },
+  {
+   "id": "decl",
+   "capa": "rev",
+   "tipo": "evento",
+   "nombre": "Declaración de Independencia de los Estados Unidos",
+   "desde": "1776-07-04",
+   "lugar": [
+    -75.15,
+    39.95
+   ],
+   "certeza": "h",
+   "nota": "El Segundo Congreso Continental, reunido en Filadelfia, adopta la Declaración redactada por Thomas Jefferson: las trece colonias rompen con Gran Bretaña.",
+   "fuentes": [
+    "nara-declaracion"
+   ]
+  },
+  {
+   "id": "bast",
+   "capa": "rev",
+   "tipo": "evento",
+   "nombre": "La toma de la Bastilla",
+   "desde": "1789-07-14",
+   "lugar": [
+    2.369,
+    48.853
+   ],
+   "certeza": "h",
+   "nota": "Una multitud de París asalta la fortaleza y prisión de la Bastilla, símbolo del Antiguo Régimen. Es el estallido de la Revolución francesa (1789–1799).",
+   "fuentes": [
+    "whe-bastilla"
+   ]
+  },
+  {
+   "id": "ddhc",
+   "capa": "rev",
+   "tipo": "evento",
+   "nombre": "Declaración de los Derechos del Hombre y del Ciudadano",
+   "desde": "1789-08-26",
+   "lugar": [
+    2.13,
+    48.8
+   ],
+   "certeza": "h",
+   "nota": "La Asamblea Nacional Constituyente aprueba diecisiete artículos inspirados en la Ilustración, que serán el preámbulo de la Constitución de 1791.",
+   "fuentes": [
+    "whe-ddhc",
+    "abt-ddhc"
+   ]
+  },
+  {
+   "id": "abol",
+   "capa": "rev",
+   "tipo": "evento",
+   "nombre": "La Convención abole la esclavitud",
+   "desde": "1794-02-04",
+   "lugar": [
+    2.33,
+    48.86
+   ],
+   "certeza": "h",
+   "nota": "Tras las emancipaciones de Saint-Domingue, la Convención Nacional decreta la abolición de la esclavitud en todas las colonias francesas. En menos de una década Napoleón la restablece; en Guadalupe, por la fuerza, en 1802.",
+   "fuentes": [
+    "cp-abolicion"
+   ]
+  },
+  {
+   "id": "hait",
+   "capa": "rev",
+   "tipo": "periodo",
+   "nombre": "La Revolución haitiana",
+   "desde": "1791-08",
+   "hasta": "1804-01-01",
+   "lugar": [
+    -72.2,
+    19.76
+   ],
+   "certeza": "h",
+   "nota": "En agosto de 1791 los esclavizados de Saint-Domingue se alzan cerca de Cap-Français. Tras más de doce años de guerra, con los colonos, con la invasión británica y al final contra Francia, nace Haití: la primera revolución de esclavos que triunfa en América.",
+   "fuentes": [
+    "lex-haiti",
+    "fiu-haiti"
+   ]
+  },
+  {
+   "id": "haiti",
+   "capa": "rev",
+   "tipo": "evento",
+   "nombre": "Independencia de Haití",
+   "desde": "1804-01-01",
+   "lugar": [
+    -72.69,
+    19.45
+   ],
+   "certeza": "h",
+   "nota": "Jean-Jacques Dessalines proclama en Gonaïves la independencia: Haití es la segunda nación independiente de América, después de los Estados Unidos.",
+   "fuentes": [
+    "fiu-haiti",
+    "memch-oleadas",
+    "wp-indep-haiti"
+   ]
+  },
+  {
+   "id": "dolo",
+   "capa": "rev",
+   "tipo": "evento",
+   "nombre": "El Grito de Dolores",
+   "desde": "1810-09-16",
+   "lugar": [
+    -100.93,
+    21.16
+   ],
+   "certeza": "h",
+   "nota": "De madrugada, el cura Miguel Hidalgo toca la campana de la parroquia de Dolores y llama al pueblo a levantarse contra el dominio español: empieza la guerra de independencia de México, que se consuma en septiembre de 1821.",
+   "fuentes": [
+    "cndh-dolores"
+   ]
+  },
+  {
+   "id": "tucu",
+   "capa": "rev",
+   "tipo": "evento",
+   "nombre": "Independencia de las Provincias Unidas del Río de la Plata",
+   "desde": "1816-07-09",
+   "lugar": [
+    -65.2,
+    -26.83
+   ],
+   "certeza": "h",
+   "nota": "El Congreso de Tucumán proclama la independencia de lo que será la Argentina.",
+   "fuentes": [
+    "memch-oleadas"
+   ]
+  },
+  {
+   "id": "ayac",
+   "capa": "rev",
+   "tipo": "evento",
+   "nombre": "La batalla de Ayacucho",
+   "desde": "1824-12-09",
+   "lugar": [
+    -74.14,
+    -13.05
+   ],
+   "certeza": "h",
+   "nota": "Antonio José de Sucre vence al ejército realista en el último gran combate de las guerras de independencia de América Latina.",
+   "fuentes": [
+    "memch-oleadas",
+    "ri-ayacucho"
+   ]
+  },
+  {
+   "id": "coro",
+   "capa": "nap",
+   "tipo": "evento",
+   "nombre": "Coronación de Napoleón",
+   "desde": "1804-12-02",
+   "lugar": [
+    2.35,
+    48.853
+   ],
+   "certeza": "h",
+   "nota": "En Notre-Dame de París, ante el papa Pío VII, Napoleón se corona emperador de los franceses: nace el Primer Imperio (1804–1814; 1815).",
+   "fuentes": [
+    "whe-coronacion"
+   ]
+  },
+  {
+   "id": "traf",
+   "capa": "nap",
+   "tipo": "evento",
+   "nombre": "La batalla de Trafalgar",
+   "desde": "1805-10-21",
+   "lugar": [
+    -6.03,
+    36.18
+   ],
+   "certeza": "h",
+   "nota": "La flota británica vence a la francoespañola frente al cabo de Trafalgar.",
+   "fuentes": [
+    "whe-guerras-nap"
+   ]
+  },
+  {
+   "id": "aust",
+   "capa": "nap",
+   "tipo": "evento",
+   "nombre": "La batalla de Austerlitz",
+   "desde": "1805-12-02",
+   "lugar": [
+    16.76,
+    49.13
+   ],
+   "certeza": "h",
+   "nota": "La Grande Armée de Napoleón aplasta a un ejército austrorruso, un año exacto después de la coronación.",
+   "fuentes": [
+    "whe-guerras-nap"
+   ]
+  },
+  {
+   "id": "rusi",
+   "capa": "nap",
+   "tipo": "ruta",
+   "nombre": "La invasión de Rusia",
+   "desde": "1812-06",
+   "hasta": "1812-12",
+   "puntos": [
+    [
+     23.9,
+     54.9,
+     "Paso del Niemen"
+    ],
+    [
+     30.2,
+     55.2,
+     "Vitebsk"
+    ],
+    [
+     32.05,
+     54.78,
+     "Smolensk"
+    ],
+    [
+     35.82,
+     55.52,
+     "Borodinó"
+    ],
+    [
+     37.62,
+     55.75,
+     "Moscú"
+    ]
+   ],
+   "certeza": "h",
+   "nota": "En el verano de 1812 Napoleón entra en Rusia con un ejército de unos 600.000 hombres, más de la mitad reclutados fuera de Francia. Tras la sangrienta batalla de Borodinó llega a Moscú, abandonada e incendiada, pero no obtiene la victoria decisiva. En la retirada mueren al menos 400.000 hombres; solo unos 40.000 vuelven a Francia.",
+   "fuentes": [
+    "lt-rusia"
+   ]
+  },
+  {
+   "id": "vien",
+   "capa": "nap",
+   "tipo": "periodo",
+   "nombre": "El Congreso de Viena",
+   "desde": "1814",
+   "hasta": "1815-06-09",
+   "lugar": [
+    16.37,
+    48.21
+   ],
+   "certeza": "h",
+   "nota": "Tras las guerras napoleónicas, las potencias europeas rehacen el mapa del continente y buscan un equilibrio entre ellas que dura más de medio siglo. El Acta final, de más de cien artículos, se firma el 9 de junio de 1815; es Memoria del Mundo de la UNESCO en Austria.",
+   "fuentes": [
+    "unesco-at-viena",
+    "ukp-viena"
+   ]
+  },
+  {
+   "id": "wate",
+   "capa": "nap",
+   "tipo": "evento",
+   "nombre": "La batalla de Waterloo",
+   "desde": "1815-06-18",
+   "lugar": [
+    4.41,
+    50.68
+   ],
+   "certeza": "h",
+   "nota": "Último gran combate de las guerras napoleónicas: dos ejércitos de la Séptima Coalición vencen a Napoleón entre Mont-Saint-Jean y Waterloo, en la actual Bélgica. Fin de su carrera y del Primer Imperio.",
+   "fuentes": [
+    "whe-waterloo"
+   ]
+  },
+  {
+   "id": "ceil",
+   "capa": "col",
+   "tipo": "zona",
+   "nombre": "Estado Libre del Congo",
+   "desde": "1885",
+   "hasta": "1908-11-15",
+   "contorno": [
+    [
+     12.2,
+     -6.0
+    ],
+    [
+     12.3,
+     -5.7
+    ],
+    [
+     12.6,
+     -5.0
+    ],
+    [
+     13.1,
+     -4.6
+    ],
+    [
+     14.4,
+     -4.4
+    ],
+    [
+     15.3,
+     -4.3
+    ],
+    [
+     16.2,
+     -2.0
+    ],
+    [
+     17.6,
+     -0.5
+    ],
+    [
+     17.9,
+     1.0
+    ],
+    [
+     18.1,
+     2.3
+    ],
+    [
+     18.6,
+     3.5
+    ],
+    [
+     18.6,
+     4.3
+    ],
+    [
+     19.4,
+     5.1
+    ],
+    [
+     20.6,
+     4.4
+    ],
+    [
+     22.4,
+     4.1
+    ],
+    [
+     23.4,
+     4.6
+    ],
+    [
+     24.4,
+     5.1
+    ],
+    [
+     25.3,
+     5.2
+    ],
+    [
+     26.4,
+     5.1
+    ],
+    [
+     27.4,
+     5.0
+    ],
+    [
+     28.4,
+     4.3
+    ],
+    [
+     29.2,
+     4.4
+    ],
+    [
+     30.8,
+     3.5
+    ],
+    [
+     31.1,
+     2.3
+    ],
+    [
+     30.0,
+     1.2
+    ],
+    [
+     29.6,
+     -0.6
+    ],
+    [
+     29.2,
+     -1.6
+    ],
+    [
+     29.1,
+     -2.4
+    ],
+    [
+     29.3,
+     -3.4
+    ],
+    [
+     29.4,
+     -5.5
+    ],
+    [
+     29.6,
+     -6.6
+    ],
+    [
+     30.5,
+     -8.3
+    ],
+    [
+     28.9,
+     -8.5
+    ],
+    [
+     28.6,
+     -9.5
+    ],
+    [
+     28.5,
+     -11.0
+    ],
+    [
+     29.6,
+     -12.2
+    ],
+    [
+     29.8,
+     -13.4
+    ],
+    [
+     29.0,
+     -13.4
+    ],
+    [
+     28.0,
+     -12.2
+    ],
+    [
+     27.2,
+     -11.6
+    ],
+    [
+     26.0,
+     -11.0
+    ],
+    [
+     24.4,
+     -11.3
+    ],
+    [
+     23.9,
+     -10.8
+    ],
+    [
+     22.3,
+     -11.0
+    ],
+    [
+     22.0,
+     -9.8
+    ],
+    [
+     21.8,
+     -7.3
+    ],
+    [
+     20.5,
+     -7.3
+    ],
+    [
+     20.3,
+     -7.0
+    ],
+    [
+     19.4,
+     -8.0
+    ],
+    [
+     18.0,
+     -8.0
+    ],
+    [
+     17.6,
+     -8.1
+    ],
+    [
+     17.0,
+     -7.3
+    ],
+    [
+     16.6,
+     -5.9
+    ],
+    [
+     13.0,
+     -5.9
+    ]
+   ],
+   "certeza": "h",
+   "nota": "Estado propiedad personal del rey Leopoldo II de Bélgica. La explotación del caucho con trabajo forzado causó un escándalo internacional. Bélgica lo anexó el 15 de noviembre de 1908. Contorno aproximado: el de las fronteras actuales.",
+   "fuentes": [
+    "whe-congo-belga",
+    "dos-congo"
+   ],
+   "enlaces": [
+    "lengua:lingala",
+    "lengua:kituba"
+   ]
+  },
+  {
+   "id": "cbel",
+   "capa": "col",
+   "tipo": "zona",
+   "nombre": "Congo belga",
+   "desde": "1908-11-15",
+   "hasta": "1960-06-30",
+   "contorno": [
+    [
+     12.2,
+     -6.0
+    ],
+    [
+     12.3,
+     -5.7
+    ],
+    [
+     12.6,
+     -5.0
+    ],
+    [
+     13.1,
+     -4.6
+    ],
+    [
+     14.4,
+     -4.4
+    ],
+    [
+     15.3,
+     -4.3
+    ],
+    [
+     16.2,
+     -2.0
+    ],
+    [
+     17.6,
+     -0.5
+    ],
+    [
+     17.9,
+     1.0
+    ],
+    [
+     18.1,
+     2.3
+    ],
+    [
+     18.6,
+     3.5
+    ],
+    [
+     18.6,
+     4.3
+    ],
+    [
+     19.4,
+     5.1
+    ],
+    [
+     20.6,
+     4.4
+    ],
+    [
+     22.4,
+     4.1
+    ],
+    [
+     23.4,
+     4.6
+    ],
+    [
+     24.4,
+     5.1
+    ],
+    [
+     25.3,
+     5.2
+    ],
+    [
+     26.4,
+     5.1
+    ],
+    [
+     27.4,
+     5.0
+    ],
+    [
+     28.4,
+     4.3
+    ],
+    [
+     29.2,
+     4.4
+    ],
+    [
+     30.8,
+     3.5
+    ],
+    [
+     31.1,
+     2.3
+    ],
+    [
+     30.0,
+     1.2
+    ],
+    [
+     29.6,
+     -0.6
+    ],
+    [
+     29.2,
+     -1.6
+    ],
+    [
+     29.1,
+     -2.4
+    ],
+    [
+     29.3,
+     -3.4
+    ],
+    [
+     29.4,
+     -5.5
+    ],
+    [
+     29.6,
+     -6.6
+    ],
+    [
+     30.5,
+     -8.3
+    ],
+    [
+     28.9,
+     -8.5
+    ],
+    [
+     28.6,
+     -9.5
+    ],
+    [
+     28.5,
+     -11.0
+    ],
+    [
+     29.6,
+     -12.2
+    ],
+    [
+     29.8,
+     -13.4
+    ],
+    [
+     29.0,
+     -13.4
+    ],
+    [
+     28.0,
+     -12.2
+    ],
+    [
+     27.2,
+     -11.6
+    ],
+    [
+     26.0,
+     -11.0
+    ],
+    [
+     24.4,
+     -11.3
+    ],
+    [
+     23.9,
+     -10.8
+    ],
+    [
+     22.3,
+     -11.0
+    ],
+    [
+     22.0,
+     -9.8
+    ],
+    [
+     21.8,
+     -7.3
+    ],
+    [
+     20.5,
+     -7.3
+    ],
+    [
+     20.3,
+     -7.0
+    ],
+    [
+     19.4,
+     -8.0
+    ],
+    [
+     18.0,
+     -8.0
+    ],
+    [
+     17.6,
+     -8.1
+    ],
+    [
+     17.0,
+     -7.3
+    ],
+    [
+     16.6,
+     -5.9
+    ],
+    [
+     13.0,
+     -5.9
+    ]
+   ],
+   "certeza": "h",
+   "nota": "Colonia de Bélgica hasta la independencia; capital en Boma y después en Léopoldville. Junto al francés oficial, el lingala, el kituba, el suajili y el tshiluba servían de lenguas comunes. Contorno aproximado.",
+   "fuentes": [
+    "whe-congo-belga",
+    "uca-congo"
+   ],
+   "enlaces": [
+    "lengua:lingala",
+    "lengua:kituba",
+    "lengua:kikongo"
+   ]
+  },
+  {
+   "id": "crep",
+   "capa": "col",
+   "tipo": "zona",
+   "nombre": "República del Congo (Léopoldville)",
+   "desde": "1960-06-30",
+   "hasta": "1971-10-27",
+   "contorno": [
+    [
+     12.2,
+     -6.0
+    ],
+    [
+     12.3,
+     -5.7
+    ],
+    [
+     12.6,
+     -5.0
+    ],
+    [
+     13.1,
+     -4.6
+    ],
+    [
+     14.4,
+     -4.4
+    ],
+    [
+     15.3,
+     -4.3
+    ],
+    [
+     16.2,
+     -2.0
+    ],
+    [
+     17.6,
+     -0.5
+    ],
+    [
+     17.9,
+     1.0
+    ],
+    [
+     18.1,
+     2.3
+    ],
+    [
+     18.6,
+     3.5
+    ],
+    [
+     18.6,
+     4.3
+    ],
+    [
+     19.4,
+     5.1
+    ],
+    [
+     20.6,
+     4.4
+    ],
+    [
+     22.4,
+     4.1
+    ],
+    [
+     23.4,
+     4.6
+    ],
+    [
+     24.4,
+     5.1
+    ],
+    [
+     25.3,
+     5.2
+    ],
+    [
+     26.4,
+     5.1
+    ],
+    [
+     27.4,
+     5.0
+    ],
+    [
+     28.4,
+     4.3
+    ],
+    [
+     29.2,
+     4.4
+    ],
+    [
+     30.8,
+     3.5
+    ],
+    [
+     31.1,
+     2.3
+    ],
+    [
+     30.0,
+     1.2
+    ],
+    [
+     29.6,
+     -0.6
+    ],
+    [
+     29.2,
+     -1.6
+    ],
+    [
+     29.1,
+     -2.4
+    ],
+    [
+     29.3,
+     -3.4
+    ],
+    [
+     29.4,
+     -5.5
+    ],
+    [
+     29.6,
+     -6.6
+    ],
+    [
+     30.5,
+     -8.3
+    ],
+    [
+     28.9,
+     -8.5
+    ],
+    [
+     28.6,
+     -9.5
+    ],
+    [
+     28.5,
+     -11.0
+    ],
+    [
+     29.6,
+     -12.2
+    ],
+    [
+     29.8,
+     -13.4
+    ],
+    [
+     29.0,
+     -13.4
+    ],
+    [
+     28.0,
+     -12.2
+    ],
+    [
+     27.2,
+     -11.6
+    ],
+    [
+     26.0,
+     -11.0
+    ],
+    [
+     24.4,
+     -11.3
+    ],
+    [
+     23.9,
+     -10.8
+    ],
+    [
+     22.3,
+     -11.0
+    ],
+    [
+     22.0,
+     -9.8
+    ],
+    [
+     21.8,
+     -7.3
+    ],
+    [
+     20.5,
+     -7.3
+    ],
+    [
+     20.3,
+     -7.0
+    ],
+    [
+     19.4,
+     -8.0
+    ],
+    [
+     18.0,
+     -8.0
+    ],
+    [
+     17.6,
+     -8.1
+    ],
+    [
+     17.0,
+     -7.3
+    ],
+    [
+     16.6,
+     -5.9
+    ],
+    [
+     13.0,
+     -5.9
+    ]
+   ],
+   "certeza": "h",
+   "nota": "El país independiente; Mobutu toma el poder en noviembre de 1965. Contorno aproximado.",
+   "fuentes": [
+    "uca-congo"
+   ],
+   "enlaces": [
+    "lengua:lingala"
+   ]
+  },
+  {
+   "id": "zair",
+   "capa": "col",
+   "tipo": "zona",
+   "nombre": "Zaire",
+   "desde": "1971-10-27",
+   "hasta": "1997-05-17",
+   "contorno": [
+    [
+     12.2,
+     -6.0
+    ],
+    [
+     12.3,
+     -5.7
+    ],
+    [
+     12.6,
+     -5.0
+    ],
+    [
+     13.1,
+     -4.6
+    ],
+    [
+     14.4,
+     -4.4
+    ],
+    [
+     15.3,
+     -4.3
+    ],
+    [
+     16.2,
+     -2.0
+    ],
+    [
+     17.6,
+     -0.5
+    ],
+    [
+     17.9,
+     1.0
+    ],
+    [
+     18.1,
+     2.3
+    ],
+    [
+     18.6,
+     3.5
+    ],
+    [
+     18.6,
+     4.3
+    ],
+    [
+     19.4,
+     5.1
+    ],
+    [
+     20.6,
+     4.4
+    ],
+    [
+     22.4,
+     4.1
+    ],
+    [
+     23.4,
+     4.6
+    ],
+    [
+     24.4,
+     5.1
+    ],
+    [
+     25.3,
+     5.2
+    ],
+    [
+     26.4,
+     5.1
+    ],
+    [
+     27.4,
+     5.0
+    ],
+    [
+     28.4,
+     4.3
+    ],
+    [
+     29.2,
+     4.4
+    ],
+    [
+     30.8,
+     3.5
+    ],
+    [
+     31.1,
+     2.3
+    ],
+    [
+     30.0,
+     1.2
+    ],
+    [
+     29.6,
+     -0.6
+    ],
+    [
+     29.2,
+     -1.6
+    ],
+    [
+     29.1,
+     -2.4
+    ],
+    [
+     29.3,
+     -3.4
+    ],
+    [
+     29.4,
+     -5.5
+    ],
+    [
+     29.6,
+     -6.6
+    ],
+    [
+     30.5,
+     -8.3
+    ],
+    [
+     28.9,
+     -8.5
+    ],
+    [
+     28.6,
+     -9.5
+    ],
+    [
+     28.5,
+     -11.0
+    ],
+    [
+     29.6,
+     -12.2
+    ],
+    [
+     29.8,
+     -13.4
+    ],
+    [
+     29.0,
+     -13.4
+    ],
+    [
+     28.0,
+     -12.2
+    ],
+    [
+     27.2,
+     -11.6
+    ],
+    [
+     26.0,
+     -11.0
+    ],
+    [
+     24.4,
+     -11.3
+    ],
+    [
+     23.9,
+     -10.8
+    ],
+    [
+     22.3,
+     -11.0
+    ],
+    [
+     22.0,
+     -9.8
+    ],
+    [
+     21.8,
+     -7.3
+    ],
+    [
+     20.5,
+     -7.3
+    ],
+    [
+     20.3,
+     -7.0
+    ],
+    [
+     19.4,
+     -8.0
+    ],
+    [
+     18.0,
+     -8.0
+    ],
+    [
+     17.6,
+     -8.1
+    ],
+    [
+     17.0,
+     -7.3
+    ],
+    [
+     16.6,
+     -5.9
+    ],
+    [
+     13.0,
+     -5.9
+    ]
+   ],
+   "certeza": "h",
+   "nota": "Mobutu rebautiza el país como República del Zaire dentro de su política de «autenticidad». Su régimen cae en mayo de 1997 ante las fuerzas de Laurent-Désiré Kabila. Contorno aproximado.",
+   "fuentes": [
+    "defensa-zaire"
+   ],
+   "enlaces": [
+    "lengua:lingala"
+   ]
+  },
+  {
+   "id": "rdc",
+   "capa": "col",
+   "tipo": "zona",
+   "nombre": "República Democrática del Congo",
+   "desde": "1997-05-17",
+   "hasta": "2026",
+   "contorno": [
+    [
+     12.2,
+     -6.0
+    ],
+    [
+     12.3,
+     -5.7
+    ],
+    [
+     12.6,
+     -5.0
+    ],
+    [
+     13.1,
+     -4.6
+    ],
+    [
+     14.4,
+     -4.4
+    ],
+    [
+     15.3,
+     -4.3
+    ],
+    [
+     16.2,
+     -2.0
+    ],
+    [
+     17.6,
+     -0.5
+    ],
+    [
+     17.9,
+     1.0
+    ],
+    [
+     18.1,
+     2.3
+    ],
+    [
+     18.6,
+     3.5
+    ],
+    [
+     18.6,
+     4.3
+    ],
+    [
+     19.4,
+     5.1
+    ],
+    [
+     20.6,
+     4.4
+    ],
+    [
+     22.4,
+     4.1
+    ],
+    [
+     23.4,
+     4.6
+    ],
+    [
+     24.4,
+     5.1
+    ],
+    [
+     25.3,
+     5.2
+    ],
+    [
+     26.4,
+     5.1
+    ],
+    [
+     27.4,
+     5.0
+    ],
+    [
+     28.4,
+     4.3
+    ],
+    [
+     29.2,
+     4.4
+    ],
+    [
+     30.8,
+     3.5
+    ],
+    [
+     31.1,
+     2.3
+    ],
+    [
+     30.0,
+     1.2
+    ],
+    [
+     29.6,
+     -0.6
+    ],
+    [
+     29.2,
+     -1.6
+    ],
+    [
+     29.1,
+     -2.4
+    ],
+    [
+     29.3,
+     -3.4
+    ],
+    [
+     29.4,
+     -5.5
+    ],
+    [
+     29.6,
+     -6.6
+    ],
+    [
+     30.5,
+     -8.3
+    ],
+    [
+     28.9,
+     -8.5
+    ],
+    [
+     28.6,
+     -9.5
+    ],
+    [
+     28.5,
+     -11.0
+    ],
+    [
+     29.6,
+     -12.2
+    ],
+    [
+     29.8,
+     -13.4
+    ],
+    [
+     29.0,
+     -13.4
+    ],
+    [
+     28.0,
+     -12.2
+    ],
+    [
+     27.2,
+     -11.6
+    ],
+    [
+     26.0,
+     -11.0
+    ],
+    [
+     24.4,
+     -11.3
+    ],
+    [
+     23.9,
+     -10.8
+    ],
+    [
+     22.3,
+     -11.0
+    ],
+    [
+     22.0,
+     -9.8
+    ],
+    [
+     21.8,
+     -7.3
+    ],
+    [
+     20.5,
+     -7.3
+    ],
+    [
+     20.3,
+     -7.0
+    ],
+    [
+     19.4,
+     -8.0
+    ],
+    [
+     18.0,
+     -8.0
+    ],
+    [
+     17.6,
+     -8.1
+    ],
+    [
+     17.0,
+     -7.3
+    ],
+    [
+     16.6,
+     -5.9
+    ],
+    [
+     13.0,
+     -5.9
+    ]
+   ],
+   "certeza": "h",
+   "nota": "El país recupera ese nombre tras la caída de Mobutu. Contorno aproximado.",
+   "fuentes": [
+    "defensa-zaire",
+    "mofa-rdc"
+   ]
+  },
+  {
+   "id": "leop",
+   "capa": "col",
+   "tipo": "periodo",
+   "nombre": "Léopoldville (Kinshasa)",
+   "desde": "1881",
+   "hasta": "2026",
+   "lugar": [
+    15.31,
+    -4.32
+   ],
+   "certeza": "h",
+   "nota": "Henry Morton Stanley funda un puesto comercial junto al Pool Malebo y lo llama Léopoldville por el rey Leopoldo II; capital de la colonia desde los años veinte, se llama Kinshasa desde 1966.",
+   "fuentes": [
+    "blackpast-kinshasa"
+   ],
+   "enlaces": [
+    "lengua:lingala"
+   ]
+  },
+  {
+   "id": "fmat",
+   "capa": "col",
+   "tipo": "ruta",
+   "nombre": "El ferrocarril Matadi–Léopoldville",
+   "desde": "1890",
+   "hasta": "1898",
+   "puntos": [
+    [
+     13.45,
+     -5.82,
+     "Matadi"
+    ],
+    [
+     14.5,
+     -5.3,
+     ""
+    ],
+    [
+     15.31,
+     -4.32,
+     "Léopoldville"
+    ]
+   ],
+   "certeza": "h",
+   "nota": "Una línea de 366 km para salvar los rápidos del río Congo, construida entre 1890 y 1898. Según Mufwene, los obreros traídos del este hicieron del kimanyanga su lengua común: el origen del kituba.",
+   "fuentes": [
+    "wp-matadi",
+    "mufwene-apics"
+   ],
+   "enlaces": [
+    "lengua:kituba"
+   ]
+  },
+  {
+   "id": "bang",
+   "capa": "col",
+   "tipo": "periodo",
+   "nombre": "Bangui",
+   "desde": "1889-06-26",
+   "hasta": "2026",
+   "lugar": [
+    18.56,
+    4.37
+   ],
+   "certeza": "h",
+   "nota": "Puesto francés fundado en el alto Ubangui; hoy capital de la República Centroafricana, donde el sango, lengua de intercambio del río, es lengua nacional.",
+   "fuentes": [
+    "wp-bangui"
+   ],
+   "enlaces": [
+    "lengua:sango"
+   ]
+  },
+  {
+   "id": "indc",
+   "capa": "col",
+   "tipo": "evento",
+   "nombre": "Independencia del Congo",
+   "desde": "1960-06-30",
+   "lugar": [
+    15.31,
+    -4.32
+   ],
+   "certeza": "h",
+   "nota": "El Congo belga se hace independiente; Joseph Kasavubu es su primer presidente.",
+   "fuentes": [
+    "uca-congo",
+    "whe-congo-belga"
+   ]
+  },
+  {
+   "id": "rumb",
+   "capa": "col",
+   "tipo": "periodo",
+   "nombre": "La rumba en lingala",
+   "desde": "1930",
+   "hasta": "1960",
+   "lugar": [
+    15.32,
+    -4.33
+   ],
+   "certeza": "h",
+   "nota": "En las grandes ciudades de los dos Congos nace una música popular cantada en lingala, ligada a la política y a la nación según Wheeler; el lingala se extiende con ella y con el ejército.",
+   "fuentes": [
+    "wheeler2002"
+   ],
+   "enlaces": [
+    "lengua:lingala"
+   ]
+  },
+  {
+   "id": "zain",
+   "capa": "col",
+   "tipo": "evento",
+   "nombre": "El Congo pasa a llamarse Zaire",
+   "desde": "1971-10-27",
+   "lugar": [
+    15.33,
+    -4.33
+   ],
+   "certeza": "h",
+   "nota": "Mobutu rebautiza el país, el río y la moneda; el lingala, la lengua del ejército, se vuelve la lengua de sus mítines y consignas (Castillo).",
+   "fuentes": [
+    "defensa-zaire",
+    "castillo2023"
+   ],
+   "enlaces": [
+    "lengua:lingala"
+   ]
+  }
+ ]
+}

@@ -177,7 +177,7 @@ def pagina(ruta, titulo, desc, cuerpo, ld=None, crumbs=(), prio='0.6', tipo='art
 <body>
 <a class="salta" href="#contenido">Saltar al contenido</a>
 <header class="cab"><div class="in"><a class="marca" href="{rel}">{SITIO}</a>
-<nav aria-label="Secciones"><a href="{rel}caminos/">Caminos</a><a href="{rel}fichas/">Fichas</a><a href="{rel}pensamiento/">Historia del pensamiento</a><a href="{rel}fuentes/">Fuentes</a><a href="{rel}textos/">Textos</a><a href="{rel}palabras/">Palabras</a><a href="{rel}lenguas/">Lenguas</a><a href="{rel}acerca/">Acerca</a><a href="{rel}buscar/">Buscar</a></nav></div></header>
+<nav aria-label="Secciones"><a href="{rel}caminos/">Caminos</a><a href="{rel}fichas/">Fichas</a><a href="{rel}pensamiento/">Historia del pensamiento</a><a href="{rel}fuentes/">Fuentes</a><a href="{rel}textos/">Textos</a><a href="{rel}palabras/">Palabras</a><a href="{rel}lenguas/">Lenguas</a><a href="{rel}moderno/">Mundo moderno</a><a href="{rel}acerca/">Acerca</a><a href="{rel}buscar/">Buscar</a></nav></div></header>
 <main id="contenido" class="in">
 <nav class="migas" aria-label="Ruta">{nav}</nav>
 {cuerpo}
@@ -310,6 +310,29 @@ for u in LCAT['usos']:
     for e in u.get('enlaces', []): _enl(u['lengua'], e)
     if u.get('obra'): _enl(u['lengua'], u['obra'] if ':' in u['obra'] else 'obra:' + u['obra'])
 for lid in LEN_ENL: LEN_ENL[lid] = list(dict.fromkeys(LEN_ENL[lid]))
+# ---- El mundo moderno (serie 0.9): una página con las capas y sus hechos, cada uno con su ancla ----
+MODD = jl('datos/moderno/mundo.json')
+MODI = {x['id']: x for x in MODD['elementos']}
+MODC = {c['id']: c for c in MODD['capas']}
+MFU = {f['id']: f for f in MODD['fuentes']}
+MESES = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre']
+def fecha_es(f):
+    p = f.split('-')
+    if len(p) == 1: return p[0]
+    if len(p) == 2: return '%s de %s' % (MESES[int(p[1]) - 1], p[0])
+    return '%d de %s de %s' % (int(p[2]), MESES[int(p[1]) - 1], p[0])
+def fechas_mod(x): return fecha_es(x['desde']) + (' – hoy' if x.get('hasta') == '2026' else (' – ' + fecha_es(x['hasta'])) if x.get('hasta') and x['hasta'] != x['desde'] else '')
+def url_moderno(i, rel): return '%s#moderno?a=%s&amp;s=%s' % (rel, MODI[i]['desde'][:4], i)
+def mfu(fid, rel):
+    f = MFU[fid]; an = f['anio'] if isinstance(f['anio'], int) else 's. f.'
+    return '%s, «%s», %s%s. <a href="%s">Enlace</a>' % (E(f['autoria']), E(f['titulo']), (E(f['edicion']) + ', ') if f.get('edicion') else '', an, E(f['enlace']))
+def mfu_corta(ids): return ', '.join(E(MFU[i]['autoria'].split(',')[0].split(';')[0].split(' (')[0]) + (' %s' % MFU[i]['anio'] if isinstance(MFU[i]['anio'], int) else '') for i in ids)
+MOD_DE_LEN = {}
+for x in MODD['elementos']:
+    for v in x.get('enlaces', []):
+        if v.startswith('lengua:'): MOD_DE_LEN.setdefault(v[7:], []).append(x['id'])
+CERT_M = {'h': 'documentado', 'd': 'discutido', 'i': 'inferido', 't': 'tradición'}
+TIPO_M = {'evento': 'hecho', 'periodo': 'periodo', 'zona': 'territorio', 'ruta': 'recorrido'}
 LEN_FICHA, LEN_OBRA, LEN_FUENTE = {}, {}, {}
 for lid, es in LEN_ENL.items():
     for t, v in es:
@@ -660,6 +683,9 @@ for l in LCAT['lenguas']:
     mg = [v for t, v in LEN_ENL.get(lid, []) if t == 'mapa' and v in MG]
     if mg: h += '<h2>En el mapa del mundo</h2><p class="nota">Pueblos, reinos y acontecimientos de «El mundo en el tiempo» donde se habló o se escribió esta lengua. Cada enlace abre el mapa general en ese lugar y su época.</p><ul class="cols">%s</ul>' % ''.join(
         '<li><a href="%s">%s</a></li>' % (url_mundo(v, rel), mundo_txt(v)) for v in sorted(mg, key=lambda v: MG[v][1]))
+    mo = [v for t, v in LEN_ENL.get(lid, []) if t == 'moderno' and v in MODI]
+    if mo: h += '<h2>En el mundo moderno</h2><p class="nota">Territorios y hechos del capítulo «El mundo moderno» (de 1760 a hoy) ligados a esta lengua. Cada enlace abre ese mapa en su fecha.</p><ul class="cols">%s</ul>' % ''.join(
+        '<li><a href="%s">%s</a> <small>%s</small></li>' % (url_moderno(v, rel), E(MODI[v]['nombre']), E(fechas_mod(MODI[v]))) for v in sorted(mo, key=lambda v: MODI[v]['desde']))
     if l.get('pendiente_atlas'):
         h += '<h2>Pendiente en el atlas</h2><p>El mapa general todavía no muestra la cultura de esta lengua. Queda anotado para incluirla: %s.</p>' % E('; '.join(l['pendiente_atlas']))
     hj = HIJOS.get(lid, [])
@@ -719,6 +745,32 @@ pagina('lenguas/escrituras/', 'Las escrituras del mundo: derivación, fechas y l
        [articulo('Las escrituras del mundo', desc, 'lenguas/escrituras/', {'@type': 'Thing', 'name': 'Sistemas de escritura'})],
        [('El mundo en lenguajes', 'lenguas/'), ('Escrituras', 'lenguas/escrituras/')], '0.6', abrir=('#lenguas', 'Ver las escrituras en el mapa del capítulo'))
 
+# ---- El mundo moderno: la página del capítulo ----
+PROXIMAS = ['Las guerras mundiales: la Primera y la Segunda Guerra Mundial, el Holocausto, Hiroshima y Nagasaki, la fundación de la ONU.',
+            'Ciencia y técnica: electricidad, evolución, relatividad, antibióticos, ADN, computación y exploración espacial.',
+            'Economía: bolsas de valores, crisis y recesiones (1873, 1929, 1973, 2008), patrón oro y Bretton Woods.',
+            'Más adelante: la creación del Estado de Israel y otras guerras, las religiones en la época moderna y el resto de los imperios coloniales y las independencias.']
+_secs = ''; _usadas = set()
+for c in MODD['capas']:
+    xs = sorted([x for x in MODD['elementos'] if x['capa'] == c['id']], key=lambda x: (x['desde'], x['id']))
+    li = ''
+    for x in xs:
+        _usadas.update(x['fuentes'])
+        lg = [v[7:] for v in x.get('enlaces', []) if v.startswith('lengua:') and v[7:] in LI]
+        li += ('<li id="%s"><b>%s</b> <small>· %s · %s · %s</small><br>%s <a href="%s">Ver en el mapa</a>.%s <small>Fuentes: %s.</small></li>' % (
+            x['id'], E(x['nombre']), E(fechas_mod(x)), TIPO_M[x['tipo']], CERT_M[x['certeza']], E(x['nota']), url_moderno(x['id'], '../'),
+            (' Lenguas: %s.' % ', '.join('<a href="../lenguas/%s/">%s</a>' % (i, E(LI[i]['nombre'])) for i in lg)) if lg else '', mfu_corta(x['fuentes'])))
+    _secs += '<section id="capa-%s"><h2>%s</h2><p>%s</p><ul class="lista">%s</ul></section>' % (c['id'], E(c['nombre']), E(c['descripcion']), li)
+desc = 'El mundo moderno, de la máquina de vapor a hoy: un mapa por capas con %d hechos fechados, cada uno con su lugar, su grado de certeza y sus fuentes.' % len(MODI)
+cuerpo = ('<article><p class="kick">Capítulo nuevo · en construcción</p><h1>El mundo moderno</h1><p class="resp">%s</p>'
+          '<p>Desde la Revolución industrial los acontecimientos se multiplican y la documentación también: por eso esta etapa tiene su propio mapa, separado de «El mundo en el tiempo», que llega a 1850. Los dos se solapan entre 1760 y 1850. El mapa nuevo se organiza por capas que se pueden encender y apagar; esta página las reúne todas, en orden cronológico.</p>'
+          '<p><a href="../#moderno">Abrir el mapa interactivo</a></p>%s'
+          '<h2>Próximas capas</h2><ul>%s</ul>'
+          '<h2>Fuentes de esta página</h2><ul class="bib">%s</ul></article>') % (
+    E(desc), _secs, ''.join('<li>%s</li>' % E(t) for t in PROXIMAS), ''.join('<li>%s</li>' % mfu(f, '../') for f in sorted(_usadas, key=lambda f: (MFU[f]['autoria'], f))))
+pagina('moderno/', 'El mundo moderno: de la máquina de vapor a hoy', desc, cuerpo,
+       [articulo('El mundo moderno', desc, 'moderno/')], [('El mundo moderno', 'moderno/')], '0.7', abrir=('#moderno', 'Abrir el mapa interactivo'))
+
 # tabla comparativa de las lenguas del catálogo
 def _familia(l):
     c = cadena(l); f = [x for x in c if x['nivel'] == 'familia']
@@ -737,7 +789,7 @@ for l in LCAT['lenguas']:
     est = l['estados'][-1]['estado'] if l.get('estados') else None
     if not est and gc in AHOJA and AN[AHOJA[gc]][4]: est = 'g:' + ARB['aes'][str(AN[AHOJA[gc]][4])]
     sag = lid in SAGRADAS or any(u['funcion'] in SAG_FUN for u in USOS_DE.get(lid, []))
-    mg = [v for t, v in LEN_ENL.get(lid, []) if t == 'mapa' and v in MG]
+    mg = [v for t, v in LEN_ENL.get(lid, []) if (t == 'mapa' and v in MG) or (t == 'moderno' and v in MODI)]
     TABLA.append({'id': lid, 'n': l['nombre'], 'f': fa['nombre'] if fa else '', 'fi': fa['id'] if fa else '',
                   'e': [[x, ESCI[x]['nombre']] for x in ESC_DE.get(lid, [])],
                   'p': [pr[0], pr[1].get('nota') or pr[1].get('descripcion', '')] if pr else None,
@@ -990,6 +1042,9 @@ for l in LCAT['lenguas']:
 for x in sorted(ESCI):
     r = ESCI[x]
     doc('l', r['nombre'], 'El mundo en lenguajes · escritura · %s' % TIPO_ESC[r['tipo']], r.get('nota', ''), [LI[i]['nombre'] for i in LEN_DE_ESC.get(x, [])], 'lenguas/escrituras/#' + x)
+for x in MODD['elementos']:
+    doc('t', x['nombre'], 'El mundo moderno · %s · %s' % (MODC[x['capa']]['nombre'], fechas_mod(x)), x['nota'], [MODC[x['capa']]['nombre']], 'moderno/#' + x['id'])
+doc('t', 'El mundo moderno', 'Capítulo · de la máquina de vapor a hoy', 'Mapa por capas desde 1760: ' + ', '.join(c['nombre'] for c in MODD['capas']) + '.', ['Revolución industrial', 'Napoleón', 'siglo XIX', 'siglo XX'], 'moderno/')
 doc('l', 'Las escrituras del mundo', 'El mundo en lenguajes · escrituras', 'Las %d escrituras del capítulo: derivación, fechas, lenguas que anotan y fuentes.' % len(ESCI), ['alfabeto', 'silabario', 'abugida', 'abyad'], 'lenguas/escrituras/')
 doc('l', 'Tabla comparativa de las lenguas', 'El mundo en lenguajes · tabla', 'Familia, escritura, primera fecha, estado, uso religioso, hablantes y presencia en el atlas de las %d lenguas del capítulo.' % len(TABLA), ['comparar lenguas'], 'lenguas/tabla/')
 for r, n, c, h in HRES:
@@ -1204,6 +1259,7 @@ L = [f'# {SITIO}', '', f'> Atlas de religiones, mitos y pensamiento comparados, 
      '- ' + md_link('Las escrituras del mundo', 'lenguas/escrituras/') + ': las %d escrituras del capítulo, con su derivación, sus fechas y sus fuentes (Unicode 16.0 y otras).' % len(ESCI),
      '- ' + md_link('Tabla comparativa de las lenguas', 'lenguas/tabla/') + ': familia, escritura, primera fecha, estado, uso religioso, hablantes y presencia en el atlas de %d lenguas.' % len(TABLA),
      '- ' + md_link('Lenguas habladas del mundo', 'lenguas/habladas/') + ': %d lenguas según Glottolog 5.4, región por región, con hablantes según Wikidata.' % _tot,
+     '- ' + md_link('El mundo moderno', 'moderno/') + ': de la máquina de vapor a hoy, por capas (%s); %d hechos fechados con lugar, certeza y fuentes.' % (', '.join(c['nombre'] for c in MODD['capas']), len(MODI)),
      '- ' + md_link('Acerca', 'acerca/') + ': método, autor, cómo citar y licencias.', '', '## Fichas', '']
 for k, n in FAM:
     for f in FIG:
@@ -1242,6 +1298,10 @@ for l in LCAT['lenguas']:
     F_ += ['## %s' % l['nombre'], '', 'URL: %s/lenguas/%s/' % (BASE, l['id']), ''] + ([l['nota'], ''] if l.get('nota') else [])
     F_ += ['- %s, %s.%s' % (ESTADO.get(e['estado'], e['estado']), intervalo(e['intervalo']), (' ' + e['nota']) if e.get('nota') else '') for e in l.get('estados', [])]
     F_ += ['- %s (%s, %s): %s %s [%s]' % (intervalo(u['intervalo']), FUNCION.get(u['funcion'], u['funcion']), u['comunidad'], u.get('nota', ''), fu_corta(u['fuentes']), CERTEZA.get(u['certeza'], '')) for u in sorted(USOS_DE.get(l['id'], []), key=lambda u: inicio(u['intervalo']))] + ['']
+F_ += ['# El mundo moderno', '', 'De la máquina de vapor a hoy, por capas. Certeza: documentado o discutido. URL: %s/moderno/' % BASE, '']
+for c in MODD['capas']:
+    F_ += ['## %s' % c['nombre'], '', c['descripcion'], '']
+    F_ += ['- **%s** (%s): %s [%s; %s]' % (x['nombre'], fechas_mod(x), x['nota'], mfu_corta(x['fuentes']).replace('<', '').replace('>', ''), CERT_M[x['certeza']]) for x in sorted([x for x in MODD['elementos'] if x['capa'] == c['id']], key=lambda x: x['desde'])] + ['']
 F_ += ['# Fuentes', '']
 for s in sorted(FUENTES, key=lambda s: s['a']):
     F_ += ['## %s' % s['n'], '', '- Tradición: %s' % LANES.get(s['l'], ''), '- Fecha: %s' % cuando(s)] + ['- %s: %s' % (a, s[b]) for a, b in (('Lengua', 'lg'), ('Autoría', 'au'), ('Contexto', 'cx'), ('Texto', 'tx')) if s.get(b)] + ['']
