@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## v0.9.13 · 2026-12-17 · La historia y la bandera de los países de Europa, en español
+
+- La síntesis histórica y la descripción de la bandera de los 45 países de Europa (de Albania al Vaticano, con Rusia en Asia central como en el Factbook) pasan al español en `datos/moderno/paises-es.json`. Van ya 80 de 197.
+- Una nota del proyecto en Suecia: el Factbook dice que pidió entrar en la OTAN en 2022, pero no que entró, en marzo de 2024.
+- Siguen: Oriente Próximo, Asia central y Asia del sur; Asia oriental y Oceanía; África.
+
 ## v0.9.12 · 2026-12-17 · La historia y la bandera de los países de América, en español
 
 - La síntesis histórica y la descripción de la bandera de los 35 países de América (Norteamérica, Centroamérica y el Caribe, Sudamérica) pasan al español en `datos/moderno/paises-es.json`; `paises.json` marca en el campo «traducido» qué textos lo están, y la ficha y la página de cada país dejan de marcarlos como inglés.

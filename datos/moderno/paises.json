@@ -64,8 +64,8 @@
    "idiomas": "albanés 98,8 % (oficial, derivado del dialecto tosco), griego 0,5 %, otras 0,6 % (incluye macedonio, romaní, valaco, turco, italiano y serbocroata), sin especificar 0,1 % (est. 2011)",
    "religiones": "musulmana 56,7 %, católica romana 10 %, ortodoxa 6,8 %, ateos 2,5 %, bektashi (una orden sufí) 2,1 %, otras 5,7 %, sin especificar 16,2 % (est. 2011)",
    "poblacion": "2.551.837 (est. 2025)",
-   "bandera": "description: red with a black two-headed eagle in the center meaning: Albanians traditionally see themselves as descendants of the eagle; they refer to themselves as \"Shqiptare,\" which translates as \"sons of the eagle\" history: the design is said to originate with 15th-century Albanian hero Georgi Kastrioti SKANDERBEG, who led a successful uprising against the Ottoman Turks",
-   "historia": "After declaring independence from the Ottoman Empire in 1912, Albania experienced a period of political upheaval that led to a short-lived monarchy, which ended in 1939 when Italy conquered the country. Germany then occupied Albania in 1943, and communist partisans took over the country in 1944. Albania allied itself first with the USSR (until 1960) and then with China (until 1978). In the early 1990s, Albania ended communist rule and established a multiparty democracy. Government-endorsed pyramid schemes in 1997 led to economic collapse and civil disorder, which only ended when UN peacekeeping troops intervened. In 1999, some 450,000 ethnic Albanians fled from Kosovo to Albania to escape the war with the Serbs. Albania joined NATO in 2009 and became an official candidate for EU membership in 2014.",
+   "bandera": "Descripción: roja con un águila negra bicéfala en el centro. Significado: los albaneses se ven tradicionalmente como descendientes del águila; se llaman a sí mismos «shqiptarë», que se traduce como «hijos del águila». Historia: se dice que el diseño se remonta al héroe albanés del siglo XV Jorge Castriota Skanderbeg, que encabezó con éxito un levantamiento contra los turcos otomanos.",
+   "historia": "Tras declarar su independencia del Imperio otomano en 1912, Albania vivió un periodo de agitación política que desembocó en una breve monarquía, terminada en 1939 cuando Italia conquistó el país. Alemania ocupó Albania en 1943 y los partisanos comunistas tomaron el país en 1944. Albania se alió primero con la URSS (hasta 1960) y después con China (hasta 1978). A comienzos de los noventa puso fin al régimen comunista y estableció una democracia multipartidista. En 1997 unas estafas piramidales avaladas por el gobierno provocaron el hundimiento económico y desórdenes civiles que solo terminaron con la intervención de tropas de paz de la ONU. En 1999 unos 450.000 albaneses étnicos huyeron de Kosovo a Albania para escapar de la guerra con los serbios. Albania entró en la OTAN en 2009 y es candidata oficial a la UE desde 2014.",
    "simbolos": "águila negra bicéfala",
    "colores": "rojo, negro",
    "himno": {
@@ -80,7 +80,9 @@
    "traducido": [
     "idiomas",
     "religiones",
-    "rasgos"
+    "rasgos",
+    "historia",
+    "bandera"
    ],
    "independencia": {
     "id": "in-al",
@@ -106,8 +108,8 @@
    "idiomas": "alemán (oficial); nota: el danés, el frisón, el sorabo y el romaní son lenguas oficiales de minorías; el bajo alemán, el danés, el frisón septentrional, el frisón de Saterland, el bajo sorabo, el alto sorabo y el romaní están reconocidos como lenguas regionales",
    "religiones": "católica romana 24,8 %, protestante 22,6 %, musulmana 3,7 %, otras 5,1 %, ninguna 43,8 % (est. 2022)",
    "poblacion": "84.012.284 (est. 2025)",
-   "bandera": "description: three equal horizontal bands of black (top), red, and gold history: the colors can be traced back to the medieval banner of the Holy Roman Emperor -- a black eagle with red claws and beak on a gold field",
-   "historia": "As Europe's largest economy and second most-populous nation (after Russia), Germany is a key member of the continent's economic, political, and defense organizations. European power struggles immersed Germany in two devastating world wars in the first half of the 20th century and left the country occupied by the victorious Allied powers of the US, UK, France, and the Soviet Union in 1945. With the advent of the Cold War, two German states were formed in 1949: the western Federal Republic of Germany (FRG) and the eastern German Democratic Republic (GDR). The democratic FRG embedded itself in key western economic and security organizations, including the EC (now the EU) and NATO, while the communist GDR was on the front line of the Soviet-led Warsaw Pact. The decline of the Soviet Union and the end of the Cold War allowed German reunification to occur in 1990. Since then, Germany has expended considerable funds to bring eastern productivity and wages up to western standards. In January 1999, Germany and 10 other EU countries introduced a common European exchange currency, the euro.",
+   "bandera": "Descripción: tres franjas horizontales iguales, negra (arriba), roja y dorada. Historia: los colores se remontan al estandarte medieval del emperador del Sacro Imperio, un águila negra con garras y pico rojos sobre campo dorado.",
+   "historia": "Mayor economía de Europa y segundo país más poblado (después de Rusia), Alemania es un miembro clave de las organizaciones económicas, políticas y de defensa del continente. Las luchas de poder europeas la sumieron en dos guerras mundiales devastadoras en la primera mitad del siglo XX y la dejaron ocupada en 1945 por las potencias aliadas vencedoras: los Estados Unidos, el Reino Unido, Francia y la Unión Soviética. Con la llegada de la Guerra Fría se formaron en 1949 dos Estados alemanes: la República Federal de Alemania (RFA), al oeste, frente a la República Democrática Alemana (RDA), al este. La RFA democrática se integró en las principales organizaciones económicas y de seguridad occidentales, como la CE (hoy la UE) y la OTAN, mientras que la RDA comunista estaba en primera línea del Pacto de Varsovia dirigido por los soviéticos. El declive de la Unión Soviética y el fin de la Guerra Fría hicieron posible la reunificación alemana en 1990. Desde entonces Alemania ha gastado sumas considerables en equiparar la productividad y los salarios del este con los del oeste. En enero de 1999 Alemania y otros 10 países de la UE introdujeron una moneda europea común, el euro.",
    "simbolos": "águila",
    "colores": "negro, rojo, amarillo",
    "himno": {
@@ -122,7 +124,9 @@
    "traducido": [
     "idiomas",
     "religiones",
-    "rasgos"
+    "rasgos",
+    "historia",
+    "bandera"
    ],
    "independencia": {
     "id": "in-gm",
@@ -148,8 +152,8 @@
    "idiomas": "catalán (oficial) 44,1 %, castellano 40,3 %, portugués 13,5 %, francés 10 %, inglés 3 %, otras 6,8 % (est. 2022)",
    "religiones": "cristiana (sobre todo católica romana) 89,5 %, otras 8,8 %, sin afiliación 1,7 % (est. 2020)",
    "poblacion": "85.370 (est. 2024)",
-   "bandera": "description: three vertical bands of blue (left side), yellow, and red, with the national coat of arms centered in the yellow band, which is slightly wider than the other two; the coat of arms features a quartered shield with the emblems of Urgell, Foix, Bearn, and Catalonia; the motto reads VIRTUS UNITA FORTIOR (Strength United is Stronger) meaning: the flag combines the blue and red French colors with the red and yellow of Spain to symbolize Franco-Spanish protection",
-   "historia": "The landlocked Principality of Andorra -- one of the smallest states in Europe and nestled high in the Pyrenees between the French and Spanish borders -- is the last independent survivor of the Hispanic March states created by Frankish King Charlemagne in 795 after he halted the Moorish invasion of Spain. The March states were a series of buffer states to keep the Muslim Moors from advancing into Christian France. For 715 years, from 1278 to 1993, Andorrans lived under a unique co-principality, ruled by French and Spanish leaders (from 1607 onward, the French chief of state and the Bishop of Urgell). In 1993, this feudal system was modified with the introduction of a modern constitution; the co-princes remained as titular heads of state, but the government transformed into a parliamentary democracy. Andorra's winter sports, summer climate, and duty-free shopping attract approximately 8 million people each year. Andorra has also become a wealthy international commercial center because of its mature banking sector and low taxes. As part of the effort to modernize its economy, Andorra has opened to foreign investment and engaged in other reforms, such as tax initiatives aimed at supporting broader infrastructure. Although not a member of the EU, Andorra enjoys a special relationship with the bloc that is governed by various customs and cooperation agreements, and Andorra uses the euro as its national currency.",
+   "bandera": "Descripción: tres franjas verticales, azul (a la izquierda), amarilla y roja, con el escudo nacional en el centro de la franja amarilla, algo más ancha que las otras dos; el escudo es un blasón cuartelado con los emblemas de Urgel, Foix, Bearne y Cataluña; el lema dice VIRTUS UNITA FORTIOR (La virtud unida es más fuerte). Significado: la bandera combina el azul y el rojo franceses con el rojo y el amarillo de España para simbolizar la protección francoespañola.",
+   "historia": "El Principado de Andorra, sin salida al mar, uno de los Estados más pequeños de Europa, encajado en lo alto de los Pirineos entre Francia y España, es el último superviviente independiente de los condados de la Marca Hispánica que creó el rey franco Carlomagno en 795 tras frenar la invasión musulmana de Hispania. Aquellos condados eran una serie de Estados tapón para impedir que los moros musulmanes avanzaran hacia la Francia cristiana. Durante 715 años, de 1278 a 1993, los andorranos vivieron bajo un coprincipado único, gobernado por señores franceses y españoles (desde 1607, el jefe del Estado francés y el obispo de Urgel). En 1993 este sistema feudal se modificó con una constitución moderna: los copríncipes siguieron siendo jefes de Estado titulares, pero el gobierno se transformó en una democracia parlamentaria. Los deportes de invierno, el clima veraniego y las compras libres de impuestos atraen a unos 8 millones de personas al año. Andorra se ha convertido también en un rico centro comercial internacional gracias a su sector bancario maduro y sus impuestos bajos. Para modernizar su economía se ha abierto a la inversión extranjera y ha emprendido otras reformas, como medidas fiscales para financiar infraestructuras. Aunque no es miembro de la UE, mantiene con ella una relación especial regida por varios acuerdos aduaneros y de cooperación; usa el euro como moneda nacional.",
    "simbolos": "vaca roja (raza sin especificar)",
    "colores": "azul, amarillo, rojo",
    "himno": {
@@ -164,7 +168,9 @@
    "traducido": [
     "idiomas",
     "religiones",
-    "rasgos"
+    "rasgos",
+    "historia",
+    "bandera"
    ]
   },
   {
@@ -481,8 +487,8 @@
    "idiomas": "alemán (oficial en todo el país) 88,6 %, turco 2,3 %, serbio 2,2 %, croata (oficial en Burgenland) 1,6 %, otras (incluye el esloveno, oficial en el sur de Carintia, más el húngaro, oficial en Burgenland) 5,3 % (est. 2001)",
    "religiones": "católica romana 55,2 %, musulmana 8,3 %, ortodoxa 4,9 %, cristiana evangélica 3,8 %, judía 0,1 %, otras 5,4 %, ninguna 22,4 % (est. 2021)",
    "poblacion": "9.174.390 (est. 2025)",
-   "bandera": "description: three equal horizontal bands of red (top), white, and red history: one of the oldest national flags in the world; according to tradition, after a fierce battle in the Third Crusade in 1191, Duke Leopold V of Austria's white tunic became blood-spattered; when his sash was removed, a white band was revealed, and the red-white-red color combination was adopted as his banner",
-   "historia": "Once the center of power for the large Austro-Hungarian Empire, Austria was reduced to a small republic after its defeat in World War I. Nazi Germany annexed Austria in 1938, and the victorious Allies then occupied the country in 1945. As a result, Austria's status remained unclear for a decade after World War II, until a State Treaty signed in 1955 ended the occupation, recognized Austria's independence, and forbade unification with Germany. A constitutional law that same year declared the country's \"perpetual neutrality\" as a condition for Soviet military withdrawal. Austria joined the EU in 1995, but the obligation to remain neutral kept it from joining NATO, although the country became a member of NATO's Partnership for Peace program in 1995. Austria entered the EU Economic and Monetary Union in 1999.",
+   "bandera": "Descripción: tres franjas horizontales iguales, roja (arriba), blanca y roja. Historia: es una de las banderas nacionales más antiguas del mundo; según la tradición, tras una feroz batalla de la tercera cruzada en 1191, la túnica blanca del duque Leopoldo V de Austria quedó salpicada de sangre; al quitarse el cinturón apareció una franja blanca: la combinación rojo-blanco-rojo se adoptó como su estandarte.",
+   "historia": "Antiguo centro de poder del gran Imperio austrohúngaro, Austria quedó reducida a una pequeña república tras su derrota en la Primera Guerra Mundial. La Alemania nazi la anexionó en 1938 y los aliados vencedores la ocuparon en 1945. Por eso su estatus siguió indefinido durante una década tras la Segunda Guerra Mundial, hasta que el Tratado de Estado de 1955 puso fin a la ocupación, reconoció la independencia de Austria y prohibió su unión con Alemania. Una ley constitucional del mismo año declaró la «neutralidad perpetua» del país como condición para la retirada militar soviética. Austria entró en la UE en 1995, pero la obligación de ser neutral le impidió entrar en la OTAN, aunque se sumó en 1995 a su programa Asociación para la Paz. Austria entró en la Unión Económica y Monetaria de la UE en 1999.",
    "simbolos": "águila, edelweiss, genciana alpina",
    "colores": "rojo, blanco",
    "himno": {
@@ -497,7 +503,9 @@
    "traducido": [
     "idiomas",
     "religiones",
-    "rasgos"
+    "rasgos",
+    "historia",
+    "bandera"
    ],
    "independencia": {
     "id": "in-au",
@@ -819,8 +827,8 @@
    "idiomas": "ruso (oficial) 71,4 %, bielorruso (oficial) 26 %, otras 0,3 % (incluye pequeñas minorías de habla polaca y ucraniana), sin especificar 2,3 % (est. 2019)",
    "religiones": "ortodoxa 48,3 %, católica 7,1 %, otras 3,5 %, no creyentes 41,1 % (est. 2011)",
    "poblacion": "9.460.972 (est. 2025)",
-   "bandera": "description: red horizontal band (top), with a green horizontal band below that is half the width of the red band; a white vertical stripe on the left side has traditional Belarusian designs in red meaning: the red stands for past struggles to escape oppression, and the green for hope and the country's forests",
-   "historia": "After seven decades as a constituent republic of the USSR, Belarus attained its independence in 1991. It has retained closer political and economic ties to Russia than any of the other former Soviet republics. In 1999, Belarus and Russia signed a treaty on a two-state union, envisioning greater political and economic integration. Although Belarus agreed to a framework to carry out the accord, serious implementation has yet to take place and negotiations on further integration have been contentious. Since taking office in 1994 as the country's first and only directly elected president, Alyaksandr LUKASHENKA has steadily consolidated his power through authoritarian means and a centralized economic system. Government restrictions on political and civil freedoms, freedom of speech and the press, peaceful assembly, and religion have remained in place. Restrictions on political freedoms have tightened in the wake of the disputed presidential election in 2020. The election results sparked large-scale protests as members of the opposition and civil society criticized the election’s validity. LUKASHENKA has remained in power as the disputed winner of the presidential election after quelling protests in 2020. Since 2022, Belarus has facilitated Russia's war in Ukraine, which was launched in part from Belarusian territory.",
+   "bandera": "Descripción: una franja horizontal roja (arriba) y debajo una franja verde de la mitad de anchura; una franja vertical blanca a la izquierda lleva motivos tradicionales bielorrusos en rojo. Significado: el rojo representa las luchas pasadas por escapar de la opresión; el verde, la esperanza y los bosques del país.",
+   "historia": "Tras siete décadas como república constituyente de la URSS, Bielorrusia obtuvo la independencia en 1991. Ha mantenido con Rusia lazos políticos y económicos más estrechos que cualquier otra antigua república soviética. En 1999 ambos países firmaron un tratado de unión de dos Estados que preveía una mayor integración política y económica. Aunque Bielorrusia aceptó un marco para aplicarlo, todavía no se ha llevado a cabo en serio y las negociaciones sobre más integración han sido conflictivas. Desde que asumió el cargo en 1994 como primer y único presidente elegido directamente del país, Aliaksandr Lukashenka ha ido consolidando su poder por medios autoritarios y con un sistema económico centralizado. Siguen vigentes las restricciones gubernamentales a las libertades políticas y civiles, a la libertad de expresión y de prensa, de reunión pacífica y de religión. Las restricciones a las libertades políticas se endurecieron tras las disputadas elecciones presidenciales de 2020, cuyos resultados desataron protestas masivas cuando la oposición y la sociedad civil cuestionaron su validez. Lukashenka sigue en el poder como ganador discutido de esas elecciones tras sofocar las protestas de 2020. Desde 2022 Bielorrusia ha facilitado la guerra de Rusia en Ucrania, lanzada en parte desde territorio bielorruso.",
    "simbolos": "no hay símbolo oficial; el símbolo tradicional es el caballero a caballo llamado Pahonia (el perseguidor)",
    "colores": "verde, rojo, blanco",
    "himno": {
@@ -835,7 +843,9 @@
    "traducido": [
     "idiomas",
     "religiones",
-    "rasgos"
+    "rasgos",
+    "historia",
+    "bandera"
    ],
    "independencia": {
     "id": "in-bo",
@@ -947,8 +957,8 @@
    "idiomas": "bosnio (oficial) 52,9 %, serbio (oficial) 30,8 %, croata (oficial) 14,6 %, otras 1,6 %, sin respuesta 0,2 % (est. 2013)",
    "religiones": "musulmana 50,7 %, ortodoxa 30,7 %, católica romana 15,2 %, ateos 0,8 %, agnósticos 0,3 %, otras 1,2 %, no declarada o sin respuesta 1,1 % (est. 2013)",
    "poblacion": "3.653.499 (est. 2025)",
-   "bandera": "description: a wide blue vertical band on the right side, with a large yellow isosceles triangle in the middle of the flag, based at the top; the rest of the flag is blue, with seven five-pointed white stars and two half-stars along the triangle's hypotenuse meaning: the triangle approximates the country's shape, and its three points stand for the Bosniaks, Croats, and Serbs; the stars represent Europe; the colors (white, blue, and yellow) are traditional and are also associated with neutrality and peace",
-   "historia": "After four centuries of Ottoman rule over Bosnia and Herzegovina, Austria-Hungary took control in 1878 and held the region until 1918, when it was incorporated into the newly created Kingdom of Serbs, Croats, and Slovenes. After World War II, Bosnia and Herzegovina joined the Socialist Federal Republic of Yugoslavia (SFRY). Bosnia and Herzegovina declared sovereignty in October 1991 and independence from the SFRY on 3 March 1992 after a referendum boycotted by ethnic Serbs. Bosnian Serb militias, with the support of Serbia and Croatia, then tried to take control of territories they claimed as their own. From 1992 to 1995, ethnic cleansing campaigns killed thousands and displaced more than two million people. On 21 November 1995, in Dayton, Ohio, the warring parties initialed a peace agreement, and the final agreement was signed in Paris on 14 December 1995. The Dayton Accords retained Bosnia and Herzegovina's international boundaries and created a multiethnic and democratic government composed of two entities roughly equal in size: the predominantly Bosniak-Bosnian Croat Federation of Bosnia and Herzegovina and the predominantly Bosnian Serb-led Republika Srpska (RS). The Dayton Accords also established the Office of the High Representative to oversee the agreement's implementation. In 1996, the NATO-led Stabilization Force (SFOR) took over responsibility for enforcing the peace. In 2004, European Union peacekeeping troops (EUFOR) replaced SFOR. As of 2022, EUFOR deploys around 1,600 troops in Bosnia in a peacekeeping capacity. Bosnia and Herzegovina became an official candidate for EU membership in 2022.",
+   "bandera": "Descripción: una ancha franja vertical azul a la derecha, con un gran triángulo isósceles amarillo en el centro, apoyado arriba; el resto de la bandera es azul, con siete estrellas blancas de cinco puntas y dos medias estrellas a lo largo de la hipotenusa del triángulo. Significado: el triángulo se aproxima a la forma del país y sus tres vértices representan a bosníacos, croatas y serbios; las estrellas representan Europa; los colores (blanco, azul y amarillo) son tradicionales y se asocian también con la neutralidad y la paz.",
+   "historia": "Tras cuatro siglos de dominio otomano sobre Bosnia y Herzegovina, Austria-Hungría tomó el control en 1878 y mantuvo la región hasta 1918, cuando se incorporó al nuevo Reino de los Serbios, Croatas y Eslovenos. Tras la Segunda Guerra Mundial Bosnia y Herzegovina entró en la República Federativa Socialista de Yugoslavia (RFSY). Declaró su soberanía en octubre de 1991 y su independencia de la RFSY el 3 de marzo de 1992, tras un referéndum boicoteado por los serbios étnicos. Las milicias serbobosnias, con apoyo de Serbia y Croacia, intentaron entonces hacerse con los territorios que reclamaban como suyos. De 1992 a 1995 las campañas de limpieza étnica mataron a miles de personas y desplazaron a más de dos millones. El 21 de noviembre de 1995, en Dayton (Ohio), las partes en guerra rubricaron un acuerdo de paz, cuyo texto final se firmó en París el 14 de diciembre de 1995. Los Acuerdos de Dayton mantuvieron las fronteras internacionales de Bosnia y Herzegovina y crearon un gobierno multiétnico y democrático compuesto por dos entidades de tamaño parecido: la Federación de Bosnia y Herzegovina, de mayoría bosníaca y bosniocroata, más la República Srpska, de mayoría serbobosnia. Crearon también la Oficina del Alto Representante para supervisar su aplicación. En 1996 la Fuerza de Estabilización dirigida por la OTAN (SFOR) asumió la tarea de garantizar la paz; en 2004 la sustituyeron tropas de paz de la Unión Europea (EUFOR). En 2022 la EUFOR desplegaba unos 1.600 soldados en Bosnia en misión de paz. Bosnia y Herzegovina es candidata oficial a la UE desde 2022.",
    "simbolos": "lirio dorado",
    "colores": "azul, amarillo, blanco",
    "himno": {
@@ -963,7 +973,9 @@
    "traducido": [
     "idiomas",
     "religiones",
-    "rasgos"
+    "rasgos",
+    "historia",
+    "bandera"
    ],
    "independencia": {
     "id": "in-bk",
@@ -1114,8 +1126,8 @@
    "idiomas": "búlgaro (oficial) 77,3 %, turco 7,9 %, romaní 3,5 %, otras 1 %, sin especificar 10,4 % (est. 2021)",
    "religiones": "cristiana 64,7 %, musulmana 9,8 %, otras 0,1 %, ninguna 4,7 %, sin especificar 20,7 % (est. 2021)",
    "poblacion": "6.737.997 (est. 2025)",
-   "bandera": "description: three equal horizontal bands of white (top), green, and red meaning: white stands for peace, love, and freedom; green for the country's agricultural wealth; red for the independence struggle and military courage history: originally adopted in 1879 as a modified version of the Russian tricolor flag, using green instead of blue; the communist coat of arms was added to the flag in various forms between 1948 and 1990, when it was removed after the communist government collapsed",
-   "historia": "The Bulgars, a Central Asian Turkic tribe, merged with the local Slavic inhabitants in the late 7th century to form the first Bulgarian state. In succeeding centuries, Bulgaria struggled with the Byzantine Empire to assert its place in the Balkans, but by the end of the 14th century, the Ottoman Turks overran the country. Northern Bulgaria attained autonomy in 1878, and all of Bulgaria became independent from the Ottoman Empire in 1908. Having fought on the losing side in both World Wars, Bulgaria fell within the Soviet sphere of influence and became a People's Republic in 1946. Communist domination ended in 1990, when Bulgaria held its first multiparty election since World War II and began the contentious process of moving toward political democracy and a market economy while combating inflation, unemployment, corruption, and crime. The country joined NATO in 2004, the EU in 2007, and the Schengen Area for air and sea travel in 2024.",
+   "bandera": "Descripción: tres franjas horizontales iguales, blanca (arriba), verde y roja. Significado: el blanco representa la paz, el amor y la libertad; el verde, la riqueza agrícola del país; el rojo, la lucha por la independencia y el valor militar. Historia: se adoptó en 1879 como versión modificada de la tricolor rusa, con verde en lugar de azul; entre 1948 y 1990 llevó en distintas formas el escudo comunista, que se suprimió tras la caída del gobierno comunista.",
+   "historia": "Los búlgaros, una tribu túrquica de Asia central, se fundieron con los habitantes eslavos locales a finales del siglo VII para formar el primer Estado búlgaro. En los siglos siguientes Bulgaria luchó con el Imperio bizantino por asentarse en los Balcanes, pero a finales del siglo XIV los turcos otomanos invadieron el país. El norte de Bulgaria logró la autonomía en 1878 y todo el país se independizó del Imperio otomano en 1908. Tras luchar en el bando perdedor en las dos guerras mundiales, Bulgaria quedó en la esfera de influencia soviética y se convirtió en república popular en 1946. El dominio comunista terminó en 1990, cuando Bulgaria celebró sus primeras elecciones multipartidistas desde la Segunda Guerra Mundial e inició el difícil camino hacia la democracia política y la economía de mercado mientras combatía la inflación, el desempleo, la corrupción y la delincuencia. Entró en la OTAN en 2004, en la UE en 2007 y en el espacio Schengen para los viajes aéreos y marítimos en 2024.",
    "simbolos": "león",
    "colores": "blanco, verde, rojo",
    "himno": {
@@ -1130,7 +1142,9 @@
    "traducido": [
     "idiomas",
     "religiones",
-    "rasgos"
+    "rasgos",
+    "historia",
+    "bandera"
    ],
    "independencia": {
     "id": "in-bu",
@@ -1275,8 +1289,8 @@
    "idiomas": "neerlandés (oficial) 60 %, francés (oficial) 40 %, alemán (oficial) menos del 1 %",
    "religiones": "católica romana 57,1 %, protestante 2,3 %, otras cristianas 2,8 %, musulmana 6,8 %, otras 1,7 %, ateos 9,1 %, no creyentes o agnósticos 20,2 % (est. 2018)",
    "poblacion": "11.960.170 (est. 2025)",
-   "bandera": "description: three equal vertical bands of black (left side), yellow, and red history: the vertical design was based on the flag of France; the colors are from the arms of the duchy of Brabant (yellow lion with red claws and tongue on a black field)",
-   "historia": "Belgium became independent from the Netherlands in 1830; it was occupied by Germany during World Wars I and II. The country prospered as a modern, technologically advanced European state and member of NATO and the EU. In recent years, longstanding tensions between the Dutch-speaking Flemish of the north and the French-speaking Walloons of the south have led to constitutional amendments granting these regions formal recognition and autonomy. The capital city of Brussels is home to numerous international organizations, including the EU and NATO.",
+   "bandera": "Descripción: tres franjas verticales iguales, negra (a la izquierda), amarilla y roja. Historia: el diseño vertical se inspiró en la bandera de Francia; los colores proceden de las armas del ducado de Brabante (un león amarillo con garras y lengua rojas sobre campo negro).",
+   "historia": "Bélgica se independizó de los Países Bajos en 1830; Alemania la ocupó en las dos guerras mundiales. El país prosperó como Estado europeo moderno y tecnológicamente avanzado, miembro de la OTAN y de la UE. En los últimos años las viejas tensiones entre los flamencos neerlandófonos del norte y los valones francófonos del sur han llevado a reformas constitucionales que dan a estas regiones reconocimiento formal y autonomía. Bruselas, la capital, acoge numerosos organismos internacionales, entre ellos la UE y la OTAN.",
    "simbolos": "león rampante dorado",
    "colores": "rojo, negro, amarillo",
    "himno": {
@@ -1291,7 +1305,9 @@
    "traducido": [
     "idiomas",
     "religiones",
-    "rasgos"
+    "rasgos",
+    "historia",
+    "bandera"
    ],
    "independencia": {
     "id": "in-be",
@@ -1570,8 +1586,8 @@
    "idiomas": "checo (oficial) 88,4 %, eslovaco 1,5 %, otras 2,6 %, sin especificar 7,2 % (est. 2021)",
    "religiones": "católica romana 7 %, otros creyentes pertenecientes a una iglesia o sociedad religiosa 6 % (incluye la Iglesia Evangélica de los Hermanos Unidos y la Iglesia Husita Checoslovaca), creyentes sin afiliación 9,1 %, ninguna 47,8 %, sin especificar 30,1 % (est. 2021)",
    "poblacion": "10.838.703 (est. 2025)",
-   "bandera": "description: two equal horizontal bands of white (top) and red with a blue isosceles triangle based on the left side",
-   "historia": "At the close of World War I, the Czechs and Slovaks of the former Austro-Hungarian Empire merged to form Czechoslovakia, a parliamentarian democracy. During the interwar years, having rejected a federal system, the new country's predominantly Czech leaders were frequently preoccupied with meeting the increasingly strident demands of other ethnic minorities within the republic, most notably the Slovaks, the Sudeten Germans, and the Ruthenians (Ukrainians). On the eve of World War II, Nazi Germany occupied the territory that today comprises Czechia, and Slovakia became an independent state allied with Germany. After the war, a reunited but truncated Czechoslovakia (less Ruthenia) fell within the Soviet sphere of influence when the pro-Soviet Communist party staged a coup in February 1948. In 1968, an invasion by fellow Warsaw Pact troops ended the efforts of the country's leaders to liberalize communist rule and create \"socialism with a human face,\" ushering in a period of repression known as \"normalization.\" The peaceful \"Velvet Revolution\" swept the Communist Party from power at the end of 1989 and inaugurated a return to democratic rule and a market economy. On 1 January 1993, the country underwent a nonviolent \"velvet divorce\" into its two national components, the Czech Republic and Slovakia. The Czech Republic joined NATO in 1999 and the European Union in 2004. The country formally added the short-form name Czechia in 2016, while also continuing to use the full form name, the Czech Republic.",
+   "bandera": "Descripción: dos franjas horizontales iguales, blanca (arriba) y roja, con un triángulo isósceles azul apoyado en el lado izquierdo.",
+   "historia": "Al final de la Primera Guerra Mundial, checos y eslovacos del antiguo Imperio austrohúngaro se unieron para formar Checoslovaquia, una democracia parlamentaria. En el periodo de entreguerras, tras rechazar un sistema federal, los dirigentes del nuevo país, mayoritariamente checos, estuvieron a menudo ocupados en atender las exigencias cada vez más fuertes de otras minorías étnicas de la república, sobre todo los eslovacos, los alemanes de los Sudetes y los rutenos (ucranianos). En vísperas de la Segunda Guerra Mundial la Alemania nazi ocupó el territorio de la actual Chequia y Eslovaquia se convirtió en un Estado independiente aliado de Alemania. Tras la guerra, una Checoslovaquia reunificada pero reducida (sin Rutenia) quedó en la esfera de influencia soviética cuando el Partido Comunista prosoviético dio un golpe en febrero de 1948. En 1968 una invasión de las tropas de los demás países del Pacto de Varsovia acabó con el intento de los dirigentes del país de liberalizar el régimen comunista y crear un «socialismo con rostro humano»; abrió un periodo de represión llamado «normalización». La pacífica «Revolución de Terciopelo» desalojó del poder al Partido Comunista a finales de 1989 y abrió el regreso a la democracia y la economía de mercado. El 1 de enero de 1993 el país se separó sin violencia, en un «divorcio de terciopelo», en sus dos componentes nacionales, la República Checa y Eslovaquia. La República Checa entró en la OTAN en 1999 y en la Unión Europea en 2004. En 2016 añadió formalmente el nombre corto de Chequia, sin dejar de usar el nombre completo, República Checa.",
    "simbolos": "león rampante de plata (o blanco) con dos colas",
    "colores": "blanco, rojo, azul",
    "himno": {
@@ -1586,7 +1602,9 @@
    "traducido": [
     "idiomas",
     "religiones",
-    "rasgos"
+    "rasgos",
+    "historia",
+    "bandera"
    ],
    "independencia": {
     "id": "in-ez",
@@ -1698,8 +1716,8 @@
    "idiomas": "griego (oficial) 80,9 %, turco (oficial) 0,2 %, inglés 4,1 %, rumano 2,9 %, ruso 2,5 %, búlgaro 2,2 %, árabe 1,2 %, filipino 1,1 %, otras 4,3 %, sin especificar 0,6 % (est. 2011)",
    "religiones": "cristiana ortodoxa oriental 89,1 %, católica romana 2,9 %, protestante o anglicana 2 %, musulmana 1,8 %, budista 1 %, otras (incluye católicos maronitas, apostólicos armenios, hindúes) 1,4 %, desconocida 1,1 %, ninguna o ateos 0,6 % (est. 2011)",
    "poblacion": "1.332.293 (est. 2025)",
-   "bandera": "description: a copper-colored silhouette of the island is centered on a white field above two crossed green olive branches meaning: the olive branches symbolize hope for peace and reconciliation between the Greek and Turkish communities",
-   "historia": "A former British colony, Cyprus became independent in 1960 after years of resistance to British rule. Tensions between the Greek Cypriot majority and Turkish Cypriot minority came to a head in December 1963, when violence broke out in the capital of Nicosia. Despite the deployment of UN peacekeepers in 1964, sporadic intercommunal violence continued and forced most Turkish Cypriots into enclaves throughout the island. In 1974, a Greek Government-sponsored attempt to overthrow the elected president of Cyprus was met by military intervention from Turkey, which soon controlled more than a third of the island. In 1983, the Turkish Cypriot administered area declared itself the \"Turkish Republic of Northern Cyprus\" (TRNC), but it is recognized only by Turkey. A UN-mediated agreement to reunite Cyprus, the Annan Plan, failed to win approval from both communities in 2004. The most recent round of reunification negotiations was suspended in 2017 after failure to achieve a breakthrough. The entire island joined the EU in 2004, although the EU acquis -- the body of common rights and obligations -- applies only to the areas under the internationally recognized government and is suspended in the TRNC. However, individual Turkish Cypriots able to document their eligibility for Republic of Cyprus citizenship have the same legal rights accorded to citizens of other EU states.",
+   "bandera": "Descripción: la silueta de la isla, de color cobre, en el centro de un campo blanco, sobre dos ramas de olivo verdes cruzadas. Significado: las ramas de olivo simbolizan la esperanza de paz y reconciliación entre las comunidades griega y turca.",
+   "historia": "Antigua colonia británica, Chipre se independizó en 1960 tras años de resistencia al dominio británico. Las tensiones entre la mayoría grecochipriota y la minoría turcochipriota estallaron en diciembre de 1963, cuando hubo violencia en la capital, Nicosia. Pese al despliegue de cascos azules de la ONU en 1964, la violencia intercomunitaria esporádica continuó y obligó a la mayoría de los turcochipriotas a vivir en enclaves repartidos por la isla. En 1974 un intento de derrocar al presidente electo de Chipre, patrocinado por el gobierno griego, tuvo como respuesta una intervención militar de Turquía, que pronto controló más de un tercio de la isla. En 1983 la zona administrada por los turcochipriotas se proclamó «República Turca del Norte de Chipre» (RTNC), que solo reconoce Turquía. Un acuerdo de reunificación mediado por la ONU, el Plan Annan, no logró la aprobación de ambas comunidades en 2004. La última ronda de negociaciones se suspendió en 2017 sin avances. Toda la isla entró en la UE en 2004, aunque el acervo comunitario (el conjunto de derechos y obligaciones comunes) solo se aplica en las zonas bajo el gobierno reconocido internacionalmente y está suspendido en la RTNC. Sin embargo, los turcochipriotas que pueden acreditar su derecho a la ciudadanía de la República de Chipre tienen los mismos derechos que los ciudadanos de los demás Estados de la UE.",
    "simbolos": "muflón chipriota (oveja salvaje), paloma blanca",
    "colores": "azul, blanco",
    "himno": {
@@ -1714,7 +1732,9 @@
    "traducido": [
     "idiomas",
     "religiones",
-    "rasgos"
+    "rasgos",
+    "historia",
+    "bandera"
    ],
    "independencia": {
     "id": "in-cy",
@@ -1740,8 +1760,8 @@
    "idiomas": "italiano, latín, francés y otras lenguas",
    "religiones": "católica romana",
    "poblacion": "1.000 (2024)",
-   "bandera": "description: two vertical bands of yellow (left side) and white, with the arms of the Holy See centered in the white band; the arms show the crossed keys of Saint Peter under the three-tiered papal tiara meaning: yellow stands for the pope's spiritual power, and white for his worldly power",
-   "historia": "Popes in their secular role ruled portions of the Italian peninsula for more than a thousand years until the mid-19th century, when the newly established Kingdom of Italy seized many of the Papal States. In 1870, the pope's holdings were further circumscribed when Rome itself was annexed. Disputes between Italy and a series of \"prisoner\" popes were resolved in 1929 by three Lateran Treaties, which established the independent state of Vatican City and granted Roman Catholicism special status in Italy. In 1984, a concordat between the Holy See and Italy modified some of the earlier treaty provisions, including the primacy of Roman Catholicism as the Italian state religion. Present concerns of the Holy See include religious freedom, threats against minority Christian communities in Africa and the Middle East, the plight of refugees and migrants, climate change and the environment, conflict and war, nuclear weapons, artificial intelligence, sexual misconduct by clergy, humanitarian issues, interreligious dialogue and reconciliation, and the application of church doctrine in an era of rapid change and globalization. About 1.3 billion people worldwide profess Catholicism, the world's largest Christian faith.",
+   "bandera": "Descripción: dos franjas verticales, amarilla (a la izquierda) y blanca, con las armas de la Santa Sede en el centro de la franja blanca: las llaves cruzadas de San Pedro bajo la tiara papal de tres coronas. Significado: el amarillo representa el poder espiritual del papa; el blanco, su poder temporal.",
+   "historia": "Los papas, en su papel temporal, gobernaron partes de la península italiana durante más de mil años, hasta mediados del siglo XIX, cuando el recién creado Reino de Italia se apoderó de muchos de los Estados Pontificios. En 1870 las posesiones del papa se redujeron aún más con la anexión de la propia Roma. Las disputas entre Italia y una serie de papas «prisioneros» se resolvieron en 1929 con los tres Pactos de Letrán, que crearon el Estado independiente de la Ciudad del Vaticano y dieron al catolicismo un estatus especial en Italia. En 1984 un concordato entre la Santa Sede e Italia modificó algunas disposiciones anteriores, como la primacía del catolicismo como religión del Estado italiano. Entre las preocupaciones actuales de la Santa Sede están la libertad religiosa, las amenazas contra las comunidades cristianas minoritarias en África y Oriente Próximo, la situación de los refugiados y migrantes, el cambio climático y el medio ambiente, los conflictos y las guerras, las armas nucleares, la inteligencia artificial, los abusos sexuales del clero, las cuestiones humanitarias, el diálogo interreligioso, la reconciliación y la aplicación de la doctrina de la Iglesia en una época de cambios rápidos y de globalización. Unos 1.300 millones de personas en el mundo profesan el catolicismo, la mayor confesión cristiana.",
    "simbolos": "llaves cruzadas bajo una tiara papal",
    "colores": "amarillo, blanco",
    "himno": {
@@ -1756,7 +1776,9 @@
    "traducido": [
     "idiomas",
     "religiones",
-    "rasgos"
+    "rasgos",
+    "historia",
+    "bandera"
    ],
    "independencia": {
     "id": "in-vt",
@@ -2081,8 +2103,8 @@
    "idiomas": "croata (oficial) 95,2 %, serbio 1,2 %, otras 3,1 % (incluye bosnio, romaní, albanés e italiano), sin especificar 0,5 % (est. 2021)",
    "religiones": "católica romana 79 %, ortodoxa 3,3 %, protestante 0,3 %, otras cristianas 4,8 %, musulmana 1,3 %, otras 1,1 %, agnósticos 1,7 %, ninguna o ateos 4,7 %, sin especificar 3,9 % (est. 2021)",
    "poblacion": "4.071.208 (est. 2025)",
-   "bandera": "description: three equal horizontal bands of red (top), white, and blue -- the pan-Slav colors -- with the Croatian coat of arms in the center, which consists of a main shield (a checkerboard of 13 red and 12 silver fields) with five smaller shields that form a crown over the main shield meaning: the small shields represent the five historic regions (from left to right): Croatia, Dubrovnik, Dalmatia, Istria, and Slavonia history: Russia's 19th-century flag inspired the pan-Slav colors",
-   "historia": "The lands that today comprise Croatia were part of the Austro-Hungarian Empire until the end of World War I. In 1918, the Croats, Serbs, and Slovenes formed a kingdom known after 1929 as Yugoslavia. Following World War II, Yugoslavia became a federal independent communist state consisting of six socialist republics, including Croatia, under the strong hand of Josip Broz, aka TITO. Although Croatia declared its independence from Yugoslavia in 1991, it took four years of sporadic, but often bitter, fighting before Yugoslav forces were cleared from Croatian lands, along with a majority of Croatia's ethnic Serb population. Under UN supervision, the last Serb-held enclave in eastern Slavonia was returned to Croatia in 1998. The country joined NATO in 2009 and the EU in 2013. In January 2023, Croatia further integrated into the EU by joining the Eurozone and the Schengen Area.",
+   "bandera": "Descripción: tres franjas horizontales iguales, roja (arriba), blanca y azul (los colores paneslavos), con el escudo croata en el centro: un blasón principal (un ajedrezado de 13 campos rojos y 12 de plata) con cinco escudos menores que forman una corona sobre él. Significado: los escudos pequeños representan las cinco regiones históricas (de izquierda a derecha): Croacia, Dubrovnik, Dalmacia, Istria y Eslavonia. Historia: la bandera rusa del siglo XIX inspiró los colores paneslavos.",
+   "historia": "Las tierras de la actual Croacia formaron parte del Imperio austrohúngaro hasta el final de la Primera Guerra Mundial. En 1918 croatas, serbios y eslovenos formaron un reino llamado Yugoslavia desde 1929. Tras la Segunda Guerra Mundial Yugoslavia se convirtió en un Estado comunista federal e independiente de seis repúblicas socialistas, entre ellas Croacia, bajo la mano firme de Josip Broz, llamado Tito. Aunque Croacia declaró su independencia de Yugoslavia en 1991, hicieron falta cuatro años de combates esporádicos pero a menudo encarnizados para expulsar a las fuerzas yugoslavas de sus tierras, junto con la mayoría de la población serbia étnica de Croacia. Bajo supervisión de la ONU, el último enclave en manos serbias, en Eslavonia oriental, se devolvió a Croacia en 1998. El país entró en la OTAN en 2009 y en la UE en 2013. En enero de 2023 se integró más en la UE al adoptar el euro y entrar en el espacio Schengen.",
    "simbolos": "tablero ajedrezado rojo y blanco",
    "colores": "rojo, blanco, azul",
    "himno": {
@@ -2097,7 +2119,9 @@
    "traducido": [
     "idiomas",
     "religiones",
-    "rasgos"
+    "rasgos",
+    "historia",
+    "bandera"
    ],
    "independencia": {
     "id": "in-hr",
@@ -2167,8 +2191,8 @@
    "idiomas": "danés, feroés, groenlandés (un dialecto inuit), alemán (pequeña minoría); nota: el inglés es la segunda lengua predominante",
    "religiones": "evangélica luterana (oficial) 71,4 %, musulmana 4,3 %, otras, ninguna o sin especificar (entre ellas católicos romanos, testigos de Jehová, ortodoxos serbios, judíos, bautistas, budistas, Iglesia de Jesucristo, pentecostales y cristianos sin denominación) 24,3 % (est. 2024)",
    "poblacion": "6.051.491 (est. 2025)",
-   "bandera": "description: red field with a white cross that extends to the edges of the flag; the vertical part of the cross is shifted to the left history: referred to as the Dannebrog (Danish flag) and is one of the oldest national flags in the world; the origin of the design is unclear; one legend says that the banner fell from the sky during an early-13th-century battle and inspired the royal army to victory; in actuality, the flag may derive from a crusade banner",
-   "historia": "Once the seat of Viking raiders and later a major north European power, Denmark has evolved into a modern, prosperous nation that is part of the general political and economic integration of Europe. It joined NATO in 1949 and the EEC (now the EU) in 1973. The country has opted out of certain elements of the EU's Maastricht Treaty, including the European Economic and Monetary Union and justice and home affairs issues. a 2022 referendum resulted in the removal of Denmark's 30-year opt-out on defense issues, now allowing Denmark to participate fully in the EU's Common Security and Defense Policy.",
+   "bandera": "Descripción: campo rojo con una cruz blanca que llega a los bordes; el brazo vertical está desplazado a la izquierda. Historia: se llama Dannebrog (bandera danesa) y es una de las banderas nacionales más antiguas del mundo; el origen del diseño no está claro; según una leyenda, cayó del cielo durante una batalla de comienzos del siglo XIII e inspiró al ejército real hasta la victoria; en realidad quizá derive de un estandarte de cruzada.",
+   "historia": "Antigua base de los vikingos y después gran potencia del norte de Europa, Dinamarca se ha convertido en un país moderno y próspero que participa en la integración política y económica general de Europa. Entró en la OTAN en 1949 y en la CEE (hoy la UE) en 1973. Se ha excluido de ciertos elementos del Tratado de Maastricht, como la Unión Económica y Monetaria y los asuntos de justicia e interior. Un referéndum de 2022 eliminó su exclusión de 30 años en materia de defensa y ahora Dinamarca puede participar plenamente en la Política Común de Seguridad y Defensa de la UE.",
    "simbolos": "león, cisne vulgar",
    "colores": "rojo, blanco",
    "himno": {
@@ -2183,7 +2207,9 @@
    "traducido": [
     "idiomas",
     "religiones",
-    "rasgos"
+    "rasgos",
+    "historia",
+    "bandera"
    ],
    "independencia": {
     "id": "in-da",
@@ -2463,8 +2489,8 @@
    "idiomas": "eslovaco (oficial) 81,8 %, húngaro 8,5 %, romaní 1,8 %, otras 2,2 %, sin especificar 5,7 % (est. 2021)",
    "religiones": "católica romana 55,8 %, Iglesia Evangélica de la Confesión de Augsburgo 5,3 %, grecocatólica 4 %, cristiana reformada 1,6 %, otras 3 %, ninguna 23,8 %, sin especificar 6,5 % (est. 2021)",
    "poblacion": "5.563.649 (est. 2024)",
-   "bandera": "description: three equal horizontal bands of white (top), blue, and red; the national coat of arms (a red shield bordered in white, with a white double-barred cross of St. Cyril and St. Methodius on top of three blue hills) is centered over the bands but offset to the left meaning: white, blue, and red are the pan-Slav colors",
-   "historia": "Slovakia traces its roots to the 9th century state of Great Moravia. The Slovaks then became part of the Hungarian Kingdom, where they remained for the next 1,000 years. After the formation of the dual Austro-Hungarian monarchy in 1867, language and education policies favoring the use of Hungarian (known as \"Magyarization\") led to a public backlash that boosted Slovak nationalism and strengthened Slovak cultural ties with the closely related Czechs, who fell administratively under the Austrian half of the empire. When the Austro-Hungarian Empire dissolved at the end of World War I, the Slovaks joined the Czechs to form Czechoslovakia. During the interwar period, Slovak nationalist leaders pushed for autonomy within Czechoslovakia, and in 1939, in the wake of Germany's annexation of the Sudetenland, the newly established Slovak Republic became a German client state for the remainder of World War II. After World War II, Czechoslovakia was reconstituted and came under communist rule within Soviet-dominated Eastern Europe. In 1968, Warsaw Pact troops invaded and ended the efforts of Czechoslovakia's leaders to liberalize communist rule and create \"socialism with a human face,\" ushering in a period of repression known as \"normalization.\" The peaceful Velvet Revolution swept the Communist Party from power at the end of 1989 and inaugurated a return to democratic rule and a market economy. On 1 January 1993, Czechoslovakia underwent a nonviolent \"velvet divorce\" into its two national components, Slovakia and the Czech Republic. Slovakia joined both NATO and the EU in 2004 and the euro zone in 2009.",
+   "bandera": "Descripción: tres franjas horizontales iguales, blanca (arriba), azul y roja; el escudo nacional (un blasón rojo bordeado de blanco, con la cruz blanca de doble travesaño de San Cirilo y San Metodio sobre tres montes azules) va sobre las franjas, desplazado a la izquierda. Significado: el blanco, el azul y el rojo son los colores paneslavos.",
+   "historia": "Eslovaquia hunde sus raíces en el Estado de la Gran Moravia, del siglo IX. Los eslovacos pasaron después a formar parte del Reino de Hungría, donde siguieron los mil años siguientes. Tras la formación de la monarquía dual austrohúngara en 1867, las políticas lingüísticas y educativas que favorecían el húngaro (la llamada «magiarización») provocaron una reacción que impulsó el nacionalismo eslovaco y reforzó sus lazos culturales con los checos, muy emparentados, que dependían administrativamente de la mitad austríaca del imperio. Al disolverse el Imperio austrohúngaro al final de la Primera Guerra Mundial, los eslovacos se unieron a los checos para formar Checoslovaquia. En el periodo de entreguerras los dirigentes nacionalistas eslovacos reclamaron autonomía dentro de Checoslovaquia; en 1939, tras la anexión alemana de los Sudetes, la recién creada República Eslovaca pasó a ser un Estado cliente de Alemania durante el resto de la Segunda Guerra Mundial. Después de la guerra Checoslovaquia se reconstituyó y quedó bajo régimen comunista en la Europa del Este dominada por los soviéticos. En 1968 las tropas del Pacto de Varsovia invadieron el país y acabaron con el intento de sus dirigentes de liberalizar el régimen y crear un «socialismo con rostro humano», abriendo un periodo de represión llamado «normalización». La pacífica Revolución de Terciopelo desalojó del poder al Partido Comunista a finales de 1989 y abrió el regreso a la democracia y la economía de mercado. El 1 de enero de 1993 Checoslovaquia se separó sin violencia, en un «divorcio de terciopelo», en sus dos componentes nacionales, Eslovaquia y la República Checa. Eslovaquia entró en la OTAN y en la UE en 2004 y en la zona del euro en 2009.",
    "simbolos": "cruz de doble travesaño (cruz de San Cirilo y San Metodio) sobre tres montes",
    "colores": "blanco, azul, rojo",
    "himno": {
@@ -2479,7 +2505,9 @@
    "traducido": [
     "idiomas",
     "religiones",
-    "rasgos"
+    "rasgos",
+    "historia",
+    "bandera"
    ],
    "independencia": {
     "id": "in-lo",
@@ -2505,8 +2533,8 @@
    "idiomas": "esloveno (oficial) 87,7 %, croata 2,8 %, serbocroata 1,8 %, bosnio 1,6 %, serbio 1,6 %, húngaro 0,4 % (oficial solo en los municipios donde residen ciudadanos de nacionalidad húngara), italiano 0,2 % (oficial solo en los municipios donde residen ciudadanos de nacionalidad italiana), otras o sin especificar 3,9 % (est. 2002)",
    "religiones": "católica 69 %, ortodoxa 4 %, musulmana 3 %, cristiana 1 %, otras 3 %, ateos 14 %, no creyentes o agnósticos 4 %, se niega a responder 2 % (est. 2019)",
    "poblacion": "2.097.893 (est. 2024)",
-   "bandera": "description: three equal horizontal bands of white (top), blue, and red; the Slovenian seal (a shield with Triglav, the country's highest peak, in white on a blue background) is at the center, with two wavy blue lines under it; three six-pointed stars in an inverted triangle appear on the upper-left meaning: the wavy lines represent seas and rivers; the colors come from the medieval coat of arms of the Duchy of Carniola; the stars come from the coat of arms of the Counts of Celje (a Slovene dynastic house)",
-   "historia": "The Slovene lands were part of the Austro-Hungarian Empire until the latter's dissolution at the end of World War I. In 1918, Slovenia became part of the Kingdom of Serbs, Croats, and Slovenes, which was renamed Yugoslavia in 1929. After World War II, Slovenia joined Bosnia and Herzegovina, Croatia, Macedonia, Montenegro, and Serbia as one of the constituent republics in the new Socialist Federal Republic of Yugoslavia (SFRY). In 1990, Slovenia held its first multiparty elections, as well as a referendum on independence. Serbia responded with an economic blockade and military action, but after a short 10-day war, Slovenia declared independence in 1991. Slovenia acceded to both NATO and the EU in the spring of 2004; it joined the euro zone and the Schengen Area in 2007.",
+   "bandera": "Descripción: tres franjas horizontales iguales, blanca (arriba), azul y roja; en el centro, el sello esloveno (un blasón con el Triglav, el pico más alto del país, en blanco sobre fondo azul) con dos líneas azules onduladas debajo; arriba, tres estrellas de seis puntas en triángulo invertido. Significado: las líneas onduladas representan los mares y los ríos; los colores proceden del escudo medieval del ducado de Carniola; las estrellas, del escudo de los condes de Celje (una casa dinástica eslovena).",
+   "historia": "Las tierras eslovenas formaron parte del Imperio austrohúngaro hasta su disolución al final de la Primera Guerra Mundial. En 1918 Eslovenia pasó a formar parte del Reino de los Serbios, Croatas y Eslovenos, rebautizado Yugoslavia en 1929. Tras la Segunda Guerra Mundial fue, con Bosnia y Herzegovina, Croacia, Macedonia, Montenegro y Serbia, una de las repúblicas constituyentes de la nueva República Federativa Socialista de Yugoslavia (RFSY). En 1990 celebró sus primeras elecciones multipartidistas y un referéndum de independencia. Serbia respondió con un bloqueo económico y una acción militar, pero tras una breve guerra de diez días Eslovenia declaró su independencia en 1991. Entró en la OTAN y en la UE en la primavera de 2004; en la zona del euro y el espacio Schengen en 2007.",
    "simbolos": "monte Triglav",
    "colores": "blanco, azul, rojo",
    "himno": {
@@ -2521,7 +2549,9 @@
    "traducido": [
     "idiomas",
     "religiones",
-    "rasgos"
+    "rasgos",
+    "historia",
+    "bandera"
    ],
    "independencia": {
     "id": "in-si",
@@ -2547,8 +2577,8 @@
    "idiomas": "castellano (oficial) 74 %, catalán (oficial en Cataluña, las Islas Baleares y la Comunidad Valenciana) 17 %, gallego (oficial en Galicia) 7 %, vasco (oficial en el País Vasco y Navarra) 2 %, aranés (oficial en una parte de Cataluña) menos de 5.000 hablantes",
    "religiones": "católica romana 58,2 %, ateos 16,2 %, agnósticos 10,8 %, otras 2,7 %, no creyentes 10,5 %, sin especificar 1,7 % (est. 2021)",
    "poblacion": "47.280.433 (est. 2024)",
-   "bandera": "description: three horizontal bands of red (top), yellow (double-width), and red, with the national coat of arms on the left side of the yellow band; the coat of arms shows the emblems of the area's former kingdoms (clockwise from upper left: Castile, Leon, Navarre, and Aragon), which also used red and yellow as their colors; the stylized pomegranate at the bottom of the shield represents Granada; the two columns represent the Pillars of Hercules, which are promontories (Gibraltar and Ceuta) on the Strait of Gibraltar; a red scroll bears the imperial motto of \"Plus Ultra\" (further beyond), referring to Spanish lands outside Europe",
-   "historia": "Spain's powerful world empire of the 16th and 17th centuries ultimately yielded command of the seas to England. Spain remained neutral during both World Wars but suffered through a devastating civil war (1936-39) resulting in a dictatorship. A peaceful transition to democracy after the death of dictator Francisco FRANCO in 1975 and rapid economic modernization after Spain joined the EU in 1986 gave Spain a dynamic and rapidly growing economy. After a severe recession in the wake of the global financial crisis in 2008, Spain has posted solid years of GDP growth above the EU average. Unemployment has fallen but remains high, especially among youth. Spain is the euro-zone's fourth-largest economy. The country has faced increased domestic turmoil in recent years due to the independence movement in its restive Catalonia region.",
+   "bandera": "Descripción: tres franjas horizontales, roja (arriba), amarilla (de doble anchura) y roja, con el escudo nacional en la parte izquierda de la franja amarilla; el escudo muestra los emblemas de los antiguos reinos de la zona (en el sentido de las agujas del reloj desde arriba a la izquierda: Castilla, León, Navarra y Aragón), que también usaban el rojo y el amarillo; la granada estilizada de la parte inferior representa Granada; las dos columnas son las columnas de Hércules, los promontorios (Gibraltar y Ceuta) del estrecho de Gibraltar; una cinta roja lleva el lema imperial «Plus Ultra» (más allá), en alusión a las tierras españolas fuera de Europa.",
+   "historia": "El poderoso imperio mundial español de los siglos XVI y XVII acabó cediendo a Inglaterra el dominio de los mares. España fue neutral en las dos guerras mundiales, pero sufrió una devastadora guerra civil (1936-39) que desembocó en una dictadura. La transición pacífica a la democracia tras la muerte del dictador Francisco Franco en 1975 y la rápida modernización económica tras la entrada en la UE en 1986 dieron a España una economía dinámica y de rápido crecimiento. Tras una grave recesión a raíz de la crisis financiera mundial de 2008, ha encadenado años de sólido crecimiento del PIB por encima de la media de la UE. El desempleo ha bajado pero sigue siendo alto, sobre todo entre los jóvenes. España es la cuarta economía de la zona del euro. En los últimos años el país ha vivido una mayor agitación interna por el movimiento independentista de la inquieta región de Cataluña.",
    "simbolos": "columnas de Hércules",
    "colores": "rojo, amarillo",
    "himno": {
@@ -2563,7 +2593,9 @@
    "traducido": [
     "idiomas",
     "religiones",
-    "rasgos"
+    "rasgos",
+    "historia",
+    "bandera"
    ]
   },
   {
@@ -2628,8 +2660,8 @@
    "idiomas": "estonio (oficial) 67,2 %, ruso 28,5 %, otras 3,7 %, sin especificar 0,6 % (est. 2021)",
    "religiones": "ortodoxa 16,5 %, protestante 9,2 % (luterana 7,7 %, otras protestantes 1,5 %), otras 3 % (incluye católicos romanos, musulmanes, testigos de Jehová, pentecostales, budistas y creyentes de Taara), ninguna 58,4 %, sin especificar 12,9 % (est. 2021)",
    "poblacion": "1.340.478 (est. 2025)",
-   "bandera": "description: three equal horizontal bands of blue (top), black, and white meaning: blue stands for faith, loyalty, and devotion, and also the sky, sea, and lakes; black for the country's soil and the Estonian people's past suffering; white for striving for enlightenment and virtue and also for birch bark, snow, and summer nights illuminated by the midnight sun",
-   "historia": "After centuries of Danish, Swedish, German, and Russian rule, Estonia attained independence in 1918. Forcibly incorporated into the USSR in 1940 -- an action never recognized by the US and many other countries -- it regained its freedom in 1991 with the collapse of the Soviet Union. Since the last Russian troops left in 1994, Estonia has been free to promote economic and political ties with the West. It joined both NATO and the EU in 2004, formally joined the OECD in 2010, and adopted the euro as its official currency in 2011.",
+   "bandera": "Descripción: tres franjas horizontales iguales, azul (arriba), negra y blanca. Significado: el azul representa la fe, la lealtad y la entrega, además del cielo, el mar y los lagos; el negro, la tierra del país y los sufrimientos pasados del pueblo estonio; el blanco, el afán de ilustración y virtud, además de la corteza de abedul, la nieve y las noches de verano iluminadas por el sol de medianoche.",
+   "historia": "Tras siglos de dominio danés, sueco, alemán y ruso, Estonia se independizó en 1918. Incorporada a la fuerza a la URSS en 1940 (algo que los Estados Unidos y muchos otros países nunca reconocieron), recuperó la libertad en 1991 con el colapso de la Unión Soviética. Desde que se marcharon las últimas tropas rusas en 1994, Estonia ha podido estrechar sus lazos económicos y políticos con Occidente. Entró en la OTAN y en la UE en 2004, se unió formalmente a la OCDE en 2010 y adoptó el euro como moneda oficial en 2011.",
    "simbolos": "golondrina común, aciano",
    "colores": "azul, negro, blanco",
    "himno": {
@@ -2644,7 +2676,9 @@
    "traducido": [
     "idiomas",
     "religiones",
-    "rasgos"
+    "rasgos",
+    "historia",
+    "bandera"
    ],
    "independencia": {
     "id": "in-en",
@@ -2788,8 +2822,8 @@
    "idiomas": "finés (oficial) 85,9 %, sueco (oficial) 5,2 %, ruso 1,7 %, otras 7,2 % (est. 2022)",
    "religiones": "luterana 66,6 %, ortodoxa griega 1,1 %, otras 1,7 %, ninguna 30,6 % (est. 2022)",
    "poblacion": "5.550.449 (est. 2025)",
-   "bandera": "description: white with a blue cross extending to the edges of the flag; the cross is shifted to the left in the style of the Dannebrog (Danish flag) meaning: the blue stands for the country's thousands of lakes, and the white for snow",
-   "historia": "Finland was a province and then a grand duchy under Sweden from the 12th to the 19th centuries and an autonomous grand duchy of Russia after 1809. It gained complete independence in 1917. During World War II, Finland successfully defended its independence through cooperation with Germany and resisted subsequent invasions by the Soviet Union, albeit with some loss of territory. During the next half-century, Finland transformed from a farm/forest economy to a diversified modern industrial economy; per-capita income is among the highest in Western Europe. A member of the EU since 1995, Finland was the only Nordic state to join the euro single currency at its initiation in January 1999. In the 21st century, the key features of Finland's modern welfare state are high-quality education, promotion of equality, and a national social welfare system, although the system is currently facing the challenges of an aging population and the fluctuations of an export-driven economy. Following Russia's invasion of Ukraine in 2022, Finland opted to join NATO; it became the organization's 31st member in April 2023.",
+   "bandera": "Descripción: blanca con una cruz azul que llega a los bordes; la cruz está desplazada a la izquierda al estilo del Dannebrog (bandera danesa). Significado: el azul representa los miles de lagos del país; el blanco, la nieve.",
+   "historia": "Finlandia fue provincia y después gran ducado de Suecia entre los siglos XII y XIX; desde 1809 fue gran ducado autónomo de Rusia. Obtuvo la independencia completa en 1917. En la Segunda Guerra Mundial defendió con éxito su independencia cooperando con Alemania y resistió las invasiones posteriores de la Unión Soviética, aunque perdió algo de territorio. En el medio siglo siguiente pasó de una economía agraria y forestal a una economía industrial moderna y diversificada; su renta por habitante está entre las más altas de Europa occidental. Miembro de la UE desde 1995, fue el único país nórdico que adoptó el euro desde su inicio, en enero de 1999. En el siglo XXI los rasgos clave de su Estado del bienestar son una educación de gran calidad, el fomento de la igualdad y un sistema nacional de protección social, aunque ese sistema afronta hoy el envejecimiento de la población y los vaivenes de una economía exportadora. Tras la invasión rusa de Ucrania en 2022, Finlandia decidió entrar en la OTAN; fue su miembro número 31 en abril de 2023.",
    "simbolos": "león",
    "colores": "azul, blanco",
    "himno": {
@@ -2804,7 +2838,9 @@
    "traducido": [
     "idiomas",
     "religiones",
-    "rasgos"
+    "rasgos",
+    "historia",
+    "bandera"
    ],
    "independencia": {
     "id": "in-fi",
@@ -2872,8 +2908,8 @@
    "idiomas": "francés (oficial) 100 %, dialectos y lenguas regionales en retroceso (provenzal, bretón, alsaciano, corso, catalán, vasco, flamenco, occitano, picardo)",
    "religiones": "católica romana 47 %, musulmana 4 %, protestante 2 %, budista 2 %, ortodoxa 1 %, judía 1 %, otras 1 %, ninguna 33 %, sin especificar 9 % (est. 2021)",
    "poblacion": "68.512.806 (est. 2025)",
-   "bandera": "description: three equal vertical bands of blue (left side), white, and red history: known as the le tricolore (tricolor), the flag dates to 1790 and the French Revolution, when the traditional color of white was combined with the blue and red of the Paris militia; for the first four years of the flag's use (1790-94), the order of colors was reversed (red-white-blue)",
-   "historia": "France today is one of the most modern countries in the world and is a leader among European nations. It plays an influential global role as a permanent member of the United Nations Security Council, NATO, the G-7, the G-20, the EU, and other multilateral organizations. France rejoined NATO's integrated military command structure in 2009, reversing then President Charles DE GAULLE's 1966 decision to withdraw French forces from NATO. Since 1958, it has constructed a hybrid presidential-parliamentary governing system resistant to the instabilities experienced in earlier, more purely parliamentary administrations. In recent decades, its reconciliation and cooperation with Germany have proved central to the economic integration of Europe, including the introduction of a common currency, the euro, in January 1999. In the early 21st century, five French overseas entities -- French Guiana, Guadeloupe, Martinique, Mayotte, and Reunion -- became French regions and were made part of France proper.",
+   "bandera": "Descripción: tres franjas verticales iguales, azul (a la izquierda), blanca y roja. Historia: conocida como la tricolor, la bandera data de 1790 y de la Revolución francesa, cuando el blanco tradicional se combinó con el azul y el rojo de la milicia de París; en sus cuatro primeros años de uso (1790-94) el orden de los colores era el inverso (rojo, blanco, azul).",
+   "historia": "Francia es hoy uno de los países más modernos del mundo y uno de los líderes de Europa. Tiene un papel mundial influyente como miembro permanente del Consejo de Seguridad de la ONU, la OTAN, el G7, el G20, la UE y otras organizaciones multilaterales. En 2009 volvió a la estructura de mando militar integrada de la OTAN, revocando la decisión de 1966 del entonces presidente Charles de Gaulle de retirar las fuerzas francesas de la OTAN. Desde 1958 ha construido un sistema de gobierno híbrido, presidencial y parlamentario, resistente a la inestabilidad de los anteriores gobiernos más puramente parlamentarios. En las últimas décadas su reconciliación y cooperación con Alemania han sido centrales en la integración económica de Europa, incluida la introducción de una moneda común, el euro, en enero de 1999. A comienzos del siglo XXI cinco entidades francesas de ultramar (Guayana Francesa, Guadalupe, Martinica, Mayotte y Reunión) pasaron a ser regiones francesas y parte de la Francia propiamente dicha.",
    "simbolos": "gallo galo, flor de lis, Marianne (personificación femenina del país)",
    "colores": "azul, blanco, rojo",
    "himno": {
@@ -2888,7 +2924,9 @@
    "traducido": [
     "idiomas",
     "religiones",
-    "rasgos"
+    "rasgos",
+    "historia",
+    "bandera"
    ],
    "independencia": {
     "id": "in-fr",
@@ -3122,8 +3160,8 @@
    "idiomas": "griego (oficial) 99 %, otras (incluye inglés y francés) 1 %",
    "religiones": "ortodoxa griega 81-90 %, musulmana 2 %, otras 3 %, ninguna 4-15 %, sin especificar 1 % (est. 2015)",
    "poblacion": "10.424.536 (est. 2025)",
-   "bandera": "description: nine equal horizontal stripes of blue alternating with white; a blue square with a white cross is in the upper-left corner meaning: the cross symbolizes Greek Orthodoxy, the established religion; there is no set meaning for the stripes and colors",
-   "historia": "Greece won independence from the Ottoman Empire in 1830 and became a kingdom. During the second half of the 19th century and the first half of the 20th century, it gradually added neighboring islands and territories, most with Greek-speaking populations. In World War II, Greece was first invaded by Italy (1940) and subsequently occupied by Germany (1941-44); fighting endured in a protracted civil war between supporters of the king and other anti-communist and communist rebels. The communists were defeated in 1949, and Greece joined NATO in 1952. In 1967, a military coup forced the king to flee the country. The ensuing military dictatorship collapsed in 1974, and Greece abolished the monarchy to become a parliamentary republic. In 1981, Greece joined the EC (now the EU); it became the 12th member of the European Economic and Monetary Union in 2001. From 2009 until 2019, Greece suffered a severe economic crisis due to nearly a decade of chronic overspending and structural rigidities. Beginning in 2010, Greece entered three bailout agreements -- the first two with the European Commission, the European Central Bank, and the IMF; and the third in 2015 with the European Stability Mechanism -- worth in total about $300 billion. The Greek Government formally exited the third bailout in 2018, and Greece's economy has since improved significantly. In 2022, the country finalized its early repayment to the IMF and graduated on schedule from the EU's enhanced surveillance framework.",
+   "bandera": "Descripción: nueve franjas horizontales iguales, azules alternadas con blancas; en la esquina superior izquierda, un cuadrado azul con una cruz blanca. Significado: la cruz simboliza la ortodoxia griega, la religión establecida; las franjas y los colores no tienen un significado fijo.",
+   "historia": "Grecia se independizó del Imperio otomano en 1830 y se convirtió en reino. Entre la segunda mitad del siglo XIX y la primera del XX fue añadiendo islas y territorios vecinos, la mayoría con población de habla griega. En la Segunda Guerra Mundial la invadió primero Italia (1940) y después la ocupó Alemania (1941-44); los combates continuaron en una larga guerra civil entre los partidarios del rey y otros anticomunistas por un lado y los rebeldes comunistas por otro. Los comunistas fueron derrotados en 1949 y Grecia entró en la OTAN en 1952. En 1967 un golpe militar obligó al rey a huir del país. La dictadura militar que siguió cayó en 1974 y Grecia abolió la monarquía para convertirse en república parlamentaria. En 1981 entró en la CE (hoy la UE); en 2001 fue el miembro número 12 de la Unión Económica y Monetaria. De 2009 a 2019 sufrió una grave crisis económica por casi una década de gasto excesivo crónico y rigideces estructurales. Desde 2010 firmó tres programas de rescate (los dos primeros con la Comisión Europea, el Banco Central Europeo y el FMI; el tercero, en 2015, con el Mecanismo Europeo de Estabilidad) por un total de unos 300.000 millones de dólares. El gobierno salió formalmente del tercer rescate en 2018 y desde entonces la economía ha mejorado mucho. En 2022 Grecia terminó de devolver por adelantado su deuda con el FMI y salió según lo previsto del marco de supervisión reforzada de la UE.",
    "simbolos": "cruz griega (cruz blanca sobre campo azul)",
    "colores": "azul, blanco",
    "himno": {
@@ -3138,7 +3176,9 @@
    "traducido": [
     "idiomas",
     "religiones",
-    "rasgos"
+    "rasgos",
+    "historia",
+    "bandera"
    ],
    "independencia": {
     "id": "in-gr",
@@ -3459,8 +3499,8 @@
    "idiomas": "húngaro (oficial) 98,8 %, inglés 25,3 %, alemán 12,6 %, ruso 2,1 %, francés 1,5 %, rumano 1,4 %, otras 5,1 % (est. 2022)",
    "religiones": "católica 30,1 % (católica romana 27,5 %, grecocatólica 1,7 %, otras católicas 0,9 %), calvinista 9,8 %, luterana 1,8 %, otras cristianas (incluye ortodoxos) 1,6 %, otras 0,4 %, ninguna 16,1 %, sin respuesta 40,1 % (est. 2022)",
    "poblacion": "9.855.745 (est. 2024)",
-   "bandera": "description: three equal horizontal bands of red (top), white, and green meaning: folklore attributes virtues to the colors: red for strength, white for faithfulness, and green for hope; alternatively, the red can stand for the blood spilled in defense of the land, white for freedom, and green for pasturelands history: the flag dates to the national movement of the 18th and 19th centuries and fuses the medieval colors of the Hungarian coat of arms with the revolutionary tricolor of the French flag",
-   "historia": "Hungary became a Christian kingdom in A.D. 1000 and for many centuries served as a bulwark against Ottoman Turkish expansion in Europe. The kingdom eventually became part of the Austro-Hungarian Empire, which collapsed during World War I. The country fell under communist rule after World War II. In 1956, Moscow responded to a Hungarian revolt and announcement of its withdrawal from the Warsaw Pact with a massive military intervention. Under the leadership of Janos KADAR in 1968, Hungary began liberalizing its economy, introducing so-called \"Goulash Communism.\" Hungary held its first multiparty elections in 1990 and initiated a free market economy. It joined NATO in 1999 and the EU five years later.",
+   "bandera": "Descripción: tres franjas horizontales iguales, roja (arriba), blanca y verde. Significado: la tradición popular atribuye virtudes a los colores: el rojo, la fuerza; el blanco, la fidelidad; el verde, la esperanza; también se dice que el rojo representa la sangre derramada en defensa de la tierra, el blanco la libertad y el verde los pastos. Historia: la bandera nace del movimiento nacional de los siglos XVIII y XIX y funde los colores medievales del escudo húngaro con la tricolor revolucionaria francesa.",
+   "historia": "Hungría se convirtió en reino cristiano en el año 1000 d. C. y durante muchos siglos fue un baluarte contra la expansión turca otomana en Europa. El reino acabó formando parte del Imperio austrohúngaro, que se derrumbó durante la Primera Guerra Mundial. El país cayó bajo el régimen comunista tras la Segunda Guerra Mundial. En 1956 Moscú respondió a una revuelta húngara y al anuncio de su salida del Pacto de Varsovia con una intervención militar masiva. En 1968, bajo el mando de János Kádár, Hungría empezó a liberalizar su economía con el llamado «comunismo gulash». Celebró sus primeras elecciones multipartidistas en 1990 e inició una economía de libre mercado. Entró en la OTAN en 1999 y en la UE cinco años después.",
    "simbolos": "Santa Corona de Hungría (corona de San Esteban)",
    "colores": "rojo, blanco, verde",
    "himno": {
@@ -3475,7 +3515,9 @@
    "traducido": [
     "idiomas",
     "religiones",
-    "rasgos"
+    "rasgos",
+    "historia",
+    "bandera"
    ],
    "independencia": {
     "id": "in-hu",
@@ -3626,8 +3668,8 @@
    "idiomas": "inglés (oficial, la lengua de uso general), irlandés (gaélico o gaeilge) (oficial, lo habla aproximadamente el 37,7 % de la población)",
    "religiones": "católica romana 69,2 % (incluye no practicantes), protestante 3,7 % (Iglesia de Irlanda, de Inglaterra, anglicana o episcopaliana 2,5 %, otras protestantes 1,2 %), ortodoxa 2 %, otras cristianas 0,9 %, musulmana 1,6 %, otras 1,4 %, agnósticos o ateos 0,1 %, ninguna 14,5 %, sin especificar 6,7 % (est. 2022)",
    "poblacion": "5.233.461 (est. 2024)",
-   "bandera": "description: three equal vertical bands of green (left side), white, and orange meaning: the flag colors have no official meaning, but a common interpretation is that the green stands for the Irish nationalist tradition, orange for the Orange tradition (minority supporters of William of Orange), and white for peace or a lasting truce between the green and the orange",
-   "historia": "Celtic tribes arrived in Ireland between 600 and 150 B.C. Norse invasions that began in the late 8th century finally ended when King Brian BORU defeated the Danes in 1014. Norman invasions began in the 12th century and set off more than seven centuries of Anglo-Irish struggle marked by fierce rebellions and harsh repressions. The Irish famine of the mid-19th century caused an almost 25-percent decline in the island's population through starvation, disease, and emigration. The population of the island continued to fall until the 1960s, but over the last 50 years, Ireland's high birthrate has made it demographically one of the youngest populations in the EU. The modern Irish state traces its origins to the failed 1916 Easter Monday Uprising that galvanized nationalist sentiment. The ensuing guerrilla war led to independence from the UK in 1921 with the signing of the Anglo-Irish Treaty and the creation of the Irish Free State. The treaty was deeply controversial in Ireland, in part because it helped solidify the country's partition, with six of the 32 counties remaining in the UK as Northern Ireland. The split between pro-Treaty and anti-Treaty partisans led to the Irish Civil War (1922-23). The traditionally dominant political parties in Ireland, Fine Gael and Fianna Fail, are de facto descendants of the opposing sides of the treaty debate. Ireland declared itself a republic in 1949 and formally left the British Dominion. Beginning in the 1960s, deep sectarian divides between the Catholic and Protestant populations and systemic discrimination in Northern Ireland erupted into years of violence known as the Troubles. In 1998, the governments of Ireland and the UK, along with most political parties in Northern Ireland, reached the Belfast/Good Friday Agreement with the support of the US. This agreement helped end the Troubles and initiated a new phase of cooperation between the Irish and British Governments. Ireland was neutral in World War II and continues its policy of military neutrality. Ireland joined the European Community in 1973 and the euro-zone currency union in 1999. The economic boom years of the Celtic Tiger (1995-2007) saw rapid economic growth that came to an abrupt end in 2008 with the meltdown of the Irish banking system. As a small, open economy, Ireland has excelled at courting foreign direct investment, especially from US multi-nationals, which has helped the economy recover from the financial crisis and insulated it somewhat from the economic shocks of the COVID-19 pandemic.",
+   "bandera": "Descripción: tres franjas verticales iguales, verde (a la izquierda), blanca y naranja. Significado: los colores no tienen un significado oficial, pero según una interpretación común el verde representa la tradición nacionalista irlandesa; el naranja, la tradición orangista (la minoría partidaria de Guillermo de Orange); el blanco, la paz o una tregua duradera entre ambas.",
+   "historia": "Las tribus celtas llegaron a Irlanda entre el 600 y el 150 a. C. Las invasiones nórdicas, iniciadas a finales del siglo VIII, terminaron cuando el rey Brian Boru derrotó a los daneses en 1014. Las invasiones normandas empezaron en el siglo XII y desencadenaron más de siete siglos de lucha angloirlandesa, marcada por feroces rebeliones y duras represiones. La hambruna irlandesa de mediados del siglo XIX redujo la población de la isla en casi un 25 % por el hambre, las enfermedades y la emigración. La población siguió cayendo hasta la década de 1960, pero en los últimos 50 años la alta natalidad ha hecho de Irlanda una de las poblaciones más jóvenes de la UE. El Estado irlandés moderno nace del fallido Alzamiento de Pascua de 1916, que galvanizó el sentimiento nacionalista. La guerra de guerrillas que siguió llevó a la independencia del Reino Unido en 1921, con la firma del Tratado angloirlandés y la creación del Estado Libre Irlandés. El tratado fue muy polémico en Irlanda, en parte porque ayudó a consolidar la partición del país: seis de los 32 condados siguieron en el Reino Unido como Irlanda del Norte. La división entre partidarios y adversarios del tratado llevó a la guerra civil irlandesa (1922-23). Los partidos tradicionalmente dominantes, Fine Gael y Fianna Fáil, descienden de hecho de los dos bandos del debate. Irlanda se proclamó república en 1949 y dejó formalmente de ser dominio británico. Desde la década de 1960 las profundas divisiones sectarias entre católicos y protestantes y la discriminación sistémica en Irlanda del Norte estallaron en años de violencia conocidos como los Troubles. En 1998 los gobiernos de Irlanda y del Reino Unido, con la mayoría de los partidos norirlandeses, alcanzaron el Acuerdo de Belfast o de Viernes Santo con el apoyo de los Estados Unidos. El acuerdo ayudó a terminar con los Troubles y abrió una nueva etapa de cooperación entre los gobiernos irlandés y británico. Irlanda fue neutral en la Segunda Guerra Mundial y mantiene su política de neutralidad militar. Entró en la Comunidad Europea en 1973 y en la unión monetaria del euro en 1999. Los años de bonanza del Tigre Celta (1995-2007) trajeron un rápido crecimiento que acabó de golpe en 2008 con el hundimiento del sistema bancario irlandés. Como economía pequeña y abierta, Irlanda ha sabido atraer inversión extranjera directa, sobre todo de multinacionales estadounidenses, lo que la ayudó a salir de la crisis financiera y la protegió en parte de los golpes económicos de la pandemia de COVID-19.",
    "simbolos": "arpa, trébol",
    "colores": "azul, verde",
    "himno": {
@@ -3642,7 +3684,9 @@
    "traducido": [
     "idiomas",
     "religiones",
-    "rasgos"
+    "rasgos",
+    "historia",
+    "bandera"
    ],
    "independencia": {
     "id": "in-ei",
@@ -3709,8 +3753,8 @@
    "idiomas": "islandés, inglés, polaco, lenguas nórdicas, alemán",
    "religiones": "Iglesia Evangélica Luterana de Islandia (oficial) 58,6 %, católica romana 3,8 %, Congregación Independiente de Reikiavik 2,6 %, Congregación Independiente de Hafnarfjörður 1,9 %, culto pagano 1,5 %, Asociación Humanista Ética de Islandia 1,4 %, otras (incluye zuistas y pentecostales) o sin especificar 18,7 %, ninguna 7,7 % (est. 2024)",
    "poblacion": "364.036 (est. 2024)",
-   "bandera": "description: blue with a red cross outlined in white extending to the edges of the flag; the cross is shifted to the left in the style of the Dannebrog (Danish flag) meaning: red stands for the island's volcanic fires, white for the snow and ice fields, and blue for the ocean",
-   "historia": "Settled by Norwegian and Celtic (Scottish and Irish) immigrants during the late 9th and 10th centuries A.D., Iceland boasts the world's oldest functioning legislative assembly, the Althingi, which was established in 930. Independent for over 300 years, Iceland was subsequently ruled by Norway and Denmark. Fallout from the Askja volcano of 1875 devastated the Icelandic economy and caused widespread famine. Over the next quarter-century, 20% of the island's population emigrated, mostly to Canada and the US. Denmark granted limited home rule in 1874 and complete independence in 1944. The second half of the 20th century saw substantial economic growth driven primarily by the fishing industry. The economy diversified greatly after the country joined the European Economic Area in 1994, but the global financial crisis hit Iceland especially hard in the years after 2008. The economy is now on an upward trajectory, primarily thanks to a tourism and construction boom. Literacy, longevity, and social cohesion are first-rate by world standards.",
+   "bandera": "Descripción: azul con una cruz roja ribeteada de blanco que llega a los bordes; la cruz está desplazada a la izquierda al estilo del Dannebrog (bandera danesa). Significado: el rojo representa los fuegos volcánicos de la isla; el blanco, la nieve y los campos de hielo; el azul, el océano.",
+   "historia": "Poblada por inmigrantes noruegos y celtas (escoceses e irlandeses) a finales del siglo IX y en el X d. C., Islandia tiene la asamblea legislativa en funcionamiento más antigua del mundo, el Althing, fundado en 930. Independiente durante más de 300 años, Islandia fue gobernada después por Noruega y Dinamarca. La ceniza del volcán Askja en 1875 arrasó la economía islandesa y provocó una hambruna generalizada. En el cuarto de siglo siguiente emigró el 20 % de la población, sobre todo a Canadá y los Estados Unidos. Dinamarca le concedió un autogobierno limitado en 1874 y la independencia completa en 1944. En la segunda mitad del siglo XX hubo un fuerte crecimiento económico impulsado sobre todo por la pesca. La economía se diversificó mucho tras la entrada en el Espacio Económico Europeo en 1994, pero la crisis financiera mundial golpeó a Islandia con especial dureza en los años posteriores a 2008. Hoy la economía va al alza, sobre todo gracias al auge del turismo y de la construcción. La alfabetización, la longevidad y la cohesión social están entre las mejores del mundo.",
    "simbolos": "halcón gerifalte",
    "colores": "azul, blanco, rojo",
    "himno": {
@@ -3725,7 +3769,9 @@
    "traducido": [
     "idiomas",
     "religiones",
-    "rasgos"
+    "rasgos",
+    "historia",
+    "bandera"
    ],
    "independencia": {
     "id": "in-ic",
@@ -3914,8 +3960,8 @@
    "idiomas": "italiano (oficial), alemán (en partes de la región de Trentino-Alto Adigio, de mayoría germanohablante), francés (pequeña minoría francófona en el Valle de Aosta), esloveno (minoría eslovenohablante en la zona de Trieste y Gorizia), croata (en Molise)",
    "religiones": "cristiana 80,8 % (en su inmensa mayoría católica romana, con grupos muy pequeños de testigos de Jehová y protestantes), musulmana 4,9 %, sin afiliación 13,4 %, otras 0,9 % (est. 2020)",
    "poblacion": "60.924.851 (est. 2025)",
-   "bandera": "description: three equal vertical bands of green (left side), white, and red meaning: colors are those of Milan (red and white) combined with the green uniform color of the Milanese civic guard history: design inspired by the French flag that Napoleon brought to Italy in 1797",
-   "historia": "Italy became a nation-state in 1861 when the regional states of the peninsula, along with Sardinia and Sicily, were united under King Victor EMMANUEL II. An era of parliamentary government came to a close in the early 1920s when Benito MUSSOLINI established a Fascist dictatorship. His alliance with Nazi Germany led to Italy's defeat in World War II. A democratic republic replaced the monarchy in 1946, and economic revival followed. Italy is a charter member of NATO, as well as the European Economic Community (EEC) and its successors, the EC and the EU. It has been at the forefront of European economic and political unification, joining the Economic and Monetary Union in 1999. Persistent problems include sluggish economic growth, high youth and female unemployment, organized crime, corruption, and economic disparities between southern Italy and the more prosperous north.",
+   "bandera": "Descripción: tres franjas verticales iguales, verde (a la izquierda), blanca y roja. Significado: los colores son los de Milán (rojo y blanco) combinados con el verde del uniforme de la guardia cívica milanesa. Historia: el diseño se inspiró en la bandera francesa que Napoleón llevó a Italia en 1797.",
+   "historia": "Italia se convirtió en Estado nacional en 1861, cuando los Estados regionales de la península, junto con Cerdeña y Sicilia, se unieron bajo el rey Víctor Manuel II. La etapa de gobierno parlamentario terminó a comienzos de la década de 1920, cuando Benito Mussolini instauró una dictadura fascista. Su alianza con la Alemania nazi llevó a la derrota de Italia en la Segunda Guerra Mundial. Una república democrática sustituyó a la monarquía en 1946 y siguió la recuperación económica. Italia es miembro fundador de la OTAN y de la Comunidad Económica Europea (CEE) y de sus sucesoras, la CE y la UE. Ha estado en primera línea de la unificación económica y política europea y entró en la Unión Económica y Monetaria en 1999. Entre sus problemas persistentes están el lento crecimiento económico, el alto desempleo de jóvenes y mujeres, el crimen organizado, la corrupción y las diferencias económicas entre el sur y el norte, más próspero.",
    "simbolos": "estrella blanca de cinco puntas (Stella d'Italia)",
    "colores": "rojo, blanco, verde",
    "himno": {
@@ -3930,7 +3976,9 @@
    "traducido": [
     "idiomas",
     "religiones",
-    "rasgos"
+    "rasgos",
+    "historia",
+    "bandera"
    ],
    "independencia": {
     "id": "in-it",
@@ -4250,8 +4298,8 @@
    "idiomas": "albanés (oficial) 94,5 %, bosnio 1,7 %, serbio (oficial) 1,6 %, turco 1,1 %, otras 0,9 % (incluye romaní), sin especificar 0,1 % (est. 2011)",
    "religiones": "musulmana 95,6 %, católica romana 2,2 %, ortodoxa 1,5 %, otras 0,1 %, ninguna 0,1 %, sin especificar 0,6 % (est. 2011)",
    "poblacion": "1.977.093 (est. 2024)",
-   "bandera": "description: a dark blue field with a gold-colored silhouette of Kosovo in the center, with six five-pointed white stars in a slight arc over it meaning: each star represents one of the major ethnic groups of Kosovo: Albanians, Serbs, Turks, Gorani, Roma, and Bosniaks",
-   "historia": "The Ottoman Empire took control of Kosovo in 1389 after defeating Serbian forces. Large numbers of Turks and Albanians moved to the region, and by the end of the 19th century, Albanians had replaced Serbs as the majority ethnic group in Kosovo. Serbia reacquired control of Kosovo during the First Balkan War of 1912, and after World War II, Kosovo became an autonomous province of Serbia in the Socialist Federal Republic of Yugoslavia (SFRY). Increasing Albanian nationalism in the 1980s led to riots and calls for Kosovo's independence, but in 1989, Belgrade -- which has in turn served as the capital of Serbia and Yugoslavia -- revoked Kosovo's autonomous status. When the SFRY broke up in 1991, Kosovo Albanian leaders organized an independence referendum, and Belgrade's repressive response led to an insurgency. Kosovo remained part of Serbia, which joined with Montenegro to declare a new Federal Republic of Yugoslavia (FRY) in 1992. In 1998, Belgrade launched a brutal counterinsurgency campaign, with some 800,000 ethnic Albanians expelled from their homes in Kosovo. After international mediation failed, a NATO military operation began in March 1999 and forced Belgrade to withdraw its forces from Kosovo. UN Security Council Resolution 1244 (1999) placed Kosovo under the temporary control of the UN Interim Administration Mission in Kosovo (UNMIK). Negotiations in 2006-07 ended without agreement between Serbia and Kosovo, though the UN issued a comprehensive report that endorsed independence. On 17 February 2008, the Kosovo Assembly declared Kosovo independent. Serbia continues to reject Kosovo's independence, but the two countries began EU-facilitated discussions in 2013 to normalize relations, which resulted in several agreements. Additional agreements were reached in 2015 and 2023, but implementation remains incomplete. In 2022, Kosovo formally applied for membership in the EU, which is contingent on fulfillment of accession criteria, and the Council of Europe. Kosovo is also seeking UN and NATO memberships.",
+   "bandera": "Descripción: un campo azul oscuro con la silueta dorada de Kosovo en el centro y seis estrellas blancas de cinco puntas en un ligero arco encima. Significado: cada estrella representa uno de los principales grupos étnicos de Kosovo: albaneses, serbios, turcos, goranos, romaníes y bosníacos.",
+   "historia": "El Imperio otomano tomó Kosovo en 1389 tras derrotar a las fuerzas serbias. Muchos turcos y albaneses se trasladaron a la región y a finales del siglo XIX los albaneses habían sustituido a los serbios como grupo étnico mayoritario. Serbia recuperó Kosovo en la primera guerra de los Balcanes, en 1912; tras la Segunda Guerra Mundial Kosovo pasó a ser una provincia autónoma de Serbia dentro de la República Federativa Socialista de Yugoslavia (RFSY). El auge del nacionalismo albanés en la década de 1980 provocó disturbios y llamamientos a la independencia, pero en 1989 Belgrado (capital, a su vez, de Serbia y de Yugoslavia) revocó la autonomía de Kosovo. Al desintegrarse la RFSY en 1991, los dirigentes albanokosovares organizaron un referéndum de independencia; la respuesta represiva de Belgrado desembocó en una insurgencia. Kosovo siguió formando parte de Serbia, que con Montenegro proclamó en 1992 una nueva República Federal de Yugoslavia (RFY). En 1998 Belgrado lanzó una brutal campaña de contrainsurgencia y unos 800.000 albaneses étnicos fueron expulsados de sus hogares en Kosovo. Tras fracasar la mediación internacional, en marzo de 1999 empezó una operación militar de la OTAN que obligó a Belgrado a retirar sus fuerzas de Kosovo. La Resolución 1244 (1999) del Consejo de Seguridad de la ONU puso Kosovo bajo el control temporal de la Misión de Administración Provisional de las Naciones Unidas en Kosovo (UNMIK). Las negociaciones de 2006-07 terminaron sin acuerdo entre Serbia y Kosovo, aunque la ONU publicó un informe completo que respaldaba la independencia. El 17 de febrero de 2008 la Asamblea de Kosovo declaró la independencia. Serbia sigue rechazándola, pero en 2013 ambos empezaron, con la mediación de la UE, conversaciones para normalizar sus relaciones que dieron lugar a varios acuerdos. Hubo acuerdos adicionales en 2015 y 2023, pero su aplicación sigue incompleta. En 2022 Kosovo solicitó formalmente el ingreso en la UE (supeditado al cumplimiento de los criterios de adhesión) y en el Consejo de Europa. También aspira a entrar en la ONU y en la OTAN.",
    "simbolos": "seis estrellas blancas de cinco puntas",
    "colores": "azul, oro, blanco",
    "himno": {
@@ -4266,7 +4314,9 @@
    "traducido": [
     "idiomas",
     "religiones",
-    "rasgos"
+    "rasgos",
+    "historia",
+    "bandera"
    ],
    "independencia": {
     "id": "in-kv",
@@ -4415,8 +4465,8 @@
    "idiomas": "letón (oficial) 56,3 %, ruso 33,8 %, otras 0,6 % (incluye polaco, ucraniano y bielorruso), sin especificar 9,4 % (est. 2011)",
    "religiones": "luterana 36,2 %, católica romana 19,5 %, ortodoxa 19,1 %, otras cristianas 1,6 %, otras 0,1 %, sin especificar o ninguna 23,5 % (est. 2017)",
    "poblacion": "1.888.439 (est. 2025)",
-   "bandera": "description: three horizontal bands of maroon (top), white (half-width), and maroon history: the flag is one of the older banners in the world -- a medieval chronicle mentions Latvian tribes using a red standard with a white stripe around 1280",
-   "historia": "Several eastern Baltic tribes merged in medieval times to form the ethnic core of the Latvian people (ca. 8th-12th centuries A.D.). The region subsequently came under the control of Germans, Poles, Swedes, and finally Russians. A Latvian republic emerged following World War I, but the USSR annexed it in 1940 -- an action never recognized by the US and many other countries. Latvia reestablished its independence in 1991 after the breakup of the Soviet Union. Although the last Russian troops left in 1994, the status of the Russian minority (some 25% of the population) remains of concern to Moscow. Latvia joined both NATO and the EU in 2004; it joined the euro zone in 2014 and the OECD in 2016.",
+   "bandera": "Descripción: tres franjas horizontales, granate (arriba), blanca (de media anchura) y granate. Historia: es una de las banderas más antiguas del mundo: una crónica medieval menciona hacia 1280 a tribus letonas que usaban un estandarte rojo con una franja blanca.",
+   "historia": "Varias tribus bálticas orientales se fundieron en la Edad Media para formar el núcleo étnico del pueblo letón (hacia los siglos VIII-XII d. C.). La región pasó después a manos de alemanes, polacos, suecos y, por último, rusos. Tras la Primera Guerra Mundial surgió una república letona, pero la URSS la anexionó en 1940 (algo que los Estados Unidos y muchos otros países nunca reconocieron). Letonia restableció su independencia en 1991, tras la desintegración de la Unión Soviética. Aunque las últimas tropas rusas se fueron en 1994, la situación de la minoría rusa (cerca del 25 % de la población) sigue preocupando a Moscú. Letonia entró en la OTAN y en la UE en 2004, en la zona del euro en 2014 y en la OCDE en 2016.",
    "simbolos": "lavandera blanca (ave)",
    "colores": "granate, blanco",
    "himno": {
@@ -4431,7 +4481,9 @@
    "traducido": [
     "idiomas",
     "religiones",
-    "rasgos"
+    "rasgos",
+    "historia",
+    "bandera"
    ],
    "independencia": {
     "id": "in-lg",
@@ -4538,8 +4590,8 @@
    "idiomas": "alemán 91,5 % (oficial; el dialecto principal es el alemánico), italiano 1,5 %, turco 1,3 %, portugués 1,1 %, otras 4,6 % (est. 2015)",
    "religiones": "católica romana (oficial) 73,4 %, protestante reformada 6,3 %, musulmana 5,9 %, cristiana ortodoxa 1,3 %, luterana 1,2 %, otras protestantes 0,7 %, otras cristianas 0,3 %, otras 0,8 %, ninguna 7 %, sin especificar 3,3 % (est. 2015)",
    "poblacion": "40.547 (est. 2025)",
-   "bandera": "description: two equal horizontal bands of blue (top) and red, with a gold crown on the left side of the blue band history: the colors may derive from the blue-and-red livery used in the principality's household in the 18th century; the prince's crown was added in 1937 to distinguish it from Haiti's flag",
-   "historia": "The Principality of Liechtenstein was established within the Holy Roman Empire in 1719. Occupied by both French and Russian troops during the Napoleonic Wars, it became a sovereign state in 1806 and joined the German Confederation in 1815. Liechtenstein became fully independent in 1866 when the Confederation dissolved. Until the end of World War I, it was closely tied to Austria, but the economic devastation caused by that conflict forced Liechtenstein to enter into a customs and monetary union with Switzerland. Since World War II (in which Liechtenstein remained neutral), the country's low taxes have spurred outstanding economic growth. In 2000, shortcomings in banking regulatory oversight resulted in concerns about the use of financial institutions for money laundering. However, Liechtenstein implemented anti-money laundering legislation and a Mutual Legal Assistance Treaty with the US that went into effect in 2003.",
+   "bandera": "Descripción: dos franjas horizontales iguales, azul (arriba) y roja, con una corona dorada en la parte izquierda de la franja azul. Historia: los colores quizá procedan de la librea azul y roja de la casa principesca en el siglo XVIII; la corona del príncipe se añadió en 1937 para distinguirla de la bandera de Haití.",
+   "historia": "El Principado de Liechtenstein se creó dentro del Sacro Imperio en 1719. Ocupado por tropas francesas y rusas durante las guerras napoleónicas, se convirtió en Estado soberano en 1806 y entró en la Confederación Germánica en 1815. Fue plenamente independiente en 1866, al disolverse la Confederación. Hasta el final de la Primera Guerra Mundial estuvo muy ligado a Austria, pero la ruina económica causada por esa guerra le obligó a formar una unión aduanera y monetaria con Suiza. Desde la Segunda Guerra Mundial (en la que fue neutral) sus impuestos bajos han impulsado un crecimiento económico extraordinario. En 2000 las deficiencias en la supervisión bancaria hicieron temer el uso de sus instituciones financieras para blanquear dinero. Sin embargo, Liechtenstein aprobó leyes contra el blanqueo y un tratado de asistencia judicial mutua con los Estados Unidos que entró en vigor en 2003.",
    "simbolos": "sombrero principesco (corona)",
    "colores": "azul, rojo",
    "himno": {
@@ -4551,7 +4603,9 @@
    "traducido": [
     "idiomas",
     "religiones",
-    "rasgos"
+    "rasgos",
+    "historia",
+    "bandera"
    ],
    "independencia": {
     "id": "in-ls",
@@ -4577,8 +4631,8 @@
    "idiomas": "lituano (oficial) 85,3 %, ruso 6,8 %, polaco 5,1 %, otras 1,1 %, dos lenguas maternas 1,7 % (est. 2021)",
    "religiones": "católica romana 74,2 %, ortodoxa rusa 3,7 %, viejos creyentes 0,6 %, evangélica luterana 0,6 %, evangélica reformada 0,2 %, otras (incluye musulmanes suníes, judíos, grecocatólicos y caraítas) 0,9 %, ninguna 6,1 %, sin especificar 13,7 % (est. 2021)",
    "poblacion": "2.815.687 (est. 2025)",
-   "bandera": "description: three equal horizontal bands of yellow (top), green, and red meaning: yellow stands for golden fields, the sun, light, and goodness; green for the forests, nature, freedom, and hope; red for courage and the blood spilled in defense of the homeland",
-   "historia": "Lithuanian lands were united under MINDAUGAS in 1236; over the next century, Lithuania extended its territory through alliances and conquest to include most of present-day Belarus and Ukraine. By the end of the 14th century, Lithuania was the largest state in Europe. An alliance with Poland in 1386 led the two countries into a union through a common ruler. In 1569, Lithuania and Poland formally united into a single dual state, the Polish-Lithuanian Commonwealth. This entity survived until 1795 when surrounding countries partitioned its remnants. Lithuania regained its independence after World War I, but the USSR annexed it in 1940 -- an action never recognized by the US and many other countries. In 1990, Lithuania became the first of the Soviet republics to declare its independence, but Moscow did not recognize this proclamation until 1991. The last Russian troops withdrew in 1993. Lithuania subsequently restructured its economy for integration into West European institutions; it joined both NATO and the EU in 2004. In 2015, Lithuania joined the euro zone, and it joined the Organization for Economic Cooperation and Development in 2018.",
+   "bandera": "Descripción: tres franjas horizontales iguales, amarilla (arriba), verde y roja. Significado: el amarillo representa los campos dorados, el sol, la luz y la bondad; el verde, los bosques, la naturaleza, la libertad y la esperanza; el rojo, el valor y la sangre derramada en defensa de la patria.",
+   "historia": "Las tierras lituanas se unieron bajo Mindaugas en 1236; en el siglo siguiente Lituania extendió su territorio mediante alianzas y conquistas hasta abarcar la mayor parte de las actuales Bielorrusia y Ucrania. A finales del siglo XIV era el Estado más grande de Europa. Una alianza con Polonia en 1386 llevó a los dos países a una unión con un soberano común. En 1569 Lituania y Polonia se unieron formalmente en un solo Estado dual, la Mancomunidad de Polonia-Lituania, que sobrevivió hasta 1795, cuando los países vecinos se repartieron lo que quedaba de ella. Lituania recuperó la independencia tras la Primera Guerra Mundial, pero la URSS la anexionó en 1940 (algo que los Estados Unidos y muchos otros países nunca reconocieron). En 1990 fue la primera república soviética en declarar su independencia, pero Moscú no la reconoció hasta 1991. Las últimas tropas rusas se retiraron en 1993. Después Lituania reestructuró su economía para integrarse en las instituciones de Europa occidental; entró en la OTAN y en la UE en 2004, en la zona del euro en 2015 y en la Organización para la Cooperación y el Desarrollo Económicos en 2018.",
    "simbolos": "caballero a caballo llamado Vytis (el perseguidor), cigüeña blanca",
    "colores": "amarillo, verde, rojo",
    "himno": {
@@ -4593,7 +4647,9 @@
    "traducido": [
     "idiomas",
     "religiones",
-    "rasgos"
+    "rasgos",
+    "historia",
+    "bandera"
    ],
    "independencia": {
     "id": "in-lh",
@@ -4619,8 +4675,8 @@
    "idiomas": "luxemburgués (lengua oficial administrativa, judicial y nacional) 48,9 %, portugués 15,4 %, francés (lengua oficial administrativa, judicial y legislativa) 14,9 %, italiano 3,6 %, inglés 3,6 %, alemán (lengua oficial administrativa y judicial) 2,9 %, otras 10,8 % (est. 2021)",
    "religiones": "cristiana (sobre todo católica romana) 70,6 %, musulmana 2,3 %, otras (incluye budistas, religiones populares, hindúes, judíos) 0,4 %, sin afiliación 26,7 % (est. 2020)",
    "poblacion": "671.254 (est. 2024)",
-   "bandera": "description: three equal horizontal bands of red (top), white, and light blue history: the colors are derived from the Grand Duke's coat of arms",
-   "historia": "Founded in 963, Luxembourg became a grand duchy in 1815 and a constituent part of the Kingdom of the Netherlands after the Congress of Vienna. When Belgium declared independence from the Netherlands in 1839, Luxembourg lost more than half of its territory to Belgium but gained a larger measure of autonomy within the Kingdom of the Netherlands. Luxembourg gained full independence in 1867 by promising to remain permanently neutral. Overrun by Germany in both world wars, its neutrality ended in 1948 when it entered into the Benelux Customs Union and joined NATO the following year. In 1957, Luxembourg became one of the six founding countries of the EEC (later the EU), and in 1999 it joined the euro currency zone.",
+   "bandera": "Descripción: tres franjas horizontales iguales, roja (arriba), blanca y azul claro. Historia: los colores proceden del escudo del gran duque.",
+   "historia": "Fundado en 963, Luxemburgo se convirtió en gran ducado en 1815 y en parte constitutiva del Reino de los Países Bajos tras el Congreso de Viena. Cuando Bélgica declaró su independencia de los Países Bajos en 1839, Luxemburgo perdió más de la mitad de su territorio en favor de Bélgica, pero ganó más autonomía dentro del Reino de los Países Bajos. Obtuvo la independencia plena en 1867 con el compromiso de ser neutral para siempre. Invadido por Alemania en las dos guerras mundiales, abandonó la neutralidad en 1948 al entrar en la Unión Aduanera del Benelux y al año siguiente ingresó en la OTAN. En 1957 fue uno de los seis países fundadores de la CEE (después la UE) y en 1999 entró en la zona del euro.",
    "simbolos": "león rampante rojo",
    "colores": "rojo, blanco, azul claro",
    "himno": {
@@ -4635,7 +4691,9 @@
    "traducido": [
     "idiomas",
     "religiones",
-    "rasgos"
+    "rasgos",
+    "historia",
+    "bandera"
    ],
    "independencia": {
     "id": "in-lu",
@@ -4704,8 +4762,8 @@
    "idiomas": "macedonio (oficial) 61,4 %, albanés (oficial) 24,3 %, turco 3,4 %, romaní 1,7 %, otras (incluye arrumano o valaco y bosnio) 2 %, sin especificar 7,2 % (est. 2021)",
    "religiones": "ortodoxa 46,1 %, islam 32,2 %, cristiana 13,2 %, otras 7,2 %; menos del 1 %: ateos, católicos, otras religiones, no especificado, protestantes (est. 2021)",
    "poblacion": "2.137.556 (est. 2025)",
-   "bandera": "description: a red field with a yellow sun (the Sun of Liberty) in the center, with eight broadening rays extending to the edges meaning: the red and yellow colors have long been associated with Macedonia",
-   "historia": "North Macedonia gained its independence peacefully from Yugoslavia in 1991 under the name of \"Macedonia.\" Greece objected to the new country’s name, insisting it implied territorial pretensions to the northern Greek province of Macedonia, and democratic backsliding for several years stalled North Macedonia's movement toward Euro-Atlantic integration. Immediately after Macedonia declared independence, Greece sought to block its efforts to gain UN membership if the name \"Macedonia\" was used. The country was eventually admitted to the UN in 1993 as \"The former Yugoslav Republic of Macedonia,\" and at the same time it agreed to UN-sponsored negotiations on the name dispute. In 1995, Greece lifted a 20-month trade embargo and the two countries agreed to normalize relations, but the issue of the name remained unresolved amid ongoing negotiations. As an interim measure, the US and over 130 other nations recognized Macedonia by its constitutional name, Republic of Macedonia. Ethnic Albanian grievances over perceived political and economic inequities escalated into an armed conflict in 2001 that eventually led to the internationally brokered Ohrid Framework Agreement, which ended the fighting and established guidelines for constitutional amendments and new laws that enhanced the rights of minorities. In 2018, the government adopted a new law on languages, which elevated the Albanian language to an official language at the national level and kept the Macedonian language as the sole official language in international relations, but ties between ethnic Macedonians and ethnic Albanians remain complicated. In 2018, Macedonia and Greece signed the Prespa Agreement whereby Macedonia agreed to change its name to North Macedonia, and the agreement went in to force on 12 February 2019. North Macedonia joined NATO in 2020 after amending its constitution as agreed and opened EU accession talks in 2022 after a two-year veto by Bulgaria over identity, language, and historical disputes. The 2014 legislative and presidential election triggered a political crisis that lasted almost three years and escalated in 2015 when the opposition party began releasing wiretapped material revealing alleged widespread government corruption and abuse. The country still faces challenges, including fully implementing reforms to overcome years of democratic backsliding, stimulating economic growth and development, and fighting organized crime and corruption.",
+   "bandera": "Descripción: un campo rojo con un sol amarillo (el Sol de la Libertad) en el centro, con ocho rayos que se ensanchan hasta los bordes. Significado: el rojo y el amarillo se asocian desde hace mucho con Macedonia.",
+   "historia": "Macedonia del Norte se independizó pacíficamente de Yugoslavia en 1991 con el nombre de «Macedonia». Grecia se opuso al nombre del nuevo país, alegando que implicaba pretensiones territoriales sobre la provincia griega de Macedonia; además, varios años de retroceso democrático frenaron el avance del país hacia la integración euroatlántica. Nada más declararse la independencia, Grecia intentó impedir su ingreso en la ONU si usaba el nombre de «Macedonia». El país fue admitido por fin en la ONU en 1993 como «Antigua República Yugoslava de Macedonia» y aceptó al mismo tiempo negociar el nombre bajo los auspicios de la ONU. En 1995 Grecia levantó un embargo comercial de 20 meses y ambos países acordaron normalizar sus relaciones, pero la cuestión del nombre siguió sin resolverse entre negociaciones continuas. Como medida provisional, los Estados Unidos y más de otros 130 países reconocieron a Macedonia por su nombre constitucional, República de Macedonia. Las quejas de los albaneses étnicos por desigualdades políticas y económicas se convirtieron en 2001 en un conflicto armado que desembocó en el Acuerdo Marco de Ohrid, con mediación internacional, que puso fin a los combates y fijó las bases de reformas constitucionales y leyes nuevas que ampliaban los derechos de las minorías. En 2018 el gobierno aprobó una nueva ley de lenguas que elevó el albanés a lengua oficial en todo el país y mantuvo el macedonio como única lengua oficial en las relaciones internacionales, pero las relaciones entre macedonios y albaneses étnicos siguen siendo complicadas. En 2018 Macedonia y Grecia firmaron el Acuerdo de Prespa, por el que Macedonia aceptó cambiar su nombre por el de Macedonia del Norte; entró en vigor el 12 de febrero de 2019. Macedonia del Norte entró en la OTAN en 2020, tras reformar su constitución como se había acordado; abrió negociaciones de adhesión a la UE en 2022, tras dos años de veto de Bulgaria por disputas de identidad, lengua e historia. Las elecciones legislativas y presidenciales de 2014 desataron una crisis política que duró casi tres años y se agravó en 2015, cuando el partido de la oposición empezó a difundir grabaciones de escuchas que revelaban una presunta corrupción y abusos generalizados del gobierno. El país sigue afrontando retos, como aplicar del todo las reformas para superar años de retroceso democrático, estimular el crecimiento económico y el desarrollo o combatir el crimen organizado y la corrupción.",
    "simbolos": "sol de ocho rayos",
    "colores": "rojo, amarillo",
    "himno": {
@@ -4720,7 +4778,9 @@
    "traducido": [
     "idiomas",
     "religiones",
-    "rasgos"
+    "rasgos",
+    "historia",
+    "bandera"
    ],
    "independencia": {
     "id": "in-mk",
@@ -4910,8 +4970,8 @@
    "idiomas": "maltés (oficial) 90,1 %, inglés (oficial) 6 %, multilingües 3 %, otras 0,9 % (est. 2005)",
    "religiones": "católica romana (oficial) más del 90 % (est. 2006)",
    "poblacion": "521.828 (est. 2025)",
-   "bandera": "description: two equal vertical bands of white (left side) and red; in the upper-left corner is the George Cross, edged in red history: according to legend, the colors come from the red-and-white checkered banner of Count Roger of Sicily, who removed a bicolored corner and granted it to Malta in 1091, but the colors more likely come from the Knights of Saint John, who ruled Malta from 1530 to 1798; in 1942, Britain's King George VI awarded the George Cross to the islanders for their exceptional bravery and gallantry in World War II, and the George Cross bordered in red was added to the flag after independence in 1964",
-   "historia": "With a civilization that dates back thousands of years, Malta boasts some of the oldest megalithic sites in the world. Situated in the center of the Mediterranean, Malta’s islands have long served as a strategic military asset, with the islands at various times falling under the control of the Phoenicians, Carthaginians, Greeks, Romans, Byzantines, Moors, Normans, Sicilians, Spanish, Knights of St. John, and French. Most recently a British colony (since 1814), Malta gained its independence in 1964 and declared itself a republic 10 years later. While under British rule, the island staunchly supported the UK through both world wars. Since the mid-1980s, the island has transformed itself into a freight transshipment point, a financial center, and a tourist destination, as its key industries moved toward more service-oriented activities. Malta became an EU member in 2004 and joined the eurozone in 2008.",
+   "bandera": "Descripción: dos franjas verticales iguales, blanca (a la izquierda) y roja; en la esquina superior izquierda, la Cruz de Jorge ribeteada de rojo. Historia: según la leyenda, los colores proceden del estandarte ajedrezado rojo y blanco del conde Roger de Sicilia, que en 1091 arrancó una esquina bicolor y se la dio a Malta, pero es más probable que procedan de los caballeros de San Juan, que gobernaron Malta de 1530 a 1798; en 1942 el rey Jorge VI de Gran Bretaña concedió la Cruz de Jorge a los isleños por su valor excepcional en la Segunda Guerra Mundial; la cruz ribeteada de rojo se añadió a la bandera tras la independencia, en 1964.",
+   "historia": "Con una civilización de miles de años, Malta tiene algunos de los yacimientos megalíticos más antiguos del mundo. En el centro del Mediterráneo, sus islas han sido durante mucho tiempo un enclave militar estratégico y han estado en distintas épocas bajo control de fenicios, cartagineses, griegos, romanos, bizantinos, moros, normandos, sicilianos, españoles, caballeros de San Juan y franceses. Colonia británica en último lugar (desde 1814), Malta se independizó en 1964 y se proclamó república diez años después. Bajo dominio británico apoyó con firmeza al Reino Unido en las dos guerras mundiales. Desde mediados de los ochenta la isla se ha transformado en punto de transbordo de mercancías, centro financiero y destino turístico, a medida que sus industrias clave se orientaban hacia los servicios. Malta entró en la UE en 2004 y en la zona del euro en 2008.",
    "simbolos": "cruz maltesa de ocho puntas",
    "colores": "rojo, blanco",
    "himno": {
@@ -4926,7 +4986,9 @@
    "traducido": [
     "idiomas",
     "religiones",
-    "rasgos"
+    "rasgos",
+    "historia",
+    "bandera"
    ],
    "independencia": {
     "id": "in-mt",
@@ -5161,8 +5223,8 @@
    "idiomas": "moldavo o rumano 80,2 % (oficial) (moldavo 56,7 %; rumano 23,5 %), ruso 9,7 %, gagauzo 4,2 % (una lengua túrquica), ucraniano 3,9 %, búlgaro 1,5 %, romaní 0,3 %, otras 0,2 % (2014)",
    "religiones": "ortodoxa 90,1 %, otras cristianas 2,6 %, otras 0,1 %, agnósticos <0,1 %, ateos 0,2 %, sin especificar 6,9 % (est. 2014)",
    "poblacion": "3.578.930 (est. 2025)",
-   "bandera": "description: three equal vertical bands of Prussian blue (left side), chrome yellow, and vermilion red; the Moldavan coat of arms in the center is a dark gold Roman eagle outlined in black, with a red beak and talons; the eagle carries a yellow cross in its beak, a green olive branch in its right talons, and a yellow scepter in its left talons; on the eagle's breast is a red-and-blue shield divided horizontally, with a stylized aurochs head, star, rose, and crescent in black and outlined yellow; the reverse of the flag displays a mirror image of the coat of arms history: replaced the communist flag in 1990; the coat of arms is based on traditional designs",
-   "historia": "A large portion of present-day Moldovan territory became a province of the Russian Empire in 1812 and then unified with Romania in 1918 in the aftermath of World War I. This territory was then incorporated into the Soviet Union at the close of World War II. Although Moldova has been independent from the Soviet Union since 1991, Russian forces have remained on Moldovan territory east of the Nistru River in the breakaway region of Transnistria. Years of Communist Party rule in Moldova from 2001 to 2009 ultimately ended with election-related violent protests and a rerun of parliamentary elections in 2009. A series of pro-Europe ruling coalitions governed Moldova from 2010 to 2019, but pro-Russia candidate Igor DODON won the presidency in 2016, and his Socialist Party of the Republic of Moldova won a plurality in the legislative election in 2019. Pro-EU reformist candidate Maia SANDU defeated DODON in his reelection bid in 2020, and SANDU's Party of Action and Solidarity won a parliamentary majority in an early legislative election in 2021. Prime Minister Natalia GAVRILITA and her cabinet took office in 2021. In early 2023, Moldova's parliament confirmed a new cabinet led by Prime Minister Dorin RECEAN, which retained the majority of the former ministers.",
+   "bandera": "Descripción: tres franjas verticales iguales, azul de Prusia (a la izquierda), amarillo cromo y rojo bermellón; en el centro, el escudo moldavo: un águila romana de oro oscuro perfilada en negro, con pico y garras rojos, que lleva una cruz amarilla en el pico, una rama de olivo verde en la garra derecha y un cetro amarillo en la izquierda; en el pecho del águila, un blasón rojo y azul dividido horizontalmente, con una cabeza de uro estilizada, una estrella, una rosa y una media luna en negro perfilados en amarillo; el reverso muestra el escudo en espejo. Historia: sustituyó a la bandera comunista en 1990; el escudo se basa en diseños tradicionales.",
+   "historia": "Gran parte del actual territorio moldavo pasó a ser provincia del Imperio ruso en 1812 y se unió a Rumanía en 1918, tras la Primera Guerra Mundial. Ese territorio se incorporó después a la Unión Soviética al final de la Segunda Guerra Mundial. Aunque Moldavia es independiente de la Unión Soviética desde 1991, siguen las fuerzas rusas en el territorio moldavo al este del río Nistru, en la región separatista de Transnistria. Los años de gobierno del Partido Comunista de 2001 a 2009 terminaron con protestas violentas por las elecciones y la repetición de las legislativas en 2009. Una serie de coaliciones proeuropeas gobernó de 2010 a 2019, pero el candidato prorruso Igor Dodon ganó la presidencia en 2016 y su Partido Socialista de la República de Moldavia obtuvo la mayoría simple en las legislativas de 2019. La reformista proeuropea Maia Sandu derrotó a Dodon cuando este buscaba la reelección en 2020; el Partido de Acción y Solidaridad de Sandu ganó la mayoría parlamentaria en las legislativas anticipadas de 2021. La primera ministra Natalia Gavrilița y su gabinete asumieron el cargo en 2021. A comienzos de 2023 el Parlamento confirmó un nuevo gabinete encabezado por el primer ministro Dorin Recean, que conservó a la mayoría de los ministros anteriores.",
    "simbolos": "uro (un bóvido salvaje)",
    "colores": "azul, amarillo, rojo",
    "himno": {
@@ -5177,7 +5239,9 @@
    "traducido": [
     "idiomas",
     "religiones",
-    "rasgos"
+    "rasgos",
+    "historia",
+    "bandera"
    ],
    "independencia": {
     "id": "in-md",
@@ -5243,8 +5307,8 @@
    "idiomas": "serbio 42,9 %, montenegrino (oficial) 37 %, bosnio 5,3 %, albanés 5,3 %, serbocroata 2 %, otras 3,5 %, sin especificar 4 % (est. 2011)",
    "religiones": "ortodoxa 72,1 %, musulmana 19,1 %, católica 3,4 %, ateos 1,2 %, otras 1,5 %, sin especificar 2,6 % (est. 2011)",
    "poblacion": "599.849 (est. 2024)",
-   "bandera": "description: a red field bordered with a narrow golden-yellow stripe; the Montenegrin coat of arms in the center is a double-headed golden eagle, with a crown above; the eagle holds a golden scepter in its right claw and a blue orb in its left; the eagle's breast shield shows a golden lion on a green field in front of a blue sky meaning: the eagle symbolizes the unity of church and state; the lion is a symbol of episcopal authority, a reference to the three-and-a-half centuries when Montenegro was ruled as a theocracy",
-   "historia": "The use of the name Crna Gora or Black Mountain (Montenegro) began in the 13th century in reference to a highland region in the Serbian province of Zeta. Under Ottoman control beginning in 1496, Montenegro was a semi-autonomous theocracy ruled by a series of bishop princes until 1852, when it became a secular principality. Montenegro fought a series of wars with the Ottomans and eventually won recognition as an independent sovereign principality at the Congress of Berlin in 1878. In 1918, the country was absorbed by the Kingdom of Serbs, Croats, and Slovenes, which became the Kingdom of Yugoslavia in 1929. At the end of World War II, Montenegro joined the Socialist Federal Republic of Yugoslavia (SFRY). When the SFRY dissolved in 1992, Montenegro and Serbia created the Federal Republic of Yugoslavia (FRY), which shifted in 2003 to a looser State Union of Serbia and Montenegro. Montenegro voted to restore its independence on 3 June 2006. Montenegro became an official EU candidate in 2010 and joined NATO in 2017.",
+   "bandera": "Descripción: un campo rojo bordeado por una estrecha franja amarillo dorado; en el centro, el escudo montenegrino: un águila bicéfala dorada coronada, que sostiene un cetro dorado en la garra derecha y un orbe azul en la izquierda; el escudo de su pecho muestra un león dorado sobre campo verde ante un cielo azul. Significado: el águila simboliza la unidad de la Iglesia y el Estado; el león es símbolo de la autoridad episcopal, en referencia a los tres siglos y medio en que Montenegro fue una teocracia.",
+   "historia": "El nombre de Crna Gora o Montaña Negra (Montenegro) empezó a usarse en el siglo XIII para una región montañosa de la provincia serbia de Zeta. Bajo control otomano desde 1496, Montenegro fue una teocracia semiautónoma gobernada por una serie de príncipes obispos hasta 1852, cuando pasó a ser un principado laico. Libró varias guerras con los otomanos y obtuvo por fin el reconocimiento como principado independiente y soberano en el Congreso de Berlín de 1878. En 1918 lo absorbió el Reino de los Serbios, Croatas y Eslovenos, que en 1929 pasó a ser el Reino de Yugoslavia. Al final de la Segunda Guerra Mundial Montenegro entró en la República Federativa Socialista de Yugoslavia (RFSY). Al disolverse esta en 1992, Montenegro y Serbia crearon la República Federal de Yugoslavia (RFY), que en 2003 se transformó en una Unión de Serbia y Montenegro más laxa. Montenegro votó restaurar su independencia el 3 de junio de 2006. Es candidato oficial a la UE desde 2010 y entró en la OTAN en 2017.",
    "simbolos": "águila bicéfala",
    "colores": "rojo, oro",
    "himno": {
@@ -5259,7 +5323,9 @@
    "traducido": [
     "idiomas",
     "religiones",
-    "rasgos"
+    "rasgos",
+    "historia",
+    "bandera"
    ],
    "independencia": {
     "id": "in-mj",
@@ -5371,8 +5437,8 @@
    "idiomas": "francés (oficial), inglés, italiano, monegasco",
    "religiones": "católica romana 90 % (oficial), otras 10 %",
    "poblacion": "32.047 (est. 2025)",
-   "bandera": "description: two equal horizontal bands of red (top) and white history: uses the colors of the ruling House of Grimaldi; colors have been in use since 1339, making it one of the world's oldest national flags",
-   "historia": "The Genoese built a fortress on the site of present-day Monaco in 1215. The current ruling GRIMALDI family first seized control in 1297 but was not able to permanently secure its holding until 1419. Economic development was spurred in the late 19th century with a railroad linkup to France and the opening of a casino. Since then, the principality's mild climate, coastal Mediterranean scenery, and gambling facilities have made Monaco world-famous as a tourist and recreation center.",
+   "bandera": "Descripción: dos franjas horizontales iguales, roja (arriba) y blanca. Historia: usa los colores de la casa reinante de Grimaldi; se usan desde 1339, lo que la convierte en una de las banderas nacionales más antiguas del mundo.",
+   "historia": "Los genoveses construyeron una fortaleza en el emplazamiento del actual Mónaco en 1215. La familia reinante, los Grimaldi, tomó el control por primera vez en 1297, pero no logró asegurarlo de forma permanente hasta 1419. El desarrollo económico despegó a finales del siglo XIX con la conexión ferroviaria con Francia y la apertura de un casino. Desde entonces el clima suave del principado, su paisaje costero mediterráneo y sus casinos han hecho de Mónaco un centro turístico y de ocio famoso en todo el mundo.",
    "simbolos": "losanges rojos y blancos (rombos)",
    "colores": "rojo, blanco",
    "himno": {
@@ -5384,7 +5450,9 @@
    "traducido": [
     "idiomas",
     "religiones",
-    "rasgos"
+    "rasgos",
+    "historia",
+    "bandera"
    ]
   },
   {
@@ -5641,8 +5709,8 @@
    "idiomas": "noruego bokmål (oficial), noruego nynorsk (oficial), pequeñas minorías de habla sami y finesa",
    "religiones": "Iglesia de Noruega (evangélica luterana, oficial) 67,5 %, musulmana 3,1 %, católica romana 3,1 %, otras cristianas 3,8 %, otras 2,6 %, sin especificar 19,9 % (est. 2021)",
    "poblacion": "5.509.733 (est. 2024)",
-   "bandera": "description: red with a blue cross outlined in white that extends to the edges of the flag; the the cross is shifted to the left side in the style of the Dannebrog (Danish flag) meaning: the colors represent Norway's past political unions with Denmark (red and white) and Sweden (blue)",
-   "historia": "Two centuries of Viking raids into Europe tapered off after King Olav TRYGGVASON adopted Christianity in 994; conversion of the Norwegian kingdom occurred over the next several decades. In 1397, Norway was absorbed into a union with Denmark that lasted more than four centuries. In 1814, Norwegians resisted the cession of their country to Sweden and adopted a new constitution. Sweden then invaded Norway but agreed to let Norway keep its constitution in return for accepting the union under a Swedish king. Rising nationalism throughout the 19th century led to a 1905 referendum granting Norway independence. Norway remained neutral in World War I and proclaimed its neutrality at the outset of World War II, but Nazi Germany nonetheless occupied the country for five years (1940-45). In 1949, Norway abandoned neutrality and became a member of NATO. Discovery of oil and gas in adjacent waters in the late 1960s boosted Norway's economic fortunes. In referenda held in 1972 and 1994, Norway rejected joining the EU. Key domestic issues include immigration and integration of ethnic minorities, maintaining the country's extensive social safety net with an aging population, and preserving economic competitiveness.",
+   "bandera": "Descripción: roja con una cruz azul ribeteada de blanco que llega a los bordes; la cruz está desplazada a la izquierda al estilo del Dannebrog (bandera danesa). Significado: los colores representan las antiguas uniones políticas de Noruega con Dinamarca (rojo y blanco) y Suecia (azul).",
+   "historia": "Dos siglos de incursiones vikingas en Europa fueron remitiendo después de que el rey Olaf Tryggvason adoptara el cristianismo en 994; la conversión del reino noruego se produjo en las décadas siguientes. En 1397 Noruega quedó absorbida en una unión con Dinamarca que duró más de cuatro siglos. En 1814 los noruegos se resistieron a la cesión de su país a Suecia y adoptaron una nueva constitución. Suecia invadió entonces Noruega, pero aceptó que conservara su constitución a cambio de aceptar la unión bajo un rey sueco. El auge del nacionalismo a lo largo del siglo XIX llevó a un referéndum en 1905 que dio a Noruega la independencia. Noruega fue neutral en la Primera Guerra Mundial y proclamó su neutralidad al empezar la Segunda, pero la Alemania nazi la ocupó cinco años (1940-45). En 1949 abandonó la neutralidad y entró en la OTAN. El descubrimiento de petróleo y gas en sus aguas a finales de los sesenta impulsó su economía. En los referéndums de 1972 y 1994 rechazó entrar en la UE. Entre sus cuestiones internas clave están la inmigración y la integración de las minorías étnicas, el mantenimiento de su amplia red de protección social con una población que envejece y la preservación de la competitividad económica.",
    "simbolos": "león",
    "colores": "rojo, blanco, azul",
    "himno": {
@@ -5657,7 +5725,9 @@
    "traducido": [
     "idiomas",
     "religiones",
-    "rasgos"
+    "rasgos",
+    "historia",
+    "bandera"
    ],
    "independencia": {
     "id": "in-no",
@@ -6016,8 +6086,8 @@
    "idiomas": "neerlandés (oficial), frisón (oficial en la provincia de Frisia)",
    "religiones": "católica romana 20,1 %, protestante 14,8 % (incluye reformados neerlandeses, Iglesia Protestante de los Países Bajos, calvinistas), musulmana 5 %, otras 5,9 % (incluye hindúes, budistas, judíos), ninguna 54,1 % (est. 2019)",
    "poblacion": "17.833.885 (est. 2025)",
-   "bandera": "description: three equal horizontal bands of bright red (top), white, and cobalt blue history: the colors come from WILLIAM I, Prince of Orange; originally the upper band was orange, but the dye would turn red over time, so red was eventually made the permanent color",
-   "historia": "The Dutch United Provinces declared their independence from Spain in 1581; during the 17th century, they became a leading seafaring and commercial power, with settlements and colonies around the world. After 18 years of French domination, the Netherlands regained its independence in 1813. In 1830, Belgium seceded and formed a separate kingdom. The Netherlands remained neutral in World War I but suffered German invasion and occupation in World War II. A modern, industrialized nation, the Netherlands is also a large exporter of agricultural products. The country was a founding member of NATO and the EEC (now the EU) and participated in the introduction of the euro in 1999. In 2010, the former Netherlands Antilles was dissolved and the three smallest islands -- Bonaire, Sint Eustatius, and Saba -- became special municipalities in the Netherlands administrative structure. The larger islands of Sint Maarten and Curacao joined the Netherlands and Aruba as constituent countries forming the Kingdom of the Netherlands. In 2018, the Sint Eustatius island council (governing body) was dissolved and replaced by a government commissioner to restore the integrity of public administration. According to the Dutch Government, the intervention will be as \"short as possible and as long as needed.\"",
+   "bandera": "Descripción: tres franjas horizontales iguales, rojo vivo (arriba), blanca y azul cobalto. Historia: los colores proceden de Guillermo I, príncipe de Orange; al principio la franja superior era naranja, pero el tinte se volvía rojo con el tiempo, de modo que acabó fijándose el rojo.",
+   "historia": "Las Provincias Unidas neerlandesas declararon su independencia de España en 1581; en el siglo XVII se convirtieron en una gran potencia marítima y comercial, con asentamientos y colonias en todo el mundo. Tras 18 años de dominio francés, los Países Bajos recuperaron la independencia en 1813. En 1830 Bélgica se separó y formó un reino aparte. Los Países Bajos fueron neutrales en la Primera Guerra Mundial, pero sufrieron la invasión y la ocupación alemanas en la Segunda. País moderno e industrializado, es también un gran exportador agrícola. Fue miembro fundador de la OTAN y de la CEE (hoy la UE) y participó en la introducción del euro en 1999. En 2010 se disolvieron las antiguas Antillas Neerlandesas: las tres islas más pequeñas (Bonaire, San Eustaquio y Saba) pasaron a ser municipios especiales dentro de la estructura administrativa de los Países Bajos; las más grandes, San Martín y Curazao, se unieron a los Países Bajos y Aruba como países constituyentes del Reino de los Países Bajos. En 2018 se disolvió el consejo insular (órgano de gobierno) de San Eustaquio y se sustituyó por un comisario del gobierno para restablecer la integridad de la administración pública. Según el gobierno neerlandés, la intervención durará «lo menos posible y lo necesario».",
    "simbolos": "león, margarita",
    "colores": "naranja",
    "himno": {
@@ -6032,7 +6102,9 @@
    "traducido": [
     "idiomas",
     "religiones",
-    "rasgos"
+    "rasgos",
+    "historia",
+    "bandera"
    ]
   },
   {
@@ -6096,8 +6168,8 @@
    "idiomas": "polaco (oficial) 98,2 %, silesio 1,4 %, otras 1,1 %, sin especificar 1,2 % (est. 2011)",
    "religiones": "católica romana 70,7 %, se niega a responder 20,9 %, sin religión 6,9 %; menos del 1 %: ortodoxos, testigos de Jehová, evangélicos de la Confesión de Augsburgo, grecocatólicos, pentecostales, otros protestantes, no declarado, Iglesia católica mariavita, otros cristianos, islam, budistas, Iglesia católica polaca, otras, Unión Bautista de Polonia, paganos, adventistas del séptimo día, hindúes, otros católicos (est. 2021)",
    "poblacion": "38.746.310 (est. 2024)",
-   "bandera": "description: two equal horizontal bands of white (top) and red meaning: colors derive from the Polish emblem, a white eagle on a red field",
-   "historia": "Poland's history as a state began near the middle of the 10th century. By the mid-16th century, the Polish-Lithuanian Commonwealth ruled a vast tract of land in Central and Eastern Europe. During the 18th century, internal disorder weakened the nation, and in a series of agreements between 1772 and 1795, Russia, Prussia, and Austria partitioned Poland among themselves. Poland regained its independence in 1918 only to be overrun by Germany and the Soviet Union in World War II. It became a Soviet satellite state following the war. Labor turmoil in 1980 led to the formation of the independent trade union Solidarity that over time became a political force with over 10 million members. Free elections in 1989 and 1990 won Solidarity control of the parliament and the presidency, bringing the communist era to a close. A \"shock therapy\" program during the early 1990s enabled the country to transform its economy into one of the most robust in Central Europe. Poland joined NATO in 1999 and the EU in 2004.",
+   "bandera": "Descripción: dos franjas horizontales iguales, blanca (arriba) y roja. Significado: los colores proceden del emblema polaco, un águila blanca sobre campo rojo.",
+   "historia": "La historia de Polonia como Estado empieza hacia mediados del siglo X. A mediados del siglo XVI la Mancomunidad de Polonia-Lituania gobernaba un vasto territorio en Europa central y oriental. En el siglo XVIII el desorden interno debilitó al país y, en una serie de acuerdos entre 1772 y 1795, Rusia, Prusia y Austria se repartieron Polonia. Polonia recuperó la independencia en 1918, pero fue invadida por Alemania y la Unión Soviética en la Segunda Guerra Mundial. Tras la guerra se convirtió en un Estado satélite soviético. Las agitaciones obreras de 1980 llevaron a crear el sindicato independiente Solidaridad, que con el tiempo se convirtió en una fuerza política de más de 10 millones de miembros. Las elecciones libres de 1989 y 1990 dieron a Solidaridad el control del parlamento y la presidencia y pusieron fin a la era comunista. Un programa de «terapia de choque» a comienzos de los noventa permitió transformar la economía en una de las más sólidas de Europa central. Polonia entró en la OTAN en 1999 y en la UE en 2004.",
    "simbolos": "águila blanca coronada",
    "colores": "blanco, rojo",
    "himno": {
@@ -6112,7 +6184,9 @@
    "traducido": [
     "idiomas",
     "religiones",
-    "rasgos"
+    "rasgos",
+    "historia",
+    "bandera"
    ],
    "independencia": {
     "id": "in-pl",
@@ -6138,8 +6212,8 @@
    "idiomas": "portugués (oficial), mirandés (oficial, pero de uso local)",
    "religiones": "católica 68,1 %, no aplicable 12,9 %, sin religión 12 %, sin respuesta 2,2 %, protestante 1,8 %, otras 1 %; menos del 1 %: otros cristianos, ortodoxos, musulmanes (est. 2021)",
    "poblacion": "10.194.277 (est. 2025)",
-   "bandera": "description: two vertical bands of green (left side, two-fifths) and red (three-fifths), with the national coat of arms (armillary sphere and national shield) centered on the dividing line meaning: explanations for the color meanings are ambiguous, but a popular interpretation says that green symbolizes hope and red the blood of those defending the nation",
-   "historia": "A global maritime power during the 15th and 16th centuries, Portugal lost much of its wealth and status with the destruction of Lisbon in a 1755 earthquake, occupation during the Napoleonic Wars, and the independence of Brazil, its wealthiest colony, in 1822. A revolution deposed the monarchy in 1910, and for most of the next six decades, repressive governments ran the country. In 1974, a left-wing military coup ushered in broad democratic reforms. The following year, Portugal granted independence to all its African colonies. Portugal is a founding member of NATO and entered the EC (now the EU) in 1986.",
+   "bandera": "Descripción: dos franjas verticales, verde (a la izquierda, dos quintos) y roja (tres quintos), con el escudo nacional (la esfera armilar y el escudo nacional) centrado sobre la línea divisoria. Significado: las explicaciones de los colores son ambiguas, pero según una interpretación popular el verde simboliza la esperanza y el rojo la sangre de quienes defendieron la nación.",
+   "historia": "Potencia marítima mundial en los siglos XV y XVI, Portugal perdió gran parte de su riqueza y su posición con la destrucción de Lisboa en el terremoto de 1755, la ocupación durante las guerras napoleónicas y la independencia del Brasil, su colonia más rica, en 1822. Una revolución derrocó la monarquía en 1910 y durante casi seis décadas gobernaron el país regímenes represivos. En 1974 un golpe militar de izquierda abrió paso a amplias reformas democráticas. Al año siguiente Portugal concedió la independencia a todas sus colonias africanas. Es miembro fundador de la OTAN y entró en la CE (hoy la UE) en 1986.",
    "simbolos": "esfera armilar (un astrolabio esférico para representar los objetos del cielo)",
    "colores": "rojo, verde",
    "himno": {
@@ -6154,7 +6228,9 @@
    "traducido": [
     "idiomas",
     "religiones",
-    "rasgos"
+    "rasgos",
+    "historia",
+    "bandera"
    ]
   },
   {
@@ -6176,8 +6252,8 @@
    "idiomas": "inglés",
    "religiones": "cristiana (incluye anglicanos, católicos romanos, presbiterianos, metodistas) 59,5 %, musulmana 4,4 %, hindú 1,3 %, otras 2 %, sin especificar 7,2 %, ninguna 25,7 % (est. 2011)",
    "poblacion": "68.751.311 (est. 2025)",
-   "bandera": "description: blue field with the red cross of Saint George (patron saint of England) edged in white on top of the diagonal red cross of Saint Patrick (patron saint of Ireland), which is on top of the diagonal white cross of Saint Andrew (patron saint of Scotland) history: the official name is the Union Flag, but commonly called the Union Jack; the design and colors have been the basis for a number of other flags",
-   "historia": "The United Kingdom of Great Britain and Northern Ireland was created when the Kingdoms of England and Scotland -- which previously had been distinct states under a single monarchy -- were joined under the 1707 Acts of Union. The island of Ireland was incorporated under the 1800 Acts of Union, while Wales had been part of the Kingdom of England since the 16th century. The United Kingdom has historically played a leading role in developing parliamentary democracy and in advancing literature and science. The 18th and 19th centuries saw the rapid expansion of the British Empire despite the loss of the Thirteen Colonies, and at its zenith in the early 20th century, the British Empire stretched over one fourth of the earth's surface. The first half of the 20th century saw two World Wars seriously deplete the UK's strength and the Irish Republic withdraw from the union. The second half witnessed the dismantling of the Empire and the UK rebuilding itself into a modern and prosperous European nation. As one of five permanent members of the UN Security Council and a founding member of NATO and the Commonwealth of Nations, the UK pursues a global approach to foreign policy. The devolved Scottish Parliament, the National Assembly for Wales, and the Northern Ireland Assembly were established in 1998. The UK was an active member of the EU after its accession in 1973, although it chose to remain outside the Economic and Monetary Union. However, motivated in part by frustration at a remote bureaucracy in Brussels and massive migration into the country, UK citizens in 2016 voted by 52 to 48 percent to leave the EU. On 31 January 2020, the UK became the only country to depart the EU -- a move known as \"Brexit\" -- after prolonged negotiations on EU-UK economic and security relationships.",
+   "bandera": "Descripción: campo azul con la cruz roja de San Jorge (patrón de Inglaterra) ribeteada de blanco, sobre la cruz roja en aspa de San Patricio (patrón de Irlanda), que a su vez va sobre la cruz blanca en aspa de San Andrés (patrón de Escocia). Historia: su nombre oficial es Union Flag, pero se la llama comúnmente Union Jack; su diseño y sus colores han servido de base a otras banderas.",
+   "historia": "El Reino Unido de Gran Bretaña e Irlanda del Norte nació cuando los reinos de Inglaterra y Escocia, hasta entonces Estados distintos con un mismo monarca, se unieron por las Actas de Unión de 1707. La isla de Irlanda se incorporó por las Actas de Unión de 1800, mientras que Gales formaba parte del Reino de Inglaterra desde el siglo XVI. El Reino Unido ha tenido históricamente un papel destacado en el desarrollo de la democracia parlamentaria y en el avance de la literatura y la ciencia. En los siglos XVIII y XIX el Imperio británico se expandió rápidamente pese a la pérdida de las Trece Colonias; en su apogeo, a comienzos del siglo XX, abarcaba una cuarta parte de la superficie terrestre. En la primera mitad del siglo XX las dos guerras mundiales mermaron seriamente su fuerza y la República de Irlanda salió de la unión. En la segunda mitad se desmanteló el imperio y el Reino Unido se reconstruyó como un país europeo moderno y próspero. Como uno de los cinco miembros permanentes del Consejo de Seguridad de la ONU y miembro fundador de la OTAN y de la Commonwealth, aplica una política exterior de alcance mundial. El Parlamento escocés, la Asamblea Nacional de Gales y la Asamblea de Irlanda del Norte, con competencias transferidas, se crearon en 1998. El Reino Unido fue un miembro activo de la UE desde su adhesión en 1973, aunque se quedó fuera de la Unión Económica y Monetaria. Sin embargo, movidos en parte por la frustración ante una burocracia lejana en Bruselas y una migración masiva al país, los ciudadanos votaron en 2016 por 52 a 48 por ciento salir de la UE. El 31 de enero de 2020, tras largas negociaciones sobre las relaciones económicas y de seguridad con la UE, el Reino Unido se convirtió en el único país que ha salido de la UE, lo que se conoce como «brexit».",
    "simbolos": "león (toda Gran Bretaña); león, rosa Tudor, roble (Inglaterra); león, unicornio, cardo (Escocia); dragón, narciso, puerro (Gales); trébol, lino (Irlanda del Norte)",
    "colores": "rojo, blanco, azul (toda Gran Bretaña); rojo, blanco (Inglaterra); azul, blanco (Escocia); rojo, blanco, verde (Gales)",
    "himno": {
@@ -6192,7 +6268,9 @@
    "traducido": [
     "idiomas",
     "religiones",
-    "rasgos"
+    "rasgos",
+    "historia",
+    "bandera"
    ]
   },
   {
@@ -6381,8 +6459,8 @@
    "idiomas": "rumano (oficial) 91,6 %, húngaro 6,3 %, romaní 1,2 %, otras 0,7 % (est. 2021)",
    "religiones": "ortodoxa rumana 85,3 %, católica romana 4,5 %, reformada 3 %, pentecostal 2,5 %, otras 4,7 % (est. 2021)",
    "poblacion": "18.148.155 (est. 2024)",
-   "bandera": "description: three equal vertical bands of blue (left side), yellow, and red meaning: the colors come from the principalities of Walachia (red and yellow) and Moldavia (red and blue), which united in 1862 to form Romania history: modeled on the French flag; the national coat of arms that used to be centered on the yellow band has been removed",
-   "historia": "The principalities of Wallachia and Moldavia -- for centuries under the control of the Turkish Ottoman Empire -- secured their autonomy through the Treaty of Paris in 1856. They were de facto linked in 1859 and formally united in 1862 under the new name of Romania. The country joined the Allied Powers in World War I and subsequently acquired new territories -- most notably Transylvania -- that more than doubled its size. In 1940, Romania allied with the Axis powers and participated in the 1941 German invasion of the USSR. Three years later, overrun by the Soviets, Romania signed an armistice. The post-war Soviet occupation led to the formation of a communist \"people's republic\" in 1947 and the abdication of the king. The decades-long rule of dictator Nicolae CEAUSESCU, who took power in 1965, and his Securitate police state became increasingly oppressive and draconian through the 1980s. CEAUSESCU was overthrown and executed in late 1989. Former communists dominated the government until 1996 when they were swept from power. Romania joined NATO in 2004, the EU in 2007, and the Schengen Area for air and sea travel in 2024.",
+   "bandera": "Descripción: tres franjas verticales iguales, azul (a la izquierda), amarilla y roja. Significado: los colores proceden de los principados de Valaquia (rojo y amarillo) y Moldavia (rojo y azul), que se unieron en 1862 para formar Rumanía. Historia: inspirada en la bandera francesa; se ha suprimido el escudo nacional que antes iba en el centro de la franja amarilla.",
+   "historia": "Los principados de Valaquia y Moldavia, bajo control del Imperio otomano durante siglos, aseguraron su autonomía con el Tratado de París de 1856. Se unieron de hecho en 1859 y formalmente en 1862 con el nuevo nombre de Rumanía. El país se unió a los Aliados en la Primera Guerra Mundial y después adquirió nuevos territorios (sobre todo Transilvania) que más que duplicaron su tamaño. En 1940 se alió con las potencias del Eje y participó en la invasión alemana de la URSS en 1941. Tres años después, invadida por los soviéticos, firmó un armisticio. La ocupación soviética de posguerra llevó a la formación de una «república popular» comunista en 1947 y a la abdicación del rey. El largo gobierno del dictador Nicolae Ceaușescu, que llegó al poder en 1965, junto con su Estado policial de la Securitate se volvieron cada vez más opresivos y draconianos durante los ochenta. Ceaușescu fue derrocado y ejecutado a finales de 1989. Los excomunistas dominaron el gobierno hasta 1996, cuando fueron desalojados del poder. Rumanía entró en la OTAN en 2004, en la UE en 2007 y en el espacio Schengen para los viajes aéreos y marítimos en 2024.",
    "simbolos": "águila real",
    "colores": "azul, amarillo, rojo",
    "himno": {
@@ -6397,7 +6475,9 @@
    "traducido": [
     "idiomas",
     "religiones",
-    "rasgos"
+    "rasgos",
+    "historia",
+    "bandera"
    ],
    "independencia": {
     "id": "in-ro",
@@ -6548,8 +6628,8 @@
    "idiomas": "italiano",
    "religiones": "católica romana",
    "poblacion": "35.291 (est. 2025)",
-   "bandera": "description: two equal horizontal bands of white (top) and light blue, with the national coat of arms in the center; the main colors come from the shield on the coat of arms, which features three white towers on mountain peaks on a blue field; a wreath and a crown are around the shield, above a scroll with the word LIBERTAS (Liberty) meaning: the towers represent the Guaita, Cesta, and Montale castles on Mount Titano; white and blue are said to stand for peace and liberty",
-   "historia": "Geographically the third-smallest state in Europe (after the Holy See and Monaco), San Marino also claims to be the world's oldest republic. According to tradition, it was founded by a Christian stonemason named MARINUS in A.D. 301. San Marino's foreign policy is aligned with that of the EU, although it is not a member. San Marino is negotiating an Association Agreement that is expected to allow participation in the EU’s internal market and cooperation in other policy areas by late 2024. Social and political trends in the republic track closely with those of its larger neighbor, Italy.",
+   "bandera": "Descripción: dos franjas horizontales iguales, blanca (arriba) y azul claro, con el escudo nacional en el centro; los colores principales proceden del blasón del escudo, con tres torres blancas sobre picos montañosos en campo azul; una guirnalda y una corona rodean el blasón, sobre una cinta con la palabra LIBERTAS (Libertad). Significado: las torres representan los castillos de Guaita, Cesta y Montale, en el monte Titano; se dice que el blanco y el azul representan la paz y la libertad.",
+   "historia": "Tercer Estado más pequeño de Europa por superficie (después de la Santa Sede y Mónaco), San Marino afirma también ser la república más antigua del mundo. Según la tradición, la fundó un cantero cristiano llamado Marino en el año 301 d. C. Su política exterior está alineada con la de la UE, aunque no es miembro. Negocia un acuerdo de asociación que debería permitirle participar en el mercado interior de la UE y cooperar en otros ámbitos hacia finales de 2024. Las tendencias sociales y políticas de la república siguen de cerca las de su gran vecina, Italia.",
    "simbolos": "tres montes, cada uno con una torre",
    "colores": "blanco, azul",
    "himno": {
@@ -6564,7 +6644,9 @@
    "traducido": [
     "idiomas",
     "religiones",
-    "rasgos"
+    "rasgos",
+    "historia",
+    "bandera"
    ]
   },
   {
@@ -6748,8 +6830,8 @@
    "idiomas": "serbio (oficial) 88,1 %, húngaro 3,4 %, bosnio 1,9 %, romaní 1,4 %, otras 3,4 %, no declarado o desconocido 1,8 % (est. 2011)",
    "religiones": "ortodoxa serbia 81,1 %, desconocida 5,3 %, islam 4,2 %, católica 3,9 %, sin respuesta 2,5 %, ateos 1,1 %; menos del 1 %: otros cristianos, protestantes, agnósticos (2022)",
    "poblacion": "6.652.212 (est. 2024)",
-   "bandera": "description: three equal horizontal stripes of red (top), blue, and white; the national coat of arms is shifted to the left side; the principal field of the coat of arms displays a two-headed white eagle on a red shield; a smaller red shield on the eagle is divided into four quarters by a white cross; a royal crown is on top of the coat of arms meaning: red, blue, and white are the pan-Slav colors that represent freedom and revolutionary ideals; the eagle on a red shield represents the government; the smaller shield represents the country; the meaning and origin of the curved white symbols in each quarter are not clear",
-   "historia": "In 1918, the Croats, Serbs, and Slovenes formed a kingdom known after 1929 as Yugoslavia. The monarchy remained in power until 1945, when the communist Partisans headed by Josip Broz (aka TITO) took control of the newly created Socialist Federal Republic of Yugoslavia (SFRY). After TITO died in 1980, communism in Yugoslavia gradually gave way to resurgent nationalism. In 1989, Slobodan MILOSEVIC became president of the Republic of Serbia, and his calls for Serbian domination led to the violent breakup of Yugoslavia along ethnic lines. In 1991, Croatia, Slovenia, and Macedonia declared independence, followed by Bosnia in 1992. The remaining republics of Serbia and Montenegro declared a new Federal Republic of Yugoslavia (FRY) in 1992, and MILOSEVIC led military campaigns to unite ethnic Serbs in neighboring republics into a \"Greater Serbia.\" These actions ultimately failed, and international intervention led to the signing of the Dayton Accords in 1995. In 1998, an ethnic Albanian insurgency in the formerly autonomous Serbian province of Kosovo resulted in a brutal Serbian counterinsurgency campaign. Serbia rejected a proposed international settlement, and NATO responded with a bombing campaign that forced Serbian forces to withdraw from Kosovo in June 1999. In 2003, the FRY became the State Union of Serbia and Montenegro, a loose federation of the two republics. In 2006, Montenegro seceded and declared itself an independent nation. In 2008, Kosovo also declared independence -- an action Serbia still refuses to recognize. In 2013, Serbia and Kosovo signed the first agreement of principles governing the normalization of relations between the two countries. Additional agreements were reached in 2015 and 2023, but implementation remains incomplete. Serbia has been an official candidate for EU membership since 2012, and President Aleksandar VUCIC has promoted the ambitious goal of Serbia joining the EU by 2025.",
+   "bandera": "Descripción: tres franjas horizontales iguales, roja (arriba), azul y blanca; el escudo nacional, desplazado a la izquierda, muestra en su campo principal un águila blanca bicéfala sobre un blasón rojo; sobre el águila, un blasón rojo más pequeño dividido en cuatro cuarteles por una cruz blanca; una corona real remata el escudo. Significado: el rojo, el azul y el blanco son los colores paneslavos, que representan la libertad y los ideales revolucionarios; el águila sobre el blasón rojo representa al Estado; el blasón pequeño, al país; el significado y el origen de los símbolos blancos curvos de cada cuartel no están claros.",
+   "historia": "En 1918 croatas, serbios y eslovenos formaron un reino llamado Yugoslavia desde 1929. La monarquía se mantuvo hasta 1945, cuando los partisanos comunistas encabezados por Josip Broz, Tito, tomaron el control de la recién creada República Federativa Socialista de Yugoslavia (RFSY). Tras la muerte de Tito en 1980 el comunismo yugoslavo fue cediendo ante el resurgir de los nacionalismos. En 1989 Slobodan Milošević llegó a la presidencia de la República de Serbia y sus llamamientos al dominio serbio provocaron la violenta desintegración de Yugoslavia según líneas étnicas. En 1991 Croacia, Eslovenia y Macedonia declararon su independencia; Bosnia lo hizo en 1992. Las repúblicas restantes, Serbia y Montenegro, proclamaron en 1992 una nueva República Federal de Yugoslavia (RFY); Milošević dirigió campañas militares para unir a los serbios étnicos de las repúblicas vecinas en una «Gran Serbia». Esas acciones fracasaron y la intervención internacional llevó a la firma de los Acuerdos de Dayton en 1995. En 1998 una insurgencia albanesa en la antigua provincia autónoma serbia de Kosovo provocó una brutal campaña serbia de contrainsurgencia. Serbia rechazó una propuesta de arreglo internacional y la OTAN respondió con una campaña de bombardeos que obligó a las fuerzas serbias a retirarse de Kosovo en junio de 1999. En 2003 la RFY se convirtió en la Unión de Serbia y Montenegro, una federación laxa de las dos repúblicas. En 2006 Montenegro se separó y se proclamó nación independiente. En 2008 Kosovo también declaró su independencia, algo que Serbia sigue sin reconocer. En 2013 Serbia y Kosovo firmaron el primer acuerdo de principios para normalizar sus relaciones. Hubo acuerdos adicionales en 2015 y 2023, pero su aplicación sigue incompleta. Serbia es candidata oficial a la UE desde 2012; el presidente Aleksandar Vučić ha promovido el ambicioso objetivo de entrar en la UE para 2025.",
    "simbolos": "águila blanca bicéfala",
    "colores": "rojo, azul, blanco",
    "himno": {
@@ -6764,7 +6846,9 @@
    "traducido": [
     "idiomas",
     "religiones",
-    "rasgos"
+    "rasgos",
+    "historia",
+    "bandera"
    ],
    "independencia": {
     "id": "in-ri",
@@ -7162,8 +7246,8 @@
    "idiomas": "sueco (oficial)",
    "religiones": "Iglesia de Suecia (luterana) 53,9 %, otras (incluye católicos romanos, ortodoxos, bautistas, musulmanes, judíos y budistas) 8,9 %, ninguna o sin especificar 37,2 % (est. 2021)",
    "poblacion": "10.643.745 (est. 2025)",
-   "bandera": "description: blue with a golden yellow cross extending to the edges of the flag; the cross is shifted to the left side in the style of the Dannebrog (Danish flag) meaning: the colors come from the Swedish coat of arms",
-   "historia": "A military power during the 17th century, Sweden maintained a policy of military non-alignment until it applied to join NATO in 2022. Sweden has not participated in any war for two centuries. Stockholm preserved an armed neutrality in both World Wars. Since then, Sweden has pursued a successful economic formula consisting of a capitalist system intermixed with substantial welfare elements. Sweden joined the EU in 1995, but the public rejected the introduction of the euro in a 2003 referendum. The share of Sweden’s population born abroad increased from 11.3% in 2000 to 20% in 2022.",
+   "bandera": "Descripción: azul con una cruz amarillo dorado que llega a los bordes; la cruz está desplazada a la izquierda al estilo del Dannebrog (bandera danesa). Significado: los colores proceden del escudo sueco.",
+   "historia": "Potencia militar en el siglo XVII, Suecia mantuvo una política de no alineamiento militar hasta que solicitó entrar en la OTAN en 2022. No ha participado en ninguna guerra en dos siglos. Estocolmo mantuvo una neutralidad armada en las dos guerras mundiales. Desde entonces Suecia ha seguido una fórmula económica de éxito: un sistema capitalista combinado con amplios elementos de bienestar social. Entró en la UE en 1995, pero la población rechazó el euro en un referéndum en 2003. La proporción de residentes nacidos en el extranjero pasó del 11,3 % en 2000 al 20 % en 2022. (Nota del proyecto: Suecia entró en la OTAN en marzo de 2024; la fuente no lo dice.)",
    "simbolos": "tres coronas, león",
    "colores": "azul, amarillo",
    "himno": {
@@ -7178,7 +7262,9 @@
    "traducido": [
     "idiomas",
     "religiones",
-    "rasgos"
+    "rasgos",
+    "historia",
+    "bandera"
    ]
   },
   {
@@ -7198,8 +7284,8 @@
    "idiomas": "alemán (o alemán suizo) (oficial) 62,1 %, francés (oficial) 22,8 %, italiano (oficial) 8 %, inglés 5,7 %, portugués 3,5 %, albanés 3,3 %, serbocroata 2,3 %, español 2,3 %, romanche (oficial) 0,5 %, otras 7,9 % (est. 2019)",
    "religiones": "católica romana 34,4 %, protestante 22,5 %, otras cristianas 5,7 %, musulmana 5,4 %, otras 1,5 %, ninguna 29,4 %, sin especificar 1,1 % (est. 2020)",
    "poblacion": "8.925.741 (est. 2025)",
-   "bandera": "description: red square with an equal-armed white cross in the center that does not extend to the edges of the flag history: the origin of the flag is unclear, but a white cross was used to identify Swiss Confederation troops at the Battle of Laupen (1339)",
-   "historia": "The Swiss Confederation was founded in 1291 as a defensive alliance among three cantons. In succeeding years, other localities joined the original three. The Swiss Confederation secured its independence from the Holy Roman Empire in 1499. A constitution of 1848, which was modified in 1874 to allow voters to introduce referenda on proposed laws, replaced the confederation with a centralized federal government. The major European powers have long honored Switzerland's sovereignty and neutrality, and the country was not involved in either World War. The political and economic integration of Europe over the past half-century, as well as Switzerland's role in many UN and international organizations, has strengthened Switzerland's ties with its neighbors. However, the country did not officially become a UN member until 2002. Switzerland remains active in many UN and international organizations but retains a strong commitment to neutrality.",
+   "bandera": "Descripción: cuadrado rojo con una cruz blanca de brazos iguales en el centro que no llega a los bordes. Historia: el origen de la bandera no está claro, pero en la batalla de Laupen (1339) se usó una cruz blanca para identificar a las tropas de la Confederación Suiza.",
+   "historia": "La Confederación Suiza se fundó en 1291 como alianza defensiva de tres cantones. En los años siguientes se sumaron otras localidades. La Confederación aseguró su independencia del Sacro Imperio en 1499. Una constitución de 1848, modificada en 1874 para que los votantes pudieran someter a referéndum las leyes propuestas, sustituyó la confederación por un gobierno federal centralizado. Las grandes potencias europeas respetan desde hace mucho la soberanía y la neutralidad de Suiza, que no participó en ninguna de las dos guerras mundiales. La integración política y económica de Europa en el último medio siglo, así como el papel de Suiza en muchos organismos de la ONU e internacionales, han estrechado sus lazos con sus vecinos. Sin embargo, el país no fue miembro oficial de la ONU hasta 2002. Sigue activo en muchos organismos de la ONU e internacionales, pero mantiene un firme compromiso con la neutralidad.",
    "simbolos": "cruz suiza (cruz blanca sobre campo rojo)",
    "colores": "rojo, blanco",
    "himno": {
@@ -7214,7 +7300,9 @@
    "traducido": [
     "idiomas",
     "religiones",
-    "rasgos"
+    "rasgos",
+    "historia",
+    "bandera"
    ]
   },
   {
@@ -7723,8 +7811,8 @@
    "idiomas": "ucraniano (oficial) 67,5 %, ruso (lengua regional) 29,6 %, otras (incluye tártaro de Crimea, moldavo o rumano y húngaro) 2,9 % (est. 2001)",
    "religiones": "ortodoxa (incluye la Iglesia Ortodoxa de Ucrania, la Iglesia Ortodoxa Autocéfala Ucraniana y la Iglesia Ortodoxa Ucraniana del Patriarcado de Moscú), grecocatólica ucraniana, católica romana, protestante, musulmana, judía (est. 2013)",
    "poblacion": "35.661.826 (est. 2024)",
-   "bandera": "description: two equal horizontal bands of blue (top) and yellow meaning: the colors date back to medieval heraldry, but they are sometimes said to represent grain fields under a blue sky",
-   "historia": "Ukraine was the center of the first eastern Slavic state, Kyivan Rus, which was the largest and most powerful state in Europe during the 10th and 11th centuries. Weakened by internecine quarrels and Mongol invasions, Kyivan Rus was incorporated into the Grand Duchy of Lithuania and eventually into the Polish-Lithuanian Commonwealth. The cultural and religious legacy of Kyivan Rus laid the foundation for Ukrainian nationalism. A new Ukrainian state, the Cossack Hetmanate, was established during the mid-17th century after an uprising against the Poles. Despite continuous Muscovite pressure, the Hetmanate managed to remain autonomous for well over 100 years. During the latter part of the 18th century, the Russian Empire absorbed most Ukrainian territory. After czarist Russia collapsed in 1917, Ukraine -- which has long been known as the region's \"bread basket\" for its agricultural production -- achieved a short-lived period of independence (1917-20), but the country was reconquered and endured a Soviet rule that engineered two famines (1921-22 and 1932-33) in which over eight million died. In World War II, German and Soviet armies were responsible for seven to eight million more deaths. In 1986, a sudden power surge during a reactor-systems test at Ukraine's Chernobyl power station triggered the worst nuclear disaster in history, releasing massive amounts of radioactive material. Although Ukraine overwhelmingly voted for independence in 1991 as the Union of Soviet Socialist Republics (USSR) dissolved, democracy and prosperity remained elusive, with the legacy of state control, patronage politics, and endemic corruption stalling efforts at economic reform, privatization, and civil liberties. In 2004 and 2005, a mass protest dubbed the \"Orange Revolution\" forced the authorities to overturn a presidential election and allow a new internationally monitored vote that swept into power a reformist slate under Viktor YUSHCHENKO. Rival Viktor YANUKOVYCH became prime minister in 2006 and was elected president in 2010. In 2012, Ukraine held legislative elections that Western observers widely criticized as corrupt. In 2013, YANUKOVYCH backtracked on a trade and cooperation agreement with the EU -- in favor of closer economic ties with Russia -- and then used force against protestors who supported the agreement, leading to a three-month protestor occupation of Kyiv's central square. The government's use of violence to break up the protest camp in 2014 led to multiple deaths, international condemnation, a failed political deal, and the president's abrupt departure for Russia. Pro-West President Petro POROSHENKO took office later that year; Volodymyr ZELENSKYY succeeded him in 2019. Shortly after YANUKOVYCH's departure in 2014, Russian President Vladimir PUTIN ordered the invasion of Ukraine's Crimean Peninsula. In response, the UN passed a resolution confirming Ukraine's sovereignty and independence. In mid-2014, Russia began an armed conflict in two of Ukraine's eastern provinces. International efforts to end the conflict failed, and by 2022, more than 14,000 civilians were killed or wounded. On 24 February 2022, Russia escalated the conflict by invading the country on several fronts, in what has become the largest conventional military attack on a sovereign state in Europe since World War II. Russia made substantial gains in the early weeks of the invasion but underestimated Ukrainian resolve and combat capabilities. Despite Ukrainian resistance, Russia has laid claim to four Ukrainian oblasts -- Donetsk, Kherson, Luhansk, and Zaporizhzhia -- although none is fully under Russian control. The international community has not recognized the annexations. The invasion has also created Europe's largest refugee crisis since World War II, with over six million Ukrainian refugees recorded globally. It remains one of the two largest displacement crises worldwide (the other is the conflict in Syria). President ZELENSKYY has focused on boosting Ukrainian identity to unite the country behind the goals of ending the war through reclaiming territory and advancing Ukraine’s candidacy for EU membership.",
+   "bandera": "Descripción: dos franjas horizontales iguales, azul (arriba) y amarilla. Significado: los colores se remontan a la heráldica medieval, pero a veces se dice que representan campos de cereal bajo un cielo azul.",
+   "historia": "Ucrania fue el centro del primer Estado eslavo oriental, la Rus de Kiev, el más grande y poderoso de Europa en los siglos X y XI. Debilitada por las luchas internas y las invasiones mongolas, la Rus de Kiev quedó incorporada al Gran Ducado de Lituania y después a la Mancomunidad de Polonia-Lituania. Su legado cultural y religioso sentó las bases del nacionalismo ucraniano. A mediados del siglo XVII, tras un levantamiento contra los polacos, se creó un nuevo Estado ucraniano, el Hetmanato cosaco, que pese a la presión continua de Moscovia se mantuvo autónomo más de cien años. En la segunda mitad del siglo XVIII el Imperio ruso absorbió la mayor parte del territorio ucraniano. Tras el hundimiento de la Rusia zarista en 1917, Ucrania (conocida desde hace mucho como el «granero» de la región por su producción agrícola) vivió un breve periodo de independencia (1917-20), pero fue reconquistada y sufrió un régimen soviético que provocó dos hambrunas (1921-22 y 1932-33) en las que murieron más de ocho millones de personas. En la Segunda Guerra Mundial los ejércitos alemán y soviético causaron entre siete y ocho millones de muertes más. En 1986 una subida repentina de potencia durante una prueba de los sistemas de un reactor de la central de Chernóbil provocó el peor desastre nuclear de la historia y liberó enormes cantidades de material radiactivo. Aunque Ucrania votó abrumadoramente por la independencia en 1991, al disolverse la Unión de Repúblicas Socialistas Soviéticas (URSS), la democracia y la prosperidad siguieron siendo esquivas: la herencia del control estatal, el clientelismo político y la corrupción endémica frenaron las reformas económicas, la privatización y las libertades civiles. En 2004 y 2005 una protesta masiva llamada «Revolución Naranja» obligó a las autoridades a anular unas elecciones presidenciales y a permitir una nueva votación con supervisión internacional, que llevó al poder a una candidatura reformista encabezada por Víktor Yúschenko. Su rival, Víktor Yanukóvich, fue primer ministro en 2006 y elegido presidente en 2010. En 2012 Ucrania celebró unas elecciones legislativas que los observadores occidentales criticaron ampliamente como corruptas. En 2013 Yanukóvich dio marcha atrás en un acuerdo comercial y de cooperación con la UE, en favor de lazos económicos más estrechos con Rusia; después usó la fuerza contra quienes protestaban en apoyo del acuerdo, lo que llevó a tres meses de ocupación de la plaza central de Kiev. El uso de la violencia por el gobierno para desmantelar el campamento de protesta en 2014 causó varias muertes, una condena internacional, un acuerdo político fallido y la marcha repentina del presidente a Rusia. El prooccidental Petró Poroshenko asumió la presidencia ese mismo año; le sucedió Volodímir Zelenski en 2019. Poco después de la marcha de Yanukóvich en 2014, el presidente ruso Vladímir Putin ordenó invadir la península ucraniana de Crimea. En respuesta, la ONU aprobó una resolución que confirmaba la soberanía y la independencia de Ucrania. A mediados de 2014 Rusia inició un conflicto armado en dos provincias del este de Ucrania. Los esfuerzos internacionales para ponerle fin fracasaron y para 2022 más de 14.000 civiles habían muerto o resultado heridos. El 24 de febrero de 2022 Rusia agravó el conflicto con una invasión del país por varios frentes, el mayor ataque militar convencional contra un Estado soberano en Europa desde la Segunda Guerra Mundial. Rusia logró avances importantes en las primeras semanas, pero subestimó la determinación y la capacidad de combate ucranianas. Pese a la resistencia ucraniana, Rusia reclama cuatro provincias ucranianas (Donetsk, Jersón, Lugansk y Zaporiyia), aunque no controla del todo ninguna. La comunidad internacional no ha reconocido las anexiones. La invasión ha causado también la mayor crisis de refugiados de Europa desde la Segunda Guerra Mundial, con más de seis millones de refugiados ucranianos registrados en el mundo. Sigue siendo una de las dos mayores crisis de desplazamiento del mundo (la otra es el conflicto de Siria). El presidente Zelenski se ha centrado en reforzar la identidad ucraniana para unir al país en torno a los objetivos de terminar la guerra recuperando el territorio y avanzar en la candidatura de Ucrania a la UE.",
    "simbolos": "tryzub (tridente), girasol",
    "colores": "azul, amarillo",
    "himno": {
@@ -7739,7 +7827,9 @@
    "traducido": [
     "idiomas",
     "religiones",
-    "rasgos"
+    "rasgos",
+    "historia",
+    "bandera"
    ],
    "independencia": {
     "id": "in-up",
