@@ -8,6 +8,12 @@ La Biblioteca del atlas tiene 1 Enoc completo en español, traducido por el proy
 - **No hay una transcripción digital con licencia clara.** Las que circulan en línea no dicen de qué edición proceden ni con qué licencia se publican; alguna sigue la edición de M. Black (*Apocalypsis Henochi Graece*, 1970), que tiene derechos. Por las reglas del proyecto (AGENTS.md, regla 6), no se copian.
 - **Las copias digitalizadas no se pudieron descargar** desde el entorno de trabajo del proyecto en esta versión.
 
+## Segundo intento (versión 1.0.18)
+
+- **El texto reconocido por OCR no sirve.** La copia de Charles (1906) en Internet Archive trae un texto reconocido automáticamente en el que el griego sale ilegible y mezclado con caracteres etíopes. No se puede corregir: hay que transcribir a partir de las imágenes.
+- **Las imágenes siguen sin poder descargarse** desde el entorno de trabajo del proyecto, que bloquea Internet Archive.
+- **La vía que queda:** que una persona descargue el PDF de Charles (1912), de dominio público, y lo adjunte en la conversación o lo deje en una carpeta conectada. Con las páginas en imagen, el proyecto puede transcribir el apéndice I capítulo a capítulo y cotejar cada página.
+
 ## Plan
 
 1. Transcribir el texto griego desde la reimpresión de Charles (1912), que es de dominio público, página a página.

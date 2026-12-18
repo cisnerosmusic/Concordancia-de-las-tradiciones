@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## v1.0.18 · 2026-12-18 · Enoc griego: segundo intento
+
+- docs/enoc-griego.md recoge el segundo intento: el texto reconocido por OCR de Charles (1906) es ilegible en griego y las imágenes siguen sin poder descargarse desde el entorno del proyecto. La transcripción queda a la espera de que se adjunte el PDF de Charles (1912), de dominio público.
+
 ## v1.0.17 · 2026-12-18 · Revisión continua automática
 
 - Nuevo `scripts/auditoria.py`: busca enlaces internos rotos en la portada y en las páginas generadas, hitos que no están en ninguna rama o forma, hitos sin vínculo, zonas y épocas vacías, lenguas sin usos fechados, hitos casi repetidos, fuentes duplicadas y fechas que no cuadran entre fichas e hitos. Solo señala candidatos: decide una persona.
