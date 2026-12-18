@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## v1.0.2 · 2026-12-17 · Primera propuesta por el camino B
+
+- Historia de las matemáticas: hito nuevo «Dantzig y el método símplex» (1947), en la rama de matemática computacional. Propuesta preparada por ChatGPT (OpenAI) por el camino B de `docs/agentes.md`, sin terminal. Verificación antes de integrarla: las dos páginas de INFORMS se abrieron y se cotejaron. Correcciones: la entrevista de Irv Lustig tiene fecha (5 de marzo de 2001, Stanford) y pasa a llevar ese año; el antecedente de Kantoróvich se apoya solo en la biografía de INFORMS («ocho años antes»), no en la entrevista, que no lo menciona; el texto se ajusta a lo que dicen las fuentes (junio de 1947 el modelo, agosto el símplex; el Nobel de 1975 a Kantoróvich y Koopmans y la sorpresa por la ausencia de Dantzig); la licencia sigue la fórmula del proyecto.
+- `scripts/fusionar.py`: une una propuesta parcial (solo las entradas nuevas, por colección) con su archivo de origen; se niega a pisar un id existente salvo con `--reemplazar` y tiene `--probar`.
+- `docs/agentes.md`, `docs/esquemas/README.md` y la plantilla «Propuesta de datos» explican que las propuestas son fragmentos que se fusionan, y que el agente con terminal verifica las fuentes antes de fusionar (sugerencia de ChatGPT en su primera prueba del sistema).
+
 ## v1.0.1 · 2026-12-17 · El sistema, abierto a cualquier agente de IA
 
 - `scripts/comprobar.py`: un solo comando para personas y agentes. Ejecuta la integridad de los datos (con los validadores de lenguas, mundo moderno, matemáticas y dinero), la comprobación de los datos abiertos y de las páginas generadas, los esquemas y el estilo; con `--regenerar` regenera antes lo generado, con `--navegador` añade la prueba del mapa. Cada fallo trae una pista en español. Solo usa la biblioteca estándar; `jsonschema` es opcional.

@@ -25,7 +25,7 @@ body:
     id: propuesta
     attributes:
       label: Propuesta en JSON
-      description: Con la forma del esquema correspondiente (docs/esquemas/). Incluye las entradas de fuentes nuevas.
+      description: Propuesta parcial, solo con las entradas nuevas agrupadas por colección (por ejemplo «hitos» y «fuentes»), cada una con la forma que da el esquema (docs/esquemas/). Se fusiona con scripts/fusionar.py.
       render: json
     validations:
       required: true

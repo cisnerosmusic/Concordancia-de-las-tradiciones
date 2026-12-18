@@ -10,4 +10,6 @@ Para agentes y colaboradores que quieran proponer datos nuevos sin clonar el rep
 
 El catálogo de lenguas tiene su propio esquema explicado en [docs/lenguas/esquema.md](../lenguas/esquema.md).
 
+Los esquemas describen el archivo completo. Una propuesta del camino B es un fragmento (solo las entradas nuevas, agrupadas por colección): cada entrada sigue la forma de su colección y se fusiona con `scripts/fusionar.py`. Véase [docs/agentes.md](../agentes.md).
+
 `scripts/comprobar.py` verifica que estos esquemas sigan describiendo los datos reales (si está instalado el paquete opcional `jsonschema`). Quien cambie la forma de unos datos actualiza su esquema en el mismo cambio.

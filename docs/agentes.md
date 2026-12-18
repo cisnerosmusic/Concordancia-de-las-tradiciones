@@ -32,9 +32,26 @@ python3 scripts/comprobar.py --regenerar
    - Resumen del sitio: <https://concordancia.ernestocisneros.art/llms.txt>
    - Datos en JSON: `https://concordancia.ernestocisneros.art/datos/…` (por ejemplo `datos/matematicas.json`, `datos/dinero.json`, `datos/fuentes.json`, `datos/fichas/<id>.json`).
    - Esquemas de cada tipo de datos: [docs/esquemas/](esquemas/).
-2. Prepara la propuesta como JSON que cumpla el esquema correspondiente, con sus fuentes completas.
+2. Prepara la propuesta como JSON **parcial**: solo las entradas nuevas, agrupadas por colección, con sus fuentes completas. Cada entrada debe tener la forma que describe el esquema para esa colección (los esquemas describen el archivo entero; tu propuesta es un fragmento). Por ejemplo, para la historia de las matemáticas:
+
+```json
+{
+  "hitos": [ { "id": "…", "t": "…", "z": "…", "a": 1947, "c": "h", "tx": "…", "fu": ["mi-fuente"] } ],
+  "fuentes": [ { "id": "mi-fuente", "autoria": "…", "titulo": "…", "anio": 2001, "enlace": "https://…", "licencia": "página pública; se cita y se resume", "consulta": "AAAA-MM-DD" } ]
+}
+```
+
+   Usa identificadores nuevos (consulta los existentes en el archivo publicado). Si propones cambiar una entrada que ya existe, dilo expresamente.
 3. Pide a la persona con la que trabajas que abra un *issue* con la plantilla **«Propuesta de datos»** y pegue tu propuesta: <https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones/issues/new/choose>.
-4. Un agente con terminal la aplica, ejecuta `scripts/comprobar.py` y, si pasa, la integra con la aprobación del supervisor.
+4. Un agente con terminal **verifica las fuentes** (las abre y comprueba que dicen lo que la propuesta les atribuye), corrige lo que no se sostenga y fusiona la propuesta con su archivo de origen sin sustituir nada:
+
+```bash
+python3 scripts/fusionar.py propuesta.json datos/matematicas.json --probar   # qué haría
+python3 scripts/fusionar.py propuesta.json datos/matematicas.json            # añade las entradas nuevas
+python3 scripts/comprobar.py --regenerar
+```
+
+   `fusionar.py` se niega a pisar un id que ya existe (salvo con `--reemplazar`) y no valida el contenido: eso lo hace `comprobar.py`. Si todo pasa, la propuesta se integra con la aprobación del supervisor y queda acreditada en `CHANGELOG.md`, con el agente que la preparó.
 
 No hace falta que la propuesta sea perfecta: un dato con su fuente vale más que un JSON impecable sin ella.
 

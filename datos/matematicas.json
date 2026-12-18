@@ -1011,6 +1011,18 @@
    "fu": [
     "wp-avila"
    ]
+  },
+  {
+   "id": "dant",
+   "t": "Dantzig y el método símplex",
+   "z": "ame",
+   "a": 1947,
+   "c": "h",
+   "tx": "Trabajando para la Fuerza Aérea de Estados Unidos, que quería mecanizar su planificación, George Dantzig formula en junio de 1947 el modelo de programación lineal y en agosto propone el método símplex para resolverlo. Un programa lineal es un sistema de desigualdades lineales más una función lineal que se quiere optimizar: «programación» significa aquí planificación. Con él se plantean miles de problemas de asignación de recursos, producción o transporte. Ocho años antes, el soviético Leonid Kantoróvich había llegado a un método parecido que en Occidente casi nadie conocía. En 1975 Kantoróvich y Tjalling Koopmans recibieron el Nobel de Economía por la asignación de recursos y la programación lineal; muchos, ellos incluidos, se sorprendieron de que Dantzig quedara fuera.",
+   "fu": [
+    "informs-dantzig-oral",
+    "informs-dantzig-bio"
+   ]
   }
  ],
  "vinculos": [
@@ -2110,6 +2122,26 @@
    "enlace": "https://en.wikipedia.org/wiki/Artur_Avila",
    "licencia": "CC BY-SA 4.0; se cita y se resume",
    "consulta": "2026-12-17"
+  },
+  {
+   "id": "informs-dantzig-oral",
+   "autoria": "INFORMS; entrevista de Irv Lustig a George Dantzig (Stanford, 5 de marzo de 2001)",
+   "titulo": "George Dantzig (Oral Histories)",
+   "anio": 2001,
+   "enlace": "https://www.informs.org/Explore/History-of-O.R.-Excellence/Oral-Histories/George-Dantzig",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "informs-dantzig-bio",
+   "autoria": "INFORMS",
+   "titulo": "Dantzig, George B. (Biographical Profiles)",
+   "anio": {
+    "desconocido": "la página no da año de redacción"
+   },
+   "enlace": "https://www.informs.org/content/view/full/262887",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
   }
  ],
  "ramas": [
@@ -2378,7 +2410,8 @@
     "fcol",
     "feit",
     "imo",
-    "rsa"
+    "rsa",
+    "dant"
    ],
    "fu": [
     "wp-matematicas"
