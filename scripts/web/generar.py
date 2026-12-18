@@ -748,7 +748,7 @@ pagina('lenguas/escrituras/', 'Las escrituras del mundo: derivación, fechas y l
        [('El mundo en lenguajes', 'lenguas/'), ('Escrituras', 'lenguas/escrituras/')], '0.6', abrir=('#lenguas', 'Ver las escrituras en el mapa del capítulo'))
 
 # ---- El mundo moderno: la página del capítulo ----
-PROXIMAS = ['Más adelante: el resto de la historia de las matemáticas (la Antigüedad ya está en su sección) y el dinero, los dos temas transversales anunciados en el cierre del capítulo.']
+PROXIMAS = ['Más adelante: el dinero, el segundo tema transversal anunciado en el cierre del capítulo (la historia de las matemáticas ya tiene su sección).']
 _secs = ''; _usadas = set()
 for c in MODD['capas']:
     xs = sorted([x for x in MODD['elementos'] if x['capa'] == c['id']], key=lambda x: (x['desde'], x['id']))
@@ -843,7 +843,7 @@ for r in [x for x in MAT.get('ramas', []) if not x.get('de')]:
             (' Hitos: %s.' % ', '.join('<a href="#%s">%s</a>' % (i, E(MATH[i]['t'])) for i in hs)) if hs else '', ', '.join(E(MATF[f]['titulo']) for f in x['fu']))
 _mdesc = 'Historia de las matemáticas, tema transversal del atlas: %d hitos de %d zonas del mundo, con fecha, grado de certeza y fuentes; %d vínculos entre tradiciones (transmisiones, paralelos y debates) y %d ramas con su historia y lo que sale de cada una.' % (len(MAT['hitos']), len({h['z'] for h in MAT['hitos']}), len(MAT['vinculos']), len(MAT.get('ramas', [])))
 pagina('matematicas/', 'Historia de las matemáticas', recorta(_mdesc),
-       ('<article><p class="kick">Tema transversal</p><h1>Historia de las matemáticas</h1><p class="resp">%s</p><p>Cómo contó, midió y demostró cada cultura, qué tomó de las demás y dónde los parecidos son solo parecidos. Un parecido no es una influencia: cuando las fuentes no documentan un contacto, el vínculo se presenta como paralelo; cuando lo discuten, se dice. Se publica por épocas; ya están la Antigüedad, la Edad Media y la época moderna.</p>%s'
+       ('<article><p class="kick">Tema transversal</p><h1>Historia de las matemáticas</h1><p class="resp">%s</p><p>Cómo contó, midió y demostró cada cultura, qué tomó de las demás y dónde los parecidos son solo parecidos. Un parecido no es una influencia: cuando las fuentes no documentan un contacto, el vínculo se presenta como paralelo; cuando lo discuten, se dice. Cubre cuatro épocas, de la Antigüedad a las redes neuronales.</p>%s'
         '<section><h2>Transmisiones, paralelos y debates</h2><ul class="lista">%s</ul></section>'
         '<section id="ramas"><h2>Las ramas de las matemáticas</h2><p>Qué estudia cada rama, de dónde viene, qué ramas salen de ella y qué hitos la anuncian. Las grandes ramas siguen la división habitual de las enciclopedias; la clasificación internacional (MSC 2020) distingue más de sesenta áreas.</p><ul class="lista">%s</ul></section>'
         '<h2>Fuentes de esta página</h2><ul class="bib">%s</ul></article>') % (

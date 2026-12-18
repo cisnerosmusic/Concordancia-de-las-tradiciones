@@ -691,6 +691,215 @@
    "fu": [
     "wp-topologia"
    ]
+  },
+  {
+   "id": "hilb",
+   "t": "Los 23 problemas de Hilbert",
+   "z": "eur",
+   "a": 1900,
+   "c": "h",
+   "tx": "El 8 de agosto de 1900, en el Congreso Internacional de Matemáticos de París, David Hilbert presenta diez problemas abiertos; la lista completa, de 23, se publica después. Hoy diez se consideran resueltos y siete siguen abiertos, entre ellos la hipótesis de Riemann. El décimo lo resuelve en 1970 Yuri Matiyasévich, en negativo: no existe un algoritmo como el que Hilbert pedía.",
+   "fu": [
+    "wp-problemas-hilbert"
+   ]
+  },
+  {
+   "id": "rama",
+   "t": "Ramanujan escribe a Hardy",
+   "z": "ind",
+   "a": 1913,
+   "b": 1920,
+   "c": "h",
+   "tx": "El 16 de enero de 1913 Srinivasa Ramanujan escribe desde la India a G. H. Hardy, que le contesta; en 1914 llega a Cambridge. En su vida reúne cerca de 3.900 resultados, sobre todo identidades y ecuaciones; en 1918 entra en la Royal Society. Muere en 1920, a los 32 años. Su «cuaderno perdido» reaparece en 1976.",
+   "fu": [
+    "wp-ramanujan"
+   ]
+  },
+  {
+   "id": "noet",
+   "t": "Emmy Noether",
+   "z": "eur",
+   "a": 1915,
+   "b": 1933,
+   "c": "h",
+   "tx": "Llega a Gotinga en 1915, invitada por Hilbert y Klein; durante años da clase bajo el nombre de Hilbert y sin sueldo. Su teorema de 1918 une cada simetría de un sistema físico con una ley de conservación; desde 1921 transforma el álgebra abstracta con la teoría de ideales y los anillos que llevan su nombre. En 1933 los nazis la expulsan por judía y se exilia en Bryn Mawr (Estados Unidos).",
+   "fu": [
+    "wp-noether"
+   ]
+  },
+  {
+   "id": "gode",
+   "t": "Los teoremas de incompletitud de Gödel",
+   "z": "eur",
+   "a": 1931,
+   "c": "h",
+   "tx": "En 1931 Kurt Gödel demuestra que todo sistema formal coherente capaz de hacer aritmética elemental tiene verdades que no puede demostrar; tampoco puede demostrar su propia coherencia. Se interpretan como el fin del programa de Hilbert: no hay un conjunto completo y coherente de axiomas para toda la matemática.",
+   "fu": [
+    "wp-godel"
+   ]
+  },
+  {
+   "id": "kolm",
+   "t": "Kolmogorov axiomatiza la probabilidad",
+   "z": "eur",
+   "a": 1933,
+   "c": "h",
+   "tx": "En 1933 Andréi Kolmogorov presenta su sistema de axiomas para la teoría de la probabilidad, la base de la teoría moderna de las variables aleatorias, las distribuciones y los procesos estocásticos.",
+   "fu": [
+    "wp-probabilidad"
+   ]
+  },
+  {
+   "id": "turi",
+   "t": "Turing y los números computables",
+   "z": "eur",
+   "a": 1936,
+   "c": "h",
+   "tx": "En noviembre de 1936 Alan Turing envía «Sobre los números computables», publicado en 1937. Imagina máquinas que siguen reglas simples (y una máquina universal) y demuestra que no hay un método general para decidir si una fórmula es demostrable: el Entscheidungsproblem de Hilbert no tiene solución. Es la segunda prueba de ello, después de la de Church.",
+   "fu": [
+    "wp-turing"
+   ]
+  },
+  {
+   "id": "mccp",
+   "t": "McCulloch y Pitts: la neurona lógica",
+   "z": "ame",
+   "a": 1943,
+   "c": "h",
+   "tx": "En 1943 Warren McCulloch y Walter Pitts publican «Un cálculo lógico de las ideas inmanentes en la actividad nerviosa»: varios modelos abstractos de redes de neuronas tienen la misma capacidad de cálculo que las máquinas de Turing. Es el punto de partida de las redes neuronales artificiales.",
+   "fu": [
+    "wp-redes-neuronales"
+   ]
+  },
+  {
+   "id": "shan",
+   "t": "Shannon y la teoría de la información",
+   "z": "ame",
+   "a": 1937,
+   "b": 1948,
+   "c": "h",
+   "tx": "En su tesis de 1937 en el MIT, Claude Shannon aplica el álgebra de Boole a los circuitos de relés e interruptores, la «partida de nacimiento de la revolución digital». En 1948 publica «Una teoría matemática de la comunicación», que funda la teoría de la información e introduce formalmente el término bit.",
+   "fu": [
+    "wp-shannon"
+   ]
+  },
+  {
+   "id": "perc",
+   "t": "El perceptrón",
+   "z": "ame",
+   "a": 1957,
+   "b": 1969,
+   "c": "h",
+   "tx": "Frank Rosenblatt crea el perceptrón en 1957 en el Laboratorio Aeronáutico de Cornell y lo publica al año siguiente. En 1969 Minsky y Papert demuestran que un perceptrón de una sola capa no puede calcular funciones como el «o exclusivo».",
+   "fu": [
+    "wp-redes-neuronales"
+   ]
+  },
+  {
+   "id": "fcol",
+   "t": "El teorema de los cuatro colores",
+   "z": "ame",
+   "a": 1976,
+   "c": "h",
+   "tx": "Francis Guthrie se da cuenta en 1852 de que cuatro colores bastan para su mapa de los condados de Inglaterra. En 1976 Appel y Haken lo demuestran reduciendo el problema a 1.834 configuraciones que una computadora comprueba durante más de mil horas. No todos aceptan que eso sea una demostración; en 2005 Werner y Gonthier la formalizan en el asistente de pruebas Coq.",
+   "fu": [
+    "wp-cuatro-colores"
+   ]
+  },
+  {
+   "id": "rsa",
+   "t": "La criptografía de clave pública",
+   "z": "ame",
+   "a": 1976,
+   "b": 1977,
+   "c": "h",
+   "tx": "Diffie y Hellman publican en 1976 la idea de una clave pública y otra privada; en 1977 Rivest, Shamir y Adleman describen el sistema RSA, cuya seguridad depende de lo difícil que es factorizar el producto de dos primos grandes. Clifford Cocks había descrito un sistema parecido en 1973 en un documento interno del GCHQ británico, secreto hasta 1997.",
+   "fu": [
+    "wp-rsa"
+   ]
+  },
+  {
+   "id": "back",
+   "t": "La retropropagación",
+   "z": "ame",
+   "a": 1970,
+   "b": 1986,
+   "c": "h",
+   "tx": "El método para entrenar redes neuronales corrigiendo sus pesos hacia atrás aparece publicado por primera vez en la tesis de Seppo Linnainmaa (1970); Paul Werbos lo desarrolla por su cuenta (1974) y lo aplica a redes neuronales en 1982; Rumelhart y sus colegas lo popularizan en 1986.",
+   "fu": [
+    "wp-redes-neuronales"
+   ]
+  },
+  {
+   "id": "wile",
+   "t": "Wiles demuestra el teorema de Fermat",
+   "z": "ame",
+   "a": 1994,
+   "b": 1995,
+   "c": "h",
+   "tx": "Andrew Wiles anuncia en 1993 la demostración del último teorema de Fermat; la revisión encuentra un fallo, que corrige con Richard Taylor en 1994. La prueba se publica en 1995, 358 años después de la nota de Fermat.",
+   "fu": [
+    "wp-fermat"
+   ]
+  },
+  {
+   "id": "pere",
+   "t": "Perelman y la conjetura de Poincaré",
+   "z": "eur",
+   "a": 2002,
+   "b": 2010,
+   "c": "h",
+   "tx": "Poincaré la había planteado en 1904. Entre 2002 y 2003 Grigori Perelman publica en arXiv tres artículos que la demuestran, sobre el programa del flujo de Ricci de Richard Hamilton. Rechaza la medalla Fields en 2006 y el premio del Milenio en 2010: es el único de los problemas del Milenio que el Instituto Clay da por resuelto.",
+   "fu": [
+    "wp-conjetura-poincare"
+   ]
+  },
+  {
+   "id": "feit",
+   "t": "Una demostración comprobada por la máquina",
+   "z": "glo",
+   "a": 2012,
+   "c": "h",
+   "tx": "La demostración del teorema de Feit y Thompson (1963) ocupaba 255 páginas, un número entero de una revista. En septiembre de 2012 Georges Gonthier y su equipo de Microsoft Research e Inria anuncian una versión completamente formal, comprobada con el asistente de pruebas Coq (hoy Rocq).",
+   "fu": [
+    "wp-feit-thompson"
+   ]
+  },
+  {
+   "id": "deep",
+   "t": "Las redes neuronales profundas",
+   "z": "glo",
+   "a": 2012,
+   "b": 2017,
+   "c": "h",
+   "tx": "En octubre de 2012 la red AlexNet, de Krizhevsky, Sutskever y Hinton, gana el concurso ImageNet de reconocimiento de imágenes con gran ventaja sobre los métodos anteriores. En 2017 se publica la arquitectura transformer («Attention Is All You Need»).",
+   "fu": [
+    "wp-redes-neuronales"
+   ]
+  },
+  {
+   "id": "mirz",
+   "t": "Maryam Mirzakhani, medalla Fields",
+   "z": "glo",
+   "a": 2014,
+   "c": "h",
+   "tx": "Nacida en Teherán en 1977, es en 2014 la primera mujer y la primera iraní en recibir la medalla Fields, por su trabajo sobre la dinámica y la geometría de las superficies de Riemann y sus espacios de móduli. Muere en 2017, a los 40 años.",
+   "fu": [
+    "wp-mirzakhani"
+   ]
+  },
+  {
+   "id": "imo",
+   "t": "La IA en la Olimpiada Internacional de Matemáticas",
+   "z": "glo",
+   "a": 2024,
+   "b": 2025,
+   "c": "h",
+   "tx": "En la Olimpiada de 2024, AlphaProof y AlphaGeometry 2, de Google DeepMind, resuelven cuatro de los seis problemas (28 de 42 puntos, nivel de plata), después de que expertos tradujeran los enunciados al lenguaje formal Lean y tras dos o tres días de cálculo. En 2025 una versión de Gemini alcanza oficialmente el nivel de oro trabajando en lenguaje natural. (Nota del proyecto: las fuentes son las páginas de la propia empresa.)",
+   "fu": [
+    "deepmind-2024",
+    "deepmind-2025"
+   ]
   }
  ],
  "vinculos": [
@@ -770,13 +979,14 @@
   },
   {
    "id": "fermat",
-   "t": "De Diofanto a Fermat",
+   "t": "De Diofanto a Fermat y a Wiles",
    "tipo": "transmision",
    "h": [
     "diof",
-    "ferm"
+    "ferm",
+    "wile"
    ],
-   "tx": "Fermat escribe su último teorema en el margen de su ejemplar de la Aritmética de Diofanto, inspirado por la edición latina de Bachet de 1621: un texto griego del siglo III que, traducido, plantea un problema que tardará 358 años en resolverse.",
+   "tx": "Fermat escribe su último teorema en el margen de su ejemplar de la Aritmética de Diofanto, inspirado por la edición latina de Bachet de 1621: un texto griego del siglo III que, traducido, plantea un problema que tardará 358 años en resolverse. Wiles lo demuestra en 1994; la prueba se publica en 1995.",
    "fu": [
     "wp-fermat",
     "wp-diofanto"
@@ -839,6 +1049,86 @@
    "tx": "Seki Takakazu escribe sobre determinantes en 1683, casi a la vez que Leibniz en su primer comentario sobre el tema (que solo llega a tres filas). Las fuentes no documentan contacto entre los dos.",
    "fu": [
     "wp-seki"
+   ]
+  },
+  {
+   "id": "fundamentos",
+   "t": "Hilbert, Gödel y Turing: los límites de la demostración",
+   "tipo": "transmision",
+   "h": [
+    "hilb",
+    "gode",
+    "turi"
+   ],
+   "tx": "Hilbert quiere un conjunto completo y coherente de axiomas para toda la matemática y un método para decidir qué es demostrable. Gödel prueba en 1931 que lo primero es imposible; Turing, en 1936, después de Church, que lo segundo tampoco existe. Del problema de Hilbert sale la idea de máquina de Turing.",
+   "fu": [
+    "wp-godel",
+    "wp-turing"
+   ]
+  },
+  {
+   "id": "logica-maquina",
+   "t": "De la lógica de Boole a los circuitos y las neuronas",
+   "tipo": "transmision",
+   "h": [
+    "bool",
+    "shan",
+    "turi",
+    "mccp"
+   ],
+   "tx": "La lógica algebraica de Boole (1854) se convierte en 1937, con Shannon, en el diseño de circuitos; McCulloch y Pitts (1943) muestran que sus redes de neuronas abstractas calculan lo mismo que las máquinas de Turing.",
+   "fu": [
+    "wp-boole",
+    "wp-shannon",
+    "wp-redes-neuronales"
+   ]
+  },
+  {
+   "id": "redes",
+   "t": "De la neurona lógica a los modelos de lenguaje",
+   "tipo": "transmision",
+   "h": [
+    "mccp",
+    "perc",
+    "back",
+    "deep",
+    "imo"
+   ],
+   "tx": "La neurona lógica de 1943, el perceptrón de 1957, la crítica de 1969, la retropropagación (de 1970 a 1986) y las redes profundas de 2012 y 2017 forman una misma línea, que en 2024 y 2025 llega a resolver problemas de olimpiada.",
+   "fu": [
+    "wp-redes-neuronales",
+    "deepmind-2024",
+    "deepmind-2025"
+   ]
+  },
+  {
+   "id": "poincare",
+   "t": "De Poincaré a Perelman",
+   "tipo": "transmision",
+   "h": [
+    "poin",
+    "pere"
+   ],
+   "tx": "Poincaré funda la topología algebraica en 1895 y plantea en 1904 la conjetura que lleva su nombre; Perelman la demuestra un siglo después.",
+   "fu": [
+    "wp-topologia",
+    "wp-conjetura-poincare"
+   ]
+  },
+  {
+   "id": "maquinas",
+   "t": "¿Puede una máquina demostrar?",
+   "tipo": "debate",
+   "h": [
+    "fcol",
+    "feit",
+    "imo"
+   ],
+   "tx": "La prueba de los cuatro colores (1976) dependía de mil horas de cálculo y no todos la aceptaron como demostración; desde 2005 los asistentes de pruebas (Coq, hoy Rocq; Lean) comprueban demostraciones enteras y en 2024 un sistema de IA resuelve problemas de olimpiada en lenguaje formal. Qué cuenta como demostración y qué papel queda a quien la entiende, sigue en discusión.",
+   "fu": [
+    "wp-cuatro-colores",
+    "wp-feit-thompson",
+    "deepmind-2024"
    ]
   }
  ],
@@ -1414,6 +1704,156 @@
    "enlace": "https://en.wikipedia.org/wiki/Pascal%27s_triangle",
    "licencia": "CC BY-SA 4.0; se cita y se resume",
    "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-problemas-hilbert",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Hilbert's problems",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Hilbert%27s_problems",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-ramanujan",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Srinivasa Ramanujan",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Srinivasa_Ramanujan",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-noether",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Emmy Noether",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Emmy_Noether",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-godel",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Gödel's incompleteness theorems",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/G%C3%B6del%27s_incompleteness_theorems",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-turing",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Turing's proof",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Turing%27s_proof",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-shannon",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Claude Shannon",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Claude_Shannon",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-redes-neuronales",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "History of artificial neural networks",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/History_of_artificial_neural_networks",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-cuatro-colores",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Four color theorem",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Four_color_theorem",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-rsa",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "RSA cryptosystem",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/RSA_cryptosystem",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-conjetura-poincare",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Poincaré conjecture",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Poincar%C3%A9_conjecture",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-mirzakhani",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Maryam Mirzakhani",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Maryam_Mirzakhani",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-feit-thompson",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Feit–Thompson theorem",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Feit%E2%80%93Thompson_theorem",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "deepmind-2024",
+   "autoria": "Google DeepMind (equipos de AlphaProof y AlphaGeometry)",
+   "titulo": "AI achieves silver-medal standard solving International Mathematical Olympiad problems",
+   "anio": 2024,
+   "enlace": "https://deepmind.google/discover/blog/ai-achieves-silver-medal-standard-solving-international-mathematical-olympiad-problems/",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "deepmind-2025",
+   "autoria": "Google DeepMind (Thang Luong y Edward Lockhart)",
+   "titulo": "Advanced version of Gemini with Deep Think officially achieves gold-medal standard at the International Mathematical Olympiad",
+   "anio": 2025,
+   "enlace": "https://deepmind.google/blog/advanced-version-of-gemini-with-deep-think-officially-achieves-gold-medal-standard-at-the-international-mathematical-olympiad/",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
   }
  ],
  "ramas": [
@@ -1455,7 +1895,10 @@
     "diof",
     "qinj",
     "ferm",
-    "gaus"
+    "gaus",
+    "rama",
+    "wile",
+    "rsa"
    ],
    "fu": [
     "wp-matematicas",
@@ -1483,7 +1926,8 @@
     "erat",
     "zhou",
     "desc",
-    "noeu"
+    "noeu",
+    "mirz"
    ],
    "fu": [
     "wp-matematicas"
@@ -1521,7 +1965,8 @@
    "tx": "Estudia lo que no cambia al deformar una figura sin romperla. Euler la anticipa con los puentes de Königsberg (1736) y su fórmula de los poliedros (1750); Listing le da nombre en 1847, Poincaré la funda como disciplina con su Analysis situs (1895) y Hausdorff define el espacio topológico en 1914.",
    "h": [
     "konb",
-    "poin"
+    "poin",
+    "pere"
    ],
    "fu": [
     "wp-topologia"
@@ -1546,7 +1991,9 @@
     "card",
     "viet",
     "galo",
-    "seki"
+    "seki",
+    "noet",
+    "feit"
    ],
    "fu": [
     "wp-matematicas"
@@ -1599,7 +2046,8 @@
    "h": [
     "yang",
     "konb",
-    "pasc"
+    "pasc",
+    "fcol"
    ],
    "fu": [
     "wp-matematicas",
@@ -1619,7 +2067,8 @@
    "de": null,
    "tx": "La probabilidad nace del análisis de los juegos de azar: Cardano en el siglo XVI, Fermat y Pascal en el XVII; Huygens publica un libro sobre el tema en 1657 y Kolmogorov le da sus axiomas en 1933. La estadística aplica las matemáticas a reunir y tratar muestras de datos.",
    "h": [
-    "pasc"
+    "pasc",
+    "kolm"
    ],
    "fu": [
     "wp-probabilidad",
@@ -1638,7 +2087,10 @@
    "tx": "Hasta finales del siglo XIX la lógica pertenecía a la filosofía y los conjuntos no eran objetos matemáticos. El estudio de los conjuntos infinitos de Cantor abre una crisis de fundamentos; Hilbert propone el formalismo hacia 1910 y Gödel demuestra sus teoremas de incompletitud a comienzos del siglo XX. Hoy la teoría de conjuntos sirve de fundamento a toda la matemática.",
    "h": [
     "bool",
-    "cant"
+    "cant",
+    "hilb",
+    "gode",
+    "turi"
    ],
    "fu": [
     "wp-matematicas"
@@ -1657,7 +2109,12 @@
    "de": null,
    "tx": "Estudia problemas demasiado grandes para calcularlos a mano: con computadoras se resuelven ecuaciones, se manipulan expresiones y se comprueban demostraciones, como la del teorema de Feit y Thompson, verificada con un demostrador automático.",
    "h": [
-    "love"
+    "love",
+    "turi",
+    "fcol",
+    "feit",
+    "imo",
+    "rsa"
    ],
    "fu": [
     "wp-matematicas"
@@ -1668,6 +2125,45 @@
     "demostración automática y asistentes de prueba",
     "algoritmia",
     "criptografía de clave pública"
+   ]
+  },
+  {
+   "id": "info",
+   "n": "Teoría de la información",
+   "de": "prob",
+   "tx": "Estudia cómo medir y transmitir la información. Nace en 1948 con el artículo de Shannon, que introduce el bit; antes, en 1937, Shannon había aplicado el álgebra de Boole a los circuitos.",
+   "h": [
+    "shan"
+   ],
+   "fu": [
+    "wp-shannon"
+   ],
+   "sub": [
+    "teoría de códigos",
+    "compresión de datos",
+    "criptografía"
+   ]
+  },
+  {
+   "id": "redn",
+   "n": "Redes neuronales y aprendizaje automático",
+   "de": "comp",
+   "tx": "Modelos de cálculo inspirados en las neuronas que aprenden ajustando sus pesos a partir de ejemplos. Van de la neurona lógica de McCulloch y Pitts (1943) y el perceptrón (1957) a la retropropagación y las redes profundas de la década de 2010.",
+   "h": [
+    "mccp",
+    "perc",
+    "back",
+    "deep",
+    "imo"
+   ],
+   "fu": [
+    "wp-redes-neuronales"
+   ],
+   "sub": [
+    "perceptrones multicapa",
+    "redes convolucionales",
+    "transformers y modelos de lenguaje",
+    "aprendizaje por refuerzo"
    ]
   }
  ]

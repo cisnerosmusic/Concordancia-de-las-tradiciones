@@ -2,7 +2,7 @@
 
 *Un estudio histórico de las semejanzas, diferencias y conexiones entre las tradiciones humanas*
 
-**Versión 0.9.32 · borrador en verificación · 17 de diciembre de 2026**
+**Versión 0.9.33 · borrador en verificación · 17 de diciembre de 2026**
 
 Consulta en línea: **https://concordancia.ernestocisneros.art**
 
@@ -52,6 +52,7 @@ El detalle de cada versión está en [CHANGELOG.md](CHANGELOG.md) y la hoja de r
   - la tabla comparativa de 56 lenguas y un ensayo de divulgación para redes sociales.
 - 0.9.0, «El mundo moderno» (primer lote): el capítulo con su mapa por capas de 1760 a hoy, su página de consulta y sus datos; las capas de la Revolución industrial, las revoluciones e independencias, Napoleón y el Congo. El mapa general vuelve a terminar en 1850.
 - 0.9.1: la capa de las guerras mundiales (de Sarajevo a la rendición de Japón, con el Holocausto, Hiroshima y Nagasaki y la Carta de las Naciones Unidas) y las cuatro etapas de la línea del tiempo.
+- 0.9.33: historia de las matemáticas, los siglos XX y XXI: 18 hitos hasta la IA en la Olimpiada de 2025, 5 vínculos y 2 ramas nuevas; el tema queda completo en sus cuatro épocas.
 - 0.9.32: historia de las matemáticas, la época moderna: 18 hitos de 1530 a 1895 y 5 vínculos nuevos, entre ellos el debate sobre las series de Kerala y el cálculo europeo.
 - 0.9.31: historia de las matemáticas, la Edad Media y las ramas: 12 hitos medievales, la transmisión de las cifras de la India a Europa y una tabla de 11 ramas con su historia, lo que sale de cada una y sus hitos.
 - 0.9.30: historia de las matemáticas, la Antigüedad: empieza el tema transversal, con 21 hitos por zonas del mundo, 3 vínculos entre tradiciones y página de consulta matematicas/.
@@ -86,7 +87,7 @@ El detalle de cada versión está en [CHANGELOG.md](CHANGELOG.md) y la hoja de r
 
 **Pendiente**
 
-- Temas transversales anunciados en el cierre de «El mundo moderno»: el resto de la historia de las matemáticas, los siglos XX y XXI hasta las redes neuronales (la Antigüedad, la Edad Media y la época moderna ya están); y el dinero (tema transversal, no capítulo), de los pagos en especie y las primeras monedas a las criptomonedas (criptografía, computación, cadenas de bloques, contratos inteligentes, DAO, criptografía cuántica). Plan en [docs/moderno/plan.md](docs/moderno/plan.md).
+- Temas transversales anunciados en el cierre de «El mundo moderno»: la historia de las matemáticas ya está completa en sus cuatro épocas (de la 0.9.30 a la 0.9.33); queda el dinero (tema transversal, no capítulo), de los pagos en especie y las primeras monedas a las criptomonedas (criptografía, computación, cadenas de bloques, contratos inteligentes, DAO, criptografía cuántica). Plan en [docs/moderno/plan.md](docs/moderno/plan.md).
 - Escrituras sin registro hasta tener una fuente citable: los signos del Indo, los quipus, el tibetano (fecha por cotejar), el kharoshthi, el ugarítico y el persa antiguo.
 - Tramos fechados de la vida del sánscrito y del latín; fecha de comienzo de varias escrituras (la árabe, la devanagari, la hebrea cuadrada).
 - Una segunda vuelta por África y por América. Los manuscritos de Enoc.
@@ -178,4 +179,4 @@ Las correcciones son bienvenidas, sobre todo de especialistas. Abre un *issue* i
 
 El material de terceros conserva su licencia; no todo admite uso comercial. El detalle, carpeta por carpeta, está en [LICENCIAS.md](LICENCIAS.md) y en `datos/licencias.json`, que genera `scripts/datos/exportar.py`.
 
-Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 0.9.32 (borrador), 2026. https://concordancia.ernestocisneros.art
+Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 0.9.33 (borrador), 2026. https://concordancia.ernestocisneros.art

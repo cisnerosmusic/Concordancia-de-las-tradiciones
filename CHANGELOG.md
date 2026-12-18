@@ -1,5 +1,12 @@
 # Registro de cambios
 
+## v0.9.33 · 2026-12-17 · Historia de las matemáticas, los siglos XX y XXI
+
+- 18 hitos de los siglos XX y XXI, de los 23 problemas de Hilbert (1900) a la IA en la Olimpiada Internacional de Matemáticas (2024–2025, con nota: las fuentes son de la propia empresa).
+- 5 vínculos nuevos: «Hilbert, Gödel y Turing: los límites de la demostración», «De la lógica de Boole a los circuitos y las neuronas», «De la neurona lógica a los modelos de lenguaje», «De Poincaré a Perelman» y el debate «¿Puede una máquina demostrar?». «De Diofanto a Fermat» llega ahora a Wiles.
+- 2 ramas nuevas: teoría de la información (hija de probabilidad y estadística) y redes neuronales y aprendizaje automático (hija de matemática computacional). Todas las ramas tienen ya hitos.
+- El tema cubre las cuatro épocas: 69 hitos, 14 vínculos, 13 ramas y 66 fuentes.
+
 ## v0.9.32 · 2026-12-17 · Historia de las matemáticas, la época moderna
 
 - 18 hitos de la época moderna (1530–1895): el Yuktibhāṣā, el Ars magna de Cardano, Viète, Napier, la Geometría de Descartes (con nota sobre las coordenadas), el último teorema de Fermat, el problema de los puntos, Newton y Leibniz, Seki Takakazu, Euler, los puentes de Königsberg, las Disquisiciones de Gauss, las geometrías no euclidianas, Galois, Ada Lovelace (con el debate sobre «la primera programadora»), Boole, Cantor y Poincaré.
