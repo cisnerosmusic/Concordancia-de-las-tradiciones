@@ -3,7 +3,7 @@
 
 Uso: python3 scripts/moderno/validar.py   (sale con código 1 si hay errores)
 """
-import json, os, re, sys
+import glob, json, os, re, sys
 RAIZ = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
 RE_ID = re.compile(r'^[a-z][a-z0-9-]{1,40}$')
 RE_FECHA = re.compile(r'^(1[5-9]\d\d|20[0-2]\d)(-(0[1-9]|1[0-2])(-(0[1-9]|[12]\d|3[01]))?)?$')
@@ -73,6 +73,9 @@ def validar(D, raiz=RAIZ):
         if not r.get('nombre') or not isinstance(r.get('desde'), int) or not isinstance(r.get('hasta'), int) or r['hasta'] <= r['desde']: e('era no válida: %r' % r)
         elif prev is not None and r['desde'] != prev: e('las eras deben ser contiguas: %s empieza en %s y la anterior termina en %s' % (r['nombre'], r['desde'], prev))
         else: prev = r['hasta']
+    FRN = set()
+    for fp in glob.glob(os.path.join(raiz, 'datos', 'moderno', 'fronteras', '[0-9]*.json')):
+        FRN.update(x[0] for x in json.load(open(fp, encoding='utf-8'))['entidades'])
     for b in D.get('bandos', []):
         bi = b.get('id', '?')
         for k in ('nombre', 'nota', 'lados', 'fuentes'):
@@ -89,6 +92,21 @@ def validar(D, raiz=RAIZ):
                 if m.get('hasta') and not RE_FECHA.match(m['hasta']): e('bando %s: «hasta» no válido en %s' % (bi, m['pais']))
         for k, v in b.items():
             if isinstance(v, str) and (', y ' in v or '\u2014' in v): e('bando %s: «%s» usa «, y» o raya' % (bi, k))
+        lados = {l.get('nombre') for l in b.get('lados', [])}
+        for o in b.get('ocupaciones', []):
+            t = o.get('territorio', '?')
+            for k in ('territorio', 'nombres', 'por', 'desde', 'hasta', 'fuentes', 'nota'):
+                if not o.get(k): e('bando %s: ocupación de %s sin «%s»' % (bi, t, k))
+            for k in ('desde', 'hasta'):
+                if o.get(k) and not RE_FECHA.match(o[k]): e('bando %s: ocupación de %s: «%s» no válido' % (bi, t, k))
+            if o.get('desde') and o.get('hasta') and o['hasta'] < o['desde']: e('bando %s: ocupación de %s termina antes de empezar' % (bi, t))
+            if o.get('lado') is not None and o['lado'] not in lados: e('bando %s: ocupación de %s: el lado %r no existe' % (bi, t, o['lado']))
+            if FRN and not any(n in FRN for n in o.get('nombres', [])): e('bando %s: ocupación de %s: ningún nombre está en el mapa de fronteras' % (bi, t))
+            for f in o.get('fuentes', []):
+                if f not in fu: e('bando %s: ocupación de %s: la fuente %s no existe' % (bi, t, f))
+                usadas.add(f)
+            for k, v in o.items():
+                if isinstance(v, str) and (', y ' in v or '\u2014' in v): e('bando %s: ocupación de %s: «%s» usa «, y» o raya' % (bi, t, k))
     PAI = set()
     pp = os.path.join(raiz, 'datos', 'moderno', 'paises.json')
     if os.path.exists(pp): PAI = {x['id'] for x in json.load(open(pp, encoding='utf-8'))['paises']}

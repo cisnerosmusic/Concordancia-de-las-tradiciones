@@ -1,5 +1,14 @@
 # Registro de cambios
 
+## v0.9.21 · 2026-12-17 · Las ocupaciones de la Segunda Guerra Mundial
+
+- El bando `2gm` de `datos/moderno/mundo.json` lleva un campo nuevo, «ocupaciones»: 26 periodos de ocupación en 21 territorios, cada uno con ocupante, bando, fechas, nota y fuentes. Son Checoslovaquia (Bohemia y Moravia), Albania (Italia y luego Alemania), Polonia (Alemania y la URSS, luego Alemania), Dinamarca, Noruega, Luxemburgo, Países Bajos, Bélgica, Francia, Yugoslavia, Grecia, los tres países bálticos (la URSS en 1940 y Alemania de 1941 a 1944), Italia del centro y del norte, Hungría, Irán (ocupación aliada), Indochina francesa, Malasia británica, las Indias Orientales Neerlandesas y Filipinas.
+- En el mapa, durante la guerra, cada territorio ocupado se raya con el color del bando ocupante (en gris, la ocupación soviética de los bálticos de 1940, anterior a la entrada de la URSS en el bando aliado); la etiqueta dice quién lo ocupa y entre qué años, y la leyenda los enumera con su nota.
+- Dinamarca y Noruega llevan un recorte: el mapa de 1938 dibuja Groenlandia y Svalbard dentro de ellas, y solo se raya la parte europea.
+- 28 fuentes nuevas: la Holocaust Encyclopedia del USHMM (país por país), EHRI, el gobierno de Luxemburgo, la Casa de Ana Frank, los archivos nacionales de Japón (JACAR), la Biblioteca Nacional de Singapur, el Centro de Historia Militar del Ejército de los Estados Unidos, la Oficina del Historiador del Departamento de Estado y un artículo de Chizuru Namba sobre Indochina.
+- Quedan fuera las zonas ocupadas de territorios que el mapa dibuja enteros (la URSS, China, Birmania dentro del Raj británico); la nota del bando lo dice.
+- `scripts/moderno/validar.py` comprueba las ocupaciones (campos, fechas, bando, fuentes y que sus nombres existan en el mapa de fronteras).
+
 ## v0.9.20 · 2026-12-17 · El mapa político, en español
 
 - Las entidades del mapa político (historical-basemaps nombra 867 en sus 14 mapas, de 1783 a 2010) se muestran en español. Nuevo `datos/moderno/fronteras-es.json` (del proyecto, CC BY 4.0): 423 nombres de Estados, colonias, virreinatos, protectorados y regiones, más las potencias que la fuente pone entre paréntesis («Algeria (FR)» → «Argelia (Francia)»). Con ellos cambian 342 de los 867 nombres.

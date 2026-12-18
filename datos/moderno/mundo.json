@@ -2892,6 +2892,306 @@
    "enlace": "https://en.wikipedia.org/wiki/1964_in_Zanzibar",
    "licencia": "CC BY-SA 4.0; se cita y se resume",
    "consulta": "2026-12-17"
+  },
+  {
+   "id": "ushmm-expansion",
+   "autoria": "United States Holocaust Memorial Museum, Holocaust Encyclopedia",
+   "titulo": "German Wartime Expansion",
+   "anio": {
+    "desconocido": "s. f."
+   },
+   "enlace": "https://encyclopedia.ushmm.org/content/en/article/german-wartime-expansion",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "ushmm-francia",
+   "autoria": "United States Holocaust Memorial Museum, Holocaust Encyclopedia",
+   "titulo": "France",
+   "anio": {
+    "desconocido": "s. f."
+   },
+   "enlace": "https://encyclopedia.ushmm.org/content/en/article/france",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "ushmm-belgica",
+   "autoria": "United States Holocaust Memorial Museum, Holocaust Encyclopedia",
+   "titulo": "Belgium",
+   "anio": {
+    "desconocido": "s. f."
+   },
+   "enlace": "https://encyclopedia.ushmm.org/content/en/article/belgium",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "ushmm-dinamarca",
+   "autoria": "United States Holocaust Memorial Museum, Holocaust Encyclopedia",
+   "titulo": "Denmark",
+   "anio": {
+    "desconocido": "s. f."
+   },
+   "enlace": "https://encyclopedia.ushmm.org/content/en/article/denmark",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "ushmm-noruega",
+   "autoria": "United States Holocaust Memorial Museum, Holocaust Encyclopedia",
+   "titulo": "Norway",
+   "anio": {
+    "desconocido": "s. f."
+   },
+   "enlace": "https://encyclopedia.ushmm.org/content/en/article/norway",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "ushmm-grecia",
+   "autoria": "United States Holocaust Memorial Museum, Holocaust Encyclopedia",
+   "titulo": "Greece",
+   "anio": {
+    "desconocido": "s. f."
+   },
+   "enlace": "https://encyclopedia.ushmm.org/content/en/article/greece",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "ushmm-yugoslavia",
+   "autoria": "United States Holocaust Memorial Museum, Holocaust Encyclopedia",
+   "titulo": "Axis Invasion of Yugoslavia",
+   "anio": {
+    "desconocido": "s. f."
+   },
+   "enlace": "https://encyclopedia.ushmm.org/content/en/article/axis-invasion-of-yugoslavia",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "ushmm-italia",
+   "autoria": "United States Holocaust Memorial Museum, Holocaust Encyclopedia",
+   "titulo": "Italy",
+   "anio": {
+    "desconocido": "s. f."
+   },
+   "enlace": "https://encyclopedia.ushmm.org/content/en/article/italy",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "ushmm-hungria",
+   "autoria": "United States Holocaust Memorial Museum, Holocaust Encyclopedia",
+   "titulo": "The Holocaust in Hungary",
+   "anio": {
+    "desconocido": "s. f."
+   },
+   "enlace": "https://encyclopedia.ushmm.org/content/en/article/hungary-after-the-german-occupation",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "ushmm-lituania",
+   "autoria": "United States Holocaust Memorial Museum, Holocaust Encyclopedia",
+   "titulo": "Lithuania",
+   "anio": {
+    "desconocido": "s. f."
+   },
+   "enlace": "https://encyclopedia.ushmm.org/content/en/article/lithuania",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "ushmm-letonia",
+   "autoria": "United States Holocaust Memorial Museum, Holocaust Encyclopedia",
+   "titulo": "Latvia",
+   "anio": {
+    "desconocido": "s. f."
+   },
+   "enlace": "https://encyclopedia.ushmm.org/content/en/article/latvia",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "ushmm-estonia",
+   "autoria": "United States Holocaust Memorial Museum, Holocaust Encyclopedia",
+   "titulo": "Estonia",
+   "anio": {
+    "desconocido": "s. f."
+   },
+   "enlace": "https://encyclopedia.ushmm.org/content/en/article/estonia",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "ushmm-checoslovaquia",
+   "autoria": "United States Holocaust Memorial Museum, Holocaust Encyclopedia",
+   "titulo": "Czechoslovakia",
+   "anio": {
+    "desconocido": "s. f."
+   },
+   "enlace": "https://encyclopedia.ushmm.org/content/en/article/czechoslovakia",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "ushmm-polonia-1945",
+   "autoria": "United States Holocaust Memorial Museum, Holocaust Encyclopedia",
+   "titulo": "Poland in 1945",
+   "anio": {
+    "desconocido": "s. f."
+   },
+   "enlace": "https://encyclopedia.ushmm.org/content/en/article/poland-in-1945",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "ushmm-luxemburgo",
+   "autoria": "United States Holocaust Memorial Museum, Holocaust Encyclopedia",
+   "titulo": "Luxembourg",
+   "anio": {
+    "desconocido": "s. f."
+   },
+   "enlace": "https://encyclopedia.ushmm.org/content/en/article/luxembourg",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "lu-sgm",
+   "autoria": "Gobierno de Luxemburgo, luxembourg.public.lu",
+   "titulo": "The Second World War",
+   "anio": {
+    "desconocido": "s. f."
+   },
+   "enlace": "https://luxembourg.public.lu/en/society-and-culture/history/second-world-war.html",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "ehri-grecia",
+   "autoria": "EHRI (European Holocaust Research Infrastructure)",
+   "titulo": "Greece",
+   "anio": {
+    "desconocido": "s. f."
+   },
+   "enlace": "https://portal.ehri-project.eu/countries/gr",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "ehri-serbia",
+   "autoria": "EHRI (European Holocaust Research Infrastructure)",
+   "titulo": "Serbia",
+   "anio": {
+    "desconocido": "s. f."
+   },
+   "enlace": "https://portal.ehri-project.eu/countries/rs",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "ehri-croacia",
+   "autoria": "EHRI (European Holocaust Research Infrastructure)",
+   "titulo": "Croatia",
+   "anio": {
+    "desconocido": "s. f."
+   },
+   "enlace": "https://portal.ehri-project.eu/countries/hr",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "ehri-albania",
+   "autoria": "EHRI (European Holocaust Research Infrastructure)",
+   "titulo": "Albania",
+   "anio": {
+    "desconocido": "s. f."
+   },
+   "enlace": "https://portal.ehri-project.eu/countries/al",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "af-paises-bajos-1945",
+   "autoria": "Anne Frank House",
+   "titulo": "Germany surrenders: the Netherlands is liberated",
+   "anio": {
+    "desconocido": "s. f."
+   },
+   "enlace": "https://annefrank.org/en/timeline/132/germany-surrenders-the-netherlands-is-liberated",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "af-indias-1942",
+   "autoria": "Anne Frank House",
+   "titulo": "Japan occupies the Dutch East Indies",
+   "anio": {
+    "desconocido": "s. f."
+   },
+   "enlace": "https://www.annefrank.org/en/timeline/104/japan-occupies-the-dutch-east-indies/",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "ebsco-luneburgo",
+   "autoria": "EBSCO Research Starters",
+   "titulo": "Last Major German Contingents Surrender",
+   "anio": 2022,
+   "enlace": "https://www.ebsco.com/research-starters/history/last-major-german-contingents-surrender",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "namba-indochina",
+   "autoria": "Namba, Chizuru",
+   "titulo": "The French Colonization and Japanese Occupation of Indochina during the Second World War: Encounters of the French, Japanese, and Vietnamese (Cross-Currents: East Asian History and Culture Review, 8 [2], 518-547)",
+   "anio": 2019,
+   "enlace": "https://muse.jhu.edu/article/743571",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "jacar-indochina",
+   "autoria": "Japan Center for Asian Historical Records (Archivos Nacionales de Japón)",
+   "titulo": "Timeline: A Window into the Early Showa Period (28 de julio de 1941)",
+   "anio": {
+    "desconocido": "s. f."
+   },
+   "enlace": "https://www.jacar.go.jp/english/shuhou-english/timeline/nenpyo19410728.html",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "cmh-guerra-japon",
+   "autoria": "U.S. Army Center of Military History (Hunter, Kenneth E.; Tackley, Margaret E.)",
+   "titulo": "The War Against Japan (Pictorial Record), 2.ª ed.",
+   "anio": 2006,
+   "enlace": "https://www.govinfo.gov/content/pkg/GOVPUB-D114-PURL-gpo85254/pdf/GOVPUB-D114-PURL-gpo85254.pdf",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "nlb-ocupacion",
+   "autoria": "National Library Board (Singapur)",
+   "titulo": "Theme: Japanese Occupation",
+   "anio": {
+    "desconocido": "s. f."
+   },
+   "enlace": "https://www.nlb.gov.sg/main/site/learnx/learnx-singapore/adults/japanese-occupation",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "frus-iran-1945",
+   "autoria": "U.S. Department of State, Office of the Historian (Foreign Relations of the United States)",
+   "titulo": "FRUS, Conference of Berlin (Potsdam), 1945, vol. I, documento 628 (retirada de las fuerzas aliadas de Irán)",
+   "anio": 1960,
+   "enlace": "https://history.state.gov/historicaldocuments/frus1945Berlinv01/d628",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
   }
  ],
  "elementos": [
@@ -6439,7 +6739,7 @@
     "ushmm-guerra-1939",
     "nasm-ww2"
    ],
-   "nota": "Solo los principales miembros de cada bando; veintiún Estados más declararon la guerra a Alemania y firmaron la Declaración de las Naciones Unidas antes de marzo de 1945. El mapa político de 1938, que se usa hasta 1944, no muestra las ocupaciones ni los cambios de frontera de la guerra. China no aparece coloreada porque el mapa de 1938 no la dibuja como un solo Estado.",
+   "nota": "Solo los principales miembros de cada bando; veintiún Estados más declararon la guerra a Alemania y firmaron la Declaración de las Naciones Unidas antes de marzo de 1945. El mapa político de 1938, que se usa hasta 1944, no muestra los cambios de frontera de la guerra; las ocupaciones se marcan aparte, rayadas con el color del bando ocupante (en gris, la ocupación soviética de los países bálticos de 1940, anterior a la entrada de la URSS en el bando aliado). Solo se marcan territorios que el mapa dibuja enteros: quedan fuera las zonas ocupadas de la URSS, de China y de Birmania (incluida en el Raj británico), entre otras. China no aparece coloreada porque el mapa de 1938 no la dibuja como un solo Estado.",
    "lados": [
     {
      "nombre": "Aliados",
@@ -6591,6 +6891,404 @@
        "nota": "Cambia de bando en septiembre de 1944."
       }
      ]
+    }
+   ],
+   "ocupaciones": [
+    {
+     "territorio": "Checoslovaquia (Bohemia y Moravia)",
+     "nombres": [
+      "Czechoslovakia"
+     ],
+     "por": "Alemania",
+     "lado": "Eje",
+     "desde": "1939-03-15",
+     "hasta": "1945-05",
+     "fuentes": [
+      "ushmm-checoslovaquia",
+      "ushmm-expansion"
+     ],
+     "nota": "Alemania ocupa las tierras checas (el Protectorado de Bohemia y Moravia) el 15 de marzo de 1939, antes de la guerra. El mapa de 1938 dibuja Checoslovaquia entera: Eslovaquia fue un Estado aliado de Alemania y Hungría se anexionó la Rutenia subcarpática. La ocupación termina con la rendición alemana de mayo de 1945."
+    },
+    {
+     "territorio": "Albania",
+     "nombres": [
+      "Albania"
+     ],
+     "por": "Italia",
+     "lado": "Eje",
+     "desde": "1939-04-07",
+     "hasta": "1943-09",
+     "fuentes": [
+      "ehri-albania"
+     ],
+     "nota": "Italia invade Albania el 7 de abril de 1939, antes de la guerra."
+    },
+    {
+     "territorio": "Albania",
+     "nombres": [
+      "Albania"
+     ],
+     "por": "Alemania",
+     "lado": "Eje",
+     "desde": "1943-09",
+     "hasta": "1944-11-29",
+     "fuentes": [
+      "ehri-albania"
+     ],
+     "nota": "Tras la capitulación italiana de septiembre de 1943, la ocupa Alemania, que se retira el 29 de noviembre de 1944."
+    },
+    {
+     "territorio": "Polonia",
+     "nombres": [
+      "Poland"
+     ],
+     "por": "Alemania y la URSS",
+     "lado": "Eje",
+     "desde": "1939-09-29",
+     "hasta": "1941-06-22",
+     "fuentes": [
+      "ushmm-polonia",
+      "ushmm-expansion"
+     ],
+     "nota": "Alemania invade Polonia el 1 de septiembre de 1939 y la URSS el 17; el 29 se reparten el país. La URSS ocupa y anexiona el este conforme al pacto germano-soviético. El rayado usa el color del Eje: la URSS no entra en el bando aliado hasta junio de 1941."
+    },
+    {
+     "territorio": "Polonia",
+     "nombres": [
+      "Poland"
+     ],
+     "por": "Alemania",
+     "lado": "Eje",
+     "desde": "1941-06-22",
+     "hasta": "1945-01",
+     "fuentes": [
+      "ushmm-polonia-1945"
+     ],
+     "nota": "Desde la invasión alemana de la URSS, toda Polonia queda bajo ocupación alemana. A finales de enero de 1945 las fuerzas soviéticas ya habían liberado casi toda Polonia en sus fronteras de antes de la guerra."
+    },
+    {
+     "territorio": "Dinamarca",
+     "nombres": [
+      "Denmark"
+     ],
+     "por": "Alemania",
+     "lado": "Eje",
+     "desde": "1940-04-09",
+     "hasta": "1945-05-05",
+     "fuentes": [
+      "ushmm-dinamarca",
+      "ebsco-luneburgo"
+     ],
+     "nota": "Las fuerzas alemanas en Dinamarca se rinden con las del noroeste de Alemania y los Países Bajos; el cese de hostilidades rige desde el 5 de mayo de 1945. El mapa de 1938 dibuja Groenlandia dentro de Dinamarca: solo se raya la parte europea.",
+     "recorte": {
+      "x": [
+       1000,
+       1100
+      ]
+     }
+    },
+    {
+     "territorio": "Noruega",
+     "nombres": [
+      "Norway"
+     ],
+     "por": "Alemania",
+     "lado": "Eje",
+     "desde": "1940-04-09",
+     "hasta": "1945-05-08",
+     "fuentes": [
+      "ushmm-noruega"
+     ],
+     "nota": "Noruega capitula el 10 de junio de 1940; las fuerzas alemanas en Noruega se rinden el 8 de mayo de 1945. El mapa de 1938 dibuja Svalbard dentro de Noruega: solo se raya el territorio continental.",
+     "recorte": {
+      "y": [
+       40,
+       200
+      ]
+     }
+    },
+    {
+     "territorio": "Luxemburgo",
+     "nombres": [
+      "Luxembourg"
+     ],
+     "por": "Alemania",
+     "lado": "Eje",
+     "desde": "1940-05-10",
+     "hasta": "1944-09-10",
+     "fuentes": [
+      "ushmm-expansion",
+      "ushmm-luxemburgo",
+      "lu-sgm"
+     ],
+     "nota": "Alemania lo anexiona formalmente en agosto de 1942. Tropas estadounidenses lo liberan en septiembre de 1944 (la capital, el 10)."
+    },
+    {
+     "territorio": "Países Bajos",
+     "nombres": [
+      "Netherlands"
+     ],
+     "por": "Alemania",
+     "lado": "Eje",
+     "desde": "1940-05-15",
+     "hasta": "1945-05-05",
+     "fuentes": [
+      "ushmm-expansion",
+      "af-paises-bajos-1945"
+     ],
+     "nota": "El ejército neerlandés se rinde el 15 de mayo de 1940. La liberación llega con la rendición alemana del 5 de mayo de 1945."
+    },
+    {
+     "territorio": "Bélgica",
+     "nombres": [
+      "Belgium"
+     ],
+     "por": "Alemania",
+     "lado": "Eje",
+     "desde": "1940-05-28",
+     "hasta": "1944-09",
+     "fuentes": [
+      "ushmm-expansion",
+      "ushmm-belgica"
+     ],
+     "nota": "El ejército belga capitula el 28 de mayo de 1940; los Aliados liberan Bélgica en septiembre de 1944."
+    },
+    {
+     "territorio": "Francia",
+     "nombres": [
+      "France"
+     ],
+     "por": "Alemania",
+     "lado": "Eje",
+     "desde": "1940-06-22",
+     "hasta": "1944-08-25",
+     "fuentes": [
+      "ushmm-francia",
+      "ushmm-expansion"
+     ],
+     "nota": "Con el armisticio del 22 de junio de 1940, Alemania ocupa el norte y la costa atlántica; el sur queda bajo el régimen de Vichy hasta noviembre de 1942, cuando las tropas alemanas lo ocupan también. Las fuerzas alemanas de París se rinden el 25 de agosto de 1944."
+    },
+    {
+     "territorio": "Yugoslavia",
+     "nombres": [
+      "Yugoslavia"
+     ],
+     "por": "Alemania, Italia, Hungría y Bulgaria",
+     "lado": "Eje",
+     "desde": "1941-04-17",
+     "hasta": "1945-05",
+     "fuentes": [
+      "ushmm-yugoslavia",
+      "ehri-croacia",
+      "ehri-serbia"
+     ],
+     "nota": "Yugoslavia capitula el 17 de abril de 1941 y las potencias del Eje se la reparten; en Croacia se proclama el Estado Independiente de Croacia (ustacha). El Ejército Rojo y los partisanos expulsan a los alemanes de Belgrado en octubre de 1944; el Estado croata dura hasta mayo de 1945."
+    },
+    {
+     "territorio": "Grecia",
+     "nombres": [
+      "Greece"
+     ],
+     "por": "Alemania, Italia y Bulgaria",
+     "lado": "Eje",
+     "desde": "1941-04",
+     "hasta": "1944-10",
+     "fuentes": [
+      "ushmm-grecia",
+      "ehri-grecia"
+     ],
+     "nota": "Italia ataca Grecia en octubre de 1940; Alemania la invade en abril de 1941 y el país se divide en tres zonas de ocupación (alemana, italiana y búlgara). Queda ocupada hasta octubre de 1944."
+    },
+    {
+     "territorio": "Lituania",
+     "nombres": [
+      "Lithuania"
+     ],
+     "por": "URSS",
+     "lado": null,
+     "desde": "1940-06",
+     "hasta": "1941-06",
+     "fuentes": [
+      "ushmm-lituania"
+     ],
+     "nota": "La URSS ocupa Lituania en junio de 1940 y la anexiona en agosto."
+    },
+    {
+     "territorio": "Lituania",
+     "nombres": [
+      "Lithuania"
+     ],
+     "por": "Alemania",
+     "lado": "Eje",
+     "desde": "1941-06",
+     "hasta": "1944",
+     "fuentes": [
+      "ushmm-lituania"
+     ],
+     "nota": "Alemania la ocupa en junio y julio de 1941; las tropas soviéticas la vuelven a ocupar en el verano y el otoño de 1944."
+    },
+    {
+     "territorio": "Letonia",
+     "nombres": [
+      "Latvia"
+     ],
+     "por": "URSS",
+     "lado": null,
+     "desde": "1940-06",
+     "hasta": "1941-06",
+     "fuentes": [
+      "ushmm-letonia"
+     ],
+     "nota": "La URSS ocupa Letonia en junio de 1940 y la anexiona en agosto."
+    },
+    {
+     "territorio": "Letonia",
+     "nombres": [
+      "Latvia"
+     ],
+     "por": "Alemania",
+     "lado": "Eje",
+     "desde": "1941-06",
+     "hasta": "1944",
+     "fuentes": [
+      "ushmm-letonia"
+     ],
+     "nota": "Alemania la ocupa en junio y julio de 1941; en 1944 el ejército soviético vuelve a entrar y Letonia pasa de nuevo a ser república soviética."
+    },
+    {
+     "territorio": "Estonia",
+     "nombres": [
+      "Estonia"
+     ],
+     "por": "URSS",
+     "lado": null,
+     "desde": "1940-06",
+     "hasta": "1941",
+     "fuentes": [
+      "ushmm-estonia"
+     ],
+     "nota": "La URSS ocupa Estonia en junio de 1940 y la anexiona en agosto."
+    },
+    {
+     "territorio": "Estonia",
+     "nombres": [
+      "Estonia"
+     ],
+     "por": "Alemania",
+     "lado": "Eje",
+     "desde": "1941",
+     "hasta": "1944-09",
+     "fuentes": [
+      "ushmm-estonia"
+     ],
+     "nota": "Alemania la ocupa poco a poco en el verano de 1941; en septiembre de 1944 la URSS vuelve a anexionarla."
+    },
+    {
+     "territorio": "Italia (centro y norte)",
+     "nombres": [
+      "Italy",
+      "Kingdom of Italy"
+     ],
+     "por": "Alemania",
+     "lado": "Eje",
+     "desde": "1943-09-08",
+     "hasta": "1945-05-02",
+     "fuentes": [
+      "ushmm-italia",
+      "ushmm-expansion"
+     ],
+     "nota": "Tras la rendición italiana a los Aliados (8 de septiembre de 1943), Alemania ocupa el norte y el centro; el sur queda en manos aliadas. Las fuerzas alemanas en Italia se rinden el 2 de mayo de 1945."
+    },
+    {
+     "territorio": "Hungría",
+     "nombres": [
+      "Hungary"
+     ],
+     "por": "Alemania",
+     "lado": "Eje",
+     "desde": "1944-03-19",
+     "hasta": "1945-04",
+     "fuentes": [
+      "ushmm-hungria",
+      "ushmm-expansion"
+     ],
+     "nota": "Aliada del Eje, Hungría es ocupada por Alemania el 19 de marzo de 1944 para impedir que abandone la alianza. En abril de 1945 los soviéticos dominan todo el país."
+    },
+    {
+     "territorio": "Irán",
+     "nombres": [
+      "Iran"
+     ],
+     "por": "Reino Unido y la URSS",
+     "lado": "Aliados",
+     "desde": "1941-08-25",
+     "hasta": "1945-09-02",
+     "fuentes": [
+      "frus-iran-1945"
+     ],
+     "nota": "El Reino Unido y la URSS invaden Irán, país neutral, el 25 de agosto de 1941; el tratado anglo-soviético-iraní del 29 de enero de 1942 legaliza su presencia y fija la retirada para después de la guerra. El mapa marca la ocupación hasta el final de la guerra; la retirada fue posterior."
+    },
+    {
+     "territorio": "Indochina francesa",
+     "nombres": [
+      "French Indo-China",
+      "French Indochina"
+     ],
+     "por": "Japón",
+     "lado": "Eje",
+     "desde": "1940-09",
+     "hasta": "1945-09-02",
+     "fuentes": [
+      "namba-indochina",
+      "jacar-indochina",
+      "nps-pacifico"
+     ],
+     "nota": "Japón estaciona tropas en el norte de Indochina en septiembre de 1940 y entra en el sur en julio de 1941 (el 28, según los archivos japoneses); la administración francesa de Vichy sigue en funciones junto a la ocupación japonesa."
+    },
+    {
+     "territorio": "Malasia británica (Malaya y Singapur)",
+     "nombres": [
+      "Malaysia",
+      "Malaya"
+     ],
+     "por": "Japón",
+     "lado": "Eje",
+     "desde": "1942-02-15",
+     "hasta": "1945-09-12",
+     "fuentes": [
+      "nlb-ocupacion"
+     ],
+     "nota": "Singapur cae el 15 de febrero de 1942 tras la conquista japonesa de Malaya; la ocupación termina con la rendición japonesa en Singapur el 12 de septiembre de 1945."
+    },
+    {
+     "territorio": "Indias Orientales Neerlandesas",
+     "nombres": [
+      "Dutch East Indies"
+     ],
+     "por": "Japón",
+     "lado": "Eje",
+     "desde": "1942-03-08",
+     "hasta": "1945-09-02",
+     "fuentes": [
+      "af-indias-1942",
+      "nps-pacifico"
+     ],
+     "nota": "El mando neerlandés firma la rendición ante Japón el 8 de marzo de 1942. El mapa marca la ocupación hasta la rendición formal de Japón (2 de septiembre de 1945)."
+    },
+    {
+     "territorio": "Filipinas",
+     "nombres": [
+      "Philippines"
+     ],
+     "por": "Japón",
+     "lado": "Eje",
+     "desde": "1942-05",
+     "hasta": "1945-09-02",
+     "fuentes": [
+      "cmh-guerra-japon",
+      "nps-pacifico"
+     ],
+     "nota": "Japón controla el archipiélago en mayo de 1942, salvo pequeños grupos de guerrilleros; la guerrilla resiste hasta el regreso de las fuerzas estadounidenses. El mapa marca la ocupación hasta la rendición formal de Japón."
     }
    ]
   },
