@@ -1,0 +1,73 @@
+#!/usr/bin/env python3
+"""Valida datos/matematicas.json: la historia de las matemáticas, tema transversal del atlas.
+
+Comprueba identificadores, zonas, fechas, certeza, fuentes (existentes y todas usadas), vínculos entre hitos,
+enlaces al mapa «El mundo en el tiempo» y las reglas de estilo del proyecto (sin raya larga, sin «, y»).
+Uso: python3 scripts/matematicas/validar.py   (sale con código 1 si hay errores)
+"""
+import json, os, re, sys
+RAIZ = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+RE_ID = re.compile(r'^[a-z0-9][a-z0-9-]*$')
+CERTEZA = {'h', 'd', 't', 'i'}
+TIPOS = {'transmision', 'paralelo', 'debate'}
+
+def validar(D, raiz=RAIZ):
+    err = []; e = err.append
+    M = json.load(open(os.path.join(raiz, 'datos', 'mapa.json'), encoding='utf-8'))
+    mapa = {x[0] for x in M['Z'] + M['E'] + M['R']}
+    zonas = {z['id'] for z in D.get('zonas', [])}
+    for z in D.get('zonas', []):
+        for k in ('id', 'n', 'color'):
+            if not z.get(k): e('zona sin «%s»: %r' % (k, z))
+    fu = {}
+    for f in D.get('fuentes', []):
+        if f.get('id') in fu: e('fuente repetida: %s' % f.get('id'))
+        for k in ('id', 'autoria', 'titulo', 'anio', 'licencia'):
+            if f.get(k) in (None, ''): e('fuente %s: falta «%s»' % (f.get('id'), k))
+        fu[f.get('id')] = f
+    usadas, hid = set(), set()
+    def estilo(i, x):
+        for k, v in x.items():
+            if isinstance(v, str) and '\u2014' in v: e('%s: «%s» contiene una raya (—)' % (i, k))
+            if isinstance(v, str) and re.search(r', y\b', v): e('%s: «%s» usa «, y» (regla de estilo del proyecto)' % (i, k))
+    for x in D.get('hitos', []):
+        i = x.get('id', '?')
+        if not RE_ID.match(i): e('hito con id no válido: %r' % i)
+        if i in hid: e('hito repetido: %s' % i)
+        hid.add(i)
+        for k in ('t', 'z', 'a', 'c', 'tx', 'fu'):
+            if x.get(k) in (None, '', []): e('%s: falta «%s»' % (i, k))
+        if x.get('z') not in zonas: e('%s: zona desconocida %r' % (i, x.get('z')))
+        if x.get('c') not in CERTEZA: e('%s: certeza no válida %r' % (i, x.get('c')))
+        if not isinstance(x.get('a'), int) or ('b' in x and (not isinstance(x['b'], int) or x['b'] < x['a'])): e('%s: fechas no válidas' % i)
+        if isinstance(x.get('a'), int) and x['a'] > 2026: e('%s: fecha futura' % i)
+        for f in x.get('fu', []):
+            if f not in fu: e('%s: la fuente %s no existe' % (i, f))
+            usadas.add(f)
+        for m in x.get('mapa', []):
+            if m not in mapa: e('%s: %r no está en el mapa «El mundo en el tiempo»' % (i, m))
+        estilo(i, x)
+    vid = set()
+    for v in D.get('vinculos', []):
+        i = v.get('id', '?')
+        if i in vid: e('vínculo repetido: %s' % i)
+        vid.add(i)
+        if v.get('tipo') not in TIPOS: e('vínculo %s: tipo no válido %r' % (i, v.get('tipo')))
+        if len(v.get('h', [])) < 2: e('vínculo %s: necesita al menos dos hitos' % i)
+        for h in v.get('h', []):
+            if h not in hid: e('vínculo %s: el hito %s no existe' % (i, h))
+        for f in v.get('fu', []):
+            if f not in fu: e('vínculo %s: la fuente %s no existe' % (i, f))
+            usadas.add(f)
+        if not v.get('fu'): e('vínculo %s: sin fuentes' % i)
+        estilo(i, v)
+    for f in fu:
+        if f not in usadas: e('la fuente %s no se usa' % f)
+    return err
+
+if __name__ == '__main__':
+    D = json.load(open(os.path.join(RAIZ, 'datos', 'matematicas.json'), encoding='utf-8'))
+    err = validar(D)
+    for m in err: print('ERROR', m)
+    if err: sys.exit(1)
+    print('Matemáticas: datos válidos (%d zonas, %d hitos, %d vínculos, %d fuentes)' % (len(D['zonas']), len(D['hitos']), len(D['vinculos']), len(D['fuentes'])))

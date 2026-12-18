@@ -122,6 +122,7 @@ ARCHIVOS={
  'datos/moderno/coldat.json':('dp','Díadas país-potencia del Colonial Dates Dataset (COLDAT) de Bastian Becker, versión 3 (Harvard Dataverse, doi:10.7910/DVN/T9SDEW), CC0 1.0. Generado por scripts/moderno/coldat.py.'),
  'datos/moderno/fronteras-es.json':('proyecto','Nombres en español, traducidos por el proyecto (CC BY 4.0), de las entidades del mapa político de historical-basemaps.'),
  'datos/moderno/patrimonio.json':('cc-by-sa','Lista del Patrimonio Mundial de la UNESCO (conjunto de datos abiertos «World Heritage List», whc001), CC BY-SA 4.0: número, nombres oficiales en español e inglés, países, categoría, año de inscripción y peligro; cuatro erratas tipográficas corregidas y marcadas. Generado por scripts/moderno/patrimonio.py.'),
+ 'datos/matematicas.json':('proyecto','Tema transversal «Historia de las matemáticas»: zonas, hitos con fecha, certeza y fuentes, y vínculos entre ellos (transmisiones, paralelos y debates).'),
  'datos/moderno/mundo.json':('proyecto','Capítulo «El mundo moderno» (serie 0.9): capas, hechos con fecha, lugar, certeza y fuentes, de la Revolución industrial a hoy.'),
  'datos/lenguas/vocabulario.json':('proyecto','Vocabularios controlados de los datos de lenguas.'),
  'datos/mapa-capas.json':('mixto','Capa de religiones del mapa: áreas aproximadas del proyecto (CC BY 4.0) recortadas con la costa de Natural Earth (dominio público).'),

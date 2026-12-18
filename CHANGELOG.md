@@ -1,5 +1,13 @@
 # Registro de cambios
 
+## v0.9.30 · 2026-12-17 · Historia de las matemáticas, la Antigüedad
+
+- Tema transversal nuevo, «Historia de las matemáticas», en una sección propia después de «El mundo moderno» (también en la navegación de la portada y de las páginas de consulta).
+- Gráfico interactivo: el tiempo de izquierda a derecha, una franja por zona del mundo; cada hito con su fecha, su grado de certeza y sus fuentes; filtro por épocas; ficha al tocar un hito; enlaces al mapa «El mundo en el tiempo».
+- 21 hitos de la Antigüedad, del hueso de Ishango a Āryabhaṭa.
+- Vínculos entre tradiciones, con su tipo (transmisión documentada, paralelo sin contacto probado, debate): el teorema de los triángulos rectángulos en cuatro tradiciones, π de cultura en cultura y tres caminos hacia el cero. Al elegir uno, el gráfico une sus hitos.
+- Datos en datos/matematicas.json, con validador (scripts/matematicas/validar.py) que también corre en la comprobación de integridad; licencia en LICENCIAS.md; página de consulta matematicas/; entrada en llms.txt.
+
 ## v0.9.29 · 2026-12-17 · Raíces medievales: los dos mapas enlazados
 
 - Capa nueva en el mapa del mundo moderno, «Raíces medievales», con 10 hechos: el Althing vuelve a reunirse (1845), el hangul como escritura oficial (1894), Ghana (1957), Malí (1960) y Zimbabue (1980) toman nombres de reinos medievales, la Hōkūleʻa navega de Hawái a Tahití (1976), el Camino de Santiago es el primer itinerario cultural europeo (1987), el Congreso de los Estados Unidos y la Liga haudenosaunee (1988, con nota sobre el debate), el Jikji entra en la Memoria del Mundo (2001) y España ofrece la nacionalidad a los sefardíes (2015).

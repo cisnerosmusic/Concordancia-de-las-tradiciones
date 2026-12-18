@@ -177,7 +177,7 @@ def pagina(ruta, titulo, desc, cuerpo, ld=None, crumbs=(), prio='0.6', tipo='art
 <body>
 <a class="salta" href="#contenido">Saltar al contenido</a>
 <header class="cab"><div class="in"><a class="marca" href="{rel}">{SITIO}</a>
-<nav aria-label="Secciones"><a href="{rel}caminos/">Caminos</a><a href="{rel}fichas/">Fichas</a><a href="{rel}pensamiento/">Historia del pensamiento</a><a href="{rel}fuentes/">Fuentes</a><a href="{rel}textos/">Textos</a><a href="{rel}palabras/">Palabras</a><a href="{rel}lenguas/">Lenguas</a><a href="{rel}moderno/">Mundo moderno</a><a href="{rel}acerca/">Acerca</a><a href="{rel}buscar/">Buscar</a></nav></div></header>
+<nav aria-label="Secciones"><a href="{rel}caminos/">Caminos</a><a href="{rel}fichas/">Fichas</a><a href="{rel}pensamiento/">Historia del pensamiento</a><a href="{rel}fuentes/">Fuentes</a><a href="{rel}textos/">Textos</a><a href="{rel}palabras/">Palabras</a><a href="{rel}lenguas/">Lenguas</a><a href="{rel}moderno/">Mundo moderno</a><a href="{rel}matematicas/">Matemáticas</a><a href="{rel}acerca/">Acerca</a><a href="{rel}buscar/">Buscar</a></nav></div></header>
 <main id="contenido" class="in">
 <nav class="migas" aria-label="Ruta">{nav}</nav>
 {cuerpo}
@@ -748,7 +748,7 @@ pagina('lenguas/escrituras/', 'Las escrituras del mundo: derivación, fechas y l
        [('El mundo en lenguajes', 'lenguas/'), ('Escrituras', 'lenguas/escrituras/')], '0.6', abrir=('#lenguas', 'Ver las escrituras en el mapa del capítulo'))
 
 # ---- El mundo moderno: la página del capítulo ----
-PROXIMAS = ['Más adelante: los dos temas transversales anunciados en el cierre del capítulo, la historia de las matemáticas y el dinero.']
+PROXIMAS = ['Más adelante: el resto de la historia de las matemáticas (la Antigüedad ya está en su sección) y el dinero, los dos temas transversales anunciados en el cierre del capítulo.']
 _secs = ''; _usadas = set()
 for c in MODD['capas']:
     xs = sorted([x for x in MODD['elementos'] if x['capa'] == c['id']], key=lambda x: (x['desde'], x['id']))
@@ -808,6 +808,38 @@ pagina('moderno/paises/', 'Los países del mundo moderno', _pdesc,
        ('<article><p class="kick">El mundo moderno · tabla de países</p><h1>Los países</h1><p class="resp">%s</p><p>Los datos vienen del World Factbook de la CIA (dominio público), en su copia abierta <a href="https://github.com/factbook/factbook.json">factbook.json</a>; la capital, los idiomas, las religiones y los rasgos culturales (símbolos, colores e himno) van traducidos por el proyecto; la síntesis histórica y la descripción de la bandera también, por regiones, de la 0.9.12 a la 0.9.17; los sitios del Patrimonio Mundial vienen de la lista de la UNESCO (<a href="https://data.unesco.org/explore/dataset/whc001/">datos abiertos</a>, CC BY-SA 4.0, al ' + E(fecha_es(PATD['fuente']['datos_al'])) + '), con sus nombres oficiales en español, ordenados por año de inscripción; ' + str(sum(1 for z in PATD['sitios'] if not z['es'])) + ' que la UNESCO solo nombra en inglés quedan en inglés, y ' + str(sum(1 for z in PATD['sitios'] if z.get('corregido'))) + ' erratas tipográficas de sus nombres están corregidas y marcadas en los datos. Las erratas del Factbook y los hechos que no recoge se señalan en notas del proyecto, reunidas en <a href="avisos/">erratas y hechos que la fuente no recoge</a>. La síntesis histórica es la del Factbook, publicación del gobierno de los Estados Unidos: sus juicios y su selección de hechos son los de la fuente, no del proyecto. En el <a href="../../#moderno">mapa interactivo</a> la tabla se filtra por año y se conecta con el mapa.</p><p>%s</p>%s</article>') % (
            E(_pdesc), ' · '.join('<a href="#%s">%s</a>' % (p['id'], E(p['nombre'])) for p in PAD['paises']), _pl),
        [articulo('Los países del mundo moderno', _pdesc, 'moderno/paises/')], [('El mundo moderno', 'moderno/'), ('Los países', 'moderno/paises/')], '0.5', abrir=('#moderno', 'Abrir el mapa interactivo'))
+
+# ---- Historia de las matemáticas: tema transversal (datos/matematicas.json) ----
+MAT = jl('datos/matematicas.json'); MATZ = {z['id']: z for z in MAT['zonas']}; MATH = {h['id']: h for h in MAT['hitos']}; MATF = {f['id']: f for f in MAT['fuentes']}
+TIPO_V = {'transmision': 'Transmisión documentada', 'paralelo': 'Paralelo sin contacto probado', 'debate': 'Se discute'}
+def mat_fecha(h): return yr(h['a']) if h.get('b') in (None, h['a']) else '%s–%s' % (yr(h['a']), yr(h['b']))
+def mat_fu(fid):
+    f = MATF[fid]; an = f['anio'] if isinstance(f['anio'], int) else 's. f.'
+    return '%s, «%s», %s. <a href="%s">Enlace</a>' % (E(f['autoria']), E(f['titulo']), an, E(f['enlace']))
+_secs = ''
+for z in MAT['zonas']:
+    hs = sorted([h for h in MAT['hitos'] if h['z'] == z['id']], key=lambda h: h['a'])
+    if not hs: continue
+    li = ''
+    for h in hs:
+        vs = [v for v in MAT['vinculos'] if h['id'] in v['h']]
+        mp = [m for m in h.get('mapa', []) if m in MGA]
+        li += ('<li id="%s"><b>%s</b> <small>· %s · %s</small><br>%s%s%s <small>Fuentes: %s.</small> <a href="../#matematicas?h=%s">Ver en el gráfico</a>.</li>' % (
+            h['id'], E(h['t']), E(mat_fecha(h)), CERT_M[h['c']], E(h['tx']),
+            (' Vínculos: %s.' % ', '.join('<a href="#v-%s">%s</a>' % (v['id'], E(v['t'])) for v in vs)) if vs else '',
+            (' En «El mundo en el tiempo»: %s.' % ', '.join('<a href="../#mundo?a=%d&amp;s=%s">%s</a>' % (MGA[m][1], m, E(MGA[m][0])) for m in mp)) if mp else '',
+            ', '.join(E(MATF[f]['titulo']) for f in h['fu']), h['id']))
+    _secs += '<section><h2>%s</h2><ul class="lista">%s</ul></section>' % (E(z['n']), li)
+_vs = ''.join('<li id="v-%s"><b>%s</b> <small>· %s</small><br>%s Hitos: %s.</li>' % (v['id'], E(v['t']), TIPO_V[v['tipo']], E(v['tx']), ', '.join('<a href="#%s">%s</a>' % (i, E(MATH[i]['t'])) for i in v['h'])) for v in MAT['vinculos'])
+_mdesc = 'Historia de las matemáticas, tema transversal del atlas: %d hitos de %d zonas del mundo, de las cuentas de Uruk a las redes neuronales, con fecha, grado de certeza y fuentes, y %d vínculos entre tradiciones (transmisiones, paralelos y debates).' % (len(MAT['hitos']), len({h['z'] for h in MAT['hitos']}), len(MAT['vinculos']))
+pagina('matematicas/', 'Historia de las matemáticas', recorta(_mdesc),
+       ('<article><p class="kick">Tema transversal</p><h1>Historia de las matemáticas</h1><p class="resp">%s</p><p>Cómo contó, midió y demostró cada cultura, qué tomó de las demás y dónde los parecidos son solo parecidos. Un parecido no es una influencia: cuando las fuentes no documentan un contacto, el vínculo se presenta como paralelo; cuando lo discuten, se dice. Se publica por épocas; ahora, la Antigüedad.</p>%s'
+        '<section><h2>Transmisiones, paralelos y debates</h2><ul class="lista">%s</ul></section>'
+        '<h2>Fuentes de esta página</h2><ul class="bib">%s</ul></article>') % (
+           E(_mdesc), _secs, _vs, ''.join('<li>%s</li>' % mat_fu(f['id']) for f in sorted(MAT['fuentes'], key=lambda f: (f['autoria'], f['titulo'])))),
+       [articulo('Historia de las matemáticas', _mdesc, 'matematicas/', {'@type': 'Thing', 'name': 'Historia de las matemáticas'})],
+       [('Historia de las matemáticas', 'matematicas/')], '0.7', abrir=('#matematicas', 'Abrir el gráfico interactivo'))
+
 
 # tabla comparativa de las lenguas del catálogo
 def _familia(l):
@@ -1330,6 +1362,7 @@ L = [f'# {SITIO}', '', f'> Atlas de religiones, mitos y pensamiento comparados, 
      '- ' + md_link('Lenguas habladas del mundo', 'lenguas/habladas/') + ': %d lenguas según Glottolog 5.4, región por región, con hablantes según Wikidata.' % _tot,
      '- ' + md_link('Los países del mundo moderno', 'moderno/paises/') + ': %d países con capital, idiomas, religiones, símbolos, colores, himno, patrimonio mundial, población, bandera, síntesis histórica e independencia (World Factbook de la CIA).' % len(PAD['paises']),
      '- ' + md_link('El mundo moderno', 'moderno/') + ': de la máquina de vapor a hoy, por capas (%s); %d hechos fechados con lugar, certeza y fuentes.' % (', '.join(c['nombre'] for c in MODD['capas']), len(MODI)),
+     '- ' + md_link('Historia de las matemáticas', 'matematicas/') + ': tema transversal; %d hitos por zonas del mundo con fecha, certeza y fuentes, y %d vínculos entre tradiciones (transmisiones, paralelos y debates).' % (len(MAT['hitos']), len(MAT['vinculos'])),
      '- ' + md_link('Acerca', 'acerca/') + ': método, autor, cómo citar y licencias.', '', '## Fichas', '']
 for k, n in FAM:
     for f in FIG:

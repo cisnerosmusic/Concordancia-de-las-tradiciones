@@ -1,0 +1,591 @@
+{
+ "nota": "Historia de las matemáticas, tema transversal del atlas: hitos por zonas del mundo, con su fecha, su grado de certeza y sus fuentes, y los vínculos entre ellos (transmisiones documentadas, paralelos y debates). Un parecido no es una influencia.",
+ "zonas": [
+  {
+   "id": "afr",
+   "n": "África",
+   "color": "#C9A227"
+  },
+  {
+   "id": "mes",
+   "n": "Mesopotamia",
+   "color": "#C8553D"
+  },
+  {
+   "id": "egi",
+   "n": "Egipto",
+   "color": "#D9A441"
+  },
+  {
+   "id": "gre",
+   "n": "Grecia y el Mediterráneo",
+   "color": "#5B7DB1"
+  },
+  {
+   "id": "ind",
+   "n": "India",
+   "color": "#E07A5F"
+  },
+  {
+   "id": "chi",
+   "n": "China y Asia oriental",
+   "color": "#3FBFB0"
+  },
+  {
+   "id": "isl",
+   "n": "Mundo islámico",
+   "color": "#7FA35B"
+  },
+  {
+   "id": "eur",
+   "n": "Europa",
+   "color": "#8C7AE6"
+  },
+  {
+   "id": "ame",
+   "n": "América",
+   "color": "#B07AA1"
+  },
+  {
+   "id": "glo",
+   "n": "El mundo conectado",
+   "color": "#9AA5B1"
+  }
+ ],
+ "hitos": [
+  {
+   "id": "ishg",
+   "t": "El hueso de Ishango",
+   "z": "afr",
+   "a": -20000,
+   "c": "d",
+   "tx": "Un hueso con muescas en tres columnas, hallado en 1950 por Jean de Heinzelin junto al río Semliki, en el actual Congo; hoy está en el Instituto Real Belga de Ciencias Naturales. Su edad se discute (la actividad volcánica alteró los isótopos del carbono): el yacimiento se fecha hoy en unos 20.000 años. Se ha leído como un palo de cuentas, una tabla de números primos, un instrumento de base 12 o un calendario lunar; cada lectura tiene críticos. (Nota del proyecto: es el ejemplo clásico de un objeto al que se le pide más de lo que puede probar.)",
+   "fu": [
+    "wp-ishango"
+   ]
+  },
+  {
+   "id": "uruk",
+   "t": "Las cuentas de Uruk",
+   "z": "mes",
+   "a": -3350,
+   "b": -3000,
+   "c": "h",
+   "tx": "Unas 5.000 tablillas de Uruk, de entre el 3350 y el 3000 a. C., son la escritura más antigua de Mesopotamia. Cerca del 85 % son cuentas administrativas: lo que entra y sale de los almacenes y quién lo entrega. Usan trece sistemas de numeración distintos según lo que se cuente (la cebada, el trigo, las capacidades), con una base sexagesimal de fondo.",
+   "fu": [
+    "wp-protocuneiforme"
+   ],
+   "mapa": [
+    "cun"
+   ]
+  },
+  {
+   "id": "sexa",
+   "t": "La base 60 y el valor de posición",
+   "z": "mes",
+   "a": -1800,
+   "b": -1600,
+   "c": "h",
+   "tx": "Los escribas babilonios escriben los números en base 60 con valor de posición: la misma cifra vale más cuanto más a la izquierda está. La mayoría de las tablillas matemáticas son de entre el 1800 y el 1600 a. C. El hueco de una posición vacía se marca al principio con un espacio; hacia el 300 a. C. ya con un signo, que todavía no se trata como un número. De esta base vienen los 60 minutos de la hora, los 60 segundos del minuto y los 360 grados del círculo.",
+   "fu": [
+    "wp-mat-babilonia",
+    "wp-cero"
+   ],
+   "mapa": [
+    "bab1"
+   ]
+  },
+  {
+   "id": "ybc",
+   "t": "La raíz de 2 en una tablilla escolar",
+   "z": "mes",
+   "a": -1800,
+   "b": -1600,
+   "c": "h",
+   "tx": "La tablilla YBC 7289, de entre el 1800 y el 1600 a. C., dibuja un cuadrado con sus diagonales y escribe la raíz cuadrada de 2 en cuatro cifras sexagesimales, 1;24,51,10. Acierta unas seis cifras decimales: es la mejor aproximación posible con tres posiciones sexagesimales.",
+   "fu": [
+    "wp-mat-babilonia"
+   ],
+   "mapa": [
+    "bab1"
+   ]
+  },
+  {
+   "id": "plim",
+   "t": "Plimpton 322",
+   "z": "mes",
+   "a": -1800,
+   "c": "d",
+   "tx": "Una tablilla de hacia el 1800 a. C. cuyas filas pueden leerse como los lados y las diagonales de quince triángulos rectángulos de lados enteros (ternas pitagóricas), demasiado grandes para haberse hallado a tientas. Qué era exactamente se discute: unos ven una tabla trigonométrica temprana, lectura que otros consideran anacrónica; Eleanor Robson la explica con pares de números recíprocos.",
+   "fu": [
+    "wp-mat-babilonia",
+    "wp-pitagoras"
+   ],
+   "mapa": [
+    "bab1"
+   ]
+  },
+  {
+   "id": "mosc",
+   "t": "El papiro matemático de Moscú",
+   "z": "egi",
+   "a": -1850,
+   "c": "d",
+   "tx": "Un papiro egipcio con 25 problemas resueltos. Su problema 14 calcula el volumen de un tronco de pirámide. Se guarda en el Museo Pushkin de Moscú. (Nota del proyecto: la fuente da dos fechas, hacia el 1850 a. C. en el texto y hacia el 1725 a. C. en la ficha; aquí se usa la primera.)",
+   "fu": [
+    "wp-moscu"
+   ],
+   "mapa": [
+    "egi"
+   ]
+  },
+  {
+   "id": "rhin",
+   "t": "El papiro Rhind",
+   "z": "egi",
+   "a": -1550,
+   "c": "h",
+   "tx": "Hacia el 1550 a. C. el escriba Ahmes copia un texto perdido de la época de Amenemhat III: 91 problemas de aritmética, álgebra y geometría, incluida la pendiente de las pirámides. Empieza con una tabla que escribe las fracciones 2/n como sumas de fracciones de numerador 1. Su regla para el área del círculo equivale a usar 256/81 (cerca de 3,16) como valor de π. Está casi todo en el Museo Británico.",
+   "fu": [
+    "wp-rhind"
+   ],
+   "mapa": [
+    "egi"
+   ]
+  },
+  {
+   "id": "sulb",
+   "t": "Los Śulba-sūtras",
+   "z": "ind",
+   "a": -800,
+   "b": -350,
+   "c": "d",
+   "tx": "Manuales para construir los altares del fuego del ritual védico, cuya forma (un halcón, por ejemplo) dependía de lo que se pedía. Los más antiguos se fechan, con cautela, entre el 800 y el 500 a. C. El de Baudhāyana enuncia que el cuadrado de la diagonal de un rectángulo es la suma de los cuadrados de sus lados, da ternas como 3, 4 y 5 o 5, 12 y 13 y una aproximación de la raíz de 2, 1,4142.",
+   "fu": [
+    "wp-sulba",
+    "wp-pitagoras"
+   ]
+  },
+  {
+   "id": "pita",
+   "t": "Pitágoras y su teorema",
+   "z": "gre",
+   "a": -570,
+   "c": "t",
+   "tx": "Pitágoras nace hacia el 570 a. C., pero ningún texto conservado de los siglos siguientes le atribuye el teorema que lleva su nombre; tampoco hay pruebas fiables de que lo descubriera él. La primera demostración axiomática que se conserva es la de los Elementos de Euclides, hacia el 300 a. C.",
+   "fu": [
+    "wp-pitagoras"
+   ]
+  },
+  {
+   "id": "eucl",
+   "t": "Los Elementos de Euclides",
+   "z": "gre",
+   "a": -300,
+   "c": "h",
+   "tx": "Trece libros escritos hacia el 300 a. C. con definiciones, postulados, construcciones y teoremas demostrados de geometría plana y del espacio, de teoría de números y de magnitudes inconmensurables. Es el tratado deductivo de gran escala más antiguo que se conserva. Desde su primera impresión, en Venecia en 1482, se calcula que solo la Biblia ha tenido más ediciones.",
+   "fu": [
+    "wp-elementos"
+   ]
+  },
+  {
+   "id": "erat",
+   "t": "Eratóstenes mide la Tierra",
+   "z": "gre",
+   "a": -240,
+   "c": "h",
+   "tx": "El bibliotecario de Alejandría compara la sombra del mediodía en Alejandría con la de Siena (Asuán), donde el sol cae a plomo: la diferencia es 1/50 del círculo. Como las dos ciudades distan unos 5.000 estadios, la circunferencia de la Tierra debe medir unos 250.000. Cuánto acertó depende de la longitud del estadio que usara, que se discute (entre unos 160 y unos 210 metros). También da nombre a la «criba» que separa los números primos.",
+   "fu": [
+    "wp-eratostenes"
+   ],
+   "mapa": [
+    "alx"
+   ]
+  },
+  {
+   "id": "arqu",
+   "t": "Arquímedes encierra a π",
+   "z": "gre",
+   "a": -250,
+   "c": "h",
+   "tx": "Arquímedes de Siracusa (hacia 287 a 212 a. C.) inscribe y circunscribe polígonos al círculo, dobla los lados hasta 96 y demuestra que π está entre 223/71 y 22/7 (entre 3,1408 y 3,1428). Usa el método de exhaución, heredado de Eudoxo. Muere a manos de un soldado romano en el saqueo de Siracusa. En 1906 aparecen obras suyas perdidas en un palimpsesto.",
+   "fu": [
+    "wp-arquimedes"
+   ]
+  },
+  {
+   "id": "anti",
+   "t": "El mecanismo de Anticitera",
+   "z": "gre",
+   "a": -150,
+   "c": "d",
+   "tx": "Un aparato de bronce con al menos 30 engranajes, hallado en 1901 en un naufragio frente a la isla de Anticitera, que calculaba la posición del Sol y de la Luna y predecía eclipses con décadas de antelación. Se construyó en el siglo II a. C. (las propuestas van del 205 al 87 a. C.) y se guarda en el Museo Arqueológico Nacional de Atenas.",
+   "fu": [
+    "wp-anticitera"
+   ]
+  },
+  {
+   "id": "zhou",
+   "t": "El teorema gougu",
+   "z": "chi",
+   "a": -100,
+   "c": "d",
+   "tx": "El Zhoubi suanjing justifica el triángulo de lados 3, 4 y 5; en China la relación entre los lados de un triángulo rectángulo se llama teorema gougu. Los textos que se conservan son de hacia el siglo I a. C., aunque su contenido es más antiguo; hay quien lo remonta al siglo XI a. C.",
+   "fu": [
+    "wp-pitagoras"
+   ],
+   "mapa": [
+    "han"
+   ]
+  },
+  {
+   "id": "jiuz",
+   "t": "Los Nueve capítulos del arte matemático",
+   "z": "chi",
+   "a": -200,
+   "b": 100,
+   "c": "d",
+   "tx": "Un libro de problemas compuesto por varias generaciones de estudiosos, cuya última etapa es del siglo I. Da las reglas para sumar y restar números positivos y negativos, resuelve sistemas de ecuaciones lineales con un método que es en esencia la eliminación de Gauss y dedica un capítulo a los triángulos rectángulos (gougu).",
+   "fu": [
+    "wp-nueve-capitulos"
+   ],
+   "mapa": [
+    "han"
+   ]
+  },
+  {
+   "id": "maya",
+   "t": "El cero maya",
+   "z": "ame",
+   "a": -36,
+   "c": "d",
+   "tx": "La Cuenta Larga del calendario necesitaba un cero para marcar las posiciones vacías. La fecha más antigua de ese sistema, en la estela 2 de Chiapa de Corzo (Chiapas), corresponde al 36 a. C.; ninguna fecha que escriba el cero se conserva antes del siglo III, así que la de 36 a. C. es una prueba indirecta. Quizá lo inventaron los olmecas. Se da por hecho que este cero no influyó en los del Viejo Mundo.",
+   "fu": [
+    "wp-cero"
+   ],
+   "mapa": [
+    "mpre",
+    "olm"
+   ]
+  },
+  {
+   "id": "diof",
+   "t": "La Aritmética de Diofanto",
+   "z": "gre",
+   "a": 250,
+   "c": "d",
+   "tx": "Diofanto vive probablemente en el siglo III. Su Aritmética tenía trece libros: seis se conservan en griego y otros cuatro aparecieron en árabe en 1968. Abrevia la incógnita y sus potencias con signos propios, un paso hacia la notación algebraica. En el margen de un ejemplar de 1621 Fermat anotará su célebre «último teorema».",
+   "fu": [
+    "wp-diofanto"
+   ]
+  },
+  {
+   "id": "liuh",
+   "t": "Liu Hui comenta los Nueve capítulos",
+   "z": "chi",
+   "a": 263,
+   "c": "h",
+   "tx": "En 263 Liu Hui publica su comentario a los Nueve capítulos. Para π inscribe en el círculo polígonos de 192 y luego de 3.072 lados y llega a 3,14159.",
+   "fu": [
+    "wp-liu-hui"
+   ],
+   "mapa": [
+    "han"
+   ]
+  },
+  {
+   "id": "hypa",
+   "t": "Hipatia de Alejandría",
+   "z": "gre",
+   "a": 370,
+   "b": 415,
+   "c": "h",
+   "tx": "Matemática y filósofa nacida entre el 350 y el 370. Comentó la Aritmética de Diofanto (quizá queden partes interpoladas en el texto) y las Cónicas de Apolonio (comentario perdido); muchos estudiosos creen que editó el libro III del Almagesto de Ptolomeo. En marzo de 415 una turba de cristianos la mata en Alejandría.",
+   "fu": [
+    "wp-hipatia"
+   ],
+   "mapa": [
+    "alx"
+   ]
+  },
+  {
+   "id": "zuch",
+   "t": "Zu Chongzhi: siete decimales de π",
+   "z": "chi",
+   "a": 480,
+   "c": "h",
+   "tx": "En el siglo V el astrónomo Zu Chongzhi sitúa π entre 3,1415926 y 3,1415927 y propone la fracción 355/113 (milü, la «razón cercana»), que no aparece en ningún manuscrito griego, indio ni árabe hasta 1585. Su resultado no se superó en unos novecientos años.",
+   "fu": [
+    "wp-zu-chongzhi"
+   ]
+  },
+  {
+   "id": "arya",
+   "t": "El Āryabhaṭīya",
+   "z": "ind",
+   "a": 499,
+   "c": "h",
+   "tx": "Āryabhaṭa, nacido en 476, que se decía natural de Kusumapura (cerca de la actual Patna), dice en su libro que tenía 23 años en 499. Usa con soltura el valor de posición, aunque sin signo para el cero; da las primeras tablas de senos y afirma que la Tierra gira sobre su eje cada día.",
+   "fu": [
+    "wp-aryabhata"
+   ],
+   "mapa": [
+    "gup"
+   ]
+  }
+ ],
+ "vinculos": [
+  {
+   "id": "teorema",
+   "t": "Un mismo teorema en cuatro tradiciones",
+   "tipo": "debate",
+   "h": [
+    "plim",
+    "sulb",
+    "zhou",
+    "pita",
+    "eucl"
+   ],
+   "tx": "La relación entre los lados de un triángulo rectángulo se usa en Babilonia en la época paleobabilónica, se enuncia en el Śulba-sūtra de Baudhāyana, en China se llama gougu y en Grecia recibe la primera demostración axiomática que se conserva, la de Euclides. Si unas tradiciones la tomaron de otras se discute: Boyer ve posible una influencia mesopotámica en la India, aunque sin pruebas concluyentes en un sentido ni en otro; Seidenberg plantea que Babilonia la tomara de la India o que las dos la heredaran de una fuente anterior.",
+   "fu": [
+    "wp-pitagoras",
+    "wp-sulba"
+   ]
+  },
+  {
+   "id": "pi",
+   "t": "π, de cultura en cultura",
+   "tipo": "paralelo",
+   "h": [
+    "rhin",
+    "arqu",
+    "liuh",
+    "zuch",
+    "arya"
+   ],
+   "tx": "Egipto usa 256/81; Arquímedes encierra π entre dos polígonos de 96 lados; Liu Hui y Zu Chongzhi siguen la misma idea con miles de lados; Āryabhaṭa da su valor como aproximado. (Nota del proyecto: el método de los polígonos aparece en Grecia y en China, pero las fuentes citadas no documentan que uno viniera del otro; se presenta como un paralelo.)",
+   "fu": [
+    "wp-rhind",
+    "wp-arquimedes",
+    "wp-liu-hui",
+    "wp-zu-chongzhi",
+    "wp-aryabhata"
+   ]
+  },
+  {
+   "id": "cero",
+   "t": "Tres caminos hacia el cero",
+   "tipo": "paralelo",
+   "h": [
+    "sexa",
+    "maya",
+    "arya"
+   ],
+   "tx": "Babilonia marca la posición vacía primero con un hueco y luego con un signo, sin tratarlo como número; los mayas escriben un cero en su Cuenta Larga, sin contacto con el Viejo Mundo; Āryabhaṭa usa el valor de posición sin signo para el cero. El cero como número con sus propias reglas llegará en la India del siglo VII.",
+   "fu": [
+    "wp-cero",
+    "wp-aryabhata"
+   ]
+  }
+ ],
+ "fuentes": [
+  {
+   "id": "wp-ishango",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Ishango bone",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Ishango_bone",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-protocuneiforme",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Proto-cuneiform",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Proto-cuneiform",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-mat-babilonia",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Babylonian mathematics",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Babylonian_mathematics",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-cero",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "0",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/0",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-rhind",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Rhind Mathematical Papyrus",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Rhind_Mathematical_Papyrus",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-moscu",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Moscow Mathematical Papyrus",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Moscow_Mathematical_Papyrus",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-sulba",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Shulba Sutras",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Shulba_Sutras",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-pitagoras",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Pythagorean theorem",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Pythagorean_theorem",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-elementos",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Euclid's Elements",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Euclid%27s_Elements",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-arquimedes",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Archimedes",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Archimedes",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-eratostenes",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Eratosthenes",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Eratosthenes",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-anticitera",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Antikythera mechanism",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Antikythera_mechanism",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-nueve-capitulos",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "The Nine Chapters on the Mathematical Art",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/The_Nine_Chapters_on_the_Mathematical_Art",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-diofanto",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Diophantus",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Diophantus",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-liu-hui",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Liu Hui",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Liu_Hui",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-hipatia",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Hypatia",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Hypatia",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-zu-chongzhi",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Zu Chongzhi",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Zu_Chongzhi",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-aryabhata",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Aryabhata",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Aryabhata",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  }
+ ]
+}

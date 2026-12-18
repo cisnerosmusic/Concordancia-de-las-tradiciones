@@ -79,6 +79,9 @@ import importlib.util as _iu
 _sp = _iu.spec_from_file_location('validar_moderno', os.path.join(RAIZ, 'scripts', 'moderno', 'validar.py')); _vm = _iu.module_from_spec(_sp); _sp.loader.exec_module(_vm)
 _MD = jl('datos/moderno/mundo.json'); _MD['elementos'] += jl('datos/moderno/independencias.json')['elementos']
 for m in _vm.validar(_MD, RAIZ): mal('moderno: %s' % m)
+# Historia de las matemáticas (tema transversal): zonas, hitos, vínculos y fuentes
+_sp2 = _iu.spec_from_file_location('validar_mat', os.path.join(RAIZ, 'scripts', 'matematicas', 'validar.py')); _vmt = _iu.module_from_spec(_sp2); _sp2.loader.exec_module(_vmt)
+for m in _vmt.validar(jl('datos/matematicas.json'), RAIZ): mal('matemáticas: %s' % m)
 # Datos de lenguas (serie 0.8): el catálogo y los casos de prueba del validador
 sys.path.insert(0, os.path.join(RAIZ, 'scripts', 'lenguas'))
 import validar as _vl
