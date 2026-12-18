@@ -1013,7 +1013,8 @@
     "metal al peso",
     "conchas",
     "cacao"
-   ]
+   ],
+   "facil": "Pagar con algo que vale por sí mismo: un saco de grano, un trozo de plata, un puñado de granos de cacao."
   },
   {
    "id": "mone",
@@ -1044,7 +1045,8 @@
     "oro",
     "plata",
     "bronce y cobre"
-   ]
+   ],
+   "facil": "Piezas de metal con un sello que garantiza cuánto pesan y de qué están hechas, para no tener que pesarlas en cada compra."
   },
   {
    "id": "cred",
@@ -1067,7 +1069,8 @@
     "préstamos con interés",
     "órdenes de pago y cheques",
     "letras de cambio"
-   ]
+   ],
+   "facil": "Recibir ahora y pagar después: un préstamo, una deuda, una cuenta pendiente en la tienda del barrio."
   },
   {
    "id": "banc",
@@ -1093,7 +1096,8 @@
    "sub": [
     "bancos privados",
     "bancos públicos y centrales"
-   ]
+   ],
+   "facil": "Lugares que guardan el dinero de unos, se lo prestan a otros y lo envían de una ciudad a otra sin mover las monedas."
   },
   {
    "id": "cont",
@@ -1111,7 +1115,8 @@
    "sub": [
     "partida doble",
     "balances"
-   ]
+   ],
+   "facil": "Apuntar todo lo que entra y sale para saber en cada momento qué se tiene y qué se debe."
   },
   {
    "id": "merf",
@@ -1134,7 +1139,8 @@
     "acciones",
     "bonos",
     "bolsas de valores"
-   ]
+   ],
+   "facil": "Comprar y vender partes de empresas y deudas, esperando que suban de valor; a veces suben demasiado y la burbuja estalla."
   },
   {
    "id": "pape",
@@ -1154,7 +1160,8 @@
    "sub": [
     "billetes de banco",
     "papel moneda del Estado"
-   ]
+   ],
+   "facil": "Un papel que vale porque alguien promete pagar su valor: el billete pesa mucho menos que las monedas que representa."
   },
   {
    "id": "fidu",
@@ -1177,7 +1184,8 @@
    "sub": [
     "monedas nacionales",
     "bancos centrales"
-   ]
+   ],
+   "facil": "El dinero de hoy: vale porque un Estado lo respalda y todos lo aceptan, no porque se pueda cambiar por oro."
   },
   {
    "id": "digi",
@@ -1205,7 +1213,8 @@
     "criptomonedas",
     "contratos inteligentes",
     "monedas digitales de los bancos centrales"
-   ]
+   ],
+   "facil": "Dinero que solo existe como números en una computadora: la tarjeta, la transferencia, el pago con el teléfono."
   },
   {
    "id": "crip",
@@ -1231,7 +1240,8 @@
     "contratos inteligentes",
     "organizaciones autónomas descentralizadas (DAO)",
     "casas de cambio"
-   ]
+   ],
+   "facil": "Dinero digital que no emite ningún banco: las operaciones se apuntan en un registro público que comparten miles de computadoras."
   }
  ],
  "fuentes": [
@@ -1773,6 +1783,126 @@
    "enlace": "https://en.wikipedia.org/wiki/Alipay",
    "licencia": "CC BY-SA 4.0; se cita y se resume",
    "consulta": "2026-12-17"
+  }
+ ],
+ "personas": [
+  {
+   "id": "musa",
+   "n": "Mansa Musa",
+   "cuando": "pasa por El Cairo en 1324",
+   "z": "afr",
+   "tx": "Rey de Malí que repartió oro en su peregrinación a La Meca.",
+   "h": [
+    "musa"
+   ],
+   "fu": [
+    "wp-mansa-musa"
+   ]
+  },
+  {
+   "id": "medici",
+   "n": "Giovanni di Bicci de Medici",
+   "cuando": "lleva su banco a Florencia en 1397",
+   "z": "eur",
+   "tx": "Fundó una banca con sucursales por toda Europa que ganaba con las letras de cambio.",
+   "h": [
+    "medi"
+   ],
+   "fu": [
+    "wp-medici"
+   ]
+  },
+  {
+   "id": "pacioli",
+   "n": "Luca Pacioli",
+   "cuando": "publica en 1494",
+   "z": "eur",
+   "tx": "Imprimió la primera descripción de la partida doble que usaban los mercaderes italianos.",
+   "h": [
+    "paci"
+   ],
+   "fu": [
+    "wp-pacioli"
+   ]
+  },
+  {
+   "id": "shershah",
+   "n": "Sher Shah Suri",
+   "cuando": "gobierna de 1538/1540 a 1545",
+   "z": "ind",
+   "tx": "Acuñó la rupiya de plata, que siguió casi igual hasta el siglo XX.",
+   "h": [
+    "rupi"
+   ],
+   "fu": [
+    "wp-rupia"
+   ]
+  },
+  {
+   "id": "zhangjuzheng",
+   "n": "Zhang Juzheng",
+   "cuando": "reforma de 1580",
+   "z": "chi",
+   "tx": "Extendió a todo el imperio Ming el pago de los impuestos en plata.",
+   "h": [
+    "lati"
+   ],
+   "fu": [
+    "wp-latigo-unico"
+   ]
+  },
+  {
+   "id": "palmstruch",
+   "n": "Johan Palmstruch",
+   "cuando": "funda su banco en 1657",
+   "z": "eur",
+   "tx": "Su Stockholms Banco imprimió en 1661 los primeros billetes de Europa.",
+   "h": [
+    "stoc"
+   ],
+   "fu": [
+    "wp-stockholms-banco",
+    "wp-historia-dinero"
+   ]
+  },
+  {
+   "id": "law",
+   "n": "John Law",
+   "cuando": "huye de Francia en 1720",
+   "z": "eur",
+   "tx": "Dirigió el primer banco central francés y la Compañía del Misisipi hasta que estalló la burbuja.",
+   "h": [
+    "law"
+   ],
+   "fu": [
+    "wp-misisipi"
+   ]
+  },
+  {
+   "id": "nakamoto",
+   "n": "Satoshi Nakamoto",
+   "cuando": "publica en 2008",
+   "z": "glo",
+   "tx": "Autor, de identidad desconocida, del artículo que creó bitcoin.",
+   "h": [
+    "btc"
+   ],
+   "fu": [
+    "wp-bitcoin"
+   ]
+  },
+  {
+   "id": "buterin",
+   "n": "Vitalik Buterin",
+   "cuando": "idea Ethereum en 2013",
+   "z": "glo",
+   "tx": "Ideó Ethereum, la cadena de bloques de los contratos inteligentes.",
+   "h": [
+    "ethe"
+   ],
+   "fu": [
+    "wp-ethereum"
+   ]
   }
  ]
 }

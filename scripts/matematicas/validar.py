@@ -85,6 +85,24 @@ def validar(D, raiz=RAIZ):
             usadas.add(f)
         estilo('rama ' + i, {k: v for k, v in r.items() if isinstance(v, str)})
         for t in r.get('sub', []): estilo('rama ' + i, {'sub': t})
+        if 'facil' in r and not (isinstance(r['facil'], str) and r['facil'].strip()): e('rama %s: «facil» vacío' % i)
+    pid = set()
+    for x in D.get('personas', []):
+        i = x.get('id', '?')
+        if not RE_ID.match(i): e('persona con id no válido: %r' % i)
+        if i in pid: e('persona repetida: %s' % i)
+        pid.add(i)
+        for k in ('n', 'cuando', 'z', 'tx', 'h', 'fu'):
+            if x.get(k) in (None, '', []): e('persona %s: falta «%s»' % (i, k))
+        if x.get('z') not in zonas: e('persona %s: zona desconocida %r' % (i, x.get('z')))
+        for h in x.get('h', []):
+            if h not in hid: e('persona %s: el hito %s no existe' % (i, h))
+        hfu = {f for h in x.get('h', []) for f in next((y.get('fu', []) for y in D.get('hitos', []) if y.get('id') == h), [])}
+        for f in x.get('fu', []):
+            if f not in fu: e('persona %s: la fuente %s no existe' % (i, f))
+            elif f not in hfu: e('persona %s: la fuente %s no es de ninguno de sus hitos (las fichas resumen sus hitos)' % (i, f))
+            usadas.add(f)
+        estilo('persona ' + i, {k: v for k, v in x.items() if isinstance(v, str)})
     for f in fu:
         if f not in usadas: e('la fuente %s no se usa' % f)
     return err
@@ -96,5 +114,5 @@ if __name__ == '__main__':
         err = validar(D)
         for m in err: print('ERROR', ruta, m)
         mal = mal or bool(err)
-        if not err: print('%s: datos válidos (%d zonas, %d hitos, %d vínculos, %d ramas o formas, %d fuentes)' % (ruta, len(D['zonas']), len(D['hitos']), len(D['vinculos']), len(D.get('ramas', [])), len(D['fuentes'])))
+        if not err: print('%s: datos válidos (%d zonas, %d hitos, %d vínculos, %d ramas o formas, %d personas, %d fuentes)' % (ruta, len(D['zonas']), len(D['hitos']), len(D['vinculos']), len(D.get('ramas', [])), len(D.get('personas', [])), len(D['fuentes'])))
     if mal: sys.exit(1)

@@ -2299,7 +2299,8 @@
     "aritmética binaria y de computadoras",
     "aritmética modular",
     "aritmética de intervalos, vectores y matrices"
-   ]
+   ],
+   "facil": "Contar y hacer cuentas: cuánto cuesta lo que compras, cuánto te devuelven, cómo repartir una pizza entre cuatro."
   },
   {
    "id": "num",
@@ -2329,7 +2330,8 @@
     "geometría de los números",
     "análisis diofántico",
     "teoría de la trascendencia"
-   ]
+   ],
+   "facil": "Las propiedades de los números enteros: por qué unos se dejan dividir en partes iguales y otros, los primos, no. Hoy protegen las contraseñas y los pagos en internet."
   },
   {
    "id": "geom",
@@ -2361,7 +2363,8 @@
     "geometría algebraica",
     "geometría convexa y discreta",
     "geometrías no euclidianas"
-   ]
+   ],
+   "facil": "Las formas y las medidas: cuánto mide un terreno, cuánta pintura lleva una pared, por qué un balón es redondo."
   },
   {
    "id": "trig",
@@ -2379,7 +2382,8 @@
    "sub": [
     "trigonometría plana",
     "trigonometría esférica"
-   ]
+   ],
+   "facil": "Medir distancias a las que no se puede llegar a partir de ángulos: la altura de un árbol por su sombra o la distancia a una estrella."
   },
   {
    "id": "topo",
@@ -2399,7 +2403,8 @@
     "topología algebraica",
     "topología diferencial",
     "topología geométrica"
-   ]
+   ],
+   "facil": "Lo que no cambia al estirar o doblar una figura sin romperla: para la topología, una taza y una rosquilla son lo mismo porque las dos tienen un agujero."
   },
   {
    "id": "alg",
@@ -2430,7 +2435,8 @@
     "álgebras y grupos de Lie",
     "álgebra de Boole",
     "álgebra universal y teoría de categorías"
-   ]
+   ],
+   "facil": "Calcular con letras en lugar de números para resolver de una vez todos los problemas que se parecen: si x más 3 da 10, x es 7."
   },
   {
    "id": "calc",
@@ -2461,7 +2467,8 @@
     "teoría de la medida",
     "ecuaciones diferenciales",
     "análisis numérico"
-   ]
+   ],
+   "facil": "Las matemáticas del cambio: cómo cambia la velocidad de un coche que acelera, cuánta agua entra en un depósito que se llena poco a poco."
   },
   {
    "id": "disc",
@@ -2485,7 +2492,8 @@
     "teoría de códigos",
     "teoría de juegos",
     "optimización discreta"
-   ]
+   ],
+   "facil": "Contar posibilidades y conexiones: cuántas maneras hay de ordenar una baraja, cuál es el camino más corto entre dos ciudades."
   },
   {
    "id": "prob",
@@ -2504,7 +2512,8 @@
     "procesos estocásticos",
     "estadística matemática",
     "teoría de la decisión"
-   ]
+   ],
+   "facil": "Medir lo incierto: qué probabilidad hay de sacar un seis con un dado y qué se puede concluir de una encuesta o de un experimento."
   },
   {
    "id": "logi",
@@ -2527,7 +2536,8 @@
     "teoría de tipos",
     "teoría de la computabilidad",
     "complejidad computacional"
-   ]
+   ],
+   "facil": "Las reglas para razonar sin error y los cimientos sobre los que se construye todo lo demás: qué es una demostración, qué se puede probar y qué no."
   },
   {
    "id": "comp",
@@ -2552,7 +2562,8 @@
     "demostración automática y asistentes de prueba",
     "algoritmia",
     "criptografía de clave pública"
-   ]
+   ],
+   "facil": "Usar computadoras para hacer cálculos imposibles a mano: predecir el tiempo, diseñar un puente o comprobar una demostración muy larga."
   },
   {
    "id": "info",
@@ -2569,7 +2580,8 @@
     "teoría de códigos",
     "compresión de datos",
     "criptografía"
-   ]
+   ],
+   "facil": "Medir cuánta información cabe en un mensaje y cómo enviarlo sin errores: de ahí salen los archivos comprimidos y las conexiones a internet."
   },
   {
    "id": "redn",
@@ -2591,6 +2603,288 @@
     "redes convolucionales",
     "transformers y modelos de lenguaje",
     "aprendizaje por refuerzo"
+   ],
+   "facil": "Programas que aprenden de ejemplos en lugar de seguir reglas escritas a mano: así reconoce caras un teléfono o traduce un traductor automático."
+  }
+ ],
+ "personas": [
+  {
+   "id": "ahmes",
+   "n": "Ahmes",
+   "cuando": "hacia 1550 a. C.",
+   "z": "egi",
+   "tx": "Escriba egipcio que copió el papiro Rhind, con 91 problemas resueltos.",
+   "h": [
+    "rhin"
+   ],
+   "fu": [
+    "wp-rhind"
+   ]
+  },
+  {
+   "id": "euclides",
+   "n": "Euclides",
+   "cuando": "hacia el 300 a. C.",
+   "z": "gre",
+   "tx": "Ordenó la geometría de su tiempo en los Elementos, el tratado deductivo más antiguo que se conserva.",
+   "h": [
+    "eucl"
+   ],
+   "fu": [
+    "wp-elementos"
+   ]
+  },
+  {
+   "id": "arquimedes",
+   "n": "Arquímedes de Siracusa",
+   "cuando": "hacia 287 a 212 a. C.",
+   "z": "gre",
+   "tx": "Encerró a π entre 223/71 y 22/7 con polígonos de 96 lados.",
+   "h": [
+    "arqu"
+   ],
+   "fu": [
+    "wp-arquimedes"
+   ]
+  },
+  {
+   "id": "hipatia",
+   "n": "Hipatia de Alejandría",
+   "cuando": "nacida entre 350 y 370, muerta en 415",
+   "z": "gre",
+   "tx": "Matemática y filósofa; comentó a Diofanto y a Apolonio.",
+   "h": [
+    "hypa"
+   ],
+   "fu": [
+    "wp-hipatia"
+   ]
+  },
+  {
+   "id": "aryabhata",
+   "n": "Āryabhaṭa",
+   "cuando": "nacido en 476",
+   "z": "ind",
+   "tx": "Dio las primeras tablas de senos y usó con soltura el valor de posición.",
+   "h": [
+    "arya"
+   ],
+   "fu": [
+    "wp-aryabhata"
+   ]
+  },
+  {
+   "id": "brahmagupta",
+   "n": "Brahmagupta",
+   "cuando": "activo en 628",
+   "z": "ind",
+   "tx": "Escribió las primeras reglas para calcular con el cero y con los números negativos.",
+   "h": [
+    "brah"
+   ],
+   "fu": [
+    "wp-brahmagupta"
+   ]
+  },
+  {
+   "id": "juarismi",
+   "n": "Al-Juarismi",
+   "cuando": "activo hacia 820",
+   "z": "isl",
+   "tx": "Su libro de al-jabr dio nombre al álgebra y su nombre, a la palabra algoritmo.",
+   "h": [
+    "juar"
+   ],
+   "fu": [
+    "wp-juarismi"
+   ]
+  },
+  {
+   "id": "jayam",
+   "n": "Omar Jayam",
+   "cuando": "activo hacia 1070",
+   "z": "isl",
+   "tx": "Resolvió todos los tipos de ecuaciones cúbicas con la intersección de dos cónicas.",
+   "h": [
+    "khay"
+   ],
+   "fu": [
+    "wp-jayam"
+   ]
+  },
+  {
+   "id": "fibonacci",
+   "n": "Leonardo de Pisa (Fibonacci)",
+   "cuando": "activo en 1202",
+   "z": "eur",
+   "tx": "Expuso a los mercaderes europeos las cifras indias en su Liber abaci.",
+   "h": [
+    "fibo"
+   ],
+   "fu": [
+    "wp-liber-abaci",
+    "wp-cero"
+   ]
+  },
+  {
+   "id": "madhava",
+   "n": "Madhava de Sangamagrama",
+   "cuando": "hacia 1340 a 1425",
+   "z": "ind",
+   "tx": "Fundó la escuela de Kerala; se le atribuyen las primeras series infinitas.",
+   "h": [
+    "madh"
+   ],
+   "fu": [
+    "wp-madhava"
+   ]
+  },
+  {
+   "id": "alkashi",
+   "n": "Jamshid al-Kashi",
+   "cuando": "hacia 1380 a 1429",
+   "z": "isl",
+   "tx": "Calculó π con dieciséis decimales y explicó con claridad las fracciones decimales.",
+   "h": [
+    "kash"
+   ],
+   "fu": [
+    "mactutor-kashi",
+    "britannica-kashi"
+   ]
+  },
+  {
+   "id": "seki",
+   "n": "Seki Takakazu",
+   "cuando": "hacia 1642 a 1708",
+   "z": "chi",
+   "tx": "Sentó las bases del wasan, la matemática japonesa. También estudió los determinantes.",
+   "h": [
+    "seki"
+   ],
+   "fu": [
+    "wp-seki"
+   ]
+  },
+  {
+   "id": "kishnawi",
+   "n": "Muhammad al-Kishnawi",
+   "cuando": "muerto hacia 1741",
+   "z": "afr",
+   "tx": "Sabio de Katsina que escribió en El Cairo un tratado sobre cuadrados mágicos.",
+   "h": [
+    "kish"
+   ],
+   "fu": [
+    "wp-kishnawi",
+    "muslimheritage-kishnawi"
+   ]
+  },
+  {
+   "id": "euler",
+   "n": "Leonhard Euler",
+   "cuando": "1707 a 1783",
+   "z": "eur",
+   "tx": "Inventó buena parte de la notación actual (f(x), e, i, Σ) y resolvió los puentes de Königsberg.",
+   "h": [
+    "eule",
+    "konb"
+   ],
+   "fu": [
+    "wp-euler",
+    "wp-konigsberg",
+    "wp-topologia"
+   ]
+  },
+  {
+   "id": "gauss",
+   "n": "Carl Friedrich Gauss",
+   "cuando": "publica en 1801",
+   "z": "eur",
+   "tx": "Convirtió con sus Disquisiciones aritméticas la teoría de números en una disciplina moderna.",
+   "h": [
+    "gaus"
+   ],
+   "fu": [
+    "wp-disquisitiones"
+   ]
+  },
+  {
+   "id": "galois",
+   "n": "Évariste Galois",
+   "cuando": "muerto en 1832, a los 20 años",
+   "z": "eur",
+   "tx": "Halló cuándo una ecuación se resuelve por radicales y usó por primera vez la palabra «grupo».",
+   "h": [
+    "galo"
+   ],
+   "fu": [
+    "wp-galois"
+   ]
+  },
+  {
+   "id": "lovelace",
+   "n": "Ada Lovelace",
+   "cuando": "publica en 1843",
+   "z": "eur",
+   "tx": "Describió paso a paso cómo calcular los números de Bernoulli con la máquina analítica de Babbage.",
+   "h": [
+    "love"
+   ],
+   "fu": [
+    "wp-lovelace"
+   ]
+  },
+  {
+   "id": "ramanujan",
+   "n": "Srinivasa Ramanujan",
+   "cuando": "muerto en 1920, a los 32 años",
+   "z": "ind",
+   "tx": "Reunió cerca de 3.900 resultados; su carta a Hardy lo llevó a Cambridge.",
+   "h": [
+    "rama"
+   ],
+   "fu": [
+    "wp-ramanujan"
+   ]
+  },
+  {
+   "id": "noether",
+   "n": "Emmy Noether",
+   "cuando": "en Gotinga desde 1915",
+   "z": "eur",
+   "tx": "Unió cada simetría con una ley de conservación y transformó el álgebra abstracta.",
+   "h": [
+    "noet"
+   ],
+   "fu": [
+    "wp-noether"
+   ]
+  },
+  {
+   "id": "turing",
+   "n": "Alan Turing",
+   "cuando": "publica en 1937",
+   "z": "eur",
+   "tx": "Imaginó la máquina universal y probó que no hay un método general para decidir si una fórmula es demostrable.",
+   "h": [
+    "turi"
+   ],
+   "fu": [
+    "wp-turing"
+   ]
+  },
+  {
+   "id": "mirzakhani",
+   "n": "Maryam Mirzakhani",
+   "cuando": "1977 a 2017",
+   "z": "glo",
+   "tx": "Primera mujer y primera iraní en recibir la medalla Fields.",
+   "h": [
+    "mirz"
+   ],
+   "fu": [
+    "wp-mirzakhani"
    ]
   }
  ]

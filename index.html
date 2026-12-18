@@ -94,7 +94,7 @@ button{font:inherit;color:inherit}:focus-visible{outline:2px solid var(--ver);ou
 .nav{display:flex;gap:18px;flex-wrap:wrap;margin-top:18px;font-size:15px}.nav a{color:#D9C7A3;text-underline-offset:4px}
 </style>
 <header class="band hd conban"><div class="sban" aria-hidden="true" style="--k:0"><img src="img/secciones/cabecera.webp" width="1440" height="480" alt="La Tierra vista desde el espacio al amanecer; sobre el horizonte brilla una estrella de ocho puntas en el centro de una rosa de los vientos de líneas doradas. Cabecera del Atlas Comparado de las Culturas." decoding="async"></div><div class="in">
-<span class="ver">v1.0.15 · borrador en verificación · 18 dic 2026</span>
+<span class="ver">v1.0.16 · borrador en verificación · 18 dic 2026</span>
 <h1>Atlas Comparado de las Culturas</h1>
 <p class="sub" style="font-size:20px;font-style:italic;line-height:1.35;max-width:52ch;margin:2px 0 16px;opacity:.92">Un estudio histórico de las semejanzas, diferencias y conexiones entre las tradiciones humanas</p>
 <p class="sub lema" style="font-size:18px;font-style:italic;line-height:1.4;max-width:52ch;margin:0 0 16px;opacity:.85">La humanidad no es una respuesta única, sino una extraordinaria diversidad de respuestas ante una realidad compartida.</p>
@@ -488,7 +488,7 @@ footer .consulta{padding-top:14px;padding-bottom:4px;line-height:2}
 
 
 <div id="libR" class="libr" hidden role="dialog" aria-modal="true" aria-label="Sala de lectura">
-<header class="librh"><button type="button" class="librx" id="libX">← Biblioteca</button><nav class="crumb" id="libCrumb" aria-label="Ubicación"></nav><div class="librc" id="libNav"><button type="button" data-go="-1" aria-label="Capítulo anterior">‹</button><select id="libS" aria-label="Capítulo"></select><button type="button" data-go="1" aria-label="Capítulo siguiente">›</button></div><span class="libver">v1.0.15</span></header>
+<header class="librh"><button type="button" class="librx" id="libX">← Biblioteca</button><nav class="crumb" id="libCrumb" aria-label="Ubicación"></nav><div class="librc" id="libNav"><button type="button" data-go="-1" aria-label="Capítulo anterior">‹</button><select id="libS" aria-label="Capítulo"></select><button type="button" data-go="1" aria-label="Capítulo siguiente">›</button></div><span class="libver">v1.0.16</span></header>
 <div class="librb"><div id="libT" class="libbox" aria-live="polite"></div></div>
 </div>
 
@@ -751,6 +751,9 @@ const io=new IntersectionObserver(es=>{if(es.some(e=>e.isIntersecting)){io.disco
 <h3 class="pzh">Las ramas de las matemáticas</h3>
 <p class="hint" style="max-width:80ch">Qué estudia cada rama, de dónde viene y qué ramas salen de ella. Las grandes ramas siguen la división habitual de las enciclopedias; la clasificación internacional de las matemáticas (MSC 2020) distingue más de sesenta áreas. Pulsa «En el gráfico» para ver los hitos que anuncian cada rama.</p>
 <div class="mtrw"><table class="mtr" id="mtr"><thead><tr><th scope="col">Rama</th><th scope="col">Qué estudia y de dónde viene</th><th scope="col">De ella salen</th><th scope="col">Hitos</th></tr></thead><tbody></tbody></table></div>
+<h3 class="pzh" id="mtpe">Protagonistas</h3>
+<p class="hint" style="max-width:80ch">Quiénes hicieron algunos de estos hitos, en una línea. Cada ficha resume sus hitos y usa sus mismas fuentes; pulsa un hito para verlo en el gráfico.</p>
+<div id="mtp" class="mtg mtpp"></div>
 <h3 class="pzh" id="mtapr">Para aprender</h3>
 <p class="hint" style="max-width:80ch">Siete ideas de la historia para probar con tus propios números. Todo se calcula en tu navegador; nada se envía.</p>
 <div class="apr">
@@ -779,6 +782,9 @@ const io=new IntersectionObserver(es=>{if(es.some(e=>e.isIntersecting)){io.disco
 <h3 class="pzh">Las formas del dinero</h3>
 <p class="hint" style="max-width:80ch">De la mercancía a la moneda, el crédito, el papel y los registros digitales: qué es cada forma, de dónde viene, qué variantes tiene y qué hitos la anuncian. Pulsa «En el gráfico» para verlos.</p>
 <div class="mtrw"><table class="mtr" id="dnr"><thead><tr><th scope="col">Forma</th><th scope="col">Qué es y de dónde viene</th><th scope="col">Variantes</th><th scope="col">Hitos</th></tr></thead><tbody></tbody></table></div>
+<h3 class="pzh" id="dnpe">Protagonistas</h3>
+<p class="hint" style="max-width:80ch">Algunas personas detrás de estos hitos, en una línea. Cada ficha resume sus hitos y usa sus mismas fuentes; pulsa un hito para verlo en el gráfico.</p>
+<div id="dnp" class="mtg mtpp"></div>
 <h3 class="pzh" id="dnapr">Para aprender</h3>
 <p class="hint" style="max-width:80ch">Dos ideas para entender cómo funciona el dinero, con tus propios números. Son explicaciones, no consejos: el atlas no recomienda qué hacer con el dinero de nadie. Todo se calcula en tu navegador; nada se envía.</p>
 <div class="apr">
@@ -796,7 +802,7 @@ const io=new IntersectionObserver(es=>{if(es.some(e=>e.isIntersecting)){io.disco
 .tmsvg .mti{cursor:pointer}.tmsvg .mti:focus{outline:none}.tmsvg .mti:focus circle,.tmsvg .mti.sel circle{stroke:#D9C7A3;stroke-width:3}.tmsvg .mti.off{opacity:.18}
 .tmsvg text{font-family:Spectral,serif}.tmsvg .mtlk{fill:none;stroke:#D9C7A3;stroke-width:2}
 .mtg{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,380px),1fr));gap:12px}.mtg .pzcard{margin-top:0;max-width:none;cursor:pointer}.mtg .pzcard.sel{outline:2px solid #D9C7A3}
-.mtfu{font-size:14px;color:var(--mute)}.mtfu a{color:inherit}
+.mtfu{font-size:14px;color:var(--mute)}.mtfa{margin:0 0 6px}.mtpp .pzcard{cursor:default}.mtpp h3{margin:2px 0 4px}.mtfu a{color:inherit}
 .mtr{width:100%;border-collapse:collapse;font-size:15px;margin-top:8px}.mtr th{text-align:start;font:600 14px Spectral,serif;color:var(--mute);border-bottom:1px solid var(--line);padding:8px 10px}
 .mtr td{vertical-align:top;padding:12px 10px;border-bottom:1px solid var(--line);line-height:1.5}.mtr td:first-child{min-width:150px}.mtr .mtrn{font:600 17px Spectral,serif}.mtr tr.hija .mtrn{padding-inline-start:18px;font-size:16px}.mtr tr.hija .mtrn::before{content:"↳ ";color:var(--mute)}
 .mtr tr.sel td{background:rgba(217,199,163,.08)}.mtr ul{margin:0;padding-inline-start:18px}.mtr td:nth-child(3){min-width:180px;font-size:14.5px}.mtr td:nth-child(4){min-width:170px;font-size:14px}
@@ -838,12 +844,13 @@ function draw(){if(!D)return;const [,e0,e1]=ERAS[era];
  svg.setAttribute('viewBox',`0 0 ${W} ${y+8}`);svg.setAttribute('width',W);svg.setAttribute('height',y+8);svg.innerHTML=ticks+ln+body;
  VV.innerHTML=D.vinculos.map(vcard).join('');rtab();X0.innerHTML=sel&&HI[sel]?card(HI[sel]):'<p class="hint">Toca un hito del gráfico para ver su ficha.</p>'}
 function rtab(){const tb=$(P+'r').tBodies[0],rows=[];(D.ramas||[]).filter(r=>!r.de).forEach(r=>{rows.push(r);D.ramas.filter(x=>x.de===r.id).forEach(x=>rows.push(x))});
- tb.innerHTML=rows.map(r=>{const hs=[...rh(r.id)].filter(i=>HI[i]).sort((a,b)=>HI[a].a-HI[b].a||(a<b?-1:1));return `<tr class="${r.de?'hija':''}${ram===r.id?' sel':''}" id="${P}r-${r.id}"><td><div class="mtrn">${esc(r.n)}</div>${hs.length?`<button type="button" data-r="${r.id}" aria-pressed="${ram===r.id}">${ram===r.id?'Quitar del gráfico':'En el gráfico'}</button>`:''}</td><td>${esc(r.tx)}<div class="mtfu">Fuentes: ${r.fu.map(f=>FI[f]?`«${esc(FI[f].titulo)}»`:esc(f)).join(' · ')}.</div></td><td>${(r.sub||[]).length?`<ul>${r.sub.map(t=>`<li>${esc(t)}</li>`).join('')}</ul>`:''}</td><td>${hs.length?hs.map(i=>`<a href="#${SEC}?h=${i}" data-h="${i}">${esc(HI[i].t)}</a>`).join(' · '):'<span class="mtfu">Llegarán con las épocas siguientes.</span>'}</td></tr>`}).join('')}
+ tb.innerHTML=rows.map(r=>{const hs=[...rh(r.id)].filter(i=>HI[i]).sort((a,b)=>HI[a].a-HI[b].a||(a<b?-1:1));return `<tr class="${r.de?'hija':''}${ram===r.id?' sel':''}" id="${P}r-${r.id}"><td><div class="mtrn">${esc(r.n)}</div>${hs.length?`<button type="button" data-r="${r.id}" aria-pressed="${ram===r.id}">${ram===r.id?'Quitar del gráfico':'En el gráfico'}</button>`:''}</td><td>${r.facil?`<p class="mtfa"><b>En pocas palabras:</b> ${esc(r.facil)}</p>`:''}${esc(r.tx)}<div class="mtfu">Fuentes: ${r.fu.map(f=>FI[f]?`«${esc(FI[f].titulo)}»`:esc(f)).join(' · ')}.</div></td><td>${(r.sub||[]).length?`<ul>${r.sub.map(t=>`<li>${esc(t)}</li>`).join('')}</ul>`:''}</td><td>${hs.length?hs.map(i=>`<a href="#${SEC}?h=${i}" data-h="${i}">${esc(HI[i].t)}</a>`).join(' · '):'<span class="mtfu">Llegarán con las épocas siguientes.</span>'}</td></tr>`}).join('')}
+function ptab(){const B=$(P+'p');if(!B)return;B.innerHTML=(D.personas||[]).map(x=>{const z=ZI[x.z];return `<article class="pzcard" id="${P}p-${x.id}"><p class="pzk"><i style="display:inline-block;width:10px;height:10px;border-radius:50%;background:${z?z.color:'var(--lap)'};margin-inline-end:6px"></i>${esc(z?z.n:'')} · ${esc(x.cuando)}</p><h3>${esc(x.n)}</h3><p>${esc(x.tx)}</p><p class="mtfu">Hitos: ${x.h.map(i=>`<a href="#${SEC}?h=${i}" data-h="${i}">${esc(HI[i].t)}</a>`).join(' · ')}</p><p class="mtfu">Fuentes: ${x.fu.map(f=>FI[f]?`«${esc(FI[f].titulo)}»`:esc(f)).join(' · ')}.</p></article>`}).join('');B.addEventListener('click',e=>{const a=e.target.closest('a[data-h]');if(a){e.preventDefault();pick(a.dataset.h,true)}})}
 function pick(id,go){sel=id;const h=HI[id];if(h&&ERAS[era][1]>(h.b??h.a)||h&&ERAS[era][2]<h.a){era=0;chips()}draw();if(go)X0.scrollIntoView({block:'nearest',behavior:'smooth'})}
 function chips(){Fi.querySelectorAll('.chip').forEach((b,i)=>b.setAttribute('aria-pressed',i===era))}
 function hash(){const m=location.hash.match(new RegExp('^#'+SEC+'\\?(.*)$'));if(!m)return;const q=new URLSearchParams(m[1]);if(q.get('v')&&D.vinculos.some(v=>v.id===q.get('v'))){vin=q.get('v');draw()}if(q.get('r')&&RI[q.get('r')]){ram=q.get('r');vin='';draw()}if(q.get('h')&&HI[q.get('h')])pick(q.get('h'));$(SEC).scrollIntoView({block:'start'})}
 async function init(){try{D=await fetchV(FILE).then(r=>r.json())}catch(e){X0.innerHTML='<p class="hint">No se pudieron cargar los datos.</p>';return}
- D.zonas.forEach(z=>ZI[z.id]=z);(D.ramas||[]).forEach(r=>RI[r.id]=r);D.hitos.forEach(h=>HI[h.id]=h);D.fuentes.forEach(f=>FI[f.id]=f);
+ D.zonas.forEach(z=>ZI[z.id]=z);(D.ramas||[]).forEach(r=>RI[r.id]=r);D.hitos.forEach(h=>HI[h.id]=h);D.fuentes.forEach(f=>FI[f.id]=f);ptab();
  Fi.innerHTML=ERAS.map(([t,a,b],i)=>{const n=i?D.hitos.filter(h=>(h.b??h.a)>=a&&h.a<=b).length:D.hitos.length;return n?`<button type="button" class="chip" aria-pressed="${i?'false':'true'}" data-e="${i}">${esc(t)} <small>(${n})</small></button>`:''}).join('');
  Fi.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;era=+b.dataset.e;chips();draw()});
  svg.addEventListener('click',e=>{const g=e.target.closest('[data-h]');if(g)pick(g.dataset.h,true)});
@@ -970,7 +977,7 @@ footer{font-size:14px;color:var(--mute);padding:24px max(5vw,16px);border-top:1p
 </ul></details>
 <p style="margin:.6em 0 0"><strong>Al cerrarla.</strong> Lo que quedaba de las series 0.8 y 0.9 pasó a la versión 1.0, Fase I de la hoja de ruta.</p></div></div>
 <div class="ph now"><b>v1.0 · en curso</b><div><p style="margin:0">Versión 1.0 (abierta en la 1.0.0, el 17 de diciembre de 2026). Fase I de la <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones/blob/main/docs/hoja-de-ruta.md">hoja de ruta</a>: consolidar los fundamentos antes de la gran expansión. La versión 1.0 no certifica que los contenidos sean definitivos (siguen en verificación): certifica una estructura estable para seguir construyéndolos y corrigiéndolos.</p>
-<p style="margin:.6em 0 0"><strong>Hecho, de la 1.0.0 a la 1.0.15.</strong></p>
+<p style="margin:.6em 0 0"><strong>Hecho, de la 1.0.0 a la 1.0.16.</strong></p>
 <ul style="margin:.3em 0 0">
 <li><strong>Apertura de la Fase I</strong> (1.0.0): se cierran las series 0.8 y 0.9 (en la 0.9.40) y empieza la 1.0 con su lista de trabajo.</li>
 <li><strong>El sistema, abierto a cualquier agente de IA</strong> (1.0.1): una comprobación única (<code>scripts/comprobar.py</code>) para personas y agentes; una guía de entrada con tres caminos (pull request con terminal, propuesta en un issue si solo se lee la web, auditoría); esquemas JSON de fichas, temas transversales y mundo moderno; plantillas de propuesta, corrección y auditoría; una sección «Para agentes de IA» en llms.txt. El CI ejecuta la misma comprobación.</li>
@@ -988,6 +995,7 @@ footer{font-size:14px;color:var(--mute);padding:24px max(5vw,16px);border-top:1p
 <li><strong>Las fronteras de 2026</strong> (1.0.13): la demostración de Riemann suma el esquema humano parcial de Rubinstein; la solución de Navier-Stokes que reclama OpenAI entra como hito, con sus objeciones, y queda en las fronteras como «reclamada, sin verificar».</li>
 <li><strong>Lenguas: usos y esquema</strong> (1.0.14): cuatro usos fechados para lenguas de Asia, Oceanía y América con textos en la Biblioteca; esquema JSON del catálogo, aplicado por la comprobación única.</li>
 <li><strong>Para aprender, segunda tanda</strong> (1.0.15): el problema 24 del papiro Rhind, la lectura de un quipu y un sangaku de tres círculos, con sus fuentes.</li>
+<li><strong>En pocas palabras y protagonistas</strong> (1.0.16): una explicación sencilla por rama y por forma de dinero; 30 fichas de protagonistas que resumen sus hitos con sus mismas fuentes.</li>
 </ul>
 <p style="margin:.6em 0 0"><strong>Pendiente.</strong></p>
 <ul style="margin:.3em 0 0">
@@ -1012,7 +1020,7 @@ footer{font-size:14px;color:var(--mute);padding:24px max(5vw,16px);border-top:1p
 
 </main>
 
-<footer class="conban pie"><div class="sban" aria-hidden="true" style="--k:16"><img src="img/secciones/pie.webp" width="1440" height="480" alt="La curva de la Tierra al amanecer vista desde el espacio, bajo un cielo estrellado con la Vía Láctea." loading="lazy" decoding="async"></div><nav class="consulta in" aria-label="Páginas de consulta"><b>Páginas de consulta:</b> <a href="caminos/">Caminos para curiosos</a> · <a href="fichas/">Fichas temáticas</a> · <a href="pensamiento/">Historia del pensamiento</a> · <a href="pensamiento/preguntas/">Las grandes preguntas</a> · <a href="pensamiento/comparaciones/">Comparaciones</a> · <a href="fuentes/">Fuentes</a> · <a href="textos/">Textos</a> · <a href="palabras/">Palabras</a> · <a href="lenguas/">El mundo en lenguajes</a> · <a href="acerca/">Acerca del atlas</a> · <a href="buscar/">Buscar</a></nav><div class="in">Atlas Comparado de las Culturas · v1.0.15 · borrador en verificación del 18 de diciembre de 2026 · Fechas y atribuciones según el consenso académico aproximado; donde hay debate se indica. <a href="acerca/#aviso">Aviso</a> · © 2026 Ernesto Cisneros Cino · <a href="https://creativecommons.org/licenses/by/4.0/deed.es" rel="license">CC BY 4.0</a> (obra del proyecto; algunos textos de terceros solo admiten uso no comercial: <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones/blob/main/LICENCIAS.md">licencias</a>) · <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones">Repositorio</a></div></footer>
+<footer class="conban pie"><div class="sban" aria-hidden="true" style="--k:16"><img src="img/secciones/pie.webp" width="1440" height="480" alt="La curva de la Tierra al amanecer vista desde el espacio, bajo un cielo estrellado con la Vía Láctea." loading="lazy" decoding="async"></div><nav class="consulta in" aria-label="Páginas de consulta"><b>Páginas de consulta:</b> <a href="caminos/">Caminos para curiosos</a> · <a href="fichas/">Fichas temáticas</a> · <a href="pensamiento/">Historia del pensamiento</a> · <a href="pensamiento/preguntas/">Las grandes preguntas</a> · <a href="pensamiento/comparaciones/">Comparaciones</a> · <a href="fuentes/">Fuentes</a> · <a href="textos/">Textos</a> · <a href="palabras/">Palabras</a> · <a href="lenguas/">El mundo en lenguajes</a> · <a href="acerca/">Acerca del atlas</a> · <a href="buscar/">Buscar</a></nav><div class="in">Atlas Comparado de las Culturas · v1.0.16 · borrador en verificación del 18 de diciembre de 2026 · Fechas y atribuciones según el consenso académico aproximado; donde hay debate se indica. <a href="acerca/#aviso">Aviso</a> · © 2026 Ernesto Cisneros Cino · <a href="https://creativecommons.org/licenses/by/4.0/deed.es" rel="license">CC BY 4.0</a> (obra del proyecto; algunos textos de terceros solo admiten uso no comercial: <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones/blob/main/LICENCIAS.md">licencias</a>) · <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones">Repositorio</a></div></footer>
 
 <script>
 {

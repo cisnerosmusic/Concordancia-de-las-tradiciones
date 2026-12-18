@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## v1.0.16 · 2026-12-18 · En pocas palabras y protagonistas
+
+- Cada rama de las matemáticas y cada forma del dinero lleva ahora una explicación «En pocas palabras», con un ejemplo de la vida diaria, para quien llega sin saber nada del tema. Son definiciones, no datos históricos nuevos.
+- Fichas breves de protagonistas: 21 en la historia de las matemáticas (de Ahmes a Maryam Mirzakhani, con Brahmagupta, al-Juarismi, Madhava, al-Kashi, Seki, al-Kishnawi, Noether y Ramanujan, entre otros) y 9 en el dinero (de Mansa Musa a Vitalik Buterin). Cada ficha resume en una línea sus hitos, enlaza con ellos y solo usa sus fuentes.
+- El validador comprueba los dos campos nuevos (facil y personas), incluido que cada ficha cite solo fuentes de sus hitos; el esquema de tema transversal los describe.
+
 ## v1.0.15 · 2026-12-18 · Para aprender: Rhind, quipu y sangaku
 
 - Tres herramientas nuevas en «Para aprender» de la historia de las matemáticas, cada una con su fuente y su nota del proyecto:
