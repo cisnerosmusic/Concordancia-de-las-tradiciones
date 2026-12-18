@@ -1,5 +1,10 @@
 # Registro de cambios
 
+## v1.0.11 · 2026-12-18 · Pendientes de la 1.0, al día
+
+- Hoja de ruta de la portada y README: la lista de pendientes de la 1.0 se reescribe por áreas, con lo que queda en cada una: usos fechados de las 48 lenguas nuevas y un esquema JSON del catálogo de lenguas; más herramientas de «Para aprender» y explicaciones llanas en matemáticas y dinero; seguir la demostración de la hipótesis de Riemann y verificar las demás afirmaciones de 2026 sobre problemas del Milenio; la revisión continua de lo existente; revisar el portero tras sus primeras rondas; el texto griego de 1 Enoc; la revisión por especialistas.
+- `docs/hoja-de-ruta.md`: tabla nueva «Estado de la Fase I», con lo hecho y lo pendiente en cada punto (consolidación, matemáticas y dinero, infraestructura y agentes).
+
 ## v1.0.10 · 2026-12-18 · La hipótesis de Riemann, demostrada en Lean
 
 - Historia de las matemáticas: hito nuevo «La hipótesis de Riemann, demostrada en Lean» (2026), marcado como de alcance en debate. El 20 de noviembre de 2026, Levent Alpöge (Anthropic) publica una demostración formal hecha con Claude, de unos 17 millones de líneas de Lean, reducidas después a 300.000 y a 76.000; el Lean FRO y la Mathlib Initiative la certifican al día siguiente; no hay aún versión legible para personas y el Instituto Clay sigue dando el problema por abierto. Fuentes: Wikipedia, Science News y la página del Instituto Clay. Nota del proyecto sobre el conflicto de interés: el atlas se mantiene con Claude.

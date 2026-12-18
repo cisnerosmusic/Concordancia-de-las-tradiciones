@@ -96,7 +96,15 @@ Los niveles no son necesariamente secuenciales: se puede entrar por cualquiera.
 # Fase I
 ## Versión 1.0.xx: consolidación de los fundamentos
 
-**Objetivo:** estabilizar la arquitectura existente antes de una expansión disciplinaria de gran escala. **Abierta en la 1.0.0** (17 de diciembre de 2026).
+**Objetivo:** estabilizar la arquitectura existente antes de una expansión disciplinaria de gran escala. **Abierta en la 1.0.0** (17 de diciembre de 2026). Su estado, en la tabla siguiente.
+
+### Estado de la Fase I (versión 1.0.11, 18 de diciembre de 2026)
+
+| Punto | Hecho | Pendiente |
+|---|---|---|
+| 1.1. Consolidación | Primer repaso (1.0.6 a 1.0.9): estilo; lenguas de Asia oriental, Oceanía, América y de señas (de 80 a 128 registros); fechas de la devanagari y la hebrea cuadrada; líneas de vida del sánscrito y el latín; dos caminos de lectura nuevos. | Usos fechados de las lenguas nuevas; revisión continua de vacíos, contradicciones y navegación; el texto griego de 1 Enoc. |
+| 1.2. Matemáticas y dinero | «Para aprender» (1.0.9): bases 60 y 20, criba de Eratóstenes, algoritmo de Euclides, fronteras; interés compuesto e inflación. Hipótesis de Riemann al día (1.0.10). | Más herramientas, explicación llana de cada rama y forma, protagonistas; verificar las demás afirmaciones de 2026 sobre problemas del Milenio. |
+| 1.3. Infraestructura y agentes | Comprobación única, guía para agentes, esquemas, plantillas, `fusionar.py`, `version.py`, portero con ronda diaria y reglas de seguridad (1.0.1 a 1.0.5); convocatoria a especialistas (1.0.6). | Esquema JSON del catálogo de lenguas; revisar el portero tras sus primeras rondas; la revisión especializada, que depende de que lleguen especialistas. |
 
 ### 1.1. Consolidación del contenido actual
 
