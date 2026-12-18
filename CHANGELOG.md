@@ -1,5 +1,10 @@
 # Registro de cambios
 
+## v0.9.40 · 2026-12-17 · Escenas del dinero y del mundo moderno
+
+- «El dinero» y «El mundo moderno» abren con su ilustración (`img/secciones/dinero.webp` y `moderno.webp`). Como las dos escenas avanzan en el tiempo de izquierda a derecha (de los cauris al teléfono; de la locomotora a la IA), se muestran enteras con una variante nueva, `.ancha`: imagen a todo lo ancho, sin el fundido de la izquierda, y el texto debajo; en el móvil, también entera.
+- Imagen de reserva `todas.webp` con 20 escenas y datos estructurados de la portada al día.
+
 ## v0.9.39 · 2026-12-17 · Escena de las matemáticas
 
 - «Historia de las matemáticas» abre con su ilustración (`img/secciones/matematicas.webp`): la Tierra al amanecer con una tablilla cuneiforme, una pirámide, figuras geométricas, la sucesión de Fibonacci, π, la fórmula de segundo grado, el infinito y la integral. Añadida a la imagen de reserva `todas.webp` (ahora 18 escenas) y a los datos estructurados de la portada.
