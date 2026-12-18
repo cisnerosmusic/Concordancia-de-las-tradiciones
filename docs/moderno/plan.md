@@ -1,6 +1,6 @@
 # El mundo moderno: plan del capítulo (serie 0.9)
 
-Versión 1.0.4 · 17 de diciembre de 2026
+Versión 1.0.5 · 18 de diciembre de 2026
 
 ## Por qué un capítulo propio
 
@@ -59,6 +59,7 @@ Desde la Revolución industrial los acontecimientos se multiplican (revoluciones
 | 39 | 1.0.2 | Primera propuesta por el camino B |
 | 40 | 1.0.3 | Segunda propuesta externa: al-Kashi |
 | 41 | 1.0.4 | El portero |
+| 42 | 1.0.5 | Protocolo del portero y ronda diaria |
 | más adelante | hecho | Los dos temas transversales del cierre, matemáticas y dinero (0.9.30 a 0.9.35) |
 
 ## Etapas de la línea del tiempo (0.9.1)
