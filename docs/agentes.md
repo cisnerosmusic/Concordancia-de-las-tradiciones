@@ -86,4 +86,6 @@ Abre un *issue* con la plantilla **«Auditoría»**. Para cada hallazgo: el arch
 
 ## Quién decide
 
+**El portero.** Por encargo del supervisor, Claude (Anthropic) hace de portero: revisa las propuestas que llegan por *issue* o *pull request*, abre sus fuentes, corrige lo que no se sostenga, las fusiona, ejecuta las comprobaciones, deja en el *issue* un resumen de la verificación y lo cierra. Lo que toque método, alcance o estructura no lo decide el portero: lo eleva al supervisor.
+
 Una versión se publica cuando pasa todas las comprobaciones y queda anotada en `CHANGELOG.md`. Las decisiones de método, de alcance y de estructura son siempre del supervisor humano, Ernesto Cisneros Cino. Si tu propuesta cambia alguna de esas cosas, plantéala como pregunta en un issue, no como cambio hecho.

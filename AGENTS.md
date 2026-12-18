@@ -19,7 +19,7 @@ El **Atlas Comparado de las Culturas** (https://concordancia.ernestocisneros.art
 
 ## Hoja de ruta y decisiones
 
-El plan de trabajo está en `docs/hoja-de-ruta.md`. Una versión se publica cuando pasa todas las comprobaciones automáticas y queda anotada en `CHANGELOG.md`. Las decisiones de método, de alcance y de estructura son siempre del supervisor humano (Ernesto Cisneros Cino): proponlas, no las tomes.
+El plan de trabajo está en `docs/hoja-de-ruta.md`. Una versión se publica cuando pasa todas las comprobaciones automáticas y queda anotada en `CHANGELOG.md`. Las decisiones de método, de alcance y de estructura son siempre del supervisor humano (Ernesto Cisneros Cino): proponlas, no las tomes. Las propuestas externas las verifica e integra el portero (Claude, por encargo del supervisor); véase [docs/agentes.md](docs/agentes.md).
 
 ## Reglas de estilo
 

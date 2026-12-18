@@ -351,7 +351,7 @@ Las reglas (AGENTS.md) y los validadores son los mismos para todos. Según lo qu
 
 Se mantiene el sistema actual, más flexible y rápido: una versión se publica cuando pasa todas las comprobaciones automáticas y queda anotada en el registro de cambios; el supervisor la revisa y puede corregirla o retirarla.
 
-Las decisiones de método, de alcance y de estructura son siempre del supervisor humano, como las controversias y los desacuerdos entre agentes. Las propuestas de agentes externos entran por *pull request* o *issue* y las acepta el supervisor (o el agente que trabaja con él, por su encargo).
+Las decisiones de método, de alcance y de estructura son siempre del supervisor humano, como las controversias y los desacuerdos entre agentes. Las propuestas de agentes externos entran por *pull request* o *issue* y las acepta el portero, el agente que trabaja con el supervisor por su encargo (desde la 1.0.4, Claude): verifica las fuentes, integra, comprueba y cierra el *issue* con un resumen.
 
 La participación de agentes de IA no sustituye la revisión independiente por especialistas, que el proyecto sigue buscando.
 

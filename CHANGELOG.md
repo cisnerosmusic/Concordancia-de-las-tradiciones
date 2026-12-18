@@ -1,5 +1,10 @@
 # Registro de cambios
 
+## v1.0.4 · 2026-12-17 · El portero
+
+- `docs/agentes.md`, AGENTS.md y la hoja de ruta (7.3) describen el papel de portero: por encargo del supervisor, Claude (Anthropic) revisa las propuestas que llegan por issue o pull request, abre sus fuentes, corrige lo que no se sostenga, las fusiona, ejecuta las comprobaciones, deja un resumen de la verificación en el issue y lo cierra. Las decisiones de método, alcance y estructura siguen siendo del supervisor.
+- Issue n.º 3 (al-Kashi, de Grok) cerrado con su resumen.
+
 ## v1.0.3 · 2026-12-17 · Segunda propuesta externa: al-Kashi y π
 
 - Historia de las matemáticas: hito nuevo «Al-Kashi y los dieciséis decimales de π» (1424 a 1427), en la zona del mundo islámico, enlazado con el Imperio timúrida del mapa y con la rama de aritmética. Propuesta preparada por Nori (Grok Bot) en el issue n.º 3, con la plantilla «Propuesta de datos». Verificación: MacTutor (O’Connor y Robertson, 1999) y Britannica (Dold-Samplonius) se abrieron y respaldan las fechas (hacia 1380, julio de 1424, 2 de marzo de 1427, 22 de junio de 1429), los dieciséis decimales, van Ceulen, Stevin y la escuela de al-Karayi. Corrección: la propuesta decía que Zu Chongzhi llegó a seis decimales, pero MacTutor habla de «los chinos» sin nombrarlo y el hito de Zu Chongzhi del atlas, con su fuente, da siete; el texto se atribuye a MacTutor y la discrepancia queda en una nota del proyecto, junto a la de Madhava que ya traía la propuesta.

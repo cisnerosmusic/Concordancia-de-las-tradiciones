@@ -94,7 +94,7 @@ button{font:inherit;color:inherit}:focus-visible{outline:2px solid var(--ver);ou
 .nav{display:flex;gap:18px;flex-wrap:wrap;margin-top:18px;font-size:15px}.nav a{color:#D9C7A3;text-underline-offset:4px}
 </style>
 <header class="band hd conban"><div class="sban" aria-hidden="true" style="--k:0"><img src="img/secciones/cabecera.webp" width="1440" height="480" alt="La Tierra vista desde el espacio al amanecer; sobre el horizonte brilla una estrella de ocho puntas en el centro de una rosa de los vientos de líneas doradas. Cabecera del Atlas Comparado de las Culturas." decoding="async"></div><div class="in">
-<span class="ver">v1.0.3 · borrador en verificación · 17 dic 2026</span>
+<span class="ver">v1.0.4 · borrador en verificación · 17 dic 2026</span>
 <h1>Atlas Comparado de las Culturas</h1>
 <p class="sub" style="font-size:20px;font-style:italic;line-height:1.35;max-width:52ch;margin:2px 0 16px;opacity:.92">Un estudio histórico de las semejanzas, diferencias y conexiones entre las tradiciones humanas</p>
 <p class="sub lema" style="font-size:18px;font-style:italic;line-height:1.4;max-width:52ch;margin:0 0 16px;opacity:.85">La humanidad no es una respuesta única, sino una extraordinaria diversidad de respuestas ante una realidad compartida.</p>
@@ -488,7 +488,7 @@ footer .consulta{padding-top:14px;padding-bottom:4px;line-height:2}
 
 
 <div id="libR" class="libr" hidden role="dialog" aria-modal="true" aria-label="Sala de lectura">
-<header class="librh"><button type="button" class="librx" id="libX">← Biblioteca</button><nav class="crumb" id="libCrumb" aria-label="Ubicación"></nav><div class="librc" id="libNav"><button type="button" data-go="-1" aria-label="Capítulo anterior">‹</button><select id="libS" aria-label="Capítulo"></select><button type="button" data-go="1" aria-label="Capítulo siguiente">›</button></div><span class="libver">v1.0.3</span></header>
+<header class="librh"><button type="button" class="librx" id="libX">← Biblioteca</button><nav class="crumb" id="libCrumb" aria-label="Ubicación"></nav><div class="librc" id="libNav"><button type="button" data-go="-1" aria-label="Capítulo anterior">‹</button><select id="libS" aria-label="Capítulo"></select><button type="button" data-go="1" aria-label="Capítulo siguiente">›</button></div><span class="libver">v1.0.4</span></header>
 <div class="librb"><div id="libT" class="libbox" aria-live="polite"></div></div>
 </div>
 
@@ -962,12 +962,13 @@ footer{font-size:14px;color:var(--mute);padding:24px max(5vw,16px);border-top:1p
 <li>Lo que queda de las series 0.8 y 0.9 pasa a la versión 1.0, Fase I de la hoja de ruta.</li>
 </ul></div></div>
 <div class="ph"><b>v1.0 · en curso</b><div><p style="margin:0">Fase I de la <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones/blob/main/docs/hoja-de-ruta.md">hoja de ruta</a>: consolidar los fundamentos antes de la gran expansión. La versión 1.0 no certifica que los contenidos sean definitivos (siguen en verificación): certifica una estructura estable para seguir construyéndolos y corrigiéndolos.</p>
-<p style="margin:.6em 0 0"><strong>Hecho, de la 1.0.0 a la 1.0.3.</strong></p>
+<p style="margin:.6em 0 0"><strong>Hecho, de la 1.0.0 a la 1.0.4.</strong></p>
 <ul style="margin:.3em 0 0">
 <li><strong>Apertura de la Fase I</strong> (1.0.0): se cierran las series 0.8 y 0.9 (en la 0.9.40) y empieza la 1.0 con su lista de trabajo.</li>
 <li><strong>El sistema, abierto a cualquier agente de IA</strong> (1.0.1): una comprobación única (<code>scripts/comprobar.py</code>) para personas y agentes; una guía de entrada con tres caminos (pull request con terminal, propuesta en un issue si solo se lee la web, auditoría); esquemas JSON de fichas, temas transversales y mundo moderno; plantillas de propuesta, corrección y auditoría; una sección «Para agentes de IA» en llms.txt. El CI ejecuta la misma comprobación.</li>
 <li><strong>Primera propuesta por el camino B</strong> (1.0.2): ChatGPT (OpenAI) propone, solo leyendo la web, el método símplex de George Dantzig (1947); se verifican las fuentes, se corrige lo que no sostenían y entra como hito 78 de la historia de las matemáticas. Por sugerencia suya, la guía explica las propuestas parciales y llega <code>scripts/fusionar.py</code>, que las une al archivo sin pisar nada.</li>
 <li><strong>Segunda propuesta externa, la primera por issue</strong> (1.0.3): Nori (Grok) propone en el issue n.º 3 a al-Kashi y los dieciséis decimales de π (1424); verificadas sus dos fuentes, entra como hito 79 con una nota sobre una discrepancia que la verificación encontró con el hito de Zu Chongzhi. El vínculo «π, de cultura en cultura» suma a Madhava y a al-Kashi.</li>
+<li><strong>El portero</strong> (1.0.4): por encargo del supervisor, Claude verifica e integra las propuestas externas y cierra cada issue con un resumen de la verificación; lo que toque método, alcance o estructura se eleva al supervisor. El issue n.º 3 es el primero cerrado así.</li>
 </ul>
 <p style="margin:.6em 0 0"><strong>Pendiente.</strong></p>
 <ul style="margin:.3em 0 0">
@@ -989,7 +990,7 @@ footer{font-size:14px;color:var(--mute);padding:24px max(5vw,16px);border-top:1p
 
 </main>
 
-<footer class="conban pie"><div class="sban" aria-hidden="true" style="--k:16"><img src="img/secciones/pie.webp" width="1440" height="480" alt="La curva de la Tierra al amanecer vista desde el espacio, bajo un cielo estrellado con la Vía Láctea." loading="lazy" decoding="async"></div><nav class="consulta in" aria-label="Páginas de consulta"><b>Páginas de consulta:</b> <a href="caminos/">Caminos para curiosos</a> · <a href="fichas/">Fichas temáticas</a> · <a href="pensamiento/">Historia del pensamiento</a> · <a href="pensamiento/preguntas/">Las grandes preguntas</a> · <a href="pensamiento/comparaciones/">Comparaciones</a> · <a href="fuentes/">Fuentes</a> · <a href="textos/">Textos</a> · <a href="palabras/">Palabras</a> · <a href="lenguas/">El mundo en lenguajes</a> · <a href="acerca/">Acerca del atlas</a> · <a href="buscar/">Buscar</a></nav><div class="in">Atlas Comparado de las Culturas · v1.0.3 · borrador en verificación del 17 de diciembre de 2026 · Fechas y atribuciones según el consenso académico aproximado; donde hay debate se indica. <a href="acerca/#aviso">Aviso</a> · © 2026 Ernesto Cisneros Cino · <a href="https://creativecommons.org/licenses/by/4.0/deed.es" rel="license">CC BY 4.0</a> (obra del proyecto; algunos textos de terceros solo admiten uso no comercial: <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones/blob/main/LICENCIAS.md">licencias</a>) · <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones">Repositorio</a></div></footer>
+<footer class="conban pie"><div class="sban" aria-hidden="true" style="--k:16"><img src="img/secciones/pie.webp" width="1440" height="480" alt="La curva de la Tierra al amanecer vista desde el espacio, bajo un cielo estrellado con la Vía Láctea." loading="lazy" decoding="async"></div><nav class="consulta in" aria-label="Páginas de consulta"><b>Páginas de consulta:</b> <a href="caminos/">Caminos para curiosos</a> · <a href="fichas/">Fichas temáticas</a> · <a href="pensamiento/">Historia del pensamiento</a> · <a href="pensamiento/preguntas/">Las grandes preguntas</a> · <a href="pensamiento/comparaciones/">Comparaciones</a> · <a href="fuentes/">Fuentes</a> · <a href="textos/">Textos</a> · <a href="palabras/">Palabras</a> · <a href="lenguas/">El mundo en lenguajes</a> · <a href="acerca/">Acerca del atlas</a> · <a href="buscar/">Buscar</a></nav><div class="in">Atlas Comparado de las Culturas · v1.0.4 · borrador en verificación del 17 de diciembre de 2026 · Fechas y atribuciones según el consenso académico aproximado; donde hay debate se indica. <a href="acerca/#aviso">Aviso</a> · © 2026 Ernesto Cisneros Cino · <a href="https://creativecommons.org/licenses/by/4.0/deed.es" rel="license">CC BY 4.0</a> (obra del proyecto; algunos textos de terceros solo admiten uso no comercial: <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones/blob/main/LICENCIAS.md">licencias</a>) · <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones">Repositorio</a></div></footer>
 
 <script>
 {
