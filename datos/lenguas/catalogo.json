@@ -2388,7 +2388,7 @@
    "fuentes": [
     "unicode16-c7"
    ],
-   "nota": "Creado hacia 406 por Mesrop Maštocʽ para dar a los armenios acceso a las escrituras y la liturgia cristianas, que solo tenían en griego y en siríaco. El armenio no figura aún en el catálogo de lenguas."
+   "nota": "Creado hacia 406 por Mesrop Maštocʽ para dar a los armenios acceso a las escrituras y la liturgia cristianas, que solo tenían en griego y en siríaco."
   },
   {
    "id": "georgiana",
@@ -2402,7 +2402,7 @@
    "fuentes": [
     "unicode16-c7"
    ],
-   "nota": "Ideado en el siglo V con influencia del griego, como el armenio. El georgiano no figura aún en el catálogo de lenguas."
+   "nota": "Ideado en el siglo V con influencia del griego, como el armenio."
   },
   {
    "id": "copta",
@@ -2557,7 +2557,7 @@
     "mapa:hang",
     "mapa:jose"
    ],
-   "nota": "El manuscrito Hunmin Chongum, «los sonidos correctos para instruir al pueblo», publicado en el noveno mes lunar de 1446, recoge la promulgación del alfabeto por el rey Sejong. Unicode la considera una escritura silábica «de rasgos» (featural). El coreano no figura aún en el catálogo de lenguas."
+   "nota": "El manuscrito Hunmin Chongum, «los sonidos correctos para instruir al pueblo», publicado en el noveno mes lunar de 1446, recoge la promulgación del alfabeto por el rey Sejong. Unicode la considera una escritura silábica «de rasgos» (featural)."
   },
   {
    "id": "maya",
@@ -5016,6 +5016,841 @@
     "moderno:ceil",
     "moderno:cbel"
    ]
+  },
+  {
+   "id": "sinotibetana",
+   "nombre": "Lenguas sinotibetanas",
+   "modalidad": "oral",
+   "nivel": "familia",
+   "padre": null,
+   "externos": {
+    "glottolog": "sino1245"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 18 de diciembre de 2026)"
+   }
+  },
+  {
+   "id": "sinitica",
+   "nombre": "Lenguas siníticas (chinas)",
+   "modalidad": "oral",
+   "nivel": "rama",
+   "padre": "sinotibetana",
+   "externos": {
+    "glottolog": "sini1245"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 18 de diciembre de 2026)"
+   }
+  },
+  {
+   "id": "chino-antiguo",
+   "nombre": "Chino antiguo",
+   "modalidad": "oral",
+   "nivel": "lengua",
+   "padre": "sinitica",
+   "externos": {
+    "glottolog": "oldc1244",
+    "iso639_3": "och"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 18 de diciembre de 2026)"
+   },
+   "nota": "Glottolog la da como extinta, el grado más alto de su escala agregada de amenaza (AES). Glottolog fecha su documentación entre 1200 a. C. y 400."
+  },
+  {
+   "id": "chino-medio",
+   "nombre": "Chino medio",
+   "modalidad": "oral",
+   "nivel": "lengua",
+   "padre": "sinitica",
+   "externos": {
+    "glottolog": "midd1344",
+    "iso639_3": "ltc"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 18 de diciembre de 2026)"
+   },
+   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Glottolog la da como extinta, el grado más alto de su escala agregada de amenaza (AES). Glottolog fecha su documentación entre 601 y 1150."
+  },
+  {
+   "id": "mandarin",
+   "nombre": "Chino mandarín",
+   "modalidad": "oral",
+   "nivel": "lengua",
+   "padre": "sinitica",
+   "externos": {
+    "glottolog": "mand1415",
+    "iso639_3": "cmn"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 18 de diciembre de 2026)"
+   },
+   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Estado según la escala agregada de amenaza de Glottolog (AES): no amenazada (equivale a «a salvo» en la escala de la UNESCO)."
+  },
+  {
+   "id": "tibetano-clasico",
+   "nombre": "Tibetano clásico",
+   "modalidad": "oral",
+   "nivel": "lengua",
+   "padre": "sinotibetana",
+   "externos": {
+    "glottolog": "clas1254",
+    "iso639_3": "xct"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 18 de diciembre de 2026)"
+   },
+   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Glottolog la da como extinta, el grado más alto de su escala agregada de amenaza (AES). Se escribe con la escritura tibetana, creada según la tradición para traducir los textos budistas."
+  },
+  {
+   "id": "japonicas",
+   "nombre": "Lenguas japónicas",
+   "modalidad": "oral",
+   "nivel": "familia",
+   "padre": null,
+   "externos": {
+    "glottolog": "japo1237"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 18 de diciembre de 2026)"
+   }
+  },
+  {
+   "id": "japones-antiguo",
+   "nombre": "Japonés antiguo",
+   "modalidad": "oral",
+   "nivel": "lengua",
+   "padre": "japonicas",
+   "externos": {
+    "glottolog": "oldj1239",
+    "iso639_3": "ojp"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 18 de diciembre de 2026)"
+   },
+   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Glottolog la da como extinta, el grado más alto de su escala agregada de amenaza (AES)."
+  },
+  {
+   "id": "japones",
+   "nombre": "Japonés",
+   "modalidad": "oral",
+   "nivel": "lengua",
+   "padre": "japonicas",
+   "externos": {
+    "glottolog": "nucl1643",
+    "iso639_3": "jpn"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 18 de diciembre de 2026)"
+   },
+   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Estado según la escala agregada de amenaza de Glottolog (AES): no amenazada (equivale a «a salvo» en la escala de la UNESCO)."
+  },
+  {
+   "id": "coreanicas",
+   "nombre": "Lenguas coreánicas",
+   "modalidad": "oral",
+   "nivel": "familia",
+   "padre": null,
+   "externos": {
+    "glottolog": "kore1284"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 18 de diciembre de 2026)"
+   }
+  },
+  {
+   "id": "coreano",
+   "nombre": "Coreano",
+   "modalidad": "oral",
+   "nivel": "lengua",
+   "padre": "coreanicas",
+   "externos": {
+    "glottolog": "kore1280",
+    "iso639_3": "kor"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 18 de diciembre de 2026)"
+   },
+   "nota": "Estado según la escala agregada de amenaza de Glottolog (AES): no amenazada (equivale a «a salvo» en la escala de la UNESCO). Se escribe con el hangul, promulgado en 1446."
+  },
+  {
+   "id": "ainu",
+   "nombre": "Lenguas ainu",
+   "modalidad": "oral",
+   "nivel": "familia",
+   "padre": null,
+   "externos": {
+    "glottolog": "ainu1252"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 18 de diciembre de 2026)"
+   }
+  },
+  {
+   "id": "ainu-hokkaido",
+   "nombre": "Ainu de Hokkaido",
+   "modalidad": "oral",
+   "nivel": "lengua",
+   "padre": "ainu",
+   "externos": {
+    "glottolog": "ainu1240",
+    "iso639_3": "ain"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 18 de diciembre de 2026)"
+   },
+   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Glottolog la da como extinta, el grado más alto de su escala agregada de amenaza (AES). La escala equivale a «extinta» para la UNESCO; el catálogo ElCat la considera «dormida o en despertar»."
+  },
+  {
+   "id": "dravidicas",
+   "nombre": "Lenguas drávidas",
+   "modalidad": "oral",
+   "nivel": "familia",
+   "padre": null,
+   "externos": {
+    "glottolog": "drav1251"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 18 de diciembre de 2026)"
+   }
+  },
+  {
+   "id": "tamil-antiguo",
+   "nombre": "Tamil antiguo",
+   "modalidad": "oral",
+   "nivel": "lengua",
+   "padre": "dravidicas",
+   "externos": {
+    "glottolog": "oldt1248",
+    "iso639_3": "oty"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 18 de diciembre de 2026)"
+   },
+   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Glottolog la da como extinta, el grado más alto de su escala agregada de amenaza (AES). Glottolog fecha su documentación entre 200 a. C. y 600."
+  },
+  {
+   "id": "tamil",
+   "nombre": "Tamil",
+   "modalidad": "oral",
+   "nivel": "lengua",
+   "padre": "dravidicas",
+   "externos": {
+    "glottolog": "tami1289",
+    "iso639_3": "tam"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 18 de diciembre de 2026)"
+   },
+   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Estado según la escala agregada de amenaza de Glottolog (AES): no amenazada (equivale a «a salvo» en la escala de la UNESCO)."
+  },
+  {
+   "id": "austroasiaticas",
+   "nombre": "Lenguas austroasiáticas",
+   "modalidad": "oral",
+   "nivel": "familia",
+   "padre": null,
+   "externos": {
+    "glottolog": "aust1305"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 18 de diciembre de 2026)"
+   }
+  },
+  {
+   "id": "vietnamita",
+   "nombre": "Vietnamita",
+   "modalidad": "oral",
+   "nivel": "lengua",
+   "padre": "austroasiaticas",
+   "externos": {
+    "glottolog": "viet1252",
+    "iso639_3": "vie"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 18 de diciembre de 2026)"
+   },
+   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Estado según la escala agregada de amenaza de Glottolog (AES): no amenazada (equivale a «a salvo» en la escala de la UNESCO)."
+  },
+  {
+   "id": "armenias",
+   "nombre": "Lenguas armenias",
+   "modalidad": "oral",
+   "nivel": "rama",
+   "padre": "indoeuropea",
+   "externos": {
+    "glottolog": "arme1241"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 18 de diciembre de 2026)"
+   }
+  },
+  {
+   "id": "armenio",
+   "nombre": "Armenio (oriental)",
+   "modalidad": "oral",
+   "nivel": "lengua",
+   "padre": "armenias",
+   "externos": {
+    "glottolog": "nucl1235",
+    "iso639_3": "hye"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 18 de diciembre de 2026)"
+   },
+   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Estado según la escala agregada de amenaza de Glottolog (AES): no amenazada (equivale a «a salvo» en la escala de la UNESCO). Se escribe con el alfabeto armenio, creado hacia 406."
+  },
+  {
+   "id": "kartvelianas",
+   "nombre": "Lenguas kartvelianas",
+   "modalidad": "oral",
+   "nivel": "familia",
+   "padre": null,
+   "externos": {
+    "glottolog": "kart1248"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 18 de diciembre de 2026)"
+   }
+  },
+  {
+   "id": "georgiano",
+   "nombre": "Georgiano",
+   "modalidad": "oral",
+   "nivel": "lengua",
+   "padre": "kartvelianas",
+   "externos": {
+    "glottolog": "nucl1302",
+    "iso639_3": "kat"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 18 de diciembre de 2026)"
+   },
+   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Estado según la escala agregada de amenaza de Glottolog (AES): no amenazada (equivale a «a salvo» en la escala de la UNESCO). Se escribe con el alfabeto georgiano, ideado en el siglo V."
+  },
+  {
+   "id": "polinesias",
+   "nombre": "Lenguas polinesias",
+   "modalidad": "oral",
+   "nivel": "rama",
+   "padre": "austronesia",
+   "externos": {
+    "glottolog": "poly1242"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 18 de diciembre de 2026)"
+   }
+  },
+  {
+   "id": "hawaiano",
+   "nombre": "Hawaiano",
+   "modalidad": "oral",
+   "nivel": "lengua",
+   "padre": "polinesias",
+   "externos": {
+    "glottolog": "hawa1245",
+    "iso639_3": "haw"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 18 de diciembre de 2026)"
+   },
+   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Estado según la escala agregada de amenaza de Glottolog (AES): moribunda (equivale a «en peligro severo» en la escala de la UNESCO)."
+  },
+  {
+   "id": "maori",
+   "nombre": "Maorí",
+   "modalidad": "oral",
+   "nivel": "lengua",
+   "padre": "polinesias",
+   "externos": {
+    "glottolog": "maor1246",
+    "iso639_3": "mri"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 18 de diciembre de 2026)"
+   },
+   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Estado según la escala agregada de amenaza de Glottolog (AES): en retroceso (equivale a «en peligro» en la escala de la UNESCO)."
+  },
+  {
+   "id": "tahitiano",
+   "nombre": "Tahitiano",
+   "modalidad": "oral",
+   "nivel": "lengua",
+   "padre": "polinesias",
+   "externos": {
+    "glottolog": "tahi1242",
+    "iso639_3": "tah"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 18 de diciembre de 2026)"
+   },
+   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Estado según la escala agregada de amenaza de Glottolog (AES): no amenazada (equivale a «a salvo» en la escala de la UNESCO)."
+  },
+  {
+   "id": "rapanui",
+   "nombre": "Rapanui",
+   "modalidad": "oral",
+   "nivel": "lengua",
+   "padre": "polinesias",
+   "externos": {
+    "glottolog": "rapa1244",
+    "iso639_3": "rap"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 18 de diciembre de 2026)"
+   },
+   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Estado según la escala agregada de amenaza de Glottolog (AES): en retroceso (equivale a «en peligro» en la escala de la UNESCO)."
+  },
+  {
+   "id": "samoano",
+   "nombre": "Samoano",
+   "modalidad": "oral",
+   "nivel": "lengua",
+   "padre": "polinesias",
+   "externos": {
+    "glottolog": "samo1305",
+    "iso639_3": "smo"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 18 de diciembre de 2026)"
+   },
+   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Estado según la escala agregada de amenaza de Glottolog (AES): no amenazada (equivale a «a salvo» en la escala de la UNESCO)."
+  },
+  {
+   "id": "fiyiano",
+   "nombre": "Fiyiano",
+   "modalidad": "oral",
+   "nivel": "lengua",
+   "padre": "austronesia",
+   "externos": {
+    "glottolog": "fiji1243",
+    "iso639_3": "fij"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 18 de diciembre de 2026)"
+   },
+   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Estado según la escala agregada de amenaza de Glottolog (AES): no amenazada (equivale a «a salvo» en la escala de la UNESCO)."
+  },
+  {
+   "id": "pama-nyunganas",
+   "nombre": "Lenguas pama-ñunganas",
+   "modalidad": "oral",
+   "nivel": "familia",
+   "padre": null,
+   "externos": {
+    "glottolog": "pama1250"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 18 de diciembre de 2026)"
+   }
+  },
+  {
+   "id": "warlpiri",
+   "nombre": "Warlpiri",
+   "modalidad": "oral",
+   "nivel": "lengua",
+   "padre": "pama-nyunganas",
+   "externos": {
+    "glottolog": "warl1254",
+    "iso639_3": "wbp"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 18 de diciembre de 2026)"
+   },
+   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Estado según la escala agregada de amenaza de Glottolog (AES): en retroceso (equivale a «en peligro» en la escala de la UNESCO)."
+  },
+  {
+   "id": "pitjantjatjara",
+   "nombre": "Pitjantjatjara",
+   "modalidad": "oral",
+   "nivel": "lengua",
+   "padre": "pama-nyunganas",
+   "externos": {
+    "glottolog": "pitj1243",
+    "iso639_3": "pjt"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 18 de diciembre de 2026)"
+   },
+   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Estado según la escala agregada de amenaza de Glottolog (AES): amenazada (equivale a «vulnerable» en la escala de la UNESCO)."
+  },
+  {
+   "id": "quechua-clasico",
+   "nombre": "Quechua clásico",
+   "modalidad": "oral",
+   "nivel": "lengua",
+   "padre": "quechuas",
+   "externos": {
+    "glottolog": "clas1251",
+    "iso639_3": "qwc"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 18 de diciembre de 2026)"
+   },
+   "nota": "Glottolog la da como extinta, el grado más alto de su escala agregada de amenaza (AES)."
+  },
+  {
+   "id": "quechua-cusco",
+   "nombre": "Quechua cusqueño",
+   "modalidad": "oral",
+   "nivel": "lengua",
+   "padre": "quechuas",
+   "externos": {
+    "glottolog": "cusc1236",
+    "iso639_3": "quz"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 18 de diciembre de 2026)"
+   },
+   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Estado según la escala agregada de amenaza de Glottolog (AES): amenazada (equivale a «vulnerable» en la escala de la UNESCO)."
+  },
+  {
+   "id": "aimara-central",
+   "nombre": "Aimara central",
+   "modalidad": "oral",
+   "nivel": "lengua",
+   "padre": "aimaras",
+   "externos": {
+    "glottolog": "cent2142",
+    "iso639_3": "ayr"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 18 de diciembre de 2026)"
+   },
+   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Estado según la escala agregada de amenaza de Glottolog (AES): amenazada (equivale a «vulnerable» en la escala de la UNESCO)."
+  },
+  {
+   "id": "siux",
+   "nombre": "Lenguas siux",
+   "modalidad": "oral",
+   "nivel": "familia",
+   "padre": null,
+   "externos": {
+    "glottolog": "siou1252"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 18 de diciembre de 2026)"
+   }
+  },
+  {
+   "id": "lakota",
+   "nombre": "Lakota",
+   "modalidad": "oral",
+   "nivel": "lengua",
+   "padre": "siux",
+   "externos": {
+    "glottolog": "lako1247",
+    "iso639_3": "lkt"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 18 de diciembre de 2026)"
+   },
+   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Estado según la escala agregada de amenaza de Glottolog (AES): en retroceso (equivale a «en peligro» en la escala de la UNESCO)."
+  },
+  {
+   "id": "esquimo-aleutianas",
+   "nombre": "Lenguas esquimo-aleutianas",
+   "modalidad": "oral",
+   "nivel": "familia",
+   "padre": null,
+   "externos": {
+    "glottolog": "eski1264"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 18 de diciembre de 2026)"
+   }
+  },
+  {
+   "id": "inuktitut",
+   "nombre": "Inuktitut oriental canadiense",
+   "modalidad": "oral",
+   "nivel": "lengua",
+   "padre": "esquimo-aleutianas",
+   "externos": {
+    "glottolog": "east2534",
+    "iso639_3": "ike"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 18 de diciembre de 2026)"
+   },
+   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Estado según la escala agregada de amenaza de Glottolog (AES): amenazada (equivale a «vulnerable» en la escala de la UNESCO)."
+  },
+  {
+   "id": "maya-yucateco",
+   "nombre": "Maya yucateco",
+   "modalidad": "oral",
+   "nivel": "lengua",
+   "padre": "mayas",
+   "externos": {
+    "glottolog": "yuca1254",
+    "iso639_3": "yua"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 18 de diciembre de 2026)"
+   },
+   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Estado según la escala agregada de amenaza de Glottolog (AES): no amenazada (equivale a «a salvo» en la escala de la UNESCO)."
+  },
+  {
+   "id": "senas-francesas",
+   "nombre": "Lenguas de señas de la familia francesa (LSFic)",
+   "modalidad": "senas",
+   "nivel": "familia",
+   "padre": null,
+   "externos": {
+    "glottolog": "lsfi1234"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 18 de diciembre de 2026)"
+   },
+   "nota": "Glottolog agrupa las lenguas de señas en una seudofamilia propia, que no es genealógica; dentro de ella distingue familias. Esta reúne lenguas de señas emparentadas con la francesa."
+  },
+  {
+   "id": "lsf",
+   "nombre": "Lengua de señas francesa",
+   "modalidad": "senas",
+   "nivel": "lengua",
+   "padre": "senas-francesas",
+   "externos": {
+    "glottolog": "fren1243",
+    "iso639_3": "fsl"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 18 de diciembre de 2026)"
+   },
+   "nota": "Estado según la escala agregada de amenaza de Glottolog (AES): no amenazada (equivale a «a salvo» en la escala de la UNESCO)."
+  },
+  {
+   "id": "asl",
+   "nombre": "Lengua de señas americana (ASL)",
+   "modalidad": "senas",
+   "nivel": "lengua",
+   "padre": "senas-francesas",
+   "externos": {
+    "glottolog": "amer1248",
+    "iso639_3": "ase"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 18 de diciembre de 2026)"
+   },
+   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Estado según la escala agregada de amenaza de Glottolog (AES): no amenazada (equivale a «a salvo» en la escala de la UNESCO). Glottolog la clasifica en la familia de la lengua de señas francesa, no junto al inglés: el parentesco de una lengua de señas no sigue al de la lengua hablada de su país."
+  },
+  {
+   "id": "lsm",
+   "nombre": "Lengua de señas mexicana",
+   "modalidad": "senas",
+   "nivel": "lengua",
+   "padre": "senas-francesas",
+   "externos": {
+    "glottolog": "mexi1237",
+    "iso639_3": "mfs"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 18 de diciembre de 2026)"
+   },
+   "nota": "Estado según la escala agregada de amenaza de Glottolog (AES): amenazada (equivale a «vulnerable» en la escala de la UNESCO)."
+  },
+  {
+   "id": "senas-espanolas",
+   "nombre": "Lenguas de señas españolas",
+   "modalidad": "senas",
+   "nivel": "familia",
+   "padre": null,
+   "externos": {
+    "glottolog": "span1269"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 18 de diciembre de 2026)"
+   }
+  },
+  {
+   "id": "lse",
+   "nombre": "Lengua de signos española",
+   "modalidad": "senas",
+   "nivel": "lengua",
+   "padre": "senas-espanolas",
+   "externos": {
+    "glottolog": "span1263",
+    "iso639_3": "ssp"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 18 de diciembre de 2026)"
+   },
+   "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Estado según la escala agregada de amenaza de Glottolog (AES): amenazada (equivale a «vulnerable» en la escala de la UNESCO)."
+  },
+  {
+   "id": "lsn",
+   "nombre": "Lengua de señas nicaragüense",
+   "modalidad": "senas",
+   "nivel": "aislada",
+   "padre": null,
+   "externos": {
+    "glottolog": "nica1238",
+    "iso639_3": "ncs"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 18 de diciembre de 2026)"
+   },
+   "nota": "Glottolog 5.4 no la incluye en ninguna familia de lenguas de señas. Estado según la escala agregada de amenaza de Glottolog (AES): en retroceso (equivale a «en peligro» en la escala de la UNESCO)."
+  },
+  {
+   "id": "kata-kolok",
+   "nombre": "Kata Kolok",
+   "modalidad": "senas",
+   "nivel": "aislada",
+   "padre": null,
+   "externos": {
+    "glottolog": "beng1239",
+    "iso639_3": "bqy"
+   },
+   "clasificacion": {
+    "fuentes": [
+     "glottolog"
+    ],
+    "version": "Glottolog 5.4 (consultado el 18 de diciembre de 2026)"
+   },
+   "nota": "Glottolog 5.4 no la incluye en ninguna familia de lenguas de señas. Estado según la escala agregada de amenaza de Glottolog (AES): en retroceso (equivale a «en peligro» en la escala de la UNESCO). Glottolog la sitúa en el norte de Bali (Indonesia)."
   }
  ],
  "usos": [

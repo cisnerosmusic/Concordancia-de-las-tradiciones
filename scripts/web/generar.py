@@ -558,7 +558,7 @@ pagina('acerca/como-empezo/', _ce_tit, desc, cuerpo, [{'@type': 'Article', 'head
 # ---------- lenguas: el capítulo «El mundo en lenguajes» (serie 0.8) ----------
 # Una página por cada registro del catálogo (familias, ramas y lenguas), siete páginas con las lenguas habladas del mundo
 # según Glottolog (cada lengua con su ancla) y la portada del capítulo. Todo se genera desde datos/lenguas/.
-NIVEL = {'familia': 'Familia', 'rama': 'Rama', 'lengua': 'Lengua', 'variedad': 'Variedad', 'sin_clasificar': 'Lengua sin clasificar'}
+NIVEL = {'familia': 'Familia', 'rama': 'Rama', 'lengua': 'Lengua', 'variedad': 'Variedad', 'sin_clasificar': 'Lengua sin clasificar', 'aislada': 'Lengua aislada'}
 ESTADO = {'viva': 'Viva', 'solo_ritual': 'Solo para el rito', 'culta': 'Lengua culta o escrita', 'extinta': 'Extinta', 'revitalizada': 'Revitalizada'}
 FUNCION = {'conversacion': 'conversación', 'culto': 'culto', 'recitacion': 'recitación', 'canto': 'canto', 'ensenanza': 'enseñanza', 'comentario': 'comentario',
            'traduccion': 'traducción', 'composicion': 'composición', 'administracion': 'administración', 'comercio': 'comercio', 'literatura': 'lectura y copia', 'otra': 'otra'}
@@ -644,6 +644,7 @@ for l in LCAT['lenguas']:
     cad = cadena(l)
     kick = 'El mundo en lenguajes · %s' % NIVEL.get(l['nivel'], '').lower()
     dl = '<dt>Tipo</dt><dd>%s</dd>' % NIVEL.get(l['nivel'], l['nivel'])
+    if l.get('modalidad') == 'senas': dl += '<dt>Modalidad</dt><dd>Lengua de señas (<a href="%sdocs/lenguas/senas.md">método</a>)</dd>' % ('https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones/blob/main/')
     if l.get('endonimo'): dl += '<dt>Nombre propio</dt><dd>%s</dd>' % E(l['endonimo'] if isinstance(l['endonimo'], str) else ' · '.join(l['endonimo']))
     if l.get('alias'): dl += '<dt>Otros nombres</dt><dd>%s</dd>' % E(', '.join(l['alias']))
     if cad: dl += '<dt>Clasificación</dt><dd>%s</dd>' % ' › '.join('<a href="%slenguas/%s/">%s</a>' % (rel, x['id'], E(x['nombre'])) for x in cad)

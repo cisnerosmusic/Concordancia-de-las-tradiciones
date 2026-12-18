@@ -94,7 +94,7 @@ button{font:inherit;color:inherit}:focus-visible{outline:2px solid var(--ver);ou
 .nav{display:flex;gap:18px;flex-wrap:wrap;margin-top:18px;font-size:15px}.nav a{color:#D9C7A3;text-underline-offset:4px}
 </style>
 <header class="band hd conban"><div class="sban" aria-hidden="true" style="--k:0"><img src="img/secciones/cabecera.webp" width="1440" height="480" alt="La Tierra vista desde el espacio al amanecer; sobre el horizonte brilla una estrella de ocho puntas en el centro de una rosa de los vientos de líneas doradas. Cabecera del Atlas Comparado de las Culturas." decoding="async"></div><div class="in">
-<span class="ver">v1.0.6 · borrador en verificación · 18 dic 2026</span>
+<span class="ver">v1.0.7 · borrador en verificación · 18 dic 2026</span>
 <h1>Atlas Comparado de las Culturas</h1>
 <p class="sub" style="font-size:20px;font-style:italic;line-height:1.35;max-width:52ch;margin:2px 0 16px;opacity:.92">Un estudio histórico de las semejanzas, diferencias y conexiones entre las tradiciones humanas</p>
 <p class="sub lema" style="font-size:18px;font-style:italic;line-height:1.4;max-width:52ch;margin:0 0 16px;opacity:.85">La humanidad no es una respuesta única, sino una extraordinaria diversidad de respuestas ante una realidad compartida.</p>
@@ -488,7 +488,7 @@ footer .consulta{padding-top:14px;padding-bottom:4px;line-height:2}
 
 
 <div id="libR" class="libr" hidden role="dialog" aria-modal="true" aria-label="Sala de lectura">
-<header class="librh"><button type="button" class="librx" id="libX">← Biblioteca</button><nav class="crumb" id="libCrumb" aria-label="Ubicación"></nav><div class="librc" id="libNav"><button type="button" data-go="-1" aria-label="Capítulo anterior">‹</button><select id="libS" aria-label="Capítulo"></select><button type="button" data-go="1" aria-label="Capítulo siguiente">›</button></div><span class="libver">v1.0.6</span></header>
+<header class="librh"><button type="button" class="librx" id="libX">← Biblioteca</button><nav class="crumb" id="libCrumb" aria-label="Ubicación"></nav><div class="librc" id="libNav"><button type="button" data-go="-1" aria-label="Capítulo anterior">‹</button><select id="libS" aria-label="Capítulo"></select><button type="button" data-go="1" aria-label="Capítulo siguiente">›</button></div><span class="libver">v1.0.7</span></header>
 <div class="librb"><div id="libT" class="libbox" aria-live="polite"></div></div>
 </div>
 
@@ -746,7 +746,7 @@ const io=new IntersectionObserver(es=>{if(es.some(e=>e.isIntersecting)){io.disco
 <p class="hint mtleg"><span><i class="mth"></i>Documentado</span><span><i class="mtd"></i>Fecha o alcance en debate</span><span><i class="mtt"></i>Tradición sin confirmar</span><span><i class="mtb"></i>Periodo</span></p>
 <div id="mtx" aria-live="polite"></div>
 <h3 class="pzh">Transmisiones, paralelos y debates</h3>
-<p class="hint" style="max-width:80ch">Lo que pasó de una tradición a otra cuando hay pruebas, y lo que solo se parece. Elige uno: el gráfico une sus hitos con una línea continua (transmisión documentada), discontinua (paralelo sin contacto probado) o de puntos (se discute).</p>
+<p class="hint" style="max-width:80ch">Lo que pasó de una tradición a otra cuando hay pruebas; también lo que solo se parece. Elige uno: el gráfico une sus hitos con una línea continua (transmisión documentada), discontinua (paralelo sin contacto probado) o de puntos (se discute).</p>
 <div id="mtv" class="mtg"></div>
 <h3 class="pzh">Las ramas de las matemáticas</h3>
 <p class="hint" style="max-width:80ch">Qué estudia cada rama, de dónde viene y qué ramas salen de ella. Las grandes ramas siguen la división habitual de las enciclopedias; la clasificación internacional de las matemáticas (MSC 2020) distingue más de sesenta áreas. Pulsa «En el gráfico» para ver los hitos que anuncian cada rama.</p>
@@ -763,7 +763,7 @@ const io=new IntersectionObserver(es=>{if(es.some(e=>e.isIntersecting)){io.disco
 <p class="hint mtleg"><span><i class="mth"></i>Documentado</span><span><i class="mtd"></i>Fecha o alcance en debate</span><span><i class="mtt"></i>Tradición sin confirmar</span><span><i class="mtb"></i>Periodo</span></p>
 <div id="dnx" aria-live="polite"></div>
 <h3 class="pzh">Transmisiones, paralelos y debates</h3>
-<p class="hint" style="max-width:80ch">Lo que pasó de una sociedad a otra cuando hay pruebas, y lo que solo se parece. Elige uno: el gráfico une sus hitos con una línea continua (transmisión documentada), discontinua (paralelo sin contacto probado) o de puntos (se discute).</p>
+<p class="hint" style="max-width:80ch">Lo que pasó de una sociedad a otra cuando hay pruebas; también lo que solo se parece. Elige uno: el gráfico une sus hitos con una línea continua (transmisión documentada), discontinua (paralelo sin contacto probado) o de puntos (se discute).</p>
 <div id="dnv" class="mtg"></div>
 <h3 class="pzh">Las formas del dinero</h3>
 <p class="hint" style="max-width:80ch">De la mercancía a la moneda, el crédito, el papel y los registros digitales: qué es cada forma, de dónde viene, qué variantes tiene y qué hitos la anuncian. Pulsa «En el gráfico» para verlos.</p>
@@ -962,7 +962,7 @@ footer{font-size:14px;color:var(--mute);padding:24px max(5vw,16px);border-top:1p
 <li>Lo que queda de las series 0.8 y 0.9 pasa a la versión 1.0, Fase I de la hoja de ruta.</li>
 </ul></div></div>
 <div class="ph"><b>v1.0 · en curso</b><div><p style="margin:0">Fase I de la <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones/blob/main/docs/hoja-de-ruta.md">hoja de ruta</a>: consolidar los fundamentos antes de la gran expansión. La versión 1.0 no certifica que los contenidos sean definitivos (siguen en verificación): certifica una estructura estable para seguir construyéndolos y corrigiéndolos.</p>
-<p style="margin:.6em 0 0"><strong>Hecho, de la 1.0.0 a la 1.0.6.</strong></p>
+<p style="margin:.6em 0 0"><strong>Hecho, de la 1.0.0 a la 1.0.7.</strong></p>
 <ul style="margin:.3em 0 0">
 <li><strong>Apertura de la Fase I</strong> (1.0.0): se cierran las series 0.8 y 0.9 (en la 0.9.40) y empieza la 1.0 con su lista de trabajo.</li>
 <li><strong>El sistema, abierto a cualquier agente de IA</strong> (1.0.1): una comprobación única (<code>scripts/comprobar.py</code>) para personas y agentes; una guía de entrada con tres caminos (pull request con terminal, propuesta en un issue si solo se lee la web, auditoría); esquemas JSON de fichas, temas transversales y mundo moderno; plantillas de propuesta, corrección y auditoría; una sección «Para agentes de IA» en llms.txt. El CI ejecuta la misma comprobación.</li>
@@ -971,12 +971,13 @@ footer{font-size:14px;color:var(--mute);padding:24px max(5vw,16px);border-top:1p
 <li><strong>El portero</strong> (1.0.4): por encargo del supervisor, Claude verifica e integra las propuestas externas y cierra cada issue con un resumen de la verificación; lo que toque método, alcance o estructura se eleva al supervisor. El issue n.º 3 es el primero cerrado así.</li>
 <li><strong>El portero, cada día</strong> (1.0.5): el portero hace una ronda diaria por las propuestas abiertas; cada una pasa, queda en espera de revisión humana con recomendaciones o se paraliza. Reglas de seguridad contra instrucciones inyectadas en las propuestas (<code>docs/portero.md</code>) y un script para publicar versiones dentro del repositorio.</li>
 <li><strong>Estilo, caminos y especialistas</strong> (1.0.6): primer lote de los pendientes de la 1.0. Los «, y» de los textos propios, revisados (las citas literales se respetan); dos caminos nuevos, «Alfabetos que inventó una persona» y «Escrituras que aún no sabemos leer»; convocatoria abierta a especialistas con su plantilla.</li>
+<li><strong>Lenguas de Asia, Oceanía y América; lenguas de señas</strong> (1.0.7): el catálogo pasa de 80 a 128 registros. Entran por primera vez Asia oriental (chino en tres etapas, japonés, coreano, tibetano, vietnamita, tamil, ainu) y Oceanía (hawaiano, maorí, tahitiano, rapanui, samoano, fiyiano, warlpiri, pitjantjatjara); América suma quechua, aimara, lakota, inuktitut y maya yucateco. Seis lenguas de señas, con su método.</li>
 </ul>
 <p style="margin:.6em 0 0"><strong>Pendiente.</strong></p>
 <ul style="margin:.3em 0 0">
 <li>Revisar lo existente: vacíos, redundancias, contradicciones, navegación y desequilibrios geográficos (África, América, Asia y Oceanía).</li>
 <li>Matemáticas y dinero, del mapa al aprendizaje: demostraciones accesibles, problemas históricos resueltos, herramientas interactivas, fundamentos y fronteras.</li>
-<li>Heredado de las series 0.8 y 0.9: tramos fechados del sánscrito y del latín y fecha de comienzo de la devanagari y de la hebrea cuadrada; una segunda vuelta por África y América en las lenguas; los manuscritos de Enoc; las lenguas de señas, con su método.</li>
+<li>Heredado de las series 0.8 y 0.9: tramos fechados del sánscrito y del latín y fecha de comienzo de la devanagari y de la hebrea cuadrada; los manuscritos de Enoc.</li>
 <li>La revisión de las fichas y de los capítulos por especialistas: hay una <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones/blob/main/docs/revision-especializada.md">convocatoria abierta</a> (1.0.6), pero depende de que lleguen.</li>
 </ul></div></div>
 <div class="ph"><b>v1.0 a v5.0 · hoja de ruta</b><div><p style="margin:0">El plan completo está en la <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones/blob/main/docs/hoja-de-ruta.md">hoja de ruta de expansión</a> (aprobada en la 0.9.38). Principio que la guía: no solo la historia, también los fundamentos y los conocimientos útiles, sin publicar nunca nada nocivo, dañino o peligroso para personas, animales o plantas.</p>
@@ -992,7 +993,7 @@ footer{font-size:14px;color:var(--mute);padding:24px max(5vw,16px);border-top:1p
 
 </main>
 
-<footer class="conban pie"><div class="sban" aria-hidden="true" style="--k:16"><img src="img/secciones/pie.webp" width="1440" height="480" alt="La curva de la Tierra al amanecer vista desde el espacio, bajo un cielo estrellado con la Vía Láctea." loading="lazy" decoding="async"></div><nav class="consulta in" aria-label="Páginas de consulta"><b>Páginas de consulta:</b> <a href="caminos/">Caminos para curiosos</a> · <a href="fichas/">Fichas temáticas</a> · <a href="pensamiento/">Historia del pensamiento</a> · <a href="pensamiento/preguntas/">Las grandes preguntas</a> · <a href="pensamiento/comparaciones/">Comparaciones</a> · <a href="fuentes/">Fuentes</a> · <a href="textos/">Textos</a> · <a href="palabras/">Palabras</a> · <a href="lenguas/">El mundo en lenguajes</a> · <a href="acerca/">Acerca del atlas</a> · <a href="buscar/">Buscar</a></nav><div class="in">Atlas Comparado de las Culturas · v1.0.6 · borrador en verificación del 18 de diciembre de 2026 · Fechas y atribuciones según el consenso académico aproximado; donde hay debate se indica. <a href="acerca/#aviso">Aviso</a> · © 2026 Ernesto Cisneros Cino · <a href="https://creativecommons.org/licenses/by/4.0/deed.es" rel="license">CC BY 4.0</a> (obra del proyecto; algunos textos de terceros solo admiten uso no comercial: <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones/blob/main/LICENCIAS.md">licencias</a>) · <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones">Repositorio</a></div></footer>
+<footer class="conban pie"><div class="sban" aria-hidden="true" style="--k:16"><img src="img/secciones/pie.webp" width="1440" height="480" alt="La curva de la Tierra al amanecer vista desde el espacio, bajo un cielo estrellado con la Vía Láctea." loading="lazy" decoding="async"></div><nav class="consulta in" aria-label="Páginas de consulta"><b>Páginas de consulta:</b> <a href="caminos/">Caminos para curiosos</a> · <a href="fichas/">Fichas temáticas</a> · <a href="pensamiento/">Historia del pensamiento</a> · <a href="pensamiento/preguntas/">Las grandes preguntas</a> · <a href="pensamiento/comparaciones/">Comparaciones</a> · <a href="fuentes/">Fuentes</a> · <a href="textos/">Textos</a> · <a href="palabras/">Palabras</a> · <a href="lenguas/">El mundo en lenguajes</a> · <a href="acerca/">Acerca del atlas</a> · <a href="buscar/">Buscar</a></nav><div class="in">Atlas Comparado de las Culturas · v1.0.7 · borrador en verificación del 18 de diciembre de 2026 · Fechas y atribuciones según el consenso académico aproximado; donde hay debate se indica. <a href="acerca/#aviso">Aviso</a> · © 2026 Ernesto Cisneros Cino · <a href="https://creativecommons.org/licenses/by/4.0/deed.es" rel="license">CC BY 4.0</a> (obra del proyecto; algunos textos de terceros solo admiten uso no comercial: <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones/blob/main/LICENCIAS.md">licencias</a>) · <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones">Repositorio</a></div></footer>
 
 <script>
 {

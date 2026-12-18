@@ -8,7 +8,7 @@ No hace falta revisar el atlas entero. Una sola ficha, un solo capítulo o un so
 
 | Área | Qué hay | Por dónde empezar |
 |---|---|---|
-| **Fichas temáticas** | 59 fichas con 805 filas: 639 verificadas y 166 verificadas en parte | Las que tienen más filas verificadas en parte: «La creación» (8), «La realidad sin un dios creador y el pensamiento sin revelación» (6), «Los ritos de iniciación» (6), «Mahoma» (6), y las de Buda, Krishna, la peregrinación, los pactos, la adivinación, el embaucador, los números y la geometría sagrada (5 cada una) |
+| **Fichas temáticas** | 59 fichas con 805 filas: 639 verificadas y 166 verificadas en parte | Las que tienen más filas verificadas en parte: «La creación» (8), «La realidad sin un dios creador y el pensamiento sin revelación» (6), «Los ritos de iniciación» (6), «Mahoma» (6); también las de Buda, Krishna, la peregrinación, los pactos, la adivinación, el embaucador, los números y la geometría sagrada (5 cada una) |
 | **Lenguas y escrituras** | Catálogo de lenguas, escrituras y usos, con fechas y fuentes académicas | Fechas de comienzo y final de las escrituras; las clasificaciones discutidas; las lenguas de Asia oriental y de Oceanía, todavía escasas |
 | **Biblioteca** | Traducciones del proyecto desde ediciones de dominio público | El cotejo de las traducciones con el original (hebreo, griego, siríaco, geʽez, árabe, sánscrito, chino clásico, náhuatl) |
 | **Historia de las matemáticas** | 79 hitos, 16 vínculos, 13 ramas | Las dataciones discutidas (Madhava, Āryabhaṭa, Liu Hui), los vínculos clasificados como transmisión |

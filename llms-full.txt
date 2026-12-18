@@ -1,6 +1,6 @@
 # Atlas Comparado de las Culturas: texto completo
 
-Versión 1.0.6 (2026-12-18). Autor: Ernesto Cisneros Cino. Licencia de la obra del proyecto: CC BY 4.0. Fuente: https://concordancia.ernestocisneros.art
+Versión 1.0.7 (2026-12-18). Autor: Ernesto Cisneros Cino. Licencia de la obra del proyecto: CC BY 4.0. Fuente: https://concordancia.ernestocisneros.art
 
 Este archivo reúne solo la obra del proyecto (fichas, fuentes, escuelas, preguntas y comparaciones): no reproduce los textos de terceros de uso no comercial. Las menciones del Talmud, el Documento de Damasco o el Zhuangzi que aparecen aquí son referencias y resúmenes del proyecto, no esos textos.
 
@@ -2951,6 +2951,223 @@ URL: https://concordancia.ernestocisneros.art/lenguas/kituba/
 Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Glottolog la sitúa dentro del grupo kikongo. Mufwene la trata como lengua de contacto surgida de variedades del kikongo; el nombre kikongo ya leta significa «el kikongo de la administración».
 
 - 1891–1898 (conversación, Obreros del ferrocarril Matadi-Kinshasa): Para construir la línea entre Kinshasa y el Atlántico se trajeron obreros del este del Congo, porque los bakongo resistían el trabajo forzado. Esos obreros adoptaron el kimanyanga como lengua común, que luego pasó a las primeras oficinas coloniales al oeste, sur y este de Kinshasa. Mufwene [documentado]
+
+## Chino antiguo
+
+URL: https://concordancia.ernestocisneros.art/lenguas/chino-antiguo/
+
+Glottolog la da como extinta, el grado más alto de su escala agregada de amenaza (AES). Glottolog fecha su documentación entre 1200 a. C. y 400.
+
+
+## Chino medio
+
+URL: https://concordancia.ernestocisneros.art/lenguas/chino-medio/
+
+Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Glottolog la da como extinta, el grado más alto de su escala agregada de amenaza (AES). Glottolog fecha su documentación entre 601 y 1150.
+
+
+## Chino mandarín
+
+URL: https://concordancia.ernestocisneros.art/lenguas/mandarin/
+
+Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Estado según la escala agregada de amenaza de Glottolog (AES): no amenazada (equivale a «a salvo» en la escala de la UNESCO).
+
+
+## Tibetano clásico
+
+URL: https://concordancia.ernestocisneros.art/lenguas/tibetano-clasico/
+
+Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Glottolog la da como extinta, el grado más alto de su escala agregada de amenaza (AES). Se escribe con la escritura tibetana, creada según la tradición para traducir los textos budistas.
+
+
+## Japonés antiguo
+
+URL: https://concordancia.ernestocisneros.art/lenguas/japones-antiguo/
+
+Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Glottolog la da como extinta, el grado más alto de su escala agregada de amenaza (AES).
+
+
+## Japonés
+
+URL: https://concordancia.ernestocisneros.art/lenguas/japones/
+
+Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Estado según la escala agregada de amenaza de Glottolog (AES): no amenazada (equivale a «a salvo» en la escala de la UNESCO).
+
+
+## Coreano
+
+URL: https://concordancia.ernestocisneros.art/lenguas/coreano/
+
+Estado según la escala agregada de amenaza de Glottolog (AES): no amenazada (equivale a «a salvo» en la escala de la UNESCO). Se escribe con el hangul, promulgado en 1446.
+
+
+## Ainu de Hokkaido
+
+URL: https://concordancia.ernestocisneros.art/lenguas/ainu-hokkaido/
+
+Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Glottolog la da como extinta, el grado más alto de su escala agregada de amenaza (AES). La escala equivale a «extinta» para la UNESCO; el catálogo ElCat la considera «dormida o en despertar».
+
+
+## Tamil antiguo
+
+URL: https://concordancia.ernestocisneros.art/lenguas/tamil-antiguo/
+
+Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Glottolog la da como extinta, el grado más alto de su escala agregada de amenaza (AES). Glottolog fecha su documentación entre 200 a. C. y 600.
+
+
+## Tamil
+
+URL: https://concordancia.ernestocisneros.art/lenguas/tamil/
+
+Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Estado según la escala agregada de amenaza de Glottolog (AES): no amenazada (equivale a «a salvo» en la escala de la UNESCO).
+
+
+## Vietnamita
+
+URL: https://concordancia.ernestocisneros.art/lenguas/vietnamita/
+
+Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Estado según la escala agregada de amenaza de Glottolog (AES): no amenazada (equivale a «a salvo» en la escala de la UNESCO).
+
+
+## Armenio (oriental)
+
+URL: https://concordancia.ernestocisneros.art/lenguas/armenio/
+
+Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Estado según la escala agregada de amenaza de Glottolog (AES): no amenazada (equivale a «a salvo» en la escala de la UNESCO). Se escribe con el alfabeto armenio, creado hacia 406.
+
+
+## Georgiano
+
+URL: https://concordancia.ernestocisneros.art/lenguas/georgiano/
+
+Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Estado según la escala agregada de amenaza de Glottolog (AES): no amenazada (equivale a «a salvo» en la escala de la UNESCO). Se escribe con el alfabeto georgiano, ideado en el siglo V.
+
+
+## Hawaiano
+
+URL: https://concordancia.ernestocisneros.art/lenguas/hawaiano/
+
+Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Estado según la escala agregada de amenaza de Glottolog (AES): moribunda (equivale a «en peligro severo» en la escala de la UNESCO).
+
+
+## Maorí
+
+URL: https://concordancia.ernestocisneros.art/lenguas/maori/
+
+Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Estado según la escala agregada de amenaza de Glottolog (AES): en retroceso (equivale a «en peligro» en la escala de la UNESCO).
+
+
+## Tahitiano
+
+URL: https://concordancia.ernestocisneros.art/lenguas/tahitiano/
+
+Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Estado según la escala agregada de amenaza de Glottolog (AES): no amenazada (equivale a «a salvo» en la escala de la UNESCO).
+
+
+## Rapanui
+
+URL: https://concordancia.ernestocisneros.art/lenguas/rapanui/
+
+Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Estado según la escala agregada de amenaza de Glottolog (AES): en retroceso (equivale a «en peligro» en la escala de la UNESCO).
+
+
+## Samoano
+
+URL: https://concordancia.ernestocisneros.art/lenguas/samoano/
+
+Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Estado según la escala agregada de amenaza de Glottolog (AES): no amenazada (equivale a «a salvo» en la escala de la UNESCO).
+
+
+## Fiyiano
+
+URL: https://concordancia.ernestocisneros.art/lenguas/fiyiano/
+
+Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Estado según la escala agregada de amenaza de Glottolog (AES): no amenazada (equivale a «a salvo» en la escala de la UNESCO).
+
+
+## Warlpiri
+
+URL: https://concordancia.ernestocisneros.art/lenguas/warlpiri/
+
+Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Estado según la escala agregada de amenaza de Glottolog (AES): en retroceso (equivale a «en peligro» en la escala de la UNESCO).
+
+
+## Pitjantjatjara
+
+URL: https://concordancia.ernestocisneros.art/lenguas/pitjantjatjara/
+
+Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Estado según la escala agregada de amenaza de Glottolog (AES): amenazada (equivale a «vulnerable» en la escala de la UNESCO).
+
+
+## Quechua clásico
+
+URL: https://concordancia.ernestocisneros.art/lenguas/quechua-clasico/
+
+Glottolog la da como extinta, el grado más alto de su escala agregada de amenaza (AES).
+
+
+## Quechua cusqueño
+
+URL: https://concordancia.ernestocisneros.art/lenguas/quechua-cusco/
+
+Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Estado según la escala agregada de amenaza de Glottolog (AES): amenazada (equivale a «vulnerable» en la escala de la UNESCO).
+
+
+## Aimara central
+
+URL: https://concordancia.ernestocisneros.art/lenguas/aimara-central/
+
+Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Estado según la escala agregada de amenaza de Glottolog (AES): amenazada (equivale a «vulnerable» en la escala de la UNESCO).
+
+
+## Lakota
+
+URL: https://concordancia.ernestocisneros.art/lenguas/lakota/
+
+Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Estado según la escala agregada de amenaza de Glottolog (AES): en retroceso (equivale a «en peligro» en la escala de la UNESCO).
+
+
+## Inuktitut oriental canadiense
+
+URL: https://concordancia.ernestocisneros.art/lenguas/inuktitut/
+
+Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Estado según la escala agregada de amenaza de Glottolog (AES): amenazada (equivale a «vulnerable» en la escala de la UNESCO).
+
+
+## Maya yucateco
+
+URL: https://concordancia.ernestocisneros.art/lenguas/maya-yucateco/
+
+Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Estado según la escala agregada de amenaza de Glottolog (AES): no amenazada (equivale a «a salvo» en la escala de la UNESCO).
+
+
+## Lengua de señas francesa
+
+URL: https://concordancia.ernestocisneros.art/lenguas/lsf/
+
+Estado según la escala agregada de amenaza de Glottolog (AES): no amenazada (equivale a «a salvo» en la escala de la UNESCO).
+
+
+## Lengua de señas americana (ASL)
+
+URL: https://concordancia.ernestocisneros.art/lenguas/asl/
+
+Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Estado según la escala agregada de amenaza de Glottolog (AES): no amenazada (equivale a «a salvo» en la escala de la UNESCO). Glottolog la clasifica en la familia de la lengua de señas francesa, no junto al inglés: el parentesco de una lengua de señas no sigue al de la lengua hablada de su país.
+
+
+## Lengua de señas mexicana
+
+URL: https://concordancia.ernestocisneros.art/lenguas/lsm/
+
+Estado según la escala agregada de amenaza de Glottolog (AES): amenazada (equivale a «vulnerable» en la escala de la UNESCO).
+
+
+## Lengua de signos española
+
+URL: https://concordancia.ernestocisneros.art/lenguas/lse/
+
+Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Estado según la escala agregada de amenaza de Glottolog (AES): amenazada (equivale a «vulnerable» en la escala de la UNESCO).
+
 
 # El mundo moderno
 

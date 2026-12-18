@@ -1,5 +1,12 @@
 # Registro de cambios
 
+## v1.0.7 · 2026-12-18 · Lenguas de Asia, Oceanía y América, y las lenguas de señas
+
+- Catálogo de lenguas: de 80 a 128 registros. El hueco más grande era geográfico: no había ninguna lengua de Asia oriental ni de Oceanía. Entran, con la clasificación de Glottolog 5.4 (comprobada contra su descarga CLDF, CC BY 4.0) y el estado de amenaza agregado (AES) que da Glottolog: chino antiguo, chino medio, mandarín, tibetano clásico, japonés antiguo, japonés, coreano, ainu de Hokkaido, tamil antiguo, tamil, vietnamita, armenio, georgiano; hawaiano, maorí, tahitiano, rapanui, samoano, fiyiano, warlpiri y pitjantjatjara; y, en una segunda vuelta por América, quechua clásico, quechua cusqueño, aimara central, lakota, inuktitut oriental canadiense y maya yucateco. Con ellas, sus familias y ramas (sinotibetanas, japónicas, coreánicas, ainu, drávidas, austroasiáticas, kartvelianas, pama-ñunganas, siux, esquimo-aleutianas; siníticas, armenias, polinesias). África ya era la región mejor representada (30 lenguas); esta vuelta se centró en América.
+- Las escrituras armenia, georgiana y hangul ya no dicen que su lengua falta en el catálogo.
+- Lenguas de señas, con su método (`docs/lenguas/senas.md`): lengua de señas francesa, americana (ASL), mexicana, española, nicaragüense y kata kolok, en sus familias según Glottolog (la seudofamilia no genealógica de Glottolog no se copia; las que no tienen familia van como aisladas). Las páginas de lengua muestran la modalidad. El método dice también lo que el catálogo aún no hace: fechar su nacimiento sin fuente, sus sistemas de escritura y las cifras de usuarios.
+- Las notas solo dicen lo que da Glottolog: clasificación, estado de amenaza con su equivalencia en la escala de la UNESCO y, cuando da las dos, las fechas de documentación. Los usos (quién usó cada lengua, dónde y para qué) quedan para próximas versiones, con sus fuentes.
+
 ## v1.0.6 · 2026-12-18 · Estilo, dos caminos nuevos y convocatoria a especialistas
 
 - Estilo: la comprobación de «, y» ya no mira dentro de las citas literales entre comillas latinas (se respetan tal como las publicó su editor) ni los archivos generados; de 147 avisos quedan los reales. Se reescriben 18 en textos propios (portada, fichas de Mahoma, la tradición oral, el sacrificio y el trance, caminos, catálogo de lenguas, matemáticas, documentación). Quedan tres: un título de libro antiguo citado tal cual y la línea de pendientes del sánscrito, que cambiará cuando se resuelva.
