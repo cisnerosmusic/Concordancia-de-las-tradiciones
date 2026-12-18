@@ -1,5 +1,12 @@
 # Registro de cambios
 
+## v1.0.17 · 2026-12-18 · Revisión continua automática
+
+- Nuevo `scripts/auditoria.py`: busca enlaces internos rotos en la portada y en las páginas generadas, hitos que no están en ninguna rama o forma, hitos sin vínculo, zonas y épocas vacías, lenguas sin usos fechados, hitos casi repetidos, fuentes duplicadas y fechas que no cuadran entre fichas e hitos. Solo señala candidatos: decide una persona.
+- Su informe, `docs/revision-continua.md`, se regenera con `comprobar.py --regenerar` y no se edita a mano.
+- Primera ronda aplicada: la tablilla YBC 7289 y el cero maya pasan a la aritmética, Zu Chongzhi a la geometría, Hipatia al álgebra, el mecanismo de Anticitera a la trigonometría y Mansa Musa al dinero mercancía. El AIMS queda fuera de las ramas a propósito: es una institución.
+- Las páginas de consulta de matemáticas y del dinero muestran ahora las explicaciones «En pocas palabras» y las fichas de protagonistas.
+
 ## v1.0.16 · 2026-12-18 · En pocas palabras y protagonistas
 
 - Cada rama de las matemáticas y cada forma del dinero lleva ahora una explicación «En pocas palabras», con un ejemplo de la vida diaria, para quien llega sin saber nada del tema. Son definiciones, no datos históricos nuevos.

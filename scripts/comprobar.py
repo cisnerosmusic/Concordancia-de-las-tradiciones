@@ -46,7 +46,7 @@ PASOS = [
      'Las páginas generadas (fichas/, fuentes/, llms.txt, sitemap.xml…) no están al día. No las edites a mano: '
      'ejecuta «python3 scripts/comprobar.py --regenerar».'),
 ]
-REGENERAR = [[PY, 'scripts/web/generar.py'], [PY, 'scripts/datos/exportar.py', '--raiz', '.'], [PY, 'scripts/web/generar.py']]
+REGENERAR = [[PY, 'scripts/web/generar.py'], [PY, 'scripts/datos/exportar.py', '--raiz', '.'], [PY, 'scripts/web/generar.py'], [PY, 'scripts/auditoria.py', '--md', 'docs/revision-continua.md']]
 
 
 def rel(p):

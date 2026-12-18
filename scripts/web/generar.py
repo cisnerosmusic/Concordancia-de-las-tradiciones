@@ -844,13 +844,16 @@ def tema_pagina(T, ruta, sec, titulo, intro, desc, rtit, rintro, rsal, rlbl):
     for r in [x for x in T.get('ramas', []) if not x.get('de')]:
         for x in [r] + [y for y in T['ramas'] if y.get('de') == r['id']]:
             hs = sorted(rh(x['id']), key=lambda i: (TH[i]['a'], i))
-            rsec += '<li id="r-%s"><b>%s%s</b><br>%s%s%s <small>Fuentes: %s.</small></li>' % (x['id'], ('%s › ' % E(TR[x['de']]['n'])) if x.get('de') else '', E(x['n']), E(x['tx']),
+            rsec += '<li id="r-%s"><b>%s%s</b><br>%s%s%s%s <small>Fuentes: %s.</small></li>' % (x['id'], ('%s › ' % E(TR[x['de']]['n'])) if x.get('de') else '', E(x['n']), ('<i>En pocas palabras:</i> %s<br>' % E(x['facil'])) if x.get('facil') else '', E(x['tx']),
                 (' %s: %s.' % (rsal, ', '.join(E(t) for t in x.get('sub', [])))) if x.get('sub') else '',
                 (' Hitos: %s.' % ', '.join('<a href="#%s">%s</a>' % (i, E(TH[i]['t'])) for i in hs)) if hs else '', ', '.join(E(TF[f]['titulo']) for f in x['fu']))
+    psec = ''.join('<li id="p-%s"><b>%s</b> <small>· %s · %s</small><br>%s Hitos: %s. <small>Fuentes: %s.</small></li>' % (
+        x['id'], E(x['n']), E(TZ[x['z']]['n']), E(x['cuando']), E(x['tx']), ', '.join('<a href="#%s">%s</a>' % (i, E(TH[i]['t'])) for i in x['h']), ', '.join(E(TF[f]['titulo']) for f in x['fu'])) for x in T.get('personas', []))
     pagina(ruta, titulo, recorta(desc),
            ('<article><p class="kick">Tema transversal</p><h1>%s</h1><p class="resp">%s</p><p>%s</p>%s'
             '<section><h2>Transmisiones, paralelos y debates</h2><ul class="lista">%s</ul></section>'
             '<section id="ramas"><h2>%s</h2><p>%s</p><ul class="lista">%s</ul></section>'
+            + ('<section id="protagonistas"><h2>Protagonistas</h2><p>Cada ficha resume en una línea los hitos de una persona y usa sus mismas fuentes.</p><ul class="lista">%s</ul></section>' % psec if psec else '') +
             '<h2>Fuentes de esta página</h2><ul class="bib">%s</ul></article>') % (
                E(titulo), E(desc), intro, secs, vs, E(rtit), rintro, rsec, ''.join('<li>%s</li>' % tfu(f['id']) for f in sorted(T['fuentes'], key=lambda f: (f['autoria'], f['titulo'])))),
            [articulo(titulo, desc, ruta, {'@type': 'Thing', 'name': titulo})],
