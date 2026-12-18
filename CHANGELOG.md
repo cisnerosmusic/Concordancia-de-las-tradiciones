@@ -1,5 +1,10 @@
 # Registro de cambios
 
+## v1.0.12 · 2026-12-18 · Hoja de ruta: versiones cerradas
+
+- Hoja de ruta de la portada: la 0.8 y la 0.9 se cierran como las versiones anteriores. Cada una dice en qué versión se cerró (0.8.24 y 0.9.40); su lista de lo hecho queda plegada («Lo hecho, de la …»); la antigua lista de pendientes de la 0.8, ya resuelta, se sustituye por un «Al cerrarla» que dice dónde se resolvió cada cosa (1.0.6, 1.0.7 y 1.0.8) y qué sigue en la 1.0 (el texto griego de 1 Enoc y la revisión por especialistas). La 0.9 deja de aparecer como «en preparación».
+- La 1.0 pasa a ser la versión marcada como actual («en curso»), con su fecha de apertura; todos los pendientes viven ahora solo en ella.
+
 ## v1.0.11 · 2026-12-18 · Pendientes de la 1.0, al día
 
 - Hoja de ruta de la portada y README: la lista de pendientes de la 1.0 se reescribe por áreas, con lo que queda en cada una: usos fechados de las 48 lenguas nuevas y un esquema JSON del catálogo de lenguas; más herramientas de «Para aprender» y explicaciones llanas en matemáticas y dinero; seguir la demostración de la hipótesis de Riemann y verificar las demás afirmaciones de 2026 sobre problemas del Milenio; la revisión continua de lo existente; revisar el portero tras sus primeras rondas; el texto griego de 1 Enoc; la revisión por especialistas.
