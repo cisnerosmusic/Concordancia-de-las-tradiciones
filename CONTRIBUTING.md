@@ -11,15 +11,15 @@ El Atlas Comparado de las Culturas es un proyecto de investigación **en constru
 
 ## Cómo hacerlo
 
-1. Abre un *issue* en https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones/issues.
+1. Abre un *issue* en https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones/issues/new/choose (con la plantilla que corresponda).
 2. Indica **la ficha y la fila** (o la página), **el problema** y **la fuente que lo respalda** (autor, obra, edición, página o URL).
-3. Si propones un cambio en el código o en los datos, puedes abrir un *pull request*. Antes, ejecuta:
+3. Si propones un cambio en el código o en los datos, puedes abrir un *pull request*. Antes, ejecuta la comprobación única:
 
 ```bash
-python3 scripts/datos/integridad.py
-python3 scripts/datos/exportar.py --comprobar
-python3 scripts/web/generar.py --comprobar
+python3 scripts/comprobar.py --regenerar
 ```
+
+Hay plantillas de *issue* para propuestas de datos, correcciones y auditorías. Si trabajas con un agente de IA, véase [docs/agentes.md](docs/agentes.md).
 
 ## Criterios que se aplican a toda aportación
 

@@ -1,0 +1,28 @@
+name: Auditoría
+description: Hallazgos de una revisión (humana o de un agente de IA), con su evidencia.
+title: "Auditoría: "
+labels: ["auditoría"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Para cada hallazgo: archivo, línea o URL; la evidencia; lo que mediste y lo que supones. No propongas «corregir» una cautela, una fecha discutida o un «paralelo» sin una fuente que lo respalde.
+  - type: input
+    id: alcance
+    attributes:
+      label: Qué se revisó
+      description: Secciones, archivos o versión del sitio (la versión aparece en el pie).
+    validations:
+      required: true
+  - type: textarea
+    id: hallazgos
+    attributes:
+      label: Hallazgos
+      description: Uno por punto, con su evidencia y su gravedad.
+    validations:
+      required: true
+  - type: input
+    id: herramienta
+    attributes:
+      label: Herramienta o agente
+      description: Persona, agente de IA (cuál), validador, navegador…

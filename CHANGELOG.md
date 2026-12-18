@@ -1,5 +1,15 @@
 # Registro de cambios
 
+## v1.0.1 · 2026-12-17 · El sistema, abierto a cualquier agente de IA
+
+- `scripts/comprobar.py`: un solo comando para personas y agentes. Ejecuta la integridad de los datos (con los validadores de lenguas, mundo moderno, matemáticas y dinero), la comprobación de los datos abiertos y de las páginas generadas, los esquemas y el estilo; con `--regenerar` regenera antes lo generado, con `--navegador` añade la prueba del mapa. Cada fallo trae una pista en español. Solo usa la biblioteca estándar; `jsonschema` es opcional.
+- Estilo en todo el sitio: la raya larga pasa a ser error en todos los textos del proyecto (la Biblioteca, con textos de terceros, queda fuera); «, y» es un aviso, porque puede estar en una cita. Se corrige la única raya que quedaba (una celda vacía de la tabla de países) y un «, y» de AGENTS.md. Quedan 145 avisos de «, y» heredados, para revisar en la Fase I.
+- `docs/agentes.md`: guía de entrada con tres caminos (A, pull request con terminal; B, propuesta en un issue para agentes que solo leen la web; C, auditoría), los archivos de origen y sus validadores, y quién decide.
+- `docs/esquemas/`: esquemas JSON (2020-12) de las fichas, de los temas transversales y del mundo moderno, comprobados contra los datos reales.
+- Plantillas de issue: propuesta de datos, corrección y auditoría.
+- `llms.txt`: sección «Para agentes de IA».
+- AGENTS.md y CONTRIBUTING.md remiten a la comprobación única y a la guía; el CI ejecuta también `scripts/comprobar.py`.
+
 ## v1.0.0 · 2026-12-17 · Versión 1.0: apertura de la Fase I
 
 - Se cierran las series 0.8 y 0.9 (la 0.9 termina en la 0.9.40) y empieza la versión 1.0, Fase I de `docs/hoja-de-ruta.md`: consolidar los fundamentos antes de la gran expansión. La 1.0 no certifica que los contenidos sean definitivos (el atlas sigue siendo un borrador en verificación), sino una estructura estable para seguir construyéndolos y corrigiéndolos.

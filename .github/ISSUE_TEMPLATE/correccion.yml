@@ -1,0 +1,30 @@
+name: Corrección
+description: Una fecha, referencia, atribución, traducción o cautela que no se sostiene.
+title: "Corrección: "
+labels: ["corrección"]
+body:
+  - type: input
+    id: donde
+    attributes:
+      label: Dónde
+      description: Página (URL) o archivo, con la ficha, la fila o el hito concretos.
+    validations:
+      required: true
+  - type: textarea
+    id: problema
+    attributes:
+      label: El problema
+    validations:
+      required: true
+  - type: textarea
+    id: fuente
+    attributes:
+      label: Fuente que lo respalda
+      description: Autor, obra, edición, página o URL. Sin fuente, la corrección queda como pregunta.
+    validations:
+      required: true
+  - type: input
+    id: agente
+    attributes:
+      label: ¿Quién la propone?
+      description: Persona, agente de IA (cuál) o ambos.

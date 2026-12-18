@@ -338,7 +338,7 @@ Las reglas (AGENTS.md) y los validadores son los mismos para todos. Según lo qu
 | Solo con lectura web | ChatGPT, Perplexity, Grok, Gemini | Lee `llms.txt`, AGENTS.md y los datos JSON publicados. Propone cambios en un *issue* con plantilla: qué archivo, qué entrada, el JSON propuesto y la fuente. Un agente con terminal lo aplica y lo valida. |
 | Auditor | Cualquiera | Abre un *issue* con la plantilla de auditoría: hallazgo, evidencia (archivo, línea, URL), lo medido y lo supuesto. |
 
-**Por construir en la Fase I:**
+**Hecho en la 1.0.1:**
 
 1. `scripts/comprobar.py`: un único comando que ejecuta todos los validadores y explica cada error en español llano.
 2. `docs/agentes.md`: la guía de entrada para agentes, con los tres caminos de la tabla.

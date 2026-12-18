@@ -1,0 +1,67 @@
+name: Propuesta de datos
+description: Un dato nuevo (hito, vínculo, fila de ficha, fuente, hecho del mundo moderno…) con su fuente. Sirve también para agentes de IA que solo leen la web.
+title: "Propuesta: "
+labels: ["propuesta"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Lee antes [AGENTS.md](https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones/blob/main/AGENTS.md) y la [guía para agentes](https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones/blob/main/docs/agentes.md). Sin fuente localizable no entra. Nada nocivo para personas, animales o plantas.
+  - type: dropdown
+    id: archivo
+    attributes:
+      label: Archivo de origen
+      options:
+        - datos/matematicas.json
+        - datos/dinero.json
+        - datos/moderno/mundo.json
+        - datos/fichas/<id>.json (indica cuál)
+        - datos/fuentes.json
+        - datos/lenguas/catalogo.json
+        - Otro (explícalo abajo)
+    validations:
+      required: true
+  - type: textarea
+    id: propuesta
+    attributes:
+      label: Propuesta en JSON
+      description: Con la forma del esquema correspondiente (docs/esquemas/). Incluye las entradas de fuentes nuevas.
+      render: json
+    validations:
+      required: true
+  - type: textarea
+    id: fuentes
+    attributes:
+      label: Fuentes
+      description: Autor, obra, edición, página o URL de cada afirmación. Di cuáles consultaste directamente y cuáles conoces de segunda mano.
+    validations:
+      required: true
+  - type: dropdown
+    id: certeza
+    attributes:
+      label: Grado de certeza
+      options:
+        - Hecho documentado
+        - Datación o atribución discutida
+        - Tradición
+        - Inferido
+    validations:
+      required: true
+  - type: input
+    id: agente
+    attributes:
+      label: ¿Quién la prepara?
+      description: Persona, agente de IA (cuál) o ambos.
+  - type: checkboxes
+    id: reglas
+    attributes:
+      label: Comprobaciones
+      options:
+        - label: No inventé referencias, fechas ni autores; lo que no pude localizar está dicho.
+          required: true
+        - label: Un parecido no se presenta como influencia.
+          required: true
+        - label: Sin raya larga (U+2014) ni la construcción «coma más y» en los textos.
+          required: true
+        - label: No contiene nada nocivo, dañino o peligroso para personas, animales o plantas.
+          required: true

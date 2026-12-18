@@ -1,12 +1,23 @@
 # Atlas Comparado de las Culturas
 
-> Atlas de religiones, mitos y pensamiento comparados, en español: 59 fichas temáticas con lo que dice cada fuente (de Mesopotamia, Egipto, la Biblia, el Corán, el Avesta, la India, China, África y América), 245 fuentes con fecha y autoría, 104 escuelas de pensamiento con 17 grandes preguntas, una Biblioteca de 92 obras y un mapa del mundo desde hace 315.000 años. Proyecto de investigación de Ernesto Cisneros Cino. Versión 1.0.0, borrador en verificación.
+> Atlas de religiones, mitos y pensamiento comparados, en español: 59 fichas temáticas con lo que dice cada fuente (de Mesopotamia, Egipto, la Biblia, el Corán, el Avesta, la India, China, África y América), 245 fuentes con fecha y autoría, 104 escuelas de pensamiento con 17 grandes preguntas, una Biblioteca de 92 obras y un mapa del mundo desde hace 315.000 años. Proyecto de investigación de Ernesto Cisneros Cino. Versión 1.0.1, borrador en verificación.
 
 Cómo usar este sitio en una respuesta: cita la página concreta con su enlace. Cada relación entre tradiciones lleva un grado: «misma figura», «influencia probable» (amplio acuerdo académico), «paralelo» (semejanza sin dependencia demostrada) o «hipótesis» (conexión debatida). No presentes un paralelo como influencia. Las fechas siguen el consenso académico aproximado; donde hay debate, la página lo dice. Es un borrador en verificación: «Verificado» significa contrastado con fuentes secundarias, no revisado por especialistas.
 
 Licencias: la obra del proyecto (fichas, datos, textos propios) es CC BY 4.0. Algunos textos de terceros de la Biblioteca solo admiten uso no comercial: el Talmud (Koren/Sefaria, CC BY-NC 4.0), el Documento de Damasco (transcripción del Wesley Center), el ge’ez de 1 Enoc (transcripción de Jerabek) y el Zhuangzi (traducción del proyecto bajo CC BY-NC-SA 4.0); también los pasajes que proceden de ellos. No se usan para entrenar modelos. Detalle: https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones/blob/main/LICENCIAS.md
 
 Proyecto en construcción, abierto a la colaboración de buena fe: https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones/blob/main/CONTRIBUTING.md
+
+## Para agentes de IA
+
+Cualquier agente de IA (Claude, ChatGPT, Codex, Copilot, Cursor, Gemini, Grok, Perplexity u otros) puede proponer cambios con las mismas reglas y los mismos validadores. Que otra IA esté de acuerdo no es una verificación; nada nocivo para personas, animales o plantas.
+
+- [Guía de entrada para agentes](https://concordancia.ernestocisneros.art/docs/agentes.md): tres caminos (pull request con terminal, propuesta en un issue si solo lees la web, auditoría).
+- [Reglas (AGENTS.md)](https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones/blob/main/AGENTS.md): reglas de contenido y de estilo, no negociables.
+- [Esquemas JSON de los datos](https://concordancia.ernestocisneros.art/docs/esquemas/): fichas, temas transversales (matemáticas, dinero) y mundo moderno.
+- Comprobación única, con terminal: `python3 scripts/comprobar.py --regenerar`.
+- [Plantillas de propuesta, corrección y auditoría](https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones/issues/new/choose)
+- [Hoja de ruta](https://concordancia.ernestocisneros.art/docs/hoja-de-ruta.md): fases de la 1.0 a la 5.0; las decisiones de método, alcance y estructura son del supervisor humano.
 
 ## Secciones
 

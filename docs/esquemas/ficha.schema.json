@@ -1,0 +1,161 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://concordancia.ernestocisneros.art/docs/esquemas/ficha.schema.json",
+ "title": "Ficha temática (datos/fichas/<id>.json)",
+ "description": "Forma de una ficha. Los significados de cada campo y código están en METODOLOGIA.md; la integridad la comprueba scripts/datos/integridad.py.",
+ "type": "object",
+ "required": [
+  "id",
+  "n",
+  "fam",
+  "ver",
+  "nm",
+  "d",
+  "r",
+  "lex",
+  "bib",
+  "log"
+ ],
+ "properties": {
+  "id": {
+   "type": "string",
+   "pattern": "^[a-z0-9][a-z0-9-]*$"
+  },
+  "n": {
+   "type": "string",
+   "description": "Nombre de la ficha."
+  },
+  "fam": {
+   "enum": [
+    "fig",
+    "mit",
+    "ide",
+    "pra",
+    "pod",
+    "sab"
+   ],
+   "description": "Familia: figuras, motivos míticos, ideas, prácticas, poder y orden, saber y memoria."
+  },
+  "ver": {
+   "type": "boolean",
+   "description": "Primera verificación de conjunto. El estado de cada fila es el que manda."
+  },
+  "nm": {
+   "type": "array",
+   "items": {
+    "type": "array",
+    "prefixItems": [
+     {
+      "type": "string",
+      "description": "nombre en su escritura"
+     },
+     {
+      "type": "string",
+      "description": "transliteración"
+     },
+     {
+      "type": "string",
+      "description": "lengua"
+     }
+    ],
+    "minItems": 3,
+    "maxItems": 3
+   }
+  },
+  "d": {
+   "type": "string",
+   "description": "Introducción de la ficha."
+  },
+  "r": {
+   "type": "array",
+   "minItems": 1,
+   "items": {
+    "type": "array",
+    "minItems": 7,
+    "maxItems": 7,
+    "prefixItems": [
+     {
+      "type": "string",
+      "description": "fuente: id de datos/fuentes.json"
+     },
+     {
+      "type": "string",
+      "description": "referencia (capítulo, versículo, tablilla…) en la numeración de la edición citada"
+     },
+     {
+      "type": "string",
+      "description": "qué cuenta: resumen del proyecto; las citas literales, entre comillas"
+     },
+     {
+      "enum": [
+       "m",
+       "i",
+       "p",
+       "h"
+      ],
+      "description": "relación: misma figura, influencia probable, paralelo, hipótesis"
+     },
+     {
+      "enum": [
+       "v",
+       "p",
+       "n"
+      ],
+      "description": "verificación: verificado, en parte, pendiente. Que otra IA esté de acuerdo no es verificar."
+     },
+     {
+      "type": "string",
+      "description": "edición o traducción cotejada"
+     },
+     {
+      "type": "string",
+      "description": "nota: cautelas, variantes y debate"
+     }
+    ]
+   }
+  },
+  "lex": {
+   "type": "array",
+   "items": {
+    "type": "array",
+    "minItems": 4,
+    "maxItems": 4,
+    "items": {
+     "type": "string"
+    },
+    "description": "[término, transliteración, referencia, explicación]"
+   }
+  },
+  "bib": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   },
+   "description": "Bibliografía, una obra por elemento (autor, título, lugar, editorial, año)."
+  },
+  "log": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   },
+   "description": "Registro de correcciones de la ficha."
+  },
+  "typ": {
+   "type": "array",
+   "items": {
+    "type": "array",
+    "minItems": 3,
+    "maxItems": 3,
+    "items": {
+     "type": "string"
+    }
+   },
+   "description": "Tipología opcional: [tipo, descripción, ejemplos]."
+  },
+  "th": {
+   "type": "string",
+   "description": "Título de la tipología."
+  }
+ },
+ "additionalProperties": false
+}

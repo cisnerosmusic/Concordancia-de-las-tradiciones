@@ -2,7 +2,7 @@
 
 *Un estudio histórico de las semejanzas, diferencias y conexiones entre las tradiciones humanas*
 
-**Versión 1.0.0 · borrador en verificación · 17 de diciembre de 2026**
+**Versión 1.0.1 · borrador en verificación · 17 de diciembre de 2026**
 
 Consulta en línea: **https://concordancia.ernestocisneros.art**
 
@@ -52,6 +52,7 @@ El detalle de cada versión está en [CHANGELOG.md](CHANGELOG.md) y la hoja de r
   - la tabla comparativa de 56 lenguas y un ensayo de divulgación para redes sociales.
 - 0.9.0, «El mundo moderno» (primer lote): el capítulo con su mapa por capas de 1760 a hoy, su página de consulta y sus datos; las capas de la Revolución industrial, las revoluciones e independencias, Napoleón y el Congo. El mapa general vuelve a terminar en 1850.
 - 0.9.1: la capa de las guerras mundiales (de Sarajevo a la rendición de Japón, con el Holocausto, Hiroshima y Nagasaki y la Carta de las Naciones Unidas) y las cuatro etapas de la línea del tiempo.
+- 1.0.1: el sistema se abre a cualquier agente de IA: `scripts/comprobar.py`, `docs/agentes.md`, esquemas JSON en `docs/esquemas/`, plantillas de issue y sección para agentes en `llms.txt`.
 - 1.0.0: se cierran las series 0.8 y 0.9 y empieza la versión 1.0, Fase I de la hoja de ruta (consolidación de los fundamentos).
 - 0.9.40: escenas ilustradas de «El dinero» y «El mundo moderno».
 - 0.9.39: escena ilustrada de «Historia de las matemáticas».
@@ -97,7 +98,6 @@ El detalle de cada versión está en [CHANGELOG.md](CHANGELOG.md) y la hoja de r
 
 La versión 1.0 es la Fase I del plan de las versiones 1.0 a 5.0 ([docs/hoja-de-ruta.md](docs/hoja-de-ruta.md)): consolidar los fundamentos. No certifica que los contenidos sean definitivos (siguen en verificación), sino una estructura estable para seguir construyéndolos y corrigiéndolos. Pendiente en la 1.0:
 
-- Abrir el sistema a cualquier agente de IA: un solo comando de comprobación, `docs/agentes.md`, plantillas de propuesta y de auditoría, esquemas de los datos y una sección para agentes en `llms.txt`.
 - Revisar lo existente: vacíos, redundancias, contradicciones, navegación y desequilibrios geográficos.
 - Matemáticas y dinero, del mapa al aprendizaje: demostraciones, problemas históricos resueltos, herramientas interactivas, fundamentos y fronteras.
 - Tramos fechados de la vida del sánscrito y del latín, y fecha de comienzo de la devanagari y de la hebrea cuadrada: las fuentes usadas hasta ahora no las dan (la árabe se fechó en la 0.9.36).
@@ -190,4 +190,4 @@ Las correcciones son bienvenidas, sobre todo de especialistas. Abre un *issue* i
 
 El material de terceros conserva su licencia; no todo admite uso comercial. El detalle, carpeta por carpeta, está en [LICENCIAS.md](LICENCIAS.md) y en `datos/licencias.json`, que genera `scripts/datos/exportar.py`.
 
-Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 1.0.0 (borrador), 2026. https://concordancia.ernestocisneros.art
+Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 1.0.1 (borrador), 2026. https://concordancia.ernestocisneros.art

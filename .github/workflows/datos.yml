@@ -14,3 +14,5 @@ jobs:
         run: python3 scripts/datos/exportar.py --comprobar
       - name: Comprobar que las páginas web y los archivos para buscadores están al día
         run: python3 scripts/web/generar.py --comprobar
+      - name: Comprobación única (la misma que usan los agentes; añade el estilo y los esquemas de docs/esquemas)
+        run: pip install -q jsonschema && python3 scripts/comprobar.py

@@ -1,6 +1,6 @@
 # Instrucciones para agentes de IA
 
-Este archivo es para cualquier agente de IA (Claude, GPT, Copilot, Cursor, Grok, Gemini u otros) que trabaje en este repositorio o lo audite. Léelo antes de cambiar nada.
+Este archivo es para cualquier agente de IA (Claude, ChatGPT, Codex, Copilot, Cursor, Gemini, Grok, Perplexity u otros) que trabaje en este repositorio o lo audite. Léelo antes de cambiar nada. La guía práctica, con los tres caminos para participar, está en [docs/agentes.md](docs/agentes.md).
 
 ## Qué es el proyecto
 
@@ -10,7 +10,7 @@ El **Atlas Comparado de las Culturas** (https://concordancia.ernestocisneros.art
 
 1. **No inventes.** Ni referencias, ni capítulos o versículos, ni ediciones, ni páginas, ni fechas, ni autores. Si no puedes localizar una fuente, dilo; no la completes de memoria.
 2. **Si no hay conexión, no la hay.** No fabriques relaciones entre tradiciones para completar una tabla. Un paralelo no es una influencia: para hablar de influencia hacen falta cronología compatible, una vía de contacto plausible y coincidencias de detalle.
-3. **No rellenes lagunas en silencio.** Si un texto o una traducción tiene huecos, se marcan. Los corchetes `[ ]` son solo para restituciones del editor; las notas del proyecto van como «(Nota del proyecto: …)». En la tabla de países (`datos/moderno/paises-es.json`), cada nota lleva además su tipo en la lista «avisos» del país, en el mismo orden (`errata`, `posterior` o `aclaracion`); `scripts/moderno/paises.py` se detiene si no cuadran, y la página «Erratas y hechos que la fuente no recoge» se genera a partir de ellos.
+3. **No rellenes lagunas en silencio.** Si un texto o una traducción tiene huecos, se marcan. Los corchetes `[ ]` son solo para restituciones del editor; las notas del proyecto van como «(Nota del proyecto: …)». En la tabla de países (`datos/moderno/paises-es.json`), cada nota lleva además su tipo en la lista «avisos» del país, en el mismo orden (`errata`, `posterior` o `aclaracion`); `scripts/moderno/paises.py` se detiene si no cuadran. La página «Erratas y hechos que la fuente no recoge» se genera a partir de ellos.
 4. **No declares verificado lo que no lo está.** Que otro sistema de IA esté de acuerdo no es una verificación. «Verificado» exige el cotejo con fuentes secundarias fiables y, cuando se indica, con una edición.
 5. **Distingue siempre** texto, consenso académico, hipótesis e inferencia del proyecto. Donde hay debate, se dice.
 6. **Respeta las licencias.** Consulta `LICENCIAS.md` antes de copiar, mover o reutilizar textos de terceros. Algunos son solo de uso no comercial. No relicencies material de terceros.
@@ -34,13 +34,15 @@ El plan de trabajo está en `docs/hoja-de-ruta.md`. Una versión se publica cuan
 - `datos/` se regenera con `python3 scripts/datos/exportar.py`; las páginas de consulta, el mapa del sitio, `robots.txt`, `llms.txt`, `llms-full.txt` y `humans.txt`, con `python3 scripts/web/generar.py`. **No edites a mano** los archivos generados: el CI falla.
 - El mapa «El mundo en el tiempo» se genera con los scripts de `scripts/mapa/` (orden y requisitos en el README); `datos/mapa*.json` no se editan a mano. `scripts/pruebas/mapa.py` lo prueba en un navegador.
 - Las tipografías se generan con `python3 scripts/web/tipografias.py` (no uses Google Fonts ni otros servicios externos).
-- Antes de terminar, ejecuta:
+- Antes de terminar, ejecuta la comprobación única (regenera lo generado y lo comprueba todo: integridad, validadores temáticos, datos abiertos, páginas, esquemas y estilo):
 
 ```bash
-python3 scripts/datos/integridad.py
-python3 scripts/datos/exportar.py --comprobar
-python3 scripts/web/generar.py --comprobar
+python3 scripts/comprobar.py --regenerar
 ```
+
+## Si no tienes terminal
+
+Si solo lees la web (ChatGPT, Perplexity, Grok, Gemini en el chat…), sigue el camino B de [docs/agentes.md](docs/agentes.md): lee los datos publicados y los esquemas de `docs/esquemas/`, prepara la propuesta en JSON con sus fuentes y pide que se abra un *issue* con la plantilla «Propuesta de datos». Un agente con terminal la aplicará y la comprobará.
 
 ## Si auditas el proyecto
 
