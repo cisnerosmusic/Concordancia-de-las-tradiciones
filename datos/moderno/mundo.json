@@ -23,7 +23,7 @@
    "id": "col",
    "nombre": "Colonias y descolonización",
    "color": "#7FA35B",
-   "descripcion": "Imperios coloniales e independencias: el Congo, de Leopoldo II a la República Democrática del Congo; también la guerra de Argelia."
+   "descripcion": "Imperios coloniales e independencias: de la guerra del opio y el Raj británico a la Conferencia de Berlín, los bóeres y el genocidio herero y nama; el Congo, de Leopoldo II a la República Democrática del Congo; la partición de la India, Bandung, los mau mau, la guerra de Argelia y el fin del imperio portugués."
   },
   {
    "id": "gm",
@@ -3762,6 +3762,116 @@
     "desconocido": "artículo colaborativo, sin año"
    },
    "enlace": "https://en.wikipedia.org/wiki/Iranian_revolution",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-guerra-opio",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "First Opium War",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/First_Opium_War",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-rebelion-1857",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Indian Rebellion of 1857",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Indian_Rebellion_of_1857",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-conferencia-berlin",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Berlin Conference",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Berlin_Conference",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-indochina-francesa",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "French Indochina",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/French_Indochina",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-boers",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Second Boer War",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Second_Boer_War",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-herero-nama",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Herero and Nama genocide",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Herero_and_Nama_genocide",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-particion-india",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Partition of India",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Partition_of_India",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-mau-mau",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Mau Mau rebellion",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Mau_Mau_rebellion",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-bandung",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Bandung Conference",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Bandung_Conference",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-claveles",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Carnation Revolution",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Carnation_Revolution",
    "licencia": "CC BY-SA 4.0; se cita y se resume",
    "consulta": "2026-12-17"
   }
@@ -7891,6 +8001,213 @@
    "nota": "El sha deja Irán el 16 de enero de 1979 y el ayatolá Jomeini vuelve del exilio el 1 de febrero. En marzo un referéndum aprueba la República Islámica con un 98 % de votos. Su base es la tutela del jurista islámico (velayat-e faqih), la idea de Jomeini de que el gobierno debe estar en manos del principal jurista o juristas del islam.",
    "fuentes": [
     "wp-revolucion-irani"
+   ]
+  },
+  {
+   "id": "opio",
+   "capa": "col",
+   "tipo": "periodo",
+   "nombre": "La primera guerra del opio",
+   "desde": "1839-09-04",
+   "hasta": "1842-08-29",
+   "lugar": [
+    113.26,
+    23.13
+   ],
+   "certeza": "h",
+   "nota": "China aplica su prohibición del opio: en 1839 obliga a los comerciantes británicos de Cantón a entregar más de 1.400 toneladas, que Lin Zexu manda destruir en público. Gran Bretaña responde con la guerra. El tratado de Nankín (29 de agosto de 1842) le da una indemnización, abre cinco puertos a sus comerciantes, exime a sus súbditos de la justicia china y le cede para siempre la isla de Hong Kong.",
+   "fuentes": [
+    "wp-guerra-opio"
+   ]
+  },
+  {
+   "id": "r857",
+   "capa": "col",
+   "tipo": "evento",
+   "nombre": "La rebelión de 1857 y el Raj británico",
+   "desde": "1857-05-10",
+   "lugar": [
+    77.71,
+    28.98
+   ],
+   "certeza": "h",
+   "nota": "El 10 de mayo de 1857 se amotinan los cipayos de la Compañía Británica de las Indias Orientales en Meerut, cerca de Delhi; la revuelta se extiende por el norte de la India y es vencida en 1858. Su consecuencia es la disolución de la Compañía: por la ley de 1858 el gobierno británico pasa a gobernar la India directamente, el Raj británico.",
+   "fuentes": [
+    "wp-rebelion-1857"
+   ]
+  },
+  {
+   "id": "berl",
+   "capa": "col",
+   "tipo": "evento",
+   "nombre": "La Conferencia de Berlín",
+   "desde": "1884-11-15",
+   "lugar": [
+    13.38,
+    52.51
+   ],
+   "certeza": "h",
+   "nota": "Convocada por Bismarck a petición de Leopoldo II de Bélgica, reúne en Berlín a catorce potencias, sin ningún país africano (se rechaza la petición de Zanzíbar de enviar un representante). El Acta General (26 de febrero de 1885) exige que la potencia que reclame un territorio establezca en él su autoridad; también fija el libre comercio en la cuenca del Congo. (Nota del proyecto: se la cita a menudo como el reparto de África, pero muchos historiadores advierten que no conviene exagerar su papel: muchos acuerdos bilaterales la precedieron y la siguieron; casi todas las fronteras africanas se fijaron décadas después.)",
+   "fuentes": [
+    "wp-conferencia-berlin"
+   ]
+  },
+  {
+   "id": "indf",
+   "capa": "col",
+   "tipo": "zona",
+   "nombre": "La Indochina francesa",
+   "desde": "1887-10-17",
+   "hasta": "1954-07-21",
+   "lugar": [
+    105.85,
+    21.03
+   ],
+   "certeza": "h",
+   "nota": "Francia une el 17 de octubre de 1887 la Cochinchina, Annam, Tonkín y el reino de Camboya en una federación; Laos se suma después de la crisis franco-siamesa de 1893 (la fuente da también la fecha de 1899). La federación dura hasta el 21 de julio de 1954, tras la derrota francesa en la guerra de Indochina.",
+   "fuentes": [
+    "wp-indochina-francesa"
+   ],
+   "contorno": [
+    [
+     102.1,
+     22.4
+    ],
+    [
+     105.3,
+     23.3
+    ],
+    [
+     108.0,
+     21.5
+    ],
+    [
+     109.4,
+     12.0
+    ],
+    [
+     106.8,
+     10.4
+    ],
+    [
+     104.8,
+     8.6
+    ],
+    [
+     103.0,
+     10.5
+    ],
+    [
+     102.3,
+     13.6
+    ],
+    [
+     100.1,
+     18.2
+    ],
+    [
+     100.5,
+     20.3
+    ]
+   ]
+  },
+  {
+   "id": "boer",
+   "capa": "col",
+   "tipo": "periodo",
+   "nombre": "La guerra de los Bóeres",
+   "desde": "1899-10-11",
+   "hasta": "1902-05-31",
+   "lugar": [
+    28.19,
+    -25.75
+   ],
+   "certeza": "h",
+   "nota": "Gran Bretaña y su imperio se enfrentan a las dos repúblicas bóeres, Transvaal y el Estado Libre de Orange. Para vencer a la guerrilla los británicos levantan campos de concentración: mueren en ellos unas 26.000 mujeres y niños bóeres y unos 20.000 de los más de 120.000 africanos negros internados. La paz de Vereeniging (31 de mayo de 1902) anexiona las dos repúblicas.",
+   "fuentes": [
+    "wp-boers"
+   ]
+  },
+  {
+   "id": "here",
+   "capa": "col",
+   "tipo": "periodo",
+   "nombre": "El genocidio herero y nama",
+   "desde": "1904-01-12",
+   "hasta": "1908",
+   "lugar": [
+    17.08,
+    -22.56
+   ],
+   "certeza": "h",
+   "nota": "En el África del Sudoeste alemana (hoy Namibia) los herero se levantan en enero de 1904. El general Lothar von Trotha ordena en octubre matar a todo herero dentro de las fronteras alemanas; mueren entre 40.000 y 80.000 herero (cerca del 80 %) y unos 10.000 nama (cerca de la mitad). Alemania reconoce el genocidio en 2015; en 2021 acuerda una ayuda al desarrollo de 1.100 millones de euros sin aceptar responsabilidad legal.",
+   "fuentes": [
+    "wp-herero-nama"
+   ]
+  },
+  {
+   "id": "part",
+   "capa": "col",
+   "tipo": "evento",
+   "nombre": "La partición de la India",
+   "desde": "1947-08-15",
+   "lugar": [
+    74.57,
+    31.53
+   ],
+   "certeza": "h",
+   "nota": "El 14 de agosto de 1947 nace Pakistán; el 15, la India independiente. La línea Radcliffe parte el Punjab y Bengala según la religión mayoritaria. Entre 12 y 20 millones de personas son desplazadas; las estimaciones de muertos van de 200.000 a 2 millones; la mayoría de los historiadores acepta alrededor de un millón.",
+   "fuentes": [
+    "wp-particion-india"
+   ]
+  },
+  {
+   "id": "maum",
+   "capa": "col",
+   "tipo": "periodo",
+   "nombre": "La rebelión del Mau Mau",
+   "desde": "1952-10-20",
+   "hasta": "1960",
+   "lugar": [
+    36.82,
+    -1.29
+   ],
+   "certeza": "h",
+   "nota": "En la colonia británica de Kenia se declara el estado de emergencia en octubre de 1952. Los británicos internan a decenas de miles de personas (80.000 según las cifras oficiales, entre 160.000 y 320.000 según Caroline Elkins) y concentran a más de un millón de kikuyus en aldeas cercadas. Las estimaciones de muertos van de unos 11.000 a cifras mucho más altas y siguen discutidas. En 2012 el gobierno británico acepta que los presos sufrieron torturas y malos tratos de la administración colonial.",
+   "fuentes": [
+    "wp-mau-mau"
+   ]
+  },
+  {
+   "id": "band",
+   "capa": "col",
+   "tipo": "evento",
+   "nombre": "La Conferencia de Bandung",
+   "desde": "1955-04-18",
+   "lugar": [
+    107.61,
+    -6.91
+   ],
+   "certeza": "h",
+   "nota": "Del 18 al 24 de abril de 1955 se reúnen en Bandung (Indonesia) 29 países de Asia y África, con el 54 % de la población mundial, convocados por Indonesia, Birmania, la India, Ceilán y Pakistán. Sus diez principios son la base del movimiento de los No Alineados, fundado en Belgrado en 1961.",
+   "fuentes": [
+    "wp-bandung"
+   ]
+  },
+  {
+   "id": "clav",
+   "capa": "col",
+   "tipo": "evento",
+   "nombre": "La revolución de los Claveles y el fin del imperio portugués",
+   "desde": "1974-04-25",
+   "lugar": [
+    -9.14,
+    38.72
+   ],
+   "certeza": "h",
+   "nota": "Un golpe militar derriba el 25 de abril de 1974 el Estado Novo de Caetano, heredero de Salazar, en plena guerra colonial (1961-1974). Portugal pasa a la democracia y acaba la guerra: Guinea-Bisáu es independiente en 1974; Cabo Verde, Mozambique, Santo Tomé y Príncipe y Angola, en 1975.",
+   "fuentes": [
+    "wp-claveles"
    ]
   }
  ],

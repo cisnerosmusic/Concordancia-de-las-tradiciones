@@ -747,7 +747,7 @@ pagina('lenguas/escrituras/', 'Las escrituras del mundo: derivación, fechas y l
        [('El mundo en lenguajes', 'lenguas/'), ('Escrituras', 'lenguas/escrituras/')], '0.6', abrir=('#lenguas', 'Ver las escrituras en el mapa del capítulo'))
 
 # ---- El mundo moderno: la página del capítulo ----
-PROXIMAS = ['Más adelante: el resto de los imperios coloniales y de las independencias; los orígenes medievales de fenómenos contemporáneos.']
+PROXIMAS = ['Más adelante: los orígenes medievales de fenómenos contemporáneos.']
 _secs = ''; _usadas = set()
 for c in MODD['capas']:
     xs = sorted([x for x in MODD['elementos'] if x['capa'] == c['id']], key=lambda x: (x['desde'], x['id']))

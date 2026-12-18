@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## v0.9.28 · 2026-12-17 · Los otros imperios coloniales
+
+- 10 hechos nuevos en la capa «Colonias y descolonización»: la primera guerra del opio (1839-1842), la rebelión de 1857 y el Raj británico, la Conferencia de Berlín (1884-1885), la Indochina francesa (1887-1954), la guerra de los Bóeres (1899-1902), el genocidio herero y nama (1904-1908), la partición de la India (1947), la rebelión del Mau Mau (1952-1960), la Conferencia de Bandung (1955) y la revolución de los Claveles (1974).
+- La Conferencia de Berlín lleva una nota del proyecto: se la cita como el reparto de África, pero su papel se discute.
+- Nueva descripción de la capa.
+
 ## v0.9.27 · 2026-12-17 · Las religiones en la época moderna
 
 - Capa nueva en el mapa del mundo moderno, «Religiones» (la undécima), con 8 hechos: el Báb y el origen de la fe bahaí (1844), la rebelión Taiping (1850-1864), la separación del sintoísmo y el budismo en el Japón Meiji (1868), el Concilio Vaticano I y la infalibilidad papal (1870), el Parlamento de las Religiones del Mundo (Chicago, 1893), el avivamiento de Azusa Street (1906), el Concilio Vaticano II (1962-1965) y la revolución iraní (1979).
