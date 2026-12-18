@@ -3223,6 +3223,138 @@
    "enlace": "https://doi.org/10.7910/DVN/T9SDEW",
    "licencia": "CC0 1.0; se usa la copia de datos/moderno/coldat.json",
    "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-biafra",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Nigerian Civil War",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Nigerian_Civil_War",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-crisis-congo",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Congo Crisis",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Congo_Crisis",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-genocidio-camboya",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Cambodian genocide",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Cambodian_genocide",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-malvinas",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Falklands War",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Falklands_War",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-guerras-yugoslavia",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Yugoslav Wars",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Yugoslav_Wars",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-karabaj-1",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "First Nagorno-Karabakh War",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/First_Nagorno-Karabakh_War",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-chechenia-1",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "First Chechen War",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/First_Chechen_War",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-chechenia-2",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Second Chechen War",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Second_Chechen_War",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-guerra-georgia",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Russo-Georgian War",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Russo-Georgian_War",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-karabaj-2020",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "2020 Nagorno-Karabakh war",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/2020_Nagorno-Karabakh_war",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-karabaj-2023",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "2023 Azerbaijani offensive in Nagorno-Karabakh",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/2023_Azerbaijani_offensive_in_Nagorno-Karabakh",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-ensayo-nk-2006",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "2006 North Korean nuclear test",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/2006_North_Korean_nuclear_test",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
   }
  ],
  "elementos": [
@@ -6552,6 +6684,209 @@
     "ung-7oct",
     "unn-gaza2",
     "unispal-oct25"
+   ]
+  },
+  {
+   "id": "biaf",
+   "capa": "gf",
+   "tipo": "periodo",
+   "nombre": "La guerra de Biafra",
+   "desde": "1967-07-06",
+   "hasta": "1970-01-15",
+   "lugar": [
+    7.51,
+    6.45
+   ],
+   "certeza": "h",
+   "nota": "Tras los golpes de 1966 y los pogromos contra los igbo, el 30 de mayo de 1967 Chukwuemeka Odumegwu Ojukwu proclama independiente la antigua Región Oriental de Nigeria con el nombre de República de Biafra. La guerra empieza el 6 de julio. El bloqueo federal provoca una hambruna en la que mueren entre medio millón y dos millones de civiles biafreños, sobre todo niños y mujeres (algunas estimaciones llegan a tres millones). Biafra se rinde en enero de 1970 y Nigeria se reunifica.",
+   "fuentes": [
+    "wp-biafra"
+   ]
+  },
+  {
+   "id": "ccng",
+   "capa": "gf",
+   "tipo": "periodo",
+   "nombre": "La crisis del Congo",
+   "desde": "1960-07-05",
+   "hasta": "1965-11-25",
+   "lugar": [
+    15.31,
+    -4.32
+   ],
+   "certeza": "h",
+   "nota": "Empieza a los pocos días de la independencia (30 de junio de 1960). Katanga se proclama independiente el 11 de julio de 1960 y se mantiene separada hasta enero de 1963. El primer ministro Patrice Lumumba es ejecutado el 17 de enero de 1961. La ONU envía tropas desde julio de 1960. La crisis termina con el golpe incruento de Mobutu del 25 de noviembre de 1965. Se calcula que murieron unas 100.000 personas.",
+   "fuentes": [
+    "wp-crisis-congo"
+   ]
+  },
+  {
+   "id": "camb",
+   "capa": "gf",
+   "tipo": "periodo",
+   "nombre": "El genocidio camboyano",
+   "desde": "1975-04-17",
+   "hasta": "1979-01-07",
+   "lugar": [
+    104.92,
+    11.56
+   ],
+   "certeza": "h",
+   "nota": "Los Jemeres Rojos, dirigidos por Pol Pot, toman Phnom Penh el 17 de abril de 1975. Hasta enero de 1979, cuando la invasión vietnamita los derriba, mueren entre 1,2 y 2,2 millones de personas: cerca de dos millones según la mayoría de las estimaciones, entre una quinta y una cuarta parte de la población. El tribunal mixto creado con la ONU condenó en 2019 a Nuon Chea y Khieu Samphan por el genocidio de los vietnamitas (a Nuon Chea, también por el de los cham), además de por crímenes contra la humanidad.",
+   "fuentes": [
+    "wp-genocidio-camboya"
+   ]
+  },
+  {
+   "id": "malv",
+   "capa": "gf",
+   "tipo": "periodo",
+   "nombre": "La guerra de las Malvinas",
+   "desde": "1982-04-02",
+   "hasta": "1982-06-14",
+   "lugar": [
+    -57.85,
+    -51.69
+   ],
+   "certeza": "h",
+   "nota": "La junta militar argentina ocupa las islas Malvinas (Falkland para los británicos) el 2 de abril de 1982; el Reino Unido las recupera y Argentina se rinde el 14 de junio. Mueren 649 militares argentinos, 255 británicos y 3 isleños. La derrota acelera la caída de la junta: Argentina vuelve a la democracia con las elecciones de 1983.",
+   "fuentes": [
+    "wp-malvinas"
+   ]
+  },
+  {
+   "id": "krb1",
+   "capa": "gf",
+   "tipo": "periodo",
+   "nombre": "La primera guerra del Alto Karabaj",
+   "desde": "1988-02-20",
+   "hasta": "1994-05-12",
+   "lugar": [
+    46.75,
+    39.82
+   ],
+   "certeza": "h",
+   "nota": "El conflicto por el Alto Karabaj, de mayoría armenia y dentro de la república soviética de Azerbaiyán, estalla en febrero de 1988, todavía en la URSS. Tras la independencia de ambos países se convierte en guerra entre Armenia y Azerbaiyán. El alto el fuego, con mediación rusa, rige desde el 12 de mayo de 1994. Cientos de miles de personas son desplazadas en los dos sentidos: unos 700.000 azerbaiyanos y entre 300.000 y 500.000 armenios, según las estimaciones.",
+   "fuentes": [
+    "wp-karabaj-1"
+   ]
+  },
+  {
+   "id": "yugw",
+   "capa": "act",
+   "tipo": "periodo",
+   "nombre": "Las guerras de Yugoslavia",
+   "desde": "1991-03-01",
+   "hasta": "2001-08-13",
+   "lugar": [
+    18.41,
+    43.86
+   ],
+   "certeza": "h",
+   "nota": "La desintegración de Yugoslavia lleva a una serie de guerras: Eslovenia (1991), Croacia (1991-1995), Bosnia y Herzegovina (1992-1995, hasta los acuerdos de Dayton del 14 de diciembre de 1995), Kosovo (1998-1999) y los conflictos del valle de Preševo y de Macedonia (hasta 2001). Mueren entre 130.000 y 140.000 personas; hay unos 2,4 millones de refugiados y otros 2 millones de desplazados internos. La ONU crea en La Haya un tribunal penal internacional para juzgar los crímenes de guerra.",
+   "fuentes": [
+    "wp-guerras-yugoslavia"
+   ]
+  },
+  {
+   "id": "che1",
+   "capa": "act",
+   "tipo": "periodo",
+   "nombre": "La primera guerra de Chechenia",
+   "desde": "1994-12-11",
+   "hasta": "1996-08-31",
+   "lugar": [
+    45.69,
+    43.32
+   ],
+   "certeza": "h",
+   "nota": "El ejército ruso entra en Chechenia, que se había declarado independiente, el 11 de diciembre de 1994. La guerra termina con los acuerdos de Jasaviurt del 31 de agosto de 1996. Las estimaciones de civiles muertos van de 20.000 a 100.000.",
+   "fuentes": [
+    "wp-chechenia-1"
+   ]
+  },
+  {
+   "id": "che2",
+   "capa": "act",
+   "tipo": "periodo",
+   "nombre": "La segunda guerra de Chechenia",
+   "desde": "1999-08-07",
+   "hasta": "2009-04-16",
+   "lugar": [
+    45.69,
+    43.32
+   ],
+   "certeza": "h",
+   "nota": "Empieza en agosto de 1999, tras la incursión en Daguestán de combatientes dirigidos por Basáyev y Jattab. El ejército ruso toma Grozni el 2 de febrero de 2000; la «operación antiterrorista» no se da por terminada oficialmente hasta el 16 de abril de 2009. Entre combatientes y civiles, las estimaciones superan los 60.000 muertos.",
+   "fuentes": [
+    "wp-chechenia-2"
+   ]
+  },
+  {
+   "id": "geor",
+   "capa": "act",
+   "tipo": "periodo",
+   "nombre": "La guerra ruso-georgiana",
+   "desde": "2008-08-01",
+   "hasta": "2008-08-16",
+   "lugar": [
+    43.97,
+    42.23
+   ],
+   "certeza": "h",
+   "nota": "Rusia y Georgia combaten en agosto de 2008 en torno a Osetia del Sur y Abjasia; el alto el fuego lo negocia Nicolas Sarkozy. El 26 de agosto Rusia reconoce la independencia de los dos territorios, que ocupa. La guerra desplaza a unas 192.000 personas.",
+   "fuentes": [
+    "wp-guerra-georgia"
+   ]
+  },
+  {
+   "id": "krb2",
+   "capa": "act",
+   "tipo": "periodo",
+   "nombre": "La segunda guerra del Alto Karabaj",
+   "desde": "2020-09-27",
+   "hasta": "2020-11-10",
+   "lugar": [
+    46.75,
+    39.82
+   ],
+   "certeza": "h",
+   "nota": "En seis semanas Azerbaiyán recupera cerca del 72 % del territorio disputado que las fuerzas armenias controlaban desde 1994. Mueren más de 3.800 militares armenios y más de 2.900 azerbaiyanos, además de civiles de los dos lados. El alto el fuego se firma con mediación rusa el 9 de noviembre.",
+   "fuentes": [
+    "wp-karabaj-2020"
+   ]
+  },
+  {
+   "id": "krb3",
+   "capa": "act",
+   "tipo": "periodo",
+   "nombre": "El fin del Alto Karabaj armenio",
+   "desde": "2023-09-19",
+   "hasta": "2024-01-01",
+   "lugar": [
+    46.75,
+    39.82
+   ],
+   "certeza": "h",
+   "nota": "Los días 19 y 20 de septiembre de 2023 Azerbaiyán lanza una ofensiva sobre lo que quedaba del Alto Karabaj bajo control armenio. Más de 100.000 armenios huyen a Armenia. El presidente de la república de Artsaj firma un decreto que la disuelve antes del 1 de enero de 2024.",
+   "fuentes": [
+    "wp-karabaj-2023"
+   ]
+  },
+  {
+   "id": "nkn1",
+   "capa": "act",
+   "tipo": "evento",
+   "nombre": "El primer ensayo nuclear de Corea del Norte",
+   "desde": "2006-10-09",
+   "lugar": [
+    129.08,
+    41.28
+   ],
+   "certeza": "h",
+   "nota": "Corea del Norte hace su primer ensayo nuclear el 9 de octubre de 2006 en Punggye-ri. El 14 de octubre el Consejo de Seguridad de la ONU aprueba por unanimidad sanciones contra el país (resolución 1718). Siguieron otros ensayos, entre ellos los de 2009 y 2013.",
+   "fuentes": [
+    "wp-ensayo-nk-2006"
    ]
   }
  ],

@@ -1,6 +1,6 @@
 # El mundo moderno: plan del capítulo (serie 0.9)
 
-Versión 0.9.23 · 17 de diciembre de 2026
+Versión 0.9.24 · 17 de diciembre de 2026
 
 ## Por qué un capítulo propio
 
@@ -37,6 +37,7 @@ Desde la Revolución industrial los acontecimientos se multiplican (revoluciones
 | 17 | 0.9.21 | Ocupaciones de la Segunda Guerra Mundial |
 | 18 | 0.9.22 | Potencia colonial de 1880 y 1900 (COLDAT) |
 | 19 | 0.9.23 | Orden del capítulo y cierre: temas transversales nuevos y preguntas abiertas |
+| 20 | 0.9.24 | Más guerras: Biafra, Congo, Camboya, Malvinas, Yugoslavia, Cáucaso, Corea del Norte |
 | más adelante | pendiente | Más actualidad y más guerras; las religiones en la época moderna; el resto de los imperios coloniales y de las independencias; los orígenes medievales de fenómenos contemporáneos |
 
 ## Etapas de la línea del tiempo (0.9.1)

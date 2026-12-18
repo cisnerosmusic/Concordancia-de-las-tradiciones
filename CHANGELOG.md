@@ -1,5 +1,10 @@
 # Registro de cambios
 
+## v0.9.24 · 2026-12-17 · Más guerras
+
+- 12 hechos nuevos, con sus fuentes: en la capa de la Guerra Fría, la guerra de Biafra (1967-1970), la crisis del Congo (1960-1965), el genocidio camboyano (1975-1979), la guerra de las Malvinas (1982) y la primera guerra del Alto Karabaj (1988-1994); en la de la actualidad, las guerras de Yugoslavia (1991-2001), las dos guerras de Chechenia, la guerra ruso-georgiana (2008), la segunda guerra del Alto Karabaj (2020), el fin del Alto Karabaj armenio (2023-2024) y el primer ensayo nuclear de Corea del Norte (2006).
+- Las cifras de víctimas se dan como horquillas cuando las fuentes discrepan.
+
 ## v0.9.23 · 2026-12-17 · El cierre de «El mundo moderno»
 
 - El capítulo se ordena en cuatro partes: la introducción; el mapa y sus capas (la explicación de capas, fronteras y modos de color, que estaba al final, pasa a ir justo después del mapa); los países, con su introducción, la tabla y la ficha del país elegido; y un cierre nuevo.
