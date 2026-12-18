@@ -27,7 +27,10 @@ ESTILO = (['index.html', 'README.md', 'AGENTS.md', 'CONTRIBUTING.md', 'METODOLOG
           + sorted(glob.glob(os.path.join(RAIZ, 'docs', '**', '*.md'), recursive=True))
           + sorted(glob.glob(os.path.join(RAIZ, 'datos', '**', '*.json'), recursive=True)))
 # Generados a partir de otros archivos o copiados de fuentes externas sin traducir: se revisan en su origen.
-NO_ESTILO = ('datos/lenguas/habladas/', 'datos/moderno/fronteras/', 'datos/moderno/paises.json', 'datos/interlineal.json')
+NO_ESTILO = ('datos/lenguas/habladas/', 'datos/moderno/fronteras/', 'datos/moderno/paises.json', 'datos/interlineal.json',
+             'datos/figuras.json', 'datos/licencias.json', 'datos/moderno/patrimonio.json', 'datos/filas.csv')
+# Las citas literales entre comillas latinas se respetan tal como las publicó su editor: no se miran.
+CITA = re.compile(r'«[^«»]*»')
 
 PASOS = [
     ('Integridad de los datos',
@@ -63,7 +66,7 @@ def estilo():
         if r.startswith(NO_ESTILO) or not os.path.exists(os.path.join(RAIZ, r)): continue
         for n, linea in enumerate(open(os.path.join(RAIZ, r), encoding='utf-8'), 1):
             if RAYA in linea: errores.append('%s:%d: raya larga (U+2014). Sustitúyela por paréntesis, comas o dos puntos.' % (r, n))
-            for m in COMA_Y.finditer(linea):
+            for m in COMA_Y.finditer(CITA.sub(lambda c: '«' + 'x' * (len(c.group(0)) - 2) + '»', linea)):
                 avisos.append('%s:%d: «, y» en «…%s…»' % (r, n, linea[max(0, m.start() - 40):m.end() + 20].strip()))
     return errores, avisos
 
@@ -126,7 +129,7 @@ def main():
     else:
         print('✓ Estilo: sin raya larga')
     if av:
-        print('  Aviso: %d «, y» en textos del proyecto. No bloquea (puede ser una cita), pero en texto propio se reescribe.' % len(av))
+        print('  Aviso: %d «, y» fuera de citas. No bloquea, pero en texto propio se reescribe.' % len(av))
         if '--estilo' in ARGS:
             for m in av: print('  ' + m)
         else:

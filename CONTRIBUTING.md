@@ -19,7 +19,7 @@ El Atlas Comparado de las Culturas es un proyecto de investigación **en constru
 python3 scripts/comprobar.py --regenerar
 ```
 
-Hay plantillas de *issue* para propuestas de datos, correcciones y auditorías. Si trabajas con un agente de IA, véase [docs/agentes.md](docs/agentes.md).
+Hay plantillas de *issue* para propuestas de datos, correcciones, auditorías y revisiones especializadas (véase [docs/revision-especializada.md](docs/revision-especializada.md)). Si trabajas con un agente de IA, véase [docs/agentes.md](docs/agentes.md).
 
 ## Criterios que se aplican a toda aportación
 

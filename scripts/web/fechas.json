@@ -1,6 +1,6 @@
 {
 "acerca/": [
-"299b32b088a5",
+"96c113063330",
 "2026-12-13",
 "2026-12-18"
 ],
@@ -15,9 +15,14 @@
 "2026-12-15"
 ],
 "caminos/": [
-"88a73bfbe20b",
+"f24ea6e176dc",
 "2026-12-13",
-"2026-12-17"
+"2026-12-18"
+],
+"caminos/alfabetos-que-invento-una-persona/": [
+"754f2efeba80",
+"2026-12-18",
+"2026-12-18"
 ],
 "caminos/contar-de-sesenta-en-sesenta/": [
 "1bdd20b58bdb",
@@ -49,6 +54,11 @@
 "2026-12-13",
 "2026-12-13"
 ],
+"caminos/escrituras-que-aun-no-sabemos-leer/": [
+"1e642256ef44",
+"2026-12-18",
+"2026-12-18"
+],
 "caminos/grecia-y-roma/": [
 "be5a97deef93",
 "2026-12-13",
@@ -70,14 +80,14 @@
 "2026-12-15"
 ],
 "caminos/las-aguas-que-lo-cubrieron-todo/": [
-"adedde808cd2",
+"5e93c822d52a",
 "2026-12-13",
-"2026-12-15"
+"2026-12-18"
 ],
 "caminos/lenguas-que-solo-se-rezan/": [
-"2310df8e2c37",
+"ca8800aaad89",
 "2026-12-17",
-"2026-12-17"
+"2026-12-18"
 ],
 "caminos/luces-en-la-noche-mas-larga/": [
 "02152fbdfe19",
@@ -110,9 +120,9 @@
 "2026-12-17"
 ],
 "fichas/": [
-"5ff8d95b68d6",
+"804960abb89d",
 "2026-12-13",
-"2026-12-13"
+"2026-12-18"
 ],
 "fichas/abraham/": [
 "9eca3bdc6ed9",
@@ -185,9 +195,9 @@
 "2026-12-15"
 ],
 "fichas/el-sacrificio-y-la-ofrenda/": [
-"1494cda6225e",
+"8fab19725cdc",
 "2026-12-13",
-"2026-12-15"
+"2026-12-18"
 ],
 "fichas/el-sol-como-divinidad/": [
 "0fea134b56bf",
@@ -195,9 +205,9 @@
 "2026-12-15"
 ],
 "fichas/el-trance-y-los-estados-alterados-de-conciencia/": [
-"8c040ec16944",
+"467d24345ebd",
 "2026-12-13",
-"2026-12-15"
+"2026-12-18"
 ],
 "fichas/enoc/": [
 "e49cb6b2b5ed",
@@ -290,9 +300,9 @@
 "2026-12-15"
 ],
 "fichas/la-tradicion-oral-como-biblioteca/": [
-"07fab5069af4",
+"cc12680ca9c6",
 "2026-12-13",
-"2026-12-15"
+"2026-12-18"
 ],
 "fichas/la-virtud-y-la-vida-buena/": [
 "ad2ed4f13873",
@@ -350,9 +360,9 @@
 "2026-12-15"
 ],
 "fichas/mahoma/": [
-"58bd1773bd5b",
+"7498c70ef859",
 "2026-12-13",
-"2026-12-15"
+"2026-12-18"
 ],
 "fichas/maria/": [
 "7d01959a2551",
@@ -450,9 +460,9 @@
 "2026-12-15"
 ],
 "fuentes/al-bujari-sahih/": [
-"3290de38a7f2",
+"a760f2357b81",
 "2026-12-13",
-"2026-12-15"
+"2026-12-18"
 ],
 "fuentes/al-ghazali-el-que-libra-del-error/": [
 "abd0f217fb97",
@@ -955,9 +965,9 @@
 "2026-12-15"
 ],
 "fuentes/historia-atribuida-a-sebeos/": [
-"e9e5a84e419a",
+"b220d39dea54",
 "2026-12-13",
-"2026-12-13"
+"2026-12-18"
 ],
 "fuentes/historia-de-los-mexicanos-por-sus-pinturas/": [
 "01bee81d827c",
@@ -1390,9 +1400,9 @@
 "2026-12-13"
 ],
 "fuentes/rigveda/": [
-"8f82a1e955dc",
+"cce4ed3529dd",
 "2026-12-13",
-"2026-12-15"
+"2026-12-18"
 ],
 "fuentes/sabiduria/": [
 "ae0ad2ea6188",
@@ -1755,9 +1765,9 @@
 "2026-12-15"
 ],
 "lenguas/escrituras/": [
-"09d2890ddd7a",
+"ed612d4162b5",
 "2026-12-15",
-"2026-12-17"
+"2026-12-18"
 ],
 "lenguas/eslavo-eclesiastico/": [
 "e681a8429b9c",

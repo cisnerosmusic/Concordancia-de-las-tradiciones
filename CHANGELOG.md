@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## v1.0.6 · 2026-12-18 · Estilo, dos caminos nuevos y convocatoria a especialistas
+
+- Estilo: la comprobación de «, y» ya no mira dentro de las citas literales entre comillas latinas (se respetan tal como las publicó su editor) ni los archivos generados; de 147 avisos quedan los reales. Se reescriben 18 en textos propios (portada, fichas de Mahoma, la tradición oral, el sacrificio y el trance, caminos, catálogo de lenguas, matemáticas, documentación). Quedan tres: un título de libro antiguo citado tal cual y la línea de pendientes del sánscrito, que cambiará cuando se resuelva.
+- Dos caminos de lectura nuevos del capítulo de lenguas, escritos solo con lo ya verificado en el catálogo: «Alfabetos que inventó una persona» (armenio, glagolítico, hangul, bamum, cheroqui, vai, osmanya, N'Ko, adlam y el debate del silabario cree) y «Escrituras que aún no sabemos leer» (signos del Indo, lineal A frente a lineal B, quipus, meroítico, ugarítico y maya), con cautelas donde hay debate.
+- `docs/revision-especializada.md`: convocatoria abierta a especialistas, con qué revisar primero en cada área (las fichas con más filas verificadas en parte, la Biblioteca, lenguas, matemáticas, dinero, mundo moderno) y qué pasa con cada revisión. Plantilla de issue «Revisión especializada» y etiqueta propia; el portero nunca integra estas revisiones por su cuenta: las deja en espera para el supervisor.
+
 ## v1.0.5 · 2026-12-18 · Protocolo del portero y ronda diaria
 
 - `docs/portero.md`: el procedimiento del portero. Una ronda al día por las propuestas y correcciones abiertas; tres salidas: pasa (`integrada`), en espera de revisión humana con una lista de recomendaciones (`en espera`) o se paraliza (`paralizada`). En caso de duda, en espera. Los pasos de la verificación (forma, fuentes abiertas una por una, coherencia con el atlas, certeza, reglas, comprobaciones).

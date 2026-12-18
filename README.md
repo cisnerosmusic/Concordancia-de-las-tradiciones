@@ -2,7 +2,7 @@
 
 *Un estudio histórico de las semejanzas, diferencias y conexiones entre las tradiciones humanas*
 
-**Versión 1.0.5 · borrador en verificación · 18 de diciembre de 2026**
+**Versión 1.0.6 · borrador en verificación · 18 de diciembre de 2026**
 
 Consulta en línea: **https://concordancia.ernestocisneros.art**
 
@@ -52,6 +52,7 @@ El detalle de cada versión está en [CHANGELOG.md](CHANGELOG.md) y la hoja de r
   - la tabla comparativa de 56 lenguas y un ensayo de divulgación para redes sociales.
 - 0.9.0, «El mundo moderno» (primer lote): el capítulo con su mapa por capas de 1760 a hoy, su página de consulta y sus datos; las capas de la Revolución industrial, las revoluciones e independencias, Napoleón y el Congo. El mapa general vuelve a terminar en 1850.
 - 0.9.1: la capa de las guerras mundiales (de Sarajevo a la rendición de Japón, con el Holocausto, Hiroshima y Nagasaki y la Carta de las Naciones Unidas) y las cuatro etapas de la línea del tiempo.
+- 1.0.6: estilo revisado, dos caminos nuevos de lenguas y convocatoria a especialistas (`docs/revision-especializada.md`).
 - 1.0.5: protocolo del portero (`docs/portero.md`), ronda diaria con tres salidas y reglas de seguridad; `scripts/version.py` para publicar versiones.
 - 1.0.4: el papel de portero: Claude verifica e integra las propuestas externas por encargo del supervisor.
 - 1.0.3: segunda propuesta externa (al-Kashi y π, preparada por Grok en el issue n.º 3).
@@ -106,8 +107,8 @@ La versión 1.0 es la Fase I del plan de las versiones 1.0 a 5.0 ([docs/hoja-de-
 - Matemáticas y dinero, del mapa al aprendizaje: demostraciones, problemas históricos resueltos, herramientas interactivas, fundamentos y fronteras.
 - Tramos fechados de la vida del sánscrito y del latín, y fecha de comienzo de la devanagari y de la hebrea cuadrada: las fuentes usadas hasta ahora no las dan (la árabe se fechó en la 0.9.36).
 - Una segunda vuelta por África y por América en el capítulo de lenguas. Los manuscritos de Enoc: el texto griego del Códice de Panópolis sigue sin transcripción en la Biblioteca.
-- Más caminos de lectura del capítulo de lenguas (el primero, «Lenguas que solo se rezan», es de la 0.9.36) y las lenguas de señas, con su método.
-- La revisión de las fichas y del capítulo por especialistas.
+- Las lenguas de señas, con su método.
+- La revisión de las fichas y de los capítulos por especialistas: convocatoria abierta en [docs/revision-especializada.md](docs/revision-especializada.md), con plantilla de *issue* propia; depende de que lleguen.
 
 ## Estructura del repositorio
 
@@ -194,4 +195,4 @@ Las correcciones son bienvenidas, sobre todo de especialistas. Abre un *issue* i
 
 El material de terceros conserva su licencia; no todo admite uso comercial. El detalle, carpeta por carpeta, está en [LICENCIAS.md](LICENCIAS.md) y en `datos/licencias.json`, que genera `scripts/datos/exportar.py`.
 
-Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 1.0.5 (borrador), 2026. https://concordancia.ernestocisneros.art
+Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 1.0.6 (borrador), 2026. https://concordancia.ernestocisneros.art

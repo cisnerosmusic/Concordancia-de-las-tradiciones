@@ -1,0 +1,35 @@
+name: Revisión especializada
+description: Para especialistas de un campo (historia, lenguas, religiones, matemáticas, economía…) que revisan una ficha, un capítulo o un dato.
+title: "Revisión: "
+labels: ["revisión especializada"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Gracias por revisar el atlas. Qué revisar primero y qué pasa con cada revisión: [docs/revision-especializada.md](https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones/blob/main/docs/revision-especializada.md). Basta con una ficha o un dato.
+  - type: input
+    id: campo
+    attributes:
+      label: Campo de especialidad
+      description: Por ejemplo «estudios bíblicos», «lingüística bantú», «historia de las matemáticas en China».
+    validations:
+      required: true
+  - type: input
+    id: alcance
+    attributes:
+      label: Qué revisaste
+      description: Ficha, capítulo, hito o página (con su URL), y la versión del atlas que aparece en el pie.
+    validations:
+      required: true
+  - type: textarea
+    id: observaciones
+    attributes:
+      label: Observaciones
+      description: Una por punto, con la fuente que la respalda (autor, obra, edición, página). Indica si algo está bien, si hay que corregirlo o si es materia de debate.
+    validations:
+      required: true
+  - type: input
+    id: credito
+    attributes:
+      label: ¿Cómo quieres aparecer en el registro de cambios?
+      description: Tu nombre y, si quieres, tu institución. Déjalo vacío para no aparecer.
