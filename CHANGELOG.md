@@ -1,5 +1,10 @@
 # Registro de cambios
 
+## v1.0.3 · 2026-12-17 · Segunda propuesta externa: al-Kashi y π
+
+- Historia de las matemáticas: hito nuevo «Al-Kashi y los dieciséis decimales de π» (1424 a 1427), en la zona del mundo islámico, enlazado con el Imperio timúrida del mapa y con la rama de aritmética. Propuesta preparada por Nori (Grok Bot) en el issue n.º 3, con la plantilla «Propuesta de datos». Verificación: MacTutor (O’Connor y Robertson, 1999) y Britannica (Dold-Samplonius) se abrieron y respaldan las fechas (hacia 1380, julio de 1424, 2 de marzo de 1427, 22 de junio de 1429), los dieciséis decimales, van Ceulen, Stevin y la escuela de al-Karayi. Corrección: la propuesta decía que Zu Chongzhi llegó a seis decimales, pero MacTutor habla de «los chinos» sin nombrarlo y el hito de Zu Chongzhi del atlas, con su fuente, da siete; el texto se atribuye a MacTutor y la discrepancia queda en una nota del proyecto, junto a la de Madhava que ya traía la propuesta.
+- Vínculo «π, de cultura en cultura»: suma a Madhava (once decimales) y a al-Kashi (dieciséis).
+
 ## v1.0.2 · 2026-12-17 · Primera propuesta por el camino B
 
 - Historia de las matemáticas: hito nuevo «Dantzig y el método símplex» (1947), en la rama de matemática computacional. Propuesta preparada por ChatGPT (OpenAI) por el camino B de `docs/agentes.md`, sin terminal. Verificación antes de integrarla: las dos páginas de INFORMS se abrieron y se cotejaron. Correcciones: la entrevista de Irv Lustig tiene fecha (5 de marzo de 2001, Stanford) y pasa a llevar ese año; el antecedente de Kantoróvich se apoya solo en la biografía de INFORMS («ocho años antes»), no en la entrevista, que no lo menciona; el texto se ajusta a lo que dicen las fuentes (junio de 1947 el modelo, agosto el símplex; el Nobel de 1975 a Kantoróvich y Koopmans y la sorpresa por la ausencia de Dantzig); la licencia sigue la fórmula del proyecto.

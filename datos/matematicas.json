@@ -1023,6 +1023,26 @@
     "informs-dantzig-oral",
     "informs-dantzig-bio"
    ]
+  },
+  {
+   "id": "kash",
+   "t": "Al-Kashi y los dieciséis decimales de π",
+   "z": "isl",
+   "a": 1424,
+   "b": 1427,
+   "c": "h",
+   "tx": "Nacido hacia 1380 en Kashan (Persia), Jamshid al-Kashi trabaja en Samarcanda con Ulugh Beg, nieto de Tamerlán. En julio de 1424 termina el Tratado sobre la circunferencia, donde calcula 2π con nueve cifras sexagesimales, lo que equivale a dieciséis decimales. Según MacTutor, esa precisión superaba con mucho lo que habían logrado antes los griegos y los chinos; pasaron casi doscientos años hasta que van Ceulen la superó con veinte decimales. El 2 de marzo de 1427 completa La llave de la aritmética, un manual para quienes estudiaban astronomía, agrimensura, arquitectura, contabilidad y comercio. Allí emplea fracciones decimales, que describe con tanta claridad como lo haría después Stevin; no es su inventor, porque la idea ya estaba en la escuela de al-Karayi, en particular en al-Samawal. Muere en Samarcanda el 22 de junio de 1429. (Nota del proyecto: MacTutor dice que los chinos llegaron a seis decimales en el siglo V, pero el hito de Zu Chongzhi, con su propia fuente, sitúa π entre 3,1415926 y 3,1415927, es decir, siete. Además, el atlas atribuye a Madhava de Sangamagrama, contemporáneo de al-Kashi en Kerala, once decimales; ninguna de las dos fuentes de al-Kashi lo menciona.)",
+   "fu": [
+    "mactutor-kashi",
+    "britannica-kashi"
+   ],
+   "mapa": [
+    "timu"
+   ],
+   "mat": [
+    "zuch",
+    "madh"
+   ]
   }
  ],
  "vinculos": [
@@ -1052,15 +1072,19 @@
     "arqu",
     "liuh",
     "zuch",
-    "arya"
+    "arya",
+    "madh",
+    "kash"
    ],
-   "tx": "Egipto usa 256/81; Arquímedes encierra π entre dos polígonos de 96 lados; Liu Hui y Zu Chongzhi siguen la misma idea con miles de lados; Āryabhaṭa da su valor como aproximado. (Nota del proyecto: el método de los polígonos aparece en Grecia y en China, pero las fuentes citadas no documentan que uno viniera del otro; se presenta como un paralelo.)",
+   "tx": "Egipto usa 256/81; Arquímedes encierra π entre dos polígonos de 96 lados; Liu Hui y Zu Chongzhi siguen la misma idea con miles de lados; Āryabhaṭa da su valor como aproximado. En Kerala, Madhava llega a once decimales con una serie infinita; en Samarcanda, al-Kashi alcanza dieciséis en 1424. (Nota del proyecto: el método de los polígonos aparece en Grecia y en China, pero las fuentes citadas no documentan que uno viniera del otro; se presenta como un paralelo.)",
    "fu": [
     "wp-rhind",
     "wp-arquimedes",
     "wp-liu-hui",
     "wp-zu-chongzhi",
-    "wp-aryabhata"
+    "wp-aryabhata",
+    "wp-madhava",
+    "mactutor-kashi"
    ]
   },
   {
@@ -2142,6 +2166,26 @@
    "enlace": "https://www.informs.org/content/view/full/262887",
    "licencia": "página pública; se cita y se resume",
    "consulta": "2026-12-17"
+  },
+  {
+   "id": "mactutor-kashi",
+   "autoria": "MacTutor History of Mathematics, Universidad de St Andrews (J. J. O'Connor y E. F. Robertson)",
+   "titulo": "Ghiyath al-Din Jamshid Mas'ud al-Kashi",
+   "anio": 1999,
+   "enlace": "https://mathshistory.st-andrews.ac.uk/Biographies/Al-Kashi/",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "britannica-kashi",
+   "autoria": "Encyclopaedia Britannica (Yvonne Dold-Samplonius)",
+   "titulo": "al-Kāshī",
+   "anio": {
+    "desconocido": "la página no da año de redacción ni de actualización"
+   },
+   "enlace": "https://www.britannica.com/biography/al-Kashi",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
   }
  ],
  "ramas": [
@@ -2162,7 +2206,8 @@
     "fibo",
     "quip",
     "napi",
-    "verg"
+    "verg",
+    "kash"
    ],
    "fu": [
     "wp-aritmetica"

@@ -1,6 +1,6 @@
 # El mundo moderno: plan del capítulo (serie 0.9)
 
-Versión 1.0.2 · 17 de diciembre de 2026
+Versión 1.0.3 · 17 de diciembre de 2026
 
 ## Por qué un capítulo propio
 
@@ -57,6 +57,7 @@ Desde la Revolución industrial los acontecimientos se multiplican (revoluciones
 | 37 | 1.0.0 | Versión 1.0: apertura de la Fase I |
 | 38 | 1.0.1 | Apertura a otros agentes de IA |
 | 39 | 1.0.2 | Primera propuesta por el camino B |
+| 40 | 1.0.3 | Segunda propuesta externa: al-Kashi |
 | más adelante | hecho | Los dos temas transversales del cierre, matemáticas y dinero (0.9.30 a 0.9.35) |
 
 ## Etapas de la línea del tiempo (0.9.1)
