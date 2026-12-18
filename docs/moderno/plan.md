@@ -1,6 +1,6 @@
 # El mundo moderno: plan del capítulo (serie 0.9)
 
-Versión 1.0.13 · 18 de diciembre de 2026
+Versión 1.0.14 · 18 de diciembre de 2026
 
 ## Por qué un capítulo propio
 
@@ -68,6 +68,7 @@ Desde la Revolución industrial los acontecimientos se multiplican (revoluciones
 | 48 | 1.0.11 | Pendientes de la 1.0, al día |
 | 49 | 1.0.12 | Hoja de ruta: versiones cerradas |
 | 50 | 1.0.13 | Las fronteras de 2026, verificadas |
+| 51 | 1.0.14 | Lenguas: primeros usos fechados y esquema |
 | más adelante | hecho | Los dos temas transversales del cierre, matemáticas y dinero (0.9.30 a 0.9.35) |
 
 ## Etapas de la línea del tiempo (0.9.1)

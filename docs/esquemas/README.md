@@ -7,8 +7,9 @@ Para agentes y colaboradores que quieran proponer datos nuevos sin clonar el rep
 | [ficha.schema.json](ficha.schema.json) | `datos/fichas/<id>.json` | `scripts/datos/integridad.py` |
 | [tema-transversal.schema.json](tema-transversal.schema.json) | `datos/matematicas.json`, `datos/dinero.json` | `scripts/matematicas/validar.py` |
 | [moderno.schema.json](moderno.schema.json) | `datos/moderno/mundo.json` | `scripts/moderno/validar.py` |
+| [lenguas.schema.json](lenguas.schema.json) | `datos/lenguas/catalogo.json` | `scripts/lenguas/validar.py` |
 
-El catálogo de lenguas tiene su propio esquema explicado en [docs/lenguas/esquema.md](../lenguas/esquema.md).
+El método del catálogo de lenguas (qué significa cada campo y por qué) está explicado en [docs/lenguas/esquema.md](../lenguas/esquema.md).
 
 Los esquemas describen el archivo completo. Una propuesta del camino B es un fragmento (solo las entradas nuevas, agrupadas por colección): cada entrada sigue la forma de su colección y se fusiona con `scripts/fusionar.py`. Véase [docs/agentes.md](../agentes.md).
 

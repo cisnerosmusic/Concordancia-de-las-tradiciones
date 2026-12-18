@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## v1.0.14 · 2026-12-18 · Lenguas: primeros usos fechados y esquema
+
+- Cuatro usos fechados nuevos, con fuente, para lenguas añadidas en la 1.0.7 que tienen textos en la Biblioteca: los cantos del Kojiki en japonés antiguo (712), el Nihon Shoki (720, con la advertencia de que su prosa está en chino clásico), la impresión del Kumulipo hawaiano por Kalākaua (1889) y el manuscrito de Huarochirí en quechua clásico (finales del siglo XVI, sin año exacto).
+- Tres lugares de referencia nuevos: Nara, Honolulu y Huarochirí.
+- Esquema JSON del catálogo de lenguas (docs/esquemas/lenguas.schema.json), con los vocabularios cerrados; scripts/comprobar.py lo aplica junto a los otros tres.
+
 ## v1.0.13 · 2026-12-18 · Las fronteras de 2026, verificadas
 
 - Hipótesis de Riemann: el hito suma el esquema humano de la versión corta que publica Michael Rubinstein (Universidad de Waterloo): 61 páginas, revisado el 11 de diciembre de 2026; prueba los primeros pasos, pero tres teoremas centrales solo se enuncian y descansan en la demostración formal.

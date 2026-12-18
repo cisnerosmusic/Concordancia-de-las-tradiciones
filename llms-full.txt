@@ -1,6 +1,6 @@
 # Atlas Comparado de las Culturas: texto completo
 
-Versión 1.0.13 (2026-12-18). Autor: Ernesto Cisneros Cino. Licencia de la obra del proyecto: CC BY 4.0. Fuente: https://concordancia.ernestocisneros.art
+Versión 1.0.14 (2026-12-18). Autor: Ernesto Cisneros Cino. Licencia de la obra del proyecto: CC BY 4.0. Fuente: https://concordancia.ernestocisneros.art
 
 Este archivo reúne solo la obra del proyecto (fichas, fuentes, escuelas, preguntas y comparaciones): no reproduce los textos de terceros de uso no comercial. Las menciones del Talmud, el Documento de Damasco o el Zhuangzi que aparecen aquí son referencias y resúmenes del proyecto, no esos textos.
 
@@ -2988,6 +2988,8 @@ URL: https://concordancia.ernestocisneros.art/lenguas/japones-antiguo/
 
 Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Glottolog la da como extinta, el grado más alto de su escala agregada de amenaza (AES).
 
+- 712 (composición, Corte de Yamato: Ō no Yasumaro, por encargo de la emperatriz Genmei, sobre lo que memorizó Hieda no Are): Según su prefacio, el Kojiki se entregó a la emperatriz Genmei en el primer mes de 712. La prosa está casi toda en chino clásico; los cantos, en japonés antiguo escrito con man'yōgana, caracteres chinos usados solo por su sonido. (Nota del proyecto: los manuscritos conservados son muy posteriores; la fecha procede del prefacio.) Wikipedia (inglés) [documentado]
+- 720 (otra, Corte de Yamato: el príncipe Toneri, con la ayuda de Ō no Yasumaro): El Nihon Shoki se terminó en 720 y está escrito en chino clásico, la lengua de los documentos oficiales de la época. Se recoge aquí porque es, con el Kojiki, la crónica de la corte japonesa; la lengua de su prosa no es el japonés. (Nota del proyecto: la fuente consultada no describe cómo transcribe sus cantos; no lo afirmamos.) Wikipedia (inglés) [documentado]
 
 ## Japonés
 
@@ -3051,6 +3053,7 @@ URL: https://concordancia.ernestocisneros.art/lenguas/hawaiano/
 
 Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Estado según la escala agregada de amenaza de Glottolog (AES): moribunda (equivale a «en peligro severo» en la escala de la UNESCO).
 
+- 1889 (canto, Corte del rey Kalākaua): El Kumulipo, canto de la creación y de la genealogía de 2102 versos, se compuso en honor del jefe Kalaninuiamamao y pasó oralmente a su hija Alapaʻiwahine. Kalākaua lo imprimió en un folleto de sesenta páginas en 1889; Liliʻuokalani lo tradujo al inglés y lo publicó en 1897. Los sacerdotes lo recitaban en la estación del makahiki, en honor de Lono. (Nota del proyecto: la fuente no fecha esa recitación; por eso este uso solo recoge la impresión.) Wikipedia (inglés) [documentado]
 
 ## Maorí
 
@@ -3107,6 +3110,7 @@ URL: https://concordancia.ernestocisneros.art/lenguas/quechua-clasico/
 
 Glottolog la da como extinta, el grado más alto de su escala agregada de amenaza (AES).
 
+- hacia 1580–1600 (lectura y copia, Narradores de las comunidades de Huarochirí; manuscrito anotado por el clérigo cuzqueño Francisco de Ávila): Texto en quechua clásico que describe las creencias andinas tradicionales; se ha dicho de él que es lo más parecido a una biblia andina. Pasó siglos olvidado en la biblioteca real de Madrid. (Nota del proyecto: la fuente dice «finales del siglo XVI» sin año; el intervalo traduce esa expresión y no debe leerse como fecha exacta.) Wikipedia (inglés) [documentado]
 
 ## Quechua cusqueño
 

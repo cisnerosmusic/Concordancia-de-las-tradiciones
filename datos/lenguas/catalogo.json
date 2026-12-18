@@ -1326,6 +1326,54 @@
    "enlace": "https://www.britannica.com/topic/Latin-language",
    "licencia": "página pública; se cita y se resume",
    "consulta": "2026-12-18"
+  },
+  {
+   "id": "wp-kojiki",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Kojiki",
+   "edicion": "en línea",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Kojiki",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-18"
+  },
+  {
+   "id": "wp-nihonshoki",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Nihon Shoki",
+   "edicion": "en línea",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Nihon_Shoki",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-18"
+  },
+  {
+   "id": "wp-kumulipo",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Kumulipo",
+   "edicion": "en línea",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Kumulipo",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-18"
+  },
+  {
+   "id": "wp-huarochiri",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Huarochirí Manuscript",
+   "edicion": "en línea",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Huarochir%C3%AD_Manuscript",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-18"
   }
  ],
  "geometrias": [
@@ -2031,6 +2079,45 @@
     "nli-tigrinya1866"
    ],
    "nota": "St. Chrischona, junto a Basilea, sede de la imprenta misionera."
+  },
+  {
+   "id": "nara",
+   "tipo": "punto",
+   "coords": [
+    135.8,
+    34.69
+   ],
+   "precision": "aproximada",
+   "fuentes": [
+    "wp-kojiki"
+   ],
+   "nota": "Nara (Heijō-kyō), capital de la corte en 712, como referencia: la fuente no da el lugar de redacción."
+  },
+  {
+   "id": "honolulu",
+   "tipo": "punto",
+   "coords": [
+    -157.86,
+    21.31
+   ],
+   "precision": "aproximada",
+   "fuentes": [
+    "wp-kumulipo"
+   ],
+   "nota": "Honolulu, sede de la corte de Kalākaua y del palacio de ʻIolani, como referencia."
+  },
+  {
+   "id": "huarochiri",
+   "tipo": "punto",
+   "coords": [
+    -76.23,
+    -12.13
+   ],
+   "precision": "aproximada",
+   "fuentes": [
+    "wp-huarochiri"
+   ],
+   "nota": "Provincia de Huarochirí, en la sierra de Lima, de cuyas comunidades proceden las tradiciones del manuscrito; punto de referencia."
   }
  ],
  "escrituras": [
@@ -7173,6 +7260,80 @@
    ],
    "nota": "Los cuatro evangelios traducidos por el debtera etíope Matteos y revisados por Isenberg, que había muerto antes de la impresión. (Nota del proyecto: la portada llama a la lengua «Tigre», nombre que entonces se daba al tigriña; no debe confundirse con el tigré, otra lengua etiópica. La identificación como tigriña la dan fuentes secundarias que no hemos cotejado con el texto.)",
    "escritura": "etiopica"
+  },
+  {
+   "id": "japones-kojiki-cantos",
+   "lengua": "japones-antiguo",
+   "comunidad": "Corte de Yamato: Ō no Yasumaro, por encargo de la emperatriz Genmei, sobre lo que memorizó Hieda no Are",
+   "funcion": "composicion",
+   "lugar": "nara",
+   "intervalo": {
+    "desde": 712,
+    "hasta": 712
+   },
+   "evidencia": "investigacion",
+   "certeza": "h",
+   "escritura": "china",
+   "obra": "obra:koj",
+   "fuentes": [
+    "wp-kojiki"
+   ],
+   "nota": "Según su prefacio, el Kojiki se entregó a la emperatriz Genmei en el primer mes de 712. La prosa está casi toda en chino clásico; los cantos, en japonés antiguo escrito con man'yōgana, caracteres chinos usados solo por su sonido. (Nota del proyecto: los manuscritos conservados son muy posteriores; la fecha procede del prefacio.)"
+  },
+  {
+   "id": "japones-nihonshoki",
+   "lengua": "japones-antiguo",
+   "comunidad": "Corte de Yamato: el príncipe Toneri, con la ayuda de Ō no Yasumaro",
+   "funcion": "otra",
+   "lugar": "nara",
+   "intervalo": {
+    "desde": 720,
+    "hasta": 720
+   },
+   "evidencia": "investigacion",
+   "certeza": "h",
+   "escritura": "china",
+   "obra": "obra:nsk",
+   "fuentes": [
+    "wp-nihonshoki"
+   ],
+   "nota": "El Nihon Shoki se terminó en 720 y está escrito en chino clásico, la lengua de los documentos oficiales de la época. Se recoge aquí porque es, con el Kojiki, la crónica de la corte japonesa; la lengua de su prosa no es el japonés. (Nota del proyecto: la fuente consultada no describe cómo transcribe sus cantos; no lo afirmamos.)"
+  },
+  {
+   "id": "hawaiano-kumulipo",
+   "lengua": "hawaiano",
+   "comunidad": "Corte del rey Kalākaua",
+   "funcion": "canto",
+   "lugar": "honolulu",
+   "intervalo": {
+    "desde": 1889,
+    "hasta": 1889
+   },
+   "evidencia": "impreso",
+   "certeza": "h",
+   "obra": "obra:kml",
+   "fuentes": [
+    "wp-kumulipo"
+   ],
+   "nota": "El Kumulipo, canto de la creación y de la genealogía de 2102 versos, se compuso en honor del jefe Kalaninuiamamao y pasó oralmente a su hija Alapaʻiwahine. Kalākaua lo imprimió en un folleto de sesenta páginas en 1889; Liliʻuokalani lo tradujo al inglés y lo publicó en 1897. Los sacerdotes lo recitaban en la estación del makahiki, en honor de Lono. (Nota del proyecto: la fuente no fecha esa recitación; por eso este uso solo recoge la impresión.)"
+  },
+  {
+   "id": "quechua-huarochiri",
+   "lengua": "quechua-clasico",
+   "comunidad": "Narradores de las comunidades de Huarochirí; manuscrito anotado por el clérigo cuzqueño Francisco de Ávila",
+   "funcion": "literatura",
+   "lugar": "huarochiri",
+   "intervalo": {
+    "desde": 1580,
+    "hasta": 1600,
+    "aprox": true
+   },
+   "evidencia": "manuscrito",
+   "certeza": "h",
+   "fuentes": [
+    "wp-huarochiri"
+   ],
+   "nota": "Texto en quechua clásico que describe las creencias andinas tradicionales; se ha dicho de él que es lo más parecido a una biblia andina. Pasó siglos olvidado en la biblioteca real de Madrid. (Nota del proyecto: la fuente dice «finales del siglo XVI» sin año; el intervalo traduce esa expresión y no debe leerse como fecha exacta.)"
   }
  ],
  "relaciones": [

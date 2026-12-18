@@ -1,0 +1,637 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://concordancia.ernestocisneros.art/docs/esquemas/lenguas.schema.json",
+ "title": "Catálogo de lenguas (datos/lenguas/catalogo.json)",
+ "description": "Forma de los datos. La comprobación completa (referencias entre registros, fuentes, ciclos genealógicos, orden de los estados, códigos externos) la hace scripts/lenguas/validar.py; el método está en docs/lenguas/esquema.md. Los vocabularios cerrados salen de datos/lenguas/vocabulario.json.",
+ "type": "object",
+ "required": [
+  "nota",
+  "fuentes",
+  "geometrias",
+  "escrituras",
+  "lenguas",
+  "usos",
+  "relaciones",
+  "testimonios"
+ ],
+ "additionalProperties": false,
+ "$defs": {
+  "intervalo": {
+   "oneOf": [
+    {
+     "type": "object",
+     "required": [
+      "desde",
+      "hasta"
+     ],
+     "additionalProperties": false,
+     "properties": {
+      "desde": {
+       "oneOf": [
+        {
+         "type": "integer"
+        },
+        {
+         "enum": [
+          "hoy"
+         ]
+        }
+       ]
+      },
+      "hasta": {
+       "oneOf": [
+        {
+         "type": "integer"
+        },
+        {
+         "enum": [
+          "hoy"
+         ]
+        }
+       ]
+      },
+      "aprox": {
+       "type": "boolean"
+      }
+     }
+    },
+    {
+     "type": "object",
+     "required": [
+      "desconocido"
+     ],
+     "additionalProperties": false,
+     "properties": {
+      "desconocido": {
+       "type": "string",
+       "minLength": 1
+      }
+     }
+    }
+   ]
+  },
+  "lugar": {
+   "oneOf": [
+    {
+     "type": "string",
+     "pattern": "^[a-z0-9][a-z0-9-]*$"
+    },
+    {
+     "type": "object",
+     "required": [
+      "desconocido"
+     ],
+     "additionalProperties": false,
+     "properties": {
+      "desconocido": {
+       "type": "string",
+       "minLength": 1
+      }
+     }
+    }
+   ]
+  }
+ },
+ "properties": {
+  "nota": {
+   "type": "string",
+   "minLength": 1
+  },
+  "fuentes": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "id",
+     "autoria",
+     "titulo",
+     "anio",
+     "licencia",
+     "consulta"
+    ],
+    "additionalProperties": false,
+    "properties": {
+     "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]*$"
+     },
+     "autoria": {
+      "type": "string",
+      "minLength": 1
+     },
+     "titulo": {
+      "type": "string",
+      "minLength": 1
+     },
+     "edicion": {
+      "type": "string",
+      "minLength": 1
+     },
+     "anio": {
+      "oneOf": [
+       {
+        "type": "integer"
+       },
+       {
+        "type": "string"
+       },
+       {
+        "type": "object",
+        "required": [
+         "desconocido"
+        ],
+        "additionalProperties": false,
+        "properties": {
+         "desconocido": {
+          "type": "string",
+          "minLength": 1
+         }
+        }
+       }
+      ]
+     },
+     "enlace": {
+      "type": "string",
+      "pattern": "^https?://"
+     },
+     "licencia": {
+      "type": "string",
+      "minLength": 1
+     },
+     "localizador": {
+      "type": "string",
+      "minLength": 1
+     },
+     "consulta": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+     }
+    }
+   }
+  },
+  "geometrias": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "id",
+     "tipo",
+     "precision",
+     "fuentes"
+    ],
+    "additionalProperties": false,
+    "properties": {
+     "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]*$"
+     },
+     "tipo": {
+      "enum": [
+       "area",
+       "ninguna",
+       "punto"
+      ]
+     },
+     "coords": {
+      "type": "array"
+     },
+     "precision": {
+      "enum": [
+       "aproximada",
+       "exacta",
+       "generalizada"
+      ]
+     },
+     "fuentes": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      },
+      "minItems": 1
+     },
+     "nota": {
+      "type": "string",
+      "minLength": 1
+     }
+    }
+   }
+  },
+  "escrituras": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "id",
+     "nombre",
+     "tipo",
+     "fuentes"
+    ],
+    "additionalProperties": false,
+    "properties": {
+     "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]*$"
+     },
+     "nombre": {
+      "type": "string",
+      "minLength": 1
+     },
+     "tipo": {
+      "type": "string",
+      "minLength": 1
+     },
+     "intervalo": {
+      "$ref": "#/$defs/intervalo"
+     },
+     "area_mapa": {
+      "type": "string",
+      "minLength": 1
+     },
+     "deriva_de": {
+      "type": [
+       "string",
+       "array"
+      ]
+     },
+     "lenguas": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "enlaces": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "fuentes": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      },
+      "minItems": 1
+     },
+     "nota": {
+      "type": "string",
+      "minLength": 1
+     }
+    }
+   }
+  },
+  "lenguas": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "id",
+     "nombre",
+     "modalidad",
+     "nivel"
+    ],
+    "additionalProperties": false,
+    "properties": {
+     "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]*$"
+     },
+     "nombre": {
+      "type": "string",
+      "minLength": 1
+     },
+     "endonimo": {
+      "type": "string",
+      "minLength": 1
+     },
+     "alias": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "modalidad": {
+      "enum": [
+       "oral",
+       "senas"
+      ]
+     },
+     "nivel": {
+      "enum": [
+       "aislada",
+       "familia",
+       "lengua",
+       "protolengua",
+       "rama",
+       "sin_clasificar",
+       "variedad"
+      ]
+     },
+     "padre": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "externos": {
+      "type": "object",
+      "properties": {
+       "glottolog": {
+        "type": "string",
+        "pattern": "^[a-z0-9]{4}[0-9]{4}$"
+       },
+       "iso639_3": {
+        "type": "string",
+        "pattern": "^[a-z]{3}$"
+       }
+      }
+     },
+     "clasificacion": {
+      "type": "object"
+     },
+     "enlaces": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "nota": {
+      "type": "string",
+      "minLength": 1
+     },
+     "estados": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "required": [
+        "estado",
+        "intervalo",
+        "fuentes"
+       ],
+       "additionalProperties": false,
+       "properties": {
+        "estado": {
+         "enum": [
+          "culta",
+          "extinta",
+          "revitalizada",
+          "solo_ritual",
+          "viva"
+         ]
+        },
+        "intervalo": {
+         "$ref": "#/$defs/intervalo"
+        },
+        "fuentes": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         },
+         "minItems": 1
+        },
+        "nota": {
+         "type": "string",
+         "minLength": 1
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "usos": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "id",
+     "lengua",
+     "comunidad",
+     "funcion",
+     "lugar",
+     "intervalo",
+     "evidencia",
+     "certeza",
+     "fuentes"
+    ],
+    "additionalProperties": false,
+    "properties": {
+     "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]*$"
+     },
+     "lengua": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]*$"
+     },
+     "comunidad": {
+      "type": "string",
+      "minLength": 1
+     },
+     "funcion": {
+      "enum": [
+       "administracion",
+       "canto",
+       "comentario",
+       "comercio",
+       "composicion",
+       "conversacion",
+       "culto",
+       "ensenanza",
+       "literatura",
+       "otra",
+       "recitacion",
+       "traduccion"
+      ]
+     },
+     "lugar": {
+      "$ref": "#/$defs/lugar"
+     },
+     "intervalo": {
+      "$ref": "#/$defs/intervalo"
+     },
+     "evidencia": {
+      "enum": [
+       "descripcion",
+       "grabacion",
+       "impreso",
+       "indirecta",
+       "inscripcion",
+       "investigacion",
+       "manuscrito",
+       "reconstruccion",
+       "tradicion_oral"
+      ]
+     },
+     "certeza": {
+      "enum": [
+       "d",
+       "h",
+       "i",
+       "t"
+      ]
+     },
+     "escritura": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]*$"
+     },
+     "obra": {
+      "type": "string",
+      "pattern": "^obra:"
+     },
+     "pueblo": {
+      "type": "string",
+      "minLength": 1
+     },
+     "enlaces": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "fuentes": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      },
+      "minItems": 1
+     },
+     "nota": {
+      "type": "string",
+      "minLength": 1
+     }
+    }
+   }
+  },
+  "relaciones": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "id",
+     "tipo",
+     "origen",
+     "destino",
+     "justificacion",
+     "certeza",
+     "fuentes"
+    ],
+    "additionalProperties": false,
+    "properties": {
+     "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]*$"
+     },
+     "tipo": {
+      "enum": [
+       "contacto",
+       "prestamo",
+       "sustitucion",
+       "tipologica",
+       "traduccion",
+       "transmision_oral",
+       "uso_ritual"
+      ]
+     },
+     "origen": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]*$"
+     },
+     "destino": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]*$"
+     },
+     "alcance": {
+      "type": "string",
+      "minLength": 1
+     },
+     "intervalo": {
+      "$ref": "#/$defs/intervalo"
+     },
+     "justificacion": {
+      "type": "string",
+      "minLength": 1
+     },
+     "certeza": {
+      "enum": [
+       "d",
+       "h",
+       "i",
+       "t"
+      ]
+     },
+     "fuentes": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      },
+      "minItems": 1
+     }
+    }
+   }
+  },
+  "testimonios": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "id",
+     "descripcion",
+     "fecha",
+     "lugar",
+     "soporte",
+     "lengua",
+     "acceso",
+     "fuentes"
+    ],
+    "additionalProperties": false,
+    "properties": {
+     "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]*$"
+     },
+     "descripcion": {
+      "type": "string",
+      "minLength": 1
+     },
+     "fecha": {
+      "$ref": "#/$defs/intervalo"
+     },
+     "lugar": {
+      "$ref": "#/$defs/lugar"
+     },
+     "soporte": {
+      "type": "string",
+      "minLength": 1
+     },
+     "lengua": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]*$"
+     },
+     "escritura": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]*$"
+     },
+     "acceso": {
+      "enum": [
+       "cita",
+       "desconocido",
+       "libre",
+       "restringido"
+      ]
+     },
+     "fuentes": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      },
+      "minItems": 1
+     },
+     "nota": {
+      "type": "string",
+      "minLength": 1
+     }
+    }
+   }
+  }
+ }
+}
