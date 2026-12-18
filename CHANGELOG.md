@@ -1,5 +1,12 @@
 # Registro de cambios
 
+## v0.9.23 · 2026-12-17 · El cierre de «El mundo moderno»
+
+- El capítulo se ordena en cuatro partes: la introducción; el mapa y sus capas (la explicación de capas, fronteras y modos de color, que estaba al final, pasa a ir justo después del mapa); los países, con su introducción, la tabla y la ficha del país elegido; y un cierre nuevo.
+- El cierre recoge el sentido del capítulo (el surgimiento de las cosas y sus consecuencias), anuncia los dos temas transversales que vienen (la historia de las matemáticas y el dinero, este como tema transversal y no como capítulo) y plantea cuatro preguntas del autor: por qué Alemania, con su desarrollo científico y cultural, fue la cuna del Holocausto; si descentralizar (de los anarquistas a las criptomonedas) reparte el poder o solo lo mueve de sitio; si reconocer patrones históricos permite predecir; qué permite a una sociedad aprender de sus errores antes de que sean irreversibles.
+- La página de consulta `moderno/` incluye el mismo cierre, copiado de `index.html` por `scripts/web/generar.py`.
+- La hoja de ruta, el README y el plan presentan las matemáticas y el dinero como temas transversales.
+
 ## v0.9.22 · 2026-12-17 · La potencia colonial de 1880 y 1900
 
 - La fuente de las fronteras casi no indica la potencia colonial en sus mapas de 1880 y 1900. El proyecto la completa en 24 territorios en 1880 y 39 en 1900 (`potencias` en `datos/moderno/mundo.json`), y la etiqueta de cada uno dice que la potencia la añade el proyecto.

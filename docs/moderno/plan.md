@@ -1,6 +1,6 @@
 # El mundo moderno: plan del capítulo (serie 0.9)
 
-Versión 0.9.22 · 17 de diciembre de 2026
+Versión 0.9.23 · 17 de diciembre de 2026
 
 ## Por qué un capítulo propio
 
@@ -36,6 +36,7 @@ Desde la Revolución industrial los acontecimientos se multiplican (revoluciones
 | 16 | 0.9.20 | Nombres del mapa político en español |
 | 17 | 0.9.21 | Ocupaciones de la Segunda Guerra Mundial |
 | 18 | 0.9.22 | Potencia colonial de 1880 y 1900 (COLDAT) |
+| 19 | 0.9.23 | Orden del capítulo y cierre: temas transversales nuevos y preguntas abiertas |
 | más adelante | pendiente | Más actualidad y más guerras; las religiones en la época moderna; el resto de los imperios coloniales y de las independencias; los orígenes medievales de fenómenos contemporáneos |
 
 ## Etapas de la línea del tiempo (0.9.1)
@@ -44,8 +45,10 @@ Periodización del proyecto, a petición del autor (en lugar de una etiqueta de 
 
 ## Después de la serie 0.9 (ideas para la 1.0)
 
-- La historia de las matemáticas, de Grecia a las redes neuronales.
-- El dinero, como capítulo o tema transversal: de los pagos con sal a las criptomonedas, con la criptografía, la computación, las cadenas de bloques, los contratos inteligentes, las DAO, las tecnologías de la información y la criptografía cuántica.
+Los dos se anuncian en el cierre del capítulo (desde la 0.9.23) como temas transversales nuevos, que recorrerán el atlas entero.
+
+- La historia de las matemáticas, como tema transversal: de las tablillas de Mesopotamia y los papiros egipcios a la geometría griega, el cero indio, el álgebra del mundo islámico y las redes neuronales.
+- El dinero, como tema transversal (no como capítulo): de los pagos en especie y las primeras monedas a las criptomonedas, con la criptografía, la computación, las cadenas de bloques, los contratos inteligentes, las DAO, las tecnologías de la información y la criptografía cuántica.
 
 ## Mapa político (0.9.4)
 

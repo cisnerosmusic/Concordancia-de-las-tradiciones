@@ -761,11 +761,17 @@ for c in MODD['capas']:
             x['id'], E(x['nombre']), E(fechas_mod(x)), TIPO_M[x['tipo']], CERT_M[x['certeza']], E(x['nota']), url_moderno(x['id'], '../'),
             (' Lenguas: %s.' % ', '.join('<a href="../lenguas/%s/">%s</a>' % (i, E(LI[i]['nombre'])) for i in lg)) if lg else '', mfu_corta(x['fuentes'])))
     _secs += '<section id="capa-%s"><h2>%s</h2><p>%s</p><ul class="lista">%s</ul></section>' % (c['id'], E(c['nombre']), E(c['descripcion']), li)
+# el cierre del capítulo se escribe una sola vez, en index.html, y se copia aquí
+_ci = re.search(r'<div class="mdci" id="mdCierre">(.*?)</ol></div>', open(os.path.join(RAIZ, 'index.html'), encoding='utf-8').read(), re.S)
+if not _ci: sys.exit('generar.py: falta el cierre del mundo moderno (id="mdCierre") en index.html')
+_cierre = ('<section id="cierre">' + _ci.group(1).replace('<h3>', '<h2>').replace('</h3>', '</h2>').replace('<h4>', '<h3>').replace('</h4>', '</h3>')
+           .replace('href="#', 'href="../#') + '</ol></section>').replace('%', '%%')
 desc = 'El mundo moderno, de la máquina de vapor a hoy: un mapa por capas con %d hechos fechados, cada uno con su lugar, su grado de certeza y sus fuentes.' % len(MODI)
 cuerpo = ('<article><p class="kick">Capítulo nuevo · en construcción</p><h1>El mundo moderno</h1><p class="resp">%s</p>'
           '<p><strong>Hasta ahora hemos hablado del surgimiento de las cosas. A partir de ahora vienen las consecuencias.</strong> El atlas mira a cómo nació lo que somos; este capítulo, su epílogo, al mundo que resulta de ello.</p>'
           '<p>Desde la Revolución industrial los acontecimientos se multiplican y la documentación también: por eso esta etapa tiene su propio mapa, separado de «El mundo en el tiempo», que llega a 1850. Los dos se solapan entre 1760 y 1850. El mapa nuevo se organiza por capas que se pueden encender y apagar; esta página las reúne todas, en orden cronológico.</p>'
           '<p>La línea del tiempo se divide en cuatro etapas: %s.</p><p>De fondo, el mapa dibuja las fronteras políticas aproximadas de cada época (de 1783 a 2010), tomadas del proyecto abierto <a href="https://github.com/aourednik/historical-basemaps">historical-basemaps</a> de André Ourednik (GPL-3.0), con los nombres traducidos al español por el proyecto; su autor pide cotejarlas con otras fuentes.</p><p><a href="../#moderno">Abrir el mapa interactivo</a></p>%s'
+          + _cierre +
           '<h2>Próximas capas</h2><ul>%s</ul>'
           '<h2>Fuentes de esta página</h2><ul class="bib">%s</ul></article>') % (
     E(desc), '; '.join('%s (%s–%s)' % (E(r['nombre']), r['desde'], 'hoy' if r['hasta'] == 2026 else r['hasta']) for r in MODD.get('eras', [])), _secs, ''.join('<li>%s</li>' % E(t) for t in PROXIMAS), ''.join('<li>%s</li>' % mfu(f, '../') for f in sorted(_usadas, key=lambda f: (MFU[f]['autoria'], f))))
