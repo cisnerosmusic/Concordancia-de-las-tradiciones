@@ -1,0 +1,1302 @@
+{
+ "nota": "Díadas país-potencia con dominio colonial europeo según COLDAT: para cada país actual, la potencia (belgium, britain, france, germany, italy, netherlands, portugal, spain) y los años de inicio y fin del dominio, en dos versiones: la más amplia que dan sus fuentes («_max») y la media de sus fuentes («_media»). Un país cuenta como colonia de una potencia si esta dominó al menos el 10 % de su superficie actual. Generado por scripts/moderno/coldat.py; no se edita a mano.",
+ "fuente": {
+  "autoria": "Becker, Bastian",
+  "titulo": "Colonial Dates Dataset (COLDAT)",
+  "editor": "Harvard Dataverse",
+  "doi": "10.7910/DVN/T9SDEW",
+  "enlace": "https://doi.org/10.7910/DVN/T9SDEW",
+  "version": "3 (21 de septiembre de 2023)",
+  "licencia": "CC0 1.0"
+ },
+ "diadas": [
+  {
+   "pais": "Algeria",
+   "potencia": "france",
+   "inicio_max": 1848,
+   "fin_max": 1962,
+   "inicio_media": 1836,
+   "fin_media": 1962
+  },
+  {
+   "pais": "Angola",
+   "potencia": "portugal",
+   "inicio_max": 1576,
+   "fin_max": 1975,
+   "inicio_media": 1576,
+   "fin_media": 1974
+  },
+  {
+   "pais": "Antigua & Barbuda",
+   "potencia": "britain",
+   "inicio_max": 1632,
+   "fin_max": 1981,
+   "inicio_media": 1632,
+   "fin_media": 1974
+  },
+  {
+   "pais": "Argentina",
+   "potencia": "spain",
+   "inicio_max": 1580,
+   "fin_max": 1819,
+   "inicio_media": 1565,
+   "fin_media": 1818
+  },
+  {
+   "pais": "Australia",
+   "potencia": "britain",
+   "inicio_max": 1829,
+   "fin_max": 1919,
+   "inicio_media": 1798,
+   "fin_media": 1904
+  },
+  {
+   "pais": "Bahamas",
+   "potencia": "britain",
+   "inicio_max": 1783,
+   "fin_max": 1973,
+   "inicio_media": 1738,
+   "fin_media": 1973
+  },
+  {
+   "pais": "Bahrain",
+   "potencia": "britain",
+   "inicio_max": 1861,
+   "fin_max": 1971,
+   "inicio_media": 1861,
+   "fin_media": 1971
+  },
+  {
+   "pais": "Bangladesh",
+   "potencia": "britain",
+   "inicio_max": 1857,
+   "fin_max": 1947,
+   "inicio_media": 1796,
+   "fin_media": 1947
+  },
+  {
+   "pais": "Barbados",
+   "potencia": "britain",
+   "inicio_max": 1627,
+   "fin_max": 1966,
+   "inicio_media": 1627,
+   "fin_media": 1966
+  },
+  {
+   "pais": "Belize",
+   "potencia": "britain",
+   "inicio_max": 1798,
+   "fin_max": 1981,
+   "inicio_media": 1798,
+   "fin_media": 1980
+  },
+  {
+   "pais": "Belize",
+   "potencia": "spain",
+   "inicio_max": 1524,
+   "fin_max": 1862,
+   "inicio_media": 1524,
+   "fin_media": 1862
+  },
+  {
+   "pais": "Benin",
+   "potencia": "france",
+   "inicio_max": 1894,
+   "fin_max": 1960,
+   "inicio_media": 1873,
+   "fin_media": 1960
+  },
+  {
+   "pais": "Bhutan",
+   "potencia": "britain",
+   "inicio_max": 1910,
+   "fin_max": 1949,
+   "inicio_media": 1888,
+   "fin_media": 1949
+  },
+  {
+   "pais": "Bolivia",
+   "potencia": "spain",
+   "inicio_max": 1559,
+   "fin_max": 1825,
+   "inicio_media": 1545,
+   "fin_media": 1825
+  },
+  {
+   "pais": "Botswana",
+   "potencia": "britain",
+   "inicio_max": 1895,
+   "fin_max": 1966,
+   "inicio_media": 1887,
+   "fin_media": 1966
+  },
+  {
+   "pais": "Brazil",
+   "potencia": "portugal",
+   "inicio_max": 1533,
+   "fin_max": 1822,
+   "inicio_media": 1533,
+   "fin_media": 1822
+  },
+  {
+   "pais": "Brunei",
+   "potencia": "britain",
+   "inicio_max": 1888,
+   "fin_max": 1984,
+   "inicio_media": 1888,
+   "fin_media": 1984
+  },
+  {
+   "pais": "Burkina Faso",
+   "potencia": "france",
+   "inicio_max": 1895,
+   "fin_max": 1960,
+   "inicio_media": 1895,
+   "fin_media": 1960
+  },
+  {
+   "pais": "Burundi",
+   "potencia": "belgium",
+   "inicio_max": 1923,
+   "fin_max": 1962,
+   "inicio_media": 1922,
+   "fin_media": 1962
+  },
+  {
+   "pais": "Burundi",
+   "potencia": "germany",
+   "inicio_max": 1899,
+   "fin_max": 1922,
+   "inicio_media": 1894,
+   "fin_media": 1922
+  },
+  {
+   "pais": "Cambodia",
+   "potencia": "france",
+   "inicio_max": 1884,
+   "fin_max": 1953,
+   "inicio_media": 1868,
+   "fin_media": 1952
+  },
+  {
+   "pais": "Cameroon",
+   "potencia": "france",
+   "inicio_max": 1922,
+   "fin_max": 1960,
+   "inicio_media": 1922,
+   "fin_media": 1960
+  },
+  {
+   "pais": "Cameroon",
+   "potencia": "germany",
+   "inicio_max": 1884,
+   "fin_max": 1916,
+   "inicio_media": 1884,
+   "fin_media": 1915
+  },
+  {
+   "pais": "Canada",
+   "potencia": "britain",
+   "inicio_max": 1763,
+   "fin_max": 1919,
+   "inicio_media": 1737,
+   "fin_media": 1877
+  },
+  {
+   "pais": "Canada",
+   "potencia": "france",
+   "inicio_max": 1608,
+   "fin_max": 1763,
+   "inicio_media": 1608,
+   "fin_media": 1763
+  },
+  {
+   "pais": "Cape Verde",
+   "potencia": "portugal",
+   "inicio_max": 1462,
+   "fin_max": 1975,
+   "inicio_media": 1462,
+   "fin_media": 1975
+  },
+  {
+   "pais": "Central African Republic",
+   "potencia": "france",
+   "inicio_max": 1906,
+   "fin_max": 1960,
+   "inicio_media": 1898,
+   "fin_media": 1960
+  },
+  {
+   "pais": "Chad",
+   "potencia": "france",
+   "inicio_max": 1910,
+   "fin_max": 1960,
+   "inicio_media": 1899,
+   "fin_media": 1960
+  },
+  {
+   "pais": "Chile",
+   "potencia": "spain",
+   "inicio_max": 1541,
+   "fin_max": 1818,
+   "inicio_media": 1541,
+   "fin_media": 1817
+  },
+  {
+   "pais": "Colombia",
+   "potencia": "spain",
+   "inicio_max": 1525,
+   "fin_max": 1820,
+   "inicio_media": 1518,
+   "fin_media": 1819
+  },
+  {
+   "pais": "Comoros",
+   "potencia": "france",
+   "inicio_max": 1914,
+   "fin_max": 1975,
+   "inicio_media": 1878,
+   "fin_media": 1975
+  },
+  {
+   "pais": "Congo - Brazzaville",
+   "potencia": "france",
+   "inicio_max": 1882,
+   "fin_max": 1960,
+   "inicio_media": 1881,
+   "fin_media": 1960
+  },
+  {
+   "pais": "Congo - Kinshasa",
+   "potencia": "belgium",
+   "inicio_max": 1885,
+   "fin_max": 1960,
+   "inicio_media": 1885,
+   "fin_media": 1960
+  },
+  {
+   "pais": "Costa Rica",
+   "potencia": "spain",
+   "inicio_max": 1524,
+   "fin_max": 1821,
+   "inicio_media": 1516,
+   "fin_media": 1821
+  },
+  {
+   "pais": "Cuba",
+   "potencia": "spain",
+   "inicio_max": 1511,
+   "fin_max": 1899,
+   "inicio_media": 1511,
+   "fin_media": 1898
+  },
+  {
+   "pais": "Cyprus",
+   "potencia": "britain",
+   "inicio_max": 1914,
+   "fin_max": 1960,
+   "inicio_media": 1887,
+   "fin_media": 1960
+  },
+  {
+   "pais": "Côte d’Ivoire",
+   "potencia": "france",
+   "inicio_max": 1889,
+   "fin_max": 1960,
+   "inicio_media": 1869,
+   "fin_media": 1960
+  },
+  {
+   "pais": "Djibouti",
+   "potencia": "france",
+   "inicio_max": 1884,
+   "fin_max": 1977,
+   "inicio_media": 1869,
+   "fin_media": 1977
+  },
+  {
+   "pais": "Dominica",
+   "potencia": "britain",
+   "inicio_max": 1805,
+   "fin_max": 1978,
+   "inicio_media": 1805,
+   "fin_media": 1972
+  },
+  {
+   "pais": "Dominica",
+   "potencia": "france",
+   "inicio_max": 1632,
+   "fin_max": 1763,
+   "inicio_media": 1632,
+   "fin_media": 1763
+  },
+  {
+   "pais": "Dominican Republic",
+   "potencia": "spain",
+   "inicio_max": 1495,
+   "fin_max": 1865,
+   "inicio_media": 1493,
+   "fin_media": 1839
+  },
+  {
+   "pais": "Ecuador",
+   "potencia": "spain",
+   "inicio_max": 1535,
+   "fin_max": 1829,
+   "inicio_media": 1534,
+   "fin_media": 1823
+  },
+  {
+   "pais": "Egypt",
+   "potencia": "britain",
+   "inicio_max": 1882,
+   "fin_max": 1935,
+   "inicio_media": 1882,
+   "fin_media": 1926
+  },
+  {
+   "pais": "El Salvador",
+   "potencia": "spain",
+   "inicio_max": 1528,
+   "fin_max": 1821,
+   "inicio_media": 1525,
+   "fin_media": 1821
+  },
+  {
+   "pais": "Equatorial Guinea",
+   "potencia": "britain",
+   "inicio_max": 1827,
+   "fin_max": 1857,
+   "inicio_media": 1827,
+   "fin_media": 1857
+  },
+  {
+   "pais": "Equatorial Guinea",
+   "potencia": "portugal",
+   "inicio_max": 1778,
+   "fin_max": 1778,
+   "inicio_media": 1778,
+   "fin_media": 1778
+  },
+  {
+   "pais": "Equatorial Guinea",
+   "potencia": "spain",
+   "inicio_max": 1858,
+   "fin_max": 1968,
+   "inicio_media": 1858,
+   "fin_media": 1968
+  },
+  {
+   "pais": "Eritrea",
+   "potencia": "britain",
+   "inicio_max": 1941,
+   "fin_max": 1951,
+   "inicio_media": 1941,
+   "fin_media": 1951
+  },
+  {
+   "pais": "Eritrea",
+   "potencia": "italy",
+   "inicio_max": 1890,
+   "fin_max": 1941,
+   "inicio_media": 1885,
+   "fin_media": 1940
+  },
+  {
+   "pais": "Eswatini",
+   "potencia": "britain",
+   "inicio_max": 1903,
+   "fin_max": 1968,
+   "inicio_media": 1897,
+   "fin_media": 1968
+  },
+  {
+   "pais": "Fiji",
+   "potencia": "britain",
+   "inicio_max": 1874,
+   "fin_max": 1970,
+   "inicio_media": 1872,
+   "fin_media": 1970
+  },
+  {
+   "pais": "Gabon",
+   "potencia": "france",
+   "inicio_max": 1886,
+   "fin_max": 1960,
+   "inicio_media": 1855,
+   "fin_media": 1960
+  },
+  {
+   "pais": "Gambia",
+   "potencia": "britain",
+   "inicio_max": 1888,
+   "fin_max": 1965,
+   "inicio_media": 1852,
+   "fin_media": 1965
+  },
+  {
+   "pais": "Ghana",
+   "potencia": "britain",
+   "inicio_max": 1874,
+   "fin_max": 1957,
+   "inicio_media": 1874,
+   "fin_media": 1957
+  },
+  {
+   "pais": "Ghana",
+   "potencia": "germany",
+   "inicio_max": 1884,
+   "fin_max": 1916,
+   "inicio_media": 1884,
+   "fin_media": 1916
+  },
+  {
+   "pais": "Ghana",
+   "potencia": "portugal",
+   "inicio_max": 1482,
+   "fin_max": 1823,
+   "inicio_media": 1476,
+   "fin_media": 1823
+  },
+  {
+   "pais": "Grenada",
+   "potencia": "britain",
+   "inicio_max": 1762,
+   "fin_max": 1974,
+   "inicio_media": 1762,
+   "fin_media": 1970
+  },
+  {
+   "pais": "Grenada",
+   "potencia": "france",
+   "inicio_max": 1650,
+   "fin_max": 1762,
+   "inicio_media": 1650,
+   "fin_media": 1762
+  },
+  {
+   "pais": "Guatemala",
+   "potencia": "spain",
+   "inicio_max": 1524,
+   "fin_max": 1821,
+   "inicio_media": 1524,
+   "fin_media": 1821
+  },
+  {
+   "pais": "Guinea",
+   "potencia": "france",
+   "inicio_max": 1881,
+   "fin_max": 1958,
+   "inicio_media": 1858,
+   "fin_media": 1958
+  },
+  {
+   "pais": "Guinea-Bissau",
+   "potencia": "portugal",
+   "inicio_max": 1879,
+   "fin_max": 1974,
+   "inicio_media": 1879,
+   "fin_media": 1973
+  },
+  {
+   "pais": "Guyana",
+   "potencia": "britain",
+   "inicio_max": 1814,
+   "fin_max": 1966,
+   "inicio_media": 1814,
+   "fin_media": 1966
+  },
+  {
+   "pais": "Guyana",
+   "potencia": "netherlands",
+   "inicio_max": 1580,
+   "fin_max": 1815,
+   "inicio_media": 1580,
+   "fin_media": 1815
+  },
+  {
+   "pais": "Haiti",
+   "potencia": "france",
+   "inicio_max": 1665,
+   "fin_max": 1804,
+   "inicio_media": 1665,
+   "fin_media": 1804
+  },
+  {
+   "pais": "Honduras",
+   "potencia": "spain",
+   "inicio_max": 1524,
+   "fin_max": 1821,
+   "inicio_media": 1524,
+   "fin_media": 1821
+  },
+  {
+   "pais": "India",
+   "potencia": "britain",
+   "inicio_max": 1857,
+   "fin_max": 1947,
+   "inicio_media": 1803,
+   "fin_media": 1947
+  },
+  {
+   "pais": "Indonesia",
+   "potencia": "netherlands",
+   "inicio_max": 1623,
+   "fin_max": 1962,
+   "inicio_media": 1621,
+   "fin_media": 1952
+  },
+  {
+   "pais": "Iraq",
+   "potencia": "britain",
+   "inicio_max": 1920,
+   "fin_max": 1932,
+   "inicio_media": 1917,
+   "fin_media": 1932
+  },
+  {
+   "pais": "Israel",
+   "potencia": "britain",
+   "inicio_max": 1923,
+   "fin_max": 1948,
+   "inicio_media": 1920,
+   "fin_media": 1948
+  },
+  {
+   "pais": "Jamaica",
+   "potencia": "britain",
+   "inicio_max": 1655,
+   "fin_max": 1962,
+   "inicio_media": 1655,
+   "fin_media": 1962
+  },
+  {
+   "pais": "Jamaica",
+   "potencia": "spain",
+   "inicio_max": 1509,
+   "fin_max": 1655,
+   "inicio_media": 1509,
+   "fin_media": 1655
+  },
+  {
+   "pais": "Jordan",
+   "potencia": "britain",
+   "inicio_max": 1923,
+   "fin_max": 1946,
+   "inicio_media": 1923,
+   "fin_media": 1946
+  },
+  {
+   "pais": "Kenya",
+   "potencia": "britain",
+   "inicio_max": 1895,
+   "fin_max": 1963,
+   "inicio_media": 1891,
+   "fin_media": 1963
+  },
+  {
+   "pais": "Kiribati",
+   "potencia": "britain",
+   "inicio_max": 1892,
+   "fin_max": 1979,
+   "inicio_media": 1892,
+   "fin_media": 1979
+  },
+  {
+   "pais": "Kuwait",
+   "potencia": "britain",
+   "inicio_max": 1914,
+   "fin_max": 1961,
+   "inicio_media": 1914,
+   "fin_media": 1961
+  },
+  {
+   "pais": "Laos",
+   "potencia": "france",
+   "inicio_max": 1893,
+   "fin_max": 1954,
+   "inicio_media": 1892,
+   "fin_media": 1952
+  },
+  {
+   "pais": "Lebanon",
+   "potencia": "france",
+   "inicio_max": 1923,
+   "fin_max": 1946,
+   "inicio_media": 1921,
+   "fin_media": 1946
+  },
+  {
+   "pais": "Lesotho",
+   "potencia": "britain",
+   "inicio_max": 1884,
+   "fin_max": 1966,
+   "inicio_media": 1874,
+   "fin_media": 1966
+  },
+  {
+   "pais": "Libya",
+   "potencia": "britain",
+   "inicio_max": 1946,
+   "fin_max": 1952,
+   "inicio_media": 1946,
+   "fin_media": 1952
+  },
+  {
+   "pais": "Libya",
+   "potencia": "italy",
+   "inicio_max": 1912,
+   "fin_max": 1942,
+   "inicio_media": 1912,
+   "fin_media": 1942
+  },
+  {
+   "pais": "Madagascar",
+   "potencia": "france",
+   "inicio_max": 1895,
+   "fin_max": 1960,
+   "inicio_media": 1890,
+   "fin_media": 1960
+  },
+  {
+   "pais": "Malawi",
+   "potencia": "britain",
+   "inicio_max": 1891,
+   "fin_max": 1964,
+   "inicio_media": 1891,
+   "fin_media": 1964
+  },
+  {
+   "pais": "Malaysia",
+   "potencia": "britain",
+   "inicio_max": 1888,
+   "fin_max": 1963,
+   "inicio_media": 1847,
+   "fin_media": 1958
+  },
+  {
+   "pais": "Malaysia",
+   "potencia": "portugal",
+   "inicio_max": 1511,
+   "fin_max": 1641,
+   "inicio_media": 1511,
+   "fin_media": 1641
+  },
+  {
+   "pais": "Maldives",
+   "potencia": "britain",
+   "inicio_max": 1887,
+   "fin_max": 1965,
+   "inicio_media": 1887,
+   "fin_media": 1965
+  },
+  {
+   "pais": "Mali",
+   "potencia": "france",
+   "inicio_max": 1904,
+   "fin_max": 1960,
+   "inicio_media": 1897,
+   "fin_media": 1960
+  },
+  {
+   "pais": "Marshall Islands",
+   "potencia": "germany",
+   "inicio_max": 1885,
+   "fin_max": 1914,
+   "inicio_media": 1885,
+   "fin_media": 1914
+  },
+  {
+   "pais": "Mauritania",
+   "potencia": "france",
+   "inicio_max": 1903,
+   "fin_max": 1960,
+   "inicio_media": 1882,
+   "fin_media": 1960
+  },
+  {
+   "pais": "Mauritius",
+   "potencia": "britain",
+   "inicio_max": 1810,
+   "fin_max": 1968,
+   "inicio_media": 1810,
+   "fin_media": 1968
+  },
+  {
+   "pais": "Mauritius",
+   "potencia": "france",
+   "inicio_max": 1715,
+   "fin_max": 1810,
+   "inicio_media": 1715,
+   "fin_media": 1810
+  },
+  {
+   "pais": "Mexico",
+   "potencia": "spain",
+   "inicio_max": 1521,
+   "fin_max": 1821,
+   "inicio_media": 1520,
+   "fin_media": 1821
+  },
+  {
+   "pais": "Micronesia (Federated States of)",
+   "potencia": "spain",
+   "inicio_max": 1650,
+   "fin_max": 1899,
+   "inicio_media": 1650,
+   "fin_media": 1899
+  },
+  {
+   "pais": "Morocco",
+   "potencia": "france",
+   "inicio_max": 1912,
+   "fin_max": 1956,
+   "inicio_media": 1912,
+   "fin_media": 1956
+  },
+  {
+   "pais": "Morocco",
+   "potencia": "spain",
+   "inicio_max": 1884,
+   "fin_max": 1975,
+   "inicio_media": 1884,
+   "fin_media": 1975
+  },
+  {
+   "pais": "Mozambique",
+   "potencia": "portugal",
+   "inicio_max": 1885,
+   "fin_max": 1975,
+   "inicio_media": 1695,
+   "fin_media": 1974
+  },
+  {
+   "pais": "Myanmar (Burma)",
+   "potencia": "britain",
+   "inicio_max": 1886,
+   "fin_max": 1948,
+   "inicio_media": 1879,
+   "fin_media": 1948
+  },
+  {
+   "pais": "Namibia",
+   "potencia": "britain",
+   "inicio_max": 1915,
+   "fin_max": 1920,
+   "inicio_media": 1915,
+   "fin_media": 1920
+  },
+  {
+   "pais": "Namibia",
+   "potencia": "germany",
+   "inicio_max": 1885,
+   "fin_max": 1915,
+   "inicio_media": 1882,
+   "fin_media": 1914
+  },
+  {
+   "pais": "Nauru",
+   "potencia": "britain",
+   "inicio_max": 1914,
+   "fin_max": 1968,
+   "inicio_media": 1914,
+   "fin_media": 1944
+  },
+  {
+   "pais": "Nauru",
+   "potencia": "germany",
+   "inicio_max": 1888,
+   "fin_max": 1914,
+   "inicio_media": 1888,
+   "fin_media": 1914
+  },
+  {
+   "pais": "New Zealand",
+   "potencia": "britain",
+   "inicio_max": 1840,
+   "fin_max": 1920,
+   "inicio_media": 1840,
+   "fin_media": 1909
+  },
+  {
+   "pais": "Nicaragua",
+   "potencia": "spain",
+   "inicio_max": 1524,
+   "fin_max": 1821,
+   "inicio_media": 1523,
+   "fin_media": 1821
+  },
+  {
+   "pais": "Niger",
+   "potencia": "france",
+   "inicio_max": 1922,
+   "fin_max": 1960,
+   "inicio_media": 1910,
+   "fin_media": 1960
+  },
+  {
+   "pais": "Nigeria",
+   "potencia": "britain",
+   "inicio_max": 1899,
+   "fin_max": 1960,
+   "inicio_media": 1874,
+   "fin_media": 1960
+  },
+  {
+   "pais": "Pakistan",
+   "potencia": "britain",
+   "inicio_max": 1857,
+   "fin_max": 1947,
+   "inicio_media": 1830,
+   "fin_media": 1947
+  },
+  {
+   "pais": "Palau",
+   "potencia": "germany",
+   "inicio_max": 1885,
+   "fin_max": 1914,
+   "inicio_media": 1885,
+   "fin_media": 1914
+  },
+  {
+   "pais": "Palau",
+   "potencia": "spain",
+   "inicio_max": 1886,
+   "fin_max": 1899,
+   "inicio_media": 1886,
+   "fin_media": 1899
+  },
+  {
+   "pais": "Panama",
+   "potencia": "spain",
+   "inicio_max": 1519,
+   "fin_max": 1821,
+   "inicio_media": 1514,
+   "fin_media": 1820
+  },
+  {
+   "pais": "Papua New Guinea",
+   "potencia": "britain",
+   "inicio_max": 1884,
+   "fin_max": 1920,
+   "inicio_media": 1884,
+   "fin_media": 1912
+  },
+  {
+   "pais": "Paraguay",
+   "potencia": "spain",
+   "inicio_max": 1537,
+   "fin_max": 1811,
+   "inicio_media": 1537,
+   "fin_media": 1811
+  },
+  {
+   "pais": "Peru",
+   "potencia": "spain",
+   "inicio_max": 1533,
+   "fin_max": 1824,
+   "inicio_media": 1532,
+   "fin_media": 1823
+  },
+  {
+   "pais": "Philippines",
+   "potencia": "spain",
+   "inicio_max": 1565,
+   "fin_max": 1898,
+   "inicio_media": 1565,
+   "fin_media": 1898
+  },
+  {
+   "pais": "Qatar",
+   "potencia": "britain",
+   "inicio_max": 1916,
+   "fin_max": 1971,
+   "inicio_media": 1914,
+   "fin_media": 1970
+  },
+  {
+   "pais": "Rwanda",
+   "potencia": "belgium",
+   "inicio_max": 1922,
+   "fin_max": 1962,
+   "inicio_media": 1919,
+   "fin_media": 1962
+  },
+  {
+   "pais": "Rwanda",
+   "potencia": "germany",
+   "inicio_max": 1899,
+   "fin_max": 1915,
+   "inicio_media": 1894,
+   "fin_media": 1915
+  },
+  {
+   "pais": "Samoa",
+   "potencia": "britain",
+   "inicio_max": 1914,
+   "fin_max": 1920,
+   "inicio_media": 1914,
+   "fin_media": 1920
+  },
+  {
+   "pais": "Samoa",
+   "potencia": "germany",
+   "inicio_max": 1900,
+   "fin_max": 1914,
+   "inicio_media": 1900,
+   "fin_media": 1914
+  },
+  {
+   "pais": "Senegal",
+   "potencia": "britain",
+   "inicio_max": 1693,
+   "fin_max": 1817,
+   "inicio_media": 1693,
+   "fin_media": 1817
+  },
+  {
+   "pais": "Senegal",
+   "potencia": "france",
+   "inicio_max": 1854,
+   "fin_max": 1960,
+   "inicio_media": 1770,
+   "fin_media": 1960
+  },
+  {
+   "pais": "Seychelles",
+   "potencia": "britain",
+   "inicio_max": 1814,
+   "fin_max": 1976,
+   "inicio_media": 1814,
+   "fin_media": 1976
+  },
+  {
+   "pais": "Seychelles",
+   "potencia": "france",
+   "inicio_max": 1756,
+   "fin_max": 1794,
+   "inicio_media": 1756,
+   "fin_media": 1794
+  },
+  {
+   "pais": "Sierra Leone",
+   "potencia": "britain",
+   "inicio_max": 1896,
+   "fin_max": 1961,
+   "inicio_media": 1838,
+   "fin_media": 1961
+  },
+  {
+   "pais": "Singapore",
+   "potencia": "britain",
+   "inicio_max": 1826,
+   "fin_max": 1963,
+   "inicio_media": 1821,
+   "fin_media": 1961
+  },
+  {
+   "pais": "Solomon Islands",
+   "potencia": "britain",
+   "inicio_max": 1893,
+   "fin_max": 1978,
+   "inicio_media": 1893,
+   "fin_media": 1978
+  },
+  {
+   "pais": "Solomon Islands",
+   "potencia": "germany",
+   "inicio_max": 1885,
+   "fin_max": 1918,
+   "inicio_media": 1885,
+   "fin_media": 1918
+  },
+  {
+   "pais": "Somalia",
+   "potencia": "britain",
+   "inicio_max": 1888,
+   "fin_max": 1960,
+   "inicio_media": 1885,
+   "fin_media": 1956
+  },
+  {
+   "pais": "Somalia",
+   "potencia": "italy",
+   "inicio_max": 1905,
+   "fin_max": 1936,
+   "inicio_media": 1905,
+   "fin_media": 1936
+  },
+  {
+   "pais": "South Africa",
+   "potencia": "britain",
+   "inicio_max": 1814,
+   "fin_max": 1920,
+   "inicio_media": 1801,
+   "fin_media": 1912
+  },
+  {
+   "pais": "South Africa",
+   "potencia": "netherlands",
+   "inicio_max": 1652,
+   "fin_max": 1806,
+   "inicio_media": 1652,
+   "fin_media": 1806
+  },
+  {
+   "pais": "Sri Lanka",
+   "potencia": "britain",
+   "inicio_max": 1798,
+   "fin_max": 1948,
+   "inicio_media": 1797,
+   "fin_media": 1948
+  },
+  {
+   "pais": "Sri Lanka",
+   "potencia": "portugal",
+   "inicio_max": 1619,
+   "fin_max": 1656,
+   "inicio_media": 1619,
+   "fin_media": 1656
+  },
+  {
+   "pais": "St. Kitts & Nevis",
+   "potencia": "britain",
+   "inicio_max": 1623,
+   "fin_max": 1983,
+   "inicio_media": 1623,
+   "fin_media": 1975
+  },
+  {
+   "pais": "St. Lucia",
+   "potencia": "britain",
+   "inicio_max": 1814,
+   "fin_max": 1979,
+   "inicio_media": 1814,
+   "fin_media": 1973
+  },
+  {
+   "pais": "St. Lucia",
+   "potencia": "france",
+   "inicio_max": 1650,
+   "fin_max": 1814,
+   "inicio_media": 1650,
+   "fin_media": 1814
+  },
+  {
+   "pais": "St. Vincent & Grenadines",
+   "potencia": "britain",
+   "inicio_max": 1762,
+   "fin_max": 1979,
+   "inicio_media": 1762,
+   "fin_media": 1974
+  },
+  {
+   "pais": "Sudan",
+   "potencia": "britain",
+   "inicio_max": 1898,
+   "fin_max": 1956,
+   "inicio_media": 1898,
+   "fin_media": 1956
+  },
+  {
+   "pais": "Suriname",
+   "potencia": "netherlands",
+   "inicio_max": 1667,
+   "fin_max": 1974,
+   "inicio_media": 1642,
+   "fin_media": 1964
+  },
+  {
+   "pais": "Syria",
+   "potencia": "france",
+   "inicio_max": 1923,
+   "fin_max": 1946,
+   "inicio_media": 1922,
+   "fin_media": 1944
+  },
+  {
+   "pais": "São Tomé & Príncipe",
+   "potencia": "portugal",
+   "inicio_max": 1522,
+   "fin_max": 1975,
+   "inicio_media": 1522,
+   "fin_media": 1975
+  },
+  {
+   "pais": "Tanzania",
+   "potencia": "britain",
+   "inicio_max": 1918,
+   "fin_max": 1963,
+   "inicio_media": 1912,
+   "fin_media": 1961
+  },
+  {
+   "pais": "Tanzania",
+   "potencia": "germany",
+   "inicio_max": 1891,
+   "fin_max": 1917,
+   "inicio_media": 1888,
+   "fin_media": 1916
+  },
+  {
+   "pais": "Timor-Leste",
+   "potencia": "portugal",
+   "inicio_max": 1642,
+   "fin_max": 1975,
+   "inicio_media": 1642,
+   "fin_media": 1975
+  },
+  {
+   "pais": "Togo",
+   "potencia": "france",
+   "inicio_max": 1922,
+   "fin_max": 1960,
+   "inicio_media": 1922,
+   "fin_media": 1960
+  },
+  {
+   "pais": "Togo",
+   "potencia": "germany",
+   "inicio_max": 1885,
+   "fin_max": 1916,
+   "inicio_media": 1884,
+   "fin_media": 1914
+  },
+  {
+   "pais": "Tonga",
+   "potencia": "britain",
+   "inicio_max": 1900,
+   "fin_max": 1970,
+   "inicio_media": 1900,
+   "fin_media": 1970
+  },
+  {
+   "pais": "Trinidad & Tobago",
+   "potencia": "britain",
+   "inicio_max": 1797,
+   "fin_max": 1962,
+   "inicio_media": 1797,
+   "fin_media": 1962
+  },
+  {
+   "pais": "Trinidad & Tobago",
+   "potencia": "spain",
+   "inicio_max": 1592,
+   "fin_max": 1797,
+   "inicio_media": 1592,
+   "fin_media": 1797
+  },
+  {
+   "pais": "Tunisia",
+   "potencia": "france",
+   "inicio_max": 1881,
+   "fin_max": 1956,
+   "inicio_media": 1877,
+   "fin_media": 1956
+  },
+  {
+   "pais": "Tuvalu",
+   "potencia": "britain",
+   "inicio_max": 1892,
+   "fin_max": 1979,
+   "inicio_media": 1892,
+   "fin_media": 1978
+  },
+  {
+   "pais": "Uganda",
+   "potencia": "britain",
+   "inicio_max": 1894,
+   "fin_max": 1962,
+   "inicio_media": 1892,
+   "fin_media": 1962
+  },
+  {
+   "pais": "United Arab Emirates",
+   "potencia": "britain",
+   "inicio_max": 1892,
+   "fin_max": 1971,
+   "inicio_media": 1892,
+   "fin_media": 1971
+  },
+  {
+   "pais": "United States",
+   "potencia": "britain",
+   "inicio_max": 1607,
+   "fin_max": 1783,
+   "inicio_media": 1607,
+   "fin_media": 1781
+  },
+  {
+   "pais": "Uruguay",
+   "potencia": "portugal",
+   "inicio_max": 1680,
+   "fin_max": 1822,
+   "inicio_media": 1680,
+   "fin_media": 1822
+  },
+  {
+   "pais": "Uruguay",
+   "potencia": "spain",
+   "inicio_max": 1625,
+   "fin_max": 1828,
+   "inicio_media": 1590,
+   "fin_media": 1823
+  },
+  {
+   "pais": "Vanuatu",
+   "potencia": "britain",
+   "inicio_max": 1906,
+   "fin_max": 1980,
+   "inicio_media": 1906,
+   "fin_media": 1980
+  },
+  {
+   "pais": "Vanuatu",
+   "potencia": "france",
+   "inicio_max": 1887,
+   "fin_max": 1980,
+   "inicio_media": 1887,
+   "fin_media": 1980
+  },
+  {
+   "pais": "Venezuela",
+   "potencia": "spain",
+   "inicio_max": 1556,
+   "fin_max": 1821,
+   "inicio_media": 1534,
+   "fin_media": 1820
+  },
+  {
+   "pais": "Vietnam",
+   "potencia": "france",
+   "inicio_max": 1887,
+   "fin_max": 1954,
+   "inicio_media": 1869,
+   "fin_media": 1951
+  },
+  {
+   "pais": "Yemen",
+   "potencia": "britain",
+   "inicio_max": 1959,
+   "fin_max": 1967,
+   "inicio_media": 1879,
+   "fin_media": 1967
+  },
+  {
+   "pais": "Zambia",
+   "potencia": "britain",
+   "inicio_max": 1923,
+   "fin_max": 1964,
+   "inicio_media": 1900,
+   "fin_media": 1964
+  },
+  {
+   "pais": "Zimbabwe",
+   "potencia": "britain",
+   "inicio_max": 1923,
+   "fin_max": 1980,
+   "inicio_media": 1900,
+   "fin_media": 1975
+  }
+ ]
+}

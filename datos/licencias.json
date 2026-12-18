@@ -737,6 +737,10 @@
    "clase": "proyecto",
    "nota": "Traducción al español, hecha por el proyecto (CC BY 4.0), de campos del World Factbook de la CIA (dominio público): capital, idiomas, religiones, símbolos, colores, himno, síntesis histórica y descripción de la bandera, con las notas del proyecto y su tipo («avisos»)."
   },
+  "datos/moderno/coldat.json": {
+   "clase": "dp",
+   "nota": "Díadas país-potencia del Colonial Dates Dataset (COLDAT) de Bastian Becker, versión 3 (Harvard Dataverse, doi:10.7910/DVN/T9SDEW), CC0 1.0. Generado por scripts/moderno/coldat.py."
+  },
   "datos/moderno/fronteras-es.json": {
    "clase": "proyecto",
    "nota": "Nombres en español, traducidos por el proyecto (CC BY 4.0), de las entidades del mapa político de historical-basemaps."

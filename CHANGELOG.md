@@ -1,5 +1,13 @@
 # Registro de cambios
 
+## v0.9.22 · 2026-12-17 · La potencia colonial de 1880 y 1900
+
+- La fuente de las fronteras casi no indica la potencia colonial en sus mapas de 1880 y 1900. El proyecto la completa en 24 territorios en 1880 y 39 en 1900 (`potencias` en `datos/moderno/mundo.json`), y la etiqueta de cada uno dice que la potencia la añade el proyecto.
+- Base: el Colonial Dates Dataset (COLDAT) de Bastian Becker (Harvard Dataverse, versión 3 de 2023, CC0), copiado en `datos/moderno/coldat.json` por el nuevo `scripts/moderno/coldat.py`. Un territorio se asigna a una potencia europea cuando el año del mapa cae entre el inicio y el fin medios que COLDAT da para el país actual correspondiente; `scripts/moderno/validar.py` lo comprueba en cada asignación.
+- Solo se asignan territorios que el mapa dibuja como colonia o como país (Belice, las Guayanas, la Colonia del Cabo, Natal, Ceilán, Gambia, Sierra Leona, Lagos, Gabón, Malaya, las colonias australianas; en 1900 también Argelia, Túnez, Egipto, Madagascar, Senegal, Angola, Mozambique, la India, Ruanda, Burundi y otros). Los Estados precoloniales que el mapa conserva (Asante, Dahomey, Sokoto, Buganda…) quedan como en la fuente: las fechas del país actual no valen para ellos.
+- Notas donde la asignación necesita contexto: Egipto (ocupación británica, nominalmente otomano), Bután (COLDAT lo cuenta como dominio británico; la relación era de tratados), Papúa Nueva Guinea (el nordeste era alemán), Costa de Marfil en 1880 (solo puestos costeros).
+- Para los Estados Unidos se cita una fuente en cada caso (Filipinas, por el Tratado de París de 1898; Hawái, por la resolución de anexión de 1898). Groenlandia e Islandia repiten en 1900 la potencia danesa que les da el mapa de 1880 de la propia fuente.
+
 ## v0.9.21 · 2026-12-17 · Las ocupaciones de la Segunda Guerra Mundial
 
 - El bando `2gm` de `datos/moderno/mundo.json` lleva un campo nuevo, «ocupaciones»: 26 periodos de ocupación en 21 territorios, cada uno con ocupante, bando, fechas, nota y fuentes. Son Checoslovaquia (Bohemia y Moravia), Albania (Italia y luego Alemania), Polonia (Alemania y la URSS, luego Alemania), Dinamarca, Noruega, Luxemburgo, Países Bajos, Bélgica, Francia, Yugoslavia, Grecia, los tres países bálticos (la URSS en 1940 y Alemania de 1941 a 1944), Italia del centro y del norte, Hungría, Irán (ocupación aliada), Indochina francesa, Malasia británica, las Indias Orientales Neerlandesas y Filipinas.

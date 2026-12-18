@@ -107,6 +107,45 @@ def validar(D, raiz=RAIZ):
                 usadas.add(f)
             for k, v in o.items():
                 if isinstance(v, str) and (', y ' in v or '\u2014' in v): e('bando %s: ocupación de %s: «%s» usa «, y» o raya' % (bi, t, k))
+    COLP = {'britain': 'United Kingdom', 'france': 'France', 'portugal': 'Portugal', 'spain': 'Spain', 'netherlands': 'Netherlands', 'germany': 'German Empire', 'belgium': 'Belgium', 'italy': 'Kingdom of Italy'}
+    PO = D.get('potencias')
+    if PO:
+        cp = os.path.join(raiz, 'datos', 'moderno', 'coldat.json')
+        CD = {(x['pais'], x['potencia']): x for x in json.load(open(cp, encoding='utf-8'))['diadas']} if os.path.exists(cp) else {}
+        if not CD: e('potencias: falta datos/moderno/coldat.json')
+        for f in PO.get('fuentes', []):
+            if f not in fu: e('potencias: la fuente %s no existe' % f)
+            usadas.add(f)
+        for an, L in PO.items():
+            if not an.isdigit(): continue
+            fp = os.path.join(raiz, 'datos', 'moderno', 'fronteras', '%s.json' % an)
+            if not os.path.exists(fp): e('potencias: no hay mapa de fronteras de %s' % an); continue
+            EN = {x[0]: x[1] for x in json.load(open(fp, encoding='utf-8'))['entidades']}
+            vistos = set()
+            for x in L:
+                n = x.get('entidad')
+                if n in vistos: e('potencias %s: %s repetida' % (an, n))
+                vistos.add(n)
+                if n not in EN: e('potencias %s: %s no está en el mapa' % (an, n)); continue
+                if EN[n] != n: e('potencias %s: %s ya tiene potencia en la fuente (%s)' % (an, n, EN[n]))
+                if 'coldat' in x:
+                    k = (x['coldat'].get('pais'), x['coldat'].get('potencia'))
+                    d = CD.get(k)
+                    if not d: e('potencias %s: %s: COLDAT no tiene la díada %r' % (an, n, k))
+                    elif not (d['inicio_media'] <= int(an) <= d['fin_media']): e('potencias %s: %s: según COLDAT, %s no dominaba %s ese año (%s-%s)' % (an, n, k[1], k[0], d['inicio_media'], d['fin_media']))
+                    if k[1] not in COLP: e('potencias %s: %s: potencia %r sin equivalente' % (an, n, k[1]))
+                elif x.get('fuentes'):
+                    if not x.get('potencia'): e('potencias %s: %s sin potencia' % (an, n))
+                    for f in x['fuentes']:
+                        if f not in fu: e('potencias %s: %s: la fuente %s no existe' % (an, n, f))
+                        usadas.add(f)
+                elif x.get('mapa'):
+                    fq = os.path.join(raiz, 'datos', 'moderno', 'fronteras', '%s.json' % x['mapa'])
+                    EQ = {y[0]: y[1] for y in json.load(open(fq, encoding='utf-8'))['entidades']} if os.path.exists(fq) else {}
+                    if EQ.get(n) != x.get('potencia'): e('potencias %s: %s: el mapa de %s no la da como %s' % (an, n, x['mapa'], x.get('potencia')))
+                else: e('potencias %s: %s sin base (coldat, fuentes o mapa)' % (an, n))
+                for k2, v in x.items():
+                    if isinstance(v, str) and (', y ' in v or '\u2014' in v): e('potencias %s: %s: «%s» usa «, y» o raya' % (an, n, k2))
     PAI = set()
     pp = os.path.join(raiz, 'datos', 'moderno', 'paises.json')
     if os.path.exists(pp): PAI = {x['id'] for x in json.load(open(pp, encoding='utf-8'))['paises']}

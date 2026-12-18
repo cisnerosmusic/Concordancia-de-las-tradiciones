@@ -1,6 +1,6 @@
 # El mundo moderno: plan del capítulo (serie 0.9)
 
-Versión 0.9.21 · 17 de diciembre de 2026
+Versión 0.9.22 · 17 de diciembre de 2026
 
 ## Por qué un capítulo propio
 
@@ -35,6 +35,7 @@ Desde la Revolución industrial los acontecimientos se multiplican (revoluciones
 | 15 | 0.9.19 | Patrimonio Mundial de la UNESCO, en español, en la tabla de países |
 | 16 | 0.9.20 | Nombres del mapa político en español |
 | 17 | 0.9.21 | Ocupaciones de la Segunda Guerra Mundial |
+| 18 | 0.9.22 | Potencia colonial de 1880 y 1900 (COLDAT) |
 | más adelante | pendiente | Más actualidad y más guerras; las religiones en la época moderna; el resto de los imperios coloniales y de las independencias; los orígenes medievales de fenómenos contemporáneos |
 
 ## Etapas de la línea del tiempo (0.9.1)
@@ -48,7 +49,7 @@ Periodización del proyecto, a petición del autor (en lugar de una etiqueta de 
 
 ## Mapa político (0.9.4)
 
-De fondo, las fronteras aproximadas de cada época, de historical-basemaps (GPL-3.0). Desde la 0.9.5 se colorea por imperios o por bandos (`bandos` en `mundo.json`). Pendiente: las ocupaciones de la Segunda Guerra Mundial, los nombres en español y la potencia colonial donde la fuente no la da (1880, 1900).
+De fondo, las fronteras aproximadas de cada época, de historical-basemaps (GPL-3.0). Desde la 0.9.5 se colorea por imperios o por bandos (`bandos` en `mundo.json`). Los nombres van en español desde la 0.9.20 (`fronteras-es.json`), las ocupaciones de la Segunda Guerra Mundial se marcan desde la 0.9.21 (`ocupaciones` del bando `2gm`) y la potencia colonial que la fuente no da en 1880 y 1900 se completa desde la 0.9.22 (`potencias` en `mundo.json`, con COLDAT).
 
 ## Pedidos del autor para después (17 de diciembre de 2026)
 

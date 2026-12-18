@@ -3192,6 +3192,37 @@
    "enlace": "https://history.state.gov/historicaldocuments/frus1945Berlinv01/d628",
    "licencia": "página pública; se cita y se resume",
    "consulta": "2026-12-17"
+  },
+  {
+   "id": "osh-guerra-1898",
+   "autoria": "U.S. Department of State, Office of the Historian",
+   "titulo": "The Spanish-American War, 1898 (Milestones in the History of U.S. Foreign Relations)",
+   "anio": {
+    "desconocido": "s. f."
+   },
+   "enlace": "https://history.state.gov/milestones/1866-1898/spanish-american-war",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "nara-hawai",
+   "autoria": "National Archives (Estados Unidos)",
+   "titulo": "Joint Resolution to Provide for Annexing the Hawaiian Islands to the United States (1898) (Milestone Documents)",
+   "anio": {
+    "desconocido": "s. f."
+   },
+   "enlace": "https://www.archives.gov/milestone-documents/joint-resolution-for-annexing-the-hawaiian-islands",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "coldat",
+   "autoria": "Becker, Bastian",
+   "titulo": "Colonial Dates Dataset (COLDAT), versión 3 (Harvard Dataverse, doi:10.7910/DVN/T9SDEW)",
+   "anio": 2023,
+   "enlace": "https://doi.org/10.7910/DVN/T9SDEW",
+   "licencia": "CC0 1.0; se usa la copia de datos/moderno/coldat.json",
+   "consulta": "2026-12-17"
   }
  ],
  "elementos": [
@@ -9131,5 +9162,462 @@
     "ds-texas"
    ]
   }
- ]
+ ],
+ "potencias": {
+  "nota": "Potencia colonial que el proyecto añade a territorios que los mapas de 1880 y 1900 de la fuente de las fronteras dejan sin ella. Para las potencias europeas, la base es el Colonial Dates Dataset (COLDAT, datos/moderno/coldat.json): el territorio se asigna a la potencia cuando el año del mapa cae entre el inicio y el fin medios que COLDAT da para el país actual que le corresponde. Solo se asignan territorios que el mapa dibuja como colonia o como país; los Estados precoloniales que el mapa conserva (Asante, Dahomey, Sokoto, Buganda…) quedan como en la fuente, porque las fechas del país actual no valen para ellos. Para los Estados Unidos (Filipinas y Hawái en 1900) se cita una fuente en cada caso; Groenlandia e Islandia repiten en 1900 la potencia que les da el mapa de 1880 de la propia fuente.",
+  "1880": [
+   {
+    "entidad": "Belize",
+    "coldat": {
+     "pais": "Belize",
+     "potencia": "britain"
+    }
+   },
+   {
+    "entidad": "British Guiana",
+    "coldat": {
+     "pais": "Guyana",
+     "potencia": "britain"
+    }
+   },
+   {
+    "entidad": "Dutch Guiana",
+    "coldat": {
+     "pais": "Suriname",
+     "potencia": "netherlands"
+    }
+   },
+   {
+    "entidad": "Basutoland",
+    "coldat": {
+     "pais": "Lesotho",
+     "potencia": "britain"
+    }
+   },
+   {
+    "entidad": "Cape Colony",
+    "coldat": {
+     "pais": "South Africa",
+     "potencia": "britain"
+    }
+   },
+   {
+    "entidad": "Natal",
+    "coldat": {
+     "pais": "South Africa",
+     "potencia": "britain"
+    }
+   },
+   {
+    "entidad": "Griqualand West",
+    "coldat": {
+     "pais": "South Africa",
+     "potencia": "britain"
+    }
+   },
+   {
+    "entidad": "Ceylon",
+    "coldat": {
+     "pais": "Sri Lanka",
+     "potencia": "britain"
+    }
+   },
+   {
+    "entidad": "Gambia",
+    "coldat": {
+     "pais": "Gambia",
+     "potencia": "britain"
+    }
+   },
+   {
+    "entidad": "Sierra Leone",
+    "coldat": {
+     "pais": "Sierra Leone",
+     "potencia": "britain"
+    }
+   },
+   {
+    "entidad": "Lagos",
+    "coldat": {
+     "pais": "Nigeria",
+     "potencia": "britain"
+    },
+    "nota": "La colonia británica de Lagos; COLDAT da las fechas de toda Nigeria."
+   },
+   {
+    "entidad": "Philippines",
+    "coldat": {
+     "pais": "Philippines",
+     "potencia": "spain"
+    }
+   },
+   {
+    "entidad": "Portuguese Guinea",
+    "coldat": {
+     "pais": "Guinea-Bissau",
+     "potencia": "portugal"
+    }
+   },
+   {
+    "entidad": "Gabon",
+    "coldat": {
+     "pais": "Gabon",
+     "potencia": "france"
+    }
+   },
+   {
+    "entidad": "Fiji",
+    "coldat": {
+     "pais": "Fiji",
+     "potencia": "britain"
+    }
+   },
+   {
+    "entidad": "Malaya",
+    "coldat": {
+     "pais": "Malaysia",
+     "potencia": "britain"
+    }
+   },
+   {
+    "entidad": "Cotonou",
+    "coldat": {
+     "pais": "Benin",
+     "potencia": "france"
+    }
+   },
+   {
+    "entidad": "Ivory Coast",
+    "coldat": {
+     "pais": "Côte d’Ivoire",
+     "potencia": "france"
+    },
+    "nota": "En 1880 el dominio francés se limitaba a puestos de la costa; COLDAT da las fechas de todo el país."
+   },
+   {
+    "entidad": "New South Wales (UK)",
+    "coldat": {
+     "pais": "Australia",
+     "potencia": "britain"
+    }
+   },
+   {
+    "entidad": "Queensland (UK)",
+    "coldat": {
+     "pais": "Australia",
+     "potencia": "britain"
+    }
+   },
+   {
+    "entidad": "South Australia (UK)",
+    "coldat": {
+     "pais": "Australia",
+     "potencia": "britain"
+    }
+   },
+   {
+    "entidad": "Victoria (UK)",
+    "coldat": {
+     "pais": "Australia",
+     "potencia": "britain"
+    }
+   },
+   {
+    "entidad": "Western Australia (UK)",
+    "coldat": {
+     "pais": "Australia",
+     "potencia": "britain"
+    }
+   },
+   {
+    "entidad": "Northern Territory (UK)",
+    "coldat": {
+     "pais": "Australia",
+     "potencia": "britain"
+    }
+   }
+  ],
+  "1900": [
+   {
+    "entidad": "Accra",
+    "coldat": {
+     "pais": "Ghana",
+     "potencia": "britain"
+    }
+   },
+   {
+    "entidad": "Algeria",
+    "coldat": {
+     "pais": "Algeria",
+     "potencia": "france"
+    }
+   },
+   {
+    "entidad": "Angola",
+    "coldat": {
+     "pais": "Angola",
+     "potencia": "portugal"
+    }
+   },
+   {
+    "entidad": "Basutoland",
+    "coldat": {
+     "pais": "Lesotho",
+     "potencia": "britain"
+    }
+   },
+   {
+    "entidad": "Belize",
+    "coldat": {
+     "pais": "Belize",
+     "potencia": "britain"
+    }
+   },
+   {
+    "entidad": "British Guiana",
+    "coldat": {
+     "pais": "Guyana",
+     "potencia": "britain"
+    }
+   },
+   {
+    "entidad": "Dutch Guiana",
+    "coldat": {
+     "pais": "Suriname",
+     "potencia": "netherlands"
+    }
+   },
+   {
+    "entidad": "Brunei",
+    "coldat": {
+     "pais": "Brunei",
+     "potencia": "britain"
+    }
+   },
+   {
+    "entidad": "Cape Colony",
+    "coldat": {
+     "pais": "South Africa",
+     "potencia": "britain"
+    }
+   },
+   {
+    "entidad": "Natal",
+    "coldat": {
+     "pais": "South Africa",
+     "potencia": "britain"
+    }
+   },
+   {
+    "entidad": "Griqualand West",
+    "coldat": {
+     "pais": "South Africa",
+     "potencia": "britain"
+    }
+   },
+   {
+    "entidad": "Zululand",
+    "coldat": {
+     "pais": "South Africa",
+     "potencia": "britain"
+    }
+   },
+   {
+    "entidad": "Ceylon",
+    "coldat": {
+     "pais": "Sri Lanka",
+     "potencia": "britain"
+    }
+   },
+   {
+    "entidad": "Gambia",
+    "coldat": {
+     "pais": "Gambia",
+     "potencia": "britain"
+    }
+   },
+   {
+    "entidad": "Sierra Leone",
+    "coldat": {
+     "pais": "Sierra Leone",
+     "potencia": "britain"
+    }
+   },
+   {
+    "entidad": "Lagos",
+    "coldat": {
+     "pais": "Nigeria",
+     "potencia": "britain"
+    }
+   },
+   {
+    "entidad": "Fiji",
+    "coldat": {
+     "pais": "Fiji",
+     "potencia": "britain"
+    }
+   },
+   {
+    "entidad": "Malaya",
+    "coldat": {
+     "pais": "Malaysia",
+     "potencia": "britain"
+    }
+   },
+   {
+    "entidad": "Gabon",
+    "coldat": {
+     "pais": "Gabon",
+     "potencia": "france"
+    }
+   },
+   {
+    "entidad": "Portuguese Guinea",
+    "coldat": {
+     "pais": "Guinea-Bissau",
+     "potencia": "portugal"
+    }
+   },
+   {
+    "entidad": "Portuguese East Africa",
+    "coldat": {
+     "pais": "Mozambique",
+     "potencia": "portugal"
+    }
+   },
+   {
+    "entidad": "Congo",
+    "coldat": {
+     "pais": "Congo - Brazzaville",
+     "potencia": "france"
+    },
+    "nota": "El mapa de 1880 de la misma fuente ya da este territorio como francés."
+   },
+   {
+    "entidad": "Egypt",
+    "coldat": {
+     "pais": "Egypt",
+     "potencia": "britain"
+    },
+    "nota": "Bajo ocupación británica desde 1882; nominalmente seguía siendo parte del Imperio otomano."
+   },
+   {
+    "entidad": "Madagascar",
+    "coldat": {
+     "pais": "Madagascar",
+     "potencia": "france"
+    }
+   },
+   {
+    "entidad": "Tunisia",
+    "coldat": {
+     "pais": "Tunisia",
+     "potencia": "france"
+    }
+   },
+   {
+    "entidad": "Senegal",
+    "coldat": {
+     "pais": "Senegal",
+     "potencia": "france"
+    }
+   },
+   {
+    "entidad": "Ivory Coast",
+    "coldat": {
+     "pais": "Côte d’Ivoire",
+     "potencia": "france"
+    }
+   },
+   {
+    "entidad": "Cotonou",
+    "coldat": {
+     "pais": "Benin",
+     "potencia": "france"
+    }
+   },
+   {
+    "entidad": "India",
+    "coldat": {
+     "pais": "India",
+     "potencia": "britain"
+    }
+   },
+   {
+    "entidad": "Papua New Guinea",
+    "coldat": {
+     "pais": "Papua New Guinea",
+     "potencia": "britain"
+    },
+    "nota": "COLDAT solo da a Gran Bretaña; el nordeste de la isla era entonces colonia alemana."
+   },
+   {
+    "entidad": "Rwanda",
+    "coldat": {
+     "pais": "Rwanda",
+     "potencia": "germany"
+    }
+   },
+   {
+    "entidad": "Burundi",
+    "coldat": {
+     "pais": "Burundi",
+     "potencia": "germany"
+    }
+   },
+   {
+    "entidad": "Swaziland",
+    "coldat": {
+     "pais": "Eswatini",
+     "potencia": "britain"
+    }
+   },
+   {
+    "entidad": "Trucial Oman",
+    "coldat": {
+     "pais": "United Arab Emirates",
+     "potencia": "britain"
+    }
+   },
+   {
+    "entidad": "Bhutan",
+    "coldat": {
+     "pais": "Bhutan",
+     "potencia": "britain"
+    },
+    "nota": "COLDAT cuenta a Bután entre los dominios británicos desde 1888 (media de sus fuentes); Bután nunca fue administrado como colonia: la relación se basaba en tratados."
+   },
+   {
+    "entidad": "Philippines",
+    "potencia": "United States",
+    "fuentes": [
+     "osh-guerra-1898"
+    ],
+    "nota": "España vende Filipinas a los Estados Unidos por el Tratado de París de 1898."
+   },
+   {
+    "entidad": "Kingdom of Hawaii",
+    "potencia": "United States",
+    "fuentes": [
+     "nara-hawai"
+    ],
+    "nota": "Los Estados Unidos se anexionan Hawái por la resolución conjunta del 7 de julio de 1898."
+   },
+   {
+    "entidad": "Greenland",
+    "potencia": "Denmark",
+    "mapa": 1880,
+    "nota": "Como en el mapa de 1880 de la misma fuente, que la da como danesa."
+   },
+   {
+    "entidad": "Iceland",
+    "potencia": "Denmark",
+    "mapa": 1880,
+    "nota": "Como en el mapa de 1880 de la misma fuente, que la da como danesa."
+   }
+  ],
+  "fuentes": [
+   "coldat"
+  ]
+ }
 }
