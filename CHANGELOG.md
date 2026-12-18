@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## v1.0.13 · 2026-12-18 · Las fronteras de 2026, verificadas
+
+- Hipótesis de Riemann: el hito suma el esquema humano de la versión corta que publica Michael Rubinstein (Universidad de Waterloo): 61 páginas, revisado el 11 de diciembre de 2026; prueba los primeros pasos, pero tres teoremas centrales solo se enuncian y descansan en la demostración formal.
+- Hito nuevo «Navier-Stokes: una solución que nadie ha verificado aún» (2026, alcance en debate): la solución que OpenAI reclama desde el 8 de septiembre para el caso con fuerza externa (enunciado C), la objeción de Constantin, Ignatova y Vicol (el método no alcanza los casos sin fuerza), la disputa con Buckmaster, que OpenAI no reclamará el premio y que el Instituto Clay sigue dando el problema por abierto. Fuente: Wikipedia.
+- Las fronteras de «Para aprender», al día: Navier-Stokes pasa a «solución reclamada, sin verificar»; Riemann menciona el esquema parcial; de los otros cinco problemas no consta ninguna solución reclamada con IA en diciembre de 2026.
+
 ## v1.0.12 · 2026-12-18 · Hoja de ruta: versiones cerradas
 
 - Hoja de ruta de la portada: la 0.8 y la 0.9 se cierran como las versiones anteriores. Cada una dice en qué versión se cerró (0.8.24 y 0.9.40); su lista de lo hecho queda plegada («Lo hecho, de la …»); la antigua lista de pendientes de la 0.8, ya resuelta, se sustituye por un «Al cerrarla» que dice dónde se resolvió cada cosa (1.0.6, 1.0.7 y 1.0.8) y qué sigue en la 1.0 (el texto griego de 1 Enoc y la revisión por especialistas). La 0.9 deja de aparecer como «en preparación».

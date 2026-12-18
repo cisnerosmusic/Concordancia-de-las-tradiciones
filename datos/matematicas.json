@@ -1050,15 +1050,30 @@
    "z": "glo",
    "a": 2026,
    "c": "d",
-   "tx": "El 20 de noviembre de 2026, Levent Alpöge, matemático de Anthropic, publica una demostración de la hipótesis de Riemann (planteada en 1859) que dice haber hallado en unas seis semanas trabajando con Claude, el modelo de inteligencia artificial de la empresa. No está escrita en prosa matemática sino en Lean, un lenguaje que una computadora puede comprobar paso a paso: unos 17 millones de líneas, reducidas el 25 de noviembre a versiones de 300.000 y de 76.000. Al día siguiente, el Lean FRO y la Mathlib Initiative certifican que demuestra el enunciado de la hipótesis que usa Mathlib. Falta lo que los matemáticos llaman entenderla: ninguna versión legible para personas se ha publicado todavía. El Instituto Clay, que exige además publicación y tiempo de escrutinio, sigue dando el problema por abierto en su página. (Nota del proyecto: Alpöge trabaja en Anthropic, la empresa que desarrolla Claude, el mismo modelo con el que se mantiene este atlas; el hito se limita a lo que dicen las fuentes.)",
+   "tx": "El 20 de noviembre de 2026, Levent Alpöge, matemático de Anthropic, publica una demostración de la hipótesis de Riemann (planteada en 1859) que dice haber hallado en unas seis semanas trabajando con Claude, el modelo de inteligencia artificial de la empresa. No está escrita en prosa matemática sino en Lean, un lenguaje que una computadora puede comprobar paso a paso: unos 17 millones de líneas, reducidas el 25 de noviembre a versiones de 300.000 y de 76.000. Al día siguiente, el Lean FRO y la Mathlib Initiative certifican que demuestra el enunciado de la hipótesis que usa Mathlib. Falta lo que los matemáticos llaman entenderla. Michael Rubinstein (Universidad de Waterloo) publica un esquema de la versión corta, de 61 páginas, revisado el 11 de diciembre: demuestra los primeros pasos, pero tres teoremas centrales solo se enuncian y descansan en la demostración formal. El Instituto Clay, que exige además publicación y tiempo de escrutinio, sigue dando el problema por abierto en su página. (Nota del proyecto: Alpöge trabaja en Anthropic, la empresa que desarrolla Claude, el mismo modelo con el que se mantiene este atlas; el hito se limita a lo que dicen las fuentes.)",
    "fu": [
     "wp-alpoge",
     "sciencenews-riemann",
-    "clay-riemann"
+    "clay-riemann",
+    "rubinstein-rh"
    ],
    "mat": [
     "pere",
     "gode"
+   ]
+  },
+  {
+   "id": "navs",
+   "t": "Navier-Stokes: una solución que nadie ha verificado aún",
+   "z": "glo",
+   "a": 2026,
+   "c": "d",
+   "tx": "El 8 de septiembre de 2026, OpenAI publica un artículo con su formalización en Lean: un sistema de unas diez mil instancias de inteligencia artificial habría hallado una solución de las ecuaciones de Navier-Stokes, con una fuerza externa suave, que desarrolla una singularidad en un tiempo finito. Sería el caso (C) del enunciado del Instituto Clay, uno de los problemas del Milenio. OpenAI dice que no reclamará el premio. Días después, Constantin, Ignatova y Vicol publican que el método no alcanza el caso sin fuerza externa, los enunciados (A) y (B). Hubo además una disputa de autoría con Tristan Buckmaster, que había publicado poco antes resultados próximos con Levent Alpöge. A mediados de septiembre la demostración no se había verificado de forma independiente; en octubre, el Instituto Clay seguía dando el problema por abierto.",
+   "fu": [
+    "wp-navier-stokes"
+   ],
+   "mat": [
+    "riem"
    ]
   }
  ],
@@ -2234,6 +2249,26 @@
    "enlace": "https://www.claymath.org/millennium/riemann-hypothesis/",
    "licencia": "página pública; se cita y se resume",
    "consulta": "2026-12-18"
+  },
+  {
+   "id": "rubinstein-rh",
+   "autoria": "Rubinstein, Michael (Universidad de Waterloo)",
+   "titulo": "Alpöge/Claude proof of the Generalized Riemann Hypothesis (página de documentos y comprobaciones)",
+   "anio": 2026,
+   "enlace": "https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-18"
+  },
+  {
+   "id": "wp-navier-stokes",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Navier–Stokes existence and smoothness",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Navier%E2%80%93Stokes_existence_and_smoothness",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-18"
   }
  ],
  "ramas": [
@@ -2410,7 +2445,8 @@
     "yukt",
     "newt",
     "eule",
-    "avil"
+    "avil",
+    "navs"
    ],
    "fu": [
     "wp-matematicas",

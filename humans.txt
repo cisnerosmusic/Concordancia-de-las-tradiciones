@@ -17,7 +17,7 @@ Y a todos los editores, traductores y estudiosos citados en las bibliografías d
 
 /* SITE */
 Última actualización: 2026/12/18
-Versión: 1.0.12
+Versión: 1.0.13
 Idioma: español
 Estándares: HTML5, CSS3, SVG, JSON-LD (schema.org), WCAG 2.2 (objetivo AA)
 Privacidad: sin cookies, sin analítica, sin servicios de terceros
