@@ -1,6 +1,6 @@
 # El mundo moderno: plan del capítulo (serie 0.9)
 
-Versión 1.0.9 · 18 de diciembre de 2026
+Versión 1.0.10 · 18 de diciembre de 2026
 
 ## Por qué un capítulo propio
 
@@ -64,6 +64,7 @@ Desde la Revolución industrial los acontecimientos se multiplican (revoluciones
 | 44 | 1.0.7 | Lenguas de Asia, Oceanía, América y de señas |
 | 45 | 1.0.8 | Sánscrito, latín, devanagari, hebrea cuadrada y Enoc griego |
 | 46 | 1.0.9 | Para aprender: matemáticas y dinero |
+| 47 | 1.0.10 | La hipótesis de Riemann, demostrada en Lean |
 | más adelante | hecho | Los dos temas transversales del cierre, matemáticas y dinero (0.9.30 a 0.9.35) |
 
 ## Etapas de la línea del tiempo (0.9.1)

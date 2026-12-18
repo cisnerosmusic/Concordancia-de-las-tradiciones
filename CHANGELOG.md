@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## v1.0.10 · 2026-12-18 · La hipótesis de Riemann, demostrada en Lean
+
+- Historia de las matemáticas: hito nuevo «La hipótesis de Riemann, demostrada en Lean» (2026), marcado como de alcance en debate. El 20 de noviembre de 2026, Levent Alpöge (Anthropic) publica una demostración formal hecha con Claude, de unos 17 millones de líneas de Lean, reducidas después a 300.000 y a 76.000; el Lean FRO y la Mathlib Initiative la certifican al día siguiente; no hay aún versión legible para personas y el Instituto Clay sigue dando el problema por abierto. Fuentes: Wikipedia, Science News y la página del Instituto Clay. Nota del proyecto sobre el conflicto de interés: el atlas se mantiene con Claude.
+- «Para aprender», las fronteras: la hipótesis de Riemann pasa de «abierta» a «demostrada en Lean, por entender»; las demás afirmaciones de 2026 sobre problemas del Milenio quedan fuera hasta que se aclaren.
+- Aviso del supervisor: la noticia era posterior a lo que el portero sabía; la versión 1.0.9 la daba por abierta.
+
 ## v1.0.9 · 2026-12-18 · Para aprender: matemáticas y dinero
 
 - «Historia de las matemáticas» suma un apartado «Para aprender» con cuatro herramientas que se calculan en el navegador, sin enviar nada: contar en base 60 y en base 20 a la maya (puntos, barras y concha; nota sobre el piso de 360 de la Cuenta Larga); la criba de Eratóstenes paso a paso hasta 100 (Nicómaco de Gerasa, siglo II, es la referencia más antigua); el algoritmo de Euclides con sus divisiones (Elementos, libro VII, proposiciones 1 y 2); y las fronteras, los siete problemas del Milenio del Instituto Clay (uno resuelto) y la conjetura de Goldbach, enlazada con el teorema de Chen. Cada herramienta cita su fuente.

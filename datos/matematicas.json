@@ -1043,6 +1043,23 @@
     "zuch",
     "madh"
    ]
+  },
+  {
+   "id": "riem",
+   "t": "La hipótesis de Riemann, demostrada en Lean",
+   "z": "glo",
+   "a": 2026,
+   "c": "d",
+   "tx": "El 20 de noviembre de 2026, Levent Alpöge, matemático de Anthropic, publica una demostración de la hipótesis de Riemann (planteada en 1859) que dice haber hallado en unas seis semanas trabajando con Claude, el modelo de inteligencia artificial de la empresa. No está escrita en prosa matemática sino en Lean, un lenguaje que una computadora puede comprobar paso a paso: unos 17 millones de líneas, reducidas el 25 de noviembre a versiones de 300.000 y de 76.000. Al día siguiente, el Lean FRO y la Mathlib Initiative certifican que demuestra el enunciado de la hipótesis que usa Mathlib. Falta lo que los matemáticos llaman entenderla: ninguna versión legible para personas se ha publicado todavía. El Instituto Clay, que exige además publicación y tiempo de escrutinio, sigue dando el problema por abierto en su página. (Nota del proyecto: Alpöge trabaja en Anthropic, la empresa que desarrolla Claude, el mismo modelo con el que se mantiene este atlas; el hito se limita a lo que dicen las fuentes.)",
+   "fu": [
+    "wp-alpoge",
+    "sciencenews-riemann",
+    "clay-riemann"
+   ],
+   "mat": [
+    "pere",
+    "gode"
+   ]
   }
  ],
  "vinculos": [
@@ -2186,6 +2203,37 @@
    "enlace": "https://www.britannica.com/biography/al-Kashi",
    "licencia": "página pública; se cita y se resume",
    "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-alpoge",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Alpöge's proof of the Riemann hypothesis",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Alp%C3%B6ge%27s_proof_of_the_Riemann_hypothesis",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-18"
+  },
+  {
+   "id": "sciencenews-riemann",
+   "autoria": "Science News",
+   "titulo": "Math's holy grail, the Riemann hypothesis, appears solved with AI's help",
+   "anio": 2026,
+   "enlace": "https://www.sciencenews.org/article/riemann-hypothesis-solved-math-ai",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-18"
+  },
+  {
+   "id": "clay-riemann",
+   "autoria": "Clay Mathematics Institute",
+   "titulo": "The Riemann Hypothesis (página del problema del Milenio)",
+   "anio": {
+    "desconocido": "la página no da fecha; el 18 de diciembre de 2026 muestra el estado «Active»"
+   },
+   "enlace": "https://www.claymath.org/millennium/riemann-hypothesis/",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-18"
   }
  ],
  "ramas": [
@@ -2233,7 +2281,8 @@
     "rama",
     "wile",
     "rsa",
-    "chen"
+    "chen",
+    "riem"
    ],
    "fu": [
     "wp-matematicas",
