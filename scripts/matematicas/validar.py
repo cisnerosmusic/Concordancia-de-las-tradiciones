@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
-"""Valida datos/matematicas.json: la historia de las matemáticas, tema transversal del atlas.
+"""Valida los temas transversales con gráfico de hitos: datos/matematicas.json (historia de las matemáticas)
+y datos/dinero.json (el dinero), que comparten esquema.
 
 Comprueba identificadores, zonas, fechas, certeza, fuentes (existentes y todas usadas), vínculos entre hitos,
 enlaces al mapa «El mundo en el tiempo» y las reglas de estilo del proyecto (sin raya larga, sin «, y»).
-Uso: python3 scripts/matematicas/validar.py   (sale con código 1 si hay errores)
+Uso: python3 scripts/matematicas/validar.py [datos/dinero.json]   (sin argumento valida los dos; sale con código 1 si hay errores)
 """
 import json, os, re, sys
 RAIZ = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
@@ -15,6 +16,7 @@ def validar(D, raiz=RAIZ):
     err = []; e = err.append
     M = json.load(open(os.path.join(raiz, 'datos', 'mapa.json'), encoding='utf-8'))
     mapa = {x[0] for x in M['Z'] + M['E'] + M['R']}
+    moderno = {x['id'] for x in json.load(open(os.path.join(raiz, 'datos', 'moderno', 'mundo.json'), encoding='utf-8'))['elementos']}
     zonas = {z['id'] for z in D.get('zonas', [])}
     for z in D.get('zonas', []):
         for k in ('id', 'n', 'color'):
@@ -46,6 +48,8 @@ def validar(D, raiz=RAIZ):
             usadas.add(f)
         for m in x.get('mapa', []):
             if m not in mapa: e('%s: %r no está en el mapa «El mundo en el tiempo»' % (i, m))
+        for m in x.get('moderno', []):
+            if m not in moderno: e('%s: %r no está en el mapa «El mundo moderno»' % (i, m))
         estilo(i, x)
     vid = set()
     for v in D.get('vinculos', []):
@@ -83,8 +87,11 @@ def validar(D, raiz=RAIZ):
     return err
 
 if __name__ == '__main__':
-    D = json.load(open(os.path.join(RAIZ, 'datos', 'matematicas.json'), encoding='utf-8'))
-    err = validar(D)
-    for m in err: print('ERROR', m)
-    if err: sys.exit(1)
-    print('Matemáticas: datos válidos (%d zonas, %d hitos, %d vínculos, %d ramas, %d fuentes)' % (len(D['zonas']), len(D['hitos']), len(D['vinculos']), len(D.get('ramas', [])), len(D['fuentes'])))
+    mal = False
+    for ruta in sys.argv[1:] or ['datos/matematicas.json', 'datos/dinero.json']:
+        D = json.load(open(os.path.join(RAIZ, ruta), encoding='utf-8'))
+        err = validar(D)
+        for m in err: print('ERROR', ruta, m)
+        mal = mal or bool(err)
+        if not err: print('%s: datos válidos (%d zonas, %d hitos, %d vínculos, %d ramas o formas, %d fuentes)' % (ruta, len(D['zonas']), len(D['hitos']), len(D['vinculos']), len(D.get('ramas', [])), len(D['fuentes'])))
+    if mal: sys.exit(1)

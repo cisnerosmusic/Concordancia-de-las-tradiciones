@@ -1,0 +1,865 @@
+{
+ "nota": "El dinero, tema transversal del atlas: hitos por zonas del mundo, con su fecha, su grado de certeza y sus fuentes; los vínculos entre ellos (transmisiones documentadas, paralelos y debates) y las formas del dinero con su historia. Un parecido no es una influencia.",
+ "zonas": [
+  {
+   "id": "afr",
+   "n": "África",
+   "color": "#C9A227"
+  },
+  {
+   "id": "mes",
+   "n": "Mesopotamia y Oriente Próximo",
+   "color": "#C8553D"
+  },
+  {
+   "id": "med",
+   "n": "Anatolia y el Mediterráneo",
+   "color": "#5B7DB1"
+  },
+  {
+   "id": "ind",
+   "n": "India",
+   "color": "#E07A5F"
+  },
+  {
+   "id": "chi",
+   "n": "China y Asia oriental",
+   "color": "#3FBFB0"
+  },
+  {
+   "id": "isl",
+   "n": "Mundo islámico",
+   "color": "#7FA35B"
+  },
+  {
+   "id": "eur",
+   "n": "Europa",
+   "color": "#8C7AE6"
+  },
+  {
+   "id": "ame",
+   "n": "América",
+   "color": "#B07AA1"
+  },
+  {
+   "id": "oce",
+   "n": "Oceanía",
+   "color": "#4FA3C7"
+  },
+  {
+   "id": "glo",
+   "n": "El mundo conectado",
+   "color": "#9AA5B1"
+  }
+ ],
+ "hitos": [
+  {
+   "id": "tabl",
+   "t": "Las cuentas de los templos",
+   "z": "mes",
+   "a": -3000,
+   "c": "d",
+   "tx": "Con las primeras ciudades de Mesopotamia, hacia el 3000 a. C., los campesinos depositan su grano en los templos y reciben a cambio recibos de arcilla: crédito respaldado por bienes. Denise Schmandt-Besserat estudió las fichas de arcilla que servían de recibo. (Nota del proyecto: la fuente advierte que no hay pruebas de que esas fichas se usaran para comerciar, solo para administrar y llevar cuentas.)",
+   "fu": [
+    "wp-historia-dinero"
+   ],
+   "mapa": [
+    "cun"
+   ]
+  },
+  {
+   "id": "sicl",
+   "t": "El siclo: plata al peso",
+   "z": "mes",
+   "a": -2150,
+   "c": "h",
+   "tx": "El siclo aparece hacia el 2150 a. C., en tiempos de Naram-Sin de Acad: es una unidad de peso, nominalmente un peso fijo de cebada, que se usa para pagar en plata antes de que existan las monedas. La moneda propiamente dicha llegará mucho después.",
+   "fu": [
+    "wp-siclo",
+    "wp-historia-dinero"
+   ]
+  },
+  {
+   "id": "hamm",
+   "t": "El código de Hammurabi y el interés",
+   "z": "mes",
+   "a": -1754,
+   "c": "d",
+   "tx": "El código de Hammurabi fija un interés máximo del 20 % y pone ejemplos de pagos en siclos de plata; si una cosecha se pierde, el deudor no devuelve el grano ese año. También fija el salario de un trabajador sin oficio en unos diez siclos al año. (Nota del proyecto: las fuentes lo fechan hacia 1800, 1760 o 1753 a. C.; aquí se usa una fecha intermedia.)",
+   "fu": [
+    "wp-hammurabi",
+    "wp-siclo",
+    "wp-historia-dinero"
+   ],
+   "mapa": [
+    "bab1"
+   ]
+  },
+  {
+   "id": "cauc",
+   "t": "Las conchas de cauri en China",
+   "z": "chi",
+   "a": -1000,
+   "c": "d",
+   "tx": "En China las conchas de cauri, o sus imitaciones, sirven de moneda desde hace más de tres mil años; también se usan en la India y en África.",
+   "fu": [
+    "wp-conchas",
+    "wp-historia-dinero"
+   ]
+  },
+  {
+   "id": "pala",
+   "t": "Monedas con forma de pala",
+   "z": "chi",
+   "a": -640,
+   "b": -550,
+   "c": "h",
+   "tx": "En Guanzhuang se fabrican, entre el 640 y el 550 a. C., monedas de bronce con forma de pala. Las primeras monedas redondas chinas aparecen en el siglo IV a. C.",
+   "fu": [
+    "wp-moneda"
+   ]
+  },
+  {
+   "id": "lidi",
+   "t": "Las primeras monedas: Lidia",
+   "z": "med",
+   "a": -625,
+   "b": -546,
+   "c": "h",
+   "tx": "Las monedas más antiguas conocidas son de electro, una aleación natural de oro y plata, de la Anatolia de finales del siglo VII a. C.: las del depósito del templo de Artemisa en Éfeso, con el nombre de Fanes, se fechan entre el 625 y el 600 a. C. Creso, rey de Lidia (hacia 560 a 546 a. C.), acuña las primeras monedas de oro de pureza fija y crea el primer sistema de dos metales.",
+   "fu": [
+    "wp-moneda",
+    "wp-historia-dinero"
+   ]
+  },
+  {
+   "id": "kars",
+   "t": "Las monedas marcadas de la India",
+   "z": "ind",
+   "a": -575,
+   "b": -300,
+   "c": "d",
+   "tx": "El karshapana, una pieza de plata marcada con punzones, es la moneda más antigua hallada en la India: se acuña al menos desde mediados del siglo IV a. C. y quizá desde el 575 a. C. En la India las conchas de cauri circulan hasta hacia 1830.",
+   "fu": [
+    "wp-moneda",
+    "wp-conchas"
+   ]
+  },
+  {
+   "id": "ades",
+   "t": "El adesha: órdenes de pago",
+   "z": "ind",
+   "a": -321,
+   "b": -185,
+   "c": "h",
+   "tx": "En el Imperio maurya (321 a 185 a. C.) el adesha es una orden a un banquero para que pague a un tercero: un antecedente del cheque.",
+   "fu": [
+    "wp-cheque"
+   ],
+   "mapa": [
+    "mau"
+   ]
+  },
+  {
+   "id": "banl",
+   "t": "El ban liang de Qin",
+   "z": "chi",
+   "a": -221,
+   "c": "h",
+   "tx": "Al unificar China en el 221 a. C., Qin Shi Huang unifica también los pesos, las medidas y la moneda: el ban liang, redondo con un agujero cuadrado, acuñado desde el 378 a. C. y extendido a todo el imperio. Antes circulaban monedas con forma de cuchillo y de pala.",
+   "fu": [
+    "wp-ban-liang",
+    "wp-moneda"
+   ],
+   "mapa": [
+    "qin"
+   ]
+  },
+  {
+   "id": "dena",
+   "t": "El denario y su envilecimiento",
+   "z": "med",
+   "a": -211,
+   "b": 301,
+   "c": "h",
+   "tx": "Roma crea el denario poco antes del 211 a. C.: 4,55 gramos con un 95 a 98 % de plata. Los emperadores le van quitando plata: más del 90 % en el siglo I, menos del 60 % hacia el 200 y un 5 % hacia el 300. En 301 el edicto de precios de Diocleciano da una medida de la inflación: un vino que costaba un octavo de denario cuesta ahora ocho.",
+   "fu": [
+    "wp-denario"
+   ]
+  },
+  {
+   "id": "dina",
+   "t": "El dinar de Abd al-Malik",
+   "z": "isl",
+   "a": 696,
+   "c": "h",
+   "tx": "En el año 77 de la hégira (696–697) el califa omeya Abd al-Malik acuña dinares de oro sin imágenes, solo con inscripciones, de un mithqal (unos 4,25 gramos), un peso basado, según se dice, en el sólido bizantino. Su nombre viene del denario romano.",
+   "fu": [
+    "wp-dinar"
+   ],
+   "mapa": [
+    "ome"
+   ]
+  },
+  {
+   "id": "sakk",
+   "t": "El sakk: cobrar en otro país",
+   "z": "isl",
+   "a": 850,
+   "c": "h",
+   "tx": "Los bancos persas emiten desde el siglo III cartas de crédito llamadas čak, que se convierten en el sakk de los comerciantes del califato abasí: en el siglo IX un mercader puede cobrar en otro país un sakk girado contra su banco. En el siglo X Ibn Hawqal anota en Awdaghust un cheque de 42.000 dinares.",
+   "fu": [
+    "wp-cheque"
+   ],
+   "mapa": [
+    "aba"
+   ]
+  },
+  {
+   "id": "jiao",
+   "t": "El jiaozi: papel moneda",
+   "z": "chi",
+   "a": 1024,
+   "b": 1204,
+   "c": "h",
+   "tx": "En Sichuan unos comerciantes emiten billetes para no cargar con las pesadas monedas de hierro; tras la quiebra de varias de esas casas, el gobierno Song crea en 1023 una oficina y en 1024 emite los primeros billetes oficiales. Sus raíces están en los recibos de depósito de los mercaderes de la dinastía Tang. Producen inflación: en 1105 se sustituyen y en 1204 valen una fracción de lo que prometían.",
+   "fu": [
+    "wp-jiaozi",
+    "wp-historia-dinero"
+   ],
+   "mapa": [
+    "song"
+   ]
+  },
+  {
+   "id": "musa",
+   "t": "Mansa Musa en El Cairo",
+   "z": "afr",
+   "a": 1324,
+   "c": "d",
+   "tx": "El rey de Malí pasa por El Cairo en julio de 1324 camino de La Meca y reparte oro a lo largo del viaje. Según al-Umari, el oro bajó de 25 dírhams de plata por mithqal a menos de 22; Warren Schultz cree que esa bajada estaba dentro de las oscilaciones normales. Las cifras modernas de su riqueza no se pueden calcular con fiabilidad.",
+   "fu": [
+    "wp-mansa-musa"
+   ],
+   "mapa": [
+    "mal"
+   ]
+  },
+  {
+   "id": "medi",
+   "t": "La banca de los Medici",
+   "z": "eur",
+   "a": 1397,
+   "b": 1494,
+   "c": "h",
+   "tx": "Giovanni di Bicci de Medici lleva su banco a Florencia en 1397; llegará a tener sucursales en Venecia, Ginebra, Brujas, Londres y otras ciudades. Como la Iglesia prohíbe la usura, gana sobre todo vendiendo letras de cambio, una forma legal de prestar con interés. Contribuye a desarrollar la partida doble. Se hunde en 1494, cuando los Medici pierden el poder en Florencia.",
+   "fu": [
+    "wp-medici"
+   ]
+  },
+  {
+   "id": "paci",
+   "t": "Pacioli y la partida doble",
+   "z": "eur",
+   "a": 1494,
+   "c": "h",
+   "tx": "En 1494 Luca Pacioli publica en Venecia la Summa de arithmetica, que incluye la primera descripción impresa de la contabilidad por partida doble que usaban los mercaderes del norte de Italia. El método venía del siglo XIII; Pacioli dice solo recoger lo que ya se practicaba.",
+   "fu": [
+    "wp-pacioli"
+   ]
+  },
+  {
+   "id": "caca",
+   "t": "El cacao como moneda",
+   "z": "ame",
+   "a": 1400,
+   "b": 1521,
+   "c": "d",
+   "tx": "Antes de la conquista española, los granos de cacao son una moneda corriente en Mesoamérica: con ellos se compran cosas pequeñas, como tamales; las grandes, como un pavo, cuestan más granos. (Nota del proyecto: la fuente no da fechas; el proyecto sitúa el hito en el siglo anterior a la conquista.)",
+   "fu": [
+    "wp-cacao"
+   ],
+   "mapa": [
+    "mex"
+   ]
+  },
+  {
+   "id": "cauf",
+   "t": "Cauris para la trata",
+   "z": "afr",
+   "a": 1500,
+   "b": 1875,
+   "c": "h",
+   "tx": "Desde comienzos del siglo XVI los comerciantes europeos llevan a África occidental miles de kilos de cauris de las Maldivas para pagar telas, comida y esclavos: entre 1500 y 1875 entran al menos 30.000 millones en el golfo de Benín. En partes del África occidental británica se aceptan para pagar impuestos hasta comienzos del siglo XX.",
+   "fu": [
+    "wp-conchas"
+   ]
+  },
+  {
+   "id": "poto",
+   "t": "La plata de Potosí",
+   "z": "ame",
+   "a": 1545,
+   "c": "h",
+   "tx": "En 1545 se descubre la plata del Cerro Rico de Potosí (hoy Bolivia) y se funda la ciudad. Los españoles reclutan cada año a unos 13.000 indígenas con la mita; muchos mueren por caídas, accidentes y el envenenamiento con mercurio. Cuánto pesó la mita en el trabajo total se discute. Potosí tiene la primera casa de moneda de América.",
+   "fu": [
+    "wp-potosi"
+   ]
+  },
+  {
+   "id": "ocho",
+   "t": "El peso de a ocho, moneda mundial",
+   "z": "glo",
+   "a": 1497,
+   "b": 1857,
+   "c": "h",
+   "tx": "Una reforma de 1497 crea en España la moneda de ocho reales, el peso. Acuñado sobre todo con plata de Potosí en Potosí, Lima y México, se convierte en la primera moneda internacional: los galeones de Manila lo llevan a Asia, donde se cambia por mercancías chinas porque la plata es lo único extranjero que China acepta. Es moneda legal en los Estados Unidos hasta 1857.",
+   "fu": [
+    "wp-peso-ocho"
+   ]
+  },
+  {
+   "id": "voca",
+   "t": "Las acciones de la VOC",
+   "z": "eur",
+   "a": 1602,
+   "c": "h",
+   "tx": "Poco después de fundarse la Compañía Neerlandesa de las Indias Orientales (VOC), en 1602, sus acciones empiezan a comprarse y venderse con regularidad en Ámsterdam: se la considera la bolsa de valores «moderna» más antigua. (Nota del proyecto: la fuente advierte que no es exacto llamarla la primera bolsa; antes hubo mercados en Venecia, Florencia o Génova.)",
+   "fu": [
+    "wp-bolsa-amsterdam"
+   ]
+  },
+  {
+   "id": "stoc",
+   "t": "Los billetes de Estocolmo",
+   "z": "eur",
+   "a": 1661,
+   "c": "h",
+   "tx": "Johan Palmstruch funda en 1657 el Stockholms Banco, que en 1661 imprime los primeros billetes de Europa: eran más fáciles de llevar que las monedas de cobre suecas, grandes como platos. El banco deja de operar en 1664 y Palmstruch acaba en la cárcel; su privilegio pasa en 1668 al banco de los Estados, el futuro Riksbank.",
+   "fu": [
+    "wp-stockholms-banco",
+    "wp-historia-dinero"
+   ]
+  },
+  {
+   "id": "law",
+   "t": "John Law y la burbuja del Misisipi",
+   "z": "eur",
+   "a": 1720,
+   "c": "h",
+   "tx": "John Law dirige en Francia el primer banco central del país y la Compañía del Misisipi. Al venderse en masa las acciones, la cantidad de dinero se dobla: en enero de 1720 la inflación llega al 23 % mensual. La burbuja estalla a finales de 1720, los billetes pierden la mitad de su valor y Law huye del país.",
+   "fu": [
+    "wp-misisipi"
+   ]
+  },
+  {
+   "id": "rai",
+   "t": "Las piedras rai de Yap",
+   "z": "oce",
+   "a": 1900,
+   "c": "d",
+   "tx": "En las islas Yap (Micronesia) se usan grandes discos de piedra caliza, traídos sobre todo de Palaos, en bodas, herencias y pactos. Cada piedra tiene una historia oral con sus dueños: se puede cambiar de manos sin moverla, e incluso una que se hundió en el mar se siguió intercambiando. La extracción termina a comienzos del siglo XX. Milton Friedman la comparó en 1991 con el oro guardado en la Reserva Federal de Nueva York. (Nota del proyecto: la fuente no fecha su origen; el hito se sitúa al final de la extracción.)",
+   "fu": [
+    "wp-rai"
+   ]
+  }
+ ],
+ "vinculos": [
+  {
+   "id": "trueque",
+   "t": "¿Hubo antes un trueque?",
+   "tipo": "debate",
+   "h": [
+    "tabl",
+    "sicl",
+    "hamm"
+   ],
+   "tx": "La explicación clásica dice que el dinero nació para evitar las incomodidades del trueque. Antropólogos como Caroline Humphrey señalan que nunca se ha descrito una economía de trueque puro; David Graeber sostiene que no hay pruebas de que el dinero naciera así. Los registros de crédito de los templos mesopotámicos son anteriores a la moneda.",
+   "fu": [
+    "wp-historia-dinero"
+   ]
+  },
+  {
+   "id": "denario-dinar",
+   "t": "Del denario al dinar",
+   "tipo": "transmision",
+   "h": [
+    "dena",
+    "dina"
+   ],
+   "tx": "El nombre del dinar islámico viene del denario romano. Su peso se basó, según se dice, en el sólido de oro bizantino.",
+   "fu": [
+    "wp-dinar"
+   ]
+  },
+  {
+   "id": "ordenes",
+   "t": "Pagar sin mover el dinero",
+   "tipo": "paralelo",
+   "h": [
+    "ades",
+    "sakk",
+    "medi",
+    "rai"
+   ],
+   "tx": "La orden maurya a un banquero, el čak persa que se convierte en el sakk abasí, las letras de cambio de los Medici y las piedras de Yap que cambian de dueño sin moverse. (Nota del proyecto: la fuente documenta que el čak persa dio lugar al sakk; entre el resto no hay contacto probado.)",
+   "fu": [
+    "wp-cheque",
+    "wp-medici",
+    "wp-rai"
+   ]
+  },
+  {
+   "id": "papel",
+   "t": "El papel moneda, dos veces",
+   "tipo": "paralelo",
+   "h": [
+    "jiao",
+    "stoc"
+   ],
+   "tx": "China emite billetes oficiales en 1024; Europa no los tiene hasta 1661, en Estocolmo. En los dos casos la razón práctica es el peso de las monedas, de hierro en Sichuan y de cobre en Suecia. Las fuentes citadas no documentan que una idea viniera de la otra.",
+   "fu": [
+    "wp-jiaozi",
+    "wp-stockholms-banco"
+   ]
+  },
+  {
+   "id": "plata",
+   "t": "La plata de América llega a China",
+   "tipo": "transmision",
+   "h": [
+    "poto",
+    "ocho"
+   ],
+   "tx": "La plata de Potosí se acuña en pesos que los galeones de Manila llevan a Asia, donde se cambian por mercancías chinas: China solo acepta plata a cambio.",
+   "fu": [
+    "wp-peso-ocho",
+    "wp-potosi"
+   ]
+  },
+  {
+   "id": "inflacion",
+   "t": "Cuando se emite de más",
+   "tipo": "paralelo",
+   "h": [
+    "dena",
+    "jiao",
+    "law"
+   ],
+   "tx": "Roma quita plata al denario hasta dejarlo en un 5 %; los billetes Song pierden valor hasta ser sustituidos; los de John Law caen a la mitad en un año. Tres maneras distintas de que el dinero valga menos de lo que promete.",
+   "fu": [
+    "wp-denario",
+    "wp-jiaozi",
+    "wp-misisipi"
+   ]
+  }
+ ],
+ "ramas": [
+  {
+   "id": "merc",
+   "n": "Dinero mercancía",
+   "de": null,
+   "tx": "Un bien que vale por sí mismo y sirve para pagar: la cebada y la plata al peso en Mesopotamia, las conchas de cauri en China, la India y África, el cacao en Mesoamérica.",
+   "h": [
+    "sicl",
+    "cauc",
+    "caca",
+    "cauf",
+    "rai"
+   ],
+   "fu": [
+    "wp-historia-dinero",
+    "wp-conchas",
+    "wp-cacao",
+    "wp-rai"
+   ],
+   "sub": [
+    "grano",
+    "metal al peso",
+    "conchas",
+    "cacao"
+   ]
+  },
+  {
+   "id": "mone",
+   "n": "Moneda acuñada",
+   "de": null,
+   "tx": "Piezas de metal de peso y ley garantizados por quien las emite. Las más antiguas conocidas son de la Anatolia de finales del siglo VII a. C.; en China hay monedas de bronce con forma de pala desde el 640 a. C. y en la India, monedas marcadas al menos desde el siglo IV a. C. Después vienen el denario, el dinar y la plata americana que recorre el mundo.",
+   "h": [
+    "lidi",
+    "pala",
+    "kars",
+    "banl",
+    "dena",
+    "dina",
+    "ocho",
+    "poto"
+   ],
+   "fu": [
+    "wp-moneda",
+    "wp-historia-dinero"
+   ],
+   "sub": [
+    "electro",
+    "oro",
+    "plata",
+    "bronce y cobre"
+   ]
+  },
+  {
+   "id": "cred",
+   "n": "Crédito y deuda",
+   "de": null,
+   "tx": "Prometer pagar más adelante. Los registros de los templos mesopotámicos y las leyes sobre préstamos de Hammurabi son anteriores a la moneda; de ahí salen las órdenes de pago, las letras de cambio y los cheques.",
+   "h": [
+    "tabl",
+    "hamm",
+    "ades",
+    "sakk",
+    "medi"
+   ],
+   "fu": [
+    "wp-historia-dinero",
+    "wp-hammurabi",
+    "wp-cheque"
+   ],
+   "sub": [
+    "préstamos con interés",
+    "órdenes de pago y cheques",
+    "letras de cambio"
+   ]
+  },
+  {
+   "id": "banc",
+   "n": "Banca",
+   "de": "cred",
+   "tx": "Casas que guardan dinero, prestan y pagan a distancia: el sakk abasí, los Medici, los primeros billetes de banco de Estocolmo y el banco de John Law.",
+   "h": [
+    "sakk",
+    "medi",
+    "stoc",
+    "law"
+   ],
+   "fu": [
+    "wp-cheque",
+    "wp-medici",
+    "wp-stockholms-banco",
+    "wp-misisipi"
+   ],
+   "sub": [
+    "bancos privados",
+    "bancos públicos y centrales"
+   ]
+  },
+  {
+   "id": "cont",
+   "n": "Contabilidad",
+   "de": "cred",
+   "tx": "Llevar la cuenta de lo que se tiene y se debe: de los recibos de arcilla de los templos a la partida doble, inventada en el siglo XIII y publicada por Pacioli en 1494.",
+   "h": [
+    "tabl",
+    "paci"
+   ],
+   "fu": [
+    "wp-historia-dinero",
+    "wp-pacioli"
+   ],
+   "sub": [
+    "partida doble",
+    "balances"
+   ]
+  },
+  {
+   "id": "merf",
+   "n": "Mercados financieros",
+   "de": "cred",
+   "tx": "Comprar y vender deudas y partes de empresas: las acciones de la VOC en Ámsterdam desde 1602 y las burbujas, como la del Misisipi.",
+   "h": [
+    "voca",
+    "law"
+   ],
+   "fu": [
+    "wp-bolsa-amsterdam",
+    "wp-misisipi"
+   ],
+   "sub": [
+    "acciones",
+    "bonos",
+    "bolsas de valores"
+   ]
+  },
+  {
+   "id": "pape",
+   "n": "Papel moneda",
+   "de": null,
+   "tx": "Un papel que promete un valor. Nace en la China Song, con raíces en los recibos de depósito de la dinastía Tang; Europa imprime sus primeros billetes en Estocolmo en 1661.",
+   "h": [
+    "jiao",
+    "stoc",
+    "law"
+   ],
+   "fu": [
+    "wp-historia-dinero",
+    "wp-jiaozi",
+    "wp-stockholms-banco"
+   ],
+   "sub": [
+    "billetes de banco",
+    "papel moneda del Estado"
+   ]
+  },
+  {
+   "id": "fidu",
+   "n": "Dinero fiduciario",
+   "de": null,
+   "tx": "Dinero que vale porque lo respalda un Estado y se acepta, no porque se pueda cambiar por metal: en 1971 Nixon anuncia que el dólar deja de ser convertible directamente en oro.",
+   "h": [],
+   "fu": [
+    "wp-historia-dinero"
+   ],
+   "sub": [
+    "monedas nacionales",
+    "bancos centrales"
+   ]
+  },
+  {
+   "id": "digi",
+   "n": "Dinero digital y criptomonedas",
+   "de": null,
+   "tx": "Registros electrónicos que hacen de dinero: de las transferencias y las tarjetas a bitcoin, propuesto e implementado en 2008 y 2009.",
+   "h": [],
+   "fu": [
+    "wp-historia-dinero"
+   ],
+   "sub": [
+    "tarjetas y transferencias",
+    "dinero móvil",
+    "criptomonedas",
+    "contratos inteligentes",
+    "monedas digitales de los bancos centrales"
+   ]
+  }
+ ],
+ "fuentes": [
+  {
+   "id": "wp-historia-dinero",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "History of money",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/History_of_money",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-siclo",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Shekel",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Shekel",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-hammurabi",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Code of Hammurabi",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Code_of_Hammurabi",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-conchas",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Shell money",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Shell_money",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-moneda",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Coin",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Coin",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-ban-liang",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Ban Liang",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Ban_Liang",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-denario",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Denarius",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Denarius",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-dinar",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Gold dinar",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Gold_dinar",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-cheque",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Cheque",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Cheque",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-jiaozi",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Jiaozi (currency)",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Jiaozi_(currency)",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-mansa-musa",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Mansa Musa",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Mansa_Musa",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-medici",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Medici Bank",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Medici_Bank",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-pacioli",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Summa de arithmetica",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Summa_de_arithmetica",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-cacao",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Cocoa bean",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Cocoa_bean",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-potosi",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Potosí",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Potos%C3%AD",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-peso-ocho",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Spanish dollar",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Spanish_dollar",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-bolsa-amsterdam",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Amsterdam Stock Exchange",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Amsterdam_Stock_Exchange",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-stockholms-banco",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Stockholms Banco",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Stockholms_Banco",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-misisipi",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Mississippi Company",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Mississippi_Company",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-rai",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Rai stones",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Rai_stones",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  }
+ ]
+}

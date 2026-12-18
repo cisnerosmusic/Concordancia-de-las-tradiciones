@@ -749,6 +749,10 @@
    "clase": "cc-by-sa",
    "nota": "Lista del Patrimonio Mundial de la UNESCO (conjunto de datos abiertos «World Heritage List», whc001), CC BY-SA 4.0: número, nombres oficiales en español e inglés, países, categoría, año de inscripción y peligro; cuatro erratas tipográficas corregidas y marcadas. Generado por scripts/moderno/patrimonio.py."
   },
+  "datos/dinero.json": {
+   "clase": "proyecto",
+   "nota": "Tema transversal «El dinero»: zonas, hitos con fecha, certeza y fuentes, vínculos entre tradiciones y formas del dinero."
+  },
   "datos/matematicas.json": {
    "clase": "proyecto",
    "nota": "Tema transversal «Historia de las matemáticas»: zonas, hitos con fecha, certeza y fuentes, y vínculos entre ellos (transmisiones, paralelos y debates)."

@@ -1,5 +1,13 @@
 # Registro de cambios
 
+## v0.9.34 · 2026-12-17 · El dinero, de los templos al siglo XVIII
+
+- Tema transversal nuevo, «El dinero», en una sección propia después de «Historia de las matemáticas», en la navegación y con página de consulta dinero/.
+- 24 hitos, de las cuentas de los templos de Mesopotamia (hacia 3000 a. C.) a John Law (1720) y las piedras rai de Yap; cada uno con fecha, certeza, fuentes y, cuando lo hay, su enlace al mapa «El mundo en el tiempo».
+- 6 vínculos: «¿Hubo antes un trueque?» (debate), «Del denario al dinar» y «La plata de América llega a China» (transmisiones), «Pagar sin mover el dinero», «El papel moneda, dos veces» y «Cuando se emite de más» (paralelos).
+- Tabla «Las formas del dinero»: dinero mercancía, moneda acuñada, crédito y deuda (con banca, contabilidad y mercados financieros), papel moneda, dinero fiduciario y dinero digital.
+- El gráfico, la ficha, los vínculos y la tabla son ahora un mismo código para los dos temas (temaT en index.html; tema_pagina en generar.py); el validador comprueba los dos archivos y admite enlaces al mapa «El mundo moderno».
+
 ## v0.9.33 · 2026-12-17 · Historia de las matemáticas, los siglos XX y XXI
 
 - 18 hitos de los siglos XX y XXI, de los 23 problemas de Hilbert (1900) a la IA en la Olimpiada Internacional de Matemáticas (2024–2025, con nota: las fuentes son de la propia empresa).
