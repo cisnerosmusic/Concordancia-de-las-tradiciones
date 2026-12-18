@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## v0.9.39 · 2026-12-17 · Escena de las matemáticas
+
+- «Historia de las matemáticas» abre con su ilustración (`img/secciones/matematicas.webp`): la Tierra al amanecer con una tablilla cuneiforme, una pirámide, figuras geométricas, la sucesión de Fibonacci, π, la fórmula de segundo grado, el infinito y la integral. Añadida a la imagen de reserva `todas.webp` (ahora 18 escenas) y a los datos estructurados de la portada.
+
 ## v0.9.38 · 2026-12-17 · Hoja de ruta de la 1.0 a la 5.0
 
 - Nuevo `docs/hoja-de-ruta.md`: el plan de expansión de la 1.0 a la 5.0 y posteriores (consolidación; artes, arquitectura y música; ciencias, tecnología, computación, lenguajes de programación e IA; la vida, el cuerpo y la medicina; la curiosidad como puerta), con la estructura común de cada tema, los niveles de profundidad, los temas transversales, los papeles de los agentes, el protocolo y los criterios de aceptación.
