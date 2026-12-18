@@ -1,5 +1,10 @@
 # Registro de cambios
 
+## v0.9.26 · 2026-12-17 · Más ciencia, técnica y economía
+
+- 12 hechos nuevos en la capa de ciencia y técnica: la anestesia con éter (1846), el pozo de Drake (1859), Carlos Chagas (1909), el proceso Haber-Bosch (1913), la insulina (1922), el efecto Raman (1928), la vacuna contra la polio (1955), el Shinkansen (1964), el primer trasplante de corazón (Ciudad del Cabo, 1967), la artemisinina (1972), la primera bebé de fecundación in vitro (1978) y Chernóbil (1986).
+- 4 en la de economía: el patrón oro internacional (1873-1914), la crisis de la deuda latinoamericana (1982), la crisis financiera asiática (1997) y bitcoin (2009), que enlaza con el tema transversal del dinero.
+
 ## v0.9.25 · 2026-12-17 · Más actualidad
 
 - 13 hechos nuevos en la capa de la actualidad, con sus fuentes. Asia: el regreso de Hong Kong a China (1997), el tsunami del océano Índico (2004), el accidente de Fukushima (2011), el golpe de Estado en Birmania (2021). América Latina: el levantamiento zapatista (1994), la crisis argentina de 2001, el terremoto de Haití (2010), la paz con las FARC (2016), el éxodo venezolano (cifra de la ACNUR de diciembre de 2025). Tecnología: el iPhone (2007). Clima: la Cumbre de la Tierra de Río (1992), el Protocolo de Kioto (1997), 2024 como año más cálido registrado (OMM).
