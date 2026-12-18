@@ -2,7 +2,7 @@
 
 *Un estudio histórico de las semejanzas, diferencias y conexiones entre las tradiciones humanas*
 
-**Versión 0.9.37 · borrador en verificación · 17 de diciembre de 2026**
+**Versión 0.9.38 · borrador en verificación · 17 de diciembre de 2026**
 
 Consulta en línea: **https://concordancia.ernestocisneros.art**
 
@@ -52,6 +52,7 @@ El detalle de cada versión está en [CHANGELOG.md](CHANGELOG.md) y la hoja de r
   - la tabla comparativa de 56 lenguas y un ensayo de divulgación para redes sociales.
 - 0.9.0, «El mundo moderno» (primer lote): el capítulo con su mapa por capas de 1760 a hoy, su página de consulta y sus datos; las capas de la Revolución industrial, las revoluciones e independencias, Napoleón y el Congo. El mapa general vuelve a terminar en 1850.
 - 0.9.1: la capa de las guerras mundiales (de Sarajevo a la rendición de Japón, con el Holocausto, Hiroshima y Nagasaki y la Carta de las Naciones Unidas) y las cuatro etapas de la línea del tiempo.
+- 0.9.38: hoja de ruta de la 1.0 a la 5.0 (docs/hoja-de-ruta.md) y principio «nada nocivo».
 - 0.9.37: matemáticas y dinero fuera de Europa entre los siglos XVI y XXI: China y Japón, el mundo otomano, África y América Latina.
 - 0.9.36: pendientes de la serie 0.8: seis escrituras nuevas con fuente (Indo, quipus, tibetana, kharoshthi, ugarítica, persa antiguo), fecha de comienzo de la escritura árabe y el camino «Lenguas que solo se rezan».
 - 0.9.35: el dinero, del siglo XVIII a hoy: 20 hitos, 6 vínculos y la forma «criptomonedas y cadenas de bloques»; el tema queda completo hasta 2025.
@@ -90,6 +91,8 @@ El detalle de cada versión está en [CHANGELOG.md](CHANGELOG.md) y la hoja de r
 - 0.9.2: la capa de la Guerra Fría, de la proclamación del Estado de Israel y los refugiados palestinos de 1948 al fin de la Unión Soviética, con Berlín, Corea, Cuba, el Sputnik, Vietnam y la perestroika.
 
 **Pendiente**
+
+El plan de las versiones 1.0 a 5.0 está en [docs/hoja-de-ruta.md](docs/hoja-de-ruta.md). Lo que queda de la serie 0.9 pasa a su Fase I:
 
 - Tramos fechados de la vida del sánscrito y del latín, y fecha de comienzo de la devanagari y de la hebrea cuadrada: las fuentes usadas hasta ahora no las dan (la árabe se fechó en la 0.9.36).
 - Una segunda vuelta por África y por América en el capítulo de lenguas. Los manuscritos de Enoc: el texto griego del Códice de Panópolis sigue sin transcripción en la Biblioteca.
@@ -181,4 +184,4 @@ Las correcciones son bienvenidas, sobre todo de especialistas. Abre un *issue* i
 
 El material de terceros conserva su licencia; no todo admite uso comercial. El detalle, carpeta por carpeta, está en [LICENCIAS.md](LICENCIAS.md) y en `datos/licencias.json`, que genera `scripts/datos/exportar.py`.
 
-Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 0.9.37 (borrador), 2026. https://concordancia.ernestocisneros.art
+Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 0.9.38 (borrador), 2026. https://concordancia.ernestocisneros.art

@@ -27,6 +27,7 @@ python3 scripts/web/generar.py --comprobar
 - Un paralelo no es una influencia. Si no hay conexión documentada, no se inventa.
 - Se distinguen el texto, el consenso académico, la hipótesis y la inferencia del proyecto.
 - Se respetan las licencias de cada texto (véase `LICENCIAS.md`). No se suben textos con derechos.
+- Nada nocivo: no entra nada que pueda dañar a personas, animales o plantas (ni dosis, ni recetas, ni instrucciones peligrosas). La historia de un peligro puede contarse, siempre sin instrucciones.
 - El proyecto describe la posición de la fe y la de la crítica histórica sin decidir entre ellas.
 
 ## Licencia de las aportaciones

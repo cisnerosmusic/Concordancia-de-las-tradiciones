@@ -1,5 +1,12 @@
 # Registro de cambios
 
+## v0.9.38 · 2026-12-17 · Hoja de ruta de la 1.0 a la 5.0
+
+- Nuevo `docs/hoja-de-ruta.md`: el plan de expansión de la 1.0 a la 5.0 y posteriores (consolidación; artes, arquitectura y música; ciencias, tecnología, computación, lenguajes de programación e IA; la vida, el cuerpo y la medicina; la curiosidad como puerta), con la estructura común de cada tema, los niveles de profundidad, los temas transversales, los papeles de los agentes, el protocolo y los criterios de aceptación.
+- Principio nuevo «No solo la historia»: el Atlas ofrece también fundamentos y conocimientos útiles, sin publicar nada nocivo, dañino o peligroso para personas, animales o plantas; la historia de un peligro puede contarse, siempre sin instrucciones. Entra como regla 8 de AGENTS.md y como criterio de CONTRIBUTING.md.
+- AGENTS.md: las decisiones de método, alcance y estructura son del supervisor humano; se mantiene el sistema de publicación tras las comprobaciones automáticas.
+- La hoja de ruta de la portada sustituye las «ideas de la 1.0» (ya hechas) por el resumen de las cinco fases; el cierre del mundo moderno ya no anuncia como futuros los temas de matemáticas y dinero.
+
 ## v0.9.37 · 2026-12-17 · Matemáticas y dinero fuera de Europa, siglos XVI a XXI
 
 - Historia de las matemáticas: ocho hitos nuevos fuera de Europa (Códice Vergara, con Williams y Jorge y Jorge 2008 y Jorge y otros 2011; Taqi al-Din; Xu Guangqi y Ricci; al-Kishnawi; los sangaku; el teorema de Chen; el AIMS; Artur Avila). Vínculos nuevos: «Euclides llega a China» (transmisión) y «Contar en América» (paralelo). Las ramas citan los hitos nuevos.

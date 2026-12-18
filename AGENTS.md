@@ -15,6 +15,11 @@ El **Atlas Comparado de las Culturas** (https://concordancia.ernestocisneros.art
 5. **Distingue siempre** texto, consenso académico, hipótesis e inferencia del proyecto. Donde hay debate, se dice.
 6. **Respeta las licencias.** Consulta `LICENCIAS.md` antes de copiar, mover o reutilizar textos de terceros. Algunos son solo de uso no comercial. No relicencies material de terceros.
 7. **Los textos extrabíblicos de la Biblioteca** llevan la introducción de ocho campos (`introL` en `biblioteca/rv/indice.json`).
+8. **Nada nocivo.** No publiques nada que pueda ser nocivo, dañino o peligroso para personas, animales o plantas: ni dosis, recetas, remedios o procedimientos aplicables al cuerpo, ni experimentos de riesgo, ni instrucciones para fabricar armas, venenos o sustancias peligrosas. La historia de los venenos o de las armas puede contarse, siempre sin instrucciones. Ante la duda, no se publica.
+
+## Hoja de ruta y decisiones
+
+El plan de trabajo está en `docs/hoja-de-ruta.md`. Una versión se publica cuando pasa todas las comprobaciones automáticas y queda anotada en `CHANGELOG.md`. Las decisiones de método, de alcance y de estructura son siempre del supervisor humano (Ernesto Cisneros Cino): proponlas, no las tomes.
 
 ## Reglas de estilo
 

@@ -1,0 +1,406 @@
+# Atlas Comparado de las Culturas
+## Hoja de ruta de expansión y desarrollo
+### De la versión 1.0 a la 5.0 y más allá
+
+**Documento de planificación estratégica y metodológica. Aprobado en diciembre de 2026 (versión 0.9.38).**
+**Punto de partida: versión 0.9.37.**
+
+## 1. Definición del proyecto
+
+El Atlas es una colección abierta, histórica, interconectada y progresivamente ampliable de los saberes humanos.
+
+Su propósito es documentar cómo surgieron, evolucionaron y se relacionaron las culturas, las ideas, las creencias, las ciencias, las artes, las tecnologías y las instituciones humanas. También quiere dar herramientas para comprender sus fundamentos y adquirir conocimientos útiles.
+
+El proyecto no pretende sustituir a las enciclopedias, las instituciones académicas, los libros especializados ni los sistemas educativos. Se nutre de ellos, los relaciona y propone caminos para seguir aprendiendo.
+
+Lo que lo distingue es la integración de cinco dimensiones:
+
+1. Historia.
+2. Conocimiento.
+3. Aprendizaje.
+4. Conexiones interdisciplinarias.
+5. Exploración autónoma.
+
+La curiosidad es el único requisito de entrada.
+
+## 2. Principios
+
+El Atlas parte de que el conocimiento humano es incompleto, provisional y corregible.
+
+No pretende establecer una interpretación definitiva de la humanidad ni imponer las convicciones filosóficas, religiosas, políticas o ideológicas de sus autores y colaboradores. Debe ser capaz de incorporar información que contradiga las opiniones de sus propios creadores.
+
+Principios permanentes:
+
+- El rigor no exige solemnidad.
+- La profundidad no exige oscuridad.
+- La divulgación no exige superficialidad.
+- La incertidumbre no invalida el aprendizaje.
+- Un paralelo no demuestra una influencia.
+- Una correlación no demuestra causalidad.
+- La ausencia de documentación no demuestra la inexistencia de un fenómeno.
+- Un patrón histórico no constituye una profecía.
+- El consenso entre sistemas de inteligencia artificial no constituye una verificación.
+- Ninguna disciplina debe convertirse en un compartimento aislado.
+
+### 2.1. No solo la historia
+
+El Atlas no se limita a contar cómo llegamos hasta aquí. Cada capítulo puede ofrecer también algo más: los fundamentos para entender una disciplina, ejercicios para practicarla y conocimientos útiles para la vida.
+
+Ese «algo más» tiene un límite que no se negocia: **el Atlas no publica nada que pueda resultar nocivo, dañino o peligroso para los seres humanos, los animales o las plantas.** En la práctica:
+
+- No da dosis, recetas, remedios ni procedimientos que alguien pueda aplicar sobre su cuerpo, el de otra persona o un animal.
+- No propone experimentos que impliquen fuego, sustancias tóxicas, electricidad de red, presión, animales vivos o plantas protegidas.
+- No da instrucciones que permitan fabricar armas, venenos o sustancias peligrosas, aunque se presenten como historia.
+- La historia de los venenos, de las armas o de cualquier otro peligro puede contarse, siempre sin instrucciones.
+- Cuando un tema roza la salud o la seguridad, explica, remite a la fuente oficial (organismos sanitarios, servicios de emergencia) y no sustituye al profesional.
+- Ante la duda, no se publica.
+
+La obra no aspira a contener todo el conocimiento humano, sino a facilitar que cada conocimiento conduzca a otros.
+
+## 3. Arquitectura fractal del conocimiento
+
+Cada disciplina, capítulo o tema transversal puede generar ramificaciones nuevas sin modificar los principios del Atlas. Para todos se usa una estructura común, adaptable a cada materia:
+
+| Componente | Propósito |
+|---|---|
+| Introducción | Despertar el interés y explicar la importancia del tema. |
+| Orígenes | Identificar antecedentes, necesidades y contextos. |
+| Historia | Documentar su evolución temporal y geográfica. |
+| Fundamentos | Explicar los principios esenciales de la disciplina. |
+| Protagonistas | Presentar personas, comunidades e instituciones relevantes. |
+| Aplicaciones | Mostrar su utilidad histórica y contemporánea. |
+| Aprendizaje | Incorporar ejercicios, demostraciones y experiencias seguras. |
+| Conexiones | Relacionar el tema con otras disciplinas del Atlas. |
+| Controversias | Identificar debates, limitaciones e interpretaciones. |
+| Fronteras | Mostrar problemas abiertos y campos de investigación. |
+| Fuentes | Facilitar la verificación y la profundización. |
+
+No es obligatorio completar todos los componentes antes de publicar una primera aproximación, pero los pendientes se señalan.
+
+## 4. Niveles de profundidad
+
+El Atlas debe poder usarlo tanto un niño como un investigador. No se clasifica a los visitantes por sus conocimientos: se ofrecen distintos niveles de exploración.
+
+| Nivel | Contenido |
+|---|---|
+| 1. Curiosidad | Preguntas, imágenes, anécdotas y fenómenos sorprendentes. |
+| 2. Descubrimiento | Explicaciones accesibles sin conocimientos previos. |
+| 3. Comprensión | Contexto histórico y fundamentos conceptuales. |
+| 4. Aprendizaje | Ejercicios, simulaciones y aplicaciones prácticas. |
+| 5. Investigación | Fuentes primarias, datos, bibliografía y debates especializados. |
+
+Los niveles no son necesariamente secuenciales: se puede entrar por cualquiera.
+
+---
+
+# Fase I
+## Versión 1.0.xx: consolidación de los fundamentos
+
+**Objetivo:** estabilizar la arquitectura existente antes de una expansión disciplinaria de gran escala.
+
+### 1.1. Consolidación del contenido actual
+
+Revisar y organizar:
+
+- El mundo en el tiempo.
+- Las capas del tiempo.
+- Las tradiciones religiosas.
+- La historia del pensamiento.
+- Las fuentes y sus contextos.
+- El mundo en lenguajes.
+- El mundo moderno.
+- La Biblioteca.
+- Los caminos para curiosos.
+- Los mapas, cronologías y herramientas de consulta.
+
+Identificar vacíos, redundancias, contradicciones, problemas de navegación y desequilibrios geográficos, con especial atención a las culturas poco representadas de África, América, Asia y Oceanía. Cerrar o reprogramar los pendientes de la serie 0.9 (tramos del sánscrito y del latín, segunda vuelta por África y América, Enoc, caminos de lectura de las lenguas, lenguas de señas).
+
+### 1.2. Matemáticas y dinero: del mapa al aprendizaje
+
+Los dos temas transversales ya tienen su cronología mundial, sus vínculos y sus ramas o formas (0.9.30 a 0.9.37). Lo que la estructura común del punto 3 les añade:
+
+- **Aprendizaje (nivel 4).** Demostraciones accesibles de unos pocos resultados históricos (el teorema de Pitágoras en varias tradiciones, la criba de Eratóstenes, el método de Arquímedes, el algoritmo de Euclides); problemas históricos resueltos paso a paso (un problema del papiro Rhind, uno de los Nueve capítulos, un sangaku); pequeñas herramientas interactivas (contar con quipus o en base 20, convertir entre numeraciones, ver crecer el interés compuesto, ver cómo una inflación se come un billete).
+- **Fundamentos (nivel 2 y 3).** Una explicación breve de qué es cada rama de las matemáticas y de cada forma del dinero, para quien llega sin conocimientos previos.
+- **Fronteras.** Problemas abiertos con fecha y fuente: los problemas del Milenio, la conjetura de Goldbach (enlazada con el teorema de Chen), los debates actuales sobre las monedas digitales de los bancos centrales.
+- **Protagonistas.** Fichas breves de las personas y comunidades que ya aparecen en los hitos, sin convertir la historia en una galería de genios aislados.
+- **Conexiones con los temas transversales** del punto 6: medición, información, poder, energía y tiempo.
+
+El dinero sigue siendo tema transversal y no se presenta como una sucesión universal y lineal. En el dinero, el nivel de aprendizaje explica cómo funciona algo; nunca aconseja qué hacer con el dinero propio.
+
+### 1.3. Infraestructura metodológica y apertura a otros agentes
+
+Revisar y consolidar AGENTS.md, METODOLOGIA.md, CONTRIBUTING.md, CHANGELOG.md, LICENCIAS.md, el sistema de identificación de fuentes, los niveles de certeza, los validadores automáticos, el registro de correcciones, la accesibilidad, el rendimiento y la navegación interdisciplinaria.
+
+La versión 1.0 abre el sistema a cualquier agente de IA (Claude, ChatGPT, Perplexity, Grok, Gemini, Copilot u otros) con las mismas reglas y los mismos validadores. Detalle en el punto 7.
+
+La versión 1.0 no certifica que todos los contenidos sean definitivos. Certifica que existe una estructura estable para seguir construyéndolos y corrigiéndolos.
+
+---
+
+# Fase II
+## Versión 2.0.xx: las artes y la creación humana
+
+**Objetivo:** incorporar las manifestaciones artísticas como formas de conocimiento, comunicación, representación y transformación de la experiencia humana.
+
+### 2.1. Historia del arte
+
+Arte prehistórico y rupestre; arte ritual y funerario; tradiciones africanas, asiáticas, americanas, europeas y oceánicas; pintura, escultura, grabado, fotografía, cine, diseño, arte digital y arte generativo. La historia universal del arte no se reduce a la sucesión de movimientos europeos.
+
+**Aprendizaje:** composición, perspectiva, color, iluminación, proporción, representación y percepción visual, con ejemplos para experimentar.
+
+### 2.2. Historia de la arquitectura
+
+De los primeros asentamientos a las ciudades contemporáneas: vivienda, arquitectura religiosa, monumentos funerarios, fortificaciones, infraestructura, urbanismo, arquitectura industrial, moderna y sostenible. Se relacionan materiales, clima, recursos, tecnología, organización social, poder y creencias.
+
+**Aprendizaje:** estructuras, distribución de cargas, arcos, bóvedas, cúpulas, materiales, proporciones y diseño espacial, con modelos y demostraciones visuales cuando sea posible.
+
+### 2.3. Historia de la música
+
+Una perspectiva mundial que no dependa solo de la tradición europea: orígenes y funciones de la música, instrumentos, tradiciones orales, música ritual y religiosa, sistemas de afinación y de notación, tradiciones regionales, música popular, grabación y reproducción sonora, música electrónica, síntesis digital e inteligencia artificial aplicada a la música.
+
+**Aprendizaje:** sonido y frecuencia, ritmo, intervalos, escalas, armonía, melodía, timbre, acústica, psicoacústica y síntesis sonora. Se relaciona la música con las matemáticas, la física, la antropología, la religión, la tecnología y la programación.
+
+Los ejemplos sonoros serán originales, de dominio público o con licencias compatibles.
+
+---
+
+# Fase III
+## Versión 3.0.xx: ciencia, tecnología y computación
+
+**Objetivo:** mostrar cómo los seres humanos han desarrollado herramientas conceptuales y materiales para comprender y transformar su entorno.
+
+### 3.1. Historia de las ciencias
+
+Astronomía, física, química, biología, geología y ciencias ambientales: antecedentes, transformaciones de método, descubrimientos, errores y problemas abiertos. La ciencia no se presenta como una sucesión de descubrimientos individuales aislados de sus condiciones históricas.
+
+**Aprendizaje:** solo experimentos seguros (véase el punto 2.1), simulaciones, explicaciones visuales y ejercicios de observación. Se distinguen las teorías consolidadas, las hipótesis, los modelos y las especulaciones.
+
+### 3.2. Historia de la tecnología
+
+Herramientas, agricultura, metalurgia, transporte, máquinas, energía, electricidad, telecomunicaciones, electrónica, automatización y robótica. Cada tecnología se relaciona con las necesidades que la originaron, sus fundamentos científicos, sus consecuencias sociales y sus limitaciones.
+
+### 3.3. Historia de la computación
+
+Instrumentos de cálculo, máquinas mecánicas, lógica formal, máquinas programables, computación electromecánica y electrónica, transistores, circuitos integrados, microprocesadores, computadoras personales, redes, internet, computación distribuida, computación cuántica e inteligencia artificial. Se distinguen los antecedentes conceptuales, las primeras implementaciones y la adopción comercial.
+
+Este capítulo continúa los hitos de la computación que ya están en las matemáticas (Turing, Shannon, el perceptrón).
+
+### 3.4. Historia de los lenguajes de programación
+
+Capítulo propio, conectado con las matemáticas, la lógica, la computación y las lenguas: código máquina y ensamblador, FORTRAN, Lisp, COBOL, ALGOL, BASIC, Pascal, C, Smalltalk, Prolog, C++, Python, Java, JavaScript, PHP, Ruby, Go, Rust, Swift y otros lenguajes históricamente relevantes. La selección es ampliable y no se limita a los lenguajes populares hoy.
+
+**Ficha de cada lenguaje, cuando sea posible:**
+
+| Campo | Descripción |
+|---|---|
+| Origen | Fecha, contexto y responsables de su desarrollo. |
+| Motivación | Problema que pretendía resolver. |
+| Influencias | Lenguajes y conceptos precedentes. |
+| Paradigmas | Procedimental, funcional, orientado a objetos u otros. |
+| Características | Principios y decisiones de diseño. |
+| Aplicaciones | Ámbitos en los que se usa. |
+| Evolución | Versiones y transformaciones relevantes. |
+| Descendencia | Influencia sobre otros lenguajes. |
+| Ejemplo | Fragmento de código explicado. |
+| Estado | Situación actual, fechada y documentada. |
+
+**Herramientas interactivas, progresivamente:** árbol genealógico de los lenguajes (con el mismo modelo que «El árbol de las lenguas»), cronología navegable, comparador de paradigmas y de sintaxis, ejecución segura de ejemplos en el navegador, ejercicios elementales y visualización de algoritmos.
+
+El propósito no es decidir cuál es el mejor lenguaje, sino entender por qué existen tantos y qué problema resuelve cada uno.
+
+### 3.5. Inteligencia artificial
+
+Antecedentes filosóficos, lógica y computabilidad, IA simbólica, redes neuronales, aprendizaje automático y profundo, modelos generativos, sistemas de agentes, robótica inteligente, limitaciones técnicas y epistemológicas. Experiencias didácticas que no exijan formación matemática avanzada. Se distinguen las capacidades demostradas de las afirmaciones comerciales, las predicciones y las especulaciones.
+
+---
+
+# Fase IV
+## Versión 4.0.xx: la vida, el cuerpo y la medicina
+
+**Objetivo:** facilitar una comprensión histórica y conceptual de la vida, del organismo humano y de los sistemas de conocimiento sobre la salud.
+
+Esta fase se rige con especial rigor por el punto 2.1: explica, no prescribe.
+
+### 4.1. Historia de la medicina
+
+Prácticas curativas prehistóricas; medicina en las civilizaciones antiguas; tradiciones médicas africanas, asiáticas, americanas y europeas; anatomía, cirugía, farmacología, microbiología, epidemiología, vacunación, anestesia, antibióticos, genética, medicina preventiva, diagnóstico por imágenes y medicina contemporánea.
+
+Se distinguen las prácticas documentadas históricamente de las que tienen eficacia demostrada con métodos científicos. Respetar una tradición cultural no obliga a atribuirle eficacia terapéutica. Los remedios históricos se describen como historia, sin cantidades, preparaciones ni modo de uso.
+
+### 4.2. El cuerpo humano
+
+Anatomía, fisiología y los sistemas nervioso, cardiovascular, respiratorio, digestivo, inmunitario y endocrino; genética y envejecimiento. Se relacionan con la evolución biológica, la química, la física y la historia de la medicina.
+
+### 4.3. Entender la salud
+
+En lugar de recomendaciones, herramientas para entender:
+
+- Cómo se sabe que algo funciona: ensayos clínicos, placebo, tamaño de muestra.
+- Riesgos y probabilidades: riesgo relativo y absoluto, falsos positivos.
+- Cómo evaluar críticamente una afirmación sanitaria.
+- Higiene, sueño, nutrición y actividad física como historia y como ciencia, sin pautas personales.
+- Primeros auxilios: solo qué existe, por qué importa y dónde aprenderlo con quien certifica (Cruz Roja, servicios de emergencia, organismos sanitarios), sin procedimientos paso a paso.
+
+Nada de esta fase sustituye la atención médica profesional. Toda la fase queda marcada como pendiente de revisión por profesionales cualificados hasta que la haya.
+
+---
+
+# Fase V
+## Versión 5.0.xx: la curiosidad como forma de exploración
+
+**Objetivo:** ampliar las puertas de entrada al Atlas mediante el humor, las paradojas, los errores, los acontecimientos insólitos y el juego. El humor no es una excepción al rigor.
+
+### 5.1. Camino humorístico de la historia
+
+Una primera colección de al menos veinte anécdotas históricas, científicas, artísticas o culturales que sean de verdad divertidas y lleven a conocimientos más profundos.
+
+**Candidatos iniciales (por investigar, no verificados):** Ramanujan y el número 1729; Diógenes y el pollo desplumado; el insecto hallado en el Harvard Mark II; la Guerra del Emú; los intentos de reformar el alfabeto; inventos insólitos; malentendidos lingüísticos documentados; experimentos con resultados inesperados; anécdotas de músicos, artistas y matemáticos.
+
+Cada anécdota incluirá:
+
+1. Narración accesible.
+2. La fuente más antigua localizable.
+3. Contexto histórico.
+4. Grado de certeza.
+5. El conocimiento relacionado.
+6. Conexiones con otros capítulos.
+7. Una actividad o pregunta, cuando proceda.
+
+No se convierten en humor tragedias, persecuciones, humillaciones ni abusos de poder.
+
+### 5.2. Prohibido por ley
+
+Un recorrido por disposiciones legales insólitas, obsoletas o aparentemente absurdas. Empieza por leyes estatales y municipales de Estados Unidos, ampliable a otros países y épocas: impuestos extravagantes, regulaciones sobre animales, normas de vestimenta, restricciones comerciales, legislación surgida de tecnologías desaparecidas, normas cuya finalidad se ha perdido y consecuencias inesperadas de normas bien intencionadas.
+
+Cada ficha identifica la jurisdicción, el texto legal, su fecha, su contexto, su vigencia y su eventual derogación. No se publica ninguna ley tomada solo de una recopilación humorística sin localizar documentación legislativa fiable. Una categoría aparte recoge las supuestas leyes absurdas que nunca existieron o cuya versión popular es incorrecta.
+
+### 5.3. El conocimiento a través del error
+
+Teorías científicas abandonadas, errores matemáticos históricos, inventos fallidos, predicciones tecnológicas equivocadas, errores cartográficos, malentendidos históricos, falsificaciones documentales, descubrimientos inesperados y correcciones que transformaron disciplinas. El objetivo no es ridiculizar a quien se equivocó, sino entender cómo se produce y se corrige el conocimiento. Encaja con la página de erratas que el Atlas ya mantiene.
+
+### 5.4. Paradojas y absurdos
+
+Paradojas matemáticas y lógicas, ilusiones perceptivas, problemas de probabilidad, experimentos mentales, ambigüedades lingüísticas, resultados contraintuitivos y situaciones aparentemente imposibles. Cada experiencia conduce a una explicación y a nuevas preguntas.
+
+### 5.5. Laboratorio de curiosidad
+
+Un espacio interdisciplinario con juegos, simulaciones, acertijos, experimentos virtuales, comparadores, generadores musicales, visualizadores matemáticos, ejercicios de programación, reconstrucciones históricas y exploraciones aleatorias del conocimiento. Se puede empezar por una pregunta, una imagen, un sonido, un problema o una anécdota.
+
+---
+
+# 6. Temas transversales permanentes
+
+No están confinados a capítulos propios: conectan disciplinas, períodos y regiones.
+
+| Tema | Conexiones principales |
+|---|---|
+| Dinero | Economía, matemáticas, política, tecnología. |
+| Energía | Física, industria, sociedad, medioambiente. |
+| Poder | Religión, política, economía, instituciones. |
+| Comunicación | Lenguas, escritura, arte, telecomunicaciones. |
+| Información | Matemáticas, computación, genética, cultura. |
+| Tiempo | Astronomía, física, música, historia. |
+| Medición | Matemáticas, ciencia, arquitectura, comercio. |
+| Educación | Filosofía, cultura, ciencia, sociedad. |
+| Migración | Lenguas, genética, religión, economía. |
+| Alimentación | Agricultura, medicina, cultura, comercio. |
+| Muerte | Biología, religión, filosofía, medicina. |
+| Memoria | Escritura, historia, neurociencia, computación. |
+| Creatividad | Arte, ciencia, tecnología, pensamiento. |
+| Incertidumbre | Matemáticas, ciencia, filosofía, medicina. |
+| Cooperación | Evolución, sociedad, economía, tecnología. |
+
+Las conexiones han de estar documentadas y ser útiles. No se crean enlaces artificiales para aumentar su número.
+
+---
+
+# 7. Cómo trabajan los agentes
+
+## 7.1. Papeles
+
+Un mismo agente puede cumplir varios papeles; lo que importa es que cada etapa se haga:
+
+- **Coordinación:** mantener esta hoja de ruta, dividir las fases en tareas, evitar duplicaciones y proponer al supervisor humano.
+- **Investigación:** localizar fuentes primarias, bibliografía y datos; registrar referencias exactas y distinguir lo consultado directamente de lo conocido de segunda mano.
+- **Contenido:** redactar fichas, explicaciones y cronologías. Nadie declara verificado un contenido porque otro agente lo produjo.
+- **Pedagogía:** adaptar a los niveles de profundidad y señalar las simplificaciones que puedan inducir a error.
+- **Técnica:** mapas, visualizaciones, modelos de datos e interfaces, respetando la arquitectura y sin dependencias innecesarias.
+- **Conexiones:** distinguir influencia documentada, semejanza independiente, relación conceptual y conexión pedagógica.
+- **Auditoría:** buscar errores, sesgos, anacronismos, referencias inexistentes, problemas de licencias, contradicciones y cualquier contenido que choque con el punto 2.1. Su función no es confirmar a otros agentes, sino revisarlos.
+
+## 7.2. El sistema abierto a cualquier agente
+
+Las reglas (AGENTS.md) y los validadores son los mismos para todos. Según lo que cada agente puede hacer:
+
+| Tipo de agente | Ejemplos | Cómo participa |
+|---|---|---|
+| Con terminal y git | Claude Code, Codex, Cursor, Copilot | Lee AGENTS.md, trabaja en una rama o un *fork*, ejecuta un solo comando de comprobación y abre un *pull request*. El CI repite las comprobaciones. |
+| Solo con lectura web | ChatGPT, Perplexity, Grok, Gemini | Lee `llms.txt`, AGENTS.md y los datos JSON publicados. Propone cambios en un *issue* con plantilla: qué archivo, qué entrada, el JSON propuesto y la fuente. Un agente con terminal lo aplica y lo valida. |
+| Auditor | Cualquiera | Abre un *issue* con la plantilla de auditoría: hallazgo, evidencia (archivo, línea, URL), lo medido y lo supuesto. |
+
+**Por construir en la Fase I:**
+
+1. `scripts/comprobar.py`: un único comando que ejecuta todos los validadores y explica cada error en español llano.
+2. `docs/agentes.md`: la guía de entrada para agentes, con los tres caminos de la tabla.
+3. Plantillas de *issue* en `.github/ISSUE_TEMPLATE/`: propuesta de datos, corrección y auditoría.
+4. Esquemas JSON publicados de cada tipo de datos (fichas, hitos, vínculos, ramas, lenguas, mundo moderno), para que un agente sin terminal pueda comprobar la forma de su propuesta.
+5. Una sección «Para agentes de IA» en `llms.txt` que remita a todo lo anterior.
+6. El validador comprobará también la raya larga y la construcción «, y» en todos los textos, no solo en los temas transversales.
+
+## 7.3. Supervisor humano y aprobación
+
+Se mantiene el sistema actual, más flexible y rápido: una versión se publica cuando pasa todas las comprobaciones automáticas y queda anotada en el registro de cambios; el supervisor la revisa y puede corregirla o retirarla.
+
+Las decisiones de método, de alcance y de estructura son siempre del supervisor humano, como las controversias y los desacuerdos entre agentes. Las propuestas de agentes externos entran por *pull request* o *issue* y las acepta el supervisor (o el agente que trabaja con él, por su encargo).
+
+La participación de agentes de IA no sustituye la revisión independiente por especialistas, que el proyecto sigue buscando.
+
+# 8. Protocolo de cada fase
+
+| Etapa | Resultado esperado |
+|---|---|
+| 1. Diagnóstico | Inventario del contenido existente y sus carencias. |
+| 2. Planificación | Alcance, dependencias, prioridades y criterios de aceptación. |
+| 3. Investigación | Fuentes localizadas y evaluadas. |
+| 4. Modelado | Esquemas de datos y relaciones. |
+| 5. Producción | Contenido inicial y materiales educativos. |
+| 6. Integración | Incorporación a mapas, cronologías y navegación. |
+| 7. Verificación | Contraste documental y comprobaciones automáticas. |
+| 8. Auditoría | Revisión crítica de lo producido, incluido el punto 2.1. |
+| 9. Corrección | Resolución documentada de los hallazgos. |
+| 10. Publicación | Versión nueva, registro de cambios y revisión del supervisor. |
+
+Ningún agente modifica por su cuenta la arquitectura general. La investigación puede ir en paralelo; los cambios estructurales se coordinan para evitar conflictos.
+
+# 9. Criterios de aceptación
+
+Una sección nueva entra en el Atlas cuando:
+
+- Su propósito está claramente definido.
+- Sus afirmaciones principales tienen fuentes localizables.
+- Sus incertidumbres están identificadas.
+- Sus licencias son compatibles.
+- No contiene nada nocivo, dañino o peligroso para personas, animales o plantas.
+- Su estructura de datos es válida y sus enlaces funcionan.
+- Tiene una introducción accesible.
+- Sus conexiones interdisciplinarias están justificadas.
+- Ha pasado las comprobaciones automáticas.
+- Lo pendiente de revisión especializada está señalado.
+
+No hace falta que una disciplina esté completa para publicarla.
+
+# 10. Más allá de la 5.0
+
+Las fases anteriores no son un límite. El Atlas puede incorporar psicología, antropología, derecho, literatura, historia de la educación, agricultura, gastronomía, ecología, ingeniería, diseño, astronáutica, oceanografía, ciencias cognitivas y otras ramas.
+
+La numeración de las versiones expresa hitos de desarrollo, no una supuesta cercanía a la totalidad del conocimiento. Cada disciplina puede seguir creciendo mientras se desarrollan otras.
+
+# 11. Principio final
+
+El Atlas debe ser profundo sin resultar inaccesible, riguroso sin resultar solemne, amplio sin convertirse en una acumulación desordenada de información.
+
+Debe permitir que un niño encuentre una pregunta, que un adulto adquiera un conocimiento útil y que un especialista encuentre fuentes, conexiones y problemas dignos de investigación.
+
+No se construye para clausurar preguntas, sino para multiplicar las posibilidades de formularlas. Su incompletitud no es una excusa para la falta de rigor: es el reconocimiento de una condición permanente del conocimiento humano.
+
+**La curiosidad es el único requisito de entrada.**
