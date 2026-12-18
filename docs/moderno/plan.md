@@ -1,6 +1,6 @@
 # El mundo moderno: plan del capítulo (serie 0.9)
 
-Versión 0.9.28 · 17 de diciembre de 2026
+Versión 0.9.29 · 17 de diciembre de 2026
 
 ## Por qué un capítulo propio
 
@@ -42,7 +42,8 @@ Desde la Revolución industrial los acontecimientos se multiplican (revoluciones
 | 22 | 0.9.26 | Más ciencia, técnica y economía |
 | 23 | 0.9.27 | Las religiones en la época moderna |
 | 24 | 0.9.28 | Los otros imperios coloniales |
-| más adelante | pendiente | Los orígenes medievales de fenómenos contemporáneos |
+| 25 | 0.9.29 | Raíces medievales: los dos mapas enlazados |
+| más adelante | pendiente | Los dos temas transversales: la historia de las matemáticas y el dinero |
 
 ## Etapas de la línea del tiempo (0.9.1)
 

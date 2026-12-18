@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## v0.9.29 · 2026-12-17 · Raíces medievales: los dos mapas enlazados
+
+- Capa nueva en el mapa del mundo moderno, «Raíces medievales», con 10 hechos: el Althing vuelve a reunirse (1845), el hangul como escritura oficial (1894), Ghana (1957), Malí (1960) y Zimbabue (1980) toman nombres de reinos medievales, la Hōkūleʻa navega de Hawái a Tahití (1976), el Camino de Santiago es el primer itinerario cultural europeo (1987), el Congreso de los Estados Unidos y la Liga haudenosaunee (1988, con nota sobre el debate), el Jikji entra en la Memoria del Mundo (2001) y España ofrece la nacionalidad a los sefardíes (2015).
+- Enlaces en los dos sentidos: cada hecho lleva a su origen en «El mundo en el tiempo» (en la lista del mapa y en la página moderno/), y en el mapa general cada pueblo o acontecimiento enlazado muestra «Hoy, en El mundo moderno».
+- Con esto se cierran los pendientes del capítulo; quedan los dos temas transversales anunciados en su cierre.
+
 ## v0.9.28 · 2026-12-17 · Los otros imperios coloniales
 
 - 10 hechos nuevos en la capa «Colonias y descolonización»: la primera guerra del opio (1839-1842), la rebelión de 1857 y el Raj británico, la Conferencia de Berlín (1884-1885), la Indochina francesa (1887-1954), la guerra de los Bóeres (1899-1902), el genocidio herero y nama (1904-1908), la partición de la India (1947), la rebelión del Mau Mau (1952-1960), la Conferencia de Bandung (1955) y la revolución de los Claveles (1974).

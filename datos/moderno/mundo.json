@@ -66,6 +66,12 @@
    "nombre": "Independencias",
    "color": "#E8C547",
    "descripcion": "La independencia de cada país (o su fecha nacional, cuando no se independizó de otra potencia) desde 1760, según el World Factbook de la CIA. El punto lleva el color de la metrópoli de la que se separa."
+  },
+  {
+   "id": "med",
+   "nombre": "Raíces medievales",
+   "color": "#A89060",
+   "descripcion": "Hechos de hoy que nacen en la Edad Media: nombres de países, parlamentos, escrituras, rutas, navegación y deudas históricas. Cada uno enlaza con su origen en el mapa «El mundo en el tiempo»."
   }
  ],
  "fuentes": [
@@ -3873,6 +3879,123 @@
    },
    "enlace": "https://en.wikipedia.org/wiki/Carnation_Revolution",
    "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-ghana",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Ghana",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Ghana",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-mali",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Mali",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Mali",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-gran-zimbabue",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Great Zimbabwe",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Great_Zimbabwe",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-camino-santiago",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Camino de Santiago",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Camino_de_Santiago",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-althing",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Althing",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Althing",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-hangul",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Hangul",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Hangul",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-hokulea",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Hōkūleʻa",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/H%C5%8Dk%C5%ABle%CA%BBa",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-jikji",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Jikji",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Jikji",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-haudenosaunee",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Iroquois Confederacy",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Iroquois_Confederacy",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "moncloa-sefardies",
+   "autoria": "La Moncloa (Gobierno de España)",
+   "titulo": "Spanish nationality for Sephardic Jews (For a period of three years)",
+   "anio": 2015,
+   "enlace": "https://lamoncloa.gob.es/lang/en/gobierno/news/paginas/2015/20150611-jews.aspx",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "exteriores-sefardies",
+   "autoria": "Ministerio de Asuntos Exteriores de España, Consulado General en Jerusalén",
+   "titulo": "Bill granting the Spanish citizenship to Sephardic Jews with Spanish origins",
+   "anio": 2015,
+   "enlace": "https://www.exteriores.gob.es/Consulados/jerusalen/es/Consulado/Paginas/BILL%20GRANTING%20SPANISH%20CITIZENSHIP%20TO%20SEPHARDIC%20JEWS%20%20Jerusalem.pdf",
+   "licencia": "página pública; se cita y se resume",
    "consulta": "2026-12-17"
   }
  ],
@@ -8208,6 +8331,203 @@
    "nota": "Un golpe militar derriba el 25 de abril de 1974 el Estado Novo de Caetano, heredero de Salazar, en plena guerra colonial (1961-1974). Portugal pasa a la democracia y acaba la guerra: Guinea-Bisáu es independiente en 1974; Cabo Verde, Mozambique, Santo Tomé y Príncipe y Angola, en 1975.",
    "fuentes": [
     "wp-claveles"
+   ]
+  },
+  {
+   "id": "malt",
+   "capa": "med",
+   "tipo": "evento",
+   "nombre": "El Althing vuelve a reunirse",
+   "desde": "1845-07-01",
+   "lugar": [
+    -21.94,
+    64.15
+   ],
+   "certeza": "h",
+   "nota": "El parlamento de Islandia, fundado en el año 930 al aire libre en Þingvellir y disuelto por decreto real en 1800, vuelve a reunirse en Reikiavik el 1 de julio de 1845, de momento solo como órgano consultivo de la corona danesa. Hoy dice ser el parlamento más antiguo del mundo aún en funciones. (Nota del proyecto: durante siglos no fue el parlamento de un país soberano, porque el poder estaba en manos de las coronas noruega y danesa.)",
+   "fuentes": [
+    "wp-althing"
+   ],
+   "enlaces": [
+    "mapa:icel",
+    "mapa:vik"
+   ]
+  },
+  {
+   "id": "mhan",
+   "capa": "med",
+   "tipo": "evento",
+   "nombre": "El hangul, escritura oficial de Corea",
+   "desde": "1894-11-21",
+   "lugar": [
+    126.98,
+    37.57
+   ],
+   "certeza": "h",
+   "nota": "El alfabeto que el rey Sejong promulga en 1446 (el Hunminjeongeum) tarda siglos en desplazar a los caracteres chinos en la administración. El 21 de noviembre de 1894 el gobierno de Joseon lo declara la escritura preferente de los documentos oficiales, aunque todavía admite la escritura mixta. En 1926 la Sociedad de la Lengua Coreana instituye el Día del Hangul.",
+   "fuentes": [
+    "wp-hangul"
+   ],
+   "enlaces": [
+    "mapa:hang"
+   ]
+  },
+  {
+   "id": "mgha",
+   "capa": "med",
+   "tipo": "evento",
+   "nombre": "Ghana toma el nombre de un imperio medieval",
+   "desde": "1957-03-06",
+   "lugar": [
+    -0.19,
+    5.56
+   ],
+   "certeza": "h",
+   "nota": "Al independizarse el 6 de marzo de 1957, la Costa de Oro británica (unida con Ashanti, los Territorios del Norte y el Togo británico) adopta el nombre de Ghana, como llamaban los mercaderes árabes al reino de Wagadu (siglos III a XII), símbolo de prestigio precolonial, de unidad cultural y de legitimidad nacional. (Nota del proyecto: la capital de aquel imperio, que el mapa «El mundo en el tiempo» sitúa en la actual Mauritania, quedaba lejos del país de 1957; el nombre es una herencia simbólica, no territorial.)",
+   "fuentes": [
+    "wp-ghana"
+   ],
+   "enlaces": [
+    "mapa:ghan",
+    "mapa:kmb"
+   ]
+  },
+  {
+   "id": "mmal",
+   "capa": "med",
+   "tipo": "evento",
+   "nombre": "Malí toma el nombre de su imperio medieval",
+   "desde": "1960-09-22",
+   "lugar": [
+    -8.0,
+    12.64
+   ],
+   "certeza": "h",
+   "nota": "La República Sudanesa, que había formado con Senegal la Federación de Malí (independiente de Francia el 20 de junio de 1960), se proclama República de Malí el 22 de septiembre de 1960, tras la salida de Senegal. El nombre viene del Imperio de Malí.",
+   "fuentes": [
+    "wp-mali"
+   ],
+   "enlaces": [
+    "mapa:mal"
+   ]
+  },
+  {
+   "id": "mhok",
+   "capa": "med",
+   "tipo": "evento",
+   "nombre": "La Hōkūleʻa navega de Hawái a Tahití",
+   "desde": "1976-05-01",
+   "lugar": [
+    -149.57,
+    -17.54
+   ],
+   "certeza": "h",
+   "nota": "La canoa Hōkūleʻa, botada en 1975 por la Polynesian Voyaging Society, zarpa de Maui el 1 de mayo de 1976 y llega a Papeete el 4 de junio guiada por Mau Piailug sin instrumentos. El viaje explora la idea de que el poblamiento de las islas fue deliberado, no a la deriva. También sirve de motor a la revitalización cultural de los hawaianos y otros pueblos polinesios.",
+   "fuentes": [
+    "wp-hokulea"
+   ],
+   "enlaces": [
+    "mapa:tpt",
+    "mapa:socy",
+    "mapa:hawi"
+   ]
+  },
+  {
+   "id": "mzim",
+   "capa": "med",
+   "tipo": "evento",
+   "nombre": "Zimbabue toma el nombre de Gran Zimbabue",
+   "desde": "1980-04-18",
+   "lugar": [
+    30.93,
+    -20.27
+   ],
+   "certeza": "h",
+   "nota": "Al independizarse en 1980 el país toma el nombre de las ruinas de Gran Zimbabue, la ciudad de piedra cuyos muros el mapa sitúa entre 1250 y 1450; las aves de esteatita halladas allí siguen en su bandera y una de sus torres en el escudo. Durante el gobierno colonial de Rodesia las autoridades habían presionado a los arqueólogos para negar que la construyeran africanos.",
+   "fuentes": [
+    "wp-gran-zimbabue"
+   ],
+   "enlaces": [
+    "mapa:zimb",
+    "mapa:gzw"
+   ]
+  },
+  {
+   "id": "mcam",
+   "capa": "med",
+   "tipo": "evento",
+   "nombre": "El Camino de Santiago, primer itinerario cultural europeo",
+   "desde": "1987",
+   "lugar": [
+    -8.54,
+    42.88
+   ],
+   "certeza": "h",
+   "nota": "Según la tradición, el sepulcro de Santiago se halla hacia el año 830 y Compostela se convierte en destino de peregrinos. En 1987 el Consejo de Europa declara el Camino su primer itinerario cultural; la UNESCO inscribe sus rutas en 1993. En 2025 llegaron a Santiago más de 530.000 peregrinos.",
+   "fuentes": [
+    "wp-camino-santiago"
+   ],
+   "enlaces": [
+    "mapa:sgo"
+   ]
+  },
+  {
+   "id": "mhau",
+   "capa": "med",
+   "tipo": "evento",
+   "nombre": "El Congreso y la Liga haudenosaunee",
+   "desde": "1988",
+   "lugar": [
+    -77.01,
+    38.89
+   ],
+   "certeza": "h",
+   "nota": "En 1988 el Congreso de los Estados Unidos aprueba una resolución que reconoce la influencia de la Liga haudenosaunee (iroquesa), con su Gran Ley de la Paz, en la Constitución y la Declaración de Derechos. (Nota del proyecto: es una tesis discutida. Historiadores como Jack Rakove, Elisabeth Tooker o Dean Snow no encuentran pruebas de que los redactores la tomaran como modelo; otros defienden una influencia cultural más general.)",
+   "fuentes": [
+    "wp-haudenosaunee"
+   ],
+   "enlaces": [
+    "mapa:haue",
+    "mapa:haud"
+   ]
+  },
+  {
+   "id": "mjik",
+   "capa": "med",
+   "tipo": "evento",
+   "nombre": "El Jikji, Memoria del Mundo",
+   "desde": "2001-09-04",
+   "lugar": [
+    127.49,
+    36.64
+   ],
+   "certeza": "h",
+   "nota": "El libro más antiguo que se conserva hecho con tipos móviles de metal, impreso en 1377 en el templo de Heungdeok, en Cheongju, entra el 4 de septiembre de 2001 en el registro Memoria del Mundo de la UNESCO. Se guarda en la Biblioteca Nacional de Francia; Corea reclama su devolución y la propiedad sigue en disputa.",
+   "fuentes": [
+    "wp-jikji"
+   ],
+   "enlaces": [
+    "mapa:jikj"
+   ]
+  },
+  {
+   "id": "msef",
+   "capa": "med",
+   "tipo": "evento",
+   "nombre": "España ofrece la nacionalidad a los sefardíes",
+   "desde": "2015-10-01",
+   "lugar": [
+    -3.7,
+    40.42
+   ],
+   "certeza": "h",
+   "nota": "Las Cortes aprueban el 11 de junio de 2015 una ley que permite a los descendientes de los judíos expulsados en 1492 obtener la nacionalidad española sin renunciar a la suya ni residir en España; entra en vigor el 1 de octubre, con un plazo limitado. El gobierno la presenta como la reparación de una expulsión injusta.",
+   "fuentes": [
+    "moncloa-sefardies",
+    "exteriores-sefardies"
+   ],
+   "enlaces": [
+    "mapa:exp"
    ]
   }
  ],

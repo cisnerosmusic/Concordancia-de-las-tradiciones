@@ -617,6 +617,7 @@ for t in LCAT['testimonios']: TES_DE.setdefault(t['lengua'], []).append(t)
 # el mapa general («El mundo en el tiempo»): para enlazar cada lengua con sus pueblos, reinos y rutas
 _MG = jl('datos/mapa.json')
 MG = {x[0]: (x[1], x[2], x[3]) for x in _MG['Z']}
+MGA = dict(MG); MGA.update({x[0]: (x[3], x[1], x[2]) for x in _MG['E'] + _MG['R']})  # pueblos, acontecimientos y rutas del mapa general
 MG.update({x[0]: (x[3], x[1], x[2]) for x in _MG['E'] + _MG['R']})
 def url_mundo(i, rel):  # el pueblo, reino o ruta en el mapa general, en su primer año
     return '%s#mundo?a=%d&amp;s=%s' % (rel, MG[i][1], i)
@@ -747,7 +748,7 @@ pagina('lenguas/escrituras/', 'Las escrituras del mundo: derivación, fechas y l
        [('El mundo en lenguajes', 'lenguas/'), ('Escrituras', 'lenguas/escrituras/')], '0.6', abrir=('#lenguas', 'Ver las escrituras en el mapa del capítulo'))
 
 # ---- El mundo moderno: la página del capítulo ----
-PROXIMAS = ['Más adelante: los orígenes medievales de fenómenos contemporáneos.']
+PROXIMAS = ['Más adelante: los dos temas transversales anunciados en el cierre del capítulo, la historia de las matemáticas y el dinero.']
 _secs = ''; _usadas = set()
 for c in MODD['capas']:
     xs = sorted([x for x in MODD['elementos'] if x['capa'] == c['id']], key=lambda x: (x['desde'], x['id']))
@@ -755,9 +756,12 @@ for c in MODD['capas']:
     for x in xs:
         _usadas.update(x['fuentes'])
         lg = [v[7:] for v in x.get('enlaces', []) if v.startswith('lengua:') and v[7:] in LI]
-        li += ('<li id="%s"><b>%s</b> <small>· %s · %s · %s</small><br>%s <a href="%s">Ver en el mapa</a>.%s <small>Fuentes: %s.</small></li>' % (
+        mp = [v[5:] for v in x.get('enlaces', []) if v.startswith('mapa:') and v[5:] in MGA]
+        li += ('<li id="%s"><b>%s</b> <small>· %s · %s · %s</small><br>%s <a href="%s">Ver en el mapa</a>.%s%s <small>Fuentes: %s.</small></li>' % (
             x['id'], E(x['nombre']), E(fechas_mod(x)), TIPO_M[x['tipo']], CERT_M[x['certeza']], E(x['nota']), url_moderno(x['id'], '../'),
-            (' Lenguas: %s.' % ', '.join('<a href="../lenguas/%s/">%s</a>' % (i, E(LI[i]['nombre'])) for i in lg)) if lg else '', mfu_corta(x['fuentes'])))
+            (' Lenguas: %s.' % ', '.join('<a href="../lenguas/%s/">%s</a>' % (i, E(LI[i]['nombre'])) for i in lg)) if lg else '',
+            (' En «El mundo en el tiempo»: %s.' % ', '.join('<a href="../#mundo?a=%d&amp;s=%s">%s</a> <small>(%s)</small>' % (MGA[i][1], i, E(MGA[i][0]), E(yr(MGA[i][1]))) for i in mp)) if mp else '',
+            mfu_corta(x['fuentes'])))
     _secs += '<section id="capa-%s"><h2>%s</h2><p>%s</p><ul class="lista">%s</ul></section>' % (c['id'], E(c['nombre']), E(c['descripcion']), li)
 # el cierre del capítulo se escribe una sola vez, en index.html, y se copia aquí
 _ci = re.search(r'<div class="mdci" id="mdCierre">(.*?)</ol></div>', open(os.path.join(RAIZ, 'index.html'), encoding='utf-8').read(), re.S)
