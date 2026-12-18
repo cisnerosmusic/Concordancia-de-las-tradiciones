@@ -1,5 +1,10 @@
 # Registro de cambios
 
+## v1.0.19 · 2026-12-18 · Hoja de ruta plegable
+
+- En «Cómo se construye el atlas y qué falta», todas las versiones, de la 0.1 a la 1.0, muestran una línea de resumen y pliegan su lista de lo hecho; la 0.8 y la 0.9 ya lo hacían.
+- La lista de pendientes de la 1.0, en la portada y en el README, queda al día con lo resuelto entre la 1.0.13 y la 1.0.18.
+
 ## v1.0.18 · 2026-12-18 · Enoc griego: segundo intento
 
 - docs/enoc-griego.md recoge el segundo intento: el texto reconocido por OCR de Charles (1906) es ilegible en griego y las imágenes siguen sin poder descargarse desde el entorno del proyecto. La transcripción queda a la espera de que se adjunte el PDF de Charles (1912), de dominio público.

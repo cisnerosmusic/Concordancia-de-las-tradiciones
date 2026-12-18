@@ -2,7 +2,7 @@
 
 *Un estudio histórico de las semejanzas, diferencias y conexiones entre las tradiciones humanas*
 
-**Versión 1.0.18 · borrador en verificación · 18 de diciembre de 2026**
+**Versión 1.0.19 · borrador en verificación · 18 de diciembre de 2026**
 
 Consulta en línea: **https://concordancia.ernestocisneros.art**
 
@@ -52,6 +52,7 @@ El detalle de cada versión está en [CHANGELOG.md](CHANGELOG.md) y la hoja de r
   - la tabla comparativa de 56 lenguas y un ensayo de divulgación para redes sociales.
 - 0.9.0, «El mundo moderno» (primer lote): el capítulo con su mapa por capas de 1760 a hoy, su página de consulta y sus datos; las capas de la Revolución industrial, las revoluciones e independencias, Napoleón y el Congo. El mapa general vuelve a terminar en 1850.
 - 0.9.1: la capa de las guerras mundiales (de Sarajevo a la rendición de Japón, con el Holocausto, Hiroshima y Nagasaki y la Carta de las Naciones Unidas) y las cuatro etapas de la línea del tiempo.
+- 1.0.19: la hoja de ruta se pliega en todas las versiones y los pendientes quedan al día.
 - 1.0.18: el texto griego de 1 Enoc queda a la espera del PDF de Charles (1912); el OCR disponible no sirve.
 - 1.0.17: revisión continua automática (scripts/auditoria.py e informe en docs/revision-continua.md) y fichas en las páginas de consulta.
 - 1.0.16: explicaciones «En pocas palabras» para cada rama y forma de dinero, y 30 fichas breves de protagonistas.
@@ -115,12 +116,11 @@ El detalle de cada versión está en [CHANGELOG.md](CHANGELOG.md) y la hoja de r
 
 La versión 1.0 es la Fase I del plan de las versiones 1.0 a 5.0 ([docs/hoja-de-ruta.md](docs/hoja-de-ruta.md)): consolidar los fundamentos. No certifica que los contenidos sean definitivos (siguen en verificación), sino una estructura estable para seguir construyéndolos y corrigiéndolos. Pendiente en la 1.0:
 
-- **Lenguas:** usos fechados, con fuentes, para las 48 lenguas que entraron en la 1.0.7, empezando por las que tienen textos en la Biblioteca; un esquema JSON del catálogo de lenguas en `docs/esquemas/`.
-- **Matemáticas y dinero:** más herramientas de «Para aprender» (papiro Rhind, sangaku, quipus), una explicación llana de cada rama y de cada forma del dinero, y fichas breves de sus protagonistas.
-- **Las fronteras de 2026:** seguir el estado de la demostración de la hipótesis de Riemann (1.0.10) y verificar una a una las demás afirmaciones hechas con IA sobre problemas del Milenio, como la de Navier-Stokes, antes de recogerlas.
-- **Revisión continua de lo existente:** vacíos, redundancias, contradicciones y navegación (el primer repaso, de la 1.0.6 a la 1.0.9, cubrió estilo, lenguas y fechas).
-- **El portero:** primera ronda diaria el 19 de diciembre de 2026; revisar con el supervisor, tras unas rondas, si el criterio de «en espera» funciona ([docs/portero.md](docs/portero.md)).
-- **El texto griego de 1 Enoc** (Códice de Panópolis): falta una transcripción con licencia clara; plan en [docs/enoc-griego.md](docs/enoc-griego.md).
+- **Lenguas:** seguir con los usos fechados de las lenguas que aún no tienen ninguno (34 según el informe de revisión continua), empezando por las que tienen textos en la Biblioteca.
+- **Las fronteras de 2026:** seguir el estado de las demostraciones de Riemann y de Navier-Stokes y verificar cualquier afirmación nueva antes de recogerla.
+- **Revisión continua:** atender lo que señale el informe automático, [docs/revision-continua.md](docs/revision-continua.md) (hitos sin vínculo, zonas y épocas vacías).
+- **El portero:** sus dos primeras rondas diarias son el 19 y el 20 de diciembre de 2026; después, revisar con el supervisor si el criterio de «en espera» funciona ([docs/portero.md](docs/portero.md)).
+- **El texto griego de 1 Enoc** (Códice de Panópolis): el plan espera el PDF de Charles (1912) para transcribirlo desde las imágenes ([docs/enoc-griego.md](docs/enoc-griego.md)).
 - **La revisión por especialistas:** convocatoria abierta en [docs/revision-especializada.md](docs/revision-especializada.md), con plantilla de *issue* propia; depende de que lleguen.
 
 ## Estructura del repositorio
@@ -208,4 +208,4 @@ Las correcciones son bienvenidas, sobre todo de especialistas. Abre un *issue* i
 
 El material de terceros conserva su licencia; no todo admite uso comercial. El detalle, carpeta por carpeta, está en [LICENCIAS.md](LICENCIAS.md) y en `datos/licencias.json`, que genera `scripts/datos/exportar.py`.
 
-Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 1.0.18 (borrador), 2026. https://concordancia.ernestocisneros.art
+Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 1.0.19 (borrador), 2026. https://concordancia.ernestocisneros.art
