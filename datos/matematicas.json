@@ -1,5 +1,5 @@
 {
- "nota": "Historia de las matemáticas, tema transversal del atlas: hitos por zonas del mundo, con su fecha, su grado de certeza y sus fuentes, y los vínculos entre ellos (transmisiones documentadas, paralelos y debates). Un parecido no es una influencia.",
+ "nota": "Historia de las matemáticas, tema transversal del atlas: hitos por zonas del mundo, con su fecha, su grado de certeza y sus fuentes; los vínculos entre ellos (transmisiones documentadas, paralelos y debates), y las ramas de las matemáticas con su historia, lo que sale de cada una y los hitos que las anuncian. Un parecido no es una influencia.",
  "zonas": [
   {
    "id": "afr",
@@ -332,6 +332,159 @@
    "mapa": [
     "gup"
    ]
+  },
+  {
+   "id": "quip",
+   "t": "Los quipus",
+   "z": "ame",
+   "a": 600,
+   "b": 1532,
+   "c": "h",
+   "tx": "Cuerdas anudadas de algodón o de fibra de camélido para llevar registros. Las primeras pruebas seguras son del Horizonte Medio (hacia 600 a 1000), con los wari; los incas anotan en ellas números en un sistema decimal de posición en el que el cero es la ausencia de nudo. Se conservan cerca de 1.400. Si guardaban también relatos se discute. Tras la conquista muchos se destruyeron como idolátricos: el Tercer Concilio de Lima (1583) mandó quemar algunos.",
+   "fu": [
+    "wp-quipu"
+   ],
+   "mapa": [
+    "wari",
+    "inca"
+   ]
+  },
+  {
+   "id": "brah",
+   "t": "Brahmagupta: el cero como número",
+   "z": "ind",
+   "a": 628,
+   "c": "h",
+   "tx": "En 628, en Bhillamala (hoy Bhinmal, en Rajastán), Brahmagupta termina su Brāhmasphuṭasiddhānta, el primer libro que da reglas para calcular con el cero y con los números negativos: la suma de dos positivos es positiva, la de dos negativos, negativa. Dice que 0 entre 0 es 0; para un número distinto de cero dividido entre cero no se compromete. Al-Fazārī lo traduce al árabe en la corte de al-Manṣūr; con él se extiende el sistema decimal.",
+   "fu": [
+    "wp-brahmagupta"
+   ]
+  },
+  {
+   "id": "juar",
+   "t": "Al-Juarismi y el álgebra",
+   "z": "isl",
+   "a": 820,
+   "c": "h",
+   "tx": "Hacia 820 al-Juarismi es astrónomo y bibliotecario de la Casa de la Sabiduría de Bagdad. Su libro de al-jabr da nombre al álgebra; su nombre latinizado, Algoritmi, a la palabra algoritmo. Hacia 825 escribe sobre el cálculo con las cifras indias, el libro que más hizo por difundirlas en Oriente Próximo y en Europa; solo se conserva en traducciones latinas. Roberto de Chester traduce el álgebra al latín en 1145.",
+   "fu": [
+    "wp-juarismi"
+   ],
+   "mapa": [
+    "aba"
+   ]
+  },
+  {
+   "id": "gwal",
+   "t": "El cero de Gwalior",
+   "z": "ind",
+   "a": 876,
+   "c": "h",
+   "tx": "Una inscripción en piedra de Gwalior, fechada en 876, escribe el cero como un pequeño círculo dentro de números con valor de posición.",
+   "fu": [
+    "wp-cero"
+   ]
+  },
+  {
+   "id": "bakh",
+   "t": "El manuscrito Bakhshali",
+   "z": "ind",
+   "a": 799,
+   "b": 1102,
+   "c": "d",
+   "tx": "Un tratado de reglas y ejemplos de aritmética, álgebra y geometría en corteza de abedul, hallado en 1881 en Bakhshali, cerca de Mardán (hoy Pakistán); se guarda en la Biblioteca Bodleiana de Oxford. Escribe el cero como un punto. En 2017 un estudio de radiocarbono fechó sus hojas en siglos muy distintos (una entre 224 y 383), resultado muy criticado; en 2024 Oxford revisó la datación a entre 799 y 1102.",
+   "fu": [
+    "wp-bakhshali",
+    "wp-cero"
+   ]
+  },
+  {
+   "id": "khay",
+   "t": "Omar Jayam y las ecuaciones cúbicas",
+   "z": "isl",
+   "a": 1070,
+   "b": 1079,
+   "c": "h",
+   "tx": "Hacia 1070 Omar Jayam empieza en Samarcanda su tratado de álgebra, terminado probablemente en 1079. Clasifica las ecuaciones cúbicas en catorce tipos y las resuelve todas (sus raíces positivas) con la intersección de dos cónicas. En 1079 se inaugura el calendario Jalali, que él ayudó a reformar.",
+   "fu": [
+    "wp-jayam"
+   ]
+  },
+  {
+   "id": "fibo",
+   "t": "Fibonacci y el Liber abaci",
+   "z": "eur",
+   "a": 1202,
+   "c": "h",
+   "tx": "Leonardo de Pisa aprende de joven en la aduana de Bugía las «nueve cifras indias» y las expone en 1202 en su Liber abaci (revisado en 1228; de 1202 no se conserva ninguna copia): cifras indoarábigas, valor de posición y aritmética mercantil (cambios, ganancias, intereses). Entre sus problemas está el de los conejos, que da la sucesión que hoy lleva su nombre, conocida mucho antes (la fuente remite a estudios sobre la India antigua y medieval).",
+   "fu": [
+    "wp-liber-abaci",
+    "wp-cero"
+   ]
+  },
+  {
+   "id": "qinj",
+   "t": "Qin Jiushao y el resto chino",
+   "z": "chi",
+   "a": 1247,
+   "c": "h",
+   "tx": "En 1247 Qin Jiushao escribe el Tratado matemático en nueve secciones. Da una forma general del teorema chino del resto, evalúa polinomios con el método que hoy se llama de Horner e introduce el signo del cero en las matemáticas escritas chinas.",
+   "fu": [
+    "wp-qin-jiushao"
+   ],
+   "mapa": [
+    "song2"
+   ]
+  },
+  {
+   "id": "tusi",
+   "t": "Al-Ṭūsī: la trigonometría por su cuenta",
+   "z": "isl",
+   "a": 1259,
+   "c": "h",
+   "tx": "Al-Ṭūsī (1201–1274) convence a Hulagu de levantar el observatorio de Maraghe, empezado en 1259. Es el primero en tratar la trigonometría como una disciplina matemática independiente de la astronomía: da forma a la trigonometría esférica y enuncia y demuestra la ley de los senos para triángulos planos y esféricos.",
+   "fu": [
+    "wp-tusi",
+    "wp-trigonometria"
+   ]
+  },
+  {
+   "id": "yang",
+   "t": "El triángulo de Yang Hui",
+   "z": "chi",
+   "a": 1261,
+   "c": "h",
+   "tx": "La ilustración china más antigua que se conserva del triángulo que en Europa se llamará de Pascal está en un libro de Yang Hui de 1261. Él atribuye el método a Jia Xian, que lo expuso hacia 1100, unos quinientos años antes de Pascal.",
+   "fu": [
+    "wp-yang-hui"
+   ],
+   "mapa": [
+    "song2"
+   ]
+  },
+  {
+   "id": "ores",
+   "t": "Oresme dibuja las cualidades",
+   "z": "eur",
+   "a": 1325,
+   "b": 1382,
+   "c": "h",
+   "tx": "Nicolás Oresme (hacia 1325 a 1382) representa la intensidad de una cualidad como una altura levantada sobre una línea base: un paso hacia las coordenadas. Aplicado al movimiento, la altura es la velocidad, la base el tiempo y el área la distancia recorrida. Es también el primero en demostrar que la serie armónica (1 + 1/2 + 1/3 + …) no tiene suma finita; su prueba se perdió y Mengoli volvió a demostrarlo en el siglo XVII.",
+   "fu": [
+    "wp-oresme"
+   ]
+  },
+  {
+   "id": "madh",
+   "t": "Madhava y las series infinitas",
+   "z": "ind",
+   "a": 1340,
+   "b": 1425,
+   "c": "d",
+   "tx": "Madhava de Sangamagrama (hacia 1340 a 1425) funda en Kerala una escuela que dura hasta el siglo XVI. Se le atribuyen las primeras series infinitas para el seno, el coseno y el arcotangente, además de la serie de π que hoy se llama de Madhava y Leibniz; con 21 términos llega a 11 decimales. Casi toda su obra se perdió: se conoce por el Tantrasaṅgraha (hacia 1500) y el Yuktibhāṣā (hacia 1530), escrito en malayalam con demostraciones.",
+   "fu": [
+    "wp-madhava"
+   ]
   }
  ],
  "vinculos": [
@@ -379,12 +532,34 @@
    "h": [
     "sexa",
     "maya",
-    "arya"
+    "arya",
+    "brah",
+    "gwal",
+    "quip"
    ],
-   "tx": "Babilonia marca la posición vacía primero con un hueco y luego con un signo, sin tratarlo como número; los mayas escriben un cero en su Cuenta Larga, sin contacto con el Viejo Mundo; Āryabhaṭa usa el valor de posición sin signo para el cero. El cero como número con sus propias reglas llegará en la India del siglo VII.",
+   "tx": "Babilonia marca la posición vacía primero con un hueco y luego con un signo, sin tratarlo como número; los mayas escriben un cero en su Cuenta Larga, sin contacto con el Viejo Mundo; Āryabhaṭa usa el valor de posición sin signo para el cero; en los quipus incas el cero es la ausencia de nudo. El cero como número, con reglas para calcular con él, aparece en el libro de Brahmagupta de 628; en Gwalior (876) ya es un pequeño círculo.",
    "fu": [
     "wp-cero",
-    "wp-aryabhata"
+    "wp-aryabhata",
+    "wp-quipu",
+    "wp-brahmagupta"
+   ]
+  },
+  {
+   "id": "cifras",
+   "t": "Las cifras viajan de la India a Europa",
+   "tipo": "transmision",
+   "h": [
+    "brah",
+    "juar",
+    "fibo"
+   ],
+   "tx": "El libro de Brahmagupta se traduce al árabe en la corte abasí y con él se difunde el sistema decimal; hacia 825 al-Juarismi escribe sobre el cálculo con las cifras indias; el sistema llega a Europa occidental en el siglo XI a través de al-Ándalus y Fibonacci lo lleva a las matemáticas europeas en 1202, tras aprenderlo en Bugía. De ahí el nombre de cifras indoarábigas.",
+   "fu": [
+    "wp-brahmagupta",
+    "wp-juarismi",
+    "wp-cero",
+    "wp-liber-abaci"
    ]
   }
  ],
@@ -586,6 +761,413 @@
    "enlace": "https://en.wikipedia.org/wiki/Aryabhata",
    "licencia": "CC BY-SA 4.0; se cita y se resume",
    "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-brahmagupta",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Brahmagupta",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Brahmagupta",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-bakhshali",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Bakhshali manuscript",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Bakhshali_manuscript",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-juarismi",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Muhammad ibn Musa al-Khwarizmi",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Muhammad_ibn_Musa_al-Khwarizmi",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-jayam",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Omar Khayyam",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Omar_Khayyam",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-liber-abaci",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Liber Abaci",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Liber_Abaci",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-yang-hui",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Yang Hui",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Yang_Hui",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-madhava",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Madhava of Sangamagrama",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Madhava_of_Sangamagrama",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-quipu",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Quipu",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Quipu",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-tusi",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Nasir al-Din al-Tusi",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Nasir_al-Din_al-Tusi",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-oresme",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Nicole Oresme",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Nicole_Oresme",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-qin-jiushao",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Qin Jiushao",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Qin_Jiushao",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-matematicas",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Mathematics",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Mathematics",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-aritmetica",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Arithmetic",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Arithmetic",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-trigonometria",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Trigonometry",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Trigonometry",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-probabilidad",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Probability theory",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Probability_theory",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-topologia",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Topology",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Topology",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  }
+ ],
+ "ramas": [
+  {
+   "id": "arit",
+   "n": "Aritmética",
+   "de": null,
+   "tx": "Estudia los números y sus operaciones: sumar, restar, multiplicar y dividir; en un sentido amplio, también potencias, raíces y logaritmos. Es la rama más antigua: Egipto y Sumer tienen sistemas de numeración hacia el 3000 a. C. y los babilonios el primero de posición, hacia el 1800 a. C. En la India nace el cero como número y el sistema decimal de posición, que al-Juarismi y Fibonacci llevan a Occidente.",
+   "h": [
+    "ishg",
+    "uruk",
+    "sexa",
+    "rhin",
+    "brah",
+    "gwal",
+    "bakh",
+    "juar",
+    "fibo",
+    "quip"
+   ],
+   "fu": [
+    "wp-aritmetica"
+   ],
+   "sub": [
+    "aritmética binaria y de computadoras",
+    "aritmética modular",
+    "aritmética de intervalos, vectores y matrices"
+   ]
+  },
+  {
+   "id": "num",
+   "n": "Teoría de números",
+   "de": "arit",
+   "tx": "La «aritmética superior»: estudia los enteros y sus propiedades (divisibilidad, factorización, números primos). Su estudio se remonta a Babilonia y probablemente a China; se hace disciplina en Grecia con Euclides y Diofanto; la renuevan Fermat y Euler; Legendre y Gauss la llevan a su madurez. Fermat enuncia su último teorema en 1637; Andrew Wiles lo demuestra en 1994.",
+   "h": [
+    "plim",
+    "eucl",
+    "diof",
+    "qinj"
+   ],
+   "fu": [
+    "wp-matematicas",
+    "wp-aritmetica"
+   ],
+   "sub": [
+    "teoría analítica de números",
+    "teoría algebraica de números",
+    "geometría de los números",
+    "análisis diofántico",
+    "teoría de la trascendencia"
+   ]
+  },
+  {
+   "id": "geom",
+   "n": "Geometría",
+   "de": null,
+   "tx": "Estudia las formas y los espacios que las contienen. Empieza con recetas empíricas para medir campos y levantar edificios; Euclides la ordena hacia el 300 a. C. en los Elementos. Descartes le da coordenadas en el siglo XVII y en el XIX aparecen las geometrías no euclidianas.",
+   "h": [
+    "mosc",
+    "rhin",
+    "sulb",
+    "pita",
+    "eucl",
+    "erat",
+    "zhou"
+   ],
+   "fu": [
+    "wp-matematicas"
+   ],
+   "sub": [
+    "geometría sintética y analítica",
+    "geometría proyectiva y afín",
+    "geometría diferencial y de Riemann",
+    "geometría algebraica",
+    "geometría convexa y discreta",
+    "geometrías no euclidianas"
+   ]
+  },
+  {
+   "id": "trig",
+   "n": "Trigonometría",
+   "de": "geom",
+   "tx": "Nace en el siglo III a. C. de aplicar la geometría a la astronomía. Hiparco da hacia el 140 a. C. las primeras tablas de cuerdas y Ptolomeo las amplía en el Almagesto; en la India Āryabhaṭa estudia el seno; en el mundo islámico se usan las seis funciones (Abū al-Wafāʾ, siglo X) y al-Ṭūsī la separa de la astronomía.",
+   "h": [
+    "arya",
+    "tusi"
+   ],
+   "fu": [
+    "wp-trigonometria"
+   ],
+   "sub": [
+    "trigonometría plana",
+    "trigonometría esférica"
+   ]
+  },
+  {
+   "id": "topo",
+   "n": "Topología",
+   "de": "geom",
+   "tx": "Estudia lo que no cambia al deformar una figura sin romperla. Euler la anticipa con los puentes de Königsberg (1736) y su fórmula de los poliedros (1750); Listing le da nombre en 1847, Poincaré la funda como disciplina con su Analysis situs (1895) y Hausdorff define el espacio topológico en 1914.",
+   "h": [],
+   "fu": [
+    "wp-topologia"
+   ],
+   "sub": [
+    "topología general",
+    "topología algebraica",
+    "topología diferencial",
+    "topología geométrica"
+   ]
+  },
+  {
+   "id": "alg",
+   "n": "Álgebra",
+   "de": null,
+   "tx": "Estudia las operaciones y las estructuras que forman. Sus precursores principales son Diofanto (siglo III) y al-Juarismi (siglo IX), de cuyo al-jabr viene el nombre; Viète introduce las letras como variables en el siglo XVI y Emmy Noether impulsa el álgebra abstracta.",
+   "h": [
+    "jiuz",
+    "diof",
+    "juar",
+    "khay"
+   ],
+   "fu": [
+    "wp-matematicas"
+   ],
+   "sub": [
+    "teoría de grupos",
+    "teoría de cuerpos",
+    "álgebra lineal",
+    "teoría de anillos y álgebra conmutativa",
+    "álgebra homológica",
+    "álgebras y grupos de Lie",
+    "álgebra de Boole",
+    "álgebra universal y teoría de categorías"
+   ]
+  },
+  {
+   "id": "calc",
+   "n": "Cálculo y análisis",
+   "de": null,
+   "tx": "El cálculo estudia la relación entre magnitudes que dependen unas de otras de forma continua; el análisis, la aproximación y la convergencia. Newton y Leibniz lo crean por separado en el siglo XVII y Euler lo amplía en el XVIII. Tiene antecedentes en el método de exhaución de los griegos, las series de la escuela de Kerala y las gráficas de Oresme. (Nota del proyecto: esos antecedentes los elige el proyecto; enlazarlos no significa que Newton o Leibniz los conocieran.)",
+   "h": [
+    "arqu",
+    "liuh",
+    "madh",
+    "ores"
+   ],
+   "fu": [
+    "wp-matematicas",
+    "wp-arquimedes",
+    "wp-madhava",
+    "wp-oresme"
+   ],
+   "sub": [
+    "análisis real",
+    "análisis complejo",
+    "análisis funcional",
+    "teoría de la medida",
+    "ecuaciones diferenciales",
+    "análisis numérico"
+   ]
+  },
+  {
+   "id": "disc",
+   "n": "Matemática discreta",
+   "de": null,
+   "tx": "Estudia objetos que se pueden contar uno por uno. La combinatoria se practica desde hace milenios, pero solo en el siglo XVII se hace una rama propia. En la segunda mitad del siglo XX se resuelven el teorema de los cuatro colores y el empaquetamiento óptimo de esferas; el problema P frente a NP sigue abierto.",
+   "h": [
+    "yang"
+   ],
+   "fu": [
+    "wp-matematicas",
+    "wp-yang-hui"
+   ],
+   "sub": [
+    "combinatoria",
+    "teoría de grafos",
+    "teoría de códigos",
+    "teoría de juegos",
+    "optimización discreta"
+   ]
+  },
+  {
+   "id": "prob",
+   "n": "Probabilidad y estadística",
+   "de": null,
+   "tx": "La probabilidad nace del análisis de los juegos de azar: Cardano en el siglo XVI, Fermat y Pascal en el XVII; Huygens publica un libro sobre el tema en 1657 y Kolmogorov le da sus axiomas en 1933. La estadística aplica las matemáticas a reunir y tratar muestras de datos.",
+   "h": [],
+   "fu": [
+    "wp-probabilidad",
+    "wp-matematicas"
+   ],
+   "sub": [
+    "procesos estocásticos",
+    "estadística matemática",
+    "teoría de la decisión"
+   ]
+  },
+  {
+   "id": "logi",
+   "n": "Lógica y teoría de conjuntos",
+   "de": null,
+   "tx": "Hasta finales del siglo XIX la lógica pertenecía a la filosofía y los conjuntos no eran objetos matemáticos. El estudio de los conjuntos infinitos de Cantor abre una crisis de fundamentos; Hilbert propone el formalismo hacia 1910 y Gödel demuestra sus teoremas de incompletitud a comienzos del siglo XX. Hoy la teoría de conjuntos sirve de fundamento a toda la matemática.",
+   "h": [],
+   "fu": [
+    "wp-matematicas"
+   ],
+   "sub": [
+    "teoría de modelos",
+    "teoría de la demostración",
+    "teoría de tipos",
+    "teoría de la computabilidad",
+    "complejidad computacional"
+   ]
+  },
+  {
+   "id": "comp",
+   "n": "Matemática computacional",
+   "de": null,
+   "tx": "Estudia problemas demasiado grandes para calcularlos a mano: con computadoras se resuelven ecuaciones, se manipulan expresiones y se comprueban demostraciones, como la del teorema de Feit y Thompson, verificada con un demostrador automático.",
+   "h": [],
+   "fu": [
+    "wp-matematicas"
+   ],
+   "sub": [
+    "análisis numérico",
+    "álgebra computacional",
+    "demostración automática y asistentes de prueba",
+    "algoritmia",
+    "criptografía de clave pública"
+   ]
   }
  ]
 }

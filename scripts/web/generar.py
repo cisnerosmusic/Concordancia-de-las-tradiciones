@@ -823,20 +823,31 @@ for z in MAT['zonas']:
     li = ''
     for h in hs:
         vs = [v for v in MAT['vinculos'] if h['id'] in v['h']]
+        rs = [r for r in MAT.get('ramas', []) if h['id'] in r['h']]
         mp = [m for m in h.get('mapa', []) if m in MGA]
         li += ('<li id="%s"><b>%s</b> <small>· %s · %s</small><br>%s%s%s <small>Fuentes: %s.</small> <a href="../#matematicas?h=%s">Ver en el gráfico</a>.</li>' % (
             h['id'], E(h['t']), E(mat_fecha(h)), CERT_M[h['c']], E(h['tx']),
-            (' Vínculos: %s.' % ', '.join('<a href="#v-%s">%s</a>' % (v['id'], E(v['t'])) for v in vs)) if vs else '',
+            ((' Vínculos: %s.' % ', '.join('<a href="#v-%s">%s</a>' % (v['id'], E(v['t'])) for v in vs)) if vs else '') + ((' Ramas: %s.' % ', '.join('<a href="#r-%s">%s</a>' % (r['id'], E(r['n'])) for r in rs)) if rs else ''),
             (' En «El mundo en el tiempo»: %s.' % ', '.join('<a href="../#mundo?a=%d&amp;s=%s">%s</a>' % (MGA[m][1], m, E(MGA[m][0])) for m in mp)) if mp else '',
             ', '.join(E(MATF[f]['titulo']) for f in h['fu']), h['id']))
     _secs += '<section><h2>%s</h2><ul class="lista">%s</ul></section>' % (E(z['n']), li)
 _vs = ''.join('<li id="v-%s"><b>%s</b> <small>· %s</small><br>%s Hitos: %s.</li>' % (v['id'], E(v['t']), TIPO_V[v['tipo']], E(v['tx']), ', '.join('<a href="#%s">%s</a>' % (i, E(MATH[i]['t'])) for i in v['h'])) for v in MAT['vinculos'])
-_mdesc = 'Historia de las matemáticas, tema transversal del atlas: %d hitos de %d zonas del mundo, de las cuentas de Uruk a las redes neuronales, con fecha, grado de certeza y fuentes, y %d vínculos entre tradiciones (transmisiones, paralelos y debates).' % (len(MAT['hitos']), len({h['z'] for h in MAT['hitos']}), len(MAT['vinculos']))
+def _rh(i): return set(MATR[i]['h']).union(*[_rh(x['id']) for x in MAT['ramas'] if x.get('de') == i])
+MATR = {r['id']: r for r in MAT.get('ramas', [])}
+_rs = ''
+for r in [x for x in MAT.get('ramas', []) if not x.get('de')]:
+    for x in [r] + [y for y in MAT['ramas'] if y.get('de') == r['id']]:
+        hs = sorted(_rh(x['id']), key=lambda i: (MATH[i]['a'], i))
+        _rs += '<li id="r-%s"><b>%s%s</b><br>%s%s%s <small>Fuentes: %s.</small></li>' % (x['id'], ('%s › ' % E(MATR[x['de']]['n'])) if x.get('de') else '', E(x['n']), E(x['tx']),
+            (' De ella salen: %s.' % ', '.join(E(t) for t in x.get('sub', []))) if x.get('sub') else '',
+            (' Hitos: %s.' % ', '.join('<a href="#%s">%s</a>' % (i, E(MATH[i]['t'])) for i in hs)) if hs else '', ', '.join(E(MATF[f]['titulo']) for f in x['fu']))
+_mdesc = 'Historia de las matemáticas, tema transversal del atlas: %d hitos de %d zonas del mundo, con fecha, grado de certeza y fuentes; %d vínculos entre tradiciones (transmisiones, paralelos y debates) y %d ramas con su historia y lo que sale de cada una.' % (len(MAT['hitos']), len({h['z'] for h in MAT['hitos']}), len(MAT['vinculos']), len(MAT.get('ramas', [])))
 pagina('matematicas/', 'Historia de las matemáticas', recorta(_mdesc),
-       ('<article><p class="kick">Tema transversal</p><h1>Historia de las matemáticas</h1><p class="resp">%s</p><p>Cómo contó, midió y demostró cada cultura, qué tomó de las demás y dónde los parecidos son solo parecidos. Un parecido no es una influencia: cuando las fuentes no documentan un contacto, el vínculo se presenta como paralelo; cuando lo discuten, se dice. Se publica por épocas; ahora, la Antigüedad.</p>%s'
+       ('<article><p class="kick">Tema transversal</p><h1>Historia de las matemáticas</h1><p class="resp">%s</p><p>Cómo contó, midió y demostró cada cultura, qué tomó de las demás y dónde los parecidos son solo parecidos. Un parecido no es una influencia: cuando las fuentes no documentan un contacto, el vínculo se presenta como paralelo; cuando lo discuten, se dice. Se publica por épocas; ya están la Antigüedad y la Edad Media.</p>%s'
         '<section><h2>Transmisiones, paralelos y debates</h2><ul class="lista">%s</ul></section>'
+        '<section id="ramas"><h2>Las ramas de las matemáticas</h2><p>Qué estudia cada rama, de dónde viene, qué ramas salen de ella y qué hitos la anuncian. Las grandes ramas siguen la división habitual de las enciclopedias; la clasificación internacional (MSC 2020) distingue más de sesenta áreas.</p><ul class="lista">%s</ul></section>'
         '<h2>Fuentes de esta página</h2><ul class="bib">%s</ul></article>') % (
-           E(_mdesc), _secs, _vs, ''.join('<li>%s</li>' % mat_fu(f['id']) for f in sorted(MAT['fuentes'], key=lambda f: (f['autoria'], f['titulo'])))),
+           E(_mdesc), _secs, _vs, _rs, ''.join('<li>%s</li>' % mat_fu(f['id']) for f in sorted(MAT['fuentes'], key=lambda f: (f['autoria'], f['titulo'])))),
        [articulo('Historia de las matemáticas', _mdesc, 'matematicas/', {'@type': 'Thing', 'name': 'Historia de las matemáticas'})],
        [('Historia de las matemáticas', 'matematicas/')], '0.7', abrir=('#matematicas', 'Abrir el gráfico interactivo'))
 
@@ -1362,7 +1373,7 @@ L = [f'# {SITIO}', '', f'> Atlas de religiones, mitos y pensamiento comparados, 
      '- ' + md_link('Lenguas habladas del mundo', 'lenguas/habladas/') + ': %d lenguas según Glottolog 5.4, región por región, con hablantes según Wikidata.' % _tot,
      '- ' + md_link('Los países del mundo moderno', 'moderno/paises/') + ': %d países con capital, idiomas, religiones, símbolos, colores, himno, patrimonio mundial, población, bandera, síntesis histórica e independencia (World Factbook de la CIA).' % len(PAD['paises']),
      '- ' + md_link('El mundo moderno', 'moderno/') + ': de la máquina de vapor a hoy, por capas (%s); %d hechos fechados con lugar, certeza y fuentes.' % (', '.join(c['nombre'] for c in MODD['capas']), len(MODI)),
-     '- ' + md_link('Historia de las matemáticas', 'matematicas/') + ': tema transversal; %d hitos por zonas del mundo con fecha, certeza y fuentes, y %d vínculos entre tradiciones (transmisiones, paralelos y debates).' % (len(MAT['hitos']), len(MAT['vinculos'])),
+     '- ' + md_link('Historia de las matemáticas', 'matematicas/') + ': tema transversal; %d hitos por zonas del mundo con fecha, certeza y fuentes, %d vínculos entre tradiciones (transmisiones, paralelos y debates) y %d ramas de las matemáticas con su historia.' % (len(MAT['hitos']), len(MAT['vinculos']), len(MAT.get('ramas', []))),
      '- ' + md_link('Acerca', 'acerca/') + ': método, autor, cómo citar y licencias.', '', '## Fichas', '']
 for k, n in FAM:
     for f in FIG:

@@ -1,5 +1,12 @@
 # Registro de cambios
 
+## v0.9.31 · 2026-12-17 · Historia de las matemáticas, la Edad Media y las ramas
+
+- 12 hitos de la Edad Media: los quipus, Brahmagupta (628), al-Juarismi (hacia 820), el cero de Gwalior (876), el manuscrito Bakhshali (con su datación discutida), Omar Jayam, Fibonacci (1202), Qin Jiushao (1247), al-Ṭūsī, el triángulo de Yang Hui (1261), Oresme y Madhava.
+- Vínculo nuevo, «Las cifras viajan de la India a Europa», la primera transmisión documentada del tema; el vínculo del cero suma a Brahmagupta, Gwalior y los quipus.
+- Tabla «Las ramas de las matemáticas»: 8 grandes ramas y 3 ramas hijas (teoría de números, trigonometría, topología), cada una con qué estudia, de dónde viene, las ramas que salen de ella, sus fuentes y los hitos que la anuncian; el botón «En el gráfico» los resalta. Cada ficha de hito dice a qué ramas pertenece.
+- El validador comprueba también las ramas (madre existente, hitos, fuentes y estilo). La página matematicas/ y llms.txt incluyen las ramas.
+
 ## v0.9.30 · 2026-12-17 · Historia de las matemáticas, la Antigüedad
 
 - Tema transversal nuevo, «Historia de las matemáticas», en una sección propia después de «El mundo moderno» (también en la navegación de la portada y de las páginas de consulta).

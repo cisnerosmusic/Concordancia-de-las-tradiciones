@@ -61,6 +61,23 @@ def validar(D, raiz=RAIZ):
             usadas.add(f)
         if not v.get('fu'): e('vínculo %s: sin fuentes' % i)
         estilo(i, v)
+    rid = {r.get('id') for r in D.get('ramas', [])}
+    vistas = set()
+    for r in D.get('ramas', []):
+        i = r.get('id', '?')
+        if not RE_ID.match(i): e('rama con id no válido: %r' % i)
+        if i in vistas: e('rama repetida: %s' % i)
+        vistas.add(i)
+        for k in ('n', 'tx', 'fu'):
+            if not r.get(k): e('rama %s: falta «%s»' % (i, k))
+        if r.get('de') is not None and (r['de'] not in rid or r['de'] == i): e('rama %s: la rama madre %r no existe' % (i, r.get('de')))
+        for h in r.get('h', []):
+            if h not in hid: e('rama %s: el hito %s no existe' % (i, h))
+        for f in r.get('fu', []):
+            if f not in fu: e('rama %s: la fuente %s no existe' % (i, f))
+            usadas.add(f)
+        estilo('rama ' + i, {k: v for k, v in r.items() if isinstance(v, str)})
+        for t in r.get('sub', []): estilo('rama ' + i, {'sub': t})
     for f in fu:
         if f not in usadas: e('la fuente %s no se usa' % f)
     return err
@@ -70,4 +87,4 @@ if __name__ == '__main__':
     err = validar(D)
     for m in err: print('ERROR', m)
     if err: sys.exit(1)
-    print('Matemáticas: datos válidos (%d zonas, %d hitos, %d vínculos, %d fuentes)' % (len(D['zonas']), len(D['hitos']), len(D['vinculos']), len(D['fuentes'])))
+    print('Matemáticas: datos válidos (%d zonas, %d hitos, %d vínculos, %d ramas, %d fuentes)' % (len(D['zonas']), len(D['hitos']), len(D['vinculos']), len(D.get('ramas', [])), len(D['fuentes'])))

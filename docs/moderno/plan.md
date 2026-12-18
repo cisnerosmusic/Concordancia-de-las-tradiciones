@@ -1,6 +1,6 @@
 # El mundo moderno: plan del capítulo (serie 0.9)
 
-Versión 0.9.30 · 17 de diciembre de 2026
+Versión 0.9.31 · 17 de diciembre de 2026
 
 ## Por qué un capítulo propio
 
@@ -44,7 +44,8 @@ Desde la Revolución industrial los acontecimientos se multiplican (revoluciones
 | 24 | 0.9.28 | Los otros imperios coloniales |
 | 25 | 0.9.29 | Raíces medievales: los dos mapas enlazados |
 | 26 | 0.9.30 | Historia de las matemáticas, la Antigüedad |
-| más adelante | pendiente | El resto de la historia de las matemáticas (Edad Media, época moderna, siglos XX y XXI) y el dinero |
+| 27 | 0.9.31 | Historia de las matemáticas, la Edad Media y las ramas |
+| más adelante | pendiente | El resto de la historia de las matemáticas (época moderna, siglos XX y XXI) y el dinero |
 
 ## Etapas de la línea del tiempo (0.9.1)
 
