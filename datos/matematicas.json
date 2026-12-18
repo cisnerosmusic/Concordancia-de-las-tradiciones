@@ -485,6 +485,212 @@
    "fu": [
     "wp-madhava"
    ]
+  },
+  {
+   "id": "yukt",
+   "t": "El Yuktibhāṣā",
+   "z": "ind",
+   "a": 1530,
+   "c": "h",
+   "tx": "Hacia 1530 Jyeṣṭhadeva, astrónomo de la escuela de Kerala, escribe en malayalam un tratado que demuestra las series infinitas de π, el seno, el coseno y el arcotangente. Se adelanta unos dos siglos a Newton y Leibniz en técnicas con series infinitas, pero no reúne esas ideas bajo la derivada y la integral. Escrito en una lengua local, pasa casi inadvertido fuera de la India hasta que C. M. Whish lo da a conocer en 1832.",
+   "fu": [
+    "wp-yuktibhasa"
+   ]
+  },
+  {
+   "id": "card",
+   "t": "El Ars magna de Cardano",
+   "z": "eur",
+   "a": 1545,
+   "c": "h",
+   "tx": "En 1545 Gerolamo Cardano publica la primera solución algebraica de las ecuaciones de tercer y cuarto grado. La de tercer grado se la había confiado Tartaglia en 1539 con la promesa de no publicarla; Cardano supo después que Scipione del Ferro la había hallado antes. La de cuarto grado es de su discípulo Ferrari. En el libro aparecen por primera vez raíces cuadradas de números negativos, que Cardano llama «sofísticas». (Nota del proyecto: la fuente advierte que es un error común creer que Cardano introdujo los números complejos con la fórmula de la cúbica.)",
+   "fu": [
+    "wp-ars-magna"
+   ]
+  },
+  {
+   "id": "viet",
+   "t": "Viète y el álgebra con letras",
+   "z": "eur",
+   "a": 1591,
+   "c": "h",
+   "tx": "En 1591 François Viète publica en Tours su Introducción al arte analítico, la «nueva álgebra»: el primer álgebra simbólica, que nombra las cantidades conocidas con consonantes y las desconocidas con vocales. Un año antes había roto para Enrique de Navarra una cifra española de más de 500 signos.",
+   "fu": [
+    "wp-viete"
+   ]
+  },
+  {
+   "id": "napi",
+   "t": "Napier y los logaritmos",
+   "z": "eur",
+   "a": 1614,
+   "c": "h",
+   "tx": "En 1614 John Napier publica en Edimburgo sus tablas de logaritmos: noventa páginas de tablas que convierten las multiplicaciones en sumas y hacen mucho más rápido el cálculo a mano. También inventa unas varillas numeradas para multiplicar, los «huesos de Napier».",
+   "fu": [
+    "wp-napier"
+   ]
+  },
+  {
+   "id": "desc",
+   "t": "La Geometría de Descartes",
+   "z": "eur",
+   "a": 1637,
+   "c": "h",
+   "tx": "Publicada en 1637 como apéndice del Discurso del método, une el álgebra y la geometría: las últimas letras del alfabeto (la x, la y y la z) para las incógnitas, las primeras (la a, la b y la c) para las constantes; los exponentes, casi como hoy. (Nota del proyecto: aunque a Descartes se le atribuye el plano de coordenadas, el sistema rectangular moderno no aparece en el libro; lo desarrollaron después otros, como Frans van Schooten.)",
+   "fu": [
+    "wp-geometrie"
+   ]
+  },
+  {
+   "id": "ferm",
+   "t": "El último teorema de Fermat",
+   "z": "eur",
+   "a": 1637,
+   "c": "h",
+   "tx": "Hacia 1637 Pierre de Fermat escribe en el margen de su ejemplar de la Aritmética de Diofanto que ninguna potencia mayor que el cuadrado se descompone en dos de su mismo grado; añade que tiene una demostración que no cabe en el margen. Su hijo publica las notas en 1670. Andrew Wiles lo demuestra en 1994 (con un paso corregido junto a Richard Taylor; publicado en 1995), tras 358 años de intentos.",
+   "fu": [
+    "wp-fermat",
+    "wp-diofanto"
+   ]
+  },
+  {
+   "id": "pasc",
+   "t": "Pascal, Fermat y el problema de los puntos",
+   "z": "eur",
+   "a": 1654,
+   "b": 1657,
+   "c": "h",
+   "tx": "¿Cómo repartir lo apostado si una partida se interrumpe? Pacioli y Tartaglia ya lo habían intentado. En 1654 Pascal y Fermat lo resuelven por carta mirando cómo podría haber seguido el juego, no lo ya jugado; Pascal usa el triángulo que hoy lleva su nombre. En 1657 Huygens publica el primer tratado sistemático de probabilidad. Es una de las fuentes de la teoría moderna de la probabilidad.",
+   "fu": [
+    "wp-problema-puntos",
+    "wp-probabilidad"
+   ]
+  },
+  {
+   "id": "newt",
+   "t": "Newton y Leibniz: el cálculo",
+   "z": "eur",
+   "a": 1666,
+   "b": 1687,
+   "c": "h",
+   "tx": "Newton trabaja en su método de las fluxiones desde 1666 (un manuscrito de octubre lo registra, pero no se publica hasta 1737); Leibniz publica su primer artículo de cálculo en 1684 y Newton expone una forma geométrica en los Principia de 1687. La disputa por la prioridad enfrenta a sus partidarios durante años; hoy se acepta que los dos lo inventaron de forma independiente.",
+   "fu": [
+    "wp-newton-leibniz"
+   ]
+  },
+  {
+   "id": "seki",
+   "t": "Seki Takakazu y los determinantes",
+   "z": "chi",
+   "a": 1683,
+   "c": "h",
+   "tx": "En Japón, Seki Takakazu (hacia 1642 a 1708) sienta las bases del wasan, la matemática japonesa. Su primer manuscrito sobre resultantes y determinantes es de 1683, casi a la vez que el primer comentario de Leibniz sobre el tema; también se le atribuye el descubrimiento de los números de Bernoulli.",
+   "fu": [
+    "wp-seki"
+   ]
+  },
+  {
+   "id": "eule",
+   "t": "Euler y la notación",
+   "z": "eur",
+   "a": 1707,
+   "b": 1783,
+   "c": "h",
+   "tx": "Leonhard Euler (1707–1783), de Basilea, trabaja en San Petersburgo y en Berlín. Escribe por primera vez f(x) para una función, introduce e, i y Σ y populariza π. Sus obras completas pasan de 80 volúmenes. Cuando pierde la vista dice que así tendrá menos distracciones.",
+   "fu": [
+    "wp-euler"
+   ]
+  },
+  {
+   "id": "konb",
+   "t": "Los puentes de Königsberg",
+   "z": "eur",
+   "a": 1736,
+   "c": "d",
+   "tx": "Euler demuestra que no se pueden cruzar los siete puentes de Königsberg pasando una sola vez por cada uno. Es el primer teorema de la teoría de grafos y anuncia la topología. (Nota del proyecto: la fuente da 1736, pero también que se presentó en la Academia de San Petersburgo en 1735 y se publicó en 1741.)",
+   "fu": [
+    "wp-konigsberg",
+    "wp-topologia"
+   ]
+  },
+  {
+   "id": "gaus",
+   "t": "Las Disquisiciones aritméticas de Gauss",
+   "z": "eur",
+   "a": 1801,
+   "c": "h",
+   "tx": "Carl Friedrich Gauss las escribe a los 21 años y las publica en 1801. Empiezan con las congruencias (la aritmética modular), demuestran la ley de reciprocidad cuadrática y dicen qué polígonos regulares se pueden construir con regla y compás. Convierten una colección de teoremas sueltos en la teoría de números moderna.",
+   "fu": [
+    "wp-disquisitiones"
+   ]
+  },
+  {
+   "id": "noeu",
+   "t": "Las geometrías no euclidianas",
+   "z": "eur",
+   "a": 1829,
+   "b": 1868,
+   "c": "h",
+   "tx": "Negando el postulado de las paralelas de Euclides, Lobachevski publica en 1829 una geometría hiperbólica y Bolyai, por su cuenta, otra en 1832; Gauss había llegado a las mismas ideas sin publicarlas. Riemann funda en 1854 la geometría que lleva su nombre y Beltrami da en 1868 un modelo de la geometría hiperbólica.",
+   "fu": [
+    "wp-no-euclidiana"
+   ]
+  },
+  {
+   "id": "galo",
+   "t": "Galois y los grupos",
+   "z": "eur",
+   "a": 1832,
+   "c": "h",
+   "tx": "Évariste Galois muere a los 20 años, tras un duelo, el 31 de mayo de 1832. Había encontrado la condición para que una ecuación polinómica se resuelva por radicales, un problema abierto desde hacía 350 años; fue además el primero en usar la palabra «grupo» en un sentido cercano al actual. Liouville publica sus manuscritos en 1846.",
+   "fu": [
+    "wp-galois"
+   ]
+  },
+  {
+   "id": "love",
+   "t": "Ada Lovelace y la máquina analítica",
+   "z": "eur",
+   "a": 1843,
+   "c": "d",
+   "tx": "En 1843 Ada Lovelace publica su traducción de un artículo de Menabrea sobre la máquina analítica de Babbage con siete notas propias, tres veces más largas que el texto. La nota G describe paso a paso cómo calcular los números de Bernoulli con la máquina, que nunca se terminó. Si fue «la primera programadora» se discute: Babbage había escrito programas antes en sus notas privadas.",
+   "fu": [
+    "wp-lovelace"
+   ]
+  },
+  {
+   "id": "bool",
+   "t": "Boole y las leyes del pensamiento",
+   "z": "eur",
+   "a": 1854,
+   "c": "h",
+   "tx": "En 1854 George Boole, profesor en Cork, publica Las leyes del pensamiento, que funda la lógica algebraica. El álgebra de Boole actual la desarrollan después Jevons, Peirce, Schröder y Huntington.",
+   "fu": [
+    "wp-boole"
+   ]
+  },
+  {
+   "id": "cant",
+   "t": "Cantor y los infinitos",
+   "z": "eur",
+   "a": 1874,
+   "b": 1891,
+   "c": "h",
+   "tx": "En 1874 Georg Cantor demuestra que hay más de un tamaño de infinito: los números reales no se pueden poner en correspondencia con los enteros. En 1891 publica su argumento diagonal. Kronecker lo ataca con dureza; Hilbert dirá que nadie los expulsará del paraíso que Cantor creó.",
+   "fu": [
+    "wp-cantor"
+   ]
+  },
+  {
+   "id": "poin",
+   "t": "Poincaré y el Analysis situs",
+   "z": "eur",
+   "a": 1895,
+   "c": "h",
+   "tx": "Listing había dado nombre a la topología en 1847. En 1895 Henri Poincaré publica Analysis situs, donde introduce la homotopía y la homología: nace la topología algebraica.",
+   "fu": [
+    "wp-topologia"
+   ]
   }
  ],
  "vinculos": [
@@ -560,6 +766,79 @@
     "wp-juarismi",
     "wp-cero",
     "wp-liber-abaci"
+   ]
+  },
+  {
+   "id": "fermat",
+   "t": "De Diofanto a Fermat",
+   "tipo": "transmision",
+   "h": [
+    "diof",
+    "ferm"
+   ],
+   "tx": "Fermat escribe su último teorema en el margen de su ejemplar de la Aritmética de Diofanto, inspirado por la edición latina de Bachet de 1621: un texto griego del siglo III que, traducido, plantea un problema que tardará 358 años en resolverse.",
+   "fu": [
+    "wp-fermat",
+    "wp-diofanto"
+   ]
+  },
+  {
+   "id": "triangulo",
+   "t": "Un triángulo con muchos nombres",
+   "tipo": "paralelo",
+   "h": [
+    "khay",
+    "yang",
+    "pasc"
+   ],
+   "tx": "El triángulo de los coeficientes aparece en la India (Halāyudha, siglo X), en Persia (al-Karajī; Omar Jayam lo repite hacia 1070), en China (Jia Xian y Yang Hui) y en Europa (Jordanus de Nemore en el siglo XIII, Apianus en 1527, Tartaglia). Pascal reúne lo que se sabía y lo aplica a la probabilidad; su tratado se publica en 1665. Las fuentes no dicen si Pascal conocía las versiones anteriores; un historiador ve en la de al-Karajī un descubrimiento local.",
+   "fu": [
+    "wp-triangulo-pascal",
+    "wp-yang-hui"
+   ]
+  },
+  {
+   "id": "kerala",
+   "t": "Las series de Kerala y el cálculo europeo",
+   "tipo": "debate",
+   "h": [
+    "madh",
+    "yukt",
+    "newt"
+   ],
+   "tx": "La escuela de Kerala tenía series infinitas dos siglos antes que Newton y Leibniz. G. G. Joseph propone que los jesuitas pudieron llevar esos escritos a Europa; no hay pruebas en manuscritos y David Bressoud sostiene que nada indica que se conocieran fuera de la India antes del siglo XIX. El Yuktibhāṣā, en malayalam, no llega a los estudiosos occidentales hasta 1832; Gregory y Leibniz hallan series parecidas de forma independiente.",
+   "fu": [
+    "wp-madhava",
+    "wp-yuktibhasa"
+   ]
+  },
+  {
+   "id": "paralelas",
+   "t": "El quinto postulado, de Bagdad a Kazán",
+   "tipo": "transmision",
+   "h": [
+    "eucl",
+    "khay",
+    "tusi",
+    "noeu"
+   ],
+   "tx": "Todos parten de los Elementos de Euclides, traducidos al árabe hacia 800 y al latín hacia 1120. Ibn al-Haytham, Omar Jayam y al-Ṭūsī intentan demostrar el postulado de las paralelas y sus cuadriláteros contienen ya los primeros teoremas de las geometrías hiperbólica y elíptica; Saccheri (1733) desarrolla muchos resultados hiperbólicos creyendo que llevan a una contradicción. Lobachevski y Bolyai aceptan por fin que el postulado se puede negar. (Nota del proyecto: la transmisión documentada es la de Euclides; si Saccheri leyó a los matemáticos islámicos, las fuentes citadas no lo dicen.)",
+   "fu": [
+    "wp-elementos",
+    "wp-no-euclidiana"
+   ]
+  },
+  {
+   "id": "determinantes",
+   "t": "Los determinantes en Japón y en Europa",
+   "tipo": "paralelo",
+   "h": [
+    "seki",
+    "newt"
+   ],
+   "tx": "Seki Takakazu escribe sobre determinantes en 1683, casi a la vez que Leibniz en su primer comentario sobre el tema (que solo llega a tres filas). Las fuentes no documentan contacto entre los dos.",
+   "fu": [
+    "wp-seki"
    ]
   }
  ],
@@ -937,6 +1216,204 @@
    "enlace": "https://en.wikipedia.org/wiki/Topology",
    "licencia": "CC BY-SA 4.0; se cita y se resume",
    "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-yuktibhasa",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Yuktibhāṣā",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Yuktibh%C4%81%E1%B9%A3%C4%81",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-ars-magna",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Ars Magna (Cardano book)",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Ars_Magna_(Cardano_book)",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-viete",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "François Viète",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Fran%C3%A7ois_Vi%C3%A8te",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-napier",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "John Napier",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/John_Napier",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-geometrie",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "La Géométrie",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/La_G%C3%A9om%C3%A9trie",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-fermat",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Fermat's Last Theorem",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Fermat%27s_Last_Theorem",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-problema-puntos",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Problem of points",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Problem_of_points",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-newton-leibniz",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Leibniz–Newton calculus controversy",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Leibniz%E2%80%93Newton_calculus_controversy",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-seki",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Seki Takakazu",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Seki_Takakazu",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-konigsberg",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Seven Bridges of Königsberg",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Seven_Bridges_of_K%C3%B6nigsberg",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-euler",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Leonhard Euler",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Leonhard_Euler",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-disquisitiones",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Disquisitiones Arithmeticae",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Disquisitiones_Arithmeticae",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-no-euclidiana",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Non-Euclidean geometry",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Non-Euclidean_geometry",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-galois",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Évariste Galois",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/%C3%89variste_Galois",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-lovelace",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Ada Lovelace",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Ada_Lovelace",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-boole",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "The Laws of Thought",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/The_Laws_of_Thought",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-cantor",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Georg Cantor",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Georg_Cantor",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-triangulo-pascal",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Pascal's triangle",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Pascal%27s_triangle",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
   }
  ],
  "ramas": [
@@ -955,7 +1432,8 @@
     "bakh",
     "juar",
     "fibo",
-    "quip"
+    "quip",
+    "napi"
    ],
    "fu": [
     "wp-aritmetica"
@@ -975,7 +1453,9 @@
     "plim",
     "eucl",
     "diof",
-    "qinj"
+    "qinj",
+    "ferm",
+    "gaus"
    ],
    "fu": [
     "wp-matematicas",
@@ -1001,7 +1481,9 @@
     "pita",
     "eucl",
     "erat",
-    "zhou"
+    "zhou",
+    "desc",
+    "noeu"
    ],
    "fu": [
     "wp-matematicas"
@@ -1037,7 +1519,10 @@
    "n": "Topología",
    "de": "geom",
    "tx": "Estudia lo que no cambia al deformar una figura sin romperla. Euler la anticipa con los puentes de Königsberg (1736) y su fórmula de los poliedros (1750); Listing le da nombre en 1847, Poincaré la funda como disciplina con su Analysis situs (1895) y Hausdorff define el espacio topológico en 1914.",
-   "h": [],
+   "h": [
+    "konb",
+    "poin"
+   ],
    "fu": [
     "wp-topologia"
    ],
@@ -1057,7 +1542,11 @@
     "jiuz",
     "diof",
     "juar",
-    "khay"
+    "khay",
+    "card",
+    "viet",
+    "galo",
+    "seki"
    ],
    "fu": [
     "wp-matematicas"
@@ -1082,7 +1571,10 @@
     "arqu",
     "liuh",
     "madh",
-    "ores"
+    "ores",
+    "yukt",
+    "newt",
+    "eule"
    ],
    "fu": [
     "wp-matematicas",
@@ -1105,7 +1597,9 @@
    "de": null,
    "tx": "Estudia objetos que se pueden contar uno por uno. La combinatoria se practica desde hace milenios, pero solo en el siglo XVII se hace una rama propia. En la segunda mitad del siglo XX se resuelven el teorema de los cuatro colores y el empaquetamiento óptimo de esferas; el problema P frente a NP sigue abierto.",
    "h": [
-    "yang"
+    "yang",
+    "konb",
+    "pasc"
    ],
    "fu": [
     "wp-matematicas",
@@ -1124,7 +1618,9 @@
    "n": "Probabilidad y estadística",
    "de": null,
    "tx": "La probabilidad nace del análisis de los juegos de azar: Cardano en el siglo XVI, Fermat y Pascal en el XVII; Huygens publica un libro sobre el tema en 1657 y Kolmogorov le da sus axiomas en 1933. La estadística aplica las matemáticas a reunir y tratar muestras de datos.",
-   "h": [],
+   "h": [
+    "pasc"
+   ],
    "fu": [
     "wp-probabilidad",
     "wp-matematicas"
@@ -1140,7 +1636,10 @@
    "n": "Lógica y teoría de conjuntos",
    "de": null,
    "tx": "Hasta finales del siglo XIX la lógica pertenecía a la filosofía y los conjuntos no eran objetos matemáticos. El estudio de los conjuntos infinitos de Cantor abre una crisis de fundamentos; Hilbert propone el formalismo hacia 1910 y Gödel demuestra sus teoremas de incompletitud a comienzos del siglo XX. Hoy la teoría de conjuntos sirve de fundamento a toda la matemática.",
-   "h": [],
+   "h": [
+    "bool",
+    "cant"
+   ],
    "fu": [
     "wp-matematicas"
    ],
@@ -1157,7 +1656,9 @@
    "n": "Matemática computacional",
    "de": null,
    "tx": "Estudia problemas demasiado grandes para calcularlos a mano: con computadoras se resuelven ecuaciones, se manipulan expresiones y se comprueban demostraciones, como la del teorema de Feit y Thompson, verificada con un demostrador automático.",
-   "h": [],
+   "h": [
+    "love"
+   ],
    "fu": [
     "wp-matematicas"
    ],

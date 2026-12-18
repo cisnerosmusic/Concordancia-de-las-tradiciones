@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## v0.9.32 · 2026-12-17 · Historia de las matemáticas, la época moderna
+
+- 18 hitos de la época moderna (1530–1895): el Yuktibhāṣā, el Ars magna de Cardano, Viète, Napier, la Geometría de Descartes (con nota sobre las coordenadas), el último teorema de Fermat, el problema de los puntos, Newton y Leibniz, Seki Takakazu, Euler, los puentes de Königsberg, las Disquisiciones de Gauss, las geometrías no euclidianas, Galois, Ada Lovelace (con el debate sobre «la primera programadora»), Boole, Cantor y Poincaré.
+- 5 vínculos nuevos: «De Diofanto a Fermat» (transmisión), «Un triángulo con muchos nombres» (paralelo), «Las series de Kerala y el cálculo europeo» (debate), «El quinto postulado, de Bagdad a Kazán» (transmisión de Euclides, con nota) y «Los determinantes en Japón y en Europa» (paralelo).
+- Las ramas suman sus hitos modernos; probabilidad, lógica, topología y matemática computacional tienen ya los primeros.
+
 ## v0.9.31 · 2026-12-17 · Historia de las matemáticas, la Edad Media y las ramas
 
 - 12 hitos de la Edad Media: los quipus, Brahmagupta (628), al-Juarismi (hacia 820), el cero de Gwalior (876), el manuscrito Bakhshali (con su datación discutida), Omar Jayam, Fibonacci (1202), Qin Jiushao (1247), al-Ṭūsī, el triángulo de Yang Hui (1261), Oresme y Madhava.
