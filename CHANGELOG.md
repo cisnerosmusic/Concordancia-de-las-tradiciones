@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## v1.0.9 · 2026-12-18 · Para aprender: matemáticas y dinero
+
+- «Historia de las matemáticas» suma un apartado «Para aprender» con cuatro herramientas que se calculan en el navegador, sin enviar nada: contar en base 60 y en base 20 a la maya (puntos, barras y concha; nota sobre el piso de 360 de la Cuenta Larga); la criba de Eratóstenes paso a paso hasta 100 (Nicómaco de Gerasa, siglo II, es la referencia más antigua); el algoritmo de Euclides con sus divisiones (Elementos, libro VII, proposiciones 1 y 2); y las fronteras, los siete problemas del Milenio del Instituto Clay (uno resuelto) y la conjetura de Goldbach, enlazada con el teorema de Chen. Cada herramienta cita su fuente.
+- «El dinero» suma «Para aprender» con dos herramientas: el interés compuesto frente al simple, con el tiempo en que se duplica una cantidad, y lo que la inflación le quita al poder de compra. Lo dice expresamente: son explicaciones, no consejos.
+- Pendientes de la 1.0 al día: el primer repaso de lo existente queda hecho (1.0.6 a 1.0.9); siguen la revisión continua, los usos fechados de las lenguas nuevas, más herramientas de aprendizaje, el Enoc griego y la revisión especializada.
+
 ## v1.0.8 · 2026-12-18 · Sánscrito, latín, devanagari, hebrea cuadrada y el Enoc griego
 
 - Escritura devanagari: fechada desde el siglo VII (forma madura desde el XI), según George Cardona en la Encyclopaedia Britannica; procede de la escritura gupta y, en último término, del brahmi.

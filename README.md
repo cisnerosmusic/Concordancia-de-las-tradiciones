@@ -2,7 +2,7 @@
 
 *Un estudio histórico de las semejanzas, diferencias y conexiones entre las tradiciones humanas*
 
-**Versión 1.0.8 · borrador en verificación · 18 de diciembre de 2026**
+**Versión 1.0.9 · borrador en verificación · 18 de diciembre de 2026**
 
 Consulta en línea: **https://concordancia.ernestocisneros.art**
 
@@ -52,6 +52,7 @@ El detalle de cada versión está en [CHANGELOG.md](CHANGELOG.md) y la hoja de r
   - la tabla comparativa de 56 lenguas y un ensayo de divulgación para redes sociales.
 - 0.9.0, «El mundo moderno» (primer lote): el capítulo con su mapa por capas de 1760 a hoy, su página de consulta y sus datos; las capas de la Revolución industrial, las revoluciones e independencias, Napoleón y el Congo. El mapa general vuelve a terminar en 1850.
 - 0.9.1: la capa de las guerras mundiales (de Sarajevo a la rendición de Japón, con el Holocausto, Hiroshima y Nagasaki y la Carta de las Naciones Unidas) y las cuatro etapas de la línea del tiempo.
+- 1.0.9: «Para aprender» en matemáticas (bases 60 y 20, criba de Eratóstenes, algoritmo de Euclides, problemas del Milenio) y en dinero (interés compuesto, inflación).
 - 1.0.8: devanagari y hebrea cuadrada fechadas; líneas de vida del sánscrito y del latín; estado y plan del Enoc griego.
 - 1.0.7: lenguas de Asia oriental, Oceanía y América (de 80 a 128 registros) y lenguas de señas con su método.
 - 1.0.6: estilo revisado, dos caminos nuevos de lenguas y convocatoria a especialistas (`docs/revision-especializada.md`).
@@ -105,8 +106,7 @@ El detalle de cada versión está en [CHANGELOG.md](CHANGELOG.md) y la hoja de r
 
 La versión 1.0 es la Fase I del plan de las versiones 1.0 a 5.0 ([docs/hoja-de-ruta.md](docs/hoja-de-ruta.md)): consolidar los fundamentos. No certifica que los contenidos sean definitivos (siguen en verificación), sino una estructura estable para seguir construyéndolos y corrigiéndolos. Pendiente en la 1.0:
 
-- Revisar lo existente: vacíos, redundancias, contradicciones, navegación y desequilibrios geográficos.
-- Matemáticas y dinero, del mapa al aprendizaje: demostraciones, problemas históricos resueltos, herramientas interactivas, fundamentos y fronteras.
+- Revisar lo existente, como tarea continua. Hecho el primer repaso (1.0.6 a 1.0.9); queda dar usos fechados a las lenguas nuevas y ampliar las herramientas de aprendizaje.
 - El texto griego de 1 Enoc (Códice de Panópolis): no hay transcripción digital con licencia clara; plan de trabajo en [docs/enoc-griego.md](docs/enoc-griego.md).
 - La revisión de las fichas y de los capítulos por especialistas: convocatoria abierta en [docs/revision-especializada.md](docs/revision-especializada.md), con plantilla de *issue* propia; depende de que lleguen.
 
@@ -195,4 +195,4 @@ Las correcciones son bienvenidas, sobre todo de especialistas. Abre un *issue* i
 
 El material de terceros conserva su licencia; no todo admite uso comercial. El detalle, carpeta por carpeta, está en [LICENCIAS.md](LICENCIAS.md) y en `datos/licencias.json`, que genera `scripts/datos/exportar.py`.
 
-Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 1.0.8 (borrador), 2026. https://concordancia.ernestocisneros.art
+Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 1.0.9 (borrador), 2026. https://concordancia.ernestocisneros.art
