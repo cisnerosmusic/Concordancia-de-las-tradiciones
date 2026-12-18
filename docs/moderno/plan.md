@@ -1,6 +1,6 @@
 # El mundo moderno: plan del capítulo (serie 0.9)
 
-Versión 0.9.34 · 17 de diciembre de 2026
+Versión 0.9.35 · 17 de diciembre de 2026
 
 ## Por qué un capítulo propio
 
@@ -48,7 +48,8 @@ Desde la Revolución industrial los acontecimientos se multiplican (revoluciones
 | 28 | 0.9.32 | Historia de las matemáticas, la época moderna |
 | 29 | 0.9.33 | Historia de las matemáticas, los siglos XX y XXI |
 | 30 | 0.9.34 | El dinero, de los templos al siglo XVIII |
-| más adelante | pendiente | El dinero desde el siglo XVIII hasta las criptomonedas |
+| 31 | 0.9.35 | El dinero, del siglo XVIII a hoy |
+| más adelante | hecho | Los dos temas transversales del cierre, matemáticas y dinero (0.9.30 a 0.9.35) |
 
 ## Etapas de la línea del tiempo (0.9.1)
 

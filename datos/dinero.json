@@ -362,6 +362,272 @@
    "fu": [
     "wp-rai"
    ]
+  },
+  {
+   "id": "boe",
+   "t": "El Banco de Inglaterra",
+   "z": "eur",
+   "a": 1694,
+   "c": "h",
+   "tx": "Nace en 1694 para prestar al gobierno inglés 1,5 millones de libras para la guerra con Francia y administrar su deuda. Desde 1844 es el único que emite billetes en Inglaterra; actúa como prestamista de último recurso por primera vez en el pánico de 1866. Privado hasta 1946, cuando se nacionaliza, recibe en 1998 la potestad de fijar por su cuenta los tipos de interés.",
+   "fu": [
+    "wp-banco-inglaterra"
+   ]
+  },
+  {
+   "id": "oro",
+   "t": "El patrón oro",
+   "z": "eur",
+   "a": 1816,
+   "b": 1932,
+   "c": "h",
+   "tx": "Gran Bretaña ata su moneda al oro con la reforma de 1816 y en 1873 el Imperio alemán y los Estados Unidos se suman: nace el patrón oro internacional, que dura hasta la Primera Guerra Mundial. Gran Bretaña lo abandona en 1931; a finales de 1932 ya no queda en ningún país.",
+   "fu": [
+    "wp-patron-oro"
+   ],
+   "moderno": [
+    "oro"
+   ]
+  },
+  {
+   "id": "fed",
+   "t": "La Reserva Federal",
+   "z": "ame",
+   "a": 1913,
+   "c": "h",
+   "tx": "Tras el pánico de 1907 el Congreso aprueba la ley de la Reserva Federal, que Wilson firma el 23 de diciembre de 1913, para hacer frente a los pánicos bancarios: doce bancos regionales bajo una junta de gobernadores, con el mandato de favorecer el empleo, estabilizar los precios y moderar los tipos de interés.",
+   "fu": [
+    "wp-reserva-federal"
+   ],
+   "moderno": [
+    "fed"
+   ]
+  },
+  {
+   "id": "weim",
+   "t": "La hiperinflación alemana",
+   "z": "eur",
+   "a": 1921,
+   "b": 1923,
+   "c": "h",
+   "tx": "Entre 1921 y 1923, sobre todo en 1923, el marco alemán se hunde: en noviembre de 1923 un dólar vale 4,2 billones de marcos. Los historiadores discuten el peso de las reparaciones de guerra; casi todos señalan que el gobierno imprimió dinero para pagar a los huelguistas del Ruhr. El 16 de noviembre de 1923 se introduce el Rentenmark. La inflación causa gran inestabilidad política.",
+   "fu": [
+    "wp-weimar"
+   ]
+  },
+  {
+   "id": "brwo",
+   "t": "Bretton Woods",
+   "z": "glo",
+   "a": 1944,
+   "b": 1973,
+   "c": "h",
+   "tx": "En julio de 1944 delegados de 44 países aliados acuerdan en Bretton Woods (Estados Unidos) un sistema en el que el dólar se cambia por oro a 35 dólares la onza y las demás monedas se fijan al dólar; nacen el FMI y el Banco Mundial. Keynes había propuesto una moneda mundial, el bancor; se impone el plan estadounidense de Harry Dexter White.",
+   "fu": [
+    "wp-bretton-woods"
+   ],
+   "moderno": [
+    "brwo"
+   ]
+  },
+  {
+   "id": "dine",
+   "t": "Diners Club: la primera tarjeta",
+   "z": "ame",
+   "a": 1950,
+   "c": "d",
+   "tx": "Frank McNamara y Ralph Schneider fundan Diners Club el 8 de febrero de 1950, la primera empresa independiente de tarjetas de pago: empieza con 27 restaurantes y 200 conocidos de los fundadores y tiene 20.000 socios a fin de año. (Nota del proyecto: la historia de la cartera olvidada en una cena, la «primera cena» de la versión oficial, la negó un agente de prensa de la propia empresa.)",
+   "fu": [
+    "wp-diners"
+   ]
+  },
+  {
+   "id": "nixn",
+   "t": "Nixon cierra la ventanilla del oro",
+   "z": "ame",
+   "a": 1971,
+   "c": "h",
+   "tx": "El 15 de agosto de 1971 Nixon suspende la convertibilidad del dólar en oro, impone un recargo del 10 % a las importaciones y congela salarios y precios durante 90 días. Es el fin de Bretton Woods: desde 1973 las principales monedas flotan. Desde entonces el dólar es dinero fiduciario.",
+   "fu": [
+    "wp-nixon",
+    "wp-historia-dinero"
+   ],
+   "moderno": [
+    "nixn"
+   ]
+  },
+  {
+   "id": "swif",
+   "t": "SWIFT: los mensajes del dinero",
+   "z": "glo",
+   "a": 1973,
+   "b": 2022,
+   "c": "h",
+   "tx": "Fundada en Bruselas en 1973 por 239 bancos de 15 países (el primer mensaje se envía en 1977), la red SWIFT une en 2015 a más de 11.000 entidades de más de 200 países. Desconectarse de ella se convierte en una sanción: los bancos iraníes en 2012, algunos bancos rusos en 2022.",
+   "fu": [
+    "wp-swift"
+   ]
+  },
+  {
+   "id": "deud",
+   "t": "La crisis de la deuda latinoamericana",
+   "z": "ame",
+   "a": 1982,
+   "c": "h",
+   "tx": "En agosto de 1982 México declara que no puede seguir pagando su deuda; la crisis se extiende por América Latina y la década se conoce como la «década perdida».",
+   "fu": [
+    "wp-deuda-latam"
+   ],
+   "moderno": [
+    "mx82"
+   ]
+  },
+  {
+   "id": "euro",
+   "t": "El euro",
+   "z": "eur",
+   "a": 1999,
+   "b": 2002,
+   "c": "h",
+   "tx": "Previsto en el tratado de Maastricht (1992), el euro nace como moneda de cuenta el 1 de enero de 1999; las monedas y los billetes circulan desde el 1 de enero de 2002. Lo administra el Banco Central Europeo y hoy lo usan 21 de los 27 países de la Unión Europea.",
+   "fu": [
+    "wp-euro"
+   ],
+   "moderno": [
+    "euro"
+   ]
+  },
+  {
+   "id": "mpes",
+   "t": "M-Pesa: dinero en el teléfono",
+   "z": "afr",
+   "a": 2007,
+   "c": "h",
+   "tx": "En marzo de 2007 Safaricom lanza en Kenia M-Pesa: guardar dinero en una cuenta del teléfono y enviarlo por SMS, sin cuenta bancaria, con agentes que cambian efectivo. A finales de 2011 tiene 17 millones de usuarios en Kenia. Un estudio de 2016 en Science le atribuye haber sacado de la pobreza al 2 % de los hogares kenianos; otro de 2019 critica su método.",
+   "fu": [
+    "wp-mpesa"
+   ]
+  },
+  {
+   "id": "cr08",
+   "t": "La crisis financiera de 2008",
+   "z": "ame",
+   "a": 2008,
+   "c": "h",
+   "tx": "La crisis de las hipotecas basura, que empieza en 2007, desemboca el 15 de septiembre de 2008 en la quiebra de Lehman Brothers, la mayor de la historia de los Estados Unidos. Los gobiernos rescatan a sus bancos con sumas enormes y la Reserva Federal empieza a comprar bonos (la «flexibilización cuantitativa»).",
+   "fu": [
+    "wp-crisis-2008"
+   ],
+   "moderno": [
+    "lehm",
+    "grec"
+   ]
+  },
+  {
+   "id": "btc",
+   "t": "Bitcoin",
+   "z": "glo",
+   "a": 2008,
+   "b": 2009,
+   "c": "h",
+   "tx": "El 31 de octubre de 2008 Satoshi Nakamoto, cuya identidad se desconoce, publica «Bitcoin: un sistema de dinero electrónico entre pares»; el 3 de enero de 2009 mina el primer bloque, con un titular de The Times sobre un nuevo rescate a los bancos. Una cadena de bloques pública, sin supervisión central, guarda las operaciones; cada una se firma con una clave privada y se verifica con la pública. Nunca habrá más de 21 millones. Su minería consume mucha electricidad.",
+   "fu": [
+    "wp-bitcoin"
+   ],
+   "moderno": [
+    "btc"
+   ],
+   "mat": [
+    "rsa"
+   ]
+  },
+  {
+   "id": "ethe",
+   "t": "Ethereum y los contratos inteligentes",
+   "z": "glo",
+   "a": 2015,
+   "b": 2022,
+   "c": "h",
+   "tx": "Ideada en 2013 por Vitalik Buterin, la red Ethereum arranca el 30 de julio de 2015: una cadena de bloques que ejecuta contratos inteligentes, programas que se cumplen solos. El 15 de septiembre de 2022 cambia la prueba de trabajo por la prueba de participación y reduce su consumo de energía en más de un 99 %.",
+   "fu": [
+    "wp-ethereum"
+   ]
+  },
+  {
+   "id": "dao",
+   "t": "The DAO",
+   "z": "glo",
+   "a": 2016,
+   "b": 2017,
+   "c": "h",
+   "tx": "Una organización autónoma descentralizada lanzada el 30 de abril de 2016 que reúne más de 150 millones de dólares en ether. El 17 de junio un atacante aprovecha un fallo y desvía 3,6 millones de ether, un tercio del fondo. El 20 de julio la red Ethereum se bifurca para devolver los fondos; quienes no aceptan el cambio siguen en la cadena original, Ethereum Classic. En 2017 la SEC estadounidense concluye que sus fichas eran valores.",
+   "fu": [
+    "wp-the-dao",
+    "wp-ethereum"
+   ]
+  },
+  {
+   "id": "pix",
+   "t": "Pix: pagos al instante",
+   "z": "ame",
+   "a": 2020,
+   "c": "d",
+   "tx": "El Banco Central de Brasil lanza en 2020 Pix, un sistema de pagos instantáneos gratuito entre personas, a cualquier hora. Más del 62 % de los brasileños lo usa al cabo de un año; hacia 2026, unos 200 millones al mes. En 2025 una investigación comercial de los Estados Unidos parece apuntar contra él. (Nota del proyecto: la fuente da dos fechas de lanzamiento, el 5 de octubre y noviembre de 2020.)",
+   "fu": [
+    "wp-pix"
+   ]
+  },
+  {
+   "id": "salv",
+   "t": "Bitcoin, moneda legal en El Salvador",
+   "z": "ame",
+   "a": 2021,
+   "b": 2025,
+   "c": "h",
+   "tx": "En septiembre de 2021 El Salvador hace de bitcoin moneda de curso legal junto al dólar. En enero de 2025, tras las condiciones de un préstamo del FMI, una reforma quita la obligación de aceptarlo y el Estado deja de admitirlo para impuestos.",
+   "fu": [
+    "wp-bitcoin"
+   ],
+   "moderno": [
+    "btc"
+   ]
+  },
+  {
+   "id": "ftx",
+   "t": "La quiebra de FTX",
+   "z": "ame",
+   "a": 2022,
+   "b": 2024,
+   "c": "h",
+   "tx": "El 11 de noviembre de 2022 la casa de cambio de criptomonedas FTX y más de cien empresas vinculadas se declaran en quiebra. Su fundador, Sam Bankman-Fried, es condenado en 2023 por defraudar a sus clientes y en 2024 a 25 años de cárcel; la fiscalía lo llama uno de los mayores fraudes financieros de la historia estadounidense.",
+   "fu": [
+    "wp-ftx"
+   ]
+  },
+  {
+   "id": "cbdc",
+   "t": "Las monedas digitales de los bancos centrales",
+   "z": "glo",
+   "a": 2024,
+   "c": "h",
+   "tx": "Una moneda digital emitida por un banco central, no por una empresa. En 2024 ya la han lanzado las Bahamas, Jamaica y Nigeria; China investiga el yuan digital desde 2014; en marzo de 2024, 134 países que suman el 98 % del PIB mundial estudian una. Sus críticos temen que los gobiernos vean todas las transacciones.",
+   "fu": [
+    "wp-cbdc"
+   ]
+  },
+  {
+   "id": "pqc",
+   "t": "La criptografía poscuántica",
+   "z": "glo",
+   "a": 2024,
+   "c": "h",
+   "tx": "Una computadora cuántica bastante potente podría, con el algoritmo de Shor, romper RSA y la criptografía de curvas elípticas que protege hoy los pagos y las firmas digitales; nadie lo ha logrado aún a gran escala. En agosto de 2024 el NIST estadounidense publica las tres primeras normas de criptografía poscuántica. Preocupa «guardar ahora y descifrar después».",
+   "fu": [
+    "wp-poscuantica"
+   ],
+   "mat": [
+    "rsa"
+   ]
   }
  ],
  "vinculos": [
@@ -452,6 +718,109 @@
     "wp-jiaozi",
     "wp-misisipi"
    ]
+  },
+  {
+   "id": "del-oro",
+   "t": "Del oro al dólar, del dólar a la confianza",
+   "tipo": "transmision",
+   "h": [
+    "oro",
+    "brwo",
+    "nixn"
+   ],
+   "tx": "El patrón oro termina entre las dos guerras; Bretton Woods ata el dólar al oro y las demás monedas al dólar; en 1971 Nixon corta el lazo con el oro y en 1973 las monedas flotan. Desde entonces el dinero vale por la confianza en quien lo emite.",
+   "fu": [
+    "wp-patron-oro",
+    "wp-bretton-woods",
+    "wp-nixon"
+   ]
+  },
+  {
+   "id": "bancos-centrales",
+   "t": "Los bancos centrales",
+   "tipo": "paralelo",
+   "h": [
+    "stoc",
+    "boe",
+    "fed",
+    "euro",
+    "cbdc"
+   ],
+   "tx": "El banco de los Estados suecos (1668), el Banco de Inglaterra (1694), la Reserva Federal (1913), el Banco Central Europeo y las monedas digitales de los bancos centrales: cada uno responde a su propio problema, de financiar una guerra a frenar los pánicos bancarios. Las fuentes citadas no documentan que unos copiaran a otros.",
+   "fu": [
+    "wp-stockholms-banco",
+    "wp-banco-inglaterra",
+    "wp-reserva-federal",
+    "wp-euro",
+    "wp-cbdc"
+   ]
+  },
+  {
+   "id": "crisis",
+   "t": "Burbujas, inflaciones y quiebras",
+   "tipo": "paralelo",
+   "h": [
+    "law",
+    "weim",
+    "deud",
+    "cr08",
+    "ftx"
+   ],
+   "tx": "John Law en 1720, el marco alemán en 1923, la deuda latinoamericana en 1982, Lehman Brothers en 2008 y FTX en 2022: el dinero falla de maneras distintas, pero cada vez se pierde la confianza en una promesa.",
+   "fu": [
+    "wp-misisipi",
+    "wp-weimar",
+    "wp-deuda-latam",
+    "wp-crisis-2008",
+    "wp-ftx"
+   ]
+  },
+  {
+   "id": "telefono",
+   "t": "Pagar sin pasar por el banco",
+   "tipo": "paralelo",
+   "h": [
+    "mpes",
+    "pix"
+   ],
+   "tx": "En Kenia una compañía telefónica crea el dinero móvil para quienes no tienen cuenta bancaria; en Brasil el propio banco central crea un sistema de pagos instantáneos gratuito. Dos caminos distintos para pagar sin pasar por la banca tradicional.",
+   "fu": [
+    "wp-mpesa",
+    "wp-pix"
+   ]
+  },
+  {
+   "id": "descentralizar",
+   "t": "¿Descentralizar es mover el poder?",
+   "tipo": "debate",
+   "h": [
+    "btc",
+    "ethe",
+    "dao",
+    "ftx",
+    "cbdc"
+   ],
+   "tx": "Bitcoin se diseña sin supervisión central; pero cuando The DAO es atacada, la red Ethereum decide bifurcarse y no todos aceptan esa decisión; FTX, una empresa central, guarda el dinero de millones de clientes y quiebra; los bancos centrales responden con sus propias monedas digitales, que sus críticos ven como una forma de vigilar. (Nota del proyecto: es una de las preguntas del cierre de «El mundo moderno»; aquí se dejan los hechos, no la respuesta.)",
+   "fu": [
+    "wp-bitcoin",
+    "wp-the-dao",
+    "wp-ftx",
+    "wp-cbdc"
+   ]
+  },
+  {
+   "id": "cuantica",
+   "t": "¿Aguantará la criptografía?",
+   "tipo": "debate",
+   "h": [
+    "btc",
+    "pqc"
+   ],
+   "tx": "Bitcoin y los pagos digitales dependen de firmas de clave pública; el algoritmo de Shor podría romperlas en una computadora cuántica suficientemente potente, que aún no existe. Cuándo llegará y si las normas poscuánticas de 2024 estarán a tiempo, se discute.",
+   "fu": [
+    "wp-bitcoin",
+    "wp-poscuantica"
+   ]
   }
  ],
  "ramas": [
@@ -493,7 +862,8 @@
     "dena",
     "dina",
     "ocho",
-    "poto"
+    "poto",
+    "oro"
    ],
    "fu": [
     "wp-moneda",
@@ -538,7 +908,11 @@
     "sakk",
     "medi",
     "stoc",
-    "law"
+    "law",
+    "boe",
+    "fed",
+    "euro",
+    "cbdc"
    ],
    "fu": [
     "wp-cheque",
@@ -576,7 +950,10 @@
    "tx": "Comprar y vender deudas y partes de empresas: las acciones de la VOC en Ámsterdam desde 1602 y las burbujas, como la del Misisipi.",
    "h": [
     "voca",
-    "law"
+    "law",
+    "deud",
+    "cr08",
+    "ftx"
    ],
    "fu": [
     "wp-bolsa-amsterdam",
@@ -613,9 +990,15 @@
    "n": "Dinero fiduciario",
    "de": null,
    "tx": "Dinero que vale porque lo respalda un Estado y se acepta, no porque se pueda cambiar por metal: en 1971 Nixon anuncia que el dólar deja de ser convertible directamente en oro.",
-   "h": [],
+   "h": [
+    "weim",
+    "brwo",
+    "nixn",
+    "euro"
+   ],
    "fu": [
-    "wp-historia-dinero"
+    "wp-historia-dinero",
+    "wp-nixon"
    ],
    "sub": [
     "monedas nacionales",
@@ -626,10 +1009,20 @@
    "id": "digi",
    "n": "Dinero digital y criptomonedas",
    "de": null,
-   "tx": "Registros electrónicos que hacen de dinero: de las transferencias y las tarjetas a bitcoin, propuesto e implementado en 2008 y 2009.",
-   "h": [],
+   "tx": "Registros electrónicos que hacen de dinero: las tarjetas (Diners Club, 1950), la red SWIFT (1973), el dinero móvil (M-Pesa, 2007), los pagos instantáneos (Pix, 2020), las criptomonedas y las monedas digitales de los bancos centrales.",
+   "h": [
+    "dine",
+    "swif",
+    "mpes",
+    "pix",
+    "cbdc"
+   ],
    "fu": [
-    "wp-historia-dinero"
+    "wp-diners",
+    "wp-swift",
+    "wp-mpesa",
+    "wp-pix",
+    "wp-cbdc"
    ],
    "sub": [
     "tarjetas y transferencias",
@@ -637,6 +1030,32 @@
     "criptomonedas",
     "contratos inteligentes",
     "monedas digitales de los bancos centrales"
+   ]
+  },
+  {
+   "id": "crip",
+   "n": "Criptomonedas y cadenas de bloques",
+   "de": "digi",
+   "tx": "Dinero que se registra en una cadena de bloques pública, sin un emisor central, protegido con criptografía de clave pública. Empieza con bitcoin (2008–2009); Ethereum añade en 2015 los contratos inteligentes; con ellos nacen las organizaciones autónomas descentralizadas.",
+   "h": [
+    "btc",
+    "ethe",
+    "dao",
+    "salv",
+    "ftx",
+    "pqc"
+   ],
+   "fu": [
+    "wp-bitcoin",
+    "wp-ethereum",
+    "wp-the-dao"
+   ],
+   "sub": [
+    "prueba de trabajo",
+    "prueba de participación",
+    "contratos inteligentes",
+    "organizaciones autónomas descentralizadas (DAO)",
+    "casas de cambio"
    ]
   }
  ],
@@ -858,6 +1277,215 @@
     "desconocido": "artículo colaborativo, sin año"
    },
    "enlace": "https://en.wikipedia.org/wiki/Rai_stones",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-banco-inglaterra",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Bank of England",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Bank_of_England",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-patron-oro",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Gold standard",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Gold_standard",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-reserva-federal",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Federal Reserve",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Federal_Reserve",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-weimar",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Hyperinflation in the Weimar Republic",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Hyperinflation_in_the_Weimar_Republic",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-bretton-woods",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Bretton Woods system",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Bretton_Woods_system",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-diners",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Diners Club International",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Diners_Club_International",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-nixon",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Nixon shock",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Nixon_shock",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-swift",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "SWIFT",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/SWIFT",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-deuda-latam",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Latin American debt crisis",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Latin_American_debt_crisis",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-euro",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Euro",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Euro",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-mpesa",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "M-Pesa",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/M-Pesa",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-crisis-2008",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "2008 financial crisis",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/2008_financial_crisis",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-bitcoin",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Bitcoin",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Bitcoin",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-ethereum",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Ethereum",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Ethereum",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-the-dao",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "The DAO",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/The_DAO",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-pix",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Pix (payment system)",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Pix_(payment_system)",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-cbdc",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Central bank digital currency",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Central_bank_digital_currency",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-ftx",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Bankruptcy of FTX",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Bankruptcy_of_FTX",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-poscuantica",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Post-quantum cryptography",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Post-quantum_cryptography",
    "licencia": "CC BY-SA 4.0; se cita y se resume",
    "consulta": "2026-12-17"
   }

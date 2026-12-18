@@ -17,6 +17,7 @@ def validar(D, raiz=RAIZ):
     M = json.load(open(os.path.join(raiz, 'datos', 'mapa.json'), encoding='utf-8'))
     mapa = {x[0] for x in M['Z'] + M['E'] + M['R']}
     moderno = {x['id'] for x in json.load(open(os.path.join(raiz, 'datos', 'moderno', 'mundo.json'), encoding='utf-8'))['elementos']}
+    mat = {x['id'] for x in json.load(open(os.path.join(raiz, 'datos', 'matematicas.json'), encoding='utf-8'))['hitos']}
     zonas = {z['id'] for z in D.get('zonas', [])}
     for z in D.get('zonas', []):
         for k in ('id', 'n', 'color'):
@@ -50,6 +51,8 @@ def validar(D, raiz=RAIZ):
             if m not in mapa: e('%s: %r no está en el mapa «El mundo en el tiempo»' % (i, m))
         for m in x.get('moderno', []):
             if m not in moderno: e('%s: %r no está en el mapa «El mundo moderno»' % (i, m))
+        for m in x.get('mat', []):
+            if m not in mat: e('%s: %r no es un hito de «Historia de las matemáticas»' % (i, m))
         estilo(i, x)
     vid = set()
     for v in D.get('vinculos', []):

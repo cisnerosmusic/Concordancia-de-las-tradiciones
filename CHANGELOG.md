@@ -1,5 +1,13 @@
 # Registro de cambios
 
+## v0.9.35 · 2026-12-17 · El dinero, del siglo XVIII a hoy
+
+- 20 hitos, del Banco de Inglaterra (1694) a la criptografía poscuántica (2024), con enlaces a la capa de economía de «El mundo moderno» (patrón oro, Reserva Federal, Bretton Woods, 1971, deuda, euro, 2008, bitcoin).
+- 6 vínculos: «Del oro al dólar, del dólar a la confianza» (transmisión), «Los bancos centrales», «Burbujas, inflaciones y quiebras» y «Pagar sin pasar por el banco» (paralelos), «¿Descentralizar es mover el poder?» y «¿Aguantará la criptografía?» (debates).
+- Forma nueva: criptomonedas y cadenas de bloques (hija del dinero digital); el dinero fiduciario y el digital tienen ya sus hitos.
+- Enlaces entre temas: un hito puede apuntar a otro de «Historia de las matemáticas» (bitcoin y la criptografía poscuántica, a la clave pública); el validador los comprueba.
+- El tema del dinero queda completo, de los templos a hoy: 44 hitos, 12 vínculos y 10 formas.
+
 ## v0.9.34 · 2026-12-17 · El dinero, de los templos al siglo XVIII
 
 - Tema transversal nuevo, «El dinero», en una sección propia después de «Historia de las matemáticas», en la navegación y con página de consulta dinero/.

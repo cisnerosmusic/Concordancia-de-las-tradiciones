@@ -748,7 +748,7 @@ pagina('lenguas/escrituras/', 'Las escrituras del mundo: derivación, fechas y l
        [('El mundo en lenguajes', 'lenguas/'), ('Escrituras', 'lenguas/escrituras/')], '0.6', abrir=('#lenguas', 'Ver las escrituras en el mapa del capítulo'))
 
 # ---- El mundo moderno: la página del capítulo ----
-PROXIMAS = ['Más adelante: el dinero desde el siglo XVIII, hasta las criptomonedas (los dos temas transversales anunciados en el cierre ya tienen su sección).']
+PROXIMAS = ['Los dos temas transversales anunciados en el cierre, la historia de las matemáticas y el dinero, ya tienen su sección.']
 _secs = ''; _usadas = set()
 for c in MODD['capas']:
     xs = sorted([x for x in MODD['elementos'] if x['capa'] == c['id']], key=lambda x: (x['desde'], x['id']))
@@ -813,6 +813,7 @@ pagina('moderno/paises/', 'Los países del mundo moderno', _pdesc,
 # Los dos comparten esquema: zonas, hitos, vínculos (transmisión, paralelo, debate), ramas o formas, y fuentes.
 TIPO_V = {'transmision': 'Transmisión documentada', 'paralelo': 'Paralelo sin contacto probado', 'debate': 'Se discute'}
 def tm_fecha(h): return yr(h['a']) if h.get('b') in (None, h['a']) else '%s–%s' % (yr(h['a']), yr(h['b']))
+MATI = {h['id']: h for h in jl('datos/matematicas.json')['hitos']}
 def tema_pagina(T, ruta, sec, titulo, intro, desc, rtit, rintro, rsal, rlbl):
     TZ = {z['id']: z for z in T['zonas']}; TH = {h['id']: h for h in T['hitos']}; TF = {f['id']: f for f in T['fuentes']}; TR = {r['id']: r for r in T.get('ramas', [])}
     def tfu(fid):
@@ -828,11 +829,12 @@ def tema_pagina(T, ruta, sec, titulo, intro, desc, rtit, rintro, rsal, rlbl):
             rs = [r for r in T.get('ramas', []) if h['id'] in r['h']]
             mp = [m for m in h.get('mapa', []) if m in MGA]
             md = [m for m in h.get('moderno', []) if m in MODI]
+            mt = [m for m in h.get('mat', []) if m in MATI]
             li += ('<li id="%s"><b>%s</b> <small>· %s · %s</small><br>%s%s%s%s <small>Fuentes: %s.</small> <a href="../#%s?h=%s">Ver en el gráfico</a>.</li>' % (
                 h['id'], E(h['t']), E(tm_fecha(h)), CERT_M[h['c']], E(h['tx']),
                 ((' Vínculos: %s.' % ', '.join('<a href="#v-%s">%s</a>' % (v['id'], E(v['t'])) for v in vs)) if vs else '') + ((' %s: %s.' % (rlbl, ', '.join('<a href="#r-%s">%s</a>' % (r['id'], E(r['n'])) for r in rs))) if rs else ''),
                 (' En «El mundo en el tiempo»: %s.' % ', '.join('<a href="../#mundo?a=%d&amp;s=%s">%s</a>' % (MGA[m][1], m, E(MGA[m][0])) for m in mp)) if mp else '',
-                (' En «El mundo moderno»: %s.' % ', '.join('<a href="%s">%s</a>' % (url_moderno(m, '../'), E(MODI[m]['nombre'])) for m in md)) if md else '',
+                ((' En «El mundo moderno»: %s.' % ', '.join('<a href="%s">%s</a>' % (url_moderno(m, '../'), E(MODI[m]['nombre'])) for m in md)) if md else '') + ((' En «Historia de las matemáticas»: %s.' % ', '.join('<a href="../matematicas/#%s">%s</a>' % (m, E(MATI[m]['t'])) for m in mt)) if mt else ''),
                 ', '.join(E(TF[f]['titulo']) for f in h['fu']), sec, h['id']))
         secs += '<section><h2>%s</h2><ul class="lista">%s</ul></section>' % (E(z['n']), li)
     vs = ''.join('<li id="v-%s"><b>%s</b> <small>· %s</small><br>%s Hitos: %s.</li>' % (v['id'], E(v['t']), TIPO_V[v['tipo']], E(v['tx']), ', '.join('<a href="#%s">%s</a>' % (i, E(TH[i]['t'])) for i in v['h'])) for v in T['vinculos'])
