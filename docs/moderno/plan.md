@@ -1,6 +1,6 @@
 # El mundo moderno: plan del capítulo (serie 0.9)
 
-Versión 1.0.7 · 18 de diciembre de 2026
+Versión 1.0.8 · 18 de diciembre de 2026
 
 ## Por qué un capítulo propio
 
@@ -62,6 +62,7 @@ Desde la Revolución industrial los acontecimientos se multiplican (revoluciones
 | 42 | 1.0.5 | Protocolo del portero y ronda diaria |
 | 43 | 1.0.6 | Estilo, caminos y convocatoria a especialistas |
 | 44 | 1.0.7 | Lenguas de Asia, Oceanía, América y de señas |
+| 45 | 1.0.8 | Sánscrito, latín, devanagari, hebrea cuadrada y Enoc griego |
 | más adelante | hecho | Los dos temas transversales del cierre, matemáticas y dinero (0.9.30 a 0.9.35) |
 
 ## Etapas de la línea del tiempo (0.9.1)

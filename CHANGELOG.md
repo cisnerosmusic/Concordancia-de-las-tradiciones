@@ -1,5 +1,13 @@
 # Registro de cambios
 
+## v1.0.8 · 2026-12-18 · Sánscrito, latín, devanagari, hebrea cuadrada y el Enoc griego
+
+- Escritura devanagari: fechada desde el siglo VII (forma madura desde el XI), según George Cardona en la Encyclopaedia Britannica; procede de la escritura gupta y, en último término, del brahmi.
+- Escritura hebrea cuadrada: fechada desde el siglo II a. C., cuando la Britannica la da por asentada tras desplazar al alfabeto arameo entre los siglos VI y II a. C.; nota del proyecto sobre ese punto de partida.
+- Sánscrito: línea de vida con lo que se puede fechar (el Rigveda, hacia 1500 a. C., y Pāṇini, siglos VI y V a. C., según Cardona; hoy sigue como lengua de cultura). Latín: los tramos se completan con la Britannica (Marius Sala y otros): la inscripción más antigua, quizá del siglo VII a. C.; el latín vulgar desde el siglo III; lengua de religión y estudio en la Edad Media; obligatorio en la liturgia católica hasta la segunda mitad del siglo XX. Ninguna fuente consultada fija cuándo dejaron de ser lenguas maternas: queda declarado como desconocido, con su motivo.
+- Se usan solo los cuerpos de los artículos de la Britannica, no los resúmenes generados con IA que la página muestra encima.
+- El Enoc griego (Códice de Panópolis): no hay transcripción digital con licencia clara (las que circulan no declaran su edición, y alguna sigue la de Black, de 1970, con derechos). `docs/enoc-griego.md` deja el estado, las ediciones de dominio público localizadas (Bouriant 1892, Lods 1893, Charles 1906 y 1912) y el plan para transcribirlo y cotejarlo, abierto a colaboradores.
+
 ## v1.0.7 · 2026-12-18 · Lenguas de Asia, Oceanía y América, y las lenguas de señas
 
 - Catálogo de lenguas: de 80 a 128 registros. El hueco más grande era geográfico: no había ninguna lengua de Asia oriental ni de Oceanía. Entran, con la clasificación de Glottolog 5.4 (comprobada contra su descarga CLDF, CC BY 4.0) y el estado de amenaza agregado (AES) que da Glottolog: chino antiguo, chino medio, mandarín, tibetano clásico, japonés antiguo, japonés, coreano, ainu de Hokkaido, tamil antiguo, tamil, vietnamita, armenio, georgiano; hawaiano, maorí, tahitiano, rapanui, samoano, fiyiano, warlpiri y pitjantjatjara; y, en una segunda vuelta por América, quechua clásico, quechua cusqueño, aimara central, lakota, inuktitut oriental canadiense y maya yucateco. Con ellas, sus familias y ramas (sinotibetanas, japónicas, coreánicas, ainu, drávidas, austroasiáticas, kartvelianas, pama-ñunganas, siux, esquimo-aleutianas; siníticas, armenias, polinesias). África ya era la región mejor representada (30 lenguas); esta vuelta se centró en América.

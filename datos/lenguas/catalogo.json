@@ -1278,6 +1278,54 @@
    "enlace": "https://almuslih.org/wp-content/uploads/Library/Nehm%c3%a9,%20L%20-%20A%20glimpse.pdf",
    "licencia": "derechos reservados: se cita y se resume",
    "consulta": "2026-12-17"
+  },
+  {
+   "id": "eb-devanagari",
+   "autoria": "Cardona, George",
+   "titulo": "Devanagari",
+   "edicion": "Encyclopaedia Britannica, en línea (cuerpo del artículo; no se usan los resúmenes generados con IA de la página)",
+   "anio": {
+    "desconocido": "la página no da el año de su última revisión"
+   },
+   "enlace": "https://www.britannica.com/topic/Devanagari",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-18"
+  },
+  {
+   "id": "eb-hebreo",
+   "autoria": "Britannica Editors",
+   "titulo": "Hebrew alphabet",
+   "edicion": "Encyclopaedia Britannica, en línea (cuerpo del artículo; no se usan los resúmenes generados con IA de la página)",
+   "anio": {
+    "desconocido": "la página no da el año de su última revisión"
+   },
+   "enlace": "https://www.britannica.com/topic/Hebrew-alphabet",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-18"
+  },
+  {
+   "id": "eb-sanscrito",
+   "autoria": "Cardona, George",
+   "titulo": "Sanskrit language",
+   "edicion": "Encyclopaedia Britannica, en línea (cuerpo del artículo; no se usan los resúmenes generados con IA de la página)",
+   "anio": {
+    "desconocido": "la página no da el año de su última revisión"
+   },
+   "enlace": "https://www.britannica.com/topic/Sanskrit-language",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-18"
+  },
+  {
+   "id": "eb-latin",
+   "autoria": "Sala, Marius, y otros autores",
+   "titulo": "Latin language",
+   "edicion": "Encyclopaedia Britannica, en línea (cuerpo del artículo; no se usan los resúmenes generados con IA de la página)",
+   "anio": {
+    "desconocido": "la página no da el año de su última revisión"
+   },
+   "enlace": "https://www.britannica.com/topic/Latin-language",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-18"
   }
  ],
  "geometrias": [
@@ -2129,16 +2177,19 @@
    "tipo": "abyad",
    "deriva_de": "arameo-imperial",
    "intervalo": {
-    "desconocido": "la fuente explica su origen pero no lo fecha"
+    "desde": -200,
+    "hasta": "hoy",
+    "aprox": true
    },
    "fuentes": [
+    "eb-hebreo",
     "unicode16-c9",
     "unicode16-c10"
    ],
    "lenguas": [
     "hebrea"
    ],
-   "nota": "La escritura hebrea asociada al judaísmo es más reciente que el paleohebreo y deriva del arameo imperial. Hoy escribe el hebreo y lenguas de la diáspora."
+   "nota": "La escritura hebrea asociada al judaísmo es más reciente que el paleohebreo y deriva del arameo imperial. Según la Encyclopaedia Britannica, entre los siglos VI y II a. C. desplaza poco a poco al alfabeto arameo (que había sustituido al paleohebreo en Palestina), se asienta en los siglos II y I a. C. y se convierte en el alfabeto hebreo moderno a lo largo de los 1.500 años siguientes. Hoy escribe el hebreo y lenguas de la diáspora. (Nota del proyecto: el intervalo arranca en el siglo II a. C., cuando la fuente la da por asentada; su formación empieza antes.)"
   },
   {
    "id": "siriaca",
@@ -2492,16 +2543,19 @@
    "tipo": "abugida",
    "deriva_de": "brahmi",
    "intervalo": {
-    "desconocido": "Unicode solo dice que hacia el siglo XI ya predomina como escritura del sánscrito"
+    "desde": 600,
+    "hasta": "hoy",
+    "aprox": true
    },
    "area_mapa": "bra2",
    "fuentes": [
+    "eb-devanagari",
     "unicode16-c12"
    ],
    "lenguas": [
     "sanscrito"
    ],
-   "nota": "Escritura del sánscrito clásico y del hindi, además de muchas otras lenguas de la India y de Nepal."
+   "nota": "Escritura del sánscrito clásico y del hindi, además de muchas otras lenguas de la India y de Nepal. Según George Cardona, procede de la escritura monumental gupta del norte de la India y, en último término, del brahmi; se usa desde el siglo VII y aparece en su forma madura desde el siglo XI. Unicode añade que hacia el siglo XI ya predomina como escritura del sánscrito. El sánscrito se ha escrito también con muchas escrituras regionales; la devanagari se ha generalizado en tiempos bastante recientes."
   },
   {
    "id": "china",
@@ -3358,7 +3412,30 @@
     "mapa:ved",
     "mapa:gup"
    ],
-   "nota": "Sin línea de vida por ahora: falta una fuente académica consultable para fechar sus tramos. Glottolog lo marca como extinto."
+   "nota": "Línea de vida con lo que las fuentes permiten fechar: el comienzo (hacia 1500 a. C.) y la vigencia actual como lengua de cultura. Ninguna fuente consultada fija cuándo dejó de ser lengua materna.",
+   "estados": [
+    {
+     "estado": "viva",
+     "intervalo": {
+      "desconocido": "los textos más antiguos, en sánscrito védico (el Rigveda), se fechan hacia 1500 a. C.; la fuente no dice cuándo dejó de ser lengua materna"
+     },
+     "fuentes": [
+      "eb-sanscrito"
+     ],
+     "nota": "George Cardona fecha el Rigveda, el texto más antiguo, hacia 1500 a. C., en el noroeste del subcontinente. El llamado sánscrito clásico, cercano al védico tardío, lo describe la gramática de Pāṇini (siglos VI y V a. C.)."
+    },
+    {
+     "estado": "culta",
+     "intervalo": {
+      "desconocido": "la fuente no fija desde cuándo es solo lengua de cultura; sigue hoy: se siguen publicando textos en sánscrito"
+     },
+     "fuentes": [
+      "eb-sanscrito",
+      "glottolog"
+     ],
+     "nota": "Lengua de una literatura enorme (filosofía, gramática, teatro, poesía, las epopeyas) escrita con la devanagari y con muchas escrituras regionales; se siguen publicando textos en sánscrito. Glottolog lo marca como extinto como lengua materna."
+    }
+   ]
   },
   {
    "id": "pali",
@@ -3421,22 +3498,25 @@
     {
      "estado": "viva",
      "intervalo": {
-      "desconocido": "la lengua de Roma se transformó poco a poco en las lenguas romances; cuándo dejó de ser lengua materna es discutido"
+      "desconocido": "la inscripción más antigua conocida es quizá del siglo VII a. C.; la lengua hablada se transformó poco a poco en las lenguas romances y cuándo dejó de ser lengua materna es discutido"
      },
      "fuentes": [
+      "eb-latin",
       "glottolog"
-     ]
+     ],
+     "nota": "Según Marius Sala y los demás autores de la Britannica, el ejemplo más antiguo de latín, quizá del siglo VII a. C., es una inscripción de cuatro palabras en letras griegas sobre un broche. Hablado al principio a orillas del bajo Tíber, se extendió con el poder de Roma; las lenguas romances nacen del latín hablado de las distintas partes del Imperio. Desde el siglo III d. C. abundan los textos en estilo popular, el llamado latín vulgar."
     },
     {
      "estado": "culta",
      "intervalo": {
-      "desconocido": "no se fija aquí desde cuándo; sigue hoy como lengua de trabajo de la Santa Sede"
+      "desconocido": "la fuente no fija desde cuándo es solo lengua de cultura; en la Edad Media ya lo es (religión y estudio); sigue hoy como lengua de trabajo de la Santa Sede"
      },
      "fuentes": [
+      "eb-latin",
       "glottolog",
       "sacrosanctum1963"
      ],
-     "nota": "En 1963 el Concilio Vaticano II ordena conservar el latín en los ritos latinos y permite dar más espacio a la lengua materna en la misa y los sacramentos (artículos 36 y 54)."
+     "nota": "Durante la Edad Media y hasta tiempos bastante recientes fue en Occidente la lengua más usada para el estudio y la literatura; su uso fue obligatorio en la liturgia católica hasta la segunda mitad del siglo XX. En 1963 el Concilio Vaticano II ordena conservar el latín en los ritos latinos y permite dar más espacio a la lengua materna en la misa y los sacramentos (artículos 36 y 54)."
     }
    ],
    "enlaces": [

@@ -1,6 +1,6 @@
 # Atlas Comparado de las Culturas: texto completo
 
-Versión 1.0.7 (2026-12-18). Autor: Ernesto Cisneros Cino. Licencia de la obra del proyecto: CC BY 4.0. Fuente: https://concordancia.ernestocisneros.art
+Versión 1.0.8 (2026-12-18). Autor: Ernesto Cisneros Cino. Licencia de la obra del proyecto: CC BY 4.0. Fuente: https://concordancia.ernestocisneros.art
 
 Este archivo reúne solo la obra del proyecto (fichas, fuentes, escuelas, preguntas y comparaciones): no reproduce los textos de terceros de uso no comercial. Las menciones del Talmud, el Documento de Damasco o el Zhuangzi que aparecen aquí son referencias y resúmenes del proyecto, no esos textos.
 
@@ -2585,8 +2585,10 @@ Glottolog lo marca como extinto y usado solo como segunda lengua.
 
 URL: https://concordancia.ernestocisneros.art/lenguas/sanscrito/
 
-Sin línea de vida por ahora: falta una fuente académica consultable para fechar sus tramos. Glottolog lo marca como extinto.
+Línea de vida con lo que las fuentes permiten fechar: el comienzo (hacia 1500 a. C.) y la vigencia actual como lengua de cultura. Ninguna fuente consultada fija cuándo dejó de ser lengua materna.
 
+- Viva, fecha sin precisar (los textos más antiguos, en sánscrito védico (el Rigveda), se fechan hacia 1500 a. C.; la fuente no dice cuándo dejó de ser lengua materna). George Cardona fecha el Rigveda, el texto más antiguo, hacia 1500 a. C., en el noroeste del subcontinente. El llamado sánscrito clásico, cercano al védico tardío, lo describe la gramática de Pāṇini (siglos VI y V a. C.).
+- Lengua culta o escrita, fecha sin precisar (la fuente no fija desde cuándo es solo lengua de cultura; sigue hoy: se siguen publicando textos en sánscrito). Lengua de una literatura enorme (filosofía, gramática, teatro, poesía, las epopeyas) escrita con la devanagari y con muchas escrituras regionales; se siguen publicando textos en sánscrito. Glottolog lo marca como extinto como lengua materna.
 
 ## Pali
 
@@ -2603,8 +2605,8 @@ URL: https://concordancia.ernestocisneros.art/lenguas/latin/
 
 Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Glottolog lo marca como extinto; lengua de trabajo de los documentos oficiales de la Santa Sede.
 
-- Viva, fecha sin precisar (la lengua de Roma se transformó poco a poco en las lenguas romances; cuándo dejó de ser lengua materna es discutido).
-- Lengua culta o escrita, fecha sin precisar (no se fija aquí desde cuándo; sigue hoy como lengua de trabajo de la Santa Sede). En 1963 el Concilio Vaticano II ordena conservar el latín en los ritos latinos y permite dar más espacio a la lengua materna en la misa y los sacramentos (artículos 36 y 54).
+- Viva, fecha sin precisar (la inscripción más antigua conocida es quizá del siglo VII a. C.; la lengua hablada se transformó poco a poco en las lenguas romances y cuándo dejó de ser lengua materna es discutido). Según Marius Sala y los demás autores de la Britannica, el ejemplo más antiguo de latín, quizá del siglo VII a. C., es una inscripción de cuatro palabras en letras griegas sobre un broche. Hablado al principio a orillas del bajo Tíber, se extendió con el poder de Roma; las lenguas romances nacen del latín hablado de las distintas partes del Imperio. Desde el siglo III d. C. abundan los textos en estilo popular, el llamado latín vulgar.
+- Lengua culta o escrita, fecha sin precisar (la fuente no fija desde cuándo es solo lengua de cultura; en la Edad Media ya lo es (religión y estudio); sigue hoy como lengua de trabajo de la Santa Sede). Durante la Edad Media y hasta tiempos bastante recientes fue en Occidente la lengua más usada para el estudio y la literatura; su uso fue obligatorio en la liturgia católica hasta la segunda mitad del siglo XX. En 1963 el Concilio Vaticano II ordena conservar el latín en los ritos latinos y permite dar más espacio a la lengua materna en la misa y los sacramentos (artículos 36 y 54).
 - 1963–hoy (culto, Iglesia católica de rito latino): Desde la constitución Sacrosanctum Concilium (4 de diciembre de 1963), el latín se conserva en los ritos latinos y la lengua materna gana espacio en la misa. Concilio Vaticano II 1963 [documentado]
 
 ## Eslavo eclesiástico

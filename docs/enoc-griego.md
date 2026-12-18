@@ -1,0 +1,20 @@
+# El texto griego de 1 Enoc (Códice de Panópolis): estado y plan
+
+La Biblioteca del atlas tiene 1 Enoc completo en español, traducido por el proyecto desde la versión inglesa de R. H. Charles (1917), que traduce el texto etiópico. Le falta el **texto griego** del Códice de Panópolis (también llamado de Akhmim o de Guiza), que conserva casi entera la primera sección (capítulos 1 a 32) en griego, la lengua en que leyó el libro la Iglesia antigua. Es un códice de los siglos V o VI hallado en Akhmim en 1886 o 1887.
+
+## Lo que se ha comprobado (versión 1.0.8)
+
+- **Ediciones de dominio público localizadas.** La edición princeps de U. Bouriant (París, 1892); los facsímiles de A. Lods (1893); el texto griego que R. H. Charles publicó en su edición del etíope (Oxford, 1906) y reimprimió en el apéndice I de *The Book of Enoch or 1 Enoch* (Oxford: Clarendon Press, 1912), «The Gizeh Greek Fragment (i–xxxii) and the Greek Fragments preserved in Syncellus' Chronographia». Todas están digitalizadas como imágenes (Internet Archive).
+- **No hay una transcripción digital con licencia clara.** Las que circulan en línea no dicen de qué edición proceden ni con qué licencia se publican; alguna sigue la edición de M. Black (*Apocalypsis Henochi Graece*, 1970), que tiene derechos. Por las reglas del proyecto (AGENTS.md, regla 6), no se copian.
+- **Las copias digitalizadas no se pudieron descargar** desde el entorno de trabajo del proyecto en esta versión.
+
+## Plan
+
+1. Transcribir el texto griego desde la reimpresión de Charles (1912), que es de dominio público, página a página.
+2. Cotejar la transcripción con las imágenes y con los facsímiles de Lods. Marcar entre corchetes solo las restituciones del editor, como en el resto de la Biblioteca.
+3. Publicarla en la Biblioteca como capa en lengua original de 1 Enoc, con la introducción de ocho campos, alineada por capítulo y versículo con la traducción española.
+4. Declararla «transcripción del proyecto, pendiente de cotejo especializado» hasta que la revise alguien que conozca la paleografía griega.
+
+## Cómo colaborar
+
+Es un buen trabajo para colaboradores. Quien tenga acceso a las imágenes y lea griego puede transcribir un capítulo y proponerlo por el camino B de [docs/agentes.md](agentes.md) o con la plantilla «Revisión especializada». Cada capítulo indicará la página de Charles (1912) de la que procede.
