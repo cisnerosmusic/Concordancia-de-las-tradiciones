@@ -628,6 +628,133 @@
    "mat": [
     "rsa"
    ]
+  },
+  {
+   "id": "mani",
+   "t": "Las manillas",
+   "z": "afr",
+   "a": 1504,
+   "b": 1949,
+   "c": "h",
+   "tx": "Brazaletes de latón, bronce o cobre que sirven de moneda en África occidental. Entre 1504 y 1507 los portugueses llevan a Guinea casi 288.000; un pedido de 1548 es de 1,4 millones. A comienzos del siglo XVI ya son una de las monedas principales de la trata de esclavos. En 1948 los británicos las retiran («operación manilla», más de 32 millones) y el 1 de abril de 1949 dejan de ser moneda legal en el África occidental británica.",
+   "fu": [
+    "wp-manillas"
+   ]
+  },
+  {
+   "id": "rupi",
+   "t": "La rupia de Sher Shah",
+   "z": "ind",
+   "a": 1540,
+   "b": 1545,
+   "c": "h",
+   "tx": "Sher Shah Suri, que gobierna el norte de la India de 1538/1540 a 1545, acuña una moneda de plata de 178 granos, la rupiya. Los mogoles la mantienen con el mismo peso y ley. Sigue casi igual hasta comienzos del siglo XX.",
+   "fu": [
+    "wp-rupia"
+   ],
+   "mapa": [
+    "mug"
+   ]
+  },
+  {
+   "id": "lati",
+   "t": "La reforma del látigo único",
+   "z": "chi",
+   "a": 1580,
+   "c": "h",
+   "tx": "En 1580 Zhang Juzheng extiende a todo el imperio Ming una reforma que convierte en un solo pago en plata los impuestos sobre la tierra y las personas, las prestaciones de trabajo y los tributos. La unidad de cuenta pasa del arroz a la plata, lo que aumenta las importaciones de plata de Japón y de la América española. A la larga desestabiliza el sistema fiscal y contribuye a la caída de los Ming.",
+   "fu": [
+    "wp-latigo-unico"
+   ],
+   "mapa": [
+    "ming"
+   ]
+  },
+  {
+   "id": "doji",
+   "t": "La bolsa de arroz de Dōjima",
+   "z": "chi",
+   "a": 1697,
+   "b": 1939,
+   "c": "h",
+   "tx": "En Osaka el shogunato autoriza en 1697 una bolsa del arroz en Dōjima; hacia 1710 aparecen en ella los contratos a plazo sobre el arroz (nobemai), un mercado de futuros. Se disuelve en 1939.",
+   "fu": [
+    "wp-dojima"
+   ],
+   "mapa": [
+    "shog"
+   ]
+  },
+  {
+   "id": "mtt",
+   "t": "El tálero de María Teresa",
+   "z": "afr",
+   "a": 1741,
+   "b": 1945,
+   "c": "h",
+   "tx": "Acuñado en Austria desde 1741 (y siempre con la fecha de 1780 desde la muerte de la emperatriz), circula en Etiopía desde el reinado de Iyasu II y es la moneda del Hiyaz, Yemen, Adén y Omán. Se usa en buena parte de África y Oriente Próximo hasta después de la Segunda Guerra Mundial: más del 20 % de los 245 millones acuñados antes de 1931 acaban en Etiopía.",
+   "fu": [
+    "wp-tallero"
+   ]
+  },
+  {
+   "id": "otom",
+   "t": "La lira otomana",
+   "z": "isl",
+   "a": 1844,
+   "b": 1927,
+   "c": "h",
+   "tx": "El Imperio otomano adopta la lira en 1844 con un patrón de dos metales, oro y plata; en 1881 pasa al patrón oro. El Banco Otomano emite papel moneda, el kaime, en 1862. La lira dura hasta 1927.",
+   "fu": [
+    "wp-lira-otomana"
+   ]
+  },
+  {
+   "id": "cfa",
+   "t": "El franco CFA",
+   "z": "afr",
+   "a": 1945,
+   "b": 2019,
+   "c": "h",
+   "tx": "Creado el 26 de diciembre de 1945, hoy son dos monedas, la de África occidental y la de África central, atadas al euro (antes al franco francés) con garantía de Francia, que exigía depositar en su Tesoro la mitad de las reservas. En 2019 se anuncia la sustitución del franco de África occidental por una moneda propia, el eco, aplazada varias veces. Sus críticos ven en él una pérdida de soberanía; sus defensores, estabilidad.",
+   "fu": [
+    "wp-franco-cfa"
+   ]
+  },
+  {
+   "id": "real",
+   "t": "El Plan Real",
+   "z": "ame",
+   "a": 1994,
+   "c": "h",
+   "tx": "Para frenar una inflación crónica, Brasil crea una unidad de cuenta de transición, la URV, que vale más o menos un dólar; el 1 de julio de 1994 la sustituye una moneda nueva, el real. El plan, dirigido por el ministro Fernando Henrique Cardoso, mantiene la inflación bajo control durante años.",
+   "fu": [
+    "wp-plan-real"
+   ]
+  },
+  {
+   "id": "alip",
+   "t": "Alipay y el pago con el móvil en China",
+   "z": "chi",
+   "a": 2004,
+   "b": 2020,
+   "c": "h",
+   "tx": "Alibaba crea Alipay en Hangzhou en 2004. Con los códigos QR se paga en las tiendas con el teléfono; en 2020 tiene más de 1.300 millones de usuarios y algo más de la mitad del mercado chino de pagos móviles.",
+   "fu": [
+    "wp-alipay"
+   ]
+  },
+  {
+   "id": "zimb",
+   "t": "La hiperinflación de Zimbabue",
+   "z": "afr",
+   "a": 2007,
+   "b": 2009,
+   "c": "h",
+   "tx": "Desde febrero de 2007 Zimbabue sufre una hiperinflación: el gobierno imprime dinero para pagar la guerra en el Congo y los sueldos, mientras caen las exportaciones tras la reforma agraria. A mediados de noviembre de 2008 los precios suben miles de millones por ciento al mes y un billete de 100 billones de dólares no paga un autobús. En 2009 el país deja de imprimir su moneda y pasa a usar sobre todo dólares estadounidenses.",
+   "fu": [
+    "wp-zimbabue"
+   ]
   }
  ],
  "vinculos": [
@@ -695,12 +822,14 @@
    "tipo": "transmision",
    "h": [
     "poto",
-    "ocho"
+    "ocho",
+    "lati"
    ],
-   "tx": "La plata de Potosí se acuña en pesos que los galeones de Manila llevan a Asia, donde se cambian por mercancías chinas: China solo acepta plata a cambio.",
+   "tx": "La plata de Potosí se acuña en pesos que los galeones de Manila llevan a Asia, donde se cambian por mercancías chinas: China solo acepta plata a cambio. Desde 1580 el imperio Ming cobra sus impuestos en plata, lo que aumenta aún más las importaciones de Japón y de la América española.",
    "fu": [
     "wp-peso-ocho",
-    "wp-potosi"
+    "wp-potosi",
+    "wp-latigo-unico"
    ]
   },
   {
@@ -781,12 +910,14 @@
    "tipo": "paralelo",
    "h": [
     "mpes",
-    "pix"
+    "pix",
+    "alip"
    ],
-   "tx": "En Kenia una compañía telefónica crea el dinero móvil para quienes no tienen cuenta bancaria; en Brasil el propio banco central crea un sistema de pagos instantáneos gratuito. Dos caminos distintos para pagar sin pasar por la banca tradicional.",
+   "tx": "En Kenia una compañía telefónica crea el dinero móvil para quienes no tienen cuenta bancaria; en China una empresa de comercio electrónico lo lleva a las tiendas con códigos QR; en Brasil el propio banco central crea un sistema de pagos instantáneos gratuito. Caminos distintos para pagar sin pasar por la banca tradicional.",
    "fu": [
     "wp-mpesa",
-    "wp-pix"
+    "wp-pix",
+    "wp-alipay"
    ]
   },
   {
@@ -821,6 +952,40 @@
     "wp-bitcoin",
     "wp-poscuantica"
    ]
+  },
+  {
+   "id": "moneda-ajena",
+   "t": "¿Moneda propia o ajena?",
+   "tipo": "debate",
+   "h": [
+    "cauf",
+    "mani",
+    "mtt",
+    "cfa"
+   ],
+   "tx": "En África occidental los europeos pagan con cauris de las Maldivas y con manillas fabricadas fuera; el tálero austriaco se convierte en la moneda de Etiopía y de Arabia; el franco CFA, garantizado por Francia, sigue vigente. Si una moneda que se decide fuera da estabilidad o resta soberanía se discute.",
+   "fu": [
+    "wp-conchas",
+    "wp-manillas",
+    "wp-tallero",
+    "wp-franco-cfa"
+   ]
+  },
+  {
+   "id": "salir-inflacion",
+   "t": "Cómo se sale de una inflación",
+   "tipo": "paralelo",
+   "h": [
+    "weim",
+    "real",
+    "zimb"
+   ],
+   "tx": "Alemania crea en 1923 una moneda nueva, el Rentenmark; Brasil pasa en 1994 por una unidad de cuenta de transición antes del real; Zimbabue renuncia en 2009 a su propia moneda y usa la de otro país.",
+   "fu": [
+    "wp-weimar",
+    "wp-plan-real",
+    "wp-zimbabue"
+   ]
   }
  ],
  "ramas": [
@@ -834,7 +999,8 @@
     "cauc",
     "caca",
     "cauf",
-    "rai"
+    "rai",
+    "mani"
    ],
    "fu": [
     "wp-historia-dinero",
@@ -863,7 +1029,11 @@
     "dina",
     "ocho",
     "poto",
-    "oro"
+    "oro",
+    "rupi",
+    "mtt",
+    "otom",
+    "lati"
    ],
    "fu": [
     "wp-moneda",
@@ -953,7 +1123,8 @@
     "law",
     "deud",
     "cr08",
-    "ftx"
+    "ftx",
+    "doji"
    ],
    "fu": [
     "wp-bolsa-amsterdam",
@@ -994,7 +1165,10 @@
     "weim",
     "brwo",
     "nixn",
-    "euro"
+    "euro",
+    "cfa",
+    "real",
+    "zimb"
    ],
    "fu": [
     "wp-historia-dinero",
@@ -1015,7 +1189,8 @@
     "swif",
     "mpes",
     "pix",
-    "cbdc"
+    "cbdc",
+    "alip"
    ],
    "fu": [
     "wp-diners",
@@ -1486,6 +1661,116 @@
     "desconocido": "artículo colaborativo, sin año"
    },
    "enlace": "https://en.wikipedia.org/wiki/Post-quantum_cryptography",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-rupia",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Rupee",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Rupee",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-latigo-unico",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Single whip reform",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Single_whip_reform",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-manillas",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Manilla (money)",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Manilla_(money)",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-dojima",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Dōjima Rice Exchange",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/D%C5%8Djima_Rice_Exchange",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-tallero",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Maria Theresa thaler",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Maria_Theresa_thaler",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-lira-otomana",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Ottoman lira",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Ottoman_lira",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-franco-cfa",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "CFA franc",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/CFA_franc",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-plan-real",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Plano Real",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Plano_Real",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-zimbabue",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Hyperinflation in Zimbabwe",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Hyperinflation_in_Zimbabwe",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-alipay",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Alipay",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Alipay",
    "licencia": "CC BY-SA 4.0; se cita y se resume",
    "consulta": "2026-12-17"
   }

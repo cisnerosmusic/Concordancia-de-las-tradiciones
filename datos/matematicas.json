@@ -900,6 +900,117 @@
     "deepmind-2024",
     "deepmind-2025"
    ]
+  },
+  {
+   "id": "verg",
+   "t": "Las cuentas del Códice Vergara",
+   "z": "ame",
+   "a": 1540,
+   "b": 1544,
+   "c": "h",
+   "tx": "Dos libros acolhuas de Tepetlaoztoc, junto a Texcoco, registran entre 1540 y 1544 las tierras de cada casa: el Códice Vergara dibuja 367 campos con su superficie y la longitud de sus lados. En 2008 Barbara Williams y María del Carmen Jorge y Jorge muestran que los agrimensores usaban signos (una flecha, un corazón, una mano) para fraccionesde la unidad de medida. En 2011 comprueban la exactitud de sus áreas con matemáticas actuales.",
+   "fu": [
+    "williams-jorge2008",
+    "jorge2011",
+    "sciam-aztecas"
+   ],
+   "mapa": [
+    "mex"
+   ]
+  },
+  {
+   "id": "taqi",
+   "t": "Taqi al-Din en Estambul",
+   "z": "isl",
+   "a": 1570,
+   "b": 1580,
+   "c": "h",
+   "tx": "Taqi al-Din (1526–1585), astrónomo jefe del sultán desde 1571, levanta un observatorio en Estambul que se cierra en 1579 y se derriba en enero de 1580. En una de sus obras aparece el primer uso conocido de fracciones decimales en las funciones trigonométricas; también construye un reloj mecánico con horas, minutos y segundos.",
+   "fu": [
+    "wp-taqi"
+   ],
+   "mapa": [
+    "ot2"
+   ]
+  },
+  {
+   "id": "xugq",
+   "t": "Euclides llega a China",
+   "z": "chi",
+   "a": 1607,
+   "c": "h",
+   "tx": "En 1607 el letrado Xu Guangqi y el jesuita Matteo Ricci traducen al chino los primeros libros de los Elementos de Euclides. Xu dirige después la reforma del calendario que, terminada tras su muerte, se conoce como calendario Chongzhen: la primera introducción sistemática de la matemática y la astronomía europeas en China.",
+   "fu": [
+    "wp-xu-guangqi"
+   ],
+   "mapa": [
+    "ming"
+   ]
+  },
+  {
+   "id": "kish",
+   "t": "Al-Kishnawi y los cuadrados mágicos",
+   "z": "afr",
+   "a": 1732,
+   "c": "d",
+   "tx": "Muhammad al-Kishnawi, sabio fulani de Katsina (en el actual norte de Nigeria), se instala en El Cairo camino de La Meca y escribe hacia 1732 un tratado en árabe con procedimientos para construir cuadrados mágicos de hasta orden 11. Muere en El Cairo hacia 1741. (Nota del proyecto: las fuentes no coinciden del todo en las fechas de su vida.)",
+   "fu": [
+    "wp-kishnawi",
+    "muslimheritage-kishnawi"
+   ],
+   "mapa": [
+    "haus"
+   ]
+  },
+  {
+   "id": "sang",
+   "t": "Los sangaku",
+   "z": "chi",
+   "a": 1790,
+   "b": 1824,
+   "c": "d",
+   "tx": "En el Japón de época Edo, personas de todas las clases ofrecen en templos y santuarios tablillas de madera con problemas y teoremas de geometría, los sangaku. Fujita Kagen publica la primera colección en 1790; se conservan unas novecientas. Como Japón restringía el comercio y las relaciones con Occidente, usan la matemática japonesa. (Nota del proyecto: la fuente no fecha su comienzo ni su final; el hito va de la primera colección a las tablillas fechadas que cita.)",
+   "fu": [
+    "wp-sangaku"
+   ],
+   "mapa": [
+    "shog"
+   ]
+  },
+  {
+   "id": "chen",
+   "t": "El teorema de Chen",
+   "z": "chi",
+   "a": 1966,
+   "b": 1973,
+   "c": "h",
+   "tx": "En 1966 Chen Jingrun enuncia (y en 1973 detalla) que todo número par suficientemente grande es la suma de dos primos o de un primo y un producto de dos primos: una forma debilitada de la conjetura de Goldbach, que sigue sin demostrarse.",
+   "fu": [
+    "wp-chen",
+    "wp-matematicas"
+   ]
+  },
+  {
+   "id": "aims",
+   "t": "El Instituto Africano de Ciencias Matemáticas",
+   "z": "afr",
+   "a": 2003,
+   "c": "h",
+   "tx": "Neil Turok funda en 2003 en Muizenberg, cerca de Ciudad del Cabo, el primer centro AIMS; la red tiene hoy centros en Camerún, Ghana, Ruanda, Senegal y Sudáfrica. Su iniciativa «Próximo Einstein» se propuso abrir quince más en África.",
+   "fu": [
+    "wp-aims"
+   ]
+  },
+  {
+   "id": "avil",
+   "t": "Artur Avila, medalla Fields",
+   "z": "ame",
+   "a": 2014,
+   "c": "h",
+   "tx": "Nacido en Río de Janeiro en 1979 y formado en el IMPA, donde se doctora en 2001, Artur Avila es en 2014 el primer latinoamericano y el primer lusófono en recibir la medalla Fields, por su trabajo en sistemas dinámicos y teoría espectral.",
+   "fu": [
+    "wp-avila"
+   ]
   }
  ],
  "vinculos": [
@@ -1129,6 +1240,36 @@
     "wp-cuatro-colores",
     "wp-feit-thompson",
     "deepmind-2024"
+   ]
+  },
+  {
+   "id": "euclides-china",
+   "t": "Euclides llega a China",
+   "tipo": "transmision",
+   "h": [
+    "eucl",
+    "xugq"
+   ],
+   "tx": "Los Elementos, traducidos al árabe hacia 800 y al latín hacia 1120, llegan al chino en 1607 de la mano de Xu Guangqi y Matteo Ricci.",
+   "fu": [
+    "wp-elementos",
+    "wp-xu-guangqi"
+   ]
+  },
+  {
+   "id": "america-cuenta",
+   "t": "Contar en América",
+   "tipo": "paralelo",
+   "h": [
+    "maya",
+    "quip",
+    "verg"
+   ],
+   "tx": "El cero de la Cuenta Larga maya, los nudos de base diez de los quipus y las fracciones de los agrimensores acolhuas del Códice Vergara: tres sistemas americanos de contar y medir, sin relación documentada entre sí.",
+   "fu": [
+    "wp-cero",
+    "wp-quipu",
+    "williams-jorge2008"
    ]
   }
  ],
@@ -1854,6 +1995,121 @@
    "enlace": "https://deepmind.google/blog/advanced-version-of-gemini-with-deep-think-officially-achieves-gold-medal-standard-at-the-international-mathematical-olympiad/",
    "licencia": "página pública; se cita y se resume",
    "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-taqi",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Taqi ad-Din Muhammad ibn Ma'ruf",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Taqi_ad-Din_Muhammad_ibn_Ma%27ruf",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-xu-guangqi",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Xu Guangqi",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Xu_Guangqi",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-sangaku",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Sangaku",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Sangaku",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-kishnawi",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Muhammad ibn Muhammad al-Kishnawi",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Muhammad_ibn_Muhammad_al-Kishnawi",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "muslimheritage-kishnawi",
+   "autoria": "Muslim Heritage",
+   "titulo": "Muhammed ibn Muhammed al-Fulani al-Kishnawi",
+   "anio": {
+    "desconocido": "la página no da fecha"
+   },
+   "enlace": "https://muslimheritage.com/people/scholars/muhammed-ibn-muhammed-al-fulani-al-kishnawi/",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "williams-jorge2008",
+   "autoria": "Williams, Barbara J.; Jorge y Jorge, María del Carmen",
+   "titulo": "Aztec Arithmetic Revisited: Land-Area Algorithms and Acolhua Congruence Arithmetic",
+   "anio": 2008,
+   "enlace": "https://doi.org/10.1126/science.1153976",
+   "licencia": "artículo científico (Science 320, pp. 72–77); se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "jorge2011",
+   "autoria": "Jorge, María del Carmen; Williams, Barbara J.; Garza-Hume, Clara E.; Olvera, Arturo",
+   "titulo": "Mathematical accuracy of Aztec land surveys assessed from records in the Codex Vergara",
+   "anio": 2011,
+   "enlace": "https://ui.adsabs.harvard.edu/abs/2011PNAS..10815053J",
+   "licencia": "artículo científico (PNAS 108, 37, pp. 15053–15057); se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "sciam-aztecas",
+   "autoria": "Scientific American",
+   "titulo": "Aztec Math Used Hearts and Arrows",
+   "anio": 2008,
+   "enlace": "https://www.scientificamerican.com/article/aztec-math-uses-hearts-and-arrows/",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-chen",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Chen's theorem",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Chen%27s_theorem",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-aims",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "African Institute for Mathematical Sciences",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/African_Institute_for_Mathematical_Sciences",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-avila",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Artur Avila",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Artur_Avila",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
   }
  ],
  "ramas": [
@@ -1873,7 +2129,8 @@
     "juar",
     "fibo",
     "quip",
-    "napi"
+    "napi",
+    "verg"
    ],
    "fu": [
     "wp-aritmetica"
@@ -1898,7 +2155,8 @@
     "gaus",
     "rama",
     "wile",
-    "rsa"
+    "rsa",
+    "chen"
    ],
    "fu": [
     "wp-matematicas",
@@ -1927,7 +2185,10 @@
     "zhou",
     "desc",
     "noeu",
-    "mirz"
+    "mirz",
+    "verg",
+    "xugq",
+    "sang"
    ],
    "fu": [
     "wp-matematicas"
@@ -1948,7 +2209,8 @@
    "tx": "Nace en el siglo III a. C. de aplicar la geometría a la astronomía. Hiparco da hacia el 140 a. C. las primeras tablas de cuerdas y Ptolomeo las amplía en el Almagesto; en la India Āryabhaṭa estudia el seno; en el mundo islámico se usan las seis funciones (Abū al-Wafāʾ, siglo X) y al-Ṭūsī la separa de la astronomía.",
    "h": [
     "arya",
-    "tusi"
+    "tusi",
+    "taqi"
    ],
    "fu": [
     "wp-trigonometria"
@@ -2021,7 +2283,8 @@
     "ores",
     "yukt",
     "newt",
-    "eule"
+    "eule",
+    "avil"
    ],
    "fu": [
     "wp-matematicas",
@@ -2047,7 +2310,8 @@
     "yang",
     "konb",
     "pasc",
-    "fcol"
+    "fcol",
+    "kish"
    ],
    "fu": [
     "wp-matematicas",

@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## v0.9.37 · 2026-12-17 · Matemáticas y dinero fuera de Europa, siglos XVI a XXI
+
+- Historia de las matemáticas: ocho hitos nuevos fuera de Europa (Códice Vergara, con Williams y Jorge y Jorge 2008 y Jorge y otros 2011; Taqi al-Din; Xu Guangqi y Ricci; al-Kishnawi; los sangaku; el teorema de Chen; el AIMS; Artur Avila). Vínculos nuevos: «Euclides llega a China» (transmisión) y «Contar en América» (paralelo). Las ramas citan los hitos nuevos.
+- El dinero: diez hitos nuevos (manillas, rupia de Sher Shah, reforma del látigo único, bolsa de arroz de Dōjima, tálero de María Teresa, lira otomana, franco CFA, Plan Real, Alipay, hiperinflación de Zimbabue). El vínculo de la plata llega ahora a la reforma Ming y el del teléfono a Alipay; dos vínculos nuevos: «¿Moneda propia o ajena?» (debate) y «Cómo se sale de una inflación» (paralelo).
+- Notas del proyecto donde las fuentes no coinciden (fechas de al-Kishnawi, comienzo de los sangaku).
+
 ## v0.9.36 · 2026-12-17 · Pendientes de la serie 0.8: escrituras y un camino de lectura
 
 - Seis escrituras nuevas en el catálogo de lenguas (45 en total), con fuentes citables: los signos del Indo (no descifrados; Mukhopadhyay 2019 y 2023, Sinha y otros 2010), los quipus (Medrano; Open Khipu Repository), la tibetana (Tournadre 2015, van Schaik 2011 y Unicode, con nota sobre la discrepancia del siglo VI), el kharoshthi (Unicode 16.0, capítulo 14), la ugarítica y el cuneiforme persa antiguo (Unicode 16.0, capítulo 11; sin intervalo completo, que se declara). Las áreas del Indo y de los quipus en el mapa del capítulo ya tienen ficha.
