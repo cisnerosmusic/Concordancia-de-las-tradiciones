@@ -1,5 +1,13 @@
 # Registro de cambios
 
+## v1.0.15 · 2026-12-18 · Para aprender: Rhind, quipu y sangaku
+
+- Tres herramientas nuevas en «Para aprender» de la historia de las matemáticas, cada una con su fuente y su nota del proyecto:
+  - Un problema del papiro Rhind (el 24: una cantidad y su séptima parte suman 19), resuelto por prueba y corrección y escrito a la egipcia, con fracciones de numerador 1.
+  - Leer un quipu: dibuja el cordón de cualquier número hasta 99.999 con los nudos incas (simples, en ocho y largos) y propone uno al azar para leerlo.
+  - Un sangaku de tres círculos sobre una recta (tablilla de 1824, Gunma), con el dibujo y la comprobación de la fórmula.
+- La fórmula del sangaku y el método de prueba y corrección se marcan como del proyecto: la fuente no los transcribe.
+
 ## v1.0.14 · 2026-12-18 · Lenguas: primeros usos fechados y esquema
 
 - Cuatro usos fechados nuevos, con fuente, para lenguas añadidas en la 1.0.7 que tienen textos en la Biblioteca: los cantos del Kojiki en japonés antiguo (712), el Nihon Shoki (720, con la advertencia de que su prosa está en chino clásico), la impresión del Kumulipo hawaiano por Kalākaua (1889) y el manuscrito de Huarochirí en quechua clásico (finales del siglo XVI, sin año exacto).
