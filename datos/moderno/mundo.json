@@ -56,6 +56,12 @@
    "descripcion": "Desde el fin de la Guerra Fría: la guerra del Golfo, la Unión Europea, Ruanda, Sudáfrica, Srebrenica, el 11 de septiembre, Afganistán e Irak, la Primavera Árabe, Siria, Crimea, el clima, el brexit, la pandemia, Ucrania y Gaza."
   },
   {
+   "id": "rel",
+   "nombre": "Religiones",
+   "color": "#8C7AE6",
+   "descripcion": "Las religiones en la época moderna: religiones nuevas, reformas, concilios, encuentros entre tradiciones y revoluciones religiosas, de la fe bahaí a la revolución iraní."
+  },
+  {
    "id": "indp",
    "nombre": "Independencias",
    "color": "#E8C547",
@@ -3668,6 +3674,94 @@
     "desconocido": "artículo colaborativo, sin año"
    },
    "enlace": "https://en.wikipedia.org/wiki/Bitcoin",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-bab",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Báb",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/B%C3%A1b",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-taiping",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Taiping Rebellion",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Taiping_Rebellion",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-shinbutsu-bunri",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Shinbutsu bunri",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Shinbutsu_bunri",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-vaticano-1",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "First Vatican Council",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/First_Vatican_Council",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-parlamento-religiones",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Parliament of the World's Religions",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Parliament_of_the_World%27s_Religions",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-azusa",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Azusa Street Revival",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Azusa_Street_Revival",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-vaticano-2",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Second Vatican Council",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Second_Vatican_Council",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-revolucion-irani",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Iranian revolution",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Iranian_revolution",
    "licencia": "CC BY-SA 4.0; se cita y se resume",
    "consulta": "2026-12-17"
   }
@@ -7667,6 +7761,136 @@
    "nota": "Tras un artículo de Satoshi Nakamoto (31 de octubre de 2008), el 3 de enero de 2009 se mina el primer bloque de bitcoin, que lleva escrito un titular de The Times de Londres sobre el segundo rescate de los bancos; por eso el punto del mapa está en Londres: el autor sigue sin identificar. El Salvador lo hace moneda de curso legal en 2021, obligación que suprime en 2025.",
    "fuentes": [
     "wp-bitcoin"
+   ]
+  },
+  {
+   "id": "bab",
+   "capa": "rel",
+   "tipo": "evento",
+   "nombre": "El Báb: nace la fe babí",
+   "desde": "1844-05-22",
+   "lugar": [
+    52.53,
+    29.61
+   ],
+   "certeza": "h",
+   "nota": "En la noche del 22 de mayo de 1844, en Shiraz (Persia), el Báb anuncia su misión a Mullá Husayn. Es fusilado en público en Tabriz el 9 de julio de 1850. Anunciaba a «aquel a quien Dios hará manifiesto»; Bahá'u'lláh dice serlo en 1863 y de ahí nace la fe bahaí, que tiene a los dos como figuras centrales.",
+   "fuentes": [
+    "wp-bab"
+   ]
+  },
+  {
+   "id": "taip",
+   "capa": "rel",
+   "tipo": "periodo",
+   "nombre": "La rebelión Taiping",
+   "desde": "1850-12",
+   "hasta": "1864-07",
+   "lugar": [
+    118.8,
+    32.06
+   ],
+   "certeza": "h",
+   "nota": "Hong Xiuquan, tras unas visiones, se proclama hermano menor de Jesucristo y quiere convertir a los han a su propia versión del cristianismo. Sus seguidores toman Nankín en 1853 y la hacen su «capital celestial». La guerra dura hasta 1864 y es una de las más mortíferas de la historia: entre 20 y 30 millones de muertos según las estimaciones habituales; bastantes más si se cuentan el hambre y las epidemias.",
+   "fuentes": [
+    "wp-taiping"
+   ]
+  },
+  {
+   "id": "sbun",
+   "capa": "rel",
+   "tipo": "evento",
+   "nombre": "Japón separa el sintoísmo del budismo",
+   "desde": "1868",
+   "lugar": [
+    139.77,
+    35.68
+   ],
+   "certeza": "h",
+   "nota": "El nuevo gobierno Meiji ordena en 1868 separar los kami de los budas, que llevaban siglos venerándose juntos. La orden desata el haibutsu kishaku, un movimiento violento contra el budismo: miles de templos cerrados a la fuerza, tierras confiscadas, monjes devueltos a la vida laica, libros y estatuas destruidos y campanas fundidas para hacer cañones.",
+   "fuentes": [
+    "wp-shinbutsu-bunri"
+   ]
+  },
+  {
+   "id": "vat1",
+   "capa": "rel",
+   "tipo": "evento",
+   "nombre": "El Concilio Vaticano I y la infalibilidad del papa",
+   "desde": "1870-07-18",
+   "lugar": [
+    12.45,
+    41.9
+   ],
+   "certeza": "h",
+   "nota": "El concilio, abierto el 8 de diciembre de 1869, aprueba el 18 de julio de 1870 el dogma de la infalibilidad papal (533 votos a favor, 2 en contra). Dos meses después las tropas francesas que protegían Roma se retiran por la guerra con Prusia; Italia ocupa la ciudad el 20 de septiembre y el concilio se suspende.",
+   "fuentes": [
+    "wp-vaticano-1"
+   ]
+  },
+  {
+   "id": "parl",
+   "capa": "rel",
+   "tipo": "evento",
+   "nombre": "El Parlamento de las Religiones del Mundo",
+   "desde": "1893-09-11",
+   "lugar": [
+    -87.62,
+    41.88
+   ],
+   "certeza": "h",
+   "nota": "Se reúne en Chicago del 11 al 27 de septiembre de 1893, con representantes budistas, hindúes, jainistas y de otras tradiciones no occidentales. Se lo considera el primer encuentro interreligioso organizado y el nacimiento del movimiento interreligioso mundial. Swami Vivekananda habla por el hinduismo en la sesión inaugural.",
+   "fuentes": [
+    "wp-parlamento-religiones"
+   ]
+  },
+  {
+   "id": "azus",
+   "capa": "rel",
+   "tipo": "evento",
+   "nombre": "El avivamiento de Azusa Street: el pentecostalismo",
+   "desde": "1906-04-09",
+   "lugar": [
+    -118.24,
+    34.05
+   ],
+   "certeza": "h",
+   "nota": "En Los Ángeles, el predicador William J. Seymour, hijo de esclavos liberados, encabeza un avivamiento que dura hasta cerca de 1915. Los historiadores lo ven como el principal impulso de la expansión del pentecostalismo en el siglo XX; hoy se cuentan más de 500 millones de pentecostales y carismáticos en el mundo.",
+   "fuentes": [
+    "wp-azusa"
+   ]
+  },
+  {
+   "id": "vat2",
+   "capa": "rel",
+   "tipo": "periodo",
+   "nombre": "El Concilio Vaticano II",
+   "desde": "1962-10-11",
+   "hasta": "1965-12-08",
+   "lugar": [
+    12.45,
+    41.9
+   ],
+   "certeza": "h",
+   "nota": "Convocado por Juan XXIII y cerrado por Pablo VI, abre la liturgia a las lenguas de cada país (sin suprimir el latín), hace de la unidad de los cristianos una preocupación central y, en la declaración Nostra aetate, afirma que la Iglesia no rechaza nada de lo verdadero y santo de las otras religiones. También rechaza la acusación de responsabilidad colectiva de los judíos en la muerte de Cristo y condena el antisemitismo.",
+   "fuentes": [
+    "wp-vaticano-2"
+   ]
+  },
+  {
+   "id": "iran",
+   "capa": "rel",
+   "tipo": "evento",
+   "nombre": "La revolución iraní",
+   "desde": "1979-02-01",
+   "lugar": [
+    51.39,
+    35.69
+   ],
+   "certeza": "h",
+   "nota": "El sha deja Irán el 16 de enero de 1979 y el ayatolá Jomeini vuelve del exilio el 1 de febrero. En marzo un referéndum aprueba la República Islámica con un 98 % de votos. Su base es la tutela del jurista islámico (velayat-e faqih), la idea de Jomeini de que el gobierno debe estar en manos del principal jurista o juristas del islam.",
+   "fuentes": [
+    "wp-revolucion-irani"
    ]
   }
  ],

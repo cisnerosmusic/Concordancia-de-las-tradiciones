@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## v0.9.27 · 2026-12-17 · Las religiones en la época moderna
+
+- Capa nueva en el mapa del mundo moderno, «Religiones» (la undécima), con 8 hechos: el Báb y el origen de la fe bahaí (1844), la rebelión Taiping (1850-1864), la separación del sintoísmo y el budismo en el Japón Meiji (1868), el Concilio Vaticano I y la infalibilidad papal (1870), el Parlamento de las Religiones del Mundo (Chicago, 1893), el avivamiento de Azusa Street (1906), el Concilio Vaticano II (1962-1965) y la revolución iraní (1979).
+
 ## v0.9.26 · 2026-12-17 · Más ciencia, técnica y economía
 
 - 12 hechos nuevos en la capa de ciencia y técnica: la anestesia con éter (1846), el pozo de Drake (1859), Carlos Chagas (1909), el proceso Haber-Bosch (1913), la insulina (1922), el efecto Raman (1928), la vacuna contra la polio (1955), el Shinkansen (1964), el primer trasplante de corazón (Ciudad del Cabo, 1967), la artemisinina (1972), la primera bebé de fecundación in vitro (1978) y Chernóbil (1986).
