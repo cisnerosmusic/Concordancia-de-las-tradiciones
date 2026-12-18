@@ -1,5 +1,10 @@
 # Registro de cambios
 
+## v1.0.0 · 2026-12-17 · Versión 1.0: apertura de la Fase I
+
+- Se cierran las series 0.8 y 0.9 (la 0.9 termina en la 0.9.40) y empieza la versión 1.0, Fase I de `docs/hoja-de-ruta.md`: consolidar los fundamentos antes de la gran expansión. La 1.0 no certifica que los contenidos sean definitivos (el atlas sigue siendo un borrador en verificación), sino una estructura estable para seguir construyéndolos y corrigiéndolos.
+- Hoja de ruta de la portada: el bloque de la 0.8 pasa a «v0.8 y v0.9»; nuevo bloque «v1.0 · en curso» con su lista de trabajo (apertura a otros agentes de IA, revisión de lo existente, matemáticas y dinero del mapa al aprendizaje, pendientes heredados, revisión por especialistas). README al día.
+
 ## v0.9.40 · 2026-12-17 · Escenas del dinero y del mundo moderno
 
 - «El dinero» y «El mundo moderno» abren con su ilustración (`img/secciones/dinero.webp` y `moderno.webp`). Como las dos escenas avanzan en el tiempo de izquierda a derecha (de los cauris al teléfono; de la locomotora a la IA), se muestran enteras con una variante nueva, `.ancha`: imagen a todo lo ancho, sin el fundido de la izquierda, y el texto debajo; en el móvil, también entera.

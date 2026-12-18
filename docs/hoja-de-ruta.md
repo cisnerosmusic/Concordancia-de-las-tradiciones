@@ -96,7 +96,7 @@ Los niveles no son necesariamente secuenciales: se puede entrar por cualquiera.
 # Fase I
 ## Versión 1.0.xx: consolidación de los fundamentos
 
-**Objetivo:** estabilizar la arquitectura existente antes de una expansión disciplinaria de gran escala.
+**Objetivo:** estabilizar la arquitectura existente antes de una expansión disciplinaria de gran escala. **Abierta en la 1.0.0** (17 de diciembre de 2026).
 
 ### 1.1. Consolidación del contenido actual
 
