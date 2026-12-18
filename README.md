@@ -2,7 +2,7 @@
 
 *Un estudio histórico de las semejanzas, diferencias y conexiones entre las tradiciones humanas*
 
-**Versión 0.9.35 · borrador en verificación · 17 de diciembre de 2026**
+**Versión 0.9.36 · borrador en verificación · 17 de diciembre de 2026**
 
 Consulta en línea: **https://concordancia.ernestocisneros.art**
 
@@ -23,7 +23,7 @@ Figuras, relatos y palabras que viajan de Mesopotamia, Egipto, Canaán e Irán a
 - **La Biblioteca**: 106 obras en español, la mayoría traducidas por el proyecto desde ediciones de dominio público, muchas con su lengua original en paralelo (hebreo, arameo, griego, árabe, avéstico, ge’ez, copto, sánscrito, pali, chino clásico, nórdico antiguo y otras). Cada obra lleva una introducción de contexto.
 - **El mundo en lenguajes** (en construcción): las lenguas habladas y escritas, con su propio mapa en cuatro lecturas (escrituras y usos, lenguas habladas por familias, expansión y contacto, evidencia y silencios) y lupa temporal. Reúne 80 registros de lenguas, ramas y familias, 63 usos fechados con su fuente, 39 escrituras con su árbol de derivación, las vidas de las lenguas de lo sagrado, las 7828 lenguas habladas de Glottolog 5.4 con su árbol y los hablantes de 1668 según Wikidata. Incluye una tabla comparativa de 56 lenguas. Cada lengua enlaza los pueblos y reinos del mapa general donde se habló.
 - **El mundo moderno** (nuevo en la 0.9.0, en construcción): de la máquina de vapor a hoy, con su propio mapa por capas (Revolución industrial; revoluciones e independencias; Napoleón; guerras mundiales; Guerra Fría; colonias y descolonización, por ahora el Congo) y una página de consulta. La línea del tiempo se divide en Modernidad, Guerras mundiales, Guerra Fría y Actualidad. Son 58 hechos y 184 independencias, periodos, territorios y recorridos, cada uno con su fecha, su lugar, su certeza y sus fuentes. Se solapa con «El mundo en el tiempo» entre 1760 y 1850.
-- **Caminos para curiosos**: 16 recorridos guiados que parten de una pregunta.
+- **Caminos para curiosos**: 17 recorridos guiados que parten de una pregunta.
 - **El buscador** (`buscar/`) y las páginas de consulta de cada ficha, fuente, escuela, obra y camino.
 
 ## Estado y hoja de ruta
@@ -46,12 +46,13 @@ El detalle de cada versión está en [CHANGELOG.md](CHANGELOG.md) y la hoja de r
   - las 7828 lenguas habladas de Glottolog 5.4, con su árbol y los hablantes según Wikidata;
   - páginas de consulta para cada lengua y región, enlazadas en los dos sentidos con fichas, fuentes, textos y escuelas;
   - las cuatro lecturas del mapa y la lupa temporal;
-  - 39 escrituras con sus fuentes y su árbol de derivación;
+  - 45 escrituras con sus fuentes y su árbol de derivación;
   - la conexión de cada lengua con los pueblos y reinos del mapa general; 18 culturas que faltaban (Jolof, Cabo Verde, la Colonia del Cabo, Imerina, el reino zulú, el de Moshoeshoe, Nri, Bamum, Old Calabar, Agadez, la Araucanía, los xhosa, los tswana, los |xam, los oromo, el Ubangui, el silabario vai y la ruta de Borneo a Madagascar);
   - el Congo después de 1850: el Estado Libre (1885), el Congo belga (1908), la independencia (1960), el Zaire (1971) y la República Democrática del Congo (1997); todas las lenguas del capítulo tienen ya su cultura en el atlas (en la 0.9.0 pasa al capítulo «El mundo moderno»);
   - la tabla comparativa de 56 lenguas y un ensayo de divulgación para redes sociales.
 - 0.9.0, «El mundo moderno» (primer lote): el capítulo con su mapa por capas de 1760 a hoy, su página de consulta y sus datos; las capas de la Revolución industrial, las revoluciones e independencias, Napoleón y el Congo. El mapa general vuelve a terminar en 1850.
 - 0.9.1: la capa de las guerras mundiales (de Sarajevo a la rendición de Japón, con el Holocausto, Hiroshima y Nagasaki y la Carta de las Naciones Unidas) y las cuatro etapas de la línea del tiempo.
+- 0.9.36: pendientes de la serie 0.8: seis escrituras nuevas con fuente (Indo, quipus, tibetana, kharoshthi, ugarítica, persa antiguo), fecha de comienzo de la escritura árabe y el camino «Lenguas que solo se rezan».
 - 0.9.35: el dinero, del siglo XVIII a hoy: 20 hitos, 6 vínculos y la forma «criptomonedas y cadenas de bloques»; el tema queda completo hasta 2025.
 - 0.9.34: el dinero, de los templos al siglo XVIII: segundo tema transversal, con 24 hitos, 6 vínculos, una tabla de las formas del dinero y página de consulta dinero/.
 - 0.9.33: historia de las matemáticas, los siglos XX y XXI: 18 hitos hasta la IA en la Olimpiada de 2025, 5 vínculos y 2 ramas nuevas; el tema queda completo en sus cuatro épocas.
@@ -89,11 +90,10 @@ El detalle de cada versión está en [CHANGELOG.md](CHANGELOG.md) y la hoja de r
 
 **Pendiente**
 
-- Temas transversales anunciados en el cierre de «El mundo moderno»: la historia de las matemáticas ya está completa en sus cuatro épocas (de la 0.9.30 a la 0.9.33); el dinero (tema transversal, no capítulo) también, de los templos a las criptomonedas (0.9.34 y 0.9.35) (criptografía, computación, cadenas de bloques, contratos inteligentes, DAO, criptografía cuántica). Plan en [docs/moderno/plan.md](docs/moderno/plan.md).
-- Escrituras sin registro hasta tener una fuente citable: los signos del Indo, los quipus, el tibetano (fecha por cotejar), el kharoshthi, el ugarítico y el persa antiguo.
-- Tramos fechados de la vida del sánscrito y del latín; fecha de comienzo de varias escrituras (la árabe, la devanagari, la hebrea cuadrada).
-- Una segunda vuelta por África y por América. Los manuscritos de Enoc.
-- La genealogía navegable sin raíz universal, los caminos de lectura del capítulo y las lenguas de señas, con su método.
+- Una vuelta por las matemáticas y el dinero fuera de Europa en los siglos XVI a XXI (China, el mundo otomano, África y América Latina), con fuentes.
+- Tramos fechados de la vida del sánscrito y del latín, y fecha de comienzo de la devanagari y de la hebrea cuadrada: las fuentes usadas hasta ahora no las dan (la árabe se fechó en la 0.9.36).
+- Una segunda vuelta por África y por América en el capítulo de lenguas. Los manuscritos de Enoc: el texto griego del Códice de Panópolis sigue sin transcripción en la Biblioteca.
+- Más caminos de lectura del capítulo de lenguas (el primero, «Lenguas que solo se rezan», es de la 0.9.36) y las lenguas de señas, con su método.
 - La revisión de las fichas y del capítulo por especialistas.
 
 ## Estructura del repositorio
@@ -181,4 +181,4 @@ Las correcciones son bienvenidas, sobre todo de especialistas. Abre un *issue* i
 
 El material de terceros conserva su licencia; no todo admite uso comercial. El detalle, carpeta por carpeta, está en [LICENCIAS.md](LICENCIAS.md) y en `datos/licencias.json`, que genera `scripts/datos/exportar.py`.
 
-Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 0.9.35 (borrador), 2026. https://concordancia.ernestocisneros.art
+Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 0.9.36 (borrador), 2026. https://concordancia.ernestocisneros.art

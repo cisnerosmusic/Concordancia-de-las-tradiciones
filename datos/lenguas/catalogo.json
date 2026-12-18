@@ -1165,6 +1165,119 @@
    "enlace": "https://doi.org/10.1126/science.1121745",
    "licencia": "artículo científico; se cita y se resume",
    "consulta": "2026-12-16"
+  },
+  {
+   "id": "unicode16-c13",
+   "autoria": "The Unicode Consortium",
+   "titulo": "The Unicode Standard, Version 16.0. Core Specification, capítulo 13: South and Central Asia-II",
+   "edicion": "versión 16.0",
+   "anio": 2024,
+   "enlace": "https://www.unicode.org/versions/Unicode16.0.0/core-spec/chapter-13/",
+   "licencia": "documento técnico público; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "unicode16-c14",
+   "autoria": "The Unicode Consortium",
+   "titulo": "The Unicode Standard, Version 16.0. Core Specification, capítulo 14: South and Central Asia-III",
+   "edicion": "versión 16.0",
+   "anio": 2024,
+   "enlace": "https://www.unicode.org/versions/Unicode16.0.0/core-spec/chapter-14/",
+   "licencia": "documento técnico público; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "tournadre2015",
+   "autoria": "Tournadre, Nicolas",
+   "titulo": "The Tibetan Script",
+   "edicion": "Tibetan and Himalayan Library, Universidad de Virginia (ensayo en línea, 10 de junio de 2015)",
+   "anio": 2015,
+   "enlace": "https://subjects.kmaps.virginia.edu/features/286/descriptions/55",
+   "licencia": "derechos reservados: se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "vanschaik2011",
+   "autoria": "van Schaik, Sam",
+   "titulo": "A New Look at the Tibetan Invention of Writing",
+   "anio": 2011,
+   "enlace": "https://earlytibet.com/wp-content/uploads/2007/06/vanschaik_2011a.pdf",
+   "licencia": "derechos reservados: se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "mukhopadhyay2019",
+   "autoria": "Mukhopadhyay, Bahata Ansumali",
+   "titulo": "Interrogating Indus inscriptions to unravel their mechanisms of meaning conveyance",
+   "edicion": "Palgrave Communications 5, artículo 73 (acceso abierto)",
+   "anio": 2019,
+   "enlace": "https://www.nature.com/articles/s41599-019-0274-1",
+   "licencia": "CC BY 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "mukhopadhyay2023",
+   "autoria": "Mukhopadhyay, Bahata Ansumali",
+   "titulo": "Semantic scope of Indus inscriptions comprising taxation, trade and craft licensing, commodity control and access control: archaeological and script-internal evidence",
+   "edicion": "Humanities and Social Sciences Communications 10 (acceso abierto)",
+   "anio": 2023,
+   "enlace": "https://www.nature.com/articles/s41599-023-02320-7",
+   "licencia": "CC BY 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "sinha2010",
+   "autoria": "Sinha, Sitabhra; Izhar Ashraf, Md; Pan, Raj Kumar; Wells, Bryan Kenneth",
+   "titulo": "Network analysis of a corpus of undeciphered Indus civilization inscriptions indicates syntactic organization",
+   "edicion": "arXiv:1005.4997",
+   "anio": 2010,
+   "enlace": "https://arxiv.org/abs/1005.4997",
+   "licencia": "preimpresión pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "medrano-khipus",
+   "autoria": "Medrano, Manuel",
+   "titulo": "Keys to Mathematical Treasure Chests: Andean Khipus",
+   "edicion": "Convergence, Mathematical Association of America (en línea)",
+   "anio": {
+    "desconocido": "la página no da fecha; cita trabajos de 2022"
+   },
+   "enlace": "https://www.maa.org/book/export/html/3521308",
+   "licencia": "derechos reservados: se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "okr",
+   "autoria": "Open Khipu Research Laboratory (Universidad de Chicago)",
+   "titulo": "The Open Khipu Repository",
+   "edicion": "versión 2.0.0, Zenodo",
+   "anio": 2022,
+   "enlace": "https://zenodo.org/records/6908343",
+   "licencia": "datos abiertos; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "hoyland-arabe",
+   "autoria": "Hoyland, Robert",
+   "titulo": "The Birth of Arabic in Stone",
+   "edicion": "capítulo de By the Pen and What They Write (según la cabecera de la copia consultada)",
+   "anio": {
+    "desconocido": "la copia consultada no da el año ni la editorial"
+   },
+   "enlace": "https://almuslih.org/wp-content/uploads/Library/Hoyland,%20R%20-%20Birth%20of%20Arabic%20in%20Stone.pdf",
+   "licencia": "derechos reservados: se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "nehme2010",
+   "autoria": "Nehmé, Laïla",
+   "titulo": "A glimpse of the development of the Nabataean script into Arabic based on old and new epigraphic material",
+   "edicion": "Proceedings of the Seminar for Arabian Studies 40 (suplemento)",
+   "anio": 2010,
+   "enlace": "https://almuslih.org/wp-content/uploads/Library/Nehm%c3%a9,%20L%20-%20A%20glimpse.pdf",
+   "licencia": "derechos reservados: se cita y se resume",
+   "consulta": "2026-12-17"
   }
  ],
  "geometrias": [
@@ -2065,12 +2178,16 @@
    "tipo": "abyad",
    "deriva_de": "nabatea",
    "intervalo": {
-    "desconocido": "Unicode no fecha su comienzo; la inscripción de Namara (siglo IV), en letras nabateas, la precede"
+    "desde": 469,
+    "hasta": "hoy",
+    "aprox": true
    },
    "area_mapa": "arab",
    "fuentes": [
     "unicode16-c9",
-    "unicode16-c10"
+    "unicode16-c10",
+    "hoyland-arabe",
+    "nehme2010"
    ],
    "lenguas": [
     "arabe-egipcio",
@@ -2081,7 +2198,7 @@
     "malgache",
     "afrikaans"
    ],
-   "nota": "Escribe el árabe y se ha ampliado al persa, el urdu, el pastún y muchas lenguas africanas (el llamado ajami). Algunas lenguas que la usaban, como el malayo o el turco, pasaron al latino o al cirílico."
+   "nota": "Escribe el árabe y se ha ampliado al persa, el urdu, el pastún y muchas lenguas africanas (el llamado ajami). Algunas lenguas que la usaban, como el malayo o el turco, pasaron al latino o al cirílico. Las inscripciones de transición entre la escritura nabatea y la árabe van de hacia 204 a 455; el árabe se escribía antes con letras nabateas (una inscripción funeraria de Hegra, del 267, es la más antigua en lengua árabe). Los primeros textos en escritura árabe son de finales del siglo V y del VI: una inscripción de Hima, cerca de Nayrán, fechada en 469; Zabad (512), Jabal Says (528) y Harrán (568)."
   },
   {
    "id": "avestica",
@@ -2633,6 +2750,119 @@
     "cree"
    ],
    "nota": "Tradicionalmente atribuido al misionero James Evans hacia 1840; su autoría se discute y hay tradiciones cree que lo reclaman como propio."
+  },
+  {
+   "id": "indo",
+   "nombre": "Signos del Indo",
+   "tipo": "no_descifrada",
+   "intervalo": {
+    "desde": -2600,
+    "hasta": -1900,
+    "aprox": true
+   },
+   "area_mapa": "ind",
+   "fuentes": [
+    "mukhopadhyay2019",
+    "mukhopadhyay2023",
+    "sinha2010"
+   ],
+   "enlaces": [
+    "mapa:ind",
+    "mapa:moh"
+   ],
+   "nota": "Las inscripciones de la civilización del Indo, en su apogeo (hacia 2600–1900 a. C.), aparecen sobre todo en sellos pequeños, sus impresiones y tablillas. Son muy breves y tienen unos cientos de signos distintos. El primer sello inscrito se publicó en 1875 y, pese a más de un siglo de intentos, no se han descifrado: no hay acuerdo ni sobre la lengua. Casi todos los especialistas coinciden en que se escribían de derecha a izquierda. (Nota del proyecto: si eran una escritura completa o un sistema de signos más limitado se discute; por eso su tipo es «no descifrada».)"
+  },
+  {
+   "id": "quipus",
+   "nombre": "Quipus (khipus)",
+   "tipo": "no_descifrada",
+   "intervalo": {
+    "desde": 950,
+    "hasta": 1950,
+    "aprox": true
+   },
+   "area_mapa": "qui",
+   "fuentes": [
+    "medrano-khipus",
+    "okr"
+   ],
+   "enlaces": [
+    "mapa:wari",
+    "mapa:inca"
+   ],
+   "nota": "Cuerdas anudadas de los Andes que se usaron al menos mil años, hacia 950 a 1950: antes de los incas (unos 500 años antes ya las usaban los wari), en el Imperio inca (hacia 1400–1532), en la colonia y en época moderna. Su código numérico, de base diez, está descifrado; el resto no. Las crónicas españolas y los estudios actuales dicen que registraban cuentas, datos administrativos y relatos históricos. (Nota del proyecto: si son escritura depende de cómo se defina; las fuentes los llaman dispositivos de registro.)"
+  },
+  {
+   "id": "tibetana",
+   "nombre": "Escritura tibetana",
+   "tipo": "abugida",
+   "intervalo": {
+    "desde": 650,
+    "hasta": "hoy",
+    "aprox": true
+   },
+   "fuentes": [
+    "tournadre2015",
+    "vanschaik2011",
+    "unicode16-c13"
+   ],
+   "enlaces": [
+    "mapa:tubo"
+   ],
+   "nota": "Según la tradición, el rey Songtsen Gampo envió a la India a su ministro Thonmi Sambhota para crear un alfabeto con el que traducir los textos budistas. Tournadre la hace derivar de una variante gupta de las escrituras del norte de la India y la sitúa en el siglo VII; van Schaik, a mediados del siglo VII, durante la primera expansión del Imperio tibetano. Escribe el tibetano y el dzongkha de Bután y es la lengua de la liturgia budista en el mundo mongol. (Nota del proyecto: Unicode habla del «siglo VI», pero Songtsen Gampo reinó en el VII; aquí se sigue a los especialistas.)"
+  },
+  {
+   "id": "kharoshthi",
+   "nombre": "Kharoshthi",
+   "tipo": "abugida",
+   "intervalo": {
+    "desde": -250,
+    "hasta": 700,
+    "aprox": true
+   },
+   "fuentes": [
+    "unicode16-c14"
+   ],
+   "lenguas": [
+    "sanscrito"
+   ],
+   "enlaces": [
+    "mapa:aso"
+   ],
+   "nota": "La otra escritura antigua de la India, limitada al noroeste (Gandhara) y escrita de derecha a izquierda. Aparece ya desarrollada en las inscripciones de Ashoka de Shahbazgarhi y Mansehra, hacia el 250 a. C.; desaparece de Gandhara hacia el siglo III, pero sigue en Jotán y Niya en los siglos III y IV y en Kucha hasta el VII. Escribe el gandhari y el sánscrito. Su origen es oscuro, aunque casi con seguridad está emparentada con el arameo."
+  },
+  {
+   "id": "ugaritica",
+   "nombre": "Escritura ugarítica",
+   "tipo": "alfabeto",
+   "intervalo": {
+    "desconocido": "Unicode fecha la ciudad de Ugarit, puerto importante desde hacia 1400 a. C. hasta su destrucción en el siglo XII a. C., no la escritura; sus textos son de la época de los textos bíblicos más antiguos"
+   },
+   "fuentes": [
+    "unicode16-c11"
+   ],
+   "enlaces": [
+    "mapa:uga",
+    "mapa:baa",
+    "mapa:ugd"
+   ],
+   "nota": "Un alfabeto de signos cuneiformes sobre tablillas de arcilla, que no deriva del cuneiforme sumerio-acadio aunque comparte su técnica. Escribe el ugarítico (una lengua semítica) y también el hurrita. Se descubre en 1929 en Ras Shamra y se descifra muy pronto. Sus textos mitológicos y religiosos cananeos transformaron los estudios bíblicos."
+  },
+  {
+   "id": "persa-antiguo",
+   "nombre": "Cuneiforme persa antiguo",
+   "tipo": "mixta",
+   "intervalo": {
+    "desconocido": "Unicode dice que se inventó hacia el 525 a. C. para las inscripciones de Darío I y que sus textos son del Imperio aqueménida; no fija su final"
+   },
+   "fuentes": [
+    "unicode16-c11"
+   ],
+   "enlaces": [
+    "mapa:aqu",
+    "mapa:beh"
+   ],
+   "nota": "Un sistema alfabético con rasgos silábicos, de 36 signos, creado para las inscripciones monumentales de Darío I. Aunque sus signos parecen cuneiformes, solo uno (la) se tomó del cuneiforme asirio."
   }
  ],
  "lenguas": [
@@ -2748,7 +2978,8 @@
     "ficha:enoc",
     "mapa:aks",
     "mapa:eti",
-    "mapa:zagw"
+    "mapa:zagw",
+    "camino:sagradas"
    ],
    "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Glottolog la marca como extinta."
   },
@@ -2917,7 +3148,8 @@
    "enlaces": [
     "obra:cop",
     "ficha:lengua",
-    "mapa:egi"
+    "mapa:egi",
+    "camino:sagradas"
    ],
    "nota": "Última etapa de la lengua egipcia, escrita con un alfabeto tomado del griego. Glottolog la marca como extinta."
   },
@@ -2968,7 +3200,8 @@
     "ficha:lengua",
     "mapa:rom",
     "mapa:biz1",
-    "mapa:sas"
+    "mapa:sas",
+    "camino:sagradas"
    ],
    "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Glottolog lo marca como extinto y usado solo como segunda lengua."
   },
@@ -3029,7 +3262,8 @@
     "mapa:isr",
     "mapa:jud",
     "mapa:yeh",
-    "mapa:asm2"
+    "mapa:asm2",
+    "camino:sagradas"
    ],
    "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Glottolog separa el hebreo antiguo del moderno (hebr1245)."
   },
@@ -3095,7 +3329,8 @@
     "obra:gat",
     "ficha:zaratustra",
     "ficha:lengua",
-    "mapa:sas"
+    "mapa:sas",
+    "camino:sagradas"
    ],
    "nota": "Glottolog lo marca como extinto y usado solo como segunda lengua."
   },
@@ -3161,7 +3396,8 @@
     "ficha:buda",
     "mapa:bsla",
     "mapa:paga",
-    "mapa:ayut"
+    "mapa:ayut",
+    "camino:sagradas"
    ],
    "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Glottolog la marca como extinta y usada solo como segunda lengua."
   },
@@ -3208,7 +3444,8 @@
     "mapa:rom",
     "mapa:rep",
     "mapa:romoc",
-    "mapa:carol"
+    "mapa:carol",
+    "camino:sagradas"
    ],
    "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Glottolog lo marca como extinto; lengua de trabajo de los documentos oficiales de la Santa Sede."
   },
@@ -3258,7 +3495,8 @@
    "enlaces": [
     "ficha:lengua",
     "mapa:rus",
-    "mapa:rus1"
+    "mapa:rus1",
+    "camino:sagradas"
    ],
    "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Glottolog lo marca como extinto y usado solo como segunda lengua."
   },
@@ -3378,7 +3616,8 @@
     "ficha:adivinacion",
     "ficha:musica",
     "mapa:cab",
-    "mapa:cub"
+    "mapa:cub",
+    "camino:sagradas"
    ],
    "nota": "Glottolog la marca como extinta y usada solo como segunda lengua. Fernando Ortiz la identificó con el yoruba en 1906 (Los negros brujos), según Villepastour."
   },
@@ -3588,7 +3827,8 @@
    ],
    "nota": "Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. La Biblia que se imprimió para evangelizar en esta lengua es hoy la herramienta principal para volver a hablarla.",
    "enlaces": [
-    "mapa:nnor"
+    "mapa:nnor",
+    "camino:sagradas"
    ]
   },
   {

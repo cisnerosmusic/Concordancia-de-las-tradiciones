@@ -1,5 +1,12 @@
 # Registro de cambios
 
+## v0.9.36 · 2026-12-17 · Pendientes de la serie 0.8: escrituras y un camino de lectura
+
+- Seis escrituras nuevas en el catálogo de lenguas (45 en total), con fuentes citables: los signos del Indo (no descifrados; Mukhopadhyay 2019 y 2023, Sinha y otros 2010), los quipus (Medrano; Open Khipu Repository), la tibetana (Tournadre 2015, van Schaik 2011 y Unicode, con nota sobre la discrepancia del siglo VI), el kharoshthi (Unicode 16.0, capítulo 14), la ugarítica y el cuneiforme persa antiguo (Unicode 16.0, capítulo 11; sin intervalo completo, que se declara). Las áreas del Indo y de los quipus en el mapa del capítulo ya tienen ficha.
+- La escritura árabe recibe fecha de comienzo (469, Hima; Hoyland) y la transición desde la nabatea (Nehmé 2010).
+- Primer camino de lectura del capítulo de lenguas: «Lenguas que solo se rezan» (siete etapas: copto y siríaco, geʽez, pali y eslavo eclesiástico, avéstico, lucumí, hebreo y massachusett, latín), con un tipo de enlace nuevo, «lengua», y enlazado desde las páginas de esas diez lenguas.
+- Hoja de ruta y README revisados: lo resuelto sale de los pendientes; la genealogía navegable sin raíz universal ya existía («El árbol de las lenguas», 0.8.19).
+
 ## v0.9.35 · 2026-12-17 · El dinero, del siglo XVIII a hoy
 
 - 20 hitos, del Banco de Inglaterra (1694) a la criptografía poscuántica (2024), con enlaces a la capa de economía de «El mundo moderno» (patrón oro, Reserva Federal, Bretton Woods, 1971, deuda, euro, 2008, bitcoin).

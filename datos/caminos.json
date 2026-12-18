@@ -1,5 +1,5 @@
 {
- "nota": "Caminos para curiosos: recorridos guiados por el atlas. Fuente de verdad de los caminos (se edita a mano). Enlaces: [tipo, referencia, etiqueta]; tipos: ficha, fuente, escuela, pregunta, comparacion, texto (carpeta de la Biblioteca), lib (libro-capítulo del lector), sec (sección de la página interactiva), camino, mapa (vista del mapa: parámetros de #mundo?, como a=-1640&t=dil), ext (dirección externa).",
+ "nota": "Caminos para curiosos: recorridos guiados por el atlas. Fuente de verdad de los caminos (se edita a mano). Enlaces: [tipo, referencia, etiqueta]; tipos: ficha, fuente, escuela, pregunta, comparacion, texto (carpeta de la Biblioteca), lib (libro-capítulo del lector), sec (sección de la página interactiva), camino, lengua (página de una lengua del capítulo «El mundo en lenguajes»), mapa (vista del mapa: parámetros de #mundo?, como a=-1640&t=dil), ext (dirección externa).",
  "caminos": [
   {
    "id": "biblia",
@@ -3112,6 +3112,166 @@
     "Lincoln, B. <i>Myth, Cosmos, and Society: Indo-European Themes of Creation and Destruction</i>. Cambridge (Mass.): Harvard University Press, 1986.",
     "Köngäs, E. K. «The Earth-Diver (Th. A 812)». <i>Ethnohistory</i> 7, 2 (1960), pp. 151–180.",
     "May, G. <i>Creatio ex nihilo: The Doctrine of 'Creation out of Nothing' in Early Christian Thought</i>. Edimburgo: T&amp;T Clark, 1994."
+   ]
+  },
+  {
+   "id": "sagradas",
+   "t": "Lenguas que solo se rezan",
+   "q": "¿Por qué hay lenguas que ya nadie habla en casa y se siguen rezando?",
+   "intro": "Muchas religiones conservan una lengua que ya no es la de todos los días: se reza, se canta o se recita de memoria. Este camino recorre algunas con lo que dicen de cada una las fuentes del capítulo «El mundo en lenguajes»: cuándo dejaron de hablarse, cuándo quedaron para el culto y, en algún caso, cómo volvieron a hablarse.",
+   "etapas": [
+    {
+     "t": "Cuando el habla se va y el rito se queda",
+     "p": [
+      "El copto, la última etapa de la lengua egipcia, escrita con un alfabeto tomado del griego, fue la lengua hablada preferida de Egipto entre los años 250 y 700. Desde el 700 convive con el árabe. Cuándo dejó de hablarse se discute: unos lo sitúan en los siglos XIII y XIV; testimonios dudosos lo alargan hasta el XVII. Lo seguro es que sigue hasta hoy como lengua de la liturgia de la Iglesia copta. Carsten Peust compara su papel con el del latín en la Iglesia católica.",
+      "El siríaco nace como un dialecto arameo de Edesa a comienzos del siglo I. Desde el siglo IX el árabe empieza a sustituirlo en el habla de la gente; poco a poco queda como lengua de la liturgia y del estudio."
+     ],
+     "ver": [
+      [
+       "lengua",
+       "copto",
+       "El copto"
+      ],
+      [
+       "lengua",
+       "siriaco",
+       "El siríaco clásico"
+      ],
+      [
+       "sec",
+       "lenguas",
+       "El mundo en lenguajes"
+      ]
+     ]
+    },
+    {
+     "t": "La lengua de los libros de Etiopía",
+     "p": [
+      "El geʽez se escribe desde la Antigüedad tardía. Según Josef Tropper y Rebecca Hasselbach-Andee, deja de hablarse hacia el año 1000; otros autores adelantan esa fecha al final del reino de Aksum. Durante siglos sigue siendo la lengua de la literatura cristiana etíope; hoy es sobre todo la lengua de la liturgia de las iglesias de Etiopía y Eritrea."
+     ],
+     "ver": [
+      [
+       "lengua",
+       "geez",
+       "El geʽez"
+      ]
+     ]
+    },
+    {
+     "t": "Lenguas que quizá nunca se hablaron",
+     "p": [
+      "Para Oskar von Hinüber, el pali, la lengua del canon budista theravāda, es una lengua artificial que nunca fue la lengua hablada de ninguna región de la India, aunque no es una lengua muerta: hoy la usa la escuela theravāda en Sri Lanka y el Sudeste Asiático. Según esa tradición, el canon se puso por escrito en Sri Lanka en el siglo I a. C.",
+      "El eslavo eclesiástico lo crean Cirilo y Metodio en el siglo IX para traducir los textos de la liturgia. Fue la lengua literaria de varios pueblos eslavos hasta el siglo XVIII, pero nunca se habló. Sigue siendo la lengua litúrgica de la mayoría de las iglesias ortodoxas eslavas."
+     ],
+     "cautela": "Que el pali no fuera nunca una lengua hablada es la opinión de Von Hinüber; la tradición budista lo identifica con la lengua del Buda.",
+     "ver": [
+      [
+       "lengua",
+       "pali",
+       "El pali"
+      ],
+      [
+       "lengua",
+       "eslavo-eclesiastico",
+       "El eslavo eclesiástico"
+      ]
+     ]
+    },
+    {
+     "t": "Recitar de memoria",
+     "p": [
+      "El avéstico de los Gathas, los himnos de la tradición zoroástrica, se fecha probablemente hacia la época de los himnos védicos más antiguos; sus textos no contienen alusiones históricas y no pueden fecharse con exactitud. No se sabe cuándo dejó de hablarse. En la India, los sacerdotes parsis siguen celebrando la liturgia del Yasna y recitan sus textos de memoria."
+     ],
+     "ver": [
+      [
+       "lengua",
+       "avestico",
+       "El avéstico"
+      ]
+     ]
+    },
+    {
+     "t": "De África a Cuba",
+     "p": [
+      "El lucumí es la lengua de africanos esclavizados llegados a Cuba. Según Henry Lovejoy, la cultura lucumí se asienta en la isla a mediados y finales del siglo XVIII y se refuerza con la llegada masiva de hablantes de yoruba cuando se hunde el imperio de Oyo. A más tardar en los años cuarenta del siglo XX ya no se hablaba. Queda como un léxico memorizado para hablar con los orishas en rezos, cantos y ensalmos; casi nunca sirve para hablar con otras personas."
+     ],
+     "cautela": "Amanda Villepastour discute que el lucumí se describa como un dialecto del yoruba hablado en Cuba.",
+     "ver": [
+      [
+       "lengua",
+       "lucumi",
+       "El lucumí"
+      ],
+      [
+       "sec",
+       "orishas",
+       "Los orishas cruzan el Atlántico"
+      ]
+     ]
+    },
+    {
+     "t": "Volver a hablar",
+     "p": [
+      "Tras la derrota de la revuelta de Bar Kojba (132–135), el hebreo queda como lengua literaria, de la oración y del estudio. Entre finales del siglo XIX y comienzos del XX vuelve a hablarse, con Eliezer Ben-Yehuda como pionero; hoy es la lengua oficial de Israel.",
+      "El massachusett, la lengua de los wampanoag, se extinguió en el siglo XIX. En 1993 la lingüista Jessie Little Doe Baird funda un proyecto para devolverla a los hogares; su herramienta principal es la Biblia que se imprimió en esa lengua para evangelizar."
+     ],
+     "ver": [
+      [
+       "lengua",
+       "hebrea",
+       "El hebreo"
+      ],
+      [
+       "lengua",
+       "massachusett",
+       "El massachusett"
+      ]
+     ]
+    },
+    {
+     "t": "El latín de Roma",
+     "p": [
+      "La lengua de Roma se transformó poco a poco en las lenguas romances; cuándo dejó de ser lengua materna se discute. En 1963 el Concilio Vaticano II ordena conservar el latín en los ritos latinos y permite dar más espacio a la lengua materna en la misa y los sacramentos. Hoy sigue siendo la lengua de trabajo de los documentos oficiales de la Santa Sede."
+     ],
+     "ver": [
+      [
+       "lengua",
+       "latin",
+       "El latín"
+      ]
+     ]
+    }
+   ],
+   "preguntas": [
+    "¿Por qué una comunidad conserva para rezar una lengua que ya no entiende del todo?",
+    "¿Qué se pierde y qué se gana cuando una liturgia pasa a la lengua de todos los días?",
+    "Si una lengua vuelve a hablarse, ¿es la misma que se dejó de hablar?"
+   ],
+   "sigue": [
+    [
+     "ficha",
+     "lengua",
+     "La lengua sagrada"
+    ],
+    [
+     "camino",
+     "memoria",
+     "La memoria antes de la escritura"
+    ],
+    [
+     "sec",
+     "lenguas",
+     "El mundo en lenguajes"
+    ]
+   ],
+   "bib": [
+    "Peust, C. <i>Egyptian Phonology: An Introduction to the Phonology of a Dead Language</i>. Gotinga: Peust &amp; Gutschmidt, 1999.",
+    "Tropper, J. y Hasselbach-Andee, R. <i>Classical Ethiopic: A Grammar of Gəʿəz</i>. University Park (Pensilvania): Eisenbrauns, 2021.",
+    "Hinüber, O. von. «Pali, Buddhist Literature in». <i>Encyclopedia of Buddhism</i>, en Encyclopedia.com.",
+    "Cantera, A. «On the Edge between Literacy and Orality: Manuscripts and Performance of the Zoroastrian Long Liturgy». <i>Oral Tradition</i> 35, 2 (2022), pp. 211–250.",
+    "Lovejoy, H. B. <i>Old Oyo Influences on the Transformation of Lucumí Identity in Colonial Cuba</i>. Tesis doctoral, University of California, Los Angeles, 2012.",
+    "Villepastour, A. «The legacy of Ortiz’s Yorubization of Lucumí: Translation as transculturation». <i>HAU: Journal of Ethnographic Theory</i> 11, 1 (2021), pp. 153–173.",
+    "Concilio Vaticano II. <i>Sacrosanctum Concilium</i>. 1963."
    ]
   }
  ],

@@ -15,7 +15,7 @@ Informe de relevo de la fase 0 del plan «Atlas 0.8.xxx · Lenguas» (documento 
 | Escuelas de pensamiento | 104 | `datos/pensamiento.json` | (se edita a mano) |
 | Obras de la Biblioteca | 106 | `biblioteca/*/` e índice `biblioteca/rv/indice.json` | (se editan a mano) |
 | Libros del lector | 194 | `biblioteca/rv/indice.json` (`libros`) | (se edita a mano) |
-| Caminos | 16 | `datos/caminos.json` | `scripts/web/generar.py` → `caminos/` |
+| Caminos | 17 | `datos/caminos.json` | `scripts/web/generar.py` → `caminos/` |
 | Temas transversales | 3 | `index.html` | `exportar.py` → `datos/temas.json` |
 | Mapa: zonas, acontecimientos y rutas | 294, 332 y 88 | `scripts/mapa/datos.py` y `zonas.py` | → `datos/mapa.json` |
 | Mapa: historias, temas y fases del clima | 8, 12 y 17 | `scripts/mapa/datos.py` | → `datos/mapa.json` |
@@ -138,9 +138,9 @@ En la v0.8.22 el mapa del capítulo completa sus cuatro lecturas: a «Escrituras
 
 Pendiente, con lo que se sabe hoy:
 
-- Escrituras sin registro todavía por falta de una fuente citable revisada: los signos del Indo y los quipus (sus áreas del mapa no tienen ficha), el tibetano (Unicode sitúa su creación en el siglo VI, por decreto de Songtsen Gampo; queda sin registro hasta cotejar la fecha), el kharoshthi, el ugarítico y el persa antiguo (Unicode no da su intervalo completo).
+- (Hecho en la v0.9.36.) Las seis escrituras que faltaban entran con fuente: los signos del Indo y los quipus (con ficha para sus áreas del mapa), la tibetana (cotejada: Tournadre y van Schaik la sitúan en el siglo VII, frente al «siglo VI» de Unicode), el kharoshthi, la ugarítica y el persa antiguo (estas dos con su intervalo declarado como desconocido, porque Unicode no lo da completo).
 - Culturas que el mapa general debe incluir: las 21 de `pendiente_atlas`.
-- Lenguas con fechas pendientes en el catálogo: el sánscrito y el latín no tienen tramos fechados de su vida (la tabla toma para el latín la fecha de Sacrosanctum Concilium); el árabe, el sánscrito y otras escrituras no tienen fecha de comienzo en las fuentes usadas.
+- Lenguas con fechas pendientes en el catálogo: el sánscrito y el latín no tienen tramos fechados de su vida (la tabla toma para el latín la fecha de Sacrosanctum Concilium); la devanagari y la hebrea cuadrada no tienen fecha de comienzo en las fuentes usadas (la árabe la tiene desde la v0.9.36: Hoyland y Nehmé).
 - El proyecto está abierto a revisión y colaboración: cualquier corrección con su fuente se puede proponer en el repositorio.
 
 En la v0.8.23, 19 de las 21 lenguas con su cultura pendiente quedan enlazadas con el mapa general, que gana 10 zonas, 17 acontecimientos y una ruta (de Borneo a Madagascar). Siguen pendientes el lingala y el kituba: su contexto, el Congo belga y el Zaire, es posterior a 1850, el año en que termina el mapa general.
