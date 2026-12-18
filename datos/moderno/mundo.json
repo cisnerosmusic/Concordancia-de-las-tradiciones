@@ -3355,6 +3355,145 @@
    "enlace": "https://en.wikipedia.org/wiki/2006_North_Korean_nuclear_test",
    "licencia": "CC BY-SA 4.0; se cita y se resume",
    "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-hong-kong-1997",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Handover of Hong Kong",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Handover_of_Hong_Kong",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-tsunami-2004",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "2004 Indian Ocean earthquake and tsunami",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/2004_Indian_Ocean_earthquake_and_tsunami",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-fukushima",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Fukushima nuclear accident",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Fukushima_nuclear_accident",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-golpe-birmania-2021",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "2021 Myanmar coup d'état",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/2021_Myanmar_coup_d%27%C3%A9tat",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-zapatistas",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Zapatista uprising",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Zapatista_uprising",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-argentina-2001",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "December 2001 riots in Argentina",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/December_2001_riots_in_Argentina",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-terremoto-haiti",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "2010 Haiti earthquake",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/2010_Haiti_earthquake",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-paz-colombia",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Colombian peace process",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Colombian_peace_process",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "acnur-venezuela",
+   "autoria": "ACNUR (Alto Comisionado de las Naciones Unidas para los Refugiados)",
+   "titulo": "Venezuela situation",
+   "anio": 2025,
+   "enlace": "https://www.unhcr.org/emergencies/venezuela-situation",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-iphone",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "iPhone (1st generation)",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/IPhone_(1st_generation)",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-rio-1992",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Earth Summit",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Earth_Summit",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-kioto",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Kyoto Protocol",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Kyoto_Protocol",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "omm-2024",
+   "autoria": "Organización Meteorológica Mundial (OMM)",
+   "titulo": "WMO confirms 2024 as warmest year on record at about 1.55°C above pre-industrial level",
+   "anio": 2025,
+   "enlace": "https://wmo.int/news/media-centre/wmo-confirms-2024-warmest-year-record-about-155degc-above-pre-industrial-level",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
   }
  ],
  "elementos": [
@@ -6887,6 +7026,214 @@
    "nota": "Corea del Norte hace su primer ensayo nuclear el 9 de octubre de 2006 en Punggye-ri. El 14 de octubre el Consejo de Seguridad de la ONU aprueba por unanimidad sanciones contra el país (resolución 1718). Siguieron otros ensayos, entre ellos los de 2009 y 2013.",
    "fuentes": [
     "wp-ensayo-nk-2006"
+   ]
+  },
+  {
+   "id": "hkng",
+   "capa": "act",
+   "tipo": "evento",
+   "nombre": "Hong Kong vuelve a China",
+   "desde": "1997-07-01",
+   "lugar": [
+    114.17,
+    22.32
+   ],
+   "certeza": "h",
+   "nota": "El Reino Unido devuelve Hong Kong a China a medianoche del 1 de julio de 1997, según lo pactado en la Declaración Conjunta de 1984. China se compromete a mantener durante cincuenta años el principio de «un país, dos sistemas». Las protestas de 2019 y 2020 llevaron a la ley de seguridad nacional de 2020.",
+   "fuentes": [
+    "wp-hong-kong-1997"
+   ]
+  },
+  {
+   "id": "tsun",
+   "capa": "act",
+   "tipo": "evento",
+   "nombre": "El tsunami del océano Índico",
+   "desde": "2004-12-26",
+   "lugar": [
+    95.85,
+    3.32
+   ],
+   "certeza": "h",
+   "nota": "Un terremoto de magnitud 9,1 a 9,3 frente a la costa norte de Sumatra provoca un tsunami que mata a unas 228.000 personas en 14 países, una de las mayores catástrofes naturales de la historia registrada.",
+   "fuentes": [
+    "wp-tsunami-2004"
+   ]
+  },
+  {
+   "id": "fuku",
+   "capa": "act",
+   "tipo": "evento",
+   "nombre": "El accidente nuclear de Fukushima",
+   "desde": "2011-03-11",
+   "lugar": [
+    141.03,
+    37.42
+   ],
+   "certeza": "h",
+   "nota": "El terremoto y el tsunami de Tōhoku dejan sin refrigeración la central de Fukushima Daiichi, que sufre un accidente de nivel 7 en la escala internacional, el máximo. Al menos 164.000 personas tienen que dejar sus casas. El comité científico de la ONU no ha documentado efectos sobre la salud de los vecinos atribuibles directamente a la radiación.",
+   "fuentes": [
+    "wp-fukushima"
+   ]
+  },
+  {
+   "id": "myan",
+   "capa": "act",
+   "tipo": "evento",
+   "nombre": "El golpe de Estado en Birmania",
+   "desde": "2021-02-01",
+   "lugar": [
+    96.13,
+    19.75
+   ],
+   "certeza": "h",
+   "nota": "El ejército birmano detiene a Aung San Suu Kyi y al presidente Win Myint; el general Min Aung Hlaing asume el poder. La represión de las protestas desemboca en una guerra civil con muchos bandos que en 2026 sigue abierta.",
+   "fuentes": [
+    "wp-golpe-birmania-2021"
+   ]
+  },
+  {
+   "id": "zapa",
+   "capa": "act",
+   "tipo": "evento",
+   "nombre": "El levantamiento zapatista",
+   "desde": "1994-01-01",
+   "lugar": [
+    -92.64,
+    16.74
+   ],
+   "certeza": "h",
+   "nota": "El Ejército Zapatista de Liberación Nacional (EZLN) se levanta en Chiapas el mismo día en que entra en vigor el Tratado de Libre Comercio de América del Norte. El gobierno mexicano declara un alto el fuego el 12 de enero; en febrero de 1996 las dos partes firman los Acuerdos de San Andrés.",
+   "fuentes": [
+    "wp-zapatistas"
+   ]
+  },
+  {
+   "id": "ar01",
+   "capa": "act",
+   "tipo": "evento",
+   "nombre": "La crisis argentina de 2001",
+   "desde": "2001-12-19",
+   "lugar": [
+    -58.38,
+    -34.6
+   ],
+   "certeza": "h",
+   "nota": "Tras el «corralito» (el límite a la retirada de dinero de los bancos, anunciado el 2 de diciembre), las protestas y los saqueos del 19 y el 20 de diciembre de 2001 dejan 39 muertos a manos de las fuerzas de seguridad. El presidente Fernando de la Rúa dimite el 20; su sucesor interino, Adolfo Rodríguez Saá, anuncia la suspensión de pagos de la deuda externa.",
+   "fuentes": [
+    "wp-argentina-2001"
+   ]
+  },
+  {
+   "id": "hait10",
+   "capa": "act",
+   "tipo": "evento",
+   "nombre": "El terremoto de Haití",
+   "desde": "2010-01-12",
+   "lugar": [
+    -72.53,
+    18.51
+   ],
+   "certeza": "h",
+   "nota": "Un terremoto de magnitud 7,0 con epicentro cerca de Léogâne, a unos 25 kilómetros de Puerto Príncipe, devasta la capital. Las cifras de muertos son discutidas: entre 100.000 y 160.000 según las estimaciones independientes; el gobierno haitiano dio entre 220.000 y 316.000. En octubre llega una epidemia de cólera, probablemente introducida por tropas de la ONU, que mata a más de 8.000 personas.",
+   "fuentes": [
+    "wp-terremoto-haiti"
+   ]
+  },
+  {
+   "id": "colp",
+   "capa": "act",
+   "tipo": "evento",
+   "nombre": "La paz con las FARC en Colombia",
+   "desde": "2016-11-24",
+   "lugar": [
+    -82.37,
+    23.11
+   ],
+   "certeza": "h",
+   "nota": "Tras cuatro años de negociaciones en La Habana, el gobierno colombiano y las FARC firman el 24 de noviembre de 2016 la versión revisada del acuerdo de paz, después de que el primer texto fuera rechazado en el plebiscito de octubre (50,2 % en contra, con una participación del 37,4 %). La guerrilla entrega sus armas a la ONU en los meses siguientes.",
+   "fuentes": [
+    "wp-paz-colombia"
+   ]
+  },
+  {
+   "id": "vene",
+   "capa": "act",
+   "tipo": "evento",
+   "nombre": "El éxodo venezolano",
+   "desde": "2025-12",
+   "lugar": [
+    -66.9,
+    10.49
+   ],
+   "certeza": "h",
+   "nota": "Según la ACNUR, con cifras de los gobiernos actualizadas en diciembre de 2025, casi 7,9 millones de venezolanos viven fuera de su país, más de 6,9 millones de ellos en América Latina y el Caribe: uno de los mayores desplazamientos de población del mundo.",
+   "fuentes": [
+    "acnur-venezuela"
+   ]
+  },
+  {
+   "id": "ipho",
+   "capa": "act",
+   "tipo": "evento",
+   "nombre": "El iPhone y los teléfonos inteligentes",
+   "desde": "2007-01-09",
+   "lugar": [
+    -122.4,
+    37.78
+   ],
+   "certeza": "h",
+   "nota": "Steve Jobs presenta el iPhone en San Francisco el 9 de enero de 2007; sale a la venta en junio. Con su gran pantalla táctil y la navegación web completa, el teléfono inteligente deja de ser un aparato de negocios y pasa a ser de uso general.",
+   "fuentes": [
+    "wp-iphone"
+   ]
+  },
+  {
+   "id": "rio92",
+   "capa": "act",
+   "tipo": "evento",
+   "nombre": "La Cumbre de la Tierra de Río",
+   "desde": "1992-06-03",
+   "lugar": [
+    -43.21,
+    -22.91
+   ],
+   "certeza": "h",
+   "nota": "Del 3 al 14 de junio de 1992 la ONU reúne en Río de Janeiro la Conferencia sobre el Medio Ambiente y el Desarrollo. Allí se abren a la firma la Convención Marco sobre el Cambio Climático, que firman 154 Estados. También el Convenio sobre la Diversidad Biológica.",
+   "fuentes": [
+    "wp-rio-1992"
+   ]
+  },
+  {
+   "id": "kyot",
+   "capa": "act",
+   "tipo": "evento",
+   "nombre": "El Protocolo de Kioto",
+   "desde": "1997-12-11",
+   "lugar": [
+    135.77,
+    35.01
+   ],
+   "certeza": "h",
+   "nota": "Adoptado en Kioto el 11 de diciembre de 1997, en vigor desde el 16 de febrero de 2005, obliga a los países industrializados a reducir sus emisiones de gases de efecto invernadero en un primer periodo de 2008 a 2012. Los Estados Unidos lo firmaron pero nunca lo ratificaron.",
+   "fuentes": [
+    "wp-kioto"
+   ]
+  },
+  {
+   "id": "omm24",
+   "capa": "act",
+   "tipo": "evento",
+   "nombre": "2024, el año más cálido registrado",
+   "desde": "2025-01-10",
+   "lugar": [
+    6.14,
+    46.2
+   ],
+   "certeza": "h",
+   "nota": "La Organización Meteorológica Mundial confirma que 2024 fue el año más cálido desde que hay registros: 1,55 °C (±0,13) por encima de la media de 1850-1900. Un año por encima de 1,5 °C no significa que se haya incumplido el objetivo del Acuerdo de París, que se refiere a periodos de décadas; el calentamiento de largo plazo se estima en unos 1,3 °C.",
+   "fuentes": [
+    "omm-2024"
    ]
   }
  ],

@@ -747,8 +747,7 @@ pagina('lenguas/escrituras/', 'Las escrituras del mundo: derivación, fechas y l
        [('El mundo en lenguajes', 'lenguas/'), ('Escrituras', 'lenguas/escrituras/')], '0.6', abrir=('#lenguas', 'Ver las escrituras en el mapa del capítulo'))
 
 # ---- El mundo moderno: la página del capítulo ----
-PROXIMAS = ['Más actualidad: Asia y América Latina desde 1991, la tecnología y el clima.',
-            'Más ciencia, técnica y economía: medicina, química, energía; el patrón oro del siglo XIX, las crisis de deuda y las asiáticas; Asia y América Latina.',
+PROXIMAS = ['Más ciencia, técnica y economía: medicina, química, energía; el patrón oro del siglo XIX, las crisis de deuda y las asiáticas; Asia y América Latina.',
             'Más adelante: las religiones en la época moderna; el resto de los imperios coloniales y de las independencias; los orígenes medievales de fenómenos contemporáneos.']
 _secs = ''; _usadas = set()
 for c in MODD['capas']:

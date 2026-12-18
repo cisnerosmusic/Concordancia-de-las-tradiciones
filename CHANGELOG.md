@@ -1,5 +1,10 @@
 # Registro de cambios
 
+## v0.9.25 · 2026-12-17 · Más actualidad
+
+- 13 hechos nuevos en la capa de la actualidad, con sus fuentes. Asia: el regreso de Hong Kong a China (1997), el tsunami del océano Índico (2004), el accidente de Fukushima (2011), el golpe de Estado en Birmania (2021). América Latina: el levantamiento zapatista (1994), la crisis argentina de 2001, el terremoto de Haití (2010), la paz con las FARC (2016), el éxodo venezolano (cifra de la ACNUR de diciembre de 2025). Tecnología: el iPhone (2007). Clima: la Cumbre de la Tierra de Río (1992), el Protocolo de Kioto (1997), 2024 como año más cálido registrado (OMM).
+- Se deja fuera la fecha en que la India superó a China en población: las fuentes consultadas no coinciden (2021 o 2023).
+
 ## v0.9.24 · 2026-12-17 · Más guerras
 
 - 12 hechos nuevos, con sus fuentes: en la capa de la Guerra Fría, la guerra de Biafra (1967-1970), la crisis del Congo (1960-1965), el genocidio camboyano (1975-1979), la guerra de las Malvinas (1982) y la primera guerra del Alto Karabaj (1988-1994); en la de la actualidad, las guerras de Yugoslavia (1991-2001), las dos guerras de Chechenia, la guerra ruso-georgiana (2008), la segunda guerra del Alto Karabaj (2020), el fin del Alto Karabaj armenio (2023-2024) y el primer ensayo nuclear de Corea del Norte (2006).
