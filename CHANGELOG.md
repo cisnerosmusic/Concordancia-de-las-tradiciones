@@ -1,5 +1,10 @@
 # Registro de cambios
 
+## v1.0.26 · 2026-12-19 · Conquista, guerras de religión y genocidio
+
+- Siete acontecimientos más en el árbol del cristianismo (54 en total): las bulas alejandrinas (1493), la Guerra de los Campesinos (1525), la Junta de Valladolid (1550 a 1551), la quema de brujas en Würzburg y Bamberg (1626 a 1631), la rebelión de Shimabara (1637 a 1638), la matanza de Drogheda (1649) y el genocidio de Srebrenica (1995).
+- Cada uno con su fuente primaria o judicial. En Srebrenica, una nota del proyecto aclara que fue una guerra de raíz nacional en la que la religión marcaba la identidad de cada bando.
+
 ## v1.0.25 · 2026-12-18 · Violencia y tolerancia en la historia del cristianismo
 
 - La tabla de acontecimientos del árbol del cristianismo pasa de 31 a 47. Entran las persecuciones de los cristianos (Nerón en 64, la Gran Persecución de 303 a 311, los mártires de Nagasaki en 1597) y la violencia ejercida en nombre del cristianismo: las matanzas de judíos en Renania (1096), la toma de Jerusalén (1099), la matanza de Béziers (1209), Jan Hus (1415), la Inquisición española (1478), la expulsión de los judíos de España (1492), el reino anabaptista de Münster (1534 a 1535), Miguel Servet (1553), la Noche de San Bartolomé (1572), Giordano Bruno (1600) y los juicios de Salem (1692). También los hitos de tolerancia y su final: el Edicto de Nantes (1598) y su revocación (1685).

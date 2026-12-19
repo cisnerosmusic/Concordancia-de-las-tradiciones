@@ -16,8 +16,8 @@ sacred-texts.com, SuttaCentral (Bhikkhu Sujato), Avesta.org, Natural Earth.
 Y a todos los editores, traductores y estudiosos citados en las bibliografías de cada ficha.
 
 /* SITE */
-Última actualización: 2026/12/18
-Versión: 1.0.25
+Última actualización: 2026/12/19
+Versión: 1.0.26
 Idioma: español
 Estándares: HTML5, CSS3, SVG, JSON-LD (schema.org), WCAG 2.2 (objetivo AA)
 Privacidad: sin cookies, sin analítica, sin servicios de terceros

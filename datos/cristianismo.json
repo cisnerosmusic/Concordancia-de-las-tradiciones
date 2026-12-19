@@ -496,11 +496,25 @@
    "fuente": "Decreto de la Alhambra (1492)"
   },
   {
+   "fecha": "1493",
+   "titulo": "Bulas alejandrinas",
+   "que_paso": "Con la bula Inter caetera, Alejandro VI concede a los Reyes Católicos las tierras descubiertas y por descubrir hacia occidente, con el encargo de evangelizar a sus pueblos.",
+   "por_que_importa": "Unió la conquista de América con la misión cristiana: la evangelización sirvió a la vez de mandato y de justificación.",
+   "fuente": "Bula Inter caetera (1493)"
+  },
+  {
    "fecha": "1517",
    "titulo": "Las 95 tesis",
    "que_paso": "Lutero discute las indulgencias en Wittenberg.",
    "por_que_importa": "Comienza la Reforma protestante.",
    "fuente": "95 tesis"
+  },
+  {
+   "fecha": "1525",
+   "titulo": "Guerra de los Campesinos",
+   "que_paso": "Los campesinos del sur y el centro de Alemania se levantan con los Doce Artículos de Memmingen, que apelan al Evangelio; los príncipes los aplastan en Frankenhausen el 15 de mayo. Thomas Müntzer es ejecutado.",
+   "por_que_importa": "Lutero escribió contra las «hordas asesinas y ladronas» de campesinos y pidió a los príncipes que las reprimieran. Se suele considerar el mayor levantamiento popular de Europa antes de la Revolución francesa.",
+   "fuente": "Doce Artículos (1525); Lutero, Contra las hordas asesinas y ladronas de los campesinos (1525)"
   },
   {
    "fecha": "1529",
@@ -529,6 +543,13 @@
    "que_paso": "Responde a la Reforma: Escritura y tradición, siete sacramentos, canon con los deuterocanónicos.",
    "por_que_importa": "Fija el catolicismo moderno hasta el siglo XX.",
    "fuente": "Tanner 1990"
+  },
+  {
+   "fecha": "1550–1551",
+   "titulo": "Junta de Valladolid",
+   "que_paso": "Carlos V suspende las nuevas conquistas y convoca a juristas y teólogos para oír a Bartolomé de las Casas, que defiende a los indios, frente a Juan Ginés de Sepúlveda, que justifica la guerra contra ellos.",
+   "por_que_importa": "Fue el primer gran debate europeo sobre los derechos de los pueblos conquistados. La junta no dictó una decisión formal y los dos contendientes se proclamaron vencedores.",
+   "fuente": "Domingo de Soto, Sumario de la disputa (1550)"
   },
   {
    "fecha": "1553",
@@ -580,6 +601,27 @@
    "fuente": "MacCulloch 2003"
   },
   {
+   "fecha": "1626–1631",
+   "titulo": "Quema de brujas en Würzburg y Bamberg",
+   "que_paso": "Los príncipes obispos de Würzburg (Philipp Adolf von Ehrenberg) y de Bamberg (Johann Georg Fuchs von Dornheim) llevan a cabo dos de los mayores procesos de brujería de Europa, con tortura y hogueras.",
+   "por_que_importa": "Hubo unos novecientos ejecutados en cada principado. Entre las víctimas de Würzburg hubo sacerdotes y niños; Fuchs von Dornheim fue llamado «el obispo de las brujas».",
+   "fuente": "Carta de Johannes Junius a su hija (Bamberg, 1628)"
+  },
+  {
+   "fecha": "1637–1638",
+   "titulo": "Rebelión de Shimabara",
+   "que_paso": "Campesinos y samuráis sin señor, en su mayoría católicos y guiados por el joven Amakusa Shirō, se alzan contra los impuestos y la persecución; tras el asedio del castillo de Hara, el shogunato mata a decenas de miles.",
+   "por_que_importa": "Tras la rebelión, Japón expulsó a los portugueses y endureció la prohibición del cristianismo, que siguió en la clandestinidad hasta el siglo XIX.",
+   "fuente": "Archivos del shogunato Tokugawa; Museo Cristiano de Amakusa"
+  },
+  {
+   "fecha": "1649",
+   "titulo": "Matanza de Drogheda",
+   "que_paso": "Las tropas de Oliver Cromwell toman Drogheda, en Irlanda, el 11 de septiembre y, sin dar cuartel, matan a la mayor parte de la guarnición, a sacerdotes católicos y a muchos civiles.",
+   "por_que_importa": "Cromwell la llamó en su carta al Parlamento «justo juicio de Dios» por las matanzas de protestantes de 1641. Sigue siendo una herida en la memoria irlandesa.",
+   "fuente": "Carta de Cromwell al presidente del Parlamento (17 de septiembre de 1649)"
+  },
+  {
    "fecha": "1685",
    "titulo": "Revocación del Edicto de Nantes",
    "que_paso": "Luis XIV firma el 18 de octubre el Edicto de Fontainebleau, que prohíbe el culto protestante, manda derribar los templos y cierra las escuelas protestantes; antes, las dragonadas habían alojado soldados en las casas hugonotes para forzar conversiones.",
@@ -627,6 +669,13 @@
    "que_paso": "Misiones protestantes de todo el mundo buscan coordinarse.",
    "por_que_importa": "Se considera el inicio del movimiento ecuménico, que llevará al Consejo Mundial de Iglesias (1948).",
    "fuente": "MacCulloch 2009"
+  },
+  {
+   "fecha": "1995",
+   "titulo": "Genocidio de Srebrenica",
+   "que_paso": "Fuerzas serbobosnias al mando de Ratko Mladić toman en julio el enclave de Srebrenica, zona protegida de la ONU. Matan a unos ocho mil hombres y muchachos musulmanes bosnios.",
+   "por_que_importa": "Es el peor crimen en suelo europeo desde 1945; el Tribunal Penal Internacional para la ex Yugoslavia y la Corte Internacional de Justicia lo calificaron de genocidio. (Nota del proyecto: fue una guerra de raíz nacional en la que la religión, ortodoxa o musulmana, marcaba la identidad de cada bando; no fue una guerra de doctrina.)",
+   "fuente": "TPIY, Fiscal contra Krstić (2004); CIJ, Bosnia y Herzegovina contra Serbia y Montenegro (2007)"
   }
  ],
  "pensadores": [
