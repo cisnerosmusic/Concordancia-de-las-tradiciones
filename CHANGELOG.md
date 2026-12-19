@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## v1.0.23 · 2026-12-18 · 1 Enoc en griego: capítulos 17 a 22
+
+- Cuarto lote del griego de 1 Enoc (Códice de Panópolis) desde Charles (1912), páginas 294 a 300: capítulos 17 a 22, el viaje de Enoc por los confines de la tierra, los siete arcángeles, la prisión de las estrellas y los lugares donde esperan los muertos.
+- El códice de Guiza copia dos veces el pasaje de 19:3 a 21:9; se transcribe la primera copia y una nota lo dice. El versículo 20:8, sobre Remiel, solo está en la segunda.
+- Nota del proyecto para la página 300, donde el escaneo corta el margen derecho.
+
 ## v1.0.22 · 2026-12-18 · 1 Enoc en griego: capítulos 11 a 16
 
 - Tercer lote del griego de 1 Enoc (Códice de Panópolis) desde Charles (1912), páginas 287 a 294: capítulos 11 a 16, el rapto de Enoc, su mensaje a los vigilantes, la visión del trono y la respuesta sobre los gigantes.

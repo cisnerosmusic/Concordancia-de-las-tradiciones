@@ -2,7 +2,7 @@
 
 *Un estudio histórico de las semejanzas, diferencias y conexiones entre las tradiciones humanas*
 
-**Versión 1.0.22 · borrador en verificación · 18 de diciembre de 2026**
+**Versión 1.0.23 · borrador en verificación · 18 de diciembre de 2026**
 
 Consulta en línea: **https://concordancia.ernestocisneros.art**
 
@@ -52,6 +52,7 @@ El detalle de cada versión está en [CHANGELOG.md](CHANGELOG.md) y la hoja de r
   - la tabla comparativa de 56 lenguas y un ensayo de divulgación para redes sociales.
 - 0.9.0, «El mundo moderno» (primer lote): el capítulo con su mapa por capas de 1760 a hoy, su página de consulta y sus datos; las capas de la Revolución industrial, las revoluciones e independencias, Napoleón y el Congo. El mapa general vuelve a terminar en 1850.
 - 0.9.1: la capa de las guerras mundiales (de Sarajevo a la rendición de Japón, con el Holocausto, Hiroshima y Nagasaki y la Carta de las Naciones Unidas) y las cuatro etapas de la línea del tiempo.
+- 1.0.23: cuarto lote del griego de 1 Enoc: capítulos 17 a 22.
 - 1.0.22: tercer lote del griego de 1 Enoc: capítulos 11 a 16.
 - 1.0.21: segundo lote del griego de 1 Enoc: capítulos 6 a 10.
 - 1.0.20: empieza la transcripción del griego de 1 Enoc desde Charles (1912): capítulos 1 a 5.
@@ -123,7 +124,7 @@ La versión 1.0 es la Fase I del plan de las versiones 1.0 a 5.0 ([docs/hoja-de-
 - **Las fronteras de 2026:** seguir el estado de las demostraciones de Riemann y de Navier-Stokes y verificar cualquier afirmación nueva antes de recogerla.
 - **Revisión continua:** atender lo que señale el informe automático, [docs/revision-continua.md](docs/revision-continua.md) (hitos sin vínculo, zonas y épocas vacías).
 - **El portero:** sus dos primeras rondas diarias son el 19 y el 20 de diciembre de 2026; después, revisar con el supervisor si el criterio de «en espera» funciona ([docs/portero.md](docs/portero.md)).
-- **El texto griego de 1 Enoc** (Códice de Panópolis): transcripción en curso desde Charles (1912): hechos los capítulos 1 a 16; siguen del 17 al 32 y los fragmentos de Sincelo ([docs/enoc-griego.md](docs/enoc-griego.md)).
+- **El texto griego de 1 Enoc** (Códice de Panópolis): transcripción en curso desde Charles (1912): hechos los capítulos 1 a 22; siguen del 23 al 32 y los fragmentos de Sincelo ([docs/enoc-griego.md](docs/enoc-griego.md)).
 - **La revisión por especialistas:** convocatoria abierta en [docs/revision-especializada.md](docs/revision-especializada.md), con plantilla de *issue* propia; depende de que lleguen.
 
 ## Estructura del repositorio
@@ -211,4 +212,4 @@ Las correcciones son bienvenidas, sobre todo de especialistas. Abre un *issue* i
 
 El material de terceros conserva su licencia; no todo admite uso comercial. El detalle, carpeta por carpeta, está en [LICENCIAS.md](LICENCIAS.md) y en `datos/licencias.json`, que genera `scripts/datos/exportar.py`.
 
-Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 1.0.22 (borrador), 2026. https://concordancia.ernestocisneros.art
+Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 1.0.23 (borrador), 2026. https://concordancia.ernestocisneros.art
