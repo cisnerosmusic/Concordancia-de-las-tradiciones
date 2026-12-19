@@ -1,6 +1,6 @@
 # El mundo moderno: plan del capítulo (serie 0.9)
 
-Versión 1.0.19 · 18 de diciembre de 2026
+Versión 1.0.20 · 18 de diciembre de 2026
 
 ## Por qué un capítulo propio
 
@@ -74,6 +74,7 @@ Desde la Revolución industrial los acontecimientos se multiplican (revoluciones
 | 54 | 1.0.17 | Revisión continua automática |
 | 55 | 1.0.18 | Enoc griego: segundo intento |
 | 56 | 1.0.19 | Hoja de ruta plegable |
+| 57 | 1.0.20 | 1 Enoc en griego: capítulos 1 a 5 |
 | más adelante | hecho | Los dos temas transversales del cierre, matemáticas y dinero (0.9.30 a 0.9.35) |
 
 ## Etapas de la línea del tiempo (0.9.1)

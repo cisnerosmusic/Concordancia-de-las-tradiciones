@@ -14,7 +14,17 @@ La Biblioteca del atlas tiene 1 Enoc completo en español, traducido por el proy
 - **Las imágenes siguen sin poder descargarse** desde el entorno de trabajo del proyecto, que bloquea Internet Archive.
 - **La vía que queda:** que una persona descargue el PDF de Charles (1912), de dominio público, y lo adjunte en la conversación o lo deje en una carpeta conectada. Con las páginas en imagen, el proyecto puede transcribir el apéndice I capítulo a capítulo y cotejar cada página.
 
-## Plan
+## Transcripción en curso (desde la versión 1.0.20)
+
+La copia digital de Charles (1912) se consiguió el 18 de diciembre de 2026. La transcripción está en `biblioteca/pan/EN1.json` y se ve en la Biblioteca debajo del ge’ez, versículo por versículo.
+
+| Lote | Capítulos | Páginas de Charles (1912) | Versión |
+| --- | --- | --- | --- |
+| 1 | 1 a 5 (el 4 no está en griego) | 273 a 277 | 1.0.20 |
+
+Criterios: se reproduce el texto de Charles con sus acentos y sus signos críticos (⌈ ⌉, †, *, [ ], ( )); no se transcriben sus notas a pie de página, pero cada versículo lleva su página; los subrayados de un lector anterior que se ven en la copia no se reproducen; donde el escaneo corta el margen, una nota del proyecto lo dice. Desde el capítulo 6, Charles imprime en dos columnas el texto de Guiza y el de Sincelo; el plan es transcribir primero el de Guiza.
+
+## Plan inicial
 
 1. Transcribir el texto griego desde la reimpresión de Charles (1912), que es de dominio público, página a página.
 2. Cotejar la transcripción con las imágenes y con los facsímiles de Lods. Marcar entre corchetes solo las restituciones del editor, como en el resto de la Biblioteca.

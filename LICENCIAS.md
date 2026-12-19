@@ -82,6 +82,7 @@ Dominio público o CC0: sin restricciones.
 | `biblioteca/heb/` | Hebreo del Códice de Leningrado según UXLC (Tanach.us), de libre copia. |
 | `biblioteca/hmp/` | Texto castellano del siglo XVI, de dominio público. |
 | `biblioteca/kalfi/` | Texto finés de la Kalevala de 1849 (Proyecto Gutenberg 7000), de dominio público. |
+| `biblioteca/pan/` | Griego de 1 Enoc (Códice de Panópolis) según R. H. Charles, The Book of Enoch or 1 Enoch (1912), apéndice I, de dominio público; transcripción del proyecto desde las imágenes de Internet Archive, que se ofrece también como dominio público (CC0). |
 | `biblioteca/pli/` | Pali del Kālāma Sutta y del Dhammapada (edición Mahāsaṅgīti) en SuttaCentral, CC0. |
 | `biblioteca/plt/` | Texto griego de Burnet (1902), de dominio público; digitalización de Perseus Digital Library (CC BY-SA 4.0). |
 | `biblioteca/popv/` | Texto castellano de dominio público (edición de 1857). |

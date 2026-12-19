@@ -435,6 +435,12 @@
    "edicion": "Fragmentos sobre Nüwa en chino clásico, con pinyin y traducción del proyecto: Huainanzi 6; Ying Shao, Fengsu tongyi (citado en el Taiping yulan 78); Chuci, Tianwen, con el comentario de Wang Yi",
    "licencia_original": "Textos chinos antiguos, de dominio público; transcripción de Wikisource en chino, cotejada con la lectura habitual de las ediciones clásicas. Traducción directa del chino clásico por el proyecto, revisable. Pinyin del proyecto"
   },
+  "pan": {
+   "clase": "dp",
+   "nota": "Griego de 1 Enoc (Códice de Panópolis) según R. H. Charles, The Book of Enoch or 1 Enoch (1912), apéndice I, de dominio público; transcripción del proyecto desde las imágenes de Internet Archive, que se ofrece también como dominio público (CC0).",
+   "edicion": "Texto griego del Códice de Panópolis (Akhmim) según R. H. Charles, «The Book of Enoch or 1 Enoch» (Oxford: Clarendon Press, 1912), apéndice I, «The Gizeh Greek Fragment of Enoch», transcrito por el proyecto desde las imágenes de Internet Archive",
+   "licencia_original": "Edición de dominio público; transcripción del proyecto en dominio público (CC0), pendiente de cotejo especializado. Se conservan los signos críticos de Charles y se omiten sus notas a pie de página"
+  },
   "pane": {
    "clase": "proyecto",
    "nota": "Traducción del proyecto (CC BY 4.0) desde un texto de dominio público.",

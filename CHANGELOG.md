@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## v1.0.20 · 2026-12-18 · 1 Enoc en griego: capítulos 1 a 5
+
+- Empieza la transcripción del texto griego de 1 Enoc (Códice de Panópolis) desde la reimpresión de R. H. Charles (1912), apéndice I, de dominio público: capítulos 1, 2, 3 y 5 (el 4 no se conserva en griego), páginas 273 a 277.
+- En la Biblioteca, el griego aparece debajo del ge’ez en cada versículo, con la página de Charles de la que procede y, cuando hace falta, una nota del proyecto.
+- Se conservan los signos críticos de Charles y se omiten sus notas a pie de página; los criterios van dentro del archivo (biblioteca/pan/EN1.json) y en docs/enoc-griego.md. Es una transcripción del proyecto, pendiente de cotejo especializado.
+
 ## v1.0.19 · 2026-12-18 · Hoja de ruta plegable
 
 - En «Cómo se construye el atlas y qué falta», todas las versiones, de la 0.1 a la 1.0, muestran una línea de resumen y pliegan su lista de lo hecho; la 0.8 y la 0.9 ya lo hacían.
