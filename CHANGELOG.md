@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## v1.0.22 · 2026-12-18 · 1 Enoc en griego: capítulos 11 a 16
+
+- Tercer lote del griego de 1 Enoc (Códice de Panópolis) desde Charles (1912), páginas 287 a 294: capítulos 11 a 16, el rapto de Enoc, su mensaje a los vigilantes, la visión del trono y la respuesta sobre los gigantes.
+- Desde 15:8 se vuelve a transcribir solo la columna de Guiza.
+- Notas del proyecto donde la copia digital tiene manchas o cortes (14:21, 15:2, 16:3) y donde la reimpresión trae un solo † (12:4, 15:4).
+
 ## v1.0.21 · 2026-12-18 · 1 Enoc en griego: capítulos 6 a 10
 
 - Segundo lote del griego de 1 Enoc (Códice de Panópolis) desde Charles (1912), páginas 277 a 287: capítulos 6 a 10, los ángeles vigilantes, sus nombres, lo que enseñaron y la respuesta del cielo.
