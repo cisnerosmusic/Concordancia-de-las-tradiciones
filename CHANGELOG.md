@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## v1.0.21 · 2026-12-18 · 1 Enoc en griego: capítulos 6 a 10
+
+- Segundo lote del griego de 1 Enoc (Códice de Panópolis) desde Charles (1912), páginas 277 a 287: capítulos 6 a 10, los ángeles vigilantes, sus nombres, lo que enseñaron y la respuesta del cielo.
+- Se transcribe la columna de Guiza; la de Sincelo, que Charles imprime al lado, queda para una capa propia. El texto de Guiza salta el versículo 6:6, y una nota lo dice.
+- Notas del proyecto donde la reimpresión tiene signos poco habituales (los medios corchetes bajos de 10:12, el † único de 10:17).
+
 ## v1.0.20 · 2026-12-18 · 1 Enoc en griego: capítulos 1 a 5
 
 - Empieza la transcripción del texto griego de 1 Enoc (Códice de Panópolis) desde la reimpresión de R. H. Charles (1912), apéndice I, de dominio público: capítulos 1, 2, 3 y 5 (el 4 no se conserva en griego), páginas 273 a 277.

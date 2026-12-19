@@ -21,6 +21,7 @@ La copia digital de Charles (1912) se consiguió el 18 de diciembre de 2026. La 
 | Lote | Capítulos | Páginas de Charles (1912) | Versión |
 | --- | --- | --- | --- |
 | 1 | 1 a 5 (el 4 no está en griego) | 273 a 277 | 1.0.20 |
+| 2 | 6 a 10 (columna de Guiza; falta el 6:6) | 277 a 287 | 1.0.21 |
 
 Criterios: se reproduce el texto de Charles con sus acentos y sus signos críticos (⌈ ⌉, †, *, [ ], ( )); no se transcriben sus notas a pie de página, pero cada versículo lleva su página; los subrayados de un lector anterior que se ven en la copia no se reproducen; donde el escaneo corta el margen, una nota del proyecto lo dice. Desde el capítulo 6, Charles imprime en dos columnas el texto de Guiza y el de Sincelo; el plan es transcribir primero el de Guiza.
 
