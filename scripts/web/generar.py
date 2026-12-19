@@ -477,7 +477,8 @@ for c in PZ['coincidencias']:
     pagina(ruta, c['t'], desc, cuerpo, [articulo(c['t'], desc, ruta)], [('Historia del pensamiento', 'pensamiento/'), ('Comparaciones', 'pensamiento/comparaciones/'), (c['t'], ruta)], '0.7', abrir=('#pzco-' + c['id'], 'Ver en el atlas interactivo'))
 
 ql = ''.join('<li><a href="%s/">%s</a> <small>%d respuestas</small></li>' % (SQ[q['id']], E(q['q']), len(q['r'])) for q in PZ['preguntas'])
-desc = 'Diecisiete grandes preguntas de la filosofía y las respuestas de las escuelas de pensamiento del mundo, de Grecia y la India a China, el islam y África.'
+NUM = {17: 'Diecisiete', 25: 'Veinticinco', 30: 'Treinta'}
+desc = '%s grandes preguntas de la filosofía' % NUM.get(len(PZ['preguntas']), str(len(PZ['preguntas']))) + ' y las respuestas de las escuelas de pensamiento del mundo, de Grecia y la India a China, el islam y África.'
 pagina('pensamiento/preguntas/', 'Las grandes preguntas del pensamiento', desc, '<h1>Las grandes preguntas</h1><p class="resp">%s</p><ul class="cols">%s</ul>' % (E(desc), ql),
        [{'@type': 'CollectionPage', 'name': 'Las grandes preguntas', 'url': BASE + '/pensamiento/preguntas/', 'inLanguage': 'es'}], [('Historia del pensamiento', 'pensamiento/'), ('Las grandes preguntas', 'pensamiento/preguntas/')], '0.8', 'website')
 cl = ''.join('<li><a href="%s/">%s</a><p>%s</p></li>' % (SC[c['id']], E(c['t']), E(recorta(c['tx'], 150))) for c in PZ['coincidencias'])

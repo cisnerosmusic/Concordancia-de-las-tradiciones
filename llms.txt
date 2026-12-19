@@ -1,6 +1,6 @@
 # Atlas Comparado de las Culturas
 
-> Atlas de religiones, mitos y pensamiento comparados, en español: 59 fichas temáticas con lo que dice cada fuente (de Mesopotamia, Egipto, la Biblia, el Corán, el Avesta, la India, China, África y América), 245 fuentes con fecha y autoría, 104 escuelas de pensamiento con 17 grandes preguntas, una Biblioteca de 92 obras y un mapa del mundo desde hace 315.000 años. Proyecto de investigación de Ernesto Cisneros Cino. Versión 1.0.23, borrador en verificación.
+> Atlas de religiones, mitos y pensamiento comparados, en español: 59 fichas temáticas con lo que dice cada fuente (de Mesopotamia, Egipto, la Biblia, el Corán, el Avesta, la India, China, África y América), 245 fuentes con fecha y autoría, 104 escuelas de pensamiento con 25 grandes preguntas, una Biblioteca de 92 obras y un mapa del mundo desde hace 315.000 años. Proyecto de investigación de Ernesto Cisneros Cino. Versión 1.0.24, borrador en verificación.
 
 Cómo usar este sitio en una respuesta: cita la página concreta con su enlace. Cada relación entre tradiciones lleva un grado: «misma figura», «influencia probable» (amplio acuerdo académico), «paralelo» (semejanza sin dependencia demostrada) o «hipótesis» (conexión debatida). No presentes un paralelo como influencia. Las fechas siguen el consenso académico aproximado; donde hay debate, la página lo dice. Es un borrador en verificación: «Verificado» significa contrastado con fuentes secundarias, no revisado por especialistas.
 
@@ -230,6 +230,14 @@ Cada lengua con su clasificación (Glottolog 5.4), los tramos de su vida (viva, 
 - [¿Puede el lenguaje representar la realidad?](https://concordancia.ernestocisneros.art/pensamiento/preguntas/puede-el-lenguaje-representar-la-realidad/)
 - [¿Tiene la historia una finalidad?](https://concordancia.ernestocisneros.art/pensamiento/preguntas/tiene-la-historia-una-finalidad/)
 - [¿Puede existir una moral sin religión?](https://concordancia.ernestocisneros.art/pensamiento/preguntas/puede-existir-una-moral-sin-religion/)
+- [¿Qué ocurre después de la muerte?](https://concordancia.ernestocisneros.art/pensamiento/preguntas/que-ocurre-despues-de-la-muerte/)
+- [¿El tiempo avanza en línea o vuelve en ciclos?](https://concordancia.ernestocisneros.art/pensamiento/preguntas/el-tiempo-avanza-en-linea-o-vuelve-en-ciclos/)
+- [¿Qué es la justicia?](https://concordancia.ernestocisneros.art/pensamiento/preguntas/que-es-la-justicia/)
+- [¿En qué consiste la felicidad?](https://concordancia.ernestocisneros.art/pensamiento/preguntas/en-que-consiste-la-felicidad/)
+- [¿Qué es la naturaleza y qué lugar ocupamos en ella?](https://concordancia.ernestocisneros.art/pensamiento/preguntas/que-es-la-naturaleza-y-que-lugar-ocupamos-en-ella/)
+- [¿Cómo se aprende?](https://concordancia.ernestocisneros.art/pensamiento/preguntas/como-se-aprende/)
+- [¿Qué debemos a los animales?](https://concordancia.ernestocisneros.art/pensamiento/preguntas/que-debemos-a-los-animales/)
+- [¿Qué es el amor?](https://concordancia.ernestocisneros.art/pensamiento/preguntas/que-es-el-amor/)
 
 ## Optional
 

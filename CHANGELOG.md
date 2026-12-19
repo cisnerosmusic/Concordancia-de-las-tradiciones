@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## v1.0.24 · 2026-12-18 · Ocho grandes preguntas más
+
+- La historia del pensamiento pasa de 17 a 25 grandes preguntas: qué ocurre después de la muerte, si el tiempo avanza en línea o vuelve en ciclos, qué es la justicia, en qué consiste la felicidad, qué es la naturaleza y qué lugar ocupamos en ella, cómo se aprende, qué debemos a los animales y qué es el amor.
+- Cada una con entre cinco y siete respuestas de escuelas de Grecia, la India, China, Irán, Mesoamérica, el islam, Europa y África austral (52 respuestas nuevas), en una línea y con las fuentes de cada escuela.
+- Cada pregunta tiene su página de consulta, generada como las demás; la descripción de la portada queda al día (104 escuelas, 25 preguntas).
+
 ## v1.0.23 · 2026-12-18 · 1 Enoc en griego: capítulos 17 a 22
 
 - Cuarto lote del griego de 1 Enoc (Códice de Panópolis) desde Charles (1912), páginas 294 a 300: capítulos 17 a 22, el viaje de Enoc por los confines de la tierra, los siete arcángeles, la prisión de las estrellas y los lugares donde esperan los muertos.

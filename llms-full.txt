@@ -1,6 +1,6 @@
 # Atlas Comparado de las Culturas: texto completo
 
-Versión 1.0.23 (2026-12-18). Autor: Ernesto Cisneros Cino. Licencia de la obra del proyecto: CC BY 4.0. Fuente: https://concordancia.ernestocisneros.art
+Versión 1.0.24 (2026-12-18). Autor: Ernesto Cisneros Cino. Licencia de la obra del proyecto: CC BY 4.0. Fuente: https://concordancia.ernestocisneros.art
 
 Este archivo reúne solo la obra del proyecto (fichas, fuentes, escuelas, preguntas y comparaciones): no reproduce los textos de terceros de uso no comercial. Las menciones del Talmud, el Documento de Damasco o el Zhuangzi que aparecen aquí son referencias y resúmenes del proyecto, no esos textos.
 
@@ -2458,6 +2458,79 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/ubuntu-africa-austral/
 - Deísmo: La moral natural es la verdadera religión.
 - Materialismo moderno: D’Holbach: una moral natural, fundada en el interés y la sociabilidad.
 - Ilustración: Bayle sostuvo que una sociedad de ateos podría ser virtuosa.
+
+## ¿Qué ocurre después de la muerte?
+
+- Zoroastrismo: El alma cruza el puente Chinvat y es juzgada por sus pensamientos, palabras y obras; al final de los tiempos los muertos resucitarán.
+- Platonismo (Academia): El alma es inmortal: se separa del cuerpo, es juzgada y vuelve a encarnarse hasta purificarse.
+- Epicureísmo: Nada: el alma está hecha de átomos que se dispersan; la muerte no es nada para nosotros.
+- Cārvāka o Lokāyata: Nada: la conciencia nace del cuerpo y desaparece con él; no hay otro mundo.
+- Budismo temprano: Se renace según el karma acumulado, en un ciclo que solo termina con el nirvana.
+- Confucianismo: Confucio aparta la pregunta («si aún no conoces la vida, ¿cómo vas a conocer la muerte?») y pone el acento en los ritos debidos a los antepasados.
+- Pensamiento nahua: El destino no depende de la conducta sino de la forma de morir: el Mictlan para la mayoría, el Tlalocan para los que mueren por el agua y la casa del Sol para los guerreros y las mujeres muertas en el parto.
+
+## ¿El tiempo avanza en línea o vuelve en ciclos?
+
+- Estoicismo: En ciclos: el mundo se consume en una conflagración y renace igual, una y otra vez.
+- Jainismo: En ciclos: la rueda del tiempo alterna eras ascendentes y descendentes, sin principio ni fin.
+- Pensamiento cosmológico maya: En ciclos de eras y calendarios encajados; el Popol Vuh cuenta creaciones sucesivas antes de la humanidad actual.
+- Zoroastrismo: En línea: el tiempo limitado del mundo dura doce mil años y termina con la renovación final.
+- Patrística cristiana: En línea: el tiempo fue creado con el mundo (Agustín) y la historia va de la creación al juicio.
+- Aristotelismo (Liceo): El tiempo es la medida del movimiento según el antes y el después; el mundo no tuvo principio ni tendrá fin.
+
+## ¿Qué es la justicia?
+
+- Tradición sapiencial egipcia: Maat: obrar conforme al orden verdadero del mundo, que el rey y cada persona deben sostener.
+- Sofística: Para el Trasímaco de Platón, lo que conviene al más fuerte; para otros sofistas, una convención humana.
+- Platonismo (Academia): Que cada parte del alma y cada clase de la ciudad cumpla su función sin invadir la de las otras.
+- Aristotelismo (Liceo): Dar a cada uno lo que le corresponde según proporción (justicia distributiva) y corregir los daños (justicia correctiva).
+- Legalismo: Leyes públicas y claras, con premios y castigos iguales para todos, aplicadas sin excepción.
+- Contractualismo: Lo que acuerdan las personas al pactar para salir del estado de naturaleza.
+- Ubuntu (África austral): Reparar la relación rota y devolver al culpable a la comunidad; así se invocó en la Comisión de la Verdad sudafricana.
+
+## ¿En qué consiste la felicidad?
+
+- Aristotelismo (Liceo): En la actividad del alma conforme a la virtud, a lo largo de una vida entera (eudaimonía).
+- Escuela cirenaica: En el placer del momento presente.
+- Epicureísmo: En la ausencia de dolor en el cuerpo y de turbación en el alma (ataraxia), con placeres sencillos.
+- Estoicismo: En vivir conforme a la naturaleza y a la razón; solo la virtud es un bien.
+- Cārvāka o Lokāyata: En disfrutar de esta vida, la única que hay.
+- Budismo temprano: En la extinción del deseo que causa el sufrimiento: el nirvana.
+- Taoísmo filosófico: En vivir de acuerdo con el Dao, sin forzar las cosas (wu wei).
+
+## ¿Qué es la naturaleza y qué lugar ocupamos en ella?
+
+- Aristotelismo (Liceo): Un orden en el que cada cosa tiende a su fin; la naturaleza no hace nada en vano.
+- Atomismo: Átomos y vacío que se combinan sin propósito; el ser humano es una combinación más.
+- Estoicismo: Un todo vivo y racional del que formamos parte; vivir bien es acompañar su orden.
+- Taoísmo filosófico: El curso espontáneo de las cosas; el sabio lo sigue en lugar de imponerse.
+- Jainismo: Un mundo lleno de almas, también en plantas, agua y tierra; de ahí el deber de no dañar a ningún ser.
+- Filosofía natural mecanicista: Una máquina regida por leyes matemáticas que la ciencia puede conocer y dominar.
+
+## ¿Cómo se aprende?
+
+- Pensamiento socrático: Preguntando: el diálogo ayuda al otro a dar a luz lo que ya sabe sin saberlo (mayéutica).
+- Platonismo (Academia): Aprender es recordar lo que el alma contempló antes de nacer (anámnesis).
+- Confucianismo: Estudiando y practicando: «aprender sin pensar es inútil; pensar sin aprender es peligroso».
+- Budismo Chan y Zen: Por un despertar directo, súbito, que se transmite de maestro a discípulo fuera de las escrituras.
+- Racionalismo moderno: La razón tiene ideas innatas y desde ellas puede deducir verdades ciertas.
+- Empirismo moderno: La mente nace vacía, como una tabla rasa: todo lo que sabe le llega por la experiencia.
+
+## ¿Qué debemos a los animales?
+
+- Pitagorismo: No comer su carne: las almas transmigran y pueden volver en un animal.
+- Jainismo: No dañar a ningún ser vivo (ahimsa), ni siquiera a los más pequeños.
+- Budismo temprano: No matar a ningún ser sensible; el primer precepto vale para todos.
+- Aristotelismo (Liceo): Las plantas existen para los animales y los animales para el ser humano.
+- Filosofía natural mecanicista: Para Descartes son autómatas, máquinas sin alma racional.
+
+## ¿Qué es el amor?
+
+- Platonismo (Academia): Eros: un deseo que asciende de la belleza de un cuerpo a la belleza en sí (Banquete).
+- Confucianismo: Un afecto graduado que empieza en la familia y se extiende hacia los demás.
+- Moísmo: Un amor imparcial hacia todos por igual (jian ai), contra el amor graduado de los confucianos.
+- Bhakti: La devoción amorosa a Dios, camino de salvación abierto a todos.
+- Sufismo filosófico: El deseo del alma de volver a Dios, el Amado, hasta perderse en él.
 
 # Comparaciones
 
