@@ -328,6 +328,13 @@
    "fuente": "Sanders 2015"
   },
   {
+   "fecha": "64",
+   "titulo": "Persecución de Nerón",
+   "que_paso": "Tras el incendio de Roma, Nerón culpa a los cristianos y hace ejecutar a muchos de ellos en Roma.",
+   "por_que_importa": "Es la primera persecución que recoge un historiador romano; la tradición sitúa en ella la muerte de Pedro y de Pablo.",
+   "fuente": "Tácito, Anales 15.44"
+  },
+  {
    "fecha": "70",
    "titulo": "Destrucción del Templo",
    "que_paso": "Los romanos arrasan Jerusalén al final de la guerra judía.",
@@ -340,6 +347,13 @@
    "que_paso": "Propone un canon propio sin Antiguo Testamento.",
    "por_que_importa": "Obliga a la Gran Iglesia a definir qué libros son Escritura.",
    "fuente": "Tertuliano, Contra Marción"
+  },
+  {
+   "fecha": "303–311",
+   "titulo": "Gran Persecución",
+   "que_paso": "Diocleciano y sus corregentes ordenan destruir iglesias y libros; además obligan a sacrificar a los dioses so pena de muerte.",
+   "por_que_importa": "Es la última y la más dura persecución del Imperio; termina con el edicto de tolerancia de Galerio (311), dos años antes del Edicto de Milán.",
+   "fuente": "Lactancio, Sobre la muerte de los perseguidores; Eusebio, Historia eclesiástica 8"
   },
   {
    "fecha": "313",
@@ -412,11 +426,32 @@
    "fuente": "Bula de Humberto (1054)"
   },
   {
+   "fecha": "1096",
+   "titulo": "Matanzas de judíos en Renania",
+   "que_paso": "Al ponerse en marcha la Primera Cruzada, bandas de cruzados, entre ellas la del conde Emicho, atacan a las comunidades judías de Espira, Worms, Maguncia y Colonia; muchos judíos mueren o se quitan la vida para no ser bautizados a la fuerza.",
+   "por_que_importa": "Fueron unos dos mil o más muertos; la memoria judía las recuerda como las persecuciones del año 4856.",
+   "fuente": "Crónica de Salomón bar Sansón; Alberto de Aquisgrán, Historia Hierosolymitana 1"
+  },
+  {
+   "fecha": "1099",
+   "titulo": "Toma de Jerusalén",
+   "que_paso": "Los cruzados asaltan Jerusalén y matan a buena parte de sus habitantes, musulmanes y judíos.",
+   "por_que_importa": "Fundó los Estados cruzados y dejó una herida duradera en la memoria de las tres religiones.",
+   "fuente": "Gesta Francorum, libro 10"
+  },
+  {
    "fecha": "1204",
    "titulo": "Cuarta Cruzada",
    "que_paso": "Los cruzados saquean Constantinopla.",
    "por_que_importa": "Convierte el distanciamiento en hostilidad duradera.",
    "fuente": "Nicetas Coniates, Historia"
+  },
+  {
+   "fecha": "1209",
+   "titulo": "Matanza de Béziers",
+   "que_paso": "Al comienzo de la cruzada contra los cátaros, los cruzados asaltan Béziers el 22 de julio y matan a la población sin distinguir entre católicos y herejes.",
+   "por_que_importa": "El legado Arnaud Amalric escribió al papa que habían pasado a cuchillo a casi veinte mil personas. La frase «Matadlos a todos, Dios reconocerá a los suyos» solo la cuenta veinte años después Cesáreo de Heisterbach, como algo que se decía: se tiene por apócrifa.",
+   "fuente": "Carta de los legados a Inocencio III (agosto de 1209); Cesáreo de Heisterbach, Dialogus miraculorum 5.21"
   },
   {
    "fecha": "1215",
@@ -433,11 +468,32 @@
    "fuente": "Tanner 1990"
   },
   {
+   "fecha": "1415",
+   "titulo": "Jan Hus, quemado en Constanza",
+   "que_paso": "El Concilio de Constanza condena por hereje al reformador de Praga, que había acudido con un salvoconducto del emperador. Fue quemado el 6 de julio.",
+   "por_que_importa": "Sus seguidores se levantaron en las guerras husitas; su causa anticipa la Reforma un siglo antes de Lutero.",
+   "fuente": "Actas del Concilio de Constanza"
+  },
+  {
    "fecha": "1439",
    "titulo": "Concilio de Florencia",
    "que_paso": "Unión de las iglesias griega y latina.",
    "por_que_importa": "La rechazan en Oriente; se disuelve tras la caída de Constantinopla (1453).",
    "fuente": "Tanner 1990"
+  },
+  {
+   "fecha": "1478",
+   "titulo": "Inquisición española",
+   "que_paso": "El papa Sixto IV autoriza a los Reyes Católicos a nombrar inquisidores en Castilla; el tribunal depende de la Corona.",
+   "por_que_importa": "Persiguió sobre todo a judíos conversos y, más tarde, a moriscos y protestantes; fue abolida definitivamente en 1834.",
+   "fuente": "Bula Exigit sinceras devotionis affectus (1478)"
+  },
+  {
+   "fecha": "1492",
+   "titulo": "Expulsión de los judíos de España",
+   "que_paso": "El decreto de la Alhambra, del 31 de marzo, obliga a los judíos de Castilla y Aragón a convertirse o salir del reino.",
+   "por_que_importa": "Dio origen a la diáspora sefardí, en el Imperio otomano, el norte de África y más tarde los Países Bajos.",
+   "fuente": "Decreto de la Alhambra (1492)"
   },
   {
    "fecha": "1517",
@@ -461,11 +517,25 @@
    "fuente": "Acta de Supremacía"
   },
   {
+   "fecha": "1534–1535",
+   "titulo": "Reino anabaptista de Münster",
+   "que_paso": "Anabaptistas que esperaban el fin del mundo toman Münster y la gobiernan como una Nueva Jerusalén bajo Jan van Leiden; tras dieciséis meses de asedio, el obispo recupera la ciudad.",
+   "por_que_importa": "Sus jefes fueron ejecutados en 1536 y expuestos en tres jaulas que aún cuelgan de la torre de San Lamberto. El desastre llevó a los anabaptistas al pacifismo de Menno Simons.",
+   "fuente": "MacCulloch 2003"
+  },
+  {
    "fecha": "1545–1563",
    "titulo": "Concilio de Trento",
    "que_paso": "Responde a la Reforma: Escritura y tradición, siete sacramentos, canon con los deuterocanónicos.",
    "por_que_importa": "Fija el catolicismo moderno hasta el siglo XX.",
    "fuente": "Tanner 1990"
+  },
+  {
+   "fecha": "1553",
+   "titulo": "Ejecución de Miguel Servet",
+   "que_paso": "Ginebra quema el 27 de octubre al médico y teólogo aragonés, que negaba la Trinidad; Calvino lo había denunciado.",
+   "por_que_importa": "Mostró que la Reforma también condenaba a muerte a los herejes. Provocó la defensa de la tolerancia de Sebastián Castellion.",
+   "fuente": "Actas del proceso (Ginebra, 1553); MacCulloch 2003"
   },
   {
    "fecha": "1555",
@@ -475,11 +545,53 @@
    "fuente": "Paz de Augsburgo"
   },
   {
+   "fecha": "1572",
+   "titulo": "Noche de San Bartolomé",
+   "que_paso": "En la madrugada del 24 de agosto, días después de la boda del protestante Enrique de Navarra con Margarita de Valois, el almirante Coligny y otros jefes hugonotes son asesinados en París; la matanza se extiende por la ciudad y, en las semanas siguientes, a otras ciudades de Francia.",
+   "por_que_importa": "Las cifras van de unos pocos miles a más de veinte mil muertos según el recuento. Reabrió las guerras de religión francesas.",
+   "fuente": "MacCulloch 2003"
+  },
+  {
+   "fecha": "1597",
+   "titulo": "Mártires de Nagasaki",
+   "que_paso": "Por orden de Toyotomi Hideyoshi, veintiséis católicos, japoneses y europeos, son crucificados el 5 de febrero en una colina de Nagasaki.",
+   "por_que_importa": "Inauguró las persecuciones que llevaron al cristianismo japonés a la clandestinidad durante más de dos siglos.",
+   "fuente": "Luis Fróis, relación del martirio (1597)"
+  },
+  {
+   "fecha": "1598",
+   "titulo": "Edicto de Nantes",
+   "que_paso": "Enrique IV concede a los hugonotes libertad de culto en lugares señalados y plazas de seguridad.",
+   "por_que_importa": "Puso fin a las guerras de religión en Francia; fue una de las pocas leyes de tolerancia religiosa de su tiempo.",
+   "fuente": "Edicto de Nantes (1598)"
+  },
+  {
+   "fecha": "1600",
+   "titulo": "Ejecución de Giordano Bruno",
+   "que_paso": "La Inquisición romana condena por hereje al filósofo y fraile dominico, que es quemado vivo el 17 de febrero en el Campo de' Fiori.",
+   "por_que_importa": "Defendía un universo infinito con innumerables mundos. Desde el siglo XIX es símbolo de la libertad de pensamiento.",
+   "fuente": "Sentencia del Santo Oficio (8 de febrero de 1600)"
+  },
+  {
    "fecha": "1618–1648",
    "titulo": "Guerra de los Treinta Años",
    "que_paso": "Guerra de religión y de Estados en Europa central; termina con la Paz de Westfalia.",
    "por_que_importa": "El agotamiento por las guerras de religión abre paso a la tolerancia y al Estado laico.",
    "fuente": "MacCulloch 2003"
+  },
+  {
+   "fecha": "1685",
+   "titulo": "Revocación del Edicto de Nantes",
+   "que_paso": "Luis XIV firma el 18 de octubre el Edicto de Fontainebleau, que prohíbe el culto protestante, manda derribar los templos y cierra las escuelas protestantes; antes, las dragonadas habían alojado soldados en las casas hugonotes para forzar conversiones.",
+   "por_que_importa": "Unos doscientos mil hugonotes huyeron a Inglaterra, los Países Bajos, Prusia y América.",
+   "fuente": "Edicto de Fontainebleau (1685)"
+  },
+  {
+   "fecha": "1692",
+   "titulo": "Juicios de Salem",
+   "que_paso": "En Massachusetts, un tribunal especial juzga a decenas de acusados de brujería admitiendo pruebas «espectrales»; diecinueve personas son ahorcadas y Giles Corey muere aplastado bajo piedras por negarse a ser juzgado.",
+   "por_que_importa": "Es el caso más conocido de la caza de brujas en América; el gobernador disolvió el tribunal en octubre y la colonia acabó anulando las condenas.",
+   "fuente": "Actas del tribunal de Oyer and Terminer (Salem, 1692)"
   },
   {
    "fecha": "1738",

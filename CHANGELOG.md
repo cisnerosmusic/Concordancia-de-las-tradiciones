@@ -1,5 +1,10 @@
 # Registro de cambios
 
+## v1.0.25 · 2026-12-18 · Violencia y tolerancia en la historia del cristianismo
+
+- La tabla de acontecimientos del árbol del cristianismo pasa de 31 a 47. Entran las persecuciones de los cristianos (Nerón en 64, la Gran Persecución de 303 a 311, los mártires de Nagasaki en 1597) y la violencia ejercida en nombre del cristianismo: las matanzas de judíos en Renania (1096), la toma de Jerusalén (1099), la matanza de Béziers (1209), Jan Hus (1415), la Inquisición española (1478), la expulsión de los judíos de España (1492), el reino anabaptista de Münster (1534 a 1535), Miguel Servet (1553), la Noche de San Bartolomé (1572), Giordano Bruno (1600) y los juicios de Salem (1692). También los hitos de tolerancia y su final: el Edicto de Nantes (1598) y su revocación (1685).
+- Cada acontecimiento lleva su fuente; las cifras discutidas se dan como horquilla y las frases apócrifas se señalan como tales (el «Matadlos a todos» de Béziers).
+
 ## v1.0.24 · 2026-12-18 · Ocho grandes preguntas más
 
 - La historia del pensamiento pasa de 17 a 25 grandes preguntas: qué ocurre después de la muerte, si el tiempo avanza en línea o vuelve en ciclos, qué es la justicia, en qué consiste la felicidad, qué es la naturaleza y qué lugar ocupamos en ella, cómo se aprende, qué debemos a los animales y qué es el amor.
