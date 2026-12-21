@@ -12,6 +12,11 @@
    "color": "#C8553D"
   },
   {
+   "id": "egi",
+   "n": "Egipto",
+   "color": "#D9A441"
+  },
+  {
    "id": "gre",
    "n": "Grecia y el Mediterráneo",
    "color": "#5B7DB1"
@@ -37,6 +42,11 @@
    "color": "#7FA35B"
   },
   {
+   "id": "oce",
+   "n": "Oceanía",
+   "color": "#4FA3A5"
+  },
+  {
    "id": "eur",
    "n": "Europa",
    "color": "#8C7AE6"
@@ -60,7 +70,7 @@
    "a": -41000,
    "b": -33000,
    "c": "h",
-   "tx": "En las cuevas de Hohle Fels y Geißenklösterle, en el sur de Alemania, aparecieron flautas de hueso de ave y de marfil de mamut. La más completa, hallada en 2008 en Hohle Fels, es un radio de buitre con cinco agujeros. En 2012, un equipo de Oxford y Tubinga fechó las capas de Geißenklösterle en unos 42.000 a 43.000 años, lo que las sitúa entre los instrumentos musicales más antiguos conocidos. (Nota del proyecto: la flauta de Divje Babe, en Eslovenia, se ha propuesto como más antigua y atribuida a neandertales, pero se discute que sea un instrumento.)",
+   "tx": "En las cuevas de Hohle Fels y Geißenklösterle, en el sur de Alemania, aparecieron flautas de hueso de ave y de marfil de mamut. La más completa, hallada en 2008 en Hohle Fels, es un radio de buitre con cinco agujeros. En 2012, un equipo de Oxford y Tubinga fechó las capas de Geißenklösterle en unos 42.000 a 43.000 años, lo que las sitúa entre los instrumentos musicales más antiguos conocidos. (Nota del proyecto: la flauta de Divje Babe, en Eslovenia, se ha propuesto como más antigua y atribuida a neandertales, pero se discute que sea un instrumento.) (Nota del proyecto: fecha aproximada; las dataciones de radiocarbono de estas capas dan intervalos de varios miles de años.)",
    "fu": [
     "wp-flauta-paleolitica",
     "ox-geissenklosterle",
@@ -74,7 +84,7 @@
    "a": -7000,
    "b": -5700,
    "c": "h",
-   "tx": "En el yacimiento neolítico de Jiahu, en Henan, aparecieron seis flautas completas y fragmentos de unas treinta más, hechas con huesos del ala de la grulla de corona roja, con cinco a ocho agujeros. Se cuentan entre los instrumentos de varias notas más antiguos que todavía pueden tocarse: una se tocó y se analizó su escala. Sus propios descubridores advierten que no puede decirse si esa escala es antepasada de las escalas chinas documentadas seis milenios después.",
+   "tx": "En el yacimiento neolítico de Jiahu, en Henan, aparecieron seis flautas completas y fragmentos de unas treinta más, hechas con huesos del ala de la grulla de corona roja, con cinco a ocho agujeros. Se cuentan entre los instrumentos de varias notas más antiguos que todavía pueden tocarse: una se tocó y se analizó su escala. Sus propios descubridores advierten que no puede decirse si esa escala es antepasada de las escalas chinas documentadas seis milenios después. (Nota del proyecto: el intervalo es el de la ocupación del yacimiento; cada flauta tiene su propia fecha dentro de él.)",
    "fu": [
     "zhang1999",
     "met-jiahu"
@@ -98,7 +108,7 @@
    "z": "mes",
    "a": -1400,
    "c": "d",
-   "tx": "Entre las tablillas cuneiformes del palacio real de Ugarit, en Siria, excavadas en la década de 1950, una casi completa (la h.6) trae el texto de un himno en hurrita a la diosa Nikkal. Debajo, unas instrucciones en acadio para un cantor acompañado por una lira de nueve cuerdas dan nombres de intervalos seguidos de números. Es la obra con notación musical sustancialmente completa más antigua que se conserva. Cómo se lee esa notación se discute: hay varias transcripciones distintas. La primera interpretación moderna es de 1974.",
+   "tx": "Entre las tablillas cuneiformes del palacio real de Ugarit, en Siria, excavadas en la década de 1950, una casi completa (la h.6) trae el texto de un himno en hurrita a la diosa Nikkal. Debajo, unas instrucciones en acadio para un cantor acompañado por una lira de nueve cuerdas dan nombres de intervalos seguidos de números. Es la obra con notación musical sustancialmente completa más antigua que se conserva. Cómo se lee esa notación se discute: hay varias transcripciones distintas. La primera interpretación moderna es de 1974. (Nota del proyecto: fecha aproximada; es la de la capa del palacio, del siglo XIV a. C., no la de la composición, que pudo ser anterior.)",
    "fu": [
     "wp-himnos-hurritas"
    ]
@@ -123,7 +133,7 @@
    "a": -200,
    "b": 200,
    "c": "d",
-   "tx": "Tratado sánscrito sobre el teatro, la danza y la música atribuido a Bharata. Distingue siete notas (svara) y veintidós microintervalos (shruti) en la octava. Organiza las melodías en modos llamados jati, antecesores del raga. Su fecha se desconoce; suele situarse entre el 200 a. C. y el 200 d. C. Probablemente reúne materiales de varios autores.",
+   "tx": "Tratado sánscrito sobre el teatro, la danza y la música atribuido a Bharata. Distingue siete notas (svara) y veintidós microintervalos (shruti) en la octava. Organiza las melodías en modos llamados jati, antecesores del raga. Su fecha se desconoce; suele situarse entre el 200 a. C. y el 200 d. C. Probablemente reúne materiales de varios autores. (Nota del proyecto: el intervalo es una convención de los estudiosos, no una fecha documentada.)",
    "fu": [
     "wp-natya",
     "wp-shruti"
@@ -135,7 +145,7 @@
    "z": "chi",
    "a": -433,
    "c": "h",
-   "tx": "En 1978 se excavó en Suizhou (Hubei) la tumba del marqués Yi de Zeng, de hacia el 433 a. C., con un juego de más de sesenta campanas de bronce colgadas en tres pisos (las fuentes cuentan 64 o 65, según se incluya la regalada por el rey de Chu). Por su sección en forma de almendra, cada campana da dos notas distintas según se golpee en el centro o en el lado. Unos 3.755 caracteres inscritos explican las notas y su relación con los patrones de afinación de Zeng, Chu y Zhou.",
+   "tx": "En 1978 se excavó en Suizhou (Hubei) la tumba del marqués Yi de Zeng, de hacia el 433 a. C., con un juego de más de sesenta campanas de bronce colgadas en tres pisos (las fuentes cuentan 64 o 65, según se incluya la regalada por el rey de Chu). Por su sección en forma de almendra, cada campana da dos notas distintas según se golpee en el centro o en el lado. Unos 3.755 caracteres inscritos explican las notas y su relación con los patrones de afinación de Zeng, Chu y Zhou. (Nota del proyecto: la segunda fuente, una página de Smarthistory, no muestra título ni autor; los datos principales están también en la primera.)",
    "fu": [
     "wp-zeng",
     "smh-zeng"
@@ -148,7 +158,7 @@
    "a": 50,
    "b": 200,
    "c": "h",
-   "tx": "Una estela de mármol de Trales (Asia Menor), hallada en 1883 y hoy en el Museo Nacional de Dinamarca, con un poema breve y su melodía en notación griega. Es la composición musical completa con notación más antigua que se conserva; hay música anotada anterior, como los himnos hurritas, pero en fragmentos. Su texto invita a brillar mientras se vive, porque la vida es corta y el tiempo cobra su parte (traducción libre del proyecto).",
+   "tx": "Una estela de mármol de Trales (Asia Menor), hallada en 1883 y hoy en el Museo Nacional de Dinamarca, con un poema breve y su melodía en notación griega. Es la composición musical completa con notación más antigua que se conserva; hay música anotada anterior, como los himnos hurritas, pero en fragmentos. Su texto invita a brillar mientras se vive, porque la vida es corta y el tiempo cobra su parte (traducción libre del proyecto). (Nota del proyecto: fecha aproximada; la estela no está fechada y se sitúa en el siglo I o II por el estilo.)",
    "fu": [
     "wp-seikilos"
    ]
@@ -159,7 +169,7 @@
    "z": "chi",
    "a": 756,
    "c": "h",
-   "tx": "En 756, tras la muerte del emperador Shōmu, la emperatriz Kōmyō ofreció al Gran Buda del Tōdai-ji, en Nara, más de seiscientos objetos. El almacén que los guarda, el Shōsōin, conserva unos nueve mil, entre ellos instrumentos llegados por la Ruta de la Seda o hechos a su imagen, como un laúd de cinco cuerdas con incrustaciones de nácar. La música de la corte Tang se mezcló allí con otras tradiciones en el gagaku, que todavía hoy tocan músicos de linaje hereditario.",
+   "tx": "En 756, tras la muerte del emperador Shōmu, la emperatriz Kōmyō ofreció al Gran Buda del Tōdai-ji, en Nara, más de seiscientos objetos. El almacén que los guarda, el Shōsōin, conserva unos nueve mil, entre ellos instrumentos llegados por la Ruta de la Seda o hechos a su imagen, como un laúd de cinco cuerdas con incrustaciones de nácar. La música de la corte Tang se mezcló allí con otras tradiciones en el gagaku, que todavía hoy tocan músicos de linaje hereditario. (Nota del proyecto: del libro de Cambridge solo se consultó un extracto público, que no da el título completo de la obra.)",
    "fu": [
     "wp-shosoin",
     "currie-biwa"
@@ -172,7 +182,7 @@
    "a": 700,
    "b": 799,
    "c": "h",
-   "tx": "Los relieves del templo budista de Borobudur, en Java central, del siglo VIII, muestran la imagen más antigua conocida de un conjunto musical de la región: laúdes, tambores kendang, flautas suling, campanas y otros instrumentos. La UNESCO los cita como prueba arqueológica de la antigüedad del gamelán, la orquesta de metalófonos, gongs y tambores de Java, Bali y Sonda, inscrito en su lista en 2021.",
+   "tx": "Los relieves del templo budista de Borobudur, en Java central, del siglo VIII, muestran la imagen más antigua conocida de un conjunto musical de la región: laúdes, tambores kendang, flautas suling, campanas y otros instrumentos. La UNESCO los cita como prueba arqueológica de la antigüedad del gamelán, la orquesta de metalófonos, gongs y tambores de Java, Bali y Sonda, inscrito en su lista en 2021. (Nota del proyecto: fecha aproximada; las fuentes consultadas dicen «siglo VIII» sin precisar el año; el gráfico lo muestra como un periodo.)",
    "fu": [
     "wp-gamelan",
     "unesco-gamelan"
@@ -198,7 +208,7 @@
    "a": 850,
    "b": 900,
    "c": "h",
-   "tx": "Durante siglos el canto de la Iglesia se transmitió de memoria. En el siglo IX aparecen en Occidente los neumas: trazos sobre el texto que recuerdan el perfil de la melodía sin fijar las notas exactas, como en los manuscritos de la abadía de San Galo. Una opinión extendida sostiene que la notación neumática nació antes en el Imperio bizantino.",
+   "tx": "Durante siglos el canto de la Iglesia se transmitió de memoria. En el siglo IX aparecen en Occidente los neumas: trazos sobre el texto que recuerdan el perfil de la melodía sin fijar las notas exactas, como en los manuscritos de la abadía de San Galo. Una opinión extendida sostiene que la notación neumática nació antes en el Imperio bizantino. (Nota del proyecto: fecha aproximada; los primeros manuscritos con neumas se fechan en el siglo IX por la letra, no por una fecha escrita.)",
    "fu": [
     "wp-neuma"
    ]
@@ -210,7 +220,7 @@
    "a": 900,
    "b": 950,
    "c": "h",
-   "tx": "El filósofo al-Farabi (872 a 950 o 951) escribió en árabe el Kitab al-musiqa al-kabir. Divide el estudio en teoría y práctica: explica los intervalos y los tipos de melodía y los aplica a los instrumentos de su tiempo. Retoma la teoría griega de las razones armónicas. Lo tradujo al hebreo Joseph ben Judah ibn Aknin.",
+   "tx": "El filósofo al-Farabi (872 a 950 o 951) escribió en árabe el Kitab al-musiqa al-kabir. Divide el estudio en teoría y práctica: explica los intervalos y los tipos de melodía y los aplica a los instrumentos de su tiempo. Retoma la teoría griega de las razones armónicas. Lo tradujo al hebreo Joseph ben Judah ibn Aknin. (Nota del proyecto: fecha aproximada; se conoce la vida del autor, no el año en que escribió el libro.)",
    "fu": [
     "wp-farabi-musica"
    ]
@@ -258,7 +268,7 @@
    "a": 1210,
    "b": 1247,
    "c": "h",
-   "tx": "Sarngadeva, de familia cachemira, escribió en sánscrito este «Océano de la música» en la corte del rey Simhana de la dinastía Yadava, en Devagiri. Une canto, música instrumental y danza en siete capítulos y reinterpreta el Natyashastra y el Brihaddeshi. Las dos grandes tradiciones clásicas de la India, la hindustaní y la carnática, lo consideran un texto de referencia.",
+   "tx": "Sarngadeva, de familia cachemira, escribió en sánscrito este «Océano de la música» en la corte del rey Simhana de la dinastía Yadava, en Devagiri. Une canto, música instrumental y danza en siete capítulos y reinterpreta el Natyashastra y el Brihaddeshi. Las dos grandes tradiciones clásicas de la India, la hindustaní y la carnática, lo consideran un texto de referencia. (Nota del proyecto: fecha aproximada; el intervalo es el reinado de Simhana, no el año de la obra.)",
    "fu": [
     "wp-sangita"
    ]
@@ -270,7 +280,7 @@
    "a": 1242,
    "b": 1258,
    "c": "h",
-   "tx": "Safi al-Din al-Urmawi (hacia 1216 a 1294), músico y calígrafo al servicio del último califa abasí, escribió en Bagdad el Kitab al-adwar, «Libro de los ciclos», donde ordena los modos melódicos de las tradiciones árabe y persa en un sistema común. Sobrevivió a la toma de Bagdad por los mongoles en 1258. Una copia del libro hecha en 1390 anota una canción con un sistema de letras y números.",
+   "tx": "Safi al-Din al-Urmawi (hacia 1216 a 1294), músico y calígrafo al servicio del último califa abasí, escribió en Bagdad el Kitab al-adwar, «Libro de los ciclos», donde ordena los modos melódicos de las tradiciones árabe y persa en un sistema común. Sobrevivió a la toma de Bagdad por los mongoles en 1258. Una copia del libro hecha en 1390 anota una canción con un sistema de letras y números. (Nota del proyecto: fecha aproximada; las fuentes solo dicen que lo escribió mientras servía en la biblioteca del califa al-Musta‘sim, que reinó de 1242 a 1258.)",
    "fu": [
     "wp-safi"
    ]
@@ -304,7 +314,7 @@
    "z": "eur",
    "a": 1585,
    "c": "d",
-   "tx": "El matemático flamenco Simon Stevin definió el temperamento igual de doce notas y calculó sus valores con algo menos de precisión que Zhu Zaiyu, hacia 1585 o algo después; no publicó el resultado. Según Fritz Kuttner, los dos trabajos fueron independientes.",
+   "tx": "El matemático flamenco Simon Stevin definió el temperamento igual de doce notas y calculó sus valores con algo menos de precisión que Zhu Zaiyu, hacia 1585 o algo después; no publicó el resultado. Según Fritz Kuttner, los dos trabajos fueron independientes. (Nota del proyecto: fecha aproximada; Kuttner la sitúa entre 1585 y 1608.)",
    "fu": [
     "wp-12tet"
    ]
@@ -459,6 +469,135 @@
    "fu": [
     "toussaint2005"
    ]
+  },
+  {
+   "id": "egip",
+   "t": "Los conjuntos musicales de las tumbas egipcias",
+   "z": "egi",
+   "a": -2686,
+   "b": -2181,
+   "c": "h",
+   "tx": "Las tumbas de la élite del Imperio Antiguo muestran a menudo conjuntos de músicos: arpistas, flautistas y cantores, hombres y mujeres. Algunos cantores hacen gestos con la mano que Hans Hickmann y otros estudiosos interpretaron como quironomía, un sistema de señas para indicar la melodía; una tesis reciente que clasifica los gestos de 101 escenas no zanja la cuestión. Se conservan los textos de cientos de canciones egipcias y más de cien instrumentos de cuerda solo del Imperio Nuevo, pero no se ha identificado ninguna notación de sus melodías. (Nota del proyecto: el intervalo es el del Imperio Antiguo, no el de cada tumba; que los gestos sean una notación es una hipótesis.)",
+   "fu": [
+    "emerit2013",
+    "mq-quironomia",
+    "archaeology-arpas"
+   ]
+  },
+  {
+   "id": "cara",
+   "t": "Las flautas de Caral",
+   "z": "ame",
+   "a": -2600,
+   "b": -2000,
+   "c": "d",
+   "tx": "En el anfiteatro hundido de Caral, en el valle de Supe (Perú), el equipo de Ruth Shady halló 32 flautas traveseras hechas con huesos de pelícano y de cóndor, grabadas con monos, serpientes, aves y figuras humanas, capaces de dar siete sonidos distintos; en 2002 aparecieron además 37 cornetas de hueso de ciervo y de llama. Son del tercer milenio a. C. (Nota del proyecto: es una fecha aproximada; en fuentes secundarias circula un radiocarbono de 2170 ± 90 a. C. para las flautas que el proyecto no ha podido cotejar con la publicación original.)",
+   "fu": [
+    "met-andes",
+    "smith-caral"
+   ]
+  },
+  {
+   "id": "jong",
+   "t": "La música del santuario de Jongmyo",
+   "z": "chi",
+   "a": 1418,
+   "b": 1468,
+   "c": "h",
+   "tx": "En Seúl, el rito confuciano a los antepasados de la dinastía Joseon se acompaña con el Jongmyo jeryeak: música de gongs, campanas, laúdes, cítaras y flautas, con cantos y danzas en filas. Sus dos series de piezas, Botaepyeong y Jeongdaeeop, se compusieron para los banquetes de la corte en el reinado de Sejong y pasaron al rito con el rey Sejo; el orden de la ceremonia se fijó en el siglo XV. La UNESCO lo proclamó en 2001 y se celebra cada año el primer domingo de mayo. (Nota del proyecto: el intervalo va del comienzo del reinado de Sejong al final del de Sejo; las fuentes no dan el año exacto de cada pieza.)",
+   "fu": [
+    "unesco-jongmyo",
+    "gac-jongmyo"
+   ]
+  },
+  {
+   "id": "radi",
+   "t": "El radif persa de Mirza Abdollah",
+   "z": "isl",
+   "a": 1870,
+   "b": 1918,
+   "c": "d",
+   "tx": "En la corte de la dinastía Qayar, el maestro de tar y setar Mirza Abdollah (1843 a 1918) reunió el radif, el repertorio de melodías que se aprende de memoria y se organiza en siete dastgah. Es la versión documentada más antigua de ese sistema, que se considera una reordenación del antiguo de doce maqam. Sigue siendo la base de la enseñanza en Irán. La UNESCO lo inscribió en 2009. (Nota del proyecto: es una fecha aproximada; las fuentes dicen «siglo XIX»; el gráfico usa la madurez y la muerte del maestro.)",
+   "fu": [
+    "wp-musica-persa",
+    "wp-dastgah"
+   ]
+  },
+  {
+   "id": "pahu",
+   "t": "Los tambores y las flautas de Polinesia",
+   "z": "oce",
+   "a": 1773,
+   "b": 1779,
+   "c": "h",
+   "tx": "Los viajes de James Cook dejaron los testimonios escritos y los objetos fechados más antiguos que el proyecto ha encontrado de la música polinesia. En Tahití, la flauta nasal de bambú (vivo) aparece en el diario del dibujante Sydney Parkinson, publicado en 1773. Del tercer viaje (1778 y 1779) procede un tambor hawaiano pahu de piel de tiburón y fibra de coco, hoy en el Museo Británico, que se tocaba con el hula. (Nota del proyecto: sin datos suficientes para lo anterior; estas tradiciones son sin duda más antiguas que la llegada de los europeos, pero no se ha encontrado una prueba fechada. Es una laguna de fecha, no de existencia.)",
+   "fu": [
+    "bm-pahu",
+    "nma-vivo"
+   ]
+  },
+  {
+   "id": "sonc",
+   "t": "El son llega a La Habana",
+   "z": "ame",
+   "a": 1909,
+   "b": 1925,
+   "c": "d",
+   "tx": "El son nació a mediados del siglo XIX en el campo del oriente de Cuba, de tradición oral. Hacia 1909 llegó a La Habana, donde se grabó por primera vez en 1917; en los años veinte el sexteto se volvió su formato principal y el Sexteto Habanero, fundado en 1920, lo popularizó por toda la isla. Se convirtió en el género más influyente de Cuba. (Nota del proyecto: el origen oriental es la versión habitual, pero hay estudios que lo matizan porque la prehistoria del son es oscura; 1909 es una fecha aproximada.)",
+   "fu": [
+    "wp-son",
+    "wp-sexteto-habanero"
+   ]
+  },
+  {
+   "id": "sals",
+   "t": "Fania y la salsa de Nueva York",
+   "z": "ame",
+   "a": 1964,
+   "c": "h",
+   "tx": "En 1964 se fundó en Brooklyn el sello Fania, con el músico dominicano Johnny Pacheco entre sus fundadores. Sus discos y la Fania All-Stars difundieron la salsa, una mezcla del son con otros estilos latinoamericanos grabada sobre todo por músicos puertorriqueños y cubanos de Nueva York. La palabra ya aparecía en el disco Salsa y sabor de Cheo Marquetti (Cuba, 1957). (Nota del proyecto: «salsa» es más una etiqueta comercial que un género único. Quién la popularizó se discute.)",
+   "fu": [
+    "carnegie-salsa",
+    "wp-salsa",
+    "wp-son"
+   ]
+  },
+  {
+   "id": "fess",
+   "t": "La radio transmite música",
+   "z": "glo",
+   "a": 1906,
+   "c": "d",
+   "tx": "El 21 de diciembre de 1906, en Brant Rock (Massachusetts), Reginald Fessenden hizo ante invitados una demostración de radiotelefonía que transmitió voz y discos de fonógrafo; la contó en Scientific American en 1907. La historia de una emisión de Nochebuena de ese año, con música para los barcos del Atlántico, solo aparece en una carta suya de 1932. James O’Neal no encontró ningún testimonio de la época y concluye que no ocurrió. (Nota del proyecto: el 21 de diciembre está documentado; la emisión de Nochebuena es una tradición sin confirmar.)",
+   "fu": [
+    "oneal2006"
+   ]
+  },
+  {
+   "id": "lpco",
+   "t": "El disco de larga duración",
+   "z": "glo",
+   "a": 1948,
+   "c": "h",
+   "tx": "En junio de 1948 Columbia Records lanzó el disco LP de microsurco: vinilo de 30 centímetros a 33 ⅓ revoluciones por minuto, con unos 23 minutos por cara frente a los 3 a 5 de los discos de pizarra. Lo desarrolló el equipo del ingeniero Peter Goldmark. El primero fue el concierto para violín de Mendelssohn con la Filarmónica de Nueva York. Permitió oír una sinfonía sin cambiar de disco y dio forma al álbum.",
+   "fu": [
+    "loc-lp",
+    "wp-lp"
+   ]
+  },
+  {
+   "id": "iasu",
+   "t": "La IA que hace canciones, ante los tribunales",
+   "z": "glo",
+   "a": 2024,
+   "b": 2025,
+   "c": "h",
+   "tx": "El 24 de junio de 2024 las tres grandes discográficas, Universal, Sony y Warner, demandaron por infracción de derechos de autor a Suno y Udio, dos servicios que generan canciones a partir de una descripción escrita: los acusaron de entrenar sus modelos con grabaciones sin permiso. En octubre y noviembre de 2025, Universal y Warner llegaron a acuerdos con Udio y Warner con Suno, con licencias para nuevos servicios. (Nota del proyecto: el estado de los demás pleitos después de noviembre de 2025 no se ha comprobado; el debate sobre la IA y los derechos de los músicos sigue abierto.)",
+   "fu": [
+    "riaa2024",
+    "ra-udio2025",
+    "rs-suno2025"
+   ]
   }
  ],
  "vinculos": [
@@ -470,7 +609,7 @@
     "zhuz",
     "stev"
    ],
-   "tx": "Zhu Zaiyu y Simon Stevin calcularon casi a la vez la misma división de la octava. Joseph Needham planteó que la idea pudo viajar de China a Europa; Fritz Kuttner sostiene que los dos trabajos fueron independientes. Alexander Rehding propone mirar las diferencias entre los dos caminos en lugar de buscar quién fue primero.",
+   "tx": "Zhu Zaiyu y Simon Stevin calcularon casi a la vez la misma división de la octava. Joseph Needham planteó que la idea pudo viajar de China a Europa; Fritz Kuttner sostiene que los dos trabajos fueron independientes. Alexander Rehding propone mirar las diferencias entre los dos caminos en lugar de buscar quién fue primero. (Nota del proyecto: el texto de Rehding se consultó en una copia en línea sin fecha ni datos de la revista.)",
    "fu": [
     "wp-12tet",
     "rehding-zhu"
@@ -519,12 +658,34 @@
    "h": [
     "fail",
     "odjb",
-    "eucr"
+    "eucr",
+    "sonc",
+    "sals"
    ],
-   "tx": "El tresillo es la célula rítmica binaria más extendida en las músicas de África subsahariana; llegó a América con la trata atlántica de esclavos. La contradanza cubana, llamada habanera fuera de Cuba, fue la primera música escrita basada en ese motivo; el cinquillo del danzón lo adorna. Los músicos que iban y venían entre La Habana y Nueva Orleans llevaron la habanera a la ciudad donde nacería el jazz.",
+   "tx": "El tresillo es la célula rítmica binaria más extendida en las músicas de África subsahariana; llegó a América con la trata atlántica de esclavos. La contradanza cubana, llamada habanera fuera de Cuba, fue la primera música escrita basada en ese motivo; el cinquillo del danzón lo adorna. Los músicos que iban y venían entre La Habana y Nueva Orleans llevaron la habanera a la ciudad donde nacería el jazz. El son, que comparte esas raíces, pasó de Cuba a Nueva York, donde se mezcló con otros estilos en la salsa.",
    "fu": [
     "wp-tresillo",
-    "toussaint2005"
+    "toussaint2005",
+    "wp-son"
+   ]
+  },
+  {
+   "id": "grab",
+   "t": "Fijar el sonido: del aire al disco y a la red",
+   "tipo": "transmision",
+   "h": [
+    "scot",
+    "edis",
+    "fess",
+    "lpco",
+    "midi"
+   ],
+   "tx": "Cada técnica se apoyó en la anterior: Scott dibujó el sonido, Edison lo grabó y lo reprodujo, la radio lo transmitió a distancia, el LP alargó lo que cabía en un disco y el MIDI llevó a un cable las órdenes que tocan los instrumentos electrónicos.",
+   "fu": [
+    "nps-inventores",
+    "oneal2006",
+    "loc-lp",
+    "wp-midi"
    ]
   }
  ],
@@ -538,7 +699,8 @@
    "h": [
     "zeng",
     "boro",
-    "sosso"
+    "sosso",
+    "jong"
    ],
    "fu": [
     "wp-hornbostel"
@@ -558,7 +720,8 @@
    "tx": "Suenan por la vibración de una membrana tensada. Incluyen los tambores golpeados y también membranas que se frotan o que vibran con la voz, como el kazoo.",
    "h": [
     "bona",
-    "boro"
+    "boro",
+    "pahu"
    ],
    "fu": [
     "wp-hornbostel"
@@ -580,7 +743,8 @@
     "urli",
     "hurr",
     "shos",
-    "filo"
+    "filo",
+    "egip"
    ],
    "fu": [
     "wp-hornbostel"
@@ -599,7 +763,9 @@
    "h": [
     "suab",
     "jiah",
-    "bona"
+    "bona",
+    "cara",
+    "pahu"
    ],
    "fu": [
     "wp-hornbostel"
@@ -840,6 +1006,32 @@
    ],
    "fu": [
     "toussaint2005"
+   ]
+  },
+  {
+   "id": "mirza",
+   "n": "Mirza Abdollah",
+   "cuando": "1843 a 1918",
+   "z": "isl",
+   "tx": "Maestro de tar y setar de la corte qayar que reunió el radif de la música clásica persa.",
+   "h": [
+    "radi"
+   ],
+   "fu": [
+    "wp-musica-persa"
+   ]
+  },
+  {
+   "id": "fessenden",
+   "n": "Reginald Fessenden",
+   "cuando": "activo en 1906",
+   "z": "glo",
+   "tx": "Inventor que transmitió por radio voz y discos en una demostración de 1906.",
+   "h": [
+    "fess"
+   ],
+   "fu": [
+    "oneal2006"
    ]
   }
  ],
@@ -1407,6 +1599,217 @@
    },
    "enlace": "https://en.wikipedia.org/wiki/Musical_instrument_classification",
    "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "emerit2013",
+   "autoria": "Emerit, Sibylle (UCLA Encyclopedia of Egyptology)",
+   "titulo": "Music and Musicians",
+   "anio": 2013,
+   "enlace": "https://journalpub.escholarship.org/nelc_uee/article/4418/galley/2638/download",
+   "licencia": "artículo de enciclopedia académica; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "mq-quironomia",
+   "autoria": "Universidad Macquarie (tesis; la página no da autoría ni año)",
+   "titulo": "«One sings for you with the hand»: gestures in Old Kingdom musical ensemble scenes",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://figshare.mq.edu.au/articles/thesis/_One_sings_for_you_with_the_hand_gestures_in_Old_Kingdom_musical_ensemble_scenes/22321105/1",
+   "licencia": "tesis académica en repositorio abierto; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "archaeology-arpas",
+   "autoria": "Archaeology (Archaeological Institute of America)",
+   "titulo": "Accompanying the Afterlife (The Music of Time)",
+   "anio": 2026,
+   "enlace": "https://archaeology.org/issues/september-october-2026/collection/accompanying-the-afterlife/the-music-of-time/",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "met-andes",
+   "autoria": "Bernier, Hélène (The Metropolitan Museum of Art)",
+   "titulo": "Music in the Ancient Andes",
+   "anio": 2009,
+   "enlace": "https://www.metmuseum.org/essays/music-in-the-ancient-andes",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "smith-caral",
+   "autoria": "Smithsonian Magazine",
+   "titulo": "First City in the New World?",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://www.smithsonianmag.com/history/first-city-in-the-new-world-66643778/",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "unesco-jongmyo",
+   "autoria": "UNESCO (Patrimonio Cultural Inmaterial)",
+   "titulo": "Royal ancestral ritual in the Jongmyo shrine and its music",
+   "anio": 2008,
+   "enlace": "https://ich.unesco.org/en/RL/royal-ancestral-ritual-and-ritual-music-of-the-jongmyo-shrine-00016",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "gac-jongmyo",
+   "autoria": "Google Arts & Culture (ficha de Jongmyo Jeryeak)",
+   "titulo": "종묘제례악 (Jongmyo Jeryeak)",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://artsandculture.google.com/asset/%EC%A2%85%EB%AA%A8%EC%A0%9C%EB%A1%80%EC%95%85/WQGmNfi8-Pi-aA",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-musica-persa",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Persian traditional music",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Persian_traditional_music",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-dastgah",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Dastgah",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Dastgah",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "bm-pahu",
+   "autoria": "Museo Británico (vía Google Arts & Culture)",
+   "titulo": "Drum (pahu hula)",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://artsandculture.google.com/asset/drum-pahu-hula/YAFBGe-Gc5Uy0A",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "nma-vivo",
+   "autoria": "National Museum of Australia",
+   "titulo": "Nose flute vivo",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://nma.gov.au/explore/features/cook_forster/objects/nose_flute_vivo_oz408",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-son",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Son cubano",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Son_cubano",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-sexteto-habanero",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Sexteto Habanero",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Sexteto_Habanero",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "carnegie-salsa",
+   "autoria": "Cantor-Navas, Judy (Carnegie Hall)",
+   "titulo": "Salsa Music’s New York Origins and History",
+   "anio": 2024,
+   "enlace": "https://carnegiehall.org/Explore/Articles/2024/12/20/Salsas-New-York-History",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-salsa",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Salsa music",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Salsa_music",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "oneal2006",
+   "autoria": "O’Neal, James E. (Radio World)",
+   "titulo": "Fessenden: World’s First Broadcaster?",
+   "anio": 2006,
+   "enlace": "https://www.radioworld.com/news-and-business/fessenden-worlds-first-broadcaster",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "loc-lp",
+   "autoria": "Biblioteca del Congreso de los Estados Unidos (blog Now See Hear!)",
+   "titulo": "Inside the Archival Box: The First Long-Playing Disc",
+   "anio": 2019,
+   "enlace": "https://blogs.loc.gov/now-see-hear/2019/04/inside-the-archival-box-the-first-long-playing-disc/",
+   "licencia": "dominio público (obra del gobierno de los Estados Unidos); se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-lp",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "LP record",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/LP_record",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "riaa2024",
+   "autoria": "RIAA",
+   "titulo": "Record Companies Bring Landmark Cases for Responsible AI Against Suno and Udio in Boston and New York Federal Courts, Respectively",
+   "anio": 2024,
+   "enlace": "https://www.riaa.com/record-companies-bring-landmark-cases-for-responsible-ai-againstsuno-and-udio-in-boston-and-new-york-federal-courts-respectively/",
+   "licencia": "comunicado de prensa; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "ra-udio2025",
+   "autoria": "Resident Advisor",
+   "titulo": "Universal Music Group settles copyright lawsuit with AI music firm Udio",
+   "anio": 2025,
+   "enlace": "https://ra.co/news/83897",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "rs-suno2025",
+   "autoria": "Rolling Stone",
+   "titulo": "AI-Music Heavyweight Suno Partners With Warner Music Group After Lawsuit Settlement",
+   "anio": 2025,
+   "enlace": "https://www.rollingstone.com/music/music-features/suno-warner-music-group-AI-music-settlement-lawsuit-1235472868/",
+   "licencia": "página pública; se cita y se resume",
    "consulta": "2026-12-21"
   }
  ]

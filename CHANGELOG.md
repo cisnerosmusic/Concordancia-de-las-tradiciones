@@ -1,5 +1,12 @@
 # Registro de cambios
 
+## v2.0.1 · 2026-12-21 · Música: diez hitos nuevos y notas sobre fechas y fuentes
+
+- Diez hitos nuevos en la historia de la música (de 34 a 44): los conjuntos de las tumbas egipcias, las flautas de Caral, la música de Jongmyo, el radif persa, los tambores y flautas de Polinesia, el son, la salsa, la radio de Fessenden, el LP y los pleitos de 2024 y 2025 sobre la IA que hace canciones. Zonas nuevas: Egipto y Oceanía.
+- Vínculo nuevo «Fijar el sonido» (del fonoautógrafo al MIDI); el del tresillo llega al son y a la salsa. Dos protagonistas más.
+- Notas del proyecto en las fichas con fechas aproximadas (once) y en las que dependen de fuentes débiles (Smarthistory, el extracto de Cambridge, la copia de Rehding).
+- Donde faltan datos, la nota dice si la laguna es de fecha, de interpretación o de fuente.
+
 ## v2.0.0 · 2026-12-21 · Fase II: Las artes, empezando por la historia de la música
 
 - Nueva página interactiva `artes/` («Las artes», Fase II), enlazada desde la portada. Se genera desde la plantilla `scripts/web/artes.html` con los estilos y el gráfico de hitos de `index.html`, para que no se separen.
