@@ -16,6 +16,7 @@ El **Atlas Comparado de las Culturas** (https://concordancia.ernestocisneros.art
 6. **Respeta las licencias.** Consulta `LICENCIAS.md` antes de copiar, mover o reutilizar textos de terceros. Algunos son solo de uso no comercial. No relicencies material de terceros.
 7. **Los textos extrabíblicos de la Biblioteca** llevan la introducción de ocho campos (`introL` en `biblioteca/rv/indice.json`).
 8. **Nada nocivo.** No publiques nada que pueda ser nocivo, dañino o peligroso para personas, animales o plantas: ni dosis, recetas, remedios o procedimientos aplicables al cuerpo, ni experimentos de riesgo, ni instrucciones para fabricar armas, venenos o sustancias peligrosas. La historia de los venenos o de las armas puede contarse, siempre sin instrucciones. Ante la duda, no se publica.
+9. **Equilibrio sin borrar a nadie.** Europa no es la protagonista de la historia, pero no se omite: lo que se hizo en Europa entra completo en el arte, la música y la arquitectura. El equilibrio está en sumar a las demás culturas, no en quitar a Europa.
 
 ## Hoja de ruta y decisiones
 

@@ -2,7 +2,7 @@
 
 *Un estudio histórico de las semejanzas, diferencias y conexiones entre las tradiciones humanas*
 
-**Versión 2.0.6 · borrador en verificación · 21 de diciembre de 2026**
+**Versión 2.0.7 · borrador en verificación · 21 de diciembre de 2026**
 
 Consulta en línea: **https://concordancia.ernestocisneros.art**
 
@@ -52,6 +52,7 @@ El detalle de cada versión está en [CHANGELOG.md](CHANGELOG.md) y la hoja de r
   - la tabla comparativa de 56 lenguas y un ensayo de divulgación para redes sociales.
 - 0.9.0, «El mundo moderno» (primer lote): el capítulo con su mapa por capas de 1760 a hoy, su página de consulta y sus datos; las capas de la Revolución industrial, las revoluciones e independencias, Napoleón y el Congo. El mapa general vuelve a terminar en 1850.
 - 0.9.1: la capa de las guerras mundiales (de Sarajevo a la rendición de Japón, con el Holocausto, Hiroshima y Nagasaki y la Carta de las Naciones Unidas) y las cuatro etapas de la línea del tiempo.
+- 2.0.7: arte, tercer lote: Europa de la Edad Media al siglo XX (11 hitos); regla de equilibrio en AGENTS.md.
 - 2.0.6: arte, segundo lote: Mesopotamia, Grecia y Roma (9 hitos, 3 vínculos).
 - 2.0.5: arte: el origen de Wifredo Lam, con fuente del Met.
 - 2.0.4: Fase II, la historia del arte: 20 hitos de 10 zonas, técnicas, vínculos y tres ejemplos visuales en «Las artes».
@@ -222,4 +223,4 @@ Las correcciones son bienvenidas, sobre todo de especialistas. Abre un *issue* i
 
 El material de terceros conserva su licencia; no todo admite uso comercial. El detalle, carpeta por carpeta, está en [LICENCIAS.md](LICENCIAS.md) y en `datos/licencias.json`, que genera `scripts/datos/exportar.py`.
 
-Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 2.0.6 (borrador), 2026. https://concordancia.ernestocisneros.art
+Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 2.0.7 (borrador), 2026. https://concordancia.ernestocisneros.art

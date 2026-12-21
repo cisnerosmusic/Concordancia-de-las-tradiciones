@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## v2.0.7 · 2026-12-21 · Arte: Europa, de la Edad Media al siglo XX
+
+- Once hitos nuevos en la historia del arte: el Libro de Kells, las vidrieras de Chartres, Giotto en la capilla de los Scrovegni, el retablo de Gante (con el mito de la invención del óleo), la bóveda de la Capilla Sixtina, el rinoceronte de Durero, Las meninas, Goya y los Desastres de la guerra, la primera exposición impresionista, La fuente (con el debate sobre su autoría) y la Bauhaus.
+- Tres vínculos nuevos: de Giotto a Brunelleschi, Japón en el impresionismo y un debate sobre la autoría que une La fuente con el retrato de Belamy. Nueve protagonistas más.
+- Regla nueva en AGENTS.md, «Equilibrio sin borrar a nadie»: Europa no es la protagonista, pero no se omite; el equilibrio está en sumar a las demás culturas.
+
 ## v2.0.6 · 2026-12-21 · Arte: Mesopotamia, Grecia y Roma
 
 - Nueve hitos nuevos en la historia del arte: el vaso de Warka, el estandarte de Ur, la puerta de Ishtar, el kurós de Nueva York, el canon de Policleto, las esculturas del Partenón (con la disputa por su devolución), la pintura de Pompeya y Boscoreale, los retratos de El Fayum y el Buda de Gandhara. Dos zonas nuevas: Mesopotamia y Levante; Grecia y el Mediterráneo.

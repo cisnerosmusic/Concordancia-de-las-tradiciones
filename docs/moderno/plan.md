@@ -1,6 +1,6 @@
 # El mundo moderno: plan del capítulo (serie 0.9)
 
-Versión 2.0.6 · 21 de diciembre de 2026
+Versión 2.0.7 · 21 de diciembre de 2026
 
 ## Por qué un capítulo propio
 
@@ -88,6 +88,7 @@ Desde la Revolución industrial los acontecimientos se multiplican (revoluciones
 | 68 | 2.0.4 | Fase II: la historia del arte, primer lote |
 | 69 | 2.0.5 | Arte: el origen de Wifredo Lam |
 | 70 | 2.0.6 | Arte: Mesopotamia, Grecia y Roma |
+| 71 | 2.0.7 | Arte: Europa, de la Edad Media al siglo XX |
 | más adelante | hecho | Los dos temas transversales del cierre, matemáticas y dinero (0.9.30 a 0.9.35) |
 
 ## Etapas de la línea del tiempo (0.9.1)

@@ -20,7 +20,7 @@ Generado por `scripts/auditoria.py`; no se edita a mano.
 - musica: hitos sin vínculo (transmisión, paralelo o debate): 24 de 44.
 - musica: zonas y épocas sin ningún hito (25): afr/Antigüedad, afr/Época moderna, afr/Siglos XX y XXI, mes/Edad Media, mes/Época moderna, mes/Siglos XX y XXI, egi/Edad Media, egi/Época moderna, egi/Siglos XX y XXI, gre/Edad Media, gre/Época moderna, gre/Siglos XX y XXI, ind/Época moderna, ind/Siglos XX y XXI, chi/Siglos XX y XXI, sea/Antigüedad, sea/Época moderna, sea/Siglos XX y XXI, isl/Antigüedad, isl/Siglos XX y XXI, oce/Antigüedad, oce/Edad Media, oce/Siglos XX y XXI, glo/Antigüedad, glo/Edad Media
 - arte: hitos que no están en ninguna rama o forma: japo
-- arte: hitos sin vínculo (transmisión, paralelo o debate): 14 de 29.
+- arte: hitos sin vínculo (transmisión, paralelo o debate): 21 de 40.
 - arte: zonas y épocas sin ningún hito (28): afr/Siglos XX y XXI, mes/Edad Media, mes/Época moderna, mes/Siglos XX y XXI, gre/Edad Media, gre/Época moderna, gre/Siglos XX y XXI, egi/Edad Media, egi/Época moderna, egi/Siglos XX y XXI, isl/Antigüedad, isl/Edad Media, isl/Siglos XX y XXI, ind/Edad Media, ind/Época moderna, ind/Siglos XX y XXI, chi/Edad Media, chi/Siglos XX y XXI, sea/Edad Media, sea/Época moderna, sea/Siglos XX y XXI, ame/Edad Media, ame/Época moderna, oce/Antigüedad, oce/Edad Media, oce/Época moderna, glo/Antigüedad, glo/Edad Media
 - lenguas: lenguas o variedades sin ningún uso fechado (34 de 81): hebrea, sanscrito, maanyan, arabe-egipcio, chino-antiguo, chino-medio, mandarin, tibetano-clasico, japones, coreano, ainu-hokkaido, tamil-antiguo, tamil, vietnamita, armenio, georgiano, maori, tahitiano, rapanui, samoano, fiyiano, warlpiri, pitjantjatjara, quechua-cusco, aimara-central, lakota, inuktitut, maya-yucateco, lsf, asl, lsm, lse, lsn, kata-kolok
 
@@ -68,5 +68,23 @@ Generado por `scripts/auditoria.py`; no se edita a mano.
 - arte, ficha picasso: el año 1973 de «cuando» no aparece en sus hitos.
 - arte, ficha rivera: el año 1886 de «cuando» no aparece en sus hitos.
 - arte, ficha rivera: el año 1957 de «cuando» no aparece en sus hitos.
+- arte, ficha giotto: el año 1267 de «cuando» no aparece en sus hitos.
+- arte, ficha giotto: el año 1337 de «cuando» no aparece en sus hitos.
+- arte, ficha vaneyck: el año 1390 de «cuando» no aparece en sus hitos.
+- arte, ficha vaneyck: el año 1441 de «cuando» no aparece en sus hitos.
+- arte, ficha miguelangel: el año 1475 de «cuando» no aparece en sus hitos.
+- arte, ficha miguelangel: el año 1564 de «cuando» no aparece en sus hitos.
+- arte, ficha durero: el año 1471 de «cuando» no aparece en sus hitos.
+- arte, ficha durero: el año 1528 de «cuando» no aparece en sus hitos.
+- arte, ficha velazquez: el año 1599 de «cuando» no aparece en sus hitos.
+- arte, ficha velazquez: el año 1660 de «cuando» no aparece en sus hitos.
+- arte, ficha goyap: el año 1746 de «cuando» no aparece en sus hitos.
+- arte, ficha goyap: el año 1828 de «cuando» no aparece en sus hitos.
+- arte, ficha monet: el año 1840 de «cuando» no aparece en sus hitos.
+- arte, ficha monet: el año 1926 de «cuando» no aparece en sus hitos.
+- arte, ficha gropius: el año 1883 de «cuando» no aparece en sus hitos.
+- arte, ficha gropius: el año 1969 de «cuando» no aparece en sus hitos.
+- arte, ficha duchamp: el año 1887 de «cuando» no aparece en sus hitos.
+- arte, ficha duchamp: el año 1968 de «cuando» no aparece en sus hitos.
 
 (Nota: estas comprobaciones solo señalan candidatos; la decisión es de una persona.)
