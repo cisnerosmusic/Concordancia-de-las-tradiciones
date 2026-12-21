@@ -879,7 +879,7 @@ ART = jl('datos/arte.json')
 _adesc = 'Historia del arte, segundo capítulo de la Fase II del atlas: %d hitos de %d zonas del mundo, del primer dibujo con ocre a los retratos generados por redes neuronales, con fecha, grado de certeza y fuentes; %d vínculos entre tradiciones y %d técnicas con su historia.' % (len(ART['hitos']), len({h['z'] for h in ART['hitos']}), len(ART['vinculos']), len(ART.get('ramas', [])))
 tema_pagina(ART, 'arte/', 'arte', 'Historia del arte',
             'Qué imágenes y objetos hicieron las sociedades, con qué técnicas y para qué. Un parecido no es una influencia: cuando las fuentes no documentan un contacto, el vínculo se presenta como paralelo; cuando lo discuten, se dice. Las obras se ven en las fuentes enlazadas. Es el segundo capítulo de <a href="../artes/">Las artes</a>, la Fase II del atlas.',
-            _adesc, 'Las técnicas', 'Seis grandes maneras de hacer imágenes y objetos: pintura, dibujo y grabado, escultura, fotografía, cine y arte digital y generativo.', 'Tipos', 'Técnicas', pag='artes/')
+            _adesc, 'Las técnicas', 'Siete grandes maneras de hacer imágenes y objetos: pintura, dibujo y grabado, escultura, artes decorativas, fotografía, cine y arte digital y generativo.', 'Tipos', 'Técnicas', pag='artes/')
 # Página interactiva «Las artes» (Fase II): la plantilla scripts/web/artes.html más los estilos, la carga de datos y el gráfico de hitos de index.html.
 def _artes():
     ix = open(os.path.join(RAIZ, 'index.html'), encoding='utf-8').read()

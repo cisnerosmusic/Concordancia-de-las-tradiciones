@@ -20,8 +20,8 @@ Generado por `scripts/auditoria.py`; no se edita a mano.
 - musica: hitos sin vínculo (transmisión, paralelo o debate): 24 de 44.
 - musica: zonas y épocas sin ningún hito (25): afr/Antigüedad, afr/Época moderna, afr/Siglos XX y XXI, mes/Edad Media, mes/Época moderna, mes/Siglos XX y XXI, egi/Edad Media, egi/Época moderna, egi/Siglos XX y XXI, gre/Edad Media, gre/Época moderna, gre/Siglos XX y XXI, ind/Época moderna, ind/Siglos XX y XXI, chi/Siglos XX y XXI, sea/Antigüedad, sea/Época moderna, sea/Siglos XX y XXI, isl/Antigüedad, isl/Siglos XX y XXI, oce/Antigüedad, oce/Edad Media, oce/Siglos XX y XXI, glo/Antigüedad, glo/Edad Media
 - arte: hitos que no están en ninguna rama o forma: japo
-- arte: hitos sin vínculo (transmisión, paralelo o debate): 10 de 20.
-- arte: zonas y épocas sin ningún hito (22): afr/Siglos XX y XXI, egi/Edad Media, egi/Época moderna, egi/Siglos XX y XXI, isl/Antigüedad, isl/Edad Media, isl/Siglos XX y XXI, ind/Edad Media, ind/Época moderna, ind/Siglos XX y XXI, chi/Edad Media, chi/Siglos XX y XXI, sea/Edad Media, sea/Época moderna, sea/Siglos XX y XXI, ame/Edad Media, ame/Época moderna, oce/Antigüedad, oce/Edad Media, oce/Época moderna, glo/Antigüedad, glo/Edad Media
+- arte: hitos sin vínculo (transmisión, paralelo o debate): 14 de 29.
+- arte: zonas y épocas sin ningún hito (28): afr/Siglos XX y XXI, mes/Edad Media, mes/Época moderna, mes/Siglos XX y XXI, gre/Edad Media, gre/Época moderna, gre/Siglos XX y XXI, egi/Edad Media, egi/Época moderna, egi/Siglos XX y XXI, isl/Antigüedad, isl/Edad Media, isl/Siglos XX y XXI, ind/Edad Media, ind/Época moderna, ind/Siglos XX y XXI, chi/Edad Media, chi/Siglos XX y XXI, sea/Edad Media, sea/Época moderna, sea/Siglos XX y XXI, ame/Edad Media, ame/Época moderna, oce/Antigüedad, oce/Edad Media, oce/Época moderna, glo/Antigüedad, glo/Edad Media
 - lenguas: lenguas o variedades sin ningún uso fechado (34 de 81): hebrea, sanscrito, maanyan, arabe-egipcio, chino-antiguo, chino-medio, mandarin, tibetano-clasico, japones, coreano, ainu-hokkaido, tamil-antiguo, tamil, vietnamita, armenio, georgiano, maori, tahitiano, rapanui, samoano, fiyiano, warlpiri, pitjantjatjara, quechua-cusco, aimara-central, lakota, inuktitut, maya-yucateco, lsf, asl, lsm, lse, lsn, kata-kolok
 
 ## Redundancias
@@ -56,6 +56,8 @@ Generado por `scripts/auditoria.py`; no se edita a mano.
 - musica, ficha hiller: el año 1994 de «cuando» no aparece en sus hitos.
 - musica, ficha toussaint: el año 1944 de «cuando» no aparece en sus hitos.
 - musica, ficha toussaint: el año 2019 de «cuando» no aparece en sus hitos.
+- arte, ficha nabucodonosor: el año 604 de «cuando» no aparece en sus hitos.
+- arte, ficha nabucodonosor: el año 562 de «cuando» no aparece en sus hitos.
 - arte, ficha brunelleschi: el año 1377 de «cuando» no aparece en sus hitos.
 - arte, ficha brunelleschi: el año 1446 de «cuando» no aparece en sus hitos.
 - arte, ficha hokusai: el año 1760 de «cuando» no aparece en sus hitos.

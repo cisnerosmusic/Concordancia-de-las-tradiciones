@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## v2.0.6 · 2026-12-21 · Arte: Mesopotamia, Grecia y Roma
+
+- Nueve hitos nuevos en la historia del arte: el vaso de Warka, el estandarte de Ur, la puerta de Ishtar, el kurós de Nueva York, el canon de Policleto, las esculturas del Partenón (con la disputa por su devolución), la pintura de Pompeya y Boscoreale, los retratos de El Fayum y el Buda de Gandhara. Dos zonas nuevas: Mesopotamia y Levante; Grecia y el Mediterráneo.
+- Tres vínculos nuevos: dos debates (si los kuroi siguen el canon egipcio de proporciones; dónde nació la imagen humana del Buda, en Gandhara o en Mathura) y un paralelo (la pintura ilusionista romana y la perspectiva del Renacimiento, sin contacto entre ellas).
+- Una técnica nueva, las artes decorativas, y tres protagonistas: Policleto, Fidias y Nabucodonosor II. Las fechas discutidas o aproximadas llevan su nota del proyecto.
+
 ## v2.0.5 · 2026-12-21 · Arte: el origen de Wifredo Lam
 
 - La ficha de La jungla y la de Wifredo Lam precisan su origen: hijo de un inmigrante cantonés y de una madre de ascendencia africana y española, nacido en Sagua la Grande. Fuente nueva: la entrada del Modern Art Index Project del Met (O'Hanlan, 2018).

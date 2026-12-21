@@ -7,6 +7,16 @@
    "color": "#C9A227"
   },
   {
+   "id": "mes",
+   "n": "Mesopotamia y Levante",
+   "color": "#C8553D"
+  },
+  {
+   "id": "gre",
+   "n": "Grecia y el Mediterráneo",
+   "color": "#5B7DB1"
+  },
+  {
    "id": "egi",
    "n": "Egipto",
    "color": "#D9A441"
@@ -301,6 +311,122 @@
     "wp-belamy",
     "wp-arte-generativo"
    ]
+  },
+  {
+   "id": "wark",
+   "t": "El vaso de Warka",
+   "z": "mes",
+   "a": -3200,
+   "b": -2900,
+   "c": "d",
+   "tx": "Un vaso de alabastro de casi un metro, hallado en el recinto de Eanna, en Uruk (sur de Irak), entre 1933 y 1934. En bandas superpuestas sube del agua y las plantas a los animales, a los hombres que llevan ofrendas y a la diosa Inanna: es uno de los relieves narrativos más antiguos que se conservan. Lo saquearon del Museo de Irak en abril de 2003; lo devolvieron en junio de ese año, dañado. Hoy está restaurado. (Nota del proyecto: fecha discutida; apareció fuera de su contexto original, en una capa de hacia 3100 a 2900 a. C.; se ha propuesto que sea anterior.)",
+   "fu": [
+    "wp-warka",
+    "smh-warka"
+   ]
+  },
+  {
+   "id": "urst",
+   "t": "El estandarte de Ur",
+   "z": "mes",
+   "a": -2550,
+   "b": -2400,
+   "c": "h",
+   "tx": "Una caja de madera cubierta con un mosaico de concha, caliza roja y lapislázuli, hallada por Leonard Woolley en 1927 o 1928 en la tumba de un rey del cementerio real de Ur, hoy en el Museo Británico. Una cara muestra la guerra; la otra, un banquete con ofrendas. Para qué servía no se sabe: «estandarte» es solo el nombre que le dio Woolley.",
+   "fu": [
+    "bm-ur",
+    "wp-ur"
+   ]
+  },
+  {
+   "id": "isht",
+   "t": "La puerta de Ishtar",
+   "z": "mes",
+   "a": -575,
+   "c": "h",
+   "tx": "Nabucodonosor II mandó levantar en Babilonia esta puerta de ladrillos vidriados de azul, con filas de toros y de dragones en relieve, dedicada a la diosa Ishtar. La excavó un equipo alemán dirigido por Robert Koldewey entre 1902 y 1914. Con sus fragmentos y ladrillos nuevos se reconstruyó la puerta menor en el Museo de Pérgamo de Berlín, terminada en 1930. (Nota del proyecto: las fuentes la fechan hacia 575 a. C.; la Wikipedia da hacia 569.)",
+   "fu": [
+    "smh-ishtar",
+    "wp-ishtar"
+   ]
+  },
+  {
+   "id": "kour",
+   "t": "El kurós de Nueva York",
+   "z": "gre",
+   "a": -590,
+   "b": -580,
+   "c": "h",
+   "tx": "Una estatua de mármol de Naxos, de tamaño mayor que el natural, que señalaba la tumba de un joven aristócrata de Atenas. Es de los kuroi más antiguos: un muchacho desnudo con un pie adelantado y los brazos pegados al cuerpo, una postura que recuerda a la escultura egipcia. Está en el Met desde 1932.",
+   "fu": [
+    "met-arcaico",
+    "smh-kouros"
+   ]
+  },
+  {
+   "id": "dory",
+   "t": "El canon de Policleto",
+   "z": "gre",
+   "a": -440,
+   "c": "h",
+   "tx": "Hacia 440 a. C., Policleto de Argos escribió un tratado, el Canon, con las proporciones del cuerpo ideal, medidas unas respecto de otras. Para ilustrarlo hizo en bronce el Doríforo, un joven que lleva una lanza. El tratado y el bronce se perdieron; conocemos la estatua por copias romanas en mármol, como la que salió de Pompeya y está en Nápoles.",
+   "fu": [
+    "wp-doryphoros"
+   ]
+  },
+  {
+   "id": "part",
+   "t": "Las esculturas del Partenón",
+   "z": "gre",
+   "a": -447,
+   "b": -432,
+   "c": "h",
+   "tx": "Bajo la dirección de Fidias se tallaron las metopas, los frontones y el friso del Partenón de Atenas, que muestra la procesión de las fiestas Panateneas. Entre 1801 y 1805 Lord Elgin se llevó a Londres buena parte, con un permiso otomano que nunca se ha encontrado. Desde 1983 Grecia pide formalmente su devolución; el Museo Británico la rechaza. La disputa sigue abierta.",
+   "fu": [
+    "wp-elgin",
+    "smh-partenon"
+   ]
+  },
+  {
+   "id": "pomp",
+   "t": "La pintura de Pompeya y Boscoreale",
+   "z": "gre",
+   "a": -80,
+   "b": 79,
+   "c": "h",
+   "tx": "En las villas romanas del Vesubio, el llamado segundo estilo pintó en las paredes columnas, ventanas y ciudades que parecen abrir la habitación, como en la Villa de los Misterios o en la de Boscoreale, cuyo dormitorio está hoy en el Met. Las líneas se acercan entre sí al alejarse, pero no convergen en un único punto de fuga. La erupción del año 79 enterró estas pinturas. (Nota del proyecto: si los antiguos conocían la perspectiva de un solo punto se discute; la mayoría cree que no.)",
+   "fu": [
+    "smh-boscoreale",
+    "stinson2011",
+    "wp-pompeyanos"
+   ]
+  },
+  {
+   "id": "faiy",
+   "t": "Los retratos de El Fayum",
+   "z": "egi",
+   "a": 30,
+   "b": 250,
+   "c": "h",
+   "tx": "En el Egipto romano, sobre todo en la región de El Fayum, se pintaron retratos sobre tablas de madera con cera caliente (encáustica) o con témpera, que se colocaban sobre la cara de la momia. Se conocen unos 900. Son de estilo grecorromano, pero sirven a un entierro egipcio. Son casi lo único que queda de la pintura antigua sobre tabla. (Nota del proyecto: fechas aproximadas; del siglo I hasta mediados del III.)",
+   "fu": [
+    "met-fayum",
+    "wp-fayum"
+   ]
+  },
+  {
+   "id": "gand",
+   "t": "El Buda de Gandhara",
+   "z": "ind",
+   "a": 1,
+   "b": 300,
+   "c": "d",
+   "tx": "En Gandhara, en el actual Pakistán, bajo el imperio kushán, se esculpieron algunas de las primeras imágenes del Buda con forma humana: rostro de rasgos clásicos, pelo ondulado y túnicas de pliegues al modo grecorromano. Antes el Buda solo se representaba con símbolos, como el árbol o la huella. Al mismo tiempo, en Mathura, en el norte de la India, se tallaban Budas de estilo indio. (Nota del proyecto: la cronología del arte de Gandhara se discute.)",
+   "fu": [
+    "wp-grecobudista",
+    "smh-gandhara",
+    "iranica-gandhara"
+   ]
   }
  ],
  "vinculos": [
@@ -364,6 +490,50 @@
     "hrc-niepce",
     "gac-lumiere"
    ]
+  },
+  {
+   "id": "kegi",
+   "t": "¿Copiaron los griegos el canon egipcio?",
+   "tipo": "debate",
+   "h": [
+    "narm",
+    "kour"
+   ],
+   "tx": "Los kuroi recuerdan a las estatuas egipcias. Los griegos comerciaban con Egipto desde mediados del siglo VII a. C. Un estudio de 1978 midió estatuas griegas y egipcias y halló una correlación con la cuadrícula de proporciones egipcia de la época saíta. Un estudio posterior, de Jane Carter y Laura Steinberg, repasó esas cuentas y la descartó para el kurós de Nueva York.",
+   "fu": [
+    "wp-kouros",
+    "smh-kouros"
+   ]
+  },
+  {
+   "id": "gbud",
+   "t": "¿De dónde salió la imagen humana del Buda?",
+   "tipo": "debate",
+   "h": [
+    "dory",
+    "gand"
+   ],
+   "tx": "Los Budas de Gandhara muestran que sus escultores conocían la escultura grecorromana: pliegues, pelo, rostro. Alfred Foucher vio en ello el origen de la imagen del Buda. Ananda Coomaraswamy respondió con los Budas de Mathura, de estilo indio y de la misma época. Hoy se acepta que las dos escuelas crecieron a la vez bajo los kushanes; cuál fue primero se sigue discutiendo.",
+   "fu": [
+    "smh-gandhara",
+    "iranica-gandhara",
+    "wp-grecobudista"
+   ]
+  },
+  {
+   "id": "ilus",
+   "t": "Dos maneras de abrir la pared",
+   "tipo": "paralelo",
+   "h": [
+    "pomp",
+    "pers"
+   ],
+   "tx": "Los pintores romanos y los del Renacimiento buscaron lo mismo, que la pared pareciera abrirse, pero con métodos distintos: los romanos, con líneas que se acercan sin un punto común; Brunelleschi y Alberti, con un único punto de fuga calculado. Las pinturas del Vesubio estuvieron enterradas desde el año 79 hasta las excavaciones modernas: no hay contacto entre unas y otras.",
+   "fu": [
+    "smh-boscoreale",
+    "stinson2011",
+    "wp-perspectiva"
+   ]
   }
  ],
  "ramas": [
@@ -381,7 +551,9 @@
     "demo",
     "mura",
     "lamj",
-    "papu"
+    "papu",
+    "pomp",
+    "faiy"
    ],
    "fu": [
     "wp-pintura"
@@ -389,6 +561,7 @@
    "sub": [
     "pintura rupestre",
     "mural y fresco",
+    "pintura sobre tabla",
     "miniatura",
     "óleo",
     "acrílico"
@@ -426,7 +599,12 @@
     "olme",
     "terr",
     "ife",
-    "beni"
+    "beni",
+    "wark",
+    "kour",
+    "dory",
+    "part",
+    "gand"
    ],
    "fu": [
     "wp-escultura"
@@ -436,6 +614,26 @@
     "modelado",
     "fundición",
     "relieve"
+   ]
+  },
+  {
+   "id": "deco",
+   "n": "Artes decorativas",
+   "de": null,
+   "facil": "Adornar objetos y edificios: mosaicos, cerámica, vidrio, incrustaciones.",
+   "tx": "Objetos y superficies hechos para usarse o para adornar: mosaico, cerámica vidriada, incrustación de piedras y conchas, tejido, orfebrería. La historia del arte los separó durante siglos de las «bellas artes»; en muchas culturas esa frontera no existía.",
+   "h": [
+    "urst",
+    "isht"
+   ],
+   "fu": [
+    "wp-artes-decorativas"
+   ],
+   "sub": [
+    "mosaico e incrustación",
+    "cerámica y ladrillo vidriado",
+    "textiles",
+    "orfebrería"
    ]
   },
   {
@@ -493,6 +691,45 @@
   }
  ],
  "personas": [
+  {
+   "id": "policleto",
+   "n": "Policleto de Argos",
+   "cuando": "siglo V a. C.",
+   "z": "gre",
+   "tx": "Escultor griego que escribió el Canon, un tratado sobre las proporciones del cuerpo; lo ilustró con el Doríforo.",
+   "h": [
+    "dory"
+   ],
+   "fu": [
+    "wp-doryphoros"
+   ]
+  },
+  {
+   "id": "fidias",
+   "n": "Fidias",
+   "cuando": "siglo V a. C.",
+   "z": "gre",
+   "tx": "Escultor ateniense bajo cuya dirección se tallaron las esculturas del Partenón.",
+   "h": [
+    "part"
+   ],
+   "fu": [
+    "wp-elgin"
+   ]
+  },
+  {
+   "id": "nabucodonosor",
+   "n": "Nabucodonosor II",
+   "cuando": "rey de Babilonia de 604 a 562 a. C.",
+   "z": "mes",
+   "tx": "Rey neobabilonio que mandó construir la puerta de Ishtar.",
+   "h": [
+    "isht"
+   ],
+   "fu": [
+    "wp-ishtar"
+   ]
+  },
   {
    "id": "brunelleschi",
    "n": "Filippo Brunelleschi",
@@ -1062,6 +1299,231 @@
    "anio": 2018,
    "enlace": "https://www.metmuseum.org/research-centers/leonard-a-lauder-research-center/research-resources/modern-art-index-project/lam",
    "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-warka",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Warka Vase",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Warka_Vase",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "smh-warka",
+   "autoria": "Smarthistory",
+   "titulo": "The Warka Vase",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://smarthistory.org/?p=22417",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "bm-ur",
+   "autoria": "The British Museum",
+   "titulo": "The Standard of Ur (1928,1010.3)",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://www.britishmuseum.org/collection/object/W_1928-1010-3",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-ur",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Standard of Ur",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Standard_of_Ur",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "smh-ishtar",
+   "autoria": "Smarthistory (Steven Zucker y Beth Harris)",
+   "titulo": "The Ishtar Gate and Neo-Babylonian art and architecture",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://smarthistory.org/neo-babylonian",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-ishtar",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Ishtar Gate",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Ishtar_Gate",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "met-arcaico",
+   "autoria": "The Metropolitan Museum of Art (Heilbrunn Timeline of Art History)",
+   "titulo": "Greek Art in the Archaic Period",
+   "anio": 2003,
+   "enlace": "https://www.metmuseum.org/essays/greek-art-in-the-archaic-period",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-kouros",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Kouros",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Kouros",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "smh-kouros",
+   "autoria": "Smarthistory",
+   "titulo": "New York Kouros",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://smarthistory.org/?p=5771",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-doryphoros",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Doryphoros",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Doryphoros",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-elgin",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Elgin Marbles",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Elgin_Marbles",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "smh-partenon",
+   "autoria": "Smarthistory (Steven Zucker y Beth Harris)",
+   "titulo": "Who owns the Parthenon sculptures?",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://smarthistory.org/?p=25316",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-grecobudista",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Greco-Buddhist art",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Greco-Buddhist_art",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "smh-gandhara",
+   "autoria": "Smarthistory",
+   "titulo": "Seated Buddha from Gandhara and Mathura",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://smarthistory.org/?p=48116",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "iranica-gandhara",
+   "autoria": "Encyclopaedia Iranica",
+   "titulo": "Gandharan Art",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://iranicaonline.org/articles/gandharan-art",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "smh-boscoreale",
+   "autoria": "Smarthistory",
+   "titulo": "Room M, Villa of Publius Fannius Synistor, Boscoreale",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://smarthistory.org/room-m-villa-publius-fannius-synistor-boscoreale",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "stinson2011",
+   "autoria": "Stinson, Philip",
+   "titulo": "Perspective Systems in Roman Second Style Wall Painting",
+   "anio": 2011,
+   "enlace": "https://core.ac.uk/download/213409885.pdf",
+   "licencia": "artículo científico (American Journal of Archaeology 115); se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-pompeyanos",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Pompeian Styles",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Pompeian_Styles",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "met-fayum",
+   "autoria": "The Metropolitan Museum of Art",
+   "titulo": "Ancient Faces: Mummy Portraits from Roman Egypt (exposición)",
+   "anio": 2000,
+   "enlace": "https://www.metmuseum.org/exhibitions/listings/2000/mummy-portraits",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-fayum",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Fayum mummy portraits",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Fayum_mummy_portraits",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-artes-decorativas",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Decorative arts",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Decorative_arts",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
    "consulta": "2026-12-21"
   }
  ]
