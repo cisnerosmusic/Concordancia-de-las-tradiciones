@@ -15,7 +15,7 @@ BASE = 'https://concordancia.ernestocisneros.art'
 SITIO = 'Atlas Comparado de las Culturas'
 AUTOR = 'Ernesto Cisneros Cino'
 MESES = {m: i + 1 for i, m in enumerate('enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre'.split())}
-GENERADAS = ['caminos', 'fichas', 'fuentes', 'pensamiento', 'textos', 'palabras', 'acerca', 'buscar', 'lenguas']
+GENERADAS = ['caminos', 'fichas', 'fuentes', 'pensamiento', 'textos', 'palabras', 'acerca', 'buscar', 'lenguas', 'musica', 'artes']
 
 def leer(p): return open(os.path.join(RAIZ, p), encoding='utf-8').read()
 def jl(p): return json.loads(leer(p))
@@ -177,7 +177,7 @@ def pagina(ruta, titulo, desc, cuerpo, ld=None, crumbs=(), prio='0.6', tipo='art
 <body>
 <a class="salta" href="#contenido">Saltar al contenido</a>
 <header class="cab"><div class="in"><a class="marca" href="{rel}">{SITIO}</a>
-<nav aria-label="Secciones"><a href="{rel}caminos/">Caminos</a><a href="{rel}fichas/">Fichas</a><a href="{rel}pensamiento/">Historia del pensamiento</a><a href="{rel}fuentes/">Fuentes</a><a href="{rel}textos/">Textos</a><a href="{rel}palabras/">Palabras</a><a href="{rel}lenguas/">Lenguas</a><a href="{rel}moderno/">Mundo moderno</a><a href="{rel}matematicas/">Matemáticas</a><a href="{rel}dinero/">Dinero</a><a href="{rel}acerca/">Acerca</a><a href="{rel}buscar/">Buscar</a></nav></div></header>
+<nav aria-label="Secciones"><a href="{rel}caminos/">Caminos</a><a href="{rel}fichas/">Fichas</a><a href="{rel}pensamiento/">Historia del pensamiento</a><a href="{rel}fuentes/">Fuentes</a><a href="{rel}textos/">Textos</a><a href="{rel}palabras/">Palabras</a><a href="{rel}lenguas/">Lenguas</a><a href="{rel}moderno/">Mundo moderno</a><a href="{rel}matematicas/">Matemáticas</a><a href="{rel}dinero/">Dinero</a><a href="{rel}artes/">Las artes</a><a href="{rel}acerca/">Acerca</a><a href="{rel}buscar/">Buscar</a></nav></div></header>
 <main id="contenido" class="in">
 <nav class="migas" aria-label="Ruta">{nav}</nav>
 {cuerpo}
@@ -816,7 +816,7 @@ pagina('moderno/paises/', 'Los países del mundo moderno', _pdesc,
 TIPO_V = {'transmision': 'Transmisión documentada', 'paralelo': 'Paralelo sin contacto probado', 'debate': 'Se discute'}
 def tm_fecha(h): return yr(h['a']) if h.get('b') in (None, h['a']) else '%s–%s' % (yr(h['a']), yr(h['b']))
 MATI = {h['id']: h for h in jl('datos/matematicas.json')['hitos']}
-def tema_pagina(T, ruta, sec, titulo, intro, desc, rtit, rintro, rsal, rlbl):
+def tema_pagina(T, ruta, sec, titulo, intro, desc, rtit, rintro, rsal, rlbl, pag=''):  # pag: página del gráfico interactivo ('' es la portada)
     TZ = {z['id']: z for z in T['zonas']}; TH = {h['id']: h for h in T['hitos']}; TF = {f['id']: f for f in T['fuentes']}; TR = {r['id']: r for r in T.get('ramas', [])}
     def tfu(fid):
         f = TF[fid]; an = f['anio'] if isinstance(f['anio'], int) else 's. f.'
@@ -832,12 +832,12 @@ def tema_pagina(T, ruta, sec, titulo, intro, desc, rtit, rintro, rsal, rlbl):
             mp = [m for m in h.get('mapa', []) if m in MGA]
             md = [m for m in h.get('moderno', []) if m in MODI]
             mt = [m for m in h.get('mat', []) if m in MATI]
-            li += ('<li id="%s"><b>%s</b> <small>· %s · %s</small><br>%s%s%s%s <small>Fuentes: %s.</small> <a href="../#%s?h=%s">Ver en el gráfico</a>.</li>' % (
+            li += ('<li id="%s"><b>%s</b> <small>· %s · %s</small><br>%s%s%s%s <small>Fuentes: %s.</small> <a href="../%s#%s?h=%s">Ver en el gráfico</a>.</li>' % (
                 h['id'], E(h['t']), E(tm_fecha(h)), CERT_M[h['c']], E(h['tx']),
                 ((' Vínculos: %s.' % ', '.join('<a href="#v-%s">%s</a>' % (v['id'], E(v['t'])) for v in vs)) if vs else '') + ((' %s: %s.' % (rlbl, ', '.join('<a href="#r-%s">%s</a>' % (r['id'], E(r['n'])) for r in rs))) if rs else ''),
                 (' En «El mundo en el tiempo»: %s.' % ', '.join('<a href="../#mundo?a=%d&amp;s=%s">%s</a>' % (MGA[m][1], m, E(MGA[m][0])) for m in mp)) if mp else '',
                 ((' En «El mundo moderno»: %s.' % ', '.join('<a href="%s">%s</a>' % (url_moderno(m, '../'), E(MODI[m]['nombre'])) for m in md)) if md else '') + ((' En «Historia de las matemáticas»: %s.' % ', '.join('<a href="../matematicas/#%s">%s</a>' % (m, E(MATI[m]['t'])) for m in mt)) if mt else ''),
-                ', '.join(E(TF[f]['titulo']) for f in h['fu']), sec, h['id']))
+                ', '.join(E(TF[f]['titulo']) for f in h['fu']), pag, sec, h['id']))
         secs += '<section><h2>%s</h2><ul class="lista">%s</ul></section>' % (E(z['n']), li)
     vs = ''.join('<li id="v-%s"><b>%s</b> <small>· %s</small><br>%s Hitos: %s.</li>' % (v['id'], E(v['t']), TIPO_V[v['tipo']], E(v['tx']), ', '.join('<a href="#%s">%s</a>' % (i, E(TH[i]['t'])) for i in v['h'])) for v in T['vinculos'])
     def rh(i): return set(TR[i]['h']).union(*[rh(x['id']) for x in T['ramas'] if x.get('de') == i])
@@ -858,7 +858,7 @@ def tema_pagina(T, ruta, sec, titulo, intro, desc, rtit, rintro, rsal, rlbl):
             '<h2>Fuentes de esta página</h2><ul class="bib">%s</ul></article>') % (
                E(titulo), E(desc), intro, secs, vs, E(rtit), rintro, rsec, ''.join('<li>%s</li>' % tfu(f['id']) for f in sorted(T['fuentes'], key=lambda f: (f['autoria'], f['titulo'])))),
            [articulo(titulo, desc, ruta, {'@type': 'Thing', 'name': titulo})],
-           [(titulo, ruta)], '0.7', abrir=('#' + sec, 'Abrir el gráfico interactivo'))
+           [(titulo, ruta)], '0.7', abrir=(pag + '#' + sec, 'Abrir el gráfico interactivo'))
 MAT = jl('datos/matematicas.json')
 _mdesc = 'Historia de las matemáticas, tema transversal del atlas: %d hitos de %d zonas del mundo, con fecha, grado de certeza y fuentes; %d vínculos entre tradiciones (transmisiones, paralelos y debates) y %d ramas con su historia y lo que sale de cada una.' % (len(MAT['hitos']), len({h['z'] for h in MAT['hitos']}), len(MAT['vinculos']), len(MAT.get('ramas', [])))
 tema_pagina(MAT, 'matematicas/', 'matematicas', 'Historia de las matemáticas',
@@ -869,6 +869,26 @@ _ddesc = 'El dinero, tema transversal del atlas: %d hitos de %d zonas del mundo,
 tema_pagina(DIN, 'dinero/', 'dinero', 'El dinero',
             'Qué usaron las sociedades para pagar, prestar y deber, quién lo emitía y en qué se confiaba. No es un capítulo sino un tema transversal: atraviesa los templos, los imperios, los bancos y las redes. Un parecido no es una influencia: cuando las fuentes no documentan un contacto, el vínculo se presenta como paralelo; cuando lo discuten, se dice.',
             _ddesc, 'Las formas del dinero', 'De la mercancía a la moneda, el papel, el banco y los registros digitales: qué es cada forma, de dónde viene y qué hitos la anuncian.', 'Variantes', 'Formas')
+
+MUS = jl('datos/musica.json')
+_udesc = 'Historia de la música, primer capítulo de la Fase II del atlas: %d hitos de %d zonas del mundo, de las flautas de la Edad del Hielo a la música por computadora, con fecha, grado de certeza y fuentes; %d vínculos entre tradiciones y las %d familias de instrumentos.' % (len(MUS['hitos']), len({h['z'] for h in MUS['hitos']}), len(MUS['vinculos']), len(MUS.get('ramas', [])))
+tema_pagina(MUS, 'musica/', 'musica', 'Historia de la música',
+            'Para qué hicieron música las sociedades, con qué instrumentos, cómo la afinaron, la escribieron y la grabaron. Un parecido no es una influencia: cuando las fuentes no documentan un contacto, el vínculo se presenta como paralelo; cuando lo discuten, se dice. Es el primer capítulo de <a href="../artes/">Las artes</a>, la Fase II del atlas.',
+            _udesc, 'Las familias de instrumentos', 'La clasificación de Hornbostel y Sachs (1914, con la familia de los electrófonos añadida en 1940) ordena los instrumentos por lo que vibra.', 'Tipos', 'Familias', pag='artes/')
+# Página interactiva «Las artes» (Fase II): la plantilla scripts/web/artes.html más los estilos, la carga de datos y el gráfico de hitos de index.html.
+def _artes():
+    ix = open(os.path.join(RAIZ, 'index.html'), encoding='utf-8').read()
+    css = ''.join('<style>%s</style>' % x for x in re.findall(r'<style>(.*?)</style>', ix, re.S))
+    fv = re.search(r'<script>(/\* Los datos se piden con la versión.*?)</script>', ix, re.S).group(1)
+    i = ix.index('function temaT('); j = ix.index("temaT('mt'", i)
+    ver = re.search(r'<span class="ver">(.*?)</span>', ix).group(1)
+    t = open(os.path.join(RAIZ, 'scripts', 'web', 'artes.html'), encoding='utf-8').read()
+    t = re.sub(r'<!-- Plantilla.*?-->\n', '', t, flags=re.S)
+    for k, v in (('{{CSS}}', css), ('{{FETCHV}}', fv), ('{{TEMAT}}', ix[i:j].rstrip()), ('{{VER}}', ver), ('{{VERPIE}}', 'v' + VERSION), ('{{BASE}}', BASE), ('{{NH}}', str(len(MUS['hitos']))), ('{{NZ}}', str(len({h['z'] for h in MUS['hitos']}))), ('{{DESC}}', E(recorta(_udesc)))):
+        t = t.replace(k, v)
+    SALIDA['artes/index.html'] = t
+    PAGINAS.append(('artes/', '0.8'))
+_artes()
 
 
 # tabla comparativa de las lenguas del catálogo
@@ -1403,6 +1423,8 @@ L = [f'# {SITIO}', '', f'> Atlas de religiones, mitos y pensamiento comparados, 
      '- ' + md_link('El mundo moderno', 'moderno/') + ': de la máquina de vapor a hoy, por capas (%s); %d hechos fechados con lugar, certeza y fuentes.' % (', '.join(c['nombre'] for c in MODD['capas']), len(MODI)),
      '- ' + md_link('Historia de las matemáticas', 'matematicas/') + ': tema transversal; %d hitos por zonas del mundo con fecha, certeza y fuentes, %d vínculos entre tradiciones (transmisiones, paralelos y debates) y %d ramas de las matemáticas con su historia.' % (len(MAT['hitos']), len(MAT['vinculos']), len(MAT.get('ramas', []))),
      '- ' + md_link('El dinero', 'dinero/') + ': tema transversal; %d hitos por zonas del mundo con fecha, certeza y fuentes, %d vínculos entre tradiciones y %d formas del dinero con su historia.' % (len(DIN['hitos']), len(DIN['vinculos']), len(DIN.get('ramas', []))),
+     '- ' + md_link('Las artes (Fase II)', 'artes/') + ': página interactiva de la historia de la música, del arte y de la arquitectura; por ahora, la música.',
+     '- ' + md_link('Historia de la música', 'musica/') + ': %d hitos por zonas del mundo con fecha, certeza y fuentes, %d vínculos entre tradiciones y las %d familias de instrumentos (Hornbostel y Sachs).' % (len(MUS['hitos']), len(MUS['vinculos']), len(MUS.get('ramas', []))),
      '- ' + md_link('Acerca', 'acerca/') + ': método, autor, cómo citar y licencias.', '', '## Fichas', '']
 for k, n in FAM:
     for f in FIG:

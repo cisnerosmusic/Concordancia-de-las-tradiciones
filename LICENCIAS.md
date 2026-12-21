@@ -197,6 +197,7 @@ CC BY 4.0 (obra del proyecto): uso libre, incluso comercial, citando la autoría
 | `datos/moderno/paises-es.json` | Traducción al español, hecha por el proyecto (CC BY 4.0), de campos del World Factbook de la CIA (dominio público): capital, idiomas, religiones, símbolos, colores, himno, síntesis histórica y descripción de la bandera, con las notas del proyecto y su tipo («avisos»). |
 | `datos/moderno/fronteras-es.json` | Nombres en español, traducidos por el proyecto (CC BY 4.0), de las entidades del mapa político de historical-basemaps. |
 | `datos/dinero.json` | Tema transversal «El dinero»: zonas, hitos con fecha, certeza y fuentes, vínculos entre tradiciones y formas del dinero. |
+| `datos/musica.json` | Historia de la música (Fase II): zonas, hitos con fecha, certeza y fuentes, vínculos entre tradiciones, familias de instrumentos y protagonistas. |
 | `datos/matematicas.json` | Tema transversal «Historia de las matemáticas»: zonas, hitos con fecha, certeza y fuentes, y vínculos entre ellos (transmisiones, paralelos y debates). |
 | `datos/moderno/mundo.json` | Capítulo «El mundo moderno» (serie 0.9): capas, hechos con fecha, lugar, certeza y fuentes, de la Revolución industrial a hoy. |
 | `datos/lenguas/vocabulario.json` | Vocabularios controlados de los datos de lenguas. |

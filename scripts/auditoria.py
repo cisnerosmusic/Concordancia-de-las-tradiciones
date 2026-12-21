@@ -17,7 +17,7 @@ def palabras(s):
 
 def main():
     out = []; p = out.append
-    TEMAS = {'matematicas': J('datos', 'matematicas.json'), 'dinero': J('datos', 'dinero.json')}
+    TEMAS = {'matematicas': J('datos', 'matematicas.json'), 'dinero': J('datos', 'dinero.json'), 'musica': J('datos', 'musica.json')}
 
     # 1. Navegación: anclas internas de la portada
     idx = open(os.path.join(RAIZ, 'index.html'), encoding='utf-8').read()

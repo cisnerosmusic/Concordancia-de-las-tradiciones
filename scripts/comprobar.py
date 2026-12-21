@@ -71,7 +71,7 @@ def estilo():
     return errores, avisos
 
 
-ESQUEMAS = [('docs/esquemas/tema-transversal.schema.json', ['datos/matematicas.json', 'datos/dinero.json']),
+ESQUEMAS = [('docs/esquemas/tema-transversal.schema.json', ['datos/matematicas.json', 'datos/dinero.json', 'datos/musica.json']),
             ('docs/esquemas/ficha.schema.json', sorted(glob.glob(os.path.join(RAIZ, 'datos', 'fichas', '*.json')))),
             ('docs/esquemas/moderno.schema.json', ['datos/moderno/mundo.json']),
             ('docs/esquemas/lenguas.schema.json', ['datos/lenguas/catalogo.json'])]

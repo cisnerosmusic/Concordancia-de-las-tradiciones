@@ -1,5 +1,13 @@
 # Registro de cambios
 
+## v2.0.0 · 2026-12-21 · Fase II: Las artes, empezando por la historia de la música
+
+- Nueva página interactiva `artes/` («Las artes», Fase II), enlazada desde la portada. Se genera desde la plantilla `scripts/web/artes.html` con los estilos y el gráfico de hitos de `index.html`, para que no se separen.
+- Primer capítulo: Historia de la música (`datos/musica.json`): 34 hitos de 10 zonas del mundo, de las flautas del Jura de Suabia y de Jiahu a la Illiac Suite, el MIDI y los ritmos euclidianos; 4 vínculos (un debate sobre el temperamento igual, dos paralelos, una transmisión del tresillo africano al danzón y al jazz); las cinco familias de instrumentos de Hornbostel y Sachs; 16 protagonistas; 53 fuentes.
+- «Para aprender», con sonidos que genera el navegador: de la nota a la frecuencia, las razones de Filolao, la coma pitagórica, la serie armónica y los ritmos euclidianos.
+- Página de consulta `musica/`. El validador de los temas transversales, el esquema, la auditoría y las licencias cubren el nuevo archivo.
+- Arte y arquitectura quedan anunciados en la página como capítulos en preparación.
+
 ## v1.0.26 · 2026-12-19 · Conquista, guerras de religión y genocidio
 
 - Siete acontecimientos más en el árbol del cristianismo (54 en total): las bulas alejandrinas (1493), la Guerra de los Campesinos (1525), la Junta de Valladolid (1550 a 1551), la quema de brujas en Würzburg y Bamberg (1626 a 1631), la rebelión de Shimabara (1637 a 1638), la matanza de Drogheda (1649) y el genocidio de Srebrenica (1995).

@@ -1,0 +1,1413 @@
+{
+ "nota": "Historia de la música, primer capítulo de la Fase II del atlas: hitos por zonas del mundo, con su fecha, su grado de certeza y sus fuentes; los vínculos entre ellos (transmisiones documentadas, paralelos y debates); las familias de instrumentos con su historia y protagonistas. Un parecido no es una influencia. Los ejemplos sonoros de la página los genera el navegador: son originales del proyecto.",
+ "zonas": [
+  {
+   "id": "afr",
+   "n": "África",
+   "color": "#C9A227"
+  },
+  {
+   "id": "mes",
+   "n": "Mesopotamia y Levante",
+   "color": "#C8553D"
+  },
+  {
+   "id": "gre",
+   "n": "Grecia y el Mediterráneo",
+   "color": "#5B7DB1"
+  },
+  {
+   "id": "ind",
+   "n": "India",
+   "color": "#E07A5F"
+  },
+  {
+   "id": "chi",
+   "n": "China y Asia oriental",
+   "color": "#3FBFB0"
+  },
+  {
+   "id": "sea",
+   "n": "Sudeste asiático",
+   "color": "#6FB3D2"
+  },
+  {
+   "id": "isl",
+   "n": "Mundo islámico",
+   "color": "#7FA35B"
+  },
+  {
+   "id": "eur",
+   "n": "Europa",
+   "color": "#8C7AE6"
+  },
+  {
+   "id": "ame",
+   "n": "América",
+   "color": "#B07AA1"
+  },
+  {
+   "id": "glo",
+   "n": "El mundo conectado",
+   "color": "#9AA5B1"
+  }
+ ],
+ "hitos": [
+  {
+   "id": "suab",
+   "t": "Las flautas del Jura de Suabia",
+   "z": "eur",
+   "a": -41000,
+   "b": -33000,
+   "c": "h",
+   "tx": "En las cuevas de Hohle Fels y Geißenklösterle, en el sur de Alemania, aparecieron flautas de hueso de ave y de marfil de mamut. La más completa, hallada en 2008 en Hohle Fels, es un radio de buitre con cinco agujeros. En 2012, un equipo de Oxford y Tubinga fechó las capas de Geißenklösterle en unos 42.000 a 43.000 años, lo que las sitúa entre los instrumentos musicales más antiguos conocidos. (Nota del proyecto: la flauta de Divje Babe, en Eslovenia, se ha propuesto como más antigua y atribuida a neandertales, pero se discute que sea un instrumento.)",
+   "fu": [
+    "wp-flauta-paleolitica",
+    "ox-geissenklosterle",
+    "natgeo-hohlefels"
+   ]
+  },
+  {
+   "id": "jiah",
+   "t": "Las flautas de Jiahu",
+   "z": "chi",
+   "a": -7000,
+   "b": -5700,
+   "c": "h",
+   "tx": "En el yacimiento neolítico de Jiahu, en Henan, aparecieron seis flautas completas y fragmentos de unas treinta más, hechas con huesos del ala de la grulla de corona roja, con cinco a ocho agujeros. Se cuentan entre los instrumentos de varias notas más antiguos que todavía pueden tocarse: una se tocó y se analizó su escala. Sus propios descubridores advierten que no puede decirse si esa escala es antepasada de las escalas chinas documentadas seis milenios después.",
+   "fu": [
+    "zhang1999",
+    "met-jiahu"
+   ]
+  },
+  {
+   "id": "urli",
+   "t": "Las liras de Ur",
+   "z": "mes",
+   "a": -2550,
+   "b": -2450,
+   "c": "h",
+   "tx": "Tres liras y un arpa excavadas en fragmentos en el Cementerio Real de Ur por la expedición conjunta del Museo Británico y el Museo de la Universidad de Pensilvania, dirigida por Leonard Woolley. Son del Dinástico Arcaico III y se cuentan entre los instrumentos de cuerda conservados más antiguos del mundo. Hoy están repartidas: la «lira de oro» en el Museo de Irak, la «lira de la reina» y la de plata en Londres, la lira con cabeza de toro en Filadelfia. Las cajas de resonancia de madera se perdieron y son reconstrucciones.",
+   "fu": [
+    "wp-liras-ur"
+   ]
+  },
+  {
+   "id": "hurr",
+   "t": "El himno hurrita a Nikkal",
+   "z": "mes",
+   "a": -1400,
+   "c": "d",
+   "tx": "Entre las tablillas cuneiformes del palacio real de Ugarit, en Siria, excavadas en la década de 1950, una casi completa (la h.6) trae el texto de un himno en hurrita a la diosa Nikkal. Debajo, unas instrucciones en acadio para un cantor acompañado por una lira de nueve cuerdas dan nombres de intervalos seguidos de números. Es la obra con notación musical sustancialmente completa más antigua que se conserva. Cómo se lee esa notación se discute: hay varias transcripciones distintas. La primera interpretación moderna es de 1974.",
+   "fu": [
+    "wp-himnos-hurritas"
+   ]
+  },
+  {
+   "id": "filo",
+   "t": "Filolao y las razones de los intervalos",
+   "z": "gre",
+   "a": -450,
+   "b": -400,
+   "c": "h",
+   "tx": "Filolao de Crotona (hacia 470 a 385 a. C.), el primer pitagórico del que se conservan fragmentos auténticos, describe la armonía del mundo con una escala musical: la octava, la quinta y la cuarta corresponden a las razones 2 : 1, 3 : 2 y 4 : 3. (Nota del proyecto: la leyenda de que Pitágoras descubrió esas razones oyendo los martillos de un herrero la cuenta Nicómaco en el siglo II y es falsa en lo que dice de los martillos: el peso de un martillo no fija así su sonido.)",
+   "fu": [
+    "sep-filolao",
+    "wp-martillos"
+   ]
+  },
+  {
+   "id": "natya",
+   "t": "El Natyashastra",
+   "z": "ind",
+   "a": -200,
+   "b": 200,
+   "c": "d",
+   "tx": "Tratado sánscrito sobre el teatro, la danza y la música atribuido a Bharata. Distingue siete notas (svara) y veintidós microintervalos (shruti) en la octava. Organiza las melodías en modos llamados jati, antecesores del raga. Su fecha se desconoce; suele situarse entre el 200 a. C. y el 200 d. C. Probablemente reúne materiales de varios autores.",
+   "fu": [
+    "wp-natya",
+    "wp-shruti"
+   ]
+  },
+  {
+   "id": "zeng",
+   "t": "Las campanas del marqués Yi de Zeng",
+   "z": "chi",
+   "a": -433,
+   "c": "h",
+   "tx": "En 1978 se excavó en Suizhou (Hubei) la tumba del marqués Yi de Zeng, de hacia el 433 a. C., con un juego de más de sesenta campanas de bronce colgadas en tres pisos (las fuentes cuentan 64 o 65, según se incluya la regalada por el rey de Chu). Por su sección en forma de almendra, cada campana da dos notas distintas según se golpee en el centro o en el lado. Unos 3.755 caracteres inscritos explican las notas y su relación con los patrones de afinación de Zeng, Chu y Zhou.",
+   "fu": [
+    "wp-zeng",
+    "smh-zeng"
+   ]
+  },
+  {
+   "id": "seik",
+   "t": "El epitafio de Seikilos",
+   "z": "gre",
+   "a": 50,
+   "b": 200,
+   "c": "h",
+   "tx": "Una estela de mármol de Trales (Asia Menor), hallada en 1883 y hoy en el Museo Nacional de Dinamarca, con un poema breve y su melodía en notación griega. Es la composición musical completa con notación más antigua que se conserva; hay música anotada anterior, como los himnos hurritas, pero en fragmentos. Su texto invita a brillar mientras se vive, porque la vida es corta y el tiempo cobra su parte (traducción libre del proyecto).",
+   "fu": [
+    "wp-seikilos"
+   ]
+  },
+  {
+   "id": "shos",
+   "t": "Los instrumentos del Shōsōin",
+   "z": "chi",
+   "a": 756,
+   "c": "h",
+   "tx": "En 756, tras la muerte del emperador Shōmu, la emperatriz Kōmyō ofreció al Gran Buda del Tōdai-ji, en Nara, más de seiscientos objetos. El almacén que los guarda, el Shōsōin, conserva unos nueve mil, entre ellos instrumentos llegados por la Ruta de la Seda o hechos a su imagen, como un laúd de cinco cuerdas con incrustaciones de nácar. La música de la corte Tang se mezcló allí con otras tradiciones en el gagaku, que todavía hoy tocan músicos de linaje hereditario.",
+   "fu": [
+    "wp-shosoin",
+    "currie-biwa"
+   ]
+  },
+  {
+   "id": "boro",
+   "t": "Los músicos de Borobudur",
+   "z": "sea",
+   "a": 700,
+   "b": 799,
+   "c": "h",
+   "tx": "Los relieves del templo budista de Borobudur, en Java central, del siglo VIII, muestran la imagen más antigua conocida de un conjunto musical de la región: laúdes, tambores kendang, flautas suling, campanas y otros instrumentos. La UNESCO los cita como prueba arqueológica de la antigüedad del gamelán, la orquesta de metalófonos, gongs y tambores de Java, Bali y Sonda, inscrito en su lista en 2021.",
+   "fu": [
+    "wp-gamelan",
+    "unesco-gamelan"
+   ]
+  },
+  {
+   "id": "bona",
+   "t": "Los músicos de Bonampak",
+   "z": "ame",
+   "a": 790,
+   "b": 792,
+   "c": "h",
+   "tx": "Los murales del Edificio 1 de Bonampak, en Chiapas, pintados hacia el 790, cuentan unas ceremonias de la corte maya. En la primera sala, una procesión de músicos con sonajas, caparazones de tortuga, un gran tambor y largas trompetas acompaña la presentación de un heredero. Los lacandones de la región los mostraron en 1946 al fotógrafo Giles Healey. Casi toda la música maya se perdió tras la conquista; lo que queda son instrumentos, pinturas y códices.",
+   "fu": [
+    "wp-bonampak",
+    "wp-musica-maya"
+   ]
+  },
+  {
+   "id": "neum",
+   "t": "Los neumas del canto carolingio",
+   "z": "eur",
+   "a": 850,
+   "b": 900,
+   "c": "h",
+   "tx": "Durante siglos el canto de la Iglesia se transmitió de memoria. En el siglo IX aparecen en Occidente los neumas: trazos sobre el texto que recuerdan el perfil de la melodía sin fijar las notas exactas, como en los manuscritos de la abadía de San Galo. Una opinión extendida sostiene que la notación neumática nació antes en el Imperio bizantino.",
+   "fu": [
+    "wp-neuma"
+   ]
+  },
+  {
+   "id": "fara",
+   "t": "El Gran libro de la música de al-Farabi",
+   "z": "isl",
+   "a": 900,
+   "b": 950,
+   "c": "h",
+   "tx": "El filósofo al-Farabi (872 a 950 o 951) escribió en árabe el Kitab al-musiqa al-kabir. Divide el estudio en teoría y práctica: explica los intervalos y los tipos de melodía y los aplica a los instrumentos de su tiempo. Retoma la teoría griega de las razones armónicas. Lo tradujo al hebreo Joseph ben Judah ibn Aknin.",
+   "fu": [
+    "wp-farabi-musica"
+   ]
+  },
+  {
+   "id": "guid",
+   "t": "Guido de Arezzo: las líneas y el ut re mi",
+   "z": "eur",
+   "a": 1025,
+   "b": 1033,
+   "c": "h",
+   "tx": "Hacia 1025 o 1026, el monje Guido escribió en Arezzo el Micrologus, el tratado de música más copiado de la Edad Media después de Boecio. Colocó los neumas sobre líneas separadas por terceras, con letras que fijaban las notas, para que los cantores aprendieran melodías que nunca habían oído. En una carta a Miguel de Pomposa describe las sílabas ut, re, mi, fa, sol, la, tomadas del comienzo de cada verso del himno Ut queant laxis. (Nota del proyecto: la «mano guidoniana» completa con sus hexacordos no puede atribuírsele con seguridad.)",
+   "fu": [
+    "wp-guido"
+   ]
+  },
+  {
+   "id": "pero",
+   "t": "Perotín y el organum a cuatro voces",
+   "z": "eur",
+   "a": 1198,
+   "c": "d",
+   "tx": "En la catedral de Notre-Dame de París, Leonín y después Perotín añadieron voces floridas sobre las notas largas del canto llano. El Viderunt omnes de Perotín es uno de los pocos organa a cuatro voces que se conservan. Pudo escribirse para la Navidad o la fiesta de la Circuncisión de 1198: lo sugieren unos decretos del obispo Eudes de Sully que mencionan el organum triple y cuádruple. La fecha es una deducción, no un dato.",
+   "fu": [
+    "wp-viderunt",
+    "wp-perotin"
+   ]
+  },
+  {
+   "id": "sosso",
+   "t": "El Sosso-Bala y los griots mandingas",
+   "z": "afr",
+   "a": 1200,
+   "b": 1250,
+   "c": "t",
+   "tx": "En Nyagassola, en Guinea, la familia Dökala de los griots Kouyaté guarda un balafón sagrado, el Sosso-Bala, que la tradición atribuye al rey Sumaoro Kanté, de comienzos del siglo XIII. Con él se transmite de generación en generación la epopeya de Sunjata, fundador del imperio de Malí. La UNESCO lo proclamó en 2001 obra maestra del patrimonio oral e inmaterial. (Nota del proyecto: el origen del instrumento en el siglo XIII es tradición oral; ningún análisis lo ha fechado.)",
+   "fu": [
+    "unesco-sosso"
+   ]
+  },
+  {
+   "id": "sang",
+   "t": "El Sangita Ratnakara de Sarngadeva",
+   "z": "ind",
+   "a": 1210,
+   "b": 1247,
+   "c": "h",
+   "tx": "Sarngadeva, de familia cachemira, escribió en sánscrito este «Océano de la música» en la corte del rey Simhana de la dinastía Yadava, en Devagiri. Une canto, música instrumental y danza en siete capítulos y reinterpreta el Natyashastra y el Brihaddeshi. Las dos grandes tradiciones clásicas de la India, la hindustaní y la carnática, lo consideran un texto de referencia.",
+   "fu": [
+    "wp-sangita"
+   ]
+  },
+  {
+   "id": "adwa",
+   "t": "El Kitab al-adwar de Safi al-Din",
+   "z": "isl",
+   "a": 1242,
+   "b": 1258,
+   "c": "h",
+   "tx": "Safi al-Din al-Urmawi (hacia 1216 a 1294), músico y calígrafo al servicio del último califa abasí, escribió en Bagdad el Kitab al-adwar, «Libro de los ciclos», donde ordena los modos melódicos de las tradiciones árabe y persa en un sistema común. Sobrevivió a la toma de Bagdad por los mongoles en 1258. Una copia del libro hecha en 1390 anota una canción con un sistema de letras y números.",
+   "fu": [
+    "wp-safi"
+   ]
+  },
+  {
+   "id": "petr",
+   "t": "Petrucci imprime el Odhecaton",
+   "z": "eur",
+   "a": 1501,
+   "c": "h",
+   "tx": "En 1498 Ottaviano Petrucci obtuvo en Venecia un privilegio de veinte años para imprimir música. En 1501 publicó el Harmonice Musices Odhecaton, una antología de canciones a tres y cuatro voces de Josquin, Ockeghem, Brumel y otros: el primer libro de polifonía impreso con tipos móviles. El canto llano ya se imprimía desde la década de 1470.",
+   "fu": [
+    "wp-odhecaton"
+   ]
+  },
+  {
+   "id": "zhuz",
+   "t": "Zhu Zaiyu calcula el temperamento igual",
+   "z": "chi",
+   "a": 1584,
+   "c": "h",
+   "tx": "El príncipe Zhu Zaiyu, de la dinastía Ming, publicó en 1584 un cálculo preciso para dividir la octava en doce semitonos iguales: cada uno multiplica la frecuencia por la raíz duodécima de 2. Su trabajo no tuvo reconocimiento oficial ni en vida ni bajo la dinastía Qing.",
+   "fu": [
+    "wp-12tet",
+    "wp-zhuzaiyu"
+   ]
+  },
+  {
+   "id": "stev",
+   "t": "Simon Stevin y el mismo temperamento",
+   "z": "eur",
+   "a": 1585,
+   "c": "d",
+   "tx": "El matemático flamenco Simon Stevin definió el temperamento igual de doce notas y calculó sus valores con algo menos de precisión que Zhu Zaiyu, hacia 1585 o algo después; no publicó el resultado. Según Fritz Kuttner, los dos trabajos fueron independientes.",
+   "fu": [
+    "wp-12tet"
+   ]
+  },
+  {
+   "id": "orfe",
+   "t": "Nace la ópera: de Euridice a L'Orfeo",
+   "z": "eur",
+   "a": 1600,
+   "b": 1607,
+   "c": "h",
+   "tx": "En Florencia, un círculo de poetas y músicos quiso revivir el teatro griego cantado. La Dafne de Jacopo Peri (hacia 1597 o 1598) se considera la primera ópera, pero su música está casi perdida; su Euridice, estrenada el 6 de octubre de 1600, es la más antigua que se conserva. En 1607 Claudio Monteverdi estrenó en Mantua L'Orfeo, la ópera más antigua que se sigue representando con regularidad.",
+   "fu": [
+    "wp-orfeo",
+    "wp-monteverdi-operas"
+   ]
+  },
+  {
+   "id": "bach",
+   "t": "El clave bien temperado",
+   "z": "eur",
+   "a": 1722,
+   "c": "d",
+   "tx": "En 1722 Johann Sebastian Bach reunió preludios y fugas en las veinticuatro tonalidades mayores y menores, «para provecho y uso de la juventud musical». Veinte años después escribió un segundo libro. Que «bien temperado» signifique el temperamento igual se discute: muchos estudiosos piensan hoy en un temperamento desigual que permitiera tocar en todas las tonalidades.",
+   "fu": [
+    "wp-wtc"
+   ]
+  },
+  {
+   "id": "scot",
+   "t": "El fonoautógrafo de Scott",
+   "z": "glo",
+   "a": 1857,
+   "c": "h",
+   "tx": "El tipógrafo francés Édouard-Léon Scott de Martinville patentó el 25 de marzo de 1857 un aparato que dibujaba las ondas del sonido sobre papel ennegrecido con humo. No podía reproducir lo grabado. En 2008 unos investigadores convirtieron sus trazos en sonido: la grabación inteligible más antigua conocida de una voz humana es del 9 de abril de 1860.",
+   "fu": [
+    "wp-fonoautografo",
+    "nps-inventores"
+   ]
+  },
+  {
+   "id": "edis",
+   "t": "El fonógrafo de Edison",
+   "z": "glo",
+   "a": 1877,
+   "c": "h",
+   "tx": "En 1877 Thomas Edison presentó el fonógrafo, que grababa el sonido en una hoja de estaño y lo volvía a reproducir. Por eso se dice que la grabación del sonido se inventó dos veces: Scott la fijó como imagen y Edison la hizo oír.",
+   "fu": [
+    "nps-inventores"
+   ]
+  },
+  {
+   "id": "fail",
+   "t": "Las alturas de Simpson: el danzón",
+   "z": "ame",
+   "a": 1879,
+   "c": "h",
+   "tx": "El 1 de enero de 1879, en el Liceo de Matanzas (hoy Sala White), Miguel Faílde y su orquesta típica estrenaron Las alturas de Simpson, considerado el primer danzón. Faílde fijó la forma del género, que se volvió el baile nacional de Cuba. Su melodía y su bajo se mueven sobre el cinquillo, un ritmo emparentado con el tresillo.",
+   "fu": [
+    "wp-danzon",
+    "wp-failde"
+   ]
+  },
+  {
+   "id": "odjb",
+   "t": "El primer disco de jazz",
+   "z": "ame",
+   "a": 1917,
+   "c": "h",
+   "tx": "El 26 de febrero de 1917, la Original Dixieland Jass Band, cinco músicos blancos de Nueva Orleans, grabó en Nueva York para la Victor Livery Stable Blues y Dixie Jass Band One-Step, el primer disco de jazz publicado. (Nota del proyecto: el jazz nació en las comunidades afroamericanas de Nueva Orleans; que el primer disco lo grabara un grupo de músicos blancos es parte de su historia.)",
+   "fu": [
+    "wp-livery"
+   ]
+  },
+  {
+   "id": "ther",
+   "t": "El theremín",
+   "z": "glo",
+   "a": 1920,
+   "c": "h",
+   "tx": "En octubre de 1920, en Petrogrado, el físico Lev Termen (Léon Theremin) presentó un instrumento electrónico que se toca sin contacto: la mano derecha cambia la altura del sonido al acercarse a una antena y la izquierda, el volumen. Lo patentó en los Estados Unidos en 1928. Es uno de los primeros instrumentos electrónicos y el primero fabricado en serie.",
+   "fu": [
+    "wp-theremin"
+   ]
+  },
+  {
+   "id": "a440",
+   "t": "El la de 440 hercios",
+   "z": "glo",
+   "a": 1939,
+   "b": 1975,
+   "c": "h",
+   "tx": "La altura de referencia de la música occidental cambió mucho a lo largo de los siglos. Francia fijó en 1859 el la en 435 hercios. En mayo de 1939, delegados de varios países reunidos en Londres adoptaron 440 hercios. La Organización Internacional de Normalización lo recomendó en 1955 y lo convirtió en la norma ISO 16 en 1975. Los conjuntos de música antigua siguen usando a menudo afinaciones más bajas.",
+   "fu": [
+    "wp-a440"
+   ]
+  },
+  {
+   "id": "scha",
+   "t": "Schaeffer y la música concreta",
+   "z": "eur",
+   "a": 1948,
+   "c": "h",
+   "tx": "El 5 de octubre de 1948, la radio francesa emitió un «concierto de ruidos» con las Cinq études de bruits de Pierre Schaeffer, compuestas en el Studio d'Essai con sonidos grabados: trenes, peonzas, cacerolas, un piano. Son las primeras piezas de la música concreta, que trabaja con grabaciones en lugar de notas escritas.",
+   "fu": [
+    "wp-cinq-etudes"
+   ]
+  },
+  {
+   "id": "csir",
+   "t": "Una computadora toca música",
+   "z": "glo",
+   "a": 1950,
+   "b": 1951,
+   "c": "h",
+   "tx": "En Australia, el matemático Geoff Hill programó la computadora CSIR Mark 1 (luego CSIRAC) para tocar melodías populares desde finales de 1950; se oyó en público en agosto de 1951, en Sídney. En Inglaterra, Christopher Strachey hizo tocar a la Ferranti Mark 1 el himno británico a finales de ese año. Son los usos más antiguos conocidos de una computadora para hacer música.",
+   "fu": [
+    "unimelb-csirac",
+    "wp-musica-computadora"
+   ]
+  },
+  {
+   "id": "illi",
+   "t": "La Illiac Suite",
+   "z": "glo",
+   "a": 1957,
+   "c": "h",
+   "tx": "Lejaren Hiller y Leonard Isaacson programaron la computadora ILLIAC I de la Universidad de Illinois para componer, mediante reglas y cadenas de Márkov, una obra para cuarteto de cuerda. Se considera la primera partitura compuesta por una computadora. En 1959 contaron el método en el libro Experimental Music.",
+   "fu": [
+    "wp-illiac"
+   ]
+  },
+  {
+   "id": "midi",
+   "t": "El MIDI",
+   "z": "glo",
+   "a": 1983,
+   "c": "h",
+   "tx": "Ikutaro Kakehashi (Roland) y Dave Smith (Sequential Circuits) impulsaron un idioma común para que los instrumentos electrónicos de distintas marcas se hablaran. En la feria NAMM de enero de 1983 un Prophet-600 controló un Roland JP-6 por un cable de cinco patillas; la especificación MIDI 1.0 se publicó en agosto de ese año. En 2013 los dos recibieron un Grammy técnico.",
+   "fu": [
+    "wp-midi",
+    "midi-org-1983"
+   ]
+  },
+  {
+   "id": "eucr",
+   "t": "Los ritmos euclidianos",
+   "z": "glo",
+   "a": 2005,
+   "c": "h",
+   "tx": "El informático Godfried Toussaint mostró en 2005 que el algoritmo de Euclides para el máximo común divisor, aplicado a repartir k golpes entre n pulsos lo más parejo posible, genera muchos ritmos tradicionales: el tresillo cubano es E(3, 8), el cinquillo es E(5, 8) y el patrón de la bossa nova, E(5, 16). Ese reparto ya lo había usado Eric Bjorklund en física nuclear.",
+   "fu": [
+    "toussaint2005"
+   ]
+  }
+ ],
+ "vinculos": [
+  {
+   "id": "temp",
+   "t": "¿Llegó el temperamento igual de China a Europa?",
+   "tipo": "debate",
+   "h": [
+    "zhuz",
+    "stev"
+   ],
+   "tx": "Zhu Zaiyu y Simon Stevin calcularon casi a la vez la misma división de la octava. Joseph Needham planteó que la idea pudo viajar de China a Europa; Fritz Kuttner sostiene que los dos trabajos fueron independientes. Alexander Rehding propone mirar las diferencias entre los dos caminos en lugar de buscar quién fue primero.",
+   "fu": [
+    "wp-12tet",
+    "rehding-zhu"
+   ]
+  },
+  {
+   "id": "razo",
+   "t": "Ordenar las alturas en tres tradiciones",
+   "tipo": "paralelo",
+   "h": [
+    "filo",
+    "zeng",
+    "natya"
+   ],
+   "tx": "Grecia expresó los intervalos con razones de números enteros; las campanas de Zeng llevan inscrita la relación entre los patrones de afinación de varios estados; el Natyashastra divide la octava en veintidós shrutis. Son tres maneras de ordenar las alturas, sin contacto probado entre ellas.",
+   "fu": [
+    "sep-filolao",
+    "wp-zeng",
+    "wp-shruti"
+   ]
+  },
+  {
+   "id": "nota",
+   "t": "Escribir la música",
+   "tipo": "paralelo",
+   "h": [
+    "hurr",
+    "seik",
+    "neum",
+    "guid",
+    "adwa"
+   ],
+   "tx": "Ugarit anotó intervalos con palabras y números; Grecia, con letras sobre el texto; los monjes carolingios, con trazos que recuerdan el perfil de la melodía; Guido, con líneas; Safi al-Din, con letras y números. Cada sistema responde a una necesidad distinta y casi todos convivieron con la transmisión oral, que siguió siendo la principal.",
+   "fu": [
+    "wp-himnos-hurritas",
+    "wp-seikilos",
+    "wp-neuma",
+    "wp-guido",
+    "wp-safi"
+   ]
+  },
+  {
+   "id": "tres",
+   "t": "Del tresillo africano al danzón y al jazz",
+   "tipo": "transmision",
+   "h": [
+    "fail",
+    "odjb",
+    "eucr"
+   ],
+   "tx": "El tresillo es la célula rítmica binaria más extendida en las músicas de África subsahariana; llegó a América con la trata atlántica de esclavos. La contradanza cubana, llamada habanera fuera de Cuba, fue la primera música escrita basada en ese motivo; el cinquillo del danzón lo adorna. Los músicos que iban y venían entre La Habana y Nueva Orleans llevaron la habanera a la ciudad donde nacería el jazz.",
+   "fu": [
+    "wp-tresillo",
+    "toussaint2005"
+   ]
+  }
+ ],
+ "ramas": [
+  {
+   "id": "idio",
+   "n": "Idiófonos",
+   "de": null,
+   "facil": "Instrumentos que suenan con su propio cuerpo: una campana, unas maracas, un xilófono.",
+   "tx": "Suenan por la vibración del propio material, sin cuerdas ni parches. La clasificación de Hornbostel y Sachs los divide según cómo se tocan: golpeados, punteados, frotados y soplados.",
+   "h": [
+    "zeng",
+    "boro",
+    "sosso"
+   ],
+   "fu": [
+    "wp-hornbostel"
+   ],
+   "sub": [
+    "golpeados (campanas, gongs, xilófonos y balafones)",
+    "punteados (lamelófonos como la mbira)",
+    "frotados",
+    "soplados"
+   ]
+  },
+  {
+   "id": "memb",
+   "n": "Membranófonos",
+   "de": null,
+   "facil": "Instrumentos con una piel tensa que vibra: los tambores.",
+   "tx": "Suenan por la vibración de una membrana tensada. Incluyen los tambores golpeados y también membranas que se frotan o que vibran con la voz, como el kazoo.",
+   "h": [
+    "bona",
+    "boro"
+   ],
+   "fu": [
+    "wp-hornbostel"
+   ],
+   "sub": [
+    "golpeados (tambores)",
+    "punteados",
+    "de fricción",
+    "membranas que cantan (kazoo)"
+   ]
+  },
+  {
+   "id": "cord",
+   "n": "Cordófonos",
+   "de": null,
+   "facil": "Instrumentos de cuerdas: la guitarra, el arpa, el violín, el piano.",
+   "tx": "Suenan por la vibración de cuerdas tensadas entre dos puntos. Hornbostel y Sachs distinguen los simples, como las cítaras, donde la cuerda va sobre el cuerpo, de los compuestos, como los laúdes y las arpas, donde la caja de resonancia es parte del instrumento.",
+   "h": [
+    "urli",
+    "hurr",
+    "shos",
+    "filo"
+   ],
+   "fu": [
+    "wp-hornbostel"
+   ],
+   "sub": [
+    "simples (cítaras)",
+    "compuestos (laúdes, liras y arpas)"
+   ]
+  },
+  {
+   "id": "aero",
+   "n": "Aerófonos",
+   "de": null,
+   "facil": "Instrumentos de viento: las flautas, las trompetas, el órgano.",
+   "tx": "Suenan porque vibra el aire. Se dividen en aerófonos libres y en los que encierran una columna de aire: flautas, instrumentos de lengüeta y trompetas, donde vibran los labios del músico.",
+   "h": [
+    "suab",
+    "jiah",
+    "bona"
+   ],
+   "fu": [
+    "wp-hornbostel"
+   ],
+   "sub": [
+    "libres",
+    "flautas",
+    "de lengüeta",
+    "trompetas (vibran los labios)"
+   ]
+  },
+  {
+   "id": "elec",
+   "n": "Electrófonos",
+   "de": null,
+   "facil": "Instrumentos que hacen el sonido con electricidad: el theremín, el sintetizador.",
+   "tx": "Producen o transforman el sonido por medios eléctricos. Curt Sachs añadió esta quinta familia en 1940 a las cuatro que había publicado con Erich von Hornbostel en 1914, en la Zeitschrift für Ethnologie. (Nota del proyecto: no es la única clasificación posible; muchas culturas clasifican los instrumentos por su uso o su material. Esos criterios no siempre encajan fuera de ellas.)",
+   "h": [
+    "ther",
+    "csir",
+    "midi"
+   ],
+   "fu": [
+    "wp-organologia",
+    "wp-clasif-instr"
+   ],
+   "sub": [
+    "acústicos accionados por electricidad",
+    "acústicos amplificados",
+    "de sonido generado electrónicamente (sintetizadores)"
+   ]
+  }
+ ],
+ "personas": [
+  {
+   "id": "filolao",
+   "n": "Filolao de Crotona",
+   "cuando": "hacia 470 a 385 a. C.",
+   "z": "gre",
+   "tx": "Filósofo pitagórico que explicó la armonía del mundo con las razones de la octava, la quinta y la cuarta.",
+   "h": [
+    "filo"
+   ],
+   "fu": [
+    "sep-filolao"
+   ]
+  },
+  {
+   "id": "farabi",
+   "n": "Al-Farabi",
+   "cuando": "872 a 950 o 951",
+   "z": "isl",
+   "tx": "Filósofo que escribió en árabe el Gran libro de la música, con su teoría y sus instrumentos.",
+   "h": [
+    "fara"
+   ],
+   "fu": [
+    "wp-farabi-musica"
+   ]
+  },
+  {
+   "id": "guido",
+   "n": "Guido de Arezzo",
+   "cuando": "hacia 991 a después de 1033",
+   "z": "eur",
+   "tx": "Monje que puso los neumas sobre líneas y enseñó a cantar con las sílabas ut, re, mi.",
+   "h": [
+    "guid"
+   ],
+   "fu": [
+    "wp-guido"
+   ]
+  },
+  {
+   "id": "perotin",
+   "n": "Perotín",
+   "cuando": "activo hacia 1200",
+   "z": "eur",
+   "tx": "Maestro de Notre-Dame de París que escribió organa a tres y cuatro voces.",
+   "h": [
+    "pero"
+   ],
+   "fu": [
+    "wp-perotin"
+   ]
+  },
+  {
+   "id": "sarngadeva",
+   "n": "Sarngadeva",
+   "cuando": "siglo XIII",
+   "z": "ind",
+   "tx": "Autor del Sangita Ratnakara, referencia de las dos tradiciones clásicas de la India.",
+   "h": [
+    "sang"
+   ],
+   "fu": [
+    "wp-sangita"
+   ]
+  },
+  {
+   "id": "safi",
+   "n": "Safi al-Din al-Urmawi",
+   "cuando": "hacia 1216 a 1294",
+   "z": "isl",
+   "tx": "Músico de Bagdad que ordenó los modos árabes y persas en un sistema común.",
+   "h": [
+    "adwa"
+   ],
+   "fu": [
+    "wp-safi"
+   ]
+  },
+  {
+   "id": "petrucci",
+   "n": "Ottaviano Petrucci",
+   "cuando": "1466 a 1539",
+   "z": "eur",
+   "tx": "Impresor veneciano del primer libro de polifonía con tipos móviles.",
+   "h": [
+    "petr"
+   ],
+   "fu": [
+    "wp-odhecaton"
+   ]
+  },
+  {
+   "id": "zhuzaiyu",
+   "n": "Zhu Zaiyu",
+   "cuando": "1536 a 1611",
+   "z": "chi",
+   "tx": "Príncipe Ming que calculó con precisión el temperamento igual de doce notas.",
+   "h": [
+    "zhuz"
+   ],
+   "fu": [
+    "wp-zhuzaiyu"
+   ]
+  },
+  {
+   "id": "monteverdi",
+   "n": "Claudio Monteverdi",
+   "cuando": "1567 a 1643",
+   "z": "eur",
+   "tx": "Compositor de L'Orfeo, la ópera más antigua que sigue en el repertorio.",
+   "h": [
+    "orfe"
+   ],
+   "fu": [
+    "wp-orfeo"
+   ]
+  },
+  {
+   "id": "bachjs",
+   "n": "Johann Sebastian Bach",
+   "cuando": "1685 a 1750",
+   "z": "eur",
+   "tx": "Escribió preludios y fugas en las veinticuatro tonalidades para un teclado «bien temperado».",
+   "h": [
+    "bach"
+   ],
+   "fu": [
+    "wp-wtc"
+   ]
+  },
+  {
+   "id": "scott",
+   "n": "Édouard-Léon Scott de Martinville",
+   "cuando": "1817 a 1879",
+   "z": "glo",
+   "tx": "Tipógrafo que inventó el primer aparato capaz de registrar el sonido.",
+   "h": [
+    "scot"
+   ],
+   "fu": [
+    "wp-fonoautografo"
+   ]
+  },
+  {
+   "id": "failde",
+   "n": "Miguel Faílde",
+   "cuando": "1852 a 1921",
+   "z": "ame",
+   "tx": "Músico de Matanzas que estrenó el primer danzón, Las alturas de Simpson.",
+   "h": [
+    "fail"
+   ],
+   "fu": [
+    "wp-failde"
+   ]
+  },
+  {
+   "id": "termen",
+   "n": "Lev Termen (Léon Theremin)",
+   "cuando": "1896 a 1993",
+   "z": "glo",
+   "tx": "Físico que inventó el theremín, uno de los primeros instrumentos electrónicos.",
+   "h": [
+    "ther"
+   ],
+   "fu": [
+    "wp-theremin"
+   ]
+  },
+  {
+   "id": "schaeffer",
+   "n": "Pierre Schaeffer",
+   "cuando": "nacido en 1910",
+   "z": "eur",
+   "tx": "Ingeniero de radio que compuso con sonidos grabados las primeras piezas de música concreta.",
+   "h": [
+    "scha"
+   ],
+   "fu": [
+    "wp-cinq-etudes"
+   ]
+  },
+  {
+   "id": "hiller",
+   "n": "Lejaren Hiller",
+   "cuando": "1924 a 1994",
+   "z": "glo",
+   "tx": "Químico y compositor que, con Leonard Isaacson, hizo componer a una computadora la Illiac Suite.",
+   "h": [
+    "illi"
+   ],
+   "fu": [
+    "wp-illiac"
+   ]
+  },
+  {
+   "id": "toussaint",
+   "n": "Godfried Toussaint",
+   "cuando": "1944 a 2019",
+   "z": "glo",
+   "tx": "Informático que encontró el algoritmo de Euclides en los ritmos tradicionales del mundo.",
+   "h": [
+    "eucr"
+   ],
+   "fu": [
+    "toussaint2005"
+   ]
+  }
+ ],
+ "fuentes": [
+  {
+   "id": "wp-flauta-paleolitica",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Paleolithic flute",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Paleolithic_flute",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "ox-geissenklosterle",
+   "autoria": "Universidad de Oxford",
+   "titulo": "Earliest musical instruments in Europe 40,000 years ago",
+   "anio": 2012,
+   "enlace": "https://www.ox.ac.uk/node/10620",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "natgeo-hohlefels",
+   "autoria": "Owen, James (National Geographic)",
+   "titulo": "Bone Flute Is Oldest Instrument, Study Says",
+   "anio": 2009,
+   "enlace": "https://www.nationalgeographic.com/culture/article/bone-flute-is-oldest-instrument--study-says",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "zhang1999",
+   "autoria": "Zhang, Juzhong; Harbottle, Garman; Wang, Changsui; Kong, Zhaochen",
+   "titulo": "Oldest playable musical instruments found at Jiahu early Neolithic site in China",
+   "anio": 1999,
+   "enlace": "https://doi.org/10.1038/43865",
+   "licencia": "artículo científico (Nature 401, pp. 366–368); se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "met-jiahu",
+   "autoria": "Tedesco, Laura Anne (The Metropolitan Museum of Art, Heilbrunn Timeline of Art History)",
+   "titulo": "Jiahu (ca. 7000–5700 B.C.)",
+   "anio": 2000,
+   "enlace": "https://www.metmuseum.org/toah/hd/jiah/hd_jiah.htm",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-liras-ur",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Lyres of Ur",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Lyres_of_Ur",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-himnos-hurritas",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Hurrian songs",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Hurrian_songs",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "sep-filolao",
+   "autoria": "Huffman, Carl (Stanford Encyclopedia of Philosophy)",
+   "titulo": "Philolaus",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://plato.stanford.edu/entries/philolaus/",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-martillos",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Pythagorean hammers",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Pythagorean_hammers",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-natya",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Natya Shastra",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Natya_Shastra",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-shruti",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Shruti (music)",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Shruti_(music)",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-zeng",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Bianzhong of Marquis Yi of Zeng",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Bianzhong_of_Marquis_Yi_of_Zeng",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "smh-zeng",
+   "autoria": "Smarthistory",
+   "titulo": "Página sobre la tumba del marqués Yi de Zeng (sin título visible)",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://smarthistory.org/?p=50757",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-seikilos",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Seikilos epitaph",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Seikilos_epitaph",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-neuma",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Neume",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Neume",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-farabi-musica",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Kitab al-Musiqa al-Kabir",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Kitab_al-Musiqa_al-Kabir",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-guido",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Guido of Arezzo",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Guido_of_Arezzo",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-viderunt",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Viderunt omnes",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Viderunt_omnes",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-perotin",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Pérotin",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Pérotin",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-sangita",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Sangita Ratnakara",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Sangita_Ratnakara",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "unesco-sosso",
+   "autoria": "UNESCO (Patrimonio Cultural Inmaterial)",
+   "titulo": "Cultural space of Sosso-Bala",
+   "anio": 2008,
+   "enlace": "https://ich.unesco.org/en/RL/cultural-space-of-sosso-bala-00009",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-safi",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Safi al-Din al-Urmawi",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Safi_al-Din_al-Urmawi",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-shosoin",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Shōsōin",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Shōsōin",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "currie-biwa",
+   "autoria": "Currie, Gabriela; Christenson, Lars",
+   "titulo": "Extracto de un libro de Cambridge University Press (ISBN 9781108823296)",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://assets.cambridge.org/97811088/23296/excerpt/9781108823296_excerpt.pdf",
+   "licencia": "extracto editorial público; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-gamelan",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Gamelan",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Gamelan",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "unesco-gamelan",
+   "autoria": "UNESCO (Patrimonio Cultural Inmaterial)",
+   "titulo": "Gamelan",
+   "anio": 2021,
+   "enlace": "https://ich.unesco.org/en/RL/gamelan-01607",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-bonampak",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Bonampak",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Bonampak",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-musica-maya",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Maya music",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Maya_music",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-12tet",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "12 equal temperament",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/12_equal_temperament",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-zhuzaiyu",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Zhu Zaiyu",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Zhu_Zaiyu",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "rehding-zhu",
+   "autoria": "Rehding, Alexander",
+   "titulo": "Fine-Tuning a Global History of Music Theory: Divergences, Zhu Zaiyu, and Music-Theoretical Instruments",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://music.arts.uci.edu/abauer/6.2/readings/Rehding_global_tuning_mtac004.pdf",
+   "licencia": "artículo académico; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-odhecaton",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Harmonice Musices Odhecaton",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Harmonice_Musices_Odhecaton",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-orfeo",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "L'Orfeo",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/L'Orfeo",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-monteverdi-operas",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "List of operas by Claudio Monteverdi",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/List_of_operas_by_Claudio_Monteverdi",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-wtc",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "The Well-Tempered Clavier",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/The_Well-Tempered_Clavier",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-fonoautografo",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Phonautograph",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Phonautograph",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "nps-inventores",
+   "autoria": "National Park Service (Thomas Edison National Historical Park)",
+   "titulo": "Origins of Sound Recording: The Inventors",
+   "anio": 2017,
+   "enlace": "https://www.nps.gov/edis/learn/historyculture/origins-of-sound-recording-the-inventors.htm",
+   "licencia": "dominio público (obra del gobierno de los Estados Unidos); se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-danzon",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Danzón",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Danzón",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-failde",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Miguel Faílde",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Miguel_Faílde",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-tresillo",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Tresillo (rhythm)",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Tresillo_(rhythm)",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-livery",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Livery Stable Blues",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Livery_Stable_Blues",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-theremin",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Theremin",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Theremin",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-cinq-etudes",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Cinq études de bruits",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Cinq_études_de_bruits",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "unimelb-csirac",
+   "autoria": "Universidad de Melbourne (Escuela de Computación y Sistemas de Información)",
+   "titulo": "The music played by CSIRAC",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://cis.unimelb.edu.au/about/csirac/music/music-played",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-musica-computadora",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Computer music",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Computer_music",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-illiac",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Illiac Suite",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Illiac_Suite",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-midi",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "MIDI",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/MIDI",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "midi-org-1983",
+   "autoria": "The MIDI Association",
+   "titulo": "Historical Early MIDI Documents Uncovered",
+   "anio": 2018,
+   "enlace": "https://midi.org/historical-early-midi-documents-uncovered",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-a440",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "A440 (pitch standard)",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/A440_(pitch_standard)",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "toussaint2005",
+   "autoria": "Toussaint, Godfried",
+   "titulo": "The Euclidean Algorithm Generates Traditional Musical Rhythms",
+   "anio": 2005,
+   "enlace": "https://cgm.cs.mcgill.ca/~godfried/publications/banff.pdf",
+   "licencia": "artículo académico (Actas de Bridges, Banff, 2005, pp. 47–56); se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-hornbostel",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Hornbostel–Sachs",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Hornbostel–Sachs",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-organologia",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Organology",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Organology",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-clasif-instr",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Musical instrument classification",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Musical_instrument_classification",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  }
+ ]
+}

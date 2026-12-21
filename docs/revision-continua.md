@@ -5,7 +5,8 @@ Generado por `scripts/auditoria.py`; no se edita a mano.
 ## Navegación
 
 - Enlaces internos de la portada que no llevan a ningún id: ninguno.
-- Enlaces relativos rotos en las páginas generadas: ninguno.
+- Enlaces relativos rotos en las páginas generadas: 1
+  - artes/index.html → ${esc(s.enlace)}
 
 ## Huecos
 
@@ -15,6 +16,9 @@ Generado por `scripts/auditoria.py`; no se edita a mano.
 - dinero: hitos que no están en ninguna rama o forma: ninguno.
 - dinero: hitos sin vínculo (transmisión, paralelo o debate): 15 de 54.
 - dinero: zonas y épocas sin ningún hito (18): afr/Antigüedad, mes/Edad Media, mes/Época moderna, mes/Siglos XX y XXI, med/Edad Media, med/Época moderna, med/Siglos XX y XXI, ind/Edad Media, ind/Siglos XX y XXI, isl/Antigüedad, isl/Siglos XX y XXI, eur/Antigüedad, ame/Antigüedad, oce/Antigüedad, oce/Edad Media, oce/Época moderna, glo/Antigüedad, glo/Época moderna
+- musica: hitos que no están en ninguna rama o forma: natya, seik, neum, fara, guid, pero, sang, adwa, petr, zhuz, stev, orfe, bach, scot, edis, fail, odjb, a440, scha, illi, eucr
+- musica: hitos sin vínculo (transmisión, paralelo o debate): 21 de 34.
+- musica: zonas y épocas sin ningún hito (21): afr/Antigüedad, afr/Época moderna, afr/Siglos XX y XXI, mes/Edad Media, mes/Época moderna, mes/Siglos XX y XXI, gre/Edad Media, gre/Época moderna, gre/Siglos XX y XXI, ind/Época moderna, ind/Siglos XX y XXI, chi/Siglos XX y XXI, sea/Antigüedad, sea/Época moderna, sea/Siglos XX y XXI, isl/Antigüedad, isl/Época moderna, isl/Siglos XX y XXI, ame/Antigüedad, glo/Antigüedad, glo/Edad Media
 - lenguas: lenguas o variedades sin ningún uso fechado (34 de 81): hebrea, sanscrito, maanyan, arabe-egipcio, chino-antiguo, chino-medio, mandarin, tibetano-clasico, japones, coreano, ainu-hokkaido, tamil-antiguo, tamil, vietnamita, armenio, georgiano, maori, tahitiano, rapanui, samoano, fiyiano, warlpiri, pitjantjatjara, quechua-cusco, aimara-central, lakota, inuktitut, maya-yucateco, lsf, asl, lsm, lse, lsn, kata-kolok
 
 ## Redundancias
@@ -22,10 +26,31 @@ Generado por `scripts/auditoria.py`; no se edita a mano.
 - Hitos que se parecen mucho (mismas palabras y fechas cercanas): ninguno.
 - matematicas: fuentes repetidas con distinto id: ninguna.
 - dinero: fuentes repetidas con distinto id: ninguna.
+- musica: fuentes repetidas con distinto id: ninguna.
 - Una misma fuente con id distinto en matemáticas y dinero: ninguna.
 
 ## Posibles contradicciones
 
-- Ninguna detectada por las comprobaciones automáticas.
+- musica, ficha guido: el año 991 de «cuando» no aparece en sus hitos.
+- musica, ficha perotin: el año 1200 de «cuando» no aparece en sus hitos.
+- musica, ficha petrucci: el año 1466 de «cuando» no aparece en sus hitos.
+- musica, ficha petrucci: el año 1539 de «cuando» no aparece en sus hitos.
+- musica, ficha zhuzaiyu: el año 1536 de «cuando» no aparece en sus hitos.
+- musica, ficha zhuzaiyu: el año 1611 de «cuando» no aparece en sus hitos.
+- musica, ficha monteverdi: el año 1567 de «cuando» no aparece en sus hitos.
+- musica, ficha monteverdi: el año 1643 de «cuando» no aparece en sus hitos.
+- musica, ficha bachjs: el año 1685 de «cuando» no aparece en sus hitos.
+- musica, ficha bachjs: el año 1750 de «cuando» no aparece en sus hitos.
+- musica, ficha scott: el año 1817 de «cuando» no aparece en sus hitos.
+- musica, ficha scott: el año 1879 de «cuando» no aparece en sus hitos.
+- musica, ficha failde: el año 1852 de «cuando» no aparece en sus hitos.
+- musica, ficha failde: el año 1921 de «cuando» no aparece en sus hitos.
+- musica, ficha termen: el año 1896 de «cuando» no aparece en sus hitos.
+- musica, ficha termen: el año 1993 de «cuando» no aparece en sus hitos.
+- musica, ficha schaeffer: el año 1910 de «cuando» no aparece en sus hitos.
+- musica, ficha hiller: el año 1924 de «cuando» no aparece en sus hitos.
+- musica, ficha hiller: el año 1994 de «cuando» no aparece en sus hitos.
+- musica, ficha toussaint: el año 1944 de «cuando» no aparece en sus hitos.
+- musica, ficha toussaint: el año 2019 de «cuando» no aparece en sus hitos.
 
 (Nota: estas comprobaciones solo señalan candidatos; la decisión es de una persona.)
