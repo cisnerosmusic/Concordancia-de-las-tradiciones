@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## v2.0.5 · 2026-12-21 · Arte: el origen de Wifredo Lam
+
+- La ficha de La jungla y la de Wifredo Lam precisan su origen: hijo de un inmigrante cantonés y de una madre de ascendencia africana y española, nacido en Sagua la Grande. Fuente nueva: la entrada del Modern Art Index Project del Met (O'Hanlan, 2018).
+
 ## v2.0.4 · 2026-12-21 · Fase II: Las artes, la historia del arte
 
 - Datos nuevos, `datos/arte.json`: 20 hitos de 10 zonas del mundo, del dibujo de Blombos (unos 73.000 años) y la escena de Sulawesi (al menos 51.200) a la subasta de un retrato hecho con una red neuronal (2018), pasando por la paleta de Narmer, las cabezas olmecas, el ejército de terracota, Ajanta, Ife, Benín, el Shahnama de Shah Tahmasp, la perspectiva lineal, Hokusai y el japonismo, la fotografía, el cine, Las señoritas de Aviñón, el muralismo mexicano, La jungla de Wifredo Lam y Papunya Tula.

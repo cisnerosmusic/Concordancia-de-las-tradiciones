@@ -269,10 +269,11 @@
    "a": 1942,
    "b": 1943,
    "c": "h",
-   "tx": "El pintor cubano Wifredo Lam (1902 a 1982), de ascendencia china y africana, pintó en La Habana esta obra de casi 2,4 metros, en óleo y carbón sobre papel kraft montado en tela: figuras con rasgos de máscara entre cañas, en un momento de interés por las tradiciones afrocubanas. Une el cubismo y el surrealismo que conoció en Europa con lo afrocubano. El MoMA la compró en 1945.",
+   "tx": "El pintor cubano Wifredo Lam (1902 a 1982), nacido en Sagua la Grande, hijo de un inmigrante cantonés y de una madre de ascendencia africana y española, pintó en La Habana esta obra de casi 2,4 metros, en óleo y carbón sobre papel kraft montado en tela: figuras con rasgos de máscara entre cañas, en un momento de interés por las tradiciones afrocubanas. Une el cubismo y el surrealismo que conoció en Europa con lo afrocubano. El MoMA la compró en 1945.",
    "fu": [
     "moma-lam",
     "moma-lam-learn",
+    "met-lam",
     "wp-lam"
    ]
   },
@@ -589,11 +590,12 @@
    "n": "Wifredo Lam",
    "cuando": "1902 a 1982",
    "z": "ame",
-   "tx": "Pintor cubano que unió el cubismo y el surrealismo con las tradiciones afrocubanas.",
+   "tx": "Pintor cubano, hijo de un inmigrante cantonés y de una madre afrocubana, que unió el cubismo y el surrealismo con las tradiciones afrocubanas.",
    "h": [
     "lamj"
    ],
    "fu": [
+    "met-lam",
     "wp-lam"
    ]
   },
@@ -1051,6 +1053,15 @@
    },
    "enlace": "https://en.wikipedia.org/wiki/Generative_art",
    "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "met-lam",
+   "autoria": "O'Hanlan, Sean (The Metropolitan Museum of Art, Leonard A. Lauder Research Center)",
+   "titulo": "Wifredo Lam (The Modern Art Index Project)",
+   "anio": 2018,
+   "enlace": "https://www.metmuseum.org/research-centers/leonard-a-lauder-research-center/research-resources/modern-art-index-project/lam",
+   "licencia": "página pública; se cita y se resume",
    "consulta": "2026-12-21"
   }
  ]
