@@ -24,6 +24,7 @@ La copia digital de Charles (1912) se consiguió el 18 de diciembre de 2026. La 
 | 2 | 6 a 10 (columna de Guiza; falta el 6:6) | 277 a 287 | 1.0.21 |
 | 3 | 11 a 16 | 287 a 294 | 1.0.22 |
 | 4 | 17 a 22 (de 19:3 a 21:9, la primera de las dos copias de Guiza) | 294 a 300 | 1.0.23 |
+| 5 | 23 a 32 (hasta el 32:6, donde termina el códice) | 300 a 304 | 2.0.2 |
 
 Criterios: se reproduce el texto de Charles con sus acentos y sus signos críticos (⌈ ⌉, †, *, [ ], ( )); no se transcriben sus notas a pie de página, pero cada versículo lleva su página; los subrayados de un lector anterior que se ven en la copia no se reproducen; donde el escaneo corta el margen, una nota del proyecto lo dice. Desde el capítulo 6, Charles imprime en dos columnas el texto de Guiza y el de Sincelo; el plan es transcribir primero el de Guiza.
 

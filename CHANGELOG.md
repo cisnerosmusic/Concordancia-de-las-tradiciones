@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## v2.0.2 · 2026-12-21 · 1 Enoc en griego, lote 5: el final del Códice de Panópolis
+
+- Capítulos 23 a 32 (hasta el 32:6, donde termina el códice), páginas 300 a 304 de Charles (1912): 45 versículos más, 235 en total. Con este lote queda transcrito todo el texto de Guiza que publica Charles.
+- Notas del proyecto donde el escaneo corta el margen y en dos lugares que se reproducen tal como están en Charles (un signo ⌈ sin cierre en el 32:3 y «ἀπὸ τοῦ δένδρον» en el 32:4).
+- Queda la capa de Síncelo (la columna paralela de las páginas 277 a 294 y el fragmento de la página 305).
+
 ## v2.0.1 · 2026-12-21 · Música: diez hitos nuevos y notas sobre fechas y fuentes
 
 - Diez hitos nuevos en la historia de la música (de 34 a 44): los conjuntos de las tumbas egipcias, las flautas de Caral, la música de Jongmyo, el radif persa, los tambores y flautas de Polinesia, el son, la salsa, la radio de Fessenden, el LP y los pleitos de 2024 y 2025 sobre la IA que hace canciones. Zonas nuevas: Egipto y Oceanía.

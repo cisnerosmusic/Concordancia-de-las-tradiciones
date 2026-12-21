@@ -2,7 +2,7 @@
 
 *Un estudio histórico de las semejanzas, diferencias y conexiones entre las tradiciones humanas*
 
-**Versión 2.0.1 · borrador en verificación · 21 de diciembre de 2026**
+**Versión 2.0.2 · borrador en verificación · 21 de diciembre de 2026**
 
 Consulta en línea: **https://concordancia.ernestocisneros.art**
 
@@ -52,6 +52,7 @@ El detalle de cada versión está en [CHANGELOG.md](CHANGELOG.md) y la hoja de r
   - la tabla comparativa de 56 lenguas y un ensayo de divulgación para redes sociales.
 - 0.9.0, «El mundo moderno» (primer lote): el capítulo con su mapa por capas de 1760 a hoy, su página de consulta y sus datos; las capas de la Revolución industrial, las revoluciones e independencias, Napoleón y el Congo. El mapa general vuelve a terminar en 1850.
 - 0.9.1: la capa de las guerras mundiales (de Sarajevo a la rendición de Japón, con el Holocausto, Hiroshima y Nagasaki y la Carta de las Naciones Unidas) y las cuatro etapas de la línea del tiempo.
+- 2.0.2: 1 Enoc en griego, lote 5: capítulos 23 a 32; el texto de Guiza de Charles, completo.
 - 2.0.1: Música: diez hitos nuevos (Egipto, Caral, Jongmyo, el radif, Polinesia, el son, la salsa, la radio, el LP, la IA) y notas sobre fechas y fuentes.
 - 2.0.0: Fase II: página «Las artes» con la historia de la música (34 hitos, familias de instrumentos y ejemplos sonoros).
 - 1.0.26: siete acontecimientos más en la historia del cristianismo, de las bulas alejandrinas a Srebrenica.
@@ -217,4 +218,4 @@ Las correcciones son bienvenidas, sobre todo de especialistas. Abre un *issue* i
 
 El material de terceros conserva su licencia; no todo admite uso comercial. El detalle, carpeta por carpeta, está en [LICENCIAS.md](LICENCIAS.md) y en `datos/licencias.json`, que genera `scripts/datos/exportar.py`.
 
-Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 2.0.1 (borrador), 2026. https://concordancia.ernestocisneros.art
+Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 2.0.2 (borrador), 2026. https://concordancia.ernestocisneros.art
