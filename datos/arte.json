@@ -544,13 +544,17 @@
   },
   {
    "id": "fuen",
-   "t": "La fuente",
-   "z": "ame",
+   "t": "La fuente de Duchamp",
+   "z": "eur",
    "a": 1917,
    "c": "d",
-   "tx": "En abril de 1917, en Nueva York, se presentó a la exposición de la Sociedad de Artistas Independientes un urinario de porcelana firmado «R. Mutt». No se rechazó, pero no se expuso. Marcel Duchamp, artista francés miembro de la Sociedad, lo reclamó como obra suya: un objeto común convertido en arte por la elección del artista. El original se perdió; las réplicas son de las décadas de 1950 y 1960. (Nota del proyecto: algunos historiadores atribuyen la idea a la artista dadá Elsa von Freytag-Loringhoven; la autoría se discute.)",
+   "tx": "Marcel Duchamp, artista francés que vivía en Nueva York desde 1915, era miembro de la Sociedad de Artistas Independientes, que aceptaba a quien pagara la cuota. En abril de 1917 llegó a su primera exposición un urinario de porcelana puesto de lado, firmado «R. Mutt 1917» por un supuesto Richard Mutt de Filadelfia. No se rechazó formalmente, pero no se expuso. Alfred Stieglitz lo fotografió; la foto salió en mayo en la revista The Blind Man, que Duchamp coeditaba, junto a un texto sin firma que defendía a Mutt: daba igual que lo hubiera hecho con sus manos, lo había elegido. El original se perdió; las réplicas que existen las autorizó Duchamp en las décadas de 1950 y 1960, como la de la Tate, de 1964. Hay varias versiones del caso. La versión clásica, que Duchamp confirmó en 1966: él lo compró en la tienda de la J. L. Mott Iron Works de la Quinta Avenida con Walter Arensberg y Joseph Stella, lo giró, lo firmó y lo envió con seudónimo. La carta: el 11 de abril de 1917 Duchamp escribió a su hermana Suzanne que una amiga suya, con un seudónimo masculino, había enviado el urinario. La hipótesis de Elsa: la biógrafa Irene Gammel propuso que esa amiga era la artista dadá Elsa von Freytag-Loringhoven, que vivía en Filadelfia; Julian Spalding y Glyn Thompson la defienden desde 2014 con argumentos sobre la letra de la firma y el modelo del urinario. La hipótesis de Louise Norton: en 2019 Bradley Bailey sostuvo en The Burlington Magazine que la amiga era la escritora Louise Norton, quien solo habría presentado la obra de Duchamp; Dawn Ades y Alastair Brotchie la apoyan. (Nota del proyecto: la mayoría de los historiadores y los museos mantiene la autoría de Duchamp; la carta a Suzanne es el principal documento de la época que la pone en duda. El debate sigue abierto.)",
    "fu": [
     "wp-fuente",
+    "tate-fuente",
+    "artforum-mutt",
+    "tan-2014",
+    "tan-2020",
     "artnet-fuente"
    ]
   },
@@ -1153,8 +1157,8 @@
    "id": "duchamp",
    "n": "Marcel Duchamp",
    "cuando": "1887 a 1968",
-   "z": "ame",
-   "tx": "Artista francés que llevó a Nueva York la idea del ready-made, el objeto común elegido como obra.",
+   "z": "eur",
+   "tx": "Artista francés que vivió en Nueva York desde 1915; con el ready-made convirtió un objeto común, elegido por el artista, en obra de arte.",
    "h": [
     "fuen"
    ],
@@ -2047,7 +2051,7 @@
   {
    "id": "artnet-fuente",
    "autoria": "Artnet News",
-   "titulo": "Artículo sobre la disputa por la autoría de La fuente (título no consignado)",
+   "titulo": "Did Duchamp Steal Credit for ‘The Fountain’ from a Woman Artist?",
    "anio": {
     "desconocido": "sin fecha en la página"
    },
@@ -2073,6 +2077,46 @@
    },
    "enlace": "https://en.wikipedia.org/wiki/Bauhaus",
    "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "tate-fuente",
+   "autoria": "Tate",
+   "titulo": "Marcel Duchamp, Fountain, 1917, replica 1964 (T07573)",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://www.tate.org.uk/art/artworks/duchamp-fountain-t07573",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "artforum-mutt",
+   "autoria": "Artforum",
+   "titulo": "The R. Mutt Dossier",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://www.artforum.com/features/the-r-mutt-dossier-206122/",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "tan-2014",
+   "autoria": "Spalding, Julian y Thompson, Glyn (The Art Newspaper)",
+   "titulo": "Did Marcel Duchamp steal Elsa’s urinal?",
+   "anio": 2014,
+   "enlace": "https://www.theartnewspaper.com/2014/11/01/did-marcel-duchamp-steal-elsas-urinal",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "tan-2020",
+   "autoria": "The Art Newspaper (cartas de los lectores)",
+   "titulo": "Letters to the editor: Did Duchamp really steal Elsa’s urinal?",
+   "anio": 2020,
+   "enlace": "https://www.theartnewspaper.com/2020/03/04/letters-to-the-editor-or-did-duchamp-really-steal-elsas-urinal",
+   "licencia": "página pública; se cita y se resume",
    "consulta": "2026-12-21"
   }
  ]

@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## v2.0.8 · 2026-12-21 · Arte: La fuente de Duchamp, en Europa y con todas sus versiones
+
+- La fuente de Duchamp pasa a la zona de Europa, con Nueva York como lugar de la exposición; Duchamp también.
+- La ficha recoge todo lo que se sabe del caso: la exposición de abril de 1917, la foto de Stieglitz y The Blind Man, las réplicas autorizadas, la versión clásica que Duchamp confirmó en 1966, la carta del 11 de abril de 1917 a su hermana Suzanne, la hipótesis de Elsa von Freytag-Loringhoven (Gammel; Spalding y Thompson) y la de Louise Norton (Bailey, 2019; Ades y Brotchie). Nota del proyecto sobre el estado del debate.
+- Cuatro fuentes nuevas (Tate, Artforum, dos de The Art Newspaper) y el título correcto del artículo de Artnet.
+
 ## v2.0.7 · 2026-12-21 · Arte: Europa, de la Edad Media al siglo XX
 
 - Once hitos nuevos en la historia del arte: el Libro de Kells, las vidrieras de Chartres, Giotto en la capilla de los Scrovegni, el retablo de Gante (con el mito de la invención del óleo), la bóveda de la Capilla Sixtina, el rinoceronte de Durero, Las meninas, Goya y los Desastres de la guerra, la primera exposición impresionista, La fuente (con el debate sobre su autoría) y la Bauhaus.
