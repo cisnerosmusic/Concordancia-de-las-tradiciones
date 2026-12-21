@@ -1,0 +1,1057 @@
+{
+ "nota": "Historia del arte, segundo capítulo de la Fase II del atlas: hitos por zonas del mundo, con su fecha, su grado de certeza y sus fuentes; los vínculos entre ellos (transmisiones documentadas, paralelos y debates); las técnicas con su historia y protagonistas. Un parecido no es una influencia. Las imágenes de las obras se enlazan a sus fuentes; los ejemplos de la página los dibuja el navegador.",
+ "zonas": [
+  {
+   "id": "afr",
+   "n": "África",
+   "color": "#C9A227"
+  },
+  {
+   "id": "egi",
+   "n": "Egipto",
+   "color": "#D9A441"
+  },
+  {
+   "id": "isl",
+   "n": "Persia y el mundo islámico",
+   "color": "#7FA35B"
+  },
+  {
+   "id": "ind",
+   "n": "India",
+   "color": "#E07A5F"
+  },
+  {
+   "id": "chi",
+   "n": "China y Asia oriental",
+   "color": "#3FBFB0"
+  },
+  {
+   "id": "sea",
+   "n": "Sudeste asiático",
+   "color": "#6FB3D2"
+  },
+  {
+   "id": "eur",
+   "n": "Europa",
+   "color": "#8C7AE6"
+  },
+  {
+   "id": "ame",
+   "n": "América",
+   "color": "#B07AA1"
+  },
+  {
+   "id": "oce",
+   "n": "Oceanía",
+   "color": "#4FA3A5"
+  },
+  {
+   "id": "glo",
+   "n": "El mundo conectado",
+   "color": "#9AA5B1"
+  }
+ ],
+ "hitos": [
+  {
+   "id": "blom",
+   "t": "El dibujo de Blombos",
+   "z": "afr",
+   "a": -71000,
+   "c": "h",
+   "tx": "En la cueva de Blombos, en la costa sur de Sudáfrica, el equipo de Christopher Henshilwood halló una lasca de piedra con un trazo cruzado hecho con un lápiz de ocre rojo, en capas de unos 73.000 años. Es el dibujo más antiguo conocido: unos 30.000 años anterior a los siguientes. Es abstracto; qué significaba no se sabe.",
+   "fu": [
+    "henshilwood2018"
+   ]
+  },
+  {
+   "id": "sula",
+   "t": "La escena de Leang Karampuang",
+   "z": "sea",
+   "a": -49200,
+   "c": "h",
+   "tx": "En una cueva de Sulawesi (Indonesia), una pintura roja muestra tres figuras de aspecto humano junto a un cerdo. La capa de carbonato que la cubre se fechó en 2024 con un método nuevo: la pintura tiene al menos 51.200 años. Es la escena pintada más antigua que se conoce y el ejemplo más antiguo de un relato en imágenes. (Nota del proyecto: la fecha es un mínimo; la pintura puede ser más antigua.)",
+   "fu": [
+    "oktaviana2024"
+   ]
+  },
+  {
+   "id": "leon",
+   "t": "El hombre león y la Venus de Hohle Fels",
+   "z": "eur",
+   "a": -39000,
+   "b": -33000,
+   "c": "h",
+   "tx": "En las cuevas del Jura de Suabia, en Alemania, aparecieron figuras talladas en marfil de mamut de entre unos 41.000 y 35.000 años. El hombre león de Hohlenstein-Stadel tiene cuerpo humano y cabeza de felino. La Venus de Hohle Fels es la representación indiscutida más antigua de un cuerpo humano. Las mismas cuevas guardaban las flautas de hueso (véase la historia de la música). (Nota del proyecto: es una fecha aproximada; procede de las capas donde se hallaron las piezas.)",
+   "fu": [
+    "wp-lion-man",
+    "wp-arte-piedra"
+   ]
+  },
+  {
+   "id": "narm",
+   "t": "La paleta de Narmer",
+   "z": "egi",
+   "a": -3200,
+   "b": -3000,
+   "c": "h",
+   "tx": "Una paleta de piedra de 64 centímetros, hallada en 1897 y 1898 en Hieracómpolis y hoy en el Museo Egipcio de El Cairo. En relieve, el rey Narmer golpea a un enemigo con la corona blanca en una cara y lleva la roja en la otra. Conserva algunos de los jeroglíficos más antiguos. La imagen del rey que golpea al enemigo se repetiría durante tres milenios en los templos de Egipto.",
+   "fu": [
+    "wp-narmer",
+    "emc-narmer"
+   ]
+  },
+  {
+   "id": "olme",
+   "t": "Las cabezas colosales olmecas",
+   "z": "ame",
+   "a": -1200,
+   "b": -900,
+   "c": "d",
+   "tx": "Diecisiete cabezas de basalto, de 1,17 a 3,4 metros de alto, halladas en cuatro sitios de la costa del Golfo de México, sobre todo en San Lorenzo. Cada una tiene rasgos propios: suelen interpretarse como retratos de gobernantes. Dos se tallaron sobre antiguos tronos. (Nota del proyecto: fecha aproximada; la mayoría se sitúa en el Preclásico Temprano, antes del 900 a. C.; alguna es posterior.)",
+   "fu": [
+    "wp-cabezas-olmecas"
+   ]
+  },
+  {
+   "id": "terr",
+   "t": "El ejército de terracota",
+   "z": "chi",
+   "a": -210,
+   "b": -209,
+   "c": "h",
+   "tx": "Miles de soldados, caballos y carros de barro cocido, de tamaño natural, enterrados con Qin Shi Huang, el primer emperador de China, para protegerlo después de la muerte. Lo encontraron el 29 de marzo de 1974 unos campesinos que cavaban un pozo cerca de Xi'an. La tumba del emperador sigue sin abrirse.",
+   "fu": [
+    "wp-terracota"
+   ]
+  },
+  {
+   "id": "ajan",
+   "t": "Las pinturas de Ajanta",
+   "z": "ind",
+   "a": -200,
+   "b": 480,
+   "c": "h",
+   "tx": "Unas treinta cuevas budistas excavadas en la roca en Maharashtra, en dos fases: del siglo II a. C. al I d. C. y, después, en el siglo V, bajo la dinastía Vakataka. Sus murales, con escenas de las vidas del Buda, son el conjunto mayor de pintura mural antigua de la India. (Nota del proyecto: la fecha de la segunda fase se discute; Walter Spink la concentra entre 460 y 480.)",
+   "fu": [
+    "wp-ajanta"
+   ]
+  },
+  {
+   "id": "ife",
+   "t": "Las cabezas de Ife",
+   "z": "afr",
+   "a": 1100,
+   "b": 1500,
+   "c": "d",
+   "tx": "En Ife, ciudad sagrada de los yoruba en la actual Nigeria, artistas de los siglos XII a XV modelaron cabezas de barro cocido y fundieron otras en aleaciones de cobre. El estilo naturalista nació primero en el barro. Cuando los europeos las vieron a comienzos del siglo XX, ese naturalismo contradijo sus prejuicios sobre el arte africano. (Nota del proyecto: es una fecha aproximada, de los siglos XII a XV, sin año para cada pieza.)",
+   "fu": [
+    "natgeo-ife",
+    "met-ife"
+   ]
+  },
+  {
+   "id": "beni",
+   "t": "Los bronces de Benín",
+   "z": "afr",
+   "a": 1500,
+   "b": 1897,
+   "c": "d",
+   "tx": "La corte del reino de Benín, en la actual Nigeria, encargó durante siglos placas, cabezas y figuras de aleación de cobre fundidas a la cera perdida, además de marfiles tallados. En 1897 las tropas británicas tomaron Benin City y se llevaron miles de piezas. Desde 2022 varios museos de Europa y de Estados Unidos han devuelto la propiedad de parte de ellas a Nigeria. (Nota del proyecto: el comienzo es aproximado; muchas placas se fechan en los siglos XVI y XVII, pero algunas piezas podrían ser anteriores.)",
+   "fu": [
+    "wp-benin"
+   ]
+  },
+  {
+   "id": "shah",
+   "t": "El Shahnama de Shah Tahmasp",
+   "z": "isl",
+   "a": 1522,
+   "b": 1540,
+   "c": "d",
+   "tx": "En el taller real de Tabriz, dos generaciones de pintores dirigidas sucesivamente por Sultan Muhammad, Mir Musavvir y Aqa Mirak ilustraron el Libro de los reyes de Ferdousí con 258 pinturas en 759 hojas: el manuscrito persa más ilustrado que se conoce. En 1568 Tahmasp lo regaló al sultán otomano Selim II. En la década de 1970 se desmembró para venderlo por hojas. (Nota del proyecto: las fechas de su ejecución se discuten; empezó en la década de 1520.)",
+   "fu": [
+    "met-shahnama",
+    "wp-shahnameh-tahmasp"
+   ]
+  },
+  {
+   "id": "pers",
+   "t": "La perspectiva lineal",
+   "z": "eur",
+   "a": 1415,
+   "b": 1435,
+   "c": "d",
+   "tx": "Hacia 1415 a 1420, en Florencia, Filippo Brunelleschi pintó el baptisterio en una tabla con un agujero en el punto de fuga: mirando por él hacia un espejo, la pintura coincidía con el edificio real. En 1435 Leon Battista Alberti explicó el método por escrito en De pictura. Las líneas paralelas que se alejan convergen en un punto. El tamaño de las cosas se calcula según su distancia. (Nota del proyecto: la fecha del experimento es aproximada; la tabla se perdió y lo cuenta su biógrafo Antonio Manetti hacia 1480.)",
+   "fu": [
+    "wp-perspectiva",
+    "smh-perspectiva"
+   ]
+  },
+  {
+   "id": "hoku",
+   "t": "La gran ola de Kanagawa",
+   "z": "chi",
+   "a": 1831,
+   "c": "h",
+   "tx": "Katsushika Hokusai publicó hacia 1831 esta estampa xilográfica, la primera de su serie Treinta y seis vistas del monte Fuji, en la que destaca el azul de Prusia. Las estampas ukiyo-e llegaron a Europa e influyeron en Monet, Van Gogh y Debussy. (Nota del proyecto: varias colecciones la fechan entre 1830 y 1832.)",
+   "fu": [
+    "wp-gran-ola",
+    "wp-hokusai"
+   ]
+  },
+  {
+   "id": "japo",
+   "t": "El japonismo",
+   "z": "eur",
+   "a": 1872,
+   "c": "h",
+   "tx": "En 1872 el crítico Philippe Burty acuñó la palabra «japonismo» para la moda del arte japonés en Francia tras la reapertura del comercio con Japón. Los colores planos, la estilización y los encuadres de las estampas marcaron a Whistler, Monet y Degas. Van Gogh copió estampas de Hiroshige; en 1888 escribió a su hermano que toda su obra se basaba en parte en el arte japonés.",
+   "fu": [
+    "wp-japonismo",
+    "tate-japonismo",
+    "smh-japonismo"
+   ]
+  },
+  {
+   "id": "foto",
+   "t": "La fotografía",
+   "z": "glo",
+   "a": 1827,
+   "b": 1839,
+   "c": "h",
+   "tx": "Nicéphore Niépce fijó en una placa de peltre cubierta de betún la vista desde una ventana de su casa de Le Gras, con una exposición muy larga: es la fotografía hecha con cámara más antigua que se conserva, hoy en el Harry Ransom Center de Austin. Su socio Louis Daguerre desarrolló el daguerrotipo, que se presentó en París en 1839 y fue el primer procedimiento fotográfico comercial. (Nota del proyecto: unas fuentes dan 1826 o 1827 para la vista de Le Gras; el museo que la guarda dice 1827.)",
+   "fu": [
+    "hrc-niepce",
+    "wp-le-gras",
+    "wp-historia-fotografia"
+   ]
+  },
+  {
+   "id": "cine",
+   "t": "El cinematógrafo",
+   "z": "glo",
+   "a": 1895,
+   "c": "h",
+   "tx": "El 28 de diciembre de 1895, en el Salón Indio del Grand Café de París, Louis y Auguste Lumière proyectaron ante público de pago diez películas cortas, entre ellas la salida de los obreros de su fábrica. Su aparato filmaba y proyectaba. La sesión se considera el nacimiento del cine, aunque en noviembre de ese año los hermanos Skladanowsky ya habían proyectado películas de pago en Berlín.",
+   "fu": [
+    "wp-salon-indien",
+    "gac-lumiere"
+   ]
+  },
+  {
+   "id": "demo",
+   "t": "Las señoritas de Aviñón",
+   "z": "eur",
+   "a": 1907,
+   "c": "h",
+   "tx": "En 1907 Pablo Picasso pintó en París este gran óleo, hoy en el MoMA de Nueva York, que anuncia el cubismo. Según el museo, modeló los rostros de las dos figuras de la derecha sobre máscaras africanas, como las del museo etnográfico del Trocadero, objetos llegados a Francia por vías coloniales. Picasso negó después esa influencia; cuánto debe el cuadro a las máscaras se sigue discutiendo.",
+   "fu": [
+    "moma-demoiselles",
+    "wp-demoiselles"
+   ]
+  },
+  {
+   "id": "mura",
+   "t": "El muralismo mexicano",
+   "z": "ame",
+   "a": 1922,
+   "c": "h",
+   "tx": "En 1922, José Vasconcelos, secretario de Educación Pública, encargó murales para la Escuela Nacional Preparatoria de Ciudad de México. Allí empezaron Diego Rivera, José Clemente Orozco y David Alfaro Siqueiros, los «tres grandes» de un movimiento que pintó en edificios públicos la historia del país para que pudiera leerla cualquiera.",
+   "fu": [
+    "wp-muralismo"
+   ]
+  },
+  {
+   "id": "lamj",
+   "t": "La jungla de Wifredo Lam",
+   "z": "ame",
+   "a": 1942,
+   "b": 1943,
+   "c": "h",
+   "tx": "El pintor cubano Wifredo Lam (1902 a 1982), de ascendencia china y africana, pintó en La Habana esta obra de casi 2,4 metros, en óleo y carbón sobre papel kraft montado en tela: figuras con rasgos de máscara entre cañas, en un momento de interés por las tradiciones afrocubanas. Une el cubismo y el surrealismo que conoció en Europa con lo afrocubano. El MoMA la compró en 1945.",
+   "fu": [
+    "moma-lam",
+    "moma-lam-learn",
+    "wp-lam"
+   ]
+  },
+  {
+   "id": "papu",
+   "t": "Papunya Tula",
+   "z": "oce",
+   "a": 1971,
+   "b": 1972,
+   "c": "h",
+   "tx": "Entre junio y agosto de 1971, en el asentamiento aborigen de Papunya (Australia central), hombres pintupi pintaron en un muro de la escuela el Sueño de la hormiga de miel, con Kaapa Tjampitjinpa como artista principal y el apoyo del maestro Geoffrey Bardon. Siguieron pintando sus diseños sobre tablas y lienzos. En 1972 su cooperativa tomó el nombre de Papunya Tula: así arrancó el movimiento de pintura del desierto occidental.",
+   "fu": [
+    "nma-papunya",
+    "wp-hormiga-miel"
+   ]
+  },
+  {
+   "id": "bela",
+   "t": "Un retrato hecho por una red neuronal, en subasta",
+   "z": "glo",
+   "a": 2018,
+   "c": "h",
+   "tx": "El 25 de octubre de 2018, Christie's vendió en Nueva York por 432.500 dólares Edmond de Belamy, un retrato impreso que el colectivo francés Obvious generó con una red generativa antagónica entrenada con miles de retratos. Fue la primera obra hecha con inteligencia artificial vendida en una gran casa de subastas. (Nota del proyecto: el arte hecho con programas tiene antecedentes desde la década de 1960; quién es el autor de estas obras se discute.)",
+   "fu": [
+    "wp-belamy",
+    "wp-arte-generativo"
+   ]
+  }
+ ],
+ "vinculos": [
+  {
+   "id": "anti",
+   "t": "El arte más antiguo, en tres continentes",
+   "tipo": "paralelo",
+   "h": [
+    "blom",
+    "sula",
+    "leon"
+   ],
+   "tx": "Dibujos abstractos en África, escenas pintadas en Indonesia y figuras talladas en Europa aparecen en fechas parecidas, en lugares sin contacto conocido entre sí. Los hallazgos de Sulawesi desmienten la vieja idea de que el arte figurativo nació en Europa.",
+   "fu": [
+    "henshilwood2018",
+    "oktaviana2024",
+    "wp-lion-man"
+   ]
+  },
+  {
+   "id": "japn",
+   "t": "De las estampas japonesas a la pintura europea",
+   "tipo": "transmision",
+   "h": [
+    "hoku",
+    "japo"
+   ],
+   "tx": "Las estampas ukiyo-e llegaron a Europa tras la reapertura del comercio con Japón y cambiaron la manera de componer de los impresionistas y de Van Gogh: colores planos, estilización, puntos de vista inesperados.",
+   "fu": [
+    "wp-hokusai",
+    "tate-japonismo"
+   ]
+  },
+  {
+   "id": "cubi",
+   "t": "Del cubismo de París a La jungla",
+   "tipo": "transmision",
+   "h": [
+    "demo",
+    "lamj"
+   ],
+   "tx": "Lam conoció a Picasso en París a finales de la década de 1930 y trató a los surrealistas. Al volver a Cuba unió ese lenguaje con las tradiciones afrocubanas. Las máscaras africanas que el MoMA ve en Las señoritas de Aviñón llegan así, por otro camino, a una obra de un pintor del Caribe con raíces africanas.",
+   "fu": [
+    "wp-lam",
+    "moma-lam-learn",
+    "moma-demoiselles"
+   ]
+  },
+  {
+   "id": "imag",
+   "t": "De la perspectiva al cine",
+   "tipo": "transmision",
+   "h": [
+    "pers",
+    "foto",
+    "cine"
+   ],
+   "tx": "La perspectiva lineal enseñó a proyectar el espacio sobre un plano desde un solo punto. Niépce fijó por primera vez la imagen de una cámara oscura. Los Lumière, fabricantes de material fotográfico, convirtieron la fotografía en movimiento proyectado.",
+   "fu": [
+    "wp-perspectiva",
+    "hrc-niepce",
+    "gac-lumiere"
+   ]
+  }
+ ],
+ "ramas": [
+  {
+   "id": "pint",
+   "n": "Pintura",
+   "de": null,
+   "facil": "Poner color sobre una superficie: una pared, una tabla, un papel, una tela.",
+   "tx": "Aplicar pigmentos sobre un soporte. Es de las técnicas más antiguas: las pinturas de las cuevas de Sulawesi tienen más de 50.000 años. Cambian los aglutinantes (agua, cal fresca, huevo, aceite, acrílico) y los soportes (roca, muro, papel, tela).",
+   "h": [
+    "sula",
+    "ajan",
+    "shah",
+    "pers",
+    "demo",
+    "mura",
+    "lamj",
+    "papu"
+   ],
+   "fu": [
+    "wp-pintura"
+   ],
+   "sub": [
+    "pintura rupestre",
+    "mural y fresco",
+    "miniatura",
+    "óleo",
+    "acrílico"
+   ]
+  },
+  {
+   "id": "dibu",
+   "n": "Dibujo y grabado",
+   "de": null,
+   "facil": "Trazar líneas con un lápiz, o tallar una plancha para imprimir la misma imagen muchas veces.",
+   "tx": "El dibujo traza líneas sobre una superficie; el grabado talla o ataca una plancha (madera, metal, piedra) que se entinta para imprimir muchas copias de una imagen.",
+   "h": [
+    "blom",
+    "hoku"
+   ],
+   "fu": [
+    "wp-grabado"
+   ],
+   "sub": [
+    "dibujo",
+    "xilografía",
+    "grabado en metal",
+    "litografía"
+   ]
+  },
+  {
+   "id": "escu",
+   "n": "Escultura",
+   "de": null,
+   "facil": "Dar forma a un material en tres dimensiones: tallar piedra, modelar barro, fundir metal.",
+   "tx": "Hacer formas en tres dimensiones quitando material (talla), añadiéndolo (modelado) o vertiéndolo en un molde (fundición, como la cera perdida de Ife y Benín). El relieve está a medio camino entre la escultura y la imagen plana.",
+   "h": [
+    "leon",
+    "narm",
+    "olme",
+    "terr",
+    "ife",
+    "beni"
+   ],
+   "fu": [
+    "wp-escultura"
+   ],
+   "sub": [
+    "talla",
+    "modelado",
+    "fundición",
+    "relieve"
+   ]
+  },
+  {
+   "id": "foto",
+   "n": "Fotografía",
+   "de": null,
+   "facil": "Guardar la imagen que forma la luz, con una cámara.",
+   "tx": "Fijar con la luz una imagen sobre una superficie sensible: placa, película o sensor digital. Nace entre 1826 y 1839.",
+   "h": [
+    "foto"
+   ],
+   "fu": [
+    "wp-fotografia"
+   ],
+   "sub": [
+    "daguerrotipo",
+    "película",
+    "fotografía digital"
+   ]
+  },
+  {
+   "id": "cine",
+   "n": "Cine",
+   "de": null,
+   "facil": "Muchas fotos seguidas, proyectadas tan rápido que parecen moverse.",
+   "tx": "Imágenes fotografiadas en secuencia y proyectadas a la velocidad suficiente para dar la ilusión del movimiento. Nace en la década de 1890.",
+   "h": [
+    "cine"
+   ],
+   "fu": [
+    "wp-cine"
+   ],
+   "sub": [
+    "cine mudo",
+    "cine sonoro",
+    "animación"
+   ]
+  },
+  {
+   "id": "gene",
+   "n": "Arte digital y generativo",
+   "de": null,
+   "facil": "Imágenes hechas con computadoras, a veces siguiendo reglas que escribe el artista.",
+   "tx": "Obras hechas con computadoras. En el arte generativo, el artista escribe un sistema de reglas o entrena un modelo: el resultado sale de ese sistema.",
+   "h": [
+    "bela"
+   ],
+   "fu": [
+    "wp-arte-generativo"
+   ],
+   "sub": [
+    "arte por algoritmos",
+    "arte con redes neuronales"
+   ]
+  }
+ ],
+ "personas": [
+  {
+   "id": "brunelleschi",
+   "n": "Filippo Brunelleschi",
+   "cuando": "1377 a 1446",
+   "z": "eur",
+   "tx": "Arquitecto florentino que demostró la perspectiva lineal con una tabla y un espejo.",
+   "h": [
+    "pers"
+   ],
+   "fu": [
+    "wp-perspectiva"
+   ]
+  },
+  {
+   "id": "sultanmuhammad",
+   "n": "Sultan Muhammad",
+   "cuando": "activo en la primera mitad del siglo XVI",
+   "z": "isl",
+   "tx": "Maestro del taller real de Tabriz, primer director del Shahnama de Shah Tahmasp.",
+   "h": [
+    "shah"
+   ],
+   "fu": [
+    "met-shahnama"
+   ]
+  },
+  {
+   "id": "hokusai",
+   "n": "Katsushika Hokusai",
+   "cuando": "1760 a 1849",
+   "z": "chi",
+   "tx": "Pintor y grabador japonés que hizo del paisaje un tema del ukiyo-e.",
+   "h": [
+    "hoku",
+    "japo"
+   ],
+   "fu": [
+    "wp-hokusai"
+   ]
+  },
+  {
+   "id": "niepce",
+   "n": "Nicéphore Niépce",
+   "cuando": "1765 a 1833",
+   "z": "glo",
+   "tx": "Inventor francés de la fotografía más antigua que se conserva.",
+   "h": [
+    "foto"
+   ],
+   "fu": [
+    "hrc-niepce"
+   ]
+  },
+  {
+   "id": "lumiere",
+   "n": "Louis y Auguste Lumière",
+   "cuando": "activos desde 1895",
+   "z": "glo",
+   "tx": "Fabricantes de material fotográfico de Lyon que proyectaron cine ante público de pago.",
+   "h": [
+    "cine"
+   ],
+   "fu": [
+    "wp-salon-indien"
+   ]
+  },
+  {
+   "id": "picasso",
+   "n": "Pablo Picasso",
+   "cuando": "1881 a 1973",
+   "z": "eur",
+   "tx": "Pintor español que con Las señoritas de Aviñón abrió el camino al cubismo.",
+   "h": [
+    "demo"
+   ],
+   "fu": [
+    "moma-demoiselles"
+   ]
+  },
+  {
+   "id": "rivera",
+   "n": "Diego Rivera",
+   "cuando": "1886 a 1957",
+   "z": "ame",
+   "tx": "Uno de los «tres grandes» del muralismo mexicano, con Orozco y Siqueiros.",
+   "h": [
+    "mura"
+   ],
+   "fu": [
+    "wp-muralismo"
+   ]
+  },
+  {
+   "id": "lam",
+   "n": "Wifredo Lam",
+   "cuando": "1902 a 1982",
+   "z": "ame",
+   "tx": "Pintor cubano que unió el cubismo y el surrealismo con las tradiciones afrocubanas.",
+   "h": [
+    "lamj"
+   ],
+   "fu": [
+    "wp-lam"
+   ]
+  },
+  {
+   "id": "kaapa",
+   "n": "Kaapa Tjampitjinpa",
+   "cuando": "activo desde 1971",
+   "z": "oce",
+   "tx": "Artista principal del mural del Sueño de la hormiga de miel en Papunya.",
+   "h": [
+    "papu"
+   ],
+   "fu": [
+    "wp-hormiga-miel"
+   ]
+  }
+ ],
+ "fuentes": [
+  {
+   "id": "henshilwood2018",
+   "autoria": "Henshilwood, Christopher S. y otros",
+   "titulo": "An abstract drawing from the 73,000-year-old levels at Blombos Cave, South Africa",
+   "anio": 2018,
+   "enlace": "https://doi.org/10.1038/s41586-018-0514-3",
+   "licencia": "artículo científico (Nature 562, pp. 115–118); se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "oktaviana2024",
+   "autoria": "Oktaviana, Adhi Agus y otros",
+   "titulo": "Narrative cave art in Indonesia by 51,200 years ago",
+   "anio": 2024,
+   "enlace": "https://doi.org/10.1038/s41586-024-07541-7",
+   "licencia": "artículo científico (Nature 631, pp. 814–818); se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-lion-man",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Lion-man",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Lion-man",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-arte-piedra",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "List of Stone Age art",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/List_of_Stone_Age_art",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-narmer",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Narmer Palette",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Narmer_Palette",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "emc-narmer",
+   "autoria": "Museo Egipcio de El Cairo",
+   "titulo": "Narmer Palette",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://egyptianmuseumcairo.eg/?p=1428",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-cabezas-olmecas",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Olmec colossal heads",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Olmec_colossal_heads",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-terracota",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Terracotta Army",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Terracotta_Army",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-ajanta",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Ajanta Caves",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Ajanta_Caves",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "natgeo-ife",
+   "autoria": "García, Eric (National Geographic)",
+   "titulo": "Nigeria’s ancient royal portraits challenged European biases toward African art",
+   "anio": 2021,
+   "enlace": "https://www.nationalgeographic.com/history/history-magazine/article/nigerian-treasures-ife-heads-bronze",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "met-ife",
+   "autoria": "The Metropolitan Museum of Art (Heilbrunn Timeline of Art History)",
+   "titulo": "Ife Terracottas (1000–1400 A.D.)",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://www.metmuseum.org/essays/ife-terracottas-1000-1400-a-d",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-benin",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Benin Bronzes",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Benin_Bronzes",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "met-shahnama",
+   "autoria": "The Metropolitan Museum of Art (Heilbrunn Timeline of Art History)",
+   "titulo": "The Shahnama of Shah Tahmasp",
+   "anio": 2008,
+   "enlace": "https://www.metmuseum.org/essays/the-shahnama-of-shah-tahmasp",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-shahnameh-tahmasp",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Shahnameh of Shah Tahmasp",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Shahnameh_of_Shah_Tahmasp",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-perspectiva",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Perspective (graphical)",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Perspective_(graphical)",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "smh-perspectiva",
+   "autoria": "Smarthistory (Steven Zucker y Beth Harris)",
+   "titulo": "Linear Perspective: Brunelleschi’s Experiment",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://smarthistory.org/linear-perspective",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-gran-ola",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "The Great Wave off Kanagawa",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/The_Great_Wave_off_Kanagawa",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-hokusai",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Hokusai",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Hokusai",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "tate-japonismo",
+   "autoria": "Tate",
+   "titulo": "Japonisme (Art Term)",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://www.tate.org.uk/art/art-terms/j/japonisme",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "smh-japonismo",
+   "autoria": "Cramer, Charles y Grant, Kim (Smarthistory)",
+   "titulo": "Japonisme",
+   "anio": 2020,
+   "enlace": "https://smarthistory.org/japonisme/",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-japonismo",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Japonisme",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Japonisme",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "hrc-niepce",
+   "autoria": "Harry Ransom Center, Universidad de Texas en Austin",
+   "titulo": "The Niépce Heliograph",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://www.hrc.utexas.edu/niepce-heliograph/",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-le-gras",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "View from the Window at Le Gras",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/View_from_the_Window_at_Le_Gras",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-historia-fotografia",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "History of photography",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/History_of_photography",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-salon-indien",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Salon Indien du Grand Café",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Salon_Indien_du_Grand_Café",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "gac-lumiere",
+   "autoria": "Cinémathèque française (vía Google Arts & Culture)",
+   "titulo": "The Lumière Cinématographe",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://artsandculture.google.com/story/zgWBKU2_7WzRLA",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "moma-demoiselles",
+   "autoria": "The Museum of Modern Art (MoMA)",
+   "titulo": "Pablo Picasso. Les Demoiselles d’Avignon",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://www.moma.org/collection/works/79766",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-demoiselles",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Les Demoiselles d%27Avignon",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Les_Demoiselles_d%27Avignon",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-muralismo",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Mexican muralism",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Mexican_muralism",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "moma-lam",
+   "autoria": "The Museum of Modern Art (MoMA)",
+   "titulo": "Wifredo Lam. La jungla (The Jungle)",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://www.moma.org/collection/works/34666",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "moma-lam-learn",
+   "autoria": "The Museum of Modern Art (MoMA Learning)",
+   "titulo": "Wifredo Lam. La jungla (The Jungle)",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://www.moma.org/learn/moma_learning/wifredo-lam-the-jungle-1943/",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-lam",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Wifredo Lam",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Wifredo_Lam",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "nma-papunya",
+   "autoria": "National Museum of Australia",
+   "titulo": "Papunya Tula (Defining Moments)",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://www.nma.gov.au/defining-moments/resources/papunya-tula",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-hormiga-miel",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Honey Ant Dreaming",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Honey_Ant_Dreaming",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-belamy",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Edmond de Belamy",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Edmond_de_Belamy",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-pintura",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Painting",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Painting",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-escultura",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Sculpture",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Sculpture",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-grabado",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Printmaking",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Printmaking",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-fotografia",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Photography",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Photography",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-cine",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Film",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Film",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-arte-generativo",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Generative art",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Generative_art",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  }
+ ]
+}

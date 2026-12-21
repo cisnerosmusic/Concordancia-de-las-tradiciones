@@ -126,6 +126,7 @@ ARCHIVOS={
  'datos/moderno/patrimonio.json':('cc-by-sa','Lista del Patrimonio Mundial de la UNESCO (conjunto de datos abiertos «World Heritage List», whc001), CC BY-SA 4.0: número, nombres oficiales en español e inglés, países, categoría, año de inscripción y peligro; cuatro erratas tipográficas corregidas y marcadas. Generado por scripts/moderno/patrimonio.py.'),
  'datos/dinero.json':('proyecto','Tema transversal «El dinero»: zonas, hitos con fecha, certeza y fuentes, vínculos entre tradiciones y formas del dinero.'),
 'datos/musica.json':('proyecto','Historia de la música (Fase II): zonas, hitos con fecha, certeza y fuentes, vínculos entre tradiciones, familias de instrumentos y protagonistas.'),
+'datos/arte.json':('proyecto','Historia del arte (Fase II): zonas, hitos con fecha, certeza y fuentes, vínculos entre tradiciones, técnicas y protagonistas. Las imágenes de las obras no se copian: se enlazan a sus fuentes.'),
  'datos/matematicas.json':('proyecto','Tema transversal «Historia de las matemáticas»: zonas, hitos con fecha, certeza y fuentes, y vínculos entre ellos (transmisiones, paralelos y debates).'),
  'datos/moderno/mundo.json':('proyecto','Capítulo «El mundo moderno» (serie 0.9): capas, hechos con fecha, lugar, certeza y fuentes, de la Revolución industrial a hoy.'),
  'datos/lenguas/vocabulario.json':('proyecto','Vocabularios controlados de los datos de lenguas.'),

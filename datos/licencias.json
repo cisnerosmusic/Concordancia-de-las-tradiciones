@@ -769,6 +769,10 @@
    "clase": "proyecto",
    "nota": "Historia de la música (Fase II): zonas, hitos con fecha, certeza y fuentes, vínculos entre tradiciones, familias de instrumentos y protagonistas."
   },
+  "datos/arte.json": {
+   "clase": "proyecto",
+   "nota": "Historia del arte (Fase II): zonas, hitos con fecha, certeza y fuentes, vínculos entre tradiciones, técnicas y protagonistas. Las imágenes de las obras no se copian: se enlazan a sus fuentes."
+  },
   "datos/matematicas.json": {
    "clase": "proyecto",
    "nota": "Tema transversal «Historia de las matemáticas»: zonas, hitos con fecha, certeza y fuentes, y vínculos entre ellos (transmisiones, paralelos y debates)."

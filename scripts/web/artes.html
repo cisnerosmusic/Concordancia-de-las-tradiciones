@@ -38,6 +38,7 @@
 .apr .ritmo{font:600 22px/1.4 ui-monospace,Menlo,Consolas,monospace;letter-spacing:.12em;word-break:break-all;margin:8px 0}
 .apr .arm{display:grid;grid-template-columns:auto 1fr auto;gap:4px 10px;align-items:center;font-size:14.5px;margin:8px 0}
 .apr .arm input{width:100%}
+.apr canvas{display:block;width:100%;max-width:480px;height:auto;border:1px solid var(--line);border-radius:8px;margin:6px 0 10px}
 .apr select{display:block;min-width:12em;max-width:100%;padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:inherit;font:inherit;margin:2px 0 8px}
 .arpie{padding:22px max(5vw,16px);border-top:1px solid var(--line);color:var(--mute);font-size:14.5px}
 </style>
@@ -48,8 +49,8 @@
 <p class="armig"><a href="../">Atlas Comparado de las Culturas</a> <span aria-hidden="true">›</span> Las artes</p>
 <span class="ver">{{VER}}</span>
 <h1>Las artes</h1>
-<p class="lead">Fase II del atlas: la historia de la música, del arte y de la arquitectura en todo el mundo, con el mismo método que el resto del proyecto. Cada hito lleva su fecha, su grado de certeza y sus fuentes; un parecido entre dos tradiciones no prueba un contacto. Las imágenes de obras y edificios se enlazan a fuentes libres, no se copian aquí. Los sonidos de los ejemplos los genera tu navegador en el momento.</p>
-<nav class="arnav" aria-label="Capítulos de la Fase II"><a href="#musica">Historia de la música</a> <a href="#arte">Historia del arte <small>(en preparación)</small></a> <a href="#arquitectura">Historia de la arquitectura <small>(en preparación)</small></a> <a href="../musica/">Página de consulta de la música</a> <a href="../#hoja">Hoja de ruta</a></nav>
+<p class="lead">Fase II del atlas: la historia de la música, del arte y de la arquitectura en todo el mundo, con el mismo método que el resto del proyecto. Cada hito lleva su fecha, su grado de certeza y sus fuentes; un parecido entre dos tradiciones no prueba un contacto. Las imágenes de obras y edificios se enlazan a sus fuentes, no se copian aquí. Los sonidos y los dibujos de los ejemplos los genera tu navegador en el momento.</p>
+<nav class="arnav" aria-label="Capítulos de la Fase II"><a href="#musica">Historia de la música</a> <a href="#arte">Historia del arte</a> <a href="#arquitectura">Historia de la arquitectura <small>(en preparación)</small></a> <a href="../musica/">Consulta: música</a> <a href="../arte/">Consulta: arte</a> <a href="../#hoja">Hoja de ruta</a></nav>
 </div></header>
 <main>
 <section class="band" id="musica"><div class="in">
@@ -78,11 +79,33 @@
 <div class="card"><h4>Ritmos euclidianos</h4><p>Reparte k golpes entre n pulsos lo más parejo posible, con el algoritmo de Euclides (véase el hito de los ritmos euclidianos). Con 3 en 8 sale el tresillo; con 5 en 8, el cinquillo del danzón. Prueba otros números.</p><label for="muEk">Golpes (k)</label><input type="number" id="muEk" min="1" max="24" value="3"><label for="muEn">Pulsos (n)</label><input type="number" id="muEn" min="2" max="24" value="8"><label for="muEp">O elige uno de Toussaint</label><select id="muEp"></select><div class="ritmo" id="muEout" aria-live="polite"></div><div class="out" id="muEtx"></div><button class="chip" type="button" id="muEj">Oír tres vueltas</button><p class="src">× es un golpe; · es un pulso en silencio. Toussaint da cada ritmo con un punto de partida; las tradiciones a veces empiezan en otro golpe del mismo ciclo. Fuente: Godfried Toussaint, <a href="https://cgm.cs.mcgill.ca/~godfried/publications/banff.pdf">The Euclidean Algorithm Generates Traditional Musical Rhythms</a> (2005).</p></div>
 </div>
 <details class="pzl"><summary>Todos los hitos, por zonas</summary><div id="mul"></div></details>
-<p class="hint" style="max-width:80ch">Primer lote: {{NH}} hitos de {{NZ}} zonas del mundo. Faltan, entre otros, la música otomana (no se ha encontrado todavía una fuente suficiente para fechar la notación de Cantemir), Asia central, buena parte de África, la India moderna, el rock, el hip hop y las músicas populares de la segunda mitad del siglo XX; llegarán en las próximas revisiones. Donde los datos no alcanzan, la ficha lo dice en una nota del proyecto e indica si la laguna es de fecha, de interpretación o de fuente. Página de consulta: <a href="../musica/">Historia de la música</a>. Estado: borrador, abierto a revisión.</p>
+<p class="hint" style="max-width:80ch">Primer lote: {{NHM}} hitos de {{NZM}} zonas del mundo. Faltan, entre otros, la música otomana (no se ha encontrado todavía una fuente suficiente para fechar la notación de Cantemir), Asia central, buena parte de África, la India moderna, el rock, el hip hop y las músicas populares de la segunda mitad del siglo XX; llegarán en las próximas revisiones. Donde los datos no alcanzan, la ficha lo dice en una nota del proyecto e indica si la laguna es de fecha, de interpretación o de fuente. Página de consulta: <a href="../musica/">Historia de la música</a>. Estado: borrador, abierto a revisión.</p>
 </div></section>
 <section class="band" id="arte" style="background:var(--soft)"><div class="in">
 <h2>Historia del arte</h2>
-<p class="lead">En preparación. Según la hoja de ruta, recorrerá el arte rupestre, ritual y funerario; las tradiciones africanas, asiáticas, americanas, europeas y oceánicas; la pintura, la escultura, el grabado, la fotografía, el cine, el diseño y el arte digital y generativo, sin reducirse a los movimientos europeos. Su parte para aprender tratará la composición, la perspectiva, el color, la iluminación, la proporción y la percepción.</p>
+<p class="lead">Qué imágenes y objetos hicieron las sociedades, con qué técnicas y para qué: del primer trazo de ocre, hace unos 73.000 años, a los retratos que genera una red neuronal. El tiempo corre de izquierda a derecha y cada franja es una zona del mundo. La escala no es uniforme: los milenios antiguos se comprimen. Toca un hito para leer su ficha; las obras se ven en las fuentes enlazadas.</p>
+<div class="chips" id="arf" role="group" aria-label="Épocas"></div>
+<p class="hint swipe">Desliza hacia los lados para ver el resto.</p><div class="scroll" id="arw"><svg id="ar" class="tmsvg" role="group" aria-label="Línea del tiempo de los hitos de la historia del arte por zonas del mundo; la lista de abajo los describe"></svg></div>
+<p class="hint mtleg"><span><i class="mth"></i>Documentado</span><span><i class="mtd"></i>Fecha o alcance en debate</span><span><i class="mtt"></i>Tradición sin confirmar</span><span><i class="mtb"></i>Periodo</span></p>
+<div id="arx" aria-live="polite"></div>
+<h3 class="pzh">Transmisiones, paralelos y debates</h3>
+<p class="hint" style="max-width:80ch">Lo que pasó de una tradición a otra cuando hay pruebas; también lo que solo se parece. Elige uno: el gráfico une sus hitos con una línea continua (transmisión documentada), discontinua (paralelo sin contacto probado) o de puntos (se discute).</p>
+<div id="arv" class="mtg"></div>
+<h3 class="pzh">Las técnicas</h3>
+<p class="hint" style="max-width:80ch">Seis grandes maneras de hacer imágenes y objetos, de la pintura en roca al arte generativo. Pulsa «En el gráfico» para ver los hitos de cada técnica.</p>
+<div class="mtrw"><table class="mtr" id="arr"><thead><tr><th scope="col">Técnica</th><th scope="col">Qué es y de dónde viene</th><th scope="col">Tipos</th><th scope="col">Hitos</th></tr></thead><tbody></tbody></table></div>
+<h3 class="pzh" id="arpe">Protagonistas</h3>
+<p class="hint" style="max-width:80ch">Quiénes están detrás de algunos de estos hitos, en una línea. Cada ficha resume sus hitos y usa sus mismas fuentes. La mayor parte del arte de esta historia no tiene autor conocido: lo hicieron talleres y comunidades.</p>
+<div id="arp" class="mtg mtpp"></div>
+<h3 class="pzh" id="arapr">Para aprender</h3>
+<p class="hint" style="max-width:80ch">Tres ideas de esta historia para ver y probar. Los dibujos los hace tu navegador; nada se envía.</p>
+<div class="apr">
+<div class="card"><h4>La perspectiva lineal</h4><p>Las líneas paralelas que se alejan del espectador parecen juntarse en un punto de fuga, a la altura de sus ojos: es la regla que Brunelleschi demostró y Alberti escribió (véase su hito). Mueve el punto de fuga y mira cómo cambia el pasillo.</p><canvas id="arPc" width="480" height="300" role="img" aria-label="Un pasillo dibujado en perspectiva con un punto de fuga que se puede mover"></canvas><label for="arPx">Punto de fuga, a lo ancho</label><input type="range" id="arPx" min="0.1" max="0.9" step="0.01" value="0.5"><label for="arPy">Altura del horizonte (los ojos)</label><input type="range" id="arPy" min="0.15" max="0.85" step="0.01" value="0.45"><div class="out" id="arPout"></div><p class="src">Las baldosas del suelo se acortan al alejarse porque su tamaño aparente es inversamente proporcional a la distancia. Fuente: <a href="https://en.wikipedia.org/wiki/Perspective_(graphical)">Perspective (graphical)</a>, Wikipedia (inglés), CC BY-SA 4.0.</p></div>
+<div class="card"><h4>Mezclar luz, mezclar pintura</h4><p>Una pantalla suma luces roja, verde y azul: cuanto más se suma, más claro (mezcla aditiva). La pintura y la tinta restan: cada pigmento se queda con parte de la luz. Cuantos más se mezclan, más oscuro (mezcla sustractiva). Mueve los controles y compara.</p><canvas id="arCc" width="480" height="230" role="img" aria-label="Tres círculos de luz que se suman y tres de tinta que se restan, con la mezcla en el centro"></canvas><div class="arm"><label for="arC0">Rojo / cian</label><input type="range" id="arC0" min="0" max="1" step="0.01" value="1"><span></span></div><div class="arm"><label for="arC1">Verde / magenta</label><input type="range" id="arC1" min="0" max="1" step="0.01" value="1"><span></span></div><div class="arm"><label for="arC2">Azul / amarillo</label><input type="range" id="arC2" min="0" max="1" step="0.01" value="1"><span></span></div><div class="out" id="arCout"></div><p class="src">Es un modelo ideal: los pigmentos reales no se comportan como filtros perfectos. Fuentes: <a href="https://en.wikipedia.org/wiki/Additive_color">Additive color</a> y <a href="https://en.wikipedia.org/wiki/Subtractive_color">Subtractive color</a>, Wikipedia (inglés), CC BY-SA 4.0.</p></div>
+<div class="card"><h4>El contraste simultáneo</h4><p>Un mismo color parece distinto según lo que tenga alrededor. El químico Michel Eugène Chevreul lo estudió en París, en los talleres de tapices de los Gobelinos. En 1839 publicó su ley del contraste simultáneo, que influyó en pintores como Delacroix y Seurat. Los dos cuadrados del centro son del mismo gris.</p><canvas id="arKc" width="480" height="200" role="img" aria-label="Dos cuadrados del mismo gris sobre fondos distintos"></canvas><label for="arKg">Gris del centro</label><input type="range" id="arKg" min="40" max="215" step="1" value="128"><button class="chip" type="button" id="arKb">Quitar y poner los fondos</button><div class="out" id="arKout"></div><p class="src">Fuente: <a href="https://en.wikipedia.org/wiki/Michel_Eug%C3%A8ne_Chevreul">Michel Eugène Chevreul</a>, Wikipedia (inglés), CC BY-SA 4.0.</p></div>
+</div>
+<details class="pzl"><summary>Todos los hitos, por zonas</summary><div id="arl"></div></details>
+<p class="hint" style="max-width:80ch">Primer lote: {{NHA}} hitos de {{NZA}} zonas del mundo. Faltan, entre otros, el arte de Mesopotamia, de Grecia y de Roma, el arte bizantino y el gótico, el arte maya y andino, la pintura china de paisaje, el arte islámico de la caligrafía y el azulejo, el diseño, la Bauhaus y buena parte del arte del siglo XX; llegarán en las próximas revisiones. Donde los datos no alcanzan, la ficha lo dice en una nota del proyecto. Página de consulta: <a href="../arte/">Historia del arte</a>. Estado: borrador, abierto a revisión.</p>
 </div></section>
 <section class="band" id="arquitectura"><div class="in">
 <h2>Historia de la arquitectura</h2>
@@ -93,6 +116,7 @@
 <script>
 {{TEMAT}}
 temaT('mu','musica','../datos/musica.json','Familias');
+temaT('ar','arte','../datos/arte.json','Técnicas');
 </script>
 <script>
 /* Ejemplos sonoros: tonos sencillos generados por el navegador (Web Audio). No se cargan grabaciones. */
@@ -135,6 +159,43 @@ const eout=()=>{const k=Math.max(1,Math.min(24,+$('muEk').value||1)),n=Math.max(
 $('muEk').oninput=$('muEn').oninput=()=>{$('muEp').value='';eout()};
 $('muEp').onchange=()=>{const t=TP[$('muEp').value];if(t){$('muEk').value=t[0];$('muEn').value=t[1]}eout()};eout();
 $('muEj').onclick=()=>{const dt=Math.max(.11,Math.min(.22,2/EP.length));for(let v=0;v<3;v++)EP.forEach((x,i)=>{const t=(v*EP.length+i)*dt;if(x)tono(i===0?1046.5:784,t,.09,.16);else tono(392,t,.05,.035)})};
+})();
+</script>
+<script>
+/* Ejemplos visuales del arte: dibujos del navegador (canvas). */
+(()=>{const $=i=>document.getElementById(i),css=k=>getComputedStyle(document.documentElement).getPropertyValue(k).trim()||'#888';
+/* Perspectiva */
+const pc=$('arPc'),px=pc.getContext('2d');
+function pers(){const W=pc.width,H=pc.height,vx=W*+$('arPx').value,vy=H*+$('arPy').value;px.clearRect(0,0,W,H);px.lineWidth=1.2;px.strokeStyle=css('--ink');
+const C=[[0,0],[W,0],[W,H],[0,H]],I=C.map(([x,y])=>[vx+(x-vx)*.18,vy+(y-vy)*.18]);
+px.strokeRect(I[0][0],I[0][1],I[1][0]-I[0][0],I[2][1]-I[0][1]);
+C.forEach(([x,y],k)=>{px.beginPath();px.moveTo(x,y);px.lineTo(I[k][0],I[k][1]);px.stroke()});
+px.strokeStyle=css('--muted');for(let n=1;n<=7;n++){const t=1/(1+n*.6),k=1-(1-.18)*(1-t),y=vy+(H-vy)*(1-(1-.18)*(1-t));const xl=vx+(0-vx)*(1-(1-.18)*(1-t)),xr=vx+(W-vx)*(1-(1-.18)*(1-t));px.beginPath();px.moveTo(xl,y);px.lineTo(xr,y);px.stroke()}
+for(let m=1;m<6;m++){const x=W*m/6;px.beginPath();px.moveTo(x,H);px.lineTo(vx+(x-vx)*.18,vy+(H-vy)*.18);px.stroke()}
+px.setLineDash([4,4]);px.strokeStyle=css('--lap');px.beginPath();px.moveTo(0,vy);px.lineTo(W,vy);px.stroke();px.setLineDash([]);px.fillStyle=css('--lap');px.beginPath();px.arc(vx,vy,4,0,7);px.fill();
+$('arPout').textContent=`Punto de fuga al ${Math.round(100*$('arPx').value)} % del ancho; horizonte al ${Math.round(100*$('arPy').value)} % de la altura, medido desde arriba. La línea discontinua es el horizonte.`}
+$('arPx').oninput=$('arPy').oninput=pers;
+/* Color aditivo y sustractivo */
+const cc=$('arCc'),cx=cc.getContext('2d');
+function col(){const W=cc.width,H=cc.height,v=[0,1,2].map(i=>+$('arC'+i).value);cx.clearRect(0,0,W,H);
+const r=48,P=[[0,-26],[-24,16],[24,16]];
+cx.fillStyle='#000';cx.fillRect(0,0,W/2-4,H);cx.globalCompositeOperation='lighter';
+P.forEach(([dx,dy],i)=>{const c=[0,0,0];c[i]=Math.round(255*v[i]);cx.fillStyle=`rgb(${c})`;cx.beginPath();cx.arc(W/4+dx,H/2+dy,r,0,7);cx.fill()});
+cx.globalCompositeOperation='source-over';cx.fillStyle='#fff';cx.fillRect(W/2+4,0,W/2-4,H);cx.globalCompositeOperation='multiply';
+P.forEach(([dx,dy],i)=>{const c=[255,255,255];c[i]=Math.round(255*(1-v[i]));cx.fillStyle=`rgb(${c})`;cx.beginPath();cx.arc(3*W/4+dx,H/2+dy,r,0,7);cx.fill()});
+cx.globalCompositeOperation='source-over';
+const ad=v.map(x=>Math.round(255*x)),su=v.map(x=>Math.round(255*(1-x)));
+$('arCout').textContent=`Centro con luz: rojo ${ad[0]}, verde ${ad[1]}, azul ${ad[2]} (de 0 a 255). Centro con tinta: rojo ${su[0]}, verde ${su[1]}, azul ${su[2]}. Con las tres al máximo, la luz da blanco y la tinta, casi negro.`}
+[0,1,2].forEach(i=>$('arC'+i).oninput=col);
+/* Contraste simultáneo */
+const kc=$('arKc'),kx=kc.getContext('2d');let FON=true;
+function con(){const W=kc.width,H=kc.height,g=+$('arKg').value;kx.clearRect(0,0,W,H);
+if(FON){kx.fillStyle='#111';kx.fillRect(0,0,W/2,H);kx.fillStyle='#eee';kx.fillRect(W/2,0,W/2,H)}else{kx.fillStyle=`rgb(${g},${g},${g})`;kx.fillRect(0,0,W,H);kx.strokeStyle=css('--muted');kx.strokeRect(.5,.5,W-1,H-1)}
+kx.fillStyle=`rgb(${g},${g},${g})`;const s=70;kx.fillRect(W/4-s/2,H/2-s/2,s,s);kx.fillRect(3*W/4-s/2,H/2-s/2,s,s);
+$('arKout').textContent=FON?`Los dos cuadrados valen ${g} de 255. Sobre negro parece más claro; sobre blanco, más oscuro.`:`Sin fondos, los dos cuadrados se confunden con el fondo: son del mismo gris (${g} de 255).`}
+$('arKg').oninput=con;$('arKb').onclick=()=>{FON=!FON;con()};
+const all=()=>{pers();col();con()};all();
+matchMedia('(prefers-color-scheme: dark)').addEventListener?.('change',all);
 })();
 </script>
 </body>

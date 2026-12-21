@@ -1,5 +1,12 @@
 # Registro de cambios
 
+## v2.0.4 · 2026-12-21 · Fase II: Las artes, la historia del arte
+
+- Datos nuevos, `datos/arte.json`: 20 hitos de 10 zonas del mundo, del dibujo de Blombos (unos 73.000 años) y la escena de Sulawesi (al menos 51.200) a la subasta de un retrato hecho con una red neuronal (2018), pasando por la paleta de Narmer, las cabezas olmecas, el ejército de terracota, Ajanta, Ife, Benín, el Shahnama de Shah Tahmasp, la perspectiva lineal, Hokusai y el japonismo, la fotografía, el cine, Las señoritas de Aviñón, el muralismo mexicano, La jungla de Wifredo Lam y Papunya Tula.
+- Cuatro vínculos (un paralelo y tres transmisiones), seis técnicas con su historia y nueve protagonistas. Las fechas aproximadas y las discutidas llevan su nota del proyecto.
+- En la página «Las artes», sección nueva con el gráfico de hitos y tres ejemplos que dibuja el navegador: la perspectiva lineal, la mezcla aditiva y sustractiva del color y el contraste simultáneo de Chevreul.
+- Página de consulta nueva: `arte/`. Las obras no se copian: se enlazan a sus fuentes.
+
 ## v2.0.3 · 2026-12-21 · 1 Enoc en griego: primera parte de los fragmentos de Síncelo
 
 - Capa nueva en la Biblioteca, `biblioteca/syn/EN1.json`: el griego de 1 Enoc que conserva la Cronografía de Jorge Síncelo, desde la columna «Gs» de Charles (1912). Primer lote: del 6:1 al 8:3, páginas 277 a 281 (13 versículos, con el 6:6, que falta en el Códice de Panópolis).
