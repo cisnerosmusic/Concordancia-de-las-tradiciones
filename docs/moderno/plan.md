@@ -1,6 +1,6 @@
 # El mundo moderno: plan del capítulo (serie 0.9)
 
-Versión 2.0.2 · 21 de diciembre de 2026
+Versión 2.0.3 · 21 de diciembre de 2026
 
 ## Por qué un capítulo propio
 
@@ -84,6 +84,7 @@ Desde la Revolución industrial los acontecimientos se multiplican (revoluciones
 | 64 | 2.0.0 | Fase II: Las artes; historia de la música |
 | 65 | 2.0.1 | Música: diez hitos nuevos y notas de fechas y fuentes |
 | 66 | 2.0.2 | 1 Enoc en griego, lote 5 (capítulos 23 a 32) |
+| 67 | 2.0.3 | 1 Enoc en griego: Síncelo, lote S1 (6:1 a 8:3) |
 | más adelante | hecho | Los dos temas transversales del cierre, matemáticas y dinero (0.9.30 a 0.9.35) |
 
 ## Etapas de la línea del tiempo (0.9.1)

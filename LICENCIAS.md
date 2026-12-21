@@ -89,6 +89,7 @@ Dominio público o CC0: sin restricciones.
 | `biblioteca/rv/` | Reina-Valera 1909, dominio público; texto digital BibleAquifer (CC0). |
 | `biblioteca/sah/` | Texto castellano del siglo XVI (edición de 1829), dominio público. |
 | `biblioteca/san/` | Sánscrito de la Bhagavad Gita, dominio público; datos de gita/gita (Unlicense). |
+| `biblioteca/syn/` | Griego de 1 Enoc en la Cronografía de Jorge Síncelo según R. H. Charles, The Book of Enoch or 1 Enoch (1912), apéndice I, de dominio público; transcripción del proyecto desde las imágenes de Internet Archive, que se ofrece también como dominio público (CC0). |
 | `biblioteca/ta/` | Torres Amat, reimpresión de París de 1836, de dominio público; transcripción del proyecto desde el escaneo de Internet Archive. |
 | `datos/moderno/independencias.json` | Independencias y fechas nacionales de los países desde 1760, del campo «Independence» del World Factbook de la CIA (dominio público; copia abierta factbook.json, CC0). Las frases en español las genera scripts/moderno/independencias.py. |
 | `datos/moderno/coldat.json` | Díadas país-potencia del Colonial Dates Dataset (COLDAT) de Bastian Becker, versión 3 (Harvard Dataverse, doi:10.7910/DVN/T9SDEW), CC0 1.0. Generado por scripts/moderno/coldat.py. |

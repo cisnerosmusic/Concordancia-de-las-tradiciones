@@ -23,6 +23,7 @@ BIBLIOTECA={
  'ta':('dp','Torres Amat, reimpresión de París de 1836, de dominio público; transcripción del proyecto desde el escaneo de Internet Archive.'),
  'heb':('dp','Hebreo del Códice de Leningrado según UXLC (Tanach.us), de libre copia.'),
  'grc':('dp','Nestle 1904, dominio público; datos digitales CC0.'),
+ 'syn':('dp','Griego de 1 Enoc en la Cronografía de Jorge Síncelo según R. H. Charles, The Book of Enoch or 1 Enoch (1912), apéndice I, de dominio público; transcripción del proyecto desde las imágenes de Internet Archive, que se ofrece también como dominio público (CC0).'),
  'pan':('dp','Griego de 1 Enoc (Códice de Panópolis) según R. H. Charles, The Book of Enoch or 1 Enoch (1912), apéndice I, de dominio público; transcripción del proyecto desde las imágenes de Internet Archive, que se ofrece también como dominio público (CC0).'),
  'lxx':('cc-by-sa','Septuaginta de Swete (dominio público) en la transcripción de First1KGreek, CC BY-SA 4.0.'),
  'ave':('cc-by','Avéstico de Geldner (dominio público) en la transcripción de Joseph H. Peterson (avesta.org), CC BY 4.0.'),

@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## v2.0.3 · 2026-12-21 · 1 Enoc en griego: primera parte de los fragmentos de Síncelo
+
+- Capa nueva en la Biblioteca, `biblioteca/syn/EN1.json`: el griego de 1 Enoc que conserva la Cronografía de Jorge Síncelo, desde la columna «Gs» de Charles (1912). Primer lote: del 6:1 al 8:3, páginas 277 a 281 (13 versículos, con el 6:6, que falta en el Códice de Panópolis).
+- Se ve en la Biblioteca debajo del griego de Panópolis, con la página de Charles. Las letras completadas donde el escaneo corta el margen derecho se señalan en la nota de cada versículo.
+- Licencia (dominio público; transcripción CC0) e introducción de la edición en el índice de la Biblioteca.
+
 ## v2.0.2 · 2026-12-21 · 1 Enoc en griego, lote 5: el final del Códice de Panópolis
 
 - Capítulos 23 a 32 (hasta el 32:6, donde termina el códice), páginas 300 a 304 de Charles (1912): 45 versículos más, 235 en total. Con este lote queda transcrito todo el texto de Guiza que publica Charles.

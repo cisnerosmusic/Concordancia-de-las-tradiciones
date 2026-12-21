@@ -26,6 +26,14 @@ La copia digital de Charles (1912) se consiguió el 18 de diciembre de 2026. La 
 | 4 | 17 a 22 (de 19:3 a 21:9, la primera de las dos copias de Guiza) | 294 a 300 | 1.0.23 |
 | 5 | 23 a 32 (hasta el 32:6, donde termina el códice) | 300 a 304 | 2.0.2 |
 
+**Fragmentos de Síncelo** (`biblioteca/syn/EN1.json`, columna «Gs» de Charles; se ven en la Biblioteca debajo del griego de Panópolis):
+
+| Lote | Capítulos | Páginas | Versión |
+| --- | --- | --- | --- |
+| S1 | 6:1 a 8:3 (copia única) | 277 a 281 | 2.0.3 |
+
+Faltan: del 8:4 al 10:14 en las dos copias que imprime Charles (Gs1 y Gs2), del 15:8 al 16:1 y el fragmento añadido de la página 305.
+
 Criterios: se reproduce el texto de Charles con sus acentos y sus signos críticos (⌈ ⌉, †, *, [ ], ( )); no se transcriben sus notas a pie de página, pero cada versículo lleva su página; los subrayados de un lector anterior que se ven en la copia no se reproducen; donde el escaneo corta el margen, una nota del proyecto lo dice. Desde el capítulo 6, Charles imprime en dos columnas el texto de Guiza y el de Sincelo; el plan es transcribir primero el de Guiza.
 
 ## Plan inicial

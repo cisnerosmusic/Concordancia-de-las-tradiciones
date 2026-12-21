@@ -543,6 +543,12 @@
    "edicion": "Edda poética, Skírnismál (El viaje de Skírnir), las 43 estrofas con la prosa del manuscrito (P1 a P3); traducción del proyecto desde la versión inglesa de Henry Adams Bellows, The Poetic Edda (Nueva York, American-Scandinavian Foundation, 1923; Proyecto Gutenberg 73533)",
    "licencia_original": "Versión inglesa de dominio público. Traducción del proyecto (CC BY 4.0), revisable; sin texto nórdico en paralelo"
   },
+  "syn": {
+   "clase": "dp",
+   "nota": "Griego de 1 Enoc en la Cronografía de Jorge Síncelo según R. H. Charles, The Book of Enoch or 1 Enoch (1912), apéndice I, de dominio público; transcripción del proyecto desde las imágenes de Internet Archive, que se ofrece también como dominio público (CC0).",
+   "edicion": "Fragmentos griegos de 1 Enoc en la Cronografía de Jorge Síncelo según R. H. Charles, «The Book of Enoch or 1 Enoch» (Oxford: Clarendon Press, 1912), apéndice I, columna «Gs», transcritos por el proyecto desde las imágenes de Internet Archive",
+   "licencia_original": "Edición de dominio público; transcripción del proyecto en dominio público (CC0), pendiente de cotejo especializado. Se conservan los signos críticos de Charles y se omiten sus notas a pie de página"
+  },
   "ta": {
    "clase": "dp",
    "nota": "Torres Amat, reimpresión de París de 1836, de dominio público; transcripción del proyecto desde el escaneo de Internet Archive.",

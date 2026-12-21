@@ -1,0 +1,88 @@
+{
+ "aviso": "Transcripción del proyecto, pendiente de cotejo especializado. Fragmentos griegos de 1 Enoc conservados en la Cronografía de Jorge Síncelo (siglo IX), según la columna «Gs» de R. H. Charles, The Book of Enoch or 1 Enoch (Oxford: Clarendon Press, 1912), apéndice I, pp. 277–294 y 305, de dominio público. Transcrito por el proyecto desde las imágenes de la copia digital de Internet Archive (bookofenochor1en00char). En las páginas pares el escaneo corta el margen derecho, donde está esta columna: las letras completadas por el sentido se señalan en la nota de cada versículo.",
+ "criterios": [
+  "Se siguen los mismos criterios que en la capa del Códice de Panópolis: signos críticos de Charles (⌈ ⌉, †, *, [ ], ( )), sin sus notas a pie de página, con la página de cada versículo.",
+  "Se usa la numeración de versículos que Charles imprime en la columna de Síncelo, que no siempre coincide con la del etíope: Síncelo ordena el texto a su manera (por ejemplo, pone el 7:4-5 dentro del 8:3, como indica Charles entre corchetes).",
+  "Desde el 8:4 Charles imprime dos copias de Síncelo (Gs1 y Gs2); la segunda irá en una capa aparte."
+ ],
+ "c": {
+  "6": [
+   [
+    1,
+    "Καὶ ἐγένετο ὅτε ἐπληθύνθησαν οἱ υἱοὶ τῶν ἀνθρώπων, ἐγεννήθησαν αὐτοῖς θυγατέρες ὡραῖαι.",
+    "277",
+    "(Nota del proyecto: sigue en la página 278.)"
+   ],
+   [
+    2,
+    "καὶ ἐπεθύμησαν αὐτὰς οἱ ἐγρήγοροι ⌈καὶ ἀπεπλανήθησαν ὀπίσω αὐτῶν,⌉ καὶ εἶπον πρὸς ἀλλήλους Ἐκλεξώμεθα ἑαυτοῖς γυναῖκας ἀπὸ τῶν θυγατέρων τῶν ἀνθρώπων τῆς γῆς.",
+    "278",
+    ""
+   ],
+   [
+    3,
+    "καὶ εἶπε Σεμιαζᾶς ὁ ἄρχων αὐτῶν πρὸς αὐτούς Φοβοῦμαι μὴ οὐ θελήσητε ποιῆσαι τὸ πρᾶγμα τοῦτο, καὶ ἔσομαι ἐγὼ μόνος ὀφειλέτης ἁμαρτίας μεγάλης.",
+    "278",
+    ""
+   ],
+   [
+    4,
+    "καὶ ἀπεκρίθησαν αὐτῷ πάντες ⌈καὶ εἶπον⌉ Ὀμόσωμεν ἅπαντες ὅρκῳ καὶ ἀναθεματίσωμεν ἀλλήλους τοῦ μὴ ἀποστρέψαι τὴν γνώμην ταύτην, μέχρις οὗ ἀποτελέσωμεν αὐτήν.",
+    "278",
+    ""
+   ],
+   [
+    5,
+    "τότε πάντες ὤμοσαν ὁμοῦ καὶ ἀνεθεμάτισαν ἀλλήλους.",
+    "278",
+    ""
+   ],
+   [
+    6,
+    "ἦσαν δὲ οὗτοι διακόσιοι οἱ καταβάντες ἐν ταῖς ἡμέραις Ἰάρεδ εἰς τὴν κορυφὴν τοῦ Ἑρμονιεὶμ ὄρους, καὶ ἐκάλεσαν τὸ ὄρος Ἑρμώμ, καθότι ὤμοσαν καὶ ἀνεθεμάτισαν ἀλλήλους ἐν αὐτῷ.",
+    "278",
+    "(Nota del proyecto: este versículo falta en el Códice de Panópolis; antes de él se ve un signo en forma de corchete que parece de un lector y no se reproduce.)"
+   ],
+   [
+    7,
+    "Καὶ ταῦτα τὰ ὀνόματα τῶν ἀρχόντων αὐτῶν· α´ Σεμιαζᾶς, ὁ ἄρχων αὐτῶν, β´ Ἀταρκούφ, γ´ Ἀρακιήλ, δ´ Χωβαβιήλ, ε´ Ὁραμμαμή, ϛ´ Ῥαμιήλ, ζ´ Σαμψίχ, η´ Ζακιήλ, θ´ Βαλκιήλ, ι´ Ἀζαλζήλ, ια´ Φαρμαρός, ιβ´ Ἀμαριήλ, ιγ´ Ἀναγημάς, ιδ´ Θαυσαήλ, ιε´ Σαμιήλ, ιϛ´ Σαρινᾶς, ιζ´ Εὐμιήλ, ιη´ Τυριήλ, ιθ´ Ἰουμιήλ, κ´ Σαριήλ.",
+    "278",
+    "(Nota del proyecto: sigue en la página 279. En la 278 el escaneo corta el margen derecho; las últimas letras de algunas líneas («θυγατέρες», «ἀπεπλανήθησαν», «ἀρχων», «μὴ», «πάντες», «ἀλλήλους», «γ´») se completan por el sentido.)"
+   ]
+  ],
+  "7": [
+   [
+    1,
+    "*Οὗτοι καὶ οἱ λοιποὶ πάντες [ἐν τῷ χιλιοστῷ ἑκατοστῷ ἑβδομηκοστῷ ἔτει τοῦ κόσμου] ἔλαβον ἑαυτοῖς γυναῖκας, καὶ ἤρξαντο μιαίνεσθαι ἐν αὐταῖς [ἕως τοῦ κατακλυσμοῦ].",
+    "279",
+    ""
+   ],
+   [
+    2,
+    "καὶ ἔτεκον ⌈αὐτοῖς γένη τρία· πρῶτον⌉ γίγαντας μεγάλους, ⌈οἱ δὲ Γίγαντες †ἐτέκνωσαν† Ναφηλείμ, καὶ τοῖς Ναφηλεὶμ †ἐγεννήθησαν† Ἐλιούδ. καὶ ἦσαν αὐξανόμενοι κατὰ τὴν μεγαλειότητα αὐτῶν.⌉ καὶ ἐδίδαξαν [ἑαυτοὺς καὶ] τὰς γυναῖκας ἑαυτῶν φαρμακείας καὶ ἐπαοιδάς.",
+    "279",
+    ""
+   ]
+  ],
+  "8": [
+   [
+    1,
+    "⌈Πρῶτος⌉ Ἀζαὴλ ⌈ὁ δέκατος τῶν ἀρχόντων⌉ ἐδίδαξε ποιεῖν μαχαίρας καὶ θώρακας καὶ ⌈πᾶν⌉ σκεῦος πολεμικόν, καὶ τὰ μέταλλα τῆς γῆς ⌈καὶ τὸ χρυσίον⌉ πῶς ἐργάσωνται καὶ ⌈ποιήσωσιν αὐτὰ⌉ κόσμια ⌈ταῖς γυναιξί, καὶ τὸν ἄργυρον ἔδειξε δὲ αὐτοῖς⌉ καὶ τὸ †στίλβειν† καὶ τὸ καλλωπίζειν καὶ τοὺς ἐκλεκτοὺς λίθους καὶ τὰ βαφικά· ⌈καὶ ἐποίησαν ἑαυτοῖς οἱ υἱοὶ τῶν ἀνθρώπων καὶ ταῖς θυγατράσιν αὐτῶν, καὶ παρέβησαν καὶ ἐπλάνησαν τοὺς ἁγίους⌉.",
+    "279",
+    "(Nota del proyecto: empieza al pie de la página 279 y sigue en la 280.)"
+   ],
+   [
+    2,
+    "καὶ ἐγένετο ἀσέβεια πολλὴ ⌈ἐπὶ τῆς γῆς,⌉ καὶ ἠφάνισαν τὰς ὁδοὺς αὐτῶν.",
+    "280",
+    ""
+   ],
+   [
+    3,
+    "⌈ἔτι δὲ καὶ ὁ πρώταρχος αὐτῶν⌉ Σεμιαζᾶς ἐδίδαξεν †εἶναι ὀργὰς ⌈κατὰ τοῦ νοός,⌉ καὶ ῥίζας βοτανῶν ⌈τῆς γῆς⌉. ⌈ὁ δὲ ἑνδέκατος⌉ Φαρμαρὸς ἐδίδαξε ⌈φαρμακείας, ἐπαοιδάς, σοφίας, καὶ⌉ ἐπαοιδῶν λυτήρια· ὁ ἔνατος ⌈ἐδίδαξεν⌉ ἀστροσκοπίαν· ὁ δὲ τέταρτος ⌈ἐδίδαξεν⌉ ἀστρολογίαν· ὁ δὲ ὄγδοος ἐδίδαξεν ἀεροσκοπίαν· ⌈ὁ δὲ τρίτος ἐδίδαξε τὰ σημεῖα τῆς γῆς· ὁ δὲ ἕβδομος ἐδίδαξε τὰ σημεῖα τοῦ ἡλίου⌉· ὁ δὲ εἰκοστὸς ἐδίδαξε τὰ σημεῖα τῆς σελήνης. ⌈πάντες οὗτοι ἤρξαντο ἀνακαλύπτειν τὰ μυστήρια ταῖς γυναιξὶν αὐτῶν καὶ τοῖς τέκνοις αὐτῶν. μετὰ δὲ ταῦτα⌉ [VII. 4–5] ἤρξαντο οἱ γίγαντες κατεσθίειν ⌈τὰς σάρκας⌉ τῶν ἀνθρώπων.",
+    "280",
+    "(Nota del proyecto: sigue en la página 281. Tras «εἶναι ὀργὰς» no se ve la segunda cruz †, quizá por el corte del margen derecho de la página 280; se reproduce lo que se ve. En esa página también se completan por el sentido algunas últimas letras de línea.)"
+   ]
+  ]
+ }
+}
