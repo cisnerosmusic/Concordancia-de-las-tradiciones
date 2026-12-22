@@ -2,7 +2,7 @@
 
 *Un estudio histórico de las semejanzas, diferencias y conexiones entre las tradiciones humanas*
 
-**Versión 3.0.7 · borrador en verificación · 22 de diciembre de 2026**
+**Versión 3.0.8 · borrador en verificación · 22 de diciembre de 2026**
 
 Consulta en línea: **https://concordancia.ernestocisneros.art**
 
@@ -14,44 +14,87 @@ El proyecto se llamó antes «Concordancia de las tradiciones»; el dominio y el
 
 Figuras, relatos y palabras que viajan de Mesopotamia, Egipto, Canaán e Irán a la Biblia hebrea, el Libro de Enoc, los evangelios y el Corán. Junto a ese núcleo, paralelos de otras culturas (Grecia, la India, China, el mundo nórdico, África, América y Oceanía) que se comparan sin suponer contacto. Cada conexión indica dónde está, quién la escribió, en qué contexto y con qué grado de certeza. El proyecto describe la posición de la fe y la de la crítica histórica sin decidir entre ellas.
 
+A partir de la versión 1.0 el atlas se amplía por fases (plan en [docs/hoja-de-ruta.md](docs/hoja-de-ruta.md)): la Fase I consolida lo existente y suma las matemáticas y el dinero como temas transversales; la Fase II, las artes; la Fase III, las ciencias, la tecnología, la computación, los lenguajes de programación y la inteligencia artificial. Las historias de cada disciplina se conectan con «cruces» que dicen si el vínculo es una transmisión documentada, un paralelo, un debate o un contexto común.
+
 ## Qué hay en el sitio
+
+Cifras contadas en los archivos de datos de la versión 3.0.8 (22 de diciembre de 2026).
+
+**El núcleo del atlas (versiones 0.1 a 0.9)**
 
 - **El mundo en el tiempo**: un mapa del mundo desde los primeros Homo sapiens, hace unos 315.000 años, hasta 1850; desde ahí sigue «El mundo moderno». Tiene 304 pueblos, reinos y Estados, 349 acontecimientos y 89 rutas, cada uno con su grado de certeza (documentado, discutido, inferido o tradición). Incluye ocho historias narradas, once temas y técnicas vistos de una vez, una capa de religiones, paleoclima, costas antiguas, la capa de silencios, comparación de dos fechas, lupa temporal, enlaces directos a cada vista y descarga de la vista como imagen.
 - **Las capas del tiempo**: 59 fichas temáticas en seis familias (figuras, motivos míticos, ideas, prácticas, poder y orden, saber y memoria), con sus referencias, notas de lengua y estado de verificación.
 - **Las fuentes y su contexto**: 245 fuentes con fecha, lengua, autoría y contexto.
-- **Historia del pensamiento**: 104 escuelas y tradiciones, grandes preguntas y comparaciones.
-- **La Biblioteca**: 106 obras en español, la mayoría traducidas por el proyecto desde ediciones de dominio público, muchas con su lengua original en paralelo (hebreo, arameo, griego, árabe, avéstico, ge’ez, copto, sánscrito, pali, chino clásico, nórdico antiguo y otras). Cada obra lleva una introducción de contexto.
-- **El mundo en lenguajes** (en construcción): las lenguas habladas y escritas, con su propio mapa en cuatro lecturas (escrituras y usos, lenguas habladas por familias, expansión y contacto, evidencia y silencios) y lupa temporal. Reúne 80 registros de lenguas, ramas y familias, 63 usos fechados con su fuente, 39 escrituras con su árbol de derivación, las vidas de las lenguas de lo sagrado, las 7828 lenguas habladas de Glottolog 5.4 con su árbol y los hablantes de 1668 según Wikidata. Incluye una tabla comparativa de 56 lenguas. Cada lengua enlaza los pueblos y reinos del mapa general donde se habló.
-- **El mundo moderno** (nuevo en la 0.9.0, en construcción): de la máquina de vapor a hoy, con su propio mapa por capas (Revolución industrial; revoluciones e independencias; Napoleón; guerras mundiales; Guerra Fría; colonias y descolonización, por ahora el Congo) y una página de consulta. La línea del tiempo se divide en Modernidad, Guerras mundiales, Guerra Fría y Actualidad. Son 58 hechos y 184 independencias, periodos, territorios y recorridos, cada uno con su fecha, su lugar, su certeza y sus fuentes. Se solapa con «El mundo en el tiempo» entre 1760 y 1850.
-- **Caminos para curiosos**: 17 recorridos guiados que parten de una pregunta.
-- **El buscador** (`buscar/`) y las páginas de consulta de cada ficha, fuente, escuela, obra y camino.
+- **Historia del pensamiento**: 104 escuelas y tradiciones, 25 grandes preguntas con las respuestas de cada escuela y 8 coincidencias entre tradiciones.
+- **Historia del cristianismo**: 27 ramas, 54 acontecimientos (incluidos los de violencia y tolerancia) y 22 pensadores.
+- **Palabras que se pierden al traducir**: 14 palabras.
+- **El mundo en lenguajes**: las lenguas habladas y escritas, con su propio mapa en cuatro lecturas (escrituras y usos, lenguas habladas por familias, expansión y contacto, evidencia y silencios) y lupa temporal. Reúne 128 registros de lenguas, ramas y familias (incluidas seis lenguas de señas), 67 usos fechados con su fuente, 45 escrituras con su árbol de derivación, las vidas de las lenguas de lo sagrado, las 7828 lenguas habladas de Glottolog 5.4 con su árbol y los hablantes según Wikidata. Incluye una tabla comparativa de 87 lenguas. Cada lengua enlaza los pueblos y reinos del mapa general donde se habló.
+- **El mundo moderno**: de la máquina de vapor a hoy, con su propio mapa por capas (12: Revolución industrial; revoluciones e independencias; Napoleón; colonias y descolonización; guerras mundiales; Guerra Fría; ciencia y técnica; economía; actualidad; religiones; independencias; raíces medievales), un mapa político de fondo y una página de consulta. Son 197 elementos (142 hechos, 47 periodos, 6 zonas y 2 rutas) con 369 fuentes, las 184 independencias desde 1760 y una tabla de 197 países con 31 Estados desaparecidos. Se solapa con «El mundo en el tiempo» entre 1760 y 1850.
+- **La Biblioteca**: 108 obras en español, la mayoría traducidas por el proyecto desde ediciones de dominio público, muchas con su lengua original en paralelo (hebreo, arameo, griego, árabe, avéstico, ge’ez, copto, sánscrito, pali, chino clásico, nórdico antiguo y otras). Cada obra lleva una introducción de contexto. 1 Enoc tiene además su texto griego del Códice de Panópolis (capítulos 1 a 32) y parte de la capa de Síncelo.
+- **Caminos para curiosos**: 19 recorridos guiados que parten de una pregunta.
+
+**Temas transversales (Fase I)**
+
+- **Historia de las matemáticas**: 81 hitos, 16 vínculos entre tradiciones, 13 ramas y 21 protagonistas, con herramientas para aprender (bases 60 y 20, la criba de Eratóstenes, el algoritmo de Euclides, el papiro Rhind, un quipu, un sangaku) y las fronteras de 2026.
+- **El dinero**: 54 hitos, 14 vínculos, 10 formas del dinero y 9 protagonistas, con el interés compuesto y la inflación para calcular.
+
+**Las artes (Fase II)**, en la página `artes/`
+
+- **Historia de la música**: 104 hitos de 13 zonas, 28 vínculos, familias de instrumentos, 61 protagonistas y ejemplos sonoros generados en el navegador, con un artículo especial sobre el pianoforte de Cristofori.
+- **Historia del arte**: 71 hitos de 12 zonas, 17 vínculos, 8 técnicas y 36 protagonistas.
+- **Historia de la arquitectura**: 57 hitos de 11 zonas, 11 vínculos, 8 tipos y 20 protagonistas.
+
+**Las ciencias (Fase III)**, en la página `ciencias/`
+
+- **Historia de las ciencias**: 36 hitos de 10 zonas, 6 vínculos, 6 disciplinas y 14 protagonistas, con tres simulaciones (Kepler, la semivida, Hubble).
+- **Historia de la tecnología**: 31 hitos de 8 zonas, 6 vínculos, 6 campos y 10 protagonistas, con el código Morse para oír.
+- **Historia de la computación**: 26 hitos de 5 zonas, 6 vínculos, 5 campos y 11 protagonistas, con un byte para contar en binario.
+- **Historia de los lenguajes de programación**: 28 hitos de 5 zonas, 6 vínculos, 5 campos y 13 protagonistas, con una tortuga al estilo de Logo para escribir el primer programa.
+- **Historia de la inteligencia artificial**: 106 hitos de 9 zonas, 20 vínculos y debates, 16 campos y 21 protagonistas: de Turing a los modelos de frontera, con los chips, la energía y la geopolítica, la voz, los coches autónomos, la imagen y la música, la medicina, la ciencia, la seguridad, la robótica, la traducción, la guerra (sin ninguna instrucción), la vigilancia, la educación, el clima y la agricultura. Ocho tarjetas para entender y tres ejemplos para tocar (una neurona, un tokenizador de juguete y el peso de los pesos).
+
+**Lo que une todo**
+
+- **Cruces entre disciplinas**: 152 cruces, con 257 fuentes, entre las matemáticas, el dinero, la música, el arte, la arquitectura, las ciencias, la tecnología, la computación, la programación, la IA, el mapa, el mundo moderno y otras secciones (`datos/cruces.json`).
+- **El buscador** (`buscar/`) y las páginas de consulta de cada ficha, fuente, escuela, obra, camino, lengua y disciplina.
+- **Para agentes de IA**: `llms.txt` y `llms-full.txt`, todos los datos en JSON con sus licencias, las reglas en [AGENTS.md](AGENTS.md), una comprobación única (`scripts/comprobar.py`) y un portero que revisa cada día las propuestas externas ([docs/portero.md](docs/portero.md)).
 
 ## Estado y hoja de ruta
 
-El detalle de cada versión está en [CHANGELOG.md](CHANGELOG.md) y la hoja de ruta completa, en la portada del sitio. La revisión por especialistas es externa y difícil de conseguir: el proyecto está abierto a revisión y colaboración. Mientras tanto, cada dato se apoya en fuentes públicas citadas.
+El detalle de cada versión está en [CHANGELOG.md](CHANGELOG.md); la hoja de ruta completa, en la portada del sitio (sección «Hoja de ruta») y en [docs/hoja-de-ruta.md](docs/hoja-de-ruta.md). La revisión por especialistas es externa y difícil de conseguir: el proyecto está abierto a revisión y colaboración. Mientras tanto, cada dato se apoya en fuentes públicas citadas.
 
-**Terminado**
+| Etapa | Versiones | Estado | Contenido |
+|---|---|---|---|
+| Núcleo del atlas | 0.1 a 0.9.40 | Cerradas | Figuras, Biblioteca, originales, mapa, fichas, pensamiento, lenguas y mundo moderno. |
+| Fase I | 1.0.0 a 1.0.26 | Abierta: quedan los pendientes de abajo | Consolidación, matemáticas y dinero para aprender, apertura a agentes de IA, el portero. |
+| Fase II | 2.0.0 a 2.0.18 | Cerrada con un primer lote en cada capítulo; abierta a ampliaciones | Las artes: música, arte y arquitectura. |
+| Fase III | 3.0.0 a 3.0.8 | En curso | Las ciencias: ciencias, tecnología, computación, lenguajes de programación e inteligencia artificial. |
+| Fase IV | 4.0 | Por empezar | La vida, el cuerpo y la medicina, que se explican y no se prescriben. |
+| Fase V | 5.0 | Por empezar | La curiosidad como puerta: humor, leyes insólitas, el error, paradojas y un laboratorio. |
 
-- 0.1: las trece figuras verificadas y tres temas transversales.
-- 0.2: el texto completo en español en la Biblioteca (la Reina-Valera 1909, 1 Enoc, el Corán traducido desde el árabe y textos del mundo iranio, entre otros).
-- 0.3: los originales en paralelo (hebreo masorético, griego del Nuevo Testamento y de la Septuaginta, entre otros).
-- 0.4: el mapa del mundo entero, desde los primeros Homo sapiens hasta 1850.
-- 0.5: de 14 a unas 60 fichas, en seis familias.
-- 0.6: la Historia del pensamiento y la ampliación de la Biblioteca.
-- 0.7: el mapa como atlas cultural del mundo en el tiempo, con historias narradas paso a paso y estados y culturas por separado.
-- 0.8.0 a 0.8.24, «El mundo en lenguajes»:
-  - el esquema de datos, el validador y el capítulo con su propio mapa;
-  - los dos pilotos (1 Enoc en tres lenguas; el lucumí de la Regla de Ocha) y las lenguas de lo sagrado;
-  - 63 usos fechados, con fuentes, sobre todo de América y de África;
-  - las 7828 lenguas habladas de Glottolog 5.4, con su árbol y los hablantes según Wikidata;
-  - páginas de consulta para cada lengua y región, enlazadas en los dos sentidos con fichas, fuentes, textos y escuelas;
-  - las cuatro lecturas del mapa y la lupa temporal;
-  - 45 escrituras con sus fuentes y su árbol de derivación;
-  - la conexión de cada lengua con los pueblos y reinos del mapa general; 18 culturas que faltaban (Jolof, Cabo Verde, la Colonia del Cabo, Imerina, el reino zulú, el de Moshoeshoe, Nri, Bamum, Old Calabar, Agadez, la Araucanía, los xhosa, los tswana, los |xam, los oromo, el Ubangui, el silabario vai y la ruta de Borneo a Madagascar);
-  - el Congo después de 1850: el Estado Libre (1885), el Congo belga (1908), la independencia (1960), el Zaire (1971) y la República Democrática del Congo (1997); todas las lenguas del capítulo tienen ya su cultura en el atlas (en la 0.9.0 pasa al capítulo «El mundo moderno»);
-  - la tabla comparativa de 56 lenguas y un ensayo de divulgación para redes sociales.
-- 0.9.0, «El mundo moderno» (primer lote): el capítulo con su mapa por capas de 1760 a hoy, su página de consulta y sus datos; las capas de la Revolución industrial, las revoluciones e independencias, Napoleón y el Congo. El mapa general vuelve a terminar en 1850.
-- 0.9.1: la capa de las guerras mundiales (de Sarajevo a la rendición de Japón, con el Holocausto, Hiroshima y Nagasaki y la Carta de las Naciones Unidas) y las cuatro etapas de la línea del tiempo.
+### Pendiente
+
+**Fase I (versión 1.0)**, abierta en paralelo a las siguientes. No certifica que los contenidos sean definitivos (siguen en verificación), sino una estructura estable para seguir construyéndolos y corrigiéndolos.
+
+- **Lenguas:** usos fechados para las lenguas que aún no tienen ninguno (34 de 81 según el informe de revisión continua), empezando por las que tienen textos en la Biblioteca.
+- **Las fronteras de 2026:** seguir el estado de las demostraciones de Riemann y de Navier-Stokes y verificar cualquier afirmación nueva antes de recogerla.
+- **Revisión continua:** atender lo que señale el informe automático, [docs/revision-continua.md](docs/revision-continua.md) (hitos sin vínculo, zonas y épocas vacías).
+- **El portero:** las rondas diarias funcionan desde el 19 de diciembre de 2026; hasta el 22 no llegó ninguna propuesta, así que el criterio de «en espera» aún no se ha puesto a prueba ([docs/portero.md](docs/portero.md)).
+- **El texto griego de 1 Enoc** (Códice de Panópolis), transcrito desde Charles (1912): el texto de Guiza está completo (capítulos 1 a 32); la capa de Síncelo tiene del 6:1 al 8:3. Faltan del 8:4 al 10:14 (en dos copias), del 15:8 al 16:1 y el fragmento de la página 305 ([docs/enoc-griego.md](docs/enoc-griego.md)). Abierto a colaboradores.
+- **La revisión por especialistas:** convocatoria abierta en [docs/revision-especializada.md](docs/revision-especializada.md), con plantilla de *issue* propia; depende de que lleguen.
+
+**Fase II (versión 2.0).** Ningún vacío señalado queda sin su primer lote. Música, arte y arquitectura siguen abiertos a ampliaciones por épocas y regiones.
+
+**Fase III (versión 3.0)**
+
+- **Ciencias:** la alquimia y la química de China, la India y el mundo islámico; la botánica de herbarios y jardines; la meteorología y la ecología; la ciencia de los siglos XX y XXI en Asia, África y América Latina.
+- **Tecnología:** el riego y las presas, los molinos, la navegación a vela, los textiles de la India y de América, la minería, el petróleo, la energía nuclear y la exploración espacial.
+- **Computación:** las computadoras de la India, Japón, China y Brasil, los videojuegos, las bases de datos, la criptografía moderna y la nube.
+- **Lenguajes de programación:** APL, Forth, Haskell, Perl, PHP, R, Swift, Kotlin y los lenguajes de África y de la India.
+- **Inteligencia artificial:** América Latina más allá de Latam-GPT, la IA en el derecho, el periodismo y las finanzas, los asistentes de programación, la robótica doméstica y la salud mental; revisar los hechos recientes a medida que cambien.
+
+### Versiones, de la más reciente a la más antigua
+
+- 3.0.8: README y hoja de ruta al día, con las cifras contadas en los datos.
 - 3.0.7: robótica, traducción, guerra, vigilancia, educación, Japón y Corea, clima y agricultura en la historia de la IA.
 - 3.0.6: la IA en el mundo, en la ciencia y en la sociedad.
 - 3.0.5: historia de la inteligencia artificial en la página «Las ciencias».
@@ -61,7 +104,7 @@ El detalle de cada versión está en [CHANGELOG.md](CHANGELOG.md) y la hoja de r
 - 3.0.1: historia de la tecnología en la página «Las ciencias».
 - 3.0.0: empieza la Fase III con la página «Las ciencias» y la historia de las ciencias.
 - 2.0.18: revisión de cierre de la Fase II.
-- 2.0.17: arquitectura de Asia oriental, los Andes, África, el barroco y el siglo XX, y músicas populares de Asia oriental.
+- 2.0.17: arquitectura de Asia oriental, los Andes, África, el barroco y el siglo XX; músicas populares de Asia oriental.
 - 2.0.16: música europea del Romanticismo a Pärt y arte de los Song a Warhol, con sus cruces.
 - 2.0.15: artículo especial sobre el pianoforte de Cristofori y sus tres pianos conservados.
 - 2.0.14: músicas otomana, de Asia central, africana, india moderna y populares del siglo XX, con sus cruces.
@@ -89,7 +132,7 @@ El detalle de cada versión está en [CHANGELOG.md](CHANGELOG.md) y la hoja de r
 - 1.0.19: la hoja de ruta se pliega en todas las versiones y los pendientes quedan al día.
 - 1.0.18: el texto griego de 1 Enoc queda a la espera del PDF de Charles (1912); el OCR disponible no sirve.
 - 1.0.17: revisión continua automática (scripts/auditoria.py e informe en docs/revision-continua.md) y fichas en las páginas de consulta.
-- 1.0.16: explicaciones «En pocas palabras» para cada rama y forma de dinero, y 30 fichas breves de protagonistas.
+- 1.0.16: explicaciones «En pocas palabras» para cada rama y forma de dinero; 30 fichas breves de protagonistas.
 - 1.0.15: tres herramientas nuevas para aprender: un problema del papiro Rhind, leer un quipu y un sangaku.
 - 1.0.14: primeros usos fechados de las lenguas nuevas (Kojiki, Nihon Shoki, Kumulipo, Huarochirí) y esquema JSON del catálogo de lenguas.
 - 1.0.13: fronteras de 2026 verificadas: Riemann con su esquema humano parcial y Navier-Stokes como solución reclamada sin verificar.
@@ -145,17 +188,30 @@ El detalle de cada versión está en [CHANGELOG.md](CHANGELOG.md) y la hoja de r
 - 0.9.4: el mapa político de fondo en «El mundo moderno»: fronteras aproximadas de cada país según la fecha (14 mapas, de 1783 a 2010), derivadas de historical-basemaps (GPL-3.0) en `datos/moderno/fronteras/`, regenerables con `scripts/moderno/fronteras.py`.
 - 0.9.3: «El mundo moderno» pasa a ser el epílogo del atlas, antes de la Biblioteca: «Hasta ahora hemos hablado del surgimiento de las cosas. A partir de ahora vienen las consecuencias.»
 - 0.9.2: la capa de la Guerra Fría, de la proclamación del Estado de Israel y los refugiados palestinos de 1948 al fin de la Unión Soviética, con Berlín, Corea, Cuba, el Sputnik, Vietnam y la perestroika.
+- 0.9.1: la capa de las guerras mundiales (de Sarajevo a la rendición de Japón, con el Holocausto, Hiroshima y Nagasaki y la Carta de las Naciones Unidas) y las cuatro etapas de la línea del tiempo.
+- 0.9.1: la capa de las guerras mundiales (de Sarajevo a la rendición de Japón, con el Holocausto, Hiroshima y Nagasaki y la Carta de las Naciones Unidas) y las cuatro etapas de la línea del tiempo.
+- 0.9.0: «El mundo moderno», primer lote: el capítulo con su mapa por capas de 1760 a hoy, su página de consulta y sus datos; las capas de la Revolución industrial, las revoluciones e independencias, Napoleón y el Congo. El mapa general vuelve a terminar en 1850.
 
-**Pendiente**
+### Las primeras series (resumen)
 
-La versión 1.0 es la Fase I del plan de las versiones 1.0 a 5.0 ([docs/hoja-de-ruta.md](docs/hoja-de-ruta.md)): consolidar los fundamentos. No certifica que los contenidos sean definitivos (siguen en verificación), sino una estructura estable para seguir construyéndolos y corrigiéndolos. Pendiente en la 1.0:
-
-- **Lenguas:** seguir con los usos fechados de las lenguas que aún no tienen ninguno (34 según el informe de revisión continua), empezando por las que tienen textos en la Biblioteca.
-- **Las fronteras de 2026:** seguir el estado de las demostraciones de Riemann y de Navier-Stokes y verificar cualquier afirmación nueva antes de recogerla.
-- **Revisión continua:** atender lo que señale el informe automático, [docs/revision-continua.md](docs/revision-continua.md) (hitos sin vínculo, zonas y épocas vacías).
-- **El portero:** sus dos primeras rondas diarias son el 19 y el 20 de diciembre de 2026; después, revisar con el supervisor si el criterio de «en espera» funciona ([docs/portero.md](docs/portero.md)).
-- **El texto griego de 1 Enoc** (Códice de Panópolis): transcripción en curso desde Charles (1912): hechos los capítulos 1 a 22; siguen del 23 al 32 y los fragmentos de Sincelo ([docs/enoc-griego.md](docs/enoc-griego.md)).
-- **La revisión por especialistas:** convocatoria abierta en [docs/revision-especializada.md](docs/revision-especializada.md), con plantilla de *issue* propia; depende de que lleguen.
+- 0.1: las trece figuras verificadas y tres temas transversales.
+- 0.2: el texto completo en español en la Biblioteca (la Reina-Valera 1909, 1 Enoc, el Corán traducido desde el árabe y textos del mundo iranio, entre otros).
+- 0.3: los originales en paralelo (hebreo masorético, griego del Nuevo Testamento y de la Septuaginta, entre otros).
+- 0.4: el mapa del mundo entero, desde los primeros Homo sapiens hasta 1850.
+- 0.5: de 14 a unas 60 fichas, en seis familias.
+- 0.6: la Historia del pensamiento y la ampliación de la Biblioteca.
+- 0.7: el mapa como atlas cultural del mundo en el tiempo, con historias narradas paso a paso y estados y culturas por separado.
+- 0.8.0 a 0.8.24, «El mundo en lenguajes»:
+  - el esquema de datos, el validador y el capítulo con su propio mapa;
+  - los dos pilotos (1 Enoc en tres lenguas; el lucumí de la Regla de Ocha) y las lenguas de lo sagrado;
+  - 63 usos fechados, con fuentes, sobre todo de América y de África;
+  - las 7828 lenguas habladas de Glottolog 5.4, con su árbol y los hablantes según Wikidata;
+  - páginas de consulta para cada lengua y región, enlazadas en los dos sentidos con fichas, fuentes, textos y escuelas;
+  - las cuatro lecturas del mapa y la lupa temporal;
+  - 45 escrituras con sus fuentes y su árbol de derivación;
+  - la conexión de cada lengua con los pueblos y reinos del mapa general; 18 culturas que faltaban (Jolof, Cabo Verde, la Colonia del Cabo, Imerina, el reino zulú, el de Moshoeshoe, Nri, Bamum, Old Calabar, Agadez, la Araucanía, los xhosa, los tswana, los |xam, los oromo, el Ubangui, el silabario vai y la ruta de Borneo a Madagascar);
+  - el Congo después de 1850: el Estado Libre (1885), el Congo belga (1908), la independencia (1960), el Zaire (1971) y la República Democrática del Congo (1997); todas las lenguas del capítulo tienen ya su cultura en el atlas (en la 0.9.0 pasa al capítulo «El mundo moderno»);
+  - la tabla comparativa de 56 lenguas y un ensayo de divulgación para redes sociales.
 
 ## Estructura del repositorio
 
@@ -170,20 +226,29 @@ La versión 1.0 es la Fase I del plan de las versiones 1.0 a 5.0 ([docs/hoja-de-
 - `datos/lenguas/`: el catálogo de lenguas de la serie 0.8 (`catalogo.json`) y sus vocabularios (`vocabulario.json`), fuente de verdad que se edita a mano y valida `scripts/lenguas/validar.py`; el esquema está en `docs/lenguas/esquema.md`. `escrituras-mapa.json`, con las áreas de las escrituras para el mapa de lenguas, lo genera `scripts/mapa/datos.py`. `habladas/*.json`, con las lenguas habladas del mundo por regiones según Glottolog 5.4, como `arbol.json`, con su árbol de clasificación, los genera `scripts/lenguas/habladas.py` a partir de la descarga CLDF v5.4 de Glottolog (`git clone --depth 1 --branch v5.4 https://github.com/glottolog/glottolog-cldf ../ext/glottolog/g54`). `hablantes.json`, con las cifras de hablantes y los nombres en español de esas lenguas según Wikidata (CC0), lo genera `scripts/lenguas/hablantes.py` (con `--descargar` consulta de nuevo Wikidata; la copia cruda queda en `../ext/wikidata`).
 - `datos/moderno/mundo.json`: el capítulo «El mundo moderno» (serie 0.9): capas, fuentes y elementos con fecha, lugar, certeza y fuentes. Es fuente de verdad, se edita a mano y lo valida `scripts/moderno/validar.py`; el esquema y el plan están en `docs/moderno/`.
 - `lenguas/`: las páginas de consulta del capítulo «El mundo en lenguajes»: la portada del capítulo, una página por cada lengua, rama o familia del catálogo (`lenguas/<id>/`), las escrituras (`lenguas/escrituras/`), la tabla comparativa (`lenguas/tabla/`, con sus datos en `tabla.json`) y las lenguas habladas del mundo región por región (`lenguas/habladas/`), cada una con su ancla (el glottocode). Las genera `scripts/web/generar.py`, como el resto. La sección de la portada interactiva va después de «Palabras que se pierden al traducir».
+- `datos/matematicas.json`, `dinero.json`, `musica.json`, `arte.json`, `arquitectura.json`, `ciencia.json`, `tecnologia.json`, `computacion.json`, `programacion.json` e `ia.json`: los temas transversales y las historias de cada disciplina (zonas, hitos, vínculos, ramas, protagonistas y fuentes). Son fuente de verdad, se editan a mano, siguen el esquema `docs/esquemas/tema-transversal.schema.json` y los valida `scripts/matematicas/validar.py`.
+- `datos/cruces.json`: los cruces entre disciplinas, con su tipo y sus fuentes. Es fuente de verdad y lo valida `scripts/cruces/validar.py`.
+- `artes/` y `ciencias/`: las páginas interactivas de las fases II y III. Se generan desde las plantillas `scripts/web/artes.html` y `scripts/web/ciencias.html`, que toman los estilos y el gráfico de hitos de `index.html`.
+- `matematicas/`, `dinero/`, `musica/`, `arte/`, `arquitectura/`, `ciencia/`, `tecnologia/`, `computacion/`, `programacion/` e `ia/`: las páginas de consulta de cada disciplina. Las genera `scripts/web/generar.py`.
+- `docs/`: la hoja de ruta (`hoja-de-ruta.md`), la guía para agentes (`agentes.md`), el protocolo del portero (`portero.md`), el informe automático de revisión continua (`revision-continua.md`, que genera `scripts/auditoria.py`), el plan del Enoc griego, la convocatoria a especialistas y los esquemas JSON (`esquemas/`).
 - `moderno/`: la página de consulta del capítulo «El mundo moderno», con cada elemento en su ancla. La genera `scripts/web/generar.py`; la sección interactiva va en la portada después de «El mundo en lenguajes» y antes de la Biblioteca: es el epílogo del atlas.
 - `fichas/`, `fuentes/`, `pensamiento/`, `textos/`, `palabras/`, `caminos/`, `buscar/`, `acerca/`, `sitemap.xml`, `robots.txt`, `llms.txt`, `llms-full.txt`, `humans.txt`: las páginas de consulta y los archivos para buscadores y asistentes de IA. Los genera `scripts/web/generar.py`.
 - `fonts/`: las tipografías, alojadas en el propio dominio (licencia OFL); las genera `scripts/web/tipografias.py`.
 
 ## Cómo regenerar y comprobar
 
+Un solo comando regenera los archivos generados y hace todas las comprobaciones (validadores de cada dato, estilo, licencias, integridad, enlaces y el informe de revisión continua). Es obligatorio antes de publicar:
+
 ```bash
-python3 scripts/web/generar.py
-python3 scripts/datos/exportar.py --raiz .
-python3 scripts/web/generar.py
-# comprobaciones, obligatorias antes de publicar
-python3 scripts/web/generar.py --comprobar
-python3 scripts/datos/exportar.py --raiz . --comprobar
-python3 scripts/datos/integridad.py   # incluye el validador de lenguas y sus casos de prueba
+python3 scripts/comprobar.py --regenerar   # si se editaron datos de origen
+python3 scripts/comprobar.py               # solo comprueba, sin modificar nada
+```
+
+Para publicar una versión nueva (número y fecha en la portada, el README, el registro de cambios y la hoja de ruta):
+
+```bash
+python3 scripts/version.py VERSION.json    # el formato del archivo está en el propio script
+python3 scripts/comprobar.py --regenerar
 ```
 
 ### El mapa
@@ -242,4 +307,4 @@ Las correcciones son bienvenidas, sobre todo de especialistas. Abre un *issue* i
 
 El material de terceros conserva su licencia; no todo admite uso comercial. El detalle, carpeta por carpeta, está en [LICENCIAS.md](LICENCIAS.md) y en `datos/licencias.json`, que genera `scripts/datos/exportar.py`.
 
-Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 3.0.7 (borrador), 2026. https://concordancia.ernestocisneros.art
+Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 3.0.8 (borrador), 2026. https://concordancia.ernestocisneros.art

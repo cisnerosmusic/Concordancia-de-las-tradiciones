@@ -5,6 +5,18 @@
 **Documento de planificación estratégica y metodológica. Aprobado en diciembre de 2026 (versión 0.9.38).**
 **Punto de partida: versión 0.9.37.**
 
+## Estado de las fases (versión 3.0.8, 22 de diciembre de 2026)
+
+| Fase | Versiones | Estado |
+|---|---|---|
+| I. Consolidación de los fundamentos | 1.0.0 a 1.0.26 | Abierta en paralelo a las siguientes. Pendientes: usos fechados de 34 lenguas, el seguimiento de las fronteras de 2026, el informe de revisión continua, la prueba del criterio «en espera» del portero, la capa de Síncelo del Enoc griego y la revisión por especialistas. |
+| II. Las artes | 2.0.0 a 2.0.18 | Cerrada con un primer lote en música (104 hitos), arte (71) y arquitectura (57); abierta a ampliaciones. |
+| III. Ciencia, tecnología y computación | 3.0.0 a 3.0.8 | En curso: ciencias (36 hitos), tecnología (31), computación (26), lenguajes de programación (28) e inteligencia artificial (106). Los pendientes de cada capítulo están en la hoja de ruta de la portada. |
+| IV. La vida, el cuerpo y la medicina | 4.0 | Por empezar. |
+| V. La curiosidad | 5.0 | Por empezar. |
+
+Los cruces entre disciplinas (`datos/cruces.json`) suman 152. La tabla de la Fase I que sigue es la de la versión 1.0.11 y se conserva como registro; lo hecho después está en el registro de cambios.
+
 ## 1. Definición del proyecto
 
 El Atlas es una colección abierta, histórica, interconectada y progresivamente ampliable de los saberes humanos.

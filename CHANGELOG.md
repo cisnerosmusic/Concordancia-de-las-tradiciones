@@ -1,5 +1,12 @@
 # Registro de cambios
 
+## v3.0.8 · 2026-12-22 · README y hoja de ruta al día
+
+- README: «Qué hay en el sitio» rehecho con las cifras contadas en los datos (incluye por primera vez las matemáticas, el dinero, Las artes, Las ciencias, los cruces y lo preparado para agentes de IA); cifras corregidas (108 obras en la Biblioteca, 19 caminos, 128 registros de lenguas, 67 usos, tabla de 87 lenguas, 197 elementos del mundo moderno).
+- README: la hoja de ruta, ordenada por etapas y fases con su estado; los pendientes, los mismos que en la portada; la lista de versiones, de la más reciente a la más antigua (antes mezclaba órdenes); la estructura del repositorio y la manera de comprobar y publicar, al día.
+- Hoja de ruta de la portada: la 1.0 figura como abierta en paralelo a las fases II y III; texto del Enoc griego corregido; la descripción de la Fase III nombra sus cinco capítulos; la tecnología tiene hitos de 8 zonas, no de 9.
+- docs/hoja-de-ruta.md: tabla con el estado de las cinco fases.
+
 ## v3.0.7 · 2026-12-22 · Robots, traducción, guerra, vigilancia, escuela, Asia oriental y campo
 
 - Historia de la inteligencia artificial: 35 hitos nuevos (106 en total) y seis campos nuevos.
