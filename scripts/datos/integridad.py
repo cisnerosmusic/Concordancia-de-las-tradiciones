@@ -87,6 +87,7 @@ for m in _vmt.validar(jl('datos/musica.json'), RAIZ): mal('música: %s' % m)
 for m in _vmt.validar(jl('datos/arte.json'), RAIZ): mal('arte: %s' % m)
 for m in _vmt.validar(jl('datos/arquitectura.json'), RAIZ): mal('arquitectura: %s' % m)
 for m in _vmt.validar(jl('datos/ciencia.json'), RAIZ): mal('ciencia: %s' % m)
+for m in _vmt.validar(jl('datos/tecnologia.json'), RAIZ): mal('tecnologia: %s' % m)
 # Cruces entre disciplinas: cada extremo existe, con su nombre y su año
 _sp3 = _iu.spec_from_file_location('validar_cz', os.path.join(RAIZ, 'scripts', 'cruces', 'validar.py')); _vcz = _iu.module_from_spec(_sp3); _sp3.loader.exec_module(_vcz)
 for m in _vcz.validar(jl('datos/cruces.json'), RAIZ): mal('cruces: %s' % m)

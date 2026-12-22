@@ -2223,6 +2223,267 @@
    "fu": [
     "wp-codice-dresde"
    ]
+  },
+  {
+   "id": "pmn",
+   "t": "Papel, imprenta y papel moneda",
+   "tipo": "transmision",
+   "de": [
+    {
+     "k": "tecnologia",
+     "id": "pape",
+     "n": "El papel de Cai Lun"
+    },
+    {
+     "k": "tecnologia",
+     "id": "tipo",
+     "n": "Los tipos móviles de Bi Sheng y el Jikji"
+    },
+    {
+     "k": "dinero",
+     "id": "jiao",
+     "n": "El jiaozi: papel moneda"
+    }
+   ],
+   "tx": "El papel y la impresión hicieron posible en la China Song el primer papel moneda, el jiaozi de Sichuan, a comienzos del siglo XI. Para dificultar las falsificaciones, los billetes se imprimían con planchas y, desde el siglo XII, con números de serie compuestos con tipos de metal.",
+   "fu": [
+    "wp-papel",
+    "wp-tipo-movil"
+   ]
+  },
+  {
+   "id": "gbi",
+   "t": "La Biblia de Gutenberg",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "tecnologia",
+     "id": "gute",
+     "n": "La imprenta de Gutenberg"
+    },
+    {
+     "k": "mapa",
+     "id": "gut",
+     "n": "Biblia de Gutenberg",
+     "a": 1455
+    },
+    {
+     "k": "sec",
+     "id": "cristianismo",
+     "n": "Cristianismo"
+    }
+   ],
+   "tx": "El primer gran libro impreso en Europa con tipos móviles fue una Biblia en latín. En pocas décadas la imprenta multiplicó biblias, catecismos y panfletos. Fue una de las condiciones de la Reforma protestante, que desde 1517 se difundió en hojas impresas.",
+   "fu": [
+    "wp-gutenberg"
+   ]
+  },
+  {
+   "id": "ojs",
+   "t": "La herencia griega en los ingenios de al-Jazari",
+   "tipo": "transmision",
+   "de": [
+    {
+     "k": "tecnologia",
+     "id": "jaza",
+     "n": "Las máquinas de al-Jazari"
+    },
+    {
+     "k": "matematicas",
+     "id": "anti",
+     "n": "El mecanismo de Anticitera"
+    }
+   ],
+   "tx": "Los ingenieros del mundo islámico heredaron, tradujeron y ampliaron los tratados griegos de mecánica y de autómatas, como los de Herón de Alejandría, la misma tradición de engranajes que dejó el mecanismo de Anticitera. Al-Jazari cita a sus predecesores y describe lo que añadió.",
+   "fu": [
+    "wp-jazari"
+   ]
+  },
+  {
+   "id": "frc",
+   "t": "Del ferrocarril inglés al cubano",
+   "tipo": "transmision",
+   "de": [
+    {
+     "k": "tecnologia",
+     "id": "ferr",
+     "n": "El ferrocarril de Liverpool a Mánchester"
+    },
+    {
+     "k": "arquitectura",
+     "id": "fhab",
+     "n": "El ferrocarril de La Habana a Bejucal"
+    },
+    {
+     "k": "moderno",
+     "id": "sdr",
+     "n": "El primer ferrocarril público con locomotoras de vapor",
+     "a": 1825
+    }
+   ],
+   "tx": "Siete años después de la línea de Liverpool a Mánchester, Cuba inauguró el ferrocarril de La Habana a Bejucal con locomotoras y técnicos extranjeros. El azúcar (y el trabajo de las personas esclavizadas) pagó la técnica más moderna de su tiempo.",
+   "fu": [
+    "wp-liverpool-manchester",
+    "csic-ferrocarril"
+   ]
+  },
+  {
+   "id": "mrs",
+   "t": "El telégrafo de Morse, de la técnica al mundo moderno",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "tecnologia",
+     "id": "tele",
+     "n": "El telégrafo y el cable atlántico"
+    },
+    {
+     "k": "moderno",
+     "id": "mors",
+     "n": "«What hath God wrought?»: el telégrafo de Morse",
+     "a": 1844
+    },
+    {
+     "k": "ciencia",
+     "id": "fara",
+     "n": "Faraday y Maxwell: la luz es electromagnetismo"
+    }
+   ],
+   "tx": "El telégrafo eléctrico aplicó en pocos años lo que Faraday y otros habían descubierto sobre la electricidad y el magnetismo. Por primera vez las noticias, los precios y las órdenes de los gobiernos viajaron por cable en minutos.",
+   "fu": [
+    "wp-telegrafo",
+    "wp-faraday"
+   ]
+  },
+  {
+   "id": "rad",
+   "t": "De las ondas de Maxwell a la música por radio",
+   "tipo": "transmision",
+   "de": [
+    {
+     "k": "ciencia",
+     "id": "fara",
+     "n": "Faraday y Maxwell: la luz es electromagnetismo"
+    },
+    {
+     "k": "tecnologia",
+     "id": "radi",
+     "n": "La radio cruza el Atlántico"
+    },
+    {
+     "k": "musica",
+     "id": "fess",
+     "n": "La radio transmite música"
+    }
+   ],
+   "tx": "Maxwell predijo las ondas electromagnéticas en 1865; Hertz las produjo en 1887; Marconi las usó para enviar telegramas sin hilos. Pocos años después la radio empezó a transmitir voces y música. Cambió para siempre la manera de escucharla.",
+   "fu": [
+    "wp-marconi",
+    "wp-maxwell"
+   ]
+  },
+  {
+   "id": "hab",
+   "t": "El nitrógeno: pan y guerra",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "tecnologia",
+     "id": "habe",
+     "n": "El amoníaco de Haber y Bosch"
+    },
+    {
+     "k": "ciencia",
+     "id": "lavo",
+     "n": "Lavoisier y la química moderna"
+    }
+   ],
+   "tx": "La química que nació con Lavoisier permitió a Haber y Bosch fijar el nitrógeno del aire. El mismo amoníaco sirvió para fabricar fertilizantes y explosivos: en la Primera Guerra Mundial sostuvo la producción de municiones de Alemania. Es uno de los casos más claros de una técnica de doble uso.",
+   "fu": [
+    "wp-haber-bosch"
+   ]
+  },
+  {
+   "id": "mps",
+   "t": "M-Pesa: técnica y dinero",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "tecnologia",
+     "id": "mpsa",
+     "n": "M-Pesa en Kenia"
+    },
+    {
+     "k": "dinero",
+     "id": "mpes",
+     "n": "M-Pesa: dinero en el teléfono"
+    },
+    {
+     "k": "tecnologia",
+     "id": "movi",
+     "n": "El teléfono móvil"
+    }
+   ],
+   "tx": "El teléfono móvil llegó a muchos lugares de África antes que las oficinas bancarias. En Kenia esa red sirvió para algo que nadie había previsto al inventar el móvil: mover dinero.",
+   "fu": [
+    "wp-mpesa"
+   ]
+  },
+  {
+   "id": "agr",
+   "t": "Las plantas domésticas y el mapa del Neolítico",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "tecnologia",
+     "id": "trig",
+     "n": "El trigo y la cebada domésticos"
+    },
+    {
+     "k": "mapa",
+     "id": "trig",
+     "n": "Trigo y cebada domésticos",
+     "a": -9500
+    },
+    {
+     "k": "tecnologia",
+     "id": "maiz",
+     "n": "El maíz del Balsas"
+    },
+    {
+     "k": "mapa",
+     "id": "maiz",
+     "n": "Maíz en el valle del Balsas",
+     "a": -6700
+    }
+   ],
+   "tx": "Los centros de la agricultura del Creciente Fértil y de Mesoamérica aparecen también en el mapa «El mundo en el tiempo», con las rutas por las que se extendieron sus cultivos.",
+   "fu": [
+    "wp-neolitico",
+    "wp-maiz"
+   ]
+  },
+  {
+   "id": "rue",
+   "t": "La rueda: carros y tornos",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "tecnologia",
+     "id": "rued",
+     "n": "La rueda de las marismas de Liubliana"
+    },
+    {
+     "k": "mapa",
+     "id": "rued",
+     "n": "La rueda de las marismas de Liubliana",
+     "a": -3150
+    }
+   ],
+   "tx": "La rueda aparece casi a la vez en Europa central, Mesopotamia y el Cáucaso, hace algo más de cinco mil años, en carros y en el torno del alfarero.",
+   "fu": [
+    "wp-rueda-liubliana"
+   ]
   }
  ],
  "fuentes": [
@@ -3777,6 +4038,171 @@
     "desconocido": "artículo colaborativo, sin año"
    },
    "enlace": "https://en.wikipedia.org/wiki/Mau_Piailug",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-papel",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "History of paper",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/History_of_paper",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-tipo-movil",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Movable type",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Movable_type",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-gutenberg",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Johannes Gutenberg",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Johannes_Gutenberg",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-jazari",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Ismail al-Jazari",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Ismail_al-Jazari",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-liverpool-manchester",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Liverpool and Manchester Railway",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Liverpool_and_Manchester_Railway",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "csic-ferrocarril",
+   "autoria": "Asclepio (CSIC)",
+   "titulo": "Artículo sobre los primeros documentos del ferrocarril en Cuba",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://asclepio.revistas.csic.es/index.php/asclepio/article/download/958/1579/2671",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-telegrafo",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Electrical telegraph",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Electrical_telegraph",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-faraday",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Michael Faraday",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Michael_Faraday",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-marconi",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Guglielmo Marconi",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Guglielmo_Marconi",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-maxwell",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "A Dynamical Theory of the Electromagnetic Field",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/A_Dynamical_Theory_of_the_Electromagnetic_Field",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-haber-bosch",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Haber process",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Haber_process",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-mpesa",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "M-Pesa",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/M-Pesa",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-neolitico",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Neolithic Revolution",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Neolithic_Revolution",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-maiz",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Domestication of maize",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Domestication_of_maize",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-rueda-liubliana",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Ljubljana Marshes Wheel",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Ljubljana_Marshes_Wheel",
    "licencia": "CC BY-SA 4.0; se cita y se resume",
    "consulta": "2026-12-22"
   }

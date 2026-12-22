@@ -1,0 +1,1154 @@
+{
+ "nota": "Historia de la tecnología, segundo capítulo de la Fase III del atlas: hitos por zonas del mundo, con su fecha, su grado de certeza y sus fuentes; los vínculos entre ellos; los campos de la técnica con su historia y protagonistas. Cada técnica se relaciona con la necesidad que la originó y con sus consecuencias. No se dan instrucciones de nada peligroso.",
+ "zonas": [
+  {
+   "id": "afr",
+   "n": "África",
+   "color": "#C9A227"
+  },
+  {
+   "id": "mes",
+   "n": "Mesopotamia y Levante",
+   "color": "#C8553D"
+  },
+  {
+   "id": "ind",
+   "n": "India",
+   "color": "#E07A5F"
+  },
+  {
+   "id": "chi",
+   "n": "China y Asia oriental",
+   "color": "#3FBFB0"
+  },
+  {
+   "id": "isl",
+   "n": "Persia y el mundo islámico",
+   "color": "#7FA35B"
+  },
+  {
+   "id": "eur",
+   "n": "Europa",
+   "color": "#8C7AE6"
+  },
+  {
+   "id": "ame",
+   "n": "América",
+   "color": "#B07AA1"
+  },
+  {
+   "id": "oce",
+   "n": "Oceanía",
+   "color": "#4FA3A5"
+  },
+  {
+   "id": "glo",
+   "n": "El mundo conectado",
+   "color": "#9AA5B1"
+  }
+ ],
+ "hitos": [
+  {
+   "id": "lome",
+   "t": "Las herramientas de piedra de Lomekwi",
+   "z": "afr",
+   "a": -3300000,
+   "c": "h",
+   "tx": "En 2015 el equipo de Sonia Harmand y Jason Lewis publicó en Nature el hallazgo de herramientas de piedra tallada en Lomekwi 3, junto al lago Turkana, en Kenia: núcleos, lascas y yunques de hace 3,3 millones de años. Son unos 700.000 años más antiguas que las herramientas olduvayenses conocidas hasta entonces y anteriores al género Homo, así que las hicieron otros homininos. La tecnología es más antigua que nuestra especie.",
+   "fu": [
+    "wp-lomekwi",
+    "nat-lomekwi"
+   ]
+  },
+  {
+   "id": "trig",
+   "t": "El trigo y la cebada domésticos",
+   "z": "mes",
+   "a": -9500,
+   "c": "d",
+   "tx": "En el Creciente Fértil, del Levante al sureste de Anatolia y los montes Zagros, los cazadores recolectores empezaron hace unos once mil años a sembrar trigo y cebada y a escoger las semillas que no se caían de la espiga. En pocos milenios aparecieron aldeas permanentes, almacenes y animales domésticos. Fue uno de varios centros independientes de la agricultura, no el único. (Nota del proyecto: la fecha es aproximada.)",
+   "fu": [
+    "wp-neolitico"
+   ]
+  },
+  {
+   "id": "kuk",
+   "t": "Los campos drenados de Kuk",
+   "z": "oce",
+   "a": -5000,
+   "c": "h",
+   "tx": "En las tierras altas de Nueva Guinea, a 1500 metros de altura, los pantanos de Kuk se cultivaron casi sin interrupción durante siete mil años, quizá diez mil. Hacia 7000 o 6400 años atrás sus habitantes plantaban bananos, taro y ñame en montículos; desde hace unos 4000 años drenaban el pantano con zanjas cavadas con herramientas de madera. La UNESCO lo inscribió en 2008 como uno de los pocos lugares donde la agricultura nació de forma independiente.",
+   "fu": [
+    "unesco-kuk"
+   ]
+  },
+  {
+   "id": "maiz",
+   "t": "El maíz del Balsas",
+   "z": "ame",
+   "a": -7000,
+   "c": "d",
+   "tx": "En el valle del río Balsas, en el sur de México, los agricultores transformaron hace unos nueve mil años una hierba silvestre, el teosinte, en el maíz: una planta que ya no puede sembrarse sola y depende de las personas. Desde allí se extendió por toda América. Junto con el frijol y la calabaza fue la base de las sociedades mesoamericanas. (Nota del proyecto: la fecha es aproximada.)",
+   "fu": [
+    "wp-maiz"
+   ]
+  },
+  {
+   "id": "cobr",
+   "t": "El cobre fundido de Belovode",
+   "z": "eur",
+   "a": -5000,
+   "c": "h",
+   "tx": "En Belovode, en la actual Serbia, se encontraron restos de fundición de mineral de cobre de hace unos siete mil años, de los más antiguos conocidos. Fundir metal exigía hornos que alcanzaran más de mil grados y saber reconocer los minerales. Con el tiempo, la aleación del cobre con estaño dio el bronce, más duro, que dio nombre a toda una época en Eurasia.",
+   "fu": [
+    "wp-belovode"
+   ]
+  },
+  {
+   "id": "rued",
+   "t": "La rueda de las marismas de Liubliana",
+   "z": "eur",
+   "a": -3150,
+   "c": "h",
+   "tx": "En las marismas de Liubliana, en Eslovenia, se halló en 2002 una rueda de madera con su eje, de unos 5150 años, una de las más antiguas conservadas. Por las mismas fechas aparecen ruedas y carros en Mesopotamia y en el norte del Cáucaso. Las primeras ruedas se usaron en carros de carga y en el torno de alfarero. En América se conocían en juguetes de cerámica, pero no se usaron para el transporte, quizá porque no había animales de tiro.",
+   "fu": [
+    "wp-rueda-liubliana"
+   ]
+  },
+  {
+   "id": "hafr",
+   "t": "El hierro en África",
+   "z": "afr",
+   "a": -500,
+   "c": "d",
+   "tx": "En el África occidental, en la región de la cultura Nok (en la actual Nigeria) y en otros lugares, se fundía hierro al menos desde mediados del primer milenio antes de nuestra era. Los hornos africanos produjeron a veces acero de forma directa. Si la metalurgia del hierro llegó al África subsahariana desde el norte o se inventó allí de forma independiente es un debate abierto entre los arqueólogos.",
+   "fu": [
+    "wp-hierro-africa"
+   ]
+  },
+  {
+   "id": "hfun",
+   "t": "El hierro fundido de China",
+   "z": "chi",
+   "a": -500,
+   "c": "h",
+   "tx": "En China se fabricaba hierro fundido en altos hornos desde hacia el siglo V antes de nuestra era, unos mil quinientos años antes que en Europa. Fundir el hierro hasta volverlo líquido permitía colarlo en moldes y producir en serie rejas de arado, herramientas y piezas. Fue la base de la agricultura y de la economía de los imperios Qin y Han.",
+   "fu": [
+    "wp-hierro-china"
+   ]
+  },
+  {
+   "id": "pape",
+   "t": "El papel de Cai Lun",
+   "z": "chi",
+   "a": 105,
+   "c": "h",
+   "tx": "Según la historia de los Han posteriores, en el año 105 el funcionario de la corte Cai Lun presentó al emperador un método para hacer papel con corteza de morera, restos de cáñamo, trapos y redes de pesca. Se han encontrado papeles más antiguos, de dos siglos antes, así que Cai Lun probablemente perfeccionó y difundió una técnica que ya existía. El papel llegó a Samarcanda y Bagdad en el siglo VIII y a Europa por al-Ándalus en el XI.",
+   "fu": [
+    "wp-papel"
+   ]
+  },
+  {
+   "id": "tipo",
+   "t": "Los tipos móviles de Bi Sheng y el Jikji",
+   "z": "chi",
+   "a": 1040,
+   "c": "h",
+   "tx": "Hacia 1040, según contó Shen Kuo en 1088, el artesano chino Bi Sheng inventó la imprenta de tipos móviles con piezas de arcilla cocida, una por cada carácter. En Corea se fundían tipos de metal en el siglo XIII. El libro más antiguo conservado impreso con tipos metálicos móviles es el Jikji, un texto budista impreso en el templo de Heungdeok, en Cheongju, en julio de 1377; la UNESCO lo incluyó en 2001 en el registro Memoria del Mundo.",
+   "fu": [
+    "wp-tipo-movil",
+    "wp-jikji"
+   ]
+  },
+  {
+   "id": "brju",
+   "t": "La brújula de Shen Kuo",
+   "z": "chi",
+   "a": 1088,
+   "c": "h",
+   "tx": "En 1088 el sabio chino Shen Kuo describió en sus Ensayos del arroyo de los sueños una aguja magnetizada que señala el sur y notó que no apunta exactamente al polo: la primera descripción conocida de la declinación magnética. Hacia 1117 la brújula ya se usaba para navegar en los barcos chinos. En Europa y en el mundo islámico aparece a fines del siglo XII.",
+   "fu": [
+    "wp-brujula"
+   ]
+  },
+  {
+   "id": "suso",
+   "t": "El reloj astronómico de Su Song",
+   "z": "chi",
+   "a": 1092,
+   "c": "h",
+   "tx": "En 1092 el funcionario Su Song terminó en Kaifeng, la capital Song, una torre de más de diez metros con un reloj movido por agua que hacía girar una esfera armilar y un globo celeste y daba las horas con figuras y campanas. Tenía un mecanismo de escape, una pieza que regula el movimiento a golpes regulares, la misma idea que siglos después usarían los relojes mecánicos europeos.",
+   "fu": [
+    "wp-su-song"
+   ]
+  },
+  {
+   "id": "jaza",
+   "t": "Las máquinas de al-Jazari",
+   "z": "isl",
+   "a": 1206,
+   "c": "h",
+   "tx": "En 1206 el ingeniero al-Jazari, al servicio de los artúquidas en Diyarbakır, terminó su Libro del conocimiento de los ingeniosos mecanismos: cincuenta máquinas con instrucciones y dibujos para construirlas, entre ellas relojes de agua, autómatas, bombas para subir el agua con un cigüeñal y un sistema de levas. Es uno de los tratados de ingeniería más detallados de la Edad Media.",
+   "fu": [
+    "wp-jazari"
+   ]
+  },
+  {
+   "id": "gute",
+   "t": "La imprenta de Gutenberg",
+   "z": "eur",
+   "a": 1455,
+   "c": "h",
+   "tx": "Hacia 1450, en Maguncia, el orfebre Johannes Gutenberg combinó tipos de metal fundidos en moldes, una tinta de aceite y una prensa adaptada de las de vino. Hacia 1455 terminó su Biblia de 42 líneas. En cincuenta años se imprimieron en Europa millones de libros. A diferencia del chino, con miles de caracteres, el alfabeto latino necesitaba pocos tipos distintos, lo que favoreció la imprenta de tipos móviles.",
+   "fu": [
+    "wp-gutenberg"
+   ]
+  },
+  {
+   "id": "vapo",
+   "t": "La máquina de vapor",
+   "z": "eur",
+   "a": 1712,
+   "c": "h",
+   "tx": "En 1712 Thomas Newcomen instaló en una mina de Inglaterra una máquina que usaba vapor y la presión del aire para bombear agua. En 1769 James Watt patentó un condensador separado que ahorraba la mayor parte del carbón; con su socio Matthew Boulton fabricó máquinas que movieron fábricas, molinos y, más tarde, barcos y locomotoras. Fue el motor de la Revolución Industrial.",
+   "fu": [
+    "wp-newcomen",
+    "wp-watt"
+   ],
+   "b": 1769
+  },
+  {
+   "id": "jacq",
+   "t": "El telar de Jacquard",
+   "z": "eur",
+   "a": 1804,
+   "c": "h",
+   "tx": "En 1804 Joseph-Marie Jacquard presentó en Francia un telar que tejía dibujos complejos siguiendo una cadena de tarjetas perforadas: cada agujero decidía qué hilos se levantaban. Un solo tejedor podía reproducir diseños que antes exigían ayudantes. Las tarjetas perforadas fueron una de las primeras formas de guardar instrucciones para una máquina.",
+   "fu": [
+    "wp-jacquard"
+   ]
+  },
+  {
+   "id": "ferr",
+   "t": "El ferrocarril de Liverpool a Mánchester",
+   "z": "eur",
+   "a": 1830,
+   "c": "h",
+   "tx": "El 15 de septiembre de 1830 se inauguró la línea de Liverpool a Mánchester, la primera entre dos ciudades con locomotoras de vapor, doble vía, horarios y transporte de pasajeros y mercancías. Su locomotora más famosa, la Rocket de George y Robert Stephenson, había ganado el año anterior un concurso de velocidad. En pocas décadas el ferrocarril cambió el comercio, las ciudades y la medida del tiempo.",
+   "fu": [
+    "wp-liverpool-manchester"
+   ]
+  },
+  {
+   "id": "tele",
+   "t": "El telégrafo y el cable atlántico",
+   "z": "eur",
+   "a": 1844,
+   "c": "h",
+   "tx": "El 24 de mayo de 1844 Samuel Morse envió de Washington a Baltimore un mensaje con el código de puntos y rayas que lleva su nombre; en Gran Bretaña Cooke y Wheatstone ya habían montado telégrafos eléctricos. En 1858 un cable submarino unió Europa y América por primera vez, pero falló en pocas semanas; desde 1866 funcionó de forma estable. Por primera vez la información viajó más rápido que las personas.",
+   "fu": [
+    "wp-telegrafo",
+    "wp-cable-atlantico"
+   ],
+   "b": 1866
+  },
+  {
+   "id": "telf",
+   "t": "El teléfono",
+   "z": "ame",
+   "a": 1876,
+   "c": "d",
+   "tx": "El 7 de marzo de 1876 Alexander Graham Bell obtuvo en Estados Unidos la patente del teléfono. Otros inventores trabajaban en lo mismo: Elisha Gray presentó su aviso el mismo día; el italiano Antonio Meucci había desarrollado antes un aparato que no pudo patentar por falta de dinero; en 2002 la Cámara de Representantes de Estados Unidos reconoció su trabajo. (Nota del proyecto: la prioridad de la invención se discute.)",
+   "fu": [
+    "wp-telefono"
+   ]
+  },
+  {
+   "id": "elec",
+   "t": "La primera central eléctrica",
+   "z": "ame",
+   "a": 1882,
+   "c": "h",
+   "tx": "El 4 de septiembre de 1882 empezó a funcionar en Nueva York la central de Pearl Street, de Thomas Edison, que daba corriente continua a unas decenas de clientes. Pocos años después la corriente alterna, defendida por Nikola Tesla y George Westinghouse, ganó la llamada «guerra de las corrientes» porque podía transportarse lejos. La red eléctrica cambió la vida diaria, la industria y la noche.",
+   "fu": [
+    "wp-pearl-street"
+   ]
+  },
+  {
+   "id": "auto",
+   "t": "El automóvil de Benz",
+   "z": "eur",
+   "a": 1886,
+   "c": "h",
+   "tx": "El 29 de enero de 1886 Carl Benz patentó en Alemania un vehículo de tres ruedas movido por un motor de gasolina. En agosto de 1888 su esposa, Bertha Benz, lo condujo con sus dos hijos más de cien kilómetros, de Mannheim a Pforzheim, sin avisarle: fue el primer viaje largo en automóvil y lo dio a conocer. En el siglo XX el automóvil transformó las ciudades, el trabajo y el consumo de petróleo.",
+   "fu": [
+    "wp-benz"
+   ]
+  },
+  {
+   "id": "radi",
+   "t": "La radio cruza el Atlántico",
+   "z": "eur",
+   "a": 1901,
+   "c": "d",
+   "tx": "El 12 de diciembre de 1901 Guglielmo Marconi anunció que había recibido en Terranova una señal de radio, la letra S en código Morse, enviada desde Cornualles. Se basaba en las ondas electromagnéticas que Maxwell había predicho y Hertz había producido. Algunos dudan de que la señal se recibiera de verdad, pero en pocos años la telegrafía sin hilos unió barcos y continentes. (Nota del proyecto: la recepción de 1901 se discute.)",
+   "fu": [
+    "wp-marconi"
+   ]
+  },
+  {
+   "id": "avio",
+   "t": "El vuelo de los hermanos Wright",
+   "z": "ame",
+   "a": 1903,
+   "c": "h",
+   "tx": "El 17 de diciembre de 1903, en Kitty Hawk, Carolina del Norte, Orville y Wilbur Wright volaron cuatro veces con un avión con motor; el vuelo más largo duró 59 segundos. Su gran aportación fue el control: torcer las alas para inclinar el avión, además del timón. Habían estudiado durante años con planeadores y un túnel de viento hecho por ellos.",
+   "fu": [
+    "wp-wright"
+   ]
+  },
+  {
+   "id": "habe",
+   "t": "El amoníaco de Haber y Bosch",
+   "z": "eur",
+   "a": 1913,
+   "c": "h",
+   "tx": "En 1909 Fritz Haber logró en el laboratorio fijar el nitrógeno del aire en forma de amoníaco; Carl Bosch llevó el proceso a escala industrial en la empresa BASF, que abrió su primera planta en 1913. El amoníaco sintético hizo posible fabricar fertilizantes en cantidades enormes: se estima que hoy alimenta a cerca de la mitad de la humanidad. Haber también dirigió el programa alemán de armas químicas en la Primera Guerra Mundial.",
+   "fu": [
+    "wp-haber-bosch"
+   ]
+  },
+  {
+   "id": "ford",
+   "t": "La cadena de montaje de Ford",
+   "z": "ame",
+   "a": 1913,
+   "c": "h",
+   "tx": "En 1913 la fábrica de Henry Ford en Highland Park, Michigan, empezó a montar el Modelo T en una cadena móvil: el coche avanzaba y cada obrero repetía siempre la misma operación. El tiempo de montaje de un coche bajó de unas doce horas a menos de dos y el precio cayó. El trabajo en cadena se extendió por toda la industria, con su productividad y su monotonía.",
+   "fu": [
+    "wp-ford"
+   ]
+  },
+  {
+   "id": "baqu",
+   "t": "La baquelita, el primer plástico sintético",
+   "z": "ame",
+   "a": 1907,
+   "c": "h",
+   "tx": "En 1907 el químico belga Leo Baekeland, en Nueva York, creó la baquelita, el primer plástico totalmente sintético: no se ablandaba con el calor y aislaba la electricidad. Se usó en radios, teléfonos y enchufes. En el siglo XX los plásticos se volvieron baratos y omnipresentes; hoy sus residuos son un problema ambiental en todo el planeta.",
+   "fu": [
+    "wp-baquelita"
+   ]
+  },
+  {
+   "id": "sola",
+   "t": "La celda solar de silicio",
+   "z": "ame",
+   "a": 1954,
+   "c": "h",
+   "tx": "En abril de 1954 los Laboratorios Bell presentaron la primera celda solar de silicio práctica, que convertía en electricidad alrededor del seis por ciento de la luz que recibía. Su primer uso importante fue en los satélites, desde 1958. Con los años su precio bajó tanto que en el siglo XXI la energía solar se convirtió en una de las fuentes de electricidad más baratas del mundo.",
+   "fu": [
+    "wp-celda-solar"
+   ]
+  },
+  {
+   "id": "cont",
+   "t": "El contenedor marítimo",
+   "z": "ame",
+   "a": 1956,
+   "c": "h",
+   "tx": "El 26 de abril de 1956 el empresario Malcom McLean cargó en Newark 58 contenedores metálicos en el barco Ideal X. La caja de acero de medidas fijas, que pasa sin abrirse del barco al tren y al camión, abarató tanto el transporte que hizo posible la globalización de la industria: hoy viaja así la mayor parte del comercio mundial de mercancías.",
+   "fu": [
+    "wp-contenedor"
+   ]
+  },
+  {
+   "id": "ir8",
+   "t": "El arroz IR8 y la revolución verde",
+   "z": "glo",
+   "a": 1966,
+   "c": "h",
+   "tx": "En 1966 el Instituto Internacional de Investigación del Arroz, en Filipinas, presentó el IR8, un arroz de tallo corto que rendía mucho más con fertilizantes y riego; Norman Borlaug ya había hecho lo mismo con el trigo en México. Estas variedades multiplicaron las cosechas en Asia y América Latina. La revolución verde evitó hambrunas, pero también aumentó el uso de agua, fertilizantes y pesticidas.",
+   "fu": [
+    "wp-ir8",
+    "wp-revolucion-verde"
+   ]
+  },
+  {
+   "id": "movi",
+   "t": "El teléfono móvil",
+   "z": "ame",
+   "a": 1973,
+   "c": "h",
+   "tx": "El 3 de abril de 1973, en una calle de Nueva York, Martin Cooper, ingeniero de Motorola, hizo la primera llamada pública desde un teléfono móvil de mano, que pesaba más de un kilo. Las redes celulares comerciales llegaron a fines de los setenta y en los ochenta. A comienzos del siglo XXI había más teléfonos móviles que personas en muchos países, también en los que nunca tuvieron muchas líneas fijas.",
+   "fu": [
+    "wp-telefono-movil"
+   ]
+  },
+  {
+   "id": "mpsa",
+   "t": "M-Pesa en Kenia",
+   "z": "afr",
+   "a": 2007,
+   "c": "h",
+   "tx": "En marzo de 2007 la empresa Safaricom lanzó en Kenia M-Pesa, un servicio para enviar y guardar dinero con mensajes desde un teléfono móvil sencillo, sin cuenta bancaria. En pocos años lo usaba la mayoría de los adultos del país. Fue uno de los primeros grandes casos en que una tecnología financiera se generalizó antes en África que en los países ricos.",
+   "fu": [
+    "wp-mpesa"
+   ]
+  }
+ ],
+ "vinculos": [
+  {
+   "id": "impr",
+   "t": "Dos caminos de la imprenta",
+   "tipo": "debate",
+   "h": [
+    "tipo",
+    "gute"
+   ],
+   "tx": "La imprenta de tipos móviles se inventó en China y en Corea siglos antes que la de Gutenberg. Si alguna noticia de esa técnica llegó a Europa o si Gutenberg la reinventó por su cuenta es una cuestión abierta; no se ha documentado ningún contacto directo.",
+   "fu": [
+    "wp-tipo-movil",
+    "wp-gutenberg"
+   ]
+  },
+  {
+   "id": "papi",
+   "t": "El papel viaja hacia el oeste",
+   "tipo": "transmision",
+   "h": [
+    "pape",
+    "gute"
+   ],
+   "tx": "El papel chino llegó al mundo islámico en el siglo VIII y a Europa por al-Ándalus. Sin papel barato, la imprenta de Gutenberg no habría podido producir libros en masa.",
+   "fu": [
+    "wp-papel"
+   ]
+  },
+  {
+   "id": "hier",
+   "t": "Tres historias del hierro",
+   "tipo": "paralelo",
+   "h": [
+    "hafr",
+    "hfun"
+   ],
+   "tx": "China, África occidental y el Mediterráneo desarrollaron la metalurgia del hierro con técnicas distintas: el alto horno y el hierro fundido en China, hornos que daban acero directamente en África. Si fueron invenciones independientes se discute en el caso africano.",
+   "fu": [
+    "wp-hierro-africa",
+    "wp-hierro-china"
+   ]
+  },
+  {
+   "id": "reloj",
+   "t": "El escape, de Su Song a Europa",
+   "tipo": "debate",
+   "h": [
+    "suso",
+    "jaza"
+   ],
+   "tx": "El reloj de Su Song tenía un mecanismo de escape; los ingenieros del mundo islámico, como al-Jazari, construyeron relojes de agua complejos; los relojes mecánicos europeos aparecen hacia 1300. Si hubo transmisión entre ellos se discute.",
+   "fu": [
+    "wp-su-song",
+    "wp-jazari"
+   ]
+  },
+  {
+   "id": "agrn",
+   "t": "La agricultura nació varias veces",
+   "tipo": "paralelo",
+   "h": [
+    "trig",
+    "kuk",
+    "maiz"
+   ],
+   "tx": "El Creciente Fértil, Nueva Guinea y Mesoamérica domesticaron plantas distintas por su cuenta, sin contacto entre sí, en los milenios que siguieron al fin de la última glaciación.",
+   "fu": [
+    "wp-neolitico",
+    "unesco-kuk"
+   ]
+  },
+  {
+   "id": "vel",
+   "t": "La información deja atrás a las personas",
+   "tipo": "transmision",
+   "h": [
+    "tele",
+    "telf",
+    "radi",
+    "movi"
+   ],
+   "tx": "Cada técnica de comunicación se apoyó en la anterior: el teléfono nació de los experimentos con el telégrafo, la radio fue al principio telegrafía sin hilos y el móvil es una radio que habla con una red de antenas.",
+   "fu": [
+    "wp-telegrafo",
+    "wp-telefono-movil"
+   ]
+  }
+ ],
+ "ramas": [
+  {
+   "id": "herr",
+   "n": "Herramientas y materiales",
+   "de": null,
+   "facil": "Con qué hacemos las cosas: piedra, metal, plástico.",
+   "tx": "De las lascas de piedra a los metales y los plásticos: cada material nuevo cambió lo que podía fabricarse.",
+   "h": [
+    "lome",
+    "cobr",
+    "hafr",
+    "hfun",
+    "baqu"
+   ],
+   "fu": [
+    "wp-lomekwi",
+    "wp-hierro-africa"
+   ],
+   "sub": [
+    "piedra",
+    "metales",
+    "plásticos"
+   ]
+  },
+  {
+   "id": "agri",
+   "n": "Agricultura y alimentación",
+   "de": null,
+   "facil": "Cultivar, criar, conservar y repartir la comida.",
+   "tx": "Nació de forma independiente en varios lugares del mundo; en el siglo XX la química y la genética multiplicaron las cosechas.",
+   "h": [
+    "trig",
+    "kuk",
+    "maiz",
+    "habe",
+    "ir8"
+   ],
+   "fu": [
+    "wp-neolitico",
+    "unesco-kuk"
+   ],
+   "sub": [
+    "domesticación",
+    "riego y drenaje",
+    "fertilizantes",
+    "variedades mejoradas"
+   ]
+  },
+  {
+   "id": "tran",
+   "n": "Transporte",
+   "de": null,
+   "facil": "Mover personas y cosas más lejos, más rápido y más barato.",
+   "tx": "La rueda, el ferrocarril, el automóvil, el avión y el contenedor cambiaron el tamaño del mundo.",
+   "h": [
+    "rued",
+    "ferr",
+    "auto",
+    "avio",
+    "cont"
+   ],
+   "fu": [
+    "wp-rueda-liubliana",
+    "wp-contenedor"
+   ],
+   "sub": [
+    "terrestre",
+    "marítimo",
+    "aéreo"
+   ]
+  },
+  {
+   "id": "ener",
+   "n": "Energía",
+   "de": null,
+   "facil": "De dónde sale la fuerza que mueve las máquinas.",
+   "tx": "Del músculo, el agua y el viento al carbón, la electricidad, el petróleo y el sol.",
+   "h": [
+    "vapo",
+    "elec",
+    "sola"
+   ],
+   "fu": [
+    "wp-watt",
+    "wp-celda-solar"
+   ],
+   "sub": [
+    "vapor",
+    "electricidad",
+    "solar"
+   ]
+  },
+  {
+   "id": "comu",
+   "n": "Información y comunicaciones",
+   "de": null,
+   "facil": "Guardar, copiar y enviar mensajes.",
+   "tx": "El papel, la imprenta, el telégrafo, el teléfono, la radio y el móvil hicieron que la información viajara cada vez más lejos y más rápido.",
+   "h": [
+    "pape",
+    "tipo",
+    "gute",
+    "tele",
+    "telf",
+    "radi",
+    "movi",
+    "mpsa"
+   ],
+   "fu": [
+    "wp-papel",
+    "wp-telegrafo"
+   ],
+   "sub": [
+    "escritura e imprenta",
+    "telecomunicaciones"
+   ]
+  },
+  {
+   "id": "maqu",
+   "n": "Máquinas y automatización",
+   "de": null,
+   "facil": "Máquinas que hacen trabajo solas, o casi.",
+   "tx": "Relojes, autómatas, telares programables y cadenas de montaje: la idea de que una máquina siga instrucciones es antigua.",
+   "h": [
+    "brju",
+    "suso",
+    "jaza",
+    "jacq",
+    "ford"
+   ],
+   "fu": [
+    "wp-jazari",
+    "wp-jacquard"
+   ],
+   "sub": [
+    "mecanismos",
+    "automatización industrial"
+   ]
+  }
+ ],
+ "personas": [
+  {
+   "id": "cailun",
+   "n": "Cai Lun",
+   "cuando": "hacia 50 a 121",
+   "z": "chi",
+   "tx": "Funcionario de la corte Han al que la tradición atribuye el papel.",
+   "h": [
+    "pape"
+   ],
+   "fu": [
+    "wp-papel"
+   ]
+  },
+  {
+   "id": "bisheng",
+   "n": "Bi Sheng",
+   "cuando": "muerto hacia 1051",
+   "z": "chi",
+   "tx": "Artesano chino, inventor de los tipos móviles.",
+   "h": [
+    "tipo"
+   ],
+   "fu": [
+    "wp-tipo-movil"
+   ]
+  },
+  {
+   "id": "jazari",
+   "n": "Ismail al-Jazari",
+   "cuando": "1136 a 1206",
+   "z": "isl",
+   "tx": "Ingeniero y autor del Libro del conocimiento de los ingeniosos mecanismos.",
+   "h": [
+    "jaza"
+   ],
+   "fu": [
+    "wp-jazari"
+   ]
+  },
+  {
+   "id": "gutenberg",
+   "n": "Johannes Gutenberg",
+   "cuando": "hacia 1400 a 1468",
+   "z": "eur",
+   "tx": "Orfebre e impresor alemán.",
+   "h": [
+    "gute"
+   ],
+   "fu": [
+    "wp-gutenberg"
+   ]
+  },
+  {
+   "id": "watt",
+   "n": "James Watt",
+   "cuando": "1736 a 1819",
+   "z": "eur",
+   "tx": "Ingeniero escocés que mejoró la máquina de vapor.",
+   "h": [
+    "vapo"
+   ],
+   "fu": [
+    "wp-watt"
+   ]
+  },
+  {
+   "id": "jacquard",
+   "n": "Joseph-Marie Jacquard",
+   "cuando": "1752 a 1834",
+   "z": "eur",
+   "tx": "Tejedor e inventor francés.",
+   "h": [
+    "jacq"
+   ],
+   "fu": [
+    "wp-jacquard"
+   ]
+  },
+  {
+   "id": "meucci",
+   "n": "Antonio Meucci",
+   "cuando": "1808 a 1889",
+   "z": "ame",
+   "tx": "Inventor italiano, pionero del teléfono, que vivió en La Habana y en Nueva York.",
+   "h": [
+    "telf"
+   ],
+   "fu": [
+    "wp-telefono"
+   ]
+  },
+  {
+   "id": "berthabenz",
+   "n": "Bertha Benz",
+   "cuando": "1849 a 1944",
+   "z": "eur",
+   "tx": "Empresaria alemana, socia de Carl Benz y conductora del primer viaje largo en automóvil.",
+   "h": [
+    "auto"
+   ],
+   "fu": [
+    "wp-benz"
+   ]
+  },
+  {
+   "id": "wright",
+   "n": "Orville y Wilbur Wright",
+   "cuando": "1871 a 1948 y 1867 a 1912",
+   "z": "ame",
+   "tx": "Constructores de bicicletas y pioneros de la aviación.",
+   "h": [
+    "avio"
+   ],
+   "fu": [
+    "wp-wright"
+   ]
+  },
+  {
+   "id": "borlaug",
+   "n": "Norman Borlaug",
+   "cuando": "1914 a 2009",
+   "z": "glo",
+   "tx": "Agrónomo estadounidense de la revolución verde.",
+   "h": [
+    "ir8"
+   ],
+   "fu": [
+    "wp-revolucion-verde"
+   ]
+  }
+ ],
+ "fuentes": [
+  {
+   "id": "wp-lomekwi",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Lomekwi",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Lomekwi",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "nat-lomekwi",
+   "autoria": "Harmand, Sonia y otros (Nature)",
+   "titulo": "3.3-million-year-old stone tools from Lomekwi 3, West Turkana, Kenya",
+   "anio": 2015,
+   "enlace": "https://academiccommons.columbia.edu/doi/10.7916/D83X85SP",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-neolitico",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Neolithic Revolution",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Neolithic_Revolution",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-maiz",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Domestication of maize",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Domestication_of_maize",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "unesco-kuk",
+   "autoria": "UNESCO, Centro del Patrimonio Mundial",
+   "titulo": "Kuk Early Agricultural Site",
+   "anio": 2008,
+   "enlace": "https://whc.unesco.org/en/list/887",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-belovode",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Belovode (archaeological site)",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Belovode_(archaeological_site)",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-rueda-liubliana",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Ljubljana Marshes Wheel",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Ljubljana_Marshes_Wheel",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-hierro-africa",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Iron metallurgy in Africa",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Iron_metallurgy_in_Africa",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-hierro-china",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Cast iron",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Cast_iron",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-papel",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "History of paper",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/History_of_paper",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-tipo-movil",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Movable type",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Movable_type",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-jikji",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Jikji",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Jikji",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-gutenberg",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Johannes Gutenberg",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Johannes_Gutenberg",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-brujula",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Compass",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Compass",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-su-song",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Su Song",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Su_Song",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-jazari",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Ismail al-Jazari",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Ismail_al-Jazari",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-newcomen",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Newcomen atmospheric engine",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Newcomen_atmospheric_engine",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-watt",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Watt steam engine",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Watt_steam_engine",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-jacquard",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Jacquard machine",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Jacquard_machine",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-liverpool-manchester",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Liverpool and Manchester Railway",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Liverpool_and_Manchester_Railway",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-telegrafo",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Electrical telegraph",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Electrical_telegraph",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-cable-atlantico",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Transatlantic telegraph cable",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Transatlantic_telegraph_cable",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-telefono",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Invention of the telephone",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Invention_of_the_telephone",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-pearl-street",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Pearl Street Station",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Pearl_Street_Station",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-benz",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Benz Patent-Motorwagen",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Benz_Patent-Motorwagen",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-wright",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Wright brothers",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Wright_brothers",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-marconi",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Guglielmo Marconi",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Guglielmo_Marconi",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-haber-bosch",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Haber process",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Haber_process",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-ford",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Assembly line",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Assembly_line",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-baquelita",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Bakelite",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Bakelite",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-contenedor",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Containerization",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Containerization",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-celda-solar",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Solar cell",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Solar_cell",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-ir8",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "IR8",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/IR8",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-revolucion-verde",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Green Revolution",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Green_Revolution",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-telefono-movil",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "History of mobile phones",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/History_of_mobile_phones",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-mpesa",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "M-Pesa",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/M-Pesa",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  }
+ ]
+}

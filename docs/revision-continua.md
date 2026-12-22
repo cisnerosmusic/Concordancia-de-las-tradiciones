@@ -27,11 +27,15 @@ Generado por `scripts/auditoria.py`; no se edita a mano.
 - ciencia: hitos que no están en ninguna rama o forma: ninguno.
 - ciencia: hitos sin vínculo (transmisión, paralelo o debate): 22 de 36.
 - ciencia: zonas y épocas sin ningún hito (26): afr/Antigüedad, afr/Edad Media, afr/Siglos XX y XXI, mes/Edad Media, mes/Época moderna, mes/Siglos XX y XXI, gre/Edad Media, gre/Época moderna, gre/Siglos XX y XXI, isl/Antigüedad, isl/Época moderna, isl/Siglos XX y XXI, ind/Antigüedad, ind/Edad Media, ind/Siglos XX y XXI, chi/Época moderna, chi/Siglos XX y XXI, eur/Antigüedad, eur/Edad Media, ame/Antigüedad, oce/Antigüedad, oce/Edad Media, oce/Época moderna, glo/Antigüedad, glo/Edad Media, glo/Época moderna
+- tecnologia: hitos que no están en ninguna rama o forma: ninguno.
+- tecnologia: hitos sin vínculo (transmisión, paralelo o debate): 17 de 31.
+- tecnologia: zonas y épocas sin ningún hito (21): afr/Edad Media, afr/Época moderna, mes/Edad Media, mes/Época moderna, mes/Siglos XX y XXI, ind/Antigüedad, ind/Edad Media, ind/Época moderna, ind/Siglos XX y XXI, chi/Época moderna, chi/Siglos XX y XXI, isl/Antigüedad, isl/Época moderna, isl/Siglos XX y XXI, ame/Edad Media, oce/Edad Media, oce/Época moderna, oce/Siglos XX y XXI, glo/Antigüedad, glo/Edad Media, glo/Época moderna
 - lenguas: lenguas o variedades sin ningún uso fechado (34 de 81): hebrea, sanscrito, maanyan, arabe-egipcio, chino-antiguo, chino-medio, mandarin, tibetano-clasico, japones, coreano, ainu-hokkaido, tamil-antiguo, tamil, vietnamita, armenio, georgiano, maori, tahitiano, rapanui, samoano, fiyiano, warlpiri, pitjantjatjara, quechua-cusco, aimara-central, lakota, inuktitut, maya-yucateco, lsf, asl, lsm, lse, lsn, kata-kolok
 
 ## Redundancias
 
 - Hitos que se parecen mucho (mismas palabras y fechas cercanas): 
+  - dinero:mpes y tecnologia:mpsa (0.31)
   - arte:izni y arquitectura:sule (0.22)
 - matematicas: fuentes repetidas con distinto id: ninguna.
 - dinero: fuentes repetidas con distinto id: ninguna.
@@ -39,6 +43,7 @@ Generado por `scripts/auditoria.py`; no se edita a mano.
 - arte: fuentes repetidas con distinto id: ninguna.
 - arquitectura: fuentes repetidas con distinto id: ninguna.
 - ciencia: fuentes repetidas con distinto id: ninguna.
+- tecnologia: fuentes repetidas con distinto id: ninguna.
 - Una misma fuente con id distinto en matemáticas y dinero: ninguna.
 
 ## Posibles contradicciones
@@ -251,5 +256,24 @@ Generado por `scripts/auditoria.py`; no se edita a mano.
 - ciencia, ficha franklin: el año 1920 de «cuando» no aparece en sus hitos.
 - ciencia, ficha piailug: el año 1932 de «cuando» no aparece en sus hitos.
 - ciencia, ficha piailug: el año 2010 de «cuando» no aparece en sus hitos.
+- tecnologia, ficha cailun: el año 121 de «cuando» no aparece en sus hitos.
+- tecnologia, ficha bisheng: el año 1051 de «cuando» no aparece en sus hitos.
+- tecnologia, ficha jazari: el año 1136 de «cuando» no aparece en sus hitos.
+- tecnologia, ficha gutenberg: el año 1400 de «cuando» no aparece en sus hitos.
+- tecnologia, ficha gutenberg: el año 1468 de «cuando» no aparece en sus hitos.
+- tecnologia, ficha watt: el año 1736 de «cuando» no aparece en sus hitos.
+- tecnologia, ficha watt: el año 1819 de «cuando» no aparece en sus hitos.
+- tecnologia, ficha jacquard: el año 1752 de «cuando» no aparece en sus hitos.
+- tecnologia, ficha jacquard: el año 1834 de «cuando» no aparece en sus hitos.
+- tecnologia, ficha meucci: el año 1808 de «cuando» no aparece en sus hitos.
+- tecnologia, ficha meucci: el año 1889 de «cuando» no aparece en sus hitos.
+- tecnologia, ficha berthabenz: el año 1849 de «cuando» no aparece en sus hitos.
+- tecnologia, ficha berthabenz: el año 1944 de «cuando» no aparece en sus hitos.
+- tecnologia, ficha wright: el año 1871 de «cuando» no aparece en sus hitos.
+- tecnologia, ficha wright: el año 1948 de «cuando» no aparece en sus hitos.
+- tecnologia, ficha wright: el año 1867 de «cuando» no aparece en sus hitos.
+- tecnologia, ficha wright: el año 1912 de «cuando» no aparece en sus hitos.
+- tecnologia, ficha borlaug: el año 1914 de «cuando» no aparece en sus hitos.
+- tecnologia, ficha borlaug: el año 2009 de «cuando» no aparece en sus hitos.
 
 (Nota: estas comprobaciones solo señalan candidatos; la decisión es de una persona.)

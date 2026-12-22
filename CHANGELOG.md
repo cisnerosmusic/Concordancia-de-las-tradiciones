@@ -1,5 +1,12 @@
 # Registro de cambios
 
+## v3.0.1 · 2026-12-22 · Historia de la tecnología
+
+- Las ciencias: segundo capítulo de la Fase III, la historia de la tecnología, con 31 hitos de 9 zonas del mundo, de las herramientas de piedra de Lomekwi (hace 3,3 millones de años) a M-Pesa (2007): la agricultura nacida varias veces (Creciente Fértil, Kuk, el maíz del Balsas), el cobre, la rueda, el hierro en África y en China, el papel, los tipos móviles de Bi Sheng y el Jikji, la brújula, el reloj de Su Song, al-Jazari, Gutenberg, el vapor, el telar de Jacquard, el ferrocarril, el telégrafo, el teléfono (con Meucci), la electricidad, el automóvil, la radio, el avión, Haber-Bosch, la cadena de montaje, la baquelita, la celda solar, el contenedor, la revolución verde y el móvil.
+- Seis campos de la técnica, seis vínculos, diez protagonistas y un ejemplo para oír: el código Morse.
+- Diez cruces nuevos con el dinero, el cristianismo, las matemáticas, la arquitectura, la ciencia, la música, el mapa y el mundo moderno.
+- Página de consulta tecnologia/.
+
 ## v3.0.0 · 2026-12-22 · Fase III: Las ciencias
 
 - Empieza la Fase III de la hoja de ruta (ciencia, tecnología y computación) con una página propia, «Las ciencias», y su primer capítulo, la historia de las ciencias.
