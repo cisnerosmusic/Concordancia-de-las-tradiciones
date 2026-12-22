@@ -1431,6 +1431,7 @@ L = [f'# {SITIO}', '', f'> Atlas de religiones, mitos y pensamiento comparados, 
      '- ' + md_link('Las artes (Fase II)', 'artes/') + ': página interactiva de la historia de la música, del arte y de la arquitectura; por ahora, la música y el arte.',
      '- ' + md_link('Historia de la música', 'musica/') + ': %d hitos por zonas del mundo con fecha, certeza y fuentes, %d vínculos entre tradiciones y las %d familias de instrumentos (Hornbostel y Sachs).' % (len(MUS['hitos']), len(MUS['vinculos']), len(MUS.get('ramas', []))),
      '- ' + md_link('Historia del arte', 'arte/') + ': %d hitos por zonas del mundo con fecha, certeza y fuentes, %d vínculos entre tradiciones y %d técnicas.' % (len(ART['hitos']), len(ART['vinculos']), len(ART.get('ramas', []))),
+     '- ' + md_link('Cruces entre disciplinas', 'datos/cruces.json') + ': %d cruces que unen hitos de matemáticas, dinero, música, arte, el mapa y otras secciones, cada uno con su tipo y sus fuentes.' % len(jl('datos/cruces.json')['cruces']),
      '- ' + md_link('Acerca', 'acerca/') + ': método, autor, cómo citar y licencias.', '', '## Fichas', '']
 for k, n in FAM:
     for f in FIG:

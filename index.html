@@ -94,7 +94,7 @@ button{font:inherit;color:inherit}:focus-visible{outline:2px solid var(--ver);ou
 .nav{display:flex;gap:18px;flex-wrap:wrap;margin-top:18px;font-size:15px}.nav a{color:#D9C7A3;text-underline-offset:4px}
 </style>
 <header class="band hd conban"><div class="sban" aria-hidden="true" style="--k:0"><img src="img/secciones/cabecera.webp" width="1440" height="480" alt="La Tierra vista desde el espacio al amanecer; sobre el horizonte brilla una estrella de ocho puntas en el centro de una rosa de los vientos de líneas doradas. Cabecera del Atlas Comparado de las Culturas." decoding="async"></div><div class="in">
-<span class="ver">v2.0.9 · borrador en verificación · 21 dic 2026</span>
+<span class="ver">v2.0.10 · borrador en verificación · 21 dic 2026</span>
 <h1>Atlas Comparado de las Culturas</h1>
 <p class="sub" style="font-size:20px;font-style:italic;line-height:1.35;max-width:52ch;margin:2px 0 16px;opacity:.92">Un estudio histórico de las semejanzas, diferencias y conexiones entre las tradiciones humanas</p>
 <p class="sub lema" style="font-size:18px;font-style:italic;line-height:1.4;max-width:52ch;margin:0 0 16px;opacity:.85">La humanidad no es una respuesta única, sino una extraordinaria diversidad de respuestas ante una realidad compartida.</p>
@@ -488,7 +488,7 @@ footer .consulta{padding-top:14px;padding-bottom:4px;line-height:2}
 
 
 <div id="libR" class="libr" hidden role="dialog" aria-modal="true" aria-label="Sala de lectura">
-<header class="librh"><button type="button" class="librx" id="libX">← Biblioteca</button><nav class="crumb" id="libCrumb" aria-label="Ubicación"></nav><div class="librc" id="libNav"><button type="button" data-go="-1" aria-label="Capítulo anterior">‹</button><select id="libS" aria-label="Capítulo"></select><button type="button" data-go="1" aria-label="Capítulo siguiente">›</button></div><span class="libver">v2.0.9</span></header>
+<header class="librh"><button type="button" class="librx" id="libX">← Biblioteca</button><nav class="crumb" id="libCrumb" aria-label="Ubicación"></nav><div class="librc" id="libNav"><button type="button" data-go="-1" aria-label="Capítulo anterior">‹</button><select id="libS" aria-label="Capítulo"></select><button type="button" data-go="1" aria-label="Capítulo siguiente">›</button></div><span class="libver">v2.0.10</span></header>
 <div class="librb"><div id="libT" class="libbox" aria-live="polite"></div></div>
 </div>
 
@@ -681,7 +681,7 @@ function draw(){fron();onYear&&onYear();const er=ER.find((r,i)=>year<=r.hasta&&(
  const on=X.filter(x=>x.s==='on').sort((a,b)=>a.desde<b.desde?-1:1);
  $('mdN').textContent=n?`${n} ${n===1?'elemento':'elementos'} en ${year}. Pulsa uno para centrarlo en el mapa.`:`Nada en las capas encendidas en ${year}. Usa «Siguiente» para saltar al próximo hecho.`;
  $('mdP').innerHTML=on.map(x=>{const lg=(x.enlaces||[]).filter(v=>v.startsWith('lengua:')).map(v=>v.slice(7)),mp=(x.enlaces||[]).filter(v=>v.startsWith('mapa:')).map(v=>v.slice(5));if(mp.length)mgn();return`<li data-id="${x.id}" style="--cc:${C[x.capa].color}"${sel===x?' class="sel"':''}><b>${esc(x.nombre)}</b> <small>· ${esc(fd(x))} · ${TI[x.tipo]} · ${CE[x.certeza]} · ${esc(C[x.capa].nombre)}</small><br>${esc(x.nota)}${lg.length?' Lenguas: '+lg.map(i=>`<a href="lenguas/${i}/">${esc(LN[i]||i)}</a>`).join(', ')+'.':''}${mp.length?' En «El mundo en el tiempo»: '+mp.map(i=>MGN[i]?`<a href="#mundo?a=${MGN[i][1]}&amp;s=${i}" data-mg>${esc(MGN[i][0])}</a>`:'').filter(Boolean).join(', ')+'.':''} <small>Fuentes: ${fu(x.fuentes)}. <a href="moderno/#${x.id}">Ficha</a>.</small></li>`}).join('');lab()}
-let MGN={},MGP=false;function mgn(){if(MGP)return;MGP=true;fetchV('datos/mapa.json').then(r=>r.json()).then(M=>{M.Z.forEach(z=>MGN[z[0]]=[z[1],z[2]]);M.E.concat(M.R).forEach(e=>MGN[e[0]]=[e[3],e[1]]);draw()}).catch(()=>{})}
+let MGN={},MGP=false;function mgn(){if(MGP)return;MGP=true;fetchV(B+'datos/mapa.json').then(r=>r.json()).then(M=>{M.Z.forEach(z=>MGN[z[0]]=[z[1],z[2]]);M.E.concat(M.R).forEach(e=>MGN[e[0]]=[e[3],e[1]]);draw()}).catch(()=>{})}
 function fu(ids){return ids.map(f=>{const s=F[f],n=s.autoria.split(',')[0].split(' (')[0],y=typeof s.anio==='number'?' '+s.anio:'';return '<a href="'+esc(s.enlace)+'" rel="noopener">'+esc(n)+y+'</a>'}).join('; ')}
 function go(y){year=Math.max(Y0,Math.min(Y1,y));R.value=year;draw()}
 function pick(x,zoom){sel=x;if(x&&zoom)vb(box(pts(x),x.tipo==='evento'||x.tipo==='periodo'?0:.3));draw()}
@@ -689,7 +689,7 @@ function stops(){return[...new Set(X.filter(x=>ON.has(x.capa)).map(x=>yr(x.desde
 function link(){const c=[...ON].join(','),all=ON.size===Object.keys(C).length;return location.pathname+'#moderno?a='+year+(all?'':'&c='+c)+(sel?'&s='+sel.id:'')}
 function caps(){$('mdCap').querySelectorAll('[data-c]').forEach(b=>b.setAttribute('aria-pressed',ON.has(b.dataset.c)))}
 function hash(){const m=location.hash.match(/^#moderno\?(.*)$/);if(!m)return false;const q=new URLSearchParams(m[1]);ON=new Set(q.get('c')?q.get('c').split(',').filter(c=>C[c]):Object.keys(C));caps();const s=X.find(x=>x.id===q.get('s'));if(q.get('a'))year=+q.get('a')||year;else if(s)year=yr(s.desde);R.value=year;if(s){if(!ON.has(s.capa)){ON.add(s.capa);caps()}pick(s,true)}else{sel=null;draw()}W.scrollIntoView({block:'center'});return true}
-async function init(){let B,D;try{[B,D]=await Promise.all([fetchV('datos/mapa-base.json').then(r=>r.json()),fetchV('datos/moderno/mundo.json').then(r=>r.json()),fetchV('datos/moderno/independencias.json').then(r=>r.json()).catch(()=>({elementos:[]}))]).then(([b,d,i])=>{d.elementos=d.elementos.concat(i.elementos);return[b,d]})}catch(e){$('mdP').innerHTML='<li>No se pudo cargar el mapa.</li>';return}
+async function init(){let B,D;try{[B,D]=await Promise.all([fetchV('datos/mapa-base.json').then(r=>r.json()),fetchV(B+'datos/moderno/mundo.json').then(r=>r.json()),fetchV('datos/moderno/independencias.json').then(r=>r.json()).catch(()=>({elementos:[]}))]).then(([b,d,i])=>{d.elementos=d.elementos.concat(i.elementos);return[b,d]})}catch(e){$('mdP').innerHTML='<li>No se pudo cargar el mapa.</li>';return}
  fetchV('datos/lenguas/catalogo.json').then(r=>r.json()).then(K=>{K.lenguas.forEach(l=>LN[l.id]=l.nombre);draw()}).catch(()=>{});
  VB0=[0,B.oy+40,B.w,B.h-150];el('rect',{x:-500,y:-500,width:B.w+1000,height:B.h+1000,fill:'#0B0F0D'},svg);el('path',{d:B.land,fill:'#1F2A1F',stroke:'#3E5A3F','stroke-width':.6,'vector-effect':'non-scaling-stroke'},svg);
  if(B.riv)el('path',{d:B.riv,fill:'none',stroke:'#2E4A5A','stroke-width':.6,'vector-effect':'non-scaling-stroke'},svg);
@@ -748,6 +748,9 @@ const io=new IntersectionObserver(es=>{if(es.some(e=>e.isIntersecting)){io.disco
 <h3 class="pzh">Transmisiones, paralelos y debates</h3>
 <p class="hint" style="max-width:80ch">Lo que pasó de una tradición a otra cuando hay pruebas; también lo que solo se parece. Elige uno: el gráfico une sus hitos con una línea continua (transmisión documentada), discontinua (paralelo sin contacto probado) o de puntos (se discute).</p>
 <div id="mtv" class="mtg"></div>
+<h3 class="pzh">Cruces con otras disciplinas</h3>
+<p class="hint" style="max-width:80ch">Lo que esta historia comparte con las otras del atlas: la misma época, el mismo lugar, la misma gente, una técnica que pasa de un campo a otro. Cada cruce dice si es una transmisión documentada, un paralelo, un debate o un contexto común, y enlaza con los hitos de las otras disciplinas.</p>
+<div id="mtk" class="mtk"></div>
 <h3 class="pzh">Las ramas de las matemáticas</h3>
 <p class="hint" style="max-width:80ch">Qué estudia cada rama, de dónde viene y qué ramas salen de ella. Las grandes ramas siguen la división habitual de las enciclopedias; la clasificación internacional de las matemáticas (MSC 2020) distingue más de sesenta áreas. Pulsa «En el gráfico» para ver los hitos que anuncian cada rama.</p>
 <div class="mtrw"><table class="mtr" id="mtr"><thead><tr><th scope="col">Rama</th><th scope="col">Qué estudia y de dónde viene</th><th scope="col">De ella salen</th><th scope="col">Hitos</th></tr></thead><tbody></tbody></table></div>
@@ -779,6 +782,9 @@ const io=new IntersectionObserver(es=>{if(es.some(e=>e.isIntersecting)){io.disco
 <h3 class="pzh">Transmisiones, paralelos y debates</h3>
 <p class="hint" style="max-width:80ch">Lo que pasó de una sociedad a otra cuando hay pruebas; también lo que solo se parece. Elige uno: el gráfico une sus hitos con una línea continua (transmisión documentada), discontinua (paralelo sin contacto probado) o de puntos (se discute).</p>
 <div id="dnv" class="mtg"></div>
+<h3 class="pzh">Cruces con otras disciplinas</h3>
+<p class="hint" style="max-width:80ch">Lo que esta historia comparte con las otras del atlas: la misma época, el mismo lugar, la misma gente, una técnica que pasa de un campo a otro. Cada cruce dice si es una transmisión documentada, un paralelo, un debate o un contexto común, y enlaza con los hitos de las otras disciplinas.</p>
+<div id="dnk" class="mtk"></div>
 <h3 class="pzh">Las formas del dinero</h3>
 <p class="hint" style="max-width:80ch">De la mercancía a la moneda, el crédito, el papel y los registros digitales: qué es cada forma, de dónde viene, qué variantes tiene y qué hitos la anuncian. Pulsa «En el gráfico» para verlos.</p>
 <div class="mtrw"><table class="mtr" id="dnr"><thead><tr><th scope="col">Forma</th><th scope="col">Qué es y de dónde viene</th><th scope="col">Variantes</th><th scope="col">Hitos</th></tr></thead><tbody></tbody></table></div>
@@ -807,7 +813,7 @@ const io=new IntersectionObserver(es=>{if(es.some(e=>e.isIntersecting)){io.disco
 .tmsvg .mti{cursor:pointer}.tmsvg .mti:focus{outline:none}.tmsvg .mti:focus circle,.tmsvg .mti.sel circle{stroke:#D9C7A3;stroke-width:3}.tmsvg .mti.off{opacity:.18}
 .tmsvg text{font-family:Spectral,serif}.tmsvg .mtlk{fill:none;stroke:#D9C7A3;stroke-width:2}
 .mtg{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,380px),1fr));gap:12px}.mtg .pzcard{margin-top:0;max-width:none;cursor:pointer}.mtg .pzcard.sel{outline:2px solid #D9C7A3}
-.mtfu{font-size:14px;color:var(--mute)}.mtfa{margin:0 0 6px}.mtpp .pzcard{cursor:default}.mtpp h3{margin:2px 0 4px}.mtfu a{color:inherit}
+.mtfu{font-size:14px;color:var(--mute)}.mtcz{border-inline-start:3px solid var(--lap);padding:4px 0 4px 10px;margin:8px 0}.mtcz p{margin:2px 0}.mtczd summary{cursor:pointer;font-weight:600;font-size:14.5px;margin-top:6px}.mtk .mtcz{background:var(--soft);border-radius:8px;padding:8px 12px}.mtfa{margin:0 0 6px}.mtpp .pzcard{cursor:default}.mtpp h3{margin:2px 0 4px}.mtfu a{color:inherit}
 .mtr{width:100%;border-collapse:collapse;font-size:15px;margin-top:8px}.mtr th{text-align:start;font:600 14px Spectral,serif;color:var(--mute);border-bottom:1px solid var(--line);padding:8px 10px}
 .mtr td{vertical-align:top;padding:12px 10px;border-bottom:1px solid var(--line);line-height:1.5}.mtr td:first-child{min-width:150px}.mtr .mtrn{font:600 17px Spectral,serif}.mtr tr.hija .mtrn{padding-inline-start:18px;font-size:16px}.mtr tr.hija .mtrn::before{content:"↳ ";color:var(--mute)}
 .mtr tr.sel td{background:rgba(217,199,163,.08)}.mtr ul{margin:0;padding-inline-start:18px}.mtr td:nth-child(3){min-width:180px;font-size:14.5px}.mtr td:nth-child(4){min-width:170px;font-size:14px}
@@ -821,15 +827,18 @@ function temaT(P,SEC,FILE,RL){const $=i=>document.getElementById(i),w=$(P+'w'),s
 const esc=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const CE={h:'documentado',d:'fecha o alcance en debate',t:'tradición sin confirmar',i:'reconstruido'},TV={transmision:'Transmisión documentada',paralelo:'Paralelo sin contacto probado',debate:'Se discute'};
 const ERAS=[['Todas',-1e9,1e9],['Antigüedad',-1e9,499],['Edad Media',500,1499],['Época moderna',1500,1899],['Siglos XX y XXI',1900,1e9]];
-let D=null,ZI={},HI={},FI={},RI={},sel='',vin='',ram='',era=0,MG={},MDN={},MTN={};
+let D=null,ZI={},HI={},FI={},RI={},sel='',vin='',ram='',era=0,MG={},MDN={},MTN={},CZ=[],CF={};
+const B=FILE.startsWith('../')?'../':'',KN={matematicas:'Matemáticas',dinero:'Dinero',musica:'Música',arte:'Arte',mapa:'El mundo en el tiempo',sec:'otras secciones del atlas'},TC={transmision:'Transmisión documentada',paralelo:'Paralelo sin contacto probado',debate:'Se discute',contexto:'Mismo contexto: misma época, lugar o sociedad'};
+const CU=x=>{const ix=B,ar=B?'':'artes/';return x.k==='mapa'?`${ix}#mundo?a=${x.a}&amp;s=${x.id}`:x.k==='sec'?`${ix}#${x.id}`:`${x.k==='musica'||x.k==='arte'?ar:ix}#${x.k}?h=${x.id}`};
+const cz1=(c,me)=>`<div class="mtcz"><p class="pzk">${KN[SEC]} y ${[...new Set(c.de.filter(x=>x.k!==SEC).map(x=>KN[x.k]))].join(', ')} · ${TC[c.tipo]}</p><p><b>${esc(c.t)}.</b> ${esc(c.tx)}</p><p class="mtfu">Une: ${c.de.filter(x=>!(me&&x.k===SEC&&x.id===me)).map(x=>`<a href="${CU(x)}">${esc(x.n)}</a> <small>(${KN[x.k]})</small>`).join(' · ')}</p><p class="mtfu">Fuentes: ${c.fu.map(f=>{const s=CF[f];return s?(s.enlace?`<a href="${esc(s.enlace)}" rel="noopener">${esc(s.titulo)}</a>`:esc(s.titulo)):esc(f)}).join(' · ')}.</p></div>`;
 const rh=id=>{const r=RI[id],out=new Set(r.h);(D.ramas||[]).filter(x=>x.de===id).forEach(x=>rh(x.id).forEach(h=>out.add(h)));return out};
 const yr=y=>y<-9999?`hace unos ${(-y+2000).toLocaleString('es')} años`:y<0?(-y)+' a. C.':String(y);
 const fe=h=>h.b!=null&&h.b!==h.a?`${yr(h.a)}–${yr(h.b)}`:yr(h.a);
 const seg=[[-22000,-3500,0,.07],[-3500,-500,.07,.3],[-500,600,.3,.5],[600,1500,.5,.66],[1500,2030,.66,1]];
 function card(h){const z=ZI[h.z],vs=D.vinculos.filter(v=>v.h.includes(h.id)),rs=(D.ramas||[]).filter(r=>r.h.includes(h.id));
  const fu=h.fu.map(f=>{const s=FI[f];return s?(s.enlace?`<a href="${esc(s.enlace)}" rel="noopener">${esc(s.titulo)}</a>`:esc(s.titulo))+` <small>(${esc(s.autoria)})</small>`:esc(f)}).join(' · ');
- const mp=(h.mapa||[]).map(m=>MG[m]?`<a href="#mundo?a=${MG[m][1]}&amp;s=${m}" data-mg>${esc(MG[m][0])}</a>`:'').filter(Boolean).join(' · ');
- return `<article class="pzcard" id="${P}c-${h.id}" style="border-inline-start-color:${z.color}"><p class="pzk">${esc(z.n)} · ${esc(fe(h))} · ${CE[h.c]}</p><h3>${esc(h.t)}</h3><p>${esc(h.tx)}</p>${vs.length?`<p class="mtfu">Vínculos: ${vs.map(v=>`<a href="#${SEC}?v=${v.id}" data-v="${v.id}">${esc(v.t)}</a>`).join(' · ')}</p>`:''}${rs.length?`<p class="mtfu">${RL}: ${rs.map(r=>`<a href="#${SEC}?r=${r.id}" data-r="${r.id}">${esc(r.n)}</a>`).join(' · ')}</p>`:''}${mp?`<p class="mtfu">En el mapa «El mundo en el tiempo»: ${mp}</p>`:''}${(h.moderno||[]).some(m=>MDN[m])?`<p class="mtfu">En «El mundo moderno»: ${h.moderno.filter(m=>MDN[m]).map(m=>`<a href="#moderno?a=${MDN[m][1]}&amp;s=${m}" data-md>${esc(MDN[m][0])}</a>`).join(' · ')}</p>`:''}${(h.mat||[]).some(m=>MTN[m])?`<p class="mtfu">En «Historia de las matemáticas»: ${h.mat.filter(m=>MTN[m]).map(m=>`<a href="#matematicas?h=${m}">${esc(MTN[m])}</a>`).join(' · ')}</p>`:''}<p class="mtfu">Fuentes: ${fu}.</p></article>`}
+ const mp=(h.mapa||[]).map(m=>MG[m]?`<a href="${B}#mundo?a=${MG[m][1]}&amp;s=${m}"${B?'':' data-mg'}>${esc(MG[m][0])}</a>`:'').filter(Boolean).join(' · ');
+ return `<article class="pzcard" id="${P}c-${h.id}" style="border-inline-start-color:${z.color}"><p class="pzk">${esc(z.n)} · ${esc(fe(h))} · ${CE[h.c]}</p><h3>${esc(h.t)}</h3><p>${esc(h.tx)}</p>${vs.length?`<p class="mtfu">Vínculos: ${vs.map(v=>`<a href="#${SEC}?v=${v.id}" data-v="${v.id}">${esc(v.t)}</a>`).join(' · ')}</p>`:''}${rs.length?`<p class="mtfu">${RL}: ${rs.map(r=>`<a href="#${SEC}?r=${r.id}" data-r="${r.id}">${esc(r.n)}</a>`).join(' · ')}</p>`:''}${mp?`<p class="mtfu">En el mapa «El mundo en el tiempo»: ${mp}</p>`:''}${(h.moderno||[]).some(m=>MDN[m])?`<p class="mtfu">En «El mundo moderno»: ${h.moderno.filter(m=>MDN[m]).map(m=>`<a href="${B}#moderno?a=${MDN[m][1]}&amp;s=${m}"${B?'':' data-md'}>${esc(MDN[m][0])}</a>`).join(' · ')}</p>`:''}${(h.mat||[]).some(m=>MTN[m])?`<p class="mtfu">En «Historia de las matemáticas»: ${h.mat.filter(m=>MTN[m]).map(m=>`<a href="${B}#matematicas?h=${m}">${esc(MTN[m])}</a>`).join(' · ')}</p>`:''}${(()=>{const cz=CZ.filter(c=>c.de.some(x=>x.k===SEC&&x.id===h.id));return cz.length?`<details class="mtczd" open><summary>Cruces con otras disciplinas (${cz.length})</summary>${cz.map(c=>cz1(c,h.id)).join('')}</details>`:''})()}<p class="mtfu">Fuentes: ${fu}.</p></article>`}
 function vcard(v){return `<article class="pzcard${vin===v.id?' sel':''}" data-v="${v.id}" tabindex="0"><p class="pzk">${TV[v.tipo]}</p><h3>${esc(v.t)}</h3><p>${esc(v.tx)}</p><p class="mtfu">Hitos: ${v.h.map(i=>`<a href="#${SEC}?h=${i}" data-h="${i}">${esc(HI[i].t)}</a>`).join(' · ')}</p><p class="mtfu">Fuentes: ${v.fu.map(f=>FI[f]?`«${esc(FI[f].titulo)}»`:esc(f)).join(' · ')}.</p></article>`}
 function draw(){if(!D)return;const [,e0,e1]=ERAS[era];
  const its=D.hitos.filter(h=>(h.b??h.a)>=e0&&h.a<=e1),a0=era?Math.max(e0,Math.min(...its.map(h=>h.a))):-22000,a1=era?Math.min(e1,Math.max(...its.map(h=>h.b??h.a))):2030;
@@ -867,8 +876,9 @@ async function init(){try{D=await fetchV(FILE).then(r=>r.json())}catch(e){X0.inn
  document.querySelector('#'+SEC+' .pzl summary').textContent=`Todos los hitos (${D.hitos.length}), por zonas`;
  addEventListener('resize',()=>draw());addEventListener('hashchange',hash);draw();hash();
  const fl=()=>{LS.innerHTML=D.zonas.map(z=>{const it=D.hitos.filter(h=>h.z===z.id).sort((p,q)=>p.a-q.a);return it.length?`<h3 class="pzs">${esc(z.n)}</h3><div class="pzg">${it.map(card).join('')}</div>`:''}).join('')};
+ fetchV(B+'datos/cruces.json').then(r=>r.json()).then(K=>{K.fuentes.forEach(f=>CF[f.id]=f);CZ=K.cruces.filter(c=>c.de.some(x=>x.k===SEC&&HI[x.id]));const KB=$(P+'k');if(KB)KB.innerHTML=CZ.length?CZ.map(c=>cz1(c,'')).join(''):'<p class="hint">Todavía no hay cruces para esta disciplina.</p>';draw();fl()}).catch(()=>{});
  if(D.hitos.some(h=>h.mapa))fetchV('datos/mapa.json').then(r=>r.json()).then(M=>{M.Z.forEach(z=>MG[z[0]]=[z[1],z[2]]);M.E.concat(M.R).forEach(e=>MG[e[0]]=[e[3],e[1]]);draw();fl()}).catch(()=>{});
- if(D.hitos.some(h=>h.mat))fetchV('datos/matematicas.json').then(r=>r.json()).then(M=>{M.hitos.forEach(x=>MTN[x.id]=x.t);draw();fl()}).catch(()=>{});
+ if(D.hitos.some(h=>h.mat))fetchV(B+'datos/matematicas.json').then(r=>r.json()).then(M=>{M.hitos.forEach(x=>MTN[x.id]=x.t);draw();fl()}).catch(()=>{});
  if(D.hitos.some(h=>h.moderno))fetchV('datos/moderno/mundo.json').then(r=>r.json()).then(M=>{M.elementos.forEach(x=>MDN[x.id]=[x.nombre,x.desde.slice(0,4)]);draw();fl()}).catch(()=>{})}
 let ini=false;const go=()=>{if(ini)return;ini=true;init()};addEventListener('hashchange',()=>{if(location.hash.startsWith('#'+SEC+'?'))go()});
 if(location.hash.startsWith('#'+SEC))go();else if('IntersectionObserver' in window){const io=new IntersectionObserver(es=>{if(es.some(e=>e.isIntersecting)){io.disconnect();go()}},{rootMargin:'400px'});io.observe(w)}else go();
@@ -1036,7 +1046,7 @@ footer{font-size:14px;color:var(--mute);padding:24px max(5vw,16px);border-top:1p
 <li><strong>La revisión por especialistas:</strong> hay una <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones/blob/main/docs/revision-especializada.md">convocatoria abierta</a> con su plantilla; depende de que lleguen.</li>
 </ul></div></div>
 <div class="ph now"><b>v2.0 · en curso</b><div><p style="margin:0">Versión 2.0 (abierta en la 2.0.0, el 21 de diciembre de 2026). Fase II de la hoja de ruta: la historia de la música, del arte y de la arquitectura, en la página <a href="artes/">Las artes</a>. Empieza por la música; los pendientes de la Fase I siguen abiertos arriba.</p>
-<details style="margin:.6em 0 0"><summary><strong>Hecho, de la 2.0.0 a la 2.0.9.</strong></summary>
+<details style="margin:.6em 0 0"><summary><strong>Hecho, de la 2.0.0 a la 2.0.10.</strong></summary>
 <ul style="margin:.3em 0 0">
 <li><strong>Fase II: Las artes, la música</strong> (2.0.0): página propia con la historia de la música (34 hitos de 10 zonas, vínculos, familias de instrumentos, protagonistas y cinco ejemplos sonoros generados en el navegador). El arte y la arquitectura vienen después.</li>
 <li><strong>Música: diez hitos nuevos</strong> (2.0.1): Egipto, Caral, Jongmyo, el radif persa, Polinesia, el son, la salsa, la radio, el LP y la IA ante los tribunales; notas sobre fechas aproximadas y fuentes débiles.</li>
@@ -1048,6 +1058,7 @@ footer{font-size:14px;color:var(--mute);padding:24px max(5vw,16px);border-top:1p
 <li><strong>Arte: Europa, de la Edad Media al siglo XX</strong> (2.0.7): once hitos, del Libro de Kells a la Bauhaus; regla «Equilibrio sin borrar a nadie» en AGENTS.md.</li>
 <li><strong>Arte: La fuente de Duchamp</strong> (2.0.8): pasa a Europa y su ficha recoge las cuatro versiones del caso.</li>
 <li><strong>Música: Europa, de 1750 a 1950</strong> (2.0.9): ocho hitos, de Haydn a Schoenberg, con Aida en El Cairo y el gamelán de Debussy; cuatro vínculos.</li>
+<li><strong>Cruces entre disciplinas</strong> (2.0.10): 28 cruces entre matemáticas, dinero, música, arte, el mapa y la religión; once hitos de música, de Notre-Dame a Chano Pozo.</li>
 </ul></details>
 <p style="margin:.6em 0 0"><strong>Pendiente.</strong></p>
 <ul style="margin:.3em 0 0">
@@ -1069,7 +1080,7 @@ footer{font-size:14px;color:var(--mute);padding:24px max(5vw,16px);border-top:1p
 
 </main>
 
-<footer class="conban pie"><div class="sban" aria-hidden="true" style="--k:16"><img src="img/secciones/pie.webp" width="1440" height="480" alt="La curva de la Tierra al amanecer vista desde el espacio, bajo un cielo estrellado con la Vía Láctea." loading="lazy" decoding="async"></div><nav class="consulta in" aria-label="Páginas de consulta"><b>Páginas de consulta:</b> <a href="caminos/">Caminos para curiosos</a> · <a href="fichas/">Fichas temáticas</a> · <a href="pensamiento/">Historia del pensamiento</a> · <a href="pensamiento/preguntas/">Las grandes preguntas</a> · <a href="pensamiento/comparaciones/">Comparaciones</a> · <a href="fuentes/">Fuentes</a> · <a href="textos/">Textos</a> · <a href="palabras/">Palabras</a> · <a href="lenguas/">El mundo en lenguajes</a> · <a href="artes/">Las artes</a> · <a href="musica/">Historia de la música</a> · <a href="arte/">Historia del arte</a> · <a href="acerca/">Acerca del atlas</a> · <a href="buscar/">Buscar</a></nav><div class="in">Atlas Comparado de las Culturas · v2.0.9 · borrador en verificación del 21 de diciembre de 2026 · Fechas y atribuciones según el consenso académico aproximado; donde hay debate se indica. <a href="acerca/#aviso">Aviso</a> · © 2026 Ernesto Cisneros Cino · <a href="https://creativecommons.org/licenses/by/4.0/deed.es" rel="license">CC BY 4.0</a> (obra del proyecto; algunos textos de terceros solo admiten uso no comercial: <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones/blob/main/LICENCIAS.md">licencias</a>) · <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones">Repositorio</a></div></footer>
+<footer class="conban pie"><div class="sban" aria-hidden="true" style="--k:16"><img src="img/secciones/pie.webp" width="1440" height="480" alt="La curva de la Tierra al amanecer vista desde el espacio, bajo un cielo estrellado con la Vía Láctea." loading="lazy" decoding="async"></div><nav class="consulta in" aria-label="Páginas de consulta"><b>Páginas de consulta:</b> <a href="caminos/">Caminos para curiosos</a> · <a href="fichas/">Fichas temáticas</a> · <a href="pensamiento/">Historia del pensamiento</a> · <a href="pensamiento/preguntas/">Las grandes preguntas</a> · <a href="pensamiento/comparaciones/">Comparaciones</a> · <a href="fuentes/">Fuentes</a> · <a href="textos/">Textos</a> · <a href="palabras/">Palabras</a> · <a href="lenguas/">El mundo en lenguajes</a> · <a href="artes/">Las artes</a> · <a href="musica/">Historia de la música</a> · <a href="arte/">Historia del arte</a> · <a href="acerca/">Acerca del atlas</a> · <a href="buscar/">Buscar</a></nav><div class="in">Atlas Comparado de las Culturas · v2.0.10 · borrador en verificación del 21 de diciembre de 2026 · Fechas y atribuciones según el consenso académico aproximado; donde hay debate se indica. <a href="acerca/#aviso">Aviso</a> · © 2026 Ernesto Cisneros Cino · <a href="https://creativecommons.org/licenses/by/4.0/deed.es" rel="license">CC BY 4.0</a> (obra del proyecto; algunos textos de terceros solo admiten uso no comercial: <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones/blob/main/LICENCIAS.md">licencias</a>) · <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones">Repositorio</a></div></footer>
 
 <script>
 {

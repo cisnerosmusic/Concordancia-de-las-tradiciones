@@ -1,0 +1,1125 @@
+{
+ "nota": "Cruces entre disciplinas del Atlas Comparado de las Culturas: matemáticas, dinero, música, arte, el mapa «El mundo en el tiempo» y otras secciones. Cada cruce dice su tipo: transmision (contacto documentado), paralelo (semejanza sin contacto probado), debate (se discute) o contexto (misma época, lugar o sociedad). Un cruce no prueba una influencia si no lo dice.",
+ "cruces": [
+  {
+   "id": "ur",
+   "t": "Las liras y el estandarte del cementerio real de Ur",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "musica",
+     "id": "urli",
+     "n": "Las liras de Ur"
+    },
+    {
+     "k": "arte",
+     "id": "urst",
+     "n": "El estandarte de Ur"
+    }
+   ],
+   "tx": "Las liras y el estandarte salieron de las mismas tumbas del cementerio real de Ur, excavado por Leonard Woolley entre 1922 y 1934, hacia 2600 antes de nuestra era. El estandarte muestra a un músico que toca una lira en el banquete del rey: la imagen y el instrumento real se pueden comparar pieza a pieza.",
+   "fu": [
+    "wp-cementerio-ur"
+   ]
+  },
+  {
+   "id": "urk",
+   "t": "Uruk: cuentas, escritura e imágenes",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "arte",
+     "id": "wark",
+     "n": "El vaso de Warka"
+    },
+    {
+     "k": "matematicas",
+     "id": "uruk",
+     "n": "Las cuentas de Uruk"
+    },
+    {
+     "k": "dinero",
+     "id": "tabl",
+     "n": "Las cuentas de los templos"
+    },
+    {
+     "k": "mapa",
+     "id": "cun",
+     "n": "Nace la escritura en Uruk",
+     "a": -3400
+    }
+   ],
+   "tx": "En la misma ciudad y en los mismos siglos, hacia 3300 a 3000 antes de nuestra era, los templos de Uruk llevaban cuentas en tablillas, nacía la escritura y se tallaba el vaso de Warka, que muestra a una procesión que lleva ofrendas a la diosa. Administración del templo, número, escritura e imagen forman parte del mismo mundo: el vaso enseña en imágenes los bienes que las tablillas contaban.",
+   "fu": [
+    "wp-uruk"
+   ]
+  },
+  {
+   "id": "pit",
+   "t": "Pitágoras: números, intervalos y teorema",
+   "tipo": "transmision",
+   "de": [
+    {
+     "k": "musica",
+     "id": "filo",
+     "n": "Filolao y las razones de los intervalos"
+    },
+    {
+     "k": "matematicas",
+     "id": "pita",
+     "n": "Pitágoras y su teorema"
+    }
+   ],
+   "tx": "Los pitagóricos explicaban las consonancias con razones de números enteros: la octava es 2:1, la quinta 3:2, la cuarta 4:3. Filolao, de esa escuela, es el primero cuyos textos conservan esa teoría. Para ellos la música y la matemática eran la misma ciencia del número. (Nota del proyecto: lo que se atribuye a Pitágoras mismo es tradición tardía.)",
+   "fu": [
+    "wp-filolao"
+   ]
+  },
+  {
+   "id": "can",
+   "t": "El canon de Policleto y los números",
+   "tipo": "debate",
+   "de": [
+    {
+     "k": "arte",
+     "id": "dory",
+     "n": "El canon de Policleto"
+    },
+    {
+     "k": "matematicas",
+     "id": "pita",
+     "n": "Pitágoras y su teorema"
+    }
+   ],
+   "tx": "Policleto escribió un tratado, perdido, que daba una base numérica a las proporciones del cuerpo; según una cita antigua, la perfección llega poco a poco a través de muchos números. Se discute cuánto de esa idea viene del ambiente pitagórico y cómo se aplicaba en la práctica: nadie ha logrado sacar la receta del canon de las estatuas.",
+   "fu": [
+    "wp-policleto"
+   ]
+  },
+  {
+   "id": "euc",
+   "t": "El algoritmo de Euclides genera ritmos",
+   "tipo": "transmision",
+   "de": [
+    {
+     "k": "musica",
+     "id": "eucr",
+     "n": "Los ritmos euclidianos"
+    },
+    {
+     "k": "matematicas",
+     "id": "eucl",
+     "n": "Los Elementos de Euclides"
+    }
+   ],
+   "tx": "En 2005 Godfried Toussaint mostró que el algoritmo que Euclides describe en los Elementos para hallar el máximo común divisor reparte los golpes de un ritmo de la forma más pareja posible. Muchos ritmos tradicionales del mundo, como el tresillo cubano, salen de él. Un procedimiento de hace más de dos mil años describe ritmos que nadie había pensado en clave matemática.",
+   "fu": [
+    "wp-ritmo-euclidiano"
+   ]
+  },
+  {
+   "id": "com",
+   "t": "Las primeras computadoras también tocaron música",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "musica",
+     "id": "csir",
+     "n": "Una computadora toca música"
+    },
+    {
+     "k": "musica",
+     "id": "illi",
+     "n": "La Illiac Suite"
+    },
+    {
+     "k": "matematicas",
+     "id": "turi",
+     "n": "Turing y los números computables"
+    }
+   ],
+   "tx": "Las máquinas que nacieron de la idea de Turing sirvieron muy pronto para hacer música. En Australia la CSIRAC tocó melodías en 1950 o 1951. En Mánchester, la Ferranti Mark 1, para la que Turing escribió el manual, tocó piezas que la BBC grabó en 1951. En 1957, en la Universidad de Illinois, una computadora compuso la Illiac Suite.",
+   "fu": [
+    "wp-musica-computadora"
+   ]
+  },
+  {
+   "id": "red",
+   "t": "Las redes neuronales llegan al arte y a la música",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "arte",
+     "id": "bela",
+     "n": "Un retrato hecho por una red neuronal, en subasta"
+    },
+    {
+     "k": "musica",
+     "id": "iasu",
+     "n": "La IA que hace canciones, ante los tribunales"
+    },
+    {
+     "k": "matematicas",
+     "id": "deep",
+     "n": "Las redes neuronales profundas"
+    }
+   ],
+   "tx": "Las redes neuronales profundas pasaron en pocos años de los laboratorios al mercado del arte y de la música. En 2018 Christie's subastó un retrato generado por una red, firmado con una fórmula matemática. Hoy hay canciones enteras hechas por IA, cuyo uso de grabaciones ajenas para entrenar los modelos se discute en los tribunales.",
+   "fu": [
+    "wp-belamy",
+    "wp-musica-computadora"
+   ]
+  },
+  {
+   "id": "alb",
+   "t": "Alberti: la pintura empieza por la geometría",
+   "tipo": "transmision",
+   "de": [
+    {
+     "k": "arte",
+     "id": "pers",
+     "n": "La perspectiva lineal"
+    },
+    {
+     "k": "matematicas",
+     "id": "eucl",
+     "n": "Los Elementos de Euclides"
+    }
+   ],
+   "tx": "En De pictura (1435), dedicado en su versión italiana a Brunelleschi, Leon Battista Alberti explicó la perspectiva a los pintores partiendo de las definiciones de Euclides: el punto, la línea, la superficie. La pintura del Renacimiento se apoya en la geometría griega.",
+   "fu": [
+    "wp-de-pictura",
+    "mactutor-perspectiva"
+   ]
+  },
+  {
+   "id": "aba",
+   "t": "La aritmética de los mercaderes y la mirada del pintor",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "arte",
+     "id": "pers",
+     "n": "La perspectiva lineal"
+    },
+    {
+     "k": "matematicas",
+     "id": "fibo",
+     "n": "Fibonacci y el Liber abaci"
+    },
+    {
+     "k": "dinero",
+     "id": "paci",
+     "n": "Pacioli y la partida doble"
+    }
+   ],
+   "tx": "En las ciudades italianas del siglo XV los hijos de los mercaderes aprendían en las escuelas de ábaco la aritmética de Fibonacci: proporciones, regla de tres, cálculo del volumen de los barriles. El historiador Michael Baxandall sostuvo en 1972 que esa formación educaba también la mirada con que se veían los cuadros. Pacioli, el de la partida doble, era a la vez matemático y amigo de pintores.",
+   "fu": [
+    "wp-escuela-abaco",
+    "mactutor-perspectiva"
+   ]
+  },
+  {
+   "id": "med",
+   "t": "Los Medici: banca y mecenazgo",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "dinero",
+     "id": "medi",
+     "n": "La banca de los Medici"
+    },
+    {
+     "k": "arte",
+     "id": "pers",
+     "n": "La perspectiva lineal"
+    }
+   ],
+   "tx": "La banca de los Medici hizo de Florencia una de las plazas financieras de Europa en el siglo XV. Con esas ganancias Cosme de Medici pagó iglesias, palacios y obras de los artistas que estaban inventando el arte del Renacimiento, entre ellos Brunelleschi, el de la perspectiva.",
+   "fu": [
+    "wp-banca-medici"
+   ]
+  },
+  {
+   "id": "ben",
+   "t": "El latón de Benín vino de Renania a cambio de esclavizados",
+   "tipo": "transmision",
+   "de": [
+    {
+     "k": "arte",
+     "id": "beni",
+     "n": "Los bronces de Benín"
+    },
+    {
+     "k": "dinero",
+     "id": "mani",
+     "n": "Las manillas"
+    },
+    {
+     "k": "mapa",
+     "id": "bbro",
+     "n": "Las placas de bronce de Benín",
+     "a": 1520
+    }
+   ],
+   "tx": "Un análisis químico publicado en 2023 mostró que buena parte del latón de las placas de Benín procede de Renania: llegó en forma de manillas, las pulseras de metal que los portugueses llevaban a la costa y cambiaban por personas esclavizadas. Las obras de arte de la corte están hechas, literalmente, con la moneda de la trata. (Nota del proyecto: no es la única fuente de metal de los bronces.)",
+   "fu": [
+    "skowronek2023",
+    "wp-manillas"
+   ]
+  },
+  {
+   "id": "ola",
+   "t": "La gran ola en la portada de La mer",
+   "tipo": "transmision",
+   "de": [
+    {
+     "k": "arte",
+     "id": "hoku",
+     "n": "La gran ola de Kanagawa"
+    },
+    {
+     "k": "arte",
+     "id": "japo",
+     "n": "El japonismo"
+    },
+    {
+     "k": "musica",
+     "id": "debu",
+     "n": "Debussy y el gamelán"
+    }
+   ],
+   "tx": "Debussy tenía colgada en su estudio una estampa de La gran ola de Hokusai. Cuando su editor Durand publicó La mer en 1905, la portada reproducía un detalle de esa misma ola, elegida por el compositor, que cuidaba mucho las cubiertas de sus partituras. El japonismo que cambió la pintura francesa llegó también a la música.",
+   "fu": [
+    "met-debussy",
+    "sibley-lamer"
+   ]
+  },
+  {
+   "id": "fot",
+   "t": "Fotografiar la palabra: de la fotografía al fonoautógrafo",
+   "tipo": "transmision",
+   "de": [
+    {
+     "k": "arte",
+     "id": "foto",
+     "n": "La fotografía"
+    },
+    {
+     "k": "musica",
+     "id": "scot",
+     "n": "El fonoautógrafo de Scott"
+    }
+   ],
+   "tx": "Édouard-Léon Scott de Martinville, impresor y editor en París, patentó en 1857 el fonoautógrafo, que dibujaba las vibraciones del sonido sobre papel ahumado. Su modelo era la fotografía: quería hacer para el oído lo que la cámara hacía para el ojo. El primer registro del sonido nació de imitar al primer registro de la luz.",
+   "fu": [
+    "wp-fonoautografo"
+   ]
+  },
+  {
+   "id": "kin",
+   "t": "Del fonógrafo al cine",
+   "tipo": "transmision",
+   "de": [
+    {
+     "k": "musica",
+     "id": "edis",
+     "n": "El fonógrafo de Edison"
+    },
+    {
+     "k": "arte",
+     "id": "cine",
+     "n": "El cinematógrafo"
+    }
+   ],
+   "tx": "En 1888 Edison presentó una nota de patente para un aparato que haría «para el ojo lo que el fonógrafo hace para el oído». De allí salió el kinetoscopio, que su taller presentó en 1893 y que en 1895 llegó a combinarse con el fonógrafo. El cine nació, en parte, como hermano del disco.",
+   "fu": [
+    "wp-kinetoscopio"
+   ]
+  },
+  {
+   "id": "car",
+   "t": "Aquisgrán: el canto y el libro de Carlomagno",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "musica",
+     "id": "neum",
+     "n": "Los neumas del canto carolingio"
+    },
+    {
+     "k": "mapa",
+     "id": "aqg",
+     "n": "Aquisgrán y el renacimiento carolingio",
+     "a": 794
+    }
+   ],
+   "tx": "La reforma de Carlomagno, desde su corte de Aquisgrán, quiso unificar la liturgia de su imperio según el modelo romano. Para enseñar el mismo canto en todas partes hicieron falta signos que lo fijaran en el pergamino: los neumas. El renacimiento carolingio fue a la vez una reforma de la escritura, del libro y de la música.",
+   "fu": [
+    "wp-renacimiento-carolingio"
+   ]
+  },
+  {
+   "id": "imp",
+   "t": "La imprenta: el libro, la partitura y la estampa",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "mapa",
+     "id": "gut",
+     "n": "Biblia de Gutenberg",
+     "a": 1455
+    },
+    {
+     "k": "musica",
+     "id": "petr",
+     "n": "Petrucci imprime el Odhecaton"
+    },
+    {
+     "k": "arte",
+     "id": "rino",
+     "n": "El rinoceronte de Durero"
+    }
+   ],
+   "tx": "Medio siglo después de la Biblia de Gutenberg, Petrucci imprimió en Venecia el primer libro de música polifónica con tipos móviles (1501). En 1515 Durero grabó en madera un rinoceronte que nunca vio, a partir de una carta y un dibujo. La estampa se vendió por miles. La misma técnica multiplicó la palabra, la música y la imagen.",
+   "fu": [
+    "wp-petrucci",
+    "wp-rinoceronte"
+   ]
+  },
+  {
+   "id": "got",
+   "t": "La catedral gótica y la polifonía",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "musica",
+     "id": "ndam",
+     "n": "Notre-Dame: la catedral y la polifonía"
+    },
+    {
+     "k": "musica",
+     "id": "pero",
+     "n": "Perotín y el organum a cuatro voces"
+    },
+    {
+     "k": "arte",
+     "id": "char",
+     "n": "Las vidrieras de Chartres"
+    }
+   ],
+   "tx": "Las grandes catedrales del norte de Francia se levantaron en los mismos años en que sus cantores inventaban la polifonía: Notre-Dame de París desde 1163, Chartres reconstruida desde 1194 con sus vidrieras. Las voces que se superponen en el organum de Pérotin y la luz de colores que llena la nave pertenecen al mismo proyecto: hacer visible y audible el cielo dentro de la iglesia.",
+   "fu": [
+    "wp-escuela-notre-dame",
+    "wp-chartres"
+   ]
+  },
+  {
+   "id": "tre",
+   "t": "Trento y la música católica",
+   "tipo": "transmision",
+   "de": [
+    {
+     "k": "musica",
+     "id": "pale",
+     "n": "Palestrina y el Concilio de Trento"
+    },
+    {
+     "k": "mapa",
+     "id": "tre",
+     "n": "Concilio de Trento",
+     "a": 1545
+    },
+    {
+     "k": "sec",
+     "id": "cristianismo",
+     "n": "Historia del cristianismo"
+    }
+   ],
+   "tx": "El Concilio de Trento, la respuesta católica a la Reforma, discutió también la música de la misa: pidió que las palabras se entendieran. La Misa del papa Marcelo de Palestrina quedó como el modelo de esa música. (Nota del proyecto: la leyenda de que salvó la polifonía de una prohibición no tiene apoyo documental.)",
+   "fu": [
+    "wp-papae-marcelli"
+   ]
+  },
+  {
+   "id": "may",
+   "t": "Los mayas: los músicos de Bonampak y el cero",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "musica",
+     "id": "bona",
+     "n": "Los músicos de Bonampak"
+    },
+    {
+     "k": "matematicas",
+     "id": "maya",
+     "n": "El cero maya"
+    },
+    {
+     "k": "mapa",
+     "id": "tik",
+     "n": "Esplendor maya clásico",
+     "a": 250
+    }
+   ],
+   "tx": "La sociedad maya del periodo clásico que pintó a los músicos de Bonampak, con sus trompetas, tambores y sonajas, es la misma que usaba un sistema de numeración con cero para su calendario. Corte, ritual, música y cálculo del tiempo iban juntos.",
+   "fu": [
+    "wp-bonampak"
+   ]
+  },
+  {
+   "id": "bag",
+   "t": "Bagdad: el álgebra y la música",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "matematicas",
+     "id": "juar",
+     "n": "Al-Juarismi y el álgebra"
+    },
+    {
+     "k": "musica",
+     "id": "fara",
+     "n": "El Gran libro de la música de al-Farabi"
+    },
+    {
+     "k": "mapa",
+     "id": "bag",
+     "n": "Fundación de Bagdad",
+     "a": 762
+    }
+   ],
+   "tx": "Bagdad, fundada en 762, reunió a sabios de todo el mundo islámico en torno a la corte abasí y la Casa de la Sabiduría. Allí escribió al-Juarismi su álgebra en el siglo IX. Al-Farabi, que estudió y vivió en Bagdad en el X, escribió su Gran libro de la música con la teoría griega del número.",
+   "fu": [
+    "wp-casa-sabiduria",
+    "wp-farabi"
+   ]
+  },
+  {
+   "id": "mon",
+   "t": "La corte mongola de Hulagu: la música y la trigonometría",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "musica",
+     "id": "adwa",
+     "n": "El Kitab al-adwar de Safi al-Din"
+    },
+    {
+     "k": "matematicas",
+     "id": "tusi",
+     "n": "Al-Ṭūsī: la trigonometría por su cuenta"
+    }
+   ],
+   "tx": "Cuando los mongoles de Hulagu tomaron Bagdad en 1258, el teórico de la música Safi al-Din al-Urmawi salvó la vida y entró al servicio del conquistador. Al-Tusi, que había convertido la trigonometría en una ciencia propia, dirigió para Hulagu el observatorio de Maragha. Música y matemáticas siguieron bajo el mismo patrón.",
+   "fu": [
+    "wp-safi-al-din",
+    "wp-tusi"
+   ]
+  },
+  {
+   "id": "oyo",
+   "t": "La caída de Oyó y los batá de Cuba",
+   "tipo": "transmision",
+   "de": [
+    {
+     "k": "mapa",
+     "id": "oyo_",
+     "n": "Abandono de Oyó-Ile",
+     "a": 1835
+    },
+    {
+     "k": "mapa",
+     "id": "cab",
+     "n": "Cabildos de nación en La Habana",
+     "a": 1800
+    },
+    {
+     "k": "musica",
+     "id": "bata",
+     "n": "Los tambores batá llegan a Cuba"
+    },
+    {
+     "k": "sec",
+     "id": "orishas",
+     "n": "Los orishas y la diáspora"
+    }
+   ],
+   "tx": "Las guerras que hundieron el imperio de Oyó a comienzos del siglo XIX llevaron a muchos yoruba al barco negrero y a Cuba, donde los llamaron lucumíes. En los cabildos de nación de La Habana y de Regla rehicieron sus tambores batá y el culto a los orishas: hacia 1830 se consagró el primer juego en Regla.",
+   "fu": [
+    "wp-oyo",
+    "villepastour-bata"
+   ]
+  },
+  {
+   "id": "cal",
+   "t": "Del Calabar a Regla: la sociedad Abakuá",
+   "tipo": "transmision",
+   "de": [
+    {
+     "k": "mapa",
+     "id": "calb",
+     "n": "Old Calabar (Creek Town y Duke Town)",
+     "a": 1600
+    },
+    {
+     "k": "musica",
+     "id": "abak",
+     "n": "La sociedad Abakuá"
+    },
+    {
+     "k": "dinero",
+     "id": "mani",
+     "n": "Las manillas"
+    }
+   ],
+   "tx": "Old Calabar era un gran puerto de la trata, donde los mercaderes europeos pagaban a los esclavizados con manillas de metal. Los carabalíes llevados a Cuba reconstruyeron en 1836, en Regla, su sociedad del leopardo Ékpè: la Abakuá. Sus tambores y su lengua pasaron luego a la rumba y a la música popular cubana.",
+   "fu": [
+    "wp-abakua",
+    "miller2000",
+    "wp-manillas"
+   ]
+  },
+  {
+   "id": "lam",
+   "t": "La jungla de Lam y los orishas",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "arte",
+     "id": "lamj",
+     "n": "La jungla de Wifredo Lam"
+    },
+    {
+     "k": "sec",
+     "id": "orishas",
+     "n": "Los orishas y la diáspora"
+    },
+    {
+     "k": "musica",
+     "id": "sonc",
+     "n": "El son llega a La Habana"
+    }
+   ],
+   "tx": "Wifredo Lam creció en Sagua la Grande cerca de su madrina, Mantonica Wilson, sacerdotisa de la santería. Las figuras de La jungla (1943), con máscaras y cuerpos mezclados con la caña, vienen de ese mundo afrocubano, el mismo que había dado el son.",
+   "fu": [
+    "wp-lam"
+   ]
+  },
+  {
+   "id": "igl",
+   "t": "La iglesia negra: fe, coro y comunidad",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "musica",
+     "id": "fisk",
+     "n": "Los Fisk Jubilee Singers"
+    },
+    {
+     "k": "musica",
+     "id": "dors",
+     "n": "Dorsey y los coros de góspel"
+    },
+    {
+     "k": "sec",
+     "id": "cristianismo",
+     "n": "Historia del cristianismo"
+    }
+   ],
+   "tx": "En las iglesias afroamericanas el coro es a la vez escuela de música, lugar de encuentro y centro de la comunidad. Los Fisk Jubilee Singers salieron de una universidad cristiana para libertos; Dorsey organizó los coros de góspel en las iglesias bautistas de Chicago. Allí se aprendía a cantar, a comportarse en público, a organizarse: la música y la fe forman una misma red.",
+   "fu": [
+    "wp-fisk",
+    "wp-dorsey"
+   ]
+  },
+  {
+   "id": "cia",
+   "t": "El samba nació en una casa de candomblé",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "musica",
+     "id": "samb",
+     "n": "Pelo Telefone y la casa de Tía Ciata"
+    },
+    {
+     "k": "sec",
+     "id": "orishas",
+     "n": "Los orishas y la diáspora"
+    }
+   ],
+   "tx": "Tía Ciata era madre de santo del candomblé, el culto afrobrasileño de los orixás. En su casa de Río de Janeiro se reunían músicos, devotos y vecinos: el samba creció en el patio, junto a la religión de los orixás.",
+   "fu": [
+    "wp-tia-ciata"
+   ]
+  },
+  {
+   "id": "pri",
+   "t": "París ante el arte de África y de los ritos antiguos",
+   "tipo": "paralelo",
+   "de": [
+    {
+     "k": "arte",
+     "id": "demo",
+     "n": "Las señoritas de Aviñón"
+    },
+    {
+     "k": "musica",
+     "id": "sacr",
+     "n": "La consagración de la primavera"
+    }
+   ],
+   "tx": "Picasso pintó Las señoritas de Aviñón en 1907 con rostros inspirados en máscaras africanas e ibéricas. Stravinski estrenó La consagración de la primavera en 1913 en París: unos ritos paganos imaginados, con ritmos violentos que escandalizaron al público. Los dos casos, con seis años de diferencia, buscan fuera de la tradición europea una fuerza que creen perdida. (Nota del proyecto: ese «primitivismo» se critica hoy por la mirada colonial que lo sostenía.)",
+   "fu": [
+    "wp-senoritas",
+    "wp-consagracion"
+   ]
+  },
+  {
+   "id": "kan",
+   "t": "Kandinsky, Schoenberg y la Bauhaus",
+   "tipo": "transmision",
+   "de": [
+    {
+     "k": "arte",
+     "id": "bauh",
+     "n": "La Bauhaus"
+    },
+    {
+     "k": "musica",
+     "id": "dode",
+     "n": "Schoenberg y el método de doce sonidos"
+    }
+   ],
+   "tx": "En 1911 Kandinsky oyó en Múnich un concierto de Schoenberg y le escribió: empezó una amistad entre el pintor que abandonaba la figura y el músico que abandonaba la tonalidad. Kandinsky enseñó en la Bauhaus desde 1922, en los mismos años en que Schoenberg formulaba su método de doce sonidos.",
+   "fu": [
+    "wp-kandinsky"
+   ]
+  }
+ ],
+ "fuentes": [
+  {
+   "id": "wp-cementerio-ur",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Royal Cemetery at Ur",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Royal_Cemetery_at_Ur",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-filolao",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Philolaus",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Philolaus",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-ritmo-euclidiano",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Euclidean rhythm",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Euclidean_rhythm",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-musica-computadora",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Computer music",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Computer_music",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-belamy",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Edmond de Belamy",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Edmond_de_Belamy",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-de-pictura",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "De pictura",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/De_pictura",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "mactutor-perspectiva",
+   "autoria": "MacTutor History of Mathematics (Universidad de St Andrews)",
+   "titulo": "Mathematics and art: perspective",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://mathshistory.st-andrews.ac.uk/HistTopics/Art/",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-escuela-abaco",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Abacus school",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Abacus_school",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-policleto",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Polykleitos",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Polykleitos",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-uruk",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Uruk",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Uruk",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "skowronek2023",
+   "autoria": "Skowronek, Tobias B. y otros",
+   "titulo": "German brass for Benin Bronzes: Geochemical analysis insights into the early Atlantic trade",
+   "anio": 2023,
+   "enlace": "https://doi.org/10.1371/journal.pone.0283415",
+   "licencia": "artículo científico en acceso abierto (PLOS ONE, CC BY 4.0); se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-manillas",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Manilla (money)",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Manilla_(money)",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "met-debussy",
+   "autoria": "Cirigliano II, Michael (The Metropolitan Museum of Art)",
+   "titulo": "Hokusai and Debussy's Evocations of the Sea",
+   "anio": 2014,
+   "enlace": "https://www.metmuseum.org/perspectives/debussy-la-mer",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "sibley-lamer",
+   "autoria": "Sibley Music Library, Eastman School of Music",
+   "titulo": "Claude Debussy, La Mer",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://www.esm.rochester.edu/sibley/?p=7962",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-fonoautografo",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Phonautograph",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Phonautograph",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-kinetoscopio",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Kinetoscope",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Kinetoscope",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-renacimiento-carolingio",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Carolingian Renaissance",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Carolingian_Renaissance",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-petrucci",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Ottaviano Petrucci",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Ottaviano_Petrucci",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-rinoceronte",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Dürer's Rhinoceros",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Dürer's_Rhinoceros",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-escuela-notre-dame",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Notre-Dame school",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Notre-Dame_school",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-chartres",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Chartres Cathedral",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Chartres_Cathedral",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-papae-marcelli",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Missa Papae Marcelli",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Missa_Papae_Marcelli",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-bonampak",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Bonampak",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Bonampak",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-casa-sabiduria",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "House of Wisdom",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/House_of_Wisdom",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-farabi",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Al-Farabi",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Al-Farabi",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-safi-al-din",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Safi al-Din al-Urmawi",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Safi_al-Din_al-Urmawi",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-tusi",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Nasir al-Din al-Tusi",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Nasir_al-Din_al-Tusi",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-lam",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Wifredo Lam",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Wifredo_Lam",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-oyo",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Oyo Empire",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Oyo_Empire",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "villepastour-bata",
+   "autoria": "Villepastour, Amanda (dir.)",
+   "titulo": "The Yorùbá God of Drumming: Transatlantic Fieldwork with Batá Drums (capítulo «Umi»)",
+   "anio": 2015,
+   "enlace": "https://muse.jhu.edu/books/9780253005670/9780253005670-9.pdf",
+   "licencia": "capítulo de libro académico (Indiana University Press); se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-abakua",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Abakuá",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Abakuá",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "miller2000",
+   "autoria": "Miller, Ivor",
+   "titulo": "A Secret Society Goes Public: The Relationship Between Abakuá and Cuban Popular Culture",
+   "anio": 2000,
+   "enlace": "https://people.bu.edu/imiller/pubs/miller%202000-asr.pdf",
+   "licencia": "artículo científico (African Studies Review 43); se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-fisk",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Fisk Jubilee Singers",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Fisk_Jubilee_Singers",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-dorsey",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Thomas A. Dorsey",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Thomas_A._Dorsey",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-tia-ciata",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Tia Ciata",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Tia_Ciata",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-consagracion",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "The Rite of Spring",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/The_Rite_of_Spring",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-senoritas",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Les Demoiselles d'Avignon",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Les_Demoiselles_d'Avignon",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-kandinsky",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Wassily Kandinsky",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Wassily_Kandinsky",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-banca-medici",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Medici Bank",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Medici_Bank",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  }
+ ]
+}

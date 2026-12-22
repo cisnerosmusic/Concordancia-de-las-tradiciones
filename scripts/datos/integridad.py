@@ -83,6 +83,11 @@ for m in _vm.validar(_MD, RAIZ): mal('moderno: %s' % m)
 _sp2 = _iu.spec_from_file_location('validar_mat', os.path.join(RAIZ, 'scripts', 'matematicas', 'validar.py')); _vmt = _iu.module_from_spec(_sp2); _sp2.loader.exec_module(_vmt)
 for m in _vmt.validar(jl('datos/matematicas.json'), RAIZ): mal('matemáticas: %s' % m)
 for m in _vmt.validar(jl('datos/dinero.json'), RAIZ): mal('dinero: %s' % m)
+for m in _vmt.validar(jl('datos/musica.json'), RAIZ): mal('música: %s' % m)
+for m in _vmt.validar(jl('datos/arte.json'), RAIZ): mal('arte: %s' % m)
+# Cruces entre disciplinas: cada extremo existe, con su nombre y su año
+_sp3 = _iu.spec_from_file_location('validar_cz', os.path.join(RAIZ, 'scripts', 'cruces', 'validar.py')); _vcz = _iu.module_from_spec(_sp3); _sp3.loader.exec_module(_vcz)
+for m in _vcz.validar(jl('datos/cruces.json'), RAIZ): mal('cruces: %s' % m)
 # Datos de lenguas (serie 0.8): el catálogo y los casos de prueba del validador
 sys.path.insert(0, os.path.join(RAIZ, 'scripts', 'lenguas'))
 import validar as _vl

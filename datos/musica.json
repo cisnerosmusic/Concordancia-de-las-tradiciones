@@ -699,6 +699,145 @@
     "wp-suite-op25",
     "asc-op25"
    ]
+  },
+  {
+   "id": "ndam",
+   "t": "Notre-Dame: la catedral y la polifonía",
+   "z": "eur",
+   "a": 1163,
+   "b": 1250,
+   "c": "h",
+   "tx": "En 1163 el obispo Maurice de Sully empezó en París una catedral nueva. Mientras se levantaba, sus músicos, Léonin y luego Pérotin, desarrollaron la polifonía a varias voces para la liturgia: voces graves con notas largas y voces agudas muy adornadas, con ritmos fijados por primera vez en la notación. La llamada escuela de Notre-Dame se extendió por Europa. El edificio y la música crecieron a la vez. (Nota del proyecto: casi todo lo que se sabe de Léonin y Pérotin viene de un estudiante inglés anónimo que escribió en el siglo XIII.)",
+   "fu": [
+    "wp-escuela-notre-dame",
+    "nd-polifonia"
+   ]
+  },
+  {
+   "id": "pale",
+   "t": "Palestrina y el Concilio de Trento",
+   "z": "eur",
+   "a": 1562,
+   "b": 1563,
+   "c": "d",
+   "tx": "En las últimas sesiones del Concilio de Trento, en 1562 y 1563, se discutió si la polifonía dejaba entender el texto de la misa. Giovanni Pierluigi da Palestrina, músico del papa, escribió la Misa del papa Marcelo, de voces claras que dejan oír las palabras. Se convirtió en el modelo de la música católica. (Nota del proyecto: la leyenda de que esa misa «salvó» la polifonía de una prohibición no tiene apoyo documental; los decretos del Concilio solo condenan la música «lasciva o impura».)",
+   "fu": [
+    "wp-papae-marcelli"
+   ]
+  },
+  {
+   "id": "gabr",
+   "t": "Los coros enfrentados de San Marcos",
+   "z": "eur",
+   "a": 1585,
+   "b": 1612,
+   "c": "h",
+   "tx": "La basílica de San Marcos de Venecia tiene dos tribunas para el coro, una frente a otra, junto al altar. Los compositores de la ciudad aprovecharon esa planta para escribir para coros separados que se responden en el espacio, los cori spezzati. Giovanni Gabrieli, organista desde 1585, llevó la técnica a su punto más alto; su Sacrae symphoniae (1597) atrajo a Venecia a músicos de toda Europa, sobre todo alemanes. Es uno de los casos más claros en que un edificio dio forma a la música.",
+   "fu": [
+    "wp-policoral",
+    "wp-gabrieli"
+   ]
+  },
+  {
+   "id": "cong",
+   "t": "Congo Square",
+   "z": "ame",
+   "a": 1817,
+   "b": 1880,
+   "c": "h",
+   "tx": "En la Nueva Orleans colonial, los esclavizados tenían libre el domingo. Desde 1817 una ordenanza limitó sus reuniones a una plaza, la llamada Congo Square, donde se tocaban tambores y se bailaban la bamboula, la calinda o el congo. El arquitecto Benjamin Latrobe dibujó en 1819 sus instrumentos. Muchos estudiosos ven en esos domingos una raíz del jazz de la ciudad.",
+   "fu": [
+    "wp-congo-square",
+    "64p-congo"
+   ]
+  },
+  {
+   "id": "bata",
+   "t": "Los tambores batá llegan a Cuba",
+   "z": "ame",
+   "a": 1830,
+   "c": "t",
+   "tx": "Los batá son tres tambores de dos parches de los yoruba, consagrados a Añá, el espíritu del tambor. En Cuba, entre los descendientes de los yoruba (los lucumíes), se rehicieron dentro de los cabildos de nación de La Habana, Regla y Matanzas. Según Fernando Ortiz, el primer juego «de fundamento» lo hicieron hacia 1830 en Regla dos esclavizados, Atandá y Añabí. Los tamboreros juramentados forman linajes que se transmiten de generación en generación. (Nota del proyecto: la fecha y los nombres proceden de la tradición recogida por Ortiz.)",
+   "fu": [
+    "villepastour-bata",
+    "wp-bata"
+   ]
+  },
+  {
+   "id": "abak",
+   "t": "La sociedad Abakuá",
+   "z": "ame",
+   "a": 1836,
+   "c": "h",
+   "tx": "En 1836, en Regla, africanos llegados del Calabar (los carabalíes) fundaron el primer juego Abakuá, Efí Butón, a partir de la sociedad del leopardo Ékpè de su tierra. Es una sociedad de ayuda mutua para hombres, con su lengua, sus tambores y sus cantos propios, que según Ivor Miller nació para resistir la esclavitud. Sus ritmos y su lengua entraron en la rumba, el son y la música popular cubana.",
+   "fu": [
+    "wp-abakua",
+    "miller2000"
+   ]
+  },
+  {
+   "id": "fisk",
+   "t": "Los Fisk Jubilee Singers",
+   "z": "ame",
+   "a": 1871,
+   "c": "h",
+   "tx": "En 1871, la Universidad Fisk de Nashville, abierta para libertos cinco años antes, estaba en quiebra. Nueve estudiantes salieron de gira para reunir dinero y acabaron cantando espirituales, los cantos sagrados de los esclavizados. Cantaron ante el presidente Grant y ante la reina Victoria. Con lo recaudado se levantó Jubilee Hall, terminado en 1876. Dieron a conocer los espirituales en Estados Unidos y en Europa.",
+   "fu": [
+    "wp-fisk",
+    "si-fisk"
+   ]
+  },
+  {
+   "id": "rumb",
+   "t": "La rumba",
+   "z": "ame",
+   "a": 1880,
+   "b": 1900,
+   "c": "d",
+   "tx": "A finales del siglo XIX, en los barrios pobres y los solares de La Habana y de Matanzas, los trabajadores negros crearon la rumba: canto, baile y percusión con raíces en los ritmos abakuá y en la yuka de origen congo, más los coros de clave de origen español. Sus estilos son el yambú, el guaguancó y la columbia. La UNESCO la declaró patrimonio inmaterial en 2016. (Nota del proyecto: fecha aproximada; no hay un acta de nacimiento.)",
+   "fu": [
+    "wp-rumba",
+    "unesco-rumba"
+   ]
+  },
+  {
+   "id": "samb",
+   "t": "Pelo Telefone y la casa de Tía Ciata",
+   "z": "ame",
+   "a": 1916,
+   "b": 1917,
+   "c": "h",
+   "tx": "Hilária Batista de Almeida, Tía Ciata, madre de santo del candomblé llegada de Bahía, recibía en su casa de la Pequeña África de Río de Janeiro a los músicos del barrio; los sambistas tocaban en el patio, el lugar más escondido, por miedo a la policía. Allí nació Pelo Telefone, que Donga registró en noviembre de 1916 y se grabó como «samba» a comienzos de 1917. (Nota del proyecto: es una creación colectiva; Donga la registró a su nombre.)",
+   "fu": [
+    "wp-pelo-telefone",
+    "wp-tia-ciata"
+   ]
+  },
+  {
+   "id": "dors",
+   "t": "Dorsey y los coros de góspel",
+   "z": "ame",
+   "a": 1931,
+   "b": 1933,
+   "c": "h",
+   "tx": "Thomas A. Dorsey, hijo de un predicador bautista, había tocado blues. En Chicago, adonde habían emigrado cientos de miles de afroamericanos del sur, organizó a finales de 1931 el primer coro de góspel de la ciudad en la iglesia de Ebenezer y desde 1932 dirigió el de la iglesia bautista Pilgrim. Tras la muerte de su mujer y su hijo escribió Take My Hand, Precious Lord (1932). Fundó con Sallie Martin la Convención Nacional de Coros de Góspel, que enseñaba a cantar a coros de todo el país. (Nota del proyecto: unas fuentes dan 1932 y otras 1933 para la convención.)",
+   "fu": [
+    "wp-dorsey",
+    "ech-dorsey"
+   ]
+  },
+  {
+   "id": "chan",
+   "t": "Chano Pozo y el jazz afrocubano",
+   "z": "ame",
+   "a": 1947,
+   "c": "h",
+   "tx": "El 29 de septiembre de 1947, en el Carnegie Hall de Nueva York, el tamborero cubano Chano Pozo, abakuá y rumbero, tocó con la big band de Dizzy Gillespie. Con él escribió Manteca, el primer estándar de jazz basado en la clave. En Cubana Be, Cubana Bop cantó un canto abakuá. Llevó las tumbadoras y los ritmos de los ritos afrocubanos al jazz. Murió asesinado en Harlem en 1948.",
+   "fu": [
+    "wp-manteca",
+    "wp-chano",
+    "carnegie-cubop"
+   ]
   }
  ],
  "vinculos": [
@@ -844,6 +983,56 @@
     "zti-bartok",
     "wp-bartok"
    ]
+  },
+  {
+   "id": "afro",
+   "t": "De los cabildos al son y a la salsa",
+   "tipo": "transmision",
+   "h": [
+    "bata",
+    "abak",
+    "rumb",
+    "sonc",
+    "chan",
+    "sals"
+   ],
+   "tx": "Los tambores y los cantos que los lucumíes, los carabalíes y los congos mantuvieron en sus cabildos y sociedades pasaron a la rumba y, mezclados con la guitarra y las formas españolas, al son. Del son salieron decenas de géneros. Los ritmos de los ritos llegaron al jazz de Nueva York con Chano Pozo y a la salsa. (Nota del proyecto: el origen exacto del son se discute; la presencia africana en su ritmo no.)",
+   "fu": [
+    "wp-rumba",
+    "miller2000",
+    "carnegie-cubop"
+   ]
+  },
+  {
+   "id": "igle",
+   "t": "De la iglesia negra al góspel y al soul",
+   "tipo": "transmision",
+   "h": [
+    "fisk",
+    "dors"
+   ],
+   "tx": "Los espirituales de los esclavizados, que los Fisk Jubilee Singers llevaron a los escenarios, se formaron en las iglesias afroamericanas; también los coros de góspel de Chicago que Dorsey organizó. Allí aprendieron a cantar muchas figuras del soul, como Sam Cooke o Aretha Franklin: el soul tiene sus raíces en el góspel y en la cultura de la iglesia negra.",
+   "fu": [
+    "wp-fisk",
+    "wp-dorsey",
+    "carnegie-soul"
+   ]
+  },
+  {
+   "id": "diaa",
+   "t": "Tres puertos de la diáspora africana",
+   "tipo": "paralelo",
+   "h": [
+    "cong",
+    "bata",
+    "samb"
+   ],
+   "tx": "En Nueva Orleans, en La Habana y en Río de Janeiro, la música de los africanos esclavizados y de sus hijos sobrevivió en espacios tolerados o escondidos: una plaza los domingos, los cabildos de nación, el patio de una casa de candomblé. De esos espacios salieron el jazz, la rumba y el son, el samba.",
+   "fu": [
+    "wp-congo-square",
+    "villepastour-bata",
+    "wp-tia-ciata"
+   ]
   }
  ],
  "ramas": [
@@ -878,7 +1067,12 @@
    "h": [
     "bona",
     "boro",
-    "pahu"
+    "pahu",
+    "cong",
+    "bata",
+    "abak",
+    "rumb",
+    "chan"
    ],
    "fu": [
     "wp-hornbostel"
@@ -1307,6 +1501,84 @@
    ],
    "fu": [
     "wp-suite-op25"
+   ]
+  },
+  {
+   "id": "leonin",
+   "n": "Léonin",
+   "cuando": "activo hacia 1150 a 1200",
+   "z": "eur",
+   "tx": "Músico de Notre-Dame de París a quien se atribuye el Gran libro del organum.",
+   "h": [
+    "ndam"
+   ],
+   "fu": [
+    "wp-escuela-notre-dame"
+   ]
+  },
+  {
+   "id": "palestrina",
+   "n": "Giovanni Pierluigi da Palestrina",
+   "cuando": "hacia 1525 a 1594",
+   "z": "eur",
+   "tx": "Compositor romano cuya Misa del papa Marcelo se convirtió en el modelo de la música católica.",
+   "h": [
+    "pale"
+   ],
+   "fu": [
+    "wp-papae-marcelli"
+   ]
+  },
+  {
+   "id": "gabrieli",
+   "n": "Giovanni Gabrieli",
+   "cuando": "hacia 1555 a 1612",
+   "z": "eur",
+   "tx": "Organista de San Marcos de Venecia, maestro de los coros enfrentados.",
+   "h": [
+    "gabr"
+   ],
+   "fu": [
+    "wp-gabrieli"
+   ]
+  },
+  {
+   "id": "ciata",
+   "n": "Tía Ciata (Hilária Batista de Almeida)",
+   "cuando": "1854 a 1924",
+   "z": "ame",
+   "tx": "Madre de santo del candomblé en cuya casa de Río nació Pelo Telefone.",
+   "h": [
+    "samb"
+   ],
+   "fu": [
+    "wp-tia-ciata"
+   ]
+  },
+  {
+   "id": "dorsey",
+   "n": "Thomas A. Dorsey",
+   "cuando": "1899 a 1993",
+   "z": "ame",
+   "tx": "Músico de Chicago, llamado padre del góspel, organizador de coros.",
+   "h": [
+    "dors"
+   ],
+   "fu": [
+    "wp-dorsey"
+   ]
+  },
+  {
+   "id": "chanopozo",
+   "n": "Chano Pozo",
+   "cuando": "1915 a 1948",
+   "z": "ame",
+   "tx": "Tamborero, cantante y bailarín cubano, abakuá, que llevó los ritmos afrocubanos al jazz.",
+   "h": [
+    "chan"
+   ],
+   "fu": [
+    "wp-chano"
    ]
   }
  ],
@@ -2279,6 +2551,251 @@
    },
    "enlace": "https://en.wikipedia.org/wiki/Anthem_of_Europe",
    "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-escuela-notre-dame",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Notre-Dame school",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Notre-Dame_school",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "nd-polifonia",
+   "autoria": "Catedral de Notre-Dame de París",
+   "titulo": "Polyphony and Motets",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://www.notredamedeparis.fr/en/?p=3449",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-papae-marcelli",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Missa Papae Marcelli",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Missa_Papae_Marcelli",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-policoral",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Venetian polychoral style",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Venetian_polychoral_style",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-gabrieli",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Giovanni Gabrieli",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Giovanni_Gabrieli",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-fisk",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Fisk Jubilee Singers",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Fisk_Jubilee_Singers",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "si-fisk",
+   "autoria": "Smithsonian Libraries (blog)",
+   "titulo": "The Fisk Jubilee Singers: Preserving African American Spirituals",
+   "anio": 2018,
+   "enlace": "https://blog.library.si.edu/blog/2018/02/22/fisk-jubilee-singers",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-dorsey",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Thomas A. Dorsey",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Thomas_A._Dorsey",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "ech-dorsey",
+   "autoria": "Encyclopedia of Chicago",
+   "titulo": "Gospel Music",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://encyclopedia.chicagohistory.org/pages/530.html",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "carnegie-soul",
+   "autoria": "Carnegie Hall, Timeline of African American Music",
+   "titulo": "Soul",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://timeline.carnegiehall.org/genres/soul",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "villepastour-bata",
+   "autoria": "Villepastour, Amanda (dir.)",
+   "titulo": "The Yorùbá God of Drumming: Transatlantic Fieldwork with Batá Drums (capítulo «Umi»)",
+   "anio": 2015,
+   "enlace": "https://muse.jhu.edu/books/9780253005670/9780253005670-9.pdf",
+   "licencia": "capítulo de libro académico (Indiana University Press); se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-bata",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Batá drum",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Batá_drum",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-abakua",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Abakuá",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Abakuá",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "miller2000",
+   "autoria": "Miller, Ivor",
+   "titulo": "A Secret Society Goes Public: The Relationship Between Abakuá and Cuban Popular Culture",
+   "anio": 2000,
+   "enlace": "https://people.bu.edu/imiller/pubs/miller%202000-asr.pdf",
+   "licencia": "artículo científico (African Studies Review 43); se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-rumba",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Cuban rumba",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Cuban_rumba",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "unesco-rumba",
+   "autoria": "UNESCO, Patrimonio Cultural Inmaterial",
+   "titulo": "Rumba in Cuba, a festive combination of music and dances and all the practices associated",
+   "anio": 2016,
+   "enlace": "https://ich.unesco.org/en/RL/rumba-in-cuba-01185",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-manteca",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Manteca (song)",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Manteca_(song)",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-chano",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Chano Pozo",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Chano_Pozo",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "carnegie-cubop",
+   "autoria": "Carnegie Hall, Timeline of African American Music",
+   "titulo": "Caribbean and Latin connections in jazz",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://timeline.carnegiehall.org/stories/caribbean-and-latin-connections-in-jazz",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-pelo-telefone",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Pelo Telefone",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Pelo_Telefone",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-tia-ciata",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Tia Ciata",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Tia_Ciata",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-congo-square",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Congo Square",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Congo_Square",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "64p-congo",
+   "autoria": "64 Parishes (Louisiana Endowment for the Humanities)",
+   "titulo": "Congo Square",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://64parishes.org/entry/congo-square",
+   "licencia": "página pública; se cita y se resume",
    "consulta": "2026-12-21"
   }
  ]

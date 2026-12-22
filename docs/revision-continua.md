@@ -5,7 +5,9 @@ Generado por `scripts/auditoria.py`; no se edita a mano.
 ## Navegación
 
 - Enlaces internos de la portada que no llevan a ningún id: ninguno.
-- Enlaces relativos rotos en las páginas generadas: 1
+- Enlaces relativos rotos en las páginas generadas: 3
+  - artes/index.html → ${B}
+  - artes/index.html → ${CU(x)}
   - artes/index.html → ${esc(s.enlace)}
 
 ## Huecos
@@ -16,8 +18,8 @@ Generado por `scripts/auditoria.py`; no se edita a mano.
 - dinero: hitos que no están en ninguna rama o forma: ninguno.
 - dinero: hitos sin vínculo (transmisión, paralelo o debate): 15 de 54.
 - dinero: zonas y épocas sin ningún hito (18): afr/Antigüedad, mes/Edad Media, mes/Época moderna, mes/Siglos XX y XXI, med/Edad Media, med/Época moderna, med/Siglos XX y XXI, ind/Edad Media, ind/Siglos XX y XXI, isl/Antigüedad, isl/Siglos XX y XXI, eur/Antigüedad, ame/Antigüedad, oce/Antigüedad, oce/Edad Media, oce/Época moderna, glo/Antigüedad, glo/Época moderna
-- musica: hitos que no están en ninguna rama o forma: natya, seik, neum, fara, guid, pero, sang, adwa, petr, zhuz, stev, orfe, bach, scot, edis, fail, odjb, a440, scha, illi, eucr, radi, sonc, sals, fess, lpco, iasu, beet, verd, wagn, debu, bart, sacr, dode
-- musica: hitos sin vínculo (transmisión, paralelo o debate): 26 de 52.
+- musica: hitos que no están en ninguna rama o forma: natya, seik, neum, fara, guid, pero, sang, adwa, petr, zhuz, stev, orfe, bach, scot, edis, fail, odjb, a440, scha, illi, eucr, radi, sonc, sals, fess, lpco, iasu, beet, verd, wagn, debu, bart, sacr, dode, ndam, pale, gabr, fisk, samb, dors
+- musica: hitos sin vínculo (transmisión, paralelo o debate): 29 de 63.
 - musica: zonas y épocas sin ningún hito (24): afr/Antigüedad, afr/Época moderna, afr/Siglos XX y XXI, mes/Edad Media, mes/Época moderna, mes/Siglos XX y XXI, egi/Edad Media, egi/Siglos XX y XXI, gre/Edad Media, gre/Época moderna, gre/Siglos XX y XXI, ind/Época moderna, ind/Siglos XX y XXI, chi/Siglos XX y XXI, sea/Antigüedad, sea/Época moderna, sea/Siglos XX y XXI, isl/Antigüedad, isl/Siglos XX y XXI, oce/Antigüedad, oce/Edad Media, oce/Siglos XX y XXI, glo/Antigüedad, glo/Edad Media
 - arte: hitos que no están en ninguna rama o forma: japo
 - arte: hitos sin vínculo (transmisión, paralelo o debate): 21 de 40.
@@ -74,6 +76,16 @@ Generado por `scripts/auditoria.py`; no se edita a mano.
 - musica, ficha stravinski: el año 1971 de «cuando» no aparece en sus hitos.
 - musica, ficha schoenberg: el año 1874 de «cuando» no aparece en sus hitos.
 - musica, ficha schoenberg: el año 1951 de «cuando» no aparece en sus hitos.
+- musica, ficha leonin: el año 1150 de «cuando» no aparece en sus hitos.
+- musica, ficha leonin: el año 1200 de «cuando» no aparece en sus hitos.
+- musica, ficha palestrina: el año 1525 de «cuando» no aparece en sus hitos.
+- musica, ficha palestrina: el año 1594 de «cuando» no aparece en sus hitos.
+- musica, ficha gabrieli: el año 1555 de «cuando» no aparece en sus hitos.
+- musica, ficha ciata: el año 1854 de «cuando» no aparece en sus hitos.
+- musica, ficha ciata: el año 1924 de «cuando» no aparece en sus hitos.
+- musica, ficha dorsey: el año 1899 de «cuando» no aparece en sus hitos.
+- musica, ficha dorsey: el año 1993 de «cuando» no aparece en sus hitos.
+- musica, ficha chanopozo: el año 1915 de «cuando» no aparece en sus hitos.
 - arte, ficha nabucodonosor: el año 604 de «cuando» no aparece en sus hitos.
 - arte, ficha nabucodonosor: el año 562 de «cuando» no aparece en sus hitos.
 - arte, ficha brunelleschi: el año 1377 de «cuando» no aparece en sus hitos.

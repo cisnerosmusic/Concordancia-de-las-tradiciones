@@ -1,5 +1,14 @@
 # Registro de cambios
 
+## v2.0.10 · 2026-12-21 · Cruces entre disciplinas
+
+- Capa nueva `datos/cruces.json`: 28 cruces que unen hitos de matemáticas, dinero, música, arte, el mapa «El mundo en el tiempo» y otras secciones (los orishas, el cristianismo). Cada cruce dice su tipo: transmisión documentada, paralelo, debate o contexto común (misma época, lugar o sociedad), y lleva sus fuentes.
+- Las fichas de los hitos muestran «Cruces con otras disciplinas» con enlaces a la otra página; cada sección (matemáticas, dinero, música, arte) tiene su lista de cruces.
+- Validador nuevo `scripts/cruces/validar.py`: cada extremo existe con su nombre y su año, al menos dos disciplinas distintas, fuentes completas. Entra en la comprobación de integridad, que ahora valida también la música y el arte.
+- Once hitos nuevos de música que ya nacen cruzados: Notre-Dame, Palestrina y Trento, los coros enfrentados de San Marcos, Congo Square, los batá (1830), la sociedad Abakuá (1836), los Fisk Jubilee Singers, la rumba, Pelo Telefone y Tía Ciata, Dorsey y el góspel, Chano Pozo y Manteca. Tres vínculos: de los cabildos al son y a la salsa, de la iglesia negra al soul, tres puertos de la diáspora africana.
+- AGENTS.md: regla 10, buscar los cruces entre disciplinas sin esperar a que se marquen.
+- Corrección: los enlaces al mapa y a las matemáticas desde la página de las artes apuntaban a una ruta equivocada.
+
 ## v2.0.9 · 2026-12-21 · Música: Europa, de 1750 a 1950
 
 - Ocho hitos nuevos en la historia de la música: Haydn, Mozart y el cuarteto de cuerda; la Novena de Beethoven; el estreno de Aida en El Cairo; Wagner y Bayreuth (con su antisemitismo); Debussy y el gamelán de Java; Bartók y Kodály grabando la música campesina con fonógrafo; La consagración de la primavera; el método de doce sonidos de Schoenberg.
