@@ -631,6 +631,169 @@
     "wp-bayreuth"
    ],
    "b": 1876
+  },
+  {
+   "id": "hory",
+   "t": "Hōryū-ji: los edificios de madera más antiguos",
+   "z": "chi",
+   "a": 607,
+   "c": "h",
+   "tx": "El templo budista de Hōryū-ji, cerca de Nara, fue fundado a comienzos del siglo VII, en los años en que el budismo llegaba a Japón desde China a través de Corea. Según las crónicas, un rayo lo quemó en 670 y se reconstruyó enseguida. Su sala principal y su pagoda de cinco pisos, de fines del siglo VII o comienzos del VIII, se cuentan entre los edificios de madera más antiguos que se conservan en el mundo. Un estudio de los anillos de los árboles de 2001 mostró que el pilar central de la pagoda se cortó en 594. Fue el primer sitio japonés inscrito por la UNESCO, en 1993.",
+   "fu": [
+    "unesco-horyuji",
+    "wp-horyuji"
+   ],
+   "b": 710
+  },
+  {
+   "id": "ise",
+   "t": "Ise: el santuario que se reconstruye cada veinte años",
+   "z": "chi",
+   "a": 690,
+   "c": "h",
+   "tx": "Los santuarios principales de Ise, el lugar más sagrado del sintoísmo, se desmontan y se levantan de nuevo cada veinte años, idénticos, en un terreno contiguo, con madera de ciprés japonés y techos de paja. La costumbre, llamada Shikinen Sengū, se remonta al reinado de la emperatriz Jitō, a fines del siglo VII. La reconstrucción de 2013 fue la sexagésima segunda; la siguiente está prevista para 2033. El edificio es a la vez antiquísimo y nuevo. Cada generación de carpinteros aprende el oficio construyéndolo.",
+   "fu": [
+    "wp-ise",
+    "mlit-ise"
+   ]
+  },
+  {
+   "id": "seok",
+   "t": "Seokguram, la gruta de granito",
+   "z": "chi",
+   "a": 751,
+   "c": "h",
+   "tx": "En el reino de Silla Unificada, en Corea, el ministro Kim Dae-seong mandó construir a partir de 751 una gruta artificial en la ladera del monte Tohamsan: una sala circular cubierta por una cúpula de bloques de granito tallados, encajados sin argamasa, que guarda una gran estatua sedente del Buda. Se terminó en 774. Como el granito coreano es demasiado duro para excavar templos en la roca, como en la India o China, los constructores levantaron la cueva piedra a piedra. Con el templo de Bulguksa, fue inscrita por la UNESCO en 1995.",
+   "fu": [
+    "unesco-seokguram",
+    "wp-seokguram"
+   ],
+   "b": 774
+  },
+  {
+   "id": "cara",
+   "t": "Caral, la ciudad más antigua de América",
+   "z": "ame",
+   "a": -2600,
+   "c": "h",
+   "tx": "En el valle de Supe, en la costa central del Perú, se levantó hacia 2600 antes de nuestra era la ciudad de Caral: pirámides de piedra y barro, plazas circulares hundidas, un anfiteatro, barrios de viviendas. Era contemporánea de las pirámides de Egipto y se considera el centro de civilización más antiguo de América. La arqueóloga peruana Ruth Shady la excava desde 1994. Fue inscrita por la UNESCO en 2009.",
+   "fu": [
+    "unesco-caral",
+    "wp-caral"
+   ],
+   "b": -2000
+  },
+  {
+   "id": "chan",
+   "t": "Chan Chan, la ciudad de adobe",
+   "z": "ame",
+   "a": 850,
+   "c": "h",
+   "tx": "La capital del reino chimú, en la costa norte del Perú, fue la mayor ciudad de tierra de la América precolombina: unos veinte kilómetros cuadrados de murallas, palacios y calles de adobe, divididos en grandes recintos cerrados, con relieves de peces, aves y redes. Hacia 1470 los incas la conquistaron y se llevaron a muchos de sus artesanos al Cuzco. La UNESCO la inscribió en 1986 y la puso ese mismo año en su lista de patrimonio en peligro: las lluvias de El Niño deshacen el barro.",
+   "fu": [
+    "unesco-chanchan",
+    "si-chanchan"
+   ],
+   "b": 1470
+  },
+  {
+   "id": "kasu",
+   "t": "Las tumbas de los reyes de Buganda en Kasubi",
+   "z": "afr",
+   "a": 1882,
+   "c": "h",
+   "tx": "En una colina de Kampala, en Uganda, el gran edificio circular Muzibu Azaala Mpanga, levantado en 1882 como palacio del rey Mutesa I y convertido luego en su tumba y la de sus sucesores, es una obra maestra de la arquitectura de madera, caña y paja de África oriental. Su techo cónico de paja, sostenido por anillos de caña, lo cuidaban familias de techadores del clan Ngeye. Un incendio lo destruyó el 16 de marzo de 2010. Ha sido reconstruido con los mismos materiales y técnicas, con apoyo de la UNESCO.",
+   "fu": [
+    "unesco-kasubi",
+    "wp-kasubi"
+   ]
+  },
+  {
+   "id": "barr",
+   "t": "El barroco de Roma: Borromini y Bernini",
+   "z": "eur",
+   "a": 1638,
+   "c": "h",
+   "tx": "En una esquina estrecha de Roma, Francesco Borromini construyó entre 1638 y 1641 la iglesia de San Carlo alle Quattro Fontane: muros que avanzan y retroceden, una cúpula ovalada de casetones, una geometría compleja escondida bajo la apariencia del movimiento. Su rival Gian Lorenzo Bernini rodeó desde 1656 la plaza de San Pedro con una columnata que parece abrazar a los fieles. El barroco quería conmover y convencer, en tiempos de la Contrarreforma. Desde Roma se extendió a toda Europa y a América.",
+   "fu": [
+    "wp-borromini",
+    "met-roma-barroca"
+   ],
+   "b": 1667
+  },
+  {
+   "id": "catb",
+   "t": "La catedral de La Habana",
+   "z": "ame",
+   "a": 1748,
+   "c": "h",
+   "tx": "Los jesuitas empezaron en 1748 una iglesia junto a su colegio de La Habana. Tras su expulsión en 1767 las obras se pararon; en 1772 se decidió convertirla en parroquial mayor y se terminó hacia 1777. Su fachada barroca de piedra coralina, con dos torres desiguales y muros que ondulan, es la gran obra del barroco cubano. Se suele atribuir a Alejo Carpentier la frase de que es «música convertida en piedra». (Nota del proyecto: no se ha localizado la cita exacta en la obra de Carpentier.)",
+   "fu": [
+    "wp-catedral-habana",
+    "ohc-catedral"
+   ],
+   "b": 1777
+  },
+  {
+   "id": "fhab",
+   "t": "El ferrocarril de La Habana a Bejucal",
+   "z": "ame",
+   "a": 1837,
+   "c": "h",
+   "tx": "El 19 de noviembre de 1837 se inauguró en Cuba el primer tramo de ferrocarril de América Latina, de La Habana a Bejucal, unos 27 kilómetros. Poco después llegó a Güines, en el corazón de la zona azucarera. España no tuvo su primera línea hasta 1848. Lo pagaron los hacendados del azúcar para llevar las cajas a los puertos; el ferrocarril y la caña, trabajada por personas esclavizadas, crecieron juntos por toda la isla.",
+   "fu": [
+    "csic-ferrocarril",
+    "dialnet-ferrocarril"
+   ]
+  },
+  {
+   "id": "pana",
+   "t": "El canal de Panamá",
+   "z": "ame",
+   "a": 1914,
+   "c": "h",
+   "tx": "El 15 de agosto de 1914 se abrió el canal de Panamá, que une el Atlántico y el Pacífico. Francia había fracasado en los años ochenta del siglo XIX ante las enfermedades y la dificultad del terreno; Estados Unidos lo terminó con un sistema de esclusas que eleva los barcos hasta un gran lago artificial. Lo construyeron decenas de miles de trabajadores, muchos llegados de las Antillas, sobre todo de Barbados y Jamaica. Cambió las rutas del comercio mundial.",
+   "fu": [
+    "wp-canal-panama"
+   ]
+  },
+  {
+   "id": "kmhf",
+   "t": "El Karl-Marx-Hof de Viena",
+   "z": "eur",
+   "a": 1927,
+   "c": "h",
+   "tx": "Entre 1927 y 1930 el ayuntamiento socialdemócrata de la «Viena roja» construyó el Karl-Marx-Hof, proyectado por Karl Ehn, alumno de Otto Wagner: más de un kilómetro de largo, 1382 viviendas para unas cinco mil personas, con patios ajardinados, lavanderías, baños, guarderías y consultorio. Lo financió un impuesto municipal especial que lleva el nombre del concejal Hugo Breitner. En la guerra civil austríaca de 1934 fue escenario de combates. Es uno de los grandes ejemplos de vivienda social del siglo XX.",
+   "fu": [
+    "wp-karl-marx-hof",
+    "wien-gemeindebau"
+   ],
+   "b": 1930
+  },
+  {
+   "id": "prui",
+   "t": "Pruitt-Igoe: un símbolo discutido",
+   "z": "ame",
+   "a": 1954,
+   "c": "h",
+   "tx": "En 1954 se ocuparon en San Luis, Estados Unidos, los 33 bloques de once pisos de viviendas públicas de Pruitt-Igoe, proyectados por Minoru Yamasaki. Veinte años después, abandonados y en ruinas, se demolieron entre 1972 y 1976. El crítico Charles Jencks escribió que ese día «murió la arquitectura moderna». Estudios posteriores insisten en otras causas: la segregación racial, la falta de mantenimiento y de fondos, la pérdida de empleo en la ciudad. (Nota del proyecto: debate abierto sobre cuánto pesó la arquitectura.)",
+   "fu": [
+    "wp-pruitt-igoe",
+    "dezeen-pruitt"
+   ],
+   "b": 1976
+  },
+  {
+   "id": "ning",
+   "t": "Wang Shu y el museo de Ningbo",
+   "z": "chi",
+   "a": 2008,
+   "c": "h",
+   "tx": "En 2008 abrió en Ningbo, China, el museo de historia proyectado por Wang Shu. Sus muros están hechos con ladrillos y tejas recuperados de las aldeas derribadas para construir el nuevo centro de la ciudad, algunos de siglos de antigüedad, colocados con la técnica tradicional wapan por albañiles a los que dio libertad. En 2012 Wang Shu fue el primer arquitecto chino que recibió el premio Pritzker. Su obra responde a la demolición acelerada de las ciudades chinas guardando su memoria en los muros nuevos.",
+   "fu": [
+    "pritzker-wang",
+    "wp-museo-ningbo"
+   ]
   }
  ],
  "vinculos": [
@@ -741,6 +904,63 @@
     "wp-machu-picchu",
     "wp-nan-madol"
    ]
+  },
+  {
+   "id": "bucr",
+   "t": "El budismo cruza Asia oriental",
+   "tipo": "transmision",
+   "h": [
+    "sanc",
+    "seok",
+    "hory"
+   ],
+   "tx": "La estupa de Sanchi, la gruta de Seokguram y el templo de Hōryū-ji son etapas de un mismo camino: el budismo nacido en la India llegó a China, de China a Corea y de Corea a Japón. Cada pueblo construyó sus templos con sus propios materiales, la piedra en la India, el granito en Corea, la madera en Japón.",
+   "fu": [
+    "unesco-horyuji",
+    "unesco-seokguram"
+   ]
+  },
+  {
+   "id": "renu",
+   "t": "Reconstruir para conservar",
+   "tipo": "paralelo",
+   "h": [
+    "ise",
+    "kasu"
+   ],
+   "tx": "En Ise y en Kasubi la conservación no consiste en guardar intacta la madera vieja, sino en saber rehacer el edificio con los mismos materiales y técnicas: carpinteros sintoístas en Japón, techadores del clan Ngeye en Uganda. Lo que se conserva es el oficio. No hay relación entre ambos casos.",
+   "fu": [
+    "wp-ise",
+    "unesco-kasubi"
+   ]
+  },
+  {
+   "id": "barb",
+   "t": "El barroco viaja a América",
+   "tipo": "transmision",
+   "h": [
+    "barr",
+    "catb"
+   ],
+   "tx": "Las formas del barroco romano, los muros curvos y las fachadas que parecen moverse, llegaron a América con las órdenes religiosas. En La Habana los jesuitas y los canteros locales las tradujeron a la piedra coralina de la isla.",
+   "fu": [
+    "wp-catedral-habana",
+    "met-roma-barroca"
+   ]
+  },
+  {
+   "id": "vsoc",
+   "t": "Dos destinos de la vivienda social",
+   "tipo": "debate",
+   "h": [
+    "kmhf",
+    "prui"
+   ],
+   "tx": "El Karl-Marx-Hof de Viena sigue habitado y cuidado casi un siglo después; Pruitt-Igoe fue demolido a los veinte años. La comparación se usa a menudo para discutir si el problema de los grandes conjuntos de vivienda pública está en su arquitectura o en su gestión, su financiación y la sociedad que los rodea.",
+   "fu": [
+    "wien-gemeindebau",
+    "dezeen-pruitt"
+   ]
   }
  ],
  "ramas": [
@@ -754,7 +974,9 @@
     "catl",
     "pall",
     "savo",
-    "fath"
+    "fath",
+    "kmhf",
+    "prui"
    ],
    "fu": [
     "wp-arquitectura-vernacula"
@@ -790,7 +1012,12 @@
     "sule",
     "taj",
     "djen",
-    "smar"
+    "smar",
+    "hory",
+    "ise",
+    "seok",
+    "barr",
+    "catb"
    ],
    "fu": [
     "wp-arquitectura-religiosa"
@@ -833,7 +1060,9 @@
     "mohn",
     "pont",
     "qana",
-    "pant"
+    "pant",
+    "fhab",
+    "pana"
    ],
    "fu": [
     "wp-infraestructura"
@@ -855,7 +1084,9 @@
     "mohn",
     "teot",
     "bras",
-    "chic"
+    "chic",
+    "cara",
+    "chan"
    ],
    "fu": [
     "wp-urbanismo"
@@ -876,7 +1107,8 @@
     "nmad",
     "forb",
     "mach",
-    "vers"
+    "vers",
+    "kasu"
    ],
    "fu": [
     "wp-palacio"
@@ -920,7 +1152,8 @@
     "ena",
     "sydn",
     "fath",
-    "bilb"
+    "bilb",
+    "ning"
    ],
    "fu": [
     "wp-arq-sostenible"
@@ -1127,6 +1360,71 @@
    ],
    "fu": [
     "wp-guggenheim-bilbao"
+   ]
+  },
+  {
+   "id": "borromini",
+   "n": "Francesco Borromini",
+   "cuando": "1599 a 1667",
+   "z": "eur",
+   "tx": "Arquitecto del barroco romano.",
+   "h": [
+    "barr"
+   ],
+   "fu": [
+    "wp-borromini"
+   ]
+  },
+  {
+   "id": "shady",
+   "n": "Ruth Shady",
+   "cuando": "investiga en Caral desde 1994",
+   "z": "ame",
+   "tx": "Arqueóloga peruana, investigadora de Caral.",
+   "h": [
+    "cara"
+   ],
+   "fu": [
+    "wp-caral"
+   ]
+  },
+  {
+   "id": "ehn",
+   "n": "Karl Ehn",
+   "cuando": "1884 a 1959",
+   "z": "eur",
+   "tx": "Arquitecto vienés de vivienda municipal.",
+   "h": [
+    "kmhf"
+   ],
+   "fu": [
+    "wp-karl-marx-hof"
+   ]
+  },
+  {
+   "id": "yamasaki",
+   "n": "Minoru Yamasaki",
+   "cuando": "1912 a 1986",
+   "z": "ame",
+   "tx": "Arquitecto estadounidense, autor de Pruitt-Igoe y del World Trade Center.",
+   "h": [
+    "prui"
+   ],
+   "fu": [
+    "wp-pruitt-igoe"
+   ]
+  },
+  {
+   "id": "wangshu",
+   "n": "Wang Shu",
+   "cuando": "nacido en 1963",
+   "z": "chi",
+   "tx": "Arquitecto chino, premio Pritzker 2012.",
+   "h": [
+    "ning"
+   ],
+   "fu": [
+    "pritzker-wang"
    ]
   }
  ],
@@ -1861,6 +2159,269 @@
    "enlace": "https://en.wikipedia.org/wiki/Sustainable_architecture",
    "licencia": "CC BY-SA 4.0; se cita y se resume",
    "consulta": "2026-12-21"
+  },
+  {
+   "id": "unesco-horyuji",
+   "autoria": "UNESCO, Centro del Patrimonio Mundial",
+   "titulo": "Buddhist Monuments in the Horyu-ji Area",
+   "anio": 1993,
+   "enlace": "https://whc.unesco.org/en/list/660",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-horyuji",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Hōryū-ji",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Hōryū-ji",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-ise",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Ise Grand Shrine",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Ise_Grand_Shrine",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "mlit-ise",
+   "autoria": "Agencia de Turismo de Japón (base de textos multilingües)",
+   "titulo": "Ise Jingu (long version)",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://www.mlit.go.jp/tagengo-db/en/H30-00745.html",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "unesco-seokguram",
+   "autoria": "UNESCO, Centro del Patrimonio Mundial",
+   "titulo": "Seokguram Grotto and Bulguksa Temple",
+   "anio": 1995,
+   "enlace": "https://whc.unesco.org/en/list/736",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-seokguram",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Seokguram",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Seokguram",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "unesco-caral",
+   "autoria": "UNESCO, Centro del Patrimonio Mundial",
+   "titulo": "Sacred City of Caral-Supe",
+   "anio": 2009,
+   "enlace": "https://whc.unesco.org/en/list/1269",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-caral",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Caral",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Caral",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "unesco-chanchan",
+   "autoria": "UNESCO, Centro del Patrimonio Mundial",
+   "titulo": "Chan Chan Archaeological Zone",
+   "anio": 1986,
+   "enlace": "https://whc.unesco.org/en/list/366",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "si-chanchan",
+   "autoria": "Smithsonian Magazine",
+   "titulo": "Endangered Site: Chan Chan, Peru",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://www.smithsonianmag.com/travel/endangered-site-chan-chan-peru-51748031/",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "unesco-kasubi",
+   "autoria": "UNESCO, Centro del Patrimonio Mundial",
+   "titulo": "Tombs of Buganda Kings at Kasubi: reconstrucción del Muzibu Azaala Mpanga",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://whc.unesco.org/en/news/2607/",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-kasubi",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Kasubi Tombs",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Kasubi_Tombs",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-borromini",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Francesco Borromini",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Francesco_Borromini",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "met-roma-barroca",
+   "autoria": "The Metropolitan Museum of Art (Heilbrunn Timeline)",
+   "titulo": "Baroque Rome",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://www.metmuseum.org/essays/baroque-rome",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-catedral-habana",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Havana Cathedral",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Havana_Cathedral",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "ohc-catedral",
+   "autoria": "Oficina del Historiador de la Ciudad de La Habana (repositorio digital)",
+   "titulo": "Catedral de La Habana",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://repositoriodigital.ohc.cu/files/original/6edf87a2be2394166bf1dc7c386ee1cafa79117b.pdf",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "csic-ferrocarril",
+   "autoria": "Asclepio (CSIC)",
+   "titulo": "Artículo sobre los primeros documentos del ferrocarril en Cuba",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://asclepio.revistas.csic.es/index.php/asclepio/article/download/958/1579/2671",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "dialnet-ferrocarril",
+   "autoria": "Dialnet (Universidad de La Rioja)",
+   "titulo": "Artículo sobre el ferrocarril y el azúcar en Cuba",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://dialnet.unirioja.es/descarga/articulo/4874876.pdf",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-canal-panama",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Panama Canal",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Panama_Canal",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-karl-marx-hof",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Karl-Marx-Hof",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Karl-Marx-Hof",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wien-gemeindebau",
+   "autoria": "Ayuntamiento de Viena (Wiener Wohnen)",
+   "titulo": "Municipal Housing in Vienna. History, facts & figures",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://ec.europa.eu/futurium/en/system/files/ged/municipal_housing_in_vienna.pdf",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-pruitt-igoe",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Pruitt–Igoe",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Pruitt–Igoe",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "dezeen-pruitt",
+   "autoria": "Slessor, Catherine (Dezeen)",
+   "titulo": "Reports of modernism’s death turned out to be greatly exaggerated",
+   "anio": 2022,
+   "enlace": "https://www.dezeen.com/2022/07/15/modernisms-death-greatly-exaggerated-opinion/",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "pritzker-wang",
+   "autoria": "Pritzker Architecture Prize",
+   "titulo": "Jury citation: Wang Shu",
+   "anio": 2012,
+   "enlace": "https://www.pritzkerprize.com/jury-citation-wang-shu",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-museo-ningbo",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Ningbo Museum",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Ningbo_Museum",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
   }
  ]
 }

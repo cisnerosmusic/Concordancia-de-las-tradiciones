@@ -1,5 +1,12 @@
 # Registro de cambios
 
+## v2.0.17 · 2026-12-22 · Arquitectura de Asia oriental, los Andes, África, el barroco y el siglo XX; músicas populares de Asia oriental
+
+- Arquitectura: trece hitos nuevos. Hōryū-ji, Ise y su reconstrucción cada veinte años, la gruta de Seokguram, Caral, Chan Chan, las tumbas de Kasubi, el barroco de Borromini y Bernini, la catedral de La Habana, el ferrocarril de La Habana a Bejucal (1837), el canal de Panamá (1914), el Karl-Marx-Hof de Viena, Pruitt-Igoe y el museo de Ningbo de Wang Shu. Cuatro vínculos (entre ellos el debate sobre la vivienda social) y cinco protagonistas.
+- Música: las flautas de Caral, el shidaiqu de Shanghái, Teresa Teng, la Yellow Magic Orchestra y el K-pop, de Seo Taiji and Boys a Gangnam Style. Tres vínculos y tres protagonistas.
+- Cuatro cruces nuevos: Caral (pirámides y flautas), el budismo que llega a Japón por Corea, Ise y la separación del sintoísmo en 1868, del valle de los moche a Chan Chan.
+- Hoja de ruta: los últimos pendientes de la Fase II tienen ya su primer lote.
+
 ## v2.0.16 · 2026-12-22 · Música de Europa del Romanticismo a Pärt; arte de los Song a Warhol
 
 - Música: once hitos nuevos. Schubert y el lied (1814), Chopin en París (1831), Glinka y los Cinco (1836 a 1874), Liszt y el primer recital (1840), la «Sinfonía de los mil» de Mahler (1910), el tango en París (1913), la ópera futurista Victoria sobre el Sol (1913), Django Reinhardt y el Quintette du Hot Club de France (1934), 4′33″ de Cage (1952), Stockhausen y el estudio de Colonia (1954), Arvo Pärt y el tintinnabuli (1976). Cuatro vínculos y nueve protagonistas.

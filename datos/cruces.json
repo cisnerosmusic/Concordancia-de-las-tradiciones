@@ -1875,6 +1875,112 @@
    "fu": [
     "wp-ronda"
    ]
+  },
+  {
+   "id": "crl",
+   "t": "Caral: pirámides y flautas",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "arquitectura",
+     "id": "cara",
+     "n": "Caral, la ciudad más antigua de América"
+    },
+    {
+     "k": "musica",
+     "id": "flcr",
+     "n": "Las flautas de Caral"
+    },
+    {
+     "k": "mapa",
+     "id": "carl",
+     "n": "Caral",
+     "a": -2600
+    }
+   ],
+   "tx": "En la ciudad más antigua de América la música tenía lugar propio: el anfiteatro hundido de Caral, rodeado de pirámides, guardaba decenas de flautas de hueso de pelícano y de cóndor. La arquitectura de las plazas circulares y la música de las ceremonias formaban parte del mismo mundo ritual.",
+   "fu": [
+    "si-caral",
+    "unesco-caral"
+   ]
+  },
+  {
+   "id": "bdj",
+   "t": "El budismo llega a Japón por Corea",
+   "tipo": "transmision",
+   "de": [
+    {
+     "k": "mapa",
+     "id": "bkor",
+     "n": "El budismo llega a Corea",
+     "a": 372
+    },
+    {
+     "k": "mapa",
+     "id": "budj",
+     "n": "Llega el budismo",
+     "a": 538
+    },
+    {
+     "k": "arquitectura",
+     "id": "seok",
+     "n": "Seokguram, la gruta de granito"
+    },
+    {
+     "k": "arquitectura",
+     "id": "hory",
+     "n": "Hōryū-ji: los edificios de madera más antiguos"
+    }
+   ],
+   "tx": "El budismo entró en Corea en el siglo IV y de allí pasó a Japón en el VI, con monjes, textos, imágenes y artesanos coreanos. Los primeros templos japoneses, como Hōryū-ji, se construyeron cuando esa transmisión estaba en marcha; dos siglos después, Silla levantaba en granito la gruta de Seokguram.",
+   "fu": [
+    "unesco-horyuji",
+    "unesco-seokguram"
+   ]
+  },
+  {
+   "id": "ism",
+   "t": "Ise y la separación del sintoísmo",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "arquitectura",
+     "id": "ise",
+     "n": "Ise: el santuario que se reconstruye cada veinte años"
+    },
+    {
+     "k": "moderno",
+     "id": "sbun",
+     "n": "Japón separa el sintoísmo del budismo",
+     "a": 1868
+    }
+   ],
+   "tx": "Durante siglos sintoísmo y budismo convivieron mezclados en Japón. En 1868 el nuevo gobierno Meiji los separó y convirtió el sintoísmo, con Ise como santuario principal del culto imperial, en un pilar del Estado. La forma del santuario siguió reconstruyéndose igual cada veinte años.",
+   "fu": [
+    "wp-ise"
+   ]
+  },
+  {
+   "id": "chm",
+   "t": "Del valle de los moche a Chan Chan",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "arquitectura",
+     "id": "chan",
+     "n": "Chan Chan, la ciudad de adobe"
+    },
+    {
+     "k": "arte",
+     "id": "moch",
+     "n": "Las cabezas retrato moche"
+    }
+   ],
+   "tx": "Chan Chan se levantó en el mismo valle del río Moche donde siglos antes habían trabajado los alfareros que hicieron las cabezas retrato moche. Los chimúes heredaron esa tradición artesanal de la costa norte; cuando los incas conquistaron Chan Chan, se llevaron a sus artesanos al Cuzco.",
+   "fu": [
+    "si-chanchan",
+    "unesco-chanchan"
+   ]
   }
  ],
  "fuentes": [
@@ -3209,6 +3315,73 @@
    },
    "enlace": "https://en.wikipedia.org/wiki/The_Night_Watch",
    "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "si-caral",
+   "autoria": "Smithsonian Magazine",
+   "titulo": "First City in the New World?",
+   "anio": 2002,
+   "enlace": "https://www.smithsonianmag.com/history/first-city-in-the-new-world-66643778/",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "unesco-caral",
+   "autoria": "UNESCO, Centro del Patrimonio Mundial",
+   "titulo": "Sacred City of Caral-Supe",
+   "anio": 2009,
+   "enlace": "https://whc.unesco.org/en/list/1269",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "unesco-horyuji",
+   "autoria": "UNESCO, Centro del Patrimonio Mundial",
+   "titulo": "Buddhist Monuments in the Horyu-ji Area",
+   "anio": 1993,
+   "enlace": "https://whc.unesco.org/en/list/660",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "unesco-seokguram",
+   "autoria": "UNESCO, Centro del Patrimonio Mundial",
+   "titulo": "Seokguram Grotto and Bulguksa Temple",
+   "anio": 1995,
+   "enlace": "https://whc.unesco.org/en/list/736",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-ise",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Ise Grand Shrine",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Ise_Grand_Shrine",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "si-chanchan",
+   "autoria": "Smithsonian Magazine",
+   "titulo": "Endangered Site: Chan Chan, Peru",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://www.smithsonianmag.com/travel/endangered-site-chan-chan-peru-51748031/",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "unesco-chanchan",
+   "autoria": "UNESCO, Centro del Patrimonio Mundial",
+   "titulo": "Chan Chan Archaeological Zone",
+   "anio": 1986,
+   "enlace": "https://whc.unesco.org/en/list/366",
+   "licencia": "página pública; se cita y se resume",
    "consulta": "2026-12-22"
   }
  ]

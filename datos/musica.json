@@ -1294,6 +1294,69 @@
     "ap-alina",
     "ircam-part"
    ]
+  },
+  {
+   "id": "flcr",
+   "t": "Las flautas de Caral",
+   "z": "ame",
+   "a": -2500,
+   "c": "h",
+   "tx": "En el anfiteatro de Caral, la ciudad más antigua de América, el equipo de Ruth Shady encontró 32 flautas traversas hechas con huesos de ala de pelícano y de cóndor, decoradas con incisiones y figuras pintadas. En 2002 halló además 37 cornetas de hueso de venado y de llama. Es el conjunto de flautas más antiguo conocido en América. El anfiteatro mismo parece pensado para reunir a muchas personas en ceremonias con música.",
+   "fu": [
+    "si-caral",
+    "flautas-caral"
+   ]
+  },
+  {
+   "id": "shid",
+   "t": "Shanghái y la primera canción pop china",
+   "z": "chi",
+   "a": 1927,
+   "c": "h",
+   "tx": "Hacia 1927 el compositor Li Jinhui escribió en Shanghái Llovizna, que cantó su hija Li Minghui y que suele considerarse la primera canción pop china: una melodía de aire popular chino sobre ritmos del jazz que sonaba en los salones de baile de la ciudad. De ahí nació el shidaiqu, «la canción de la época», cantada en mandarín, que tuvo en Zhou Xuan a su gran estrella de los años treinta y cuarenta. El escritor Lu Xun la despreció; el público la adoró.",
+   "fu": [
+    "wp-shidaiqu",
+    "st-li-jinhui"
+   ],
+   "b": 1949
+  },
+  {
+   "id": "teng",
+   "t": "Teresa Teng, la voz de la noche",
+   "z": "chi",
+   "a": 1974,
+   "c": "h",
+   "tx": "Desde mediados de los años setenta, las canciones de amor de la taiwanesa Teresa Teng empezaron a entrar en la China continental por la radio y en casetes de contrabando, después de décadas de canciones revolucionarias. A comienzos de los ochenta las autoridades las prohibieron por «burguesas», pero se escuchaban igual: se decía que de día mandaba el viejo Deng (Deng Xiaoping) y de noche la pequeña Deng (Teresa Teng). Ella nunca cantó en la China continental.",
+   "fu": [
+    "wp-teresa-teng",
+    "nippon-teng"
+   ],
+   "b": 1995
+  },
+  {
+   "id": "ymo",
+   "t": "Yellow Magic Orchestra",
+   "z": "chi",
+   "a": 1978,
+   "c": "h",
+   "tx": "En 1978, en Tokio, Haruomi Hosono, Ryūichi Sakamoto y Yukihiro Takahashi formaron la Yellow Magic Orchestra. Su primer disco, de noviembre de 1978, usaba un secuenciador por microprocesador y jugaba con la imagen exótica que Occidente tenía de Asia. Su música electrónica influyó en el synth pop, en el electro, en el hip hop del Bronx y en el techno.",
+   "fu": [
+    "wp-ymo",
+    "wp-ymo-album"
+   ]
+  },
+  {
+   "id": "kpop",
+   "t": "Del «Nan Arayo» al «Gangnam Style»",
+   "z": "chi",
+   "a": 1992,
+   "c": "h",
+   "tx": "El 11 de abril de 1992 el trío Seo Taiji and Boys cantó Nan Arayo («Lo sé») en un concurso de la televisión surcoreana. El jurado le dio la peor nota, pero la canción, que mezclaba hip hop, rock y pop con coreografía, estuvo diecisiete semanas en el número uno y suele considerarse el nacimiento del K-pop. Veinte años después, el 21 de diciembre de 2012, el video de Gangnam Style de Psy fue el primero en la historia de YouTube en pasar de mil millones de reproducciones.",
+   "fu": [
+    "scmp-kpop",
+    "hist-gangnam"
+   ],
+   "b": 2012
   }
  ],
  "vinculos": [
@@ -1673,6 +1736,47 @@
    "fu": [
     "wp-studie2"
    ]
+  },
+  {
+   "id": "ytec",
+   "t": "Tokio, Detroit y el Bronx",
+   "tipo": "transmision",
+   "h": [
+    "ymo",
+    "tech",
+    "hiph"
+   ],
+   "tx": "Los discos de la Yellow Magic Orchestra se escucharon en las fiestas del Bronx: Afrika Bambaataa sampleó su Firecracker en 1983. Su sonido mecánico fue también uno de los ingredientes del techno de Detroit, junto a Kraftwerk.",
+   "fu": [
+    "wp-ymo",
+    "wp-ymo-album"
+   ]
+  },
+  {
+   "id": "jzas",
+   "t": "El jazz llega a Shanghái",
+   "tipo": "transmision",
+   "h": [
+    "odjb",
+    "shid"
+   ],
+   "tx": "Los discos y las orquestas de jazz que llegaron a Shanghái en los años veinte se mezclaron con la canción popular china en el shidaiqu.",
+   "fu": [
+    "wp-shidaiqu"
+   ]
+  },
+  {
+   "id": "kphh",
+   "t": "El hip hop en Seúl",
+   "tipo": "transmision",
+   "h": [
+    "hiph",
+    "kpop"
+   ],
+   "tx": "Seo Taiji and Boys tomaron del hip hop y del new jack swing estadounidenses el rap y el baile; los mezclaron con melodías pop coreanas: de esa mezcla salió el K-pop.",
+   "fu": [
+    "scmp-kpop"
+   ]
   }
  ],
  "ramas": [
@@ -1752,7 +1856,9 @@
     "lisz",
     "djan",
     "part",
-    "cage"
+    "cage",
+    "shid",
+    "teng"
    ],
    "fu": [
     "wp-hornbostel"
@@ -1775,7 +1881,8 @@
     "cara",
     "pahu",
     "pttu",
-    "mevl"
+    "mevl",
+    "flcr"
    ],
    "fu": [
     "wp-hornbostel"
@@ -1799,7 +1906,9 @@
     "midi",
     "hiph",
     "tech",
-    "stck"
+    "stck",
+    "ymo",
+    "kpop"
    ],
    "fu": [
     "wp-organologia",
@@ -2565,6 +2674,45 @@
    ],
    "fu": [
     "ap-alina"
+   ]
+  },
+  {
+   "id": "lijinhui",
+   "n": "Li Jinhui",
+   "cuando": "1891 a 1967",
+   "z": "chi",
+   "tx": "Compositor chino, padre de la canción pop de Shanghái.",
+   "h": [
+    "shid"
+   ],
+   "fu": [
+    "wp-shidaiqu"
+   ]
+  },
+  {
+   "id": "teng",
+   "n": "Teresa Teng",
+   "cuando": "1953 a 1995",
+   "z": "chi",
+   "tx": "Cantante taiwanesa.",
+   "h": [
+    "teng"
+   ],
+   "fu": [
+    "wp-teresa-teng"
+   ]
+  },
+  {
+   "id": "sakamoto",
+   "n": "Ryūichi Sakamoto",
+   "cuando": "1952 a 2023",
+   "z": "chi",
+   "tx": "Compositor japonés, miembro de la Yellow Magic Orchestra.",
+   "h": [
+    "ymo"
+   ],
+   "fu": [
+    "wp-ymo"
    ]
   }
  ],
@@ -4596,6 +4744,110 @@
     "desconocido": "sin fecha en la página"
    },
    "enlace": "https://brahms.ircam.fr/en/composer/arvo-part/workcourse",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "si-caral",
+   "autoria": "Smithsonian Magazine",
+   "titulo": "First City in the New World?",
+   "anio": 2002,
+   "enlace": "https://www.smithsonianmag.com/history/first-city-in-the-new-world-66643778/",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "flautas-caral",
+   "autoria": "Universidad Nacional Mayor de San Marcos",
+   "titulo": "Las flautas de Caral-Supe: aproximaciones al estudio acústico-arqueológico del conjunto de flautas más antiguo de América",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://beta.acuedi.org/book/208/pdf",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-shidaiqu",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Shidaiqu",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Shidaiqu",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "st-li-jinhui",
+   "autoria": "Sixth Tone",
+   "titulo": "The Music Teacher Who Rewrote the Rules of Chinese Pop",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://www.sixthtone.com/news/1018104",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-teresa-teng",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Teresa Teng",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Teresa_Teng",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "nippon-teng",
+   "autoria": "Nippon.com",
+   "titulo": "Teresa Teng: An Asian Idol Loved in Japan",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://www.nippon.com/en/column/g00285/",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-ymo",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Yellow Magic Orchestra",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Yellow_Magic_Orchestra",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-ymo-album",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Yellow Magic Orchestra (album)",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Yellow_Magic_Orchestra_(album)",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "scmp-kpop",
+   "autoria": "Herman, Tamar (South China Morning Post)",
+   "titulo": "K-pop was born in April 1992 with I Know by Seo Taiji & Boys",
+   "anio": 2022,
+   "enlace": "https://www.scmp.com/lifestyle/k-pop/artists-celebrities/article/3174628/k-pop-was-born-april-1992-i-know-seo-taiji-boys",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "hist-gangnam",
+   "autoria": "History.com",
+   "titulo": "“Gangnam Style” becomes the first YouTube video to reach one billion views",
+   "anio": 2019,
+   "enlace": "https://www.history.com/this-day-in-history/december-21/gangnam-style-first-youtube-video-to-hit-one-billion-views",
    "licencia": "página pública; se cita y se resume",
    "consulta": "2026-12-22"
   }

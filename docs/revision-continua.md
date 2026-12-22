@@ -19,14 +19,14 @@ Generado por `scripts/auditoria.py`; no se edita a mano.
 - dinero: hitos sin vínculo (transmisión, paralelo o debate): 15 de 54.
 - dinero: zonas y épocas sin ningún hito (18): afr/Antigüedad, mes/Edad Media, mes/Época moderna, mes/Siglos XX y XXI, med/Edad Media, med/Época moderna, med/Siglos XX y XXI, ind/Edad Media, ind/Siglos XX y XXI, isl/Antigüedad, isl/Siglos XX y XXI, eur/Antigüedad, ame/Antigüedad, oce/Antigüedad, oce/Edad Media, oce/Época moderna, glo/Antigüedad, glo/Época moderna
 - musica: hitos que no están en ninguna rama o forma: natya, seik, neum, fara, guid, pero, sang, adwa, petr, zhuz, stev, orfe, bach, scot, edis, fail, odjb, a440, scha, illi, eucr, radi, sonc, sals, fess, lpco, iasu, beet, verd, wagn, debu, bart, sacr, dode, ndam, pale, gabr, fisk, samb, dors, khoo, mans, mbub, umku, rcon, fela, bhat, tago, alam, rock, aret, regg, ncan, glin, mahl, tngp, vsol
-- musica: hitos sin vínculo (transmisión, paralelo o debate): 42 de 99.
-- musica: zonas y épocas sin ningún hito (21): afr/Antigüedad, mes/Edad Media, mes/Época moderna, mes/Siglos XX y XXI, egi/Edad Media, gre/Edad Media, gre/Época moderna, gre/Siglos XX y XXI, ind/Época moderna, chi/Siglos XX y XXI, sea/Antigüedad, sea/Época moderna, sea/Siglos XX y XXI, isl/Antigüedad, isl/Siglos XX y XXI, asc/Edad Media, oce/Antigüedad, oce/Edad Media, oce/Siglos XX y XXI, glo/Antigüedad, glo/Edad Media
+- musica: hitos sin vínculo (transmisión, paralelo o debate): 43 de 104.
+- musica: zonas y épocas sin ningún hito (20): afr/Antigüedad, mes/Edad Media, mes/Época moderna, mes/Siglos XX y XXI, egi/Edad Media, gre/Edad Media, gre/Época moderna, gre/Siglos XX y XXI, ind/Época moderna, sea/Antigüedad, sea/Época moderna, sea/Siglos XX y XXI, isl/Antigüedad, isl/Siglos XX y XXI, asc/Edad Media, oce/Antigüedad, oce/Edad Media, oce/Siglos XX y XXI, glo/Antigüedad, glo/Edad Media
 - arte: hitos que no están en ninguna rama o forma: japo, guta
 - arte: hitos sin vínculo (transmisión, paralelo o debate): 35 de 71.
 - arte: zonas y épocas sin ningún hito (23): afr/Siglos XX y XXI, mes/Edad Media, mes/Época moderna, mes/Siglos XX y XXI, gre/Época moderna, gre/Siglos XX y XXI, egi/Edad Media, egi/Época moderna, egi/Siglos XX y XXI, isl/Antigüedad, isl/Siglos XX y XXI, ind/Edad Media, ind/Época moderna, ind/Siglos XX y XXI, sea/Edad Media, sea/Época moderna, sea/Siglos XX y XXI, ame/Época moderna, oce/Antigüedad, oce/Edad Media, oce/Época moderna, glo/Antigüedad, glo/Edad Media
 - arquitectura: hitos que no están en ninguna rama o forma: vitr, ying, bayr
-- arquitectura: hitos sin vínculo (transmisión, paralelo o debate): 25 de 44.
-- arquitectura: zonas y épocas sin ningún hito (19): afr/Antigüedad, afr/Época moderna, mes/Edad Media, mes/Época moderna, mes/Siglos XX y XXI, gre/Época moderna, gre/Siglos XX y XXI, egi/Edad Media, egi/Época moderna, isl/Siglos XX y XXI, ind/Edad Media, ind/Siglos XX y XXI, chi/Época moderna, chi/Siglos XX y XXI, sea/Antigüedad, sea/Época moderna, sea/Siglos XX y XXI, oce/Antigüedad, oce/Época moderna
+- arquitectura: hitos sin vínculo (transmisión, paralelo o debate): 29 de 57.
+- arquitectura: zonas y épocas sin ningún hito (17): afr/Antigüedad, mes/Edad Media, mes/Época moderna, mes/Siglos XX y XXI, gre/Época moderna, gre/Siglos XX y XXI, egi/Edad Media, egi/Época moderna, isl/Siglos XX y XXI, ind/Edad Media, ind/Siglos XX y XXI, chi/Época moderna, sea/Antigüedad, sea/Época moderna, sea/Siglos XX y XXI, oce/Antigüedad, oce/Época moderna
 - lenguas: lenguas o variedades sin ningún uso fechado (34 de 81): hebrea, sanscrito, maanyan, arabe-egipcio, chino-antiguo, chino-medio, mandarin, tibetano-clasico, japones, coreano, ainu-hokkaido, tamil-antiguo, tamil, vietnamita, armenio, georgiano, maori, tahitiano, rapanui, samoano, fiyiano, warlpiri, pitjantjatjara, quechua-cusco, aimara-central, lakota, inuktitut, maya-yucateco, lsf, asl, lsm, lse, lsn, kata-kolok
 
 ## Redundancias
@@ -35,7 +35,7 @@ Generado por `scripts/auditoria.py`; no se edita a mano.
   - arte:izni y arquitectura:sule (0.22)
 - matematicas: fuentes repetidas con distinto id: ninguna.
 - dinero: fuentes repetidas con distinto id: ninguna.
-- musica: fuentes repetidas con distinto id: ninguna.
+- musica: fuentes repetidas con distinto id: smith-caral, si-caral
 - arte: fuentes repetidas con distinto id: ninguna.
 - arquitectura: fuentes repetidas con distinto id: ninguna.
 - Una misma fuente con id distinto en matemáticas y dinero: ninguna.
@@ -132,6 +132,11 @@ Generado por `scripts/auditoria.py`; no se edita a mano.
 - musica, ficha stockhausen: el año 1928 de «cuando» no aparece en sus hitos.
 - musica, ficha stockhausen: el año 2007 de «cuando» no aparece en sus hitos.
 - musica, ficha part: el año 1935 de «cuando» no aparece en sus hitos.
+- musica, ficha lijinhui: el año 1891 de «cuando» no aparece en sus hitos.
+- musica, ficha lijinhui: el año 1967 de «cuando» no aparece en sus hitos.
+- musica, ficha teng: el año 1953 de «cuando» no aparece en sus hitos.
+- musica, ficha sakamoto: el año 1952 de «cuando» no aparece en sus hitos.
+- musica, ficha sakamoto: el año 2023 de «cuando» no aparece en sus hitos.
 - arte, ficha nabucodonosor: el año 604 de «cuando» no aparece en sus hitos.
 - arte, ficha nabucodonosor: el año 562 de «cuando» no aparece en sus hitos.
 - arte, ficha brunelleschi: el año 1377 de «cuando» no aparece en sus hitos.
@@ -212,5 +217,11 @@ Generado por `scripts/auditoria.py`; no se edita a mano.
 - arquitectura, ficha fathy: el año 1900 de «cuando» no aparece en sus hitos.
 - arquitectura, ficha fathy: el año 1989 de «cuando» no aparece en sus hitos.
 - arquitectura, ficha gehry: el año 1929 de «cuando» no aparece en sus hitos.
+- arquitectura, ficha borromini: el año 1599 de «cuando» no aparece en sus hitos.
+- arquitectura, ficha ehn: el año 1884 de «cuando» no aparece en sus hitos.
+- arquitectura, ficha ehn: el año 1959 de «cuando» no aparece en sus hitos.
+- arquitectura, ficha yamasaki: el año 1912 de «cuando» no aparece en sus hitos.
+- arquitectura, ficha yamasaki: el año 1986 de «cuando» no aparece en sus hitos.
+- arquitectura, ficha wangshu: el año 1963 de «cuando» no aparece en sus hitos.
 
 (Nota: estas comprobaciones solo señalan candidatos; la decisión es de una persona.)
