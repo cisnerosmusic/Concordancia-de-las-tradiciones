@@ -1162,6 +1162,138 @@
     "iccd-piano-1722",
     "si-pianos"
    ]
+  },
+  {
+   "id": "schu",
+   "t": "Schubert y el lied",
+   "z": "eur",
+   "a": 1814,
+   "c": "h",
+   "tx": "El 19 de octubre de 1814, con diecisiete años, Franz Schubert puso música en Viena a Margarita en la rueca, una escena del Fausto de Goethe: el piano imita el giro de la rueca mientras la voz canta la inquietud de la muchacha. Al año siguiente compuso El rey de los elfos, también de Goethe, en el que una sola voz hace de narrador, de padre, de niño y de espíritu. Escribió más de seiscientas canciones para voz y piano, los lieder. Así convirtió la canción de salón en un gran género. Murió en 1828, con treinta y un años.",
+   "fu": [
+    "wp-schubert",
+    "wp-erlkonig",
+    "ou-schubert"
+   ],
+   "b": 1828
+  },
+  {
+   "id": "chop",
+   "t": "Chopin en París",
+   "z": "eur",
+   "a": 1831,
+   "c": "h",
+   "tx": "En 1831 el pianista polaco Frédéric Chopin llegó a París, mientras en su país fracasaba el levantamiento contra el Imperio ruso. No volvió nunca. En el exilio escribió casi solo para piano: nocturnos, estudios y baladas; sobre todo, mazurcas y polonesas, danzas de su tierra que se volvieron para muchos polacos una música de la patria perdida. Tocaba poco en grandes salas y mucho en salones; su manera de cantar con el piano cambió el instrumento.",
+   "fu": [
+    "wp-chopin"
+   ],
+   "b": 1849
+  },
+  {
+   "id": "lisz",
+   "t": "Liszt inventa el recital",
+   "z": "eur",
+   "a": 1840,
+   "c": "h",
+   "tx": "El 9 de junio de 1840, en los Hanover Square Rooms de Londres, el pianista húngaro Franz Liszt anunció sus conciertos como «recitales de pianoforte»: era la primera vez que la palabra, usada hasta entonces para las lecturas dramáticas, se aplicaba a la música. Un solo intérprete llenaba toda la velada, de memoria, con obras propias y transcripciones de otros. Desde entonces el recital es la forma habitual del concierto de solista. Sus giras por Europa despertaron un entusiasmo que se comparó luego con el de las estrellas del rock.",
+   "fu": [
+    "cm-recital"
+   ]
+  },
+  {
+   "id": "glin",
+   "t": "La ópera rusa: de Glinka a los Cinco",
+   "z": "eur",
+   "a": 1836,
+   "c": "h",
+   "tx": "En 1836 se estrenó en San Petersburgo Una vida por el zar, de Mijaíl Glinka, considerada la primera gran ópera rusa: usaba giros de la canción popular rusa dentro de las formas de la ópera europea. En los años sesenta un grupo de compositores reunido en torno a Mili Balákirev, los Cinco (Balákirev, César Cui, Modest Músorgski, Aleksandr Borodín y Nikolái Rimski-Kórsakov), quiso una música rusa propia, más libre que la de los conservatorios. De ellos salió Borís Godunov de Músorgski, estrenada en 1874.",
+   "fu": [
+    "gresham-glinka",
+    "wp-cinco"
+   ],
+   "b": 1874
+  },
+  {
+   "id": "mahl",
+   "t": "La «Sinfonía de los mil» de Mahler",
+   "z": "eur",
+   "a": 1910,
+   "c": "h",
+   "tx": "El 12 de septiembre de 1910 Gustav Mahler dirigió en Múnich el estreno de su Octava sinfonía, con dos coros grandes, un coro de niños, ocho solistas y una orquesta enorme. El empresario Emil Gutmann la anunció como «Sinfonía de los mil», un nombre que a Mahler no le gustaba. Fue el mayor éxito de su vida; murió al año siguiente. Mahler, que dirigió la Ópera de Viena de 1897 a 1907, llevó la sinfonía al límite de su tamaño.",
+   "fu": [
+    "wp-mahler8",
+    "bphil-mahler8"
+   ]
+  },
+  {
+   "id": "tngp",
+   "t": "El tango conquista París",
+   "z": "eur",
+   "a": 1913,
+   "c": "h",
+   "tx": "Nacido en los arrabales de Buenos Aires y Montevideo a fines del siglo XIX, el tango llegó a París antes de la Primera Guerra Mundial y desató una moda, la «tangomanía», que en torno a 1913 llenó los salones de baile de Europa. La aprobación de París lo volvió respetable también en Buenos Aires, donde la alta sociedad lo había mirado con desconfianza. Es uno de los primeros casos de una música popular americana que triunfa en Europa y vuelve a su tierra con otro prestigio.",
+   "fu": [
+    "wp-tango"
+   ]
+  },
+  {
+   "id": "djan",
+   "t": "Django Reinhardt y el Quintette du Hot Club de France",
+   "z": "eur",
+   "a": 1934,
+   "c": "h",
+   "tx": "En 1934, en París, el guitarrista Django Reinhardt, un gitano manouche de origen belga que tocaba con dos dedos de la mano izquierda tras un incendio, fundó con el violinista Stéphane Grappelli el Quintette du Hot Club de France. Con guitarras, violín y contrabajo, sin metales ni batería, crearon un jazz europeo propio, el jazz manouche. Fue una de las primeras grandes voces del jazz nacidas fuera de Estados Unidos.",
+   "fu": [
+    "wp-qhcf",
+    "wp-django"
+   ]
+  },
+  {
+   "id": "vsol",
+   "t": "Victoria sobre el Sol, la ópera futurista",
+   "z": "eur",
+   "a": 1913,
+   "c": "h",
+   "tx": "En diciembre de 1913, en el teatro Luna Park de San Petersburgo, se estrenó Victoria sobre el Sol, una ópera futurista con libreto de Alekséi Kruchonyj en una lengua inventada, música de Mijaíl Matiushin, prólogo de Velimir Jlébnikov y decorados y vestuario de Kazimir Malévich. Sus personajes quieren capturar el sol y abolir el tiempo. Fue un fracaso de público, pero en uno de sus telones apareció por primera vez el cuadrado negro de Malévich.",
+   "fu": [
+    "wp-victoria-sol",
+    "tate-cuadrado"
+   ]
+  },
+  {
+   "id": "cage",
+   "t": "4′33″ de John Cage",
+   "z": "ame",
+   "a": 1952,
+   "c": "h",
+   "tx": "El 29 de agosto de 1952, en una sala de conciertos cerca de Woodstock, Nueva York, el pianista David Tudor se sentó al piano, puso en marcha un cronómetro y no tocó nada durante cuatro minutos y treinta y tres segundos. La obra de John Cage está hecha de los sonidos que ocurren en la sala mientras dura. Cage dijo que la inspiración le vino de las Pinturas blancas de su amigo Robert Rauschenberg.",
+   "fu": [
+    "cm-cage",
+    "moma-cage"
+   ]
+  },
+  {
+   "id": "stck",
+   "t": "Stockhausen y el estudio de Colonia",
+   "z": "eur",
+   "a": 1954,
+   "c": "h",
+   "tx": "En el estudio de música electrónica de la radio de Colonia, Karlheinz Stockhausen compuso en 1954 Studie II, una de las primeras obras hechas solo con tonos electrónicos: sonidos sinusoidales superpuestos en grupos de cinco y grabados en cinta. Se estrenó el 19 de octubre de 1954 en el primer concierto de obras de aquel estudio. Frente a la música concreta de París, que trabajaba con grabaciones de sonidos reales, Colonia construía el sonido desde cero.",
+   "fu": [
+    "wp-studie2"
+   ]
+  },
+  {
+   "id": "part",
+   "t": "Arvo Pärt y el tintinnabuli",
+   "z": "eur",
+   "a": 1976,
+   "c": "h",
+   "tx": "En febrero de 1976, tras años de crisis creativa en la Estonia soviética, Arvo Pärt escribió Für Alina, una breve pieza para piano: su primera obra en el estilo que llamó tintinnabuli, «campanitas». Una voz se mueve por grados y otra solo toca las notas de un acorde, según reglas casi matemáticas. Su música lenta y austera, de raíz religiosa, se convirtió en una de las más escuchadas de la música de concierto de fines del siglo XX.",
+   "fu": [
+    "ap-alina",
+    "ircam-part"
+   ]
   }
  ],
  "vinculos": [
@@ -1484,6 +1616,63 @@
     "met-cristofori",
     "wp-silbermann"
    ]
+  },
+  {
+   "id": "jzeu",
+   "t": "El jazz cruza el Atlántico",
+   "tipo": "transmision",
+   "h": [
+    "odjb",
+    "djan"
+   ],
+   "tx": "Los discos de jazz grabados en Estados Unidos desde 1917 llegaron a Europa con los músicos y con el gramófono. En París, Django Reinhardt los escuchó y los reinventó con guitarras y violín: el jazz dejó de ser solo americano.",
+   "fu": [
+    "wp-django"
+   ]
+  },
+  {
+   "id": "pian",
+   "t": "El siglo del piano",
+   "tipo": "transmision",
+   "h": [
+    "cris",
+    "schu",
+    "chop",
+    "lisz"
+   ],
+   "tx": "El piano de Cristofori, ya convertido en instrumento de las casas burguesas, fue el centro de la música del siglo XIX: acompañó los lieder de Schubert, fue la voz casi única de Chopin y el instrumento con el que Liszt llenaba las salas él solo.",
+   "fu": [
+    "met-cristofori",
+    "cm-recital"
+   ]
+  },
+  {
+   "id": "nac",
+   "t": "Músicas nacionales",
+   "tipo": "paralelo",
+   "h": [
+    "glin",
+    "chop",
+    "bart"
+   ],
+   "tx": "En el siglo XIX y comienzos del XX varios compositores buscaron en la música popular de su tierra una voz propia: Glinka y los Cinco en Rusia, Chopin con las danzas polacas, Bartók grabando cantos de los campesinos de Hungría y Rumanía. Cada caso tiene su historia, unidas por la época de los nacionalismos.",
+   "fu": [
+    "wp-cinco",
+    "wp-chopin"
+   ]
+  },
+  {
+   "id": "elcn",
+   "t": "Colonia y París: dos caminos de la música electrónica",
+   "tipo": "paralelo",
+   "h": [
+    "scha",
+    "stck"
+   ],
+   "tx": "En los mismos años dos estudios de radio inventaron la música hecha con cinta: en París la música concreta de Schaeffer partía de sonidos grabados; en Colonia la música electrónica de Stockhausen partía de tonos generados. Los dos caminos acabaron mezclándose.",
+   "fu": [
+    "wp-studie2"
+   ]
   }
  ],
  "ramas": [
@@ -1557,7 +1746,13 @@
     "gnaw",
     "shan",
     "bosa",
-    "cris"
+    "cris",
+    "schu",
+    "chop",
+    "lisz",
+    "djan",
+    "part",
+    "cage"
    ],
    "fu": [
     "wp-hornbostel"
@@ -1603,7 +1798,8 @@
     "csir",
     "midi",
     "hiph",
-    "tech"
+    "tech",
+    "stck"
    ],
    "fu": [
     "wp-organologia",
@@ -2252,6 +2448,123 @@
    ],
    "fu": [
     "wp-cristofori"
+   ]
+  },
+  {
+   "id": "schubert",
+   "n": "Franz Schubert",
+   "cuando": "1797 a 1828",
+   "z": "eur",
+   "tx": "Compositor vienés, el gran maestro del lied.",
+   "h": [
+    "schu"
+   ],
+   "fu": [
+    "wp-schubert"
+   ]
+  },
+  {
+   "id": "chopin",
+   "n": "Frédéric Chopin",
+   "cuando": "1810 a 1849",
+   "z": "eur",
+   "tx": "Pianista y compositor polaco, exiliado en París.",
+   "h": [
+    "chop"
+   ],
+   "fu": [
+    "wp-chopin"
+   ]
+  },
+  {
+   "id": "liszt",
+   "n": "Franz Liszt",
+   "cuando": "1811 a 1886",
+   "z": "eur",
+   "tx": "Pianista y compositor húngaro, inventor del recital.",
+   "h": [
+    "lisz"
+   ],
+   "fu": [
+    "cm-recital"
+   ]
+  },
+  {
+   "id": "glinka",
+   "n": "Mijaíl Glinka",
+   "cuando": "1804 a 1857",
+   "z": "eur",
+   "tx": "Compositor ruso, padre de la ópera rusa.",
+   "h": [
+    "glin"
+   ],
+   "fu": [
+    "gresham-glinka"
+   ]
+  },
+  {
+   "id": "mahler",
+   "n": "Gustav Mahler",
+   "cuando": "1860 a 1911",
+   "z": "eur",
+   "tx": "Compositor y director austríaco.",
+   "h": [
+    "mahl"
+   ],
+   "fu": [
+    "wp-mahler8"
+   ]
+  },
+  {
+   "id": "django",
+   "n": "Django Reinhardt",
+   "cuando": "1910 a 1953",
+   "z": "eur",
+   "tx": "Guitarrista gitano, creador del jazz manouche.",
+   "h": [
+    "djan"
+   ],
+   "fu": [
+    "wp-django"
+   ]
+  },
+  {
+   "id": "cage",
+   "n": "John Cage",
+   "cuando": "1912 a 1992",
+   "z": "ame",
+   "tx": "Compositor estadounidense de música experimental.",
+   "h": [
+    "cage"
+   ],
+   "fu": [
+    "cm-cage"
+   ]
+  },
+  {
+   "id": "stockhausen",
+   "n": "Karlheinz Stockhausen",
+   "cuando": "1928 a 2007",
+   "z": "eur",
+   "tx": "Compositor alemán, pionero de la música electrónica.",
+   "h": [
+    "stck"
+   ],
+   "fu": [
+    "wp-studie2"
+   ]
+  },
+  {
+   "id": "part",
+   "n": "Arvo Pärt",
+   "cuando": "nacido en 1935",
+   "z": "eur",
+   "tx": "Compositor estonio, creador del estilo tintinnabuli.",
+   "h": [
+    "part"
+   ],
+   "fu": [
+    "ap-alina"
    ]
   }
  ],
@@ -4079,6 +4392,211 @@
    },
    "enlace": "https://en.wikipedia.org/wiki/Gottfried_Silbermann",
    "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-schubert",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Franz Schubert",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Franz_Schubert",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-erlkonig",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Erlkönig (Schubert)",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Erlkönig_(Schubert)",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "ou-schubert",
+   "autoria": "The Open University (OpenLearn)",
+   "titulo": "Schubert's Lieder: settings of Goethe's poems",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://www.open.edu/openlearn/history-the-arts/history-art/schuberts-lieder-settings-goethes-poems/content-section-3",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-chopin",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Frédéric Chopin",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Frédéric_Chopin",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "cm-recital",
+   "autoria": "BBC Music Magazine (classical-music.com)",
+   "titulo": "1840: Franz Liszt becomes the world’s first rock star",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://www.classical-music.com/features/composers/who-invented-the-piano-recital",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "gresham-glinka",
+   "autoria": "Frolova-Walker, Marina (Gresham College)",
+   "titulo": "Glinka’s A Life for the Tsar",
+   "anio": 2018,
+   "enlace": "https://www.gresham.ac.uk/sites/default/files/2018-11-20_MarinaFrolovaWalker_Glinka-T.pdf",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-cinco",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "The Five (composers)",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/The_Five_(composers)",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-mahler8",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Symphony No. 8 (Mahler)",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Symphony_No._8_(Mahler)",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "bphil-mahler8",
+   "autoria": "Krasting, Malte (Berliner Philharmoniker)",
+   "titulo": "Gustav Mahler, Symphony No. 8 (notas al programa)",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://www.berliner-philharmoniker.de/en/programme-notes/gustav-mahler-symphony-no-8",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-tango",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Tango music",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Tango_music",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-qhcf",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Quintette du Hot Club de France",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Quintette_du_Hot_Club_de_France",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-django",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Django Reinhardt",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Django_Reinhardt",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-victoria-sol",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Victory over the Sun",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Victory_over_the_Sun",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "tate-cuadrado",
+   "autoria": "Tate",
+   "titulo": "Five ways to look at Malevich’s Black Square",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://www.tate.org.uk/art/artists/kazimir-malevich-1561/five-ways-look-malevichs-black-square",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "cm-cage",
+   "autoria": "BBC Music Magazine (classical-music.com)",
+   "titulo": "John Cage: the composer whose most famous work didn’t make a sound",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://www.classical-music.com/composers/john-cage/",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "moma-cage",
+   "autoria": "The Museum of Modern Art (Inside/Out)",
+   "titulo": "Composing Silence: John Cage and Black Mountain College",
+   "anio": 2014,
+   "enlace": "https://www.moma.org/explore/inside_out/2014/01/03/composing-silence-john-cage-and-black-mountain-college-3/",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-studie2",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Studie II",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Studie_II",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "ap-alina",
+   "autoria": "Centro Arvo Pärt",
+   "titulo": "Für Alina (ficha de la obra)",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://www.arvopart.ee/en/arvo-part/work/477/",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "ircam-part",
+   "autoria": "Amblard, Jacques (IRCAM, Brahms)",
+   "titulo": "Survey of works by Arvo Pärt",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://brahms.ircam.fr/en/composer/arvo-part/workcourse",
+   "licencia": "página pública; se cita y se resume",
    "consulta": "2026-12-22"
   }
  ]

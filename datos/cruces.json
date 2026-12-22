@@ -1712,6 +1712,169 @@
     "unesco-shashmaqom",
     "wp-shashmaqam"
    ]
+  },
+  {
+   "id": "vso",
+   "t": "1913: un telón negro y una ópera contra el sol",
+   "tipo": "transmision",
+   "de": [
+    {
+     "k": "musica",
+     "id": "vsol",
+     "n": "Victoria sobre el Sol, la ópera futurista"
+    },
+    {
+     "k": "arte",
+     "id": "malv",
+     "n": "El cuadrado negro de Malévich"
+    },
+    {
+     "k": "musica",
+     "id": "sacr",
+     "n": "La consagración de la primavera"
+    }
+   ],
+   "tx": "El cuadrado negro de Malévich nació en el teatro: en 1913 lo dibujó para un telón de la ópera futurista Victoria sobre el Sol, compuesta por Matiushin. Dos años después lo convirtió en cuadro. Ese mismo año, en París, otro estreno ruso, La consagración de la primavera, provocaba un escándalo. Música, poesía y pintura rompían a la vez con sus reglas en la vanguardia rusa.",
+   "fu": [
+    "wp-victoria-sol",
+    "tate-cuadrado"
+   ]
+  },
+  {
+   "id": "bfr",
+   "t": "Beethoven en la Secesión: Klimt, Mahler y la Novena",
+   "tipo": "transmision",
+   "de": [
+    {
+     "k": "arte",
+     "id": "klim",
+     "n": "El friso Beethoven de Klimt"
+    },
+    {
+     "k": "musica",
+     "id": "beet",
+     "n": "La Novena sinfonía de Beethoven"
+    },
+    {
+     "k": "musica",
+     "id": "mahl",
+     "n": "La «Sinfonía de los mil» de Mahler"
+    }
+   ],
+   "tx": "En 1902 los artistas de la Secesión de Viena dedicaron una exposición entera a Beethoven. Klimt pintó la Novena sinfonía siguiendo la lectura de Wagner. Gustav Mahler, director de la Ópera de Viena, tocó en la víspera un arreglo suyo del coro final para metales. Pintura, arquitectura, escultura y música quisieron fundirse en una sola obra.",
+   "fu": [
+    "secession-friso",
+    "mahler-1902"
+   ]
+  },
+  {
+   "id": "chd",
+   "t": "Chopin en el taller de Delacroix",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "arte",
+     "id": "dela",
+     "n": "Delacroix pinta a Chopin y a George Sand"
+    },
+    {
+     "k": "musica",
+     "id": "chop",
+     "n": "Chopin en París"
+    }
+   ],
+   "tx": "El pintor Delacroix y el músico Chopin fueron amigos hasta la muerte del compositor. El retrato doble de 1838, con Chopin al piano y George Sand escuchando, muestra el París romántico en el que pintores, músicos y escritores compartían salones. Delacroix creía que la pintura debía llegar al espectador como la música, directamente al sentimiento.",
+   "fu": [
+    "wp-retrato-chopin",
+    "ordrup-sand"
+   ]
+  },
+  {
+   "id": "sil",
+   "t": "Del lienzo blanco al silencio de 4′33″",
+   "tipo": "transmision",
+   "de": [
+    {
+     "k": "arte",
+     "id": "raus",
+     "n": "Las pinturas blancas de Rauschenberg"
+    },
+    {
+     "k": "musica",
+     "id": "cage",
+     "n": "4′33″ de John Cage"
+    }
+   ],
+   "tx": "Cage vio las Pinturas blancas de Rauschenberg en el Black Mountain College y dijo que le dieron el valor para presentar su obra «silenciosa». Si un lienzo blanco recoge las sombras de la sala, un piano callado recoge sus ruidos. Las dos obras cambiaron la pregunta de qué es una obra de arte.",
+   "fu": [
+    "moma-blancas",
+    "moma-cage"
+   ]
+  },
+  {
+   "id": "izs",
+   "t": "Los azulejos de Iznik en la mezquita de Sinan",
+   "tipo": "transmision",
+   "de": [
+    {
+     "k": "arte",
+     "id": "izni",
+     "n": "Los azulejos de Iznik"
+    },
+    {
+     "k": "arquitectura",
+     "id": "sule",
+     "n": "Sinan y la mezquita de Solimán"
+    }
+   ],
+   "tx": "La mezquita de Solimán, de Sinan, fue también un encargo decisivo para los alfareros de Iznik: allí aparece por primera vez el rojo que distingue sus azulejos. La arquitectura imperial y la cerámica crecieron juntas; poco después la mezquita de Rüstem Pachá, también de Sinan, quedó casi enteramente revestida de ellos.",
+   "fu": [
+    "vam-iznik",
+    "qm-iznik"
+   ]
+  },
+  {
+   "id": "wan",
+   "t": "El caminante romántico",
+   "tipo": "paralelo",
+   "de": [
+    {
+     "k": "arte",
+     "id": "frie",
+     "n": "El caminante de Friedrich"
+    },
+    {
+     "k": "musica",
+     "id": "schu",
+     "n": "Schubert y el lied"
+    }
+   ],
+   "tx": "En los mismos años, en el mundo de lengua alemana, la figura del caminante solitario aparece en la pintura de Friedrich y en las canciones de Schubert, que compuso El caminante y luego basó en él una fantasía para piano. No hay prueba de que se conocieran: los une la época romántica, con su gusto por la naturaleza, la soledad y la nostalgia.",
+   "fu": [
+    "wp-caminante",
+    "wp-schubert"
+   ]
+  },
+  {
+   "id": "rmb",
+   "t": "Arte para una ciudad de mercaderes",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "arte",
+     "id": "rmbr",
+     "n": "La ronda de noche de Rembrandt"
+    },
+    {
+     "k": "dinero",
+     "id": "voca",
+     "n": "Las acciones de la VOC"
+    }
+   ],
+   "tx": "Ámsterdam, la ciudad donde se compraban y vendían las acciones de la Compañía de las Indias Orientales, fue también la ciudad de Rembrandt. La riqueza de sus comerciantes, sus gremios y sus milicias pagó retratos de grupo como La ronda de noche, en un país donde la Iglesia reformada ya no encargaba imágenes.",
+   "fu": [
+    "wp-ronda"
+   ]
   }
  ],
  "fuentes": [
@@ -2904,6 +3067,147 @@
     "desconocido": "artículo colaborativo, sin año"
    },
    "enlace": "https://en.wikipedia.org/wiki/Aretha_Franklin",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-victoria-sol",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Victory over the Sun",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Victory_over_the_Sun",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "tate-cuadrado",
+   "autoria": "Tate",
+   "titulo": "Five ways to look at Malevich’s Black Square",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://www.tate.org.uk/art/artists/kazimir-malevich-1561/five-ways-look-malevichs-black-square",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "secession-friso",
+   "autoria": "Wiener Secession",
+   "titulo": "Beethoven Frieze",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://secession.at/en/beethovenfrieze",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "mahler-1902",
+   "autoria": "Mahler Foundation",
+   "titulo": "Chronology: 1902, Secession",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://mahlerfoundation.org/?p=1439",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-retrato-chopin",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Portrait of Frédéric Chopin and George Sand",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Portrait_of_Frédéric_Chopin_and_George_Sand",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "ordrup-sand",
+   "autoria": "Ordrupgaard",
+   "titulo": "Portrait of George Sand (Delacroix, 1838)",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://ordrupgaard.dk/en/?p=2595",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "moma-blancas",
+   "autoria": "The Metropolitan Museum of Art",
+   "titulo": "White Painting (Rauschenberg), ficha de catálogo",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://www.metmuseum.org/art/collection/search/689655",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "moma-cage",
+   "autoria": "The Museum of Modern Art (Inside/Out)",
+   "titulo": "Composing Silence: John Cage and Black Mountain College",
+   "anio": 2014,
+   "enlace": "https://www.moma.org/explore/inside_out/2014/01/03/composing-silence-john-cage-and-black-mountain-college-3/",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "vam-iznik",
+   "autoria": "Victoria and Albert Museum",
+   "titulo": "Tile panel (Iznik), ficha de catálogo",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://collections.vam.ac.uk/item/O86971/tile-panel-unknown/",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "qm-iznik",
+   "autoria": "Qatar Museums",
+   "titulo": "Collection highlight: Iznik tiles",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://qm.org.qa/en/stories/all-stories/collection-highlight-iznik-tiles/",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-caminante",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Wanderer above the Sea of Fog",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Wanderer_above_the_Sea_of_Fog",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-schubert",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Franz Schubert",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Franz_Schubert",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-ronda",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "The Night Watch",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/The_Night_Watch",
    "licencia": "CC BY-SA 4.0; se cita y se resume",
    "consulta": "2026-12-22"
   }

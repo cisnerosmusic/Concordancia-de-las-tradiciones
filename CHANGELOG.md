@@ -1,5 +1,12 @@
 # Registro de cambios
 
+## v2.0.16 · 2026-12-22 · Música de Europa del Romanticismo a Pärt; arte de los Song a Warhol
+
+- Música: once hitos nuevos. Schubert y el lied (1814), Chopin en París (1831), Glinka y los Cinco (1836 a 1874), Liszt y el primer recital (1840), la «Sinfonía de los mil» de Mahler (1910), el tango en París (1913), la ópera futurista Victoria sobre el Sol (1913), Django Reinhardt y el Quintette du Hot Club de France (1934), 4′33″ de Cage (1952), Stockhausen y el estudio de Colonia (1954), Arvo Pärt y el tintinnabuli (1976). Cuatro vínculos y nueve protagonistas.
+- Arte: diez hitos nuevos. El paisaje de los Song (Fan Kuan y Guo Xi), los azulejos de Iznik (1557), La ronda de noche de Rembrandt (1642), el caminante de Friedrich, el retrato de Chopin y George Sand por Delacroix (1838), el friso Beethoven de Klimt (1902), el cuadrado negro de Malévich (1915), las pinturas blancas de Rauschenberg (1951), el grupo Gutai (1954), las latas de Warhol (1962). Dos vínculos y ocho protagonistas.
+- Siete cruces nuevos: Malévich y Victoria sobre el Sol, Klimt, Mahler y la Novena, Chopin y Delacroix, Rauschenberg y Cage, Iznik y la mezquita de Sinan, el caminante de Friedrich y de Schubert (paralelo), Rembrandt y la Ámsterdam de la VOC.
+- Hoja de ruta: se quitan los pendientes resueltos de música y arte; quedan la arquitectura y las músicas populares de Asia oriental.
+
 ## v2.0.15 · 2026-12-22 · Artículo especial: el pianoforte de Cristofori
 
 - Las artes, Historia de la música: artículo especial sobre el pianoforte de Bartolomeo Cristofori (hacia 1700). El problema del clave y del clavicordio, la corte de Fernando de Médici, el inventario de 1700 y la inscripción de Meccoli, el artículo de Maffei de 1711, las soluciones de su mecánica, la llegada a España (María Bárbara de Braganza y Scarlatti) y a Alemania (Mattheson, Silbermann, Bach). Con una tabla de los tres pianos originales que se conservan: 1720 en Nueva York (Metropolitan Museum of Art), 1722 en Roma (Museo Nazionale degli Strumenti Musicali) y 1726 en Leipzig (Museo de Instrumentos Musicales de la Universidad).

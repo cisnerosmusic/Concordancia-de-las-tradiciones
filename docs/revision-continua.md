@@ -18,12 +18,12 @@ Generado por `scripts/auditoria.py`; no se edita a mano.
 - dinero: hitos que no están en ninguna rama o forma: ninguno.
 - dinero: hitos sin vínculo (transmisión, paralelo o debate): 15 de 54.
 - dinero: zonas y épocas sin ningún hito (18): afr/Antigüedad, mes/Edad Media, mes/Época moderna, mes/Siglos XX y XXI, med/Edad Media, med/Época moderna, med/Siglos XX y XXI, ind/Edad Media, ind/Siglos XX y XXI, isl/Antigüedad, isl/Siglos XX y XXI, eur/Antigüedad, ame/Antigüedad, oce/Antigüedad, oce/Edad Media, oce/Época moderna, glo/Antigüedad, glo/Época moderna
-- musica: hitos que no están en ninguna rama o forma: natya, seik, neum, fara, guid, pero, sang, adwa, petr, zhuz, stev, orfe, bach, scot, edis, fail, odjb, a440, scha, illi, eucr, radi, sonc, sals, fess, lpco, iasu, beet, verd, wagn, debu, bart, sacr, dode, ndam, pale, gabr, fisk, samb, dors, khoo, mans, mbub, umku, rcon, fela, bhat, tago, alam, rock, aret, regg, ncan
-- musica: hitos sin vínculo (transmisión, paralelo o debate): 38 de 88.
+- musica: hitos que no están en ninguna rama o forma: natya, seik, neum, fara, guid, pero, sang, adwa, petr, zhuz, stev, orfe, bach, scot, edis, fail, odjb, a440, scha, illi, eucr, radi, sonc, sals, fess, lpco, iasu, beet, verd, wagn, debu, bart, sacr, dode, ndam, pale, gabr, fisk, samb, dors, khoo, mans, mbub, umku, rcon, fela, bhat, tago, alam, rock, aret, regg, ncan, glin, mahl, tngp, vsol
+- musica: hitos sin vínculo (transmisión, paralelo o debate): 42 de 99.
 - musica: zonas y épocas sin ningún hito (21): afr/Antigüedad, mes/Edad Media, mes/Época moderna, mes/Siglos XX y XXI, egi/Edad Media, gre/Edad Media, gre/Época moderna, gre/Siglos XX y XXI, ind/Época moderna, chi/Siglos XX y XXI, sea/Antigüedad, sea/Época moderna, sea/Siglos XX y XXI, isl/Antigüedad, isl/Siglos XX y XXI, asc/Edad Media, oce/Antigüedad, oce/Edad Media, oce/Siglos XX y XXI, glo/Antigüedad, glo/Edad Media
-- arte: hitos que no están en ninguna rama o forma: japo
-- arte: hitos sin vínculo (transmisión, paralelo o debate): 29 de 61.
-- arte: zonas y épocas sin ningún hito (25): afr/Siglos XX y XXI, mes/Edad Media, mes/Época moderna, mes/Siglos XX y XXI, gre/Época moderna, gre/Siglos XX y XXI, egi/Edad Media, egi/Época moderna, egi/Siglos XX y XXI, isl/Antigüedad, isl/Siglos XX y XXI, ind/Edad Media, ind/Época moderna, ind/Siglos XX y XXI, chi/Edad Media, chi/Siglos XX y XXI, sea/Edad Media, sea/Época moderna, sea/Siglos XX y XXI, ame/Época moderna, oce/Antigüedad, oce/Edad Media, oce/Época moderna, glo/Antigüedad, glo/Edad Media
+- arte: hitos que no están en ninguna rama o forma: japo, guta
+- arte: hitos sin vínculo (transmisión, paralelo o debate): 35 de 71.
+- arte: zonas y épocas sin ningún hito (23): afr/Siglos XX y XXI, mes/Edad Media, mes/Época moderna, mes/Siglos XX y XXI, gre/Época moderna, gre/Siglos XX y XXI, egi/Edad Media, egi/Época moderna, egi/Siglos XX y XXI, isl/Antigüedad, isl/Siglos XX y XXI, ind/Edad Media, ind/Época moderna, ind/Siglos XX y XXI, sea/Edad Media, sea/Época moderna, sea/Siglos XX y XXI, ame/Época moderna, oce/Antigüedad, oce/Edad Media, oce/Época moderna, glo/Antigüedad, glo/Edad Media
 - arquitectura: hitos que no están en ninguna rama o forma: vitr, ying, bayr
 - arquitectura: hitos sin vínculo (transmisión, paralelo o debate): 25 de 44.
 - arquitectura: zonas y épocas sin ningún hito (19): afr/Antigüedad, afr/Época moderna, mes/Edad Media, mes/Época moderna, mes/Siglos XX y XXI, gre/Época moderna, gre/Siglos XX y XXI, egi/Edad Media, egi/Época moderna, isl/Siglos XX y XXI, ind/Edad Media, ind/Siglos XX y XXI, chi/Época moderna, chi/Siglos XX y XXI, sea/Antigüedad, sea/Época moderna, sea/Siglos XX y XXI, oce/Antigüedad, oce/Época moderna
@@ -31,7 +31,8 @@ Generado por `scripts/auditoria.py`; no se edita a mano.
 
 ## Redundancias
 
-- Hitos que se parecen mucho (mismas palabras y fechas cercanas): ninguno.
+- Hitos que se parecen mucho (mismas palabras y fechas cercanas): 
+  - arte:izni y arquitectura:sule (0.22)
 - matematicas: fuentes repetidas con distinto id: ninguna.
 - dinero: fuentes repetidas con distinto id: ninguna.
 - musica: fuentes repetidas con distinto id: ninguna.
@@ -116,6 +117,21 @@ Generado por `scripts/auditoria.py`; no se edita a mano.
 - musica, ficha koolherc: el año 1955 de «cuando» no aparece en sus hitos.
 - musica, ficha cristofori: el año 1655 de «cuando» no aparece en sus hitos.
 - musica, ficha cristofori: el año 1731 de «cuando» no aparece en sus hitos.
+- musica, ficha schubert: el año 1797 de «cuando» no aparece en sus hitos.
+- musica, ficha chopin: el año 1810 de «cuando» no aparece en sus hitos.
+- musica, ficha liszt: el año 1811 de «cuando» no aparece en sus hitos.
+- musica, ficha liszt: el año 1886 de «cuando» no aparece en sus hitos.
+- musica, ficha glinka: el año 1804 de «cuando» no aparece en sus hitos.
+- musica, ficha glinka: el año 1857 de «cuando» no aparece en sus hitos.
+- musica, ficha mahler: el año 1860 de «cuando» no aparece en sus hitos.
+- musica, ficha mahler: el año 1911 de «cuando» no aparece en sus hitos.
+- musica, ficha django: el año 1910 de «cuando» no aparece en sus hitos.
+- musica, ficha django: el año 1953 de «cuando» no aparece en sus hitos.
+- musica, ficha cage: el año 1912 de «cuando» no aparece en sus hitos.
+- musica, ficha cage: el año 1992 de «cuando» no aparece en sus hitos.
+- musica, ficha stockhausen: el año 1928 de «cuando» no aparece en sus hitos.
+- musica, ficha stockhausen: el año 2007 de «cuando» no aparece en sus hitos.
+- musica, ficha part: el año 1935 de «cuando» no aparece en sus hitos.
 - arte, ficha nabucodonosor: el año 604 de «cuando» no aparece en sus hitos.
 - arte, ficha nabucodonosor: el año 562 de «cuando» no aparece en sus hitos.
 - arte, ficha brunelleschi: el año 1377 de «cuando» no aparece en sus hitos.
@@ -159,6 +175,19 @@ Generado por `scripts/auditoria.py`; no se edita a mano.
 - arte, ficha ibnbawwab: el año 1022 de «cuando» no aparece en sus hitos.
 - arte, ficha rubliov: el año 1360 de «cuando» no aparece en sus hitos.
 - arte, ficha rubliov: el año 1430 de «cuando» no aparece en sus hitos.
+- arte, ficha rembrandt: el año 1606 de «cuando» no aparece en sus hitos.
+- arte, ficha rembrandt: el año 1669 de «cuando» no aparece en sus hitos.
+- arte, ficha friedrich: el año 1774 de «cuando» no aparece en sus hitos.
+- arte, ficha friedrich: el año 1840 de «cuando» no aparece en sus hitos.
+- arte, ficha delacroix: el año 1798 de «cuando» no aparece en sus hitos.
+- arte, ficha delacroix: el año 1863 de «cuando» no aparece en sus hitos.
+- arte, ficha klimt: el año 1862 de «cuando» no aparece en sus hitos.
+- arte, ficha klimt: el año 1918 de «cuando» no aparece en sus hitos.
+- arte, ficha malevich: el año 1879 de «cuando» no aparece en sus hitos.
+- arte, ficha malevich: el año 1935 de «cuando» no aparece en sus hitos.
+- arte, ficha yoshihara: el año 1905 de «cuando» no aparece en sus hitos.
+- arte, ficha warhol: el año 1928 de «cuando» no aparece en sus hitos.
+- arte, ficha warhol: el año 1987 de «cuando» no aparece en sus hitos.
 - arquitectura, ficha suger: el año 1081 de «cuando» no aparece en sus hitos.
 - arquitectura, ficha suger: el año 1151 de «cuando» no aparece en sus hitos.
 - arquitectura, ficha lijie: el año 1110 de «cuando» no aparece en sus hitos.

@@ -863,6 +863,122 @@
     "nature-girih",
     "wp-girih"
    ]
+  },
+  {
+   "id": "song",
+   "t": "El paisaje de los Song",
+   "z": "chi",
+   "a": 1000,
+   "c": "h",
+   "tx": "Hacia el año 1000 el pintor Fan Kuan se retiró a las montañas del norte de China para observarlas y pintó Viajeros entre montañas y arroyos: una montaña inmensa ocupa casi todo el rollo; abajo, diminutos, pasan unos viajeros con sus mulas. Su firma está escondida entre las hojas. En 1072 Guo Xi pintó Comienzo de la primavera combinando tres maneras de mirar la distancia, alta, profunda y llana, para que el espectador pueda recorrer el paisaje con la imaginación. Ambas obras están en el Museo del Palacio Nacional de Taipéi. Para la China de los Song el gran tema de la pintura era el paisaje (no la figura humana).",
+   "fu": [
+    "gac-song",
+    "moc-song"
+   ],
+   "b": 1072
+  },
+  {
+   "id": "izni",
+   "t": "Los azulejos de Iznik",
+   "z": "isl",
+   "a": 1557,
+   "c": "h",
+   "tx": "En los talleres de Iznik, cerca de Estambul, los alfareros otomanos pintaban bajo el vidriado flores, hojas y caligrafías. Para la mezquita de Solimán, construida por Sinan entre 1550 y 1557, la corte encargó azulejos y los alfareros añadieron por primera vez un rojo intenso, el «rojo tomate», a sus azules, turquesas y verdes. En la mezquita de Rüstem Pachá, pocos años después, los azulejos cubren casi todas las paredes. Iznik es el gran momento del azulejo islámico, heredero de los de Persia y del Asia central timúrida.",
+   "fu": [
+    "vam-iznik",
+    "qm-iznik"
+   ]
+  },
+  {
+   "id": "rmbr",
+   "t": "La ronda de noche de Rembrandt",
+   "z": "eur",
+   "a": 1642,
+   "c": "h",
+   "tx": "En 1642 Rembrandt terminó en Ámsterdam un gran retrato de grupo encargado por una compañía de la milicia cívica del capitán Frans Banninck Cocq. En lugar de alinear a los retratados, los pintó en movimiento, saliendo a desfilar entre luces y sombras. En la República holandesa, donde la Iglesia reformada no encargaba imágenes religiosas, los pintores trabajaban para comerciantes, gremios y milicias: retratos, paisajes, escenas de la vida diaria. Es el siglo de Rembrandt, de Frans Hals y de Vermeer.",
+   "fu": [
+    "wp-ronda"
+   ]
+  },
+  {
+   "id": "frie",
+   "t": "El caminante de Friedrich",
+   "z": "eur",
+   "a": 1818,
+   "c": "h",
+   "tx": "Hacia 1818 el pintor alemán Caspar David Friedrich pintó a un hombre de espaldas, de pie sobre una roca, mirando un mar de niebla del que salen las cumbres. Es una de las imágenes del Romanticismo: la naturaleza inmensa, el individuo solo ante ella, el sentimiento por encima de la regla. Un año después, en París, Géricault expuso La balsa de la Medusa y el Romanticismo francés tomó otro camino, el del drama y la actualidad. (Nota del proyecto: la fecha del cuadro de Friedrich es aproximada.)",
+   "fu": [
+    "wp-caminante"
+   ]
+  },
+  {
+   "id": "dela",
+   "t": "Delacroix pinta a Chopin y a George Sand",
+   "z": "eur",
+   "a": 1838,
+   "c": "h",
+   "tx": "En 1838 Eugène Delacroix, el gran pintor del Romanticismo francés, empezó un retrato doble de sus amigos, el compositor Frédéric Chopin al piano y la escritora George Sand escuchándolo. Quedó sin terminar en su taller. Tras su muerte el lienzo fue cortado en dos y vendido por separado: Chopin está hoy en el Louvre y Sand en el museo Ordrupgaard de Copenhague. Delacroix decía que la pintura debía actuar sobre el espectador como la música.",
+   "fu": [
+    "wp-retrato-chopin",
+    "ordrup-sand"
+   ]
+  },
+  {
+   "id": "klim",
+   "t": "El friso Beethoven de Klimt",
+   "z": "eur",
+   "a": 1902,
+   "c": "h",
+   "tx": "Para la exposición de la Secesión de Viena dedicada a Beethoven, abierta del 15 de abril al 27 de junio de 1902, Gustav Klimt pintó un friso de más de 34 metros de largo. No retrata a Beethoven: sigue la lectura que Wagner había hecho de la Novena sinfonía, desde el anhelo de felicidad hasta el coro final y el abrazo. El oro que usa anuncia su «periodo dorado». La víspera de la inauguración, Gustav Mahler dirigió en la escalera del edificio un arreglo suyo del coro final de la Novena para seis trombones. El friso se conserva en el sótano de la Secesión.",
+   "fu": [
+    "secession-friso",
+    "mahler-1902"
+   ]
+  },
+  {
+   "id": "malv",
+   "t": "El cuadrado negro de Malévich",
+   "z": "eur",
+   "a": 1915,
+   "c": "h",
+   "tx": "En 1915, en Petrogrado, Kazimir Malévich colgó en la esquina de la sala, donde las casas rusas ponen los iconos, un cuadro que era solo un cuadrado negro sobre fondo blanco. Lo llamó el punto cero de la pintura y la base del suprematismo, un arte de formas puras que no representa nada. El motivo había nacido dos años antes, en un telón de la ópera Victoria sobre el Sol. Las vanguardias rusas (Malévich, Tatlin, Ródchenko, Popova) se cuentan entre las más radicales del siglo, hasta que el estalinismo las silenció.",
+   "fu": [
+    "wp-cuadrado",
+    "tate-cuadrado"
+   ]
+  },
+  {
+   "id": "raus",
+   "t": "Las pinturas blancas de Rauschenberg",
+   "z": "ame",
+   "a": 1951,
+   "c": "h",
+   "tx": "En el otoño de 1951, en el Black Mountain College de Carolina del Norte, Robert Rauschenberg pintó una serie de lienzos completamente blancos, sin huella de pincel. Quería que el cuadro recogiera lo que pasa a su alrededor: las sombras de quienes lo miran, los cambios de luz, el polvo. Su amigo John Cage los vio como un ejemplo de lo que la música podía hacer con el silencio.",
+   "fu": [
+    "moma-blancas"
+   ]
+  },
+  {
+   "id": "guta",
+   "t": "El grupo Gutai",
+   "z": "chi",
+   "a": 1954,
+   "c": "h",
+   "tx": "En 1954, en Ashiya, cerca de Osaka, el pintor Jirō Yoshihara fundó con artistas jóvenes la Asociación de Arte Gutai, «concreto». Pintaban con los pies colgados de una cuerda, rompían pantallas de papel con el cuerpo, hacían arte con barro o con luces eléctricas: el acto de crear importaba tanto como la obra. Pocos años después de la guerra, Japón tuvo una de las vanguardias más audaces del mundo, que anticipó el happening y la performance. El grupo se disolvió en 1972.",
+   "fu": [
+    "wp-gutai"
+   ]
+  },
+  {
+   "id": "warh",
+   "t": "Las latas de sopa de Warhol",
+   "z": "ame",
+   "a": 1962,
+   "c": "h",
+   "tx": "En julio de 1962, en la Ferus Gallery de Los Ángeles, Andy Warhol expuso treinta y dos lienzos, uno por cada sabor de sopa Campbell, colocados en fila como en el estante de un supermercado. Fue su primera exposición individual de pintura y una de las imágenes fundadoras del arte pop, que tomó los objetos de consumo y la publicidad como tema. Las latas están hoy en el Museo de Arte Moderno de Nueva York.",
+   "fu": [
+    "moma-warhol"
+   ]
   }
  ],
  "vinculos": [
@@ -1084,6 +1200,34 @@
     "met-iconoclasia",
     "wp-trinidad-rubliov"
    ]
+  },
+  {
+   "id": "prof",
+   "t": "Dos maneras de pintar la distancia",
+   "tipo": "paralelo",
+   "h": [
+    "song",
+    "pers"
+   ],
+   "tx": "La perspectiva lineal del Renacimiento coloca al espectador en un punto fijo. Los paisajistas chinos de los Song hicieron otra cosa: combinaron varias distancias en un mismo rollo para que la mirada viaje por el paisaje. Son dos soluciones distintas al mismo problema, sin contacto entre ellas.",
+   "fu": [
+    "gac-song"
+   ]
+  },
+  {
+   "id": "vang",
+   "t": "Vanguardias después de la guerra",
+   "tipo": "paralelo",
+   "h": [
+    "guta",
+    "raus",
+    "warh"
+   ],
+   "tx": "En los años cincuenta y sesenta, en Japón y en Estados Unidos, artistas jóvenes rompieron con la pintura de caballete: la acción del cuerpo en Gutai, el lienzo que solo recoge sombras en Rauschenberg, los objetos de consumo en Warhol. Gutai conocía la obra de Pollock, pero cada grupo siguió su camino.",
+   "fu": [
+    "wp-gutai",
+    "moma-warhol"
+   ]
   }
  ],
  "ramas": [
@@ -1116,7 +1260,15 @@
     "dres",
     "sina",
     "icon",
-    "rubl"
+    "rubl",
+    "song",
+    "rmbr",
+    "frie",
+    "dela",
+    "klim",
+    "malv",
+    "raus",
+    "warh"
    ],
    "fu": [
     "wp-pintura"
@@ -1204,7 +1356,8 @@
     "rave",
     "cupr",
     "deis",
-    "girh"
+    "girh",
+    "izni"
    ],
    "fu": [
     "wp-artes-decorativas"
@@ -1660,6 +1813,110 @@
    ],
    "fu": [
     "wp-trinidad-rubliov"
+   ]
+  },
+  {
+   "id": "fankuan",
+   "n": "Fan Kuan",
+   "cuando": "activo hacia el año 1000",
+   "z": "chi",
+   "tx": "Pintor chino de paisaje de la dinastía Song.",
+   "h": [
+    "song"
+   ],
+   "fu": [
+    "gac-song"
+   ]
+  },
+  {
+   "id": "rembrandt",
+   "n": "Rembrandt van Rijn",
+   "cuando": "1606 a 1669",
+   "z": "eur",
+   "tx": "Pintor y grabador holandés.",
+   "h": [
+    "rmbr"
+   ],
+   "fu": [
+    "wp-ronda"
+   ]
+  },
+  {
+   "id": "friedrich",
+   "n": "Caspar David Friedrich",
+   "cuando": "1774 a 1840",
+   "z": "eur",
+   "tx": "Pintor romántico alemán.",
+   "h": [
+    "frie"
+   ],
+   "fu": [
+    "wp-caminante"
+   ]
+  },
+  {
+   "id": "delacroix",
+   "n": "Eugène Delacroix",
+   "cuando": "1798 a 1863",
+   "z": "eur",
+   "tx": "Pintor romántico francés.",
+   "h": [
+    "dela"
+   ],
+   "fu": [
+    "wp-retrato-chopin"
+   ]
+  },
+  {
+   "id": "klimt",
+   "n": "Gustav Klimt",
+   "cuando": "1862 a 1918",
+   "z": "eur",
+   "tx": "Pintor vienés, fundador de la Secesión.",
+   "h": [
+    "klim"
+   ],
+   "fu": [
+    "secession-friso"
+   ]
+  },
+  {
+   "id": "malevich",
+   "n": "Kazimir Malévich",
+   "cuando": "1879 a 1935",
+   "z": "eur",
+   "tx": "Pintor de la vanguardia rusa, creador del suprematismo.",
+   "h": [
+    "malv"
+   ],
+   "fu": [
+    "wp-cuadrado"
+   ]
+  },
+  {
+   "id": "yoshihara",
+   "n": "Jirō Yoshihara",
+   "cuando": "1905 a 1972",
+   "z": "chi",
+   "tx": "Pintor japonés, fundador del grupo Gutai.",
+   "h": [
+    "guta"
+   ],
+   "fu": [
+    "wp-gutai"
+   ]
+  },
+  {
+   "id": "warhol",
+   "n": "Andy Warhol",
+   "cuando": "1928 a 1987",
+   "z": "ame",
+   "tx": "Artista estadounidense del arte pop.",
+   "h": [
+    "warh"
+   ],
+   "fu": [
+    "moma-warhol"
    ]
   }
  ],
@@ -3113,6 +3370,167 @@
    "enlace": "https://en.wikipedia.org/wiki/Girih_tiles",
    "licencia": "CC BY-SA 4.0; se cita y se resume",
    "consulta": "2026-12-21"
+  },
+  {
+   "id": "gac-song",
+   "autoria": "National Palace Museum (Google Arts & Culture)",
+   "titulo": "Traveling Among Mountains and Streams: An Introduction to Landscapes of Northern Song",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://artsandculture.google.com/exhibit/traveling-among-mountains-and-streams/GgKC6l-7B5oWKg",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "moc-song",
+   "autoria": "Ministerio de Cultura de Taiwán",
+   "titulo": "Los tres tesoros nacionales del Museo del Palacio Nacional",
+   "anio": 2021,
+   "enlace": "https://www.moc.gov.tw/en/information_261_137512.html",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "vam-iznik",
+   "autoria": "Victoria and Albert Museum",
+   "titulo": "Tile panel (Iznik), ficha de catálogo",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://collections.vam.ac.uk/item/O86971/tile-panel-unknown/",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "qm-iznik",
+   "autoria": "Qatar Museums",
+   "titulo": "Collection highlight: Iznik tiles",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://qm.org.qa/en/stories/all-stories/collection-highlight-iznik-tiles/",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-ronda",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "The Night Watch",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/The_Night_Watch",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-caminante",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Wanderer above the Sea of Fog",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Wanderer_above_the_Sea_of_Fog",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-retrato-chopin",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Portrait of Frédéric Chopin and George Sand",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Portrait_of_Frédéric_Chopin_and_George_Sand",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "ordrup-sand",
+   "autoria": "Ordrupgaard",
+   "titulo": "Portrait of George Sand (Delacroix, 1838)",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://ordrupgaard.dk/en/?p=2595",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "secession-friso",
+   "autoria": "Wiener Secession",
+   "titulo": "Beethoven Frieze",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://secession.at/en/beethovenfrieze",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "mahler-1902",
+   "autoria": "Mahler Foundation",
+   "titulo": "Chronology: 1902, Secession",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://mahlerfoundation.org/?p=1439",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-cuadrado",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Black Square",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Black_Square",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "tate-cuadrado",
+   "autoria": "Tate",
+   "titulo": "Five ways to look at Malevich’s Black Square",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://www.tate.org.uk/art/artists/kazimir-malevich-1561/five-ways-look-malevichs-black-square",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-gutai",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Gutai",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Gutai",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "moma-blancas",
+   "autoria": "The Metropolitan Museum of Art",
+   "titulo": "White Painting (Rauschenberg), ficha de catálogo",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://www.metmuseum.org/art/collection/search/689655",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "moma-warhol",
+   "autoria": "The Museum of Modern Art",
+   "titulo": "Andy Warhol: Campbell’s Soup Cans and Other Works, 1953–1967",
+   "anio": 2015,
+   "enlace": "https://www.moma.org/calendar/exhibitions/1517",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
   }
  ]
 }
