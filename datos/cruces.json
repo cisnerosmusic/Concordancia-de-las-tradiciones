@@ -2784,6 +2784,260 @@
     "wp-rsa",
     "wp-tcpip"
    ]
+  },
+  {
+   "id": "algp",
+   "t": "De al-Juarismi a ALGOL",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "matematicas",
+     "id": "juar",
+     "n": "Al-Juarismi y el álgebra"
+    },
+    {
+     "k": "programacion",
+     "id": "algo",
+     "n": "ALGOL 60 y la gramática de los lenguajes"
+    }
+   ],
+   "tx": "La palabra «algoritmo» viene de Algoritmi, la forma latina del nombre de al-Juarismi, el matemático de Bagdad del siglo IX cuyos libros enseñaron a Europa a calcular con cifras indias. Mil cien años después, ALGOL («lenguaje algorítmico») llevó esa palabra a su nombre.",
+   "fu": [
+    "wp-juarismi",
+    "wp-algol"
+   ]
+  },
+  {
+   "id": "lvp",
+   "t": "Del programa de Lovelace a los lenguajes",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "matematicas",
+     "id": "love",
+     "n": "Ada Lovelace y la máquina analítica"
+    },
+    {
+     "k": "programacion",
+     "id": "plan",
+     "n": "El Plankalkül de Zuse"
+    },
+    {
+     "k": "programacion",
+     "id": "a0",
+     "n": "Grace Hopper y el primer compilador"
+    }
+   ],
+   "tx": "Ada Lovelace escribió en 1843 un programa para una máquina que nunca se terminó, en una notación inventada para la ocasión. Un siglo después, Zuse y Hopper empezaron a buscar maneras de escribir programas que no dependieran de cada máquina: los lenguajes de programación.",
+   "fu": [
+    "wp-lovelace",
+    "wp-plankalkul",
+    "wp-hopper"
+   ]
+  },
+  {
+   "id": "trl",
+   "t": "De Turing y Church a LISP",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "matematicas",
+     "id": "turi",
+     "n": "Turing y los números computables"
+    },
+    {
+     "k": "programacion",
+     "id": "lisp",
+     "n": "LISP"
+    }
+   ],
+   "tx": "En 1936 Turing y Alonzo Church propusieron, por caminos distintos, qué quiere decir que algo se pueda calcular; las dos propuestas resultaron equivalentes. LISP tomó de Church la notación lambda para escribir funciones: una idea de la lógica matemática convertida en herramienta de trabajo.",
+   "fu": [
+    "wp-turing",
+    "wp-lisp"
+   ]
+  },
+  {
+   "id": "lea",
+   "t": "La CID-201 y su lenguaje",
+   "tipo": "transmision",
+   "de": [
+    {
+     "k": "computacion",
+     "id": "cid",
+     "n": "La CID-201, primera computadora cubana"
+    },
+    {
+     "k": "programacion",
+     "id": "leal",
+     "n": "LEAL, un lenguaje cubano"
+    }
+   ],
+   "tx": "La primera computadora digital cubana y el lenguaje LEAL nacieron juntos en el mismo centro de la Universidad de La Habana: el equipo diseñó a la vez la máquina y la manera de programarla.",
+   "fu": [
+    "ecured-cid",
+    "wp-cid201"
+   ]
+  },
+  {
+   "id": "pcb",
+   "t": "BASIC en cada computadora personal",
+   "tipo": "transmision",
+   "de": [
+    {
+     "k": "computacion",
+     "id": "pc",
+     "n": "La computadora personal"
+    },
+    {
+     "k": "programacion",
+     "id": "basi",
+     "n": "BASIC"
+    }
+   ],
+   "tx": "El primer producto de Bill Gates y Paul Allen fue un BASIC para el Altair 8800. Durante una década casi todas las computadoras personales se encendían directamente en BASIC: quien compraba una computadora se encontraba un lenguaje de programación esperándolo.",
+   "fu": [
+    "wp-altair",
+    "wp-basic"
+   ]
+  },
+  {
+   "id": "alt2",
+   "t": "Smalltalk y el Xerox Alto",
+   "tipo": "transmision",
+   "de": [
+    {
+     "k": "computacion",
+     "id": "alto",
+     "n": "El Xerox Alto"
+    },
+    {
+     "k": "programacion",
+     "id": "smal",
+     "n": "Smalltalk"
+    }
+   ],
+   "tx": "Smalltalk se desarrolló en el mismo centro de Xerox y sobre la misma máquina, el Alto. Sus ventanas superpuestas y sus menús formaban parte de lo que Steve Jobs vio allí en 1979.",
+   "fu": [
+    "wp-alto",
+    "wp-smalltalk"
+   ]
+  },
+  {
+   "id": "unx",
+   "t": "C, Unix y el software libre",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "programacion",
+     "id": "c",
+     "n": "C y Unix"
+    },
+    {
+     "k": "computacion",
+     "id": "gnul",
+     "n": "El software libre: GNU y Linux"
+    }
+   ],
+   "tx": "El proyecto GNU y el núcleo Linux se escribieron sobre todo en C y siguen el modelo de Unix. El lenguaje de Ritchie llegó así al software libre y, a través de él, a la mayoría de los servidores de internet y a los teléfonos Android.",
+   "fu": [
+    "wp-c",
+    "wp-gnu"
+   ]
+  },
+  {
+   "id": "wbl",
+   "t": "Los lenguajes de la web",
+   "tipo": "transmision",
+   "de": [
+    {
+     "k": "computacion",
+     "id": "web",
+     "n": "La World Wide Web"
+    },
+    {
+     "k": "programacion",
+     "id": "html",
+     "n": "HTML, el lenguaje de la web"
+    },
+    {
+     "k": "programacion",
+     "id": "js",
+     "n": "JavaScript"
+    }
+   ],
+   "tx": "La web de Berners-Lee trajo su propio lenguaje, HTML; cuatro años después JavaScript le dio movimiento. Hasta hoy una página web se hace con esas dos piezas más las hojas de estilo.",
+   "fu": [
+    "wp-web",
+    "wp-html",
+    "wp-javascript"
+   ]
+  },
+  {
+   "id": "fil",
+   "t": "1957: FORTRAN y la Illiac Suite",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "programacion",
+     "id": "fort",
+     "n": "FORTRAN"
+    },
+    {
+     "k": "musica",
+     "id": "illi",
+     "n": "La Illiac Suite"
+    }
+   ],
+   "tx": "El mismo año en que IBM entregaba FORTRAN, Lejaren Hiller y Leonard Isaacson componían en la computadora ILLIAC de la Universidad de Illinois la primera partitura hecha con reglas programadas. El cálculo científico y la música empezaron a programarse a la vez.",
+   "fu": [
+    "wp-fortran",
+    "wp-illiac"
+   ]
+  },
+  {
+   "id": "lcd",
+   "t": "De la computadora que toca música al live coding",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "musica",
+     "id": "csir",
+     "n": "Una computadora toca música"
+    },
+    {
+     "k": "programacion",
+     "id": "soni",
+     "n": "Sonic Pi, programar música"
+    }
+   ],
+   "tx": "Hacia 1950 la CSIRAC australiana ya tocaba melodías programadas nota por nota. Sesenta años después, con Sonic Pi, el músico escribe y cambia el programa delante del público mientras suena: programar se volvió una forma de tocar.",
+   "fu": [
+    "unimelb-csirac",
+    "wp-sonicpi"
+   ]
+  },
+  {
+   "id": "sld",
+   "t": "Solidity y el dinero programable",
+   "tipo": "transmision",
+   "de": [
+    {
+     "k": "dinero",
+     "id": "ethe",
+     "n": "Ethereum y los contratos inteligentes"
+    },
+    {
+     "k": "programacion",
+     "id": "soli",
+     "n": "Solidity y los contratos inteligentes"
+    }
+   ],
+   "tx": "Ethereum se diseñó para ejecutar programas, no solo para registrar pagos; Solidity es el lenguaje que se creó para escribirlos. Con él se programan los contratos inteligentes, las fichas digitales y las organizaciones autónomas descentralizadas.",
+   "fu": [
+    "wp-ethereum",
+    "wp-solidity"
+   ]
   }
  ],
  "fuentes": [
@@ -4767,6 +5021,237 @@
     "desconocido": "artículo colaborativo, sin año"
    },
    "enlace": "https://en.wikipedia.org/wiki/Internet_protocol_suite",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-juarismi",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Muhammad ibn Musa al-Khwarizmi",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Muhammad_ibn_Musa_al-Khwarizmi",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-algol",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "ALGOL 60",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/ALGOL_60",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-plankalkul",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Plankalkül",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Plankalk%C3%BCl",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-hopper",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Grace Hopper",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Grace_Hopper",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-lisp",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Lisp (programming language)",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Lisp_(programming_language)",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "ecured-cid",
+   "autoria": "EcuRed",
+   "titulo": "CID-201",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://www.ecured.cu/CID-201",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-cid201",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "CID-201",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/CID-201",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-altair",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Altair 8800",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Altair_8800",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-basic",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "BASIC",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/BASIC",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-alto",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Xerox Alto",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Xerox_Alto",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-smalltalk",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Smalltalk",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Smalltalk",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-c",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "C (programming language)",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/C_(programming_language)",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-gnu",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "GNU Project",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/GNU_Project",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-html",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "HTML",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/HTML",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-javascript",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "JavaScript",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/JavaScript",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-fortran",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Fortran",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Fortran",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-illiac",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Illiac Suite",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Illiac_Suite",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "unimelb-csirac",
+   "autoria": "Universidad de Melbourne (Escuela de Computación y Sistemas de Información)",
+   "titulo": "The music played by CSIRAC",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://cis.unimelb.edu.au/about/csirac/music/music-played",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-sonicpi",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Sonic Pi",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Sonic_Pi",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-ethereum",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Ethereum",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Ethereum",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-solidity",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Solidity",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Solidity",
    "licencia": "CC BY-SA 4.0; se cita y se resume",
    "consulta": "2026-12-22"
   }

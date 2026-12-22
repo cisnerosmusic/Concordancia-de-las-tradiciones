@@ -15,7 +15,7 @@ BASE = 'https://concordancia.ernestocisneros.art'
 SITIO = 'Atlas Comparado de las Culturas'
 AUTOR = 'Ernesto Cisneros Cino'
 MESES = {m: i + 1 for i, m in enumerate('enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre'.split())}
-GENERADAS = ['caminos', 'fichas', 'fuentes', 'pensamiento', 'textos', 'palabras', 'acerca', 'buscar', 'lenguas', 'musica', 'arte', 'arquitectura', 'artes', 'ciencia', 'ciencias', 'tecnologia', 'computacion']
+GENERADAS = ['caminos', 'fichas', 'fuentes', 'pensamiento', 'textos', 'palabras', 'acerca', 'buscar', 'lenguas', 'musica', 'arte', 'arquitectura', 'artes', 'ciencia', 'ciencias', 'tecnologia', 'computacion', 'programacion']
 
 def leer(p): return open(os.path.join(RAIZ, p), encoding='utf-8').read()
 def jl(p): return json.loads(leer(p))
@@ -914,6 +914,11 @@ _kdesc = 'Historia de la computación, tercer capítulo de la Fase III del atlas
 tema_pagina(COM, 'computacion/', 'computacion', 'Historia de la computación',
             'Cómo pasaron las sociedades de contar con cuentas y ruedas dentadas a las máquinas programables, los chips y las redes. Se distinguen las ideas, las primeras máquinas que funcionaron y su llegada al público; cuando varias aparecen a la vez en lugares distintos, el vínculo se presenta como paralelo. Continúa los hitos de las matemáticas (Lovelace, Boole, Turing, Shannon). Es el tercer capítulo de <a href="../ciencias/">Las ciencias</a>, la Fase III del atlas.',
             _kdesc, 'Los campos', 'Cinco campos: instrumentos de cálculo, máquinas programables, electrónica y microelectrónica, computación personal, redes e internet con el software libre.', 'Tipos', 'Campos', pag='ciencias/')
+PRG = jl('datos/programacion.json')
+_pdesc = 'Historia de los lenguajes de programación, cuarto capítulo de la Fase III del atlas: %d hitos de %d zonas del mundo, del Plankalkül de Zuse a Rust, con fecha, grado de certeza y fuentes; %d vínculos y %d campos con su historia.' % (len(PRG['hitos']), len({h['z'] for h in PRG['hitos']}), len(PRG['vinculos']), len(PRG.get('ramas', [])))
+tema_pagina(PRG, 'programacion/', 'programacion', 'Historia de los lenguajes de programación',
+            'Cómo aprendieron las personas a explicarle a una máquina, paso a paso, lo que tiene que hacer: de los ceros y unos a los bloques de colores. Cuando dos lenguajes se parecen sin contacto probado, el vínculo se presenta como paralelo; cuando la historia se discute, se dice. Es el cuarto capítulo de <a href="../ciencias/">Las ciencias</a>, la Fase III del atlas.',
+            _pdesc, 'Los campos', 'Cinco campos: cerca de la máquina, para calcular y gestionar, otras maneras de pensar, para aprender y crear, la web y las comunidades.', 'Tipos', 'Campos', pag='ciencias/')
 # Página interactiva «Las ciencias» (Fase III): la plantilla scripts/web/ciencias.html más los estilos, la carga de datos y el gráfico de hitos de index.html.
 def _ciencias():
     ix = open(os.path.join(RAIZ, 'index.html'), encoding='utf-8').read()
@@ -923,7 +928,7 @@ def _ciencias():
     ver = re.search(r'<span class="ver">(.*?)</span>', ix).group(1)
     t = open(os.path.join(RAIZ, 'scripts', 'web', 'ciencias.html'), encoding='utf-8').read()
     t = re.sub(r'<!-- Plantilla.*?-->\n', '', t, flags=re.S)
-    for k, v in (('{{CSS}}', css), ('{{FETCHV}}', fv), ('{{TEMAT}}', ix[i:j].rstrip()), ('{{VER}}', ver), ('{{VERPIE}}', 'v' + VERSION), ('{{BASE}}', BASE), ('{{NHC}}', str(len(CIE['hitos']))), ('{{NHT}}', str(len(TEC['hitos']))), ('{{NZT}}', str(len({h['z'] for h in TEC['hitos']}))), ('{{NHK}}', str(len(COM['hitos']))), ('{{NZK}}', str(len({h['z'] for h in COM['hitos']}))), ('{{NZC}}', str(len({h['z'] for h in CIE['hitos']}))), ('{{DESC}}', E(recorta('Las ciencias, Fase III del atlas: la historia de las ciencias (%d hitos), de la tecnología (%d hitos) y de la computación (%d hitos) en todo el mundo, con fecha, grado de certeza y fuentes, vínculos entre tradiciones, cruces con las otras disciplinas y simulaciones que genera el navegador.' % (len(CIE['hitos']), len(TEC['hitos']), len(COM['hitos'])))))):
+    for k, v in (('{{CSS}}', css), ('{{FETCHV}}', fv), ('{{TEMAT}}', ix[i:j].rstrip()), ('{{VER}}', ver), ('{{VERPIE}}', 'v' + VERSION), ('{{BASE}}', BASE), ('{{NHC}}', str(len(CIE['hitos']))), ('{{NHT}}', str(len(TEC['hitos']))), ('{{NZT}}', str(len({h['z'] for h in TEC['hitos']}))), ('{{NHK}}', str(len(COM['hitos']))), ('{{NZK}}', str(len({h['z'] for h in COM['hitos']}))), ('{{NHP}}', str(len(PRG['hitos']))), ('{{NZP}}', str(len({h['z'] for h in PRG['hitos']}))), ('{{NZC}}', str(len({h['z'] for h in CIE['hitos']}))), ('{{DESC}}', E(recorta('Las ciencias, Fase III del atlas: la historia de las ciencias (%d hitos), de la tecnología (%d hitos), de la computación (%d hitos) y de los lenguajes de programación (%d hitos) en todo el mundo, con fecha, grado de certeza y fuentes, vínculos entre tradiciones, cruces con las otras disciplinas y simulaciones que genera el navegador.' % (len(CIE['hitos']), len(TEC['hitos']), len(COM['hitos']), len(PRG['hitos'])))))):
         t = t.replace(k, v)
     SALIDA['ciencias/index.html'] = t
     PAGINAS.append(('ciencias/', '0.8'))
@@ -1470,6 +1475,7 @@ L = [f'# {SITIO}', '', f'> Atlas de religiones, mitos y pensamiento comparados, 
      '- ' + md_link('Historia de las ciencias', 'ciencia/') + ': %d hitos por zonas del mundo con fecha, certeza y fuentes, %d vínculos entre tradiciones y %d disciplinas.' % (len(CIE['hitos']), len(CIE['vinculos']), len(CIE.get('ramas', []))),
      '- ' + md_link('Historia de la tecnología', 'tecnologia/') + ': %d hitos por zonas del mundo con fecha, certeza y fuentes, %d vínculos entre tradiciones y %d campos de la técnica.' % (len(TEC['hitos']), len(TEC['vinculos']), len(TEC.get('ramas', []))),
      '- ' + md_link('Historia de la computación', 'computacion/') + ': %d hitos por zonas del mundo con fecha, certeza y fuentes, %d vínculos y %d campos.' % (len(COM['hitos']), len(COM['vinculos']), len(COM.get('ramas', []))),
+     '- ' + md_link('Historia de los lenguajes de programación', 'programacion/') + ': %d hitos por zonas del mundo con fecha, certeza y fuentes, %d vínculos y %d campos.' % (len(PRG['hitos']), len(PRG['vinculos']), len(PRG.get('ramas', []))),
      '- ' + md_link('Cruces entre disciplinas', 'datos/cruces.json') + ': %d cruces que unen hitos de matemáticas, dinero, música, arte, arquitectura, ciencias, el mapa, el mundo moderno y otras secciones, cada uno con su tipo y sus fuentes.' % len(jl('datos/cruces.json')['cruces']),
      '- ' + md_link('Acerca', 'acerca/') + ': método, autor, cómo citar y licencias.', '', '## Fichas', '']
 for k, n in FAM:

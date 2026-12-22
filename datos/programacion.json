@@ -1,0 +1,1134 @@
+{
+ "nota": "Historia de los lenguajes de programación, cuarto capítulo de la Fase III del atlas: hitos por zonas del mundo, con su fecha, su grado de certeza y sus fuentes; los vínculos entre lenguajes; los grandes campos con su historia y protagonistas. Las máquinas están en la historia de la computación; los fundamentos, en la de las matemáticas.",
+ "zonas": [
+  {
+   "id": "eur",
+   "n": "Europa",
+   "color": "#8C7AE6"
+  },
+  {
+   "id": "nam",
+   "n": "América del Norte",
+   "color": "#B07AA1"
+  },
+  {
+   "id": "lat",
+   "n": "América Latina y el Caribe",
+   "color": "#E07A5F"
+  },
+  {
+   "id": "asi",
+   "n": "Asia",
+   "color": "#3FBFB0"
+  },
+  {
+   "id": "glo",
+   "n": "Comunidades en red",
+   "color": "#9AA5B1"
+  }
+ ],
+ "hitos": [
+  {
+   "id": "plan",
+   "t": "El Plankalkül de Zuse",
+   "z": "eur",
+   "a": 1945,
+   "c": "h",
+   "tx": "Entre 1942 y 1945 Konrad Zuse, el constructor de la Z3, diseñó el Plankalkül («cálculo de planes»), un lenguaje para describir cálculos con variables, condiciones y repeticiones, mucho más cómodo que dar órdenes una por una a la máquina. Es uno de los primeros lenguajes de alto nivel que se conocen, pero no se publicó hasta 1972 y no tuvo un programa que lo tradujera para una máquina hasta mucho después.",
+   "fu": [
+    "wp-plankalkul"
+   ]
+  },
+  {
+   "id": "boot",
+   "t": "Kathleen Booth y el ensamblador",
+   "z": "eur",
+   "a": 1947,
+   "c": "h",
+   "tx": "En 1947 la matemática británica Kathleen Booth, que trabajaba con su marido Andrew Booth en el Birkbeck College de Londres, describió una forma de escribir las órdenes de la máquina con abreviaturas en lugar de con números. Se le atribuye el primer lenguaje ensamblador: el escalón más cercano al idioma de la máquina, que todavía se usa para los programas que necesitan exprimir cada componente.",
+   "fu": [
+    "wp-booth",
+    "wp-ensamblador"
+   ]
+  },
+  {
+   "id": "a0",
+   "t": "Grace Hopper y el primer compilador",
+   "z": "nam",
+   "a": 1952,
+   "c": "h",
+   "tx": "Grace Hopper, matemática y oficial de la Marina de Estados Unidos, escribió en 1952 el sistema A-0 para la UNIVAC: un programa que traducía a lenguaje de máquina instrucciones escritas de forma más sencilla. Es lo que hoy se llama un compilador. Hopper defendía algo que entonces parecía raro: que los programas se escribieran con palabras en inglés para que más personas pudieran hacerlos.",
+   "fu": [
+    "wp-hopper",
+    "wp-a0"
+   ]
+  },
+  {
+   "id": "fort",
+   "t": "FORTRAN",
+   "z": "nam",
+   "a": 1957,
+   "c": "h",
+   "tx": "En 1957 un equipo de IBM dirigido por John Backus entregó FORTRAN («traductor de fórmulas»), el primer lenguaje de alto nivel usado de forma masiva. Los científicos e ingenieros podían escribir fórmulas casi como en el papel; el compilador las convertía en un programa tan rápido como el que hubiera escrito a mano un experto. Sus versiones modernas todavía calculan el clima y la física en las supercomputadoras.",
+   "fu": [
+    "wp-fortran"
+   ]
+  },
+  {
+   "id": "lisp",
+   "t": "LISP",
+   "z": "nam",
+   "a": 1958,
+   "c": "h",
+   "tx": "En 1958 John McCarthy, del Instituto Tecnológico de Massachusetts, creó LISP, un lenguaje que trabaja con listas y en el que los programas son también datos que otros programas pueden leer y cambiar. Se convirtió en el lenguaje de la investigación en inteligencia artificial durante décadas y de él vienen ideas que hoy usan casi todos los lenguajes, como la recolección automática de la memoria que ya no se usa.",
+   "fu": [
+    "wp-lisp"
+   ]
+  },
+  {
+   "id": "cobo",
+   "t": "COBOL",
+   "z": "nam",
+   "a": 1959,
+   "c": "h",
+   "tx": "En 1959 una comisión de empresas, universidades y del gobierno de Estados Unidos, en la que participaron Grace Hopper y Jean Sammet, diseñó COBOL, un lenguaje para la contabilidad, las nóminas y los inventarios, con frases parecidas al inglés de oficina. Era para que el mismo programa funcionara en máquinas de distintos fabricantes. Muchos bancos y gobiernos siguen usando programas escritos en COBOL hace cuarenta o cincuenta años.",
+   "fu": [
+    "wp-cobol",
+    "wp-sammet"
+   ],
+   "b": 1960
+  },
+  {
+   "id": "algo",
+   "t": "ALGOL 60 y la gramática de los lenguajes",
+   "z": "eur",
+   "a": 1960,
+   "c": "h",
+   "tx": "En 1960 un comité internacional de científicos europeos y estadounidenses publicó ALGOL 60. Pocas empresas lo usaron, pero cambió la manera de pensar los lenguajes: introdujo los bloques de instrucciones anidados y se describió con una notación precisa, la forma de Backus-Naur, que todavía se usa para escribir la gramática de cualquier lenguaje. De ALGOL descienden Pascal, C y buena parte de los lenguajes actuales.",
+   "fu": [
+    "wp-algol",
+    "wp-bnf"
+   ]
+  },
+  {
+   "id": "simu",
+   "t": "Simula y los objetos",
+   "z": "eur",
+   "a": 1962,
+   "c": "h",
+   "tx": "Entre 1962 y 1967, en el Centro Noruego de Computación de Oslo, Ole-Johan Dahl y Kristen Nygaard crearon Simula para simular colas, barcos y fábricas. Para eso inventaron los «objetos»: piezas del programa que juntan datos y comportamiento, como un barco que sabe su carga y su velocidad. La programación orientada a objetos, la de Java o Python, nace aquí. Dahl y Nygaard recibieron el premio Turing en 2001.",
+   "fu": [
+    "wp-simula"
+   ],
+   "b": 1967
+  },
+  {
+   "id": "basi",
+   "t": "BASIC",
+   "z": "nam",
+   "a": 1964,
+   "c": "h",
+   "tx": "El 1 de mayo de 1964, en el Dartmouth College, John Kemeny y Thomas Kurtz pusieron en marcha BASIC, un lenguaje pensado para que cualquier estudiante, no solo los de ciencias, pudiera programar desde una terminal. En los años setenta y ochenta casi todas las computadoras personales traían BASIC: fue el primer lenguaje de millones de personas, muchas de ellas adolescentes que copiaban juegos de las revistas.",
+   "fu": [
+    "wp-basic"
+   ]
+  },
+  {
+   "id": "logo",
+   "t": "Logo y la tortuga",
+   "z": "nam",
+   "a": 1967,
+   "c": "h",
+   "tx": "En 1967 Seymour Papert, Wally Feurzeig y Cynthia Solomon crearon Logo, un lenguaje para que niñas y niños aprendieran matemáticas programando. Su personaje es una tortuga que obedece órdenes como «avanza» y «gira» y deja un rastro: al dibujar un cuadrado o una estrella, el niño descubre los ángulos por sí mismo. Papert, que había trabajado con Jean Piaget, sostenía que se aprende mejor construyendo cosas.",
+   "fu": [
+    "wp-logo",
+    "wp-papert"
+   ]
+  },
+  {
+   "id": "leal",
+   "t": "LEAL, un lenguaje cubano",
+   "z": "lat",
+   "a": 1970,
+   "c": "h",
+   "tx": "Para la CID-201, la primera computadora digital cubana, terminada en 1970, el equipo del Centro de Investigaciones Digitales de la Universidad de La Habana creó LEAL («lenguaje algorítmico»), un lenguaje de tipo autocódigo. La máquina también podía programarse en FORTRAN y en FOCAL. Es uno de los primeros lenguajes de programación hechos en América Latina.",
+   "fu": [
+    "wp-cid201",
+    "ecured-cid"
+   ]
+  },
+  {
+   "id": "pasc",
+   "t": "Pascal",
+   "z": "eur",
+   "a": 1970,
+   "c": "h",
+   "tx": "En 1970 el profesor suizo Niklaus Wirth, del Politécnico de Zúrich, publicó Pascal, un lenguaje pequeño y ordenado para enseñar a programar con claridad, que lleva el nombre de Blaise Pascal. Durante veinte años fue el lenguaje de las clases de programación en universidades y escuelas de todo el mundo, también en América Latina.",
+   "fu": [
+    "wp-pascal-lp"
+   ]
+  },
+  {
+   "id": "c",
+   "t": "C y Unix",
+   "z": "nam",
+   "a": 1972,
+   "c": "h",
+   "tx": "Hacia 1972, en los Laboratorios Bell, Dennis Ritchie creó el lenguaje C para reescribir el sistema operativo Unix, que había hecho con Ken Thompson. C permitía escribir programas cercanos a la máquina pero que podían llevarse de una computadora a otra. Linux, Windows, los teléfonos y buena parte de los programas que usamos tienen su núcleo escrito en C o en sus descendientes. Su libro de 1978 empezaba con un programa que solo escribe «hello, world».",
+   "fu": [
+    "wp-c",
+    "wp-hola-mundo"
+   ]
+  },
+  {
+   "id": "smal",
+   "t": "Smalltalk",
+   "z": "nam",
+   "a": 1972,
+   "c": "h",
+   "tx": "En el centro de investigación de Xerox en Palo Alto, Alan Kay, Dan Ingalls, Adele Goldberg y su equipo crearon Smalltalk a partir de 1972, pensando en computadoras personales que pudieran usar los niños. En Smalltalk todo es un objeto que recibe mensajes. El lenguaje venía con ventanas, menús y un entorno gráfico. Muchas ideas de las interfaces actuales salieron de ese trabajo.",
+   "fu": [
+    "wp-smalltalk"
+   ]
+  },
+  {
+   "id": "prol",
+   "t": "Prolog",
+   "z": "eur",
+   "a": 1972,
+   "c": "h",
+   "tx": "En 1972, en Marsella, Alain Colmerauer y Philippe Roussel crearon Prolog («programación en lógica»): en lugar de decirle a la máquina cómo hacer algo paso a paso, se le dan hechos y reglas; ella busca las respuestas. Se usó para traducir lenguas, para sistemas expertos y en el proyecto japonés de computadoras de quinta generación de los años ochenta.",
+   "fu": [
+    "wp-prolog"
+   ]
+  },
+  {
+   "id": "sql",
+   "t": "SQL, el idioma de las bases de datos",
+   "z": "nam",
+   "a": 1974,
+   "c": "h",
+   "tx": "En 1974 Donald Chamberlin y Raymond Boyce, de IBM, presentaron el lenguaje que hoy se llama SQL, para hacer preguntas a una base de datos con frases como «selecciona los nombres de los clientes de La Habana». Se basaba en el modelo relacional del matemático Edgar Codd. Casi todas las aplicaciones que guardan información, de un banco a una tienda en línea, hablan SQL por debajo.",
+   "fu": [
+    "wp-sql"
+   ]
+  },
+  {
+   "id": "cpp",
+   "t": "C++",
+   "z": "nam",
+   "a": 1985,
+   "c": "h",
+   "tx": "En los Laboratorios Bell, el danés Bjarne Stroustrup añadió a C los objetos de Simula. El resultado, C++, salió al público en 1985 y se convirtió en el lenguaje de los programas que necesitan mucha velocidad: los videojuegos, los navegadores, los programas de edición de sonido y de video.",
+   "fu": [
+    "wp-cpp"
+   ]
+  },
+  {
+   "id": "html",
+   "t": "HTML, el lenguaje de la web",
+   "z": "eur",
+   "a": 1991,
+   "c": "h",
+   "tx": "Para la web que inventó en el CERN, Tim Berners-Lee definió HTML, un lenguaje de marcas que dice qué parte de un texto es un título, un párrafo o un enlace. No es un lenguaje de programación sino de marcado, pero fue para muchos la puerta de entrada: bastaba un editor de texto para hacer una página que el mundo podía leer. (Nota del proyecto: la primera descripción pública de las etiquetas de HTML es de 1991.)",
+   "fu": [
+    "wp-html"
+   ]
+  },
+  {
+   "id": "pyth",
+   "t": "Python",
+   "z": "eur",
+   "a": 1991,
+   "c": "h",
+   "tx": "En febrero de 1991 el programador neerlandés Guido van Rossum, del Centro de Matemáticas e Informática de Ámsterdam, publicó Python, un lenguaje que se propone ser fácil de leer, casi como un texto. Le puso el nombre por el grupo cómico británico Monty Python. Libre y gratuito, hoy es uno de los lenguajes más usados del mundo: en la ciencia, en el análisis de datos, en la inteligencia artificial y en las escuelas.",
+   "fu": [
+    "wp-python"
+   ]
+  },
+  {
+   "id": "lua",
+   "t": "Lua, desde Río de Janeiro",
+   "z": "lat",
+   "a": 1993,
+   "c": "h",
+   "tx": "En 1993, en la Pontificia Universidad Católica de Río de Janeiro, Roberto Ierusalimschy, Luiz Henrique de Figueiredo y Waldemar Celes crearon Lua («luna» en portugués) para una empresa petrolera brasileña. Es pequeño, rápido y fácil de meter dentro de otros programas, por eso lo adoptaron muchos videojuegos para que los jugadores crearan sus propias extensiones. Es uno de los lenguajes nacidos en América Latina con más difusión en el mundo.",
+   "fu": [
+    "wp-lua",
+    "lua-hist"
+   ]
+  },
+  {
+   "id": "java",
+   "t": "Java",
+   "z": "nam",
+   "a": 1995,
+   "c": "h",
+   "tx": "En 1995 la empresa Sun Microsystems lanzó Java, creado por un equipo de James Gosling, con una promesa: «escríbelo una vez, ejecútalo en cualquier parte». Los programas en Java funcionan en una máquina virtual que se instala en cada sistema. Fue durante años el lenguaje de las empresas, de las universidades y de las aplicaciones de Android.",
+   "fu": [
+    "wp-java"
+   ]
+  },
+  {
+   "id": "js",
+   "t": "JavaScript",
+   "z": "nam",
+   "a": 1995,
+   "c": "h",
+   "tx": "En mayo de 1995 Brendan Eich, de Netscape, escribió en pocos días el primer JavaScript, un lenguaje para dar movimiento e interacción a las páginas web dentro del navegador. Pese al nombre, no tiene relación con Java: se llamó así por una estrategia comercial. Hoy funciona en todos los navegadores del mundo; las animaciones y los juegos de esta misma página están escritos en JavaScript.",
+   "fu": [
+    "wp-javascript"
+   ]
+  },
+  {
+   "id": "ruby",
+   "t": "Ruby, desde Japón",
+   "z": "asi",
+   "a": 1995,
+   "c": "h",
+   "tx": "En 1995 el programador japonés Yukihiro Matsumoto, conocido como Matz, publicó Ruby, un lenguaje pensado para que programar fuera agradable para las personas antes que eficiente para la máquina. Fue uno de los primeros lenguajes de Asia con una gran comunidad internacional; con Ruby se hicieron más tarde muchas aplicaciones web.",
+   "fu": [
+    "wp-ruby"
+   ]
+  },
+  {
+   "id": "scra",
+   "t": "Scratch, programar con bloques",
+   "z": "nam",
+   "a": 2007,
+   "c": "h",
+   "tx": "En 2007 el grupo de Mitchel Resnick en el Laboratorio de Medios del MIT publicó Scratch, que reemplaza las líneas de código por bloques de colores que se encajan como piezas de un juego de construcción. Es gratuito y está traducido a decenas de idiomas; millones de niñas, niños y jóvenes han compartido en su comunidad juegos, animaciones e historias hechas por ellos.",
+   "fu": [
+    "wp-scratch"
+   ]
+  },
+  {
+   "id": "soni",
+   "t": "Sonic Pi, programar música",
+   "z": "eur",
+   "a": 2012,
+   "c": "h",
+   "tx": "En 2012 Sam Aaron, del Laboratorio de Computación de la Universidad de Cambridge, empezó Sonic Pi, un entorno gratuito para hacer música escribiendo código, pensado para las escuelas y la pequeña computadora Raspberry Pi. Con él se practica el live coding: tocar en vivo cambiando el programa mientras suena, ante el público.",
+   "fu": [
+    "wp-sonicpi"
+   ]
+  },
+  {
+   "id": "qalb",
+   "t": "Qalb, programar en árabe",
+   "z": "glo",
+   "a": 2012,
+   "c": "h",
+   "tx": "En 2012 el artista y programador Ramsey Nasser creó Qalb («corazón» en árabe), un lenguaje que se escribe por completo en árabe, de derecha a izquierda. Lo hizo como obra de arte y como pregunta: casi todos los lenguajes de programación usan palabras en inglés, lo que pone una barrera más a quienes no lo hablan.",
+   "fu": [
+    "wp-qalb"
+   ]
+  },
+  {
+   "id": "soli",
+   "t": "Solidity y los contratos inteligentes",
+   "z": "glo",
+   "a": 2014,
+   "c": "h",
+   "tx": "En 2014 Gavin Wood propuso Solidity, el lenguaje con que se escriben los contratos inteligentes de Ethereum: programas que guardan y mueven dinero digital según reglas fijadas de antemano, sin un banco en medio. Como un error en un contrato puede costar fortunas y no se corrige con facilidad, Solidity llevó al centro una vieja pregunta de la programación: cómo estar seguro de que un programa hace lo que dice.",
+   "fu": [
+    "wp-solidity"
+   ]
+  },
+  {
+   "id": "rust",
+   "t": "Rust",
+   "z": "glo",
+   "a": 2015,
+   "c": "h",
+   "tx": "En mayo de 2015 se publicó la versión 1.0 de Rust, un lenguaje nacido en la fundación Mozilla que busca la velocidad de C sin sus errores de memoria más peligrosos, que durante décadas habían abierto la puerta a muchos ataques informáticos. Lo desarrolla una comunidad abierta y se ha empezado a usar dentro de Linux y de Windows.",
+   "fu": [
+    "wp-rust"
+   ]
+  }
+ ],
+ "vinculos": [
+  {
+   "id": "prim",
+   "t": "¿Cuál fue el primer lenguaje de alto nivel?",
+   "tipo": "debate",
+   "h": [
+    "plan",
+    "boot",
+    "a0",
+    "fort"
+   ],
+   "tx": "Depende de qué se cuente: un diseño en papel (el Plankalkül de Zuse), una notación para una máquina concreta (el ensamblador de Booth), un primer traductor automático (el A-0 de Hopper) o el primer lenguaje usado por miles de personas (FORTRAN). Los historiadores no se ponen de acuerdo. Cada respuesta destaca a una persona distinta.",
+   "fu": [
+    "wp-plankalkul",
+    "wp-a0"
+   ]
+  },
+  {
+   "id": "alg",
+   "t": "La familia de ALGOL",
+   "tipo": "transmision",
+   "h": [
+    "algo",
+    "pasc",
+    "c"
+   ],
+   "tx": "Wirth formó parte del trabajo sobre ALGOL antes de crear Pascal; C desciende de ALGOL a través de los lenguajes CPL, BCPL y B. Las llaves y los bloques de muchísimos lenguajes actuales vienen de esa familia.",
+   "fu": [
+    "wp-algol",
+    "wp-c"
+   ]
+  },
+  {
+   "id": "obj",
+   "t": "De Simula a los objetos de hoy",
+   "tipo": "transmision",
+   "h": [
+    "simu",
+    "smal",
+    "cpp",
+    "java"
+   ],
+   "tx": "Alan Kay reconoció la influencia de Simula en Smalltalk; Stroustrup llevó los objetos de Simula a C. Java tomó la sintaxis de C++ y la idea de la máquina virtual, que ya usaban Smalltalk y otros sistemas.",
+   "fu": [
+    "wp-simula",
+    "wp-cpp"
+   ]
+  },
+  {
+   "id": "tort",
+   "t": "De la tortuga de Logo a los bloques de Scratch",
+   "tipo": "transmision",
+   "h": [
+    "logo",
+    "scra"
+   ],
+   "tx": "Mitchel Resnick trabajó con Seymour Papert en el MIT. Scratch hereda la idea de Logo: que niñas y niños aprendan creando sus propios proyectos, no repitiendo ejercicios.",
+   "fu": [
+    "wp-scratch",
+    "wp-papert"
+   ]
+  },
+  {
+   "id": "idio",
+   "t": "Programar en el propio idioma",
+   "tipo": "paralelo",
+   "h": [
+    "leal",
+    "qalb",
+    "lua"
+   ],
+   "tx": "En La Habana, en Río de Janeiro y en Nueva York se crearon lenguajes con nombre en español, en portugués o en árabe; Qalb se escribe del todo en árabe. No hay contacto entre estos proyectos, pero comparten una pregunta: quién queda fuera cuando todos los lenguajes se escriben en inglés.",
+   "fu": [
+    "wp-cid201",
+    "wp-qalb"
+   ]
+  },
+  {
+   "id": "ense",
+   "t": "Lenguajes para enseñar",
+   "tipo": "paralelo",
+   "h": [
+    "basi",
+    "logo",
+    "pasc",
+    "scra",
+    "soni"
+   ],
+   "tx": "En distintas décadas y países, profesores crearon lenguajes para que sus estudiantes aprendieran: Kemeny y Kurtz en Dartmouth, Papert en el MIT, Wirth en Zúrich, Aaron en Cambridge. Cada generación tuvo su lenguaje de entrada.",
+   "fu": [
+    "wp-basic",
+    "wp-sonicpi"
+   ]
+  }
+ ],
+ "ramas": [
+  {
+   "id": "maq",
+   "n": "Cerca de la máquina",
+   "de": null,
+   "facil": "Lenguajes que hablan casi como el procesador.",
+   "tx": "Del ensamblador a C y Rust: lenguajes para los sistemas operativos y los programas que necesitan exprimir cada componente.",
+   "h": [
+    "boot",
+    "a0",
+    "c",
+    "cpp",
+    "rust"
+   ],
+   "fu": [
+    "wp-ensamblador",
+    "wp-c"
+   ],
+   "sub": [
+    "ensamblador",
+    "compiladores",
+    "sistemas"
+   ]
+  },
+  {
+   "id": "cal",
+   "n": "Para calcular y gestionar",
+   "de": null,
+   "facil": "Lenguajes para la ciencia y las oficinas.",
+   "tx": "FORTRAN para los científicos, COBOL para las empresas, ALGOL para pensar los lenguajes y SQL para las bases de datos.",
+   "h": [
+    "plan",
+    "fort",
+    "cobo",
+    "algo",
+    "sql",
+    "leal"
+   ],
+   "fu": [
+    "wp-fortran",
+    "wp-cobol"
+   ],
+   "sub": [
+    "cálculo científico",
+    "gestión",
+    "bases de datos"
+   ]
+  },
+  {
+   "id": "ide",
+   "n": "Otras maneras de pensar",
+   "de": null,
+   "facil": "Lenguajes que cambian la forma de explicar un problema.",
+   "tx": "Las funciones de LISP, la lógica de Prolog, los objetos de Simula y Smalltalk: maneras distintas de organizar un programa.",
+   "h": [
+    "lisp",
+    "simu",
+    "smal",
+    "prol"
+   ],
+   "fu": [
+    "wp-lisp",
+    "wp-simula"
+   ],
+   "sub": [
+    "funcional",
+    "lógico",
+    "orientado a objetos"
+   ]
+  },
+  {
+   "id": "apr",
+   "n": "Para aprender y crear",
+   "de": null,
+   "facil": "Lenguajes pensados para empezar.",
+   "tx": "De BASIC y Logo a Scratch y Sonic Pi: lenguajes para que cualquiera, a cualquier edad, pueda programar sus propias ideas.",
+   "h": [
+    "basi",
+    "logo",
+    "pasc",
+    "scra",
+    "soni",
+    "pyth"
+   ],
+   "fu": [
+    "wp-logo",
+    "wp-scratch"
+   ],
+   "sub": [
+    "educación",
+    "arte",
+    "música"
+   ]
+  },
+  {
+   "id": "red",
+   "n": "La web y las comunidades",
+   "de": null,
+   "facil": "Lenguajes de internet hechos entre muchos.",
+   "tx": "HTML, JavaScript, Java, Python, Ruby, Lua y Solidity: lenguajes de la red, casi todos libres y mejorados por comunidades de todo el mundo.",
+   "h": [
+    "html",
+    "js",
+    "java",
+    "ruby",
+    "lua",
+    "qalb",
+    "soli"
+   ],
+   "fu": [
+    "wp-javascript",
+    "wp-python"
+   ],
+   "sub": [
+    "web",
+    "lenguajes libres",
+    "cadenas de bloques"
+   ]
+  }
+ ],
+ "personas": [
+  {
+   "id": "booth",
+   "n": "Kathleen Booth",
+   "cuando": "1922 a 2022",
+   "z": "eur",
+   "tx": "Matemática británica, autora del primer lenguaje ensamblador.",
+   "h": [
+    "boot"
+   ],
+   "fu": [
+    "wp-booth"
+   ]
+  },
+  {
+   "id": "hopper",
+   "n": "Grace Hopper",
+   "cuando": "1906 a 1992",
+   "z": "nam",
+   "tx": "Matemática y contraalmirante de la Marina de Estados Unidos, pionera de los compiladores.",
+   "h": [
+    "a0",
+    "cobo"
+   ],
+   "fu": [
+    "wp-hopper"
+   ]
+  },
+  {
+   "id": "backus",
+   "n": "John Backus",
+   "cuando": "1924 a 2007",
+   "z": "nam",
+   "tx": "Director del equipo de FORTRAN.",
+   "h": [
+    "fort",
+    "algo"
+   ],
+   "fu": [
+    "wp-fortran"
+   ]
+  },
+  {
+   "id": "mccarthy",
+   "n": "John McCarthy",
+   "cuando": "1927 a 2011",
+   "z": "nam",
+   "tx": "Creador de LISP.",
+   "h": [
+    "lisp"
+   ],
+   "fu": [
+    "wp-lisp"
+   ]
+  },
+  {
+   "id": "sammet",
+   "n": "Jean Sammet",
+   "cuando": "1928 a 2017",
+   "z": "nam",
+   "tx": "Matemática, coautora de COBOL e historiadora de los lenguajes.",
+   "h": [
+    "cobo"
+   ],
+   "fu": [
+    "wp-sammet"
+   ]
+  },
+  {
+   "id": "dahl",
+   "n": "Ole-Johan Dahl y Kristen Nygaard",
+   "cuando": "siglo XX",
+   "z": "eur",
+   "tx": "Científicos noruegos, creadores de Simula.",
+   "h": [
+    "simu"
+   ],
+   "fu": [
+    "wp-simula"
+   ]
+  },
+  {
+   "id": "papert",
+   "n": "Seymour Papert",
+   "cuando": "1928 a 2016",
+   "z": "nam",
+   "tx": "Matemático y educador sudafricano, cocreador de Logo.",
+   "h": [
+    "logo"
+   ],
+   "fu": [
+    "wp-papert"
+   ]
+  },
+  {
+   "id": "wirth",
+   "n": "Niklaus Wirth",
+   "cuando": "1934 a 2024",
+   "z": "eur",
+   "tx": "Profesor suizo, creador de Pascal.",
+   "h": [
+    "pasc"
+   ],
+   "fu": [
+    "wp-pascal-lp"
+   ]
+  },
+  {
+   "id": "ritchie",
+   "n": "Dennis Ritchie",
+   "cuando": "1941 a 2011",
+   "z": "nam",
+   "tx": "Creador de C y coautor de Unix.",
+   "h": [
+    "c"
+   ],
+   "fu": [
+    "wp-c"
+   ]
+  },
+  {
+   "id": "vanrossum",
+   "n": "Guido van Rossum",
+   "cuando": "nacido en 1956",
+   "z": "eur",
+   "tx": "Programador neerlandés, creador de Python.",
+   "h": [
+    "pyth"
+   ],
+   "fu": [
+    "wp-python"
+   ]
+  },
+  {
+   "id": "ierusalimschy",
+   "n": "Roberto Ierusalimschy",
+   "cuando": "nacido en 1960",
+   "z": "lat",
+   "tx": "Profesor brasileño, uno de los creadores de Lua.",
+   "h": [
+    "lua"
+   ],
+   "fu": [
+    "wp-lua"
+   ]
+  },
+  {
+   "id": "matsumoto",
+   "n": "Yukihiro Matsumoto",
+   "cuando": "nacido en 1965",
+   "z": "asi",
+   "tx": "Programador japonés, creador de Ruby.",
+   "h": [
+    "ruby"
+   ],
+   "fu": [
+    "wp-ruby"
+   ]
+  },
+  {
+   "id": "resnick",
+   "n": "Mitchel Resnick",
+   "cuando": "nacido en 1956",
+   "z": "nam",
+   "tx": "Investigador del MIT, creador de Scratch.",
+   "h": [
+    "scra"
+   ],
+   "fu": [
+    "wp-scratch"
+   ]
+  }
+ ],
+ "fuentes": [
+  {
+   "id": "wp-plankalkul",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Plankalkül",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Plankalk%C3%BCl",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-booth",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Kathleen Booth",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Kathleen_Booth",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-ensamblador",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Assembly language",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Assembly_language",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-hopper",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Grace Hopper",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Grace_Hopper",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-a0",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "A-0 System",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/A-0_System",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-fortran",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Fortran",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Fortran",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-lisp",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Lisp (programming language)",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Lisp_(programming_language)",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-cobol",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "COBOL",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/COBOL",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-sammet",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Jean E. Sammet",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Jean_E._Sammet",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-algol",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "ALGOL 60",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/ALGOL_60",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-bnf",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Backus–Naur form",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Backus%E2%80%93Naur_form",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-simula",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Simula",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Simula",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-basic",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "BASIC",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/BASIC",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-logo",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Logo (programming language)",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Logo_(programming_language)",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-papert",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Seymour Papert",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Seymour_Papert",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-cid201",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "CID-201",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/CID-201",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "ecured-cid",
+   "autoria": "EcuRed",
+   "titulo": "CID-201",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://www.ecured.cu/CID-201",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-pascal-lp",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Pascal (programming language)",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Pascal_(programming_language)",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-c",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "C (programming language)",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/C_(programming_language)",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-smalltalk",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Smalltalk",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Smalltalk",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-prolog",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Prolog",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Prolog",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-sql",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "SQL",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/SQL",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-cpp",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "C++",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/C%2B%2B",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-html",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "HTML",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/HTML",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-python",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "History of Python",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/History_of_Python",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-lua",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Lua",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Lua",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "lua-hist",
+   "autoria": "Ierusalimschy, Roberto; de Figueiredo, Luiz Henrique; Celes, Waldemar",
+   "titulo": "The evolution of Lua",
+   "anio": 2007,
+   "enlace": "https://www.lua.org/history.html",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-java",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Java (programming language)",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Java_(programming_language)",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-javascript",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "JavaScript",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/JavaScript",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-ruby",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Ruby (programming language)",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Ruby_(programming_language)",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-scratch",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Scratch (programming language)",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Scratch_(programming_language)",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-sonicpi",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Sonic Pi",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Sonic_Pi",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-qalb",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Qalb (programming language)",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Qalb_(programming_language)",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-solidity",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Solidity",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Solidity",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-rust",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Rust (programming language)",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Rust_(programming_language)",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-hola-mundo",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "\"Hello, World!\" program",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/%22Hello,_World!%22_program",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  }
+ ]
+}

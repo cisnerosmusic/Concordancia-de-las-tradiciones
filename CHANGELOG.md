@@ -1,5 +1,13 @@
 # Registro de cambios
 
+## v3.0.4 · 2026-12-22 · Historia de los lenguajes de programación
+
+- Las ciencias: cuarto capítulo de la Fase III, la historia de los lenguajes de programación, con una introducción para quien nunca ha programado y una invitación a los jóvenes a aprender y participar.
+- 28 hitos de 5 zonas, del Plankalkül de Zuse a Rust: Kathleen Booth y el ensamblador, Grace Hopper y el primer compilador, FORTRAN, LISP, COBOL, ALGOL 60, Simula, BASIC, Logo, LEAL en La Habana, Pascal, C, Smalltalk, Prolog, SQL, C++, HTML, Python, Lua en Río de Janeiro, Java, JavaScript, Ruby en Japón, Scratch, Sonic Pi, Qalb en árabe y Solidity.
+- Cinco campos, seis vínculos (entre ellos el debate sobre el primer lenguaje de alto nivel), trece protagonistas y una tortuga al estilo de Logo para escribir el primer programa.
+- Once cruces nuevos con las matemáticas (al-Juarismi, Lovelace, Turing y Church), la computación, la música (la Illiac Suite, CSIRAC) y el dinero (Ethereum).
+- Página de consulta programacion/.
+
 ## v3.0.3 · 2026-12-22 · Revisión de la computación
 
 - Historia de la computación: Clementina, con su fecha exacta de puesta en marcha (15 de mayo de 1961) y su llegada a Buenos Aires a fines de 1960, en lugar de un año de compra sin verificar.

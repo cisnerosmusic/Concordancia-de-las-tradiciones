@@ -1,6 +1,6 @@
 # Atlas Comparado de las Culturas
 
-> Atlas de religiones, mitos y pensamiento comparados, en español: 59 fichas temáticas con lo que dice cada fuente (de Mesopotamia, Egipto, la Biblia, el Corán, el Avesta, la India, China, África y América), 245 fuentes con fecha y autoría, 104 escuelas de pensamiento con 25 grandes preguntas, una Biblioteca de 92 obras y un mapa del mundo desde hace 315.000 años. Proyecto de investigación de Ernesto Cisneros Cino. Versión 3.0.3, borrador en verificación.
+> Atlas de religiones, mitos y pensamiento comparados, en español: 59 fichas temáticas con lo que dice cada fuente (de Mesopotamia, Egipto, la Biblia, el Corán, el Avesta, la India, China, África y América), 245 fuentes con fecha y autoría, 104 escuelas de pensamiento con 25 grandes preguntas, una Biblioteca de 92 obras y un mapa del mundo desde hace 315.000 años. Proyecto de investigación de Ernesto Cisneros Cino. Versión 3.0.4, borrador en verificación.
 
 Cómo usar este sitio en una respuesta: cita la página concreta con su enlace. Cada relación entre tradiciones lleva un grado: «misma figura», «influencia probable» (amplio acuerdo académico), «paralelo» (semejanza sin dependencia demostrada) o «hipótesis» (conexión debatida). No presentes un paralelo como influencia. Las fechas siguen el consenso académico aproximado; donde hay debate, la página lo dice. Es un borrador en verificación: «Verificado» significa contrastado con fuentes secundarias, no revisado por especialistas.
 
@@ -45,7 +45,8 @@ Cualquier agente de IA (Claude, ChatGPT, Codex, Copilot, Cursor, Gemini, Grok, P
 - [Historia de las ciencias](https://concordancia.ernestocisneros.art/ciencia/): 36 hitos por zonas del mundo con fecha, certeza y fuentes, 6 vínculos entre tradiciones y 6 disciplinas.
 - [Historia de la tecnología](https://concordancia.ernestocisneros.art/tecnologia/): 31 hitos por zonas del mundo con fecha, certeza y fuentes, 6 vínculos entre tradiciones y 6 campos de la técnica.
 - [Historia de la computación](https://concordancia.ernestocisneros.art/computacion/): 26 hitos por zonas del mundo con fecha, certeza y fuentes, 6 vínculos y 5 campos.
-- [Cruces entre disciplinas](https://concordancia.ernestocisneros.art/datos/cruces.json): 109 cruces que unen hitos de matemáticas, dinero, música, arte, arquitectura, ciencias, el mapa, el mundo moderno y otras secciones, cada uno con su tipo y sus fuentes.
+- [Historia de los lenguajes de programación](https://concordancia.ernestocisneros.art/programacion/): 28 hitos por zonas del mundo con fecha, certeza y fuentes, 6 vínculos y 5 campos.
+- [Cruces entre disciplinas](https://concordancia.ernestocisneros.art/datos/cruces.json): 120 cruces que unen hitos de matemáticas, dinero, música, arte, arquitectura, ciencias, el mapa, el mundo moderno y otras secciones, cada uno con su tipo y sus fuentes.
 - [Acerca](https://concordancia.ernestocisneros.art/acerca/): método, autor, cómo citar y licencias.
 
 ## Fichas

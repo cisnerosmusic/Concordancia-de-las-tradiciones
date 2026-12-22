@@ -33,11 +33,15 @@ Generado por `scripts/auditoria.py`; no se edita a mano.
 - computacion: hitos que no están en ninguna rama o forma: ninguno.
 - computacion: hitos sin vínculo (transmisión, paralelo o debate): 6 de 26.
 - computacion: zonas y épocas sin ningún hito (13): afr/Antigüedad, afr/Edad Media, afr/Época moderna, chi/Antigüedad, chi/Edad Media, chi/Siglos XX y XXI, eur/Antigüedad, eur/Edad Media, ame/Antigüedad, ame/Edad Media, glo/Antigüedad, glo/Edad Media, glo/Época moderna
+- programacion: hitos que no están en ninguna rama o forma: ninguno.
+- programacion: hitos sin vínculo (transmisión, paralelo o debate): 10 de 28.
+- programacion: zonas y épocas sin ningún hito (15): eur/Antigüedad, eur/Edad Media, eur/Época moderna, nam/Antigüedad, nam/Edad Media, nam/Época moderna, lat/Antigüedad, lat/Edad Media, lat/Época moderna, asi/Antigüedad, asi/Edad Media, asi/Época moderna, glo/Antigüedad, glo/Edad Media, glo/Época moderna
 - lenguas: lenguas o variedades sin ningún uso fechado (34 de 81): hebrea, sanscrito, maanyan, arabe-egipcio, chino-antiguo, chino-medio, mandarin, tibetano-clasico, japones, coreano, ainu-hokkaido, tamil-antiguo, tamil, vietnamita, armenio, georgiano, maori, tahitiano, rapanui, samoano, fiyiano, warlpiri, pitjantjatjara, quechua-cusco, aimara-central, lakota, inuktitut, maya-yucateco, lsf, asl, lsm, lse, lsn, kata-kolok
 
 ## Redundancias
 
 - Hitos que se parecen mucho (mismas palabras y fechas cercanas): 
+  - computacion:cid y programacion:leal (0.44)
   - dinero:mpes y tecnologia:mpsa (0.31)
   - arte:izni y arquitectura:sule (0.22)
 - matematicas: fuentes repetidas con distinto id: ninguna.
@@ -48,6 +52,7 @@ Generado por `scripts/auditoria.py`; no se edita a mano.
 - ciencia: fuentes repetidas con distinto id: ninguna.
 - tecnologia: fuentes repetidas con distinto id: ninguna.
 - computacion: fuentes repetidas con distinto id: ninguna.
+- programacion: fuentes repetidas con distinto id: ninguna.
 - Una misma fuente con id distinto en matemáticas y dinero: ninguna.
 
 ## Posibles contradicciones
@@ -295,5 +300,25 @@ Generado por `scripts/auditoria.py`; no se edita a mano.
 - computacion, ficha engelbart: el año 1925 de «cuando» no aparece en sus hitos.
 - computacion, ficha engelbart: el año 2013 de «cuando» no aparece en sus hitos.
 - computacion, ficha bernerslee: el año 1955 de «cuando» no aparece en sus hitos.
+- programacion, ficha booth: el año 1922 de «cuando» no aparece en sus hitos.
+- programacion, ficha booth: el año 2022 de «cuando» no aparece en sus hitos.
+- programacion, ficha hopper: el año 1906 de «cuando» no aparece en sus hitos.
+- programacion, ficha hopper: el año 1992 de «cuando» no aparece en sus hitos.
+- programacion, ficha backus: el año 1924 de «cuando» no aparece en sus hitos.
+- programacion, ficha backus: el año 2007 de «cuando» no aparece en sus hitos.
+- programacion, ficha mccarthy: el año 1927 de «cuando» no aparece en sus hitos.
+- programacion, ficha mccarthy: el año 2011 de «cuando» no aparece en sus hitos.
+- programacion, ficha sammet: el año 1928 de «cuando» no aparece en sus hitos.
+- programacion, ficha sammet: el año 2017 de «cuando» no aparece en sus hitos.
+- programacion, ficha papert: el año 1928 de «cuando» no aparece en sus hitos.
+- programacion, ficha papert: el año 2016 de «cuando» no aparece en sus hitos.
+- programacion, ficha wirth: el año 1934 de «cuando» no aparece en sus hitos.
+- programacion, ficha wirth: el año 2024 de «cuando» no aparece en sus hitos.
+- programacion, ficha ritchie: el año 1941 de «cuando» no aparece en sus hitos.
+- programacion, ficha ritchie: el año 2011 de «cuando» no aparece en sus hitos.
+- programacion, ficha vanrossum: el año 1956 de «cuando» no aparece en sus hitos.
+- programacion, ficha ierusalimschy: el año 1960 de «cuando» no aparece en sus hitos.
+- programacion, ficha matsumoto: el año 1965 de «cuando» no aparece en sus hitos.
+- programacion, ficha resnick: el año 1956 de «cuando» no aparece en sus hitos.
 
 (Nota: estas comprobaciones solo señalan candidatos; la decisión es de una persona.)
