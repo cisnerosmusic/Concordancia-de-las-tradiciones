@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## v3.0.3 · 2026-12-22 · Revisión de la computación
+
+- Historia de la computación: Clementina, con su fecha exacta de puesta en marcha (15 de mayo de 1961) y su llegada a Buenos Aires a fines de 1960, en lugar de un año de compra sin verificar.
+
 ## v3.0.2 · 2026-12-22 · Historia de la computación
 
 - Las ciencias: tercer capítulo de la Fase III, la historia de la computación, con 26 hitos de 5 zonas, del suanpan y la regla de cálculo a la computación cuántica: Pascal y Leibniz, Babbage, Hollerith, la Z3, Colossus, ENIAC y sus programadoras, la Baby de Mánchester, la MESM de Lébedev, el transistor, el circuito integrado, Clementina en Buenos Aires, la ley de Moore, Engelbart, ARPANET, la CID-201 en La Habana, el Intel 4004, el Xerox Alto, la computadora personal, TCP/IP, GNU y Linux, la web, el teléfono inteligente y Ushahidi.

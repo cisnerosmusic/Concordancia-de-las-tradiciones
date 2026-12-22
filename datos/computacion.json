@@ -170,7 +170,7 @@
    "z": "ame",
    "a": 1961,
    "c": "h",
-   "tx": "En 1961 empezó a funcionar en la Facultad de Ciencias Exactas de la Universidad de Buenos Aires Clementina, una Ferranti Mercury traída de Inglaterra por iniciativa del matemático Manuel Sadosky: la primera computadora científica de Argentina. En su Instituto de Cálculo trabajaron pioneras como Rebeca Guber y Cecilia Berdichevsky. El golpe de Estado de 1966 y la represión en la universidad dispersaron a ese grupo.",
+   "tx": "El 15 de mayo de 1961 empezó a funcionar en la Facultad de Ciencias Exactas de la Universidad de Buenos Aires Clementina, una Ferranti Mercury traída de Inglaterra por iniciativa del matemático Manuel Sadosky: la primera computadora científica de Argentina. En su Instituto de Cálculo trabajaron pioneras como Rebeca Guber y Cecilia Berdichevsky. El golpe de Estado de 1966 y la represión en la universidad dispersaron a ese grupo.",
    "fu": [
     "uba-clementina",
     "ar-clementina"
@@ -399,7 +399,7 @@
     "clem",
     "cid"
    ],
-   "tx": "Argentina compró en 1958 una computadora británica y formó a sus programadores; Cuba diseñó y construyó la suya en 1970. Dos caminos para empezar la computación en la región, en contextos políticos muy distintos.",
+   "tx": "Argentina compró una computadora británica (llegó a Buenos Aires a fines de 1960) y formó a sus programadores; Cuba diseñó y construyó la suya en 1970. Dos caminos para empezar la computación en la región, en contextos políticos muy distintos.",
    "fu": [
     "uba-clementina",
     "ecured-cid"
