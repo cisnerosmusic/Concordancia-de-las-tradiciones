@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## v3.0.12 · 2026-12-22 · Ilustraciones de los capítulos de las artes y de las ciencias
+
+- Las artes: ilustraciones de cabecera para la historia de la música, del arte y de la arquitectura, con el mismo tratamiento que las secciones de la portada (fundido a la izquierda, aparición suave al llegar, texto alternativo descriptivo).
+- Las ciencias: ilustraciones para la historia de las ciencias, de la computación, de los lenguajes de programación y de la inteligencia artificial. La tecnología queda sin imagen por ahora.
+- Imágenes en img/secciones/, en WebP de 1440 por 480 píxeles.
+
 ## v3.0.11 · 2026-12-22 · «Cómo se hace», sin nombrar sistemas
 
 - «Cómo se hace» (portada, README y página Acerca): el texto habla de agentes de inteligencia artificial en general, sin nombrar ningún sistema.

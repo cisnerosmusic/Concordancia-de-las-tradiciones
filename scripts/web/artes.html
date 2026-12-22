@@ -53,7 +53,7 @@
 <nav class="arnav" aria-label="Capítulos de la Fase II"><a href="#musica">Historia de la música</a> <a href="#arte">Historia del arte</a> <a href="#arquitectura">Historia de la arquitectura</a> <a href="../musica/">Consulta: música</a> <a href="../arte/">Consulta: arte</a> <a href="../arquitectura/">Consulta: arquitectura</a> <a href="../#hoja">Hoja de ruta</a></nav>
 </div></header>
 <main>
-<section class="band" id="musica"><div class="in">
+<section class="band conban" id="musica"><div class="sban" aria-hidden="true"><img src="../img/secciones/musica.webp" width="1440" height="480" alt="Una lira, el rostro de una cantante, un cuerno, una flauta de Pan, un relieve egipcio con un músico, tambores, una flauta, un laúd, un violín, un micrófono antiguo, una partitura y un piano. Ilustración de la historia de la música." loading="lazy" decoding="async"></div><div class="in">
 <h2>Historia de la música</h2>
 <p class="lead">Para qué hicieron música las sociedades, con qué instrumentos, cómo la afinaron, cómo la escribieron y cómo la grabaron: de las flautas de hueso de la Edad del Hielo a las computadoras que componen. El tiempo corre de izquierda a derecha y cada franja es una zona del mundo. La escala no es uniforme: los milenios antiguos se comprimen. Toca un hito para leer su ficha.</p>
 <div class="chips" id="muf" role="group" aria-label="Épocas"></div>
@@ -101,7 +101,7 @@
 <details class="pzl"><summary>Todos los hitos, por zonas</summary><div id="mul"></div></details>
 <p class="hint" style="max-width:80ch">Hasta ahora: {{NHM}} hitos de {{NZM}} zonas del mundo. Los vacíos señalados en la hoja de ruta ya tienen su primer lote; quedan muchas épocas y regiones por ampliar, que llegarán en las próximas revisiones. Donde los datos no alcanzan, la ficha lo dice en una nota del proyecto e indica si la laguna es de fecha, de interpretación o de fuente. Página de consulta: <a href="../musica/">Historia de la música</a>. Estado: borrador, abierto a revisión.</p>
 </div></section>
-<section class="band" id="arte" style="background:var(--soft)"><div class="in">
+<section class="band conban" id="arte" style="background:var(--soft)"><div class="sban" aria-hidden="true"><img src="../img/secciones/arte.webp" width="1440" height="480" alt="Un busto clásico, una columna jónica, un plano de arcos, una cúpula con alminar, una pirámide escalonada, un Shiva Nataraja de bronce, un biombo con ramas en flor, una paleta con pinceles, un tambor tabla, una flauta, una máscara de teatro y un violín. Ilustración de la historia del arte." loading="lazy" decoding="async"></div><div class="in">
 <h2>Historia del arte</h2>
 <p class="lead">Qué imágenes y objetos hicieron las sociedades, con qué técnicas y para qué: del primer trazo de ocre, hace unos 73.000 años, a los retratos que genera una red neuronal. El tiempo corre de izquierda a derecha y cada franja es una zona del mundo. La escala no es uniforme: los milenios antiguos se comprimen. Toca un hito para leer su ficha; las obras se ven en las fuentes enlazadas.</p>
 <div class="chips" id="arf" role="group" aria-label="Épocas"></div>
@@ -130,7 +130,7 @@
 <details class="pzl"><summary>Todos los hitos, por zonas</summary><div id="arl"></div></details>
 <p class="hint" style="max-width:80ch">Hasta ahora: {{NHA}} hitos de {{NZA}} zonas del mundo. Los grandes vacíos señalados en la hoja de ruta ya tienen su primer lote; quedan muchas épocas y regiones por ampliar, que llegarán en las próximas revisiones. Donde los datos no alcanzan, la ficha lo dice en una nota del proyecto. Página de consulta: <a href="../arte/">Historia del arte</a>. Estado: borrador, abierto a revisión.</p>
 </div></section>
-<section class="band" id="arquitectura"><div class="in">
+<section class="band conban" id="arquitectura"><div class="sban" aria-hidden="true"><img src="../img/secciones/arquitectura.webp" width="1440" height="480" alt="Una pirámide egipcia, el Coliseo, un acueducto, un templo griego, una cúpula con alminares, una catedral gótica, una pirámide escalonada, una pagoda y casas de adobe, con un compás y un plano. Ilustración de la historia de la arquitectura." loading="lazy" decoding="async"></div><div class="in">
 <h2>Historia de la arquitectura</h2>
 <p class="lead">Qué construyeron las sociedades, con qué materiales y para qué: de los pilares de Göbekli Tepe, hace más de once mil años, a los edificios calculados por computadora. Casas, templos y tumbas, murallas, acueductos, ciudades, palacios, fábricas. El tiempo corre de izquierda a derecha y cada franja es una zona del mundo; la escala no es uniforme. Toca un hito para leer su ficha; los edificios se ven en las fuentes enlazadas.</p>
 <div class="chips" id="aqf" role="group" aria-label="Épocas"></div>
@@ -283,5 +283,6 @@ const all=()=>{arco();emp();sala()};all();
 matchMedia('(prefers-color-scheme: dark)').addEventListener?.('change',all);
 })();
 </script>
+<script>(()=>{const B=[...document.querySelectorAll('.sban')];if(!B.length)return;if(!('IntersectionObserver' in window)){B.forEach(b=>b.classList.add('vis'));return}const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('vis');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px',threshold:.12});B.forEach(b=>io.observe(b))})();</script>
 </body>
 </html>
