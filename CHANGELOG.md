@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## v3.0.14 · 2026-12-22 · Unas palabras del autor en la historia de la música
+
+- Historia de la música: la introducción se abre con unas palabras del autor sobre la definición de música que le dio su profesor de piano a los seis años y sobre la música, las matemáticas, la física y la filosofía como arte y ciencia a la vez.
+
 ## v3.0.13 · 2026-12-22 · Las líneas del tiempo empiezan donde empiezan los hechos
 
 - Líneas del tiempo de los temas (matemáticas, dinero, música, arte, arquitectura, ciencias, tecnología, computación, programación, inteligencia artificial): en «Todas», el eje empieza en el hito más antiguo del capítulo en lugar de hace 22.000 años. La de la IA empieza en 1920; la de programación, en 1945; la de computación, a finales del siglo XVI.
