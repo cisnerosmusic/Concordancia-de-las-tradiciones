@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## v2.0.12 · 2026-12-21 · Bizancio y la caligrafía islámica
+
+- Diez hitos nuevos de arte. Bizancio: Justiniano y Teodora en San Vital de Rávena, el Pantocrátor del Sinaí, la querella de las imágenes, la Deésis de Santa Sofía, la Trinidad de Rubliov. Islam: los mosaicos y las inscripciones de la Cúpula de la Roca, el Corán azul, Ibn Muqla y la escritura proporcionada, el Corán de Ibn al-Bawwab, los girih de Darb-i Imam.
+- Técnica nueva: la caligrafía (ocho técnicas en total). Tres vínculos: del mosaico bizantino al islámico, del cúfico a las escrituras redondas, el icono de Bizancio a Moscú. Cinco protagonistas más.
+- Cinco cruces: Abd al-Malik, la cúpula y el dinar sin imágenes; la guerra de las imágenes en las monedas de Justiniano II y del califa (se discute); el icono como teología; la proporción en la letra y en la música en la Bagdad del siglo X; al-Kashi y los girih en el Irán del siglo XV.
+
 ## v2.0.11 · 2026-12-21 · Arte maya y andino
 
 - Once hitos nuevos de arte americano. Maya: los murales de San Bartolo, la lápida de Pakal, el dintel 24 de Yaxchilán, los murales de Bonampak, el Códice de Dresde. Andes: el Lanzón de Chavín, los mantos de Paracas, las líneas de Nasca, las cabezas retrato moche, la Puerta del Sol de Tiwanaku, la túnica real de tocapus. Dos vínculos: el dios de los báculos (se discute) y el paso del tejido de Paracas a Nasca.

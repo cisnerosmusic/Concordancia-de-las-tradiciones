@@ -733,6 +733,136 @@
     "harvard-tunica",
     "getty-tocapu"
    ]
+  },
+  {
+   "id": "rave",
+   "t": "Justiniano y Teodora en San Vital de Rávena",
+   "z": "gre",
+   "a": 547,
+   "c": "h",
+   "tx": "La iglesia octogonal de San Vital, en Rávena, se empezó hacia 526 bajo los ostrogodos y se consagró en 547, cuando la ciudad ya era bizantina. A los lados del ábside, dos mosaicos de vidrio y oro muestran al emperador Justiniano y a la emperatriz Teodora con su corte, llevando el pan y el vino de la misa. Ninguno de los dos estuvo nunca en Rávena: las imágenes afirmaban el poder de Constantinopla sobre la ciudad reconquistada. Es el mayor conjunto de mosaicos bizantinos que se conserva fuera de Estambul.",
+   "fu": [
+    "sh-sanvitale",
+    "wp-san-vitale"
+   ]
+  },
+  {
+   "id": "sina",
+   "t": "El Pantocrátor del Sinaí",
+   "z": "gre",
+   "a": 530,
+   "b": 570,
+   "c": "d",
+   "tx": "En el monasterio de Santa Catalina, al pie del monte Sinaí, se conserva el icono más antiguo que se conoce de Cristo Pantocrátor, «el que todo lo gobierna». Está pintado a la encáustica, con cera de color sobre tabla, hacia mediados del siglo VI. Las dos mitades del rostro no son iguales: muchos estudiosos ven ahí las dos naturalezas de Cristo, humana y divina. Sobrevivió porque, cuando estalló la querella de las imágenes, el Sinaí ya estaba bajo dominio musulmán y fuera del alcance de los iconoclastas. (Nota del proyecto: la fecha exacta no se conoce.)",
+   "fu": [
+    "wp-pantocrator-sinai",
+    "sh-sinai"
+   ]
+  },
+  {
+   "id": "cupr",
+   "t": "Los mosaicos y las inscripciones de la Cúpula de la Roca",
+   "z": "isl",
+   "a": 691,
+   "b": 692,
+   "c": "h",
+   "mapa": [
+    "cup"
+   ],
+   "tx": "El califa omeya Abd al-Malik mandó levantar en Jerusalén, terminada hacia 691 o 692, la Cúpula de la Roca: un octógono con cúpula sobre la roca sagrada, la obra de arquitectura islámica más antigua que se conserva. Sus mosaicos de vidrio y oro siguen las técnicas bizantinas, pero no muestran personas ni animales: árboles, joyas, coronas bizantinas y persas. Una banda de inscripciones en escritura cúfica recorre el interior con las proclamas más antiguas del islam fechadas en piedra, algunas sobre Jesús como profeta.",
+   "fu": [
+    "wp-cupula-roca",
+    "met-cupula"
+   ]
+  },
+  {
+   "id": "icon",
+   "t": "La querella de las imágenes",
+   "z": "gre",
+   "a": 726,
+   "b": 843,
+   "c": "h",
+   "tx": "Entre 726 o 730 y 843, con una pausa de 787 a 815, los emperadores de Constantinopla prohibieron las imágenes religiosas por considerarlas idolatría: según la tradición, todo empezó cuando León III mandó quitar un icono de Cristo de la puerta del palacio. Se destruyeron mosaicos e iconos y se persiguió a sus defensores. En 843 la emperatriz Teodora restauró los iconos; la Iglesia ortodoxa lo celebra aún como el Triunfo de la Ortodoxia. Muy pocos iconos anteriores sobrevivieron, casi todos en el Sinaí o en las monedas.",
+   "fu": [
+    "met-iconoclasia",
+    "columbia-iconoclasia"
+   ]
+  },
+  {
+   "id": "cora",
+   "t": "El Corán azul",
+   "z": "isl",
+   "a": 850,
+   "b": 970,
+   "c": "d",
+   "tx": "Es uno de los manuscritos más lujosos del Corán: letras de oro en escritura cúfica, quince líneas por página, sobre pergamino teñido de índigo, con marcas de versículo de plata. Hicieron falta al menos 150 ovejas para el pergamino. Probablemente se copió en el norte de África, quizá en Cairuán, donde estaba al menos desde 1294; sus hojas están hoy repartidas por el mundo. El fondo de color recuerda los códices bizantinos de pergamino teñido de púrpura. (Nota del proyecto: su fecha, su lugar y su mecenas se discuten; las propuestas van de mediados del siglo IX a mediados del X.)",
+   "fu": [
+    "wp-coran-azul",
+    "met-coran-azul",
+    "akm-coran-azul"
+   ]
+  },
+  {
+   "id": "muql",
+   "t": "Ibn Muqla y la escritura proporcionada",
+   "z": "isl",
+   "a": 900,
+   "b": 940,
+   "c": "d",
+   "tx": "Ibn Muqla, visir de los califas abasíes en Bagdad (murió hacia 940), es recordado como el creador de la «escritura proporcionada»: cada letra se mide con el punto en forma de rombo que deja la caña al apoyarse en el papel. El álif, la primera letra, mide un número fijo de puntos y su altura da el diámetro de un círculo con el que se trazan las demás. De ese sistema salieron las seis escrituras clásicas de la caligrafía árabe, como el nasj y el zuluz. (Nota del proyecto: su tratado se conoce por fuentes posteriores; el sistema exacto se reconstruye con dudas.)",
+   "fu": [
+    "wp-ibn-muqla",
+    "met-proporcion"
+   ]
+  },
+  {
+   "id": "bawb",
+   "t": "El Corán de Ibn al-Bawwab",
+   "z": "isl",
+   "a": 1000,
+   "b": 1001,
+   "c": "h",
+   "tx": "En el año 391 de la hégira (1000 o 1001), el calígrafo Ibn al-Bawwab copió e iluminó en Bagdad un Corán en papel, en formato vertical y en escritura redonda, el nasj, en lugar del cúfico angular: es el Corán más antiguo que se conserva escrito en letra cursiva. Firmó y fechó el libro. Se dice que copió 64 Coranes; este, hoy en la Chester Beatty Library de Dublín, es el único que ha llegado con su nombre.",
+   "fu": [
+    "wp-ibn-bawwab",
+    "cbl-bawwab"
+   ]
+  },
+  {
+   "id": "deis",
+   "t": "La Deésis de Santa Sofía",
+   "z": "gre",
+   "a": 1261,
+   "c": "d",
+   "tx": "En 1261 los bizantinos recuperaron Constantinopla, que los cruzados habían tomado en 1204. Poco después, en la galería sur de Santa Sofía, se colocó un gran mosaico de la Deésis: Cristo entre la Virgen y san Juan Bautista, que interceden por la humanidad. Los rostros, modelados con teselas diminutas como si fueran pintura, muestran el naturalismo del último arte bizantino. Cuando la iglesia se convirtió en mezquita, quedó cubierto; se redescubrió en 1933. (Nota del proyecto: la fecha de 1261 es la más aceptada, pero se discute.)",
+   "fu": [
+    "sh-deesis"
+   ]
+  },
+  {
+   "id": "rubl",
+   "t": "La Trinidad de Rubliov",
+   "z": "eur",
+   "a": 1411,
+   "b": 1427,
+   "c": "d",
+   "tx": "Andréi Rubliov, monje pintor de Moscú, pintó para el monasterio de la Trinidad de San Sergio un icono basado en el relato del Génesis de los tres visitantes de Abraham. Quitó a Abraham y a Sara de la escena: quedan tres ángeles sentados en torno a una mesa, iguales en tamaño, que la tradición lee como la Trinidad. Es el icono ruso más famoso y la única obra que se le atribuye sin dudas. Estuvo en la Galería Tretiakov desde 1929; en 2023 el gobierno ruso lo devolvió a la Iglesia. (Nota del proyecto: las fechas propuestas van de 1408 a 1427.)",
+   "fu": [
+    "wp-trinidad-rubliov"
+   ]
+  },
+  {
+   "id": "girh",
+   "t": "Los girih de Darb-i Imam",
+   "z": "isl",
+   "a": 1453,
+   "c": "h",
+   "tx": "Los artesanos del mundo islámico cubrían muros con lazos geométricos, los girih. Desde hacia 1200 los trazaban combinando cinco piezas, un decágono, un pentágono, un rombo, un hexágono alargado y una pajarita, decoradas con líneas. En 2007 los físicos Peter Lu y Paul Steinhardt mostraron que en el santuario de Darb-i Imam, en Isfahán (1453), el dibujo forma un teselado casi perfecto de los que Occidente estudió en el siglo XX con Roger Penrose: no se repite nunca de forma periódica. (Nota del proyecto: se discute cuánto de esa matemática comprendían sus autores.)",
+   "fu": [
+    "lu-steinhardt2007",
+    "nature-girih",
+    "wp-girih"
+   ]
   }
  ],
  "vinculos": [
@@ -910,6 +1040,50 @@
    "fu": [
     "wp-paracas"
    ]
+  },
+  {
+   "id": "mosa",
+   "t": "Del mosaico bizantino al islámico",
+   "tipo": "transmision",
+   "h": [
+    "rave",
+    "cupr"
+   ],
+   "tx": "Los mosaicos de la Cúpula de la Roca siguen las técnicas y la estética de los bizantinos: vidrio y oro, motivos vegetales, coronas imperiales. Cambia el programa: en el santuario islámico no hay figuras humanas ni animales.",
+   "fu": [
+    "met-cupula"
+   ]
+  },
+  {
+   "id": "curs",
+   "t": "Del cúfico a las escrituras redondas",
+   "tipo": "transmision",
+   "h": [
+    "cora",
+    "muql",
+    "bawb"
+   ],
+   "tx": "Los primeros Coranes de lujo se copiaban en cúfico angular, sobre pergamino y en formato apaisado, como el Corán azul. En Bagdad, Ibn Muqla dio reglas de proporción a las escrituras redondas e Ibn al-Bawwab las perfeccionó: su Corán en papel y en nasj abrió el camino que siguieron casi todos los Coranes posteriores.",
+   "fu": [
+    "wp-ibn-bawwab",
+    "met-proporcion"
+   ]
+  },
+  {
+   "id": "ico2",
+   "t": "El icono: de Bizancio a Moscú",
+   "tipo": "transmision",
+   "h": [
+    "sina",
+    "icon",
+    "deis",
+    "rubl"
+   ],
+   "tx": "La tradición del icono nació en Bizancio, sobrevivió a la querella de las imágenes y pasó a Rusia con el cristianismo ortodoxo. Rubliov pintó a comienzos del siglo XV dentro de esa tradición, en los mismos años en que Bizancio vivía sus últimas décadas.",
+   "fu": [
+    "met-iconoclasia",
+    "wp-trinidad-rubliov"
+   ]
   }
  ],
  "ramas": [
@@ -939,7 +1113,10 @@
     "impr",
     "sanb",
     "bonp",
-    "dres"
+    "dres",
+    "sina",
+    "icon",
+    "rubl"
    ],
    "fu": [
     "wp-pintura"
@@ -1023,7 +1200,11 @@
     "bauh",
     "parc",
     "moch",
-    "tunc"
+    "tunc",
+    "rave",
+    "cupr",
+    "deis",
+    "girh"
    ],
    "fu": [
     "wp-artes-decorativas"
@@ -1088,6 +1269,27 @@
    "sub": [
     "arte por algoritmos",
     "arte con redes neuronales"
+   ]
+  },
+  {
+   "id": "cali",
+   "n": "Caligrafía",
+   "de": null,
+   "facil": "Escribir con belleza: la letra como arte.",
+   "tx": "La escritura hecha arte: el trazo, la proporción de las letras y la página. En el mundo islámico, donde los lugares de culto evitan las imágenes, la caligrafía ocupa el lugar más alto entre las artes; en China y en Japón se considera hermana de la pintura.",
+   "h": [
+    "cupr",
+    "cora",
+    "muql",
+    "bawb"
+   ],
+   "fu": [
+    "met-proporcion"
+   ],
+   "sub": [
+    "escritura árabe",
+    "escritura china y japonesa",
+    "manuscritos iluminados"
    ]
   }
  ],
@@ -1391,6 +1593,73 @@
    ],
    "fu": [
     "wp-wari-kayan"
+   ]
+  },
+  {
+   "id": "justiniano",
+   "n": "Justiniano I",
+   "cuando": "hacia 482 a 565",
+   "z": "gre",
+   "tx": "Emperador de Constantinopla; bajo su reinado se hicieron San Vital de Rávena, Santa Sofía y el monasterio del Sinaí.",
+   "h": [
+    "rave",
+    "sina"
+   ],
+   "fu": [
+    "sh-sanvitale",
+    "wp-pantocrator-sinai"
+   ]
+  },
+  {
+   "id": "abdalmalik",
+   "n": "Abd al-Malik",
+   "cuando": "644 a 705",
+   "z": "isl",
+   "tx": "Califa omeya; mandó levantar la Cúpula de la Roca y creó una moneda islámica con solo inscripciones.",
+   "h": [
+    "cupr"
+   ],
+   "fu": [
+    "wp-cupula-roca"
+   ]
+  },
+  {
+   "id": "ibnmuqla",
+   "n": "Ibn Muqla",
+   "cuando": "885 o 886 a 940 o 941",
+   "z": "isl",
+   "tx": "Visir abasí y calígrafo, recordado como el creador de la escritura proporcionada.",
+   "h": [
+    "muql"
+   ],
+   "fu": [
+    "wp-ibn-muqla"
+   ]
+  },
+  {
+   "id": "ibnbawwab",
+   "n": "Ibn al-Bawwab",
+   "cuando": "murió hacia 1022",
+   "z": "isl",
+   "tx": "Calígrafo e iluminador de Bagdad; su Corán de 1000 o 1001 es el más antiguo conservado en letra cursiva.",
+   "h": [
+    "bawb"
+   ],
+   "fu": [
+    "wp-ibn-bawwab"
+   ]
+  },
+  {
+   "id": "rubliov",
+   "n": "Andréi Rubliov",
+   "cuando": "hacia 1360 a hacia 1430",
+   "z": "eur",
+   "tx": "Monje y pintor de iconos ruso, autor de la Trinidad.",
+   "h": [
+    "rubl"
+   ],
+   "fu": [
+    "wp-trinidad-rubliov"
    ]
   }
  ],
@@ -2628,6 +2897,220 @@
     "desconocido": "artículo colaborativo, sin año"
    },
    "enlace": "https://en.wikipedia.org/wiki/Bonampak",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "sh-sanvitale",
+   "autoria": "Harris, Beth y Zucker, Steven (Smarthistory)",
+   "titulo": "San Vitale and the Justinian and Theodora Mosaics",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://smarthistory.org/?p=1114",
+   "licencia": "CC BY-NC-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-san-vitale",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "San Vitale, Ravenna",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/San_Vitale,_Ravenna",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-pantocrator-sinai",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Christ Pantocrator (Sinai)",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Christ_Pantocrator_(Sinai)",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "sh-sinai",
+   "autoria": "Smarthistory",
+   "titulo": "A monastery built on holy ground: Saint Catherine's Monastery",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://smarthistory.org/?p=51739",
+   "licencia": "CC BY-NC-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "met-iconoclasia",
+   "autoria": "The Metropolitan Museum of Art",
+   "titulo": "Icons and Iconoclasm in Byzantium",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://www.metmuseum.org/essays/icons-and-iconoclasm-in-byzantium",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "columbia-iconoclasia",
+   "autoria": "Columbia University, Medieval Art",
+   "titulo": "Iconoclasm",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://projects.mcah.columbia.edu/courses/medmil/pages/non-mma-pages/text_links/iconoclasm.html",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-cupula-roca",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Dome of the Rock",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Dome_of_the_Rock",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "met-cupula",
+   "autoria": "The Metropolitan Museum of Art, exposición Byzantium and Islam",
+   "titulo": "The Dome of the Rock",
+   "anio": 2012,
+   "enlace": "https://www.metmuseum.org/exhibitions/listings/2012/byzantium-and-islam/blog/where-in-the-world/posts/dome-of-the-rock",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-coran-azul",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Blue Quran",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Blue_Quran",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "met-coran-azul",
+   "autoria": "The Metropolitan Museum of Art",
+   "titulo": "Folio from the «Blue Qur'an» (2004.88)",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://82nd-and-fifth.metmuseum.org/toah/works-of-art/2004.88",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "akm-coran-azul",
+   "autoria": "Aga Khan Museum",
+   "titulo": "Two folios from a manuscript known as the «Blue Qur'an» (AKM477)",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://collections.agakhanmuseum.org/collection/artifact/two-folios-from-a-manuscript-known-as-the-blue-qur-an-",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-ibn-muqla",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Ibn Muqla",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Ibn_Muqla",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "met-proporcion",
+   "autoria": "The Metropolitan Museum of Art",
+   "titulo": "Proportional Scripts (Art of the Islamic World, Unit Two)",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://www.metmuseum.org/learn/educators/curriculum-resources/art-of-the-islamic-world/unit-two/proportional-scripts",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-ibn-bawwab",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Ibn al-Bawwab",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Ibn_al-Bawwab",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "cbl-bawwab",
+   "autoria": "Chester Beatty Library (Google Arts & Culture)",
+   "titulo": "The Ibn al-Bawwab Qur'an: headings for al-Fatiha and al-Baqara (CBL Is 1431)",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://artsandculture.google.com/asset/headings-for-chapter-1-al-fatiha-and-for-chapter-2-al-baqara-ibn-al-bawwab/BwHbAc2FZUognA",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "sh-deesis",
+   "autoria": "Smarthistory",
+   "titulo": "Late Byzantine naturalism: Hagia Sophia's Deësis mosaic",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://pressbooks.pub/smarthistoryguidetobyzantineart/chapter/late-byzantine-naturalism-hagia-sophias-deesis-mosaic",
+   "licencia": "CC BY-NC-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-trinidad-rubliov",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Trinity (Andrei Rublev)",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Trinity_(Andrei_Rublev)",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "lu-steinhardt2007",
+   "autoria": "Lu, Peter J. y Steinhardt, Paul J.",
+   "titulo": "Decagonal and quasi-crystalline tilings in medieval Islamic architecture (Science 315)",
+   "anio": 2007,
+   "enlace": "https://pubmed.ncbi.nlm.nih.gov/17322056/",
+   "licencia": "resumen de artículo científico; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "nature-girih",
+   "autoria": "Nature News",
+   "titulo": "Islamic tiles reveal sophisticated maths",
+   "anio": 2007,
+   "enlace": "https://www.nature.com/news/2007/070219/full/news070219-9.html",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-girih",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Girih tiles",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Girih_tiles",
    "licencia": "CC BY-SA 4.0; se cita y se resume",
    "consulta": "2026-12-21"
   }

@@ -815,6 +815,151 @@
     "harvard-tunica",
     "getty-tocapu"
    ]
+  },
+  {
+   "id": "abd",
+   "t": "Abd al-Malik: la cúpula y la moneda sin imágenes",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "arte",
+     "id": "cupr",
+     "n": "Los mosaicos y las inscripciones de la Cúpula de la Roca"
+    },
+    {
+     "k": "dinero",
+     "id": "dina",
+     "n": "El dinar de Abd al-Malik"
+    },
+    {
+     "k": "mapa",
+     "id": "cup",
+     "n": "Cúpula de la Roca",
+     "a": 691
+    }
+   ],
+   "tx": "El mismo califa que levantó la Cúpula de la Roca reformó la moneda. Tras unos años de dinares con su propia figura en pie, desde 696 o 697 los dinares de Abd al-Malik llevan solo inscripciones, muchas del Corán, igual que el interior de la cúpula: la palabra escrita ocupa el lugar de la imagen en la piedra y en el oro.",
+   "fu": [
+    "wp-cupula-roca",
+    "ashmolean-califa",
+    "met-abdalmalik"
+   ]
+  },
+  {
+   "id": "gim",
+   "t": "La guerra de las imágenes en las monedas",
+   "tipo": "debate",
+   "de": [
+    {
+     "k": "dinero",
+     "id": "dina",
+     "n": "El dinar de Abd al-Malik"
+    },
+    {
+     "k": "arte",
+     "id": "icon",
+     "n": "La querella de las imágenes"
+    },
+    {
+     "k": "arte",
+     "id": "cupr",
+     "n": "Los mosaicos y las inscripciones de la Cúpula de la Roca"
+    },
+    {
+     "k": "sec",
+     "id": "cristianismo",
+     "n": "Historia del cristianismo"
+    }
+   ],
+   "tx": "Hacia 692 el emperador Justiniano II puso por primera vez el rostro de Cristo en las monedas de oro bizantinas. Abd al-Malik respondió primero con su propia figura de califa en pie y luego, hacia 696 o 697, con un dinar de solo palabras. Treinta años después Bizancio entraba en la querella de las imágenes. Se discute cuánto pesó la rivalidad con el islam en ese rechazo bizantino de los iconos.",
+   "fu": [
+    "coins-justiniano",
+    "ashmolean-califa",
+    "met-iconoclasia"
+   ]
+  },
+  {
+   "id": "teo",
+   "t": "El icono como teología pintada",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "arte",
+     "id": "sina",
+     "n": "El Pantocrátor del Sinaí"
+    },
+    {
+     "k": "arte",
+     "id": "icon",
+     "n": "La querella de las imágenes"
+    },
+    {
+     "k": "sec",
+     "id": "cristianismo",
+     "n": "Historia del cristianismo"
+    }
+   ],
+   "tx": "Las disputas de la Iglesia sobre quién era Cristo se ven en los iconos: el Pantocrátor del Sinaí, con su rostro de dos mitades distintas, se lee a veces a la luz del concilio de Calcedonia (451), que definió en él dos naturalezas. La querella de las imágenes fue también un debate teológico: si se puede pintar a Cristo; qué se venera al venerar su imagen.",
+   "fu": [
+    "wp-pantocrator-sinai",
+    "met-iconoclasia"
+   ]
+  },
+  {
+   "id": "prp",
+   "t": "Bagdad, siglo X: la proporción en la letra y en el sonido",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "arte",
+     "id": "muql",
+     "n": "Ibn Muqla y la escritura proporcionada"
+    },
+    {
+     "k": "matematicas",
+     "id": "eucl",
+     "n": "Los Elementos de Euclides"
+    },
+    {
+     "k": "musica",
+     "id": "fara",
+     "n": "El Gran libro de la música de al-Farabi"
+    },
+    {
+     "k": "mapa",
+     "id": "bag",
+     "n": "Fundación de Bagdad",
+     "a": 762
+    }
+   ],
+   "tx": "En la Bagdad abasí del siglo X, el visir Ibn Muqla daba a la escritura árabe reglas de proporción geométrica, con el punto, el álif y el círculo como medidas, mientras al-Farabi explicaba la música con las razones de los números heredadas de los griegos. Geometría y proporción, la herencia de Euclides, ordenaban a la vez la página y el sonido. (Nota del proyecto: el sistema de Ibn Muqla se reconstruye a partir de fuentes posteriores.)",
+   "fu": [
+    "wp-ibn-muqla",
+    "met-proporcion",
+    "ox-caligrafia"
+   ]
+  },
+  {
+   "id": "kas",
+   "t": "Matemáticos y artesanos en el Irán del siglo XV",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "arte",
+     "id": "girh",
+     "n": "Los girih de Darb-i Imam"
+    },
+    {
+     "k": "matematicas",
+     "id": "kash",
+     "n": "Al-Kashi y los dieciséis decimales de π"
+    }
+   ],
+   "tx": "En el mismo siglo y en el mismo mundo persa, al-Kashi enseñaba en su Llave de la aritmética (1427), escrita en Samarcanda, a calcular arcos, cúpulas y la superficie de las bóvedas de mocárabes. Pocas décadas después, los artesanos de Darb-i Imam en Isfahán componían teselados decagonales que la física del siglo XX reconoció como casi cuasicristalinos. (Nota del proyecto: no hay prueba de contacto directo entre ambos.)",
+   "fu": [
+    "dold-kashi",
+    "lu-steinhardt2007"
+   ]
   }
  ],
  "fuentes": [
@@ -1343,6 +1488,121 @@
    },
    "enlace": "https://www.getty.edu/cona/CONAFullSubject.aspx?subid=700000123",
    "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "ashmolean-califa",
+   "autoria": "Ashmolean Museum",
+   "titulo": "Standing Caliph Dinar",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://ashmolean.org/node/179036",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "coins-justiniano",
+   "autoria": "Coins and History Foundation",
+   "titulo": "The Two Faces of Christ on the Gold Coins of Justinian II",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://coinsandhistoryfoundation.org/tag/justinian/",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "met-abdalmalik",
+   "autoria": "The Metropolitan Museum of Art, exposición Byzantium and Islam",
+   "titulo": "Abd al Malik ibn Marwan",
+   "anio": 2012,
+   "enlace": "https://www.metmuseum.org/exhibitions/listings/2012/byzantium-and-islam/blog/characters/posts/abd-al-malik",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-cupula-roca",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Dome of the Rock",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Dome_of_the_Rock",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "met-iconoclasia",
+   "autoria": "The Metropolitan Museum of Art",
+   "titulo": "Icons and Iconoclasm in Byzantium",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://www.metmuseum.org/essays/icons-and-iconoclasm-in-byzantium",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-pantocrator-sinai",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Christ Pantocrator (Sinai)",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Christ_Pantocrator_(Sinai)",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-ibn-muqla",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Ibn Muqla",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Ibn_Muqla",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "met-proporcion",
+   "autoria": "The Metropolitan Museum of Art",
+   "titulo": "Proportional Scripts (Art of the Islamic World, Unit Two)",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://www.metmuseum.org/learn/educators/curriculum-resources/art-of-the-islamic-world/unit-two/proportional-scripts",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "ox-caligrafia",
+   "autoria": "Universidad de Oxford (Oxford Research Archive)",
+   "titulo": "Texto sobre la reforma geométrica y proporcional de la caligrafía árabe (Ibn Muqla e Ibn al-Bawwab)",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://ora.ox.ac.uk/objects/uuid:dbd5426c-dba5-4716-b6be-7d8166dca2b7/files/m65c43dce71b15a489f5ee93d1bf4751d",
+   "licencia": "texto académico en repositorio abierto; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "lu-steinhardt2007",
+   "autoria": "Lu, Peter J. y Steinhardt, Paul J.",
+   "titulo": "Decagonal and quasi-crystalline tilings in medieval Islamic architecture (Science 315)",
+   "anio": 2007,
+   "enlace": "https://pubmed.ncbi.nlm.nih.gov/17322056/",
+   "licencia": "resumen de artículo científico; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "dold-kashi",
+   "autoria": "Dold-Samplonius, Yvonne (Nexus Network Journal)",
+   "titulo": "Calculation of Arches and Domes in 15th Century Samarkand",
+   "anio": 2000,
+   "enlace": "https://emis.univie.ac.at/journals/NNJ/conferences/N2000-DoldSamplonius.html",
+   "licencia": "artículo académico en acceso abierto; se cita y se resume",
    "consulta": "2026-12-21"
   }
  ]
