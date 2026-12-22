@@ -2,13 +2,15 @@
 
 *Un estudio histórico de las semejanzas, diferencias y conexiones entre las tradiciones humanas*
 
-**Versión 3.0.9 · borrador en verificación · 22 de diciembre de 2026**
+**Versión 3.0.10 · borrador en verificación · 22 de diciembre de 2026**
 
 Consulta en línea: **https://concordancia.ernestocisneros.art**
 
 > **Licencias.** La obra del proyecto es CC BY 4.0, pero el repositorio incluye textos de terceros con otras licencias. Algunos son **solo para uso no comercial** (`biblioteca/cdd/`, `gez/`, `tal/`, `tlm/`, `yij/`, `zhu/` y partes de `pasajes.json` y `datos/interlineal.json`); otros son CC BY-SA 4.0 (`biblioteca/kum/`, `lat/`, `lxx/`, `non/`, `upn/`). Consulta [LICENCIAS.md](LICENCIAS.md) antes de reutilizar nada.
 
 **Proyecto en construcción y abierto.** Es una investigación en borrador, en verificación continua. Quien quiera colaborar de buena fe (ideas, fuentes, correcciones, información) es bienvenido: lee [CONTRIBUTING.md](CONTRIBUTING.md). Los agentes de IA que trabajen en el repositorio deben seguir [AGENTS.md](AGENTS.md). El método y el significado de cada campo están en [METODOLOGIA.md](METODOLOGIA.md); la historia de cada versión, en [CHANGELOG.md](CHANGELOG.md).
+
+**Cómo se hace.** El atlas lo dirige y lo revisa Ernesto Cisneros Cino con el apoyo de agentes de inteligencia artificial (sobre todo Claude, de Anthropic): buscan fuentes, redactan borradores, escriben el código y pasan las comprobaciones automáticas. Las decisiones de método, alcance y estructura son del autor. El acuerdo entre sistemas de IA no cuenta como verificación: cada dato remite a una fuente que cualquiera puede consultar.
 
 El proyecto se llamó antes «Concordancia de las tradiciones»; el dominio y el nombre del repositorio se conservan.
 
@@ -50,11 +52,11 @@ Cifras contadas en los archivos de datos de la versión 3.0.8 (22 de diciembre d
 - **Historia de la tecnología**: 49 hitos de 9 zonas, 11 vínculos, 7 campos y 13 protagonistas, con el código Morse para oír.
 - **Historia de la computación**: 37 hitos de 6 zonas, 9 vínculos, 7 campos y 14 protagonistas, con un byte para contar en binario.
 - **Historia de los lenguajes de programación**: 38 hitos de 7 zonas, 9 vínculos, 5 campos y 19 protagonistas, con una tortuga al estilo de Logo para escribir el primer programa.
-- **Historia de la inteligencia artificial**: 117 hitos de 9 zonas, 23 vínculos y debates, 17 campos y 21 protagonistas: de Turing a los modelos de frontera, con los chips, la energía y la geopolítica, la voz, los coches autónomos, la imagen y la música, la medicina, la ciencia, la seguridad, la robótica, la traducción, la guerra (sin ninguna instrucción), la vigilancia, la educación, el clima, la agricultura, América Latina y la IA en las profesiones (derecho, periodismo, finanzas, programación, salud mental). Ocho tarjetas para entender y tres ejemplos para tocar (una neurona, un tokenizador de juguete y el peso de los pesos).
+- **Historia de la inteligencia artificial**: 126 hitos de 9 zonas, 25 vínculos y debates, 17 campos y 21 protagonistas: de Turing a los modelos de frontera, con los chips, la energía y la geopolítica, la voz, los coches autónomos, la imagen y la música, la medicina, la ciencia, la seguridad, la robótica, la traducción, la guerra (sin ninguna instrucción), la vigilancia, la educación, el clima, la agricultura, América Latina y la IA en las profesiones (derecho, periodismo, finanzas, programación, salud mental), con el caso COMPAS y los chatbots acompañantes en detalle. Ocho tarjetas para entender y tres ejemplos para tocar (una neurona, un tokenizador de juguete y el peso de los pesos).
 
 **Lo que une todo**
 
-- **Cruces entre disciplinas**: 167 cruces, con 278 fuentes, entre las matemáticas, el dinero, la música, el arte, la arquitectura, las ciencias, la tecnología, la computación, la programación, la IA, el mapa, el mundo moderno y otras secciones (`datos/cruces.json`).
+- **Cruces entre disciplinas**: 168 cruces, con 280 fuentes, entre las matemáticas, el dinero, la música, el arte, la arquitectura, las ciencias, la tecnología, la computación, la programación, la IA, el mapa, el mundo moderno y otras secciones (`datos/cruces.json`).
 - **El buscador** (`buscar/`) y las páginas de consulta de cada ficha, fuente, escuela, obra, camino, lengua y disciplina.
 - **Para agentes de IA**: `llms.txt` y `llms-full.txt`, todos los datos en JSON con sus licencias, las reglas en [AGENTS.md](AGENTS.md), una comprobación única (`scripts/comprobar.py`) y un portero que revisa cada día las propuestas externas ([docs/portero.md](docs/portero.md)).
 
@@ -67,7 +69,7 @@ El detalle de cada versión está en [CHANGELOG.md](CHANGELOG.md); la hoja de ru
 | Núcleo del atlas | 0.1 a 0.9.40 | Cerradas | Figuras, Biblioteca, originales, mapa, fichas, pensamiento, lenguas y mundo moderno. |
 | Fase I | 1.0.0 a 1.0.26 | Abierta: quedan los pendientes de abajo | Consolidación, matemáticas y dinero para aprender, apertura a agentes de IA, el portero. |
 | Fase II | 2.0.0 a 2.0.18 | Cerrada con un primer lote en cada capítulo; abierta a ampliaciones | Las artes: música, arte y arquitectura. |
-| Fase III | 3.0.0 a 3.0.8 | En curso | Las ciencias: ciencias, tecnología, computación, lenguajes de programación e inteligencia artificial. |
+| Fase III | 3.0.0 a 3.0.10 | En curso | Las ciencias: ciencias, tecnología, computación, lenguajes de programación e inteligencia artificial. |
 | Fase IV | 4.0 | Por empezar | La vida, el cuerpo y la medicina, que se explican y no se prescriben. |
 | Fase V | 5.0 | Por empezar | La curiosidad como puerta: humor, leyes insólitas, el error, paradojas y un laboratorio. |
 
@@ -94,6 +96,7 @@ El detalle de cada versión está en [CHANGELOG.md](CHANGELOG.md); la hoja de ru
 
 ### Versiones, de la más reciente a la más antigua
 
+- 3.0.10: COMPAS y la salud mental en detalle; el atlas reconoce a sus agentes de IA; fuera los «, y».
 - 3.0.9: Los pendientes de la Fase III, en cinco lotes: ciencias, tecnología, computación, programación e IA.
 - 3.0.8: README y hoja de ruta al día, con las cifras contadas en los datos.
 - 3.0.7: robótica, traducción, guerra, vigilancia, educación, Japón y Corea, clima y agricultura en la historia de la IA.
@@ -308,4 +311,4 @@ Las correcciones son bienvenidas, sobre todo de especialistas. Abre un *issue* i
 
 El material de terceros conserva su licencia; no todo admite uso comercial. El detalle, carpeta por carpeta, está en [LICENCIAS.md](LICENCIAS.md) y en `datos/licencias.json`, que genera `scripts/datos/exportar.py`.
 
-Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 3.0.9 (borrador), 2026. https://concordancia.ernestocisneros.art
+Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 3.0.10 (borrador), 2026. https://concordancia.ernestocisneros.art

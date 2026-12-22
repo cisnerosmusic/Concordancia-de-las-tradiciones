@@ -12,7 +12,7 @@ La Biblioteca del atlas tiene 1 Enoc completo en español, traducido por el proy
 
 - **El texto reconocido por OCR no sirve.** La copia de Charles (1906) en Internet Archive trae un texto reconocido automáticamente en el que el griego sale ilegible y mezclado con caracteres etíopes. No se puede corregir: hay que transcribir a partir de las imágenes.
 - **Las imágenes siguen sin poder descargarse** desde el entorno de trabajo del proyecto, que bloquea Internet Archive.
-- **La vía que queda:** que una persona descargue el PDF de Charles (1912), de dominio público, y lo adjunte en la conversación o lo deje en una carpeta conectada. Con las páginas en imagen, el proyecto puede transcribir el apéndice I capítulo a capítulo y cotejar cada página.
+- **La vía que queda:** que una persona descargue el PDF de Charles (1912), de dominio público, para adjuntarlo en la conversación o lo deje en una carpeta conectada. Con las páginas en imagen, el proyecto puede transcribir el apéndice I capítulo a capítulo y cotejar cada página.
 
 ## Transcripción en curso (desde la versión 1.0.20)
 

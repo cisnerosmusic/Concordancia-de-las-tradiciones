@@ -1,6 +1,6 @@
 """Contornos aproximados de pueblos y reinos.
 Cada zona se dibuja como uno o varios polígonos en grados (lon, lat), trazados a partir
-de los mapas de atlas históricos de referencia, y se recortan con la línea de costa de
+de los mapas de atlas históricos de referencia; se recortan con la línea de costa de
 Natural Earth para que las fronteras marítimas sigan la costa real."""
 import json, math
 import os as _os

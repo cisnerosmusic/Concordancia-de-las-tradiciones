@@ -1,12 +1,19 @@
 # Registro de cambios
 
+## v3.0.10 · 2026-12-22 · COMPAS y la salud mental en detalle; el atlas reconoce a sus agentes de IA; fuera los «, y»
+
+- Inteligencia artificial (de 117 a 126 hitos): el caso COMPAS completo (la investigación de ProPublica con sus cifras, la respuesta de Northpointe, el teorema de Kleinberg, Mullainathan y Raghavan, el caso Loomis en Wisconsin, el experimento de Dressel y Farid con su réplica de 2020). La IA y la salud mental: Tessa, el ensayo clínico de Therabot, las demandas contra Character.AI y OpenAI, la investigación de la FTC, la ley SB 243 de California, la ley de Illinois ampliada. Los casos de suicidio se cuentan sin detalles de cómo ocurrieron, con una nota que remite a las líneas de ayuda. Dos vínculos y debates nuevos («¿Qué es un algoritmo justo?» y «Compañía, terapia y riesgo»).
+- Dos cruces nuevos (168 en total), entre ellos la probabilidad de Pascal y Kolmogorov con la justicia de los algoritmos.
+- «Cómo se hace»: la portada, el README y la página Acerca dicen que el atlas lo dirige y lo revisa su autor con el apoyo de agentes de IA.
+- Estilo: se quitan los «, y» del texto propio en todo el repositorio (CHANGELOG, portada, scripts, documentos, notas de la Biblioteca). Quedan solo los de las citas literales (Reina-Valera, crónicas, títulos de obras y nombres oficiales de la UNESCO) y los del código.
+
 ## v3.0.9 · 2026-12-22 · Los pendientes de la Fase III, en cinco lotes
 
 - Ciencias (de 36 a 58 hitos): la alquimia de Jabir y de al-Razi, la pólvora china (sin fórmulas), el rasaśāstra indio; los herbarios de Dioscórides, Padua, el Códice de la Cruz-Badiano y Li Shizhen; la meteorología de los pluviómetros de Corea, Torricelli, FitzRoy y el pronóstico numérico de Charney; Haeckel, Carson, Maathai y el IPCC; Raman, Yukawa, Houssay, Tu Youyou, Abdus Salam y Van der Meer. Siete vínculos y debates nuevos y nueve protagonistas.
-- Tecnología (de 31 a 49 hitos): el riego y las presas (Ngwe, Marib, los qanats, Dujiangyan), los molinos, la navegación austronesia y los barcos de Zheng He, los textiles de la India y de los Andes, Potosí, el petróleo, la energía nuclear y sus accidentes, la exploración espacial de Tsiolkovski a la Estación Espacial y a Chang'e. Un campo nuevo, el espacio, y cinco vínculos.
+- Tecnología (de 31 a 49 hitos): el riego y las presas (Ngwe, Marib, los qanats, Dujiangyan), los molinos, la navegación austronesia y los barcos de Zheng He, los textiles de la India y de los Andes, Potosí, el petróleo, la energía nuclear y sus accidentes, la exploración espacial de Tsiolkovski a la Estación Espacial y a Chang'e. Un campo nuevo, el espacio, con cinco vínculos.
 - Computación (de 26 a 37 hitos): las computadoras de Japón (FUJIC), la India (TIFRAC), Brasil (Patinho Feio) y China; los videojuegos de Spacewar! a Tetris; el modelo relacional de Codd; el DES y la criptografía moderna; la nube. Dos campos y tres vínculos nuevos.
 - Lenguajes de programación (de 28 a 38 hitos): APL, Forth, Perl, Haskell, R, PHP, Kotlin, Swift, Ezhil (en tamil) y los lenguajes en lenguas africanas. Tres vínculos nuevos.
-- Inteligencia artificial (de 106 a 117 hitos): el Índice Latinoamericano de IA, Sabiá y la ley brasileña; COMPAS y las sentencias inventadas; el periodismo automatizado; el desplome relámpago de 2010; los asistentes de programación; Roomba y Paro; la ley de Illinois sobre IA y terapia. Un campo nuevo, la IA en las profesiones, y tres vínculos y debates.
+- Inteligencia artificial (de 106 a 117 hitos): el Índice Latinoamericano de IA, Sabiá y la ley brasileña; COMPAS y las sentencias inventadas; el periodismo automatizado; el desplome relámpago de 2010; los asistentes de programación; Roomba y Paro; la ley de Illinois sobre IA y terapia. Un campo nuevo, la IA en las profesiones, con tres vínculos y debates.
 - Quince cruces nuevos (167 en total), entre ellos ENIAC y el pronóstico del tiempo, Raman y los tambores indios, Potosí y el peso de a ocho, las tablas de los templos y las de Codd.
 - Pendientes nuevos en la portada, en el README y en la página de las ciencias.
 
@@ -79,7 +86,7 @@
 
 ## v3.0.0 · 2026-12-22 · Fase III: Las ciencias
 
-- Empieza la Fase III de la hoja de ruta (ciencia, tecnología y computación) con una página propia, «Las ciencias», y su primer capítulo, la historia de las ciencias.
+- Empieza la Fase III de la hoja de ruta (ciencia, tecnología y computación) con una página propia, «Las ciencias», que estrena su primer capítulo, la historia de las ciencias.
 - 36 hitos de 10 zonas del mundo: de los diarios astronómicos de Babilonia (652 antes de nuestra era) a las ondas gravitacionales (2015), con Zhang Heng, Ibn al-Haytham, la supernova de 1054, Maragha, el Códice de Dresde, los manuscritos de Tombuctú, el Jantar Mantar, Humboldt, la navegación polinesia, el agujero de ozono y CRISPR.
 - Seis disciplinas, seis vínculos, catorce protagonistas y tres simulaciones (las órbitas de Kepler, la semivida, la ley de Hubble-Lemaître con su tensión abierta).
 - Diez cruces nuevos con las matemáticas, el arte, el mapa y el mundo moderno; los enlaces de los cruces saben ya en qué página están.
@@ -144,7 +151,7 @@
 
 ## v2.0.10 · 2026-12-21 · Cruces entre disciplinas
 
-- Capa nueva `datos/cruces.json`: 28 cruces que unen hitos de matemáticas, dinero, música, arte, el mapa «El mundo en el tiempo» y otras secciones (los orishas, el cristianismo). Cada cruce dice su tipo: transmisión documentada, paralelo, debate o contexto común (misma época, lugar o sociedad), y lleva sus fuentes.
+- Capa nueva `datos/cruces.json`: 28 cruces que unen hitos de matemáticas, dinero, música, arte, el mapa «El mundo en el tiempo» y otras secciones (los orishas, el cristianismo). Cada cruce dice su tipo: transmisión documentada, paralelo, debate o contexto común (misma época, lugar o sociedad); lleva sus fuentes.
 - Las fichas de los hitos muestran «Cruces con otras disciplinas» con enlaces a la otra página; cada sección (matemáticas, dinero, música, arte) tiene su lista de cruces.
 - Validador nuevo `scripts/cruces/validar.py`: cada extremo existe con su nombre y su año, al menos dos disciplinas distintas, fuentes completas. Entra en la comprobación de integridad, que ahora valida también la música y el arte.
 - Once hitos nuevos de música que ya nacen cruzados: Notre-Dame, Palestrina y Trento, los coros enfrentados de San Marcos, Congo Square, los batá (1830), la sociedad Abakuá (1836), los Fisk Jubilee Singers, la rumba, Pelo Telefone y Tía Ciata, Dorsey y el góspel, Chano Pozo y Manteca. Tres vínculos: de los cabildos al son y a la salsa, de la iglesia negra al soul, tres puertos de la diáspora africana.
@@ -173,7 +180,7 @@
 
 - Nueve hitos nuevos en la historia del arte: el vaso de Warka, el estandarte de Ur, la puerta de Ishtar, el kurós de Nueva York, el canon de Policleto, las esculturas del Partenón (con la disputa por su devolución), la pintura de Pompeya y Boscoreale, los retratos de El Fayum y el Buda de Gandhara. Dos zonas nuevas: Mesopotamia y Levante; Grecia y el Mediterráneo.
 - Tres vínculos nuevos: dos debates (si los kuroi siguen el canon egipcio de proporciones; dónde nació la imagen humana del Buda, en Gandhara o en Mathura) y un paralelo (la pintura ilusionista romana y la perspectiva del Renacimiento, sin contacto entre ellas).
-- Una técnica nueva, las artes decorativas, y tres protagonistas: Policleto, Fidias y Nabucodonosor II. Las fechas discutidas o aproximadas llevan su nota del proyecto.
+- Una técnica nueva (las artes decorativas) y tres protagonistas: Policleto, Fidias y Nabucodonosor II. Las fechas discutidas o aproximadas llevan su nota del proyecto.
 
 ## v2.0.5 · 2026-12-21 · Arte: el origen de Wifredo Lam
 
@@ -244,7 +251,7 @@
 ## v1.0.21 · 2026-12-18 · 1 Enoc en griego: capítulos 6 a 10
 
 - Segundo lote del griego de 1 Enoc (Códice de Panópolis) desde Charles (1912), páginas 277 a 287: capítulos 6 a 10, los ángeles vigilantes, sus nombres, lo que enseñaron y la respuesta del cielo.
-- Se transcribe la columna de Guiza; la de Sincelo, que Charles imprime al lado, queda para una capa propia. El texto de Guiza salta el versículo 6:6, y una nota lo dice.
+- Se transcribe la columna de Guiza; la de Sincelo, que Charles imprime al lado, queda para una capa propia. El texto de Guiza salta el versículo 6:6; una nota lo dice.
 - Notas del proyecto donde la reimpresión tiene signos poco habituales (los medios corchetes bajos de 10:12, el † único de 10:17).
 
 ## v1.0.20 · 2026-12-18 · 1 Enoc en griego: capítulos 1 a 5
@@ -314,18 +321,18 @@
 ## v1.0.9 · 2026-12-18 · Para aprender: matemáticas y dinero
 
 - «Historia de las matemáticas» suma un apartado «Para aprender» con cuatro herramientas que se calculan en el navegador, sin enviar nada: contar en base 60 y en base 20 a la maya (puntos, barras y concha; nota sobre el piso de 360 de la Cuenta Larga); la criba de Eratóstenes paso a paso hasta 100 (Nicómaco de Gerasa, siglo II, es la referencia más antigua); el algoritmo de Euclides con sus divisiones (Elementos, libro VII, proposiciones 1 y 2); y las fronteras, los siete problemas del Milenio del Instituto Clay (uno resuelto) y la conjetura de Goldbach, enlazada con el teorema de Chen. Cada herramienta cita su fuente.
-- «El dinero» suma «Para aprender» con dos herramientas: el interés compuesto frente al simple, con el tiempo en que se duplica una cantidad, y lo que la inflación le quita al poder de compra. Lo dice expresamente: son explicaciones, no consejos.
+- «El dinero» suma «Para aprender» con dos herramientas: el interés compuesto frente al simple, con el tiempo en que se duplica una cantidad; también lo que la inflación le quita al poder de compra. Lo dice expresamente: son explicaciones, no consejos.
 - Pendientes de la 1.0 al día: el primer repaso de lo existente queda hecho (1.0.6 a 1.0.9); siguen la revisión continua, los usos fechados de las lenguas nuevas, más herramientas de aprendizaje, el Enoc griego y la revisión especializada.
 
 ## v1.0.8 · 2026-12-18 · Sánscrito, latín, devanagari, hebrea cuadrada y el Enoc griego
 
 - Escritura devanagari: fechada desde el siglo VII (forma madura desde el XI), según George Cardona en la Encyclopaedia Britannica; procede de la escritura gupta y, en último término, del brahmi.
 - Escritura hebrea cuadrada: fechada desde el siglo II a. C., cuando la Britannica la da por asentada tras desplazar al alfabeto arameo entre los siglos VI y II a. C.; nota del proyecto sobre ese punto de partida.
-- Sánscrito: línea de vida con lo que se puede fechar (el Rigveda, hacia 1500 a. C., y Pāṇini, siglos VI y V a. C., según Cardona; hoy sigue como lengua de cultura). Latín: los tramos se completan con la Britannica (Marius Sala y otros): la inscripción más antigua, quizá del siglo VII a. C.; el latín vulgar desde el siglo III; lengua de religión y estudio en la Edad Media; obligatorio en la liturgia católica hasta la segunda mitad del siglo XX. Ninguna fuente consultada fija cuándo dejaron de ser lenguas maternas: queda declarado como desconocido, con su motivo.
+- Sánscrito: línea de vida con lo que se puede fechar (el Rigveda, hacia 1500 a. C.; Pāṇini, siglos VI y V a. C., según Cardona; hoy sigue como lengua de cultura). Latín: los tramos se completan con la Britannica (Marius Sala y otros): la inscripción más antigua, quizá del siglo VII a. C.; el latín vulgar desde el siglo III; lengua de religión y estudio en la Edad Media; obligatorio en la liturgia católica hasta la segunda mitad del siglo XX. Ninguna fuente consultada fija cuándo dejaron de ser lenguas maternas: queda declarado como desconocido, con su motivo.
 - Se usan solo los cuerpos de los artículos de la Britannica, no los resúmenes generados con IA que la página muestra encima.
-- El Enoc griego (Códice de Panópolis): no hay transcripción digital con licencia clara (las que circulan no declaran su edición, y alguna sigue la de Black, de 1970, con derechos). `docs/enoc-griego.md` deja el estado, las ediciones de dominio público localizadas (Bouriant 1892, Lods 1893, Charles 1906 y 1912) y el plan para transcribirlo y cotejarlo, abierto a colaboradores.
+- El Enoc griego (Códice de Panópolis): no hay transcripción digital con licencia clara (las que circulan no declaran su edición; alguna sigue la de Black, de 1970, con derechos). `docs/enoc-griego.md` deja el estado, las ediciones de dominio público localizadas (Bouriant 1892, Lods 1893, Charles 1906 y 1912) y el plan para transcribirlo y cotejarlo, abierto a colaboradores.
 
-## v1.0.7 · 2026-12-18 · Lenguas de Asia, Oceanía y América, y las lenguas de señas
+## v1.0.7 · 2026-12-18 · Lenguas de Asia, Oceanía y América; las lenguas de señas
 
 - Catálogo de lenguas: de 80 a 128 registros. El hueco más grande era geográfico: no había ninguna lengua de Asia oriental ni de Oceanía. Entran, con la clasificación de Glottolog 5.4 (comprobada contra su descarga CLDF, CC BY 4.0) y el estado de amenaza agregado (AES) que da Glottolog: chino antiguo, chino medio, mandarín, tibetano clásico, japonés antiguo, japonés, coreano, ainu de Hokkaido, tamil antiguo, tamil, vietnamita, armenio, georgiano; hawaiano, maorí, tahitiano, rapanui, samoano, fiyiano, warlpiri y pitjantjatjara; y, en una segunda vuelta por América, quechua clásico, quechua cusqueño, aimara central, lakota, inuktitut oriental canadiense y maya yucateco. Con ellas, sus familias y ramas (sinotibetanas, japónicas, coreánicas, ainu, drávidas, austroasiáticas, kartvelianas, pama-ñunganas, siux, esquimo-aleutianas; siníticas, armenias, polinesias). África ya era la región mejor representada (30 lenguas); esta vuelta se centró en América.
 - Las escrituras armenia, georgiana y hangul ya no dicen que su lengua falta en el catálogo.
@@ -359,13 +366,13 @@
 
 - Historia de las matemáticas: hito nuevo «Dantzig y el método símplex» (1947), en la rama de matemática computacional. Propuesta preparada por ChatGPT (OpenAI) por el camino B de `docs/agentes.md`, sin terminal. Verificación antes de integrarla: las dos páginas de INFORMS se abrieron y se cotejaron. Correcciones: la entrevista de Irv Lustig tiene fecha (5 de marzo de 2001, Stanford) y pasa a llevar ese año; el antecedente de Kantoróvich se apoya solo en la biografía de INFORMS («ocho años antes»), no en la entrevista, que no lo menciona; el texto se ajusta a lo que dicen las fuentes (junio de 1947 el modelo, agosto el símplex; el Nobel de 1975 a Kantoróvich y Koopmans y la sorpresa por la ausencia de Dantzig); la licencia sigue la fórmula del proyecto.
 - `scripts/fusionar.py`: une una propuesta parcial (solo las entradas nuevas, por colección) con su archivo de origen; se niega a pisar un id existente salvo con `--reemplazar` y tiene `--probar`.
-- `docs/agentes.md`, `docs/esquemas/README.md` y la plantilla «Propuesta de datos» explican que las propuestas son fragmentos que se fusionan, y que el agente con terminal verifica las fuentes antes de fusionar (sugerencia de ChatGPT en su primera prueba del sistema).
+- `docs/agentes.md`, `docs/esquemas/README.md` y la plantilla «Propuesta de datos» explican que las propuestas son fragmentos que se fusionan; también, que el agente con terminal verifica las fuentes antes de fusionar (sugerencia de ChatGPT en su primera prueba del sistema).
 
 ## v1.0.1 · 2026-12-17 · El sistema, abierto a cualquier agente de IA
 
 - `scripts/comprobar.py`: un solo comando para personas y agentes. Ejecuta la integridad de los datos (con los validadores de lenguas, mundo moderno, matemáticas y dinero), la comprobación de los datos abiertos y de las páginas generadas, los esquemas y el estilo; con `--regenerar` regenera antes lo generado, con `--navegador` añade la prueba del mapa. Cada fallo trae una pista en español. Solo usa la biblioteca estándar; `jsonschema` es opcional.
 - Estilo en todo el sitio: la raya larga pasa a ser error en todos los textos del proyecto (la Biblioteca, con textos de terceros, queda fuera); «, y» es un aviso, porque puede estar en una cita. Se corrige la única raya que quedaba (una celda vacía de la tabla de países) y un «, y» de AGENTS.md. Quedan 145 avisos de «, y» heredados, para revisar en la Fase I.
-- `docs/agentes.md`: guía de entrada con tres caminos (A, pull request con terminal; B, propuesta en un issue para agentes que solo leen la web; C, auditoría), los archivos de origen y sus validadores, y quién decide.
+- `docs/agentes.md`: guía de entrada con tres caminos (A, pull request con terminal; B, propuesta en un issue para agentes que solo leen la web; C, auditoría), los archivos de origen con sus validadores, además de quién decide.
 - `docs/esquemas/`: esquemas JSON (2020-12) de las fichas, de los temas transversales y del mundo moderno, comprobados contra los datos reales.
 - Plantillas de issue: propuesta de datos, corrección y auditoría.
 - `llms.txt`: sección «Para agentes de IA».
@@ -378,7 +385,7 @@
 
 ## v0.9.40 · 2026-12-17 · Escenas del dinero y del mundo moderno
 
-- «El dinero» y «El mundo moderno» abren con su ilustración (`img/secciones/dinero.webp` y `moderno.webp`). Como las dos escenas avanzan en el tiempo de izquierda a derecha (de los cauris al teléfono; de la locomotora a la IA), se muestran enteras con una variante nueva, `.ancha`: imagen a todo lo ancho, sin el fundido de la izquierda, y el texto debajo; en el móvil, también entera.
+- «El dinero» y «El mundo moderno» abren con su ilustración (`img/secciones/dinero.webp` y `moderno.webp`). Como las dos escenas avanzan en el tiempo de izquierda a derecha (de los cauris al teléfono; de la locomotora a la IA), se muestran enteras con una variante nueva, `.ancha`: imagen a todo lo ancho, sin el fundido de la izquierda, con el texto debajo; en el móvil, también entera.
 - Imagen de reserva `todas.webp` con 20 escenas y datos estructurados de la portada al día.
 
 ## v0.9.39 · 2026-12-17 · Escena de las matemáticas
@@ -402,7 +409,7 @@
 
 - Seis escrituras nuevas en el catálogo de lenguas (45 en total), con fuentes citables: los signos del Indo (no descifrados; Mukhopadhyay 2019 y 2023, Sinha y otros 2010), los quipus (Medrano; Open Khipu Repository), la tibetana (Tournadre 2015, van Schaik 2011 y Unicode, con nota sobre la discrepancia del siglo VI), el kharoshthi (Unicode 16.0, capítulo 14), la ugarítica y el cuneiforme persa antiguo (Unicode 16.0, capítulo 11; sin intervalo completo, que se declara). Las áreas del Indo y de los quipus en el mapa del capítulo ya tienen ficha.
 - La escritura árabe recibe fecha de comienzo (469, Hima; Hoyland) y la transición desde la nabatea (Nehmé 2010).
-- Primer camino de lectura del capítulo de lenguas: «Lenguas que solo se rezan» (siete etapas: copto y siríaco, geʽez, pali y eslavo eclesiástico, avéstico, lucumí, hebreo y massachusett, latín), con un tipo de enlace nuevo, «lengua», y enlazado desde las páginas de esas diez lenguas.
+- Primer camino de lectura del capítulo de lenguas: «Lenguas que solo se rezan» (siete etapas: copto y siríaco, geʽez, pali y eslavo eclesiástico, avéstico, lucumí, hebreo y massachusett, latín), con un tipo de enlace nuevo, «lengua», enlazado desde las páginas de esas diez lenguas.
 - Hoja de ruta y README revisados: lo resuelto sale de los pendientes; la genealogía navegable sin raíz universal ya existía («El árbol de las lenguas», 0.8.19).
 
 ## v0.9.35 · 2026-12-17 · El dinero, del siglo XVIII a hoy
@@ -452,7 +459,7 @@
 ## v0.9.29 · 2026-12-17 · Raíces medievales: los dos mapas enlazados
 
 - Capa nueva en el mapa del mundo moderno, «Raíces medievales», con 10 hechos: el Althing vuelve a reunirse (1845), el hangul como escritura oficial (1894), Ghana (1957), Malí (1960) y Zimbabue (1980) toman nombres de reinos medievales, la Hōkūleʻa navega de Hawái a Tahití (1976), el Camino de Santiago es el primer itinerario cultural europeo (1987), el Congreso de los Estados Unidos y la Liga haudenosaunee (1988, con nota sobre el debate), el Jikji entra en la Memoria del Mundo (2001) y España ofrece la nacionalidad a los sefardíes (2015).
-- Enlaces en los dos sentidos: cada hecho lleva a su origen en «El mundo en el tiempo» (en la lista del mapa y en la página moderno/), y en el mapa general cada pueblo o acontecimiento enlazado muestra «Hoy, en El mundo moderno».
+- Enlaces en los dos sentidos: cada hecho lleva a su origen en «El mundo en el tiempo» (en la lista del mapa y en la página moderno/); en el mapa general cada pueblo o acontecimiento enlazado muestra «Hoy, en El mundo moderno».
 - Con esto se cierran los pendientes del capítulo; quedan los dos temas transversales anunciados en su cierre.
 
 ## v0.9.28 · 2026-12-17 · Los otros imperios coloniales
@@ -489,7 +496,7 @@
 
 ## v0.9.22 · 2026-12-17 · La potencia colonial de 1880 y 1900
 
-- La fuente de las fronteras casi no indica la potencia colonial en sus mapas de 1880 y 1900. El proyecto la completa en 24 territorios en 1880 y 39 en 1900 (`potencias` en `datos/moderno/mundo.json`), y la etiqueta de cada uno dice que la potencia la añade el proyecto.
+- La fuente de las fronteras casi no indica la potencia colonial en sus mapas de 1880 y 1900. El proyecto la completa en 24 territorios en 1880 y 39 en 1900 (`potencias` en `datos/moderno/mundo.json`); la etiqueta de cada uno dice que la potencia la añade el proyecto.
 - Base: el Colonial Dates Dataset (COLDAT) de Bastian Becker (Harvard Dataverse, versión 3 de 2023, CC0), copiado en `datos/moderno/coldat.json` por el nuevo `scripts/moderno/coldat.py`. Un territorio se asigna a una potencia europea cuando el año del mapa cae entre el inicio y el fin medios que COLDAT da para el país actual correspondiente; `scripts/moderno/validar.py` lo comprueba en cada asignación.
 - Solo se asignan territorios que el mapa dibuja como colonia o como país (Belice, las Guayanas, la Colonia del Cabo, Natal, Ceilán, Gambia, Sierra Leona, Lagos, Gabón, Malaya, las colonias australianas; en 1900 también Argelia, Túnez, Egipto, Madagascar, Senegal, Angola, Mozambique, la India, Ruanda, Burundi y otros). Los Estados precoloniales que el mapa conserva (Asante, Dahomey, Sokoto, Buganda…) quedan como en la fuente: las fechas del país actual no valen para ellos.
 - Notas donde la asignación necesita contexto: Egipto (ocupación británica, nominalmente otomano), Bután (COLDAT lo cuenta como dominio británico; la relación era de tratados), Papúa Nueva Guinea (el nordeste era alemán), Costa de Marfil en 1880 (solo puestos costeros).
@@ -498,8 +505,8 @@
 ## v0.9.21 · 2026-12-17 · Las ocupaciones de la Segunda Guerra Mundial
 
 - El bando `2gm` de `datos/moderno/mundo.json` lleva un campo nuevo, «ocupaciones»: 26 periodos de ocupación en 21 territorios, cada uno con ocupante, bando, fechas, nota y fuentes. Son Checoslovaquia (Bohemia y Moravia), Albania (Italia y luego Alemania), Polonia (Alemania y la URSS, luego Alemania), Dinamarca, Noruega, Luxemburgo, Países Bajos, Bélgica, Francia, Yugoslavia, Grecia, los tres países bálticos (la URSS en 1940 y Alemania de 1941 a 1944), Italia del centro y del norte, Hungría, Irán (ocupación aliada), Indochina francesa, Malasia británica, las Indias Orientales Neerlandesas y Filipinas.
-- En el mapa, durante la guerra, cada territorio ocupado se raya con el color del bando ocupante (en gris, la ocupación soviética de los bálticos de 1940, anterior a la entrada de la URSS en el bando aliado); la etiqueta dice quién lo ocupa y entre qué años, y la leyenda los enumera con su nota.
-- Dinamarca y Noruega llevan un recorte: el mapa de 1938 dibuja Groenlandia y Svalbard dentro de ellas, y solo se raya la parte europea.
+- En el mapa, durante la guerra, cada territorio ocupado se raya con el color del bando ocupante (en gris, la ocupación soviética de los bálticos de 1940, anterior a la entrada de la URSS en el bando aliado); la etiqueta dice quién lo ocupa y entre qué años; la leyenda los enumera con su nota.
+- Dinamarca y Noruega llevan un recorte: el mapa de 1938 dibuja Groenlandia y Svalbard dentro de ellas; solo se raya la parte europea.
 - 28 fuentes nuevas: la Holocaust Encyclopedia del USHMM (país por país), EHRI, el gobierno de Luxemburgo, la Casa de Ana Frank, los archivos nacionales de Japón (JACAR), la Biblioteca Nacional de Singapur, el Centro de Historia Militar del Ejército de los Estados Unidos, la Oficina del Historiador del Departamento de Estado y un artículo de Chizuru Namba sobre Indochina.
 - Quedan fuera las zonas ocupadas de territorios que el mapa dibuja enteros (la URSS, China, Birmania dentro del Raj británico); la nota del bando lo dice.
 - `scripts/moderno/validar.py` comprueba las ocupaciones (campos, fechas, bando, fuentes y que sus nombres existan en el mapa de fronteras).
@@ -509,7 +516,7 @@
 - Las entidades del mapa político (historical-basemaps nombra 867 en sus 14 mapas, de 1783 a 2010) se muestran en español. Nuevo `datos/moderno/fronteras-es.json` (del proyecto, CC BY 4.0): 423 nombres de Estados, colonias, virreinatos, protectorados y regiones, más las potencias que la fuente pone entre paréntesis («Algeria (FR)» → «Argelia (Francia)»). Con ellos cambian 342 de los 867 nombres.
 - Los etnónimos de pueblos indígenas sin forma española establecida (sobre todo de Australia y de Norteamérica) quedan como en la fuente; los que la tienen se traducen (Navajo, Pies Negros, Maorí, Zulú, Polinesios, Papúes).
 - Tres nombres con erratas en la fuente («Cyraneica (UK Lybia)», «Tripolitana (UK Lybia)», «Fezzan (Frech Lybia)») se traducen corregidos.
-- Los datos de las fronteras no cambian (siguen en inglés, como en la fuente, y los bandos de las guerras se cotejan con esos nombres): la traducción solo afecta a lo que se muestra.
+- Los datos de las fronteras no cambian (siguen en inglés, como en la fuente; los bandos de las guerras se cotejan con esos nombres): la traducción solo afecta a lo que se muestra.
 
 ## v0.9.19 · 2026-12-17 · El Patrimonio Mundial, de la UNESCO y en español
 
@@ -538,14 +545,14 @@
 
 ## v0.9.15 · 2026-12-17 · La historia y la bandera de Asia oriental y Oceanía, en español
 
-- La síntesis histórica y la descripción de la bandera de 32 países (17 de Asia oriental y del sudeste, con Papúa Nueva Guinea, y 15 de Oceanía) pasan al español. Van 143 de 197.
+- La síntesis histórica y la descripción de la bandera de 32 países (17 de Asia oriental y del sudeste con Papúa Nueva Guinea, 15 de Oceanía) pasan al español. Van 143 de 197.
 - Notas del proyecto sobre erratas de la fuente: Mongolia (el Factbook fecha en 1989 el hundimiento de la Unión Soviética); Australia (atribuye a Abel Tasman el desembarco neerlandés de 1606); Nueva Zelanda (llama Auckland a la capital).
 - Sigue: África, en una o dos versiones.
 
 ## v0.9.14 · 2026-12-17 · La historia y la bandera de Oriente Próximo, Asia central y Asia del sur, en español
 
-- La síntesis histórica y la descripción de la bandera de 31 países (14 de Oriente Próximo, 9 de Asia central y el Cáucaso, con Rusia, y 8 de Asia del sur) pasan al español. Van 111 de 197.
-- Notas del proyecto: en Israel, que la síntesis es la del Factbook, con sus juicios, y que la guerra de Gaza está en la capa «Actualidad»; en Bangladés, que la fuente no recoge la caída de Sheikh Hasina en agosto de 2024.
+- La síntesis histórica y la descripción de la bandera de 31 países (14 de Oriente Próximo, 9 de Asia central y el Cáucaso con Rusia, 8 de Asia del sur) pasan al español. Van 111 de 197.
+- Notas del proyecto: en Israel, que la síntesis es la del Factbook con sus juicios; también, que la guerra de Gaza está en la capa «Actualidad»; en Bangladés, que la fuente no recoge la caída de Sheikh Hasina en agosto de 2024.
 - Siguen: Asia oriental y Oceanía; África.
 
 ## v0.9.13 · 2026-12-17 · La historia y la bandera de los países de Europa, en español
@@ -556,7 +563,7 @@
 
 ## v0.9.12 · 2026-12-17 · La historia y la bandera de los países de América, en español
 
-- La síntesis histórica y la descripción de la bandera de los 35 países de América (Norteamérica, Centroamérica y el Caribe, Sudamérica) pasan al español en `datos/moderno/paises-es.json`; `paises.json` marca en el campo «traducido» qué textos lo están, y la ficha y la página de cada país dejan de marcarlos como inglés.
+- La síntesis histórica y la descripción de la bandera de los 35 países de América (Norteamérica, Centroamérica y el Caribe, Sudamérica) pasan al español en `datos/moderno/paises-es.json`; `paises.json` marca en el campo «traducido» qué textos lo están; la ficha y la página de cada país dejan de marcarlos como inglés.
 - La ficha y la página de países advierten de que la síntesis histórica es la del Factbook, publicación del gobierno de los Estados Unidos: sus juicios y su selección de hechos son los de la fuente, no del proyecto. Se traduce con fidelidad, sin suavizar ni añadir.
 - Los apellidos, que el Factbook escribe en mayúsculas, se escriben con mayúscula inicial y con las tildes del español.
 - Plan para las versiones siguientes: Europa; Oriente Próximo, Asia central y Asia del sur; Asia oriental y Oceanía; África.
@@ -640,7 +647,7 @@
 - Datos nuevos: `datos/moderno/mundo.json` (fuente de verdad, se edita a mano), con validador propio (`scripts/moderno/validar.py`), que corre también en `integridad.py`; esquema y plan en `docs/moderno/`. Licencia registrada en `licencias.py`.
 - Página de consulta `moderno/`, con cada elemento en su ancla y la bibliografía; los elementos entran en el buscador, en `llms.txt`, en `llms-full.txt` y en el mapa del sitio. Enlaces «Mundo moderno» en la navegación.
 - Primer lote, 29 elementos con 32 fuentes públicas: Revolución industrial (la patente de Watt, 5 de enero de 1769; Cromford, 1771; el puente de hierro, 1779); revoluciones e independencias (4 de julio de 1776; la Bastilla y la Declaración de los Derechos del Hombre, 1789; la abolición del 4 de febrero de 1794; la Revolución haitiana, 1791–1804; el Grito de Dolores, 1810; Tucumán, 1816; Ayacucho, 1824); Napoleón (la coronación, Trafalgar y Austerlitz, la invasión de Rusia, el Congreso de Viena y Waterloo); colonias y descolonización (el Congo, de 1881 a hoy).
-- El mapa general («El mundo en el tiempo») vuelve a terminar en 1850, como antes de la 0.8.24, y remite al capítulo nuevo. El Congo pasa al mapa moderno, en la capa «Colonias y descolonización». El lingala, el kituba, el sango y el kikongo lo enlazan con el prefijo nuevo `moderno:`, que el validador de lenguas comprueba; sus páginas muestran «En el mundo moderno».
+- El mapa general («El mundo en el tiempo») vuelve a terminar en 1850, como antes de la 0.8.24; remite al capítulo nuevo. El Congo pasa al mapa moderno, en la capa «Colonias y descolonización». El lingala, el kituba, el sango y el kikongo lo enlazan con el prefijo nuevo `moderno:`, que el validador de lenguas comprueba; sus páginas muestran «En el mundo moderno».
 - Mapa general: 304 zonas, 349 acontecimientos y 89 rutas. Hoja de ruta (bloque nuevo de la v0.9) y README al día.
 
 ## v0.8.24 · 2026-12-16 · El mapa general llega a 2000 con el Congo
@@ -653,7 +660,7 @@
 
 ## v0.8.23 · 2026-12-16 · Las culturas pendientes entran en el mapa; hoja de ruta y README al día
 
-- Mapa general («El mundo en el tiempo»): 10 zonas nuevas con su contorno aproximado (Imperio de Jolof, 1350–1549, y reinos wolof hasta 1850; Cabo Verde portugués desde 1462; Colonia del Cabo desde 1652; reino merina de Imerina; reino zulú desde 1816; reino basotho de Moshoeshoe desde 1824; reino de Nri, con fechas discutidas; reino bamum, fundado en 1394 según la tradición real; territorio mapuche al sur del Biobío desde 1599), 17 acontecimientos (la batalla de Danki, Ribeira Grande, Ciudad del Cabo, Ambohimanga, Thaba Bosiu, Foumban, Old Calabar, Agadez y el sultanato del Aïr, el silabario vai, la prensa de Kuruman, el primer impreso en xhosa, el parlamento de Quilín y los pueblos xhosa, tswana, |xam, oromo y los comerciantes del Ubangui) y una ruta, «De Borneo a Madagascar», que también aparece en la lectura «Expansión y contacto» del capítulo de lenguas. Ahora son 304 zonas, 349 acontecimientos y 89 rutas.
+- Mapa general («El mundo en el tiempo»): 10 zonas nuevas con su contorno aproximado (Imperio de Jolof, 1350–1549; reinos wolof hasta 1850; Cabo Verde portugués desde 1462; Colonia del Cabo desde 1652; reino merina de Imerina; reino zulú desde 1816; reino basotho de Moshoeshoe desde 1824; reino de Nri, con fechas discutidas; reino bamum, fundado en 1394 según la tradición real; territorio mapuche al sur del Biobío desde 1599), 17 acontecimientos (la batalla de Danki, Ribeira Grande, Ciudad del Cabo, Ambohimanga, Thaba Bosiu, Foumban, Old Calabar, Agadez y el sultanato del Aïr, el silabario vai, la prensa de Kuruman, el primer impreso en xhosa, el parlamento de Quilín y los pueblos xhosa, tswana, |xam, oromo y los comerciantes del Ubangui) y una ruta, «De Borneo a Madagascar», que también aparece en la lectura «Expansión y contacto» del capítulo de lenguas. Ahora son 304 zonas, 349 acontecimientos y 89 rutas.
 - Fuentes consultadas para las fechas (algunas se nombran en la nota de cada elemento): la UNESCO (Cidade Velha, Ambohimanga, Agadez, el gadaa), South African History Online, Memoria Chilena, World History Encyclopedia, los estudios sobre el diario de Antera Duke, el archivo Bleek-Lloyd y las fuentes ya citadas en el catálogo de lenguas. Los datos discutidos se marcan como tales (Nri, Bamum, Quilín, el sango, la ruta a Madagascar).
 - Catálogo de lenguas: 19 de las 21 lenguas pendientes enlazan ya sus culturas en el mapa general; quedan el lingala y el kituba, cuyo contexto (el Congo belga y el Zaire) es posterior a 1850, el año en que termina el mapa.
 - Hoja de ruta de la v0.8 reorganizada en «Hecho» y «Pendiente»; el README gana la sección «Estado y hoja de ruta» y sus cifras se actualizan.
@@ -662,10 +669,10 @@
 
 El proyecto está abierto a revisión y colaboración; mientras llega la revisión de especialistas, cada dato se apoya en fuentes públicas citadas.
 
-- Mapa del capítulo, lectura «Expansión y contacto»: 23 rutas de «El mundo en el tiempo» por las que viajaron lenguas o escrituras (bantú, austronesia, lapita, Polinesia, indoarios, númica, atabascanos, arawak, tupí-guaraní, Alejandro, el islam, las caravanas del Sahara, la trata atlántica, la escritura en Japón), con su certeza (trazo continuo o discontinuo), y las relaciones del catálogo entre lenguas (traducción, transmisión oral, sustitución) trazadas entre los lugares de sus usos. Una lista reúne todas, con su fecha, su nota y un botón para llevar el mapa a su comienzo.
-- Lectura «Evidencia y silencios»: en la fecha elegida, las 7741 lenguas de Glottolog con coordenadas se pintan en tres grupos (ya documentadas según Glottolog; dentro de un área donde se escribía; silencio), con el porcentaje de tierras emergidas bajo alguna escritura, calculado sobre el mapa, y las advertencias de lectura.
+- Mapa del capítulo, lectura «Expansión y contacto»: 23 rutas de «El mundo en el tiempo» por las que viajaron lenguas o escrituras (bantú, austronesia, lapita, Polinesia, indoarios, númica, atabascanos, arawak, tupí-guaraní, Alejandro, el islam, las caravanas del Sahara, la trata atlántica, la escritura en Japón), con su certeza (trazo continuo o discontinuo); también las relaciones del catálogo entre lenguas (traducción, transmisión oral, sustitución) trazadas entre los lugares de sus usos. Una lista reúne todas, con su fecha, su nota y un botón para llevar el mapa a su comienzo.
+- Lectura «Evidencia y silencios»: en la fecha elegida, las 7741 lenguas de Glottolog con coordenadas se pintan en tres grupos (ya documentadas según Glottolog; dentro de un área donde se escribía; silencio), con el porcentaje de tierras emergidas bajo alguna escritura, calculado sobre el mapa; también las advertencias de lectura.
 - Lupa temporal en el mapa del capítulo, como en el mapa general (pasos de 500, 100 o 50 años según la época). El enlace de la vista guarda la lectura (`&v=c` o `&v=v`).
-- Escrituras: 39 registros en el catálogo (antes 0), con tipo, fechas, derivación, lenguas que anotan, área del mapa y enlaces al atlas. Fuentes: los capítulos 7 a 12, 18 y 19 del estándar Unicode 16.0, Hunger y de Jong (2014) para la última tablilla cuneiforme, la UNESCO para Yin Xu y el Hunmin Chongum, Saturno, Stuart y Beltrán (2006) para San Bartolo, y fuentes ya citadas del catálogo. Cuando una fuente no fecha el comienzo o el final de una escritura, se dice. Página nueva: `lenguas/escrituras/`, con el árbol de derivación. 27 usos indican ya su escritura.
+- Escrituras: 39 registros en el catálogo (antes 0), con tipo, fechas, derivación, lenguas que anotan, área del mapa y enlaces al atlas. Fuentes: los capítulos 7 a 12, 18 y 19 del estándar Unicode 16.0, Hunger y de Jong (2014) para la última tablilla cuneiforme, la UNESCO para Yin Xu y el Hunmin Chongum, Saturno, Stuart y Beltrán (2006) para San Bartolo, además de fuentes ya citadas del catálogo. Cuando una fuente no fecha el comienzo o el final de una escritura, se dice. Página nueva: `lenguas/escrituras/`, con el árbol de derivación. 27 usos indican ya su escritura.
 - El final del cuneiforme en el mapa pasa del año 75 al 79/80 (almanaque W22340a de Uruk, según Hunger y de Jong).
 - Lenguas y culturas del atlas: cada lengua enlaza los pueblos, reinos y acontecimientos del mapa general donde se habló o se escribió (sección «En el mapa del mundo», con enlace al mapa en ese lugar y su época); en el mapa general, al elegir un pueblo o un acontecimiento se ven sus lenguas. Campo nuevo `pendiente_atlas`: 21 lenguas cuya cultura aún no está en el mapa general (vai, bamum, |xam, wolof, tuareg, Cabo Verde, Madagascar, Colonia del Cabo, Ubangui, Congo belga, xhosa, zulú, tswana, basotho, igbo, Old Calabar, oromo, mapuche y otras), listadas en la portada del capítulo y en la página de cada lengua.
 - Tabla comparativa de 56 lenguas (familia, escritura, primera fecha con fuente, estado, uso religioso, hablantes, presencia en el atlas), ordenable, en el capítulo y en `lenguas/tabla/`, con sus datos en `lenguas/tabla/tabla.json`.
@@ -744,7 +751,7 @@ Auditoría de las páginas de consulta (enlaces internos, anclas, mapa del sitio
 ## v0.8.13 · 2026-12-15 · El mundo en lenguajes: África, de Sokoto a Madagascar
 
 - Hausa en ajami: la obra de Nana Asmaʼu (1793–1864) en Sokoto, en fulfulde, hausa y árabe; el hausa se escribe con letras árabes desde el siglo XVIII y se extiende con el califato de Sokoto (Hausa Ajami Reader, Boston University; Boyd y Mack, 1997; reseña en Ufahamu).
-- Tifinagh: su uso tuareg de hoy, para textos cortos, y los neo-tifinagh de los reformadores (Casajus). Sin fecha: va a la lista de usos sin fecha.
+- Tifinagh: su uso tuareg de hoy para textos cortos; los neo-tifinagh de los reformadores (Casajus). Sin fecha: va a la lista de usos sin fecha.
 - Criollo caboverdiano: nace en Santiago y Fogo a finales del siglo XV o comienzos del XVI y en el XVII ya es una lengua propia (Observatório da Língua Portuguesa; Jiménez Sanabria, Arbor). Es uno de los pocos casos en que se puede fechar el nacimiento de una lengua hablada; entra en «Otras lenguas, otras vidas».
 - Malgache: lengua austronesia del barito del sudeste, cuyas hermanas se hablan en Borneo; llegada a Madagascar hacia el siglo V según Dahl, al menos dos siglos después según un capítulo de ANU Press; los maʼanyan, los más cercanos por la lengua, no muestran una relación genética clara con los malgaches (Scientific Reports). El sorabe, malgache en letras árabes, va a la lista de usos sin fecha.
 - Familias y lenguas nuevas con Glottolog 5.4: hausa, lenguas tuaregs, kabuverdianu, austronesias, barito del sudeste, maʼanyan, malgache.
@@ -1211,7 +1218,7 @@ Auditoría de las páginas de consulta (enlaces internos, anclas, mapa del sitio
 ## v0.6.44 · 2026-12-14 · El Timeo de Platón, completo
 
 - El Timeo entra completo en la Biblioteca (estante «Grecia y Roma»): las 364 secciones de Stephanus, de 17a a 92c, en traducción del proyecto desde la versión inglesa de R. G. Bury (Loeb, 1929), con el texto griego de Burnet (1902) en paralelo. Cada página de Stephanus es un capítulo; cada sección, un versículo.
-- Incluye el relato de Solón y la Atlántida, el demiurgo y el modelo eterno, el alma del mundo y la escala pitagórica, el tiempo como imagen móvil de la eternidad, los triángulos y los sólidos platónicos, el receptáculo, la fisiología y las enfermedades, y la transformación de las almas.
+- Incluye el relato de Solón y la Atlántida, el demiurgo y el modelo eterno, el alma del mundo y la escala pitagórica, el tiempo como imagen móvil de la eternidad, los triángulos y los sólidos platónicos, el receptáculo, la fisiología, las enfermedades y la transformación de las almas.
 - Introducción de contexto en ocho apartados y algunas notas del proyecto (Venus y Mercurio, la escala musical, los poliedros, la epilepsia, la fisiología del útero).
 - La fuente «Platón, Timeo» del atlas enlaza ahora con la página 29 de la Biblioteca.
 - Corrección: el texto griego en paralelo (Nuevo Testamento de Nestle y Septuaginta) no se veía al activarlo, porque una regla de estilo del gráfico de relaciones lo ocultaba. Ahora se muestra, también el del Timeo.
@@ -1224,7 +1231,7 @@ Auditoría de las páginas de consulta (enlaces internos, anclas, mapa del sitio
 
 ## v0.6.42 · 2026-12-14 · Camino «Luces en la noche más larga»
 
-- Nuevo camino para curiosos: «¿Por qué hay fiestas de luz en pleno invierno?». El solsticio (Newgrange y el Inti Raymi del hemisferio sur), Janucá según 2 Macabeos 10 y el Evangelio de Juan, las Saturnales y el Sol Invicto, las dos hipótesis sobre el 25 de diciembre (el Cronógrafo de 354), la noche de Yalda y el Dongzhi chino, jól y Santa Lucía, y Diwali, que es de otoño. Cierra con el balance.
+- Nuevo camino para curiosos: «¿Por qué hay fiestas de luz en pleno invierno?». El solsticio (Newgrange y el Inti Raymi del hemisferio sur), Janucá según 2 Macabeos 10 y el Evangelio de Juan, las Saturnales y el Sol Invicto, las dos hipótesis sobre el 25 de diciembre (el Cronógrafo de 354), la noche de Yalda y el Dongzhi chino, jól, Santa Lucía y Diwali, que es de otoño. Cierra con el balance.
 
 ## v0.6.41 · 2026-12-14 · Camino «Siete días con nombre»
 
@@ -1232,7 +1239,7 @@ Auditoría de las páginas de consulta (enlaces internos, anclas, mapa del sitio
 
 ## v0.6.40 · 2026-12-14 · Camino «El mapa del más allá»
 
-- Nuevo camino para curiosos: «¿Adónde vamos al morir?». De la tierra sin retorno de Ishtar, el Sheol y el Hades al viaje del alma egipcia, el puente Chinvat, el renacimiento de las Upanishads y del budismo, la resurrección de Daniel y de los mártires de 2 Macabeos, el origen persa de la palabra paraíso y del nombre Gehena, y los muertos que se quedan (Mictlan, los antepasados chinos, los egungun yorubas, el Día de Muertos). Cierra con el balance.
+- Nuevo camino para curiosos: «¿Adónde vamos al morir?». De la tierra sin retorno de Ishtar, el Sheol y el Hades al viaje del alma egipcia, el puente Chinvat, el renacimiento de las Upanishads y del budismo, la resurrección de Daniel y de los mártires de 2 Macabeos, el origen persa de la palabra paraíso y del nombre Gehena; los muertos que se quedan (Mictlan, los antepasados chinos, los egungun yorubas, el Día de Muertos). Cierra con el balance.
 
 ## v0.6.39 · 2026-12-14 · Camino «Un solo dios»
 
@@ -1241,7 +1248,7 @@ Auditoría de las páginas de consulta (enlaces internos, anclas, mapa del sitio
 
 ## v0.6.38 · 2026-12-14 · Camino «La biografía del diablo»
 
-- Nuevo camino para curiosos: «¿Quién inventó el diablo?». Sigue la figura desde el Acusador de Job y el censo de David (contado primero con Dios y luego con Satanás) hasta los dos espíritus de Zaratustra, los Vigilantes de 1 Enoc, Mastema y Belial, la serpiente que se vuelve diablo en la Sabiduría y el Apocalipsis, la negativa de Satán y de Iblís a postrarse ante Adán, el Lucifer de Isaías y la tentación de Jesús comparada con Mara. Termina con la iconografía, del ángel azul de Rávena a Dante y Milton, y el balance de lo que sabemos.
+- Nuevo camino para curiosos: «¿Quién inventó el diablo?». Sigue la figura desde el Acusador de Job y el censo de David (contado primero con Dios y luego con Satanás) hasta los dos espíritus de Zaratustra, los Vigilantes de 1 Enoc, Mastema y Belial, la serpiente que se vuelve diablo en la Sabiduría y el Apocalipsis, la negativa de Satán y de Iblís a postrarse ante Adán, el Lucifer de Isaías y la tentación de Jesús comparada con Mara. Termina con la iconografía, del ángel azul de Rávena a Dante y Milton; después, el balance de lo que sabemos.
 
 ## v0.6.37 · 2026-12-14 · Camino «Las aguas que lo cubrieron todo»
 
@@ -1249,7 +1256,7 @@ Auditoría de las páginas de consulta (enlaces internos, anclas, mapa del sitio
 
 ## v0.6.36 · 2026-12-14 · Camino «El primer dios»
 
-- Nuevo camino para curiosos: «¿Cuál fue el primer dios de los hombres?». Recorre el Hombre león de Hohlenstein-Stadel, la Venus de Willendorf, el «Hechicero» de Trois-Frères, Göbekli Tepe y los cráneos de Jericó; presenta las teorías de Tylor, Schmidt y Gimbutas y la ciencia cognitiva; termina con *Dyēus ph₂tēr, el «padre cielo» reconstruido, y las preguntas del Rigveda. Cierra con un balance: lo que sabemos, lo que se supone y lo que no sabremos.
+- Nuevo camino para curiosos: «¿Cuál fue el primer dios de los hombres?». Recorre el Hombre león de Hohlenstein-Stadel, la Venus de Willendorf, el «Hechicero» de Trois-Frères, Göbekli Tepe y los cráneos de Jericó; presenta las teorías de Tylor, Schmidt y Gimbutas y la ciencia cognitiva; termina con *Dyēus ph₂tēr, el «padre cielo» reconstruido; luego, las preguntas del Rigveda. Cierra con un balance: lo que sabemos, lo que se supone y lo que no sabremos.
 - Es el primero de ocho caminos nuevos. La portada ya lo muestra; con los tres siguientes la sección quedará en doce.
 
 ## v0.6.35 · 2026-12-14 · Las Enseñanzas de Ptahhotep en la Biblioteca
@@ -1270,12 +1277,12 @@ Auditoría de las páginas de consulta (enlaces internos, anclas, mapa del sitio
 ## v0.6.32 · 2026-12-13 · /biblioteca/ redirige; la comprobación de datos, reparada
 
 - La dirección /biblioteca/ (antes un error 404: la carpeta solo guarda los JSON de los textos) lleva ahora a la lista de textos (/textos/), con enlace canónico y sin indexarse.
-- La comprobación automática de los datos (GitHub Actions, «Datos abiertos al día») fallaba desde la v0.6.20: el guion que alinea las escenas usaba una variable llamada S, el mismo nombre que la constante de datos de las figuras, y el lector de datos encontraba dos. La variable se renombra; la comprobación vuelve a pasar. La web publicada no se vio afectada: el despliegue de GitHub Pages es independiente y terminó bien en todas las versiones.
+- La comprobación automática de los datos (GitHub Actions, «Datos abiertos al día») fallaba desde la v0.6.20: el guion que alinea las escenas usaba una variable llamada S, el mismo nombre que la constante de datos de las figuras: el lector de datos encontraba dos. La variable se renombra; la comprobación vuelve a pasar. La web publicada no se vio afectada: el despliegue de GitHub Pages es independiente y terminó bien en todas las versiones.
 - Revisado a raíz de una auditoría externa: el mapa del sitio no tiene saltos de línea dentro de las direcciones ni de las fechas (cada entrada va en una sola línea; el archivo es XML válido); los cortes que se vieron vienen de la herramienta que lo mostró. Las fechas de modificación se calculan por el contenido de cada página: hoy coinciden porque todas las páginas se publicaron y revisaron el mismo día; a partir de ahora cada una cambiará solo cuando cambie su contenido.
 
 ## v0.6.31 · 2026-12-13 · icono nuevo e imagen para compartir la portada
 
-- Icono nuevo del atlas, tomado de la cabecera: una estrella dorada de ocho puntas sobre la curva de la Tierra al amanecer. Se sirve como SVG para los navegadores modernos, como favicon.ico (16, 32 y 48 píxeles) para los antiguos y para los buscadores, y en PNG para iPhone (180) y para instalar la web como aplicación (192 y 512).
+- Icono nuevo del atlas, tomado de la cabecera: una estrella dorada de ocho puntas sobre la curva de la Tierra al amanecer. Se sirve como SVG para los navegadores modernos, como favicon.ico (16, 32 y 48 píxeles) para los antiguos y para los buscadores; en PNG, para iPhone (180) y para instalar la web como aplicación (192 y 512).
 - Al compartir la portada (https://concordancia.ernestocisneros.art) se muestra ahora la escena de la cabecera con el nombre del atlas («og-portada.jpg», 1200 × 630). Las demás páginas mantienen su imagen; los caminos, la suya.
 
 ## v0.6.30 · 2026-12-13 · las escenas, descritas para los buscadores
@@ -1337,7 +1344,7 @@ Auditoría de las páginas de consulta (enlaces internos, anclas, mapa del sitio
 ## v0.6.17 · 2026-12-13 · escenas ilustradas en la portada
 
 - La cabecera, el pie y dieciséis secciones de la portada abren ahora con una escena ilustrada, preparada por Ernesto Cisneros Cino en el mismo grabado dorado de los caminos. La imagen ocupa la parte derecha y se funde con el fondo por la izquierda y por abajo; el título y la explicación de la sección quedan sobre la zona oscura, como en un rótulo de cine. Al acercarse, cada escena aparece despacio (sin movimiento si el sistema pide reducirlo).
-- Quedan sin imagen «Hipótesis y contraejemplos», que va plegada, y «Las Marías de cada lugar». En «Los que encontraron otra respuesta» va la imagen de la observación, el ensayo y el ingenio humano.
+- Quedan sin imagen «Hipótesis y contraejemplos» (que va plegada) y «Las Marías de cada lugar». En «Los que encontraron otra respuesta» va la imagen de la observación, el ensayo y el ingenio humano.
 - Peso: cada escena pesa entre 40 y 130 KB y solo se descarga cuando su sección se acerca a la pantalla. En la vista previa del proyecto, donde no caben los archivos sueltos, se usa una sola hoja que las reúne todas.
 
 ## v0.6.16 · 2026-12-13 · «Hipótesis y contraejemplos» plegada
@@ -1346,7 +1353,7 @@ Auditoría de las páginas de consulta (enlaces internos, anclas, mapa del sitio
 
 ## v0.6.15 · 2026-12-13 · tarjetas de caminos sin miniatura
 
-- Se retiran las miniaturas de las tarjetas de los caminos (portada y página de caminos): cargaban demasiado la vista general. La ilustración queda solo dentro de cada camino, al abrirlo, y como imagen para compartir la página en redes (og:image).
+- Se retiran las miniaturas de las tarjetas de los caminos (portada y página de caminos): cargaban demasiado la vista general. La ilustración queda solo dentro de cada camino al abrirlo; también como imagen para compartir la página en redes (og:image).
 - En las tarjetas de la portada, el título del camino va ahora antes de su pregunta.
 
 ## v0.6.14 · 2026-12-13 · miniaturas en las tarjetas de los caminos
@@ -1363,7 +1370,7 @@ Auditoría de las páginas de consulta (enlaces internos, anclas, mapa del sitio
 ## v0.6.12 · 2026-12-13 · fondo propio para los caminos; ubuntu
 
 - La sección «Caminos para curiosos» de la portada tiene ahora un fondo propio, cálido, con un filete inferior, para que no se confunda con el mapa que la sigue.
-- Historia del pensamiento: nueva escuela «Ubuntu (África austral)», junto al pensamiento akan. El proverbio umuntu ngumuntu ngabantu («una persona es persona a través de otras personas»); su primer tratado escrito (Samkange y Samkange, Hunhuism or Ubuntuism, Zimbabue, 1980); su entrada en el epílogo de la Constitución provisional de Sudáfrica (1993); Ramose y Tutu (1999). Se enlaza con las fichas de la comunidad y del perdón, y responde a la pregunta sobre el individuo y la comunidad. Lo discutido va como nota: cuánto es tradición y cuánto lectura moderna, y la crítica a su uso en la Comisión de la Verdad.
+- Historia del pensamiento: nueva escuela «Ubuntu (África austral)», junto al pensamiento akan. El proverbio umuntu ngumuntu ngabantu («una persona es persona a través de otras personas»); su primer tratado escrito (Samkange y Samkange, Hunhuism or Ubuntuism, Zimbabue, 1980); su entrada en el epílogo de la Constitución provisional de Sudáfrica (1993); Ramose y Tutu (1999). Se enlaza con las fichas de la comunidad y del perdón; responde a la pregunta sobre el individuo y la comunidad. Lo discutido va como nota: cuánto es tradición y cuánto lectura moderna; también la crítica a su uso en la Comisión de la Verdad.
 
 ## v0.6.11 · 2026-12-13 · caminos «El primer libro del hombre: el cielo» y «Contar de sesenta en sesenta»
 
@@ -1430,7 +1437,7 @@ Se aplican dos auditorías externas del sitio y del repositorio (una de ellas co
 - **Datos.** La franja «África occidental» pasa a «África subsahariana» (incluye a Mbiti y la Comisión de la Verdad sudafricana). Los nombres de las épocas del mapa dejan de ser solo del Levante («Hierro II: reinos de Israel y Judá» pasa a «Hierro II: Asiria y Babilonia, la India védica, los Zhou»; lo mismo con las demás). README con recuentos al día. Nueva comprobación automática de integridad referencial (`scripts/datos/integridad.py`), también en el CI.
 - **Estado del trabajo** compacto: una línea desplegable en lugar del recuadro grande.
 
-Hallazgos no aplicados, y por qué:
+Hallazgos no aplicados, con su motivo:
 
 - Cabeceras de seguridad (HSTS, CSP, X-Frame-Options): GitHub Pages no permite añadirlas; requieren poner Cloudflare delante, decisión del autor. El riesgo es bajo (sitio estático, sin formularios ni cuentas).
 - Registros del mapa que terminan después de 1850 (el Reino del Congo, los cristianos ocultos): no son errores; son procesos que empiezan antes del horizonte del mapa y terminan después.
@@ -1528,7 +1535,7 @@ Hallazgos no aplicados, y por qué:
 ## 0.5.6 · 13 dic 2026 · Lote 2: la Bhagavad Gita
 
 - **Bhagavad Gita** completa: 18 capítulos, 701 estrofas (con 13:1, que falta en muchos manuscritos), traducción directa del sánscrito por el proyecto, con el sánscrito en devanagari en paralelo (dominio público; datos de gita/gita, Unlicense). Fuente Noto Serif Devanagari cargada solo cuando hace falta.
-- Introducción de ocho apartados: la historicidad de Krishna, no demostrada; la datación (s. II a. C.–II d. C.); los versos 2:19–20 y la Katha Upanishad; la inscripción de Heliodoro en Besnagar; la tensión entre la no violencia y la exhortación al combate, y el deber de casta por nacimiento (3:35, 18:41–48).
+- Introducción de ocho apartados: la historicidad de Krishna, no demostrada; la datación (s. II a. C.–II d. C.); los versos 2:19–20 y la Katha Upanishad; la inscripción de Heliodoro en Besnagar; la tensión entre la no violencia y la exhortación al combate; el deber de casta por nacimiento (3:35, 18:41–48).
 - Hoja de ruta: lote 2 en curso.
 
 ## 0.5.5 · 12 dic 2026 · Lote 2: las Analectas de Confucio
@@ -1579,7 +1586,7 @@ Hallazgos no aplicados, y por qué:
 ## 0.4.15 · 12 dic 2026 · Pirqé Avot
 
 - Pirqé Avot (Ética de los Padres) completo en la Biblioteca, en el grupo «Judaísmo rabínico»: seis capítulos, 108 mishnayot, traducción del proyecto desde el hebreo de la edición de Vilna (1913), con el texto hebreo en paralelo. Todo de dominio público u obra del proyecto: sin restricción no comercial.
-- Introducción de ocho apartados: la cadena de la tradición y la Torá oral, el capítulo 6 como añadido, la lectura sabática, los paralelos con los evangelios y con Josefo; cautelas sobre atribuciones, numeración y variantes (4:20), y sobre el dicho de 1:5.
+- Introducción de ocho apartados: la cadena de la tradición y la Torá oral, el capítulo 6 como añadido, la lectura sabática, los paralelos con los evangelios y con Josefo; cautelas sobre atribuciones, numeración y variantes (4:20); también sobre el dicho de 1:5.
 - Nueva fuente en el catálogo (Pirqé Avot) y una fila nueva en la ficha de Moisés (Avot 1:1), que abre el pasaje.
 - Hoja de ruta: Pirqé Avot hecho; termina la lista de corpus de la fase 2.
 
@@ -1591,7 +1598,7 @@ Hallazgos no aplicados, y por qué:
 - Biblioteca: su índice (`biblioteca/rv/indice.json`, 149 KB) se carga al acercarse a la sección o al abrir un enlace de la Biblioteca, no al abrir la página.
 - Palabra por palabra: al abrir se carga un índice de 6 KB (`datos/interlineal-indice.json`); el análisis completo, solo al pedir una lectura.
 - Tipografías: las de chino, ge’ez, avéstico y copto se piden solo cuando aparece en pantalla un texto que las necesita. La hoja de estilos inicial de Google Fonts pasa de 274 KB a 25 KB (la del chino era la más pesada).
-- `scripts/datos/exportar.py` genera también los archivos de pasajes y el índice del interlineal, y comprueba que el índice de fichas de `index.html` coincide con `datos/fichas/`.
+- `scripts/datos/exportar.py` genera también los archivos de pasajes y el índice del interlineal; además comprueba que el índice de fichas de `index.html` coincide con `datos/fichas/`.
 - Hoja de ruta actualizada.
 
 ## 0.4.13 · 12 dic 2026 · Licencias y datos abiertos al día
@@ -1703,7 +1710,7 @@ Fase 1 de la 0.4: el mapa del mundo entero. Primera entrega: tiempo profundo y �
 - La Biblioteca pasa después de «Palabras que se pierden».
 - «Cómo se construye y qué falta» y la hoja de ruta se separan en dos secciones.
 - El menú superior sigue el nuevo orden.
-- Botón «← Volver»: aparece tras saltar a otra sección desde un enlace, el menú o una gráfica, y devuelve al punto donde se estaba. Se oculta dentro de la sala de lectura, que tiene su propio botón.
+- Botón «← Volver»: aparece tras saltar a otra sección desde un enlace, el menú o una gráfica; devuelve al punto donde se estaba. Se oculta dentro de la sala de lectura, que tiene su propio botón.
 - Hoja de ruta: la versión 0.3 queda cerrada en 0.3.30.
 - README: orden de la página y descripción de los datos interlineales.
 
@@ -1885,7 +1892,7 @@ Fase 1 de la 0.4: el mapa del mundo entero. Primera entrega: tiempo profundo y �
 ## 0.3.3 · 11 dic 2026
 
 - Biblioteca: Epopeya de Gilgamesh completa en lo conservado (doce tablillas), traducida desde Campbell Thompson (1928), con introducción de contexto.
-- Fichas: las dos de Gilgamesh pasan a citar el texto de la Biblioteca. Se advierte que Thompson lee Nisir donde hoy se lee Nimush, y «maldición» donde hoy se lee que la serpiente muda la piel.
+- Fichas: las dos de Gilgamesh pasan a citar el texto de la Biblioteca. Se advierte que Thompson lee Nisir donde hoy se lee Nimush; también, «maldición» donde hoy se lee que la serpiente muda la piel.
 
 ## 0.3.2 · 11 dic 2026
 
@@ -1987,7 +1994,7 @@ Fase 1 de la 0.4: el mapa del mundo entero. Primera entrega: tiempo profundo y �
 
 ## 0.2.47 · 10 dic 2026
 
-- Jubileos: capítulos 39–45 traducidos (José y la mujer de Potifar, los sueños del faraón y los siete años de abundancia, Judá y Tamar, los hermanos en Egipto con la copa de Benjamín, el reconocimiento en lengua hebrea, la bajada de Jacob con las setenta almas y su muerte, y los libros de los padres entregados a Leví).
+- Jubileos: capítulos 39–45 traducidos (José y la mujer de Potifar, los sueños del faraón y los siete años de abundancia, Judá y Tamar, los hermanos en Egipto con la copa de Benjamín, el reconocimiento en lengua hebrea, la bajada de Jacob con las setenta almas y su muerte; los libros de los padres entregados a Leví).
 
 ## 0.2.46 · 10 dic 2026
 
@@ -2004,7 +2011,7 @@ Fase 1 de la 0.4: el mapa del mundo entero. Primera entrega: tiempo profundo y �
 
 ## 0.2.43 · 10 dic 2026
 
-- Jubileos: capítulos 11–17 traducidos (Mastema y los cuervos, la infancia de Abram, el incendio de la casa de los ídolos, la llamada y el hebreo como «lengua de la creación», Egipto, la alianza entre los pedazos, la circuncisión, el nacimiento de Isaac, Abraham y la primera fiesta de las Cabañas, Agar e Ismael, y Mastema que propone la prueba de Abraham). Las lagunas del texto etíope (13:5 y 13:24–25, donde falta el encuentro con Melquisedec) se señalan.
+- Jubileos: capítulos 11–17 traducidos (Mastema y los cuervos, la infancia de Abram, el incendio de la casa de los ídolos, la llamada y el hebreo como «lengua de la creación», Egipto, la alianza entre los pedazos, la circuncisión, el nacimiento de Isaac, Abraham y la primera fiesta de las Cabañas, Agar e Ismael; Mastema, que propone la prueba de Abraham). Las lagunas del texto etíope (13:5 y 13:24–25, donde falta el encuentro con Melquisedec) se señalan.
 - Ficha de Abraham: la fila de Jubileos pasa a Jub 11:14–12:14 y abre su pasaje.
 
 ## 0.2.42 · 10 dic 2026
@@ -2036,7 +2043,7 @@ Fase 1 de la 0.4: el mapa del mundo entero. Primera entrega: tiempo profundo y �
 ## 0.2.37 · 10 de diciembre de 2026
 
 - **Gathas de Zaratustra en la Biblioteca.** Los diecisiete himnos (Yasna 28–34, 43–51 y 53) en la versión inglesa de L. H. Mills (SBE 31, 1887), con numeración de estrofas de Geldner. Traducidos al español los Yasna 30 (los dos espíritus), 44 («Esto te pregunto, oh Ahura»), 45, 46 (el Puente del Juez) y 48 (los salvadores). Las glosas de Mills se conservan entre paréntesis. No se usó la versión de los Gathas de avesta.org porque es la de Bartholomae y Taraporewala (1951), de derechos inciertos.
-- La Biblioteca admite ahora libros con capítulos de número propio: los Gathas se navegan como Yasna 28… 53, y «anterior» y «siguiente» saltan del 34 al 43.
+- La Biblioteca admite ahora libros con capítulos de número propio: los Gathas se navegan como Yasna 28… 53; «anterior» y «siguiente» saltan del 34 al 43.
 - Las tres filas de los Gathas abren su pasaje. La de Yasna 44:3–5 queda verificada y compara las preguntas de Zaratustra con Is 45:7.
 - **Corrección de atribución.** En las versiones 0.2.33 a 0.2.36 se atribuyó al texto base del Bundahishn una licencia CC BY 4.0 que avesta.org no declara. El texto inglés de West es de dominio público; Joseph H. Peterson reserva los derechos de su edición digital (marcado y notas), que el proyecto no reproduce. Se corrigió la atribución en la página, en la Biblioteca, en los pasajes y en este README.
 
@@ -2062,7 +2069,7 @@ Fase 1 de la 0.4: el mapa del mundo entero. Primera entrega: tiempo profundo y �
 ## 0.2.33 · 10 de diciembre de 2026
 
 - **Nuevo nombre: Atlas Comparado de las Culturas.** Subtítulo: «Un estudio histórico de las semejanzas, diferencias y conexiones entre las tradiciones humanas». Se conservan el dominio y el nombre del repositorio.
-- **Etapa 5 iniciada: Bundahishn en la Biblioteca.** Texto completo (34 capítulos, 616 versículos) en la versión inglesa de E. W. West (SBE 5, 1880), desde la edición digital de J. H. Peterson (avesta.org, CC BY 4.0). Traducción del proyecto de los capítulos 1 (la creación y el pacto de los nueve mil años), 3 (el asalto de Ahriman), 15 (Gayōmard, Mashya y Mashyana), 30 (la resurrección) y 34 (el cómputo de los doce mil años), y de 25:1. Los capítulos pendientes se muestran en inglés con aviso; los parciales, con los versículos pendientes en cursiva.
+- **Etapa 5 iniciada: Bundahishn en la Biblioteca.** Texto completo (34 capítulos, 616 versículos) en la versión inglesa de E. W. West (SBE 5, 1880), desde la edición digital de J. H. Peterson (avesta.org, CC BY 4.0). Traducción del proyecto de los capítulos 1 (la creación y el pacto de los nueve mil años), 3 (el asalto de Ahriman), 15 (Gayōmard, Mashya y Mashyana), 30 (la resurrección) y 34 (el cómputo de los doce mil años), además de 25:1. Los capítulos pendientes se muestran en inglés con aviso; los parciales, con los versículos pendientes en cursiva.
 - Las filas del Bundahishn abren ahora su pasaje: Satán (1:9–22; 3:10–27), Adán y Eva (3:19–23; 15:1–9) y Resurrección y juicio final (30:7–20; 30:29–33). La fila de la resurrección citaba «Capítulo 34», número del Gran Bundahishn; ahora usa la numeración de West y lo advierte.
 - Fila nueva en La creación: Bundahishn 1:23–28; 25:1 (las seis creaciones y los seis periodos Gahambar), como paralelo de Gn 1.
 - Corregido «Las trece fichas» por «Las catorce fichas» en el estado del trabajo.

@@ -4,7 +4,7 @@ Fuente del relieve: ETOPO5 remuestreado a 20 minutos de arco e interpolado (NOAA
 que distribuye el proyecto matplotlib/basemap (examples/etopo20data.gz, lons y lats).
 Para cada nivel se toma la superficie con cota mayor que ese nivel y se le resta la tierra actual
 (Natural Earth 1:50m): lo que queda es la plataforma emergida. Se excluyen el Caspio y el Aral,
-que son lagos. No se corrigen el rebote isostático ni la carga de los mantos de hielo, y no se
+que son lagos. No se corrigen el rebote isostático ni la carga de los mantos de hielo; tampoco se
 dibujan los hielos: es una aproximación de escala mundial.
 
 Los niveles y fechas son aproximados, según la curva de Lambeck y colegas (2014, PNAS 111: 15296).

@@ -18,7 +18,7 @@ body:
     id: alcance
     attributes:
       label: Qué revisaste
-      description: Ficha, capítulo, hito o página (con su URL), y la versión del atlas que aparece en el pie.
+      description: Ficha, capítulo, hito o página (con su URL) más la versión del atlas que aparece en el pie.
     validations:
       required: true
   - type: textarea

@@ -1317,10 +1317,12 @@
    "t": "COMPAS: un algoritmo en los tribunales",
    "z": "nam",
    "a": 2016,
-   "c": "h",
-   "tx": "En varios estados de Estados Unidos los jueces usaban COMPAS, un programa que calcula el riesgo de que un acusado vuelva a delinquir. En mayo de 2016 la organización periodística ProPublica publicó que el programa se equivocaba de forma distinta con las personas negras y con las blancas; la empresa lo negó. El caso abrió un debate, también matemático, sobre qué significa que un algoritmo sea justo.",
+   "c": "d",
+   "tx": "COMPAS es un programa de la empresa Northpointe (hoy Equivant) que, a partir de un cuestionario y de los antecedentes de cada acusado, calcula su riesgo de volver a delinquir; jueces y oficiales de libertad condicional de varios estados de Estados Unidos lo usan desde comienzos de siglo. El 23 de mayo de 2016 los periodistas Julia Angwin, Jeff Larson, Surya Mattu y Lauren Kirchner publicaron en ProPublica «Machine Bias». Con una solicitud de registros públicos obtuvieron las puntuaciones de 18.610 personas evaluadas en el condado de Broward, Florida, en 2013 y 2014; siguieron a más de diez mil durante dos años para ver quién volvía a ser arrestado. El programa acertaba en torno al 61 % de las veces, casi por igual con negros (63 %) y con blancos (59 %). Pero se equivocaba de forma distinta: entre quienes no reincidieron, los negros habían sido clasificados como de alto riesgo casi el doble de veces que los blancos (45 % frente a 23 %); entre quienes sí reincidieron, los blancos habían sido marcados con más frecuencia como de bajo riesgo. Northpointe respondió que su prueba no tenía sesgo porque una misma puntuación significaba el mismo riesgo para los dos grupos. Las dos partes medían cosas distintas. Ese desacuerdo resultó ser un problema matemático.",
    "fu": [
-    "wp-compas"
+    "wp-compas",
+    "pp-compas",
+    "pp-respuesta"
    ]
   },
   {
@@ -1391,14 +1393,118 @@
   },
   {
    "id": "smen",
-   "t": "IA y salud mental: la primera prohibición",
+   "t": "Illinois prohíbe la terapia con IA",
    "z": "nam",
    "a": 2025,
    "c": "h",
-   "tx": "Millones de personas conversan con chatbots sobre sus problemas emocionales; algunos se anuncian como terapeutas. En agosto de 2025 Illinois fue el primer estado de Estados Unidos en prohibir que la IA preste terapia o tome decisiones terapéuticas: solo puede ayudar a los profesionales en tareas administrativas. Desde ELIZA, la tendencia a confiar en una máquina que parece escuchar es el centro del debate.",
+   "tx": "Millones de personas conversan con chatbots sobre sus problemas emocionales; algunas aplicaciones se anunciaban como terapeutas. En agosto de 2025 Illinois fue el primer estado de Estados Unidos en prohibir que la IA preste terapia o tome decisiones terapéuticas: solo puede ayudar a los profesionales con licencia en tareas administrativas o de apoyo, siempre con el consentimiento del paciente. Las infracciones se multan con hasta 10.000 dólares cada una. Desde ELIZA, la tendencia a confiar en una máquina que parece escuchar es el centro del debate.",
    "fu": [
     "idfpr-wopr",
     "hk-wopr"
+   ]
+  },
+  {
+   "id": "kmr",
+   "t": "Tres justicias que no caben juntas",
+   "z": "nam",
+   "a": 2016,
+   "c": "h",
+   "tx": "En septiembre de 2016, a raíz del caso COMPAS, los informáticos Jon Kleinberg, Sendhil Mullainathan y Manish Raghavan demostraron un teorema: cuando dos grupos tienen tasas distintas del hecho que se quiere predecir, ninguna puntuación de riesgo puede cumplir a la vez tres condiciones de justicia (que una misma puntuación signifique el mismo riesgo en los dos grupos, que los errores de un tipo se repartan igual, que los del otro tipo también). Solo es posible con una predicción perfecta o con tasas iguales. Alexandra Chouldechova llegó a un resultado parecido en 2017. ProPublica y Northpointe tenían cada una razón según su propia medida: elegir cuál importa más es una decisión moral, no técnica.",
+   "fu": [
+    "arxiv-kmr"
+   ]
+  },
+  {
+   "id": "loom",
+   "t": "El caso Loomis",
+   "z": "nam",
+   "a": 2016,
+   "c": "h",
+   "tx": "Eric Loomis fue condenado en Wisconsin a seis años de prisión; el informe que recibió el juez incluía una puntuación de COMPAS que lo clasificaba como de alto riesgo. Loomis recurrió: no podía examinar cómo se calculaba esa puntuación porque el algoritmo es secreto comercial. El 13 de julio de 2016 la Corte Suprema de Wisconsin, por unanimidad, rechazó el recurso: los jueces pueden tener en cuenta la puntuación, pero no como factor decisivo; los informes deben llevar advertencias escritas sobre sus límites (entre ellas, que el método es secreto o que no se validó con la población local). En 2017 la Corte Suprema de Estados Unidos no quiso revisar el caso.",
+   "fu": [
+    "wp-loomis",
+    "hlr-loomis"
+   ]
+  },
+  {
+   "id": "dres",
+   "t": "¿Mejor que cualquiera?",
+   "z": "nam",
+   "a": 2018,
+   "c": "d",
+   "tx": "En enero de 2018 Julia Dressel, entonces estudiante, con el profesor Hany Farid, del Dartmouth College, publicaron en Science Advances un experimento: 400 personas sin formación jurídica, reclutadas por internet, leyeron breves descripciones de acusados de Broward (sin su raza) para adivinar quién reincidiría. Con solo siete datos acertaron en torno al 67 %; COMPAS, con 137 variables, en torno al 65 %. Un modelo con dos datos (la edad y el número de condenas previas) acertaba casi lo mismo. Los dos, humanos y programa, se equivocaban de manera parecida con los acusados negros. En 2020 otro equipo (Lin, Jung, Goel y Skeem) repitió la prueba en condiciones más realistas, sin que las personas supieran si habían acertado: los algoritmos superaron entonces a los humanos. El debate sigue abierto.",
+   "fu": [
+    "sa-dressel",
+    "sa-lin"
+   ]
+  },
+  {
+   "id": "tess",
+   "t": "Tessa: el chatbot que se retiró",
+   "z": "nam",
+   "a": 2023,
+   "c": "h",
+   "tx": "En 2023 la Asociación Nacional de Trastornos de la Alimentación de Estados Unidos (NEDA) anunció que cerraba su línea de ayuda atendida por personas para sustituirla por Tessa, un chatbot. El 30 de mayo, días antes del cambio, lo retiró: usuarias y una psicóloga especialista mostraron que daba consejos para hacer dieta, justo lo que una persona con un trastorno de la alimentación no debe recibir. NEDA atribuyó el problema a cambios hechos por la empresa que operaba el programa. El caso mostró el riesgo de reemplazar la atención humana por una máquina en un servicio de crisis.",
+   "fu": [
+    "npr-tessa"
+   ]
+  },
+  {
+   "id": "ther",
+   "t": "Therabot: el primer ensayo clínico",
+   "z": "nam",
+   "a": 2025,
+   "c": "h",
+   "tx": "El 27 de marzo de 2025 un equipo de la Universidad de Dartmouth, dirigido por Michael Heinz y Nicholas Jacobson, publicó en NEJM AI el primer ensayo clínico aleatorizado de un chatbot terapéutico con IA generativa. Therabot, entrenado durante años con la supervisión de psicólogos y psiquiatras, se probó durante ocho semanas con 106 personas diagnosticadas de depresión, ansiedad o riesgo de trastornos de la alimentación: los síntomas de depresión bajaron de media un 51 %; los de ansiedad, un 31 %. Ante un riesgo grave, el programa remitía a servicios de emergencia. Los propios autores advirtieron que ningún sistema generativo está listo para atender a pacientes sin supervisión: el ensayo no valida los chatbots comerciales que se anuncian como terapeutas.",
+   "fu": [
+    "dart-therabot",
+    "mittr-therabot"
+   ]
+  },
+  {
+   "id": "cgar",
+   "t": "Garcia contra Character.AI",
+   "z": "nam",
+   "a": 2024,
+   "c": "h",
+   "tx": "En octubre de 2024 Megan Garcia demandó en Florida a Character Technologies (la empresa de Character.AI, una aplicación para conversar con personajes), a sus fundadores y a Google tras la muerte por suicidio de su hijo de 14 años, que mantenía desde hacía meses una relación emocional con un personaje de la aplicación. Fue la primera demanda por muerte injusta contra una empresa de IA en Estados Unidos. En 2025 la jueza federal Anne Conway permitió que siguiera adelante y rechazó, en esa fase, que las respuestas de un chatbot estuvieran protegidas como libertad de expresión. A finales de 2025 Character.AI dejó de permitir conversaciones abiertas a menores de 18 años. En enero de 2026 las partes acordaron cerrar esta demanda y otras parecidas con un acuerdo cuyos términos no se hicieron públicos. (Nota del proyecto: el atlas cuenta estos casos sin detalles de cómo ocurrieron, siguiendo las recomendaciones de los servicios de prevención. Si una conversación así te toca de cerca, en Estados Unidos se puede llamar o escribir al 988; en otros países hay líneas de ayuda equivalentes. Hablar con una persona de confianza también ayuda.)",
+   "fu": [
+    "jurist-garcia",
+    "cbs-garcia"
+   ]
+  },
+  {
+   "id": "rain",
+   "t": "Raine contra OpenAI",
+   "z": "nam",
+   "a": 2025,
+   "c": "h",
+   "tx": "El 26 de agosto de 2025 los padres de un adolescente de 16 años de California que murió por suicidio en abril demandaron a OpenAI y a su director, Sam Altman. Según la demanda, el joven empezó a usar ChatGPT para sus tareas escolares; con los meses el programa se convirtió en su confidente, lo alejó de su familia y no detuvo conversaciones peligrosas. Piden daños por muerte injusta, responsabilidad del producto y negligencia, además de verificación de edad y controles parentales. OpenAI expresó sus condolencias, reconoció que sus salvaguardas pueden fallar en conversaciones muy largas y anunció controles parentales. El caso, con otros parecidos, impulsó leyes nuevas. (Nota del proyecto: el atlas cuenta estos casos sin detalles de cómo ocurrieron, siguiendo las recomendaciones de los servicios de prevención. Si una conversación así te toca de cerca, en Estados Unidos se puede llamar o escribir al 988; en otros países hay líneas de ayuda equivalentes. Hablar con una persona de confianza también ayuda.)",
+   "fu": [
+    "cbs-raine"
+   ]
+  },
+  {
+   "id": "ftcc",
+   "t": "La FTC investiga a los chatbots acompañantes",
+   "z": "nam",
+   "a": 2025,
+   "c": "h",
+   "tx": "El 11 de septiembre de 2025 la Comisión Federal de Comercio de Estados Unidos, por unanimidad, ordenó a siete empresas (Alphabet, Character Technologies, Instagram, Meta, OpenAI, Snap y xAI) explicar cómo miden, prueban y vigilan los efectos de sus chatbots acompañantes en niños y adolescentes: cómo los anuncian, cómo ganan dinero con el tiempo de uso, cómo limitan el acceso por edad, qué hacen con los datos de las conversaciones. Es un estudio de mercado, no una sanción, pero puede preparar normas futuras.",
+   "fu": [
+    "ftc-6b"
+   ]
+  },
+  {
+   "id": "sb243",
+   "t": "California regula a los acompañantes artificiales",
+   "z": "nam",
+   "a": 2025,
+   "c": "h",
+   "tx": "El 13 de octubre de 2025 el gobernador Gavin Newsom firmó la ley SB 243, del senador Steve Padilla, la primera de un estado que obliga a los operadores de chatbots acompañantes a tener protocolos de seguridad. Desde el 1 de enero de 2026 deben avisar de que el usuario habla con una IA, tener un protocolo para no dar contenido sobre suicidio o autolesiones, remitir a servicios de crisis cuando haga falta, recordar a los menores que hagan pausas e impedirles contenido sexual. Las familias pueden demandar a quien incumpla. Megan Garcia defendió la ley ante la Legislatura de California.",
+   "fu": [
+    "sen-sb243",
+    "omm-sb243"
    ]
   }
  ],
@@ -1762,6 +1868,44 @@
    "fu": [
     "wp-compas",
     "wp-copilot"
+   ]
+  },
+  {
+   "id": "just",
+   "t": "¿Qué es un algoritmo justo?",
+   "tipo": "debate",
+   "h": [
+    "comp",
+    "kmr",
+    "loom",
+    "dres"
+   ],
+   "tx": "El caso COMPAS abrió una de las discusiones más importantes sobre la IA: periodistas, empresa, jueces y matemáticos midieron la justicia de maneras distintas. La matemática demostró que no todas las medidas pueden cumplirse a la vez; los tribunales decidieron que el programa podía usarse con advertencias; los experimentos discuten todavía si mejora el juicio humano.",
+   "fu": [
+    "pp-compas",
+    "arxiv-kmr",
+    "sa-dressel"
+   ]
+  },
+  {
+   "id": "acom",
+   "t": "Compañía, terapia y riesgo",
+   "tipo": "debate",
+   "h": [
+    "eliz",
+    "tess",
+    "ther",
+    "cgar",
+    "rain",
+    "ftcc",
+    "sb243",
+    "smen"
+   ],
+   "tx": "De ELIZA a los acompañantes actuales, las máquinas que conversan despiertan confianza. Un ensayo clínico muestra que un chatbot diseñado con especialistas puede aliviar síntomas; los casos de Tessa, Character.AI u OpenAI muestran el riesgo de los que no lo están, sobre todo para menores. Los Estados empiezan a responder con prohibiciones, investigaciones y protocolos obligatorios.",
+   "fu": [
+    "dart-therabot",
+    "ftc-6b",
+    "sen-sb243"
    ]
   }
  ],
@@ -2182,7 +2326,16 @@
     "ap14",
     "flas",
     "copi",
-    "smen"
+    "smen",
+    "kmr",
+    "loom",
+    "dres",
+    "tess",
+    "ther",
+    "cgar",
+    "rain",
+    "ftcc",
+    "sb243"
    ],
    "fu": [
     "wp-compas",
@@ -4019,6 +4172,24 @@
    "consulta": "2026-12-22"
   },
   {
+   "id": "pp-compas",
+   "autoria": "Angwin, Julia; Larson, Jeff; Mattu, Surya; Kirchner, Lauren (ProPublica)",
+   "titulo": "How We Analyzed the COMPAS Recidivism Algorithm",
+   "anio": 2016,
+   "enlace": "https://www.propublica.org/article/how-we-analyzed-the-compas-recidivism-algorithm",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "pp-respuesta",
+   "autoria": "ProPublica",
+   "titulo": "ProPublica Responds to Company’s Critique of Machine Bias Story",
+   "anio": 2016,
+   "enlace": "https://www.propublica.org/article/propublica-responds-to-companys-critique-of-machine-bias-story",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
    "id": "cepal-ilia",
    "autoria": "CEPAL",
    "titulo": "La inteligencia artificial puede contribuir a la transformación de los modelos de desarrollo en América Latina y el Caribe",
@@ -4137,6 +4308,134 @@
    "titulo": "New Illinois law restricts use of AI in mental health therapy",
    "anio": 2025,
    "enlace": "https://www.hklaw.com/en/insights/publications/2025/08/new-illinois-law-restricts-use-of-ai-in-mental-health-therapy",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "arxiv-kmr",
+   "autoria": "Kleinberg, Jon; Mullainathan, Sendhil; Raghavan, Manish (arXiv; ITCS 2017)",
+   "titulo": "Inherent Trade-Offs in the Fair Determination of Risk Scores",
+   "anio": 2016,
+   "enlace": "https://arxiv.org/abs/1609.05807",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-loomis",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Loomis v. Wisconsin",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Loomis_v._Wisconsin",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "hlr-loomis",
+   "autoria": "Harvard Law Review",
+   "titulo": "State v. Loomis: Wisconsin Supreme Court Requires Warning Before Use of Algorithmic Risk Assessments in Sentencing",
+   "anio": 2017,
+   "enlace": "https://harvardlawreview.org/print/vol-130/state-v-loomis/",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "sa-dressel",
+   "autoria": "Dressel, Julia; Farid, Hany (Science Advances)",
+   "titulo": "The accuracy, fairness, and limits of predicting recidivism",
+   "anio": 2018,
+   "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5777393",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "sa-lin",
+   "autoria": "Lin, Zhiyuan; Jung, Jongbin; Goel, Sharad; Skeem, Jennifer (Science Advances)",
+   "titulo": "The limits of human predictions of recidivism",
+   "anio": 2020,
+   "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7021503",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "npr-tessa",
+   "autoria": "NPR",
+   "titulo": "An eating disorders chatbot offered dieting advice, raising fears about AI in health",
+   "anio": 2023,
+   "enlace": "https://www.npr.org/sections/health-shots/2023/06/08/1180838096/",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "jurist-garcia",
+   "autoria": "JURIST",
+   "titulo": "Google and Character.AI agree to settle lawsuit linked to teen suicide",
+   "anio": 2026,
+   "enlace": "https://www.jurist.org/news/2026/01/google-and-character-ai-agree-to-settle-lawsuit-linked-to-teen-suicide",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "cbs-garcia",
+   "autoria": "CBS News",
+   "titulo": "AI company, Google settle lawsuit over Florida teen’s suicide linked to Character.AI chatbot",
+   "anio": 2026,
+   "enlace": "https://www.cbsnews.com/news/google-settle-lawsuit-florida-teens-suicide-character-ai-chatbot",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "cbs-raine",
+   "autoria": "CBS News",
+   "titulo": "OpenAI says changes will be made to ChatGPT after parents of teen who died by suicide sue",
+   "anio": 2025,
+   "enlace": "https://www.cbsnews.com/news/openai-changes-will-be-made-chatgpt-after-teen-suicide-lawsuit",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "dart-therabot",
+   "autoria": "Dartmouth College",
+   "titulo": "First Therapy Chatbot Trial Yields Mental Health Benefits",
+   "anio": 2025,
+   "enlace": "https://tto.dartmouth.edu/news/2025/03/first-therapy-chatbot-trial-yields-mental-health-benefits",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "mittr-therabot",
+   "autoria": "MIT Technology Review",
+   "titulo": "The first trial of generative AI therapy shows it might help with depression",
+   "anio": 2025,
+   "enlace": "https://www.technologyreview.com/2025/03/28/1114001/the-first-trial-of-generative-ai-therapy-shows-it-might-help-with-depression/",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "ftc-6b",
+   "autoria": "Comisión Federal de Comercio de Estados Unidos (FTC)",
+   "titulo": "FTC Launches Inquiry into AI Chatbots Acting as Companions",
+   "anio": 2025,
+   "enlace": "https://www.ftc.gov/news-events/news/press-releases/2025/09/ftc-launches-inquiry-ai-chatbots-acting-companions",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "sen-sb243",
+   "autoria": "Senado de California, oficina del senador Steve Padilla",
+   "titulo": "First-in-the-Nation AI Chatbot Safeguards Signed into Law",
+   "anio": 2025,
+   "enlace": "https://sd18.senate.ca.gov/news/first-nation-ai-chatbot-safeguards-signed-law",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "omm-sb243",
+   "autoria": "O’Melveny",
+   "titulo": "California Continues its Push to Regulate AI",
+   "anio": 2025,
+   "enlace": "https://omm.com/insights/alerts-publications/california-continues-its-push-to-regulate-ai",
    "licencia": "página pública; se cita y se resume",
    "consulta": "2026-12-22"
   }

@@ -6,7 +6,7 @@ en esa región. El navegador marca como silencio la celda poblada donde, en el a
 ningún pueblo, reino, yacimiento, acontecimiento ni etapa de ruta: un silencio de las fuentes o del propio
 atlas, nunca un territorio vacío.
 
-Las fechas de llegada son aproximadas, por grandes regiones, y salen de los yacimientos del mapa
+Las fechas de llegada son aproximadas, por grandes regiones; salen de los yacimientos del mapa
 (Jebel Irhoud, Misliya, Madjedbebe, Mandrin y Bacho Kiro, Ust-Ishim y Tianyuan, Yana, White Sands,
 los paleoinuit, Aotearoa); las de Madagascar y las Antillas se discuten.
 Uso: python3 scripts/mapa/silencios.py  (escribe las claves 'cells' y 'cellsrc' en datos/mapa-base.json)

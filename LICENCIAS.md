@@ -54,7 +54,7 @@ CC BY 4.0 de terceros: uso libre, incluso comercial, citando a sus autores.
 | `datos/lenguas/habladas/eurasia.json` | Lenguas habladas (eurasia) según Glottolog 5.4 (Hammarström, Forkel, Haspelmath y Bank; CLDF v5.4, CC BY 4.0): nombre, rama, punto de referencia, estado de peligro y años de documentación. Selección, agrupación por ramas y traducción de nombres, del proyecto. Generado por scripts/lenguas/habladas.py. |
 | `datos/lenguas/habladas/papunesia.json` | Lenguas habladas (papunesia) según Glottolog 5.4 (Hammarström, Forkel, Haspelmath y Bank; CLDF v5.4, CC BY 4.0): nombre, rama, punto de referencia, estado de peligro y años de documentación. Selección, agrupación por ramas y traducción de nombres, del proyecto. Generado por scripts/lenguas/habladas.py. |
 | `datos/lenguas/habladas/australia.json` | Lenguas habladas (australia) según Glottolog 5.4 (Hammarström, Forkel, Haspelmath y Bank; CLDF v5.4, CC BY 4.0): nombre, rama, punto de referencia, estado de peligro y años de documentación. Selección, agrupación por ramas y traducción de nombres, del proyecto. Generado por scripts/lenguas/habladas.py. |
-| `datos/lenguas/arbol.json` | Árbol de clasificación de las lenguas habladas según Glottolog 5.4 (Hammarström, Forkel, Haspelmath y Bank; CLDF v5.4, CC BY 4.0): de cada familia a sus ramas y lenguas. Selección, grupos de lenguas aisladas, no clasificadas y no atestiguadas, y traducción de nombres, del proyecto. Generado por scripts/lenguas/habladas.py. |
+| `datos/lenguas/arbol.json` | Árbol de clasificación de las lenguas habladas según Glottolog 5.4 (Hammarström, Forkel, Haspelmath y Bank; CLDF v5.4, CC BY 4.0): de cada familia a sus ramas y lenguas. Selección, grupos de lenguas aisladas, no clasificadas y no atestiguadas; traducción de nombres, del proyecto. Generado por scripts/lenguas/habladas.py. |
 
 ## Archivos mixtos
 
@@ -207,7 +207,7 @@ CC BY 4.0 (obra del proyecto): uso libre, incluso comercial, citando la autoría
 | `datos/ciencia.json` | Historia de las ciencias (Fase III): zonas, hitos con fecha, certeza y fuentes, vínculos entre tradiciones, disciplinas y protagonistas. |
 | `datos/arquitectura.json` | Historia de la arquitectura (Fase II): zonas, hitos con fecha, certeza y fuentes, vínculos entre tradiciones, tipos de arquitectura y protagonistas. Las imágenes de los edificios no se copian: se enlazan a sus fuentes. |
 | `datos/arte.json` | Historia del arte (Fase II): zonas, hitos con fecha, certeza y fuentes, vínculos entre tradiciones, técnicas y protagonistas. Las imágenes de las obras no se copian: se enlazan a sus fuentes. |
-| `datos/matematicas.json` | Tema transversal «Historia de las matemáticas»: zonas, hitos con fecha, certeza y fuentes, y vínculos entre ellos (transmisiones, paralelos y debates). |
+| `datos/matematicas.json` | Tema transversal «Historia de las matemáticas»: zonas, hitos con fecha, certeza y fuentes, con vínculos entre ellos (transmisiones, paralelos y debates). |
 | `datos/moderno/mundo.json` | Capítulo «El mundo moderno» (serie 0.9): capas, hechos con fecha, lugar, certeza y fuentes, de la Revolución industrial a hoy. |
 | `datos/lenguas/vocabulario.json` | Vocabularios controlados de los datos de lenguas. |
 | `datos/licencias.json` | Este mismo inventario. |

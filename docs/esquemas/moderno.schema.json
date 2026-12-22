@@ -2,7 +2,7 @@
  "$schema": "https://json-schema.org/draft/2020-12/schema",
  "$id": "https://concordancia.ernestocisneros.art/docs/esquemas/moderno.schema.json",
  "title": "El mundo moderno: capas, fuentes y elementos (datos/moderno/mundo.json)",
- "description": "Forma de las partes que un colaborador suele tocar. Bandos, estados y potencias, y la comprobación completa, en scripts/moderno/validar.py.",
+ "description": "Forma de las partes que un colaborador suele tocar. Bandos, estados y potencias; la comprobación completa, en scripts/moderno/validar.py.",
  "type": "object",
  "required": [
   "capas",

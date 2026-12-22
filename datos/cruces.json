@@ -4211,6 +4211,34 @@
     "techcabal-yorlang",
     "wp-ezhil"
    ]
+  },
+  {
+   "id": "jupr",
+   "t": "La probabilidad y la justicia de los algoritmos",
+   "tipo": "transmision",
+   "de": [
+    {
+     "k": "ia",
+     "id": "kmr",
+     "n": "Tres justicias que no caben juntas"
+    },
+    {
+     "k": "matematicas",
+     "id": "kolm",
+     "n": "Kolmogorov axiomatiza la probabilidad"
+    },
+    {
+     "k": "matematicas",
+     "id": "pasc",
+     "n": "Pascal, Fermat y el problema de los puntos"
+    }
+   ],
+   "tx": "El teorema de Kleinberg, Mullainathan y Raghavan sobre COMPAS es un resultado de la teoría de la probabilidad que empezó con Pascal y Fermat y que Kolmogorov puso en axiomas: cuando dos grupos tienen probabilidades de partida distintas, no todas las formas de repartir los errores pueden ser iguales a la vez.",
+   "fu": [
+    "arxiv-kmr",
+    "wp-probabilidad",
+    "wp-problema-puntos"
+   ]
   }
  ],
  "fuentes": [
@@ -7191,6 +7219,26 @@
    "enlace": "https://en.wikipedia.org/wiki/Ezhil_%28programming_language%29",
    "licencia": "CC BY-SA 4.0; se cita y se resume",
    "consulta": "2026-12-22"
+  },
+  {
+   "id": "arxiv-kmr",
+   "autoria": "Kleinberg, Jon; Mullainathan, Sendhil; Raghavan, Manish (arXiv; ITCS 2017)",
+   "titulo": "Inherent Trade-Offs in the Fair Determination of Risk Scores",
+   "anio": 2016,
+   "enlace": "https://arxiv.org/abs/1609.05807",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-probabilidad",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Probability theory",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Probability_theory",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
   }
  ]
 }

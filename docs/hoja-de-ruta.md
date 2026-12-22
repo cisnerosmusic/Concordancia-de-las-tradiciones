@@ -5,13 +5,13 @@
 **Documento de planificación estratégica y metodológica. Aprobado en diciembre de 2026 (versión 0.9.38).**
 **Punto de partida: versión 0.9.37.**
 
-## Estado de las fases (versión 3.0.9, 22 de diciembre de 2026)
+## Estado de las fases (versión 3.0.10, 22 de diciembre de 2026)
 
 | Fase | Versiones | Estado |
 |---|---|---|
 | I. Consolidación de los fundamentos | 1.0.0 a 1.0.26 | Abierta en paralelo a las siguientes. Pendientes: usos fechados de 34 lenguas, el seguimiento de las fronteras de 2026, el informe de revisión continua, la prueba del criterio «en espera» del portero, la capa de Síncelo del Enoc griego y la revisión por especialistas. |
 | II. Las artes | 2.0.0 a 2.0.18 | Cerrada con un primer lote en música (104 hitos), arte (71) y arquitectura (57); abierta a ampliaciones. |
-| III. Ciencia, tecnología y computación | 3.0.0 a 3.0.9 | En curso: ciencias (58 hitos), tecnología (49), computación (37), lenguajes de programación (38) e inteligencia artificial (117). Los pendientes de cada capítulo están en la hoja de ruta de la portada. |
+| III. Ciencia, tecnología y computación | 3.0.0 a 3.0.10 | En curso: ciencias (58 hitos), tecnología (49), computación (37), lenguajes de programación (38) e inteligencia artificial (126). Los pendientes de cada capítulo están en la hoja de ruta de la portada. |
 | IV. La vida, el cuerpo y la medicina | 4.0 | Por empezar. |
 | V. La curiosidad | 5.0 | Por empezar. |
 

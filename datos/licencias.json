@@ -516,7 +516,7 @@
   "sah": {
    "clase": "dp",
    "nota": "Texto castellano del siglo XVI (edición de 1829), dominio público.",
-   "edicion": "Bernardino de Sahagún, Historia general de las cosas de Nueva España, libro 1, capítulo V, y libro 3, capítulos I y III a XIV, según la edición de Carlos María de Bustamante (México, 1829), tomo 1",
+   "edicion": "Bernardino de Sahagún, Historia general de las cosas de Nueva España, libro 1, capítulo V; libro 3, capítulos I y III a XIV, según la edición de Carlos María de Bustamante (México, 1829), tomo 1",
    "licencia_original": "Texto castellano del siglo XVI, en edición de 1829, de dominio público; leído sobre el escaneo de archive.org y corregido a mano. Se conserva la ortografía de la edición. Párrafos del proyecto"
   },
   "san": {
@@ -803,7 +803,7 @@
   },
   "datos/matematicas.json": {
    "clase": "proyecto",
-   "nota": "Tema transversal «Historia de las matemáticas»: zonas, hitos con fecha, certeza y fuentes, y vínculos entre ellos (transmisiones, paralelos y debates)."
+   "nota": "Tema transversal «Historia de las matemáticas»: zonas, hitos con fecha, certeza y fuentes, con vínculos entre ellos (transmisiones, paralelos y debates)."
   },
   "datos/moderno/mundo.json": {
    "clase": "proyecto",
@@ -871,7 +871,7 @@
   },
   "datos/lenguas/arbol.json": {
    "clase": "cc-by",
-   "nota": "Árbol de clasificación de las lenguas habladas según Glottolog 5.4 (Hammarström, Forkel, Haspelmath y Bank; CLDF v5.4, CC BY 4.0): de cada familia a sus ramas y lenguas. Selección, grupos de lenguas aisladas, no clasificadas y no atestiguadas, y traducción de nombres, del proyecto. Generado por scripts/lenguas/habladas.py."
+   "nota": "Árbol de clasificación de las lenguas habladas según Glottolog 5.4 (Hammarström, Forkel, Haspelmath y Bank; CLDF v5.4, CC BY 4.0): de cada familia a sus ramas y lenguas. Selección, grupos de lenguas aisladas, no clasificadas y no atestiguadas; traducción de nombres, del proyecto. Generado por scripts/lenguas/habladas.py."
   }
  }
 }

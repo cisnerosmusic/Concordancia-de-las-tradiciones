@@ -37,7 +37,7 @@ Generado por `scripts/auditoria.py`; no se edita a mano.
 - programacion: hitos sin vínculo (transmisión, paralelo o debate): 10 de 38.
 - programacion: zonas y épocas sin ningún hito (21): eur/Antigüedad, eur/Edad Media, eur/Época moderna, nam/Antigüedad, nam/Edad Media, nam/Época moderna, lat/Antigüedad, lat/Edad Media, lat/Época moderna, asi/Antigüedad, asi/Edad Media, asi/Época moderna, glo/Antigüedad, glo/Edad Media, glo/Época moderna, afr/Antigüedad, afr/Edad Media, afr/Época moderna, oce/Antigüedad, oce/Edad Media, oce/Época moderna
 - ia: hitos que no están en ninguna rama o forma: ninguno.
-- ia: hitos sin vínculo (transmisión, paralelo o debate): 41 de 117.
+- ia: hitos sin vínculo (transmisión, paralelo o debate): 40 de 126.
 - ia: zonas y épocas sin ningún hito (27): nam/Antigüedad, nam/Edad Media, nam/Época moderna, eur/Antigüedad, eur/Edad Media, eur/Época moderna, asi/Antigüedad, asi/Edad Media, asi/Época moderna, lat/Antigüedad, lat/Edad Media, lat/Época moderna, afr/Antigüedad, afr/Edad Media, afr/Época moderna, glo/Antigüedad, glo/Edad Media, glo/Época moderna, sas/Antigüedad, sas/Edad Media, sas/Época moderna, ome/Antigüedad, ome/Edad Media, ome/Época moderna, rus/Antigüedad, rus/Edad Media, rus/Época moderna
 - lenguas: lenguas o variedades sin ningún uso fechado (34 de 81): hebrea, sanscrito, maanyan, arabe-egipcio, chino-antiguo, chino-medio, mandarin, tibetano-clasico, japones, coreano, ainu-hokkaido, tamil-antiguo, tamil, vietnamita, armenio, georgiano, maori, tahitiano, rapanui, samoano, fiyiano, warlpiri, pitjantjatjara, quechua-cusco, aimara-central, lakota, inuktitut, maya-yucateco, lsf, asl, lsm, lse, lsn, kata-kolok
 
