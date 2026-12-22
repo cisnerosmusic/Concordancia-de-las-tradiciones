@@ -1,5 +1,17 @@
 # Registro de cambios
 
+## v3.0.6 · 2026-12-22 · La IA en el mundo, en la ciencia y en la sociedad
+
+- Historia de la inteligencia artificial: 36 hitos nuevos (71 en total, de 9 zonas) y cuatro campos nuevos.
+- La IA en la India (Bhashini, la Misión IndiaAI y la cumbre de Nueva Delhi de 2026), en Oriente Medio (el ministro emiratí de IA, Falcon y Jais, Humain) y en Rusia (la estrategia de 2019, GigaChat y YandexGPT).
+- La voz (Audrey, Siri, Whisper), los coches autónomos (ALVINN, Dickmanns, el desafío de DARPA, el accidente de Tempe, los taxis sin conductor), las imágenes (las GAN, los deepfakes, la difusión, el premio de Colorado) y la música (David Cope, Suno y Udio).
+- La medicina: la retinopatía diabética, IDx-DR, la oculómica, los 1.430 dispositivos autorizados por la FDA, el ensayo MASAI y la halicina.
+- La ciencia: Kepler-90i, GraphCast, FunSearch y AlphaEvolve, Ithaca y los papiros de Herculano.
+- La sociedad: el alineamiento, las cumbres de seguridad, el informe internacional de 2025, los trabajadores que etiquetan los datos y los pleitos por los derechos de autor.
+- Seis vínculos y debates nuevos, seis protagonistas y doce cruces, entre ellos «La IA ante los problemas del Milenio» y «Del ojo de Ibn al-Haytham al ojo de las redes».
+- Nueva tarjeta «Este atlas y los agentes de IA».
+- Corregidos dos enlaces rotos de Wikipedia en la historia de la tecnología (maíz y Belovode).
+
 ## v3.0.5 · 2026-12-22 · Historia de la inteligencia artificial
 
 - Las ciencias: quinto capítulo de la Fase III, la historia de la inteligencia artificial, con una introducción para no especialistas y ocho tarjetas «Para entender»: red neuronal, pesos, entrenar y usar, tokens, transformer y atención, caja negra, el muro de la memoria y la energía.

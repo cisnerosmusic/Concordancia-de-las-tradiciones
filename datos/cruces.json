@@ -3323,6 +3323,323 @@
    "fu": [
     "wp-chatgpt"
    ]
+  },
+  {
+   "id": "mil",
+   "t": "La IA ante los problemas del Milenio",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "ia",
+     "id": "funs",
+     "n": "La IA hace matemáticas"
+    },
+    {
+     "k": "matematicas",
+     "id": "riem",
+     "n": "La hipótesis de Riemann, demostrada en Lean"
+    },
+    {
+     "k": "matematicas",
+     "id": "navs",
+     "n": "Navier-Stokes: una solución que nadie ha verificado aún"
+    },
+    {
+     "k": "matematicas",
+     "id": "feit",
+     "n": "Una demostración comprobada por la máquina"
+    },
+    {
+     "k": "matematicas",
+     "id": "imo",
+     "n": "La IA en la Olimpiada Internacional de Matemáticas"
+    }
+   ],
+   "tx": "De la demostración del teorema de Feit-Thompson comprobada por computadora en 2012 a las medallas en la Olimpiada y a FunSearch, las máquinas pasaron de comprobar a proponer. Las fichas de matemáticas recogen dos anuncios de 2026 sobre problemas del Milenio, la hipótesis de Riemann y las ecuaciones de Navier-Stokes, cada uno con su estado de verificación. En todos los casos la garantía es la misma: una demostración que un asistente de pruebas como Lean pueda comprobar paso a paso y que la comunidad matemática revise.",
+   "fu": [
+    "nature-funsearch"
+   ]
+  },
+  {
+   "id": "ojh",
+   "t": "Del ojo de Ibn al-Haytham al ojo de las redes",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "ciencia",
+     "id": "alha",
+     "n": "Ibn al-Haytham y el Libro de la óptica"
+    },
+    {
+     "k": "ia",
+     "id": "dr16",
+     "n": "Una red neuronal lee el fondo del ojo"
+    },
+    {
+     "k": "ia",
+     "id": "ocul",
+     "n": "El ojo, ventana del cuerpo"
+    }
+   ],
+   "tx": "Hacia el año 1011 Ibn al-Haytham explicó en El libro de la óptica que vemos porque la luz entra en el ojo. Mil años después las redes neuronales miran dentro del ojo y encuentran en la retina señales de la diabetes, de la presión arterial o de la edad que ningún médico había aprendido a leer.",
+   "fu": [
+    "wp-alhacen",
+    "jama-dr",
+    "nbe-poplin"
+   ]
+  },
+  {
+   "id": "kpl",
+   "t": "Del astrónomo al telescopio que lleva su nombre",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "ciencia",
+     "id": "kepl",
+     "n": "Kepler y las órbitas elípticas"
+    },
+    {
+     "k": "ia",
+     "id": "k90i",
+     "n": "Kepler-90i: un planeta encontrado por una red"
+    }
+   ],
+   "tx": "El telescopio espacial que buscó planetas alrededor de otras estrellas llevaba el nombre de Johannes Kepler, que en 1609 describió las órbitas elípticas. En sus datos una red neuronal encontró en 2017 un octavo planeta de Kepler-90.",
+   "fu": [
+    "wp-kepler",
+    "wp-kepler90"
+   ]
+  },
+  {
+   "id": "mic",
+   "t": "De los microbios de Leeuwenhoek a los antibióticos de la IA",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "ciencia",
+     "id": "leeu",
+     "n": "Leeuwenhoek ve los microorganismos"
+    },
+    {
+     "k": "ia",
+     "id": "hali",
+     "n": "La halicina: un antibiótico encontrado por una red"
+    }
+   ],
+   "tx": "Leeuwenhoek vio por primera vez las bacterias en 1676; casi tres siglos y medio después una red neuronal ayudó a encontrar una molécula capaz de matar algunas de las que ya resisten a los antibióticos conocidos.",
+   "fu": [
+    "wp-leeuwenhoek",
+    "wp-halicin"
+   ]
+  },
+  {
+   "id": "cau",
+   "t": "Del automóvil de Benz al coche que se conduce solo",
+   "tipo": "transmision",
+   "de": [
+    {
+     "k": "tecnologia",
+     "id": "auto",
+     "n": "El automóvil de Benz"
+    },
+    {
+     "k": "ia",
+     "id": "dick",
+     "n": "Dickmanns: de Múnich a Odense sin manos"
+    },
+    {
+     "k": "ia",
+     "id": "robo",
+     "n": "Taxis sin conductor"
+    }
+   ],
+   "tx": "El automóvil de 1886 necesitaba a alguien que lo condujera; los coches autónomos intentan prescindir de esa persona con cámaras, radares y redes neuronales. Dickmanns hizo sus pruebas con un Mercedes, la marca heredera de la empresa de Benz.",
+   "fu": [
+    "wp-benz",
+    "wp-dickmanns",
+    "wp-waymo"
+   ]
+  },
+  {
+   "id": "voz",
+   "t": "De Bell Labs a Siri",
+   "tipo": "transmision",
+   "de": [
+    {
+     "k": "tecnologia",
+     "id": "telf",
+     "n": "El teléfono"
+    },
+    {
+     "k": "ia",
+     "id": "aud",
+     "n": "Audrey y la Shoebox: las primeras máquinas que oyen"
+    },
+    {
+     "k": "computacion",
+     "id": "ipho",
+     "n": "El teléfono inteligente"
+    },
+    {
+     "k": "ia",
+     "id": "siri",
+     "n": "Siri: hablarle al teléfono"
+    }
+   ],
+   "tx": "La primera máquina que reconocía números hablados nació en los laboratorios de la compañía telefónica, interesada en marcar números con la voz. Medio siglo después el reconocimiento de voz llegó al teléfono inteligente: Siri se presentó en 2011 con un iPhone.",
+   "fu": [
+    "wp-telefono",
+    "wp-speech",
+    "wp-iphone",
+    "wp-siri"
+   ]
+  },
+  {
+   "id": "alm",
+   "t": "De la Illiac Suite a EMI y a Suno",
+   "tipo": "transmision",
+   "de": [
+    {
+     "k": "musica",
+     "id": "illi",
+     "n": "La Illiac Suite"
+    },
+    {
+     "k": "ia",
+     "id": "cope",
+     "n": "David Cope y los experimentos de inteligencia musical"
+    },
+    {
+     "k": "ia",
+     "id": "suno",
+     "n": "Canciones completas a partir de una frase"
+    },
+    {
+     "k": "musica",
+     "id": "iasu",
+     "n": "La IA que hace canciones, ante los tribunales"
+    }
+   ],
+   "tx": "La composición con computadora empezó con reglas escritas a mano en 1957, siguió con los sistemas de Cope que imitaban estilos en los años ochenta y llegó a los modelos que generan canciones enteras. Cada paso reabrió la pregunta por la autoría.",
+   "fu": [
+    "wp-illiac",
+    "wp-cope",
+    "wp-suno",
+    "riaa2024"
+   ]
+  },
+  {
+   "id": "gbl",
+   "t": "El retrato de Belamy, hecho con una GAN",
+   "tipo": "transmision",
+   "de": [
+    {
+     "k": "ia",
+     "id": "gan",
+     "n": "Las redes generativas antagónicas"
+    },
+    {
+     "k": "arte",
+     "id": "bela",
+     "n": "Un retrato hecho por una red neuronal, en subasta"
+    }
+   ],
+   "tx": "El retrato que Christie’s subastó en 2018 lo produjo una red generativa antagónica, la técnica que Goodfellow había propuesto cuatro años antes.",
+   "fu": [
+    "wp-gan",
+    "wp-belamy"
+   ]
+  },
+  {
+   "id": "fgi",
+   "t": "La fotografía y la imagen generada",
+   "tipo": "paralelo",
+   "de": [
+    {
+     "k": "arte",
+     "id": "foto",
+     "n": "La fotografía"
+    },
+    {
+     "k": "ia",
+     "id": "difu",
+     "n": "Imágenes a partir de palabras"
+    },
+    {
+     "k": "ia",
+     "id": "tdos",
+     "n": "«Théâtre D’opéra Spatial» gana un concurso"
+    }
+   ],
+   "tx": "Cuando apareció la fotografía, en el siglo XIX, hubo pintores que temieron por su oficio y críticos que le negaron la condición de arte; el debate duró décadas. Con las imágenes generadas por IA se repiten preguntas parecidas sobre el oficio, el arte y la autoría, aunque las circunstancias son distintas.",
+   "fu": [
+    "hrc-niepce",
+    "wp-dalle",
+    "wp-theatre"
+   ]
+  },
+  {
+   "id": "pap",
+   "t": "Una biblioteca carbonizada",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "ia",
+     "id": "vesu",
+     "n": "Leer los papiros de Herculano"
+    },
+    {
+     "k": "sec",
+     "id": "biblioteca",
+     "n": "Biblioteca"
+    }
+   ],
+   "tx": "Los rollos de Herculano son la única biblioteca de la Antigüedad clásica que se ha conservado en su lugar, la llamada Villa de los Papiros. Leerlos sin abrirlos amplía el corpus de textos antiguos que el atlas reúne en su biblioteca.",
+   "fu": [
+    "wp-vesuvius"
+   ]
+  },
+  {
+   "id": "itl",
+   "t": "Las inscripciones y las lenguas antiguas",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "ia",
+     "id": "itha",
+     "n": "Ithaca y las inscripciones griegas"
+    },
+    {
+     "k": "sec",
+     "id": "lenguas",
+     "n": "Lenguas"
+    }
+   ],
+   "tx": "Ithaca ayuda a restaurar inscripciones griegas; otros proyectos aplican técnicas parecidas a textos en acadio, en latín o en lenguas sin descifrar. Las lenguas del atlas son parte del mismo esfuerzo por leer lo que el tiempo dejó roto.",
+   "fu": [
+    "nat-ithaca"
+   ]
+  },
+  {
+   "id": "blh",
+   "t": "Bhashini y las lenguas de la India",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "ia",
+     "id": "bhas",
+     "n": "Bhashini: la IA en las lenguas de la India"
+    },
+    {
+     "k": "sec",
+     "id": "lenguas",
+     "n": "Lenguas"
+    }
+   ],
+   "tx": "La India tiene una de las mayores diversidades lingüísticas del mundo. Bhashini intenta que la IA traduzca entre sus lenguas, muchas de ellas con poca presencia en internet.",
+   "fu": [
+    "wp-bhashini"
+   ]
   }
  ],
  "fuentes": [
@@ -5026,11 +5343,11 @@
   {
    "id": "wp-maiz",
    "autoria": "Wikipedia (inglés)",
-   "titulo": "Domestication of maize",
+   "titulo": "Maize",
    "anio": {
     "desconocido": "artículo colaborativo, sin año"
    },
-   "enlace": "https://en.wikipedia.org/wiki/Domestication_of_maize",
+   "enlace": "https://en.wikipedia.org/wiki/Maize",
    "licencia": "CC BY-SA 4.0; se cita y se resume",
    "consulta": "2026-12-22"
   },
@@ -5707,6 +6024,240 @@
     "desconocido": "artículo colaborativo, sin año"
    },
    "enlace": "https://en.wikipedia.org/wiki/ChatGPT",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "nature-funsearch",
+   "autoria": "Romera-Paredes, Bernardino et al. (Nature)",
+   "titulo": "Mathematical discoveries from program search with large language models",
+   "anio": 2023,
+   "enlace": "https://www.nature.com/articles/s41586-023-06924-6",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "jama-dr",
+   "autoria": "Gulshan, Varun et al. (JAMA)",
+   "titulo": "Development and validation of a deep learning algorithm for detection of diabetic retinopathy in retinal fundus photographs",
+   "anio": 2016,
+   "enlace": "https://jamanetwork.com/journals/jama/fullarticle/2588763",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "nbe-poplin",
+   "autoria": "Poplin, Ryan et al. (Nature Biomedical Engineering)",
+   "titulo": "Prediction of cardiovascular risk factors from retinal fundus photographs via deep learning",
+   "anio": 2018,
+   "enlace": "https://www.nature.com/articles/s41551-018-0195-0",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-kepler",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Kepler’s laws of planetary motion",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Kepler%27s_laws_of_planetary_motion",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-kepler90",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Kepler-90",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Kepler-90",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-leeuwenhoek",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Antonie van Leeuwenhoek",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Antonie_van_Leeuwenhoek",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-halicin",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Halicin",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Halicin",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-benz",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Benz Patent-Motorwagen",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Benz_Patent-Motorwagen",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-dickmanns",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Ernst Dickmanns",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Ernst_Dickmanns",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-waymo",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Waymo",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Waymo",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-telefono",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Invention of the telephone",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Invention_of_the_telephone",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-speech",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Speech recognition",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Speech_recognition",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-siri",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Siri",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Siri",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-cope",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "David Cope",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/David_Cope",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-suno",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Suno AI",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Suno_AI",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-gan",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Generative adversarial network",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Generative_adversarial_network",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "hrc-niepce",
+   "autoria": "Harry Ransom Center, Universidad de Texas en Austin",
+   "titulo": "The Niépce Heliograph",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://www.hrc.utexas.edu/niepce-heliograph/",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-dalle",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "DALL-E",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/DALL-E",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-theatre",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Théâtre D’opéra Spatial",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Th%C3%A9%C3%A2tre_D%27op%C3%A9ra_Spatial",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-vesuvius",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Vesuvius Challenge",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Vesuvius_Challenge",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "nat-ithaca",
+   "autoria": "Assael, Yannis et al. (Nature)",
+   "titulo": "Restoring and attributing ancient texts using deep neural networks",
+   "anio": 2022,
+   "enlace": "https://www.nature.com/articles/s41586-022-04448-z",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-bhashini",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Bhashini",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Bhashini",
    "licencia": "CC BY-SA 4.0; se cita y se resume",
    "consulta": "2026-12-22"
   }

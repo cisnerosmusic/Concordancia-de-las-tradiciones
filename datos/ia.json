@@ -1,5 +1,5 @@
 {
- "nota": "Historia de la inteligencia artificial, quinto capítulo de la Fase III del atlas: hitos por zonas del mundo, con su fecha, su grado de certeza y sus fuentes; los vínculos y debates; los grandes campos con su historia y protagonistas. Incluye la base material (chips, fábricas, energía) y la disputa geopolítica, descritas sin tomar partido. Los hechos posteriores a 2024 cambian rápido: se fechan y se revisarán.",
+ "nota": "Historia de la inteligencia artificial, quinto capítulo de la Fase III del atlas: hitos por zonas del mundo, con su fecha, su grado de certeza y sus fuentes; los vínculos y debates; los grandes campos con su historia y protagonistas. Incluye la voz, los coches autónomos, la creación de imágenes y música, la medicina, la ciencia, la seguridad, el trabajo y los derechos de autor; la base material (chips, fábricas, energía) y la disputa geopolítica, descritas sin tomar partido. Los hechos posteriores a 2024 cambian rápido: se fechan y se revisarán.",
  "zonas": [
   {
    "id": "nam",
@@ -30,6 +30,21 @@
    "id": "glo",
    "n": "El mundo conectado",
    "color": "#9AA5B1"
+  },
+  {
+   "id": "sas",
+   "n": "Asia del Sur",
+   "color": "#D98C4A"
+  },
+  {
+   "id": "ome",
+   "n": "Oriente Medio",
+   "color": "#6FA86A"
+  },
+  {
+   "id": "rus",
+   "n": "Rusia",
+   "color": "#7E8FC2"
   }
  ],
  "hitos": [
@@ -440,6 +455,425 @@
     "uchile-latam",
     "emol-latam"
    ]
+  },
+  {
+   "id": "aud",
+   "t": "Audrey y la Shoebox: las primeras máquinas que oyen",
+   "z": "nam",
+   "a": 1952,
+   "c": "h",
+   "tx": "En 1952 los Laboratorios Bell construyeron Audrey, que reconocía los dígitos del cero al nueve dichos por una sola voz. En 1962 IBM mostró en la Feria Mundial de Seattle la Shoebox, que entendía dieciséis palabras en inglés. Reconocer la voz humana, con sus acentos, ruidos y pausas, resultó uno de los problemas más difíciles de la IA: tardó medio siglo en funcionar bien.",
+   "fu": [
+    "wp-speech"
+   ],
+   "b": 1962
+  },
+  {
+   "id": "siri",
+   "t": "Siri: hablarle al teléfono",
+   "z": "nam",
+   "a": 2011,
+   "c": "h",
+   "tx": "En octubre de 2011 Apple presentó Siri con el iPhone 4S, un asistente nacido de un proyecto de investigación financiado por la agencia militar estadounidense DARPA. Le siguieron Google Now, Cortana y Alexa. Por primera vez millones de personas hablaban a diario con una máquina, aunque sus respuestas seguían reglas y guiones más que comprensión.",
+   "fu": [
+    "wp-siri"
+   ]
+  },
+  {
+   "id": "whis",
+   "t": "Whisper: transcribir casi cualquier lengua",
+   "z": "glo",
+   "a": 2022,
+   "c": "h",
+   "tx": "En septiembre de 2022 OpenAI publicó con pesos abiertos Whisper, un modelo de reconocimiento de voz entrenado con cientos de miles de horas de audio en decenas de lenguas. Transcribe y traduce con una calidad antes reservada a los servicios comerciales; muchos programas libres de subtítulos y de accesibilidad lo usan.",
+   "fu": [
+    "wp-whisper"
+   ]
+  },
+  {
+   "id": "alvi",
+   "t": "ALVINN: una red neuronal al volante",
+   "z": "nam",
+   "a": 1989,
+   "c": "h",
+   "tx": "En 1989, en la Universidad Carnegie Mellon, Dean Pomerleau entrenó ALVINN, una pequeña red neuronal que aprendía a seguir una carretera mirando cómo conducía una persona. Iba montada en la furgoneta Navlab. Fue una de las primeras veces que una red neuronal controló un vehículo de verdad.",
+   "fu": [
+    "wp-alvinn"
+   ]
+  },
+  {
+   "id": "dick",
+   "t": "Dickmanns: de Múnich a Odense sin manos",
+   "z": "eur",
+   "a": 1995,
+   "c": "h",
+   "tx": "En 1995 el ingeniero alemán Ernst Dickmanns, de la Universidad de la Bundeswehr en Múnich, llevó un Mercedes con cámaras y computadoras de Múnich a Odense, en Dinamarca, ida y vuelta: más de 1.600 kilómetros, la mayor parte conduciendo solo por la autopista, adelantando a otros coches. Era parte del proyecto europeo Prometheus.",
+   "fu": [
+    "wp-dickmanns"
+   ]
+  },
+  {
+   "id": "darp",
+   "t": "El desafío de DARPA",
+   "z": "nam",
+   "a": 2004,
+   "c": "h",
+   "tx": "En 2004 la agencia DARPA ofreció un millón de dólares al vehículo que recorriera solo unos 240 kilómetros por el desierto de Mojave: ninguno pasó de los doce. En 2005, en la segunda edición, cinco terminaron; ganó Stanley, de la Universidad de Stanford, dirigido por Sebastian Thrun. Muchos de sus participantes fundaron después los proyectos de coches autónomos de las grandes empresas.",
+   "fu": [
+    "wp-darpa-gc"
+   ],
+   "b": 2005
+  },
+  {
+   "id": "uber",
+   "t": "Tempe: la primera peatona muerta",
+   "z": "nam",
+   "a": 2018,
+   "c": "h",
+   "tx": "La noche del 18 de marzo de 2018, en Tempe (Arizona), un coche de pruebas autónomo de Uber atropelló y mató a Elaine Herzberg, que cruzaba con su bicicleta. Fue la primera muerte de un peatón causada por un coche que conducía solo. La investigación mostró fallos del programa para reconocerla a tiempo y de la conductora de seguridad, que miraba el teléfono. Obligó a toda la industria a revisar sus pruebas.",
+   "fu": [
+    "wp-herzberg"
+   ]
+  },
+  {
+   "id": "robo",
+   "t": "Taxis sin conductor",
+   "z": "glo",
+   "a": 2020,
+   "c": "h",
+   "tx": "En octubre de 2020 Waymo, la empresa de coches autónomos de Alphabet, abrió al público en Phoenix un servicio de taxis sin nadie al volante. En 2022 Baidu empezó a cobrar viajes sin conductor con Apollo Go en Wuhan. En los años siguientes estos servicios se extendieron a varias ciudades de Estados Unidos y de China, entre debates sobre la seguridad, el empleo de los taxistas y la responsabilidad en caso de accidente.",
+   "fu": [
+    "wp-waymo",
+    "wp-apollo-go"
+   ]
+  },
+  {
+   "id": "gan",
+   "t": "Las redes generativas antagónicas",
+   "z": "nam",
+   "a": 2014,
+   "c": "h",
+   "tx": "En 2014 Ian Goodfellow y sus colegas de la Universidad de Montreal propusieron enfrentar dos redes neuronales: una genera imágenes falsas y la otra intenta descubrirlas. Compitiendo, la primera aprende a producir imágenes cada vez más creíbles. En pocos años las GAN fabricaron caras de personas que no existen.",
+   "fu": [
+    "wp-gan"
+   ]
+  },
+  {
+   "id": "dfak",
+   "t": "Los deepfakes",
+   "z": "glo",
+   "a": 2017,
+   "c": "h",
+   "tx": "A finales de 2017 un usuario del foro Reddit llamado «deepfakes» difundió videos en los que se pegaba la cara de una persona en el cuerpo de otra con redes neuronales. El nombre se quedó para todas las falsificaciones de video y de voz hechas con IA. Desde entonces se usan para estafas, para el acoso y la desinformación política; varios países han aprobado leyes contra sus usos dañinos.",
+   "fu": [
+    "wp-deepfake"
+   ]
+  },
+  {
+   "id": "difu",
+   "t": "Imágenes a partir de palabras",
+   "z": "glo",
+   "a": 2022,
+   "c": "h",
+   "tx": "En enero de 2021 OpenAI presentó DALL·E, que dibujaba lo que se le pedía con palabras. En 2022 llegaron Midjourney y Stable Diffusion, este último con pesos abiertos, desarrollado a partir del trabajo de un grupo de la Universidad Ludwig Maximilian de Múnich. Los modelos de difusión aprenden a quitar ruido a una imagen paso a paso hasta que aparece lo descrito. Millones de personas empezaron a crear imágenes sin saber dibujar; muchos ilustradores vieron en ello una amenaza para su trabajo.",
+   "fu": [
+    "wp-dalle",
+    "wp-stable-diffusion"
+   ],
+   "b": 2022
+  },
+  {
+   "id": "tdos",
+   "t": "«Théâtre D’opéra Spatial» gana un concurso",
+   "z": "nam",
+   "a": 2022,
+   "c": "h",
+   "tx": "En agosto de 2022 Jason M. Allen ganó la categoría de arte digital de la Feria Estatal de Colorado con una imagen hecha con Midjourney. La noticia provocó una gran polémica entre artistas. En 2023 la Oficina de Derechos de Autor de Estados Unidos se negó a registrarla porque la parte hecha por la máquina no tiene autor humano.",
+   "fu": [
+    "wp-theatre"
+   ]
+  },
+  {
+   "id": "cope",
+   "t": "David Cope y los experimentos de inteligencia musical",
+   "z": "nam",
+   "a": 1981,
+   "c": "h",
+   "tx": "En 1981 el compositor estadounidense David Cope empezó a programar EMI (Experimentos de Inteligencia Musical), un sistema que analizaba obras de un compositor y producía piezas nuevas en su estilo. Sus imitaciones de Bach o de Chopin engañaron a públicos y a músicos en pruebas a ciegas. Provocaron preguntas que siguen abiertas: qué es el estilo y qué es la creatividad.",
+   "fu": [
+    "wp-cope"
+   ]
+  },
+  {
+   "id": "suno",
+   "t": "Canciones completas a partir de una frase",
+   "z": "nam",
+   "a": 2024,
+   "c": "h",
+   "tx": "Desde 2023 servicios como Suno y Udio generan canciones completas, con letra, voz e instrumentos, a partir de una descripción. En junio de 2024 las grandes discográficas los demandaron por haberse entrenado con grabaciones protegidas; a finales de 2025 varias llegaron a acuerdos de licencia con ellos. Millones de personas componen así canciones; los músicos discuten qué significa para su oficio.",
+   "fu": [
+    "wp-suno",
+    "ca-2025"
+   ]
+  },
+  {
+   "id": "rlhf",
+   "t": "Enseñar a los modelos a comportarse",
+   "z": "glo",
+   "a": 2022,
+   "c": "h",
+   "tx": "Un modelo recién entrenado con textos de internet repite de todo: lo útil, lo falso y lo dañino. Desde 2022 los laboratorios ajustan sus modelos con la opinión de personas que comparan respuestas (el aprendizaje por refuerzo a partir de retroalimentación humana) o con principios escritos que el propio modelo usa para corregirse. Es la base de lo que se llama alineamiento: que el modelo haga lo que se le pide sin causar daño. Nadie sabe todavía cómo garantizarlo del todo.",
+   "fu": [
+    "wp-rlhf"
+   ]
+  },
+  {
+   "id": "blet",
+   "t": "Las cumbres sobre la seguridad de la IA",
+   "z": "eur",
+   "a": 2023,
+   "c": "h",
+   "tx": "En noviembre de 2023, en Bletchley Park, donde se descifraron los mensajes alemanes durante la guerra, 28 países y la Unión Europea, entre ellos Estados Unidos y China, firmaron una declaración sobre los riesgos de la IA más avanzada. Siguieron cumbres en Seúl (2024), París (2025) y Nueva Delhi (2026), cada vez más centradas en los beneficios y el desarrollo que en los riesgos. Unos meses antes, cientos de investigadores habían firmado una frase: mitigar el riesgo de extinción por la IA debería ser una prioridad mundial.",
+   "fu": [
+    "wp-bletchley",
+    "wp-cais"
+   ],
+   "b": 2026
+  },
+  {
+   "id": "iasr",
+   "t": "El Informe internacional sobre la seguridad de la IA",
+   "z": "glo",
+   "a": 2025,
+   "c": "h",
+   "tx": "En enero de 2025 se publicó el primer Informe internacional sobre la seguridad de la IA avanzada, escrito por un centenar de expertos de una treintena de países bajo la dirección de Yoshua Bengio. Resume lo que se sabe y lo que no sobre los riesgos: usos maliciosos, fallos, pérdida de control, efectos en el empleo. Su conclusión central es que hay una gran incertidumbre y que los expertos no están de acuerdo.",
+   "fu": [
+    "wp-iasr"
+   ]
+  },
+  {
+   "id": "etiq",
+   "t": "Las personas detrás de los datos",
+   "z": "afr",
+   "a": 2023,
+   "c": "h",
+   "tx": "Detrás de cada modelo hay miles de personas que etiquetan imágenes, clasifican textos y revisan respuestas, muchas a través de plataformas como Amazon Mechanical Turk, abierta en 2005. En enero de 2023 la revista TIME reveló que trabajadores contratados en Kenia por la empresa Sama para OpenAI cobraban menos de dos dólares por hora por leer y etiquetar textos violentos y abusivos, con graves efectos en su salud mental. En mayo de 2023 moderadores de contenido africanos fundaron un sindicato en Nairobi.",
+   "fu": [
+    "time-kenya",
+    "wp-mturk"
+   ]
+  },
+  {
+   "id": "copy",
+   "t": "¿De quién son las obras y los datos?",
+   "z": "glo",
+   "a": 2023,
+   "c": "h",
+   "tx": "Los grandes modelos se entrenaron con millones de libros, artículos, imágenes y canciones, casi siempre sin permiso de sus autores. En diciembre de 2023 The New York Times demandó a OpenAI y Microsoft. En 2025 un juez de Estados Unidos consideró legal entrenar con libros comprados, pero no con copias piratas; la empresa Anthropic pactó pagar 1.500 millones de dólares a los autores, unos 3.000 por libro. Japón permite desde 2018 usar obras para analizar datos. Y en marzo de 2026 el Tribunal Supremo estadounidense dejó firme que una obra sin autor humano no tiene derechos de autor. El debate sigue abierto en todo el mundo.",
+   "fu": [
+    "nrf-copy",
+    "npr-bartz"
+   ],
+   "b": 2026
+  },
+  {
+   "id": "bhas",
+   "t": "Bhashini: la IA en las lenguas de la India",
+   "z": "sas",
+   "a": 2022,
+   "c": "h",
+   "tx": "La India tiene 22 lenguas oficiales y cientos de otras; la mayoría de su población no habla inglés. En julio de 2022 el gobierno lanzó Bhashini, una plataforma pública de traducción y voz entre lenguas indias, construida con universidades y empresas del país y con datos donados por voluntarios. Su objetivo es que cualquier servicio digital pueda usarse en la lengua de cada persona.",
+   "fu": [
+    "wp-bhashini"
+   ]
+  },
+  {
+   "id": "iaim",
+   "t": "La Misión IndiaAI y la cumbre de Nueva Delhi",
+   "z": "sas",
+   "a": 2024,
+   "c": "h",
+   "tx": "En marzo de 2024 la India aprobó la Misión IndiaAI, con unos 10.000 crore de rupias (más de mil millones de dólares) para chips, datos y modelos propios. Entre el 16 y el 20 de febrero de 2026 Nueva Delhi acogió la Cumbre del Impacto de la IA, la primera gran cumbre mundial sobre IA celebrada en el Sur global; allí se presentaron los primeros modelos soberanos indios, de Sarvam AI, BharatGen y Gnani.ai, pensados para las lenguas del país.",
+   "fu": [
+    "pib-summit",
+    "etv-sarvam"
+   ],
+   "b": 2026
+  },
+  {
+   "id": "uaem",
+   "t": "Emiratos: un ministro para la IA",
+   "z": "ome",
+   "a": 2017,
+   "c": "h",
+   "tx": "En octubre de 2017 los Emiratos Árabes Unidos nombraron a Omar Sultan Al Olama ministro de Estado para la Inteligencia Artificial, el primer cargo de ese tipo en el mundo. También aprobaron una estrategia nacional. En 2019 fundaron en Abu Dabi la Universidad Mohamed bin Zayed de Inteligencia Artificial, dedicada solo a la IA. Los países del Golfo invierten parte de la riqueza del petróleo en centros de datos y en modelos propios.",
+   "fu": [
+    "wp-uae-ai",
+    "wp-mbzuai"
+   ],
+   "b": 2019
+  },
+  {
+   "id": "falc",
+   "t": "Falcon, Jais y la IA en árabe",
+   "z": "ome",
+   "a": 2023,
+   "c": "h",
+   "tx": "En 2023 el Instituto de Innovación Tecnológica de Abu Dabi publicó Falcon, un modelo de pesos abiertos que llegó a encabezar las clasificaciones de su tipo; ese año apareció también Jais, entrenado para el árabe. El árabe, hablado por más de cuatrocientos millones de personas, está poco representado en los datos de los grandes modelos; Arabia Saudí (ALLaM), Qatar (Fanar) y Egipto trabajan en modelos propios.",
+   "fu": [
+    "bs-mideast",
+    "national-arab"
+   ]
+  },
+  {
+   "id": "huma",
+   "t": "Humain, la apuesta saudí",
+   "z": "ome",
+   "a": 2025,
+   "c": "h",
+   "tx": "En mayo de 2025 el fondo soberano de Arabia Saudí lanzó Humain, una empresa para construir centros de datos, servicios y modelos de IA; en agosto presentó Humain Chat, un asistente en árabe basado en el modelo ALLaM. El reino aspira a ser uno de los grandes proveedores mundiales de infraestructura de IA, apoyado en su energía barata y en acuerdos con empresas estadounidenses.",
+   "fu": [
+    "arabnews-humain"
+   ]
+  },
+  {
+   "id": "puti",
+   "t": "«Quien lidere la IA gobernará el mundo»",
+   "z": "rus",
+   "a": 2017,
+   "c": "h",
+   "tx": "El 1 de septiembre de 2017 Vladímir Putin dijo a un grupo de estudiantes que quien se convierta en líder de la inteligencia artificial será el amo del mundo. En 2019 Rusia aprobó una estrategia nacional de IA. Las sanciones posteriores a la invasión de Ucrania en 2022, la falta de chips avanzados y la emigración de especialistas frenaron sus planes, según varios analistas.",
+   "fu": [
+    "mt-putin"
+   ],
+   "b": 2019
+  },
+  {
+   "id": "giga",
+   "t": "GigaChat y YandexGPT",
+   "z": "rus",
+   "a": 2023,
+   "c": "h",
+   "tx": "En abril de 2023 el banco ruso Sber presentó GigaChat; poco después Yandex incorporó YandexGPT a su asistente Alice: respuestas rusas a ChatGPT, que no está disponible oficialmente en el país. Se entrenaron con especial atención al ruso. Los analistas coinciden en que van por detrás de los modelos de Estados Unidos y de China.",
+   "fu": [
+    "wp-gigachat",
+    "mt-giga"
+   ]
+  },
+  {
+   "id": "dr16",
+   "t": "Una red neuronal lee el fondo del ojo",
+   "z": "nam",
+   "a": 2016,
+   "c": "h",
+   "tx": "La retinopatía diabética, que daña los vasos de la retina, es una de las primeras causas de ceguera evitable. En diciembre de 2016 un equipo de Google publicó en JAMA una red neuronal entrenada con unas 128.000 imágenes del fondo del ojo, cada una revisada por varios oftalmólogos, que detectaba la enfermedad con una precisión comparable a la de los especialistas. Después se probó en clínicas de la India y de Tailandia, donde faltan oftalmólogos; las pruebas mostraron también que las fotos de mala calidad y la falta de conexión complican su uso real.",
+   "fu": [
+    "jama-dr"
+   ]
+  },
+  {
+   "id": "idx",
+   "t": "IDx-DR: el primer diagnóstico sin médico",
+   "z": "nam",
+   "a": 2018,
+   "c": "h",
+   "tx": "El 11 de abril de 2018 la agencia estadounidense FDA autorizó IDx-DR, creado por el oftalmólogo Michael Abràmoff de la Universidad de Iowa: el primer sistema de IA que da un diagnóstico sin que un especialista mire las imágenes. Analiza fotos de la retina y dice si hay más que una retinopatía leve y hay que derivar al paciente. En el ensayo acertó en el 87 % de los enfermos y en el 90 % de los sanos.",
+   "fu": [
+    "aao-idx",
+    "npj-idx"
+   ]
+  },
+  {
+   "id": "ocul",
+   "t": "El ojo, ventana del cuerpo",
+   "z": "glo",
+   "a": 2018,
+   "c": "h",
+   "tx": "En 2018 dos estudios mostraron que las redes neuronales ven en el ojo más de lo que se esperaba. Uno, de Google, predijo a partir de una foto de la retina la edad, el sexo, si la persona fuma y su presión arterial, factores de riesgo del corazón que ningún médico sabía leer allí. Otro, de DeepMind con el hospital Moorfields de Londres, diagnosticó más de cincuenta enfermedades oculares en escáneres de la retina tan bien como los expertos. Se habla de «oculómica». El sistema encuentra patrones, pero no siempre se sabe cuáles.",
+   "fu": [
+    "nbe-poplin",
+    "nm-moorfields"
+   ]
+  },
+  {
+   "id": "medi",
+   "t": "La IA entra en los hospitales",
+   "z": "nam",
+   "a": 2025,
+   "c": "h",
+   "tx": "Hasta el final de 2025 la FDA había autorizado 1.430 dispositivos médicos con IA; el 76 % se dedica a la radiología: leer radiografías, mamografías, tomografías y resonancias. En 2023 un gran ensayo en Suecia (MASAI) mostró que la IA como primer lector de mamografías detectaba un 20 % más de cánceres con un 44 % menos de trabajo para los radiólogos. Se discute cómo evitar que los sistemas fallen con poblaciones distintas de las que se usaron para entrenarlos.",
+   "fu": [
+    "am-fda",
+    "lo-masai"
+   ]
+  },
+  {
+   "id": "hali",
+   "t": "La halicina: un antibiótico encontrado por una red",
+   "z": "nam",
+   "a": 2020,
+   "c": "h",
+   "tx": "En febrero de 2020 investigadores del MIT, con James Collins y Regina Barzilay, publicaron que una red neuronal había revisado más de cien millones de moléculas y señalado una, a la que llamaron halicina por la computadora HAL 9000, que mataba bacterias resistentes a otros antibióticos. Fue una de las primeras veces que la IA proponía un fármaco con un mecanismo nuevo.",
+   "fu": [
+    "wp-halicin"
+   ]
+  },
+  {
+   "id": "k90i",
+   "t": "Kepler-90i: un planeta encontrado por una red",
+   "z": "nam",
+   "a": 2017,
+   "c": "h",
+   "tx": "En diciembre de 2017 Christopher Shallue (de Google) y el astrónomo Andrew Vanderburg anunciaron que una red neuronal, entrenada para reconocer las pequeñas caídas de brillo que produce un planeta al pasar delante de su estrella, había encontrado un octavo planeta alrededor de Kepler-90 en datos del telescopio espacial Kepler. Era el primer sistema conocido con tantos planetas como el nuestro. Hoy la IA ayuda a clasificar galaxias y a filtrar millones de alertas de los grandes telescopios.",
+   "fu": [
+    "wp-kepler90"
+   ]
+  },
+  {
+   "id": "grap",
+   "t": "El tiempo de mañana",
+   "z": "eur",
+   "a": 2023,
+   "c": "h",
+   "tx": "En noviembre de 2023 DeepMind publicó en Science GraphCast, un modelo entrenado con cuarenta años de datos meteorológicos que predice el tiempo a diez días en menos de un minuto, mejor que el sistema de referencia del Centro Europeo de Previsiones en la mayoría de las variables. En febrero de 2025 ese mismo centro puso en servicio su propio modelo de IA. Los modelos físicos siguen siendo necesarios: la IA aprende de los datos que ellos producen.",
+   "fu": [
+    "sci-graphcast"
+   ]
+  },
+  {
+   "id": "funs",
+   "t": "La IA hace matemáticas",
+   "z": "eur",
+   "a": 2023,
+   "c": "h",
+   "tx": "En diciembre de 2023 DeepMind publicó en Nature FunSearch, que combinaba un modelo de lenguaje con un evaluador automático y encontró construcciones nuevas en un problema abierto de combinatoria, el de los cap sets. En mayo de 2025 AlphaEvolve halló una manera de multiplicar matrices complejas de 4 por 4 con 48 multiplicaciones, la primera mejora en 56 años sobre el método de Strassen en ese caso. Los asistentes de pruebas como Lean permiten comprobar sin error lo que la máquina propone.",
+   "fu": [
+    "nature-funsearch",
+    "arxiv-alphaevolve"
+   ],
+   "b": 2025
+  },
+  {
+   "id": "itha",
+   "t": "Ithaca y las inscripciones griegas",
+   "z": "eur",
+   "a": 2022,
+   "c": "h",
+   "tx": "En marzo de 2022 un equipo de DeepMind con historiadores de las universidades de Venecia, Oxford y Atenas publicó en Nature Ithaca, una red neuronal que propone el texto perdido de inscripciones griegas dañadas, su lugar y su fecha. Sola acierta poco más de la mitad de las veces; lo interesante es que los historiadores que la usan aciertan mucho más que sin ella.",
+   "fu": [
+    "nat-ithaca"
+   ]
+  },
+  {
+   "id": "vesu",
+   "t": "Leer los papiros de Herculano",
+   "z": "glo",
+   "a": 2024,
+   "c": "h",
+   "tx": "La erupción del Vesubio del año 79 carbonizó cientos de rollos de papiro en una villa de Herculano; desenrollarlos los destruye. El físico Brent Seales, de la Universidad de Kentucky, propuso escanearlos con rayos X y «desenrollarlos» virtualmente. En febrero de 2024 tres estudiantes, Youssef Nader, Luke Farritor y Julian Schilliger, ganaron el Desafío del Vesubio al leer con redes neuronales más de dos mil letras de un rollo cerrado: un texto filosófico griego sobre el placer, probablemente de Filodemo.",
+   "fu": [
+    "wp-vesuvius"
+   ]
   }
  ],
  "vinculos": [
@@ -540,12 +974,112 @@
    "h": [
     "masa",
     "abie",
-    "ltam"
+    "ltam",
+    "bhas",
+    "iaim",
+    "falc",
+    "huma",
+    "giga"
    ],
-   "tx": "En África, en Europa y en América Latina surgieron proyectos para que la IA no dependa solo de unas pocas empresas ni de textos en inglés: comunidades abiertas, modelos de pesos abiertos y modelos regionales.",
+   "tx": "En África, la India, el mundo árabe, Rusia, Europa y América Latina surgieron proyectos para que la IA no dependa solo de unas pocas empresas ni de textos en inglés: comunidades abiertas, modelos de pesos abiertos y modelos nacionales o regionales. Sus motivos van de la defensa de las lenguas a la soberanía tecnológica y al control estatal.",
    "fu": [
     "masakhane",
-    "uchile-latam"
+    "uchile-latam",
+    "wp-bhashini",
+    "national-arab"
+   ]
+  },
+  {
+   "id": "ojo",
+   "t": "Leer el ojo",
+   "tipo": "paralelo",
+   "h": [
+    "dr16",
+    "idx",
+    "ocul"
+   ],
+   "tx": "Equipos de empresas y de universidades, en Estados Unidos y en el Reino Unido, aplicaron a la vez el aprendizaje profundo a las imágenes de la retina. El ojo resultó un terreno ideal: fotos baratas, enfermedades frecuentes y pocos especialistas en muchos países.",
+   "fu": [
+    "jama-dr",
+    "aao-idx"
+   ]
+  },
+  {
+   "id": "auto",
+   "t": "Del desierto de Mojave a los taxis sin conductor",
+   "tipo": "transmision",
+   "h": [
+    "darp",
+    "robo"
+   ],
+   "tx": "Sebastian Thrun, que dirigió el equipo ganador de 2005, empezó en 2009 el proyecto de coche autónomo de Google, que se convirtió en Waymo. Varios participantes de los desafíos de DARPA fundaron o dirigieron otras empresas del sector.",
+   "fu": [
+    "wp-darpa-gc",
+    "wp-waymo"
+   ]
+  },
+  {
+   "id": "etq",
+   "t": "ImageNet y el trabajo invisible",
+   "tipo": "transmision",
+   "h": [
+    "imgn",
+    "etiq"
+   ],
+   "tx": "Las millones de imágenes de ImageNet se etiquetaron a mano con trabajadores de Amazon Mechanical Turk. El aprendizaje profundo nació apoyado en ese trabajo mal pagado y poco visible, que hoy se ha multiplicado.",
+   "fu": [
+    "wp-imagenet",
+    "wp-mturk"
+   ]
+  },
+  {
+   "id": "aut",
+   "t": "¿Es legal entrenar con obras ajenas?",
+   "tipo": "debate",
+   "h": [
+    "copy",
+    "suno",
+    "tdos",
+    "difu"
+   ],
+   "tx": "Las empresas sostienen que entrenar es como leer y aprender, un uso transformador permitido; muchos autores, que es copiar su trabajo sin pagar para competir con ellos. Los tribunales de distintos países todavía no dan una respuesta única.",
+   "fu": [
+    "nrf-copy",
+    "ca-2025"
+   ]
+  },
+  {
+   "id": "ries",
+   "t": "¿Cuáles son los riesgos de la IA?",
+   "tipo": "debate",
+   "h": [
+    "rlhf",
+    "blet",
+    "iasr"
+   ],
+   "tx": "Unos investigadores ponen el acento en los daños presentes (sesgos, desinformación, vigilancia, empleo); otros, en los riesgos de sistemas cada vez más capaces que podrían escapar al control humano. Muchos creen que hay que atender a ambos. El informe internacional de 2025 reconoce que los expertos no se ponen de acuerdo.",
+   "fu": [
+    "wp-iasr",
+    "wp-cais"
+   ]
+  },
+  {
+   "id": "inst",
+   "t": "La IA como instrumento científico",
+   "tipo": "paralelo",
+   "h": [
+    "k90i",
+    "grap",
+    "funs",
+    "itha",
+    "vesu",
+    "hali",
+    "afol"
+   ],
+   "tx": "En la astronomía, la meteorología, las matemáticas, la biología y las humanidades, la IA se usa del mismo modo: encontrar patrones en enormes cantidades de datos para que los investigadores los comprueben. El trabajo de verificación sigue siendo humano.",
+   "fu": [
+    "sci-graphcast",
+    "wp-vesuvius"
    ]
   }
  ],
@@ -612,7 +1146,10 @@
     "dsk",
     "fron",
     "masa",
-    "ltam"
+    "ltam",
+    "bhas",
+    "falc",
+    "giga"
    ],
    "fu": [
     "wp-attention",
@@ -629,11 +1166,16 @@
    "n": "La IA en la ciencia",
    "de": null,
    "facil": "La IA como herramienta para investigar.",
-   "tx": "AlphaFold y los premios Nobel de 2024: la IA como instrumento científico.",
+   "tx": "AlphaFold, los premios Nobel de 2024, los planetas, el tiempo, las matemáticas y los textos antiguos: la IA como instrumento científico.",
    "h": [
     "afol",
     "nobe",
-    "turp"
+    "turp",
+    "k90i",
+    "grap",
+    "funs",
+    "itha",
+    "vesu"
    ],
    "fu": [
     "wp-alphafold",
@@ -641,7 +1183,11 @@
    ],
    "sub": [
     "biología",
-    "física"
+    "física",
+    "astronomía",
+    "meteorología",
+    "matemáticas",
+    "humanidades"
    ]
   },
   {
@@ -681,7 +1227,11 @@
     "gali",
     "cont",
     "nexp",
-    "euai"
+    "euai",
+    "iaim",
+    "uaem",
+    "huma",
+    "puti"
    ],
    "fu": [
     "wp-chips-act",
@@ -691,6 +1241,102 @@
     "controles de exportación",
     "minerales",
     "regulación"
+   ]
+  },
+  {
+   "id": "sent",
+   "n": "Ver, oír y conducir",
+   "de": null,
+   "facil": "Máquinas que perciben el mundo.",
+   "tx": "Del reconocimiento de la voz a los coches autónomos: la IA que interpreta sonidos, imágenes y calles.",
+   "h": [
+    "aud",
+    "siri",
+    "whis",
+    "alvi",
+    "dick",
+    "darp",
+    "uber",
+    "robo"
+   ],
+   "fu": [
+    "wp-speech",
+    "wp-darpa-gc"
+   ],
+   "sub": [
+    "voz",
+    "visión",
+    "conducción autónoma"
+   ]
+  },
+  {
+   "id": "crea",
+   "n": "Crear imágenes y música",
+   "de": null,
+   "facil": "Máquinas que generan obras.",
+   "tx": "De los experimentos de Cope a las GAN, la difusión y las canciones generadas: la IA como herramienta y como competidora de artistas.",
+   "h": [
+    "cope",
+    "gan",
+    "dfak",
+    "difu",
+    "tdos",
+    "suno"
+   ],
+   "fu": [
+    "wp-gan",
+    "wp-cope"
+   ],
+   "sub": [
+    "imagen",
+    "música",
+    "falsificaciones"
+   ]
+  },
+  {
+   "id": "salu",
+   "n": "La IA en la medicina",
+   "de": null,
+   "facil": "Ayudar a diagnosticar y a curar.",
+   "tx": "Del fondo del ojo a las mamografías y los antibióticos: la IA que encuentra patrones en imágenes y moléculas.",
+   "h": [
+    "dr16",
+    "idx",
+    "ocul",
+    "medi",
+    "hali"
+   ],
+   "fu": [
+    "jama-dr",
+    "am-fda"
+   ],
+   "sub": [
+    "oftalmología",
+    "radiología",
+    "fármacos"
+   ]
+  },
+  {
+   "id": "soci",
+   "n": "Seguridad, trabajo y derechos",
+   "de": null,
+   "facil": "Quién controla, quién trabaja y de quién son las obras.",
+   "tx": "El alineamiento, las cumbres de seguridad, los trabajadores que etiquetan los datos y los pleitos por los derechos de autor.",
+   "h": [
+    "rlhf",
+    "blet",
+    "iasr",
+    "etiq",
+    "copy"
+   ],
+   "fu": [
+    "wp-iasr",
+    "time-kenya"
+   ],
+   "sub": [
+    "seguridad",
+    "trabajo",
+    "derechos de autor"
    ]
   }
  ],
@@ -828,6 +1474,84 @@
    ],
    "fu": [
     "wp-deepseek"
+   ]
+  },
+  {
+   "id": "dickmanns",
+   "n": "Ernst Dickmanns",
+   "cuando": "nacido en 1936",
+   "z": "eur",
+   "tx": "Ingeniero alemán, pionero de los coches autónomos.",
+   "h": [
+    "dick"
+   ],
+   "fu": [
+    "wp-dickmanns"
+   ]
+  },
+  {
+   "id": "goodfellow",
+   "n": "Ian Goodfellow",
+   "cuando": "siglo XXI",
+   "z": "nam",
+   "tx": "Investigador estadounidense, creador de las redes generativas antagónicas.",
+   "h": [
+    "gan"
+   ],
+   "fu": [
+    "wp-gan"
+   ]
+  },
+  {
+   "id": "cope",
+   "n": "David Cope",
+   "cuando": "nacido en 1941",
+   "z": "nam",
+   "tx": "Compositor estadounidense, pionero de la composición con IA.",
+   "h": [
+    "cope"
+   ],
+   "fu": [
+    "wp-cope"
+   ]
+  },
+  {
+   "id": "abramoff",
+   "n": "Michael Abràmoff",
+   "cuando": "siglo XX y XXI",
+   "z": "nam",
+   "tx": "Oftalmólogo neerlandés-estadounidense, creador de IDx-DR.",
+   "h": [
+    "idx"
+   ],
+   "fu": [
+    "aao-idx"
+   ]
+  },
+  {
+   "id": "bengio",
+   "n": "Yoshua Bengio",
+   "cuando": "nacido en 1964",
+   "z": "nam",
+   "tx": "Científico canadiense, pionero del aprendizaje profundo, al frente del informe internacional de seguridad.",
+   "h": [
+    "iasr"
+   ],
+   "fu": [
+    "wp-iasr"
+   ]
+  },
+  {
+   "id": "seales",
+   "n": "Brent Seales",
+   "cuando": "siglo XX y XXI",
+   "z": "nam",
+   "tx": "Informático estadounidense, impulsor de la lectura virtual de los papiros de Herculano.",
+   "h": [
+    "vesu"
+   ],
+   "fu": [
+    "wp-vesuvius"
    ]
   }
  ],
@@ -1368,6 +2092,512 @@
    },
    "enlace": "https://en.wikipedia.org/wiki/Google_DeepMind",
    "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-speech",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Speech recognition",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Speech_recognition",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-siri",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Siri",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Siri",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-whisper",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Whisper (speech recognition system)",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Whisper_(speech_recognition_system)",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-alvinn",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "History of self-driving cars",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/History_of_self-driving_cars",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-dickmanns",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Ernst Dickmanns",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Ernst_Dickmanns",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-darpa-gc",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "DARPA Grand Challenge",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/DARPA_Grand_Challenge",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-herzberg",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Death of Elaine Herzberg",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Death_of_Elaine_Herzberg",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-waymo",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Waymo",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Waymo",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-apollo-go",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Apollo Go",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Apollo_Go",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-gan",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Generative adversarial network",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Generative_adversarial_network",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-deepfake",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Deepfake",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Deepfake",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-stable-diffusion",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Stable Diffusion",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Stable_Diffusion",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-dalle",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "DALL-E",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/DALL-E",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-theatre",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Théâtre D’opéra Spatial",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Th%C3%A9%C3%A2tre_D%27op%C3%A9ra_Spatial",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-cope",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "David Cope",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/David_Cope",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-suno",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Suno AI",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Suno_AI",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "ca-2025",
+   "autoria": "Copyright Alliance",
+   "titulo": "AI copyright lawsuit developments in 2025: a year in review",
+   "anio": 2025,
+   "enlace": "https://copyrightalliance.org/ai-copyright-lawsuit-developments-2025/",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-rlhf",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Reinforcement learning from human feedback",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Reinforcement_learning_from_human_feedback",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-bletchley",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "AI Safety Summit",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/AI_Safety_Summit",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-iasr",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "International AI Safety Report",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/International_AI_Safety_Report",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-cais",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Statement on AI risk of extinction",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Statement_on_AI_risk_of_extinction",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "time-kenya",
+   "autoria": "Perrigo, Billy (TIME)",
+   "titulo": "Exclusive: OpenAI used Kenyan workers on less than $2 per hour to make ChatGPT less toxic",
+   "anio": 2023,
+   "enlace": "https://time.com/6247678/openai-chatgpt-kenya-workers/",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-mturk",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Amazon Mechanical Turk",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Amazon_Mechanical_Turk",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "nrf-copy",
+   "autoria": "Norton Rose Fulbright",
+   "titulo": "AI in litigation series: an update on AI copyright cases in 2026",
+   "anio": 2026,
+   "enlace": "https://www.nortonrosefulbright.com/en/knowledge/publications/ce8eaa5f/ai-in-litigation-series-an-update-on-ai-copyright-cases-in-2026",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "npr-bartz",
+   "autoria": "NPR",
+   "titulo": "Anthropic settles with authors in first-of-its-kind AI copyright infringement lawsuit",
+   "anio": 2025,
+   "enlace": "https://www.npr.org/2025/09/05/nx-s1-5529404/anthropic-settlement-authors-copyright-ai",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-bhashini",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Bhashini",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Bhashini",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "pib-summit",
+   "autoria": "Oficina de Información de Prensa del Gobierno de la India",
+   "titulo": "Seven Chakras of the India-AI Impact Summit 2026",
+   "anio": 2026,
+   "enlace": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/feb/doc202628782901.pdf",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "etv-sarvam",
+   "autoria": "ETV Bharat",
+   "titulo": "Sarvam AI and BharatGen unveil their latest AI models at the India AI Impact Summit 2026",
+   "anio": 2026,
+   "enlace": "https://www.etvbharat.com/en/technology/sarvam-ai-and-bharatgen-unveil-their-latest-ai-models-at-the-india-ai-impact-summit-2026-enn26022006144",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-uae-ai",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Omar Sultan Al Olama",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Omar_Sultan_Al_Olama",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-mbzuai",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Mohamed bin Zayed University of Artificial Intelligence",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Mohamed_bin_Zayed_University_of_Artificial_Intelligence",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "bs-mideast",
+   "autoria": "Business Standard (Bloomberg)",
+   "titulo": "Mideast titans step back from AI model race as US, China dominate",
+   "anio": 2025,
+   "enlace": "https://www.business-standard.com/world-news/mideast-titans-step-back-from-ai-model-race-as-us-china-dominate-125050600347_1.html",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "national-arab",
+   "autoria": "The National",
+   "titulo": "Why every Arab country is racing to build its own large language model",
+   "anio": 2025,
+   "enlace": "https://www.thenationalnews.com/future/technology/2025/09/02/why-every-arab-country-is-racing-to-build-its-own-large-language-model",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "arabnews-humain",
+   "autoria": "Arab News",
+   "titulo": "How Saudi Arabia’s Humain is pushing Arabic AI to the global frontier",
+   "anio": 2025,
+   "enlace": "https://www.arabnews.com/node/2614195/amp",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "mt-putin",
+   "autoria": "Dubow, Ben (The Moscow Times)",
+   "titulo": "Putin wants Russia to win the artificial intelligence race. Here’s why it won’t",
+   "anio": 2023,
+   "enlace": "https://www.themoscowtimes.com/2023/11/14/putin-wants-russia-to-win-the-artificial-intelligence-race-heres-why-it-wont-a83103/pdf",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-gigachat",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "GigaChat",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/GigaChat",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "mt-giga",
+   "autoria": "The Moscow Times",
+   "titulo": "Russia’s Sberbank launches own version of ChatGPT",
+   "anio": 2023,
+   "enlace": "https://www.themoscowtimes.com/2023/04/24/russias-sberbank-launches-own-version-of-chatgpt-a80921/pdf",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "jama-dr",
+   "autoria": "Gulshan, Varun et al. (JAMA)",
+   "titulo": "Development and validation of a deep learning algorithm for detection of diabetic retinopathy in retinal fundus photographs",
+   "anio": 2016,
+   "enlace": "https://jamanetwork.com/journals/jama/fullarticle/2588763",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "aao-idx",
+   "autoria": "American Academy of Ophthalmology",
+   "titulo": "First AI screen for diabetic retinopathy approved by FDA",
+   "anio": 2018,
+   "enlace": "https://www.aao.org/headline/first-ai-screen-diabetic-retinopathy-approved-by-f",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "npj-idx",
+   "autoria": "Keane, Pearse; Topol, Eric (npj Digital Medicine)",
+   "titulo": "With an eye to AI and autonomous diagnosis",
+   "anio": 2018,
+   "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6550235",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "nbe-poplin",
+   "autoria": "Poplin, Ryan et al. (Nature Biomedical Engineering)",
+   "titulo": "Prediction of cardiovascular risk factors from retinal fundus photographs via deep learning",
+   "anio": 2018,
+   "enlace": "https://www.nature.com/articles/s41551-018-0195-0",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "nm-moorfields",
+   "autoria": "De Fauw, Jeffrey et al. (Nature Medicine)",
+   "titulo": "Clinically applicable deep learning for diagnosis and referral in retinal disease",
+   "anio": 2018,
+   "enlace": "https://www.nature.com/articles/s41591-018-0107-6",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "am-fda",
+   "autoria": "AuntMinnie",
+   "titulo": "Radiology dominates thirty years of FDA AI device approvals",
+   "anio": 2026,
+   "enlace": "https://www.auntminnie.com/imaging-informatics/artificial-intelligence/article/15830219/radiology-dominates-fdas-ai-enabled-device-list",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "lo-masai",
+   "autoria": "Lång, Kristina et al. (The Lancet Oncology)",
+   "titulo": "Artificial intelligence-supported screen reading versus standard double reading in the Mammography Screening with Artificial Intelligence trial (MASAI)",
+   "anio": 2023,
+   "enlace": "https://www.thelancet.com/journals/lanonc/article/PIIS1470-2045(23)00298-X/fulltext",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-halicin",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Halicin",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Halicin",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-kepler90",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Kepler-90",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Kepler-90",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "sci-graphcast",
+   "autoria": "Lam, Remi et al. (Science)",
+   "titulo": "Learning skillful medium-range global weather forecasting",
+   "anio": 2023,
+   "enlace": "https://www.science.org/doi/10.1126/science.adi2336",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "nature-funsearch",
+   "autoria": "Romera-Paredes, Bernardino et al. (Nature)",
+   "titulo": "Mathematical discoveries from program search with large language models",
+   "anio": 2023,
+   "enlace": "https://www.nature.com/articles/s41586-023-06924-6",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "arxiv-alphaevolve",
+   "autoria": "Novikov, Alexander et al. (arXiv)",
+   "titulo": "AlphaEvolve: a coding agent for scientific and algorithmic discovery",
+   "anio": 2025,
+   "enlace": "https://arxiv.org/abs/2506.13131",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-vesuvius",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Vesuvius Challenge",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Vesuvius_Challenge",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "nat-ithaca",
+   "autoria": "Assael, Yannis et al. (Nature)",
+   "titulo": "Restoring and attributing ancient texts using deep neural networks",
+   "anio": 2022,
+   "enlace": "https://www.nature.com/articles/s41586-022-04448-z",
+   "licencia": "página pública; se cita y se resume",
    "consulta": "2026-12-22"
   }
  ]
