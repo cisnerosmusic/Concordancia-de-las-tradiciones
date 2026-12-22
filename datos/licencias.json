@@ -773,6 +773,10 @@
    "clase": "proyecto",
    "nota": "Cruces entre disciplinas: une hitos de matemáticas, dinero, música, arte, el mapa y otras secciones, con su tipo (transmisión, paralelo, debate o contexto) y sus fuentes."
   },
+  "datos/computacion.json": {
+   "clase": "proyecto",
+   "nota": "Historia de la computación (Fase III): zonas, hitos con fecha, certeza y fuentes, vínculos, campos y protagonistas."
+  },
   "datos/tecnologia.json": {
    "clase": "proyecto",
    "nota": "Historia de la tecnología (Fase III): zonas, hitos con fecha, certeza y fuentes, vínculos entre tradiciones, campos de la técnica y protagonistas."

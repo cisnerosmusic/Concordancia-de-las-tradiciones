@@ -15,7 +15,7 @@ BASE = 'https://concordancia.ernestocisneros.art'
 SITIO = 'Atlas Comparado de las Culturas'
 AUTOR = 'Ernesto Cisneros Cino'
 MESES = {m: i + 1 for i, m in enumerate('enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre'.split())}
-GENERADAS = ['caminos', 'fichas', 'fuentes', 'pensamiento', 'textos', 'palabras', 'acerca', 'buscar', 'lenguas', 'musica', 'arte', 'arquitectura', 'artes', 'ciencia', 'ciencias', 'tecnologia']
+GENERADAS = ['caminos', 'fichas', 'fuentes', 'pensamiento', 'textos', 'palabras', 'acerca', 'buscar', 'lenguas', 'musica', 'arte', 'arquitectura', 'artes', 'ciencia', 'ciencias', 'tecnologia', 'computacion']
 
 def leer(p): return open(os.path.join(RAIZ, p), encoding='utf-8').read()
 def jl(p): return json.loads(leer(p))
@@ -909,6 +909,11 @@ _tdesc = 'Historia de la tecnología, segundo capítulo de la Fase III del atlas
 tema_pagina(TEC, 'tecnologia/', 'tecnologia', 'Historia de la tecnología',
             'Qué herramientas y máquinas inventaron las sociedades, para qué necesidad y con qué consecuencias. Un parecido no es una influencia: cuando las fuentes no documentan un contacto, el vínculo se presenta como paralelo; cuando lo discuten, se dice. Ninguna ficha da instrucciones de nada peligroso. Es el segundo capítulo de <a href="../ciencias/">Las ciencias</a>, la Fase III del atlas.',
             _tdesc, 'Los campos de la técnica', 'Seis grandes campos: herramientas y materiales, agricultura y alimentación, transporte, energía, información y comunicaciones, máquinas y automatización.', 'Tipos', 'Campos', pag='ciencias/')
+COM = jl('datos/computacion.json')
+_kdesc = 'Historia de la computación, tercer capítulo de la Fase III del atlas: %d hitos de %d zonas del mundo, del ábaco a la computación cuántica, con fecha, grado de certeza y fuentes; %d vínculos y %d campos con su historia.' % (len(COM['hitos']), len({h['z'] for h in COM['hitos']}), len(COM['vinculos']), len(COM.get('ramas', [])))
+tema_pagina(COM, 'computacion/', 'computacion', 'Historia de la computación',
+            'Cómo pasaron las sociedades de contar con cuentas y ruedas dentadas a las máquinas programables, los chips y las redes. Se distinguen las ideas, las primeras máquinas que funcionaron y su llegada al público; cuando varias aparecen a la vez en lugares distintos, el vínculo se presenta como paralelo. Continúa los hitos de las matemáticas (Lovelace, Boole, Turing, Shannon). Es el tercer capítulo de <a href="../ciencias/">Las ciencias</a>, la Fase III del atlas.',
+            _kdesc, 'Los campos', 'Cinco campos: instrumentos de cálculo, máquinas programables, electrónica y microelectrónica, computación personal, redes e internet con el software libre.', 'Tipos', 'Campos', pag='ciencias/')
 # Página interactiva «Las ciencias» (Fase III): la plantilla scripts/web/ciencias.html más los estilos, la carga de datos y el gráfico de hitos de index.html.
 def _ciencias():
     ix = open(os.path.join(RAIZ, 'index.html'), encoding='utf-8').read()
@@ -918,7 +923,7 @@ def _ciencias():
     ver = re.search(r'<span class="ver">(.*?)</span>', ix).group(1)
     t = open(os.path.join(RAIZ, 'scripts', 'web', 'ciencias.html'), encoding='utf-8').read()
     t = re.sub(r'<!-- Plantilla.*?-->\n', '', t, flags=re.S)
-    for k, v in (('{{CSS}}', css), ('{{FETCHV}}', fv), ('{{TEMAT}}', ix[i:j].rstrip()), ('{{VER}}', ver), ('{{VERPIE}}', 'v' + VERSION), ('{{BASE}}', BASE), ('{{NHC}}', str(len(CIE['hitos']))), ('{{NHT}}', str(len(TEC['hitos']))), ('{{NZT}}', str(len({h['z'] for h in TEC['hitos']}))), ('{{NZC}}', str(len({h['z'] for h in CIE['hitos']}))), ('{{DESC}}', E(recorta('Las ciencias, Fase III del atlas: la historia de las ciencias (%d hitos) y de la tecnología (%d hitos) en todo el mundo, con fecha, grado de certeza y fuentes, vínculos entre tradiciones, cruces con las otras disciplinas y simulaciones que genera el navegador.' % (len(CIE['hitos']), len(TEC['hitos'])))))):
+    for k, v in (('{{CSS}}', css), ('{{FETCHV}}', fv), ('{{TEMAT}}', ix[i:j].rstrip()), ('{{VER}}', ver), ('{{VERPIE}}', 'v' + VERSION), ('{{BASE}}', BASE), ('{{NHC}}', str(len(CIE['hitos']))), ('{{NHT}}', str(len(TEC['hitos']))), ('{{NZT}}', str(len({h['z'] for h in TEC['hitos']}))), ('{{NHK}}', str(len(COM['hitos']))), ('{{NZK}}', str(len({h['z'] for h in COM['hitos']}))), ('{{NZC}}', str(len({h['z'] for h in CIE['hitos']}))), ('{{DESC}}', E(recorta('Las ciencias, Fase III del atlas: la historia de las ciencias (%d hitos), de la tecnología (%d hitos) y de la computación (%d hitos) en todo el mundo, con fecha, grado de certeza y fuentes, vínculos entre tradiciones, cruces con las otras disciplinas y simulaciones que genera el navegador.' % (len(CIE['hitos']), len(TEC['hitos']), len(COM['hitos'])))))):
         t = t.replace(k, v)
     SALIDA['ciencias/index.html'] = t
     PAGINAS.append(('ciencias/', '0.8'))
@@ -1464,6 +1469,7 @@ L = [f'# {SITIO}', '', f'> Atlas de religiones, mitos y pensamiento comparados, 
      '- ' + md_link('Las ciencias (Fase III)', 'ciencias/') + ': página interactiva de la historia de las ciencias.',
      '- ' + md_link('Historia de las ciencias', 'ciencia/') + ': %d hitos por zonas del mundo con fecha, certeza y fuentes, %d vínculos entre tradiciones y %d disciplinas.' % (len(CIE['hitos']), len(CIE['vinculos']), len(CIE.get('ramas', []))),
      '- ' + md_link('Historia de la tecnología', 'tecnologia/') + ': %d hitos por zonas del mundo con fecha, certeza y fuentes, %d vínculos entre tradiciones y %d campos de la técnica.' % (len(TEC['hitos']), len(TEC['vinculos']), len(TEC.get('ramas', []))),
+     '- ' + md_link('Historia de la computación', 'computacion/') + ': %d hitos por zonas del mundo con fecha, certeza y fuentes, %d vínculos y %d campos.' % (len(COM['hitos']), len(COM['vinculos']), len(COM.get('ramas', []))),
      '- ' + md_link('Cruces entre disciplinas', 'datos/cruces.json') + ': %d cruces que unen hitos de matemáticas, dinero, música, arte, arquitectura, ciencias, el mapa, el mundo moderno y otras secciones, cada uno con su tipo y sus fuentes.' % len(jl('datos/cruces.json')['cruces']),
      '- ' + md_link('Acerca', 'acerca/') + ': método, autor, cómo citar y licencias.', '', '## Fichas', '']
 for k, n in FAM:

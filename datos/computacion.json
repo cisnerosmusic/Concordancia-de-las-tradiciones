@@ -1,0 +1,1063 @@
+{
+ "nota": "Historia de la computación, tercer capítulo de la Fase III del atlas: hitos por zonas del mundo, con su fecha, su grado de certeza y sus fuentes; los vínculos entre ellos; los grandes campos con su historia y protagonistas. Se distinguen los antecedentes conceptuales, las primeras implementaciones y la adopción comercial. Continúa los hitos de la computación que están en las matemáticas (Lovelace, Boole, Turing, Shannon).",
+ "zonas": [
+  {
+   "id": "afr",
+   "n": "África",
+   "color": "#C9A227"
+  },
+  {
+   "id": "chi",
+   "n": "China y Asia oriental",
+   "color": "#3FBFB0"
+  },
+  {
+   "id": "eur",
+   "n": "Europa",
+   "color": "#8C7AE6"
+  },
+  {
+   "id": "ame",
+   "n": "América",
+   "color": "#B07AA1"
+  },
+  {
+   "id": "glo",
+   "n": "El mundo conectado",
+   "color": "#9AA5B1"
+  }
+ ],
+ "hitos": [
+  {
+   "id": "suan",
+   "t": "El suanpan y el ábaco",
+   "z": "chi",
+   "a": 1592,
+   "c": "h",
+   "tx": "El ábaco de cuentas, el suanpan, se usaba en China al menos desde los Song o los Ming para sumar, restar, multiplicar y dividir a gran velocidad. En 1592 Cheng Dawei publicó un tratado de cálculo con el ábaco que se difundió por toda Asia oriental; en Japón el instrumento se llamó soroban. Contadores de mercados y oficinas lo usaron hasta finales del siglo XX, a menudo más rápido que las primeras calculadoras. (Nota del proyecto: el origen del ábaco de cuentas chino se discute.)",
+   "fu": [
+    "wp-suanpan"
+   ]
+  },
+  {
+   "id": "regl",
+   "t": "La regla de cálculo",
+   "z": "eur",
+   "a": 1622,
+   "c": "h",
+   "tx": "Pocos años después de que Napier inventara los logaritmos, el clérigo inglés William Oughtred deslizó dos escalas logarítmicas una sobre otra hacia 1622: sumar longitudes equivalía a multiplicar números. La regla de cálculo fue durante tres siglos la herramienta de ingenieros, arquitectos y científicos; con ella se calcularon puentes, aviones y el programa Apolo, hasta que las calculadoras electrónicas la reemplazaron en los años setenta.",
+   "fu": [
+    "wp-regla-calculo"
+   ]
+  },
+  {
+   "id": "pasc",
+   "t": "Las calculadoras de Pascal y Leibniz",
+   "z": "eur",
+   "a": 1642,
+   "c": "h",
+   "tx": "En 1642, con diecinueve años, Blaise Pascal construyó una máquina de ruedas dentadas que sumaba y restaba para ayudar a su padre, recaudador de impuestos en Ruan. En 1673 Gottfried Leibniz presentó en Londres una calculadora que también multiplicaba, con un cilindro escalonado que se usó en las calculadoras mecánicas hasta el siglo XX. Leibniz estudió además la numeración binaria.",
+   "fu": [
+    "wp-pascalina",
+    "wp-leibniz-calc"
+   ],
+   "b": 1673
+  },
+  {
+   "id": "babb",
+   "t": "Babbage y la máquina analítica",
+   "z": "eur",
+   "a": 1837,
+   "c": "h",
+   "tx": "En 1822 Charles Babbage propuso una máquina diferencial para calcular tablas sin errores humanos; en 1837 describió una máquina analítica, con un «almacén» de números, un «molino» que operaba con ellos y tarjetas perforadas como las del telar de Jacquard para darle instrucciones: el esquema de una computadora programable. Nunca la terminó. Ada Lovelace, en sus notas de 1843, escribió para ella el primer programa publicado.",
+   "fu": [
+    "wp-babbage",
+    "wp-maquina-diferencial"
+   ]
+  },
+  {
+   "id": "holl",
+   "t": "La tabuladora de Hollerith",
+   "z": "ame",
+   "a": 1890,
+   "c": "h",
+   "tx": "Para el censo de Estados Unidos de 1890, Herman Hollerith construyó máquinas que leían tarjetas perforadas con contactos eléctricos y contaban los datos de cada persona. El recuento que en 1880 había llevado casi una década se hizo en una fracción de ese tiempo. Su empresa fue una de las que formaron en 1911 la compañía que en 1924 se llamaría IBM.",
+   "fu": [
+    "wp-hollerith"
+   ]
+  },
+  {
+   "id": "zuse",
+   "t": "La Z3 de Konrad Zuse",
+   "z": "eur",
+   "a": 1941,
+   "c": "h",
+   "tx": "El 12 de mayo de 1941 el ingeniero Konrad Zuse presentó en Berlín la Z3, una máquina programable de relés electromecánicos que calculaba en sistema binario y con números de coma flotante, leyendo el programa de una cinta perforada. Fue una de las primeras computadoras programables que funcionaron. Un bombardeo la destruyó en 1943.",
+   "fu": [
+    "wp-z3"
+   ]
+  },
+  {
+   "id": "colo",
+   "t": "Colossus en Bletchley Park",
+   "z": "eur",
+   "a": 1944,
+   "c": "h",
+   "tx": "En febrero de 1944 empezó a funcionar en Bletchley Park, en Inglaterra, Colossus, una máquina electrónica de válvulas diseñada por el ingeniero de correos Tommy Flowers para descifrar los mensajes cifrados del alto mando alemán. Se construyeron diez. Su existencia fue secreta hasta los años setenta, por eso tardó en entrar en la historia de la computación.",
+   "fu": [
+    "wp-colossus"
+   ]
+  },
+  {
+   "id": "enia",
+   "t": "ENIAC y sus programadoras",
+   "z": "ame",
+   "a": 1946,
+   "c": "h",
+   "tx": "En febrero de 1946 la Universidad de Pensilvania presentó ENIAC, una computadora electrónica de uso general con casi 18.000 válvulas, construida para calcular tablas de tiro del ejército. La programaron seis mujeres, Kay McNulty, Betty Jennings, Betty Snyder, Marlyn Wescoff, Fran Bilas y Ruth Lichterman, que la configuraban a mano con cables e interruptores. Durante décadas no se las mencionó en las fotos ni en las crónicas.",
+   "fu": [
+    "wp-eniac"
+   ]
+  },
+  {
+   "id": "baby",
+   "t": "La Baby de Mánchester",
+   "z": "eur",
+   "a": 1948,
+   "c": "h",
+   "tx": "El 21 de junio de 1948 la pequeña máquina experimental de la Universidad de Mánchester, la «Baby», ejecutó el primer programa guardado en su propia memoria electrónica, junto con los datos. Ese principio, el programa almacenado, es el de todas las computadoras actuales: cambiar de tarea ya no exige recablear, solo cargar otro programa.",
+   "fu": [
+    "wp-manchester-baby"
+   ]
+  },
+  {
+   "id": "mesm",
+   "t": "La MESM de Lébedev",
+   "z": "eur",
+   "a": 1951,
+   "c": "h",
+   "tx": "En un antiguo monasterio de Feofania, cerca de Kiev, el equipo de Serguéi Lébedev construyó la MESM, la primera computadora electrónica de programa almacenado de la Unión Soviética. Ejecutó su primer programa el 6 de noviembre de 1950 y entró en servicio en 1951. Lébedev dirigió después la serie BESM, base de la computación soviética.",
+   "fu": [
+    "wp-mesm",
+    "cacm-mesm"
+   ]
+  },
+  {
+   "id": "tran",
+   "t": "El transistor",
+   "z": "ame",
+   "a": 1947,
+   "c": "h",
+   "tx": "En diciembre de 1947, en los Laboratorios Bell, John Bardeen y Walter Brattain, del grupo de William Shockley, hicieron funcionar el primer transistor: un dispositivo de semiconductor que amplifica y conmuta señales sin las válvulas de vacío, grandes, calientes y frágiles. Los tres recibieron el Nobel de Física en 1956. Los teléfonos, las radios portátiles y luego todas las computadoras se llenaron de transistores.",
+   "fu": [
+    "wp-transistor"
+   ]
+  },
+  {
+   "id": "ci",
+   "t": "El circuito integrado",
+   "z": "ame",
+   "a": 1958,
+   "c": "h",
+   "tx": "En septiembre de 1958 Jack Kilby, de Texas Instruments, mostró un circuito con varios componentes hechos en un mismo trozo de semiconductor; meses después Robert Noyce, de Fairchild, diseñó una versión de silicio que podía fabricarse en serie. Desde entonces los transistores se fabrican juntos en chips, cada vez más pequeños y numerosos.",
+   "fu": [
+    "wp-circuito-integrado"
+   ]
+  },
+  {
+   "id": "clem",
+   "t": "Clementina, la computadora de la UBA",
+   "z": "ame",
+   "a": 1961,
+   "c": "h",
+   "tx": "En 1961 empezó a funcionar en la Facultad de Ciencias Exactas de la Universidad de Buenos Aires Clementina, una Ferranti Mercury traída de Inglaterra por iniciativa del matemático Manuel Sadosky: la primera computadora científica de Argentina. En su Instituto de Cálculo trabajaron pioneras como Rebeca Guber y Cecilia Berdichevsky. El golpe de Estado de 1966 y la represión en la universidad dispersaron a ese grupo.",
+   "fu": [
+    "uba-clementina",
+    "ar-clementina"
+   ],
+   "b": 1966
+  },
+  {
+   "id": "moor",
+   "t": "La ley de Moore",
+   "z": "ame",
+   "a": 1965,
+   "c": "h",
+   "tx": "En 1965 Gordon Moore, de Fairchild, observó que el número de componentes que cabía de forma económica en un chip se duplicaba cada año. Predijo que seguiría así; en 1975 corrigió el plazo a unos dos años. No es una ley de la naturaleza sino una tendencia de la industria, que se cumplió durante medio siglo y hoy se frena por los límites físicos.",
+   "fu": [
+    "wp-ley-moore"
+   ]
+  },
+  {
+   "id": "enge",
+   "t": "La «madre de todas las demostraciones»",
+   "z": "ame",
+   "a": 1968,
+   "c": "h",
+   "tx": "El 9 de diciembre de 1968, en San Francisco, Douglas Engelbart y su equipo mostraron en una sola sesión el ratón, las ventanas, los hipervínculos, la edición de texto en pantalla y la videoconferencia con colaboradores a cincuenta kilómetros. Casi todo lo que hoy se hace con una computadora personal estaba anunciado allí.",
+   "fu": [
+    "wp-engelbart"
+   ]
+  },
+  {
+   "id": "arpa",
+   "t": "ARPANET",
+   "z": "ame",
+   "a": 1969,
+   "c": "h",
+   "tx": "El 29 de octubre de 1969 se envió el primer mensaje entre dos computadoras de ARPANET, de la Universidad de California en Los Ángeles al Instituto de Investigación de Stanford. Debía ser «LOGIN», pero el sistema se colgó tras las dos primeras letras: el primer mensaje fue «LO». La red, financiada por el Departamento de Defensa de Estados Unidos, dividía los datos en paquetes que viajaban por caminos distintos.",
+   "fu": [
+    "wp-arpanet"
+   ]
+  },
+  {
+   "id": "cid",
+   "t": "La CID-201, primera computadora cubana",
+   "z": "ame",
+   "a": 1970,
+   "c": "h",
+   "tx": "El 18 de abril de 1970 quedó lista en La Habana la CID-201, la primera computadora digital diseñada y construida en Cuba, por un equipo del Centro de Investigaciones Digitales de la Universidad de La Habana dirigido por Luis Carrasco, con Orlando Ramos como diseñador principal. Era una minicomputadora de circuitos integrados con 4096 palabras de memoria, inspirada en la PDP-8 estadounidense y armada con componentes sobre todo japoneses, por el embargo. Se programaba en LEAL, un lenguaje creado en Cuba.",
+   "fu": [
+    "ecured-cid",
+    "wp-cid201"
+   ]
+  },
+  {
+   "id": "i404",
+   "t": "El microprocesador Intel 4004",
+   "z": "glo",
+   "a": 1971,
+   "c": "h",
+   "tx": "En noviembre de 1971 Intel puso a la venta el 4004, el primer microprocesador comercial: toda la unidad de cálculo de una computadora en un solo chip, con unos 2300 transistores. Se diseñó para una calculadora de la empresa japonesa Busicom; en el proyecto trabajaron Federico Faggin, Ted Hoff, Stanley Mazor y Masatoshi Shima. Abrió el camino a las computadoras personales y a los aparatos con chip.",
+   "fu": [
+    "wp-intel4004"
+   ]
+  },
+  {
+   "id": "alto",
+   "t": "El Xerox Alto",
+   "z": "ame",
+   "a": 1973,
+   "c": "h",
+   "tx": "En 1973 el centro de investigación de Xerox en Palo Alto construyó el Alto, una computadora pensada para una sola persona, con pantalla gráfica, ventanas, ratón, red local e impresora láser. Xerox no lo vendió al público, pero en 1979 Steve Jobs lo vio en una visita y sus ideas pasaron al Macintosh de Apple y, después, a Windows.",
+   "fu": [
+    "wp-alto"
+   ]
+  },
+  {
+   "id": "pc",
+   "t": "La computadora personal",
+   "z": "ame",
+   "a": 1975,
+   "c": "h",
+   "tx": "En 1975 el Altair 8800, vendido en piezas para montar, despertó a una generación de aficionados; para él escribieron Bill Gates y Paul Allen su primer programa comercial. Siguieron el Apple II en 1977 y el IBM PC en 1981, cuyo diseño abierto se copió en todo el mundo. En dos décadas la computadora pasó de las oficinas de las grandes empresas a las casas.",
+   "fu": [
+    "wp-altair",
+    "wp-ibm-pc"
+   ],
+   "b": 1981
+  },
+  {
+   "id": "tcp",
+   "t": "TCP/IP: nace internet",
+   "z": "glo",
+   "a": 1983,
+   "c": "h",
+   "tx": "El 1 de enero de 1983 ARPANET adoptó los protocolos TCP/IP, diseñados por Vint Cerf y Bob Kahn para unir redes distintas en una red de redes. Esa fecha suele darse como el nacimiento de internet. Los protocolos eran abiertos y cualquiera podía usarlos sin pagar, lo que facilitó que la red creciera por todo el mundo.",
+   "fu": [
+    "wp-tcpip"
+   ]
+  },
+  {
+   "id": "gnul",
+   "t": "El software libre: GNU y Linux",
+   "z": "glo",
+   "a": 1983,
+   "c": "h",
+   "tx": "En 1983 Richard Stallman anunció el proyecto GNU, para crear un sistema operativo que cualquiera pudiera usar, estudiar, modificar y compartir. En 1991 el estudiante finlandés Linus Torvalds publicó el núcleo Linux. Juntos formaron un sistema libre, hecho en colaboración por miles de programadores de todo el mundo, que hoy funciona en la mayoría de los servidores de internet y en los teléfonos Android.",
+   "fu": [
+    "wp-gnu",
+    "wp-linux"
+   ],
+   "b": 1991
+  },
+  {
+   "id": "web",
+   "t": "La World Wide Web",
+   "z": "eur",
+   "a": 1989,
+   "c": "h",
+   "tx": "En marzo de 1989 Tim Berners-Lee, en el CERN de Ginebra, propuso un sistema de documentos unidos por hipervínculos y accesibles por internet. En 1991 abrió el primer sitio web y el 30 de abril de 1993 el CERN liberó el software de la web para que cualquiera lo usara sin pagar derechos. En pocos años millones de personas publicaban y leían en la web.",
+   "fu": [
+    "wp-web",
+    "cern-web"
+   ],
+   "b": 1993
+  },
+  {
+   "id": "ipho",
+   "t": "El teléfono inteligente",
+   "z": "ame",
+   "a": 2007,
+   "c": "h",
+   "tx": "El 9 de enero de 2007 Apple presentó el iPhone, un teléfono con pantalla táctil, internet y, desde 2008, una tienda de aplicaciones; en 2008 llegó el primer teléfono con Android. El teléfono inteligente puso una computadora conectada en el bolsillo de miles de millones de personas, muchas de las cuales nunca habían tenido una computadora.",
+   "fu": [
+    "wp-iphone"
+   ]
+  },
+  {
+   "id": "usha",
+   "t": "Ushahidi",
+   "z": "afr",
+   "a": 2008,
+   "c": "h",
+   "tx": "En enero de 2008, durante la violencia que siguió a las elecciones en Kenia, un grupo de blogueros y programadores kenianos creó Ushahidi («testimonio» en suajili): una plataforma de software libre para reunir en un mapa los informes que la gente enviaba por mensajes de texto y correo. Se ha usado después en terremotos, inundaciones y elecciones en muchos países.",
+   "fu": [
+    "wp-ushahidi"
+   ]
+  },
+  {
+   "id": "cuan",
+   "t": "La computación cuántica",
+   "z": "glo",
+   "a": 2019,
+   "c": "d",
+   "tx": "En octubre de 2019 Google afirmó en Nature que su procesador cuántico Sycamore, de 53 cúbits, había hecho en unos minutos un cálculo que a la mejor supercomputadora le llevaría miles de años. IBM respondió que una computadora clásica bien programada podía hacerlo en días. La computación cuántica aprovecha la superposición y el entrelazamiento de la física cuántica; sus aplicaciones prácticas aún están por demostrarse. (Nota del proyecto: se discute el alcance del anuncio.)",
+   "fu": [
+    "wp-supremacia"
+   ]
+  }
+ ],
+ "vinculos": [
+  {
+   "id": "tarj",
+   "t": "Las tarjetas perforadas",
+   "tipo": "transmision",
+   "h": [
+    "babb",
+    "holl"
+   ],
+   "tx": "Babbage tomó del telar de Jacquard la idea de las tarjetas perforadas para dar instrucciones a su máquina; Hollerith las usó para guardar datos del censo. Las tarjetas perforadas fueron la forma habitual de introducir programas y datos en las computadoras hasta los años setenta.",
+   "fu": [
+    "wp-babbage",
+    "wp-hollerith"
+   ]
+  },
+  {
+   "id": "simu",
+   "t": "Las primeras computadoras, en paralelo",
+   "tipo": "paralelo",
+   "h": [
+    "zuse",
+    "colo",
+    "enia",
+    "baby",
+    "mesm"
+   ],
+   "tx": "En Alemania, Inglaterra, Estados Unidos y la Unión Soviética se construyeron en pocos años (y en gran parte por separado) las primeras computadoras. La guerra y el secreto militar hicieron que muchos equipos no supieran lo que hacían los demás.",
+   "fu": [
+    "wp-z3",
+    "cacm-mesm"
+   ]
+  },
+  {
+   "id": "chip",
+   "t": "Del transistor al microprocesador",
+   "tipo": "transmision",
+   "h": [
+    "tran",
+    "ci",
+    "i404",
+    "moor"
+   ],
+   "tx": "Cada paso se apoyó en el anterior: el transistor sustituyó a la válvula, el circuito integrado juntó transistores en un chip y el microprocesador puso una computadora entera en uno. La ley de Moore describió el ritmo.",
+   "fu": [
+    "wp-transistor",
+    "wp-intel4004"
+   ]
+  },
+  {
+   "id": "gui",
+   "t": "Del ratón de Engelbart al Macintosh",
+   "tipo": "transmision",
+   "h": [
+    "enge",
+    "alto",
+    "pc"
+   ],
+   "tx": "Varios investigadores del equipo de Engelbart pasaron a Xerox; las ideas del Alto llegaron a Apple tras la visita de 1979. La interfaz gráfica que se usa hoy viene de esa cadena.",
+   "fu": [
+    "wp-engelbart",
+    "wp-alto"
+   ]
+  },
+  {
+   "id": "lat",
+   "t": "Computadoras propias en América Latina",
+   "tipo": "paralelo",
+   "h": [
+    "clem",
+    "cid"
+   ],
+   "tx": "Argentina compró en 1958 una computadora británica y formó a sus programadores; Cuba diseñó y construyó la suya en 1970. Dos caminos para empezar la computación en la región, en contextos políticos muy distintos.",
+   "fu": [
+    "uba-clementina",
+    "ecured-cid"
+   ]
+  },
+  {
+   "id": "abie",
+   "t": "Redes abiertas, programas abiertos",
+   "tipo": "paralelo",
+   "h": [
+    "tcp",
+    "gnul",
+    "web",
+    "usha"
+   ],
+   "tx": "Los protocolos de internet, el software libre, la web liberada por el CERN y plataformas como Ushahidi comparten una idea: que las piezas básicas puedan usarse y mejorarse sin pedir permiso ni pagar.",
+   "fu": [
+    "wp-tcpip",
+    "cern-web"
+   ]
+  }
+ ],
+ "ramas": [
+  {
+   "id": "inst",
+   "n": "Instrumentos de cálculo",
+   "de": null,
+   "facil": "Aparatos que ayudan a hacer cuentas.",
+   "tx": "Del ábaco y la regla de cálculo a las calculadoras mecánicas: ayudan a calcular, pero no siguen un programa.",
+   "h": [
+    "suan",
+    "regl",
+    "pasc",
+    "holl"
+   ],
+   "fu": [
+    "wp-suanpan",
+    "wp-regla-calculo"
+   ],
+   "sub": [
+    "ábaco",
+    "regla de cálculo",
+    "calculadoras mecánicas",
+    "tarjetas perforadas"
+   ]
+  },
+  {
+   "id": "prog",
+   "n": "Máquinas programables",
+   "de": null,
+   "facil": "Máquinas que siguen una lista de instrucciones.",
+   "tx": "De la máquina analítica de Babbage a las primeras computadoras electrónicas de programa almacenado, construidas en varios países a la vez.",
+   "h": [
+    "babb",
+    "zuse",
+    "colo",
+    "enia",
+    "baby",
+    "mesm",
+    "clem",
+    "cid"
+   ],
+   "fu": [
+    "wp-babbage",
+    "wp-manchester-baby"
+   ],
+   "sub": [
+    "electromecánicas",
+    "de válvulas",
+    "de programa almacenado"
+   ]
+  },
+  {
+   "id": "elec",
+   "n": "Electrónica y microelectrónica",
+   "de": null,
+   "facil": "Los componentes que hacen funcionar las computadoras.",
+   "tx": "El transistor, el circuito integrado y el microprocesador permitieron poner cada vez más capacidad de cálculo en menos espacio.",
+   "h": [
+    "tran",
+    "ci",
+    "moor",
+    "i404",
+    "cuan"
+   ],
+   "fu": [
+    "wp-transistor",
+    "wp-ley-moore"
+   ],
+   "sub": [
+    "semiconductores",
+    "chips",
+    "computación cuántica"
+   ]
+  },
+  {
+   "id": "pers",
+   "n": "Computación personal",
+   "de": null,
+   "facil": "Computadoras para que las use una persona.",
+   "tx": "Pantallas, ratón, ventanas y computadoras baratas llevaron la computación a las casas y luego al bolsillo.",
+   "h": [
+    "enge",
+    "alto",
+    "pc",
+    "ipho"
+   ],
+   "fu": [
+    "wp-alto",
+    "wp-ibm-pc"
+   ],
+   "sub": [
+    "interfaces gráficas",
+    "computadoras personales",
+    "teléfonos inteligentes"
+   ]
+  },
+  {
+   "id": "red",
+   "n": "Redes, internet y software libre",
+   "de": null,
+   "facil": "Computadoras que se comunican y comparten.",
+   "tx": "De ARPANET a la web: redes abiertas y programas compartidos que cualquiera puede usar y mejorar.",
+   "h": [
+    "arpa",
+    "tcp",
+    "gnul",
+    "web",
+    "usha"
+   ],
+   "fu": [
+    "wp-arpanet",
+    "wp-web"
+   ],
+   "sub": [
+    "protocolos",
+    "web",
+    "software libre"
+   ]
+  }
+ ],
+ "personas": [
+  {
+   "id": "pascal",
+   "n": "Blaise Pascal",
+   "cuando": "1623 a 1662",
+   "z": "eur",
+   "tx": "Matemático y filósofo francés, constructor de una calculadora.",
+   "h": [
+    "pasc"
+   ],
+   "fu": [
+    "wp-pascalina"
+   ]
+  },
+  {
+   "id": "babbage",
+   "n": "Charles Babbage",
+   "cuando": "1791 a 1871",
+   "z": "eur",
+   "tx": "Matemático inglés, diseñador de la máquina analítica.",
+   "h": [
+    "babb"
+   ],
+   "fu": [
+    "wp-babbage"
+   ]
+  },
+  {
+   "id": "zuse",
+   "n": "Konrad Zuse",
+   "cuando": "1910 a 1995",
+   "z": "eur",
+   "tx": "Ingeniero alemán, constructor de la Z3.",
+   "h": [
+    "zuse"
+   ],
+   "fu": [
+    "wp-z3"
+   ]
+  },
+  {
+   "id": "flowers",
+   "n": "Tommy Flowers",
+   "cuando": "1905 a 1998",
+   "z": "eur",
+   "tx": "Ingeniero británico, diseñador de Colossus.",
+   "h": [
+    "colo"
+   ],
+   "fu": [
+    "wp-colossus"
+   ]
+  },
+  {
+   "id": "eniac6",
+   "n": "Las programadoras de ENIAC",
+   "cuando": "años cuarenta",
+   "z": "ame",
+   "tx": "Kay McNulty, Betty Jennings, Betty Snyder, Marlyn Wescoff, Fran Bilas y Ruth Lichterman.",
+   "h": [
+    "enia"
+   ],
+   "fu": [
+    "wp-eniac"
+   ]
+  },
+  {
+   "id": "lebedev",
+   "n": "Serguéi Lébedev",
+   "cuando": "1902 a 1974",
+   "z": "eur",
+   "tx": "Ingeniero soviético, constructor de la MESM y de la serie BESM.",
+   "h": [
+    "mesm"
+   ],
+   "fu": [
+    "wp-mesm"
+   ]
+  },
+  {
+   "id": "sadosky",
+   "n": "Manuel Sadosky",
+   "cuando": "1914 a 2005",
+   "z": "ame",
+   "tx": "Matemático argentino, impulsor de la computación en su país.",
+   "h": [
+    "clem"
+   ],
+   "fu": [
+    "uba-clementina"
+   ]
+  },
+  {
+   "id": "carrasco",
+   "n": "Luis Carrasco y Orlando Ramos",
+   "cuando": "siglo XX",
+   "z": "ame",
+   "tx": "Director e ingeniero principal del equipo que construyó la CID-201.",
+   "h": [
+    "cid"
+   ],
+   "fu": [
+    "ecured-cid"
+   ]
+  },
+  {
+   "id": "faggin",
+   "n": "Federico Faggin",
+   "cuando": "nacido en 1941",
+   "z": "glo",
+   "tx": "Ingeniero italiano, diseñador principal del Intel 4004.",
+   "h": [
+    "i404"
+   ],
+   "fu": [
+    "wp-intel4004"
+   ]
+  },
+  {
+   "id": "engelbart",
+   "n": "Douglas Engelbart",
+   "cuando": "1925 a 2013",
+   "z": "ame",
+   "tx": "Ingeniero estadounidense, inventor del ratón.",
+   "h": [
+    "enge"
+   ],
+   "fu": [
+    "wp-engelbart"
+   ]
+  },
+  {
+   "id": "bernerslee",
+   "n": "Tim Berners-Lee",
+   "cuando": "nacido en 1955",
+   "z": "eur",
+   "tx": "Científico británico, creador de la web.",
+   "h": [
+    "web"
+   ],
+   "fu": [
+    "wp-web"
+   ]
+  }
+ ],
+ "fuentes": [
+  {
+   "id": "wp-suanpan",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Suanpan",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Suanpan",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-regla-calculo",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Slide rule",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Slide_rule",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-pascalina",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Pascal’s calculator",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Pascal%27s_calculator",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-leibniz-calc",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Stepped reckoner",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Stepped_reckoner",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-babbage",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Analytical engine",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Analytical_engine",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-maquina-diferencial",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Difference engine",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Difference_engine",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-hollerith",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Tabulating machine",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Tabulating_machine",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-z3",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Z3 (computer)",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Z3_(computer)",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-colossus",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Colossus computer",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Colossus_computer",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-eniac",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "ENIAC",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/ENIAC",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-manchester-baby",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Manchester Baby",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Manchester_Baby",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-mesm",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "MESM",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/MESM",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "cacm-mesm",
+   "autoria": "Bruderer, Herbert (Communications of the ACM)",
+   "titulo": "The MESM: Ukraine beats Russia",
+   "anio": 2022,
+   "enlace": "https://cacm.acm.org/blogcacm/the-mesm-ukraine-beats-russia",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-transistor",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "History of the transistor",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/History_of_the_transistor",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-circuito-integrado",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Invention of the integrated circuit",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Invention_of_the_integrated_circuit",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-ley-moore",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Moore’s law",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Moore%27s_law",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "uba-clementina",
+   "autoria": "Universidad de Buenos Aires (UBA Ciencia)",
+   "titulo": "Clementina, la primera computadora científica de la Argentina",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://www.uba.ar/ubaciencia/noticias/966",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "ar-clementina",
+   "autoria": "Gobierno de la República Argentina",
+   "titulo": "Anexo: más información sobre Clementina y sus programadoras",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://www.argentina.gob.ar/sites/default/files/anexo_clementina.pdf",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "ecured-cid",
+   "autoria": "EcuRed",
+   "titulo": "CID-201",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://www.ecured.cu/CID-201",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-cid201",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "CID-201",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/CID-201",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-arpanet",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "ARPANET",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/ARPANET",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-engelbart",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "The Mother of All Demos",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/The_Mother_of_All_Demos",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-intel4004",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Intel 4004",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Intel_4004",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-alto",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Xerox Alto",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Xerox_Alto",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-ibm-pc",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "IBM Personal Computer",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/IBM_Personal_Computer",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-altair",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Altair 8800",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Altair_8800",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-tcpip",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Internet protocol suite",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Internet_protocol_suite",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-gnu",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "GNU Project",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/GNU_Project",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-linux",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "History of Linux",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/History_of_Linux",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-web",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "History of the World Wide Web",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/History_of_the_World_Wide_Web",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "cern-web",
+   "autoria": "CERN",
+   "titulo": "The birth of the Web",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://home.cern/science/computing/birth-web",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-iphone",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "IPhone (1st generation)",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/IPhone_(1st_generation)",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-ushahidi",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Ushahidi",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Ushahidi",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-supremacia",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Quantum supremacy",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Quantum_supremacy",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  }
+ ]
+}

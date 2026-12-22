@@ -30,6 +30,9 @@ Generado por `scripts/auditoria.py`; no se edita a mano.
 - tecnologia: hitos que no están en ninguna rama o forma: ninguno.
 - tecnologia: hitos sin vínculo (transmisión, paralelo o debate): 17 de 31.
 - tecnologia: zonas y épocas sin ningún hito (21): afr/Edad Media, afr/Época moderna, mes/Edad Media, mes/Época moderna, mes/Siglos XX y XXI, ind/Antigüedad, ind/Edad Media, ind/Época moderna, ind/Siglos XX y XXI, chi/Época moderna, chi/Siglos XX y XXI, isl/Antigüedad, isl/Época moderna, isl/Siglos XX y XXI, ame/Edad Media, oce/Edad Media, oce/Época moderna, oce/Siglos XX y XXI, glo/Antigüedad, glo/Edad Media, glo/Época moderna
+- computacion: hitos que no están en ninguna rama o forma: ninguno.
+- computacion: hitos sin vínculo (transmisión, paralelo o debate): 6 de 26.
+- computacion: zonas y épocas sin ningún hito (13): afr/Antigüedad, afr/Edad Media, afr/Época moderna, chi/Antigüedad, chi/Edad Media, chi/Siglos XX y XXI, eur/Antigüedad, eur/Edad Media, ame/Antigüedad, ame/Edad Media, glo/Antigüedad, glo/Edad Media, glo/Época moderna
 - lenguas: lenguas o variedades sin ningún uso fechado (34 de 81): hebrea, sanscrito, maanyan, arabe-egipcio, chino-antiguo, chino-medio, mandarin, tibetano-clasico, japones, coreano, ainu-hokkaido, tamil-antiguo, tamil, vietnamita, armenio, georgiano, maori, tahitiano, rapanui, samoano, fiyiano, warlpiri, pitjantjatjara, quechua-cusco, aimara-central, lakota, inuktitut, maya-yucateco, lsf, asl, lsm, lse, lsn, kata-kolok
 
 ## Redundancias
@@ -44,6 +47,7 @@ Generado por `scripts/auditoria.py`; no se edita a mano.
 - arquitectura: fuentes repetidas con distinto id: ninguna.
 - ciencia: fuentes repetidas con distinto id: ninguna.
 - tecnologia: fuentes repetidas con distinto id: ninguna.
+- computacion: fuentes repetidas con distinto id: ninguna.
 - Una misma fuente con id distinto en matemáticas y dinero: ninguna.
 
 ## Posibles contradicciones
@@ -275,5 +279,21 @@ Generado por `scripts/auditoria.py`; no se edita a mano.
 - tecnologia, ficha wright: el año 1912 de «cuando» no aparece en sus hitos.
 - tecnologia, ficha borlaug: el año 1914 de «cuando» no aparece en sus hitos.
 - tecnologia, ficha borlaug: el año 2009 de «cuando» no aparece en sus hitos.
+- computacion, ficha pascal: el año 1623 de «cuando» no aparece en sus hitos.
+- computacion, ficha pascal: el año 1662 de «cuando» no aparece en sus hitos.
+- computacion, ficha babbage: el año 1791 de «cuando» no aparece en sus hitos.
+- computacion, ficha babbage: el año 1871 de «cuando» no aparece en sus hitos.
+- computacion, ficha zuse: el año 1910 de «cuando» no aparece en sus hitos.
+- computacion, ficha zuse: el año 1995 de «cuando» no aparece en sus hitos.
+- computacion, ficha flowers: el año 1905 de «cuando» no aparece en sus hitos.
+- computacion, ficha flowers: el año 1998 de «cuando» no aparece en sus hitos.
+- computacion, ficha lebedev: el año 1902 de «cuando» no aparece en sus hitos.
+- computacion, ficha lebedev: el año 1974 de «cuando» no aparece en sus hitos.
+- computacion, ficha sadosky: el año 1914 de «cuando» no aparece en sus hitos.
+- computacion, ficha sadosky: el año 2005 de «cuando» no aparece en sus hitos.
+- computacion, ficha faggin: el año 1941 de «cuando» no aparece en sus hitos.
+- computacion, ficha engelbart: el año 1925 de «cuando» no aparece en sus hitos.
+- computacion, ficha engelbart: el año 2013 de «cuando» no aparece en sus hitos.
+- computacion, ficha bernerslee: el año 1955 de «cuando» no aparece en sus hitos.
 
 (Nota: estas comprobaciones solo señalan candidatos; la decisión es de una persona.)

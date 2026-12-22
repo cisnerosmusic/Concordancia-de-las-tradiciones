@@ -2484,6 +2484,306 @@
    "fu": [
     "wp-rueda-liubliana"
    ]
+  },
+  {
+   "id": "jcq",
+   "t": "Del telar de Jacquard a la máquina analítica",
+   "tipo": "transmision",
+   "de": [
+    {
+     "k": "tecnologia",
+     "id": "jacq",
+     "n": "El telar de Jacquard"
+    },
+    {
+     "k": "computacion",
+     "id": "babb",
+     "n": "Babbage y la máquina analítica"
+    },
+    {
+     "k": "matematicas",
+     "id": "love",
+     "n": "Ada Lovelace y la máquina analítica"
+    }
+   ],
+   "tx": "Babbage tomó del telar de Jacquard las tarjetas perforadas para dar instrucciones a su máquina analítica. Ada Lovelace escribió que la máquina teje patrones algebraicos como el telar teje flores y hojas. Una técnica textil se convirtió así en la primera forma de programar.",
+   "fu": [
+    "wp-jacquard",
+    "wp-babbage",
+    "wp-lovelace"
+   ]
+  },
+  {
+   "id": "lgr",
+   "t": "De los logaritmos a la regla de cálculo",
+   "tipo": "transmision",
+   "de": [
+    {
+     "k": "matematicas",
+     "id": "napi",
+     "n": "Napier y los logaritmos"
+    },
+    {
+     "k": "computacion",
+     "id": "regl",
+     "n": "La regla de cálculo"
+    }
+   ],
+   "tx": "La regla de cálculo es una tabla de logaritmos hecha objeto: como el logaritmo de un producto es la suma de los logaritmos, deslizar una escala sobre otra multiplica. Oughtred la construyó pocos años después de que Napier publicara sus tablas en 1614.",
+   "fu": [
+    "wp-napier",
+    "wp-regla-calculo"
+   ]
+  },
+  {
+   "id": "psc",
+   "t": "Pascal, calculista y probabilista",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "computacion",
+     "id": "pasc",
+     "n": "Las calculadoras de Pascal y Leibniz"
+    },
+    {
+     "k": "matematicas",
+     "id": "pasc",
+     "n": "Pascal, Fermat y el problema de los puntos"
+    }
+   ],
+   "tx": "El mismo Blaise Pascal que construyó a los diecinueve años una máquina de sumar escribió doce años después, con Fermat, las cartas que fundaron el cálculo de probabilidades. El cálculo mecánico y el razonamiento matemático sobre el azar empezaron en la misma cabeza.",
+   "fu": [
+    "wp-pascalina",
+    "wp-problema-puntos"
+   ]
+  },
+  {
+   "id": "bit",
+   "t": "El álgebra de Boole en los circuitos",
+   "tipo": "transmision",
+   "de": [
+    {
+     "k": "matematicas",
+     "id": "bool",
+     "n": "Boole y las leyes del pensamiento"
+    },
+    {
+     "k": "matematicas",
+     "id": "shan",
+     "n": "Shannon y la teoría de la información"
+    },
+    {
+     "k": "computacion",
+     "id": "zuse",
+     "n": "La Z3 de Konrad Zuse"
+    }
+   ],
+   "tx": "En su tesis de 1937 Claude Shannon mostró que los circuitos de relés pueden calcular con el álgebra lógica que Boole había publicado en 1854: abierto y cerrado equivalen a falso y verdadero. Por la misma época Konrad Zuse construía en Berlín máquinas de relés que calculaban en binario, sin conocer el trabajo de Shannon.",
+   "fu": [
+    "wp-boole",
+    "wp-shannon",
+    "wp-z3"
+   ]
+  },
+  {
+   "id": "trg",
+   "t": "Turing, de los números computables a Mánchester",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "matematicas",
+     "id": "turi",
+     "n": "Turing y los números computables"
+    },
+    {
+     "k": "computacion",
+     "id": "colo",
+     "n": "Colossus en Bletchley Park"
+    },
+    {
+     "k": "computacion",
+     "id": "baby",
+     "n": "La Baby de Mánchester"
+    }
+   ],
+   "tx": "Turing describió en 1936 una máquina universal teórica. Durante la guerra trabajó en Bletchley Park descifrando mensajes, aunque Colossus fue obra de Tommy Flowers y del grupo de Max Newman. En 1948 se incorporó a la Universidad de Mánchester, donde acababa de funcionar la Baby. Allí escribió programas para su sucesora.",
+   "fu": [
+    "wp-turing",
+    "wp-colossus",
+    "wp-manchester-baby"
+   ]
+  },
+  {
+   "id": "eni",
+   "t": "ENIAC en el mundo moderno",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "computacion",
+     "id": "enia",
+     "n": "ENIAC y sus programadoras"
+    },
+    {
+     "k": "moderno",
+     "id": "enia",
+     "n": "ENIAC, la primera computadora electrónica de uso general",
+     "a": 1946
+    }
+   ],
+   "tx": "ENIAC aparece también en «El mundo moderno», junto a los acontecimientos de la posguerra en que nació.",
+   "fu": [
+    "wp-eniac"
+   ]
+  },
+  {
+   "id": "trq",
+   "t": "Del transistor a la física cuántica",
+   "tipo": "transmision",
+   "de": [
+    {
+     "k": "ciencia",
+     "id": "quan",
+     "n": "La mecánica cuántica"
+    },
+    {
+     "k": "computacion",
+     "id": "tran",
+     "n": "El transistor"
+    },
+    {
+     "k": "moderno",
+     "id": "tran",
+     "n": "El transistor",
+     "a": 1947
+    }
+   ],
+   "tx": "El transistor no se habría podido diseñar sin la mecánica cuántica de los años veinte, que explicó por qué algunos materiales, como el germanio y el silicio, conducen la electricidad solo a medias. La física más abstracta del siglo terminó en el aparato más fabricado de la historia.",
+   "fu": [
+    "wp-cuantica",
+    "wp-transistor"
+   ]
+  },
+  {
+   "id": "apc",
+   "t": "Los chips que fueron a la Luna",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "computacion",
+     "id": "ci",
+     "n": "El circuito integrado"
+    },
+    {
+     "k": "moderno",
+     "id": "apol",
+     "n": "Apolo 11: el primer viaje tripulado a la Luna",
+     "a": 1969
+    },
+    {
+     "k": "computacion",
+     "id": "regl",
+     "n": "La regla de cálculo"
+    }
+   ],
+   "tx": "La computadora de guiado del programa Apolo fue una de las primeras construidas con circuitos integrados, cuando eran caros y nuevos. Sus pedidos ayudaron a abaratarlos. Los ingenieros que la diseñaron todavía hacían muchas cuentas con la regla de cálculo.",
+   "fu": [
+    "wp-agc",
+    "wp-circuito-integrado"
+   ]
+  },
+  {
+   "id": "www2",
+   "t": "La web en el mundo moderno",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "computacion",
+     "id": "web",
+     "n": "La World Wide Web"
+    },
+    {
+     "k": "moderno",
+     "id": "www",
+     "n": "La World Wide Web",
+     "a": 1989
+    }
+   ],
+   "tx": "La World Wide Web aparece también en «El mundo moderno», entre los cambios del fin de la Guerra Fría.",
+   "fu": [
+    "wp-web"
+   ]
+  },
+  {
+   "id": "mvl",
+   "t": "El teléfono, del aparato a la computadora",
+   "tipo": "transmision",
+   "de": [
+    {
+     "k": "tecnologia",
+     "id": "movi",
+     "n": "El teléfono móvil"
+    },
+    {
+     "k": "computacion",
+     "id": "ipho",
+     "n": "El teléfono inteligente"
+    },
+    {
+     "k": "moderno",
+     "id": "ipho",
+     "n": "El iPhone y los teléfonos inteligentes",
+     "a": 2007
+    }
+   ],
+   "tx": "El teléfono inteligente juntó dos historias: la del teléfono móvil (que empezó en los años setenta) y la de la computadora personal. Con él, la mayor parte de la humanidad entró en internet por el bolsillo.",
+   "fu": [
+    "wp-telefono-movil",
+    "wp-iphone"
+   ]
+  },
+  {
+   "id": "ken",
+   "t": "Kenia, laboratorio del móvil",
+   "tipo": "paralelo",
+   "de": [
+    {
+     "k": "computacion",
+     "id": "usha",
+     "n": "Ushahidi"
+    },
+    {
+     "k": "tecnologia",
+     "id": "mpsa",
+     "n": "M-Pesa en Kenia"
+    }
+   ],
+   "tx": "Con un año de diferencia, en Kenia nacieron M-Pesa (que mueve dinero por mensajes de texto) y Ushahidi, que reúne en un mapa los testimonios enviados por teléfono. Son proyectos distintos y sin relación entre sí, pero muestran cómo una red de teléfonos sencillos sirvió para resolver necesidades locales.",
+   "fu": [
+    "wp-ushahidi",
+    "wp-mpesa"
+   ]
+  },
+  {
+   "id": "crp",
+   "t": "La clave pública y el internet seguro",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "matematicas",
+     "id": "rsa",
+     "n": "La criptografía de clave pública"
+    },
+    {
+     "k": "computacion",
+     "id": "tcp",
+     "n": "TCP/IP: nace internet"
+    }
+   ],
+   "tx": "Los protocolos de internet se diseñaron para una red de investigadores que confiaban entre sí y no cifraban nada. La criptografía de clave pública, publicada en 1976 y 1977, permitió después proteger las compras, los bancos y los mensajes en una red abierta a todos.",
+   "fu": [
+    "wp-rsa",
+    "wp-tcpip"
+   ]
   }
  ],
  "fuentes": [
@@ -4203,6 +4503,270 @@
     "desconocido": "artículo colaborativo, sin año"
    },
    "enlace": "https://en.wikipedia.org/wiki/Ljubljana_Marshes_Wheel",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-jacquard",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Jacquard machine",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Jacquard_machine",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-babbage",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Analytical engine",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Analytical_engine",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-lovelace",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Ada Lovelace",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Ada_Lovelace",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-napier",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "John Napier",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/John_Napier",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-regla-calculo",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Slide rule",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Slide_rule",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-pascalina",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Pascal’s calculator",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Pascal%27s_calculator",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-problema-puntos",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Problem of points",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Problem_of_points",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-boole",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "The Laws of Thought",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/The_Laws_of_Thought",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-shannon",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Claude Shannon",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Claude_Shannon",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-z3",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Z3 (computer)",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Z3_(computer)",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-turing",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Turing's proof",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Turing%27s_proof",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-colossus",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Colossus computer",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Colossus_computer",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-manchester-baby",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Manchester Baby",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Manchester_Baby",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-eniac",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "ENIAC",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/ENIAC",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-cuantica",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "History of quantum mechanics",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/History_of_quantum_mechanics",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-transistor",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "History of the transistor",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/History_of_the_transistor",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-agc",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Apollo Guidance Computer",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Apollo_Guidance_Computer",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-circuito-integrado",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Invention of the integrated circuit",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Invention_of_the_integrated_circuit",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-web",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "History of the World Wide Web",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/History_of_the_World_Wide_Web",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-telefono-movil",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "History of mobile phones",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/History_of_mobile_phones",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-iphone",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "IPhone (1st generation)",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/IPhone_(1st_generation)",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-ushahidi",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Ushahidi",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Ushahidi",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-rsa",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "RSA cryptosystem",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/RSA_cryptosystem",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-tcpip",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Internet protocol suite",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Internet_protocol_suite",
    "licencia": "CC BY-SA 4.0; se cita y se resume",
    "consulta": "2026-12-22"
   }

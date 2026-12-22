@@ -1,5 +1,13 @@
 # Registro de cambios
 
+## v3.0.2 · 2026-12-22 · Historia de la computación
+
+- Las ciencias: tercer capítulo de la Fase III, la historia de la computación, con 26 hitos de 5 zonas, del suanpan y la regla de cálculo a la computación cuántica: Pascal y Leibniz, Babbage, Hollerith, la Z3, Colossus, ENIAC y sus programadoras, la Baby de Mánchester, la MESM de Lébedev, el transistor, el circuito integrado, Clementina en Buenos Aires, la ley de Moore, Engelbart, ARPANET, la CID-201 en La Habana, el Intel 4004, el Xerox Alto, la computadora personal, TCP/IP, GNU y Linux, la web, el teléfono inteligente y Ushahidi.
+- Cinco campos, seis vínculos, once protagonistas y un byte para contar en binario.
+- Doce cruces nuevos con las matemáticas (Napier, Pascal, Boole, Shannon, Turing, la clave pública), la tecnología, la ciencia y el mundo moderno.
+- Página de consulta computacion/.
+- Hoja de ruta: pendientes de tecnología y de computación.
+
 ## v3.0.1 · 2026-12-22 · Historia de la tecnología
 
 - Las ciencias: segundo capítulo de la Fase III, la historia de la tecnología, con 31 hitos de 9 zonas del mundo, de las herramientas de piedra de Lomekwi (hace 3,3 millones de años) a M-Pesa (2007): la agricultura nacida varias veces (Creciente Fértil, Kuk, el maíz del Balsas), el cobre, la rueda, el hierro en África y en China, el papel, los tipos móviles de Bi Sheng y el Jikji, la brújula, el reloj de Su Song, al-Jazari, Gutenberg, el vapor, el telar de Jacquard, el ferrocarril, el telégrafo, el teléfono (con Meucci), la electricidad, el automóvil, la radio, el avión, Haber-Bosch, la cadena de montaje, la baquelita, la celda solar, el contenedor, la revolución verde y el móvil.
