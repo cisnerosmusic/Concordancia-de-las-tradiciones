@@ -443,13 +443,28 @@
   },
   {
    "id": "may",
-   "t": "Los mayas: los músicos de Bonampak y el cero",
+   "t": "La corte maya: pintura, música, fecha y cero",
    "tipo": "contexto",
    "de": [
+    {
+     "k": "arte",
+     "id": "bonp",
+     "n": "Los murales de Bonampak"
+    },
     {
      "k": "musica",
      "id": "bona",
      "n": "Los músicos de Bonampak"
+    },
+    {
+     "k": "arte",
+     "id": "pakl",
+     "n": "La lápida de Pakal"
+    },
+    {
+     "k": "arte",
+     "id": "yaxl",
+     "n": "El dintel 24 de Yaxchilán"
     },
     {
      "k": "matematicas",
@@ -463,9 +478,11 @@
      "a": 250
     }
    ],
-   "tx": "La sociedad maya del periodo clásico que pintó a los músicos de Bonampak, con sus trompetas, tambores y sonajas, es la misma que usaba un sistema de numeración con cero para su calendario. Corte, ritual, música y cálculo del tiempo iban juntos.",
+   "tx": "La corte maya del periodo clásico que hizo pintar los murales de Bonampak, con su procesión de músicos, fechaba cada imagen con exactitud: la lápida de Pakal da su muerte en la cuenta larga, 9.12.11.5.18; el dintel 24 de Yaxchilán, el día del rito de 709. Esa cuenta del tiempo se apoyaba en una numeración posicional con cero. Pintura, escultura, música, escritura y cálculo del calendario eran obra de la misma corte.",
    "fu": [
-    "wp-bonampak"
+    "wp-bonampak",
+    "wp-pakal",
+    "wp-dintel24"
    ]
   },
   {
@@ -696,6 +713,107 @@
    "tx": "En 1911 Kandinsky oyó en Múnich un concierto de Schoenberg y le escribió: empezó una amistad entre el pintor que abandonaba la figura y el músico que abandonaba la tonalidad. Kandinsky enseñó en la Bauhaus desde 1922, en los mismos años en que Schoenberg formulaba su método de doce sonidos.",
    "fu": [
     "wp-kandinsky"
+   ]
+  },
+  {
+   "id": "dre",
+   "t": "Un libro pintado que calcula el cielo",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "arte",
+     "id": "dres",
+     "n": "El Códice de Dresde"
+    },
+    {
+     "k": "matematicas",
+     "id": "maya",
+     "n": "El cero maya"
+    }
+   ],
+   "tx": "El Códice de Dresde es a la vez una obra de pintura y un libro de cálculo: sus tablas de Venus y de eclipses encadenan intervalos de días escritos con la numeración maya, en base veinte y con cero. Un estudio de 2025 mostró cómo los especialistas mayas ajustaban la tabla de eclipses, de 405 meses lunares, para que siguiera exacta durante siglos.",
+   "fu": [
+    "wp-codice-dresde",
+    "artnet-dresde"
+   ]
+  },
+  {
+   "id": "hog",
+   "t": "Los libros que sobrevivieron a la hoguera",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "arte",
+     "id": "dres",
+     "n": "El Códice de Dresde"
+    },
+    {
+     "k": "sec",
+     "id": "cristianismo",
+     "n": "Historia del cristianismo"
+    }
+   ],
+   "tx": "Los mayas tenían miles de libros pintados. Los misioneros los vieron como obra del demonio: en 1562, en Maní, el franciscano Diego de Landa quemó los que había reunido. Solo cuatro códices jeroglíficos mayas han llegado hasta hoy; el de Dresde es el más conocido.",
+   "fu": [
+    "wp-codice-dresde",
+    "wp-diego-de-landa"
+   ]
+  },
+  {
+   "id": "chv",
+   "t": "Chavín: un templo para ver y oír",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "arte",
+     "id": "chav",
+     "n": "El Lanzón de Chavín"
+    },
+    {
+     "k": "musica",
+     "id": "pttu",
+     "n": "Los pututus de Chavín"
+    },
+    {
+     "k": "mapa",
+     "id": "chvh",
+     "n": "Chavín de Huántar",
+     "a": -1200
+    }
+   ],
+   "tx": "En Chavín de Huántar la escultura y el sonido forman parte del mismo rito. El Lanzón se alza en el cruce de galerías subterráneas a oscuras; en esas mismas galerías aparecieron los pututus. En los relieves del templo hay figuras que los sostienen. Los estudios de acústica muestran que dentro del laberinto el sonido resuena y se desorienta. (Nota del proyecto: que las galerías se construyeran a propósito para esos efectos no está probado.)",
+   "fu": [
+    "ccrma-chavin",
+    "arch-chavin"
+   ]
+  },
+  {
+   "id": "inc",
+   "t": "Tejer y anudar: los signos del Estado inca",
+   "tipo": "debate",
+   "de": [
+    {
+     "k": "arte",
+     "id": "tunc",
+     "n": "La túnica real de tocapus"
+    },
+    {
+     "k": "matematicas",
+     "id": "quip",
+     "n": "Los quipus"
+    },
+    {
+     "k": "mapa",
+     "id": "pac",
+     "n": "Pachacútec funda el imperio inca",
+     "a": 1438
+    }
+   ],
+   "tx": "El imperio inca guardaba su información en fibra. Los quipus, cuerdas con nudos, llevaban números en base diez: censos, tributos, almacenes. Los tocapus, los cuadros de las túnicas reales, solo los tejían especialistas del Estado, que decidía a quién se regalaban. Los quipus son contabilidad; se discute si los tocapus eran también una forma de escritura.",
+   "fu": [
+    "wp-quipu",
+    "harvard-tunica",
+    "getty-tocapu"
    ]
   }
  ],
@@ -1119,6 +1237,112 @@
    },
    "enlace": "https://en.wikipedia.org/wiki/Medici_Bank",
    "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-pakal",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Kʼinich Janaabʼ Pakal",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Kʼinich_Janaabʼ_Pakal",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-dintel24",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Yaxchilan Lintel 24",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Yaxchilan_Lintel_24",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-codice-dresde",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Dresden Codex",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Dresden_Codex",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "artnet-dresde",
+   "autoria": "Artnet News",
+   "titulo": "This Enigmatic Maya Codex Could Predict Eclipses Centuries Ahead",
+   "anio": 2025,
+   "enlace": "https://news.artnet.com/art-world/maya-dresden-codex-predict-eclipses-study-2705212",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-diego-de-landa",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Diego de Landa",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Diego_de_Landa",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "ccrma-chavin",
+   "autoria": "Center for Computer Research in Music and Acoustics, Universidad de Stanford",
+   "titulo": "Chavín de Huántar Archaeological Acoustics Project",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://ccrma.stanford.edu/groups/chavin/project.html",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "arch-chavin",
+   "autoria": "Archaeology (Archaeological Institute of America)",
+   "titulo": "Listening to the Gods of Ancient Peru",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://archaeology.org/issues/online/digs-discoveries/listening-to-the-gods-of-ancient-peru/",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-quipu",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Quipu",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Quipu",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "harvard-tunica",
+   "autoria": "Harvard Magazine",
+   "titulo": "A Royal Tunic: unraveling an Inca masterpiece's secrets",
+   "anio": 2024,
+   "enlace": "https://www.harvardmagazine.com/2024/07/woven-tunic-inca-textile",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "getty-tocapu",
+   "autoria": "Getty Research Institute (CONA)",
+   "titulo": "Inka All T'oqapu Tunic",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://www.getty.edu/cona/CONAFullSubject.aspx?subid=700000123",
+   "licencia": "página pública; se cita y se resume",
    "consulta": "2026-12-21"
   }
  ]

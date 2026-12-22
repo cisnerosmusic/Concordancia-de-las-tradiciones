@@ -19,11 +19,11 @@ Generado por `scripts/auditoria.py`; no se edita a mano.
 - dinero: hitos sin vínculo (transmisión, paralelo o debate): 15 de 54.
 - dinero: zonas y épocas sin ningún hito (18): afr/Antigüedad, mes/Edad Media, mes/Época moderna, mes/Siglos XX y XXI, med/Edad Media, med/Época moderna, med/Siglos XX y XXI, ind/Edad Media, ind/Siglos XX y XXI, isl/Antigüedad, isl/Siglos XX y XXI, eur/Antigüedad, ame/Antigüedad, oce/Antigüedad, oce/Edad Media, oce/Época moderna, glo/Antigüedad, glo/Época moderna
 - musica: hitos que no están en ninguna rama o forma: natya, seik, neum, fara, guid, pero, sang, adwa, petr, zhuz, stev, orfe, bach, scot, edis, fail, odjb, a440, scha, illi, eucr, radi, sonc, sals, fess, lpco, iasu, beet, verd, wagn, debu, bart, sacr, dode, ndam, pale, gabr, fisk, samb, dors
-- musica: hitos sin vínculo (transmisión, paralelo o debate): 29 de 63.
+- musica: hitos sin vínculo (transmisión, paralelo o debate): 30 de 64.
 - musica: zonas y épocas sin ningún hito (24): afr/Antigüedad, afr/Época moderna, afr/Siglos XX y XXI, mes/Edad Media, mes/Época moderna, mes/Siglos XX y XXI, egi/Edad Media, egi/Siglos XX y XXI, gre/Edad Media, gre/Época moderna, gre/Siglos XX y XXI, ind/Época moderna, ind/Siglos XX y XXI, chi/Siglos XX y XXI, sea/Antigüedad, sea/Época moderna, sea/Siglos XX y XXI, isl/Antigüedad, isl/Siglos XX y XXI, oce/Antigüedad, oce/Edad Media, oce/Siglos XX y XXI, glo/Antigüedad, glo/Edad Media
 - arte: hitos que no están en ninguna rama o forma: japo
-- arte: hitos sin vínculo (transmisión, paralelo o debate): 21 de 40.
-- arte: zonas y épocas sin ningún hito (28): afr/Siglos XX y XXI, mes/Edad Media, mes/Época moderna, mes/Siglos XX y XXI, gre/Edad Media, gre/Época moderna, gre/Siglos XX y XXI, egi/Edad Media, egi/Época moderna, egi/Siglos XX y XXI, isl/Antigüedad, isl/Edad Media, isl/Siglos XX y XXI, ind/Edad Media, ind/Época moderna, ind/Siglos XX y XXI, chi/Edad Media, chi/Siglos XX y XXI, sea/Edad Media, sea/Época moderna, sea/Siglos XX y XXI, ame/Edad Media, ame/Época moderna, oce/Antigüedad, oce/Edad Media, oce/Época moderna, glo/Antigüedad, glo/Edad Media
+- arte: hitos sin vínculo (transmisión, paralelo o debate): 28 de 51.
+- arte: zonas y épocas sin ningún hito (27): afr/Siglos XX y XXI, mes/Edad Media, mes/Época moderna, mes/Siglos XX y XXI, gre/Edad Media, gre/Época moderna, gre/Siglos XX y XXI, egi/Edad Media, egi/Época moderna, egi/Siglos XX y XXI, isl/Antigüedad, isl/Edad Media, isl/Siglos XX y XXI, ind/Edad Media, ind/Época moderna, ind/Siglos XX y XXI, chi/Edad Media, chi/Siglos XX y XXI, sea/Edad Media, sea/Época moderna, sea/Siglos XX y XXI, ame/Época moderna, oce/Antigüedad, oce/Edad Media, oce/Época moderna, glo/Antigüedad, glo/Edad Media
 - lenguas: lenguas o variedades sin ningún uso fechado (34 de 81): hebrea, sanscrito, maanyan, arabe-egipcio, chino-antiguo, chino-medio, mandarin, tibetano-clasico, japones, coreano, ainu-hokkaido, tamil-antiguo, tamil, vietnamita, armenio, georgiano, maori, tahitiano, rapanui, samoano, fiyiano, warlpiri, pitjantjatjara, quechua-cusco, aimara-central, lakota, inuktitut, maya-yucateco, lsf, asl, lsm, lse, lsn, kata-kolok
 
 ## Redundancias
@@ -116,5 +116,8 @@ Generado por `scripts/auditoria.py`; no se edita a mano.
 - arte, ficha gropius: el año 1969 de «cuando» no aparece en sus hitos.
 - arte, ficha duchamp: el año 1887 de «cuando» no aparece en sus hitos.
 - arte, ficha duchamp: el año 1968 de «cuando» no aparece en sus hitos.
+- arte, ficha pakal: el año 603 de «cuando» no aparece en sus hitos.
+- arte, ficha tello: el año 1880 de «cuando» no aparece en sus hitos.
+- arte, ficha tello: el año 1947 de «cuando» no aparece en sus hitos.
 
 (Nota: estas comprobaciones solo señalan candidatos; la decisión es de una persona.)

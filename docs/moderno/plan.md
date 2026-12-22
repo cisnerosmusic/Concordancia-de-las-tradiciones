@@ -1,6 +1,6 @@
 # El mundo moderno: plan del capítulo (serie 0.9)
 
-Versión 2.0.10 · 21 de diciembre de 2026
+Versión 2.0.11 · 21 de diciembre de 2026
 
 ## Por qué un capítulo propio
 
@@ -92,6 +92,7 @@ Desde la Revolución industrial los acontecimientos se multiplican (revoluciones
 | 72 | 2.0.8 | Arte: La fuente de Duchamp, todas las versiones |
 | 73 | 2.0.9 | Música: Europa, de 1750 a 1950 |
 | 74 | 2.0.10 | Cruces entre disciplinas |
+| 75 | 2.0.11 | Arte maya y andino |
 | más adelante | hecho | Los dos temas transversales del cierre, matemáticas y dinero (0.9.30 a 0.9.35) |
 
 ## Etapas de la línea del tiempo (0.9.1)

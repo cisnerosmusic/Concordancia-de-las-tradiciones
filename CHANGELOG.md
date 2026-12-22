@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## v2.0.11 · 2026-12-21 · Arte maya y andino
+
+- Once hitos nuevos de arte americano. Maya: los murales de San Bartolo, la lápida de Pakal, el dintel 24 de Yaxchilán, los murales de Bonampak, el Códice de Dresde. Andes: el Lanzón de Chavín, los mantos de Paracas, las líneas de Nasca, las cabezas retrato moche, la Puerta del Sol de Tiwanaku, la túnica real de tocapus. Dos vínculos: el dios de los báculos (se discute) y el paso del tejido de Paracas a Nasca.
+- Música: los pututus de Chavín, las trompetas de caracol halladas en las galerías del templo.
+- Cuatro cruces nuevos: el Códice de Dresde y el cero maya; los códices quemados por Diego de Landa y la historia del cristianismo; Chavín como templo para ver y oír; los quipus y los tocapus del Estado inca (se discute si los tocapus eran escritura). El cruce maya une ahora Bonampak, Pakal, Yaxchilán, la música y el cero.
+
 ## v2.0.10 · 2026-12-21 · Cruces entre disciplinas
 
 - Capa nueva `datos/cruces.json`: 28 cruces que unen hitos de matemáticas, dinero, música, arte, el mapa «El mundo en el tiempo» y otras secciones (los orishas, el cristianismo). Cada cruce dice su tipo: transmisión documentada, paralelo, debate o contexto común (misma época, lugar o sociedad), y lleva sus fuentes.

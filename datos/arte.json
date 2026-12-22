@@ -570,6 +570,169 @@
     "met-bauhaus",
     "wp-bauhaus"
    ]
+  },
+  {
+   "id": "sanb",
+   "t": "Los murales de San Bartolo",
+   "z": "ame",
+   "a": -100,
+   "c": "h",
+   "tx": "En 2001 el arqueólogo William Saturno entró, buscando sombra, en una trinchera que unos saqueadores habían abierto en una pirámide de San Bartolo, en el Petén guatemalteco. Dentro halló una sala pintada. El radiocarbono fecha los murales hacia el 100 antes de nuestra era: son de las pinturas mayas más antiguas conocidas. Cuentan una versión temprana del mito de la creación que los mayas todavía narraban cuando llegaron los españoles. En el mismo sitio aparecieron las inscripciones mayas más antiguas, del siglo III antes de nuestra era.",
+   "fu": [
+    "wp-san-bartolo",
+    "arch-sanbartolo"
+   ]
+  },
+  {
+   "id": "pakl",
+   "t": "La lápida de Pakal",
+   "z": "ame",
+   "a": 683,
+   "c": "h",
+   "mapa": [
+    "tik"
+   ],
+   "tx": "K'inich Janaab' Pakal gobernó Palenque, en Chiapas, durante 68 años. Murió en 683 y fue enterrado bajo el Templo de las Inscripciones, que él empezó y su hijo terminó, en un sarcófago cubierto por una gran lápida tallada: la imagen del rey rodeada de símbolos del cielo y del inframundo, con inscripciones en el borde. Alberto Ruz Lhuillier, que desde 1948 vaciaba una escalera oculta bajo el piso del templo, llegó a la tumba en 1952. (Nota del proyecto: la lectura de la lápida como un astronauta en un cohete es una ocurrencia popular moderna, ajena a la arqueología.)",
+   "fu": [
+    "wp-templo-inscripciones",
+    "wp-pakal",
+    "tulane-pakal"
+   ]
+  },
+  {
+   "id": "yaxl",
+   "t": "El dintel 24 de Yaxchilán",
+   "z": "ame",
+   "a": 723,
+   "b": 726,
+   "c": "h",
+   "mapa": [
+    "tik"
+   ],
+   "tx": "Tres dinteles de piedra caliza coronaban las puertas del Edificio 23 de Yaxchilán, junto al río Usumacinta. En el 24, el rey Itzamnaaj Bahlam III sostiene una antorcha mientras su esposa, la señora K'abal Xook, se pasa por la lengua una cuerda, probablemente con cuchillas de obsidiana: la sangre cae sobre papel en un cuenco. Las inscripciones fechan el rito el 24 de octubre de 709. El escultor, Mo' Chaak, firmó la obra, algo raro en los monumentos mayas. Conserva restos de azul maya y de rojo. Hoy está en el Museo Británico.",
+   "fu": [
+    "wp-dintel24",
+    "bm-dintel24"
+   ]
+  },
+  {
+   "id": "bonp",
+   "t": "Los murales de Bonampak",
+   "z": "ame",
+   "a": 790,
+   "b": 792,
+   "c": "h",
+   "mapa": [
+    "tik"
+   ],
+   "tx": "Las tres salas del Edificio 1 de Bonampak, en Chiapas, están pintadas del suelo a la bóveda: la presentación de un heredero, con sus músicos; una batalla y sus prisioneros; una fiesta con danzantes. Se pintaron al fresco hacia el 790, cada sala de una vez, mientras el estuco estaba húmedo, por artesanos de Yaxchilán, la ciudad que dominaba la región. Es el conjunto de pintura mural maya más completo que se conserva. Los lacandones lo mostraron en 1946 al fotógrafo Giles Healey.",
+   "fu": [
+    "wp-bonampak",
+    "jhu-bonampak"
+   ]
+  },
+  {
+   "id": "dres",
+   "t": "El Códice de Dresde",
+   "z": "ame",
+   "a": 1000,
+   "b": 1200,
+   "c": "d",
+   "tx": "Es uno de los cuatro libros jeroglíficos mayas que sobrevivieron a la conquista: una tira de papel de corteza plegada como un biombo, pintada a pincel, de unos tres metros y medio. Se fecha en el siglo XI o XII y probablemente viene de la región de Chichén Itzá. Junto a almanaques rituales trae tablas de Venus y de eclipses. Está en Dresde desde mediados del siglo XVIII. (Nota del proyecto: otro códice, el maya de México, antes llamado Grolier, resultó ser más antiguo.)",
+   "fu": [
+    "wp-codice-dresde",
+    "artnet-dresde"
+   ]
+  },
+  {
+   "id": "chav",
+   "t": "El Lanzón de Chavín",
+   "z": "ame",
+   "a": -900,
+   "b": -500,
+   "c": "d",
+   "mapa": [
+    "chvh"
+   ],
+   "tx": "Chavín de Huántar, en los Andes del norte del Perú, fue un gran centro de peregrinación y de oráculo durante el primer milenio antes de nuestra era. En el corazón del Templo Antiguo, donde se cruzan unas galerías subterráneas a oscuras, se alza el Lanzón: un monolito de granito de más de cuatro metros y medio, con forma de arado andino, tallado con un ser de colmillos y garras adornado con serpientes. El estilo de Chavín se copió en cerámica, tejidos y oro por buena parte del Perú. (Nota del proyecto: las fechas que se dan para el Lanzón van del siglo IX al V antes de nuestra era.)",
+   "fu": [
+    "sh-chavin",
+    "wp-lanzon",
+    "wh-chavin"
+   ]
+  },
+  {
+   "id": "parc",
+   "t": "Los mantos de Paracas",
+   "z": "ame",
+   "a": -200,
+   "b": 200,
+   "c": "h",
+   "tx": "En 1927 el arqueólogo peruano Julio C. Tello halló en Wari Kayan, en la península de Paracas, 429 fardos funerarios: cuerpos envueltos en capas de tejidos. Los mantos de lana y algodón están bordados con seres que mezclan rasgos humanos, animales y sobrenaturales; el desierto les conservó el color. Son de los textiles más finos de la América antigua. Varias de sus figuras siguen en el arte de Nasca.",
+   "fu": [
+    "mchap-paracas",
+    "wp-wari-kayan",
+    "wp-paracas"
+   ]
+  },
+  {
+   "id": "nazc",
+   "t": "Las líneas de Nasca",
+   "z": "ame",
+   "a": -500,
+   "b": 500,
+   "c": "d",
+   "mapa": [
+    "nzl"
+   ],
+   "tx": "En la pampa desértica de Nasca, en la costa sur del Perú, se trazaron sobre el suelo cientos de líneas rectas, figuras geométricas y animales, como un colibrí, un mono o una araña, algunos de cientos de metros. Se hicieron retirando las piedras rojizas de la superficie para dejar a la vista el suelo claro de debajo. Su función se discute: caminos rituales, relación con el agua, ofrendas. Son patrimonio mundial desde 1994.",
+   "fu": [
+    "wp-nasca-lineas"
+   ]
+  },
+  {
+   "id": "moch",
+   "t": "Las cabezas retrato moche",
+   "z": "ame",
+   "a": 300,
+   "b": 550,
+   "c": "h",
+   "tx": "Los alfareros moche de la costa norte del Perú hicieron decenas de miles de vasijas modeladas y pintadas entre los siglos III y IX. Entre ellas hay unas novecientas botellas con cabezas tan individuales que se llaman retratos: mejillas, cejas, cicatrices; a veces el mismo hombre en distintas edades. Las más realistas son de las fases III y IV, entre 300 y 550. Casi todas muestran a varones adultos. Como en la región no había escritura, no sabemos a quiénes retratan.",
+   "fu": [
+    "met-moche",
+    "met-moche-botella"
+   ]
+  },
+  {
+   "id": "tiwa",
+   "t": "La Puerta del Sol de Tiwanaku",
+   "z": "ame",
+   "a": 500,
+   "b": 1000,
+   "c": "d",
+   "tx": "Tallada en un solo bloque de andesita de unos tres metros de alto por cuatro de ancho, la Puerta del Sol de Tiwanaku, cerca del lago Titicaca (Bolivia), lleva en su friso un dios de frente con un báculo en cada mano y la cabeza rodeada de rayos. Lo flanquean figuras aladas de perfil que corren hacia él. Ese «dios de los báculos» se repite en tejidos, cerámicas y tabletas para rapé de Tiwanaku y del imperio Wari. (Nota del proyecto: su fecha no es segura; se sitúa en el apogeo de Tiwanaku, en la segunda mitad del primer milenio. Hoy está en el recinto de Kalasasaya, que probablemente no era su lugar original.)",
+   "fu": [
+    "wp-puerta-sol",
+    "met-wari"
+   ]
+  },
+  {
+   "id": "tunc",
+   "t": "La túnica real de tocapus",
+   "z": "ame",
+   "a": 1450,
+   "b": 1540,
+   "c": "h",
+   "mapa": [
+    "pac"
+   ],
+   "tx": "Para los incas el tejido era riqueza: no había acto político, militar o religioso sin telas regaladas, cambiadas o quemadas. La tela más fina, el cumbi, la tejían especialistas; la mejor, para el rey y los dioses, las acllas, mujeres escogidas y recluidas. La túnica de Dumbarton Oaks (Washington), cubierta entera de tocapus, cuadros con motivos geométricos, es la más fina que se conoce. El Estado controlaba quién tejía esos signos y a quién se regalaban. (Nota del proyecto: se discute si los tocapus eran una forma de escritura.)",
+   "fu": [
+    "do-tunica",
+    "met-uncu",
+    "harvard-tunica",
+    "getty-tocapu"
+   ]
   }
  ],
  "vinculos": [
@@ -720,6 +883,33 @@
     "artnet-fuente",
     "wp-belamy"
    ]
+  },
+  {
+   "id": "baco",
+   "t": "El dios de los báculos",
+   "tipo": "debate",
+   "h": [
+    "chav",
+    "tiwa"
+   ],
+   "tx": "La figura de frente con un báculo en cada mano aparece ya en el arte de Chavín y vuelve, más de mil años después, en la Puerta del Sol de Tiwanaku y en el arte Wari. Se discute si es el mismo dios transmitido a lo largo de los siglos o una manera andina de representar el poder sagrado que se repite.",
+   "fu": [
+    "wp-dios-baculos",
+    "met-wari"
+   ]
+  },
+  {
+   "id": "tela",
+   "t": "De Paracas a Nasca: el tejido continúa",
+   "tipo": "transmision",
+   "h": [
+    "parc",
+    "nazc"
+   ],
+   "tx": "Muchos fardos de Paracas contienen tejidos parecidos a los de la primera cultura Nasca, que creció en los mismos valles de la costa sur. Las figuras de los bordados de Paracas pasaron a la cerámica y a los tejidos de Nasca.",
+   "fu": [
+    "wp-paracas"
+   ]
   }
  ],
  "ramas": [
@@ -746,7 +936,10 @@
     "sist",
     "meni",
     "goya",
-    "impr"
+    "impr",
+    "sanb",
+    "bonp",
+    "dres"
    ],
    "fu": [
     "wp-pintura"
@@ -770,7 +963,8 @@
     "blom",
     "hoku",
     "rino",
-    "goya"
+    "goya",
+    "nazc"
    ],
    "fu": [
     "wp-grabado"
@@ -800,7 +994,11 @@
     "dory",
     "part",
     "gand",
-    "fuen"
+    "fuen",
+    "pakl",
+    "yaxl",
+    "chav",
+    "tiwa"
    ],
    "fu": [
     "wp-escultura"
@@ -822,7 +1020,10 @@
     "urst",
     "isht",
     "char",
-    "bauh"
+    "bauh",
+    "parc",
+    "moch",
+    "tunc"
    ],
    "fu": [
     "wp-artes-decorativas"
@@ -1164,6 +1365,32 @@
    ],
    "fu": [
     "wp-fuente"
+   ]
+  },
+  {
+   "id": "pakal",
+   "n": "K'inich Janaab' Pakal",
+   "cuando": "603 a 683",
+   "z": "ame",
+   "tx": "Rey de Palenque durante 68 años; su tumba es una de las obras mayores del arte maya.",
+   "h": [
+    "pakl"
+   ],
+   "fu": [
+    "wp-pakal"
+   ]
+  },
+  {
+   "id": "tello",
+   "n": "Julio C. Tello",
+   "cuando": "1880 a 1947",
+   "z": "ame",
+   "tx": "Arqueólogo peruano, llamado padre de la arqueología del Perú; excavó Paracas y estudió Chavín.",
+   "h": [
+    "parc"
+   ],
+   "fu": [
+    "wp-wari-kayan"
    ]
   }
  ],
@@ -2117,6 +2344,291 @@
    "anio": 2020,
    "enlace": "https://www.theartnewspaper.com/2020/03/04/letters-to-the-editor-or-did-duchamp-really-steal-elsas-urinal",
    "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-san-bartolo",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "San Bartolo (Maya site)",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/San_Bartolo_(Maya_site)",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "arch-sanbartolo",
+   "autoria": "Archaeology (Archaeological Institute of America)",
+   "titulo": "Piecing Together Maya Creation Stories",
+   "anio": 2021,
+   "enlace": "https://archaeology.org/issues/445-2111/features/10050-piecing-together-maya-creation-stories",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-templo-inscripciones",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Temple of the Inscriptions",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Temple_of_the_Inscriptions",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-pakal",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Kʼinich Janaabʼ Pakal",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Kʼinich_Janaabʼ_Pakal",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "tulane-pakal",
+   "autoria": "The Latin American Library, Tulane University",
+   "titulo": "The Sarcophagus Lid Revealed",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://exhibits.tulane.edu/?p=12878",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-dintel24",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Yaxchilan Lintel 24",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Yaxchilan_Lintel_24",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "bm-dintel24",
+   "autoria": "British Museum (Google Arts & Culture)",
+   "titulo": "Yaxchilan Lintel 24",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://artsandculture.google.com/asset/yaxchilan-lintel-24/nwGUv6jWUJzDhQ",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "jhu-bonampak",
+   "autoria": "University Press of Colorado (Project MUSE)",
+   "titulo": "Capítulo sobre los murales de Bonampak (extracto)",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://muse.jhu.edu/books/9781607320616/9781607320616-28.pdf",
+   "licencia": "extracto de libro académico; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-codice-dresde",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Dresden Codex",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Dresden_Codex",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "artnet-dresde",
+   "autoria": "Artnet News",
+   "titulo": "This Enigmatic Maya Codex Could Predict Eclipses Centuries Ahead",
+   "anio": 2025,
+   "enlace": "https://news.artnet.com/art-world/maya-dresden-codex-predict-eclipses-study-2705212",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "sh-chavin",
+   "autoria": "Scher, Sarahh (Smarthistory)",
+   "titulo": "Chavín de Huántar",
+   "anio": 2015,
+   "enlace": "https://smarthistory.org/?p=1625",
+   "licencia": "CC BY-NC-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-lanzon",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Lanzón",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Lanzón",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wh-chavin",
+   "autoria": "World History Encyclopedia",
+   "titulo": "Chavín Civilization",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://www.worldhistory.org/Chavin_Civilization/",
+   "licencia": "CC BY-NC-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "mchap-paracas",
+   "autoria": "Museo Chileno de Arte Precolombino",
+   "titulo": "Mantos funerarios de Paracas: ofrendas para la vida. El cementerio de Wari Kayán y su descubridor",
+   "anio": 2015,
+   "enlace": "https://precolombino.cl/wp/en/exposiciones/exposiciones-temporales/mantos-funerarios-de-paracas-ofrendas-para-la-vida-2015/el-cementerio-de-wari-kayan-y-su-descubridor/",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-wari-kayan",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Wari Kayan",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Wari_Kayan",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-paracas",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Paracas culture",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Paracas_culture",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-nasca-lineas",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Nazca lines",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Nazca_lines",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "met-moche",
+   "autoria": "Pillsbury, Joanne (The Metropolitan Museum of Art)",
+   "titulo": "Moche Portrait Vessels",
+   "anio": 2000,
+   "enlace": "https://www.metmuseum.org/essays/moche-portrait-head-vessels",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "met-moche-botella",
+   "autoria": "The Metropolitan Museum of Art",
+   "titulo": "Portrait Head Bottle (Moche, siglos V y VI)",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://www.metmuseum.org/art/collection/search/308527",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-puerta-sol",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Gate of the Sun",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Gate_of_the_Sun",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "met-wari",
+   "autoria": "The Metropolitan Museum of Art",
+   "titulo": "Wari Imperial Art",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://www.metmuseum.org/essays/wari-imperial-art",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-dios-baculos",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Staff God",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Staff_God",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "do-tunica",
+   "autoria": "Dumbarton Oaks Museum",
+   "titulo": "All-T'oqapu Tunic (PC.B.518)",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://museum.doaks.org/Obj23071?x=5448",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "met-uncu",
+   "autoria": "The Metropolitan Museum of Art",
+   "titulo": "Tunic (uncu) with checkerboard pattern",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://82nd-and-fifth.metmuseum.org/art/collection/search/751901",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "harvard-tunica",
+   "autoria": "Harvard Magazine",
+   "titulo": "A Royal Tunic: unraveling an Inca masterpiece's secrets",
+   "anio": 2024,
+   "enlace": "https://www.harvardmagazine.com/2024/07/woven-tunic-inca-textile",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "getty-tocapu",
+   "autoria": "Getty Research Institute (CONA)",
+   "titulo": "Inka All T'oqapu Tunic",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://www.getty.edu/cona/CONAFullSubject.aspx?subid=700000123",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-bonampak",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Bonampak",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Bonampak",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
    "consulta": "2026-12-21"
   }
  ]

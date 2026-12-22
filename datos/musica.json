@@ -838,6 +838,19 @@
     "wp-chano",
     "carnegie-cubop"
    ]
+  },
+  {
+   "id": "pttu",
+   "t": "Los pututus de Chavín",
+   "z": "ame",
+   "a": -600,
+   "b": -400,
+   "c": "d",
+   "tx": "En 2001 el equipo del arqueólogo John Rick halló en una galería de Chavín de Huántar una veintena de trompetas de caracol marino, los pututus, decoradas y gastadas por el uso. Ese caracol vive en aguas tropicales: hubo que traerlo desde al menos 800 kilómetros. En los relieves del templo hay figuras que sostienen esas conchas. Desde 2007 un proyecto de acústica de la Universidad de Stanford mide cómo suenan dentro del laberinto de galerías, donde cualquier sonido resuena y cuesta saber de dónde viene. (Nota del proyecto: los contextos de los hallazgos se fechan hacia mediados del primer milenio antes de nuestra era.)",
+   "fu": [
+    "ccrma-chavin",
+    "arch-chavin"
+   ]
   }
  ],
  "vinculos": [
@@ -1117,7 +1130,8 @@
     "jiah",
     "bona",
     "cara",
-    "pahu"
+    "pahu",
+    "pttu"
    ],
    "fu": [
     "wp-hornbostel"
@@ -2795,6 +2809,28 @@
     "desconocido": "sin fecha en la página"
    },
    "enlace": "https://64parishes.org/entry/congo-square",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "ccrma-chavin",
+   "autoria": "Center for Computer Research in Music and Acoustics, Universidad de Stanford",
+   "titulo": "Chavín de Huántar Archaeological Acoustics Project",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://ccrma.stanford.edu/groups/chavin/project.html",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "arch-chavin",
+   "autoria": "Archaeology (Archaeological Institute of America)",
+   "titulo": "Listening to the Gods of Ancient Peru",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://archaeology.org/issues/online/digs-discoveries/listening-to-the-gods-of-ancient-peru/",
    "licencia": "página pública; se cita y se resume",
    "consulta": "2026-12-21"
   }
