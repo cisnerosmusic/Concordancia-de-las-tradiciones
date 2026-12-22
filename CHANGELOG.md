@@ -1,5 +1,10 @@
 # Registro de cambios
 
+## v3.0.13 · 2026-12-22 · Las líneas del tiempo empiezan donde empiezan los hechos
+
+- Líneas del tiempo de los temas (matemáticas, dinero, música, arte, arquitectura, ciencias, tecnología, computación, programación, inteligencia artificial): en «Todas», el eje empieza en el hito más antiguo del capítulo en lugar de hace 22.000 años. La de la IA empieza en 1920; la de programación, en 1945; la de computación, a finales del siglo XVI.
+- Cuando el eje empieza después de 1500, las marcas son por décadas (si el periodo es corto), por medio siglo o por siglo, según la extensión.
+
 ## v3.0.12 · 2026-12-22 · Ilustraciones de los capítulos de las artes y de las ciencias
 
 - Las artes: ilustraciones de cabecera para la historia de la música, del arte y de la arquitectura, con el mismo tratamiento que las secciones de la portada (fundido a la izquierda, aparición suave al llegar, texto alternativo descriptivo).
