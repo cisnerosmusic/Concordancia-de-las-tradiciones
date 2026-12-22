@@ -94,7 +94,7 @@ button{font:inherit;color:inherit}:focus-visible{outline:2px solid var(--ver);ou
 .nav{display:flex;gap:18px;flex-wrap:wrap;margin-top:18px;font-size:15px}.nav a{color:#D9C7A3;text-underline-offset:4px}
 </style>
 <header class="band hd conban"><div class="sban" aria-hidden="true" style="--k:0"><img src="img/secciones/cabecera.webp" width="1440" height="480" alt="La Tierra vista desde el espacio al amanecer; sobre el horizonte brilla una estrella de ocho puntas en el centro de una rosa de los vientos de líneas doradas. Cabecera del Atlas Comparado de las Culturas." decoding="async"></div><div class="in">
-<span class="ver">v2.0.17 · borrador en verificación · 22 dic 2026</span>
+<span class="ver">v2.0.18 · borrador en verificación · 22 dic 2026</span>
 <h1>Atlas Comparado de las Culturas</h1>
 <p class="sub" style="font-size:20px;font-style:italic;line-height:1.35;max-width:52ch;margin:2px 0 16px;opacity:.92">Un estudio histórico de las semejanzas, diferencias y conexiones entre las tradiciones humanas</p>
 <p class="sub lema" style="font-size:18px;font-style:italic;line-height:1.4;max-width:52ch;margin:0 0 16px;opacity:.85">La humanidad no es una respuesta única, sino una extraordinaria diversidad de respuestas ante una realidad compartida.</p>
@@ -488,7 +488,7 @@ footer .consulta{padding-top:14px;padding-bottom:4px;line-height:2}
 
 
 <div id="libR" class="libr" hidden role="dialog" aria-modal="true" aria-label="Sala de lectura">
-<header class="librh"><button type="button" class="librx" id="libX">← Biblioteca</button><nav class="crumb" id="libCrumb" aria-label="Ubicación"></nav><div class="librc" id="libNav"><button type="button" data-go="-1" aria-label="Capítulo anterior">‹</button><select id="libS" aria-label="Capítulo"></select><button type="button" data-go="1" aria-label="Capítulo siguiente">›</button></div><span class="libver">v2.0.17</span></header>
+<header class="librh"><button type="button" class="librx" id="libX">← Biblioteca</button><nav class="crumb" id="libCrumb" aria-label="Ubicación"></nav><div class="librc" id="libNav"><button type="button" data-go="-1" aria-label="Capítulo anterior">‹</button><select id="libS" aria-label="Capítulo"></select><button type="button" data-go="1" aria-label="Capítulo siguiente">›</button></div><span class="libver">v2.0.18</span></header>
 <div class="librb"><div id="libT" class="libbox" aria-live="polite"></div></div>
 </div>
 
@@ -749,7 +749,7 @@ const io=new IntersectionObserver(es=>{if(es.some(e=>e.isIntersecting)){io.disco
 <p class="hint" style="max-width:80ch">Lo que pasó de una tradición a otra cuando hay pruebas; también lo que solo se parece. Elige uno: el gráfico une sus hitos con una línea continua (transmisión documentada), discontinua (paralelo sin contacto probado) o de puntos (se discute).</p>
 <div id="mtv" class="mtg"></div>
 <h3 class="pzh">Cruces con otras disciplinas</h3>
-<p class="hint" style="max-width:80ch">Lo que esta historia comparte con las otras del atlas: la misma época, el mismo lugar, la misma gente, una técnica que pasa de un campo a otro. Cada cruce dice si es una transmisión documentada, un paralelo, un debate o un contexto común, y enlaza con los hitos de las otras disciplinas.</p>
+<p class="hint" style="max-width:80ch">Lo que esta historia comparte con las otras del atlas: la misma época, el mismo lugar, la misma gente, una técnica que pasa de un campo a otro. Cada cruce dice si es una transmisión documentada, un paralelo, un debate o un contexto común. Además enlaza con los hitos de las otras disciplinas.</p>
 <div id="mtk" class="mtk"></div>
 <h3 class="pzh">Las ramas de las matemáticas</h3>
 <p class="hint" style="max-width:80ch">Qué estudia cada rama, de dónde viene y qué ramas salen de ella. Las grandes ramas siguen la división habitual de las enciclopedias; la clasificación internacional de las matemáticas (MSC 2020) distingue más de sesenta áreas. Pulsa «En el gráfico» para ver los hitos que anuncian cada rama.</p>
@@ -783,7 +783,7 @@ const io=new IntersectionObserver(es=>{if(es.some(e=>e.isIntersecting)){io.disco
 <p class="hint" style="max-width:80ch">Lo que pasó de una sociedad a otra cuando hay pruebas; también lo que solo se parece. Elige uno: el gráfico une sus hitos con una línea continua (transmisión documentada), discontinua (paralelo sin contacto probado) o de puntos (se discute).</p>
 <div id="dnv" class="mtg"></div>
 <h3 class="pzh">Cruces con otras disciplinas</h3>
-<p class="hint" style="max-width:80ch">Lo que esta historia comparte con las otras del atlas: la misma época, el mismo lugar, la misma gente, una técnica que pasa de un campo a otro. Cada cruce dice si es una transmisión documentada, un paralelo, un debate o un contexto común, y enlaza con los hitos de las otras disciplinas.</p>
+<p class="hint" style="max-width:80ch">Lo que esta historia comparte con las otras del atlas: la misma época, el mismo lugar, la misma gente, una técnica que pasa de un campo a otro. Cada cruce dice si es una transmisión documentada, un paralelo, un debate o un contexto común. Además enlaza con los hitos de las otras disciplinas.</p>
 <div id="dnk" class="mtk"></div>
 <h3 class="pzh">Las formas del dinero</h3>
 <p class="hint" style="max-width:80ch">De la mercancía a la moneda, el crédito, el papel y los registros digitales: qué es cada forma, de dónde viene, qué variantes tiene y qué hitos la anuncian. Pulsa «En el gráfico» para verlos.</p>
@@ -1046,7 +1046,7 @@ footer{font-size:14px;color:var(--mute);padding:24px max(5vw,16px);border-top:1p
 <li><strong>La revisión por especialistas:</strong> hay una <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones/blob/main/docs/revision-especializada.md">convocatoria abierta</a> con su plantilla; depende de que lleguen.</li>
 </ul></div></div>
 <div class="ph now"><b>v2.0 · en curso</b><div><p style="margin:0">Versión 2.0 (abierta en la 2.0.0, el 21 de diciembre de 2026). Fase II de la hoja de ruta: la historia de la música, del arte y de la arquitectura, en la página <a href="artes/">Las artes</a>. Música, arte y arquitectura ya tienen su primer lote; los pendientes de la Fase I siguen abiertos arriba.</p>
-<details style="margin:.6em 0 0"><summary><strong>Hecho, de la 2.0.0 a la 2.0.17.</strong></summary>
+<details style="margin:.6em 0 0"><summary><strong>Hecho, de la 2.0.0 a la 2.0.18.</strong></summary>
 <ul style="margin:.3em 0 0">
 <li><strong>Fase II: Las artes, la música</strong> (2.0.0): página propia con la historia de la música (34 hitos de 10 zonas, vínculos, familias de instrumentos, protagonistas y cinco ejemplos sonoros generados en el navegador). El arte y la arquitectura vienen después.</li>
 <li><strong>Música: diez hitos nuevos</strong> (2.0.1): Egipto, Caral, Jongmyo, el radif persa, Polinesia, el son, la salsa, la radio, el LP y la IA ante los tribunales; notas sobre fechas aproximadas y fuentes débiles.</li>
@@ -1066,6 +1066,7 @@ footer{font-size:14px;color:var(--mute);padding:24px max(5vw,16px);border-top:1p
 <li><strong>El pianoforte de Cristofori</strong> (2.0.15): artículo especial con los tres pianos originales que se conservan (1720, Nueva York; 1722, Roma; 1726, Leipzig), un hito, un vínculo y un ejemplo con sonido.</li>
 <li><strong>Los pendientes de música y arte</strong> (2.0.16): once hitos de música europea (de Schubert a Pärt), diez de arte (de los Song a Warhol) y siete cruces, entre ellos Malévich y Victoria sobre el Sol, Klimt y Mahler, Rauschenberg y Cage.</li>
 <li><strong>Los últimos pendientes de la Fase II</strong> (2.0.17): trece hitos de arquitectura (de Hōryū-ji y Caral al Karl-Marx-Hof y Wang Shu), cinco de música popular y antigua (de las flautas de Caral al K-pop) y cuatro cruces.</li>
+<li><strong>Revisión de cierre de la Fase II</strong> (2.0.18): auditoría general, una fuente duplicada unificada y un falso aviso de enlaces corregido.</li>
 </ul></details>
 <p style="margin:.6em 0 0"><strong>Pendiente.</strong> Ningún vacío señalado queda sin su primer lote. Música, arte y arquitectura siguen abiertos a ampliaciones por épocas y regiones; también a la revisión de quien quiera colaborar.</p></div></div>
 <div class="ph"><b>v1.0 a v5.0 · hoja de ruta</b><div><p style="margin:0">El plan completo está en la <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones/blob/main/docs/hoja-de-ruta.md">hoja de ruta de expansión</a> (aprobada en la 0.9.38). Principio que la guía: no solo la historia, también los fundamentos y los conocimientos útiles, sin publicar nunca nada nocivo, dañino o peligroso para personas, animales o plantas.</p>
@@ -1081,7 +1082,7 @@ footer{font-size:14px;color:var(--mute);padding:24px max(5vw,16px);border-top:1p
 
 </main>
 
-<footer class="conban pie"><div class="sban" aria-hidden="true" style="--k:16"><img src="img/secciones/pie.webp" width="1440" height="480" alt="La curva de la Tierra al amanecer vista desde el espacio, bajo un cielo estrellado con la Vía Láctea." loading="lazy" decoding="async"></div><nav class="consulta in" aria-label="Páginas de consulta"><b>Páginas de consulta:</b> <a href="caminos/">Caminos para curiosos</a> · <a href="fichas/">Fichas temáticas</a> · <a href="pensamiento/">Historia del pensamiento</a> · <a href="pensamiento/preguntas/">Las grandes preguntas</a> · <a href="pensamiento/comparaciones/">Comparaciones</a> · <a href="fuentes/">Fuentes</a> · <a href="textos/">Textos</a> · <a href="palabras/">Palabras</a> · <a href="lenguas/">El mundo en lenguajes</a> · <a href="artes/">Las artes</a> · <a href="musica/">Historia de la música</a> · <a href="arte/">Historia del arte</a> · <a href="arquitectura/">Historia de la arquitectura</a> · <a href="acerca/">Acerca del atlas</a> · <a href="buscar/">Buscar</a></nav><div class="in">Atlas Comparado de las Culturas · v2.0.17 · borrador en verificación del 22 de diciembre de 2026 · Fechas y atribuciones según el consenso académico aproximado; donde hay debate se indica. <a href="acerca/#aviso">Aviso</a> · © 2026 Ernesto Cisneros Cino · <a href="https://creativecommons.org/licenses/by/4.0/deed.es" rel="license">CC BY 4.0</a> (obra del proyecto; algunos textos de terceros solo admiten uso no comercial: <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones/blob/main/LICENCIAS.md">licencias</a>) · <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones">Repositorio</a></div></footer>
+<footer class="conban pie"><div class="sban" aria-hidden="true" style="--k:16"><img src="img/secciones/pie.webp" width="1440" height="480" alt="La curva de la Tierra al amanecer vista desde el espacio, bajo un cielo estrellado con la Vía Láctea." loading="lazy" decoding="async"></div><nav class="consulta in" aria-label="Páginas de consulta"><b>Páginas de consulta:</b> <a href="caminos/">Caminos para curiosos</a> · <a href="fichas/">Fichas temáticas</a> · <a href="pensamiento/">Historia del pensamiento</a> · <a href="pensamiento/preguntas/">Las grandes preguntas</a> · <a href="pensamiento/comparaciones/">Comparaciones</a> · <a href="fuentes/">Fuentes</a> · <a href="textos/">Textos</a> · <a href="palabras/">Palabras</a> · <a href="lenguas/">El mundo en lenguajes</a> · <a href="artes/">Las artes</a> · <a href="musica/">Historia de la música</a> · <a href="arte/">Historia del arte</a> · <a href="arquitectura/">Historia de la arquitectura</a> · <a href="acerca/">Acerca del atlas</a> · <a href="buscar/">Buscar</a></nav><div class="in">Atlas Comparado de las Culturas · v2.0.18 · borrador en verificación del 22 de diciembre de 2026 · Fechas y atribuciones según el consenso académico aproximado; donde hay debate se indica. <a href="acerca/#aviso">Aviso</a> · © 2026 Ernesto Cisneros Cino · <a href="https://creativecommons.org/licenses/by/4.0/deed.es" rel="license">CC BY 4.0</a> (obra del proyecto; algunos textos de terceros solo admiten uso no comercial: <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones/blob/main/LICENCIAS.md">licencias</a>) · <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones">Repositorio</a></div></footer>
 
 <script>
 {

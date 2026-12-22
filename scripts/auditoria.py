@@ -34,7 +34,7 @@ def main():
         base = os.path.dirname(f)
         for u in re.findall(r'href="([^"]+)"', open(f, encoding='utf-8').read()):
             u = u.split('#')[0].split('?')[0]
-            if not u or re.match(r'^[a-z]+:', u) or u.startswith('/') or "'" in u: continue
+            if not u or re.match(r'^[a-z]+:', u) or u.startswith('/') or "'" in u or '${' in u: continue  # plantillas de JavaScript, no enlaces
             t = os.path.normpath(os.path.join(base, html.unescape(u)))
             if not (os.path.exists(t) or os.path.exists(os.path.join(t, 'index.html'))): faltan.append('%s → %s' % (os.path.relpath(f, RAIZ), u))
     faltan = sorted(set(faltan))

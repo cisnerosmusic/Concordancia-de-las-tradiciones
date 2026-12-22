@@ -5,10 +5,7 @@ Generado por `scripts/auditoria.py`; no se edita a mano.
 ## Navegación
 
 - Enlaces internos de la portada que no llevan a ningún id: ninguno.
-- Enlaces relativos rotos en las páginas generadas: 3
-  - artes/index.html → ${B}
-  - artes/index.html → ${CU(x)}
-  - artes/index.html → ${esc(s.enlace)}
+- Enlaces relativos rotos en las páginas generadas: ninguno.
 
 ## Huecos
 
@@ -21,7 +18,7 @@ Generado por `scripts/auditoria.py`; no se edita a mano.
 - musica: hitos que no están en ninguna rama o forma: natya, seik, neum, fara, guid, pero, sang, adwa, petr, zhuz, stev, orfe, bach, scot, edis, fail, odjb, a440, scha, illi, eucr, radi, sonc, sals, fess, lpco, iasu, beet, verd, wagn, debu, bart, sacr, dode, ndam, pale, gabr, fisk, samb, dors, khoo, mans, mbub, umku, rcon, fela, bhat, tago, alam, rock, aret, regg, ncan, glin, mahl, tngp, vsol
 - musica: hitos sin vínculo (transmisión, paralelo o debate): 43 de 104.
 - musica: zonas y épocas sin ningún hito (20): afr/Antigüedad, mes/Edad Media, mes/Época moderna, mes/Siglos XX y XXI, egi/Edad Media, gre/Edad Media, gre/Época moderna, gre/Siglos XX y XXI, ind/Época moderna, sea/Antigüedad, sea/Época moderna, sea/Siglos XX y XXI, isl/Antigüedad, isl/Siglos XX y XXI, asc/Edad Media, oce/Antigüedad, oce/Edad Media, oce/Siglos XX y XXI, glo/Antigüedad, glo/Edad Media
-- arte: hitos que no están en ninguna rama o forma: japo, guta
+- arte: hitos que no están en ninguna rama o forma: ninguno.
 - arte: hitos sin vínculo (transmisión, paralelo o debate): 35 de 71.
 - arte: zonas y épocas sin ningún hito (23): afr/Siglos XX y XXI, mes/Edad Media, mes/Época moderna, mes/Siglos XX y XXI, gre/Época moderna, gre/Siglos XX y XXI, egi/Edad Media, egi/Época moderna, egi/Siglos XX y XXI, isl/Antigüedad, isl/Siglos XX y XXI, ind/Edad Media, ind/Época moderna, ind/Siglos XX y XXI, sea/Edad Media, sea/Época moderna, sea/Siglos XX y XXI, ame/Época moderna, oce/Antigüedad, oce/Edad Media, oce/Época moderna, glo/Antigüedad, glo/Edad Media
 - arquitectura: hitos que no están en ninguna rama o forma: vitr, ying, bayr
@@ -35,7 +32,7 @@ Generado por `scripts/auditoria.py`; no se edita a mano.
   - arte:izni y arquitectura:sule (0.22)
 - matematicas: fuentes repetidas con distinto id: ninguna.
 - dinero: fuentes repetidas con distinto id: ninguna.
-- musica: fuentes repetidas con distinto id: smith-caral, si-caral
+- musica: fuentes repetidas con distinto id: ninguna.
 - arte: fuentes repetidas con distinto id: ninguna.
 - arquitectura: fuentes repetidas con distinto id: ninguna.
 - Una misma fuente con id distinto en matemáticas y dinero: ninguna.

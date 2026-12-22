@@ -1900,7 +1900,7 @@
    ],
    "tx": "En la ciudad más antigua de América la música tenía lugar propio: el anfiteatro hundido de Caral, rodeado de pirámides, guardaba decenas de flautas de hueso de pelícano y de cóndor. La arquitectura de las plazas circulares y la música de las ceremonias formaban parte del mismo mundo ritual.",
    "fu": [
-    "si-caral",
+    "smith-caral",
     "unesco-caral"
    ]
   },
@@ -3318,15 +3318,6 @@
    "consulta": "2026-12-22"
   },
   {
-   "id": "si-caral",
-   "autoria": "Smithsonian Magazine",
-   "titulo": "First City in the New World?",
-   "anio": 2002,
-   "enlace": "https://www.smithsonianmag.com/history/first-city-in-the-new-world-66643778/",
-   "licencia": "página pública; se cita y se resume",
-   "consulta": "2026-12-22"
-  },
-  {
    "id": "unesco-caral",
    "autoria": "UNESCO, Centro del Patrimonio Mundial",
    "titulo": "Sacred City of Caral-Supe",
@@ -3383,6 +3374,17 @@
    "enlace": "https://whc.unesco.org/en/list/366",
    "licencia": "página pública; se cita y se resume",
    "consulta": "2026-12-22"
+  },
+  {
+   "id": "smith-caral",
+   "autoria": "Smithsonian Magazine",
+   "titulo": "First City in the New World?",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://www.smithsonianmag.com/history/first-city-in-the-new-world-66643778/",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-21"
   }
  ]
 }

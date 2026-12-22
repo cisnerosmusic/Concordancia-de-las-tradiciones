@@ -1,5 +1,14 @@
 # Registro de cambios
 
+## v2.0.18 · 2026-12-22 · Revisión de cierre de la Fase II
+
+- Revisión general antes de la Fase III con la auditoría del proyecto.
+- La auditoría señalaba tres enlaces rotos en Las artes que en realidad eran plantillas de JavaScript; ahora las reconoce y no da falsos avisos.
+- Música y cruces: una fuente duplicada (el artículo de Smithsonian sobre Caral, con dos identificadores) se unifica.
+- Arte: el japonismo y el grupo Gutai pasan a la técnica Pintura.
+- Estilo: se corrige una construcción «, y» en el texto de presentación de los cruces.
+- Portero: no hubo propuestas nuevas desde el 18 de diciembre; las rondas del 19 al 22 no tuvieron nada que revisar.
+
 ## v2.0.17 · 2026-12-22 · Arquitectura de Asia oriental, los Andes, África, el barroco y el siglo XX; músicas populares de Asia oriental
 
 - Arquitectura: trece hitos nuevos. Hōryū-ji, Ise y su reconstrucción cada veinte años, la gruta de Seokguram, Caral, Chan Chan, las tumbas de Kasubi, el barroco de Borromini y Bernini, la catedral de La Habana, el ferrocarril de La Habana a Bejucal (1837), el canal de Panamá (1914), el Karl-Marx-Hof de Viena, Pruitt-Igoe y el museo de Ningbo de Wang Shu. Cuatro vínculos (entre ellos el debate sobre la vivienda social) y cinco protagonistas.

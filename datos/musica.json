@@ -1303,7 +1303,7 @@
    "c": "h",
    "tx": "En el anfiteatro de Caral, la ciudad más antigua de América, el equipo de Ruth Shady encontró 32 flautas traversas hechas con huesos de ala de pelícano y de cóndor, decoradas con incisiones y figuras pintadas. En 2002 halló además 37 cornetas de hueso de venado y de llama. Es el conjunto de flautas más antiguo conocido en América. El anfiteatro mismo parece pensado para reunir a muchas personas en ceremonias con música.",
    "fu": [
-    "si-caral",
+    "smith-caral",
     "flautas-caral"
    ]
   },
@@ -4744,15 +4744,6 @@
     "desconocido": "sin fecha en la página"
    },
    "enlace": "https://brahms.ircam.fr/en/composer/arvo-part/workcourse",
-   "licencia": "página pública; se cita y se resume",
-   "consulta": "2026-12-22"
-  },
-  {
-   "id": "si-caral",
-   "autoria": "Smithsonian Magazine",
-   "titulo": "First City in the New World?",
-   "anio": 2002,
-   "enlace": "https://www.smithsonianmag.com/history/first-city-in-the-new-world-66643778/",
    "licencia": "página pública; se cita y se resume",
    "consulta": "2026-12-22"
   },
