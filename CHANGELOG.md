@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## v2.0.9 · 2026-12-21 · Música: Europa, de 1750 a 1950
+
+- Ocho hitos nuevos en la historia de la música: Haydn, Mozart y el cuarteto de cuerda; la Novena de Beethoven; el estreno de Aida en El Cairo; Wagner y Bayreuth (con su antisemitismo); Debussy y el gamelán de Java; Bartók y Kodály grabando la música campesina con fonógrafo; La consagración de la primavera; el método de doce sonidos de Schoenberg.
+- Cuatro vínculos de transmisión: de Haydn a Beethoven, de Java a París, Debussy frente a Wagner, el fonógrafo sale al campo. Nueve protagonistas más.
+- Las fechas y alcances discutidos (la novedad del opus 33, la influencia javanesa en Debussy, el motín de 1913) llevan su nota del proyecto.
+
 ## v2.0.8 · 2026-12-21 · Arte: La fuente de Duchamp, en Europa y con todas sus versiones
 
 - La fuente de Duchamp pasa a la zona de Europa, con Nueva York como lugar de la exposición; Duchamp también.

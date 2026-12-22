@@ -598,6 +598,107 @@
     "ra-udio2025",
     "rs-suno2025"
    ]
+  },
+  {
+   "id": "clas",
+   "t": "Haydn, Mozart y el cuarteto de cuerda",
+   "z": "eur",
+   "a": 1781,
+   "b": 1785,
+   "c": "h",
+   "tx": "En 1781, en Viena, Joseph Haydn terminó sus seis cuartetos opus 33 y los anunció escritos «de una manera completamente nueva y especial»: las cuatro voces dialogan en lugar de acompañar al primer violín. Ese mismo año se instaló en Viena Wolfgang Amadeus Mozart, que entre 1782 y 1785 escribió seis cuartetos y se los dedicó a Haydn. Es el núcleo del estilo clásico. (Nota del proyecto: si la frase de Haydn describe una novedad real o era un reclamo comercial se discute.)",
+   "fu": [
+    "wp-haydn-op33",
+    "wp-cuartetos-haydn"
+   ]
+  },
+  {
+   "id": "beet",
+   "t": "La Novena sinfonía de Beethoven",
+   "z": "eur",
+   "a": 1824,
+   "c": "h",
+   "tx": "El 7 de mayo de 1824, en el teatro de la Puerta de Carintia de Viena, se estrenó la última sinfonía de Ludwig van Beethoven: la primera que incluye coro y solistas, que cantan la «Oda a la alegría» de Friedrich Schiller. Beethoven, ya sordo, estaba en el escenario junto al director; una de las solistas lo giró para que viera los aplausos. Un arreglo instrumental de su tema final es el himno del Consejo de Europa desde 1972 y de la Unión Europea desde 1985.",
+   "fu": [
+    "wp-beethoven-9",
+    "oup-novena",
+    "wp-himno-europa"
+   ]
+  },
+  {
+   "id": "verd",
+   "t": "Aida se estrena en El Cairo",
+   "z": "egi",
+   "a": 1871,
+   "c": "h",
+   "tx": "El jedive Ismail Pachá, que quería hacer de El Cairo una capital moderna, encargó a Giuseppe Verdi una ópera para el nuevo Teatro de la Ópera, construido al modo de La Scala. Con un argumento del egiptólogo francés Auguste Mariette, Aida, ambientada en el antiguo Egipto, se estrenó allí el 24 de diciembre de 1871, retrasada por la guerra franco-prusiana. Llegó a Milán en febrero de 1872. El teatro de El Cairo ardió en 1971.",
+   "fu": [
+    "wp-aida",
+    "met-aida"
+   ]
+  },
+  {
+   "id": "wagn",
+   "t": "Wagner y Bayreuth",
+   "z": "eur",
+   "a": 1876,
+   "c": "h",
+   "tx": "Richard Wagner soñaba desde 1850 con un teatro solo para su obra. Con el dinero de Luis II de Baviera lo levantó en Bayreuth, donde del 13 al 17 de agosto de 1876 se estrenó completo El anillo del nibelungo: cuatro óperas en cuatro noches, unidas por motivos musicales que identifican personajes e ideas. Su idea de la obra de arte total marcó a toda la música posterior. También escribió El judaísmo en la música (1850; ampliado en 1869), un texto antisemita que pesa sobre su figura y sobre la historia del festival.",
+   "fu": [
+    "bayreuth-historia",
+    "wp-wagner-controversias"
+   ]
+  },
+  {
+   "id": "debu",
+   "t": "Debussy y el gamelán",
+   "z": "eur",
+   "a": 1889,
+   "b": 1894,
+   "c": "h",
+   "tx": "En la Exposición Universal de París de 1889, Claude Debussy escuchó por primera vez un gamelán de Java: le interesaron sus escalas, sus ritmos y sus capas de sonido. Sus ecos aparecen en obras posteriores, como Pagodes (1903). En 1894 estrenó el Preludio a la siesta de un fauno, que abre la música moderna con una armonía que ya no sigue las reglas tonales. Su música fue en buena parte una reacción contra Wagner, a quien había admirado. (Nota del proyecto: el alcance de la influencia javanesa se discute.)",
+   "fu": [
+    "wp-debussy",
+    "mueller1986"
+   ]
+  },
+  {
+   "id": "bart",
+   "t": "Bartók graba la música del campo",
+   "z": "eur",
+   "a": 1906,
+   "b": 1918,
+   "c": "h",
+   "tx": "Desde 1906, Béla Bartók y Zoltán Kodály recorrieron aldeas de Hungría, Eslovaquia y Rumanía con un fonógrafo de cilindros de cera para grabar canciones campesinas, que luego transcribían. Bartók reunió cantidades parecidas de material húngaro, eslovaco y rumano. Bartók grabó también en Argelia en 1913 y en Turquía en 1936.",
+   "fu": [
+    "zti-bartok",
+    "wp-bartok"
+   ]
+  },
+  {
+   "id": "sacr",
+   "t": "La consagración de la primavera",
+   "z": "eur",
+   "a": 1913,
+   "c": "h",
+   "tx": "El 29 de mayo de 1913, en el recién abierto Teatro de los Campos Elíseos de París, los Ballets Rusos de Serguéi Diáguilev estrenaron este ballet de Ígor Stravinski, con coreografía de Vaslav Nijinski: un sacrificio en la Rusia pagana con ritmos irregulares y acordes martilleados. Hubo gritos y peleas en la sala. Pronto triunfó en las salas de concierto. (Nota del proyecto: los testigos dan versiones contradictorias de cuánto hubo de motín.)",
+   "fu": [
+    "wp-consagracion",
+    "nac-consagracion"
+   ]
+  },
+  {
+   "id": "dode",
+   "t": "Schoenberg y el método de doce sonidos",
+   "z": "eur",
+   "a": 1921,
+   "b": 1923,
+   "c": "h",
+   "tx": "Entre 1921 y 1923, en Viena, Arnold Schoenberg compuso su Suite para piano, opus 25, la primera obra escrita entera con su «método de componer con doce sonidos relacionados solo entre sí»: una serie fija con las doce notas, que se usa al derecho, al revés, invertida o transportada, sin una tonalidad central. Sus movimientos tienen forma de danzas barrocas. El dodecafonismo y sus derivados marcaron buena parte de la música culta del siglo XX.",
+   "fu": [
+    "wp-suite-op25",
+    "asc-op25"
+   ]
   }
  ],
  "vinculos": [
@@ -687,6 +788,62 @@
     "loc-lp",
     "wp-midi"
    ]
+  },
+  {
+   "id": "vien",
+   "t": "De Haydn a Beethoven",
+   "tipo": "transmision",
+   "h": [
+    "clas",
+    "beet"
+   ],
+   "tx": "Beethoven llegó a Viena en 1792 y estudió con Haydn. Sobre las formas clásicas del cuarteto y de la sinfonía levantó una obra que ya mira hacia el Romanticismo.",
+   "fu": [
+    "wp-beethoven",
+    "wp-haydn-op33"
+   ]
+  },
+  {
+   "id": "java",
+   "t": "De Java a París",
+   "tipo": "transmision",
+   "h": [
+    "boro",
+    "debu"
+   ],
+   "tx": "Los relieves de Borobudur muestran que la isla de Java tenía una tradición musical antigua. El gamelán que viajó a París en 1889 era su heredero: Debussy pasó muchas horas escuchándolo en la aldea javanesa de la sección holandesa. Muchos estudiosos ven en esa escucha una influencia importante en su estilo maduro; su alcance exacto se discute.",
+   "fu": [
+    "wp-debussy",
+    "mueller1986"
+   ]
+  },
+  {
+   "id": "wade",
+   "t": "Debussy frente a Wagner",
+   "tipo": "transmision",
+   "h": [
+    "wagn",
+    "debu"
+   ],
+   "tx": "Debussy fue a Bayreuth en 1888 y en 1889 y admiró Tristán e Isolda. Después buscó un camino propio, en buena parte contra la tradición alemana que Wagner encarnaba.",
+   "fu": [
+    "wp-debussy",
+    "bayreuth-historia"
+   ]
+  },
+  {
+   "id": "fono",
+   "t": "El fonógrafo sale al campo",
+   "tipo": "transmision",
+   "h": [
+    "edis",
+    "bart"
+   ],
+   "tx": "El fonógrafo que Edison patentó en 1877 permitió por primera vez grabar música donde se cantaba. Bartók y Kodály lo usaron desde 1906 para documentar repertorios campesinos que no estaban escritos.",
+   "fu": [
+    "zti-bartok",
+    "wp-bartok"
+   ]
   }
  ],
  "ramas": [
@@ -744,7 +901,8 @@
     "hurr",
     "shos",
     "filo",
-    "egip"
+    "egip",
+    "clas"
    ],
    "fu": [
     "wp-hornbostel"
@@ -1032,6 +1190,123 @@
    ],
    "fu": [
     "oneal2006"
+   ]
+  },
+  {
+   "id": "haydn",
+   "n": "Joseph Haydn",
+   "cuando": "1732 a 1809",
+   "z": "eur",
+   "tx": "Compositor austriaco al que se llama padre del cuarteto de cuerda; su opus 33 marcó el estilo clásico.",
+   "h": [
+    "clas"
+   ],
+   "fu": [
+    "wp-cuartetos-haydn"
+   ]
+  },
+  {
+   "id": "mozart",
+   "n": "Wolfgang Amadeus Mozart",
+   "cuando": "1756 a 1791",
+   "z": "eur",
+   "tx": "Compositor de Salzburgo que dedicó a Haydn seis cuartetos escritos entre 1782 y 1785.",
+   "h": [
+    "clas"
+   ],
+   "fu": [
+    "wp-cuartetos-haydn"
+   ]
+  },
+  {
+   "id": "beethoven",
+   "n": "Ludwig van Beethoven",
+   "cuando": "1770 a 1827",
+   "z": "eur",
+   "tx": "Compositor de Bonn instalado en Viena; su Novena sinfonía fue la primera con coro.",
+   "h": [
+    "beet"
+   ],
+   "fu": [
+    "wp-beethoven-9"
+   ]
+  },
+  {
+   "id": "verdi",
+   "n": "Giuseppe Verdi",
+   "cuando": "1813 a 1901",
+   "z": "eur",
+   "tx": "Compositor italiano de ópera; Aida se le encargó para el teatro de El Cairo.",
+   "h": [
+    "verd"
+   ],
+   "fu": [
+    "wp-aida"
+   ]
+  },
+  {
+   "id": "wagner",
+   "n": "Richard Wagner",
+   "cuando": "1813 a 1883",
+   "z": "eur",
+   "tx": "Compositor alemán que construyó en Bayreuth un teatro para su obra; también fue autor de escritos antisemitas.",
+   "h": [
+    "wagn"
+   ],
+   "fu": [
+    "wp-wagner-controversias"
+   ]
+  },
+  {
+   "id": "debussy",
+   "n": "Claude Debussy",
+   "cuando": "1862 a 1918",
+   "z": "eur",
+   "tx": "Compositor francés cuya armonía abrió la música moderna; escuchó el gamelán de Java en 1889.",
+   "h": [
+    "debu"
+   ],
+   "fu": [
+    "wp-debussy"
+   ]
+  },
+  {
+   "id": "bartok",
+   "n": "Béla Bartók",
+   "cuando": "1881 a 1945",
+   "z": "eur",
+   "tx": "Compositor húngaro que grabó con fonógrafo miles de canciones campesinas.",
+   "h": [
+    "bart"
+   ],
+   "fu": [
+    "wp-bartok"
+   ]
+  },
+  {
+   "id": "stravinski",
+   "n": "Ígor Stravinski",
+   "cuando": "1882 a 1971",
+   "z": "eur",
+   "tx": "Compositor ruso de La consagración de la primavera.",
+   "h": [
+    "sacr"
+   ],
+   "fu": [
+    "wp-consagracion"
+   ]
+  },
+  {
+   "id": "schoenberg",
+   "n": "Arnold Schoenberg",
+   "cuando": "1874 a 1951",
+   "z": "eur",
+   "tx": "Compositor austriaco que creó el método de componer con doce sonidos.",
+   "h": [
+    "dode"
+   ],
+   "fu": [
+    "wp-suite-op25"
    ]
   }
  ],
@@ -1810,6 +2085,200 @@
    "anio": 2025,
    "enlace": "https://www.rollingstone.com/music/music-features/suno-warner-music-group-AI-music-settlement-lawsuit-1235472868/",
    "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-haydn-op33",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "String Quartets, Op. 33 (Haydn)",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/String_Quartets,_Op._33_(Haydn)",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-cuartetos-haydn",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Haydn Quartets (Mozart)",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Haydn_Quartets_(Mozart)",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-beethoven-9",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Symphony No. 9 (Beethoven)",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Symphony_No._9_(Beethoven)",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "oup-novena",
+   "autoria": "Oxford University Press (blog, This Day in World History)",
+   "titulo": "Beethoven’s Ninth Symphony premieres",
+   "anio": 2012,
+   "enlace": "https://blog.oup.com/2012/05/beethovens-ninth-symphony-premieres/",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-beethoven",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Ludwig van Beethoven",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Ludwig_van_Beethoven",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-aida",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Aida",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Aida",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "met-aida",
+   "autoria": "The Metropolitan Opera (guía educativa)",
+   "titulo": "Call Me Isma’il",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://metopera.org/discover/education/educator-guides/aida/call-me-ismail",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "bayreuth-historia",
+   "autoria": "Bayreuther Festspiele",
+   "titulo": "History",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://www.bayreuther-festspiele.de/en/about/history/",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-wagner-controversias",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Wagner controversies",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Wagner_controversies",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-debussy",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Claude Debussy",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Claude_Debussy",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "mueller1986",
+   "autoria": "Mueller, Richard",
+   "titulo": "Javanese Influence on Debussy’s «Fantaisie» and Beyond",
+   "anio": 1986,
+   "enlace": "https://www.jstor.org/stable/746641",
+   "licencia": "artículo científico (19th-Century Music 10, n.º 2); se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-consagracion",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "The Rite of Spring",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/The_Rite_of_Spring",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "nac-consagracion",
+   "autoria": "Centro Nacional de las Artes de Canadá",
+   "titulo": "Countdown to The Rite of Spring, part 3 of 5",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://nac-cna.ca/stories/story/countdown-to-the-rite-of-spring-part-3-of-5",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-suite-op25",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Suite for Piano (Schoenberg)",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Suite_for_Piano_(Schoenberg)",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "asc-op25",
+   "autoria": "Arnold Schönberg Center",
+   "titulo": "Suite für Klavier op. 25 (1921–1923)",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://schoenberg.at/en/schoenberg/kompositionen/suite-for-piano-op-25",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "zti-bartok",
+   "autoria": "Instituto de Musicología, Centro de Investigación en Humanidades (Budapest)",
+   "titulo": "Béla Bartók’s Significance in Hungarian Folk Music Research",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://bartok-gyujtesek.zti.hu/en",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-bartok",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Béla Bartók",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Béla_Bartók",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-himno-europa",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Anthem of Europe",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Anthem_of_Europe",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
    "consulta": "2026-12-21"
   }
  ]
