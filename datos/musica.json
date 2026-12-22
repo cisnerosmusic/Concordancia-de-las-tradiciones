@@ -42,6 +42,11 @@
    "color": "#7FA35B"
   },
   {
+   "id": "asc",
+   "n": "Asia central y las estepas",
+   "color": "#A0785A"
+  },
+  {
    "id": "oce",
    "n": "Oceanía",
    "color": "#4FA3A5"
@@ -851,6 +856,296 @@
     "ccrma-chavin",
     "arch-chavin"
    ]
+  },
+  {
+   "id": "mehr",
+   "t": "La mehterhane, la banda de los jenízaros",
+   "z": "isl",
+   "a": 1300,
+   "c": "d",
+   "tx": "El Imperio otomano llevaba a la guerra y a las ceremonias una banda de viento y percusión, la mehterhane: grandes timbales (kös), bombo (davul), platillos (zil), triángulos y chirimías (zurna). Su sonido debía dar ánimo a las tropas y miedo al enemigo. En el siglo XVIII Europa se aficionó a esa «música turca»: Gluck, Haydn, Mozart y Beethoven la imitaron. De ahí entraron en la orquesta el bombo, los platillos y el triángulo. Los platillos de la familia armenia Zildjian, que empezó a fabricarlos en Estambul en 1623, pasaron luego a la batería del jazz. La banda se disolvió con los jenízaros en 1826. (Nota del proyecto: fecha aproximada; la tradición de bandas militares turcas es anterior al imperio.)",
+   "fu": [
+    "wp-mehter",
+    "wp-alla-turca",
+    "wp-zildjian"
+   ],
+   "b": 1826
+  },
+  {
+   "id": "cant",
+   "t": "Cantemir escribe la música otomana",
+   "z": "isl",
+   "a": 1703,
+   "c": "h",
+   "tx": "Dimitrie Cantemir, príncipe moldavo que vivió más de veinte años en Estambul como rehén y exiliado, tocaba el tanbur y componía música otomana. Hacia 1703 o 1704 dedicó al sultán Ahmed III su Libro de la ciencia de la música, con una notación de letras inventada por él y una colección de más de 350 piezas instrumentales, nueve suyas. Como la música otomana se aprendía de oído, de maestro a alumno, su libro es una de las pocas ventanas a lo que sonaba en la corte hacia 1700.",
+   "fu": [
+    "wp-cantemir",
+    "bl-cantemir"
+   ],
+   "b": 1704
+  },
+  {
+   "id": "mevl",
+   "t": "La música de los derviches mevlevíes",
+   "z": "isl",
+   "a": 1273,
+   "c": "h",
+   "tx": "Tras la muerte del poeta místico Rumi en Konya, en 1273, sus seguidores fundaron la orden mevleví, famosa por su ceremonia de los derviches giradores, el sema. La acompaña un repertorio propio, el ayin, que abre la flauta de caña, el ney: para Rumi, el lamento del ney cortado de su cañaveral es el del alma separada de Dios. Las casas de la orden fueron escuelas de música; muchos compositores otomanos salieron de ellas. La UNESCO proclamó la ceremonia patrimonio de la humanidad en 2005.",
+   "fu": [
+    "unesco-mevlevi",
+    "wp-mevlevi"
+   ]
+  },
+  {
+   "id": "barb",
+   "t": "El barbat, laúd de la ruta de la seda",
+   "z": "asc",
+   "a": 300,
+   "c": "d",
+   "tx": "El barbat, un laúd de mástil corto tallado en una sola pieza de madera, se extendió por Asia central y Persia, sobre todo en tiempos de los sasánidas. Sus descendientes llegaron a todas partes por las rutas comerciales: el ud árabe hacia el oeste, el pipa chino y el biwa japonés hacia el este. El laúd europeo desciende del ud. (Nota del proyecto: el origen exacto del laúd corto se discute; algunos lo sitúan entre los kushanas, en la actual Asia central y el norte de la India.)",
+   "fu": [
+    "wp-barbat",
+    "wp-laud-historia"
+   ],
+   "b": 600
+  },
+  {
+   "id": "shas",
+   "t": "El Shashmaqam de Bujará",
+   "z": "asc",
+   "a": 1750,
+   "c": "d",
+   "tx": "El Shashmaqam, «los seis maqam», es la gran música clásica de Asia central: seis ciclos de canciones y piezas instrumentales sobre poemas sufíes de amor divino, en tayiko y en uzbeko, con laúdes de mástil largo, violines, flautas y tambores de marco. Se formó en Bujará, donde músicos judíos y musulmanes lo cultivaron juntos durante generaciones, muchos al servicio del emir. En época soviética se dividió en dos repertorios nacionales, uno uzbeko y otro tayiko. La UNESCO lo reconoció como patrimonio de la humanidad en 2003. (Nota del proyecto: su cronología antigua es incierta.)",
+   "fu": [
+    "unesco-shashmaqom",
+    "wp-shashmaqam",
+    "folkways-asia-central"
+   ],
+   "b": 1920
+  },
+  {
+   "id": "khoo",
+   "t": "El khöömei, el canto de dos voces",
+   "z": "asc",
+   "a": 2010,
+   "c": "h",
+   "tx": "En los montes Altái, en Mongolia y en Tuvá, los pastores cantan con una sola garganta dos sonidos a la vez: una nota grave sostenida y, por encima, una melodía de armónicos que suena como un silbido. Se canta en fiestas y ceremonias, mientras se cuida el ganado o para dormir a los niños dentro de la yurta. Se aprende de oído, de maestro a aprendiz. En 2010 la UNESCO inscribió el khöömei mongol en su lista de patrimonio inmaterial. (Nota del proyecto: la fecha es la del reconocimiento; la tradición es mucho más antigua y no tiene fecha documentada.)",
+   "fu": [
+    "unesco-khoomei",
+    "wp-canto-tuvano"
+   ]
+  },
+  {
+   "id": "mans",
+   "t": "Los narradores del Manas",
+   "z": "asc",
+   "a": 2013,
+   "c": "h",
+   "tx": "La epopeya kirguís de Manas, con sus continuaciones Semetey y Seytek, cuenta cómo unas tribus dispersas se unieron en un pueblo. Se transmite de memoria: sus narradores, hombres y mujeres, dicen haber recibido la vocación en un sueño. Al recitarla entran en un estado cercano al trance, con un ritmo y una entonación propios. Recitada entera puede durar hasta trece horas. La UNESCO la inscribió en 2013. (Nota del proyecto: la fecha es la del reconocimiento; la epopeya es muy anterior.)",
+   "fu": [
+    "unesco-manas"
+   ]
+  },
+  {
+   "id": "gnaw",
+   "t": "Los gnawa de Marruecos",
+   "z": "afr",
+   "a": 1550,
+   "c": "d",
+   "tx": "Los gnawa descienden de personas esclavizadas llevadas a Marruecos desde el África al sur del Sahara, al menos desde el siglo XVI. Su música acompaña la lila, una noche de oración, trance y curación guiada por un maestro, el maalem, que toca el guembri, un laúd de tres cuerdas emparentado con los de África occidental, mientras otros tocan grandes castañuelas de hierro, los qraqeb. Hoy forma parte de la identidad marroquí. La UNESCO la inscribió en 2019.",
+   "fu": [
+    "unesco-gnawa",
+    "wp-gnawa"
+   ]
+  },
+  {
+   "id": "mbub",
+   "t": "Mbube y el león que dormía",
+   "z": "afr",
+   "a": 1939,
+   "c": "h",
+   "tx": "En 1939, en Johannesburgo, el cantante zulú Solomon Linda grabó con su coro Mbube («león»), que fue un éxito en toda Sudáfrica y dio nombre a un estilo de canto coral sin instrumentos. Hacia 1950 Linda vendió los derechos por menos de dos dólares. La melodía dio la vuelta al mundo como Wimoweh y luego como The Lion Sleeps Tonight, número uno en Estados Unidos en 1961, sin su nombre. Murió pobre en 1962. En 2006 sus herederas lograron un acuerdo: Linda figura como coautor y cobran derechos.",
+   "fu": [
+    "wp-solomon-linda",
+    "wipo-leon"
+   ]
+  },
+  {
+   "id": "umku",
+   "t": "Umm Kulthum y la radio",
+   "z": "egi",
+   "a": 1934,
+   "c": "h",
+   "tx": "La cantante egipcia Umm Kulthum cantó en la emisión inaugural de la radio estatal egipcia en 1934. Desde entonces, durante casi cuarenta años, dio un concierto el primer jueves de cada mes que se transmitía en directo: el mundo árabe se detenía para escucharla, en canciones que podían durar horas sobre poemas clásicos. Su último concierto fue en 1973. A su entierro, en 1975, acudieron millones de personas.",
+   "fu": [
+    "wp-umm-kulthum",
+    "harvard-kulthum"
+   ],
+   "b": 1973
+  },
+  {
+   "id": "rcon",
+   "t": "La rumba congoleña",
+   "z": "afr",
+   "a": 1960,
+   "c": "h",
+   "tx": "Desde los años treinta, los discos de la serie GV de la compañía His Master's Voice llevaron a África el son cubano, con el Sexteto Habanero o el Trío Matamoros. En el Congo belga los músicos los imitaron y crearon su propia «rumba», cantada en lingala. En enero de 1960, durante la conferencia de Bruselas que negoció la independencia del Congo, Le Grand Kallé y su orquesta African Jazz grabaron Indépendance Cha Cha, que se convirtió en un himno de la independencia en toda África.",
+   "fu": [
+    "wp-serie-gv",
+    "wp-independance",
+    "pam-congo"
+   ]
+  },
+  {
+   "id": "fela",
+   "t": "Fela Kuti y el afrobeat",
+   "z": "afr",
+   "a": 1969,
+   "c": "h",
+   "tx": "El nigeriano Fela Kuti, que había estudiado música en Londres, mezcló el highlife de África occidental, el jazz y la música yoruba. En 1969, en Los Ángeles, conoció el funk y el movimiento negro de Estados Unidos. De vuelta en Lagos creó el afrobeat: largas piezas de ritmos superpuestos con letras contra la dictadura militar. Proclamó su casa y estudio, la república de Kalakuta, independiente del Estado; en 1977 mil soldados la asaltaron y la quemaron. Su madre murió a consecuencia del ataque.",
+   "fu": [
+    "wp-fela",
+    "wp-afrobeat"
+   ],
+   "b": 1977
+  },
+  {
+   "id": "bhat",
+   "t": "Bhatkhande y Paluskar ordenan la música indostaní",
+   "z": "ind",
+   "a": 1901,
+   "c": "h",
+   "tx": "A comienzos del siglo XX dos músicos dieron a la música clásica del norte de la India una forma moderna. Vishnu Digambar Paluskar abrió en 1901, en Lahore, la Gandharva Mahavidyalaya, una escuela de música abierta a todos, no solo a los linajes de músicos de oficio. Vishnu Narayan Bhatkhande recorrió el país recogiendo composiciones, las escribió con una notación propia y clasificó los ragas en diez grupos de escalas, los thaat, que siguen enseñándose. (Nota del proyecto: el sistema de Bhatkhande también recibe críticas por simplificar la variedad de los ragas.)",
+   "fu": [
+    "wp-bhatkhande",
+    "nios-pioneros"
+   ],
+   "b": 1936
+  },
+  {
+   "id": "tago",
+   "t": "Tagore, poeta de dos himnos",
+   "z": "ind",
+   "a": 1905,
+   "c": "h",
+   "tx": "Rabindranath Tagore, premio Nobel de Literatura en 1913, compuso más de dos mil canciones en bengalí, letra y música, que se conocen como Rabindra Sangeet. Dos de ellas son hoy himnos nacionales: Jana Gana Mana, de 1911, adoptado por la India en 1950; Amar Sonar Bangla, de 1905, adoptado por Bangladesh en 1972. El himno de Sri Lanka también se inspiró en su obra.",
+   "fu": [
+    "wp-rabindra-sangeet",
+    "wp-jana-gana-mana",
+    "wp-amar-sonar-bangla"
+   ],
+   "b": 1972
+  },
+  {
+   "id": "alam",
+   "t": "Alam Ara: el cine indio empieza a cantar",
+   "z": "ind",
+   "a": 1931,
+   "c": "h",
+   "tx": "El 14 de marzo de 1931 se estrenó en Bombay Alam Ara, de Ardeshir Irani, la primera película sonora de la India. Tenía siete canciones, grabadas en directo con armonio y tabla. Desde entonces casi todas las películas indias tienen canciones. Desde mediados de los años treinta los actores mueven los labios mientras cantan otros, los cantantes de «playback», que se convirtieron en las grandes estrellas de la música popular india. No se conserva ninguna copia de la película.",
+   "fu": [
+    "wp-alam-ara",
+    "se-canciones-cine"
+   ]
+  },
+  {
+   "id": "shan",
+   "t": "Ravi Shankar, el sitar y el rock",
+   "z": "ind",
+   "a": 1965,
+   "c": "h",
+   "tx": "En 1965 George Harrison, de los Beatles, tocó el sitar en Norwegian Wood y después tomó lecciones con el gran maestro indio Ravi Shankar, que ya llevaba una década de giras por el mundo. Shankar tocó en los festivales de Monterey (1967) y de Woodstock (1969). El sitar entró en el rock de aquellos años. En 1971 los dos organizaron el Concierto para Bangladesh, uno de los primeros grandes conciertos benéficos de estrellas.",
+   "fu": [
+    "wp-ravi-shankar",
+    "gam-shankar"
+   ],
+   "b": 1971
+  },
+  {
+   "id": "rock",
+   "t": "That's All Right y el rock and roll",
+   "z": "ame",
+   "a": 1954,
+   "c": "h",
+   "tx": "El 5 de julio de 1954, en el estudio de Sun Records en Memphis, un joven camionero llamado Elvis Presley grabó That's All Right, una canción del bluesman Arthur Crudup, el doble de rápida y mezclada con la música country. Muchos la llaman el primer disco de rock and roll, aunque músicos negros grababan algo parecido desde años antes. El rock salió del rhythm and blues y del góspel de la música afroamericana. Crudup apenas cobró por sus canciones.",
+   "fu": [
+    "wp-thats-all-right",
+    "npr-rock"
+   ]
+  },
+  {
+   "id": "bosa",
+   "t": "La bossa nova",
+   "z": "ame",
+   "a": 1958,
+   "c": "h",
+   "tx": "En 1958 se publicó Chega de Saudade, de Tom Jobim y Vinicius de Moraes, primero en la voz de Elizeth Cardoso y luego, el mismo año, en la de João Gilberto. La guitarra de Gilberto destilaba el ritmo del samba en una «batida» nueva y su voz, suave y sin vibrato, cambió la manera de cantar. La bossa nova unió el samba con armonías cercanas al jazz y pronto viajó a Estados Unidos y al mundo.",
+   "fu": [
+    "wp-chega-de-saudade",
+    "wp-bossa-nova"
+   ]
+  },
+  {
+   "id": "aret",
+   "t": "Aretha Franklin y el soul",
+   "z": "ame",
+   "a": 1967,
+   "c": "h",
+   "tx": "Aretha Franklin creció cantando en el coro de la iglesia bautista New Bethel de Detroit, donde su padre, el reverendo C. L. Franklin, era pastor y amigo de Martin Luther King. En 1967 grabó Respect, de Otis Redding, que llegó al número uno y se convirtió en himno del movimiento por los derechos civiles y del feminismo. Ella decía que nunca había dejado el góspel: lo llevaba consigo a todas partes.",
+   "fu": [
+    "wp-aretha",
+    "loc-respect"
+   ]
+  },
+  {
+   "id": "regg",
+   "t": "El reggae de Jamaica",
+   "z": "ame",
+   "a": 1968,
+   "c": "h",
+   "tx": "En los barrios pobres del oeste de Kingston, la música jamaicana pasó del ska al rocksteady y, hacia 1968, al reggae, más lento, con el bajo como instrumento de percusión; Do the Reggay, de Toots and the Maytals, le dio nombre ese año. Con Bob Marley y los Wailers llevó por el mundo el mensaje y la iconografía del movimiento rastafari. La UNESCO lo reconoció como patrimonio de la humanidad en 2018.",
+   "fu": [
+    "unesco-reggae",
+    "wp-reggae"
+   ]
+  },
+  {
+   "id": "ncan",
+   "t": "La nueva canción latinoamericana",
+   "z": "ame",
+   "a": 1960,
+   "c": "d",
+   "tx": "En los años sesenta, músicos de varios países de América Latina recogieron las músicas tradicionales del campo y escribieron con ellas canciones sobre la vida y la injusticia social. En Chile la iniciaron Violeta Parra, que recorrió el país recopilando cantos, junto con Víctor Jara; en Cuba, la nueva trova de Silvio Rodríguez, Pablo Milanés y otros; en Argentina, Mercedes Sosa y Atahualpa Yupanqui. Muchos de sus autores apoyaron proyectos políticos de izquierda. Tras el golpe de Estado de 1973 en Chile, Víctor Jara fue torturado y asesinado.",
+   "fu": [
+    "wp-nueva-cancion",
+    "mch-nueva-cancion"
+   ],
+   "b": 1973
+  },
+  {
+   "id": "hiph",
+   "t": "El hip hop nace en el Bronx",
+   "z": "ame",
+   "a": 1973,
+   "c": "h",
+   "tx": "El 11 de agosto de 1973, en la sala común de un edificio del Bronx, el joven Clive Campbell, DJ Kool Herc, nacido en Kingston, puso música en la fiesta de su hermana. Con dos tocadiscos y dos copias del mismo disco alargaba los «breaks», los pasajes de solo percusión del funk y el soul, para que bailaran los b-boys, mientras animaba al micrófono. Esa fiesta se recuerda como el nacimiento del hip hop. Herc traía la cultura de los sound systems jamaicanos. (Nota del proyecto: otras fiestas hacían cosas parecidas por esos años.)",
+   "fu": [
+    "wp-kool-herc",
+    "jstor-hiphop"
+   ]
+  },
+  {
+   "id": "tech",
+   "t": "El techno de Detroit",
+   "z": "ame",
+   "a": 1981,
+   "c": "d",
+   "tx": "A comienzos de los años ochenta, tres amigos de escuela de Belleville, cerca de Detroit, Juan Atkins, Derrick May y Kevin Saunderson, empezaron a hacer música de baile con sintetizadores y cajas de ritmos, inspirados en el funk de Parliament y en el grupo alemán Kraftwerk. En la ciudad del automóvil y de las fábricas en crisis inventaron el techno, un sonido mecánico y futurista que desde 1988 conquistó Europa.",
+   "fu": [
+    "wp-techno-detroit",
+    "carnegie-techno"
+   ],
+   "b": 1988
   }
  ],
  "vinculos": [
@@ -1022,7 +1317,8 @@
    "tipo": "transmision",
    "h": [
     "fisk",
-    "dors"
+    "dors",
+    "aret"
    ],
    "tx": "Los espirituales de los esclavizados, que los Fisk Jubilee Singers llevaron a los escenarios, se formaron en las iglesias afroamericanas; también los coros de góspel de Chicago que Dorsey organizó. Allí aprendieron a cantar muchas figuras del soul, como Sam Cooke o Aretha Franklin: el soul tiene sus raíces en el góspel y en la cultura de la iglesia negra.",
    "fu": [
@@ -1046,6 +1342,117 @@
     "villepastour-bata",
     "wp-tia-ciata"
    ]
+  },
+  {
+   "id": "turc",
+   "t": "La música turca entra en la orquesta europea",
+   "tipo": "transmision",
+   "h": [
+    "mehr",
+    "clas",
+    "beet"
+   ],
+   "tx": "Las bandas de los jenízaros llegaban a Viena con las embajadas otomanas. El siglo XVIII europeo se aficionó a imitarlas «a la turca». Mozart terminó su Sonata para piano en la mayor (1783) con un rondó alla turca; Haydn usó la percusión turca en su Sinfonía militar; Beethoven, en el final de la Novena. El bombo, los platillos y el triángulo se quedaron en la orquesta.",
+   "fu": [
+    "wp-alla-turca",
+    "wp-mehter"
+   ]
+  },
+  {
+   "id": "laud",
+   "t": "Un laúd recorre Eurasia",
+   "tipo": "transmision",
+   "h": [
+    "barb",
+    "shos",
+    "fara"
+   ],
+   "tx": "El laúd corto de Asia central y Persia viajó con los mercaderes: hacia el este se convirtió en el pipa chino y en el biwa que se guarda en el Shōsōin de Nara; hacia el oeste, en el ud de los árabes, el instrumento con el que al-Farabi explicaba la teoría musical. Más tarde dio el laúd europeo.",
+   "fu": [
+    "wp-barbat",
+    "wp-laud-historia"
+   ]
+  },
+  {
+   "id": "idv",
+   "t": "Ida y vuelta: del Congo a Cuba y de Cuba al Congo",
+   "tipo": "transmision",
+   "h": [
+    "sonc",
+    "rcon"
+   ],
+   "tx": "Los ritmos de los africanos llevados a Cuba, muchos del Congo, están en la raíz del son. Un siglo después, los discos de son cubano volvieron al Congo y sus músicos los convirtieron en la rumba congoleña: una música africana volvió a su tierra transformada.",
+   "fu": [
+    "pam-congo",
+    "wp-serie-gv"
+   ]
+  },
+  {
+   "id": "jah",
+   "t": "Del sound system de Kingston al Bronx",
+   "tipo": "transmision",
+   "h": [
+    "regg",
+    "hiph"
+   ],
+   "tx": "Los sound systems jamaicanos, con sus grandes altavoces y sus selectores que hablaban sobre los discos, llegaron a Nueva York con los inmigrantes. DJ Kool Herc, nacido en Kingston, trasladó esa cultura a las fiestas del Bronx, de donde salió el hip hop.",
+   "fu": [
+    "jstor-hiphop",
+    "wp-kool-herc"
+   ]
+  },
+  {
+   "id": "sbn",
+   "t": "Del samba a la bossa nova",
+   "tipo": "transmision",
+   "h": [
+    "samb",
+    "bosa"
+   ],
+   "tx": "La bossa nova nació del samba carioca: la guitarra de João Gilberto condensó en unas pocas cuerdas el ritmo que en el samba tocan los tambores.",
+   "fu": [
+    "wp-bossa-nova"
+   ]
+  },
+  {
+   "id": "rag",
+   "t": "El raga llega al rock",
+   "tipo": "transmision",
+   "h": [
+    "shan",
+    "rock"
+   ],
+   "tx": "Diez años después del primer rock and roll, el sitar y los modos de la música india entraron en el rock británico y estadounidense a través de los Beatles, los Rolling Stones o los Byrds. También llegaron por los conciertos de Ravi Shankar.",
+   "fu": [
+    "wp-ravi-shankar"
+   ]
+  },
+  {
+   "id": "afs",
+   "t": "El funk y el soul cruzan el Atlántico",
+   "tipo": "transmision",
+   "h": [
+    "aret",
+    "fela"
+   ],
+   "tx": "La música negra de Estados Unidos de los años sesenta, el soul y el funk, volvió a África: Fela Kuti la descubrió en Los Ángeles en 1969 y la mezcló con el highlife y los ritmos yoruba para crear el afrobeat.",
+   "fu": [
+    "wp-fela"
+   ]
+  },
+  {
+   "id": "aut",
+   "t": "¿De quién es una canción?",
+   "tipo": "paralelo",
+   "h": [
+    "mbub",
+    "iasu"
+   ],
+   "tx": "Solomon Linda vendió Mbube por casi nada y su melodía hizo ricos a otros durante décadas, hasta el acuerdo de 2006. Hoy la pregunta de quién es el autor de una canción (y quién cobra por ella) vuelve ante los tribunales con la música hecha por inteligencia artificial. El caso de Linda recuerda que nunca fue solo una cuestión técnica: también importa quién tiene poder para defender sus derechos.",
+   "fu": [
+    "wp-solomon-linda",
+    "wipo-leon"
+   ]
   }
  ],
  "ramas": [
@@ -1059,7 +1466,9 @@
     "zeng",
     "boro",
     "sosso",
-    "jong"
+    "jong",
+    "mehr",
+    "gnaw"
    ],
    "fu": [
     "wp-hornbostel"
@@ -1085,7 +1494,8 @@
     "bata",
     "abak",
     "rumb",
-    "chan"
+    "chan",
+    "mehr"
    ],
    "fu": [
     "wp-hornbostel"
@@ -1109,7 +1519,13 @@
     "shos",
     "filo",
     "egip",
-    "clas"
+    "clas",
+    "cant",
+    "barb",
+    "shas",
+    "gnaw",
+    "shan",
+    "bosa"
    ],
    "fu": [
     "wp-hornbostel"
@@ -1131,7 +1547,8 @@
     "bona",
     "cara",
     "pahu",
-    "pttu"
+    "pttu",
+    "mevl"
    ],
    "fu": [
     "wp-hornbostel"
@@ -1152,7 +1569,9 @@
    "h": [
     "ther",
     "csir",
-    "midi"
+    "midi",
+    "hiph",
+    "tech"
    ],
    "fu": [
     "wp-organologia",
@@ -1593,6 +2012,201 @@
    ],
    "fu": [
     "wp-chano"
+   ]
+  },
+  {
+   "id": "cantemir",
+   "n": "Dimitrie Cantemir",
+   "cuando": "1673 a 1723",
+   "z": "isl",
+   "tx": "Príncipe moldavo, músico y teórico de la música otomana.",
+   "h": [
+    "cant"
+   ],
+   "fu": [
+    "wp-cantemir"
+   ]
+  },
+  {
+   "id": "rumi",
+   "n": "Yalal al-Din Rumi",
+   "cuando": "1207 a 1273",
+   "z": "isl",
+   "tx": "Poeta místico persa; sus seguidores fundaron la orden mevleví.",
+   "h": [
+    "mevl"
+   ],
+   "fu": [
+    "wp-mevlevi"
+   ]
+  },
+  {
+   "id": "ummkulthum",
+   "n": "Umm Kulthum",
+   "cuando": "hacia 1904 a 1975",
+   "z": "egi",
+   "tx": "Cantante egipcia, la voz más escuchada del mundo árabe del siglo XX.",
+   "h": [
+    "umku"
+   ],
+   "fu": [
+    "wp-umm-kulthum"
+   ]
+  },
+  {
+   "id": "solomonlinda",
+   "n": "Solomon Linda",
+   "cuando": "1909 a 1962",
+   "z": "afr",
+   "tx": "Cantante zulú, autor de Mbube.",
+   "h": [
+    "mbub"
+   ],
+   "fu": [
+    "wp-solomon-linda"
+   ]
+  },
+  {
+   "id": "kalle",
+   "n": "Le Grand Kallé (Joseph Kabasele)",
+   "cuando": "1930 a 1983",
+   "z": "afr",
+   "tx": "Cantante y director congoleño, padre de la rumba congoleña moderna.",
+   "h": [
+    "rcon"
+   ],
+   "fu": [
+    "wp-independance"
+   ]
+  },
+  {
+   "id": "fela",
+   "n": "Fela Kuti",
+   "cuando": "1938 a 1997",
+   "z": "afr",
+   "tx": "Músico nigeriano, creador del afrobeat.",
+   "h": [
+    "fela"
+   ],
+   "fu": [
+    "wp-fela"
+   ]
+  },
+  {
+   "id": "bhatkhande",
+   "n": "Vishnu Narayan Bhatkhande",
+   "cuando": "1860 a 1936",
+   "z": "ind",
+   "tx": "Musicólogo indio que clasificó los ragas en diez thaat.",
+   "h": [
+    "bhat"
+   ],
+   "fu": [
+    "wp-bhatkhande"
+   ]
+  },
+  {
+   "id": "tagore",
+   "n": "Rabindranath Tagore",
+   "cuando": "1861 a 1941",
+   "z": "ind",
+   "tx": "Poeta, compositor y pintor bengalí, premio Nobel de Literatura en 1913.",
+   "h": [
+    "tago"
+   ],
+   "fu": [
+    "wp-rabindra-sangeet"
+   ]
+  },
+  {
+   "id": "ravishankar",
+   "n": "Ravi Shankar",
+   "cuando": "1920 a 2012",
+   "z": "ind",
+   "tx": "Maestro indio del sitar que llevó la música clásica de la India al mundo.",
+   "h": [
+    "shan"
+   ],
+   "fu": [
+    "wp-ravi-shankar"
+   ]
+  },
+  {
+   "id": "crudup",
+   "n": "Arthur Crudup",
+   "cuando": "1905 a 1974",
+   "z": "ame",
+   "tx": "Cantante de blues, autor de That's All Right.",
+   "h": [
+    "rock"
+   ],
+   "fu": [
+    "wp-thats-all-right"
+   ]
+  },
+  {
+   "id": "joaogilberto",
+   "n": "João Gilberto",
+   "cuando": "1931 a 2019",
+   "z": "ame",
+   "tx": "Guitarrista y cantante brasileño, creador de la batida de la bossa nova.",
+   "h": [
+    "bosa"
+   ],
+   "fu": [
+    "wp-bossa-nova"
+   ]
+  },
+  {
+   "id": "aretha",
+   "n": "Aretha Franklin",
+   "cuando": "1942 a 2018",
+   "z": "ame",
+   "tx": "Cantante estadounidense, la «reina del soul».",
+   "h": [
+    "aret"
+   ],
+   "fu": [
+    "wp-aretha"
+   ]
+  },
+  {
+   "id": "violetaparra",
+   "n": "Violeta Parra",
+   "cuando": "1917 a 1967",
+   "z": "ame",
+   "tx": "Cantautora y recopiladora chilena, madre de la nueva canción.",
+   "h": [
+    "ncan"
+   ],
+   "fu": [
+    "wp-nueva-cancion"
+   ]
+  },
+  {
+   "id": "victorjara",
+   "n": "Víctor Jara",
+   "cuando": "1932 a 1973",
+   "z": "ame",
+   "tx": "Cantautor y director de teatro chileno, asesinado tras el golpe de 1973.",
+   "h": [
+    "ncan"
+   ],
+   "fu": [
+    "wp-nueva-cancion"
+   ]
+  },
+  {
+   "id": "koolherc",
+   "n": "DJ Kool Herc (Clive Campbell)",
+   "cuando": "nacido en 1955",
+   "z": "ame",
+   "tx": "DJ nacido en Jamaica, uno de los fundadores del hip hop.",
+   "h": [
+    "hiph"
+   ],
+   "fu": [
+    "wp-kool-herc"
    ]
   }
  ],
@@ -2833,6 +3447,523 @@
    "enlace": "https://archaeology.org/issues/online/digs-discoveries/listening-to-the-gods-of-ancient-peru/",
    "licencia": "página pública; se cita y se resume",
    "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-mehter",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Ottoman military band",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Ottoman_military_band",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-alla-turca",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Turkish music (style)",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Turkish_music_(style)",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-zildjian",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Zildjian",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Zildjian",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-cantemir",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Dimitrie Cantemir",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Dimitrie_Cantemir",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "bl-cantemir",
+   "autoria": "British Library, Searchable Archives",
+   "titulo": "Risaletü’l-edvari’l-musiki (manuscrito del tratado de Cantemir)",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://searcharchives.bl.uk/catalog/032-004060725",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "unesco-mevlevi",
+   "autoria": "UNESCO, Patrimonio Cultural Inmaterial",
+   "titulo": "Mevlevi Sema ceremony",
+   "anio": 2008,
+   "enlace": "https://ich.unesco.org/en/RL/mevlevi-sema-ceremony-00100",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-mevlevi",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Mevlevi Order",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Mevlevi_Order",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-barbat",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Barbat (lute)",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Barbat_(lute)",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-laud-historia",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "History of lute-family instruments",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/History_of_lute-family_instruments",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "unesco-shashmaqom",
+   "autoria": "UNESCO, Patrimonio Cultural Inmaterial",
+   "titulo": "Shashmaqom music",
+   "anio": 2008,
+   "enlace": "https://ich.unesco.org/en/RL/shashmaqom-music-00089",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-shashmaqam",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Shashmaqam",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Shashmaqam",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "folkways-asia-central",
+   "autoria": "Smithsonian Folkways Magazine",
+   "titulo": "Central Asia: Tengir-Too, mountain Kyrgyzstan; classical Tajiks and Uzbeks",
+   "anio": 2009,
+   "enlace": "https://folkways.si.edu/magazine-summer-2009-central-asia-tengir-too-mountain-kyrgyzstan-classical-tajiks-uzbeks/world/music/article/smithsonian",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "unesco-khoomei",
+   "autoria": "UNESCO, Patrimonio Cultural Inmaterial",
+   "titulo": "Mongolian traditional art of Khöömei",
+   "anio": 2010,
+   "enlace": "https://ich.unesco.org/en/RL/mongolian-traditional-art-of-khoomei-00396",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-canto-tuvano",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Tuvan throat singing",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Tuvan_throat_singing",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "unesco-manas",
+   "autoria": "UNESCO, Patrimonio Cultural Inmaterial",
+   "titulo": "Kyrgyz epic trilogy: Manas, Semetey, Seytek",
+   "anio": 2013,
+   "enlace": "https://ich.unesco.org/en/RL/kyrgyz-epic-trilogy-manas-semetey-seytek-00876",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "unesco-gnawa",
+   "autoria": "UNESCO, Patrimonio Cultural Inmaterial",
+   "titulo": "Gnawa",
+   "anio": 2019,
+   "enlace": "https://ich.unesco.org/en/RL/gnawa-01170",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-gnawa",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Gnawa music",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Gnawa_music",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-solomon-linda",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Solomon Linda",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Solomon_Linda",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wipo-leon",
+   "autoria": "Dean, Owen (WIPO Magazine)",
+   "titulo": "Copyright in the Courts: The Return of the Lion",
+   "anio": 2006,
+   "enlace": "https://wipo.int/web/wipo-magazine/articles/copyright-in-the-courts-the-return-of-the-lion-35180",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-umm-kulthum",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Umm Kulthum",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Umm_Kulthum",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "harvard-kulthum",
+   "autoria": "Danielson, Virginia (Harvard Magazine)",
+   "titulo": "Umm Kulthum Ibrahim",
+   "anio": 1997,
+   "enlace": "https://www.harvardmagazine.com/1997/07/umm-kulthum-ibrahim",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-serie-gv",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "G.V. Series",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/G.V._Series",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-independance",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Indépendance Cha Cha",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Indépendance_Cha_Cha",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "pam-congo",
+   "autoria": "Cagnolari, Vladimir (PAM, Pan African Music)",
+   "titulo": "#CongoFreedom 1: The Congo dives deep into the Afro-Cuban sound",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://pan-african-music.com/en/congo-freedom-1-the-congo-dives-deep-into-the-afro-cuban-sound/",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-fela",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Fela Kuti",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Fela_Kuti",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-afrobeat",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Afrobeat",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Afrobeat",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-bhatkhande",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Vishnu Narayan Bhatkhande",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Vishnu_Narayan_Bhatkhande",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "nios-pioneros",
+   "autoria": "National Institute of Open Schooling (India)",
+   "titulo": "Pioneers of Hindustani Music: Bhatkhande and Paluskar",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://www.nios.ac.in/media/documents/Hindustani_Music_242/hindustanimusictheorybook1/HMB1Ch10.pdf",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-rabindra-sangeet",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Rabindra Sangeet",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Rabindra_Sangeet",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-jana-gana-mana",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Jana Gana Mana",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Jana_Gana_Mana",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-amar-sonar-bangla",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Amar Sonar Bangla",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Amar_Sonar_Bangla",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-alam-ara",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Alam Ara",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Alam_Ara",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "se-canciones-cine",
+   "autoria": "The South Asianist (Universidad de Edimburgo)",
+   "titulo": "Artículo sobre la historia de la canción en el cine hindi",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://www.southasianist.ed.ac.uk/southasianist/article/download/167/1005",
+   "licencia": "artículo académico en acceso abierto; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-ravi-shankar",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Ravi Shankar",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Ravi_Shankar",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "gam-shankar",
+   "autoria": "Grammy Museum",
+   "titulo": "Ravi Shankar: A Life in Music",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://grammymuseum.org/?p=19273",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-thats-all-right",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "That's All Right",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/That's_All_Right",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "npr-rock",
+   "autoria": "NPR",
+   "titulo": "Rock Did Not Begin with Elvis",
+   "anio": 2004,
+   "enlace": "https://www.npr.org/2004/07/01/3063011/rock-did-not-begin-with-elvis",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-chega-de-saudade",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Chega de Saudade",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Chega_de_Saudade",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-bossa-nova",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Bossa nova",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Bossa_nova",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-aretha",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Aretha Franklin",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Aretha_Franklin",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "loc-respect",
+   "autoria": "Library of Congress (blog)",
+   "titulo": "Aretha Franklin and «Respect»",
+   "anio": 2018,
+   "enlace": "https://blogs.loc.gov/loc/2018/08/aretha-franklin-and-respect/",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "unesco-reggae",
+   "autoria": "UNESCO, Patrimonio Cultural Inmaterial",
+   "titulo": "Reggae music of Jamaica",
+   "anio": 2018,
+   "enlace": "https://ich.unesco.org/en/RL/reggae-music-of-jamaica-01398",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-reggae",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Reggae",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Reggae",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-nueva-cancion",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Nueva canción",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Nueva_canción",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "mch-nueva-cancion",
+   "autoria": "Memoria Chilena (Biblioteca Nacional de Chile)",
+   "titulo": "La Nueva Canción Chilena",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://www.memoriachilena.gob.cl/602/w3-article-702.html",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-kool-herc",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "DJ Kool Herc",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/DJ_Kool_Herc",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "jstor-hiphop",
+   "autoria": "JSTOR Daily",
+   "titulo": "The Rec Room Party Where Hip Hop Was Born",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://daily.jstor.org/the-rec-room-party-where-hip-hop-was-born",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-techno-detroit",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Detroit techno",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Detroit_techno",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "carnegie-techno",
+   "autoria": "Carnegie Hall, Timeline of African American Music",
+   "titulo": "Detroit Techno",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://timeline.carnegiehall.org/genres/detroit-techno",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
   }
  ]
 }

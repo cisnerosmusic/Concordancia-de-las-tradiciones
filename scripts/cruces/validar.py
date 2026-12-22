@@ -18,6 +18,7 @@ def validar(D, raiz=RAIZ):
     J = lambda *p: json.load(open(os.path.join(raiz, *p), encoding='utf-8'))
     hit = {t: {h['id']: h for h in J('datos', t + '.json')['hitos']} for t in TEMAS}
     M = J('datos', 'mapa.json'); mapa = {x[0]: x for x in M['E'] + M['R']}
+    mod = {x['id']: x for x in J('datos', 'moderno', 'mundo.json')['elementos']}
     idx = open(os.path.join(raiz, 'index.html'), encoding='utf-8').read()
     secs = set(re.findall(r'<section[^>]*\bid="([^"]+)"', idx))
     fu = {}
@@ -54,6 +55,12 @@ def validar(D, raiz=RAIZ):
                 else:
                     if m[3] != n: e('%s: el nombre de mapa/%s es «%s», no «%s»' % (i, xi, m[3], n))
                     if x.get('a') != m[1]: e('%s: el año de mapa/%s es %s, no %s' % (i, xi, m[1], x.get('a')))
+            elif k == 'moderno':
+                m = mod.get(xi)
+                if not m: e('%s: no existe %s en el mundo moderno' % (i, xi))
+                else:
+                    if m['nombre'] != n: e('%s: el nombre de moderno/%s es «%s», no «%s»' % (i, xi, m['nombre'], n))
+                    if x.get('a') != int(m['desde'][:4]): e('%s: el año de moderno/%s es %s, no %s' % (i, xi, m['desde'][:4], x.get('a')))
             elif k == 'sec':
                 if xi not in secs: e('%s: no existe la sección #%s en index.html' % (i, xi))
                 if not n: e('%s: la sección %s necesita nombre' % (i, xi))

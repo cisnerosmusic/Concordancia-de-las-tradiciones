@@ -18,9 +18,9 @@ Generado por `scripts/auditoria.py`; no se edita a mano.
 - dinero: hitos que no están en ninguna rama o forma: ninguno.
 - dinero: hitos sin vínculo (transmisión, paralelo o debate): 15 de 54.
 - dinero: zonas y épocas sin ningún hito (18): afr/Antigüedad, mes/Edad Media, mes/Época moderna, mes/Siglos XX y XXI, med/Edad Media, med/Época moderna, med/Siglos XX y XXI, ind/Edad Media, ind/Siglos XX y XXI, isl/Antigüedad, isl/Siglos XX y XXI, eur/Antigüedad, ame/Antigüedad, oce/Antigüedad, oce/Edad Media, oce/Época moderna, glo/Antigüedad, glo/Época moderna
-- musica: hitos que no están en ninguna rama o forma: natya, seik, neum, fara, guid, pero, sang, adwa, petr, zhuz, stev, orfe, bach, scot, edis, fail, odjb, a440, scha, illi, eucr, radi, sonc, sals, fess, lpco, iasu, beet, verd, wagn, debu, bart, sacr, dode, ndam, pale, gabr, fisk, samb, dors
-- musica: hitos sin vínculo (transmisión, paralelo o debate): 30 de 64.
-- musica: zonas y épocas sin ningún hito (24): afr/Antigüedad, afr/Época moderna, afr/Siglos XX y XXI, mes/Edad Media, mes/Época moderna, mes/Siglos XX y XXI, egi/Edad Media, egi/Siglos XX y XXI, gre/Edad Media, gre/Época moderna, gre/Siglos XX y XXI, ind/Época moderna, ind/Siglos XX y XXI, chi/Siglos XX y XXI, sea/Antigüedad, sea/Época moderna, sea/Siglos XX y XXI, isl/Antigüedad, isl/Siglos XX y XXI, oce/Antigüedad, oce/Edad Media, oce/Siglos XX y XXI, glo/Antigüedad, glo/Edad Media
+- musica: hitos que no están en ninguna rama o forma: natya, seik, neum, fara, guid, pero, sang, adwa, petr, zhuz, stev, orfe, bach, scot, edis, fail, odjb, a440, scha, illi, eucr, radi, sonc, sals, fess, lpco, iasu, beet, verd, wagn, debu, bart, sacr, dode, ndam, pale, gabr, fisk, samb, dors, khoo, mans, mbub, umku, rcon, fela, bhat, tago, alam, rock, aret, regg, ncan
+- musica: hitos sin vínculo (transmisión, paralelo o debate): 39 de 87.
+- musica: zonas y épocas sin ningún hito (21): afr/Antigüedad, mes/Edad Media, mes/Época moderna, mes/Siglos XX y XXI, egi/Edad Media, gre/Edad Media, gre/Época moderna, gre/Siglos XX y XXI, ind/Época moderna, chi/Siglos XX y XXI, sea/Antigüedad, sea/Época moderna, sea/Siglos XX y XXI, isl/Antigüedad, isl/Siglos XX y XXI, asc/Edad Media, oce/Antigüedad, oce/Edad Media, oce/Siglos XX y XXI, glo/Antigüedad, glo/Edad Media
 - arte: hitos que no están en ninguna rama o forma: japo
 - arte: hitos sin vínculo (transmisión, paralelo o debate): 29 de 61.
 - arte: zonas y épocas sin ningún hito (25): afr/Siglos XX y XXI, mes/Edad Media, mes/Época moderna, mes/Siglos XX y XXI, gre/Época moderna, gre/Siglos XX y XXI, egi/Edad Media, egi/Época moderna, egi/Siglos XX y XXI, isl/Antigüedad, isl/Siglos XX y XXI, ind/Edad Media, ind/Época moderna, ind/Siglos XX y XXI, chi/Edad Media, chi/Siglos XX y XXI, sea/Edad Media, sea/Época moderna, sea/Siglos XX y XXI, ame/Época moderna, oce/Antigüedad, oce/Edad Media, oce/Época moderna, glo/Antigüedad, glo/Edad Media
@@ -90,6 +90,30 @@ Generado por `scripts/auditoria.py`; no se edita a mano.
 - musica, ficha dorsey: el año 1899 de «cuando» no aparece en sus hitos.
 - musica, ficha dorsey: el año 1993 de «cuando» no aparece en sus hitos.
 - musica, ficha chanopozo: el año 1915 de «cuando» no aparece en sus hitos.
+- musica, ficha cantemir: el año 1673 de «cuando» no aparece en sus hitos.
+- musica, ficha cantemir: el año 1723 de «cuando» no aparece en sus hitos.
+- musica, ficha rumi: el año 1207 de «cuando» no aparece en sus hitos.
+- musica, ficha ummkulthum: el año 1904 de «cuando» no aparece en sus hitos.
+- musica, ficha solomonlinda: el año 1909 de «cuando» no aparece en sus hitos.
+- musica, ficha kalle: el año 1930 de «cuando» no aparece en sus hitos.
+- musica, ficha kalle: el año 1983 de «cuando» no aparece en sus hitos.
+- musica, ficha fela: el año 1938 de «cuando» no aparece en sus hitos.
+- musica, ficha fela: el año 1997 de «cuando» no aparece en sus hitos.
+- musica, ficha bhatkhande: el año 1860 de «cuando» no aparece en sus hitos.
+- musica, ficha tagore: el año 1861 de «cuando» no aparece en sus hitos.
+- musica, ficha tagore: el año 1941 de «cuando» no aparece en sus hitos.
+- musica, ficha ravishankar: el año 1920 de «cuando» no aparece en sus hitos.
+- musica, ficha ravishankar: el año 2012 de «cuando» no aparece en sus hitos.
+- musica, ficha crudup: el año 1905 de «cuando» no aparece en sus hitos.
+- musica, ficha crudup: el año 1974 de «cuando» no aparece en sus hitos.
+- musica, ficha joaogilberto: el año 1931 de «cuando» no aparece en sus hitos.
+- musica, ficha joaogilberto: el año 2019 de «cuando» no aparece en sus hitos.
+- musica, ficha aretha: el año 1942 de «cuando» no aparece en sus hitos.
+- musica, ficha aretha: el año 2018 de «cuando» no aparece en sus hitos.
+- musica, ficha violetaparra: el año 1917 de «cuando» no aparece en sus hitos.
+- musica, ficha violetaparra: el año 1967 de «cuando» no aparece en sus hitos.
+- musica, ficha victorjara: el año 1932 de «cuando» no aparece en sus hitos.
+- musica, ficha koolherc: el año 1955 de «cuando» no aparece en sus hitos.
 - arte, ficha nabucodonosor: el año 604 de «cuando» no aparece en sus hitos.
 - arte, ficha nabucodonosor: el año 562 de «cuando» no aparece en sus hitos.
 - arte, ficha brunelleschi: el año 1377 de «cuando» no aparece en sus hitos.

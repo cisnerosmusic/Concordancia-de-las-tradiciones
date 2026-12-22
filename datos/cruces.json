@@ -652,15 +652,22 @@
      "n": "Dorsey y los coros de góspel"
     },
     {
+     "k": "musica",
+     "id": "aret",
+     "n": "Aretha Franklin y el soul"
+    },
+    {
      "k": "sec",
      "id": "cristianismo",
      "n": "Historia del cristianismo"
     }
    ],
-   "tx": "En las iglesias afroamericanas el coro es a la vez escuela de música, lugar de encuentro y centro de la comunidad. Los Fisk Jubilee Singers salieron de una universidad cristiana para libertos; Dorsey organizó los coros de góspel en las iglesias bautistas de Chicago. Allí se aprendía a cantar, a comportarse en público, a organizarse: la música y la fe forman una misma red.",
+   "tx": "En las iglesias afroamericanas el coro es a la vez escuela de música, lugar de encuentro y centro de la comunidad. Los Fisk Jubilee Singers salieron de una universidad cristiana para libertos; Dorsey organizó los coros de góspel en las iglesias bautistas de Chicago. Allí se aprendía a cantar, a comportarse en público, a organizarse: la música y la fe forman una misma red. Minutos antes de ser asesinado en Memphis, en 1968, Martin Luther King pidió que esa noche tocaran Precious Lord, de Dorsey; Mahalia Jackson la cantó en su funeral. Aretha Franklin, que había crecido en el coro de la iglesia de su padre, amigo de King, cantó en esos años las canciones del movimiento por los derechos civiles.",
    "fu": [
     "wp-fisk",
-    "wp-dorsey"
+    "wp-dorsey",
+    "wp-precious-lord",
+    "wp-aretha"
    ]
   },
   {
@@ -1435,6 +1442,275 @@
    "fu": [
     "wp-gran-muralla",
     "wp-ban-liang"
+   ]
+  },
+  {
+   "id": "jen",
+   "t": "Los jenízaros ante Viena y la Viena «a la turca»",
+   "tipo": "transmision",
+   "de": [
+    {
+     "k": "musica",
+     "id": "mehr",
+     "n": "La mehterhane, la banda de los jenízaros"
+    },
+    {
+     "k": "mapa",
+     "id": "vie",
+     "n": "Asedio otomano de Viena",
+     "a": 1683
+    },
+    {
+     "k": "musica",
+     "id": "clas",
+     "n": "Haydn, Mozart y el cuarteto de cuerda"
+    }
+   ],
+   "tx": "En 1683 el ejército otomano sitió Viena con sus bandas de jenízaros. Un siglo después, cuando ya no era una amenaza, esa misma música se puso de moda en la ciudad: Mozart estrenó allí en 1782 El rapto en el serrallo, con bombo, platillos y triángulo «turcos»; poco después escribió su rondó alla turca. El sonido del enemigo acabó dentro de la orquesta clásica.",
+   "fu": [
+    "wp-alla-turca",
+    "wp-mehter",
+    "wp-mozart-rapto"
+   ]
+  },
+  {
+   "id": "gnd",
+   "t": "Laúdes en los relieves de Gandhara",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "musica",
+     "id": "barb",
+     "n": "El barbat, laúd de la ruta de la seda"
+    },
+    {
+     "k": "arte",
+     "id": "gand",
+     "n": "El Buda de Gandhara"
+    },
+    {
+     "k": "musica",
+     "id": "shos",
+     "n": "Los instrumentos del Shōsōin"
+    }
+   ],
+   "tx": "Los relieves budistas de Gandhara, donde el arte griego se encontró con el de la India y Asia central, muestran músicos con laúdes de mástil corto, una de las pruebas más antiguas de este instrumento. Por las mismas rutas que llevaron la imagen del Buda hacia el este viajó el laúd que acabaría guardado en el Shōsōin de Nara. (Nota del proyecto: la lectura de esos relieves como prueba de un origen kushán es una hipótesis.)",
+   "fu": [
+    "wp-barbat",
+    "wp-laud-historia"
+   ]
+  },
+  {
+   "id": "nay",
+   "t": "La flauta de caña de Rumi",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "musica",
+     "id": "mevl",
+     "n": "La música de los derviches mevlevíes"
+    },
+    {
+     "k": "sec",
+     "id": "biblioteca",
+     "n": "Biblioteca"
+    }
+   ],
+   "tx": "El Masnavi de Rumi, que puede leerse en la Biblioteca del atlas, empieza con el lamento de la flauta de caña arrancada de su cañaveral. Ese mismo instrumento, el ney, abre la ceremonia de los derviches mevlevíes: el poema y la música de la orden cuentan la misma historia del alma que quiere volver a su origen.",
+   "fu": [
+    "unesco-mevlevi",
+    "wp-mevlevi"
+   ]
+  },
+  {
+   "id": "trc",
+   "t": "Trance, tambor y esclavitud: los gnawa y los lucumíes",
+   "tipo": "paralelo",
+   "de": [
+    {
+     "k": "musica",
+     "id": "gnaw",
+     "n": "Los gnawa de Marruecos"
+    },
+    {
+     "k": "musica",
+     "id": "bata",
+     "n": "Los tambores batá llegan a Cuba"
+    },
+    {
+     "k": "sec",
+     "id": "orishas",
+     "n": "Los orishas y la diáspora"
+    }
+   ],
+   "tx": "A ambos lados del Sahara y del Atlántico, los descendientes de africanos esclavizados conservaron ceremonias en las que la música llama a los espíritus y lleva al trance: la lila de los gnawa en Marruecos, los toques de batá para los orishas en Cuba. Son tradiciones distintas, de pueblos distintos. Lo que comparten es una historia parecida: la música como memoria de un origen perdido y como forma de seguir unidos. (Nota del proyecto: es un paralelo, no una influencia.)",
+   "fu": [
+    "unesco-gnawa",
+    "wp-gnawa"
+   ]
+  },
+  {
+   "id": "kal",
+   "t": "Indépendance Cha Cha: el son cubano canta la independencia del Congo",
+   "tipo": "transmision",
+   "de": [
+    {
+     "k": "musica",
+     "id": "rcon",
+     "n": "La rumba congoleña"
+    },
+    {
+     "k": "musica",
+     "id": "sonc",
+     "n": "El son llega a La Habana"
+    },
+    {
+     "k": "moderno",
+     "id": "indc",
+     "n": "Independencia del Congo",
+     "a": 1960
+    }
+   ],
+   "tx": "Los ritmos congos viajaron a Cuba con la trata y ayudaron a hacer el son. Los discos de son volvieron al Congo en el siglo XX. En enero de 1960, durante la conferencia de Bruselas que negoció la independencia, Le Grand Kallé y African Jazz lanzaron la canción que celebraría la independencia proclamada el 30 de junio. Una música nacida de la esclavitud acompañó el fin del dominio colonial.",
+   "fu": [
+    "wp-independance",
+    "pam-congo"
+   ]
+  },
+  {
+   "id": "bng",
+   "t": "Una frontera, dos himnos de Tagore",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "musica",
+     "id": "tago",
+     "n": "Tagore, poeta de dos himnos"
+    },
+    {
+     "k": "moderno",
+     "id": "part",
+     "n": "La partición de la India",
+     "a": 1947
+    }
+   ],
+   "tx": "La partición de 1947 cortó Bengala en dos: la parte occidental quedó en la India; la oriental, en Pakistán (desde 1971, Bangladesh). Las canciones de Tagore cruzaron esa frontera: una es el himno de la India; otra, el de Bangladesh. El mismo poeta bengalí da voz a los dos lados de una división que él no llegó a ver.",
+   "fu": [
+    "wp-jana-gana-mana",
+    "wp-amar-sonar-bangla"
+   ]
+  },
+  {
+   "id": "ala",
+   "t": "El cine aprende a cantar en la India",
+   "tipo": "transmision",
+   "de": [
+    {
+     "k": "arte",
+     "id": "cine",
+     "n": "El cinematógrafo"
+    },
+    {
+     "k": "musica",
+     "id": "alam",
+     "n": "Alam Ara: el cine indio empieza a cantar"
+    }
+   ],
+   "tx": "El cinematógrafo se extendió por el mundo en pocos años. Cuando el cine se hizo sonoro, la India no lo usó solo para hablar: desde Alam Ara, en 1931, la canción se volvió el centro de sus películas y la industria del cine pasó a ser la gran industria de la música popular del país.",
+   "fu": [
+    "wp-alam-ara",
+    "se-canciones-cine"
+   ]
+  },
+  {
+   "id": "alv",
+   "t": "La bossa nova y la nueva capital",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "musica",
+     "id": "bosa",
+     "n": "La bossa nova"
+    },
+    {
+     "k": "arquitectura",
+     "id": "bras",
+     "n": "Brasilia"
+    }
+   ],
+   "tx": "La bossa nova y Brasilia nacieron en los mismos años, con la misma idea de un Brasil moderno. El presidente Kubitschek encargó a Tom Jobim y Vinicius de Moraes, los autores de Chega de Saudade, un poema sinfónico para la inauguración de la ciudad: Brasília, Sinfonia da Alvorada, en cinco movimientos, que cuenta la llegada de los obreros, los candangos, al planalto vacío. (Nota del proyecto: las fuentes no coinciden sobre si sonó el 21 de abril de 1960; una dice que no estuvo lista y que se grabó a fines de 1960 y salió en disco en febrero de 1961.)",
+   "fu": [
+    "bb-alvorada",
+    "cm-alvorada"
+   ]
+  },
+  {
+   "id": "vjr",
+   "t": "Víctor Jara y el golpe de 1973",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "musica",
+     "id": "ncan",
+     "n": "La nueva canción latinoamericana"
+    },
+    {
+     "k": "moderno",
+     "id": "chil",
+     "n": "El golpe de Estado en Chile",
+     "a": 1973
+    }
+   ],
+   "tx": "La nueva canción chilena acompañó el gobierno de la Unidad Popular. Tras el golpe militar del 11 de septiembre de 1973, Víctor Jara fue detenido, torturado y asesinado. Muchos de sus compañeros marcharon al exilio. La música que había cantado la reforma agraria pasó a cantarse desde fuera del país.",
+   "fu": [
+    "wp-nueva-cancion",
+    "mch-nueva-cancion"
+   ]
+  },
+  {
+   "id": "kul",
+   "t": "La voz de El Cairo y la radio de Nasser",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "musica",
+     "id": "umku",
+     "n": "Umm Kulthum y la radio"
+    },
+    {
+     "k": "moderno",
+     "id": "suez",
+     "n": "La crisis de Suez",
+     "a": 1956
+    }
+   ],
+   "tx": "Los conciertos mensuales de Umm Kulthum, que la radio llevaba a todo el mundo árabe, eran uno de los momentos de mayor audiencia del Egipto de Nasser. El gobierno lo sabía y emitía discursos políticos junto a ellos. En los años de la crisis de Suez y del nacionalismo árabe, la música y la radio fueron instrumentos de un mismo proyecto político.",
+   "fu": [
+    "wp-umm-kulthum",
+    "harvard-kulthum"
+   ]
+  },
+  {
+   "id": "bjr",
+   "t": "Un repertorio, dos repúblicas",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "musica",
+     "id": "shas",
+     "n": "El Shashmaqam de Bujará"
+    },
+    {
+     "k": "moderno",
+     "id": "urss",
+     "n": "El fin de la Unión Soviética",
+     "a": 1991
+    }
+   ],
+   "tx": "El poder soviético dividió Asia central en repúblicas nacionales y con ellas partió el Shashmaqam, que en Bujará se cantaba en dos lenguas por músicos judíos y musulmanes, en una versión uzbeka y otra tayika. Tras el fin de la Unión Soviética, Uzbekistán y Tayikistán presentaron juntos la candidatura que llevó a la UNESCO a reconocerlo.",
+   "fu": [
+    "unesco-shashmaqom",
+    "wp-shashmaqam"
    ]
   }
  ],
@@ -2365,6 +2641,271 @@
    "enlace": "https://en.wikipedia.org/wiki/Ban_Liang",
    "licencia": "CC BY-SA 4.0; se cita y se resume",
    "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-alla-turca",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Turkish music (style)",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Turkish_music_(style)",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-mehter",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Ottoman military band",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Ottoman_military_band",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-mozart-rapto",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Die Entführung aus dem Serail",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Die_Entf%C3%BChrung_aus_dem_Serail",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-barbat",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Barbat (lute)",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Barbat_(lute)",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-laud-historia",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "History of lute-family instruments",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/History_of_lute-family_instruments",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "unesco-mevlevi",
+   "autoria": "UNESCO, Patrimonio Cultural Inmaterial",
+   "titulo": "Mevlevi Sema ceremony",
+   "anio": 2008,
+   "enlace": "https://ich.unesco.org/en/RL/mevlevi-sema-ceremony-00100",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-mevlevi",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Mevlevi Order",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Mevlevi_Order",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "unesco-gnawa",
+   "autoria": "UNESCO, Patrimonio Cultural Inmaterial",
+   "titulo": "Gnawa",
+   "anio": 2019,
+   "enlace": "https://ich.unesco.org/en/RL/gnawa-01170",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-gnawa",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Gnawa music",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Gnawa_music",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-independance",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Indépendance Cha Cha",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Indépendance_Cha_Cha",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "pam-congo",
+   "autoria": "Cagnolari, Vladimir (PAM, Pan African Music)",
+   "titulo": "#CongoFreedom 1: The Congo dives deep into the Afro-Cuban sound",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://pan-african-music.com/en/congo-freedom-1-the-congo-dives-deep-into-the-afro-cuban-sound/",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-jana-gana-mana",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Jana Gana Mana",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Jana_Gana_Mana",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-amar-sonar-bangla",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Amar Sonar Bangla",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Amar_Sonar_Bangla",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-alam-ara",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Alam Ara",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Alam_Ara",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "se-canciones-cine",
+   "autoria": "The South Asianist (Universidad de Edimburgo)",
+   "titulo": "Artículo sobre la historia de la canción en el cine hindi",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://www.southasianist.ed.ac.uk/southasianist/article/download/167/1005",
+   "licencia": "artículo académico en acceso abierto; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "bb-alvorada",
+   "autoria": "Billboard Brasil",
+   "titulo": "Orquestra mineira toca parceria pouco conhecida de Tom e Vinicius",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://billboard.com.br/orquestra-mineira-toca-parceria-pouco-conhecida-de-tom-e-vinicius/",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "cm-alvorada",
+   "autoria": "Lago, Rudolfo (Correio da Manhã)",
+   "titulo": "Versos de curvas e concreto: poesias e canções que celebram Brasília",
+   "anio": 2026,
+   "enlace": "https://www.correiodamanha.com.br/politica/2026/04/278972-versos-de-curvas-e-concreto-poesias-e-cancoes-que-celebram-brasilia.html",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-nueva-cancion",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Nueva canción",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Nueva_canción",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "mch-nueva-cancion",
+   "autoria": "Memoria Chilena (Biblioteca Nacional de Chile)",
+   "titulo": "La Nueva Canción Chilena",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://www.memoriachilena.gob.cl/602/w3-article-702.html",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-umm-kulthum",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Umm Kulthum",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Umm_Kulthum",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "harvard-kulthum",
+   "autoria": "Danielson, Virginia (Harvard Magazine)",
+   "titulo": "Umm Kulthum Ibrahim",
+   "anio": 1997,
+   "enlace": "https://www.harvardmagazine.com/1997/07/umm-kulthum-ibrahim",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "unesco-shashmaqom",
+   "autoria": "UNESCO, Patrimonio Cultural Inmaterial",
+   "titulo": "Shashmaqom music",
+   "anio": 2008,
+   "enlace": "https://ich.unesco.org/en/RL/shashmaqom-music-00089",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-shashmaqam",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Shashmaqam",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Shashmaqam",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-precious-lord",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Take My Hand, Precious Lord",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Take_My_Hand,_Precious_Lord",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-aretha",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Aretha Franklin",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Aretha_Franklin",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
   }
  ]
 }

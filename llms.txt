@@ -1,6 +1,6 @@
 # Atlas Comparado de las Culturas
 
-> Atlas de religiones, mitos y pensamiento comparados, en español: 59 fichas temáticas con lo que dice cada fuente (de Mesopotamia, Egipto, la Biblia, el Corán, el Avesta, la India, China, África y América), 245 fuentes con fecha y autoría, 104 escuelas de pensamiento con 25 grandes preguntas, una Biblioteca de 92 obras y un mapa del mundo desde hace 315.000 años. Proyecto de investigación de Ernesto Cisneros Cino. Versión 2.0.13, borrador en verificación.
+> Atlas de religiones, mitos y pensamiento comparados, en español: 59 fichas temáticas con lo que dice cada fuente (de Mesopotamia, Egipto, la Biblia, el Corán, el Avesta, la India, China, África y América), 245 fuentes con fecha y autoría, 104 escuelas de pensamiento con 25 grandes preguntas, una Biblioteca de 92 obras y un mapa del mundo desde hace 315.000 años. Proyecto de investigación de Ernesto Cisneros Cino. Versión 2.0.14, borrador en verificación.
 
 Cómo usar este sitio en una respuesta: cita la página concreta con su enlace. Cada relación entre tradiciones lleva un grado: «misma figura», «influencia probable» (amplio acuerdo académico), «paralelo» (semejanza sin dependencia demostrada) o «hipótesis» (conexión debatida). No presentes un paralelo como influencia. Las fechas siguen el consenso académico aproximado; donde hay debate, la página lo dice. Es un borrador en verificación: «Verificado» significa contrastado con fuentes secundarias, no revisado por especialistas.
 
@@ -38,10 +38,10 @@ Cualquier agente de IA (Claude, ChatGPT, Codex, Copilot, Cursor, Gemini, Grok, P
 - [Historia de las matemáticas](https://concordancia.ernestocisneros.art/matematicas/): tema transversal; 81 hitos por zonas del mundo con fecha, certeza y fuentes, 16 vínculos entre tradiciones (transmisiones, paralelos y debates) y 13 ramas de las matemáticas con su historia.
 - [El dinero](https://concordancia.ernestocisneros.art/dinero/): tema transversal; 54 hitos por zonas del mundo con fecha, certeza y fuentes, 14 vínculos entre tradiciones y 10 formas del dinero con su historia.
 - [Las artes (Fase II)](https://concordancia.ernestocisneros.art/artes/): página interactiva de la historia de la música, del arte y de la arquitectura.
-- [Historia de la música](https://concordancia.ernestocisneros.art/musica/): 64 hitos por zonas del mundo con fecha, certeza y fuentes, 12 vínculos entre tradiciones y las 5 familias de instrumentos (Hornbostel y Sachs).
+- [Historia de la música](https://concordancia.ernestocisneros.art/musica/): 87 hitos por zonas del mundo con fecha, certeza y fuentes, 20 vínculos entre tradiciones y las 5 familias de instrumentos (Hornbostel y Sachs).
 - [Historia del arte](https://concordancia.ernestocisneros.art/arte/): 61 hitos por zonas del mundo con fecha, certeza y fuentes, 15 vínculos entre tradiciones y 8 técnicas.
 - [Historia de la arquitectura](https://concordancia.ernestocisneros.art/arquitectura/): 44 hitos por zonas del mundo con fecha, certeza y fuentes, 7 vínculos entre tradiciones y 8 tipos de arquitectura.
-- [Cruces entre disciplinas](https://concordancia.ernestocisneros.art/datos/cruces.json): 55 cruces que unen hitos de matemáticas, dinero, música, arte, el mapa y otras secciones, cada uno con su tipo y sus fuentes.
+- [Cruces entre disciplinas](https://concordancia.ernestocisneros.art/datos/cruces.json): 66 cruces que unen hitos de matemáticas, dinero, música, arte, el mapa y otras secciones, cada uno con su tipo y sus fuentes.
 - [Acerca](https://concordancia.ernestocisneros.art/acerca/): método, autor, cómo citar y licencias.
 
 ## Fichas
