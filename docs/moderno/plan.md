@@ -1,6 +1,6 @@
 # El mundo moderno: plan del capítulo (serie 0.9)
 
-Versión 2.0.18 · 22 de diciembre de 2026
+Versión 3.0.0 · 22 de diciembre de 2026
 
 ## Por qué un capítulo propio
 
@@ -100,6 +100,7 @@ Desde la Revolución industrial los acontecimientos se multiplican (revoluciones
 | 80 | 2.0.16 | Música de Europa y arte: los pendientes de la hoja de ruta |
 | 81 | 2.0.17 | Los últimos pendientes de la Fase II: arquitectura y músicas de Asia oriental |
 | 82 | 2.0.18 | Revisión de cierre de la Fase II |
+| 83 | 3.0.0 | Fase III: Las ciencias, historia de las ciencias |
 | más adelante | hecho | Los dos temas transversales del cierre, matemáticas y dinero (0.9.30 a 0.9.35) |
 
 ## Etapas de la línea del tiempo (0.9.1)

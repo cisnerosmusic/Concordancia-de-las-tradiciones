@@ -15,7 +15,7 @@ BASE = 'https://concordancia.ernestocisneros.art'
 SITIO = 'Atlas Comparado de las Culturas'
 AUTOR = 'Ernesto Cisneros Cino'
 MESES = {m: i + 1 for i, m in enumerate('enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre'.split())}
-GENERADAS = ['caminos', 'fichas', 'fuentes', 'pensamiento', 'textos', 'palabras', 'acerca', 'buscar', 'lenguas', 'musica', 'arte', 'arquitectura', 'artes']
+GENERADAS = ['caminos', 'fichas', 'fuentes', 'pensamiento', 'textos', 'palabras', 'acerca', 'buscar', 'lenguas', 'musica', 'arte', 'arquitectura', 'artes', 'ciencia', 'ciencias']
 
 def leer(p): return open(os.path.join(RAIZ, p), encoding='utf-8').read()
 def jl(p): return json.loads(leer(p))
@@ -177,7 +177,7 @@ def pagina(ruta, titulo, desc, cuerpo, ld=None, crumbs=(), prio='0.6', tipo='art
 <body>
 <a class="salta" href="#contenido">Saltar al contenido</a>
 <header class="cab"><div class="in"><a class="marca" href="{rel}">{SITIO}</a>
-<nav aria-label="Secciones"><a href="{rel}caminos/">Caminos</a><a href="{rel}fichas/">Fichas</a><a href="{rel}pensamiento/">Historia del pensamiento</a><a href="{rel}fuentes/">Fuentes</a><a href="{rel}textos/">Textos</a><a href="{rel}palabras/">Palabras</a><a href="{rel}lenguas/">Lenguas</a><a href="{rel}moderno/">Mundo moderno</a><a href="{rel}matematicas/">Matemáticas</a><a href="{rel}dinero/">Dinero</a><a href="{rel}artes/">Las artes</a><a href="{rel}acerca/">Acerca</a><a href="{rel}buscar/">Buscar</a></nav></div></header>
+<nav aria-label="Secciones"><a href="{rel}caminos/">Caminos</a><a href="{rel}fichas/">Fichas</a><a href="{rel}pensamiento/">Historia del pensamiento</a><a href="{rel}fuentes/">Fuentes</a><a href="{rel}textos/">Textos</a><a href="{rel}palabras/">Palabras</a><a href="{rel}lenguas/">Lenguas</a><a href="{rel}moderno/">Mundo moderno</a><a href="{rel}matematicas/">Matemáticas</a><a href="{rel}dinero/">Dinero</a><a href="{rel}artes/">Las artes</a><a href="{rel}ciencias/">Las ciencias</a><a href="{rel}acerca/">Acerca</a><a href="{rel}buscar/">Buscar</a></nav></div></header>
 <main id="contenido" class="in">
 <nav class="migas" aria-label="Ruta">{nav}</nav>
 {cuerpo}
@@ -899,6 +899,25 @@ def _artes():
     SALIDA['artes/index.html'] = t
     PAGINAS.append(('artes/', '0.8'))
 _artes()
+CIE = jl('datos/ciencia.json')
+_cdesc = 'Historia de las ciencias, primer capítulo de la Fase III del atlas: %d hitos de %d zonas del mundo, de los diarios astronómicos de Babilonia a las ondas gravitacionales, con fecha, grado de certeza y fuentes; %d vínculos entre tradiciones y %d disciplinas con su historia.' % (len(CIE['hitos']), len({h['z'] for h in CIE['hitos']}), len(CIE['vinculos']), len(CIE.get('ramas', [])))
+tema_pagina(CIE, 'ciencia/', 'ciencia', 'Historia de las ciencias',
+            'Cómo observaron, midieron y explicaron el mundo las sociedades: el cielo, la materia, la vida y la Tierra. Un parecido no es una influencia: cuando las fuentes no documentan un contacto, el vínculo se presenta como paralelo; cuando lo discuten, se dice. Se distinguen las teorías consolidadas de las hipótesis. Es el primer capítulo de <a href="../ciencias/">Las ciencias</a>, la Fase III del atlas.',
+            _cdesc, 'Las disciplinas', 'Seis grandes campos: astronomía, física, química, biología, ciencias de la Tierra y del ambiente, y el método y la comunidad científica.', 'Tipos', 'Disciplinas', pag='ciencias/')
+# Página interactiva «Las ciencias» (Fase III): la plantilla scripts/web/ciencias.html más los estilos, la carga de datos y el gráfico de hitos de index.html.
+def _ciencias():
+    ix = open(os.path.join(RAIZ, 'index.html'), encoding='utf-8').read()
+    css = ''.join('<style>%s</style>' % x for x in re.findall(r'<style>(.*?)</style>', ix, re.S))
+    fv = re.search(r'<script>(/\* Los datos se piden con la versión.*?)</script>', ix, re.S).group(1)
+    i = ix.index('function temaT('); j = ix.index("temaT('mt'", i)
+    ver = re.search(r'<span class="ver">(.*?)</span>', ix).group(1)
+    t = open(os.path.join(RAIZ, 'scripts', 'web', 'ciencias.html'), encoding='utf-8').read()
+    t = re.sub(r'<!-- Plantilla.*?-->\n', '', t, flags=re.S)
+    for k, v in (('{{CSS}}', css), ('{{FETCHV}}', fv), ('{{TEMAT}}', ix[i:j].rstrip()), ('{{VER}}', ver), ('{{VERPIE}}', 'v' + VERSION), ('{{BASE}}', BASE), ('{{NHC}}', str(len(CIE['hitos']))), ('{{NZC}}', str(len({h['z'] for h in CIE['hitos']}))), ('{{DESC}}', E(recorta('Las ciencias, Fase III del atlas: la historia de las ciencias (%d hitos) en todo el mundo, de Babilonia a las ondas gravitacionales, con fecha, grado de certeza y fuentes, vínculos entre tradiciones, cruces con las otras disciplinas y simulaciones que genera el navegador.' % len(CIE['hitos']))))):
+        t = t.replace(k, v)
+    SALIDA['ciencias/index.html'] = t
+    PAGINAS.append(('ciencias/', '0.8'))
+_ciencias()
 
 
 # tabla comparativa de las lenguas del catálogo
@@ -1437,7 +1456,9 @@ L = [f'# {SITIO}', '', f'> Atlas de religiones, mitos y pensamiento comparados, 
      '- ' + md_link('Historia de la música', 'musica/') + ': %d hitos por zonas del mundo con fecha, certeza y fuentes, %d vínculos entre tradiciones y las %d familias de instrumentos (Hornbostel y Sachs).' % (len(MUS['hitos']), len(MUS['vinculos']), len(MUS.get('ramas', []))),
      '- ' + md_link('Historia del arte', 'arte/') + ': %d hitos por zonas del mundo con fecha, certeza y fuentes, %d vínculos entre tradiciones y %d técnicas.' % (len(ART['hitos']), len(ART['vinculos']), len(ART.get('ramas', []))),
      '- ' + md_link('Historia de la arquitectura', 'arquitectura/') + ': %d hitos por zonas del mundo con fecha, certeza y fuentes, %d vínculos entre tradiciones y %d tipos de arquitectura.' % (len(ARQ['hitos']), len(ARQ['vinculos']), len(ARQ.get('ramas', []))),
-     '- ' + md_link('Cruces entre disciplinas', 'datos/cruces.json') + ': %d cruces que unen hitos de matemáticas, dinero, música, arte, el mapa y otras secciones, cada uno con su tipo y sus fuentes.' % len(jl('datos/cruces.json')['cruces']),
+     '- ' + md_link('Las ciencias (Fase III)', 'ciencias/') + ': página interactiva de la historia de las ciencias.',
+     '- ' + md_link('Historia de las ciencias', 'ciencia/') + ': %d hitos por zonas del mundo con fecha, certeza y fuentes, %d vínculos entre tradiciones y %d disciplinas.' % (len(CIE['hitos']), len(CIE['vinculos']), len(CIE.get('ramas', []))),
+     '- ' + md_link('Cruces entre disciplinas', 'datos/cruces.json') + ': %d cruces que unen hitos de matemáticas, dinero, música, arte, arquitectura, ciencias, el mapa, el mundo moderno y otras secciones, cada uno con su tipo y sus fuentes.' % len(jl('datos/cruces.json')['cruces']),
      '- ' + md_link('Acerca', 'acerca/') + ': método, autor, cómo citar y licencias.', '', '## Fichas', '']
 for k, n in FAM:
     for f in FIG:

@@ -24,6 +24,9 @@ Generado por `scripts/auditoria.py`; no se edita a mano.
 - arquitectura: hitos que no están en ninguna rama o forma: vitr, ying, bayr
 - arquitectura: hitos sin vínculo (transmisión, paralelo o debate): 29 de 57.
 - arquitectura: zonas y épocas sin ningún hito (17): afr/Antigüedad, mes/Edad Media, mes/Época moderna, mes/Siglos XX y XXI, gre/Época moderna, gre/Siglos XX y XXI, egi/Edad Media, egi/Época moderna, isl/Siglos XX y XXI, ind/Edad Media, ind/Siglos XX y XXI, chi/Época moderna, sea/Antigüedad, sea/Época moderna, sea/Siglos XX y XXI, oce/Antigüedad, oce/Época moderna
+- ciencia: hitos que no están en ninguna rama o forma: ninguno.
+- ciencia: hitos sin vínculo (transmisión, paralelo o debate): 22 de 36.
+- ciencia: zonas y épocas sin ningún hito (26): afr/Antigüedad, afr/Edad Media, afr/Siglos XX y XXI, mes/Edad Media, mes/Época moderna, mes/Siglos XX y XXI, gre/Edad Media, gre/Época moderna, gre/Siglos XX y XXI, isl/Antigüedad, isl/Época moderna, isl/Siglos XX y XXI, ind/Antigüedad, ind/Edad Media, ind/Siglos XX y XXI, chi/Época moderna, chi/Siglos XX y XXI, eur/Antigüedad, eur/Edad Media, ame/Antigüedad, oce/Antigüedad, oce/Edad Media, oce/Época moderna, glo/Antigüedad, glo/Edad Media, glo/Época moderna
 - lenguas: lenguas o variedades sin ningún uso fechado (34 de 81): hebrea, sanscrito, maanyan, arabe-egipcio, chino-antiguo, chino-medio, mandarin, tibetano-clasico, japones, coreano, ainu-hokkaido, tamil-antiguo, tamil, vietnamita, armenio, georgiano, maori, tahitiano, rapanui, samoano, fiyiano, warlpiri, pitjantjatjara, quechua-cusco, aimara-central, lakota, inuktitut, maya-yucateco, lsf, asl, lsm, lse, lsn, kata-kolok
 
 ## Redundancias
@@ -35,6 +38,7 @@ Generado por `scripts/auditoria.py`; no se edita a mano.
 - musica: fuentes repetidas con distinto id: ninguna.
 - arte: fuentes repetidas con distinto id: ninguna.
 - arquitectura: fuentes repetidas con distinto id: ninguna.
+- ciencia: fuentes repetidas con distinto id: ninguna.
 - Una misma fuente con id distinto en matemáticas y dinero: ninguna.
 
 ## Posibles contradicciones
@@ -220,5 +224,32 @@ Generado por `scripts/auditoria.py`; no se edita a mano.
 - arquitectura, ficha yamasaki: el año 1912 de «cuando» no aparece en sus hitos.
 - arquitectura, ficha yamasaki: el año 1986 de «cuando» no aparece en sus hitos.
 - arquitectura, ficha wangshu: el año 1963 de «cuando» no aparece en sus hitos.
+- ciencia, ficha zhangheng: el año 139 de «cuando» no aparece en sus hitos.
+- ciencia, ficha alhaytham: el año 965 de «cuando» no aparece en sus hitos.
+- ciencia, ficha alhaytham: el año 1040 de «cuando» no aparece en sus hitos.
+- ciencia, ficha tusi: el año 1201 de «cuando» no aparece en sus hitos.
+- ciencia, ficha tusi: el año 1274 de «cuando» no aparece en sus hitos.
+- ciencia, ficha kepler: el año 1571 de «cuando» no aparece en sus hitos.
+- ciencia, ficha kepler: el año 1630 de «cuando» no aparece en sus hitos.
+- ciencia, ficha galileo: el año 1564 de «cuando» no aparece en sus hitos.
+- ciencia, ficha galileo: el año 1642 de «cuando» no aparece en sus hitos.
+- ciencia, ficha newton: el año 1643 de «cuando» no aparece en sus hitos.
+- ciencia, ficha newton: el año 1727 de «cuando» no aparece en sus hitos.
+- ciencia, ficha lavoisier: el año 1743 de «cuando» no aparece en sus hitos.
+- ciencia, ficha lavoisier: el año 1758 de «cuando» no aparece en sus hitos.
+- ciencia, ficha lavoisier: el año 1836 de «cuando» no aparece en sus hitos.
+- ciencia, ficha humboldt: el año 1769 de «cuando» no aparece en sus hitos.
+- ciencia, ficha humboldt: el año 1859 de «cuando» no aparece en sus hitos.
+- ciencia, ficha darwin: el año 1809 de «cuando» no aparece en sus hitos.
+- ciencia, ficha darwin: el año 1882 de «cuando» no aparece en sus hitos.
+- ciencia, ficha curie: el año 1867 de «cuando» no aparece en sus hitos.
+- ciencia, ficha curie: el año 1934 de «cuando» no aparece en sus hitos.
+- ciencia, ficha einstein: el año 1879 de «cuando» no aparece en sus hitos.
+- ciencia, ficha einstein: el año 1955 de «cuando» no aparece en sus hitos.
+- ciencia, ficha meitner: el año 1878 de «cuando» no aparece en sus hitos.
+- ciencia, ficha meitner: el año 1968 de «cuando» no aparece en sus hitos.
+- ciencia, ficha franklin: el año 1920 de «cuando» no aparece en sus hitos.
+- ciencia, ficha piailug: el año 1932 de «cuando» no aparece en sus hitos.
+- ciencia, ficha piailug: el año 2010 de «cuando» no aparece en sus hitos.
 
 (Nota: estas comprobaciones solo señalan candidatos; la decisión es de una persona.)

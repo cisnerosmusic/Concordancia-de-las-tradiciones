@@ -773,6 +773,10 @@
    "clase": "proyecto",
    "nota": "Cruces entre disciplinas: une hitos de matemáticas, dinero, música, arte, el mapa y otras secciones, con su tipo (transmisión, paralelo, debate o contexto) y sus fuentes."
   },
+  "datos/ciencia.json": {
+   "clase": "proyecto",
+   "nota": "Historia de las ciencias (Fase III): zonas, hitos con fecha, certeza y fuentes, vínculos entre tradiciones, disciplinas y protagonistas."
+  },
   "datos/arquitectura.json": {
    "clase": "proyecto",
    "nota": "Historia de la arquitectura (Fase II): zonas, hitos con fecha, certeza y fuentes, vínculos entre tradiciones, tipos de arquitectura y protagonistas. Las imágenes de los edificios no se copian: se enlazan a sus fuentes."

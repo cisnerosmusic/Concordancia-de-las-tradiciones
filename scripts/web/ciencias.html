@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Plantilla de la página «Las ciencias» (Fase III). La edita una persona; scripts/web/generar.py la copia a ciencias/index.html
+     y le añade los estilos, la carga de datos y el gráfico de hitos de index.html, para que las páginas no se separen. -->
+<title>Las ciencias: historia de las ciencias · Atlas Comparado de las Culturas</title>
+<meta name="description" content="{{DESC}}">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="author" content="Ernesto Cisneros Cino">
+<link rel="canonical" href="{{BASE}}/ciencias/">
+<link rel="alternate" hreflang="es" href="{{BASE}}/ciencias/">
+<link rel="alternate" hreflang="x-default" href="{{BASE}}/ciencias/">
+<link rel="alternate" type="text/markdown" title="Resumen para modelos de lenguaje" href="{{BASE}}/llms.txt">
+<link rel="icon" href="../favicon.ico" sizes="48x48">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta name="theme-color" content="#0B0F0D">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Atlas Comparado de las Culturas">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="Las ciencias: historia de las ciencias">
+<meta property="og:description" content="{{DESC}}">
+<meta property="og:url" content="{{BASE}}/ciencias/">
+<meta property="og:image" content="{{BASE}}/og.png">
+<link rel="preload" href="../fonts/spectral-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/marcellus-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../fonts/tipografias.css">
+{{CSS}}
+<style>
+.arhd{padding:clamp(24px,3vw,44px) max(5vw,16px) 10px;border-bottom:1px solid var(--line)}
+.arhd h1{font-size:clamp(34px,5vw,54px);margin:6px 0 10px}
+.arnav{display:flex;flex-wrap:wrap;gap:8px 18px;margin:6px 0 4px;font-size:16px}
+.arnav a{color:var(--ink)}.arnav small{color:var(--mute)}
+.armig{font-size:14px;color:var(--mute);margin:0 0 6px}.armig a{color:var(--mute)}
+.arprox{max-width:80ch}.arprox li{margin:4px 0}
+.apr .ritmo{font:600 22px/1.4 ui-monospace,Menlo,Consolas,monospace;letter-spacing:.12em;word-break:break-all;margin:8px 0}
+.apr .arm{display:grid;grid-template-columns:auto 1fr auto;gap:4px 10px;align-items:center;font-size:14.5px;margin:8px 0}
+.apr .arm input{width:100%}
+.apr canvas{display:block;width:100%;max-width:480px;height:auto;border:1px solid var(--line);border-radius:8px;margin:6px 0 10px}
+.apr select{display:block;min-width:12em;max-width:100%;padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:inherit;font:inherit;margin:2px 0 8px}
+.arpie{padding:22px max(5vw,16px);border-top:1px solid var(--line);color:var(--mute);font-size:14.5px}
+</style>
+<script>{{FETCHV}}</script>
+</head>
+<body>
+<header class="arhd"><div class="in">
+<p class="armig"><a href="../">Atlas Comparado de las Culturas</a> <span aria-hidden="true">›</span> Las ciencias</p>
+<span class="ver">{{VER}}</span>
+<h1>Las ciencias</h1>
+<p class="lead">Fase III del atlas: cómo los seres humanos aprendieron a observar, medir y explicar el mundo, en todas las culturas y con el mismo método que el resto del proyecto. Cada hito lleva su fecha, su grado de certeza y sus fuentes; un parecido entre dos tradiciones no prueba un contacto. Se distingue lo que está consolidado de lo que es hipótesis o se discute. Las simulaciones las hace tu navegador en el momento; ningún ejemplo pide materiales ni experimentos peligrosos.</p>
+<nav class="arnav" aria-label="Capítulos de la Fase III"><a href="#ciencia">Historia de las ciencias</a> <a href="../ciencia/">Consulta: ciencias</a> <a href="../#hoja">Hoja de ruta</a> <small>Próximos capítulos: tecnología, computación, lenguajes de programación, inteligencia artificial</small></nav>
+</div></header>
+<main>
+<section class="band" id="ciencia"><div class="in">
+<h2>Historia de las ciencias</h2>
+<p class="lead">Del cielo anotado noche tras noche en Babilonia a las ondas gravitacionales: astronomía, física, química, biología y ciencias de la Tierra, con los métodos y las comunidades que las hicieron posibles. La ciencia no avanza por genios aislados: cada hito tiene detrás observaciones de otros, instrumentos, traducciones y debates. El tiempo corre de izquierda a derecha y cada franja es una zona del mundo; la escala no es uniforme. Toca un hito para leer su ficha.</p>
+<div class="chips" id="cif" role="group" aria-label="Épocas"></div>
+<p class="hint swipe">Desliza hacia los lados para ver el resto.</p><div class="scroll" id="ciw"><svg id="ci" class="tmsvg" role="group" aria-label="Línea del tiempo de los hitos de la historia de las ciencias por zonas del mundo; la lista de abajo los describe"></svg></div>
+<p class="hint mtleg"><span><i class="mth"></i>Documentado</span><span><i class="mtd"></i>Fecha o alcance en debate</span><span><i class="mtt"></i>Tradición sin confirmar</span><span><i class="mtb"></i>Periodo</span></p>
+<div id="cix" aria-live="polite"></div>
+<h3 class="pzh">Transmisiones, paralelos y debates</h3>
+<p class="hint" style="max-width:80ch">Lo que pasó de una tradición a otra cuando hay pruebas; también lo que solo se parece. Elige uno: el gráfico une sus hitos con una línea continua (transmisión documentada), discontinua (paralelo sin contacto probado) o de puntos (se discute).</p>
+<div id="civ" class="mtg"></div>
+<h3 class="pzh">Cruces con otras disciplinas</h3>
+<p class="hint" style="max-width:80ch">Lo que esta historia comparte con las otras del atlas: la misma época, el mismo lugar, la misma gente, una técnica que pasa de un campo a otro. Cada cruce dice si es una transmisión documentada, un paralelo, un debate o un contexto común. Además enlaza con los hitos de las otras disciplinas.</p>
+<div id="cik" class="mtk"></div>
+<h3 class="pzh">Las disciplinas</h3>
+<p class="hint" style="max-width:80ch">Seis grandes campos, con sus ramas. Pulsa «En el gráfico» para ver los hitos de cada disciplina.</p>
+<div class="mtrw"><table class="mtr" id="cir"><thead><tr><th scope="col">Disciplina</th><th scope="col">Qué es y de dónde viene</th><th scope="col">Ramas</th><th scope="col">Hitos</th></tr></thead><tbody></tbody></table></div>
+<h3 class="pzh" id="cipe">Protagonistas</h3>
+<p class="hint" style="max-width:80ch">Quiénes están detrás de algunos de estos hitos, en una línea. Cada ficha resume sus hitos y usa sus mismas fuentes. Detrás de cada nombre hay ayudantes, traductores, informantes y comunidades que no siempre quedaron registrados.</p>
+<div id="cip" class="mtg mtpp"></div>
+<h3 class="pzh" id="ciapr">Para aprender</h3>
+<p class="hint" style="max-width:80ch">Tres ideas de esta historia para ver y probar con simulaciones: las órbitas de Kepler, la semivida de la radiactividad y la expansión del universo. Los cálculos y los dibujos los hace tu navegador; nada se envía.</p>
+<div class="apr">
+<div class="card"><h4>La tercera ley de Kepler</h4><p>Kepler encontró en 1619 que el cuadrado del periodo de un planeta es proporcional al cubo del tamaño de su órbita: con el periodo <i>T</i> en años y el semieje <i>a</i> en unidades astronómicas (la distancia media de la Tierra al Sol), <i>T</i>² = <i>a</i>³. Mueve el tamaño de la órbita y compara la velocidad con la de la Tierra.</p><canvas id="ciKc" width="480" height="260" role="img" aria-label="Dos planetas girando alrededor del Sol: la Tierra y otro con la órbita elegida"></canvas><div class="arm"><label for="ciKa">Semieje</label><input type="range" id="ciKa" min="0.4" max="5.2" step="0.1" value="1.5"><span id="ciKv"></span></div><div class="out" id="ciKout"></div><p class="src">Valores de referencia: Mercurio 0,39; Venus 0,72; Marte 1,52; Júpiter 5,20 unidades astronómicas. Fuente: <a href="https://en.wikipedia.org/wiki/Kepler%27s_laws_of_planetary_motion">Wikipedia, Kepler’s laws of planetary motion</a>.</p></div>
+<div class="card"><h4>La semivida</h4><p>Un núcleo radiactivo no tiene edad: en cada instante tiene la misma probabilidad de desintegrarse. Por eso, tras un tiempo fijo llamado semivida, queda más o menos la mitad de los núcleos, sea cual sea su número. Es la base de la datación por carbono 14 (semivida de unos 5730 años). Pulsa para simular mil núcleos.</p><canvas id="ciDc" width="480" height="220" role="img" aria-label="Simulación de mil núcleos que se desintegran al azar, con la curva de la mitad en cada semivida"></canvas><button class="chip" type="button" id="ciDb">Simular</button><div class="out" id="ciDout"></div><p class="src">Simulación hecha por el proyecto con números al azar; no usa datos de laboratorio.</p></div>
+<div class="card"><h4>La ley de Hubble-Lemaître</h4><p>Cuanto más lejos está una galaxia, más rápido se aleja: <i>v</i> = <i>H</i>₀ · <i>d</i>. Las mediciones actuales de <i>H</i>₀ no coinciden del todo: las basadas en el fondo de microondas dan unos 67 km/s por megapársec y las basadas en estrellas cercanas, unos 73. Es la llamada «tensión de Hubble», un problema abierto. Elige una distancia.</p><div class="arm"><label for="ciHd">Distancia</label><input type="range" id="ciHd" min="1" max="1000" step="1" value="100"><span id="ciHv"></span></div><div class="out" id="ciHout"></div><p class="src">Un megapársec son unos 3,26 millones de años luz. Fuente: <a href="https://en.wikipedia.org/wiki/Hubble%27s_law">Wikipedia, Hubble’s law</a>.</p></div>
+</div>
+<details class="pzl"><summary>Todos los hitos, por zonas</summary><div id="cil"></div></details>
+<p class="hint" style="max-width:80ch">Primer lote: {{NHC}} hitos de {{NZC}} zonas del mundo. Faltan, entre otros, la alquimia y la química de China, la India y el mundo islámico, la medicina como ciencia (llegará en la Fase IV), la botánica de los herbarios y los jardines, la meteorología, la ecología y la ciencia de los siglos XX y XXI en Asia, África y América Latina; llegarán en las próximas revisiones. Donde los datos no alcanzan, la ficha lo dice en una nota del proyecto. Página de consulta: <a href="../ciencia/">Historia de las ciencias</a>. Estado: borrador, abierto a revisión.</p>
+</div></section>
+</main>
+<footer class="arpie"><div class="in">Atlas Comparado de las Culturas · Las ciencias · {{VERPIE}} · © 2026 Ernesto Cisneros Cino · <a href="https://creativecommons.org/licenses/by/4.0/deed.es" rel="license">CC BY 4.0</a> · <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones">Repositorio</a> · <a href="../">Volver al atlas</a></div></footer>
+<script>
+{{TEMAT}}
+temaT('ci','ciencia','../datos/ciencia.json','Disciplinas');
+</script>
+<script>
+/* Simulaciones de «Para aprender». Todo se calcula en el navegador. */
+(()=>{const $=i=>document.getElementById(i);
+const fx=(n,d)=>n.toLocaleString('es',{maximumFractionDigits:d,minimumFractionDigits:d});
+const css=v=>getComputedStyle(document.documentElement).getPropertyValue(v).trim()||'#888';
+/* Kepler */
+const kc=$('ciKc'),kx=kc.getContext('2d');let t0=null,raf=0;
+const kout=()=>{const a=+$('ciKa').value,T=Math.pow(a,1.5);$('ciKv').textContent=fx(a,1)+' UA';$('ciKout').textContent=`Semieje ${fx(a,2)} UA: periodo ${fx(T,2)} años (${fx(T*365.25,0)} días). Velocidad media ${fx(29.8/Math.sqrt(a),1)} km/s, frente a 29,8 km/s de la Tierra.`};
+const draw=ts=>{t0??=ts;const s=(ts-t0)/1000,a=+$('ciKa').value,W=kc.width,Hh=kc.height,cx=W/2,cy=Hh/2,esc=Math.min(W,Hh)/2/5.6;kx.clearRect(0,0,W,Hh);
+kx.strokeStyle=css('--line');kx.lineWidth=1;[1,a].forEach(r=>{kx.beginPath();kx.arc(cx,cy,r*esc,0,2*Math.PI);kx.stroke()});
+kx.fillStyle='#E0B43A';kx.beginPath();kx.arc(cx,cy,7,0,2*Math.PI);kx.fill();
+const pl=(r,T,col)=>{const ang=2*Math.PI*s/(4*T);kx.fillStyle=col;kx.beginPath();kx.arc(cx+r*esc*Math.cos(ang),cy-r*esc*Math.sin(ang),5,0,2*Math.PI);kx.fill()};
+pl(1,1,'#5B7DB1');pl(a,Math.pow(a,1.5),'#C8553D');raf=requestAnimationFrame(draw)};
+$('ciKa').oninput=kout;kout();
+if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches){draw(0);cancelAnimationFrame(raf)}else raf=requestAnimationFrame(draw);
+/* Semivida */
+const dc=$('ciDc'),dx=dc.getContext('2d');
+const sim=()=>{const N=1000,P=8,pasos=P*20,p=1-Math.pow(.5,1/20);let n=N;const ser=[n];for(let i=0;i<pasos;i++){let d=0;for(let j=0;j<n;j++)if(Math.random()<p)d++;n-=d;ser.push(n)}
+const W=dc.width,Hh=dc.height,m=24;dx.clearRect(0,0,W,Hh);dx.strokeStyle=css('--line');dx.beginPath();dx.moveTo(m,4);dx.lineTo(m,Hh-m);dx.lineTo(W-4,Hh-m);dx.stroke();
+const X=i=>m+(W-m-6)*i/pasos,Y=v=>Hh-m-(Hh-m-8)*v/N;
+dx.setLineDash([4,4]);dx.strokeStyle='#9AA5B1';dx.beginPath();for(let i=0;i<=pasos;i++){const v=N*Math.pow(.5,i/20);i?dx.lineTo(X(i),Y(v)):dx.moveTo(X(i),Y(v))}dx.stroke();dx.setLineDash([]);
+dx.strokeStyle='#C8553D';dx.lineWidth=2;dx.beginPath();ser.forEach((v,i)=>i?dx.lineTo(X(i),Y(v)):dx.moveTo(X(i),Y(v)));dx.stroke();dx.lineWidth=1;
+dx.fillStyle=css('--mute');dx.font='12px sans-serif';for(let k=1;k<=P;k++)dx.fillText(k,X(k*20)-3,Hh-8);
+$('ciDout').textContent=`Tras una semivida quedan ${ser[20]} de 1000 núcleos; tras dos, ${ser[40]}; tras tres, ${ser[60]}. La curva roja es la simulación; la de puntos, la mitad exacta en cada semivida.`};
+$('ciDb').onclick=sim;sim();
+/* Hubble-Lemaître */
+const hout=()=>{const d=+$('ciHd').value;$('ciHv').textContent=fx(d,0)+' Mpc';$('ciHout').textContent=`A ${fx(d,0)} megapársecs (unos ${fx(d*3.26,0)} millones de años luz): con H₀ = 67, se aleja a ${fx(67*d,0)} km/s; con H₀ = 73, a ${fx(73*d,0)} km/s. Diferencia: ${fx(6*d,0)} km/s.`};
+$('ciHd').oninput=hout;hout();
+})();
+</script>
+</body>
+</html>

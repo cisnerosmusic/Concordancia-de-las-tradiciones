@@ -200,6 +200,7 @@ CC BY 4.0 (obra del proyecto): uso libre, incluso comercial, citando la autoría
 | `datos/dinero.json` | Tema transversal «El dinero»: zonas, hitos con fecha, certeza y fuentes, vínculos entre tradiciones y formas del dinero. |
 | `datos/musica.json` | Historia de la música (Fase II): zonas, hitos con fecha, certeza y fuentes, vínculos entre tradiciones, familias de instrumentos y protagonistas. |
 | `datos/cruces.json` | Cruces entre disciplinas: une hitos de matemáticas, dinero, música, arte, el mapa y otras secciones, con su tipo (transmisión, paralelo, debate o contexto) y sus fuentes. |
+| `datos/ciencia.json` | Historia de las ciencias (Fase III): zonas, hitos con fecha, certeza y fuentes, vínculos entre tradiciones, disciplinas y protagonistas. |
 | `datos/arquitectura.json` | Historia de la arquitectura (Fase II): zonas, hitos con fecha, certeza y fuentes, vínculos entre tradiciones, tipos de arquitectura y protagonistas. Las imágenes de los edificios no se copian: se enlazan a sus fuentes. |
 | `datos/arte.json` | Historia del arte (Fase II): zonas, hitos con fecha, certeza y fuentes, vínculos entre tradiciones, técnicas y protagonistas. Las imágenes de las obras no se copian: se enlazan a sus fuentes. |
 | `datos/matematicas.json` | Tema transversal «Historia de las matemáticas»: zonas, hitos con fecha, certeza y fuentes, y vínculos entre ellos (transmisiones, paralelos y debates). |

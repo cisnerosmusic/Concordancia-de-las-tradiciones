@@ -330,7 +330,7 @@ footer{font-size:14px;color:var(--mute);padding:24px max(5vw,16px);border-top:1p
 <body>
 <header class="arhd"><div class="in">
 <p class="armig"><a href="../">Atlas Comparado de las Culturas</a> <span aria-hidden="true">›</span> Las artes</p>
-<span class="ver">v2.0.18 · borrador en verificación · 22 dic 2026</span>
+<span class="ver">v3.0.0 · borrador en verificación · 22 dic 2026</span>
 <h1>Las artes</h1>
 <p class="lead">Fase II del atlas: la historia de la música, del arte y de la arquitectura en todo el mundo, con el mismo método que el resto del proyecto. Cada hito lleva su fecha, su grado de certeza y sus fuentes; un parecido entre dos tradiciones no prueba un contacto. Las imágenes de obras y edificios se enlazan a sus fuentes, no se copian aquí. Los sonidos y los dibujos de los ejemplos los genera tu navegador en el momento.</p>
 <nav class="arnav" aria-label="Capítulos de la Fase II"><a href="#musica">Historia de la música</a> <a href="#arte">Historia del arte</a> <a href="#arquitectura">Historia de la arquitectura</a> <a href="../musica/">Consulta: música</a> <a href="../arte/">Consulta: arte</a> <a href="../arquitectura/">Consulta: arquitectura</a> <a href="../#hoja">Hoja de ruta</a></nav>
@@ -443,15 +443,16 @@ footer{font-size:14px;color:var(--mute);padding:24px max(5vw,16px);border-top:1p
 <p class="hint" style="max-width:80ch">Hasta ahora: 57 hitos de 11 zonas del mundo. Los vacíos señalados en la hoja de ruta ya tienen su primer lote; quedan muchas épocas y regiones por ampliar, que llegarán en las próximas revisiones. Donde los datos no alcanzan, la ficha lo dice en una nota del proyecto. Página de consulta: <a href="../arquitectura/">Historia de la arquitectura</a>. Estado: borrador, abierto a revisión.</p>
 </div></section>
 </main>
-<footer class="arpie"><div class="in">Atlas Comparado de las Culturas · Las artes · v2.0.18 · © 2026 Ernesto Cisneros Cino · <a href="https://creativecommons.org/licenses/by/4.0/deed.es" rel="license">CC BY 4.0</a> · <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones">Repositorio</a> · <a href="../">Volver al atlas</a></div></footer>
+<footer class="arpie"><div class="in">Atlas Comparado de las Culturas · Las artes · v3.0.0 · © 2026 Ernesto Cisneros Cino · <a href="https://creativecommons.org/licenses/by/4.0/deed.es" rel="license">CC BY 4.0</a> · <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones">Repositorio</a> · <a href="../">Volver al atlas</a></div></footer>
 <script>
 function temaT(P,SEC,FILE,RL){const $=i=>document.getElementById(i),w=$(P+'w'),svg=$(P),X0=$(P+'x'),VV=$(P+'v'),LS=$(P+'l'),Fi=$(P+'f'),NS='http://www.w3.org/2000/svg';
 const esc=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const CE={h:'documentado',d:'fecha o alcance en debate',t:'tradición sin confirmar',i:'reconstruido'},TV={transmision:'Transmisión documentada',paralelo:'Paralelo sin contacto probado',debate:'Se discute'};
 const ERAS=[['Todas',-1e9,1e9],['Antigüedad',-1e9,499],['Edad Media',500,1499],['Época moderna',1500,1899],['Siglos XX y XXI',1900,1e9]];
 let D=null,ZI={},HI={},FI={},RI={},sel='',vin='',ram='',era=0,MG={},MDN={},MTN={},CZ=[],CF={};
-const B=FILE.startsWith('../')?'../':'',KN={matematicas:'Matemáticas',dinero:'Dinero',musica:'Música',arte:'Arte',arquitectura:'Arquitectura',mapa:'El mundo en el tiempo',moderno:'Mundo moderno',sec:'otras secciones del atlas'},TC={transmision:'Transmisión documentada',paralelo:'Paralelo sin contacto probado',debate:'Se discute',contexto:'Mismo contexto: misma época, lugar o sociedad'};
-const CU=x=>{const ix=B,ar=B?'':'artes/';return x.k==='mapa'?`${ix}#mundo?a=${x.a}&amp;s=${x.id}`:x.k==='moderno'?`${ix}#moderno?a=${x.a}&amp;s=${x.id}`:x.k==='sec'?`${ix}#${x.id}`:`${x.k==='musica'||x.k==='arte'||x.k==='arquitectura'?ar:ix}#${x.k}?h=${x.id}`};
+const B=FILE.startsWith('../')?'../':'',KN={matematicas:'Matemáticas',dinero:'Dinero',musica:'Música',arte:'Arte',arquitectura:'Arquitectura',ciencia:'Ciencias',mapa:'El mundo en el tiempo',moderno:'Mundo moderno',sec:'otras secciones del atlas'},TC={transmision:'Transmisión documentada',paralelo:'Paralelo sin contacto probado',debate:'Se discute',contexto:'Mismo contexto: misma época, lugar o sociedad'};
+const PGH=B?(location.pathname.includes('/ciencias/')?'ciencias':'artes'):'',PGK=k=>['musica','arte','arquitectura'].includes(k)?'artes':k==='ciencia'?'ciencias':'';
+const CU=x=>{const ix=B;if(x.k==='mapa')return `${ix}#mundo?a=${x.a}&amp;s=${x.id}`;if(x.k==='moderno')return `${ix}#moderno?a=${x.a}&amp;s=${x.id}`;if(x.k==='sec')return `${ix}#${x.id}`;const p=PGK(x.k);return `${p===PGH?'':B+(p?p+'/':'')}#${x.k}?h=${x.id}`};
 const cz1=(c,me)=>`<div class="mtcz"><p class="pzk">${KN[SEC]} y ${[...new Set(c.de.filter(x=>x.k!==SEC).map(x=>KN[x.k]))].join(', ')} · ${TC[c.tipo]}</p><p><b>${esc(c.t)}.</b> ${esc(c.tx)}</p><p class="mtfu">Une: ${c.de.filter(x=>!(me&&x.k===SEC&&x.id===me)).map(x=>`<a href="${CU(x)}">${esc(x.n)}</a> <small>(${KN[x.k]})</small>`).join(' · ')}</p><p class="mtfu">Fuentes: ${c.fu.map(f=>{const s=CF[f];return s?(s.enlace?`<a href="${esc(s.enlace)}" rel="noopener">${esc(s.titulo)}</a>`:esc(s.titulo)):esc(f)}).join(' · ')}.</p></div>`;
 const rh=id=>{const r=RI[id],out=new Set(r.h);(D.ramas||[]).filter(x=>x.de===id).forEach(x=>rh(x.id).forEach(h=>out.add(h)));return out};
 const yr=y=>y<-9999?`hace unos ${(-y+2000).toLocaleString('es')} años`:y<0?(-y)+' a. C.':String(y);

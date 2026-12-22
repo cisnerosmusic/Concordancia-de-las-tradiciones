@@ -1,5 +1,15 @@
 # Registro de cambios
 
+## v3.0.0 · 2026-12-22 · Fase III: Las ciencias
+
+- Empieza la Fase III de la hoja de ruta (ciencia, tecnología y computación) con una página propia, «Las ciencias», y su primer capítulo, la historia de las ciencias.
+- 36 hitos de 10 zonas del mundo: de los diarios astronómicos de Babilonia (652 antes de nuestra era) a las ondas gravitacionales (2015), con Zhang Heng, Ibn al-Haytham, la supernova de 1054, Maragha, el Códice de Dresde, los manuscritos de Tombuctú, el Jantar Mantar, Humboldt, la navegación polinesia, el agujero de ozono y CRISPR.
+- Seis disciplinas, seis vínculos, catorce protagonistas y tres simulaciones (las órbitas de Kepler, la semivida, la ley de Hubble-Lemaître con su tensión abierta).
+- Diez cruces nuevos con las matemáticas, el arte, el mapa y el mundo moderno; los enlaces de los cruces saben ya en qué página están.
+- Página de consulta ciencia/ y enlaces desde la portada.
+- La hoja de ruta cierra la versión 2.0 y abre la 3.0.
+- Revisión: el portero no tuvo propuestas que revisar del 19 al 22 de diciembre.
+
 ## v2.0.18 · 2026-12-22 · Revisión de cierre de la Fase II
 
 - Revisión general antes de la Fase III con la auditoría del proyecto.

@@ -1,0 +1,1477 @@
+{
+ "nota": "Historia de las ciencias, primer capítulo de la Fase III del atlas: hitos por zonas del mundo, con su fecha, su grado de certeza y sus fuentes; los vínculos entre ellos (transmisiones documentadas, paralelos y debates); las disciplinas con su historia y protagonistas. Un parecido no es una influencia. Se distinguen las teorías consolidadas de las hipótesis.",
+ "zonas": [
+  {
+   "id": "afr",
+   "n": "África",
+   "color": "#C9A227"
+  },
+  {
+   "id": "mes",
+   "n": "Mesopotamia y Levante",
+   "color": "#C8553D"
+  },
+  {
+   "id": "gre",
+   "n": "Grecia y el Mediterráneo",
+   "color": "#5B7DB1"
+  },
+  {
+   "id": "isl",
+   "n": "Persia y el mundo islámico",
+   "color": "#7FA35B"
+  },
+  {
+   "id": "ind",
+   "n": "India",
+   "color": "#E07A5F"
+  },
+  {
+   "id": "chi",
+   "n": "China y Asia oriental",
+   "color": "#3FBFB0"
+  },
+  {
+   "id": "eur",
+   "n": "Europa",
+   "color": "#8C7AE6"
+  },
+  {
+   "id": "ame",
+   "n": "América",
+   "color": "#B07AA1"
+  },
+  {
+   "id": "oce",
+   "n": "Oceanía",
+   "color": "#4FA3A5"
+  },
+  {
+   "id": "glo",
+   "n": "El mundo conectado",
+   "color": "#9AA5B1"
+  }
+ ],
+ "hitos": [
+  {
+   "id": "diab",
+   "t": "Los diarios astronómicos de Babilonia",
+   "z": "mes",
+   "a": -652,
+   "c": "h",
+   "tx": "Durante unos seiscientos años los astrónomos de Babilonia anotaron noche tras noche lo que veían en el cielo, junto con el tiempo que hacía, el nivel del río y el precio de la cebada. La tablilla fechada más antigua que se conserva es de 652 antes de nuestra era; la más reciente, de 61. Con esos registros, escritos con números de base 60, aprendieron que los fenómenos del cielo se repiten en ciclos y que pueden calcularse de antemano. Es la serie de observaciones científicas sistemáticas más larga de la Antigüedad. La mayoría de las tablillas está en el Museo Británico.",
+   "fu": [
+    "wp-diarios",
+    "livius-diarios"
+   ],
+   "b": -61
+  },
+  {
+   "id": "aris",
+   "t": "Aristóteles observa a los animales",
+   "z": "gre",
+   "a": -350,
+   "c": "h",
+   "tx": "En el siglo IV antes de nuestra era, Aristóteles reunió en la Historia de los animales y otras obras observaciones de cientos de especies: cómo nacen, cómo se alimentan, de qué partes están hechos. Muchas proceden de la laguna de la isla de Lesbos, donde vivió unos años. Junto a errores evidentes hay descripciones que los naturalistas solo confirmaron siglos después, como la reproducción de ciertos tiburones. Durante casi dos mil años su obra fue la base de la biología en el Mediterráneo y en el mundo islámico.",
+   "fu": [
+    "wp-historia-animales"
+   ]
+  },
+  {
+   "id": "zhan",
+   "t": "El sismoscopio de Zhang Heng",
+   "z": "chi",
+   "a": 132,
+   "c": "h",
+   "tx": "En el año 132, el astrónomo de la corte Han Zhang Heng presentó en Luoyang un vaso de bronce con ocho dragones alrededor; cuando la tierra temblaba lejos, uno de ellos dejaba caer una bola en la boca de un sapo e indicaba la dirección del sismo. Según la historia de los Han posteriores, en 138 el aparato señaló un temblor que nadie había sentido en la capital; días después llegó la noticia de un terremoto en el noroeste. Zhang Heng también construyó una esfera armilar movida por agua y catalogó miles de estrellas.",
+   "fu": [
+    "wp-zhang-heng",
+    "mt-zhang"
+   ]
+  },
+  {
+   "id": "alha",
+   "t": "Ibn al-Haytham y el Libro de la óptica",
+   "z": "isl",
+   "a": 1011,
+   "c": "h",
+   "tx": "Entre 1011 y 1021, retenido en El Cairo por el califa al-Hakim, el sabio de Basora Ibn al-Haytham escribió los siete libros de su Óptica. Sostuvo que vemos porque la luz entra en el ojo desde los objetos, no porque el ojo lance rayos. Lo apoyó en experimentos con cámaras oscuras, espejos y lentes. Insistía en comprobar cada afirmación con la experiencia. Traducido al latín, su libro influyó en la óptica europea hasta Kepler.",
+   "fu": [
+    "wp-alhacen",
+    "nature-alhacen"
+   ],
+   "b": 1021
+  },
+  {
+   "id": "sn54",
+   "t": "La estrella invitada de 1054",
+   "z": "chi",
+   "a": 1054,
+   "c": "h",
+   "tx": "En julio de 1054 los astrónomos de la corte Song anotaron la aparición de una «estrella invitada» cerca de la constelación de Tauro: durante veintitrés días se vio a plena luz del día y siguió visible de noche casi dos años. También la registraron en Japón y en el mundo islámico. En el siglo XX los astrónomos comprobaron que era una supernova, la explosión de una estrella; sus restos son la nebulosa del Cangrejo. Los registros chinos permiten fechar con precisión su origen.",
+   "fu": [
+    "wp-sn1054",
+    "nasa-1054"
+   ],
+   "b": 1056
+  },
+  {
+   "id": "mara",
+   "t": "El observatorio de Maragha",
+   "z": "isl",
+   "a": 1259,
+   "c": "h",
+   "tx": "En 1259, un año después de saquear Bagdad, el mongol Hülegü mandó construir en Maragha, en el noroeste de Irán, un observatorio para el sabio Nasir al-Din al-Tusi. Reunió instrumentos, una gran biblioteca y astrónomos de Persia, del mundo árabe y de China. Allí se compusieron nuevas tablas astronómicas y modelos planetarios que corregían a Ptolomeo; uno de ellos, el «par de Tusi», reaparece en la obra de Copérnico, aunque cómo llegó hasta él se discute. En la década de 1420 Ulugh Beg fundó en Samarcanda otro gran observatorio de esa tradición.",
+   "fu": [
+    "wp-maragha",
+    "wp-ulugh-beg"
+   ]
+  },
+  {
+   "id": "dres",
+   "t": "Las tablas de Venus del Códice de Dresde",
+   "z": "ame",
+   "a": 1200,
+   "c": "d",
+   "tx": "Uno de los pocos libros mayas que sobrevivieron a la conquista, el Códice de Dresde, contiene tablas que siguen los ciclos del planeta Venus durante más de un siglo, con correcciones acumuladas para que no se desfasen, además de tablas de eclipses. Los mayas registraban esos ciclos con su sistema de numeración de base 20 y su cero. (Nota del proyecto: la fecha del códice se discute; suele situarse entre los siglos XI y XIV, como copia de tablas más antiguas.)",
+   "fu": [
+    "wp-codice-dresde"
+   ]
+  },
+  {
+   "id": "tomb",
+   "t": "Los manuscritos científicos de Tombuctú",
+   "z": "afr",
+   "a": 1550,
+   "c": "d",
+   "tx": "En las bibliotecas familiares de Tombuctú, en el actual Malí, se conservan cientos de miles de manuscritos copiados o escritos entre los siglos XIII y XX. Junto al derecho y la teología hay tratados de astronomía, matemáticas y medicina: tablas de las posiciones de las estrellas, cálculos de eclipses y del calendario. Muchos son del siglo XVI, cuando la ciudad era un gran centro de estudios del Sahel. En 2012 y 2013 sus guardianes sacaron de la ciudad decenas de miles de ellos para salvarlos de la guerra. (Nota del proyecto: la fecha es aproximada.)",
+   "fu": [
+    "wp-tombuctu",
+    "loc-mali"
+   ]
+  },
+  {
+   "id": "cope",
+   "t": "Copérnico pone el Sol en el centro",
+   "z": "eur",
+   "a": 1543,
+   "c": "h",
+   "tx": "En 1543 se imprimió en Núremberg Sobre las revoluciones de las esferas celestes, de Nicolás Copérnico, que colocaba al Sol en el centro y hacía girar la Tierra a su alrededor. La idea tenía precedentes antiguos, como Aristarco de Samos. Copérnico conservó las órbitas circulares y necesitó tantos círculos auxiliares como Ptolomeo; su modelo no predecía mejor, pero ordenaba los planetas de manera más coherente. Tardó más de un siglo en imponerse.",
+   "fu": [
+    "wp-copernico"
+   ]
+  },
+  {
+   "id": "kepl",
+   "t": "Kepler y las órbitas elípticas",
+   "z": "eur",
+   "a": 1609,
+   "c": "h",
+   "tx": "En 1609 Johannes Kepler publicó la Astronomia nova: con las observaciones precisas que había reunido Tycho Brahe, mostró que la órbita de Marte no es un círculo sino una elipse con el Sol en uno de sus focos. También mostró que el planeta barre áreas iguales en tiempos iguales. En 1619 añadió una tercera ley, que relaciona el tamaño de cada órbita con su periodo. Fue la primera vez que una astronomía física sustituía a los círculos perfectos.",
+   "fu": [
+    "wp-kepler"
+   ],
+   "b": 1619
+  },
+  {
+   "id": "gali",
+   "t": "Galileo mira el cielo con un telescopio",
+   "z": "eur",
+   "a": 1610,
+   "c": "h",
+   "tx": "En marzo de 1610 Galileo Galilei publicó en Venecia El mensajero sideral: con un telescopio fabricado por él había visto montañas en la Luna, muchas más estrellas de las visibles a simple vista y cuatro lunas girando alrededor de Júpiter. Pronto vio las fases de Venus, que el modelo de Ptolomeo no podía explicar. Su defensa del sistema de Copérnico lo llevó ante la Inquisición, que lo condenó en 1633.",
+   "fu": [
+    "wp-sidereus"
+   ],
+   "b": 1633
+  },
+  {
+   "id": "roys",
+   "t": "La Royal Society y las revistas científicas",
+   "z": "eur",
+   "a": 1660,
+   "c": "h",
+   "tx": "El 28 de noviembre de 1660 un grupo de estudiosos fundó en Londres la sociedad que pronto sería la Royal Society, con el lema «Nullius in verba», no aceptar nada solo por la palabra de alguien. En 1665 empezó a publicar las Philosophical Transactions, una de las primeras revistas científicas, en la que los autores comunicaban experimentos que otros podían repetir. Era una manera nueva de hacer ciencia: pública, en colaboración y comprobable.",
+   "fu": [
+    "wp-royal-society"
+   ],
+   "b": 1665
+  },
+  {
+   "id": "leeu",
+   "t": "Leeuwenhoek ve los microorganismos",
+   "z": "eur",
+   "a": 1676,
+   "c": "h",
+   "tx": "En 1676 el comerciante de telas Antonie van Leeuwenhoek, de Delft, escribió a la Royal Society que con sus microscopios de una sola lente, fabricados por él, había visto en una gota de agua «animálculos» vivos, demasiado pequeños para verse a simple vista. Fue la primera observación documentada de bacterias y protozoos. Al principio dudaron de él; en 1677 Robert Hooke repitió la observación ante la Royal Society y la confirmó.",
+   "fu": [
+    "wp-leeuwenhoek"
+   ]
+  },
+  {
+   "id": "prin",
+   "t": "Los Principia de Newton",
+   "z": "eur",
+   "a": 1687,
+   "c": "h",
+   "tx": "En 1687 Isaac Newton publicó Principios matemáticos de la filosofía natural, pagados por Edmond Halley. Con tres leyes del movimiento y una ley de gravitación universal explicó a la vez la caída de los cuerpos, las órbitas de Kepler, las mareas y la trayectoria de los cometas: la misma física en la Tierra y en el cielo. Durante dos siglos fue el modelo de lo que debía ser una ciencia.",
+   "fu": [
+    "wp-principia"
+   ]
+  },
+  {
+   "id": "jant",
+   "t": "El Jantar Mantar de Jaipur",
+   "z": "ind",
+   "a": 1728,
+   "c": "h",
+   "tx": "Entre 1724 y 1735 el maharajá Jai Singh II construyó en la India cinco observatorios de piedra; el mayor, en Jaipur, conserva una veintena de instrumentos monumentales, entre ellos un reloj de sol cuyo gnomon mide unos 27 metros. Servían para medir posiciones de los astros a simple vista y elaborar tablas y calendarios, combinando tradiciones de la India, del mundo islámico y de Europa. La UNESCO lo inscribió en 2010.",
+   "fu": [
+    "wp-jantar",
+    "unesco-jantar"
+   ],
+   "b": 1735
+  },
+  {
+   "id": "linn",
+   "t": "Linneo ordena los seres vivos",
+   "z": "eur",
+   "a": 1735,
+   "c": "h",
+   "tx": "En 1735 el sueco Carl Linneo publicó la primera edición de Systema Naturae, un sistema para clasificar plantas, animales y minerales en grupos dentro de grupos. A partir de 1753 generalizó el nombre de dos palabras, género y especie, como Homo sapiens, que todavía se usa. Naturalistas de todo el mundo, muchos de ellos discípulos suyos en viajes por Asia, África y América, le enviaban ejemplares.",
+   "fu": [
+    "wp-linneo"
+   ]
+  },
+  {
+   "id": "lavo",
+   "t": "Lavoisier y la química moderna",
+   "z": "eur",
+   "a": 1789,
+   "c": "h",
+   "tx": "En 1789 Antoine Lavoisier publicó su Tratado elemental de química. Con su esposa, Marie-Anne Paulze, que dibujaba los aparatos y traducía a otros químicos, había pesado con cuidado lo que entraba y salía de cada reacción: la masa se conserva, el agua no es un elemento sino un compuesto y la combustión es una unión con el oxígeno. Propuso además un vocabulario nuevo para la química. Fue guillotinado en 1794 durante el Terror, por su cargo de recaudador de impuestos.",
+   "fu": [
+    "wp-lavoisier"
+   ],
+   "b": 1794
+  },
+  {
+   "id": "hutt",
+   "t": "Hutton y el tiempo profundo",
+   "z": "eur",
+   "a": 1788,
+   "c": "h",
+   "tx": "En 1788 el escocés James Hutton publicó su Teoría de la Tierra: las rocas se forman, se erosionan y vuelven a formarse en ciclos tan lentos que la edad del planeta debía de ser inmensa. En la costa de Siccar Point mostró a sus amigos capas de roca dispuestas en ángulo sobre otras, que solo podían explicarse por enormes periodos de tiempo. Es el comienzo de la geología moderna y de la idea de «tiempo profundo».",
+   "fu": [
+    "wp-hutton"
+   ]
+  },
+  {
+   "id": "humb",
+   "t": "Humboldt en América",
+   "z": "ame",
+   "a": 1799,
+   "c": "h",
+   "tx": "Entre 1799 y 1804 Alexander von Humboldt y Aimé Bonpland recorrieron Venezuela, Cuba, Colombia, Ecuador, Perú y México midiendo temperaturas, alturas, presiones y plantas. En el Chimborazo Humboldt dibujó cómo cambia la vegetación con la altitud: una de las primeras visiones de la naturaleza como un sistema de relaciones. Su Ensayo político sobre la isla de Cuba (1826) estudió la economía de la isla y condenó la esclavitud.",
+   "fu": [
+    "wp-humboldt"
+   ],
+   "b": 1804
+  },
+  {
+   "id": "fara",
+   "t": "Faraday y Maxwell: la luz es electromagnetismo",
+   "z": "eur",
+   "a": 1831,
+   "c": "h",
+   "tx": "En 1831 Michael Faraday, hijo de un herrero y sin estudios universitarios, descubrió que un imán en movimiento produce una corriente eléctrica: la inducción, base de los generadores y motores. En 1865 James Clerk Maxwell reunió la electricidad y el magnetismo en un solo conjunto de ecuaciones y mostró que la luz es una onda electromagnética. De ahí salieron la radio, la televisión y las redes inalámbricas.",
+   "fu": [
+    "wp-faraday",
+    "wp-maxwell"
+   ],
+   "b": 1865
+  },
+  {
+   "id": "darw",
+   "t": "Darwin, Wallace y la selección natural",
+   "z": "eur",
+   "a": 1859,
+   "c": "h",
+   "tx": "El 1 de julio de 1858 se leyeron en la Sociedad Linneana de Londres dos textos sobre el mismo descubrimiento: uno de Charles Darwin y otro de Alfred Russel Wallace, que había llegado a la misma idea en el archipiélago malayo. En noviembre de 1859 Darwin publicó El origen de las especies: las especies cambian con el tiempo y la selección natural explica su adaptación. La teoría unificó la biología.",
+   "fu": [
+    "wp-origen",
+    "wp-wallace"
+   ]
+  },
+  {
+   "id": "mend",
+   "t": "Mendel y la herencia",
+   "z": "eur",
+   "a": 1866,
+   "c": "h",
+   "tx": "En el monasterio de Brno, el fraile Gregor Mendel cruzó durante ocho años miles de plantas de guisante y contó cómo se transmitían rasgos como el color o la forma de las semillas. En 1866 publicó que la herencia se transmite en unidades separadas, según proporciones previsibles. Casi nadie lo leyó; en 1900 tres botánicos redescubrieron sus resultados y nació la genética.",
+   "fu": [
+    "wp-mendel"
+   ],
+   "b": 1900
+  },
+  {
+   "id": "tper",
+   "t": "Mendeléiev y la tabla periódica",
+   "z": "eur",
+   "a": 1869,
+   "c": "h",
+   "tx": "En 1869 el químico ruso Dmitri Mendeléiev ordenó los elementos conocidos por su peso atómico y vio que sus propiedades se repetían en periodos. Dejó huecos para elementos que aún no se conocían y predijo sus propiedades; el galio, el escandio y el germanio se descubrieron en los años siguientes y encajaron. Otros químicos, como Lothar Meyer, propusieron tablas parecidas por entonces.",
+   "fu": [
+    "wp-mendeleiev"
+   ]
+  },
+  {
+   "id": "curi",
+   "t": "Marie Curie y la radiactividad",
+   "z": "eur",
+   "a": 1898,
+   "c": "h",
+   "tx": "En 1898 Marie Skłodowska-Curie y Pierre Curie anunciaron en París dos elementos nuevos, el polonio (llamado así por la patria de ella) y el radio, que emitían radiación de forma espontánea. Marie Curie fue la primera mujer en recibir un premio Nobel, el de Física en 1903. Fue también la primera persona en recibir dos, al sumar el de Química en 1911. La radiactividad cambió la idea de que los átomos son indivisibles.",
+   "fu": [
+    "wp-curie"
+   ],
+   "b": 1911
+  },
+  {
+   "id": "eins",
+   "t": "Einstein: relatividad y cuantos de luz",
+   "z": "eur",
+   "a": 1905,
+   "c": "h",
+   "tx": "En 1905 Albert Einstein, empleado de la oficina de patentes de Berna, publicó cuatro artículos: la luz se comporta también como partículas, el movimiento browniano prueba que los átomos existen, el espacio y el tiempo dependen del observador; la masa equivale a energía. En 1915 presentó la relatividad general, en la que la gravedad es la curvatura del espacio-tiempo.",
+   "fu": [
+    "wp-annus",
+    "wp-relatividad-general"
+   ],
+   "b": 1915
+  },
+  {
+   "id": "wege",
+   "t": "Wegener y la deriva de los continentes",
+   "z": "eur",
+   "a": 1912,
+   "c": "d",
+   "tx": "En 1912 el meteorólogo alemán Alfred Wegener propuso que los continentes habían estado unidos y se habían separado: encajan como piezas de un rompecabezas y comparten fósiles y rocas a ambos lados del Atlántico. La mayoría de los geólogos lo rechazó, porque no explicaba qué fuerza los movía. En los años sesenta, el estudio del fondo oceánico dio la respuesta y nació la tectónica de placas.",
+   "fu": [
+    "wp-wegener"
+   ],
+   "b": 1968
+  },
+  {
+   "id": "quan",
+   "t": "La mecánica cuántica",
+   "z": "eur",
+   "a": 1925,
+   "c": "h",
+   "tx": "Entre 1925 y 1927 Werner Heisenberg, Erwin Schrödinger, Max Born, Paul Dirac y otros construyeron la mecánica cuántica, la física de los átomos: las partículas se describen con probabilidades y ciertas parejas de magnitudes no pueden conocerse a la vez con precisión ilimitada. En el congreso Solvay de Bruselas de 1927, Einstein y Niels Bohr discutieron qué significaba. La teoría funciona con una precisión enorme; su interpretación aún se debate.",
+   "fu": [
+    "wp-cuantica"
+   ],
+   "b": 1927
+  },
+  {
+   "id": "hubl",
+   "t": "El universo se expande",
+   "z": "glo",
+   "a": 1927,
+   "c": "h",
+   "tx": "En 1927 el sacerdote y físico belga Georges Lemaître dedujo de la relatividad general y de las observaciones que el universo se expande. En 1929 Edwin Hubble mostró con el telescopio de Monte Wilson que las galaxias se alejan más rápido cuanto más lejos están. En 2018 la Unión Astronómica Internacional recomendó llamar a esa relación ley de Hubble-Lemaître. De ahí salió la idea de un origen del universo, que Lemaître llamó «átomo primitivo».",
+   "fu": [
+    "wp-hubble-lemaitre"
+   ],
+   "b": 1929
+  },
+  {
+   "id": "fisn",
+   "t": "La fisión del átomo",
+   "z": "eur",
+   "a": 1938,
+   "c": "h",
+   "tx": "En diciembre de 1938, en Berlín, Otto Hahn y Fritz Strassmann encontraron bario tras bombardear uranio con neutrones. Lise Meitner (que había tenido que huir de la Alemania nazi) y su sobrino Otto Frisch lo interpretaron semanas después: el núcleo del uranio se había partido en dos, liberando energía. El descubrimiento condujo en pocos años a la energía nuclear y a las bombas atómicas. El premio Nobel de 1944 fue solo para Hahn.",
+   "fu": [
+    "wp-fision",
+    "wp-meitner"
+   ]
+  },
+  {
+   "id": "adn",
+   "t": "La doble hélice del ADN",
+   "z": "eur",
+   "a": 1953,
+   "c": "h",
+   "tx": "En abril de 1953 James Watson y Francis Crick publicaron en Nature la estructura de doble hélice del ADN, la molécula de la herencia. Se apoyaron en las imágenes de difracción de rayos X de Rosalind Franklin y Raymond Gosling, en especial la llamada «fotografía 51», que vieron sin que Franklin lo supiera. Franklin murió en 1958; el Nobel de 1962 fue para Watson, Crick y Maurice Wilkins.",
+   "fu": [
+    "wp-adn",
+    "wp-franklin"
+   ]
+  },
+  {
+   "id": "keel",
+   "t": "La curva de Keeling",
+   "z": "ame",
+   "a": 1958,
+   "c": "h",
+   "tx": "En marzo de 1958 Charles David Keeling empezó a medir el dióxido de carbono del aire en el observatorio de Mauna Loa, en Hawái, lejos de fábricas y ciudades. La serie, que continúa, muestra una oscilación anual por la respiración de las plantas y un aumento constante año tras año: de unas 315 partes por millón en 1958 a más de 420 en los años 2020. Es la medida más conocida del efecto de la actividad humana sobre la atmósfera.",
+   "fu": [
+    "wp-keeling",
+    "scripps-keeling"
+   ]
+  },
+  {
+   "id": "cmb",
+   "t": "El eco del origen del universo",
+   "z": "ame",
+   "a": 1965,
+   "c": "h",
+   "tx": "En 1965 Arno Penzias y Robert Wilson, de los laboratorios Bell, no lograban eliminar un ruido débil que su antena recibía de todas las direcciones del cielo. Era la radiación de fondo de microondas, el calor que quedó del universo primitivo, que un grupo de físicos de Princeton, muy cerca de allí, se preparaba para buscar. Fue la prueba decisiva a favor del modelo de la gran explosión.",
+   "fu": [
+    "wp-fondo-microondas"
+   ]
+  },
+  {
+   "id": "hoku",
+   "t": "El Hōkūleʻa y la navegación polinesia",
+   "z": "oce",
+   "a": 1976,
+   "c": "h",
+   "tx": "Durante siglos se discutió si los polinesios habían poblado las islas del Pacífico a la deriva o navegando a propósito. En 1976 la canoa doble Hōkūleʻa navegó de Hawái a Tahití sin brújula ni instrumentos, guiada por el navegante micronesio Mau Piailug con las estrellas, el oleaje, el viento y las aves. Llegó a Tahití en poco más de un mes. Demostró que la navegación tradicional del Pacífico es un saber preciso. Con él empezó su renacimiento.",
+   "fu": [
+    "wp-hokulea",
+    "wp-piailug"
+   ]
+  },
+  {
+   "id": "ozon",
+   "t": "El agujero de ozono",
+   "z": "glo",
+   "a": 1985,
+   "c": "d",
+   "tx": "En mayo de 1985 Joe Farman, Brian Gardiner y Jonathan Shanklin, del Servicio Antártico Británico, publicaron que la capa de ozono sobre la Antártida disminuía cada primavera. Ya se sospechaba que los clorofluorocarbonos de aerosoles y refrigeradores la destruían. En 1987 se firmó el Protocolo de Montreal para prohibirlos, el primer tratado ambiental ratificado por todos los países de la ONU. La capa se está recuperando lentamente.",
+   "fu": [
+    "wp-ozono"
+   ]
+  },
+  {
+   "id": "crsp",
+   "t": "CRISPR: editar los genes",
+   "z": "glo",
+   "a": 2012,
+   "c": "h",
+   "tx": "En junio de 2012 Emmanuelle Charpentier, Jennifer Doudna y su equipo publicaron cómo un sistema de defensa de las bacterias, CRISPR-Cas9, podía usarse para cortar el ADN en un punto elegido. La técnica hizo la edición genética mucho más sencilla y barata. También abrió debates éticos sobre sus usos. Las dos recibieron el premio Nobel de Química en 2020.",
+   "fu": [
+    "wp-crispr",
+    "nobel-2020"
+   ],
+   "b": 2020
+  },
+  {
+   "id": "ligo",
+   "t": "Se oyen las ondas gravitacionales",
+   "z": "glo",
+   "a": 2015,
+   "c": "h",
+   "tx": "El 14 de septiembre de 2015 los dos detectores LIGO de Estados Unidos registraron una vibración diminuta del espacio-tiempo producida por el choque de dos agujeros negros a más de mil millones de años luz. Einstein las había predicho cien años antes. El anuncio se hizo en febrero de 2016; desde entonces se han detectado muchas otras, también con el detector europeo Virgo.",
+   "fu": [
+    "wp-ondas-gravitacionales",
+    "ligo-2016"
+   ]
+  }
+ ],
+ "vinculos": [
+  {
+   "id": "tusi",
+   "t": "Del par de Tusi a Copérnico",
+   "tipo": "debate",
+   "h": [
+    "mara",
+    "cope"
+   ],
+   "tx": "Uno de los modelos planetarios de Copérnico usa un mecanismo geométrico que al-Tusi había inventado en Maragha casi tres siglos antes. Muchos historiadores creen que le llegó por manuscritos árabes o bizantinos; no se ha encontrado la vía exacta.",
+   "fu": [
+    "wp-maragha",
+    "wp-copernico"
+   ]
+  },
+  {
+   "id": "opti",
+   "t": "La óptica de Ibn al-Haytham en Europa",
+   "tipo": "transmision",
+   "h": [
+    "alha",
+    "kepl"
+   ],
+   "tx": "Traducido al latín hacia 1200, el libro de Ibn al-Haytham fue el gran tratado de óptica de la Europa medieval. Kepler lo usó y lo corrigió en su propia óptica de 1604.",
+   "fu": [
+    "wp-alhacen"
+   ]
+  },
+  {
+   "id": "grav",
+   "t": "De Kepler a Newton",
+   "tipo": "transmision",
+   "h": [
+    "kepl",
+    "prin"
+   ],
+   "tx": "Newton dedujo de su ley de la gravitación las tres leyes que Kepler había encontrado en los datos de Tycho Brahe: lo que era una regla empírica pasó a ser una consecuencia de la física.",
+   "fu": [
+    "wp-principia",
+    "wp-kepler"
+   ]
+  },
+  {
+   "id": "herd",
+   "t": "De Darwin y Mendel a la doble hélice",
+   "tipo": "transmision",
+   "h": [
+    "darw",
+    "mend",
+    "adn",
+    "crsp"
+   ],
+   "tx": "La evolución necesitaba una teoría de la herencia: la dio Mendel, redescubierto en 1900; la base material la dio la estructura del ADN en 1953; la capacidad de modificarla, CRISPR en 2012.",
+   "fu": [
+    "wp-mendel",
+    "wp-adn"
+   ]
+  },
+  {
+   "id": "nave",
+   "t": "Mirar el cielo para orientarse",
+   "tipo": "paralelo",
+   "h": [
+    "hoku",
+    "diab",
+    "jant"
+   ],
+   "tx": "Navegantes del Pacífico, astrónomos de Babilonia y constructores de observatorios en la India observaron las mismas estrellas con fines distintos: orientarse en el mar, prever los ciclos, fijar el calendario. Son tradiciones independientes.",
+   "fu": [
+    "wp-hokulea",
+    "wp-diarios"
+   ]
+  },
+  {
+   "id": "tiem",
+   "t": "El tiempo del universo y el de la Tierra",
+   "tipo": "paralelo",
+   "h": [
+    "hutt",
+    "hubl"
+   ],
+   "tx": "Hutton estiró la edad de la Tierra a una escala inmensa; Lemaître y Hubble dieron al universo una historia con comienzo. En siglo y medio la ciencia pasó de miles a miles de millones de años.",
+   "fu": [
+    "wp-hutton",
+    "wp-hubble-lemaitre"
+   ]
+  }
+ ],
+ "ramas": [
+  {
+   "id": "astr",
+   "n": "Astronomía",
+   "de": null,
+   "facil": "Mirar el cielo, medirlo y explicar por qué se mueve como se mueve.",
+   "tx": "La ciencia más antigua de las que se escriben: calendarios, eclipses y planetas en Babilonia, China, el mundo islámico, la India y América; desde el siglo XVII, una física del cielo.",
+   "h": [
+    "diab",
+    "sn54",
+    "mara",
+    "dres",
+    "tomb",
+    "cope",
+    "kepl",
+    "gali",
+    "jant",
+    "hubl",
+    "cmb",
+    "ligo"
+   ],
+   "fu": [
+    "wp-diarios",
+    "wp-kepler"
+   ],
+   "sub": [
+    "calendarios",
+    "posiciones y catálogos",
+    "mecánica celeste",
+    "cosmología"
+   ]
+  },
+  {
+   "id": "fisi",
+   "n": "Física",
+   "de": null,
+   "facil": "Cómo se mueven las cosas, qué son la luz, el calor, la electricidad y la materia.",
+   "tx": "De la óptica de Ibn al-Haytham y la mecánica de Newton al electromagnetismo, la relatividad y la física cuántica.",
+   "h": [
+    "alha",
+    "prin",
+    "fara",
+    "eins",
+    "quan",
+    "fisn"
+   ],
+   "fu": [
+    "wp-alhacen",
+    "wp-principia"
+   ],
+   "sub": [
+    "óptica",
+    "mecánica",
+    "electromagnetismo",
+    "relatividad",
+    "física cuántica",
+    "física nuclear"
+   ]
+  },
+  {
+   "id": "quim",
+   "n": "Química",
+   "de": null,
+   "facil": "De qué están hechas las cosas y cómo se transforman unas en otras.",
+   "tx": "Heredera de la metalurgia, la farmacia y la alquimia de muchas culturas, se convirtió en ciencia de la medida con Lavoisier.",
+   "h": [
+    "lavo",
+    "tper",
+    "curi"
+   ],
+   "fu": [
+    "wp-lavoisier",
+    "wp-mendeleiev"
+   ],
+   "sub": [
+    "elementos",
+    "reacciones",
+    "radiactividad"
+   ]
+  },
+  {
+   "id": "biol",
+   "n": "Biología",
+   "de": null,
+   "facil": "Qué es estar vivo, cómo se clasifican los seres vivos y cómo heredan y cambian.",
+   "tx": "De la observación de los animales a la evolución, la genética y la biología molecular.",
+   "h": [
+    "aris",
+    "leeu",
+    "linn",
+    "darw",
+    "mend",
+    "adn",
+    "crsp"
+   ],
+   "fu": [
+    "wp-origen",
+    "wp-adn"
+   ],
+   "sub": [
+    "clasificación",
+    "microbiología",
+    "evolución",
+    "genética",
+    "biología molecular"
+   ]
+  },
+  {
+   "id": "tier",
+   "n": "Ciencias de la Tierra y del ambiente",
+   "de": null,
+   "facil": "Cómo es el planeta por dentro y por fuera; cómo cambia.",
+   "tx": "Terremotos, rocas, continentes, clima y atmósfera; desde el siglo XX, también la huella de la actividad humana.",
+   "h": [
+    "zhan",
+    "hutt",
+    "humb",
+    "wege",
+    "keel",
+    "ozon"
+   ],
+   "fu": [
+    "wp-hutton",
+    "wp-keeling"
+   ],
+   "sub": [
+    "sismología",
+    "geología",
+    "geografía física",
+    "clima y atmósfera"
+   ]
+  },
+  {
+   "id": "meto",
+   "n": "Método y comunidad científica",
+   "de": null,
+   "facil": "Cómo se comprueba lo que se afirma y cómo se comparte.",
+   "tx": "Observar, medir, experimentar, publicar para que otros repitan: un método que se fue construyendo en muchas culturas, con instituciones como academias, revistas y observatorios.",
+   "h": [
+    "diab",
+    "alha",
+    "roys",
+    "hoku"
+   ],
+   "fu": [
+    "wp-royal-society",
+    "wp-alhacen"
+   ],
+   "sub": [
+    "observación sistemática",
+    "experimento",
+    "publicación y revisión"
+   ]
+  }
+ ],
+ "personas": [
+  {
+   "id": "zhangheng",
+   "n": "Zhang Heng",
+   "cuando": "78 a 139",
+   "z": "chi",
+   "tx": "Astrónomo, matemático y poeta de la corte Han.",
+   "h": [
+    "zhan"
+   ],
+   "fu": [
+    "wp-zhang-heng"
+   ]
+  },
+  {
+   "id": "alhaytham",
+   "n": "Ibn al-Haytham",
+   "cuando": "hacia 965 a hacia 1040",
+   "z": "isl",
+   "tx": "Sabio de Basora, autor del Libro de la óptica.",
+   "h": [
+    "alha"
+   ],
+   "fu": [
+    "wp-alhacen"
+   ]
+  },
+  {
+   "id": "tusi",
+   "n": "Nasir al-Din al-Tusi",
+   "cuando": "1201 a 1274",
+   "z": "isl",
+   "tx": "Astrónomo y matemático persa, director del observatorio de Maragha.",
+   "h": [
+    "mara"
+   ],
+   "fu": [
+    "wp-maragha"
+   ]
+  },
+  {
+   "id": "kepler",
+   "n": "Johannes Kepler",
+   "cuando": "1571 a 1630",
+   "z": "eur",
+   "tx": "Astrónomo alemán, autor de las leyes del movimiento planetario.",
+   "h": [
+    "kepl"
+   ],
+   "fu": [
+    "wp-kepler"
+   ]
+  },
+  {
+   "id": "galileo",
+   "n": "Galileo Galilei",
+   "cuando": "1564 a 1642",
+   "z": "eur",
+   "tx": "Físico y astrónomo italiano.",
+   "h": [
+    "gali"
+   ],
+   "fu": [
+    "wp-sidereus"
+   ]
+  },
+  {
+   "id": "newton",
+   "n": "Isaac Newton",
+   "cuando": "1643 a 1727",
+   "z": "eur",
+   "tx": "Físico y matemático inglés.",
+   "h": [
+    "prin"
+   ],
+   "fu": [
+    "wp-principia"
+   ]
+  },
+  {
+   "id": "lavoisier",
+   "n": "Antoine Lavoisier y Marie-Anne Paulze",
+   "cuando": "1743 a 1794 y 1758 a 1836",
+   "z": "eur",
+   "tx": "Químicos franceses, fundadores de la química moderna.",
+   "h": [
+    "lavo"
+   ],
+   "fu": [
+    "wp-lavoisier"
+   ]
+  },
+  {
+   "id": "humboldt",
+   "n": "Alexander von Humboldt",
+   "cuando": "1769 a 1859",
+   "z": "ame",
+   "tx": "Naturalista y geógrafo alemán, viajero por América.",
+   "h": [
+    "humb"
+   ],
+   "fu": [
+    "wp-humboldt"
+   ]
+  },
+  {
+   "id": "darwin",
+   "n": "Charles Darwin",
+   "cuando": "1809 a 1882",
+   "z": "eur",
+   "tx": "Naturalista inglés.",
+   "h": [
+    "darw"
+   ],
+   "fu": [
+    "wp-origen"
+   ]
+  },
+  {
+   "id": "curie",
+   "n": "Marie Skłodowska-Curie",
+   "cuando": "1867 a 1934",
+   "z": "eur",
+   "tx": "Física y química polaca y francesa.",
+   "h": [
+    "curi"
+   ],
+   "fu": [
+    "wp-curie"
+   ]
+  },
+  {
+   "id": "einstein",
+   "n": "Albert Einstein",
+   "cuando": "1879 a 1955",
+   "z": "eur",
+   "tx": "Físico alemán, después suizo y estadounidense.",
+   "h": [
+    "eins"
+   ],
+   "fu": [
+    "wp-annus"
+   ]
+  },
+  {
+   "id": "meitner",
+   "n": "Lise Meitner",
+   "cuando": "1878 a 1968",
+   "z": "eur",
+   "tx": "Física austríaca, intérprete de la fisión nuclear.",
+   "h": [
+    "fisn"
+   ],
+   "fu": [
+    "wp-meitner"
+   ]
+  },
+  {
+   "id": "franklin",
+   "n": "Rosalind Franklin",
+   "cuando": "1920 a 1958",
+   "z": "eur",
+   "tx": "Química y cristalógrafa británica.",
+   "h": [
+    "adn"
+   ],
+   "fu": [
+    "wp-franklin"
+   ]
+  },
+  {
+   "id": "piailug",
+   "n": "Mau Piailug",
+   "cuando": "1932 a 2010",
+   "z": "oce",
+   "tx": "Navegante tradicional de Satawal, en Micronesia.",
+   "h": [
+    "hoku"
+   ],
+   "fu": [
+    "wp-piailug"
+   ]
+  }
+ ],
+ "fuentes": [
+  {
+   "id": "wp-diarios",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Babylonian astronomical diaries",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Babylonian_astronomical_diaries",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "livius-diarios",
+   "autoria": "Lendering, Jona (Livius.org)",
+   "titulo": "Astronomical Diaries",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://www.livius.org/articles/concept/astronomical-diaries/",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-historia-animales",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "History of Animals",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/History_of_Animals",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-zhang-heng",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Zhang Heng",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Zhang_Heng",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "mt-zhang",
+   "autoria": "MacTutor (Universidad de St Andrews)",
+   "titulo": "Zhang Heng (biografía)",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://mathshistory.st-andrews.ac.uk/Biographies/Zhang_Heng/",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-alhacen",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Ibn al-Haytham",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Ibn_al-Haytham",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "nature-alhacen",
+   "autoria": "Al-Khalili, Jim (Nature)",
+   "titulo": "In retrospect: Book of Optics",
+   "anio": 2015,
+   "enlace": "https://www.nature.com/articles/518164a",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-sn1054",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "SN 1054",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/SN_1054",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "nasa-1054",
+   "autoria": "NASA, Astronomy Picture of the Day",
+   "titulo": "Dawn of the Crab",
+   "anio": 2025,
+   "enlace": "https://science.nasa.gov/image-article/apod-2025-august-8-dawn-of-the-crab/",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-maragha",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Maragheh observatory",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Maragheh_observatory",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-ulugh-beg",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Ulugh Beg Observatory",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Ulugh_Beg_Observatory",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-codice-dresde",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Dresden Codex",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Dresden_Codex",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-tombuctu",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Timbuktu Manuscripts",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Timbuktu_Manuscripts",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "loc-mali",
+   "autoria": "Library of Congress",
+   "titulo": "Ancient Manuscripts from the Desert Libraries of Timbuktu (exposición)",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://www.loc.gov/exhibits/mali/mali-exhibit.html",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-copernico",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "De revolutionibus orbium coelestium",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/De_revolutionibus_orbium_coelestium",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-kepler",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Kepler’s laws of planetary motion",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Kepler%27s_laws_of_planetary_motion",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-sidereus",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Sidereus Nuncius",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Sidereus_Nuncius",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-royal-society",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Royal Society",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Royal_Society",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-leeuwenhoek",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Antonie van Leeuwenhoek",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Antonie_van_Leeuwenhoek",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-principia",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Philosophiæ Naturalis Principia Mathematica",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Philosophiæ_Naturalis_Principia_Mathematica",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-jantar",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Jantar Mantar, Jaipur",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Jantar_Mantar,_Jaipur",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "unesco-jantar",
+   "autoria": "UNESCO, Centro del Patrimonio Mundial",
+   "titulo": "The Jantar Mantar, Jaipur",
+   "anio": 2010,
+   "enlace": "https://whc.unesco.org/en/list/1338",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-linneo",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Systema Naturae",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Systema_Naturae",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-hutton",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "James Hutton",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/James_Hutton",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-lavoisier",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Antoine Lavoisier",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Antoine_Lavoisier",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-humboldt",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Alexander von Humboldt",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Alexander_von_Humboldt",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-faraday",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Michael Faraday",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Michael_Faraday",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-maxwell",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "A Dynamical Theory of the Electromagnetic Field",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/A_Dynamical_Theory_of_the_Electromagnetic_Field",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-origen",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "On the Origin of Species",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/On_the_Origin_of_Species",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-wallace",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Alfred Russel Wallace",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Alfred_Russel_Wallace",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-mendel",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Gregor Mendel",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Gregor_Mendel",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-mendeleiev",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Periodic table",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Periodic_table",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-curie",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Marie Curie",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Marie_Curie",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-annus",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Annus mirabilis papers",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Annus_mirabilis_papers",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-relatividad-general",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "General relativity",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/General_relativity",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-wegener",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Alfred Wegener",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Alfred_Wegener",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-cuantica",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "History of quantum mechanics",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/History_of_quantum_mechanics",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-hubble-lemaitre",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Hubble’s law",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Hubble%27s_law",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-fision",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Nuclear fission",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Nuclear_fission",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-meitner",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Lise Meitner",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Lise_Meitner",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-adn",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Nucleic acid double helix",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Nucleic_acid_double_helix",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-franklin",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Rosalind Franklin",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Rosalind_Franklin",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-keeling",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Keeling Curve",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Keeling_Curve",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "scripps-keeling",
+   "autoria": "Scripps Institution of Oceanography",
+   "titulo": "The Keeling Curve",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://keelingcurve.ucsd.edu/",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-fondo-microondas",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Discovery of cosmic microwave background radiation",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Discovery_of_cosmic_microwave_background_radiation",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-hokulea",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Hōkūleʻa",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Hōkūleʻa",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-piailug",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Mau Piailug",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Mau_Piailug",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-ozono",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Ozone depletion",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Ozone_depletion",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-crispr",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "CRISPR gene editing",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/CRISPR_gene_editing",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "nobel-2020",
+   "autoria": "The Nobel Prize",
+   "titulo": "The Nobel Prize in Chemistry 2020 (comunicado de prensa)",
+   "anio": 2020,
+   "enlace": "https://www.nobelprize.org/prizes/chemistry/2020/press-release/",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-ondas-gravitacionales",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "First observation of gravitational waves",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/First_observation_of_gravitational_waves",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "ligo-2016",
+   "autoria": "LIGO Caltech",
+   "titulo": "Gravitational Waves Detected 100 Years After Einstein’s Prediction",
+   "anio": 2016,
+   "enlace": "https://www.ligo.caltech.edu/news/ligo20160211",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  }
+ ]
+}

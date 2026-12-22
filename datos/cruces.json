@@ -1981,6 +1981,248 @@
     "si-chanchan",
     "unesco-chanchan"
    ]
+  },
+  {
+   "id": "bsx",
+   "t": "Contar el cielo en base 60",
+   "tipo": "transmision",
+   "de": [
+    {
+     "k": "ciencia",
+     "id": "diab",
+     "n": "Los diarios astronómicos de Babilonia"
+    },
+    {
+     "k": "matematicas",
+     "id": "sexa",
+     "n": "La base 60 y el valor de posición"
+    }
+   ],
+   "tx": "Los astrónomos de Babilonia calculaban las posiciones de la Luna y los planetas con el sistema de base 60 y valor de posición de sus escribas. Por esa tradición, transmitida a los astrónomos griegos y luego a los árabes, seguimos dividiendo la hora en 60 minutos y el círculo en 360 grados.",
+   "fu": [
+    "wp-diarios",
+    "livius-diarios"
+   ]
+  },
+  {
+   "id": "mrg",
+   "t": "Maragha: tras el saqueo de Bagdad, un observatorio",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "mapa",
+     "id": "bgd",
+     "n": "Los mongoles saquean Bagdad",
+     "a": 1258
+    },
+    {
+     "k": "ciencia",
+     "id": "mara",
+     "n": "El observatorio de Maragha"
+    },
+    {
+     "k": "matematicas",
+     "id": "tusi",
+     "n": "Al-Ṭūsī: la trigonometría por su cuenta"
+    }
+   ],
+   "tx": "En 1258 los mongoles de Hülegü saquearon Bagdad y su Casa de la Sabiduría; al año siguiente el mismo Hülegü fundó el observatorio de Maragha para al-Tusi. Allí Tusi escribió su tratado de trigonometría y diseñó modelos planetarios nuevos. La destrucción y la protección del saber vinieron del mismo poder.",
+   "fu": [
+    "wp-maragha"
+   ]
+  },
+  {
+   "id": "npr",
+   "t": "El cálculo y los Principia",
+   "tipo": "transmision",
+   "de": [
+    {
+     "k": "matematicas",
+     "id": "newt",
+     "n": "Newton y Leibniz: el cálculo"
+    },
+    {
+     "k": "ciencia",
+     "id": "prin",
+     "n": "Los Principia de Newton"
+    },
+    {
+     "k": "ciencia",
+     "id": "kepl",
+     "n": "Kepler y las órbitas elípticas"
+    }
+   ],
+   "tx": "Newton había desarrollado el cálculo en los años sesenta del siglo XVII, pero redactó los Principia sobre todo con la geometría clásica, más fácil de aceptar por sus lectores. Con esa matemática derivó las leyes de Kepler de una sola ley de gravitación.",
+   "fu": [
+    "wp-principia"
+   ]
+  },
+  {
+   "id": "nth",
+   "t": "Emmy Noether y la relatividad general",
+   "tipo": "transmision",
+   "de": [
+    {
+     "k": "matematicas",
+     "id": "noet",
+     "n": "Emmy Noether"
+    },
+    {
+     "k": "ciencia",
+     "id": "eins",
+     "n": "Einstein: relatividad y cuantos de luz"
+    }
+   ],
+   "tx": "En 1915 David Hilbert y Felix Klein llamaron a Emmy Noether a Gotinga para ayudar a resolver un problema de la relatividad general de Einstein: la conservación de la energía. De ese trabajo salió su teorema, que liga cada simetría de una ley física con una cantidad que se conserva. Hoy es una de las herramientas centrales de la física.",
+   "fu": [
+    "wp-relatividad-general"
+   ]
+  },
+  {
+   "id": "alp",
+   "t": "De la óptica a la perspectiva",
+   "tipo": "debate",
+   "de": [
+    {
+     "k": "ciencia",
+     "id": "alha",
+     "n": "Ibn al-Haytham y el Libro de la óptica"
+    },
+    {
+     "k": "arte",
+     "id": "pers",
+     "n": "La perspectiva lineal"
+    }
+   ],
+   "tx": "Los tratados de óptica medievales, herederos del libro de Ibn al-Haytham, estudiaban cómo la luz llega al ojo. En la Florencia del siglo XV, Lorenzo Ghiberti copió pasajes de esa óptica en sus Comentarios; los pintores construyeron la perspectiva lineal. Cuánto debe la perspectiva del Renacimiento a esa óptica se discute.",
+   "fu": [
+    "wp-alhacen",
+    "nature-alhacen"
+   ]
+  },
+  {
+   "id": "lvr",
+   "t": "Lavoisier y la Revolución francesa",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "ciencia",
+     "id": "lavo",
+     "n": "Lavoisier y la química moderna"
+    },
+    {
+     "k": "mapa",
+     "id": "rev",
+     "n": "Revolución francesa",
+     "a": 1789
+    }
+   ],
+   "tx": "Lavoisier publicó su Tratado elemental de química el mismo año en que empezó la Revolución francesa. Participó en la comisión que creó el sistema métrico decimal, pero su antiguo cargo de recaudador de impuestos lo llevó a la guillotina en 1794, durante el Terror.",
+   "fu": [
+    "wp-lavoisier"
+   ]
+  },
+  {
+   "id": "fsn",
+   "t": "De un laboratorio de Berlín a Hiroshima",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "ciencia",
+     "id": "fisn",
+     "n": "La fisión del átomo"
+    },
+    {
+     "k": "moderno",
+     "id": "fisi",
+     "n": "La fisión nuclear",
+     "a": 1938
+    },
+    {
+     "k": "moderno",
+     "id": "hiro",
+     "n": "La bomba atómica de Hiroshima",
+     "a": 1945
+    }
+   ],
+   "tx": "El descubrimiento de la fisión, en diciembre de 1938, ocurrió meses antes de la Segunda Guerra Mundial. Varios físicos, muchos de ellos exiliados, temieron que la Alemania nazi construyera un arma con él; Estados Unidos lanzó el proyecto Manhattan y en agosto de 1945 dos bombas atómicas destruyeron Hiroshima y Nagasaki. Fue uno de los casos más claros de una ciencia básica que cambió la política del mundo.",
+   "fu": [
+    "wp-fision",
+    "wp-meitner"
+   ]
+  },
+  {
+   "id": "kcl",
+   "t": "De Mauna Loa al Acuerdo de París",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "ciencia",
+     "id": "keel",
+     "n": "La curva de Keeling"
+    },
+    {
+     "k": "moderno",
+     "id": "kyot",
+     "n": "El Protocolo de Kioto",
+     "a": 1997
+    },
+    {
+     "k": "moderno",
+     "id": "pari",
+     "n": "El Acuerdo de París sobre el clima",
+     "a": 2015
+    }
+   ],
+   "tx": "Las mediciones de dióxido de carbono que Keeling empezó en 1958 fueron una de las bases científicas de los acuerdos internacionales sobre el clima: el Protocolo de Kioto de 1997 y el Acuerdo de París de 2015.",
+   "fu": [
+    "wp-keeling",
+    "scripps-keeling"
+   ]
+  },
+  {
+   "id": "pln",
+   "t": "La navegación que pobló el Pacífico",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "ciencia",
+     "id": "hoku",
+     "n": "El Hōkūleʻa y la navegación polinesia"
+    },
+    {
+     "k": "mapa",
+     "id": "pol1",
+     "n": "Hacia el este de Polinesia",
+     "a": 1000
+    }
+   ],
+   "tx": "Hacia el año 1000 los navegantes polinesios llegaron a los últimos archipiélagos del Pacífico oriental. El viaje del Hōkūleʻa en 1976 mostró que pudieron hacerlo navegando a propósito, con un saber transmitido de maestro a aprendiz.",
+   "fu": [
+    "wp-hokulea",
+    "wp-piailug"
+   ]
+  },
+  {
+   "id": "dvn",
+   "t": "Las tablas de Venus y el cero maya",
+   "tipo": "transmision",
+   "de": [
+    {
+     "k": "ciencia",
+     "id": "dres",
+     "n": "Las tablas de Venus del Códice de Dresde"
+    },
+    {
+     "k": "matematicas",
+     "id": "maya",
+     "n": "El cero maya"
+    }
+   ],
+   "tx": "Para seguir los ciclos de Venus durante más de un siglo, los astrónomos mayas necesitaban sumar miles de días sin errores. Lo hicieron con su numeración de base 20 con valor de posición y un signo para el cero.",
+   "fu": [
+    "wp-codice-dresde"
+   ]
   }
  ],
  "fuentes": [
@@ -3385,6 +3627,158 @@
    "enlace": "https://www.smithsonianmag.com/history/first-city-in-the-new-world-66643778/",
    "licencia": "página pública; se cita y se resume",
    "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-diarios",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Babylonian astronomical diaries",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Babylonian_astronomical_diaries",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "livius-diarios",
+   "autoria": "Lendering, Jona (Livius.org)",
+   "titulo": "Astronomical Diaries",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://www.livius.org/articles/concept/astronomical-diaries/",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-maragha",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Maragheh observatory",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Maragheh_observatory",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-principia",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Philosophiæ Naturalis Principia Mathematica",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Philosophiæ_Naturalis_Principia_Mathematica",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-relatividad-general",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "General relativity",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/General_relativity",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-alhacen",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Ibn al-Haytham",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Ibn_al-Haytham",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "nature-alhacen",
+   "autoria": "Al-Khalili, Jim (Nature)",
+   "titulo": "In retrospect: Book of Optics",
+   "anio": 2015,
+   "enlace": "https://www.nature.com/articles/518164a",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-lavoisier",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Antoine Lavoisier",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Antoine_Lavoisier",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-fision",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Nuclear fission",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Nuclear_fission",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-meitner",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Lise Meitner",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Lise_Meitner",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-keeling",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Keeling Curve",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Keeling_Curve",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "scripps-keeling",
+   "autoria": "Scripps Institution of Oceanography",
+   "titulo": "The Keeling Curve",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://keelingcurve.ucsd.edu/",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-hokulea",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Hōkūleʻa",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Hōkūleʻa",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-piailug",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Mau Piailug",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Mau_Piailug",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
   }
  ]
 }
