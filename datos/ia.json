@@ -1,0 +1,1374 @@
+{
+ "nota": "Historia de la inteligencia artificial, quinto capítulo de la Fase III del atlas: hitos por zonas del mundo, con su fecha, su grado de certeza y sus fuentes; los vínculos y debates; los grandes campos con su historia y protagonistas. Incluye la base material (chips, fábricas, energía) y la disputa geopolítica, descritas sin tomar partido. Los hechos posteriores a 2024 cambian rápido: se fechan y se revisarán.",
+ "zonas": [
+  {
+   "id": "nam",
+   "n": "América del Norte",
+   "color": "#B07AA1"
+  },
+  {
+   "id": "eur",
+   "n": "Europa",
+   "color": "#8C7AE6"
+  },
+  {
+   "id": "asi",
+   "n": "Asia oriental",
+   "color": "#3FBFB0"
+  },
+  {
+   "id": "lat",
+   "n": "América Latina",
+   "color": "#E07A5F"
+  },
+  {
+   "id": "afr",
+   "n": "África",
+   "color": "#C9A227"
+  },
+  {
+   "id": "glo",
+   "n": "El mundo conectado",
+   "color": "#9AA5B1"
+  }
+ ],
+ "hitos": [
+  {
+   "id": "turp",
+   "t": "Turing pregunta si las máquinas pueden pensar",
+   "z": "eur",
+   "a": 1950,
+   "c": "h",
+   "tx": "En 1950 Alan Turing publicó «Computing Machinery and Intelligence». En lugar de discutir qué es pensar, propuso un juego: si una persona conversa por escrito con una máquina y no puede distinguirla de un ser humano, ¿no habría que admitir que la máquina piensa? La «prueba de Turing» sigue en el centro de los debates, aunque hoy muchos investigadores creen que imitar una conversación no basta para hablar de inteligencia.",
+   "fu": [
+    "wp-cmi"
+   ]
+  },
+  {
+   "id": "dart",
+   "t": "Dartmouth: nace el nombre",
+   "z": "nam",
+   "a": 1956,
+   "c": "h",
+   "tx": "En el verano de 1956 John McCarthy, Marvin Minsky, Claude Shannon y Nathaniel Rochester reunieron en el Dartmouth College a un grupo de investigadores para estudiar cómo hacer que las máquinas usaran el lenguaje, formaran conceptos y aprendieran. La propuesta, escrita en 1955, usaba por primera vez la expresión «inteligencia artificial». Los organizadores creían que bastaría un verano para avanzar mucho; hicieron falta setenta años.",
+   "fu": [
+    "wp-dartmouth"
+   ]
+  },
+  {
+   "id": "mk1",
+   "t": "El perceptrón Mark I",
+   "z": "nam",
+   "a": 1958,
+   "c": "h",
+   "tx": "El psicólogo Frank Rosenblatt construyó en el Laboratorio Aeronáutico de Cornell el Mark I Perceptron, una máquina con una cámara de 400 fotocélulas que aprendía a reconocer formas sencillas ajustando por sí misma sus conexiones, guardadas en potenciómetros que movían motores eléctricos. Fue la primera red neuronal artificial construida como aparato. La prensa de la época prometió máquinas que pronto caminarían, hablarían y serían conscientes de sí mismas.",
+   "fu": [
+    "wp-perceptron"
+   ]
+  },
+  {
+   "id": "eliz",
+   "t": "ELIZA, la primera conversación",
+   "z": "nam",
+   "a": 1966,
+   "c": "h",
+   "tx": "En el MIT, Joseph Weizenbaum escribió ELIZA, un programa que imitaba a un psicoterapeuta devolviendo al usuario sus propias frases en forma de pregunta. No entendía nada: solo buscaba palabras clave. Aun así, muchas personas le contaban sus intimidades y creían que las comprendía. Weizenbaum quedó tan impresionado que dedicó el resto de su vida a advertir contra la tendencia a atribuir a las máquinas una comprensión que no tienen.",
+   "fu": [
+    "wp-eliza"
+   ]
+  },
+  {
+   "id": "invi",
+   "t": "Los inviernos de la IA",
+   "z": "eur",
+   "a": 1973,
+   "c": "h",
+   "tx": "En 1973 el matemático James Lighthill presentó al gobierno británico un informe muy crítico: la IA había prometido mucho y conseguido poco fuera de problemas de juguete. Se recortaron los fondos en el Reino Unido y en Estados Unidos. A estos periodos de desencanto se los llama «inviernos de la IA»; hubo otro a finales de los años ochenta, cuando se desinflaron los sistemas expertos. Cada auge prometió más de lo que pudo cumplir.",
+   "fu": [
+    "wp-lighthill",
+    "wp-ai-winter"
+   ],
+   "b": 1980
+  },
+  {
+   "id": "neoc",
+   "t": "El neocognitrón de Fukushima",
+   "z": "asi",
+   "a": 1980,
+   "c": "h",
+   "tx": "En 1980 el investigador japonés Kunihiko Fukushima, de la cadena pública NHK, publicó el neocognitrón, una red neuronal inspirada en la corteza visual de los gatos y los monos, con capas que detectan primero trazos sencillos y después formas cada vez más complejas. Es el antecedente directo de las redes convolucionales con las que hoy las máquinas reconocen imágenes.",
+   "fu": [
+    "wp-neocognitron"
+   ]
+  },
+  {
+   "id": "expe",
+   "t": "Los sistemas expertos",
+   "z": "nam",
+   "a": 1980,
+   "c": "h",
+   "tx": "En los años setenta y ochenta la IA buscó otro camino: escribir a mano el conocimiento de los especialistas como miles de reglas del tipo «si ocurre esto, entonces aquello». MYCIN sugería antibióticos; XCON configuraba computadoras para la empresa DEC desde 1980. Funcionaban bien en su terreno estrecho, pero eran caros de mantener y fallaban ante cualquier caso imprevisto.",
+   "fu": [
+    "wp-expert"
+   ],
+   "b": 1987
+  },
+  {
+   "id": "quin",
+   "t": "La quinta generación japonesa",
+   "z": "asi",
+   "a": 1982,
+   "c": "h",
+   "tx": "En 1982 el Ministerio de Comercio Internacional e Industria de Japón lanzó un proyecto de diez años para construir computadoras de «quinta generación» que razonaran con lógica, programadas en lenguajes como Prolog. Alarmó a Estados Unidos y a Europa, que respondieron con programas propios. No alcanzó sus metas comerciales, pero formó a una generación de investigadores.",
+   "fu": [
+    "wp-fgcs"
+   ],
+   "b": 1992
+  },
+  {
+   "id": "retr",
+   "t": "La retropropagación",
+   "z": "nam",
+   "a": 1986,
+   "c": "h",
+   "tx": "En 1986 David Rumelhart, Geoffrey Hinton y Ronald Williams mostraron en la revista Nature cómo entrenar redes neuronales de varias capas: se compara la respuesta de la red con la correcta y el error se reparte hacia atrás, capa por capa, ajustando un poco cada peso. La idea matemática tenía antecedentes; su artículo la convirtió en la herramienta con que se entrenan todas las redes actuales.",
+   "fu": [
+    "wp-backprop"
+   ]
+  },
+  {
+   "id": "lene",
+   "t": "LeNet lee los cheques",
+   "z": "nam",
+   "a": 1989,
+   "c": "h",
+   "tx": "En los Laboratorios Bell, Yann LeCun y sus colegas entrenaron desde 1989 redes convolucionales para leer los códigos postales y los números escritos a mano. A finales de los años noventa su sistema leía una parte importante de los cheques que se cobraban en Estados Unidos. Fue una de las primeras redes neuronales con un uso masivo y silencioso.",
+   "fu": [
+    "wp-lenet"
+   ],
+   "b": 1998
+  },
+  {
+   "id": "dblu",
+   "t": "Deep Blue vence a Kaspárov",
+   "z": "nam",
+   "a": 1997,
+   "c": "h",
+   "tx": "En mayo de 1997 la computadora Deep Blue de IBM ganó un encuentro de seis partidas al campeón mundial de ajedrez Garri Kaspárov. No aprendía como una red neuronal: evaluaba unos doscientos millones de posiciones por segundo con reglas escritas por expertos y hardware especial. Demostró la fuerza del cálculo bruto, no una inteligencia general.",
+   "fu": [
+    "wp-deepblue"
+   ]
+  },
+  {
+   "id": "cuda",
+   "t": "Las tarjetas gráficas aprenden a calcular",
+   "z": "nam",
+   "a": 2007,
+   "c": "h",
+   "tx": "Las tarjetas gráficas se diseñaron para los videojuegos: hacen a la vez miles de operaciones sencillas para pintar cada punto de la pantalla. En 2007 la empresa Nvidia publicó CUDA, que permitía usarlas para cualquier cálculo. Las redes neuronales resultaron ser exactamente ese tipo de cálculo: multiplicar enormes tablas de números en paralelo. Sin este desvío de los videojuegos, la IA actual no existiría.",
+   "fu": [
+    "wp-cuda"
+   ]
+  },
+  {
+   "id": "imgn",
+   "t": "ImageNet y AlexNet",
+   "z": "nam",
+   "a": 2009,
+   "c": "h",
+   "tx": "En 2009 Fei-Fei Li y su equipo publicaron ImageNet, una colección de millones de imágenes etiquetadas a mano por miles de trabajadores en línea. En 2012 la red AlexNet, de Alex Krizhevsky, Ilya Sutskever y Geoffrey Hinton, entrenada con dos tarjetas gráficas, ganó su concurso con mucha ventaja. Ese resultado convenció a la industria de que el aprendizaje profundo funcionaba.",
+   "fu": [
+    "wp-imagenet",
+    "wp-alexnet"
+   ],
+   "b": 2012
+  },
+  {
+   "id": "masa",
+   "t": "Masakhane, IA desde África",
+   "z": "afr",
+   "a": 2019,
+   "c": "h",
+   "tx": "En 2019 nació Masakhane («construimos juntos» en isiZulu), una comunidad abierta de investigadores africanos que trabaja en la traducción automática y el procesamiento de las lenguas de África, casi ausentes de los datos con que se entrenan los grandes modelos. Su lema es hacer la IA de las lenguas africanas desde África, por africanos.",
+   "fu": [
+    "masakhane"
+   ]
+  },
+  {
+   "id": "algo",
+   "t": "AlphaGo y la jugada 37",
+   "z": "asi",
+   "a": 2016,
+   "c": "h",
+   "tx": "En marzo de 2016, en Seúl, el programa AlphaGo de la empresa británica DeepMind venció por 4 a 1 al maestro surcoreano Lee Sedol en el go, un juego con muchas más posiciones posibles que el ajedrez. AlphaGo combinaba redes neuronales con búsqueda y había aprendido jugando millones de partidas contra sí mismo. Su jugada 37 de la segunda partida sorprendió a los expertos: ningún humano la habría elegido. Lee Sedol ganó la cuarta.",
+   "fu": [
+    "wp-alphago"
+   ]
+  },
+  {
+   "id": "tran",
+   "t": "El transformer: «la atención es todo lo que necesitas»",
+   "z": "nam",
+   "a": 2017,
+   "c": "h",
+   "tx": "En junio de 2017 ocho investigadores de Google publicaron un artículo con ese título. Propusieron una arquitectura, el transformer, en la que cada palabra de un texto «presta atención» a todas las demás a la vez para decidir qué significa en ese contexto. Como se puede calcular en paralelo, aprovecha a fondo las tarjetas gráficas. Son transformers casi todos los modelos de lenguaje actuales (y muchos de imagen y sonido).",
+   "fu": [
+    "wp-attention"
+   ]
+  },
+  {
+   "id": "gpt3",
+   "t": "GPT-3: la escala",
+   "z": "nam",
+   "a": 2020,
+   "c": "h",
+   "tx": "En 2020 la empresa OpenAI presentó GPT-3, un modelo de lenguaje con 175.000 millones de pesos entrenado para predecir la palabra siguiente en una enorme cantidad de texto de internet y de libros. Sin que nadie se lo enseñara de forma explícita, podía traducir, resumir o escribir código a partir de unos pocos ejemplos. Se afianzó una idea que todavía guía a la industria: más datos, más pesos y más cálculo dan modelos más capaces.",
+   "fu": [
+    "wp-gpt3"
+   ]
+  },
+  {
+   "id": "afol",
+   "t": "AlphaFold y las proteínas",
+   "z": "eur",
+   "a": 2020,
+   "c": "h",
+   "tx": "En 2020 AlphaFold 2, de DeepMind, predijo la forma tridimensional de las proteínas a partir de su secuencia con una precisión parecida a la de los experimentos, un problema abierto desde hacía cincuenta años. Entre 2021 y 2022 se publicaron gratis las estructuras previstas de casi todas las proteínas conocidas. Es uno de los usos de la IA que más ha cambiado la ciencia.",
+   "fu": [
+    "wp-alphafold"
+   ]
+  },
+  {
+   "id": "chat",
+   "t": "ChatGPT",
+   "z": "nam",
+   "a": 2022,
+   "c": "h",
+   "tx": "El 30 de noviembre de 2022 OpenAI abrió al público ChatGPT, una versión de su modelo de lenguaje ajustada para conversar. En pocas semanas lo usaban millones de personas; se calculó que ninguna aplicación había crecido tan rápido hasta entonces. Por primera vez el gran público pudo hablar con un modelo de lenguaje, con sus aciertos asombrosos y sus errores dichos con la misma seguridad.",
+   "fu": [
+    "wp-chatgpt"
+   ]
+  },
+  {
+   "id": "tsmc",
+   "t": "TSMC, la fábrica del mundo",
+   "z": "asi",
+   "a": 1987,
+   "c": "h",
+   "tx": "En 1987 Morris Chang fundó en Taiwán TSMC, una empresa que no diseña chips propios: fabrica los que diseñan otros. Esa idea la convirtió en la fábrica de casi todos los chips más avanzados del planeta, incluidos los de Nvidia, Apple y AMD. Que tanta capacidad esté concentrada en una isla separada de China continental por un estrecho de poco más de cien kilómetros es uno de los grandes temas de la geopolítica actual.",
+   "fu": [
+    "wp-tsmc"
+   ]
+  },
+  {
+   "id": "asml",
+   "t": "ASML y la luz ultravioleta extrema",
+   "z": "eur",
+   "a": 2023,
+   "c": "h",
+   "tx": "Los chips más avanzados se graban con máquinas de litografía de luz ultravioleta extrema que solo fabrica una empresa en el mundo, la neerlandesa ASML, con piezas de cientos de proveedores. Cada máquina cuesta más de cien millones de dólares. Los Países Bajos nunca autorizaron su venta a China y en 2023, bajo presión de Estados Unidos, restringieron también algunas máquinas de generaciones anteriores.",
+   "fu": [
+    "wp-asml"
+   ]
+  },
+  {
+   "id": "expc",
+   "t": "Estados Unidos corta los chips a China",
+   "z": "nam",
+   "a": 2022,
+   "c": "h",
+   "tx": "En 2022 Estados Unidos aprobó la ley CHIPS, con decenas de miles de millones de dólares para fabricar semiconductores en su territorio. Ese mismo año prohibió vender a China sus chips de IA más potentes y las máquinas para fabricarlos; Nvidia diseñó versiones recortadas para el mercado chino, que nuevas reglas prohibieron después. Los controles se endurecieron en 2023 y 2024. (Nota del proyecto: es una política que cambia a menudo; se describen los hechos sin juzgarla.)",
+   "fu": [
+    "wp-chips-act",
+    "fool-nvda"
+   ],
+   "b": 2024
+  },
+  {
+   "id": "huaw",
+   "t": "El chip de Huawei",
+   "z": "asi",
+   "a": 2023,
+   "c": "h",
+   "tx": "En agosto de 2023 Huawei puso a la venta el teléfono Mate 60 Pro con un procesador de 7 nanómetros fabricado en China por SMIC, pese a las sanciones. Para muchos analistas fue la prueba de que China podía avanzar sin las máquinas más modernas de ASML, aunque con más coste y menos rendimiento. Huawei fabrica también sus propios chips de IA, los Ascend.",
+   "fu": [
+    "wp-mate60",
+    "wp-smic"
+   ]
+  },
+  {
+   "id": "gali",
+   "t": "Galio, germanio y tierras raras",
+   "z": "asi",
+   "a": 2023,
+   "c": "h",
+   "tx": "China produce la mayor parte del galio y del germanio del mundo, metales necesarios para algunos chips. En julio de 2023 exigió licencias para exportarlos; en diciembre de 2024, un día después de nuevas restricciones estadounidenses, prohibió en principio su venta a Estados Unidos, junto con el antimonio. En 2025 amplió los controles a las tierras raras. Cada lado usa lo que el otro necesita.",
+   "fu": [
+    "cset-ga",
+    "stimson-ga"
+   ],
+   "b": 2025
+  },
+  {
+   "id": "abie",
+   "t": "Los modelos de pesos abiertos",
+   "z": "glo",
+   "a": 2023,
+   "c": "h",
+   "tx": "En 2023 Meta publicó los pesos de sus modelos Llama y la empresa francesa Mistral los de los suyos; después lo hicieron, entre otros, Alibaba con Qwen y DeepSeek. Un modelo de pesos abiertos se puede descargar, estudiar, ajustar y ejecutar en computadoras propias, sin depender de una empresa. Se discute si eso es una garantía de libertad y de investigación independiente o un riesgo porque cualquiera puede quitarle las salvaguardas.",
+   "fu": [
+    "wp-llama",
+    "wp-mistral"
+   ]
+  },
+  {
+   "id": "euai",
+   "t": "La ley europea de IA",
+   "z": "eur",
+   "a": 2024,
+   "c": "h",
+   "tx": "El 1 de agosto de 2024 entró en vigor en la Unión Europea la Ley de Inteligencia Artificial, la primera ley general sobre la IA de un gran bloque. Clasifica los usos según su riesgo: prohíbe algunos (como la puntuación social de los ciudadanos) y exige controles a los de alto riesgo y a los modelos más grandes. Sus obligaciones se aplican por etapas hasta 2027.",
+   "fu": [
+    "wp-aiact"
+   ]
+  },
+  {
+   "id": "nobe",
+   "t": "Dos premios Nobel para la IA",
+   "z": "eur",
+   "a": 2024,
+   "c": "h",
+   "tx": "En octubre de 2024 el Nobel de Física fue para John Hopfield y Geoffrey Hinton por los fundamentos de las redes neuronales artificiales. Al día siguiente, la mitad del Nobel de Química fue para Demis Hassabis y John Jumper por AlphaFold; la otra mitad, para David Baker por el diseño de proteínas. Hinton aprovechó la ocasión para advertir sobre los riesgos de la IA.",
+   "fu": [
+    "nobel-fis",
+    "nobel-qui"
+   ]
+  },
+  {
+   "id": "ener",
+   "t": "La factura eléctrica",
+   "z": "glo",
+   "a": 2024,
+   "c": "h",
+   "tx": "Entrenar y usar los modelos ocurre en centros de datos llenos de chips que consumen electricidad y agua para enfriarse. Según la Agencia Internacional de la Energía, los centros de datos usaron unos 415 teravatios hora en 2024, alrededor del 1,5 % de la electricidad del mundo; en 2025 su consumo creció un 17 % y el de los dedicados a la IA, un 50 %. La agencia prevé que se duplique hacia 2030, aunque advierte de grandes incertidumbres.",
+   "fu": [
+    "iea-ai",
+    "iea-kq"
+   ]
+  },
+  {
+   "id": "dsk",
+   "t": "DeepSeek-R1",
+   "z": "asi",
+   "a": 2025,
+   "c": "h",
+   "tx": "El 20 de enero de 2025 la empresa china DeepSeek, de Hangzhou, publicó con pesos abiertos R1, un modelo de razonamiento comparable a los mejores de Estados Unidos, entrenado según la empresa con mucho menos cálculo. Una semana después las acciones de Nvidia perdieron en un día cerca de 600.000 millones de dólares de valor. Se discutió cuánto costó en realidad y qué chips usó, pero mostró que los controles no bastaban para frenar a los laboratorios chinos.",
+   "fu": [
+    "wp-deepseek"
+   ]
+  },
+  {
+   "id": "cont",
+   "t": "Contrabando y vaivenes",
+   "z": "nam",
+   "a": 2025,
+   "c": "h",
+   "tx": "Mientras las reglas cambiaban, los chips buscaron otros caminos. En 2025 el Departamento de Justicia de Estados Unidos acusó a varias personas de enviar a China tarjetas de Nvidia a través de Singapur y Malasia, con documentos falsos o etiquetas de una marca inventada. La política también osciló: en abril se prohibió vender a China el chip H20; en julio se volvió a permitir y en agosto se acordó que las empresas pagaran al gobierno el 15 % de esas ventas; en diciembre se anunció que se autorizaría el H200, más potente, con condiciones.",
+   "fu": [
+    "doj-gatekeeper",
+    "aj-alx",
+    "nbc-h20",
+    "th-h200"
+   ]
+  },
+  {
+   "id": "nexp",
+   "t": "El caso Nexperia",
+   "z": "eur",
+   "a": 2025,
+   "c": "h",
+   "tx": "En octubre de 2025 el gobierno de los Países Bajos tomó el control de Nexperia, un fabricante de chips sencillos para coches con sede en Nimega y dueño chino, invocando por primera vez una ley de 1952. China respondió prohibiendo exportar los productos de su fábrica en China. Varias marcas de automóviles advirtieron de que podían quedarse sin piezas. No hace falta un chip de IA para que la disputa llegue a cualquier fábrica.",
+   "fu": [
+    "aj-nexperia",
+    "bgov-nexperia"
+   ]
+  },
+  {
+   "id": "fron",
+   "t": "Los modelos de frontera",
+   "z": "glo",
+   "a": 2025,
+   "c": "h",
+   "tx": "Se llama «modelos de frontera» a los más capaces de cada momento, desarrollados por unas pocas empresas: en Estados Unidos, OpenAI, Google DeepMind, Anthropic, Meta y xAI; en China, DeepSeek, Alibaba, Moonshot y otras. Desde 2024 se entrenan para «razonar» paso a paso antes de responder y para actuar como agentes que usan herramientas, escriben y ejecutan código o navegan por la web. Su entrenamiento cuesta cientos de millones de dólares en chips y electricidad.",
+   "fu": [
+    "wp-llm",
+    "wp-openai",
+    "wp-gdm"
+   ]
+  },
+  {
+   "id": "cere",
+   "t": "Un chip del tamaño de una oblea",
+   "z": "nam",
+   "a": 2019,
+   "c": "h",
+   "tx": "En 2019 la empresa estadounidense Cerebras presentó un chip que ocupa una oblea de silicio entera, en lugar de cortarla en cientos de chips pequeños. Su idea: guardar los datos del modelo en memoria dentro del mismo chip, junto a las unidades de cálculo, para no tener que traerlos de fuera a cada paso. Es uno de los intentos de resolver el «muro de la memoria».",
+   "fu": [
+    "wp-cerebras"
+   ]
+  },
+  {
+   "id": "taal",
+   "t": "El modelo grabado en el chip",
+   "z": "nam",
+   "a": 2026,
+   "c": "h",
+   "tx": "En febrero de 2026 la empresa canadiense Taalas, de Toronto, presentó el HC1, un chip que no ejecuta un modelo cualquiera: lleva grabados en sus capas de metal los ocho mil millones de pesos del modelo Llama 3.1 8B. Como los pesos ya están dentro del chip, no hay que moverlos desde una memoria externa. La empresa anunció unos 17.000 tokens por segundo para cada usuario, unas diez veces más que las soluciones existentes. El precio de esa velocidad: el chip solo sabe ejecutar ese modelo y queda viejo cuando aparece uno mejor.",
+   "fu": [
+    "heise-taalas",
+    "cnx-taalas"
+   ]
+  },
+  {
+   "id": "ltam",
+   "t": "Latam-GPT",
+   "z": "lat",
+   "a": 2026,
+   "c": "h",
+   "tx": "El 10 de febrero de 2026 se presentó en Santiago de Chile Latam-GPT, un gran modelo de lenguaje abierto entrenado con textos de América Latina y el Caribe. Lo coordinó el Centro Nacional de Inteligencia Artificial de Chile (CENIA) con decenas de instituciones de la región. Su objetivo es que la IA conozca mejor las formas de hablar, la historia y las realidades latinoamericanas, poco representadas en los datos de los grandes modelos.",
+   "fu": [
+    "uchile-latam",
+    "emol-latam"
+   ]
+  }
+ ],
+ "vinculos": [
+  {
+   "id": "winv",
+   "t": "¿Mató un libro a las redes neuronales?",
+   "tipo": "debate",
+   "h": [
+    "mk1",
+    "invi"
+   ],
+   "tx": "En 1969 Marvin Minsky y Seymour Papert publicaron «Perceptrons», que demostraba que un perceptrón de una sola capa no puede aprender funciones sencillas como el «o exclusivo». Durante años se dijo que el libro hundió la investigación en redes neuronales. Hoy los historiadores discuten cuánto pesó frente a otros factores, como la falta de computadoras potentes y de datos.",
+   "fu": [
+    "wp-perceptron",
+    "wp-ai-winter"
+   ]
+  },
+  {
+   "id": "conv",
+   "t": "Del neocognitrón a las redes convolucionales",
+   "tipo": "transmision",
+   "h": [
+    "neoc",
+    "lene",
+    "imgn"
+   ],
+   "tx": "LeCun reconoció la influencia del neocognitrón de Fukushima; las redes convolucionales de LeNet, con la retropropagación, llegaron a AlexNet. Una idea japonesa de 1980 está detrás de casi todo el reconocimiento de imágenes actual.",
+   "fu": [
+    "wp-neocognitron",
+    "wp-lenet"
+   ]
+  },
+  {
+   "id": "gpu",
+   "t": "De los videojuegos al aprendizaje profundo",
+   "tipo": "transmision",
+   "h": [
+    "cuda",
+    "imgn"
+   ],
+   "tx": "AlexNet se entrenó con dos tarjetas gráficas de consumo programadas con CUDA. Desde entonces, la demanda de la IA convirtió a Nvidia, una empresa de gráficos para juegos, en una de las más valiosas del mundo.",
+   "fu": [
+    "wp-alexnet",
+    "wp-nvidia"
+   ]
+  },
+  {
+   "id": "leng2",
+   "t": "Del transformer a ChatGPT",
+   "tipo": "transmision",
+   "h": [
+    "tran",
+    "gpt3",
+    "chat",
+    "fron"
+   ],
+   "tx": "GPT significa «transformador generativo preentrenado»: la arquitectura de Google de 2017, entrenada a gran escala por OpenAI, llevó a ChatGPT y a los modelos actuales de todas las empresas.",
+   "fu": [
+    "wp-gpt3",
+    "wp-chatgpt"
+   ]
+  },
+  {
+   "id": "sanc",
+   "t": "¿Sirven los controles de exportación?",
+   "tipo": "debate",
+   "h": [
+    "expc",
+    "huaw",
+    "gali",
+    "dsk",
+    "cont"
+   ],
+   "tx": "Sus defensores sostienen que retrasan a China en la IA más avanzada; sus críticos, que empujan a China a fabricar sus propios chips, que hacen perder ventas a las empresas estadounidenses y que se esquivan con contrabando. El chip de Huawei y DeepSeek-R1 alimentaron el debate, que sigue abierto.",
+   "fu": [
+    "fool-nvda",
+    "wp-deepseek"
+   ]
+  },
+  {
+   "id": "mem",
+   "t": "Llevar los pesos al chip",
+   "tipo": "paralelo",
+   "h": [
+    "cere",
+    "taal"
+   ],
+   "tx": "Cerebras y Taalas atacan el mismo problema por caminos distintos: Cerebras pone mucha memoria junto al cálculo en un chip gigante que sirve para muchos modelos; Taalas graba un solo modelo en el chip. Ambos buscan dejar de mover los pesos de un lado a otro.",
+   "fu": [
+    "wp-cerebras",
+    "heise-taalas"
+   ]
+  },
+  {
+   "id": "sobe",
+   "t": "Modelos propios, lenguas propias",
+   "tipo": "paralelo",
+   "h": [
+    "masa",
+    "abie",
+    "ltam"
+   ],
+   "tx": "En África, en Europa y en América Latina surgieron proyectos para que la IA no dependa solo de unas pocas empresas ni de textos en inglés: comunidades abiertas, modelos de pesos abiertos y modelos regionales.",
+   "fu": [
+    "masakhane",
+    "uchile-latam"
+   ]
+  }
+ ],
+ "ramas": [
+  {
+   "id": "simb",
+   "n": "La IA de las reglas",
+   "de": null,
+   "facil": "Programas que siguen reglas escritas por personas.",
+   "tx": "De ELIZA a los sistemas expertos y Deep Blue: la inteligencia como conocimiento y búsqueda escritos a mano.",
+   "h": [
+    "dart",
+    "eliz",
+    "expe",
+    "quin",
+    "dblu",
+    "invi"
+   ],
+   "fu": [
+    "wp-expert",
+    "wp-ai-winter"
+   ],
+   "sub": [
+    "lógica",
+    "sistemas expertos",
+    "búsqueda"
+   ]
+  },
+  {
+   "id": "rede",
+   "n": "Las redes que aprenden",
+   "de": null,
+   "facil": "Programas que aprenden de los ejemplos.",
+   "tx": "Del perceptrón a AlexNet: redes de neuronas artificiales que ajustan sus pesos a partir de datos.",
+   "h": [
+    "mk1",
+    "neoc",
+    "retr",
+    "lene",
+    "imgn",
+    "algo"
+   ],
+   "fu": [
+    "wp-perceptron",
+    "wp-backprop"
+   ],
+   "sub": [
+    "perceptrón",
+    "redes convolucionales",
+    "aprendizaje profundo"
+   ]
+  },
+  {
+   "id": "leng",
+   "n": "Los modelos de lenguaje",
+   "de": null,
+   "facil": "Programas que escriben y conversan.",
+   "tx": "Del transformer a los modelos de frontera: redes entrenadas con enormes cantidades de texto para predecir lo que sigue.",
+   "h": [
+    "tran",
+    "gpt3",
+    "chat",
+    "abie",
+    "dsk",
+    "fron",
+    "masa",
+    "ltam"
+   ],
+   "fu": [
+    "wp-attention",
+    "wp-llm"
+   ],
+   "sub": [
+    "transformer",
+    "modelos abiertos",
+    "modelos de frontera"
+   ]
+  },
+  {
+   "id": "cien",
+   "n": "La IA en la ciencia",
+   "de": null,
+   "facil": "La IA como herramienta para investigar.",
+   "tx": "AlphaFold y los premios Nobel de 2024: la IA como instrumento científico.",
+   "h": [
+    "afol",
+    "nobe",
+    "turp"
+   ],
+   "fu": [
+    "wp-alphafold",
+    "nobel-fis"
+   ],
+   "sub": [
+    "biología",
+    "física"
+   ]
+  },
+  {
+   "id": "chip",
+   "n": "Chips y energía",
+   "de": null,
+   "facil": "Las máquinas físicas que hacen funcionar la IA.",
+   "tx": "Tarjetas gráficas, fábricas, litografía, memoria y electricidad: la base material de la IA.",
+   "h": [
+    "cuda",
+    "tsmc",
+    "asml",
+    "cere",
+    "taal",
+    "ener"
+   ],
+   "fu": [
+    "wp-cuda",
+    "iea-ai"
+   ],
+   "sub": [
+    "tarjetas gráficas",
+    "fabricación",
+    "memoria",
+    "energía"
+   ]
+  },
+  {
+   "id": "geo",
+   "n": "Empresas, Estados y leyes",
+   "de": null,
+   "facil": "Quién controla la IA y cómo se regula.",
+   "tx": "La disputa entre Estados Unidos y China, las sanciones, el contrabando, los minerales y las leyes.",
+   "h": [
+    "expc",
+    "huaw",
+    "gali",
+    "cont",
+    "nexp",
+    "euai"
+   ],
+   "fu": [
+    "wp-chips-act",
+    "aj-nexperia"
+   ],
+   "sub": [
+    "controles de exportación",
+    "minerales",
+    "regulación"
+   ]
+  }
+ ],
+ "personas": [
+  {
+   "id": "rosenblatt",
+   "n": "Frank Rosenblatt",
+   "cuando": "1928 a 1971",
+   "z": "nam",
+   "tx": "Psicólogo estadounidense, creador del perceptrón.",
+   "h": [
+    "mk1"
+   ],
+   "fu": [
+    "wp-perceptron"
+   ]
+  },
+  {
+   "id": "weizenbaum",
+   "n": "Joseph Weizenbaum",
+   "cuando": "1923 a 2008",
+   "z": "nam",
+   "tx": "Informático germano-estadounidense, autor de ELIZA y crítico de la IA.",
+   "h": [
+    "eliz"
+   ],
+   "fu": [
+    "wp-eliza"
+   ]
+  },
+  {
+   "id": "fukushima",
+   "n": "Kunihiko Fukushima",
+   "cuando": "nacido en 1936",
+   "z": "asi",
+   "tx": "Investigador japonés, creador del neocognitrón.",
+   "h": [
+    "neoc"
+   ],
+   "fu": [
+    "wp-neocognitron"
+   ]
+  },
+  {
+   "id": "hinton",
+   "n": "Geoffrey Hinton",
+   "cuando": "nacido en 1947",
+   "z": "nam",
+   "tx": "Científico británico-canadiense, pionero de las redes neuronales; Nobel de Física 2024.",
+   "h": [
+    "retr",
+    "imgn",
+    "nobe"
+   ],
+   "fu": [
+    "nobel-fis"
+   ]
+  },
+  {
+   "id": "lecun",
+   "n": "Yann LeCun",
+   "cuando": "nacido en 1960",
+   "z": "nam",
+   "tx": "Científico francés, pionero de las redes convolucionales.",
+   "h": [
+    "lene"
+   ],
+   "fu": [
+    "wp-lenet"
+   ]
+  },
+  {
+   "id": "feifeili",
+   "n": "Fei-Fei Li",
+   "cuando": "nacida en 1976",
+   "z": "nam",
+   "tx": "Científica chino-estadounidense, creadora de ImageNet.",
+   "h": [
+    "imgn"
+   ],
+   "fu": [
+    "wp-imagenet"
+   ]
+  },
+  {
+   "id": "hassabis",
+   "n": "Demis Hassabis",
+   "cuando": "nacido en 1976",
+   "z": "eur",
+   "tx": "Fundador de DeepMind; Nobel de Química 2024.",
+   "h": [
+    "algo",
+    "afol",
+    "nobe"
+   ],
+   "fu": [
+    "nobel-qui"
+   ]
+  },
+  {
+   "id": "chang",
+   "n": "Morris Chang",
+   "cuando": "nacido en 1931",
+   "z": "asi",
+   "tx": "Ingeniero nacido en China, fundador de TSMC en Taiwán.",
+   "h": [
+    "tsmc"
+   ],
+   "fu": [
+    "wp-tsmc"
+   ]
+  },
+  {
+   "id": "huang",
+   "n": "Jensen Huang",
+   "cuando": "nacido en 1963",
+   "z": "nam",
+   "tx": "Ingeniero nacido en Taiwán, cofundador y director de Nvidia.",
+   "h": [
+    "cuda",
+    "cont"
+   ],
+   "fu": [
+    "wp-cuda"
+   ]
+  },
+  {
+   "id": "liang",
+   "n": "Liang Wenfeng",
+   "cuando": "nacido en 1985",
+   "z": "asi",
+   "tx": "Empresario chino, fundador de DeepSeek.",
+   "h": [
+    "dsk"
+   ],
+   "fu": [
+    "wp-deepseek"
+   ]
+  }
+ ],
+ "fuentes": [
+  {
+   "id": "wp-cmi",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Computing Machinery and Intelligence",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Computing_Machinery_and_Intelligence",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-dartmouth",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Dartmouth workshop",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Dartmouth_workshop",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-perceptron",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Perceptron",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Perceptron",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-eliza",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "ELIZA",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/ELIZA",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-ai-winter",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "AI winter",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/AI_winter",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-lighthill",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Lighthill report",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Lighthill_report",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-neocognitron",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Neocognitron",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Neocognitron",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-expert",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Expert system",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Expert_system",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-fgcs",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Fifth Generation Computer Systems",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Fifth_Generation_Computer_Systems",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-backprop",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Backpropagation",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Backpropagation",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-lenet",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "LeNet",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/LeNet",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-deepblue",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Deep Blue versus Garry Kasparov",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Deep_Blue_versus_Garry_Kasparov",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-cuda",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "CUDA",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/CUDA",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-imagenet",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "ImageNet",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/ImageNet",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-alexnet",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "AlexNet",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/AlexNet",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "masakhane",
+   "autoria": "Masakhane",
+   "titulo": "Masakhane: a grassroots NLP community for Africa, by Africans",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://www.masakhane.io/",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-alphago",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "AlphaGo versus Lee Sedol",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/AlphaGo_versus_Lee_Sedol",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-attention",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Attention Is All You Need",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Attention_Is_All_You_Need",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-gpt3",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "GPT-3",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/GPT-3",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-alphafold",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "AlphaFold",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/AlphaFold",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-chatgpt",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "ChatGPT",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/ChatGPT",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-tsmc",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "TSMC",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/TSMC",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-asml",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "ASML Holding",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/ASML_Holding",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-smic",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Semiconductor Manufacturing International Corporation",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Semiconductor_Manufacturing_International_Corporation",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-mate60",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Huawei Mate 60",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Huawei_Mate_60",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-chips-act",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "CHIPS and Science Act",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/CHIPS_and_Science_Act",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "fool-nvda",
+   "autoria": "Motley Fool",
+   "titulo": "Nvidia stock got good and bad news from President Trump",
+   "anio": 2025,
+   "enlace": "https://www.fool.com/investing/2025/12/10/nvidia-stock-got-good-and-bad-news-president-trump",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "cset-ga",
+   "autoria": "Center for Security and Emerging Technology (Georgetown)",
+   "titulo": "China rare earth export ban: MOFCOM Notice 2024 No. 46 (traducción)",
+   "anio": 2024,
+   "enlace": "https://cset.georgetown.edu/publication/china-rare-earth-export-ban/",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "stimson-ga",
+   "autoria": "Stimson Center",
+   "titulo": "China’s germanium and gallium export restrictions: consequences for the United States",
+   "anio": 2025,
+   "enlace": "https://www.stimson.org/2025/chinas-germanium-and-gallium-export-restrictions-consequences-for-the-united-states/",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "aj-nexperia",
+   "autoria": "Al Jazeera",
+   "titulo": "Why has Dutch government taken control of China-owned chipmaker Nexperia?",
+   "anio": 2025,
+   "enlace": "https://www.aljazeera.com/amp/news/2025/10/14/why-has-dutch-government-taken-control-of-china-owned-chipmaker-nexperia",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "bgov-nexperia",
+   "autoria": "Bloomberg Government",
+   "titulo": "China puts export controls on Nexperia after Dutch takeover",
+   "anio": 2025,
+   "enlace": "https://news.bgov.com/international-trade/china-puts-export-controls-on-nexperia-after-dutch-takeover",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "doj-gatekeeper",
+   "autoria": "Departamento de Justicia de Estados Unidos",
+   "titulo": "U.S. authorities shut down major China-linked AI tech smuggling network",
+   "anio": 2025,
+   "enlace": "https://www.justice.gov/opa/pr/us-authorities-shut-down-major-china-linked-ai-tech-smuggling-network",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "aj-alx",
+   "autoria": "Al Jazeera",
+   "titulo": "US charges Chinese nationals with illegally shipping Nvidia chips to China",
+   "anio": 2025,
+   "enlace": "https://www.aljazeera.com/economy/2025/8/6/us-charges-chinese-nationals-with-illegally-shipping-nvidia-chips-to-china",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "nbc-h20",
+   "autoria": "NBC News",
+   "titulo": "Nvidia will resume H20 AI chip sales to China soon",
+   "anio": 2025,
+   "enlace": "https://www.nbcnews.com/tech/tech-news/nvidia-will-resume-h20-ai-chip-sales-china-soon-rcna218808",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "th-h200",
+   "autoria": "Tom’s Hardware",
+   "titulo": "US eases Nvidia export restrictions: H200 cleared for China under tight controls",
+   "anio": 2025,
+   "enlace": "https://www.tomshardware.com/tech-industry/semiconductors/us-eases-nvidia-export-restrictions-h200-cleared-for-china-under-tight-controls",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-deepseek",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "DeepSeek",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/DeepSeek",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-llama",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Llama (language model)",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Llama_(language_model)",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-mistral",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Mistral AI",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Mistral_AI",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-aiact",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Artificial Intelligence Act",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Artificial_Intelligence_Act",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "nobel-fis",
+   "autoria": "Real Academia Sueca de Ciencias",
+   "titulo": "The Nobel Prize in Physics 2024: press release",
+   "anio": 2024,
+   "enlace": "https://www.nobelprize.org/prizes/physics/2024/press-release/",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "nobel-qui",
+   "autoria": "Real Academia Sueca de Ciencias",
+   "titulo": "The Nobel Prize in Chemistry 2024: press release",
+   "anio": 2024,
+   "enlace": "https://www.nobelprize.org/prizes/chemistry/2024/press-release/",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "iea-ai",
+   "autoria": "Agencia Internacional de la Energía",
+   "titulo": "Energy and AI: executive summary",
+   "anio": 2025,
+   "enlace": "https://www.iea.org/reports/energy-and-ai/executive-summary",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "iea-kq",
+   "autoria": "Agencia Internacional de la Energía",
+   "titulo": "Key questions on energy and AI: executive summary",
+   "anio": 2026,
+   "enlace": "https://iea.org/reports/key-questions-on-energy-and-ai/executive-summary",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-cerebras",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Cerebras",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Cerebras",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "heise-taalas",
+   "autoria": "heise online",
+   "titulo": "AI inference cast in silicon: Taalas announces HC1 chip",
+   "anio": 2026,
+   "enlace": "https://heise.de/-11185112",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "cnx-taalas",
+   "autoria": "CNX Software",
+   "titulo": "Taalas HC1 hardwired Llama-3.1 8B AI accelerator delivers up to 17,000 tokens/s",
+   "anio": 2026,
+   "enlace": "https://www.cnx-software.com/2026/02/22/taalas-hc1-hardwired-llama-3-1-8b-ai-accelerator-delivers-up-to-17000-tokens-s/",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "uchile-latam",
+   "autoria": "Radio Universidad de Chile",
+   "titulo": "Gobierno lanza Latam-GPT, el primer gran modelo de lenguaje abierto de América Latina",
+   "anio": 2026,
+   "enlace": "https://radio.uchile.cl/2026/02/10/gobierno-lanza-latam-gpt-el-primer-gran-modelo-de-lenguaje-abierto-de-america-latina/",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "emol-latam",
+   "autoria": "Emol",
+   "titulo": "Del lanzamiento al «impacto medible»: primer análisis de expertos a Latam-GPT",
+   "anio": 2026,
+   "enlace": "https://www.emol.com/noticias/Nacional/2026/03/01/1192849/latam-gpt-inteligencia-artificial-chile.html",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-llm",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Large language model",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Large_language_model",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-nvidia",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Nvidia",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Nvidia",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-openai",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "OpenAI",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/OpenAI",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-gdm",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Google DeepMind",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Google_DeepMind",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  }
+ ]
+}

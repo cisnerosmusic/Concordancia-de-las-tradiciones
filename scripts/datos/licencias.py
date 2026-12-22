@@ -127,6 +127,7 @@ ARCHIVOS={
  'datos/dinero.json':('proyecto','Tema transversal «El dinero»: zonas, hitos con fecha, certeza y fuentes, vínculos entre tradiciones y formas del dinero.'),
 'datos/musica.json':('proyecto','Historia de la música (Fase II): zonas, hitos con fecha, certeza y fuentes, vínculos entre tradiciones, familias de instrumentos y protagonistas.'),
 'datos/cruces.json':('proyecto','Cruces entre disciplinas: une hitos de matemáticas, dinero, música, arte, el mapa y otras secciones, con su tipo (transmisión, paralelo, debate o contexto) y sus fuentes.'),
+'datos/ia.json':('proyecto','Historia de la inteligencia artificial (Fase III): zonas, hitos con fecha, certeza y fuentes, vínculos y debates, campos (incluidos chips, energía y geopolítica) y protagonistas.'),
 'datos/programacion.json':('proyecto','Historia de los lenguajes de programación (Fase III): zonas, hitos con fecha, certeza y fuentes, vínculos, campos y protagonistas.'),
 'datos/computacion.json':('proyecto','Historia de la computación (Fase III): zonas, hitos con fecha, certeza y fuentes, vínculos, campos y protagonistas.'),
 'datos/tecnologia.json':('proyecto','Historia de la tecnología (Fase III): zonas, hitos con fecha, certeza y fuentes, vínculos entre tradiciones, campos de la técnica y protagonistas.'),

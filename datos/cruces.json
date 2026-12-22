@@ -3038,6 +3038,291 @@
     "wp-ethereum",
     "wp-solidity"
    ]
+  },
+  {
+   "id": "mcp",
+   "t": "De la neurona lógica al perceptrón",
+   "tipo": "transmision",
+   "de": [
+    {
+     "k": "matematicas",
+     "id": "mccp",
+     "n": "McCulloch y Pitts: la neurona lógica"
+    },
+    {
+     "k": "ia",
+     "id": "mk1",
+     "n": "El perceptrón Mark I"
+    },
+    {
+     "k": "matematicas",
+     "id": "perc",
+     "n": "El perceptrón"
+    }
+   ],
+   "tx": "En 1943 Warren McCulloch y Walter Pitts describieron una neurona como una pequeña máquina lógica que se enciende o no según sus entradas. Rosenblatt partió de ese modelo y le añadió lo que le faltaba: la capacidad de aprender ajustando los pesos. El perceptrón es a la vez un resultado matemático y una máquina construida.",
+   "fu": [
+    "wp-redes-neuronales",
+    "wp-perceptron"
+   ]
+  },
+  {
+   "id": "bkp",
+   "t": "La retropropagación, de las matemáticas a las redes",
+   "tipo": "transmision",
+   "de": [
+    {
+     "k": "matematicas",
+     "id": "back",
+     "n": "La retropropagación"
+    },
+    {
+     "k": "ia",
+     "id": "retr",
+     "n": "La retropropagación"
+    }
+   ],
+   "tx": "La regla para calcular cómo cambia un resultado al mover cada número de un cálculo largo se publicó en 1970, en una tesis finlandesa de Seppo Linnainmaa, sin pensar en redes neuronales. En 1986 Rumelhart, Hinton y Williams la aplicaron a entrenarlas. Una herramienta de cálculo numérico se convirtió en el motor de la IA.",
+   "fu": [
+    "wp-redes-neuronales",
+    "wp-backprop"
+   ]
+  },
+  {
+   "id": "trp",
+   "t": "La pregunta de Turing",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "matematicas",
+     "id": "turi",
+     "n": "Turing y los números computables"
+    },
+    {
+     "k": "ia",
+     "id": "turp",
+     "n": "Turing pregunta si las máquinas pueden pensar"
+    }
+   ],
+   "tx": "El mismo Turing que en 1936 definió qué puede calcular una máquina preguntó en 1950 si una máquina puede pensar. Las dos preguntas siguen unidas: la primera tiene respuesta matemática; la segunda, todavía no.",
+   "fu": [
+    "wp-turing",
+    "wp-cmi"
+   ]
+  },
+  {
+   "id": "dpl",
+   "t": "2012: el año del aprendizaje profundo",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "matematicas",
+     "id": "deep",
+     "n": "Las redes neuronales profundas"
+    },
+    {
+     "k": "ia",
+     "id": "imgn",
+     "n": "ImageNet y AlexNet"
+    }
+   ],
+   "tx": "El hito de las redes neuronales profundas en la historia de las matemáticas y el de ImageNet y AlexNet en esta son el mismo acontecimiento visto desde dos lados: la teoría de las redes y su triunfo práctico.",
+   "fu": [
+    "wp-redes-neuronales",
+    "wp-imagenet"
+   ]
+  },
+  {
+   "id": "omi",
+   "t": "La IA en la Olimpiada de Matemáticas",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "matematicas",
+     "id": "imo",
+     "n": "La IA en la Olimpiada Internacional de Matemáticas"
+    },
+    {
+     "k": "ia",
+     "id": "fron",
+     "n": "Los modelos de frontera"
+    }
+   ],
+   "tx": "En 2024 y 2025 sistemas de IA resolvieron problemas de la Olimpiada Internacional de Matemáticas al nivel de las medallas. Es una de las pruebas con que se mide el razonamiento de los modelos de frontera. También abre preguntas para la enseñanza de las matemáticas.",
+   "fu": [
+    "deepmind-2024",
+    "wp-llm"
+   ]
+  },
+  {
+   "id": "mcl",
+   "t": "McCarthy, de LISP a Dartmouth",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "programacion",
+     "id": "lisp",
+     "n": "LISP"
+    },
+    {
+     "k": "ia",
+     "id": "dart",
+     "n": "Dartmouth: nace el nombre"
+    }
+   ],
+   "tx": "John McCarthy, que puso nombre a la inteligencia artificial en la propuesta de Dartmouth, creó dos años después LISP para programarla. Durante décadas IA y LISP fueron casi sinónimos.",
+   "fu": [
+    "wp-lisp",
+    "wp-dartmouth"
+   ]
+  },
+  {
+   "id": "pqg",
+   "t": "Prolog y la quinta generación",
+   "tipo": "transmision",
+   "de": [
+    {
+     "k": "programacion",
+     "id": "prol",
+     "n": "Prolog"
+    },
+    {
+     "k": "ia",
+     "id": "quin",
+     "n": "La quinta generación japonesa"
+    }
+   ],
+   "tx": "El proyecto japonés de quinta generación eligió la programación lógica, la de Prolog, como base de sus máquinas. Su fracaso comercial arrastró también el interés por ese tipo de lenguajes.",
+   "fu": [
+    "wp-prolog",
+    "wp-fgcs"
+   ]
+  },
+  {
+   "id": "pyi",
+   "t": "Python, el idioma de la IA",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "programacion",
+     "id": "pyth",
+     "n": "Python"
+    },
+    {
+     "k": "ia",
+     "id": "imgn",
+     "n": "ImageNet y AlexNet"
+    },
+    {
+     "k": "ia",
+     "id": "tran",
+     "n": "El transformer: «la atención es todo lo que necesitas»"
+    }
+   ],
+   "tx": "Las herramientas con que se entrenan las redes neuronales, como TensorFlow y PyTorch, se usan sobre todo desde Python. Un lenguaje pensado para ser fácil de leer se convirtió en la puerta de entrada de quien quiere aprender IA.",
+   "fu": [
+    "wp-python",
+    "wp-imagenet",
+    "wp-attention"
+   ]
+  },
+  {
+   "id": "tch",
+   "t": "Del transistor a los chips de la IA",
+   "tipo": "transmision",
+   "de": [
+    {
+     "k": "computacion",
+     "id": "tran",
+     "n": "El transistor"
+    },
+    {
+     "k": "computacion",
+     "id": "ci",
+     "n": "El circuito integrado"
+    },
+    {
+     "k": "ia",
+     "id": "tsmc",
+     "n": "TSMC, la fábrica del mundo"
+    },
+    {
+     "k": "ia",
+     "id": "taal",
+     "n": "El modelo grabado en el chip"
+    }
+   ],
+   "tx": "Del primer transistor de 1947 a los chips actuales con decenas de miles de millones de transistores hay una sola línea: hacerlos cada vez más pequeños y juntarlos en un solo trozo de silicio. El HC1 de Taalas, fabricado por TSMC, tiene 53.000 millones.",
+   "fu": [
+    "cnx-taalas",
+    "wp-tsmc"
+   ]
+  },
+  {
+   "id": "blm",
+   "t": "Un retrato hecho por una red",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "arte",
+     "id": "bela",
+     "n": "Un retrato hecho por una red neuronal, en subasta"
+    },
+    {
+     "k": "ia",
+     "id": "imgn",
+     "n": "ImageNet y AlexNet"
+    }
+   ],
+   "tx": "En 2018 la casa de subastas Christie’s vendió un retrato generado por una red neuronal entrenada con miles de pinturas. Fue una de las primeras veces que el mercado del arte se ocupó de la IA. Abrió preguntas sobre autoría que siguen sin resolver.",
+   "fu": [
+    "wp-belamy",
+    "wp-imagenet"
+   ]
+  },
+  {
+   "id": "mia",
+   "t": "La música, la IA y los derechos de autor",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "musica",
+     "id": "iasu",
+     "n": "La IA que hace canciones, ante los tribunales"
+    },
+    {
+     "k": "ia",
+     "id": "fron",
+     "n": "Los modelos de frontera"
+    }
+   ],
+   "tx": "Los modelos que generan canciones se entrenaron con música grabada por personas. En 2024 las grandes discográficas llevaron a los tribunales a empresas de IA musical: la pregunta de si entrenar con obras ajenas es legal sigue abierta en varios países.",
+   "fu": [
+    "riaa2024",
+    "wp-llm"
+   ]
+  },
+  {
+   "id": "cht",
+   "t": "ChatGPT en el mundo moderno",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "ia",
+     "id": "chat",
+     "n": "ChatGPT"
+    },
+    {
+     "k": "moderno",
+     "id": "chat",
+     "n": "ChatGPT y los grandes modelos de lenguaje",
+     "a": 2022
+    }
+   ],
+   "tx": "ChatGPT aparece también en «El mundo moderno», entre los acontecimientos que cambiaron la vida cotidiana en el siglo XXI.",
+   "fu": [
+    "wp-chatgpt"
+   ]
   }
  ],
  "fuentes": [
@@ -5252,6 +5537,176 @@
     "desconocido": "artículo colaborativo, sin año"
    },
    "enlace": "https://en.wikipedia.org/wiki/Solidity",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-redes-neuronales",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "History of artificial neural networks",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/History_of_artificial_neural_networks",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-perceptron",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Perceptron",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Perceptron",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-backprop",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Backpropagation",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Backpropagation",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-cmi",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Computing Machinery and Intelligence",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Computing_Machinery_and_Intelligence",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-imagenet",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "ImageNet",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/ImageNet",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "deepmind-2024",
+   "autoria": "Google DeepMind (equipos de AlphaProof y AlphaGeometry)",
+   "titulo": "AI achieves silver-medal standard solving International Mathematical Olympiad problems",
+   "anio": 2024,
+   "enlace": "https://deepmind.google/discover/blog/ai-achieves-silver-medal-standard-solving-international-mathematical-olympiad-problems/",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-llm",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Large language model",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Large_language_model",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-dartmouth",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Dartmouth workshop",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Dartmouth_workshop",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-prolog",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Prolog",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Prolog",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-fgcs",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Fifth Generation Computer Systems",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Fifth_Generation_Computer_Systems",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-python",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "History of Python",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/History_of_Python",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-attention",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Attention Is All You Need",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Attention_Is_All_You_Need",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "cnx-taalas",
+   "autoria": "CNX Software",
+   "titulo": "Taalas HC1 hardwired Llama-3.1 8B AI accelerator delivers up to 17,000 tokens/s",
+   "anio": 2026,
+   "enlace": "https://www.cnx-software.com/2026/02/22/taalas-hc1-hardwired-llama-3-1-8b-ai-accelerator-delivers-up-to-17000-tokens-s/",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-tsmc",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "TSMC",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/TSMC",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "riaa2024",
+   "autoria": "RIAA",
+   "titulo": "Record Companies Bring Landmark Cases for Responsible AI Against Suno and Udio in Boston and New York Federal Courts, Respectively",
+   "anio": 2024,
+   "enlace": "https://www.riaa.com/record-companies-bring-landmark-cases-for-responsible-ai-againstsuno-and-udio-in-boston-and-new-york-federal-courts-respectively/",
+   "licencia": "comunicado de prensa; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-chatgpt",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "ChatGPT",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/ChatGPT",
    "licencia": "CC BY-SA 4.0; se cita y se resume",
    "consulta": "2026-12-22"
   }

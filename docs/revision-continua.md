@@ -36,6 +36,9 @@ Generado por `scripts/auditoria.py`; no se edita a mano.
 - programacion: hitos que no están en ninguna rama o forma: ninguno.
 - programacion: hitos sin vínculo (transmisión, paralelo o debate): 10 de 28.
 - programacion: zonas y épocas sin ningún hito (15): eur/Antigüedad, eur/Edad Media, eur/Época moderna, nam/Antigüedad, nam/Edad Media, nam/Época moderna, lat/Antigüedad, lat/Edad Media, lat/Época moderna, asi/Antigüedad, asi/Edad Media, asi/Época moderna, glo/Antigüedad, glo/Edad Media, glo/Época moderna
+- ia: hitos que no están en ninguna rama o forma: ninguno.
+- ia: hitos sin vínculo (transmisión, paralelo o debate): 15 de 35.
+- ia: zonas y épocas sin ningún hito (18): nam/Antigüedad, nam/Edad Media, nam/Época moderna, eur/Antigüedad, eur/Edad Media, eur/Época moderna, asi/Antigüedad, asi/Edad Media, asi/Época moderna, lat/Antigüedad, lat/Edad Media, lat/Época moderna, afr/Antigüedad, afr/Edad Media, afr/Época moderna, glo/Antigüedad, glo/Edad Media, glo/Época moderna
 - lenguas: lenguas o variedades sin ningún uso fechado (34 de 81): hebrea, sanscrito, maanyan, arabe-egipcio, chino-antiguo, chino-medio, mandarin, tibetano-clasico, japones, coreano, ainu-hokkaido, tamil-antiguo, tamil, vietnamita, armenio, georgiano, maori, tahitiano, rapanui, samoano, fiyiano, warlpiri, pitjantjatjara, quechua-cusco, aimara-central, lakota, inuktitut, maya-yucateco, lsf, asl, lsm, lse, lsn, kata-kolok
 
 ## Redundancias
@@ -53,6 +56,7 @@ Generado por `scripts/auditoria.py`; no se edita a mano.
 - tecnologia: fuentes repetidas con distinto id: ninguna.
 - computacion: fuentes repetidas con distinto id: ninguna.
 - programacion: fuentes repetidas con distinto id: ninguna.
+- ia: fuentes repetidas con distinto id: ninguna.
 - Una misma fuente con id distinto en matemáticas y dinero: ninguna.
 
 ## Posibles contradicciones
@@ -320,5 +324,17 @@ Generado por `scripts/auditoria.py`; no se edita a mano.
 - programacion, ficha ierusalimschy: el año 1960 de «cuando» no aparece en sus hitos.
 - programacion, ficha matsumoto: el año 1965 de «cuando» no aparece en sus hitos.
 - programacion, ficha resnick: el año 1956 de «cuando» no aparece en sus hitos.
+- ia, ficha rosenblatt: el año 1928 de «cuando» no aparece en sus hitos.
+- ia, ficha rosenblatt: el año 1971 de «cuando» no aparece en sus hitos.
+- ia, ficha weizenbaum: el año 1923 de «cuando» no aparece en sus hitos.
+- ia, ficha weizenbaum: el año 2008 de «cuando» no aparece en sus hitos.
+- ia, ficha fukushima: el año 1936 de «cuando» no aparece en sus hitos.
+- ia, ficha hinton: el año 1947 de «cuando» no aparece en sus hitos.
+- ia, ficha lecun: el año 1960 de «cuando» no aparece en sus hitos.
+- ia, ficha feifeili: el año 1976 de «cuando» no aparece en sus hitos.
+- ia, ficha hassabis: el año 1976 de «cuando» no aparece en sus hitos.
+- ia, ficha chang: el año 1931 de «cuando» no aparece en sus hitos.
+- ia, ficha huang: el año 1963 de «cuando» no aparece en sus hitos.
+- ia, ficha liang: el año 1985 de «cuando» no aparece en sus hitos.
 
 (Nota: estas comprobaciones solo señalan candidatos; la decisión es de una persona.)

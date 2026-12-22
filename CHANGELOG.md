@@ -1,5 +1,14 @@
 # Registro de cambios
 
+## v3.0.5 · 2026-12-22 · Historia de la inteligencia artificial
+
+- Las ciencias: quinto capítulo de la Fase III, la historia de la inteligencia artificial, con una introducción para no especialistas y ocho tarjetas «Para entender»: red neuronal, pesos, entrenar y usar, tokens, transformer y atención, caja negra, el muro de la memoria y la energía.
+- 35 hitos de 6 zonas, de la pregunta de Turing (1950) a Latam-GPT y el chip de Taalas con el modelo grabado (2026): Dartmouth, el perceptrón Mark I, ELIZA, los inviernos de la IA, el neocognitrón de Fukushima, los sistemas expertos, la quinta generación japonesa, la retropropagación, LeNet, Deep Blue, CUDA, ImageNet y AlexNet, Masakhane, AlphaGo, el transformer, GPT-3, AlphaFold, ChatGPT, los modelos de pesos abiertos, la ley europea, los Nobel de 2024, la energía, DeepSeek-R1 y los modelos de frontera.
+- La base material y la geopolítica, sin tomar partido: TSMC, ASML, los controles de exportación de Estados Unidos, el chip de Huawei, el galio y el germanio, el contrabando y los vaivenes del H20 y el H200, el caso Nexperia.
+- Siete vínculos y debates, diez protagonistas y tres ejemplos para tocar: una neurona, un tokenizador de juguete y el peso de los pesos.
+- Doce cruces nuevos con las matemáticas, la programación, la computación, el arte, la música y el mundo moderno.
+- Página de consulta ia/.
+
 ## v3.0.4 · 2026-12-22 · Historia de los lenguajes de programación
 
 - Las ciencias: cuarto capítulo de la Fase III, la historia de los lenguajes de programación, con una introducción para quien nunca ha programado y una invitación a los jóvenes a aprender y participar.
