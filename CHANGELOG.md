@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## v2.0.15 · 2026-12-22 · Artículo especial: el pianoforte de Cristofori
+
+- Las artes, Historia de la música: artículo especial sobre el pianoforte de Bartolomeo Cristofori (hacia 1700). El problema del clave y del clavicordio, la corte de Fernando de Médici, el inventario de 1700 y la inscripción de Meccoli, el artículo de Maffei de 1711, las soluciones de su mecánica, la llegada a España (María Bárbara de Braganza y Scarlatti) y a Alemania (Mattheson, Silbermann, Bach). Con una tabla de los tres pianos originales que se conservan: 1720 en Nueva York (Metropolitan Museum of Art), 1722 en Roma (Museo Nazionale degli Strumenti Musicali) y 1726 en Leipzig (Museo de Instrumentos Musicales de la Universidad).
+- Hito nuevo «Cristofori inventa el pianoforte», vínculo «Del taller de Florencia al piano de Mozart» y la ficha de Cristofori entre los protagonistas.
+- Para aprender: «Clave o piano», con sonido, para comparar el efecto de la fuerza de la pulsación.
+
 ## v2.0.14 · 2026-12-22 · Músicas del mundo otomano, de Asia central, de África, de la India moderna y populares del siglo XX
 
 - Música: 23 hitos nuevos y una zona nueva, Asia central y las estepas. Mundo otomano: la mehterhane de los jenízaros, Cantemir y su notación (hacia 1703), la música de los derviches mevlevíes. Asia central: el barbat, el Shashmaqam de Bujará, el khöömei, los narradores del Manas. África: los gnawa, Mbube de Solomon Linda, Umm Kulthum y la radio, la rumba congoleña, Fela Kuti y el afrobeat. India: Bhatkhande y Paluskar, Tagore, Alam Ara y la canción de cine, Ravi Shankar. Siglo XX: That's All Right (1954), la bossa nova, Aretha Franklin, el reggae, la nueva canción latinoamericana, el hip hop en el Bronx (1973) y el techno de Detroit.

@@ -1,6 +1,6 @@
 # El mundo moderno: plan del capítulo (serie 0.9)
 
-Versión 2.0.14 · 22 de diciembre de 2026
+Versión 2.0.15 · 22 de diciembre de 2026
 
 ## Por qué un capítulo propio
 
@@ -96,6 +96,7 @@ Desde la Revolución industrial los acontecimientos se multiplican (revoluciones
 | 76 | 2.0.12 | Bizancio y la caligrafía islámica |
 | 77 | 2.0.13 | Historia de la arquitectura |
 | 78 | 2.0.14 | Músicas del mundo otomano, Asia central, África, la India moderna y populares del siglo XX |
+| 79 | 2.0.15 | Artículo especial: el pianoforte de Cristofori |
 | más adelante | hecho | Los dos temas transversales del cierre, matemáticas y dinero (0.9.30 a 0.9.35) |
 
 ## Etapas de la línea del tiempo (0.9.1)

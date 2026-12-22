@@ -1146,6 +1146,22 @@
     "carnegie-techno"
    ],
    "b": 1988
+  },
+  {
+   "id": "cris",
+   "t": "Cristofori inventa el pianoforte",
+   "z": "eur",
+   "a": 1700,
+   "c": "h",
+   "tx": "En la corte de Florencia del gran príncipe Fernando de Médici, el paduano Bartolomeo Cristofori, encargado de sus instrumentos desde 1688, construyó un clave que no pellizcaba la cuerda sino que la golpeaba con pequeños martillos: según la fuerza con que se pulsara la tecla, sonaba suave o fuerte. Un inventario de la corte de 1700 lo describe como un «arpicembalo» de invención nueva «que hace el piano y el forte». En 1711 Scipione Maffei lo dio a conocer como «gravicembalo col piano, e forte», de donde viene su nombre. Se conservan tres pianos de Cristofori: de 1720 en Nueva York, de 1722 en Roma y de 1726 en Leipzig. (Véase el artículo especial en Las artes.)",
+   "fu": [
+    "met-cristofori",
+    "wp-cristofori",
+    "pollens-cristofori",
+    "met-piano-1720",
+    "iccd-piano-1722",
+    "si-pianos"
+   ]
   }
  ],
  "vinculos": [
@@ -1453,6 +1469,21 @@
     "wp-solomon-linda",
     "wipo-leon"
    ]
+  },
+  {
+   "id": "pfte",
+   "t": "Del taller de Florencia al piano de Mozart",
+   "tipo": "transmision",
+   "h": [
+    "cris",
+    "bach",
+    "clas"
+   ],
+   "tx": "El artículo de Maffei, traducido al alemán en 1725, llegó al constructor sajón Gottfried Silbermann, que copió la mecánica de Cristofori en sus pianos. Johann Sebastian Bach, el autor de El clave bien temperado, terminó elogiándolos y ayudó a venderlos. Por ese camino el piano llegó a la Europa central de Haydn y de Mozart, que lo convirtieron en el instrumento principal de su tiempo.",
+   "fu": [
+    "met-cristofori",
+    "wp-silbermann"
+   ]
   }
  ],
  "ramas": [
@@ -1525,7 +1556,8 @@
     "shas",
     "gnaw",
     "shan",
-    "bosa"
+    "bosa",
+    "cris"
    ],
    "fu": [
     "wp-hornbostel"
@@ -2207,6 +2239,19 @@
    ],
    "fu": [
     "wp-kool-herc"
+   ]
+  },
+  {
+   "id": "cristofori",
+   "n": "Bartolomeo Cristofori",
+   "cuando": "1655 a 1731",
+   "z": "eur",
+   "tx": "Constructor de instrumentos paduano al servicio de los Médici, inventor del pianoforte.",
+   "h": [
+    "cris"
+   ],
+   "fu": [
+    "wp-cristofori"
    ]
   }
  ],
@@ -3963,6 +4008,77 @@
    },
    "enlace": "https://timeline.carnegiehall.org/genres/detroit-techno",
    "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "met-cristofori",
+   "autoria": "Powers, Wendy (The Metropolitan Museum of Art, Heilbrunn Timeline of Art History)",
+   "titulo": "The Piano: The Pianofortes of Bartolomeo Cristofori (1655–1731)",
+   "anio": 2003,
+   "enlace": "https://www.metmuseum.org/essays/the-piano-the-pianofortes-of-bartolomeo-cristofori-1655-1731",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "met-piano-1720",
+   "autoria": "The Metropolitan Museum of Art",
+   "titulo": "Piano, Bartolomeo Cristofori, 1720 (número de objeto 89.4.1219)",
+   "anio": {
+    "desconocido": "ficha de catálogo sin fecha"
+   },
+   "enlace": "https://www.metmuseum.org/art/collection/search/501788",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "iccd-piano-1722",
+   "autoria": "Ministero della Cultura, Catalogo generale dei Beni Culturali (ICCD)",
+   "titulo": "Pianoforte a coda, 1722, Museo degli Strumenti Musicali, Roma (inv. MSM 2780)",
+   "anio": {
+    "desconocido": "ficha de catálogo sin fecha"
+   },
+   "enlace": "https://sigecweb.beniculturali.it/sigec/item/print/ICCD4569828",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "si-pianos",
+   "autoria": "Hoover, Cynthia Adams (Smithsonian Institution)",
+   "titulo": "Pianos in the Smithsonian Institution (Smithsonian Studies in History and Technology, 27)",
+   "anio": 1973,
+   "enlace": "https://www.govinfo.gov/content/pkg/GOVPUB-SI-PURL-gpo23127/pdf/GOVPUB-SI-PURL-gpo23127.pdf",
+   "licencia": "publicación del gobierno de Estados Unidos; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "pollens-cristofori",
+   "autoria": "Pollens, Stewart",
+   "titulo": "Bartolomeo Cristofori and the Invention of the Piano (Cambridge University Press); se consultaron solo el índice y los preliminares públicos",
+   "anio": 2017,
+   "enlace": "https://assets.cambridge.org/97811074/80230/frontmatter/9781107480230_frontmatter.pdf",
+   "licencia": "preliminares publicados por la editorial; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-cristofori",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Bartolomeo Cristofori",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Bartolomeo_Cristofori",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-silbermann",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Gottfried Silbermann",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Gottfried_Silbermann",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
    "consulta": "2026-12-22"
   }
  ]
