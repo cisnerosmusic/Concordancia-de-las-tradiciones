@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## v3.0.11 · 2026-12-22 · «Cómo se hace», sin nombrar sistemas
+
+- «Cómo se hace» (portada, README y página Acerca): el texto habla de agentes de inteligencia artificial en general, sin nombrar ningún sistema.
+
 ## v3.0.10 · 2026-12-22 · COMPAS y la salud mental en detalle; el atlas reconoce a sus agentes de IA; fuera los «, y»
 
 - Inteligencia artificial (de 117 a 126 hitos): el caso COMPAS completo (la investigación de ProPublica con sus cifras, la respuesta de Northpointe, el teorema de Kleinberg, Mullainathan y Raghavan, el caso Loomis en Wisconsin, el experimento de Dressel y Farid con su réplica de 2020). La IA y la salud mental: Tessa, el ensayo clínico de Therabot, las demandas contra Character.AI y OpenAI, la investigación de la FTC, la ley SB 243 de California, la ley de Illinois ampliada. Los casos de suicidio se cuentan sin detalles de cómo ocurrieron, con una nota que remite a las líneas de ayuda. Dos vínculos y debates nuevos («¿Qué es un algoritmo justo?» y «Compañía, terapia y riesgo»).
