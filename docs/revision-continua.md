@@ -24,6 +24,9 @@ Generado por `scripts/auditoria.py`; no se edita a mano.
 - arte: hitos que no están en ninguna rama o forma: japo
 - arte: hitos sin vínculo (transmisión, paralelo o debate): 29 de 61.
 - arte: zonas y épocas sin ningún hito (25): afr/Siglos XX y XXI, mes/Edad Media, mes/Época moderna, mes/Siglos XX y XXI, gre/Época moderna, gre/Siglos XX y XXI, egi/Edad Media, egi/Época moderna, egi/Siglos XX y XXI, isl/Antigüedad, isl/Siglos XX y XXI, ind/Edad Media, ind/Época moderna, ind/Siglos XX y XXI, chi/Edad Media, chi/Siglos XX y XXI, sea/Edad Media, sea/Época moderna, sea/Siglos XX y XXI, ame/Época moderna, oce/Antigüedad, oce/Edad Media, oce/Época moderna, glo/Antigüedad, glo/Edad Media
+- arquitectura: hitos que no están en ninguna rama o forma: vitr, ying, bayr
+- arquitectura: hitos sin vínculo (transmisión, paralelo o debate): 25 de 44.
+- arquitectura: zonas y épocas sin ningún hito (19): afr/Antigüedad, afr/Época moderna, mes/Edad Media, mes/Época moderna, mes/Siglos XX y XXI, gre/Época moderna, gre/Siglos XX y XXI, egi/Edad Media, egi/Época moderna, isl/Siglos XX y XXI, ind/Edad Media, ind/Siglos XX y XXI, chi/Época moderna, chi/Siglos XX y XXI, sea/Antigüedad, sea/Época moderna, sea/Siglos XX y XXI, oce/Antigüedad, oce/Época moderna
 - lenguas: lenguas o variedades sin ningún uso fechado (34 de 81): hebrea, sanscrito, maanyan, arabe-egipcio, chino-antiguo, chino-medio, mandarin, tibetano-clasico, japones, coreano, ainu-hokkaido, tamil-antiguo, tamil, vietnamita, armenio, georgiano, maori, tahitiano, rapanui, samoano, fiyiano, warlpiri, pitjantjatjara, quechua-cusco, aimara-central, lakota, inuktitut, maya-yucateco, lsf, asl, lsm, lse, lsn, kata-kolok
 
 ## Redundancias
@@ -33,6 +36,7 @@ Generado por `scripts/auditoria.py`; no se edita a mano.
 - dinero: fuentes repetidas con distinto id: ninguna.
 - musica: fuentes repetidas con distinto id: ninguna.
 - arte: fuentes repetidas con distinto id: ninguna.
+- arquitectura: fuentes repetidas con distinto id: ninguna.
 - Una misma fuente con id distinto en matemáticas y dinero: ninguna.
 
 ## Posibles contradicciones
@@ -129,5 +133,29 @@ Generado por `scripts/auditoria.py`; no se edita a mano.
 - arte, ficha ibnbawwab: el año 1022 de «cuando» no aparece en sus hitos.
 - arte, ficha rubliov: el año 1360 de «cuando» no aparece en sus hitos.
 - arte, ficha rubliov: el año 1430 de «cuando» no aparece en sus hitos.
+- arquitectura, ficha suger: el año 1081 de «cuando» no aparece en sus hitos.
+- arquitectura, ficha suger: el año 1151 de «cuando» no aparece en sus hitos.
+- arquitectura, ficha lijie: el año 1110 de «cuando» no aparece en sus hitos.
+- arquitectura, ficha brunelleschi: el año 1377 de «cuando» no aparece en sus hitos.
+- arquitectura, ficha brunelleschi: el año 1446 de «cuando» no aparece en sus hitos.
+- arquitectura, ficha sinan: el año 1490 de «cuando» no aparece en sus hitos.
+- arquitectura, ficha sinan: el año 1588 de «cuando» no aparece en sus hitos.
+- arquitectura, ficha palladio: el año 1508 de «cuando» no aparece en sus hitos.
+- arquitectura, ficha palladio: el año 1580 de «cuando» no aparece en sus hitos.
+- arquitectura, ficha paxton: el año 1803 de «cuando» no aparece en sus hitos.
+- arquitectura, ficha paxton: el año 1865 de «cuando» no aparece en sus hitos.
+- arquitectura, ficha eiffel: el año 1832 de «cuando» no aparece en sus hitos.
+- arquitectura, ficha eiffel: el año 1923 de «cuando» no aparece en sus hitos.
+- arquitectura, ficha lecorbusier: el año 1887 de «cuando» no aparece en sus hitos.
+- arquitectura, ficha lecorbusier: el año 1965 de «cuando» no aparece en sus hitos.
+- arquitectura, ficha niemeyer: el año 1902 de «cuando» no aparece en sus hitos.
+- arquitectura, ficha niemeyer: el año 1998 de «cuando» no aparece en sus hitos.
+- arquitectura, ficha niemeyer: el año 1907 de «cuando» no aparece en sus hitos.
+- arquitectura, ficha niemeyer: el año 2012 de «cuando» no aparece en sus hitos.
+- arquitectura, ficha utzon: el año 1918 de «cuando» no aparece en sus hitos.
+- arquitectura, ficha utzon: el año 2008 de «cuando» no aparece en sus hitos.
+- arquitectura, ficha fathy: el año 1900 de «cuando» no aparece en sus hitos.
+- arquitectura, ficha fathy: el año 1989 de «cuando» no aparece en sus hitos.
+- arquitectura, ficha gehry: el año 1929 de «cuando» no aparece en sus hitos.
 
 (Nota: estas comprobaciones solo señalan candidatos; la decisión es de una persona.)

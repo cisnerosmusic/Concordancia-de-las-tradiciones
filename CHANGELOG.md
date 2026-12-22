@@ -1,5 +1,13 @@
 # Registro de cambios
 
+## v2.0.13 · 2026-12-21 · Historia de la arquitectura
+
+- Tercer capítulo de la Fase II: datos/arquitectura.json con 44 hitos de 11 zonas, de Göbekli Tepe al Guggenheim de Bilbao. Entre ellos: Çatalhöyük, Mohenjo-daro, la Gran Pirámide, el zigurat de Ur, Stonehenge, el Partenón, Vitruvio, el Panteón, los qanats, la Gran Muralla, Sanchi, Teotihuacan, Santa Sofía, la Mezquita de Córdoba, Borobudur, Angkor Wat, el Yingzao fashi, Saint-Denis, Gran Zimbabue, Lalibela, Nan Madol, la cúpula de Brunelleschi, la Ciudad Prohibida, Machu Picchu, Sinan, Palladio, el Taj Mahal, Versalles, las fortificaciones de La Habana, el Palacio de Cristal, la torre Eiffel, los rascacielos de Chicago, la Bauhaus de Dessau, la villa Savoye, Brasilia, las Escuelas Nacionales de Arte de Cubanacán, la Ópera de Sídney, Nueva Gurna de Hassan Fathy, la Gran Mezquita de Djenné, San Marcos de Venecia y el teatro de Bayreuth.
+- Ocho tipos de arquitectura, siete vínculos (la cúpula de Roma a Estambul y Florencia, las bóvedas sin cimbra, las ciudades en cuadrícula, de Vitruvio a Palladio, hierro y vidrio, la arquitectura moderna en Brasil, la piedra sin mortero) y quince protagonistas.
+- Para aprender: el arco como cadena invertida, el empuje de una bóveda y las proporciones de Palladio con sus intervalos musicales (con sonido).
+- Página de consulta arquitectura/ y sección en Las artes.
+- 18 cruces nuevos o ampliados: el seked de las pirámides en el papiro Rhind; Vitruvio y la música; el Partenón y la proporción áurea (se discute); Santa Sofía obra de matemáticos; mosaístas bizantinos en Córdoba; Borobudur y la música; Florencia, la cúpula, la perspectiva y la banca; el Estado inca en piedra, tela y cuerda; la caligrafía del Taj Mahal; Palladio y los acordes (se discute); La Habana fortificada por la plata; la torre Eiffel y la radio; la Bauhaus; Bayreuth y Wagner; San Marcos y Gabrieli; Lalibela; Gran Zimbabue y el oro del Índico; Qin, la muralla y la moneda.
+
 ## v2.0.12 · 2026-12-21 · Bizancio y la caligrafía islámica
 
 - Diez hitos nuevos de arte. Bizancio: Justiniano y Teodora en San Vital de Rávena, el Pantocrátor del Sinaí, la querella de las imágenes, la Deésis de Santa Sofía, la Trinidad de Rubliov. Islam: los mosaicos y las inscripciones de la Cúpula de la Roca, el Corán azul, Ibn Muqla y la escritura proporcionada, el Corán de Ibn al-Bawwab, los girih de Darb-i Imam.

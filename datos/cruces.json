@@ -3,7 +3,7 @@
  "cruces": [
   {
    "id": "ur",
-   "t": "Las liras y el estandarte del cementerio real de Ur",
+   "t": "Ur: el zigurat, las liras y el estandarte",
    "tipo": "contexto",
    "de": [
     {
@@ -15,11 +15,17 @@
      "k": "arte",
      "id": "urst",
      "n": "El estandarte de Ur"
+    },
+    {
+     "k": "arquitectura",
+     "id": "zigu",
+     "n": "El zigurat de Ur"
     }
    ],
-   "tx": "Las liras y el estandarte salieron de las mismas tumbas del cementerio real de Ur, excavado por Leonard Woolley entre 1922 y 1934, hacia 2600 antes de nuestra era. El estandarte muestra a un músico que toca una lira en el banquete del rey: la imagen y el instrumento real se pueden comparar pieza a pieza.",
+   "tx": "Las liras y el estandarte salieron de las mismas tumbas del cementerio real de Ur, excavado por Leonard Woolley entre 1922 y 1934, hacia 2600 antes de nuestra era. El estandarte muestra a un músico que toca una lira en el banquete del rey: la imagen y el instrumento real se pueden comparar pieza a pieza. El zigurat que el rey Ur-Nammu levantó siglos después en la misma ciudad salió a la luz en las mismas campañas de Woolley.",
    "fu": [
-    "wp-cementerio-ur"
+    "wp-cementerio-ur",
+    "wp-zigurat-ur"
    ]
   },
   {
@@ -406,12 +412,18 @@
      "k": "arte",
      "id": "char",
      "n": "Las vidrieras de Chartres"
+    },
+    {
+     "k": "arquitectura",
+     "id": "sden",
+     "n": "Saint-Denis y el nacimiento del gótico"
     }
    ],
-   "tx": "Las grandes catedrales del norte de Francia se levantaron en los mismos años en que sus cantores inventaban la polifonía: Notre-Dame de París desde 1163, Chartres reconstruida desde 1194 con sus vidrieras. Las voces que se superponen en el organum de Pérotin y la luz de colores que llena la nave pertenecen al mismo proyecto: hacer visible y audible el cielo dentro de la iglesia.",
+   "tx": "Desde el coro de Saint-Denis del abad Suger (1140 a 1144), las grandes catedrales del norte de Francia se levantaron en los mismos años en que sus cantores inventaban la polifonía: Notre-Dame de París desde 1163, Chartres reconstruida desde 1194 con sus vidrieras. Las voces que se superponen en el organum de Pérotin y la luz de colores que llena la nave pertenecen al mismo proyecto: hacer visible y audible el cielo dentro de la iglesia.",
    "fu": [
     "wp-escuela-notre-dame",
-    "wp-chartres"
+    "wp-chartres",
+    "wp-saint-denis"
    ]
   },
   {
@@ -959,6 +971,470 @@
    "fu": [
     "dold-kashi",
     "lu-steinhardt2007"
+   ]
+  },
+  {
+   "id": "sek",
+   "t": "La pendiente de las pirámides en los problemas de los escribas",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "arquitectura",
+     "id": "giza",
+     "n": "La Gran Pirámide de Guiza"
+    },
+    {
+     "k": "matematicas",
+     "id": "rhin",
+     "n": "El papiro Rhind"
+    },
+    {
+     "k": "mapa",
+     "id": "giz",
+     "n": "Gran Pirámide de Guiza",
+     "a": -2560
+    }
+   ],
+   "tx": "Los problemas 56 a 60 del papiro Rhind piden calcular el seked de una pirámide: los palmos que avanza en horizontal su cara por cada codo de altura. Es la misma medida de pendiente con la que se describen las caras de las pirámides de Guiza. (Nota del proyecto: el papiro es una copia de hacia 1550 antes de nuestra era, un milenio posterior a la Gran Pirámide.)",
+   "fu": [
+    "wp-seked",
+    "uw-rhind"
+   ]
+  },
+  {
+   "id": "vit",
+   "t": "Vitruvio: el arquitecto debe saber música",
+   "tipo": "transmision",
+   "de": [
+    {
+     "k": "arquitectura",
+     "id": "vitr",
+     "n": "Vitruvio: Los diez libros de arquitectura"
+    },
+    {
+     "k": "musica",
+     "id": "filo",
+     "n": "Filolao y las razones de los intervalos"
+    },
+    {
+     "k": "matematicas",
+     "id": "pita",
+     "n": "Pitágoras y su teorema"
+    }
+   ],
+   "tx": "Vitruvio escribió que el arquitecto debe saber música para entender las relaciones canónicas y matemáticas. En el libro V resume la teoría de los intervalos de Aristóxeno y propone colocar en los teatros vasos de bronce afinados en cuartas, quintas y octavas para que la voz del escenario suene más clara. La teoría de las razones musicales de los pitagóricos llega así a la arquitectura. (Nota del proyecto: él mismo admite que no puede señalar ningún teatro de Roma que los use.)",
+   "fu": [
+    "vitr-morgan",
+    "herts-echeia"
+   ]
+  },
+  {
+   "id": "aur",
+   "t": "¿El Partenón y la proporción áurea?",
+   "tipo": "debate",
+   "de": [
+    {
+     "k": "arquitectura",
+     "id": "part",
+     "n": "El Partenón"
+    },
+    {
+     "k": "arte",
+     "id": "part",
+     "n": "Las esculturas del Partenón"
+    },
+    {
+     "k": "matematicas",
+     "id": "eucl",
+     "n": "Los Elementos de Euclides"
+    }
+   ],
+   "tx": "Muchos libros afirman que las medidas del Partenón siguen la proporción áurea. Las mediciones del edificio no lo confirman de forma convincente. Además, la primera definición escrita de esa proporción, la «razón extrema y media», está en los Elementos de Euclides, más de un siglo después. Lo que sí es seguro es el cuidado de sus constructores con las correcciones ópticas.",
+   "fu": [
+    "wp-proporcion-aurea"
+   ]
+  },
+  {
+   "id": "sof",
+   "t": "Santa Sofía, obra de dos matemáticos",
+   "tipo": "transmision",
+   "de": [
+    {
+     "k": "arquitectura",
+     "id": "sofi",
+     "n": "Santa Sofía de Constantinopla"
+    },
+    {
+     "k": "matematicas",
+     "id": "arqu",
+     "n": "Arquímedes encierra a π"
+    },
+    {
+     "k": "arte",
+     "id": "rave",
+     "n": "Justiniano y Teodora en San Vital de Rávena"
+    }
+   ],
+   "tx": "Justiniano no encargó Santa Sofía a constructores de oficio sino a dos matemáticos: Antemio de Tralles, que escribió sobre secciones cónicas, e Isidoro de Mileto, que preparó una edición de las obras de Arquímedes sobre la esfera y el cilindro. En los mismos años, los mosaicos de Rávena llevaban la imagen del mismo emperador a Italia.",
+   "fu": [
+    "mactutor-sofia",
+    "enc-isidoro"
+   ]
+  },
+  {
+   "id": "cor",
+   "t": "Mosaistas de Constantinopla en Córdoba",
+   "tipo": "transmision",
+   "de": [
+    {
+     "k": "arquitectura",
+     "id": "cord",
+     "n": "La Mezquita de Córdoba"
+    },
+    {
+     "k": "arte",
+     "id": "cupr",
+     "n": "Los mosaicos y las inscripciones de la Cúpula de la Roca"
+    },
+    {
+     "k": "arte",
+     "id": "rave",
+     "n": "Justiniano y Teodora en San Vital de Rávena"
+    }
+   ],
+   "tx": "Para el mihrab de la Mezquita de Córdoba, en 965, el califa al-Hakam II pidió ayuda a Bizancio: el emperador Nicéforo II le envió un maestro mosaísta. Los omeyas de Córdoba retomaban así la tradición de sus antepasados de Damasco y Jerusalén, que ya habían usado técnicas bizantinas en la Cúpula de la Roca.",
+   "fu": [
+    "cabildo-mihrab"
+   ]
+  },
+  {
+   "id": "bor",
+   "t": "Borobudur: piedra, relieve y música",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "arquitectura",
+     "id": "boro",
+     "n": "Borobudur"
+    },
+    {
+     "k": "musica",
+     "id": "boro",
+     "n": "Los músicos de Borobudur"
+    },
+    {
+     "k": "musica",
+     "id": "debu",
+     "n": "Debussy y el gamelán"
+    }
+   ],
+   "tx": "Los relieves que el peregrino recorre al subir Borobudur son a la vez arquitectura, escultura y documento musical: muestran a los músicos y los instrumentos de la Java del siglo IX. Mil años después, el gamelán de la misma isla cambió la música de Debussy.",
+   "fu": [
+    "wp-borobudur"
+   ]
+  },
+  {
+   "id": "bru",
+   "t": "Florencia: la cúpula, la perspectiva y el dinero",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "arquitectura",
+     "id": "flor",
+     "n": "La cúpula de Brunelleschi"
+    },
+    {
+     "k": "arte",
+     "id": "pers",
+     "n": "La perspectiva lineal"
+    },
+    {
+     "k": "dinero",
+     "id": "medi",
+     "n": "La banca de los Medici"
+    }
+   ],
+   "tx": "Filippo Brunelleschi cerró la cúpula de Florencia en los mismos años en que demostraba con un experimento la perspectiva lineal que Alberti pondría por escrito. Lo hizo en una ciudad enriquecida por la banca y el comercio de la lana, cuyos gremios y familias, como los Medici, pagaban la catedral, las iglesias y los palacios.",
+   "fu": [
+    "wp-brunelleschi",
+    "wp-banca-medici"
+   ]
+  },
+  {
+   "id": "pch",
+   "t": "El Estado inca en piedra, tela y cuerda",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "arquitectura",
+     "id": "mach",
+     "n": "Machu Picchu"
+    },
+    {
+     "k": "arte",
+     "id": "tunc",
+     "n": "La túnica real de tocapus"
+    },
+    {
+     "k": "matematicas",
+     "id": "quip",
+     "n": "Los quipus"
+    },
+    {
+     "k": "mapa",
+     "id": "pac",
+     "n": "Pachacútec funda el imperio inca",
+     "a": 1438
+    }
+   ],
+   "tx": "El imperio que Pachacútec puso en marcha se ve en tres materiales: los muros de piedra encajada de Machu Picchu, levantada para él; las túnicas de tocapus que tejían especialistas del Estado; los quipus con los que sus funcionarios contaban personas, tributos y almacenes. Arquitectura, tejido y cálculo eran herramientas del mismo poder.",
+   "fu": [
+    "wp-machu-picchu",
+    "harvard-tunica",
+    "wp-quipu"
+   ]
+  },
+  {
+   "id": "tjc",
+   "t": "La caligrafía en la piedra del Taj Mahal",
+   "tipo": "transmision",
+   "de": [
+    {
+     "k": "arquitectura",
+     "id": "taj",
+     "n": "El Taj Mahal"
+    },
+    {
+     "k": "arte",
+     "id": "muql",
+     "n": "Ibn Muqla y la escritura proporcionada"
+    },
+    {
+     "k": "arte",
+     "id": "bawb",
+     "n": "El Corán de Ibn al-Bawwab"
+    }
+   ],
+   "tx": "Los versos del Corán que enmarcan los arcos del Taj Mahal están escritos en zuluz, una de las seis escrituras proporcionadas que la tradición atribuye a Ibn Muqla y que perfeccionó Ibn al-Bawwab. El calígrafo persa Amanat Khan Shirazi trasladó esa letra del papel al mármol negro y al jaspe incrustados.",
+   "fu": [
+    "taj-caligrafia",
+    "met-proporcion"
+   ]
+  },
+  {
+   "id": "pll",
+   "t": "Palladio: ¿salas proporcionadas como acordes?",
+   "tipo": "debate",
+   "de": [
+    {
+     "k": "arquitectura",
+     "id": "pall",
+     "n": "Palladio y los Cuatro libros"
+    },
+    {
+     "k": "musica",
+     "id": "filo",
+     "n": "Filolao y las razones de los intervalos"
+    },
+    {
+     "k": "matematicas",
+     "id": "pita",
+     "n": "Pitágoras y su teorema"
+    }
+   ],
+   "tx": "Palladio recomendó salas de proporciones 2 a 1, 3 a 2, 4 a 3 y 5 a 3, las mismas razones que dan la octava, la quinta, la cuarta y la sexta en la música. En 1949 el historiador Rudolf Wittkower sostuvo que los arquitectos del Renacimiento usaban a propósito esas proporciones musicales. Otros estudios lo discuten: Palladio no lo dice de forma explícita y las medidas de sus edificios no siempre las cumplen.",
+   "fu": [
+    "mitrovic-palladio",
+    "nnj-musica"
+   ]
+  },
+  {
+   "id": "hbp",
+   "t": "La Habana fortificada por la plata",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "arquitectura",
+     "id": "haba",
+     "n": "Las fortificaciones de La Habana"
+    },
+    {
+     "k": "dinero",
+     "id": "poto",
+     "n": "La plata de Potosí"
+    },
+    {
+     "k": "dinero",
+     "id": "ocho",
+     "n": "El peso de a ocho, moneda mundial"
+    }
+   ],
+   "tx": "Los castillos de La Habana existen por el dinero: la ciudad era el último puerto de las flotas que llevaban a España la plata de Potosí y de México, convertida en pesos de a ocho. Para proteger los convoyes de piratas y potencias rivales, la Corona invirtió en fortificaciones que hicieron del puerto uno de los más defendidos de América.",
+   "fu": [
+    "wh-flotas",
+    "unesco-habana"
+   ]
+  },
+  {
+   "id": "eif",
+   "t": "La torre que salvó la radio",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "arquitectura",
+     "id": "eiff",
+     "n": "La torre Eiffel"
+    },
+    {
+     "k": "musica",
+     "id": "fess",
+     "n": "La radio transmite música"
+    },
+    {
+     "k": "mapa",
+     "id": "rev",
+     "n": "Revolución francesa",
+     "a": 1789
+    }
+   ],
+   "tx": "La torre Eiffel se levantó para la exposición del centenario de la Revolución francesa con un permiso de solo veinte años. La salvó la telegrafía sin hilos: desde 1898 se hicieron pruebas desde su cima y el ejército instaló allí una estación. La arquitectura de hierro del siglo XIX se convirtió en la antena del siglo XX, el de la radio.",
+   "fu": [
+    "te-radio"
+   ]
+  },
+  {
+   "id": "bdd",
+   "t": "La Bauhaus: la escuela y su edificio",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "arquitectura",
+     "id": "baud",
+     "n": "El edificio de la Bauhaus en Dessau"
+    },
+    {
+     "k": "arte",
+     "id": "bauh",
+     "n": "La Bauhaus"
+    }
+   ],
+   "tx": "El edificio de Dessau es la escuela que alojaba: Gropius lo diseñó para los talleres, aulas y viviendas de la Bauhaus, con su misma idea de unir arte, oficio y técnica industrial.",
+   "fu": [
+    "wp-bauhaus-dessau"
+   ]
+  },
+  {
+   "id": "bay",
+   "t": "Un teatro hecho para una música",
+   "tipo": "transmision",
+   "de": [
+    {
+     "k": "arquitectura",
+     "id": "bayr",
+     "n": "El teatro de Bayreuth"
+    },
+    {
+     "k": "musica",
+     "id": "wagn",
+     "n": "Wagner y Bayreuth"
+    }
+   ],
+   "tx": "Wagner diseñó el teatro de Bayreuth en función de sus óperas: la orquesta hundida y oculta funde el sonido y deja la vista libre para la escena; la sala sin palcos pone a todo el público mirando al escenario. Aquí la música dictó la arquitectura.",
+   "fu": [
+    "wp-bayreuth"
+   ]
+  },
+  {
+   "id": "smc",
+   "t": "San Marcos: un edificio que dicta la música",
+   "tipo": "transmision",
+   "de": [
+    {
+     "k": "arquitectura",
+     "id": "smar",
+     "n": "La basílica de San Marcos de Venecia"
+    },
+    {
+     "k": "musica",
+     "id": "gabr",
+     "n": "Los coros enfrentados de San Marcos"
+    }
+   ],
+   "tx": "Las tribunas enfrentadas a los lados del altar de San Marcos permitían repartir a los cantores y a los músicos en grupos separados. Los compositores de la basílica, de Willaert a Giovanni Gabrieli, escribieron para esos coros que se responden de un lado a otro. Aquí la arquitectura dictó la música.",
+   "fu": [
+    "wp-san-marcos",
+    "wp-policoral"
+   ]
+  },
+  {
+   "id": "llb",
+   "t": "Lalibela: una Jerusalén tallada en roca",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "arquitectura",
+     "id": "lali",
+     "n": "Las iglesias de Lalibela"
+    },
+    {
+     "k": "sec",
+     "id": "cristianismo",
+     "n": "Historia del cristianismo"
+    }
+   ],
+   "tx": "El cristianismo llegó al reino de Aksum en el siglo IV. Ocho siglos después, en tierras de la dinastía Zagwe, las iglesias de Lalibela se tallaron en la roca como una nueva Jerusalén, en una Etiopía cristiana que mantenía su propia tradición, sus libros y su liturgia. Siguen en uso.",
+   "fu": [
+    "wp-lalibela"
+   ]
+  },
+  {
+   "id": "gzk",
+   "t": "Gran Zimbabue y el oro del océano Índico",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "arquitectura",
+     "id": "grzw",
+     "n": "Gran Zimbabue"
+    },
+    {
+     "k": "mapa",
+     "id": "kilw",
+     "n": "Ibn Battuta en Kilwa",
+     "a": 1331
+    }
+   ],
+   "tx": "El poder que levantó los muros de Gran Zimbabue venía del ganado y del oro de la meseta, que salía hacia los puertos suajilis de la costa, como Kilwa. De allí pasaba al comercio del océano Índico. En el sitio aparecieron monedas árabes, cerámica persa y porcelana china.",
+   "fu": [
+    "wh-zimbabue"
+   ]
+  },
+  {
+   "id": "qin",
+   "t": "Qin: una muralla, una moneda, un imperio",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "arquitectura",
+     "id": "mura",
+     "n": "La Gran Muralla"
+    },
+    {
+     "k": "dinero",
+     "id": "banl",
+     "n": "El ban liang de Qin"
+    },
+    {
+     "k": "mapa",
+     "id": "qin",
+     "n": "Qin unifica China",
+     "a": -221
+    }
+   ],
+   "tx": "El primer emperador Qin, al unificar China en 221 antes de nuestra era, unió tramos de muralla del norte y extendió a todo el imperio una sola moneda, el ban liang. Defensa, dinero y medidas comunes formaban parte del mismo proyecto de Estado.",
+   "fu": [
+    "wp-gran-muralla",
+    "wp-ban-liang"
    ]
   }
  ],
@@ -1603,6 +2079,291 @@
    "anio": 2000,
    "enlace": "https://emis.univie.ac.at/journals/NNJ/conferences/N2000-DoldSamplonius.html",
    "licencia": "artículo académico en acceso abierto; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-zigurat-ur",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Ziggurat of Ur",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Ziggurat_of_Ur",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-seked",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Seked",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Seked",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "uw-rhind",
+   "autoria": "Greenberg, Marvin J. (University of Washington)",
+   "titulo": "The Rhind Mathematical Papyrus",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://sites.math.washington.edu//~greenber/Rhind.html",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "vitr-morgan",
+   "autoria": "Vitruvio (trad. Morris H. Morgan, Perseus)",
+   "titulo": "On Architecture, libro V, capítulos 3 a 5",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://cts.perseids.org/read/latinLit/phi1056/phi001/perseus-eng1/5.5.1-5.5.7",
+   "licencia": "traducción inglesa de 1914, dominio público; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "herts-echeia",
+   "autoria": "Godman, S. (Universidad de Hertfordshire)",
+   "titulo": "Texto sobre los vasos resonantes (êcheia) de Vitruvio",
+   "anio": 2019,
+   "enlace": "https://uhra.herts.ac.uk/id/eprint/13990/1/30_Godman_SB_Rev_25.vii.19_for_UH_.pdf",
+   "licencia": "texto académico en repositorio abierto; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-proporcion-aurea",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Golden ratio",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Golden_ratio",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "mactutor-sofia",
+   "autoria": "MacTutor History of Mathematics (Universidad de St Andrews)",
+   "titulo": "Hagia Sophia",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://mathshistory.st-andrews.ac.uk/Extras/Hagia_Sophia",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "enc-isidoro",
+   "autoria": "Complete Dictionary of Scientific Biography (Encyclopedia.com)",
+   "titulo": "Isidorus of Miletus",
+   "anio": 2008,
+   "enlace": "https://www.encyclopedia.com/people/literature-and-arts/architecture-biographies/isidorus-miletus",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "cabildo-mihrab",
+   "autoria": "Cabildo Catedral de Córdoba",
+   "titulo": "Mihrab",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://mezquita-catedraldecordoba.es/en/descubre-el-monumento/el-edificio/mihrab/",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-borobudur",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Borobudur",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Borobudur",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-saint-denis",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Basilica of Saint-Denis",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Basilica_of_Saint-Denis",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-brunelleschi",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Filippo Brunelleschi",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Filippo_Brunelleschi",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-machu-picchu",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Machu Picchu",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Machu_Picchu",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "taj-caligrafia",
+   "autoria": "Gobierno de la India (sitio oficial del Taj Mahal)",
+   "titulo": "Calligraphy",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://tajmahal.gov.in/calligraphy.aspx",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "mitrovic-palladio",
+   "autoria": "Mitrović, Branko (Nexus Network Journal)",
+   "titulo": "Andrea Palladio's Villa Cornaro in Piombino Dese",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://emis.muni.cz/journals/NNJ/Mitrovic.html",
+   "licencia": "artículo académico en acceso abierto; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "nnj-musica",
+   "autoria": "Nexus Network Journal (Springer)",
+   "titulo": "From Quantitative to Qualitative Architecture in the Sixteenth and Seventeenth Centuries: A New Musical Perspective",
+   "anio": 2011,
+   "enlace": "https://link.springer.com/content/pdf/10.1007/s00004-011-0074-4.pdf",
+   "licencia": "artículo académico; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wh-flotas",
+   "autoria": "World History Encyclopedia",
+   "titulo": "Treasure Ports of the Spanish Main",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://www.worldhistory.org/article/1867/treasure-ports-of-the-spanish-main/",
+   "licencia": "CC BY-NC-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "unesco-habana",
+   "autoria": "UNESCO, Centro del Patrimonio Mundial",
+   "titulo": "Old Havana and its Fortification System",
+   "anio": 1982,
+   "enlace": "https://whc.unesco.org/en/list/204/",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "te-radio",
+   "autoria": "Société d'Exploitation de la Tour Eiffel",
+   "titulo": "Why was the Eiffel Tower kept? How did radio save the Tower?",
+   "anio": 2019,
+   "enlace": "https://www.toureiffel.paris/en/news/130-years/how-did-radio-save-tower",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-bauhaus-dessau",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Bauhaus Dessau",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Bauhaus_Dessau",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-bayreuth",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Bayreuth Festspielhaus",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Bayreuth_Festspielhaus",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-san-marcos",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "St Mark's Basilica",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/St_Mark's_Basilica",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-policoral",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Venetian polychoral style",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Venetian_polychoral_style",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-lalibela",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Rock-hewn Churches, Lalibela",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Rock-hewn_Churches,_Lalibela",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wh-zimbabue",
+   "autoria": "Liew, Jessica (World History Encyclopedia)",
+   "titulo": "The Impact of Prejudice on the History of Great Zimbabwe",
+   "anio": 2019,
+   "enlace": "https://www.worldhistory.org/article/1429/",
+   "licencia": "CC BY-NC-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-gran-muralla",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Great Wall of China",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Great_Wall_of_China",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-21"
+  },
+  {
+   "id": "wp-ban-liang",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Ban Liang",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Ban_Liang",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
    "consulta": "2026-12-21"
   }
  ]

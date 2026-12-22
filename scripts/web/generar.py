@@ -15,7 +15,7 @@ BASE = 'https://concordancia.ernestocisneros.art'
 SITIO = 'Atlas Comparado de las Culturas'
 AUTOR = 'Ernesto Cisneros Cino'
 MESES = {m: i + 1 for i, m in enumerate('enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre'.split())}
-GENERADAS = ['caminos', 'fichas', 'fuentes', 'pensamiento', 'textos', 'palabras', 'acerca', 'buscar', 'lenguas', 'musica', 'arte', 'artes']
+GENERADAS = ['caminos', 'fichas', 'fuentes', 'pensamiento', 'textos', 'palabras', 'acerca', 'buscar', 'lenguas', 'musica', 'arte', 'arquitectura', 'artes']
 
 def leer(p): return open(os.path.join(RAIZ, p), encoding='utf-8').read()
 def jl(p): return json.loads(leer(p))
@@ -880,6 +880,11 @@ _adesc = 'Historia del arte, segundo capítulo de la Fase II del atlas: %d hitos
 tema_pagina(ART, 'arte/', 'arte', 'Historia del arte',
             'Qué imágenes y objetos hicieron las sociedades, con qué técnicas y para qué. Un parecido no es una influencia: cuando las fuentes no documentan un contacto, el vínculo se presenta como paralelo; cuando lo discuten, se dice. Las obras se ven en las fuentes enlazadas. Es el segundo capítulo de <a href="../artes/">Las artes</a>, la Fase II del atlas.',
             _adesc, 'Las técnicas', 'Ocho grandes maneras de hacer imágenes y objetos: pintura, dibujo y grabado, escultura, artes decorativas, caligrafía, fotografía, cine y arte digital y generativo.', 'Tipos', 'Técnicas', pag='artes/')
+ARQ = jl('datos/arquitectura.json')
+_qdesc = 'Historia de la arquitectura, tercer capítulo de la Fase II del atlas: %d hitos de %d zonas del mundo, de Göbekli Tepe a los edificios calculados por computadora, con fecha, grado de certeza y fuentes; %d vínculos entre tradiciones y %d tipos de arquitectura con su historia.' % (len(ARQ['hitos']), len({h['z'] for h in ARQ['hitos']}), len(ARQ['vinculos']), len(ARQ.get('ramas', [])))
+tema_pagina(ARQ, 'arquitectura/', 'arquitectura', 'Historia de la arquitectura',
+            'Qué construyeron las sociedades, con qué materiales y para qué: para vivir, para los dioses y los muertos, para defenderse, para mover el agua, para gobernar. Un parecido no es una influencia: cuando las fuentes no documentan un contacto, el vínculo se presenta como paralelo; cuando lo discuten, se dice. Los edificios se ven en las fuentes enlazadas. Es el tercer capítulo de <a href="../artes/">Las artes</a>, la Fase II del atlas.',
+            _qdesc, 'Los tipos de arquitectura', 'Ocho grandes familias de edificios: vivienda, religiosa y funeraria, fortificación, infraestructuras, urbanismo, palacios y poder, industrial y de ingeniería, moderna y sostenible.', 'Tipos', 'Tipos', pag='artes/')
 # Página interactiva «Las artes» (Fase II): la plantilla scripts/web/artes.html más los estilos, la carga de datos y el gráfico de hitos de index.html.
 def _artes():
     ix = open(os.path.join(RAIZ, 'index.html'), encoding='utf-8').read()
@@ -889,7 +894,7 @@ def _artes():
     ver = re.search(r'<span class="ver">(.*?)</span>', ix).group(1)
     t = open(os.path.join(RAIZ, 'scripts', 'web', 'artes.html'), encoding='utf-8').read()
     t = re.sub(r'<!-- Plantilla.*?-->\n', '', t, flags=re.S)
-    for k, v in (('{{CSS}}', css), ('{{FETCHV}}', fv), ('{{TEMAT}}', ix[i:j].rstrip()), ('{{VER}}', ver), ('{{VERPIE}}', 'v' + VERSION), ('{{BASE}}', BASE), ('{{NHM}}', str(len(MUS['hitos']))), ('{{NZM}}', str(len({h['z'] for h in MUS['hitos']}))), ('{{NHA}}', str(len(ART['hitos']))), ('{{NZA}}', str(len({h['z'] for h in ART['hitos']}))), ('{{DESC}}', E(recorta('Las artes, Fase II del atlas: la historia de la música (%d hitos) y del arte (%d hitos) en todo el mundo, con fecha, grado de certeza y fuentes, vínculos entre tradiciones y ejemplos para oír y ver que genera el navegador.' % (len(MUS['hitos']), len(ART['hitos'])))))):
+    for k, v in (('{{CSS}}', css), ('{{FETCHV}}', fv), ('{{TEMAT}}', ix[i:j].rstrip()), ('{{VER}}', ver), ('{{VERPIE}}', 'v' + VERSION), ('{{BASE}}', BASE), ('{{NHM}}', str(len(MUS['hitos']))), ('{{NZM}}', str(len({h['z'] for h in MUS['hitos']}))), ('{{NHQ}}', str(len(ARQ['hitos']))), ('{{NZQ}}', str(len({h['z'] for h in ARQ['hitos']}))), ('{{NHA}}', str(len(ART['hitos']))), ('{{NZA}}', str(len({h['z'] for h in ART['hitos']}))), ('{{DESC}}', E(recorta('Las artes, Fase II del atlas: la historia de la música (%d hitos), del arte (%d hitos) y de la arquitectura (%d hitos) en todo el mundo, con fecha, grado de certeza y fuentes, vínculos entre tradiciones y ejemplos para oír y ver que genera el navegador.' % (len(MUS['hitos']), len(ART['hitos']), len(ARQ['hitos'])))))):
         t = t.replace(k, v)
     SALIDA['artes/index.html'] = t
     PAGINAS.append(('artes/', '0.8'))
@@ -1428,9 +1433,10 @@ L = [f'# {SITIO}', '', f'> Atlas de religiones, mitos y pensamiento comparados, 
      '- ' + md_link('El mundo moderno', 'moderno/') + ': de la máquina de vapor a hoy, por capas (%s); %d hechos fechados con lugar, certeza y fuentes.' % (', '.join(c['nombre'] for c in MODD['capas']), len(MODI)),
      '- ' + md_link('Historia de las matemáticas', 'matematicas/') + ': tema transversal; %d hitos por zonas del mundo con fecha, certeza y fuentes, %d vínculos entre tradiciones (transmisiones, paralelos y debates) y %d ramas de las matemáticas con su historia.' % (len(MAT['hitos']), len(MAT['vinculos']), len(MAT.get('ramas', []))),
      '- ' + md_link('El dinero', 'dinero/') + ': tema transversal; %d hitos por zonas del mundo con fecha, certeza y fuentes, %d vínculos entre tradiciones y %d formas del dinero con su historia.' % (len(DIN['hitos']), len(DIN['vinculos']), len(DIN.get('ramas', []))),
-     '- ' + md_link('Las artes (Fase II)', 'artes/') + ': página interactiva de la historia de la música, del arte y de la arquitectura; por ahora, la música y el arte.',
+     '- ' + md_link('Las artes (Fase II)', 'artes/') + ': página interactiva de la historia de la música, del arte y de la arquitectura.',
      '- ' + md_link('Historia de la música', 'musica/') + ': %d hitos por zonas del mundo con fecha, certeza y fuentes, %d vínculos entre tradiciones y las %d familias de instrumentos (Hornbostel y Sachs).' % (len(MUS['hitos']), len(MUS['vinculos']), len(MUS.get('ramas', []))),
      '- ' + md_link('Historia del arte', 'arte/') + ': %d hitos por zonas del mundo con fecha, certeza y fuentes, %d vínculos entre tradiciones y %d técnicas.' % (len(ART['hitos']), len(ART['vinculos']), len(ART.get('ramas', []))),
+     '- ' + md_link('Historia de la arquitectura', 'arquitectura/') + ': %d hitos por zonas del mundo con fecha, certeza y fuentes, %d vínculos entre tradiciones y %d tipos de arquitectura.' % (len(ARQ['hitos']), len(ARQ['vinculos']), len(ARQ.get('ramas', []))),
      '- ' + md_link('Cruces entre disciplinas', 'datos/cruces.json') + ': %d cruces que unen hitos de matemáticas, dinero, música, arte, el mapa y otras secciones, cada uno con su tipo y sus fuentes.' % len(jl('datos/cruces.json')['cruces']),
      '- ' + md_link('Acerca', 'acerca/') + ': método, autor, cómo citar y licencias.', '', '## Fichas', '']
 for k, n in FAM:
