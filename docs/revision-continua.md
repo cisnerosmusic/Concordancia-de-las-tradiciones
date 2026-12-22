@@ -25,19 +25,19 @@ Generado por `scripts/auditoria.py`; no se edita a mano.
 - arquitectura: hitos sin vínculo (transmisión, paralelo o debate): 29 de 57.
 - arquitectura: zonas y épocas sin ningún hito (17): afr/Antigüedad, mes/Edad Media, mes/Época moderna, mes/Siglos XX y XXI, gre/Época moderna, gre/Siglos XX y XXI, egi/Edad Media, egi/Época moderna, isl/Siglos XX y XXI, ind/Edad Media, ind/Siglos XX y XXI, chi/Época moderna, sea/Antigüedad, sea/Época moderna, sea/Siglos XX y XXI, oce/Antigüedad, oce/Época moderna
 - ciencia: hitos que no están en ninguna rama o forma: ninguno.
-- ciencia: hitos sin vínculo (transmisión, paralelo o debate): 22 de 36.
-- ciencia: zonas y épocas sin ningún hito (26): afr/Antigüedad, afr/Edad Media, afr/Siglos XX y XXI, mes/Edad Media, mes/Época moderna, mes/Siglos XX y XXI, gre/Edad Media, gre/Época moderna, gre/Siglos XX y XXI, isl/Antigüedad, isl/Época moderna, isl/Siglos XX y XXI, ind/Antigüedad, ind/Edad Media, ind/Siglos XX y XXI, chi/Época moderna, chi/Siglos XX y XXI, eur/Antigüedad, eur/Edad Media, ame/Antigüedad, oce/Antigüedad, oce/Edad Media, oce/Época moderna, glo/Antigüedad, glo/Edad Media, glo/Época moderna
+- ciencia: hitos sin vínculo (transmisión, paralelo o debate): 20 de 58.
+- ciencia: zonas y épocas sin ningún hito (21): afr/Antigüedad, afr/Edad Media, mes/Edad Media, mes/Época moderna, mes/Siglos XX y XXI, gre/Edad Media, gre/Época moderna, gre/Siglos XX y XXI, isl/Antigüedad, isl/Época moderna, isl/Siglos XX y XXI, ind/Antigüedad, eur/Antigüedad, eur/Edad Media, ame/Antigüedad, oce/Antigüedad, oce/Edad Media, oce/Época moderna, glo/Antigüedad, glo/Edad Media, glo/Época moderna
 - tecnologia: hitos que no están en ninguna rama o forma: ninguno.
-- tecnologia: hitos sin vínculo (transmisión, paralelo o debate): 17 de 31.
-- tecnologia: zonas y épocas sin ningún hito (21): afr/Edad Media, afr/Época moderna, mes/Edad Media, mes/Época moderna, mes/Siglos XX y XXI, ind/Antigüedad, ind/Edad Media, ind/Época moderna, ind/Siglos XX y XXI, chi/Época moderna, chi/Siglos XX y XXI, isl/Antigüedad, isl/Época moderna, isl/Siglos XX y XXI, ame/Edad Media, oce/Edad Media, oce/Época moderna, oce/Siglos XX y XXI, glo/Antigüedad, glo/Edad Media, glo/Época moderna
+- tecnologia: hitos sin vínculo (transmisión, paralelo o debate): 21 de 49.
+- tecnologia: zonas y épocas sin ningún hito (19): afr/Edad Media, afr/Época moderna, mes/Edad Media, mes/Época moderna, mes/Siglos XX y XXI, ind/Edad Media, ind/Época moderna, ind/Siglos XX y XXI, chi/Época moderna, chi/Siglos XX y XXI, isl/Época moderna, isl/Siglos XX y XXI, ame/Edad Media, oce/Edad Media, oce/Época moderna, oce/Siglos XX y XXI, glo/Antigüedad, glo/Edad Media, glo/Época moderna
 - computacion: hitos que no están en ninguna rama o forma: ninguno.
-- computacion: hitos sin vínculo (transmisión, paralelo o debate): 6 de 26.
-- computacion: zonas y épocas sin ningún hito (13): afr/Antigüedad, afr/Edad Media, afr/Época moderna, chi/Antigüedad, chi/Edad Media, chi/Siglos XX y XXI, eur/Antigüedad, eur/Edad Media, ame/Antigüedad, ame/Edad Media, glo/Antigüedad, glo/Edad Media, glo/Época moderna
+- computacion: hitos sin vínculo (transmisión, paralelo o debate): 8 de 37.
+- computacion: zonas y épocas sin ningún hito (15): afr/Antigüedad, afr/Edad Media, afr/Época moderna, chi/Antigüedad, chi/Edad Media, eur/Antigüedad, eur/Edad Media, ame/Antigüedad, ame/Edad Media, glo/Antigüedad, glo/Edad Media, glo/Época moderna, sas/Antigüedad, sas/Edad Media, sas/Época moderna
 - programacion: hitos que no están en ninguna rama o forma: ninguno.
-- programacion: hitos sin vínculo (transmisión, paralelo o debate): 10 de 28.
-- programacion: zonas y épocas sin ningún hito (15): eur/Antigüedad, eur/Edad Media, eur/Época moderna, nam/Antigüedad, nam/Edad Media, nam/Época moderna, lat/Antigüedad, lat/Edad Media, lat/Época moderna, asi/Antigüedad, asi/Edad Media, asi/Época moderna, glo/Antigüedad, glo/Edad Media, glo/Época moderna
+- programacion: hitos sin vínculo (transmisión, paralelo o debate): 10 de 38.
+- programacion: zonas y épocas sin ningún hito (21): eur/Antigüedad, eur/Edad Media, eur/Época moderna, nam/Antigüedad, nam/Edad Media, nam/Época moderna, lat/Antigüedad, lat/Edad Media, lat/Época moderna, asi/Antigüedad, asi/Edad Media, asi/Época moderna, glo/Antigüedad, glo/Edad Media, glo/Época moderna, afr/Antigüedad, afr/Edad Media, afr/Época moderna, oce/Antigüedad, oce/Edad Media, oce/Época moderna
 - ia: hitos que no están en ninguna rama o forma: ninguno.
-- ia: hitos sin vínculo (transmisión, paralelo o debate): 41 de 106.
+- ia: hitos sin vínculo (transmisión, paralelo o debate): 41 de 117.
 - ia: zonas y épocas sin ningún hito (27): nam/Antigüedad, nam/Edad Media, nam/Época moderna, eur/Antigüedad, eur/Edad Media, eur/Época moderna, asi/Antigüedad, asi/Edad Media, asi/Época moderna, lat/Antigüedad, lat/Edad Media, lat/Época moderna, afr/Antigüedad, afr/Edad Media, afr/Época moderna, glo/Antigüedad, glo/Edad Media, glo/Época moderna, sas/Antigüedad, sas/Edad Media, sas/Época moderna, ome/Antigüedad, ome/Edad Media, ome/Época moderna, rus/Antigüedad, rus/Edad Media, rus/Época moderna
 - lenguas: lenguas o variedades sin ningún uso fechado (34 de 81): hebrea, sanscrito, maanyan, arabe-egipcio, chino-antiguo, chino-medio, mandarin, tibetano-clasico, japones, coreano, ainu-hokkaido, tamil-antiguo, tamil, vietnamita, armenio, georgiano, maori, tahitiano, rapanui, samoano, fiyiano, warlpiri, pitjantjatjara, quechua-cusco, aimara-central, lakota, inuktitut, maya-yucateco, lsf, asl, lsm, lse, lsn, kata-kolok
 
@@ -270,6 +270,20 @@ Generado por `scripts/auditoria.py`; no se edita a mano.
 - ciencia, ficha franklin: el año 1920 de «cuando» no aparece en sus hitos.
 - ciencia, ficha piailug: el año 1932 de «cuando» no aparece en sus hitos.
 - ciencia, ficha piailug: el año 2010 de «cuando» no aparece en sus hitos.
+- ciencia, ficha razi: el año 865 de «cuando» no aparece en sus hitos.
+- ciencia, ficha razi: el año 925 de «cuando» no aparece en sus hitos.
+- ciencia, ficha lishizhen: el año 1518 de «cuando» no aparece en sus hitos.
+- ciencia, ficha lishizhen: el año 1593 de «cuando» no aparece en sus hitos.
+- ciencia, ficha fitzroy: el año 1805 de «cuando» no aparece en sus hitos.
+- ciencia, ficha fitzroy: el año 1865 de «cuando» no aparece en sus hitos.
+- ciencia, ficha carson: el año 1907 de «cuando» no aparece en sus hitos.
+- ciencia, ficha carson: el año 1964 de «cuando» no aparece en sus hitos.
+- ciencia, ficha maathai: el año 1940 de «cuando» no aparece en sus hitos.
+- ciencia, ficha maathai: el año 2011 de «cuando» no aparece en sus hitos.
+- ciencia, ficha raman: el año 1888 de «cuando» no aparece en sus hitos.
+- ciencia, ficha raman: el año 1970 de «cuando» no aparece en sus hitos.
+- ciencia, ficha tuyouyou: el año 1930 de «cuando» no aparece en sus hitos.
+- ciencia, ficha salam: el año 1996 de «cuando» no aparece en sus hitos.
 - tecnologia, ficha cailun: el año 121 de «cuando» no aparece en sus hitos.
 - tecnologia, ficha bisheng: el año 1051 de «cuando» no aparece en sus hitos.
 - tecnologia, ficha jazari: el año 1136 de «cuando» no aparece en sus hitos.
@@ -289,6 +303,9 @@ Generado por `scripts/auditoria.py`; no se edita a mano.
 - tecnologia, ficha wright: el año 1912 de «cuando» no aparece en sus hitos.
 - tecnologia, ficha borlaug: el año 1914 de «cuando» no aparece en sus hitos.
 - tecnologia, ficha borlaug: el año 2009 de «cuando» no aparece en sus hitos.
+- tecnologia, ficha zhenghe: el año 1371 de «cuando» no aparece en sus hitos.
+- tecnologia, ficha tsiolkovski: el año 1857 de «cuando» no aparece en sus hitos.
+- tecnologia, ficha tsiolkovski: el año 1935 de «cuando» no aparece en sus hitos.
 - computacion, ficha pascal: el año 1623 de «cuando» no aparece en sus hitos.
 - computacion, ficha pascal: el año 1662 de «cuando» no aparece en sus hitos.
 - computacion, ficha babbage: el año 1791 de «cuando» no aparece en sus hitos.
@@ -305,6 +322,9 @@ Generado por `scripts/auditoria.py`; no se edita a mano.
 - computacion, ficha engelbart: el año 1925 de «cuando» no aparece en sus hitos.
 - computacion, ficha engelbart: el año 2013 de «cuando» no aparece en sus hitos.
 - computacion, ficha bernerslee: el año 1955 de «cuando» no aparece en sus hitos.
+- computacion, ficha codd: el año 1923 de «cuando» no aparece en sus hitos.
+- computacion, ficha codd: el año 2003 de «cuando» no aparece en sus hitos.
+- computacion, ficha pajitnov: el año 1955 de «cuando» no aparece en sus hitos.
 - programacion, ficha booth: el año 1922 de «cuando» no aparece en sus hitos.
 - programacion, ficha booth: el año 2022 de «cuando» no aparece en sus hitos.
 - programacion, ficha hopper: el año 1906 de «cuando» no aparece en sus hitos.
@@ -325,6 +345,12 @@ Generado por `scripts/auditoria.py`; no se edita a mano.
 - programacion, ficha ierusalimschy: el año 1960 de «cuando» no aparece en sus hitos.
 - programacion, ficha matsumoto: el año 1965 de «cuando» no aparece en sus hitos.
 - programacion, ficha resnick: el año 1956 de «cuando» no aparece en sus hitos.
+- programacion, ficha iverson: el año 1920 de «cuando» no aparece en sus hitos.
+- programacion, ficha iverson: el año 2004 de «cuando» no aparece en sus hitos.
+- programacion, ficha cmoore: el año 1938 de «cuando» no aparece en sus hitos.
+- programacion, ficha wall: el año 1954 de «cuando» no aparece en sus hitos.
+- programacion, ficha ihaka: el año 1954 de «cuando» no aparece en sus hitos.
+- programacion, ficha lerdorf: el año 1968 de «cuando» no aparece en sus hitos.
 - ia, ficha rosenblatt: el año 1928 de «cuando» no aparece en sus hitos.
 - ia, ficha rosenblatt: el año 1971 de «cuando» no aparece en sus hitos.
 - ia, ficha weizenbaum: el año 1923 de «cuando» no aparece en sus hitos.

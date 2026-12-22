@@ -1278,6 +1278,128 @@
     "fao-nuru",
     "cgiar-nuru"
    ]
+  },
+  {
+   "id": "lmia",
+   "t": "El Índice Latinoamericano de IA",
+   "z": "lat",
+   "a": 2023,
+   "c": "h",
+   "tx": "En agosto de 2023 el Centro Nacional de Inteligencia Artificial de Chile (CENIA) presentó en la sede de la CEPAL, en Santiago, el primer Índice Latinoamericano de Inteligencia Artificial, elaborado con doce países de la región: un estudio público sobre su talento, su infraestructura, su investigación y sus políticas de IA. La colaboración que lo hizo posible fue la base de Latam-GPT.",
+   "fu": [
+    "cepal-ilia"
+   ]
+  },
+  {
+   "id": "sabi",
+   "t": "Sabiá, un modelo en portugués",
+   "z": "lat",
+   "a": 2023,
+   "c": "h",
+   "tx": "En abril de 2023 investigadores salidos de la Universidad Estatal de Campinas, en la empresa brasileña Maritaca AI, presentaron Sabiá, una familia de modelos de lenguaje entrenados especialmente en portugués de Brasil. Sus versiones posteriores compiten en tareas en portugués, sobre todo jurídicas, con los grandes modelos estadounidenses a menor costo.",
+   "fu": [
+    "arxiv-sabia"
+   ]
+  },
+  {
+   "id": "brpl",
+   "t": "El marco de la IA en Brasil",
+   "z": "lat",
+   "a": 2024,
+   "c": "h",
+   "tx": "El 10 de diciembre de 2024 el Senado de Brasil aprobó el proyecto de ley 2338/2023, que regula el desarrollo y el uso de la IA: clasifica los sistemas por su riesgo, protege a las personas afectadas y trata los derechos de autor de las obras usadas para entrenar. El texto pasó a la Cámara de Diputados. Es la propuesta de ley de IA más avanzada de América Latina.",
+   "fu": [
+    "senado-pl2338"
+   ]
+  },
+  {
+   "id": "comp",
+   "t": "COMPAS: un algoritmo en los tribunales",
+   "z": "nam",
+   "a": 2016,
+   "c": "h",
+   "tx": "En varios estados de Estados Unidos los jueces usaban COMPAS, un programa que calcula el riesgo de que un acusado vuelva a delinquir. En mayo de 2016 la organización periodística ProPublica publicó que el programa se equivocaba de forma distinta con las personas negras y con las blancas; la empresa lo negó. El caso abrió un debate, también matemático, sobre qué significa que un algoritmo sea justo.",
+   "fu": [
+    "wp-compas"
+   ]
+  },
+  {
+   "id": "avia",
+   "t": "Las sentencias que no existían",
+   "z": "nam",
+   "a": 2023,
+   "c": "h",
+   "tx": "En 2023, en el caso Mata contra Avianca, unos abogados de Nueva York presentaron ante un tribunal federal un escrito con citas de sentencias inventadas por ChatGPT; el juez los multó en junio. Desde entonces se han repetido casos parecidos en varios países; muchos tribunales exigen declarar el uso de IA. Los modelos de lenguaje redactan con aplomo, aunque lo que citan no exista.",
+   "fu": [
+    "wp-avianca"
+   ]
+  },
+  {
+   "id": "ap14",
+   "t": "Noticias escritas por máquinas",
+   "z": "nam",
+   "a": 2014,
+   "c": "h",
+   "tx": "Desde 2014 la agencia Associated Press publica de forma automática miles de noticias breves sobre resultados de empresas, escritas por un programa a partir de los datos. Con los modelos de lenguaje el periodismo automatizado se extendió y trajo problemas: artículos con errores, páginas llenas de textos generados y disputas con los medios cuyo trabajo sirvió para entrenar a los modelos.",
+   "fu": [
+    "wp-autoperiod"
+   ]
+  },
+  {
+   "id": "flas",
+   "t": "El desplome relámpago de 2010",
+   "z": "nam",
+   "a": 2010,
+   "c": "h",
+   "tx": "El 6 de mayo de 2010 la bolsa de Nueva York cayó casi un 9 % en minutos y se recuperó en poco más de media hora. Los programas que compran y venden acciones en milésimas de segundo amplificaron una venta grande hasta provocar el desplome. Hoy la mayor parte de las operaciones bursátiles las deciden algoritmos; los reguladores añadieron frenos automáticos.",
+   "fu": [
+    "wp-flash"
+   ]
+  },
+  {
+   "id": "copi",
+   "t": "Los asistentes de programación",
+   "z": "glo",
+   "a": 2021,
+   "c": "h",
+   "tx": "En junio de 2021 GitHub presentó Copilot, que sugiere líneas y funciones mientras se programa, basado en un modelo de OpenAI entrenado con código público. Desde 2024 aparecieron agentes que escriben, ejecutan y corrigen programas enteros con poca intervención humana. Este mismo atlas se construye en buena parte así, con agentes de IA que trabajan bajo la dirección y la revisión de su autor. Se discute qué pasa con el aprendizaje de los programadores nuevos y con las licencias del código usado para entrenar.",
+   "fu": [
+    "wp-copilot"
+   ]
+  },
+  {
+   "id": "roob",
+   "t": "Roomba y el robot en casa",
+   "z": "nam",
+   "a": 2002,
+   "c": "h",
+   "tx": "En septiembre de 2002 la empresa estadounidense iRobot, fundada por investigadores del MIT, lanzó Roomba, una aspiradora que recorre la casa sola. Fue el primer robot doméstico vendido por millones. Su inteligencia era modesta: sensores y reglas sencillas; los modelos posteriores hacen mapas de las casas, lo que plantea preguntas sobre la privacidad.",
+   "fu": [
+    "wp-roomba"
+   ]
+  },
+  {
+   "id": "paro",
+   "t": "Paro, la foca que acompaña",
+   "z": "asi",
+   "a": 2004,
+   "c": "h",
+   "tx": "En Japón, uno de los países más envejecidos del mundo, el investigador Takanori Shibata desarrolló Paro, un robot con forma de cría de foca que responde a las caricias y a la voz; se vende desde 2004 y se usa en residencias de mayores y con personas con demencia. Algunos estudios muestran que reduce la ansiedad; otros críticos se preguntan si los robots deben sustituir el cuidado humano.",
+   "fu": [
+    "wp-paro"
+   ]
+  },
+  {
+   "id": "smen",
+   "t": "IA y salud mental: la primera prohibición",
+   "z": "nam",
+   "a": 2025,
+   "c": "h",
+   "tx": "Millones de personas conversan con chatbots sobre sus problemas emocionales; algunos se anuncian como terapeutas. En agosto de 2025 Illinois fue el primer estado de Estados Unidos en prohibir que la IA preste terapia o tome decisiones terapéuticas: solo puede ayudar a los profesionales en tareas administrativas. Desde ELIZA, la tendencia a confiar en una máquina que parece escuchar es el centro del debate.",
+   "fu": [
+    "idfpr-wopr",
+    "hk-wopr"
+   ]
   }
  ],
  "vinculos": [
@@ -1593,6 +1715,54 @@
     "wp-humanoid",
     "cd-maraton"
    ]
+  },
+  {
+   "id": "lata",
+   "t": "La IA desde América Latina",
+   "tipo": "paralelo",
+   "h": [
+    "lmia",
+    "sabi",
+    "brpl",
+    "ltam"
+   ],
+   "tx": "Chile, Brasil y otros países de la región miden, entrenan y regulan la IA con sus propios recursos y en sus lenguas: índices, modelos en español y portugués y leyes propias.",
+   "fu": [
+    "cepal-ilia",
+    "senado-pl2338"
+   ]
+  },
+  {
+   "id": "cuid",
+   "t": "Robots para la casa y para cuidar",
+   "tipo": "paralelo",
+   "h": [
+    "roob",
+    "paro",
+    "dvin"
+   ],
+   "tx": "En Estados Unidos los robots domésticos empezaron limpiando; en Japón, acompañando a los mayores. En los dos casos la tecnología resultó más modesta que las promesas.",
+   "fu": [
+    "wp-roomba",
+    "wp-paro"
+   ]
+  },
+  {
+   "id": "prof",
+   "t": "¿Ayuda o sustituye?",
+   "tipo": "debate",
+   "h": [
+    "comp",
+    "avia",
+    "ap14",
+    "copi",
+    "smen"
+   ],
+   "tx": "En los tribunales, la prensa, la programación y la salud mental se repite el mismo debate: si la IA ayuda a los profesionales a trabajar mejor o los sustituye. También, quién responde cuando se equivoca.",
+   "fu": [
+    "wp-compas",
+    "wp-copilot"
+   ]
   }
  ],
  "ramas": [
@@ -1661,7 +1831,8 @@
     "ltam",
     "bhas",
     "falc",
-    "giga"
+    "giga",
+    "sabi"
    ],
    "fu": [
     "wp-attention",
@@ -1747,7 +1918,9 @@
     "huma",
     "puti",
     "jpkr",
-    "saka"
+    "saka",
+    "lmia",
+    "brpl"
    ],
    "fu": [
     "wp-chips-act",
@@ -1868,7 +2041,9 @@
     "wabo",
     "asmo",
     "dvin",
-    "maro"
+    "maro",
+    "roob",
+    "paro"
    ],
    "fu": [
     "wp-unimate",
@@ -1993,6 +2168,32 @@
     "meteorología",
     "inundaciones",
     "plagas"
+   ]
+  },
+  {
+   "id": "prof",
+   "n": "La IA en las profesiones",
+   "de": null,
+   "facil": "Abogados, periodistas, financieros, programadores y terapeutas.",
+   "tx": "Algoritmos en los tribunales, noticias automáticas, la bolsa a milésimas de segundo, los asistentes de programación y los chatbots que se ofrecen como terapeutas.",
+   "h": [
+    "comp",
+    "avia",
+    "ap14",
+    "flas",
+    "copi",
+    "smen"
+   ],
+   "fu": [
+    "wp-compas",
+    "wp-flash"
+   ],
+   "sub": [
+    "derecho",
+    "periodismo",
+    "finanzas",
+    "programación",
+    "salud mental"
    ]
   }
  ],
@@ -3814,6 +4015,128 @@
     "desconocido": "sin fecha en la página"
    },
    "enlace": "https://bigdata.cgiar.org/pest-and-disease-monitoring-by-using-artificial-intelligence/",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "cepal-ilia",
+   "autoria": "CEPAL",
+   "titulo": "La inteligencia artificial puede contribuir a la transformación de los modelos de desarrollo en América Latina y el Caribe",
+   "anio": 2023,
+   "enlace": "https://www.cepal.org/es/comunicados/la-inteligencia-artificial-puede-contribuir-la-transformacion-modelos-desarrollo",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "arxiv-sabia",
+   "autoria": "Pires, Ramon et al. (arXiv)",
+   "titulo": "Sabiá: Portuguese Large Language Models",
+   "anio": 2023,
+   "enlace": "https://arxiv.org/abs/2304.07880",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "senado-pl2338",
+   "autoria": "Agência Senado (Rádio Senado)",
+   "titulo": "Senado envia à Câmara proposta que regulamenta uso da IA no Brasil",
+   "anio": 2024,
+   "enlace": "https://www12.senado.leg.br/radio/1/noticia/2024/12/10/senado-envia-a-camara-proposta-que-regulamenta-uso-da-ia-no-brasil",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-compas",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "COMPAS (software)",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/COMPAS_%28software%29",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-avianca",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Mata v. Avianca, Inc.",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Mata_v._Avianca%2C_Inc.",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-autoperiod",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Automated journalism",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Automated_journalism",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-flash",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "2010 flash crash",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/2010_flash_crash",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-copilot",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "GitHub Copilot",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/GitHub_Copilot",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-roomba",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Roomba",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Roomba",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-paro",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Paro (robot)",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Paro_%28robot%29",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "idfpr-wopr",
+   "autoria": "Departamento de Regulación Financiera y Profesional de Illinois",
+   "titulo": "Gov Pritzker signs legislation prohibiting AI therapy in Illinois",
+   "anio": 2025,
+   "enlace": "https://idfpr.illinois.gov/news/2025/gov-pritzker-signs-state-leg-prohibiting-ai-therapy-in-il.html",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "hk-wopr",
+   "autoria": "Holland & Knight",
+   "titulo": "New Illinois law restricts use of AI in mental health therapy",
+   "anio": 2025,
+   "enlace": "https://www.hklaw.com/en/insights/publications/2025/08/new-illinois-law-restricts-use-of-ai-in-mental-health-therapy",
    "licencia": "página pública; se cita y se resume",
    "consulta": "2026-12-22"
   }

@@ -25,6 +25,16 @@
    "id": "glo",
    "n": "Comunidades en red",
    "color": "#9AA5B1"
+  },
+  {
+   "id": "afr",
+   "n": "África",
+   "color": "#C9A227"
+  },
+  {
+   "id": "oce",
+   "n": "Oceanía",
+   "color": "#5DA9E9"
   }
  ],
  "hitos": [
@@ -345,6 +355,124 @@
    "fu": [
     "wp-rust"
    ]
+  },
+  {
+   "id": "apl",
+   "t": "APL: programar con símbolos",
+   "z": "nam",
+   "a": 1966,
+   "c": "h",
+   "tx": "En 1962 el matemático canadiense Kenneth Iverson publicó «A Programming Language», una notación matemática para describir algoritmos con símbolos especiales; en 1966 IBM la convirtió en un lenguaje que se podía ejecutar, con un teclado propio. Un programa de APL cabe a menudo en una sola línea densa como una fórmula. Iverson recibió el premio Turing en 1979.",
+   "fu": [
+    "wp-apl",
+    "wp-iverson"
+   ]
+  },
+  {
+   "id": "frth",
+   "t": "Forth y los radiotelescopios",
+   "z": "nam",
+   "a": 1970,
+   "c": "h",
+   "tx": "Hacia 1970 el programador Charles Moore creó Forth, un lenguaje diminuto en el que todo pasa por una pila de números, para controlar telescopios en el Observatorio Nacional de Radioastronomía de Estados Unidos. Su sencillez lo hizo ideal para máquinas con muy poca memoria: se usó en observatorios, en aparatos industriales y en naves espaciales.",
+   "fu": [
+    "wp-forth",
+    "wp-moore"
+   ]
+  },
+  {
+   "id": "perl",
+   "t": "Perl, el pegamento de internet",
+   "z": "nam",
+   "a": 1987,
+   "c": "h",
+   "tx": "En 1987 el programador y lingüista Larry Wall publicó Perl, un lenguaje para procesar textos y unir unos programas con otros. En los primeros años de la web movió muchísimas páginas dinámicas; se lo llamó «la cinta adhesiva de internet». Su lema dice que hay más de una manera de hacer las cosas.",
+   "fu": [
+    "wp-perl",
+    "wp-wall"
+   ]
+  },
+  {
+   "id": "hask",
+   "t": "Haskell, la pureza funcional",
+   "z": "glo",
+   "a": 1990,
+   "c": "h",
+   "tx": "En 1990 un comité internacional de investigadores publicó Haskell, nombrado en honor del lógico Haskell Curry: un lenguaje funcional puro, en el que una función siempre da el mismo resultado con los mismos datos y nada se calcula hasta que hace falta. Nació en la universidad y sus ideas pasaron después a lenguajes muy usados.",
+   "fu": [
+    "wp-haskell"
+   ]
+  },
+  {
+   "id": "rlng",
+   "t": "R, desde Auckland",
+   "z": "oce",
+   "a": 1993,
+   "c": "h",
+   "tx": "En 1993 los estadísticos Ross Ihaka y Robert Gentleman, de la Universidad de Auckland, en Nueva Zelanda, presentaron R, un lenguaje libre para el análisis estadístico y los gráficos, inspirado en el lenguaje S de los Laboratorios Bell. Lo mejoran miles de colaboradores; es una herramienta central de la estadística, la biología y las ciencias sociales.",
+   "fu": [
+    "wp-r",
+    "wp-ihaka"
+   ]
+  },
+  {
+   "id": "php",
+   "t": "PHP y las páginas dinámicas",
+   "z": "glo",
+   "a": 1995,
+   "c": "h",
+   "tx": "En 1995 el programador danés-canadiense Rasmus Lerdorf publicó unas herramientas para su página personal que acabaron siendo PHP, un lenguaje para generar páginas web en el servidor. Con él se construyeron WordPress, Wikipedia y buena parte de la web; muchos programadores lo critican por sus incoherencias y muchos otros lo usan cada día.",
+   "fu": [
+    "wp-php",
+    "wp-lerdorf"
+   ]
+  },
+  {
+   "id": "kotl",
+   "t": "Kotlin, desde San Petersburgo",
+   "z": "eur",
+   "a": 2011,
+   "c": "h",
+   "tx": "En 2011 la empresa JetBrains, fundada por programadores rusos, presentó Kotlin, nombrado como una isla cercana a San Petersburgo: un lenguaje más conciso y seguro que Java que funciona en su misma máquina virtual. En 2017 Google lo adoptó para Android; hoy es el lenguaje preferido para las aplicaciones de esos teléfonos.",
+   "fu": [
+    "wp-kotlin",
+    "wp-jetbrains"
+   ]
+  },
+  {
+   "id": "swif",
+   "t": "Swift",
+   "z": "nam",
+   "a": 2014,
+   "c": "h",
+   "tx": "En junio de 2014 Apple presentó Swift, diseñado por un equipo dirigido por Chris Lattner para sustituir a Objective-C en las aplicaciones de iPhone y Mac: más seguro y más fácil de leer. En 2015 se publicó como software libre. Swift y Kotlin muestran que los grandes lenguajes nuevos nacen hoy a menudo de empresas que controlan plataformas.",
+   "fu": [
+    "wp-swift"
+   ]
+  },
+  {
+   "id": "ezhi",
+   "t": "Ezhil: programar en tamil",
+   "z": "asi",
+   "a": 2007,
+   "c": "h",
+   "tx": "Desde 2007 el ingeniero Muthu Annamalai desarrolla Ezhil, un lenguaje con palabras clave y gramática en tamil, la lengua de unos ochenta millones de personas del sur de la India y Sri Lanka, pensado para que los estudiantes aprendan a programar sin depender del inglés. Se anunció oficialmente en 2009; es el primer lenguaje libre en tamil.",
+   "fu": [
+    "wp-ezhil"
+   ]
+  },
+  {
+   "id": "afrl",
+   "t": "Programar en yoruba y en suajili",
+   "z": "afr",
+   "a": 2019,
+   "c": "h",
+   "tx": "Hacia 2019 el programador nigeriano Anuoluwapo Karounwi presentó YorLang, un lenguaje con palabras clave en yoruba, lengua de decenas de millones de personas; investigadores de universidades nigerianas diseñan otros con fines educativos. En Tanzania, Pyswahili permite escribir Python con palabras en suajili. Son proyectos pequeños, pero plantean una pregunta grande: si aprender a programar debe pasar por el inglés.",
+   "fu": [
+    "techcabal-yorlang",
+    "ijaas-yoruba",
+    "pyswahili"
+   ]
   }
  ],
  "vinculos": [
@@ -416,12 +544,16 @@
    "h": [
     "leal",
     "qalb",
-    "lua"
+    "lua",
+    "ezhi",
+    "afrl"
    ],
-   "tx": "En La Habana, en Río de Janeiro y en Nueva York se crearon lenguajes con nombre en español, en portugués o en árabe; Qalb se escribe del todo en árabe. No hay contacto entre estos proyectos, pero comparten una pregunta: quién queda fuera cuando todos los lenguajes se escriben en inglés.",
+   "tx": "En La Habana, en Río de Janeiro, en Nueva York, en el sur de la India y en Nigeria se crearon lenguajes con nombre o palabras en español, portugués, árabe, tamil o yoruba. No hay contacto entre estos proyectos, pero comparten una pregunta: quién queda fuera cuando todos los lenguajes se escriben en inglés.",
    "fu": [
     "wp-cid201",
-    "wp-qalb"
+    "wp-qalb",
+    "wp-ezhil",
+    "techcabal-yorlang"
    ]
   },
   {
@@ -440,6 +572,50 @@
     "wp-basic",
     "wp-sonicpi"
    ]
+  },
+  {
+   "id": "func",
+   "t": "De LISP a Haskell",
+   "tipo": "transmision",
+   "h": [
+    "lisp",
+    "hask"
+   ],
+   "tx": "Las ideas funcionales de LISP (las funciones como datos, la recursión) se depuraron durante tres décadas en la universidad hasta Haskell, del que han tomado ideas lenguajes como Python, Swift o Kotlin.",
+   "fu": [
+    "wp-haskell"
+   ]
+  },
+  {
+   "id": "webl",
+   "t": "Los lenguajes de la web dinámica",
+   "tipo": "paralelo",
+   "h": [
+    "perl",
+    "php",
+    "js",
+    "ruby"
+   ],
+   "tx": "Perl, PHP, JavaScript y Ruby nacieron en unos pocos años para lo mismo: hacer páginas web que cambian según quién las visita. Ninguno se diseñó en una gran institución; los hicieron programadores individuales que resolvían un problema propio.",
+   "fu": [
+    "wp-perl",
+    "wp-php"
+   ]
+  },
+  {
+   "id": "movi",
+   "t": "Lenguajes de plataforma",
+   "tipo": "paralelo",
+   "h": [
+    "swif",
+    "kotl",
+    "java"
+   ],
+   "tx": "Swift para los aparatos de Apple, Kotlin para los de Android: los teléfonos crearon su propia generación de lenguajes, cada uno ligado a un ecosistema.",
+   "fu": [
+    "wp-swift",
+    "wp-kotlin"
+   ]
   }
  ],
  "ramas": [
@@ -454,7 +630,10 @@
     "a0",
     "c",
     "cpp",
-    "rust"
+    "rust",
+    "frth",
+    "swif",
+    "kotl"
    ],
    "fu": [
     "wp-ensamblador",
@@ -478,7 +657,9 @@
     "cobo",
     "algo",
     "sql",
-    "leal"
+    "leal",
+    "apl",
+    "rlng"
    ],
    "fu": [
     "wp-fortran",
@@ -500,7 +681,8 @@
     "lisp",
     "simu",
     "smal",
-    "prol"
+    "prol",
+    "hask"
    ],
    "fu": [
     "wp-lisp",
@@ -549,7 +731,11 @@
     "ruby",
     "lua",
     "qalb",
-    "soli"
+    "soli",
+    "perl",
+    "php",
+    "ezhi",
+    "afrl"
    ],
    "fu": [
     "wp-javascript",
@@ -732,6 +918,84 @@
    ],
    "fu": [
     "wp-scratch"
+   ]
+  },
+  {
+   "id": "iverson",
+   "n": "Kenneth Iverson",
+   "cuando": "1920 a 2004",
+   "z": "nam",
+   "tx": "Matemático canadiense, creador de APL.",
+   "h": [
+    "apl"
+   ],
+   "fu": [
+    "wp-iverson"
+   ]
+  },
+  {
+   "id": "cmoore",
+   "n": "Charles Moore",
+   "cuando": "nacido en 1938",
+   "z": "nam",
+   "tx": "Programador estadounidense, creador de Forth.",
+   "h": [
+    "frth"
+   ],
+   "fu": [
+    "wp-moore"
+   ]
+  },
+  {
+   "id": "wall",
+   "n": "Larry Wall",
+   "cuando": "nacido en 1954",
+   "z": "nam",
+   "tx": "Programador y lingüista estadounidense, creador de Perl.",
+   "h": [
+    "perl"
+   ],
+   "fu": [
+    "wp-wall"
+   ]
+  },
+  {
+   "id": "ihaka",
+   "n": "Ross Ihaka",
+   "cuando": "nacido en 1954",
+   "z": "oce",
+   "tx": "Estadístico neozelandés, cocreador de R.",
+   "h": [
+    "rlng"
+   ],
+   "fu": [
+    "wp-ihaka"
+   ]
+  },
+  {
+   "id": "lerdorf",
+   "n": "Rasmus Lerdorf",
+   "cuando": "nacido en 1968",
+   "z": "glo",
+   "tx": "Programador danés-canadiense, creador de PHP.",
+   "h": [
+    "php"
+   ],
+   "fu": [
+    "wp-lerdorf"
+   ]
+  },
+  {
+   "id": "annamalai",
+   "n": "Muthu Annamalai",
+   "cuando": "siglo XXI",
+   "z": "asi",
+   "tx": "Ingeniero, creador del lenguaje Ezhil.",
+   "h": [
+    "ezhi"
+   ],
+   "fu": [
+    "wp-ezhil"
    ]
   }
  ],
@@ -1128,6 +1392,198 @@
    },
    "enlace": "https://en.wikipedia.org/wiki/%22Hello,_World!%22_program",
    "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-apl",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "APL (programming language)",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/APL_%28programming_language%29",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-iverson",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Kenneth E. Iverson",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Kenneth_E._Iverson",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-forth",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Forth (programming language)",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Forth_%28programming_language%29",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-moore",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Charles H. Moore",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Charles_H._Moore",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-perl",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Perl",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Perl",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-wall",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Larry Wall",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Larry_Wall",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-haskell",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Haskell",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Haskell",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-r",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "R (programming language)",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/R_%28programming_language%29",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-ihaka",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Ross Ihaka",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Ross_Ihaka",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-php",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "PHP",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/PHP",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-lerdorf",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Rasmus Lerdorf",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Rasmus_Lerdorf",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-kotlin",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Kotlin (programming language)",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Kotlin_%28programming_language%29",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-jetbrains",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "JetBrains",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/JetBrains",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-swift",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Swift (programming language)",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Swift_%28programming_language%29",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-ezhil",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Ezhil (programming language)",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Ezhil_%28programming_language%29",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "techcabal-yorlang",
+   "autoria": "TechCabal",
+   "titulo": "YorLang is proof Yoruba and other local languages can evolve with technology",
+   "anio": 2019,
+   "enlace": "https://techcabal.com/2019/02/19/yorlang-is-proof-yoruba-and-other-local-languages-can-evolve-with-technology/",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "ijaas-yoruba",
+   "autoria": "Olatunji, Ezekiel K. et al. (International Journal of Advances in Applied Sciences)",
+   "titulo": "Design and implementation of an African native language-based programming language",
+   "anio": 2021,
+   "enlace": "https://ijaas.iaescore.com/index.php/IJAAS/article/download/20389/12935",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "pyswahili",
+   "autoria": "Kalebu, Jordan (GitHub)",
+   "titulo": "Pyswahili: Python para hablantes de suajili",
+   "anio": 2020,
+   "enlace": "https://kalebu.github.io/pyswahili",
+   "licencia": "página pública; se cita y se resume",
    "consulta": "2026-12-22"
   }
  ]

@@ -395,6 +395,213 @@
    "fu": [
     "wp-mpesa"
    ]
+  },
+  {
+   "id": "ngwe",
+   "t": "La mina de Ngwenya",
+   "z": "afr",
+   "a": -40000,
+   "c": "d",
+   "tx": "En la sierra de Bomvu, en la actual Esuatini, se extraía hace decenas de miles de años hematita para obtener ocre rojo, un pigmento usado para pintar cuerpos y objetos. Se considera la mina más antigua conocida del mundo; las dataciones varían y se discute la cifra exacta. Mucho después, el mismo yacimiento se explotó para fundir hierro.",
+   "fu": [
+    "wp-ngwenya"
+   ]
+  },
+  {
+   "id": "algo",
+   "t": "El algodón de Mehrgarh",
+   "z": "ind",
+   "a": -5500,
+   "c": "d",
+   "tx": "En Mehrgarh, en el actual Pakistán, se encontraron fibras de algodón conservadas dentro de una cuenta de cobre de hace unos siete mil años: el uso del algodón más antiguo conocido en el Viejo Mundo. La India fue durante milenios la gran productora de tejidos de algodón del mundo; sus telas estampadas, las indianas, se exportaban por todo el océano Índico y llegaron a Europa.",
+   "fu": [
+    "wp-mehrgarh"
+   ]
+  },
+  {
+   "id": "hpri",
+   "t": "El índigo de Huaca Prieta",
+   "z": "ame",
+   "a": -4200,
+   "c": "h",
+   "tx": "En Huaca Prieta, en la costa norte del Perú, se hallaron tejidos de algodón teñidos de azul índigo de hace unos 6.200 años, según un estudio publicado en 2016: el uso más antiguo conocido de ese tinte en el mundo. Los tejidos andinos, de Paracas a los tocapus incas, son una de las grandes tradiciones textiles de la humanidad.",
+   "fu": [
+    "wp-huacaprieta",
+    "sa-indigo"
+   ]
+  },
+  {
+   "id": "mari",
+   "t": "La presa de Marib",
+   "z": "isl",
+   "a": -700,
+   "c": "d",
+   "tx": "En el reino de Saba, en el actual Yemen, una gran presa de tierra y piedra retenía las lluvias de los monzones para regar los campos que rodeaban la ciudad de Marib. Funcionó, con reparaciones, durante más de un milenio; su ruptura definitiva, hacia el siglo VI, se recuerda en el Corán y obligó a emigrar a muchos de sus habitantes.",
+   "fu": [
+    "wp-marib"
+   ]
+  },
+  {
+   "id": "qana",
+   "t": "Los qanats de Persia",
+   "z": "isl",
+   "a": -600,
+   "c": "d",
+   "tx": "En la meseta iraní se excavaron desde hace casi tres mil años los qanats: galerías subterráneas casi horizontales que llevan el agua de los acuíferos al pie de las montañas hasta los campos, por gravedad y sin que se evapore. La técnica se extendió por Oriente Medio, el norte de África, la península ibérica (donde se llamó viaje de agua) y América.",
+   "fu": [
+    "wp-qanat"
+   ]
+  },
+  {
+   "id": "duji",
+   "t": "Dujiangyan",
+   "z": "chi",
+   "a": -256,
+   "c": "h",
+   "tx": "Hacia el año 256 antes de nuestra era el gobernador Li Bing dirigió en Sichuan la construcción de Dujiangyan, un sistema que divide el río Min sin presa, con un espigón en forma de pico de pez, para regar la llanura de Chengdu y evitar las inundaciones. Sigue funcionando más de dos mil años después y es Patrimonio Mundial.",
+   "fu": [
+    "wp-dujiangyan"
+   ]
+  },
+  {
+   "id": "moli",
+   "t": "Molinos de agua y de viento",
+   "z": "isl",
+   "a": 900,
+   "c": "d",
+   "tx": "Los molinos de agua se conocían en el Mediterráneo desde el siglo III antes de nuestra era. Los primeros molinos de viento descritos con seguridad están en Sistán, en la frontera entre Irán y Afganistán, hacia el siglo IX: tenían las aspas en un eje vertical. Los molinos europeos de eje horizontal aparecen en el siglo XII. Durante siglos fueron, con los animales, la principal fuente de energía no humana.",
+   "fu": [
+    "wp-windmill"
+   ]
+  },
+  {
+   "id": "aust",
+   "t": "Las canoas de los austronesios",
+   "z": "oce",
+   "a": -1500,
+   "c": "d",
+   "tx": "Desde Taiwán, hace unos cinco mil años, los pueblos austronesios se extendieron por el Pacífico y el Índico, de Madagascar a la isla de Pascua, en canoas con balancín o dobles y velas de pinza de cangrejo. Fue la mayor expansión marítima antes del siglo XV, hecha sin brújula ni instrumentos, leyendo las estrellas, el oleaje y las aves.",
+   "fu": [
+    "wp-austronesios"
+   ],
+   "b": 1200
+  },
+  {
+   "id": "zhen",
+   "t": "Las flotas de Zheng He",
+   "z": "chi",
+   "a": 1405,
+   "c": "h",
+   "tx": "Entre 1405 y 1433 el almirante chino Zheng He dirigió siete grandes expediciones por el océano Índico, hasta Arabia y la costa oriental de África, con cientos de barcos y decenas de miles de hombres. Después la corte Ming abandonó los viajes; China dio la espalda al mar pocas décadas antes de que lo cruzaran los portugueses.",
+   "fu": [
+    "wp-zhenghe"
+   ],
+   "b": 1433
+  },
+  {
+   "id": "poto",
+   "t": "La plata de Potosí",
+   "z": "ame",
+   "a": 1545,
+   "c": "h",
+   "tx": "En 1545 se descubrió en el Alto Perú, la actual Bolivia, el Cerro Rico de Potosí, la mayor mina de plata del mundo. La plata se extraía con trabajo forzado indígena (la mita) y desde 1570 con el método de amalgama con mercurio. Esa plata financió al imperio español y llegó hasta China; para las comunidades andinas supuso una mortandad enorme.",
+   "fu": [
+    "wp-potosi"
+   ]
+  },
+  {
+   "id": "petr",
+   "t": "El primer pozo de petróleo",
+   "z": "ame",
+   "a": 1859,
+   "c": "h",
+   "tx": "En agosto de 1859 Edwin Drake perforó en Titusville (Pensilvania) un pozo que encontró petróleo a unos veinte metros: el comienzo de la industria petrolera estadounidense. En Bakú, en el Cáucaso, ya se había perforado un pozo en 1846; se discute cuál fue el primero. El petróleo movió el siglo XX y es hoy, con el carbón y el gas, la principal causa del cambio climático.",
+   "fu": [
+    "wp-drake"
+   ]
+  },
+  {
+   "id": "obni",
+   "t": "La energía nuclear civil",
+   "z": "eur",
+   "a": 1942,
+   "c": "h",
+   "tx": "El 2 de diciembre de 1942 el equipo de Enrico Fermi logró en Chicago la primera reacción nuclear en cadena controlada. En junio de 1954 la central de Óbninsk, cerca de Moscú, fue la primera en dar electricidad a una red. La energía nuclear no emite dióxido de carbono al funcionar; sus riesgos son los accidentes y los residuos que duran milenios. (Nota del proyecto: la ficha no describe cómo funcionan las armas.)",
+   "fu": [
+    "wp-chicagopile",
+    "wp-obninsk"
+   ],
+   "b": 1954
+  },
+  {
+   "id": "cher",
+   "t": "Chernóbil y Fukushima",
+   "z": "eur",
+   "a": 1986,
+   "c": "h",
+   "tx": "El 26 de abril de 1986 explotó el reactor 4 de la central de Chernóbil, en la Ucrania soviética: el peor accidente nuclear de la historia, con una zona de exclusión que sigue vigente. El 11 de marzo de 2011 un terremoto y un tsunami dejaron sin refrigeración la central japonesa de Fukushima Daiichi. Los dos accidentes cambiaron la política energética de muchos países.",
+   "fu": [
+    "wp-chernobyl",
+    "wp-fukushima"
+   ],
+   "b": 2011
+  },
+  {
+   "id": "tsio",
+   "t": "Tsiolkovski sueña con el espacio",
+   "z": "eur",
+   "a": 1903,
+   "c": "h",
+   "tx": "En 1903 el maestro de escuela ruso Konstantín Tsiolkovski publicó la ecuación que relaciona la velocidad de un cohete con la masa del combustible que expulsa. Mostró también que para salir de la Tierra hacía falta un cohete de varias etapas. Escribía también ciencia ficción: decía que la Tierra es la cuna de la humanidad, pero que no se puede vivir siempre en la cuna.",
+   "fu": [
+    "wp-tsiolkovsky"
+   ]
+  },
+  {
+   "id": "sput",
+   "t": "El Sputnik",
+   "z": "eur",
+   "a": 1957,
+   "c": "h",
+   "tx": "El 4 de octubre de 1957 la Unión Soviética puso en órbita el Sputnik 1, una esfera de 58 centímetros que emitía un pitido por radio: el primer satélite artificial. Empezó la carrera espacial; en 1961 Yuri Gagarin fue el primer ser humano en el espacio. Hoy miles de satélites dan la navegación, las comunicaciones y la vigilancia del clima.",
+   "fu": [
+    "wp-sputnik"
+   ]
+  },
+  {
+   "id": "apol",
+   "t": "El Apolo 11",
+   "z": "ame",
+   "a": 1969,
+   "c": "h",
+   "tx": "El 20 de julio de 1969 Neil Armstrong y Buzz Aldrin, de la misión estadounidense Apolo 11, pisaron la Luna, mientras Michael Collins los esperaba en órbita. Unos 600 millones de personas lo vieron por televisión. Entre 1969 y 1972 doce astronautas caminaron por la Luna; nadie ha vuelto desde entonces.",
+   "fu": [
+    "wp-apollo11"
+   ]
+  },
+  {
+   "id": "eeis",
+   "t": "La Estación Espacial Internacional",
+   "z": "glo",
+   "a": 1998,
+   "c": "h",
+   "tx": "En 1998 se lanzó el primer módulo de la Estación Espacial Internacional, construida por Estados Unidos, Rusia, Europa, Japón y Canadá. Está ocupada sin interrupción desde noviembre de 2000. Es uno de los proyectos de cooperación científica más grandes de la historia, mantenido incluso en momentos de tensión entre los países que lo forman.",
+   "fu": [
+    "wp-iss"
+   ]
+  },
+  {
+   "id": "luna",
+   "t": "China y la India en la Luna",
+   "z": "glo",
+   "a": 2019,
+   "c": "h",
+   "tx": "El 3 de enero de 2019 la sonda china Chang’e 4 fue la primera en posarse en la cara oculta de la Luna. El 23 de agosto de 2023 la misión india Chandrayaan-3 fue la primera en llegar cerca del polo sur lunar, con un presupuesto muy inferior al de las grandes potencias. La exploración espacial dejó de ser cosa de dos países.",
+   "fu": [
+    "wp-change4",
+    "wp-chandrayaan3"
+   ],
+   "b": 2023
   }
  ],
  "vinculos": [
@@ -483,6 +690,80 @@
     "wp-telegrafo",
     "wp-telefono-movil"
    ]
+  },
+  {
+   "id": "riego",
+   "t": "El agua para los campos",
+   "tipo": "paralelo",
+   "h": [
+    "mari",
+    "qana",
+    "duji"
+   ],
+   "tx": "En Arabia, en Persia y en China se resolvió de maneras distintas el mismo problema: llevar el agua a los cultivos en tierras de lluvias irregulares. Presas, galerías subterráneas y canales sin presa: cada técnica nació de su geografía.",
+   "fu": [
+    "wp-qanat",
+    "wp-dujiangyan"
+   ]
+  },
+  {
+   "id": "vela",
+   "t": "Navegantes sin brújula y con brújula",
+   "tipo": "paralelo",
+   "h": [
+    "aust",
+    "zhen"
+   ],
+   "tx": "Los austronesios cruzaron el Pacífico leyendo el cielo y el mar; las flotas de Zheng He usaban ya la brújula china. Dos grandes tradiciones marítimas de Asia, anteriores a los viajes europeos.",
+   "fu": [
+    "wp-austronesios",
+    "wp-zhenghe"
+   ]
+  },
+  {
+   "id": "tela",
+   "t": "Algodón en dos continentes",
+   "tipo": "paralelo",
+   "h": [
+    "algo",
+    "hpri"
+   ],
+   "tx": "El algodón se domesticó por separado en el sur de Asia y en América, con especies distintas. La India y los Andes desarrollaron, sin contacto, dos de las grandes tradiciones textiles del mundo.",
+   "fu": [
+    "wp-mehrgarh",
+    "wp-huacaprieta"
+   ]
+  },
+  {
+   "id": "nucl",
+   "t": "Del átomo a la central y al accidente",
+   "tipo": "transmision",
+   "h": [
+    "obni",
+    "cher"
+   ],
+   "tx": "Tres décadas separan la primera central conectada a la red del accidente de Chernóbil. Cada accidente obligó a revisar la seguridad de todas las centrales del mundo.",
+   "fu": [
+    "wp-obninsk",
+    "wp-chernobyl"
+   ]
+  },
+  {
+   "id": "espa",
+   "t": "De Tsiolkovski a la Luna",
+   "tipo": "transmision",
+   "h": [
+    "tsio",
+    "sput",
+    "apol",
+    "eeis",
+    "luna"
+   ],
+   "tx": "Las ecuaciones de Tsiolkovski inspiraron a los ingenieros soviéticos y alemanes que construyeron los cohetes del siglo XX. La carrera espacial fue primero una competencia entre dos potencias; después una cooperación y hoy una competencia entre muchas.",
+   "fu": [
+    "wp-tsiolkovsky",
+    "wp-sputnik"
+   ]
   }
  ],
  "ramas": [
@@ -497,7 +778,11 @@
     "cobr",
     "hafr",
     "hfun",
-    "baqu"
+    "baqu",
+    "ngwe",
+    "poto",
+    "algo",
+    "hpri"
    ],
    "fu": [
     "wp-lomekwi",
@@ -520,7 +805,10 @@
     "kuk",
     "maiz",
     "habe",
-    "ir8"
+    "ir8",
+    "mari",
+    "qana",
+    "duji"
    ],
    "fu": [
     "wp-neolitico",
@@ -544,7 +832,9 @@
     "ferr",
     "auto",
     "avio",
-    "cont"
+    "cont",
+    "aust",
+    "zhen"
    ],
    "fu": [
     "wp-rueda-liubliana",
@@ -565,7 +855,11 @@
    "h": [
     "vapo",
     "elec",
-    "sola"
+    "sola",
+    "moli",
+    "petr",
+    "obni",
+    "cher"
    ],
    "fu": [
     "wp-watt",
@@ -622,6 +916,29 @@
    "sub": [
     "mecanismos",
     "automatización industrial"
+   ]
+  },
+  {
+   "id": "espa",
+   "n": "Espacio",
+   "de": null,
+   "facil": "Salir de la Tierra.",
+   "tx": "De la ecuación de Tsiolkovski a las sondas en la Luna: cohetes, satélites y estaciones espaciales.",
+   "h": [
+    "tsio",
+    "sput",
+    "apol",
+    "eeis",
+    "luna"
+   ],
+   "fu": [
+    "wp-tsiolkovsky",
+    "wp-iss"
+   ],
+   "sub": [
+    "cohetes",
+    "satélites",
+    "exploración"
    ]
   }
  ],
@@ -754,6 +1071,45 @@
    ],
    "fu": [
     "wp-revolucion-verde"
+   ]
+  },
+  {
+   "id": "libing",
+   "n": "Li Bing",
+   "cuando": "siglo III antes de nuestra era",
+   "z": "chi",
+   "tx": "Gobernador chino, constructor de Dujiangyan.",
+   "h": [
+    "duji"
+   ],
+   "fu": [
+    "wp-dujiangyan"
+   ]
+  },
+  {
+   "id": "zhenghe",
+   "n": "Zheng He",
+   "cuando": "1371 a 1433",
+   "z": "chi",
+   "tx": "Almirante chino de las flotas al océano Índico.",
+   "h": [
+    "zhen"
+   ],
+   "fu": [
+    "wp-zhenghe"
+   ]
+  },
+  {
+   "id": "tsiolkovski",
+   "n": "Konstantín Tsiolkovski",
+   "cuando": "1857 a 1935",
+   "z": "eur",
+   "tx": "Maestro y teórico ruso de la astronáutica.",
+   "h": [
+    "tsio"
+   ],
+   "fu": [
+    "wp-tsiolkovsky"
    ]
   }
  ],
@@ -1147,6 +1503,246 @@
     "desconocido": "artículo colaborativo, sin año"
    },
    "enlace": "https://en.wikipedia.org/wiki/M-Pesa",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-qanat",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Qanat",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Qanat",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-dujiangyan",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Dujiangyan",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Dujiangyan",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-marib",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Marib Dam",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Marib_Dam",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-windmill",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Windmill",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Windmill",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-zhenghe",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Zheng He",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Zheng_He",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-austronesios",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Austronesian peoples",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Austronesian_peoples",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-mehrgarh",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Mehrgarh",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Mehrgarh",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-huacaprieta",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Huaca Prieta",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Huaca_Prieta",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "sa-indigo",
+   "autoria": "Splitstoser, Jeffrey et al. (Science Advances)",
+   "titulo": "Early pre-Hispanic use of indigo blue in Peru",
+   "anio": 2016,
+   "enlace": "https://www.science.org/doi/10.1126/sciadv.1501623",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-potosi",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Potosí",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Potos%C3%AD",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-ngwenya",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Ngwenya Mine",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Ngwenya_Mine",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-drake",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Drake Well",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Drake_Well",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-chicagopile",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Chicago Pile-1",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Chicago_Pile-1",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-obninsk",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Obninsk Nuclear Power Plant",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Obninsk_Nuclear_Power_Plant",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-chernobyl",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Chernobyl disaster",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Chernobyl_disaster",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-fukushima",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Fukushima nuclear accident",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Fukushima_nuclear_accident",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-tsiolkovsky",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Konstantin Tsiolkovsky",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Konstantin_Tsiolkovsky",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-sputnik",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Sputnik 1",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Sputnik_1",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-apollo11",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Apollo 11",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Apollo_11",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-iss",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "International Space Station",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/International_Space_Station",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-change4",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Chang’e 4",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Chang%27e_4",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-chandrayaan3",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Chandrayaan-3",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Chandrayaan-3",
    "licencia": "CC BY-SA 4.0; se cita y se resume",
    "consulta": "2026-12-22"
   }

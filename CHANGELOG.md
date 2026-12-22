@@ -1,5 +1,15 @@
 # Registro de cambios
 
+## v3.0.9 · 2026-12-22 · Los pendientes de la Fase III, en cinco lotes
+
+- Ciencias (de 36 a 58 hitos): la alquimia de Jabir y de al-Razi, la pólvora china (sin fórmulas), el rasaśāstra indio; los herbarios de Dioscórides, Padua, el Códice de la Cruz-Badiano y Li Shizhen; la meteorología de los pluviómetros de Corea, Torricelli, FitzRoy y el pronóstico numérico de Charney; Haeckel, Carson, Maathai y el IPCC; Raman, Yukawa, Houssay, Tu Youyou, Abdus Salam y Van der Meer. Siete vínculos y debates nuevos y nueve protagonistas.
+- Tecnología (de 31 a 49 hitos): el riego y las presas (Ngwe, Marib, los qanats, Dujiangyan), los molinos, la navegación austronesia y los barcos de Zheng He, los textiles de la India y de los Andes, Potosí, el petróleo, la energía nuclear y sus accidentes, la exploración espacial de Tsiolkovski a la Estación Espacial y a Chang'e. Un campo nuevo, el espacio, y cinco vínculos.
+- Computación (de 26 a 37 hitos): las computadoras de Japón (FUJIC), la India (TIFRAC), Brasil (Patinho Feio) y China; los videojuegos de Spacewar! a Tetris; el modelo relacional de Codd; el DES y la criptografía moderna; la nube. Dos campos y tres vínculos nuevos.
+- Lenguajes de programación (de 28 a 38 hitos): APL, Forth, Perl, Haskell, R, PHP, Kotlin, Swift, Ezhil (en tamil) y los lenguajes en lenguas africanas. Tres vínculos nuevos.
+- Inteligencia artificial (de 106 a 117 hitos): el Índice Latinoamericano de IA, Sabiá y la ley brasileña; COMPAS y las sentencias inventadas; el periodismo automatizado; el desplome relámpago de 2010; los asistentes de programación; Roomba y Paro; la ley de Illinois sobre IA y terapia. Un campo nuevo, la IA en las profesiones, y tres vínculos y debates.
+- Quince cruces nuevos (167 en total), entre ellos ENIAC y el pronóstico del tiempo, Raman y los tambores indios, Potosí y el peso de a ocho, las tablas de los templos y las de Codd.
+- Pendientes nuevos en la portada, en el README y en la página de las ciencias.
+
 ## v3.0.8 · 2026-12-22 · README y hoja de ruta al día
 
 - README: «Qué hay en el sitio» rehecho con las cifras contadas en los datos (incluye por primera vez las matemáticas, el dinero, Las artes, Las ciencias, los cruces y lo preparado para agentes de IA); cifras corregidas (108 obras en la Biblioteca, 19 caminos, 128 registros de lenguas, 67 usos, tabla de 87 lenguas, 197 elementos del mundo moderno).

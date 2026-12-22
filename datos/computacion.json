@@ -25,6 +25,11 @@
    "id": "glo",
    "n": "El mundo conectado",
    "color": "#9AA5B1"
+  },
+  {
+   "id": "sas",
+   "n": "Asia del Sur",
+   "color": "#D98C4A"
   }
  ],
  "hitos": [
@@ -326,6 +331,137 @@
    "fu": [
     "wp-supremacia"
    ]
+  },
+  {
+   "id": "fujc",
+   "t": "FUJIC, la primera computadora japonesa",
+   "z": "chi",
+   "a": 1956,
+   "c": "h",
+   "tx": "En marzo de 1956 quedó lista FUJIC, la primera computadora electrónica que funcionó en Japón, construida casi en solitario por el ingeniero Okazaki Bunji para la empresa Fuji Photo, que necesitaba calcular el diseño de sus lentes. Tenía unas 1.700 válvulas. Una década después las empresas japonesas fabricaban computadoras propias; en los años ochenta competían con las estadounidenses.",
+   "fu": [
+    "wp-fujic"
+   ]
+  },
+  {
+   "id": "tifr",
+   "t": "TIFRAC, la primera computadora india",
+   "z": "sas",
+   "a": 1960,
+   "c": "h",
+   "tx": "En el Instituto Tata de Investigación Fundamental de Bombay se construyó desde 1955 una computadora basada en el diseño de la máquina IAS de Princeton; en 1960 el primer ministro Jawaharlal Nehru la inauguró y le dio nombre: TIFRAC. Fue el comienzo de la informática en la India, que medio siglo después sería una potencia mundial del software.",
+   "fu": [
+    "wp-tifrac"
+   ]
+  },
+  {
+   "id": "pati",
+   "t": "El Patinho Feio de São Paulo",
+   "z": "ame",
+   "a": 1972,
+   "c": "h",
+   "tx": "Entre 1971 y 1972 estudiantes y profesores de la Escuela Politécnica de la Universidad de São Paulo construyeron el Patinho Feio («patito feo»), la primera computadora diseñada en Brasil. En los años siguientes Brasil protegió su industria informática reservando el mercado a las empresas nacionales, una política que duró hasta comienzos de los noventa y que todavía se discute.",
+   "fu": [
+    "wp-patinho"
+   ]
+  },
+  {
+   "id": "sunw",
+   "t": "Las supercomputadoras chinas",
+   "z": "chi",
+   "a": 2010,
+   "c": "h",
+   "tx": "En noviembre de 2010 la supercomputadora china Tianhe-1A fue la más rápida del mundo. En 2016 lo fue Sunway TaihuLight, construida con procesadores diseñados en China. Desde entonces las sanciones estadounidenses limitaron el acceso de China a los chips más avanzados y el país dejó de publicar algunos de sus resultados en la clasificación mundial.",
+   "fu": [
+    "wp-tianhe1",
+    "wp-sunway"
+   ],
+   "b": 2016
+  },
+  {
+   "id": "spcw",
+   "t": "Spacewar!",
+   "z": "ame",
+   "a": 1962,
+   "c": "h",
+   "tx": "En 1962 Steve Russell y otros estudiantes del MIT programaron Spacewar! en una computadora PDP-1: dos naves que se disparan alrededor de una estrella con gravedad. Se copió de universidad en universidad y es uno de los primeros videojuegos de la historia. Los videojuegos nacieron como juego de programadores.",
+   "fu": [
+    "wp-spacewar"
+   ]
+  },
+  {
+   "id": "pong",
+   "t": "Pong y la industria del videojuego",
+   "z": "ame",
+   "a": 1972,
+   "c": "h",
+   "tx": "En 1972 la empresa Atari, de Nolan Bushnell, lanzó Pong, un tenis de mesa electrónico para bares y salas de juego; después llegó al televisor de casa. Su éxito creó la industria del videojuego, que hoy mueve más dinero que el cine.",
+   "fu": [
+    "wp-pong"
+   ]
+  },
+  {
+   "id": "invd",
+   "t": "Space Invaders y Famicom: Japón juega",
+   "z": "chi",
+   "a": 1978,
+   "c": "h",
+   "tx": "En 1978 la empresa japonesa Taito lanzó Space Invaders, diseñado por Tomohiro Nishikado, que llenó Japón de salones recreativos. En 1983 Nintendo sacó la consola Famicom (en Occidente, NES), que rescató la industria tras la crisis estadounidense de ese año. Japón dominó los videojuegos durante dos décadas, con Mario, Zelda o Pokémon.",
+   "fu": [
+    "wp-invaders",
+    "wp-nes"
+   ],
+   "b": 1983
+  },
+  {
+   "id": "tetr",
+   "t": "Tetris, desde Moscú",
+   "z": "eur",
+   "a": 1984,
+   "c": "h",
+   "tx": "En 1984 Alekséi Pázhitnov, investigador del Centro de Computación de la Academia de Ciencias de la URSS en Moscú, programó Tetris en una computadora Elektronika 60. Se copió por toda la Unión Soviética y después por el mundo, en medio de complicadas disputas por los derechos entre empresas occidentales y el Estado soviético. Es uno de los videojuegos más vendidos de la historia.",
+   "fu": [
+    "wp-tetris",
+    "wp-pajitnov"
+   ]
+  },
+  {
+   "id": "codd",
+   "t": "El modelo relacional",
+   "z": "ame",
+   "a": 1970,
+   "c": "h",
+   "tx": "En 1970 Edgar F. Codd, matemático británico que trabajaba en IBM, propuso organizar los datos en tablas relacionadas entre sí y consultarlas con operaciones de lógica matemática, sin saber cómo están guardados en el disco. IBM tardó en aprovechar la idea; la empresa Oracle la comercializó primero. Casi todas las bases de datos actuales descienden de ese artículo.",
+   "fu": [
+    "wp-relacional",
+    "wp-codd"
+   ]
+  },
+  {
+   "id": "desc",
+   "t": "La criptografía sale del secreto militar",
+   "z": "ame",
+   "a": 1976,
+   "c": "h",
+   "tx": "En 1976 Whitfield Diffie y Martin Hellman publicaron cómo dos personas pueden acordar una clave secreta hablando por un canal que todos escuchan; al año siguiente Estados Unidos adoptó el cifrado DES como norma pública. Hasta entonces la criptografía era casi un monopolio de los Estados. En 1991 Phil Zimmermann publicó PGP, un programa gratuito para cifrar el correo. El gobierno estadounidense lo investigó durante tres años porque la ley trataba el cifrado como material de guerra: empezaron las «guerras criptográficas».",
+   "fu": [
+    "wp-dh",
+    "wp-des",
+    "wp-pgp"
+   ],
+   "b": 1991
+  },
+  {
+   "id": "nube",
+   "t": "La nube",
+   "z": "glo",
+   "a": 2006,
+   "c": "h",
+   "tx": "En 2006 Amazon empezó a alquilar a otras empresas su capacidad de almacenamiento y de cálculo por internet: había nacido la computación en la nube. Microsoft, Google, Alibaba y otras la siguieron. Hoy buena parte de los programas y datos del mundo están en unos pocos centros de datos gigantes de unas pocas empresas, lo que facilita el trabajo y concentra el poder.",
+   "fu": [
+    "wp-aws",
+    "wp-nube"
+   ]
   }
  ],
  "vinculos": [
@@ -420,6 +556,55 @@
     "wp-tcpip",
     "cern-web"
    ]
+  },
+  {
+   "id": "naci",
+   "t": "Primeras computadoras nacionales",
+   "tipo": "paralelo",
+   "h": [
+    "fujc",
+    "tifr",
+    "pati",
+    "cid",
+    "clem",
+    "mesm"
+   ],
+   "tx": "Japón, la India, Brasil, Cuba, Argentina y la Unión Soviética tuvieron sus primeras computadoras en los años cincuenta a setenta, unas construidas en el país y otras compradas. Fue en todas partes una cuestión de prestigio, de formación y de independencia tecnológica.",
+   "fu": [
+    "wp-fujic",
+    "wp-tifrac"
+   ]
+  },
+  {
+   "id": "jueg",
+   "t": "Del laboratorio al salón recreativo",
+   "tipo": "transmision",
+   "h": [
+    "spcw",
+    "pong",
+    "invd",
+    "tetr"
+   ],
+   "tx": "Nolan Bushnell había jugado a Spacewar! en la universidad antes de fundar Atari. Los videojuegos pasaron de los laboratorios a los bares, a las casas y a los teléfonos, con centros en Estados Unidos, Japón y la Unión Soviética.",
+   "fu": [
+    "wp-spacewar",
+    "wp-pong"
+   ]
+  },
+  {
+   "id": "clav",
+   "t": "La clave pública, de las matemáticas a la red",
+   "tipo": "transmision",
+   "h": [
+    "desc",
+    "tcp",
+    "nube"
+   ],
+   "tx": "Sin la criptografía de clave pública no serían posibles las compras en internet ni la nube: cada conexión segura empieza con un acuerdo de claves como el de Diffie y Hellman.",
+   "fu": [
+    "wp-dh",
+    "wp-nube"
+   ]
   }
  ],
  "ramas": [
@@ -460,7 +645,10 @@
     "baby",
     "mesm",
     "clem",
-    "cid"
+    "cid",
+    "fujc",
+    "tifr",
+    "pati"
    ],
    "fu": [
     "wp-babbage",
@@ -483,7 +671,8 @@
     "ci",
     "moor",
     "i404",
-    "cuan"
+    "cuan",
+    "sunw"
    ],
    "fu": [
     "wp-transistor",
@@ -538,6 +727,49 @@
     "protocolos",
     "web",
     "software libre"
+   ]
+  },
+  {
+   "id": "jueg",
+   "n": "Videojuegos",
+   "de": null,
+   "facil": "Programas para jugar.",
+   "tx": "De Spacewar! a Tetris: el juego como motor de la computación personal y de una industria mundial.",
+   "h": [
+    "spcw",
+    "pong",
+    "invd",
+    "tetr"
+   ],
+   "fu": [
+    "wp-spacewar",
+    "wp-tetris"
+   ],
+   "sub": [
+    "arcade",
+    "consolas",
+    "computadoras personales"
+   ]
+  },
+  {
+   "id": "dato",
+   "n": "Datos y criptografía",
+   "de": null,
+   "facil": "Guardar y proteger la información.",
+   "tx": "Las bases de datos relacionales, el cifrado público y la nube.",
+   "h": [
+    "codd",
+    "desc",
+    "nube"
+   ],
+   "fu": [
+    "wp-relacional",
+    "wp-dh"
+   ],
+   "sub": [
+    "bases de datos",
+    "cifrado",
+    "nube"
    ]
   }
  ],
@@ -683,6 +915,45 @@
    ],
    "fu": [
     "wp-web"
+   ]
+  },
+  {
+   "id": "okazaki",
+   "n": "Okazaki Bunji",
+   "cuando": "siglo XX",
+   "z": "chi",
+   "tx": "Ingeniero japonés, constructor de FUJIC.",
+   "h": [
+    "fujc"
+   ],
+   "fu": [
+    "wp-fujic"
+   ]
+  },
+  {
+   "id": "codd",
+   "n": "Edgar F. Codd",
+   "cuando": "1923 a 2003",
+   "z": "ame",
+   "tx": "Matemático británico, creador del modelo relacional.",
+   "h": [
+    "codd"
+   ],
+   "fu": [
+    "wp-codd"
+   ]
+  },
+  {
+   "id": "pajitnov",
+   "n": "Alekséi Pázhitnov",
+   "cuando": "nacido en 1955",
+   "z": "eur",
+   "tx": "Programador ruso, creador de Tetris.",
+   "h": [
+    "tetr"
+   ],
+   "fu": [
+    "wp-pajitnov"
    ]
   }
  ],
@@ -1056,6 +1327,204 @@
     "desconocido": "artículo colaborativo, sin año"
    },
    "enlace": "https://en.wikipedia.org/wiki/Quantum_supremacy",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-fujic",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "FUJIC",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/FUJIC",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-tifrac",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "TIFRAC",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/TIFRAC",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-patinho",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Patinho Feio",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Patinho_Feio",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-sunway",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Sunway TaihuLight",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Sunway_TaihuLight",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-tianhe1",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Tianhe-1",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Tianhe-1",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-spacewar",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Spacewar!",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Spacewar%21",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-pong",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Pong",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Pong",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-invaders",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Space Invaders",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Space_Invaders",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-nes",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Nintendo Entertainment System",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-tetris",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Tetris",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Tetris",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-pajitnov",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Alexey Pajitnov",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Alexey_Pajitnov",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-relacional",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Relational model",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Relational_model",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-codd",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Edgar F. Codd",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Edgar_F._Codd",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-des",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Data Encryption Standard",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Data_Encryption_Standard",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-dh",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Diffie–Hellman key exchange",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Diffie%E2%80%93Hellman_key_exchange",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-pgp",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Pretty Good Privacy",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Pretty_Good_Privacy",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-aws",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Amazon Web Services",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Amazon_Web_Services",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-nube",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Cloud computing",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Cloud_computing",
    "licencia": "CC BY-SA 4.0; se cita y se resume",
    "consulta": "2026-12-22"
   }

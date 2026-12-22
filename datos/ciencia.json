@@ -481,6 +481,259 @@
     "wp-ondas-gravitacionales",
     "ligo-2016"
    ]
+  },
+  {
+   "id": "jabi",
+   "t": "El corpus de Jabir",
+   "z": "isl",
+   "a": 800,
+   "c": "d",
+   "tx": "Bajo el nombre de Jabir ibn Hayyan circularon cientos de tratados árabes de alquimia, atribuidos a un sabio del siglo VIII; muchos historiadores creen que los escribieron varios autores entre los siglos IX y X. Describen la destilación, la cristalización y la clasificación de las sustancias por sus propiedades. Traducidos al latín bajo el nombre de Geber, fueron libros de referencia en Europa durante siglos. (Nota del proyecto: la autoría se discute.)",
+   "fu": [
+    "wp-jabir"
+   ],
+   "b": 950
+  },
+  {
+   "id": "razi",
+   "t": "Al-Razi ordena las sustancias",
+   "z": "isl",
+   "a": 900,
+   "c": "h",
+   "tx": "Hacia el año 900 el médico persa Abu Bakr al-Razi, de Rayy, describió en su Libro de los secretos los aparatos de su laboratorio (alambiques, hornos, crisoles) y clasificó las sustancias en minerales, vegetales y animales. Desconfiaba de las explicaciones ocultas y daba más peso a lo que se podía comprobar. Como médico distinguió por primera vez la viruela del sarampión.",
+   "fu": [
+    "wp-razi"
+   ]
+  },
+  {
+   "id": "wdan",
+   "t": "La alquimia china y la pólvora",
+   "z": "chi",
+   "a": 850,
+   "c": "d",
+   "tx": "La alquimia china buscaba sobre todo el elixir de la inmortalidad; varios emperadores murieron envenenados por píldoras con mercurio o arsénico. Un texto taoísta de mediados del siglo IX advierte que ciertas mezclas arden con violencia y queman a quien las prepara: es el primer testimonio de la pólvora. Su primera descripción escrita completa aparece en un manual militar de 1044. (Nota del proyecto: el atlas no reproduce fórmulas.)",
+   "fu": [
+    "wp-alq-china",
+    "wp-polvora"
+   ],
+   "b": 1044
+  },
+  {
+   "id": "rasa",
+   "t": "El rasaśāstra, la alquimia de la India",
+   "z": "ind",
+   "a": 1000,
+   "c": "d",
+   "tx": "En la India medieval la alquimia, llamada rasaśāstra («la ciencia del mercurio»), se unió a la medicina ayurvédica: buscaba transformar los metales y preparar medicamentos que prolongaran la vida. Su primera obra conocida, el Rasahṛdayatantra, es del siglo X. Algunos preparados tradicionales con metales pesados todavía se venden hoy y preocupan a los médicos por su toxicidad.",
+   "fu": [
+    "wp-rasa"
+   ]
+  },
+  {
+   "id": "dios",
+   "t": "Dioscórides y las plantas que curan",
+   "z": "gre",
+   "a": 50,
+   "c": "h",
+   "tx": "Hacia los años 50 a 70 el médico griego Dioscórides, que acompañaba al ejército romano, describió en su De materia medica unas seiscientas plantas y sus usos medicinales. Fue el libro de farmacia más copiado durante mil quinientos años: se tradujo al siríaco, al árabe y al latín. Sus manuscritos ilustrados, como el de Viena del año 512, son joyas del arte.",
+   "fu": [
+    "wp-dioscorides"
+   ],
+   "b": 70
+  },
+  {
+   "id": "padu",
+   "t": "El jardín botánico de Padua",
+   "z": "eur",
+   "a": 1545,
+   "c": "h",
+   "tx": "En junio de 1545 la República de Venecia fundó en Padua un jardín para que los estudiantes de medicina aprendieran a reconocer las plantas medicinales. Es el jardín botánico universitario más antiguo del mundo que sigue en su lugar original. Por él pasaron plantas llegadas de América y de Asia; es Patrimonio Mundial desde 1997.",
+   "fu": [
+    "wp-padua"
+   ]
+  },
+  {
+   "id": "badi",
+   "t": "El herbario azteca de 1552",
+   "z": "ame",
+   "a": 1552,
+   "c": "h",
+   "tx": "En 1552, en el Colegio de Santa Cruz de Tlatelolco, el médico nahua Martín de la Cruz escribió en náhuatl un tratado de plantas medicinales mexicanas, con dibujos en color; otro indígena del colegio, Juan Badiano, lo tradujo al latín. Es el libro de medicina más antiguo escrito en América por indígenas. El Vaticano, que lo guardaba, lo devolvió a México en 1990.",
+   "fu": [
+    "wp-badiano"
+   ]
+  },
+  {
+   "id": "lish",
+   "t": "Li Shizhen y el Compendio de materia médica",
+   "z": "chi",
+   "a": 1578,
+   "c": "h",
+   "tx": "En 1578 el médico chino Li Shizhen terminó, tras casi treinta años de viajes y lecturas, el Bencao gangmu: casi dos mil sustancias medicinales (plantas, animales y minerales) con sus descripciones, sus usos y miles de recetas. Se publicó en 1596 y es una de las grandes obras de la historia natural de cualquier tradición.",
+   "fu": [
+    "wp-bencao",
+    "wp-lishizhen"
+   ],
+   "b": 1596
+  },
+  {
+   "id": "core",
+   "t": "Los pluviómetros de Corea",
+   "z": "chi",
+   "a": 1441,
+   "c": "h",
+   "tx": "Desde 1441, bajo el rey Sejong, Corea instaló pluviómetros de metal en la capital y en las provincias para medir la lluvia de forma comparable en todo el reino; los registros servían para prever las cosechas y calcular los impuestos. Es una de las primeras redes de medición meteorológica del mundo.",
+   "fu": [
+    "wp-cheugugi"
+   ]
+  },
+  {
+   "id": "torr",
+   "t": "El barómetro de Torricelli",
+   "z": "eur",
+   "a": 1643,
+   "c": "h",
+   "tx": "En 1643 Evangelista Torricelli, discípulo de Galileo, llenó de mercurio un tubo de vidrio cerrado por un extremo y lo invirtió en una cubeta: el mercurio bajó y se quedó a unos 76 centímetros, sostenido por el peso del aire. Había inventado el barómetro. En 1648 Pascal hizo subir uno al Puy de Dôme y comprobó que la presión baja con la altura.",
+   "fu": [
+    "wp-torricelli"
+   ]
+  },
+  {
+   "id": "fitz",
+   "t": "FitzRoy inventa el pronóstico",
+   "z": "eur",
+   "a": 1861,
+   "c": "h",
+   "tx": "Robert FitzRoy, el capitán del Beagle en el que viajó Darwin, dirigió desde 1854 la oficina meteorológica británica. Con los datos que llegaban por telégrafo desde las costas, el 1 de agosto de 1861 publicó en The Times los primeros pronósticos del tiempo, una palabra que él mismo eligió. Sus avisos de tormenta salvaron barcos, pero sus errores le valieron burlas de la prensa.",
+   "fu": [
+    "wp-fitzroy"
+   ]
+  },
+  {
+   "id": "char",
+   "t": "La primera predicción por computadora",
+   "z": "ame",
+   "a": 1950,
+   "c": "h",
+   "tx": "En 1922 Lewis Fry Richardson había intentado calcular a mano el tiempo de un día: tardó semanas y el resultado fue absurdo. En abril de 1950 Jule Charney, John von Neumann y su equipo usaron ENIAC para calcular el primer pronóstico numérico: una predicción a 24 horas que tardó casi 24 horas en calcularse. Desde entonces el tiempo se predice resolviendo ecuaciones en computadoras.",
+   "fu": [
+    "wp-nwp",
+    "wp-charney"
+   ]
+  },
+  {
+   "id": "haec",
+   "t": "Nace la palabra «ecología»",
+   "z": "eur",
+   "a": 1866,
+   "c": "h",
+   "tx": "En 1866 el zoólogo alemán Ernst Haeckel propuso la palabra «ecología», del griego oikos, casa: la ciencia de las relaciones de los seres vivos con su entorno. Durante décadas fue una rama tranquila de la biología; en la segunda mitad del siglo XX se convirtió también en una preocupación política.",
+   "fu": [
+    "wp-haeckel"
+   ]
+  },
+  {
+   "id": "cars",
+   "t": "Primavera silenciosa",
+   "z": "ame",
+   "a": 1962,
+   "c": "h",
+   "tx": "En 1962 la bióloga estadounidense Rachel Carson publicó Primavera silenciosa, sobre los daños del insecticida DDT en las aves y en la cadena alimentaria. La industria química la atacó con dureza; el libro movilizó a la opinión pública y Estados Unidos prohibió el DDT para la agricultura en 1972. Se considera el comienzo del ecologismo moderno.",
+   "fu": [
+    "wp-silent",
+    "wp-carson"
+   ]
+  },
+  {
+   "id": "maat",
+   "t": "El Movimiento Cinturón Verde",
+   "z": "afr",
+   "a": 1977,
+   "c": "h",
+   "tx": "En 1977 la bióloga keniana Wangari Maathai fundó el Movimiento Cinturón Verde, que organizó a mujeres del campo para plantar árboles contra la deforestación, la erosión y la falta de leña y agua; plantaron decenas de millones. Maathai se enfrentó al gobierno de su país y en 2004 fue la primera mujer africana en recibir el premio Nobel de la Paz.",
+   "fu": [
+    "wp-greenbelt",
+    "wp-maathai"
+   ]
+  },
+  {
+   "id": "ipcc",
+   "t": "El IPCC y el clima",
+   "z": "glo",
+   "a": 1988,
+   "c": "h",
+   "tx": "En 1988 la Organización Meteorológica Mundial y el Programa de las Naciones Unidas para el Medio Ambiente crearon el Grupo Intergubernamental de Expertos sobre el Cambio Climático (IPCC), que reúne y evalúa lo que se sabe del clima. Su sexto informe (2021 a 2023) afirma que es inequívoco que la influencia humana ha calentado la atmósfera, el océano y la tierra. Recibió el Nobel de la Paz en 2007.",
+   "fu": [
+    "wp-ipcc"
+   ]
+  },
+  {
+   "id": "rama",
+   "t": "El efecto Raman",
+   "z": "ind",
+   "a": 1928,
+   "c": "h",
+   "tx": "El 28 de febrero de 1928, en Calcuta, el físico C. V. Raman descubrió que una pequeña parte de la luz que atraviesa una sustancia cambia de color, según las moléculas que encuentra. Recibió el Nobel de Física en 1930, el primero para un científico asiático en una ciencia; la India celebra ese día como su Día Nacional de la Ciencia. Raman estudió también la acústica de los tambores indios.",
+   "fu": [
+    "wp-raman",
+    "wp-cvraman"
+   ]
+  },
+  {
+   "id": "yuka",
+   "t": "Yukawa y la fuerza nuclear",
+   "z": "chi",
+   "a": 1935,
+   "c": "h",
+   "tx": "En 1935 el físico japonés Hideki Yukawa propuso que los protones y los neutrones del núcleo se mantienen unidos gracias al intercambio de una partícula nueva, que tendría una masa intermedia entre la del electrón y la del protón. Esa partícula, el pion, se encontró en 1947; en 1949 Yukawa fue el primer japonés en recibir un premio Nobel.",
+   "fu": [
+    "wp-yukawa"
+   ]
+  },
+  {
+   "id": "hous",
+   "t": "Houssay y Lattes: la ciencia latinoamericana",
+   "z": "ame",
+   "a": 1947,
+   "c": "h",
+   "tx": "En 1947 el fisiólogo argentino Bernardo Houssay recibió el Nobel de Medicina por mostrar el papel de la hipófisis en el metabolismo del azúcar: fue el primer premio Nobel de ciencias para América Latina. Ese mismo año el físico brasileño César Lattes participó en Bristol en el descubrimiento del pion, la partícula que había predicho Yukawa. Ambos impulsaron después la investigación en sus países.",
+   "fu": [
+    "wp-houssay",
+    "wp-lattes"
+   ]
+  },
+  {
+   "id": "tuyo",
+   "t": "Tu Youyou y la artemisinina",
+   "z": "chi",
+   "a": 1972,
+   "c": "h",
+   "tx": "En 1972, dentro de un proyecto secreto del gobierno chino para combatir la malaria, la farmacóloga Tu Youyou aisló la artemisinina de la planta qinghao. La pista la encontró en un texto de Ge Hong del siglo IV, que recomendaba remojar la planta en agua fría: el calor destruía el principio activo. Sus derivados han salvado millones de vidas. En 2015 recibió el Nobel de Medicina.",
+   "fu": [
+    "wp-tuyouyou"
+   ]
+  },
+  {
+   "id": "sala",
+   "t": "Abdus Salam y la unificación",
+   "z": "ind",
+   "a": 1979,
+   "c": "h",
+   "tx": "Abdus Salam, nacido en 1926 en el Punjab, entonces India británica y hoy Pakistán, compartió en 1979 el Nobel de Física con Sheldon Glashow y Steven Weinberg por la teoría que une la fuerza electromagnética y la nuclear débil. En 1964 había fundado en Trieste un centro internacional para que los físicos de los países pobres pudieran investigar sin emigrar.",
+   "fu": [
+    "wp-salam"
+   ]
+  },
+  {
+   "id": "meer",
+   "t": "MeerKAT, el radiotelescopio sudafricano",
+   "z": "afr",
+   "a": 2018,
+   "c": "h",
+   "tx": "En 2018 se inauguró en el desierto del Karoo, en Sudáfrica, MeerKAT, un radiotelescopio de 64 antenas diseñado y construido en el país. Ha fotografiado el centro de la Vía Láctea con un detalle inédito. Es uno de los precursores del Square Kilometre Array, el mayor radiotelescopio del mundo, que se construye entre Sudáfrica y Australia.",
+   "fu": [
+    "wp-meerkat"
+   ]
   }
  ],
  "vinculos": [
@@ -569,6 +822,116 @@
     "wp-hutton",
     "wp-hubble-lemaitre"
    ]
+  },
+  {
+   "id": "alq1",
+   "t": "De la alquimia árabe a la química",
+   "tipo": "transmision",
+   "h": [
+    "jabi",
+    "razi",
+    "lavo"
+   ],
+   "tx": "Los tratados árabes de alquimia se tradujeron al latín desde el siglo XII. Sus aparatos y sus palabras (alambique, alcohol, álcali) pasaron a los laboratorios europeos y de ellos a la química de Lavoisier, que rompió con la alquimia pero heredó sus técnicas.",
+   "fu": [
+    "wp-jabir",
+    "wp-razi"
+   ]
+  },
+  {
+   "id": "alq2",
+   "t": "Tres alquimias",
+   "tipo": "paralelo",
+   "h": [
+    "wdan",
+    "rasa",
+    "jabi"
+   ],
+   "tx": "China, la India y el mundo islámico desarrollaron alquimias con objetivos parecidos (transformar los metales, prolongar la vida) y una sustancia central, el mercurio. Se discute cuánto se influyeron entre sí a través de las rutas de la seda y del océano Índico.",
+   "fu": [
+    "wp-alq-china",
+    "wp-rasa"
+   ]
+  },
+  {
+   "id": "herb",
+   "t": "Cuatro herbarios",
+   "tipo": "paralelo",
+   "h": [
+    "dios",
+    "padu",
+    "badi",
+    "lish"
+   ],
+   "tx": "En el Mediterráneo, en México y en China se escribieron grandes tratados sobre las plantas que curan, cada uno con su propia tradición. El de Dioscórides llegó a América con los españoles; el de Martín de la Cruz recoge un saber nahua que no le debe nada.",
+   "fu": [
+    "wp-dioscorides",
+    "wp-badiano"
+   ]
+  },
+  {
+   "id": "pred",
+   "t": "Medir y predecir el tiempo",
+   "tipo": "transmision",
+   "h": [
+    "core",
+    "torr",
+    "fitz",
+    "char"
+   ],
+   "tx": "De los pluviómetros y el barómetro a las redes de observación unidas por el telégrafo y a las ecuaciones resueltas por computadora: la meteorología avanzó cuando pudo medir en muchos lugares a la vez y calcular rápido.",
+   "fu": [
+    "wp-nwp",
+    "wp-fitzroy"
+   ]
+  },
+  {
+   "id": "beag",
+   "t": "Del Beagle al pronóstico",
+   "tipo": "transmision",
+   "h": [
+    "darw",
+    "fitz"
+   ],
+   "tx": "FitzRoy capitaneó el Beagle en el viaje de Darwin (1831 a 1836). Darwin sacó de ese viaje la teoría de la evolución; FitzRoy, la obsesión por las tormentas que lo llevó a inventar el pronóstico del tiempo.",
+   "fu": [
+    "wp-fitzroy"
+   ]
+  },
+  {
+   "id": "ecol",
+   "t": "De la ecología al clima",
+   "tipo": "transmision",
+   "h": [
+    "haec",
+    "cars",
+    "maat",
+    "keel",
+    "ipcc"
+   ],
+   "tx": "La ciencia de las relaciones de los seres vivos con su entorno se convirtió en un movimiento social con Carson y Maathai; las mediciones de Keeling y los informes del IPCC la llevaron a la escala del planeta entero.",
+   "fu": [
+    "wp-silent",
+    "wp-ipcc"
+   ]
+  },
+  {
+   "id": "sur",
+   "t": "La ciencia del Sur",
+   "tipo": "paralelo",
+   "h": [
+    "rama",
+    "yuka",
+    "hous",
+    "tuyo",
+    "sala",
+    "meer"
+   ],
+   "tx": "En la India, Japón, Argentina, Brasil, China, Pakistán y Sudáfrica surgieron en el siglo XX científicos y centros de primer nivel, a menudo con pocos recursos y contra la idea de que la ciencia moderna era solo europea. Varios de ellos fundaron instituciones para que otros no tuvieran que emigrar.",
+   "fu": [
+    "wp-salam",
+    "wp-houssay"
+   ]
   }
  ],
  "ramas": [
@@ -590,7 +953,8 @@
     "jant",
     "hubl",
     "cmb",
-    "ligo"
+    "ligo",
+    "meer"
    ],
    "fu": [
     "wp-diarios",
@@ -615,7 +979,10 @@
     "fara",
     "eins",
     "quan",
-    "fisn"
+    "fisn",
+    "rama",
+    "yuka",
+    "sala"
    ],
    "fu": [
     "wp-alhacen",
@@ -639,7 +1006,11 @@
    "h": [
     "lavo",
     "tper",
-    "curi"
+    "curi",
+    "jabi",
+    "razi",
+    "wdan",
+    "rasa"
    ],
    "fu": [
     "wp-lavoisier",
@@ -664,7 +1035,13 @@
     "darw",
     "mend",
     "adn",
-    "crsp"
+    "crsp",
+    "dios",
+    "padu",
+    "badi",
+    "lish",
+    "tuyo",
+    "hous"
    ],
    "fu": [
     "wp-origen",
@@ -690,7 +1067,15 @@
     "humb",
     "wege",
     "keel",
-    "ozon"
+    "ozon",
+    "core",
+    "torr",
+    "fitz",
+    "char",
+    "haec",
+    "cars",
+    "maat",
+    "ipcc"
    ],
    "fu": [
     "wp-hutton",
@@ -907,6 +1292,123 @@
    ],
    "fu": [
     "wp-piailug"
+   ]
+  },
+  {
+   "id": "razi",
+   "n": "Abu Bakr al-Razi",
+   "cuando": "hacia 865 a 925",
+   "z": "isl",
+   "tx": "Médico y alquimista persa.",
+   "h": [
+    "razi"
+   ],
+   "fu": [
+    "wp-razi"
+   ]
+  },
+  {
+   "id": "lishizhen",
+   "n": "Li Shizhen",
+   "cuando": "1518 a 1593",
+   "z": "chi",
+   "tx": "Médico y naturalista chino, autor del Bencao gangmu.",
+   "h": [
+    "lish"
+   ],
+   "fu": [
+    "wp-lishizhen"
+   ]
+  },
+  {
+   "id": "martincruz",
+   "n": "Martín de la Cruz",
+   "cuando": "siglo XVI",
+   "z": "ame",
+   "tx": "Médico nahua, autor del herbario de 1552.",
+   "h": [
+    "badi"
+   ],
+   "fu": [
+    "wp-badiano"
+   ]
+  },
+  {
+   "id": "fitzroy",
+   "n": "Robert FitzRoy",
+   "cuando": "1805 a 1865",
+   "z": "eur",
+   "tx": "Marino británico, inventor del pronóstico del tiempo.",
+   "h": [
+    "fitz"
+   ],
+   "fu": [
+    "wp-fitzroy"
+   ]
+  },
+  {
+   "id": "carson",
+   "n": "Rachel Carson",
+   "cuando": "1907 a 1964",
+   "z": "ame",
+   "tx": "Bióloga estadounidense, autora de Primavera silenciosa.",
+   "h": [
+    "cars"
+   ],
+   "fu": [
+    "wp-carson"
+   ]
+  },
+  {
+   "id": "maathai",
+   "n": "Wangari Maathai",
+   "cuando": "1940 a 2011",
+   "z": "afr",
+   "tx": "Bióloga keniana, fundadora del Movimiento Cinturón Verde.",
+   "h": [
+    "maat"
+   ],
+   "fu": [
+    "wp-maathai"
+   ]
+  },
+  {
+   "id": "raman",
+   "n": "C. V. Raman",
+   "cuando": "1888 a 1970",
+   "z": "ind",
+   "tx": "Físico indio, Nobel de 1930.",
+   "h": [
+    "rama"
+   ],
+   "fu": [
+    "wp-cvraman"
+   ]
+  },
+  {
+   "id": "tuyouyou",
+   "n": "Tu Youyou",
+   "cuando": "nacida en 1930",
+   "z": "chi",
+   "tx": "Farmacóloga china, descubridora de la artemisinina.",
+   "h": [
+    "tuyo"
+   ],
+   "fu": [
+    "wp-tuyouyou"
+   ]
+  },
+  {
+   "id": "salam",
+   "n": "Abdus Salam",
+   "cuando": "1926 a 1996",
+   "z": "ind",
+   "tx": "Físico pakistaní, Nobel de 1979.",
+   "h": [
+    "sala"
+   ],
+   "fu": [
+    "wp-salam"
    ]
   }
  ],
@@ -1471,6 +1973,325 @@
    "anio": 2016,
    "enlace": "https://www.ligo.caltech.edu/news/ligo20160211",
    "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-jabir",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Jabir ibn Hayyan",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Jabir_ibn_Hayyan",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-razi",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Abu Bakr al-Razi",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Abu_Bakr_al-Razi",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-alq-china",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Chinese alchemy",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Chinese_alchemy",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-polvora",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Gunpowder",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Gunpowder",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-rasa",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Rasashastra",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Rasashastra",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-dioscorides",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "De materia medica",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/De_materia_medica",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-padua",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Orto botanico di Padova",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Orto_botanico_di_Padova",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-badiano",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Libellus de Medicinalibus Indorum Herbis",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Libellus_de_Medicinalibus_Indorum_Herbis",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-bencao",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Bencao Gangmu",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Bencao_Gangmu",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-lishizhen",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Li Shizhen",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Li_Shizhen",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-cheugugi",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Cheugugi",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Cheugugi",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-torricelli",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Evangelista Torricelli",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Evangelista_Torricelli",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-fitzroy",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Robert FitzRoy",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Robert_FitzRoy",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-nwp",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "History of numerical weather prediction",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/History_of_numerical_weather_prediction",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-charney",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Jule Charney",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Jule_Charney",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-haeckel",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Ernst Haeckel",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Ernst_Haeckel",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-silent",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Silent Spring",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Silent_Spring",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-carson",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Rachel Carson",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Rachel_Carson",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-greenbelt",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Green Belt Movement",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Green_Belt_Movement",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-maathai",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Wangari Maathai",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Wangari_Maathai",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-ipcc",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Intergovernmental Panel on Climate Change",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Intergovernmental_Panel_on_Climate_Change",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-raman",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Raman scattering",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Raman_scattering",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-cvraman",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "C. V. Raman",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/C._V._Raman",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-yukawa",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Hideki Yukawa",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Hideki_Yukawa",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-houssay",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Bernardo Houssay",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Bernardo_Houssay",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-lattes",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "César Lattes",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/C%C3%A9sar_Lattes",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-tuyouyou",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Tu Youyou",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Tu_Youyou",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-salam",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Abdus Salam",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Abdus_Salam",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-meerkat",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "MeerKAT",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/MeerKAT",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
    "consulta": "2026-12-22"
   }
  ]

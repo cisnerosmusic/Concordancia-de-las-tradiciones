@@ -3844,6 +3844,373 @@
     "wp-maiz",
     "fao-nuru"
    ]
+  },
+  {
+   "id": "enpr",
+   "t": "ENIAC predice el tiempo",
+   "tipo": "transmision",
+   "de": [
+    {
+     "k": "computacion",
+     "id": "enia",
+     "n": "ENIAC y sus programadoras"
+    },
+    {
+     "k": "ciencia",
+     "id": "char",
+     "n": "La primera predicción por computadora"
+    }
+   ],
+   "tx": "La primera computadora electrónica de uso general, construida para la guerra, sirvió en 1950 para el primer pronóstico numérico del tiempo. La meteorología fue desde entonces uno de los grandes clientes de las supercomputadoras.",
+   "fu": [
+    "wp-eniac",
+    "wp-nwp"
+   ]
+  },
+  {
+   "id": "grch",
+   "t": "Del pronóstico numérico al pronóstico con IA",
+   "tipo": "transmision",
+   "de": [
+    {
+     "k": "ciencia",
+     "id": "char",
+     "n": "La primera predicción por computadora"
+    },
+    {
+     "k": "ia",
+     "id": "grap",
+     "n": "El tiempo de mañana"
+    },
+    {
+     "k": "ia",
+     "id": "flod",
+     "n": "Avisos de inundación en todo el mundo"
+    }
+   ],
+   "tx": "Setenta años después del pronóstico de ENIAC, los modelos de IA aprendieron a predecir el tiempo a partir de las simulaciones de los modelos físicos. Unos no sustituyen a los otros: la IA aprende de los datos que las ecuaciones produjeron.",
+   "fu": [
+    "wp-nwp",
+    "sci-graphcast",
+    "g-flood"
+   ]
+  },
+  {
+   "id": "ramu",
+   "t": "Raman y los tambores de la India",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "ciencia",
+     "id": "rama",
+     "n": "El efecto Raman"
+    },
+    {
+     "k": "musica",
+     "id": "bhat",
+     "n": "Bhatkhande y Paluskar ordenan la música indostaní"
+    }
+   ],
+   "tx": "Antes de su famoso descubrimiento, Raman estudió la acústica de los instrumentos indios, en especial por qué los tambores mridangam y tabla dan notas afinadas, algo raro en un tambor. En los mismos años Bhatkhande ordenaba la teoría de la música clásica del norte de la India.",
+   "fu": [
+    "wp-cvraman"
+   ]
+  },
+  {
+   "id": "badl",
+   "t": "Un herbario en náhuatl",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "ciencia",
+     "id": "badi",
+     "n": "El herbario azteca de 1552"
+    },
+    {
+     "k": "sec",
+     "id": "lenguas",
+     "n": "Lenguas"
+    }
+   ],
+   "tx": "El herbario de 1552 se escribió primero en náhuatl y después se tradujo al latín: muchos nombres de plantas mexicanas conservan su forma náhuatl en la botánica de hoy.",
+   "fu": [
+    "wp-badiano"
+   ]
+  },
+  {
+   "id": "mgr",
+   "t": "Árboles o semillas milagrosas",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "ciencia",
+     "id": "maat",
+     "n": "El Movimiento Cinturón Verde"
+    },
+    {
+     "k": "tecnologia",
+     "id": "ir8",
+     "n": "El arroz IR8 y la revolución verde"
+    }
+   ],
+   "tx": "La revolución verde multiplicó las cosechas con variedades nuevas, abonos y riego; el Movimiento Cinturón Verde de Maathai defendió desde abajo los suelos, el agua y los árboles. Dos respuestas al hambre y a la tierra cansada que hoy se discuten juntas.",
+   "fu": [
+    "wp-greenbelt",
+    "wp-ir8"
+   ]
+  },
+  {
+   "id": "fnuc",
+   "t": "De la fisión a la central",
+   "tipo": "transmision",
+   "de": [
+    {
+     "k": "ciencia",
+     "id": "fisn",
+     "n": "La fisión del átomo"
+    },
+    {
+     "k": "tecnologia",
+     "id": "obni",
+     "n": "La energía nuclear civil"
+    }
+   ],
+   "tx": "Dieciséis años separan el descubrimiento de la fisión nuclear, en 1938, de la primera central conectada a una red eléctrica. La misma física sirvió para la energía y para las armas; la ficha de la central cuenta solo la primera.",
+   "fu": [
+    "wp-fision",
+    "wp-chicagopile"
+   ]
+  },
+  {
+   "id": "accn",
+   "t": "Chernóbil y Fukushima en el mundo moderno",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "tecnologia",
+     "id": "cher",
+     "n": "Chernóbil y Fukushima"
+    },
+    {
+     "k": "moderno",
+     "id": "cher",
+     "n": "Chernóbil",
+     "a": 1986
+    },
+    {
+     "k": "moderno",
+     "id": "fuku",
+     "n": "El accidente nuclear de Fukushima",
+     "a": 2011
+    }
+   ],
+   "tx": "Los dos grandes accidentes nucleares aparecen también en «El mundo moderno», con su contexto político: el último periodo de la Unión Soviética y el Japón del gran terremoto de 2011.",
+   "fu": [
+    "wp-chernobyl"
+   ]
+  },
+  {
+   "id": "espm",
+   "t": "La carrera espacial en el mundo moderno",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "tecnologia",
+     "id": "sput",
+     "n": "El Sputnik"
+    },
+    {
+     "k": "moderno",
+     "id": "sput",
+     "n": "El Sputnik",
+     "a": 1957
+    },
+    {
+     "k": "tecnologia",
+     "id": "apol",
+     "n": "El Apolo 11"
+    },
+    {
+     "k": "moderno",
+     "id": "apol",
+     "n": "Apolo 11: el primer viaje tripulado a la Luna",
+     "a": 1969
+    }
+   ],
+   "tx": "El Sputnik y el Apolo 11 son a la vez hitos técnicos y episodios de la Guerra Fría: el atlas los cuenta en los dos capítulos.",
+   "fu": [
+    "wp-sputnik",
+    "wp-apollo11"
+   ]
+  },
+  {
+   "id": "ptsi",
+   "t": "La plata de Potosí, de la mina a la moneda",
+   "tipo": "transmision",
+   "de": [
+    {
+     "k": "tecnologia",
+     "id": "poto",
+     "n": "La plata de Potosí"
+    },
+    {
+     "k": "dinero",
+     "id": "poto",
+     "n": "La plata de Potosí"
+    },
+    {
+     "k": "dinero",
+     "id": "ocho",
+     "n": "El peso de a ocho, moneda mundial"
+    }
+   ],
+   "tx": "La técnica de la amalgama con mercurio y el trabajo forzado de la mita sacaron del Cerro Rico la plata con que se acuñó el peso de a ocho, la primera moneda mundial, que circuló de Europa a China.",
+   "fu": [
+    "wp-potosi",
+    "wp-peso-ocho"
+   ]
+  },
+  {
+   "id": "aust2",
+   "t": "La expansión austronesia en el mapa",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "tecnologia",
+     "id": "aust",
+     "n": "Las canoas de los austronesios"
+    },
+    {
+     "k": "mapa",
+     "id": "aus",
+     "n": "Expansión austronesia",
+     "a": -3000
+    }
+   ],
+   "tx": "La ruta de la expansión austronesia, de Taiwán a Oceanía y Madagascar, aparece en el mapa «El mundo en el tiempo».",
+   "fu": [
+    "wp-austronesios"
+   ]
+  },
+  {
+   "id": "ctra",
+   "t": "Las cuentas del templo y las tablas de Codd",
+   "tipo": "paralelo",
+   "de": [
+    {
+     "k": "dinero",
+     "id": "tabl",
+     "n": "Las cuentas de los templos"
+    },
+    {
+     "k": "computacion",
+     "id": "codd",
+     "n": "El modelo relacional"
+    }
+   ],
+   "tx": "Los escribas de Mesopotamia ya anotaban en filas y columnas lo que entraba y salía de los templos. Cinco mil años después, el modelo relacional convirtió las tablas en la forma universal de guardar datos.",
+   "fu": [
+    "wp-historia-dinero",
+    "wp-relacional"
+   ]
+  },
+  {
+   "id": "flcr",
+   "t": "Algoritmos y crisis financieras",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "ia",
+     "id": "flas",
+     "n": "El desplome relámpago de 2010"
+    },
+    {
+     "k": "dinero",
+     "id": "cr08",
+     "n": "La crisis financiera de 2008"
+    }
+   ],
+   "tx": "Dos años después de la crisis de 2008, el desplome relámpago mostró otro riesgo de los mercados: la velocidad de los algoritmos que operan sin intervención humana.",
+   "fu": [
+    "wp-flash",
+    "wp-crisis-2008"
+   ]
+  },
+  {
+   "id": "copl",
+   "t": "Los asistentes y los lenguajes",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "ia",
+     "id": "copi",
+     "n": "Los asistentes de programación"
+    },
+    {
+     "k": "programacion",
+     "id": "pyth",
+     "n": "Python"
+    },
+    {
+     "k": "programacion",
+     "id": "js",
+     "n": "JavaScript"
+    }
+   ],
+   "tx": "Los asistentes de programación se entrenaron sobre todo con código público en los lenguajes más usados, como Python y JavaScript; por eso escriben mejor en ellos que en lenguajes raros o nuevos.",
+   "fu": [
+    "wp-copilot",
+    "wp-python",
+    "wp-javascript"
+   ]
+  },
+  {
+   "id": "sabl",
+   "t": "Sabiá y el portugués",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "ia",
+     "id": "sabi",
+     "n": "Sabiá, un modelo en portugués"
+    },
+    {
+     "k": "sec",
+     "id": "lenguas",
+     "n": "Lenguas"
+    }
+   ],
+   "tx": "El portugués, hablado por más de doscientos millones de personas, tiene menos textos en internet que el inglés. Modelos como Sabiá muestran que entrenar en una lengua concreta mejora las respuestas en ella.",
+   "fu": [
+    "arxiv-sabia"
+   ]
+  },
+  {
+   "id": "yorl",
+   "t": "Programar en tu lengua",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "programacion",
+     "id": "afrl",
+     "n": "Programar en yoruba y en suajili"
+    },
+    {
+     "k": "programacion",
+     "id": "ezhi",
+     "n": "Ezhil: programar en tamil"
+    },
+    {
+     "k": "sec",
+     "id": "lenguas",
+     "n": "Lenguas"
+    }
+   ],
+   "tx": "El yoruba, el suajili y el tamil son lenguas de decenas de millones de hablantes. Los lenguajes de programación en esas lenguas conectan este capítulo con la sección de lenguas del atlas.",
+   "fu": [
+    "techcabal-yorlang",
+    "wp-ezhil"
+   ]
   }
  ],
  "fuentes": [
@@ -6600,6 +6967,229 @@
    "anio": 2018,
    "enlace": "https://www.fao.org/newsroom/detail/Nuru-becomes-African-farmers-newest-ally-against-Fall-Armyworm/en",
    "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-nwp",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "History of numerical weather prediction",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/History_of_numerical_weather_prediction",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "sci-graphcast",
+   "autoria": "Lam, Remi et al. (Science)",
+   "titulo": "Learning skillful medium-range global weather forecasting",
+   "anio": 2023,
+   "enlace": "https://www.science.org/doi/10.1126/science.adi2336",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "g-flood",
+   "autoria": "Matias, Yossi; Nearing, Grey (Google Research)",
+   "titulo": "Using AI to expand global access to reliable flood forecasts",
+   "anio": 2024,
+   "enlace": "https://research.google/blog/using-ai-to-expand-global-access-to-reliable-flood-forecasts/",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-cvraman",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "C. V. Raman",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/C._V._Raman",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-badiano",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Libellus de Medicinalibus Indorum Herbis",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Libellus_de_Medicinalibus_Indorum_Herbis",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-greenbelt",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Green Belt Movement",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Green_Belt_Movement",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-chicagopile",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Chicago Pile-1",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Chicago_Pile-1",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-chernobyl",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Chernobyl disaster",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Chernobyl_disaster",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-sputnik",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Sputnik 1",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Sputnik_1",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-apollo11",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Apollo 11",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Apollo_11",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-potosi",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Potosí",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Potos%C3%AD",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-peso-ocho",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Spanish dollar",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Spanish_dollar",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-austronesios",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Austronesian peoples",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Austronesian_peoples",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-historia-dinero",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "History of money",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/History_of_money",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-relacional",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Relational model",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Relational_model",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-flash",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "2010 flash crash",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/2010_flash_crash",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-crisis-2008",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "2008 financial crisis",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/2008_financial_crisis",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-copilot",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "GitHub Copilot",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/GitHub_Copilot",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "arxiv-sabia",
+   "autoria": "Pires, Ramon et al. (arXiv)",
+   "titulo": "Sabiá: Portuguese Large Language Models",
+   "anio": 2023,
+   "enlace": "https://arxiv.org/abs/2304.07880",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "techcabal-yorlang",
+   "autoria": "TechCabal",
+   "titulo": "YorLang is proof Yoruba and other local languages can evolve with technology",
+   "anio": 2019,
+   "enlace": "https://techcabal.com/2019/02/19/yorlang-is-proof-yoruba-and-other-local-languages-can-evolve-with-technology/",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-ezhil",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Ezhil (programming language)",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Ezhil_%28programming_language%29",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
    "consulta": "2026-12-22"
   }
  ]

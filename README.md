@@ -2,7 +2,7 @@
 
 *Un estudio histórico de las semejanzas, diferencias y conexiones entre las tradiciones humanas*
 
-**Versión 3.0.8 · borrador en verificación · 22 de diciembre de 2026**
+**Versión 3.0.9 · borrador en verificación · 22 de diciembre de 2026**
 
 Consulta en línea: **https://concordancia.ernestocisneros.art**
 
@@ -46,15 +46,15 @@ Cifras contadas en los archivos de datos de la versión 3.0.8 (22 de diciembre d
 
 **Las ciencias (Fase III)**, en la página `ciencias/`
 
-- **Historia de las ciencias**: 36 hitos de 10 zonas, 6 vínculos, 6 disciplinas y 14 protagonistas, con tres simulaciones (Kepler, la semivida, Hubble).
-- **Historia de la tecnología**: 31 hitos de 8 zonas, 6 vínculos, 6 campos y 10 protagonistas, con el código Morse para oír.
-- **Historia de la computación**: 26 hitos de 5 zonas, 6 vínculos, 5 campos y 11 protagonistas, con un byte para contar en binario.
-- **Historia de los lenguajes de programación**: 28 hitos de 5 zonas, 6 vínculos, 5 campos y 13 protagonistas, con una tortuga al estilo de Logo para escribir el primer programa.
-- **Historia de la inteligencia artificial**: 106 hitos de 9 zonas, 20 vínculos y debates, 16 campos y 21 protagonistas: de Turing a los modelos de frontera, con los chips, la energía y la geopolítica, la voz, los coches autónomos, la imagen y la música, la medicina, la ciencia, la seguridad, la robótica, la traducción, la guerra (sin ninguna instrucción), la vigilancia, la educación, el clima y la agricultura. Ocho tarjetas para entender y tres ejemplos para tocar (una neurona, un tokenizador de juguete y el peso de los pesos).
+- **Historia de las ciencias**: 58 hitos de 10 zonas, 13 vínculos, 6 disciplinas y 23 protagonistas, con tres simulaciones (Kepler, la semivida, Hubble).
+- **Historia de la tecnología**: 49 hitos de 9 zonas, 11 vínculos, 7 campos y 13 protagonistas, con el código Morse para oír.
+- **Historia de la computación**: 37 hitos de 6 zonas, 9 vínculos, 7 campos y 14 protagonistas, con un byte para contar en binario.
+- **Historia de los lenguajes de programación**: 38 hitos de 7 zonas, 9 vínculos, 5 campos y 19 protagonistas, con una tortuga al estilo de Logo para escribir el primer programa.
+- **Historia de la inteligencia artificial**: 117 hitos de 9 zonas, 23 vínculos y debates, 17 campos y 21 protagonistas: de Turing a los modelos de frontera, con los chips, la energía y la geopolítica, la voz, los coches autónomos, la imagen y la música, la medicina, la ciencia, la seguridad, la robótica, la traducción, la guerra (sin ninguna instrucción), la vigilancia, la educación, el clima, la agricultura, América Latina y la IA en las profesiones (derecho, periodismo, finanzas, programación, salud mental). Ocho tarjetas para entender y tres ejemplos para tocar (una neurona, un tokenizador de juguete y el peso de los pesos).
 
 **Lo que une todo**
 
-- **Cruces entre disciplinas**: 152 cruces, con 257 fuentes, entre las matemáticas, el dinero, la música, el arte, la arquitectura, las ciencias, la tecnología, la computación, la programación, la IA, el mapa, el mundo moderno y otras secciones (`datos/cruces.json`).
+- **Cruces entre disciplinas**: 167 cruces, con 278 fuentes, entre las matemáticas, el dinero, la música, el arte, la arquitectura, las ciencias, la tecnología, la computación, la programación, la IA, el mapa, el mundo moderno y otras secciones (`datos/cruces.json`).
 - **El buscador** (`buscar/`) y las páginas de consulta de cada ficha, fuente, escuela, obra, camino, lengua y disciplina.
 - **Para agentes de IA**: `llms.txt` y `llms-full.txt`, todos los datos en JSON con sus licencias, las reglas en [AGENTS.md](AGENTS.md), una comprobación única (`scripts/comprobar.py`) y un portero que revisa cada día las propuestas externas ([docs/portero.md](docs/portero.md)).
 
@@ -86,14 +86,15 @@ El detalle de cada versión está en [CHANGELOG.md](CHANGELOG.md); la hoja de ru
 
 **Fase III (versión 3.0)**
 
-- **Ciencias:** la alquimia y la química de China, la India y el mundo islámico; la botánica de herbarios y jardines; la meteorología y la ecología; la ciencia de los siglos XX y XXI en Asia, África y América Latina.
-- **Tecnología:** el riego y las presas, los molinos, la navegación a vela, los textiles de la India y de América, la minería, el petróleo, la energía nuclear y la exploración espacial.
-- **Computación:** las computadoras de la India, Japón, China y Brasil, los videojuegos, las bases de datos, la criptografía moderna y la nube.
-- **Lenguajes de programación:** APL, Forth, Haskell, Perl, PHP, R, Swift, Kotlin y los lenguajes de África y de la India.
-- **Inteligencia artificial:** América Latina más allá de Latam-GPT, la IA en el derecho, el periodismo y las finanzas, los asistentes de programación, la robótica doméstica y la salud mental; revisar los hechos recientes a medida que cambien.
+- **Ciencias:** la ciencia de África antes del siglo XX, la de Oceanía y la del mundo islámico moderno, la oceanografía, los volcanes y los terremotos.
+- **Tecnología:** la cerámica y el vidrio, la arquitectura del hierro y del hormigón, la refrigeración, las técnicas de los pueblos indígenas de América del Norte y las energías renovables modernas.
+- **Computación:** la computación en África, la informática cubana después de la CID-201, los virus y la seguridad informática, los teléfonos como computadoras.
+- **Lenguajes de programación:** Go, TypeScript, Julia, los lenguajes de bloques después de Scratch y los lenguajes esotéricos.
+- **Inteligencia artificial:** la IA en África más allá de Masakhane, en el arte latinoamericano, en la agricultura de pequeña escala y en las lenguas indígenas de América; revisar los hechos recientes a medida que cambien.
 
 ### Versiones, de la más reciente a la más antigua
 
+- 3.0.9: Los pendientes de la Fase III, en cinco lotes: ciencias, tecnología, computación, programación e IA.
 - 3.0.8: README y hoja de ruta al día, con las cifras contadas en los datos.
 - 3.0.7: robótica, traducción, guerra, vigilancia, educación, Japón y Corea, clima y agricultura en la historia de la IA.
 - 3.0.6: la IA en el mundo, en la ciencia y en la sociedad.
@@ -307,4 +308,4 @@ Las correcciones son bienvenidas, sobre todo de especialistas. Abre un *issue* i
 
 El material de terceros conserva su licencia; no todo admite uso comercial. El detalle, carpeta por carpeta, está en [LICENCIAS.md](LICENCIAS.md) y en `datos/licencias.json`, que genera `scripts/datos/exportar.py`.
 
-Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 3.0.8 (borrador), 2026. https://concordancia.ernestocisneros.art
+Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 3.0.9 (borrador), 2026. https://concordancia.ernestocisneros.art
