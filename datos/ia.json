@@ -1,5 +1,5 @@
 {
- "nota": "Historia de la inteligencia artificial, quinto capítulo de la Fase III del atlas: hitos por zonas del mundo, con su fecha, su grado de certeza y sus fuentes; los vínculos y debates; los grandes campos con su historia y protagonistas. Incluye la voz, los coches autónomos, la creación de imágenes y música, la medicina, la ciencia, la seguridad, el trabajo y los derechos de autor; la base material (chips, fábricas, energía) y la disputa geopolítica, descritas sin tomar partido. Los hechos posteriores a 2024 cambian rápido: se fechan y se revisarán.",
+ "nota": "Historia de la inteligencia artificial, quinto capítulo de la Fase III del atlas: hitos por zonas del mundo, con su fecha, su grado de certeza y sus fuentes; los vínculos y debates; los grandes campos con su historia y protagonistas. Incluye la voz, los coches autónomos, la creación de imágenes y música, la medicina, la ciencia, la seguridad, el trabajo, los derechos de autor, la robótica, la traducción, los usos militares (sin instrucciones), la vigilancia, la educación, el clima y la agricultura; la base material (chips, fábricas, energía) y la disputa geopolítica, descritas sin tomar partido. Los hechos posteriores a 2024 cambian rápido: se fechan y se revisarán.",
  "zonas": [
   {
    "id": "nam",
@@ -874,6 +874,410 @@
    "fu": [
     "wp-vesuvius"
    ]
+  },
+  {
+   "id": "rur",
+   "t": "R.U.R.: nace la palabra «robot»",
+   "z": "eur",
+   "a": 1920,
+   "c": "h",
+   "tx": "En 1920 el escritor checo Karel Čapek publicó la obra de teatro R.U.R. (Robots Universales Rossum), sobre obreros artificiales que acaban rebelándose contra sus fabricantes. La palabra «robot», que le sugirió su hermano Josef, viene del checo robota, el trabajo forzado de los siervos. Desde entonces la ficción ha imaginado los robots casi siempre como trabajadores o como amenaza.",
+   "fu": [
+    "wp-rur"
+   ]
+  },
+  {
+   "id": "unim",
+   "t": "Unimate entra en la fábrica",
+   "z": "nam",
+   "a": 1961,
+   "c": "h",
+   "tx": "En 1961 el primer robot industrial, Unimate, ideado por George Devol y fabricado por la empresa de Joseph Engelberger, empezó a trabajar en una planta de General Motors en Nueva Jersey, levantando piezas de metal caliente. No pensaba ni veía: repetía movimientos grabados. Hoy hay millones de robots en las fábricas del mundo.",
+   "fu": [
+    "wp-unimate"
+   ]
+  },
+  {
+   "id": "shak",
+   "t": "Shakey, el robot que razonaba",
+   "z": "nam",
+   "a": 1966,
+   "c": "h",
+   "tx": "Entre 1966 y 1972 el Instituto de Investigación de Stanford construyó Shakey, el primer robot móvil que combinaba una cámara, un plan y movimiento: recibía una orden escrita, analizaba su entorno y decidía cómo cumplirla. Era lentísimo, pero de su trabajo salieron algoritmos que hoy usan los navegadores para calcular rutas y los videojuegos para mover personajes.",
+   "fu": [
+    "wp-shakey"
+   ],
+   "b": 1972
+  },
+  {
+   "id": "wabo",
+   "t": "WABOT: los humanoides de Waseda",
+   "z": "asi",
+   "a": 1972,
+   "c": "h",
+   "tx": "En 1972 la Universidad de Waseda, en Tokio, terminó WABOT-1, considerado el primer robot humanoide completo: caminaba, agarraba objetos y conversaba en japonés de forma muy sencilla. En 1984 WABOT-2 leía partituras con sus ojos-cámara y tocaba piezas en un órgano electrónico. Japón se convirtió en la patria de los robots humanoides.",
+   "fu": [
+    "wp-humanoid"
+   ]
+  },
+  {
+   "id": "asmo",
+   "t": "ASIMO",
+   "z": "asi",
+   "a": 2000,
+   "c": "h",
+   "tx": "En el año 2000 Honda presentó ASIMO, un humanoide que caminaba con soltura, subía escaleras y más tarde corría. Fue durante años la imagen mundial del robot. Honda dejó de desarrollarlo en 2018; su trabajo pasó a otros proyectos de la empresa.",
+   "fu": [
+    "wp-asimo"
+   ]
+  },
+  {
+   "id": "dvin",
+   "t": "El robot cirujano",
+   "z": "nam",
+   "a": 2000,
+   "c": "h",
+   "tx": "En el año 2000 la FDA autorizó el sistema quirúrgico da Vinci para cirugía general: el cirujano maneja desde una consola unos brazos robóticos que operan a través de pequeñas incisiones. No es autónomo: amplía y estabiliza los movimientos humanos. Hoy se usa en millones de operaciones al año en todo el mundo.",
+   "fu": [
+    "wp-davinci"
+   ]
+  },
+  {
+   "id": "maro",
+   "t": "Humanoides que corren maratones",
+   "z": "asi",
+   "a": 2025,
+   "c": "h",
+   "tx": "El 19 de abril de 2025 se celebró en Pekín la primera media maratón con robots humanoides junto a miles de corredores: ganó Tiangong Ultra en 2 horas, 40 minutos y 42 segundos, con varios cambios de batería; muchos robots se cayeron o no terminaron. En la edición de 2026, según la prensa especializada, el ganador bajó a unos 50 minutos. China apuesta por los humanoides como industria del futuro.",
+   "fu": [
+    "bj-maraton",
+    "cd-maraton",
+    "ie-maraton"
+   ],
+   "b": 2026
+  },
+  {
+   "id": "weav",
+   "t": "Weaver: traducir como descifrar",
+   "z": "nam",
+   "a": 1949,
+   "c": "h",
+   "tx": "En julio de 1949 el matemático Warren Weaver, que acababa de publicar con Claude Shannon la teoría matemática de la comunicación, escribió un memorándum que proponía usar las computadoras para traducir. Sugería tratar un texto en ruso como si fuera inglés cifrado: un problema de criptografía. Ese documento puso en marcha la investigación en traducción automática.",
+   "fu": [
+    "wp-mt"
+   ]
+  },
+  {
+   "id": "geor",
+   "t": "El experimento de Georgetown",
+   "z": "nam",
+   "a": 1954,
+   "c": "h",
+   "tx": "El 7 de enero de 1954 la Universidad de Georgetown e IBM mostraron una computadora que traducía al inglés más de sesenta frases en ruso transliterado, con un vocabulario de 250 palabras y seis reglas. Sus autores predijeron que la traducción automática estaría resuelta en pocos años. En 1966 el informe ALPAC concluyó que no era así. Estados Unidos recortó los fondos durante dos décadas.",
+   "fu": [
+    "wp-georgetown",
+    "wp-alpac"
+   ],
+   "b": 1966
+  },
+  {
+   "id": "syst",
+   "t": "SYSTRAN en Europa",
+   "z": "eur",
+   "a": 1976,
+   "c": "h",
+   "tx": "SYSTRAN, fundada a finales de los años sesenta por Peter Toma, tradujo durante la Guerra Fría documentos para la Fuerza Aérea de Estados Unidos. Desde 1976 la Comisión Europea adoptó su sistema para traducir entre sus lenguas oficiales. Era un sistema de reglas escritas a mano por lingüistas: útil para tener una idea del texto, lejos de una buena traducción.",
+   "fu": [
+    "wp-systran"
+   ]
+  },
+  {
+   "id": "gtra",
+   "t": "Google Translate: de la estadística a las redes",
+   "z": "glo",
+   "a": 2006,
+   "c": "h",
+   "tx": "En 2006 Google lanzó su traductor basado en estadística: aprendía de millones de textos ya traducidos, como los documentos de las Naciones Unidas y de la Unión Europea. En noviembre de 2016 lo cambió por una red neuronal que traduce frases enteras en lugar de trozos sueltos; la calidad mejoró de golpe. En 2017 la empresa alemana DeepL, de Colonia, lanzó un traductor neuronal que muchos usuarios prefirieron por su naturalidad.",
+   "fu": [
+    "wp-gtranslate",
+    "wp-deepl"
+   ],
+   "b": 2017
+  },
+  {
+   "id": "nllb",
+   "t": "Ninguna lengua atrás",
+   "z": "glo",
+   "a": 2022,
+   "c": "h",
+   "tx": "En julio de 2022 Meta publicó NLLB («que ninguna lengua se quede atrás»), un modelo abierto que traduce entre unas doscientas lenguas, muchas de ellas africanas y asiáticas con pocos textos en internet. Los modelos de lenguaje actuales traducen bien entre las lenguas grandes; para la mayoría de las siete mil lenguas del mundo apenas hay datos.",
+   "fu": [
+    "wp-nllb"
+   ]
+  },
+  {
+   "id": "mave",
+   "t": "El Proyecto Maven y la protesta en Google",
+   "z": "nam",
+   "a": 2017,
+   "c": "h",
+   "tx": "En 2017 el Departamento de Defensa de Estados Unidos creó el Proyecto Maven para analizar con IA las horas de video que graban los drones. En 2018 miles de empleados de Google, que participaba en el proyecto, firmaron una carta en contra y algunos dimitieron; la empresa no renovó el contrato y adoptó principios que excluían el desarrollo de armas. En febrero de 2025 retiró ese compromiso de sus principios.",
+   "fu": [
+    "wp-maven"
+   ]
+  },
+  {
+   "id": "karg",
+   "t": "Libia: ¿el primer ataque autónomo?",
+   "z": "afr",
+   "a": 2020,
+   "c": "d",
+   "tx": "Un informe de un grupo de expertos de la ONU sobre Libia, publicado en marzo de 2021, afirmó que en 2020 drones Kargu-2, de fabricación turca, habían perseguido a combatientes en retirada, programados para atacar sin necesitar conexión con un operador. El fabricante lo negó y el informe no aclaró si hubo víctimas. Es el caso más citado de un posible ataque de un arma autónoma; también uno de los más discutidos.",
+   "fu": [
+    "wp-kargu",
+    "asil-laws"
+   ]
+  },
+  {
+   "id": "ucra",
+   "t": "Ucrania: la guerra de los drones",
+   "z": "eur",
+   "a": 2022,
+   "c": "h",
+   "tx": "Desde la invasión rusa de 2022, la guerra en Ucrania se convirtió en la primera con drones a gran escala: los dos bandos usan cada mes miles de drones baratos, muchos comerciales adaptados. La IA se emplea para analizar imágenes, reconocer vehículos y mantener el rumbo cuando se interfieren las comunicaciones. Se discute cuánto deciden ya estas máquinas por sí solas y qué control humano queda. (Nota del proyecto: la ficha no describe cómo se construyen ni cómo se usan.)",
+   "fu": [
+    "wp-drones"
+   ]
+  },
+  {
+   "id": "lavd",
+   "t": "Gaza: el debate sobre Lavender",
+   "z": "ome",
+   "a": 2023,
+   "c": "d",
+   "tx": "En abril de 2024 la revista israelí-palestina +972 y el medio hebreo Local Call publicaron, a partir de seis oficiales de inteligencia que hablaron de forma anónima, que el ejército israelí había usado en Gaza un sistema llamado Lavender para señalar a decenas de miles de personas como presuntos militantes, con poca revisión humana. El ejército israelí rechazó esa descripción: dijo que Lavender es una base de datos para cruzar información de inteligencia y que los analistas verifican cada objetivo según el derecho internacional. El caso es el más discutido sobre la IA en la selección de objetivos.",
+   "fu": [
+    "wp-gaza-ai",
+    "upi-lavender",
+    "oj-lavender"
+   ]
+  },
+  {
+   "id": "laws",
+   "t": "La ONU y las armas autónomas",
+   "z": "glo",
+   "a": 2023,
+   "c": "h",
+   "tx": "Desde 2014 los países discuten en Ginebra, en el marco de la Convención sobre Ciertas Armas Convencionales, si hay que prohibir o regular las armas que eligen y atacan objetivos sin intervención humana. El 22 de diciembre de 2023 la Asamblea General de la ONU aprobó su primera resolución sobre ellas, con 152 votos a favor, 4 en contra y 11 abstenciones; en 2024 la segunda obtuvo 166 votos a favor. No hay todavía un tratado.",
+   "fu": [
+    "un-laws",
+    "hrw-laws"
+   ]
+  },
+  {
+   "id": "bled",
+   "t": "Bledsoe: las primeras máquinas que reconocen caras",
+   "z": "nam",
+   "a": 1964,
+   "c": "h",
+   "tx": "Entre 1964 y 1966 el matemático Woody Bledsoe trabajó, con fondos de una empresa vinculada a la CIA, en un sistema para reconocer caras: una persona marcaba a mano en fotos puntos como los ojos y la nariz; la computadora comparaba las distancias. Fue el comienzo del reconocimiento facial, ligado desde su origen a la vigilancia.",
+   "fu": [
+    "wp-bledsoe"
+   ]
+  },
+  {
+   "id": "eigf",
+   "t": "Las caras propias",
+   "z": "nam",
+   "a": 1991,
+   "c": "h",
+   "tx": "En 1991 Matthew Turk y Alex Pentland, del MIT, propusieron las «eigenfaces»: describir cualquier cara como una mezcla de unas pocas caras básicas calculadas con álgebra lineal. Fue el primer método automático que funcionó razonablemente y abrió el camino a los sistemas comerciales.",
+   "fu": [
+    "wp-eigenface"
+   ]
+  },
+  {
+   "id": "dfac",
+   "t": "DeepFace",
+   "z": "nam",
+   "a": 2014,
+   "c": "h",
+   "tx": "En 2014 Facebook presentó DeepFace, una red neuronal entrenada con millones de fotos de sus usuarios que reconocía si dos caras eran de la misma persona casi tan bien como un ser humano. El aprendizaje profundo convirtió el reconocimiento facial en una tecnología barata y masiva.",
+   "fu": [
+    "wp-deepface"
+   ]
+  },
+  {
+   "id": "shar",
+   "t": "China: cámaras en todas partes",
+   "z": "asi",
+   "a": 2015,
+   "c": "h",
+   "tx": "Desde 2015 China extendió el proyecto «Ojos Agudos» para conectar las cámaras de vigilancia de ciudades y pueblos, muchas con reconocimiento facial. Empresas chinas como Hikvision, SenseTime y Megvii se convirtieron en líderes mundiales del sector. Periodistas y organizaciones de derechos humanos documentaron su uso en Xinjiang para vigilar a la población uigur; el gobierno chino lo presenta como seguridad pública y lucha antiterrorista. Estados Unidos sancionó a varias de esas empresas.",
+   "fu": [
+    "wp-surv-china"
+   ]
+  },
+  {
+   "id": "gsha",
+   "t": "Gender Shades: los sesgos de las máquinas",
+   "z": "nam",
+   "a": 2018,
+   "c": "h",
+   "tx": "En 2018 Joy Buolamwini (del MIT) y Timnit Gebru publicaron «Gender Shades»: los sistemas comerciales de análisis facial de IBM, Microsoft y otra empresa se equivocaban muy poco con hombres de piel clara y muchísimo más con mujeres de piel oscura. Las empresas mejoraron sus sistemas y el estudio se convirtió en un clásico sobre los sesgos de la IA, que reproduce los desequilibrios de los datos con que se entrena.",
+   "fu": [
+    "wp-buolamwini"
+   ]
+  },
+  {
+   "id": "rwil",
+   "t": "Detenido por un algoritmo",
+   "z": "nam",
+   "a": 2020,
+   "c": "h",
+   "tx": "En enero de 2020 la policía de Detroit detuvo a Robert Williams, un hombre negro, delante de su familia, porque un sistema de reconocimiento facial lo había confundido con el autor de un robo. Fue el primer caso conocido en Estados Unidos de una detención injusta por esta tecnología; después aparecieron otros. Varias ciudades, empezando por San Francisco en 2019, prohibieron a su policía usar el reconocimiento facial.",
+   "fu": [
+    "wp-frs"
+   ]
+  },
+  {
+   "id": "clea",
+   "t": "Clearview AI",
+   "z": "glo",
+   "a": 2020,
+   "c": "h",
+   "tx": "En enero de 2020 The New York Times reveló que la empresa estadounidense Clearview AI había copiado miles de millones de fotos de internet y redes sociales para vender a la policía un buscador de caras. Autoridades de protección de datos de varios países europeos la multaron; la de los Países Bajos le impuso en 2024 una multa de 30,5 millones de euros. La ley europea de IA prohíbe crear bases de datos de caras de ese modo.",
+   "fu": [
+    "wp-clearview",
+    "edpb-clearview"
+   ]
+  },
+  {
+   "id": "plat",
+   "t": "PLATO: la enseñanza por computadora",
+   "z": "nam",
+   "a": 1960,
+   "c": "h",
+   "tx": "En 1960 la Universidad de Illinois puso en marcha PLATO, un sistema para enseñar con computadoras. En los años setenta sus terminales con pantalla táctil, mensajería, foros y juegos en red formaron una de las primeras comunidades en línea del mundo. La idea de un tutor que se adapta a cada estudiante nació allí.",
+   "fu": [
+    "wp-plato"
+   ]
+  },
+  {
+   "id": "khan",
+   "t": "De Khan Academy a los tutores con IA",
+   "z": "nam",
+   "a": 2008,
+   "c": "h",
+   "tx": "En 2008 Salman Khan fundó Khan Academy, una organización sin ánimo de lucro con videos y ejercicios gratuitos que usan millones de estudiantes en decenas de idiomas. En 2023 lanzó Khanmigo, un tutor basado en un modelo de lenguaje que hace preguntas en lugar de dar las respuestas. Se estudia todavía si estos tutores mejoran el aprendizaje o solo lo facilitan.",
+   "fu": [
+    "wp-khan"
+   ],
+   "b": 2023
+  },
+  {
+   "id": "aula",
+   "t": "ChatGPT llega a las aulas",
+   "z": "glo",
+   "a": 2023,
+   "c": "h",
+   "tx": "En enero de 2023 las escuelas públicas de Nueva York prohibieron ChatGPT por temor a las trampas; en mayo levantaron la prohibición. Ese mismo año la UNESCO publicó su primera guía sobre la IA generativa en la educación y la investigación, que recomendaba una edad mínima de 13 años y la formación de los docentes. Profesores de todo el mundo cambiaron sus tareas y sus exámenes.",
+   "fu": [
+    "wp-chatgpt-edu"
+   ]
+  },
+  {
+   "id": "pekn",
+   "t": "La IA, obligatoria en las escuelas de Pekín",
+   "z": "asi",
+   "a": 2025,
+   "c": "h",
+   "tx": "Desde septiembre de 2025 las más de 1.400 escuelas primarias y secundarias de Pekín, con unos 1,83 millones de estudiantes, deben dar al menos ocho horas de clases de IA por curso, solas o dentro de otras materias. Otros países, de Estonia a los Emiratos, incorporan la IA a la escuela de maneras distintas.",
+   "fu": [
+    "cd-pekin"
+   ]
+  },
+  {
+   "id": "fuga",
+   "t": "Fugaku, la supercomputadora japonesa",
+   "z": "asi",
+   "a": 2020,
+   "c": "h",
+   "tx": "En junio de 2020 Fugaku, construida por el instituto RIKEN y Fujitsu en Kobe, fue la supercomputadora más rápida del mundo. Durante la pandemia de COVID-19 simuló cómo se dispersan las gotitas en el aire. Usa procesadores diseñados en Japón con arquitectura ARM, una alternativa a los chips estadounidenses.",
+   "fu": [
+    "wp-fugaku"
+   ]
+  },
+  {
+   "id": "hbm",
+   "t": "La memoria coreana de la IA",
+   "z": "asi",
+   "a": 2013,
+   "c": "h",
+   "tx": "En 2013 la empresa surcoreana SK hynix fabricó la primera memoria HBM, que apila chips de memoria uno sobre otro para que los datos viajen más rápido y con menos energía. Con la llegada de la IA esa memoria, colocada junto a los chips de Nvidia, se volvió imprescindible: es la que alivia el «muro de la memoria». SK hynix es su principal proveedor; Samsung y Micron, los otros dos. Corea del Sur se volvió así una pieza clave de la cadena de la IA.",
+   "fu": [
+    "wp-hbm",
+    "reuters-hbm"
+   ]
+  },
+  {
+   "id": "saka",
+   "t": "Sakana AI: la IA desde Tokio",
+   "z": "asi",
+   "a": 2023,
+   "c": "h",
+   "tx": "En 2023 David Ha y Llion Jones, uno de los ocho autores del artículo que presentó el transformer, fundaron en Tokio Sakana AI («pez» en japonés), un laboratorio que se inspira en la naturaleza, como los bancos de peces, para combinar modelos pequeños. Ese mismo año Japón impulsó en el G7 el Proceso de Hiroshima, un código de conducta internacional para los desarrolladores de IA avanzada.",
+   "fu": [
+    "wp-sakana",
+    "wp-hiroshima"
+   ]
+  },
+  {
+   "id": "jpkr",
+   "t": "Leyes de IA en Japón y Corea",
+   "z": "asi",
+   "a": 2025,
+   "c": "h",
+   "tx": "En diciembre de 2024 Corea del Sur aprobó su Ley Básica de IA, que entró en vigor el 22 de enero de 2026: la primera ley integral de un país después de la de la Unión Europea, con obligaciones de transparencia y seguridad. El 28 de mayo de 2025 Japón aprobó una ley de promoción de la IA, mucho más ligera, sin multas, que busca hacer del país el más favorable a la IA. Dos maneras distintas de equilibrar innovación y protección.",
+   "fu": [
+    "fpf-japon",
+    "stimson-corea"
+   ],
+   "b": 2026
+  },
+  {
+   "id": "flod",
+   "t": "Avisos de inundación en todo el mundo",
+   "z": "glo",
+   "a": 2024,
+   "c": "h",
+   "tx": "En marzo de 2024 Google publicó en Nature un modelo de IA que predice las crecidas de los ríos hasta siete días antes incluso donde no hay estaciones de medición, que faltan en la mayoría de los ríos del mundo, sobre todo en África y Asia. Sus avisos llegaron a zonas de 80 países donde viven 460 millones de personas; después, a muchos más. Es uno de los usos de la IA frente al cambio climático.",
+   "fu": [
+    "g-flood"
+   ]
+  },
+  {
+   "id": "agri",
+   "t": "Ver cada planta",
+   "z": "nam",
+   "a": 2017,
+   "c": "h",
+   "tx": "En 2017 John Deere compró por unos 305 millones de dólares la empresa Blue River, que había desarrollado See & Spray: cámaras montadas en el tractor y redes neuronales que distinguen en tiempo real las malas hierbas de las plantas cultivadas para rociar herbicida solo donde hace falta. La agricultura de precisión promete gastar menos agua, abonos y venenos, aunque sus máquinas están al alcance sobre todo de las grandes explotaciones.",
+   "fu": [
+    "tc-blueriver"
+   ]
+  },
+  {
+   "id": "nuru",
+   "t": "Nuru: la luz en el teléfono del agricultor",
+   "z": "afr",
+   "a": 2018,
+   "c": "h",
+   "tx": "En junio de 2018 la FAO y la Universidad Estatal de Pensilvania lanzaron Nuru («luz» en suajili), una aplicación gratuita que funciona sin conexión en un teléfono Android sencillo: el agricultor fotografía una hoja y la red neuronal reconoce el gusano cogollero, una plaga que llegó a África en 2016 y amenazaba el maíz de más de 300 millones de personas. Después aprendió a reconocer las enfermedades de la yuca y de la papa. Se usó en África oriental y en la India.",
+   "fu": [
+    "fao-nuru",
+    "cgiar-nuru"
+   ]
   }
  ],
  "vinculos": [
@@ -1081,6 +1485,114 @@
     "sci-graphcast",
     "wp-vesuvius"
    ]
+  },
+  {
+   "id": "mem2",
+   "t": "La memoria apilada y el muro de la memoria",
+   "tipo": "transmision",
+   "h": [
+    "hbm",
+    "cere",
+    "taal"
+   ],
+   "tx": "La memoria HBM de SK hynix, pegada al chip de cálculo, fue la primera respuesta al cuello de botella de mover los pesos; Cerebras y Taalas llevan la idea más lejos, metiendo la memoria o el modelo entero dentro del chip.",
+   "fu": [
+    "wp-hbm",
+    "heise-taalas"
+   ]
+  },
+  {
+   "id": "saka2",
+   "t": "Un autor del transformer en Tokio",
+   "tipo": "transmision",
+   "h": [
+    "tran",
+    "saka"
+   ],
+   "tx": "Llion Jones, uno de los ocho autores de «Attention Is All You Need», cofundó Sakana AI en Tokio. Los autores del artículo se dispersaron por varias empresas y países.",
+   "fu": [
+    "wp-sakana",
+    "wp-attention"
+   ]
+  },
+  {
+   "id": "trad2",
+   "t": "Siete décadas de promesas de traducción",
+   "tipo": "transmision",
+   "h": [
+    "weav",
+    "geor",
+    "syst",
+    "gtra",
+    "nllb"
+   ],
+   "tx": "Cada generación prometió que la traducción automática estaba casi resuelta: las reglas, la estadística y las redes neuronales. Las redes lo lograron para las lenguas con muchos textos; las demás siguen esperando.",
+   "fu": [
+    "wp-mt",
+    "wp-alpac"
+   ]
+  },
+  {
+   "id": "aut2",
+   "t": "¿Quién decide cuando dispara una máquina?",
+   "tipo": "debate",
+   "h": [
+    "karg",
+    "ucra",
+    "lavd",
+    "laws",
+    "mave"
+   ],
+   "tx": "Unos países y organizaciones piden prohibir las armas que eligen y atacan objetivos sin control humano significativo; otros prefieren regularlas con las leyes de la guerra que ya existen; algunos rechazan cualquier tratado. Los casos de Libia, Ucrania y Gaza alimentan el debate, aunque los hechos de cada uno se discuten.",
+   "fu": [
+    "un-laws",
+    "oj-lavender"
+   ]
+  },
+  {
+   "id": "sesg",
+   "t": "Los sesgos y la vigilancia",
+   "tipo": "debate",
+   "h": [
+    "gsha",
+    "rwil",
+    "shar",
+    "clea"
+   ],
+   "tx": "Para unos el reconocimiento facial ayuda a encontrar delincuentes y personas desaparecidas; para otros, sus errores recaen sobre los más vulnerables y su uso masivo acaba con la privacidad en el espacio público. Las leyes van desde la prohibición en algunas ciudades al despliegue nacional.",
+   "fu": [
+    "wp-buolamwini",
+    "wp-frs"
+   ]
+  },
+  {
+   "id": "flc",
+   "t": "Las inundaciones y el tiempo",
+   "tipo": "transmision",
+   "h": [
+    "grap",
+    "flod"
+   ],
+   "tx": "El modelo de inundaciones de Google empezó a usar como entrada las previsiones del tiempo de los modelos de IA de DeepMind: una IA alimenta a otra para avisar a las poblaciones ribereñas.",
+   "fu": [
+    "g-flood",
+    "sci-graphcast"
+   ]
+  },
+  {
+   "id": "hum2",
+   "t": "Humanoides en Japón y en China",
+   "tipo": "paralelo",
+   "h": [
+    "wabo",
+    "asmo",
+    "maro"
+   ],
+   "tx": "Japón lideró durante medio siglo los robots humanoides, de WABOT a ASIMO; en los años 2020 el impulso pasó sobre todo a China, con empresas como Unitree y UBTECH y competiciones públicas.",
+   "fu": [
+    "wp-humanoid",
+    "cd-maraton"
+   ]
   }
  ],
  "ramas": [
@@ -1202,7 +1714,9 @@
     "asml",
     "cere",
     "taal",
-    "ener"
+    "ener",
+    "hbm",
+    "fuga"
    ],
    "fu": [
     "wp-cuda",
@@ -1231,7 +1745,9 @@
     "iaim",
     "uaem",
     "huma",
-    "puti"
+    "puti",
+    "jpkr",
+    "saka"
    ],
    "fu": [
     "wp-chips-act",
@@ -1337,6 +1853,146 @@
     "seguridad",
     "trabajo",
     "derechos de autor"
+   ]
+  },
+  {
+   "id": "robt",
+   "n": "Robots",
+   "de": null,
+   "facil": "Máquinas que se mueven y actúan en el mundo.",
+   "tx": "De la obra de Čapek a los humanoides que corren maratones: brazos industriales, robots móviles, humanoides y cirujanos.",
+   "h": [
+    "rur",
+    "unim",
+    "shak",
+    "wabo",
+    "asmo",
+    "dvin",
+    "maro"
+   ],
+   "fu": [
+    "wp-unimate",
+    "wp-humanoid"
+   ],
+   "sub": [
+    "industria",
+    "humanoides",
+    "medicina"
+   ]
+  },
+  {
+   "id": "trad",
+   "n": "Traducir",
+   "de": null,
+   "facil": "Máquinas que pasan un texto de una lengua a otra.",
+   "tx": "Del memorándum de Weaver a las redes que traducen doscientas lenguas: reglas, estadística y redes neuronales.",
+   "h": [
+    "weav",
+    "geor",
+    "syst",
+    "gtra",
+    "nllb"
+   ],
+   "fu": [
+    "wp-mt",
+    "wp-gtranslate"
+   ],
+   "sub": [
+    "reglas",
+    "estadística",
+    "redes neuronales"
+   ]
+  },
+  {
+   "id": "mili",
+   "n": "La IA en la guerra",
+   "de": null,
+   "facil": "Usos militares y los intentos de regularlos.",
+   "tx": "Del Proyecto Maven a los drones de Ucrania y al debate sobre Gaza, con los esfuerzos de la ONU por regular las armas autónomas. Se cuenta la historia, nunca cómo se fabrican ni cómo se usan.",
+   "h": [
+    "mave",
+    "karg",
+    "ucra",
+    "lavd",
+    "laws"
+   ],
+   "fu": [
+    "wp-maven",
+    "un-laws"
+   ],
+   "sub": [
+    "análisis de inteligencia",
+    "drones",
+    "regulación"
+   ]
+  },
+  {
+   "id": "vigi",
+   "n": "Vigilancia y reconocimiento facial",
+   "de": null,
+   "facil": "Máquinas que reconocen caras y vigilan.",
+   "tx": "De Bledsoe a Clearview: el reconocimiento facial, sus sesgos, sus errores y las leyes que lo limitan.",
+   "h": [
+    "bled",
+    "eigf",
+    "dfac",
+    "shar",
+    "gsha",
+    "rwil",
+    "clea"
+   ],
+   "fu": [
+    "wp-frs",
+    "wp-buolamwini"
+   ],
+   "sub": [
+    "reconocimiento facial",
+    "sesgos",
+    "privacidad"
+   ]
+  },
+  {
+   "id": "educ",
+   "n": "Enseñar y aprender",
+   "de": null,
+   "facil": "La IA en la escuela.",
+   "tx": "De PLATO a los tutores con modelos de lenguaje y a la IA como asignatura.",
+   "h": [
+    "plat",
+    "khan",
+    "aula",
+    "pekn"
+   ],
+   "fu": [
+    "wp-plato",
+    "wp-chatgpt-edu"
+   ],
+   "sub": [
+    "tutores",
+    "escuela",
+    "política educativa"
+   ]
+  },
+  {
+   "id": "agro",
+   "n": "Clima y agricultura",
+   "de": null,
+   "facil": "La IA para el campo y frente al clima.",
+   "tx": "Del tiempo de mañana a los avisos de inundación y a las plagas reconocidas con el teléfono.",
+   "h": [
+    "grap",
+    "flod",
+    "agri",
+    "nuru"
+   ],
+   "fu": [
+    "g-flood",
+    "fao-nuru"
+   ],
+   "sub": [
+    "meteorología",
+    "inundaciones",
+    "plagas"
    ]
   }
  ],
@@ -1552,6 +2208,71 @@
    ],
    "fu": [
     "wp-vesuvius"
+   ]
+  },
+  {
+   "id": "capek",
+   "n": "Karel Čapek",
+   "cuando": "1890 a 1938",
+   "z": "eur",
+   "tx": "Escritor checo; su obra R.U.R. dio al mundo la palabra «robot».",
+   "h": [
+    "rur"
+   ],
+   "fu": [
+    "wp-rur"
+   ]
+  },
+  {
+   "id": "kato",
+   "n": "Ichirō Katō",
+   "cuando": "1925 a 1994",
+   "z": "asi",
+   "tx": "Ingeniero japonés, director del proyecto WABOT en la Universidad de Waseda.",
+   "h": [
+    "wabo"
+   ],
+   "fu": [
+    "wp-humanoid"
+   ]
+  },
+  {
+   "id": "weaver",
+   "n": "Warren Weaver",
+   "cuando": "1894 a 1978",
+   "z": "nam",
+   "tx": "Matemático estadounidense, impulsor de la traducción automática.",
+   "h": [
+    "weav"
+   ],
+   "fu": [
+    "wp-mt"
+   ]
+  },
+  {
+   "id": "buolamwini",
+   "n": "Joy Buolamwini",
+   "cuando": "siglo XX y XXI",
+   "z": "nam",
+   "tx": "Informática estadounidense de origen ghanés, investigadora de los sesgos de la IA.",
+   "h": [
+    "gsha"
+   ],
+   "fu": [
+    "wp-buolamwini"
+   ]
+  },
+  {
+   "id": "khan",
+   "n": "Salman Khan",
+   "cuando": "nacido en 1976",
+   "z": "nam",
+   "tx": "Educador estadounidense, fundador de Khan Academy.",
+   "h": [
+    "khan"
+   ],
+   "fu": [
+    "wp-khan"
    ]
   }
  ],
@@ -2597,6 +3318,502 @@
    "titulo": "Restoring and attributing ancient texts using deep neural networks",
    "anio": 2022,
    "enlace": "https://www.nature.com/articles/s41586-022-04448-z",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-rur",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "R.U.R.",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/R.U.R.",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-unimate",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Unimate",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Unimate",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-shakey",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Shakey the robot",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Shakey_the_robot",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-humanoid",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Humanoid robot",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Humanoid_robot",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-asimo",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "ASIMO",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/ASIMO",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-davinci",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Da Vinci Surgical System",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Da_Vinci_Surgical_System",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "bj-maraton",
+   "autoria": "Gobierno municipal de Pekín",
+   "titulo": "World’s first humanoid robot half marathon kicks off in Beijing",
+   "anio": 2025,
+   "enlace": "https://english.beijing.gov.cn/latest/news/202504/t20250421_4070140.html",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "cd-maraton",
+   "autoria": "China Daily",
+   "titulo": "World’s first humanoid robot half-marathon held in Beijing",
+   "anio": 2025,
+   "enlace": "https://global.chinadaily.com.cn/a/202504/19/WS68032499a3104d9fd3820604.html",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "ie-maraton",
+   "autoria": "Interesting Engineering",
+   "titulo": "Humanoid robot surpasses human world record in Beijing half-marathon",
+   "anio": 2026,
+   "enlace": "https://interestingengineering.com/innovation/humanoid-robot-surpasses-human-world-record",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-mt",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Machine translation",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Machine_translation",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-georgetown",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Georgetown–IBM experiment",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Georgetown%E2%80%93IBM_experiment",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-alpac",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "ALPAC",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/ALPAC",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-systran",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "SYSTRAN",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/SYSTRAN",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-gtranslate",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Google Translate",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Google_Translate",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-deepl",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "DeepL Translator",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/DeepL_Translator",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-nllb",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "NLLB",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/NLLB",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-maven",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Project Maven",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Project_Maven",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-kargu",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "STM Kargu",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/STM_Kargu",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "asil-laws",
+   "autoria": "American Society of International Law",
+   "titulo": "ASIL Insights, volumen 29, número 1: los sistemas de armas autónomas letales",
+   "anio": 2025,
+   "enlace": "https://asil.org/insights/volume-29-issue-1/",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-drones",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Drone warfare",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Drone_warfare",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-gaza-ai",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "AI-assisted targeting in the Gaza Strip",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/AI-assisted_targeting_in_the_Gaza_Strip",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "upi-lavender",
+   "autoria": "UPI",
+   "titulo": "Israel used AI to generate Gaza targets, report says",
+   "anio": 2024,
+   "enlace": "https://www.upi.com/Voices/2024/04/12/Israel-AI-Gaza-targets-Hamas-war/9441712922184/",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "oj-lavender",
+   "autoria": "Opinio Juris",
+   "titulo": "Expedient or reckless? Reconciling opposing accounts of the IDF’s use of AI in Gaza",
+   "anio": 2024,
+   "enlace": "https://opiniojuris.org/2024/04/26/expedient-or-reckless-reconciling-opposing-accounts-of-the-idfs-use-of-ai-in-gaza/",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "un-laws",
+   "autoria": "Asamblea General de las Naciones Unidas",
+   "titulo": "Resolución 78/241: sistemas de armas autónomas letales",
+   "anio": 2023,
+   "enlace": "https://digitallibrary.un.org/record/4033027",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "hrw-laws",
+   "autoria": "Human Rights Watch",
+   "titulo": "Killer robots: UN vote should spur treaty negotiations",
+   "anio": 2024,
+   "enlace": "https://www.hrw.org/news/2024/12/05/killer-robots-un-vote-should-spur-treaty-negotiations",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-bledsoe",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Woody Bledsoe",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Woody_Bledsoe",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-eigenface",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Eigenface",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Eigenface",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-deepface",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "DeepFace",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/DeepFace",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-buolamwini",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Joy Buolamwini",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Joy_Buolamwini",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-frs",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Facial recognition system",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Facial_recognition_system",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-clearview",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Clearview AI",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Clearview_AI",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "edpb-clearview",
+   "autoria": "Comité Europeo de Protección de Datos",
+   "titulo": "Dutch Supervisory Authority imposes a fine on Clearview because of illegal data collection for facial recognition",
+   "anio": 2024,
+   "enlace": "https://www.edpb.europa.eu/news/dutch-supervisory-authority-imposes-a-fine-on-clearview-because-of-illegal-data-collection-for_en",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-surv-china",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Mass surveillance in China",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Mass_surveillance_in_China",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-plato",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "PLATO (computer system)",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/PLATO_%28computer_system%29",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-khan",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Khan Academy",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Khan_Academy",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-chatgpt-edu",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "ChatGPT in education",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/ChatGPT_in_education",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "cd-pekin",
+   "autoria": "China Daily",
+   "titulo": "Beijing semester kicks off with a scientific focus",
+   "anio": 2025,
+   "enlace": "https://www.chinadaily.com.cn/a/202509/05/WS68ba3adfa3108622abc9efa2.html",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-fugaku",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Fugaku (supercomputer)",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Fugaku_%28supercomputer%29",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-hbm",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "High Bandwidth Memory",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/High_Bandwidth_Memory",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "reuters-hbm",
+   "autoria": "Reuters (The Star)",
+   "titulo": "SK Hynix says readying HBM4 production as it seeks to retain lead over rivals",
+   "anio": 2025,
+   "enlace": "https://www.thestar.com.my/tech/tech-news/2025/09/12/sk-hynix-says-readying-hbm4-production-after-completing-internal-certification",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-sakana",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Sakana AI",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Sakana_AI",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-hiroshima",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Hiroshima AI Process",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Hiroshima_AI_Process",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "fpf-japon",
+   "autoria": "Future of Privacy Forum",
+   "titulo": "Understanding Japan’s AI Promotion Act",
+   "anio": 2025,
+   "enlace": "https://fpf.org/blog/understanding-japans-ai-promotion-act/",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "stimson-corea",
+   "autoria": "Stimson Center",
+   "titulo": "South Korea’s AI Basic Act: seeking balance between industry innovation and social risk",
+   "anio": 2026,
+   "enlace": "https://www.stimson.org/2026/south-koreas-ai-basic-act-",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "g-flood",
+   "autoria": "Matias, Yossi; Nearing, Grey (Google Research)",
+   "titulo": "Using AI to expand global access to reliable flood forecasts",
+   "anio": 2024,
+   "enlace": "https://research.google/blog/using-ai-to-expand-global-access-to-reliable-flood-forecasts/",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "tc-blueriver",
+   "autoria": "TechCrunch",
+   "titulo": "After scrapping Monsanto deal, Deere agrees to buy precision farming startup Blue River for $305M",
+   "anio": 2017,
+   "enlace": "https://techcrunch.com/2017/09/06/after-scraping-monsanto-deal-deere-agrees-to-buy-precision-farming-startup-blue-river-for-305m",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "fao-nuru",
+   "autoria": "FAO",
+   "titulo": "Nuru becomes African farmers’ newest ally against Fall Armyworm",
+   "anio": 2018,
+   "enlace": "https://www.fao.org/newsroom/detail/Nuru-becomes-African-farmers-newest-ally-against-Fall-Armyworm/en",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "cgiar-nuru",
+   "autoria": "CGIAR Platform for Big Data in Agriculture",
+   "titulo": "PlantVillage Nuru: AI for pest and disease monitoring",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://bigdata.cgiar.org/pest-and-disease-monitoring-by-using-artificial-intelligence/",
    "licencia": "página pública; se cita y se resume",
    "consulta": "2026-12-22"
   }

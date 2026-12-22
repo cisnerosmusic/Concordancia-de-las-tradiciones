@@ -1,5 +1,17 @@
 # Registro de cambios
 
+## v3.0.7 · 2026-12-22 · Robots, traducción, guerra, vigilancia, escuela, Asia oriental y campo
+
+- Historia de la inteligencia artificial: 35 hitos nuevos (106 en total) y seis campos nuevos.
+- Robótica: R.U.R. y la palabra «robot», Unimate, Shakey, WABOT (con el robot organista de 1984), ASIMO, el robot cirujano y la media maratón de humanoides de Pekín.
+- Traducción automática: el memorándum de Weaver, el experimento de Georgetown y el informe ALPAC, SYSTRAN, Google Translate y DeepL, NLLB.
+- La IA en la guerra, sin ninguna instrucción: el Proyecto Maven, el caso Kargu-2 en Libia, los drones en Ucrania, el debate sobre Lavender en Gaza con las dos versiones y las resoluciones de la ONU sobre armas autónomas.
+- Vigilancia y reconocimiento facial: Bledsoe, las eigenfaces, DeepFace, las cámaras de China, Gender Shades, la detención de Robert Williams y Clearview AI.
+- Educación: PLATO, Khan Academy y Khanmigo, ChatGPT en las aulas y la guía de la UNESCO, la IA obligatoria en las escuelas de Pekín.
+- Japón y Corea: Fugaku, la memoria HBM de SK hynix, Sakana AI y el Proceso de Hiroshima, las leyes de IA de los dos países.
+- Clima y agricultura: los avisos de inundación, See & Spray y Nuru contra el gusano cogollero.
+- Seis vínculos y debates nuevos, cinco protagonistas y nueve cruces con las matemáticas, la música, la tecnología, la programación y las lenguas.
+
 ## v3.0.6 · 2026-12-22 · La IA en el mundo, en la ciencia y en la sociedad
 
 - Historia de la inteligencia artificial: 36 hitos nuevos (71 en total, de 9 zonas) y cuatro campos nuevos.

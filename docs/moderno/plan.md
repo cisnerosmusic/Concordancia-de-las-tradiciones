@@ -1,6 +1,6 @@
 # El mundo moderno: plan del capítulo (serie 0.9)
 
-Versión 3.0.6 · 22 de diciembre de 2026
+Versión 3.0.7 · 22 de diciembre de 2026
 
 ## Por qué un capítulo propio
 
@@ -107,6 +107,7 @@ Desde la Revolución industrial los acontecimientos se multiplican (revoluciones
 | 87 | 3.0.4 | Fase III: historia de los lenguajes de programación |
 | 88 | 3.0.5 | Fase III: historia de la inteligencia artificial |
 | 89 | 3.0.6 | Fase III: ampliación de la inteligencia artificial |
+| 90 | 3.0.7 | Fase III: la IA en la robótica, la traducción, la guerra, la vigilancia, la escuela y el campo |
 | más adelante | hecho | Los dos temas transversales del cierre, matemáticas y dinero (0.9.30 a 0.9.35) |
 
 ## Etapas de la línea del tiempo (0.9.1)

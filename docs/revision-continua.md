@@ -37,7 +37,7 @@ Generado por `scripts/auditoria.py`; no se edita a mano.
 - programacion: hitos sin vínculo (transmisión, paralelo o debate): 10 de 28.
 - programacion: zonas y épocas sin ningún hito (15): eur/Antigüedad, eur/Edad Media, eur/Época moderna, nam/Antigüedad, nam/Edad Media, nam/Época moderna, lat/Antigüedad, lat/Edad Media, lat/Época moderna, asi/Antigüedad, asi/Edad Media, asi/Época moderna, glo/Antigüedad, glo/Edad Media, glo/Época moderna
 - ia: hitos que no están en ninguna rama o forma: ninguno.
-- ia: hitos sin vínculo (transmisión, paralelo o debate): 26 de 71.
+- ia: hitos sin vínculo (transmisión, paralelo o debate): 41 de 106.
 - ia: zonas y épocas sin ningún hito (27): nam/Antigüedad, nam/Edad Media, nam/Época moderna, eur/Antigüedad, eur/Edad Media, eur/Época moderna, asi/Antigüedad, asi/Edad Media, asi/Época moderna, lat/Antigüedad, lat/Edad Media, lat/Época moderna, afr/Antigüedad, afr/Edad Media, afr/Época moderna, glo/Antigüedad, glo/Edad Media, glo/Época moderna, sas/Antigüedad, sas/Edad Media, sas/Época moderna, ome/Antigüedad, ome/Edad Media, ome/Época moderna, rus/Antigüedad, rus/Edad Media, rus/Época moderna
 - lenguas: lenguas o variedades sin ningún uso fechado (34 de 81): hebrea, sanscrito, maanyan, arabe-egipcio, chino-antiguo, chino-medio, mandarin, tibetano-clasico, japones, coreano, ainu-hokkaido, tamil-antiguo, tamil, vietnamita, armenio, georgiano, maori, tahitiano, rapanui, samoano, fiyiano, warlpiri, pitjantjatjara, quechua-cusco, aimara-central, lakota, inuktitut, maya-yucateco, lsf, asl, lsm, lse, lsn, kata-kolok
 
@@ -340,5 +340,12 @@ Generado por `scripts/auditoria.py`; no se edita a mano.
 - ia, ficha dickmanns: el año 1936 de «cuando» no aparece en sus hitos.
 - ia, ficha cope: el año 1941 de «cuando» no aparece en sus hitos.
 - ia, ficha bengio: el año 1964 de «cuando» no aparece en sus hitos.
+- ia, ficha capek: el año 1890 de «cuando» no aparece en sus hitos.
+- ia, ficha capek: el año 1938 de «cuando» no aparece en sus hitos.
+- ia, ficha kato: el año 1925 de «cuando» no aparece en sus hitos.
+- ia, ficha kato: el año 1994 de «cuando» no aparece en sus hitos.
+- ia, ficha weaver: el año 1894 de «cuando» no aparece en sus hitos.
+- ia, ficha weaver: el año 1978 de «cuando» no aparece en sus hitos.
+- ia, ficha khan: el año 1976 de «cuando» no aparece en sus hitos.
 
 (Nota: estas comprobaciones solo señalan candidatos; la decisión es de una persona.)

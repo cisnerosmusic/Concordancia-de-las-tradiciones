@@ -3640,6 +3640,210 @@
    "fu": [
     "wp-bhashini"
    ]
+  },
+  {
+   "id": "wsh",
+   "t": "Weaver, Shannon y la traducción",
+   "tipo": "transmision",
+   "de": [
+    {
+     "k": "matematicas",
+     "id": "shan",
+     "n": "Shannon y la teoría de la información"
+    },
+    {
+     "k": "ia",
+     "id": "weav",
+     "n": "Weaver: traducir como descifrar"
+    }
+   ],
+   "tx": "Weaver acababa de explicar al gran público la teoría de la información de Shannon cuando propuso tratar la traducción como un problema de descifrado. La traducción automática nació así de la criptografía y de la teoría de la información.",
+   "fu": [
+    "wp-shannon",
+    "wp-mt"
+   ]
+  },
+  {
+   "id": "wbm",
+   "t": "WABOT-2, el robot organista",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "ia",
+     "id": "wabo",
+     "n": "WABOT: los humanoides de Waseda"
+    },
+    {
+     "k": "musica",
+     "id": "csir",
+     "n": "Una computadora toca música"
+    }
+   ],
+   "tx": "En 1984 WABOT-2 leía partituras con sus cámaras y tocaba un órgano electrónico. Treinta años antes la CSIRAC ya había tocado melodías: la música ha sido una prueba favorita para las máquinas, porque exige precisión y tiempo.",
+   "fu": [
+    "wp-humanoid",
+    "unimelb-csirac"
+   ]
+  },
+  {
+   "id": "geo2",
+   "t": "Georgetown y las lenguas",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "ia",
+     "id": "geor",
+     "n": "El experimento de Georgetown"
+    },
+    {
+     "k": "sec",
+     "id": "lenguas",
+     "n": "Lenguas"
+    }
+   ],
+   "tx": "La primera demostración pública de traducción automática pasaba frases del ruso al inglés en plena Guerra Fría. La pregunta de cómo pasar de una lengua a otra, central en la sección de lenguas del atlas, se volvió también un problema de computación.",
+   "fu": [
+    "wp-georgetown"
+   ]
+  },
+  {
+   "id": "nlm",
+   "t": "Las lenguas olvidadas por las máquinas",
+   "tipo": "paralelo",
+   "de": [
+    {
+     "k": "ia",
+     "id": "nllb",
+     "n": "Ninguna lengua atrás"
+    },
+    {
+     "k": "ia",
+     "id": "masa",
+     "n": "Masakhane, IA desde África"
+    },
+    {
+     "k": "ia",
+     "id": "bhas",
+     "n": "Bhashini: la IA en las lenguas de la India"
+    },
+    {
+     "k": "sec",
+     "id": "lenguas",
+     "n": "Lenguas"
+    }
+   ],
+   "tx": "Meta con NLLB, la comunidad africana Masakhane y el gobierno indio con Bhashini atacan el mismo problema desde lugares distintos: la mayoría de las lenguas del mundo apenas tienen textos digitales con que entrenar a las máquinas.",
+   "fu": [
+    "wp-nllb",
+    "masakhane",
+    "wp-bhashini"
+   ]
+  },
+  {
+   "id": "dbl",
+   "t": "El doble uso, de Haber a los drones",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "tecnologia",
+     "id": "habe",
+     "n": "El amoníaco de Haber y Bosch"
+    },
+    {
+     "k": "ia",
+     "id": "mave",
+     "n": "El Proyecto Maven y la protesta en Google"
+    },
+    {
+     "k": "ia",
+     "id": "ucra",
+     "n": "Ucrania: la guerra de los drones"
+    }
+   ],
+   "tx": "La química que fijó el nitrógeno sirvió para fertilizantes y para explosivos; la IA que reconoce objetos en una imagen sirve para diagnosticar enfermedades o para guiar un dron. La historia de la técnica está llena de inventos de doble uso. Los debates sobre cómo controlarlos se repiten.",
+   "fu": [
+    "wp-haber-bosch",
+    "wp-maven",
+    "wp-drones"
+   ]
+  },
+  {
+   "id": "pla",
+   "t": "De PLATO y Logo a la IA en la escuela",
+   "tipo": "transmision",
+   "de": [
+    {
+     "k": "ia",
+     "id": "plat",
+     "n": "PLATO: la enseñanza por computadora"
+    },
+    {
+     "k": "programacion",
+     "id": "logo",
+     "n": "Logo y la tortuga"
+    },
+    {
+     "k": "programacion",
+     "id": "basi",
+     "n": "BASIC"
+    },
+    {
+     "k": "ia",
+     "id": "pekn",
+     "n": "La IA, obligatoria en las escuelas de Pekín"
+    }
+   ],
+   "tx": "PLATO, BASIC y Logo nacieron en los años sesenta con la misma idea: que la computadora ayudara a aprender. Sesenta años después la IA se enseña como asignatura y los modelos de lenguaje hacen de tutores.",
+   "fu": [
+    "wp-plato",
+    "wp-logo",
+    "wp-basic",
+    "cd-pekin"
+   ]
+  },
+  {
+   "id": "agr2",
+   "t": "Del arroz milagroso a la máquina que ve cada planta",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "tecnologia",
+     "id": "ir8",
+     "n": "El arroz IR8 y la revolución verde"
+    },
+    {
+     "k": "ia",
+     "id": "agri",
+     "n": "Ver cada planta"
+    }
+   ],
+   "tx": "La revolución verde multiplicó las cosechas con variedades nuevas, abonos y pesticidas aplicados a todo el campo. La agricultura de precisión intenta dar a cada planta solo lo que necesita, con cámaras y redes neuronales.",
+   "fu": [
+    "wp-ir8",
+    "tc-blueriver"
+   ]
+  },
+  {
+   "id": "maz2",
+   "t": "El maíz, del Balsas al gusano cogollero",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "tecnologia",
+     "id": "maiz",
+     "n": "El maíz del Balsas"
+    },
+    {
+     "k": "ia",
+     "id": "nuru",
+     "n": "Nuru: la luz en el teléfono del agricultor"
+    }
+   ],
+   "tx": "El maíz domesticado hace unos nueve mil años en el valle del Balsas es hoy el alimento básico de cientos de millones de africanos. Cuando una plaga americana, el gusano cogollero, llegó a África en 2016, una aplicación con IA ayudó a reconocerla en el teléfono.",
+   "fu": [
+    "wp-maiz",
+    "fao-nuru"
+   ]
   }
  ],
  "fuentes": [
@@ -6259,6 +6463,143 @@
    },
    "enlace": "https://en.wikipedia.org/wiki/Bhashini",
    "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-mt",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Machine translation",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Machine_translation",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-humanoid",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Humanoid robot",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Humanoid_robot",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-georgetown",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Georgetown–IBM experiment",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Georgetown%E2%80%93IBM_experiment",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-nllb",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "NLLB",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/NLLB",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "masakhane",
+   "autoria": "Masakhane",
+   "titulo": "Masakhane: a grassroots NLP community for Africa, by Africans",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://www.masakhane.io/",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-maven",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Project Maven",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Project_Maven",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-drones",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Drone warfare",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Drone_warfare",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-plato",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "PLATO (computer system)",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/PLATO_%28computer_system%29",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-logo",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Logo (programming language)",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Logo_(programming_language)",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "cd-pekin",
+   "autoria": "China Daily",
+   "titulo": "Beijing semester kicks off with a scientific focus",
+   "anio": 2025,
+   "enlace": "https://www.chinadaily.com.cn/a/202509/05/WS68ba3adfa3108622abc9efa2.html",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-ir8",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "IR8",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/IR8",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "tc-blueriver",
+   "autoria": "TechCrunch",
+   "titulo": "After scrapping Monsanto deal, Deere agrees to buy precision farming startup Blue River for $305M",
+   "anio": 2017,
+   "enlace": "https://techcrunch.com/2017/09/06/after-scraping-monsanto-deal-deere-agrees-to-buy-precision-farming-startup-blue-river-for-305m",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "fao-nuru",
+   "autoria": "FAO",
+   "titulo": "Nuru becomes African farmers’ newest ally against Fall Armyworm",
+   "anio": 2018,
+   "enlace": "https://www.fao.org/newsroom/detail/Nuru-becomes-African-farmers-newest-ally-against-Fall-Armyworm/en",
+   "licencia": "página pública; se cita y se resume",
    "consulta": "2026-12-22"
   }
  ]
