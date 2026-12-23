@@ -15,7 +15,7 @@ BASE = 'https://concordancia.ernestocisneros.art'
 SITIO = 'Atlas Comparado de las Culturas'
 AUTOR = 'Ernesto Cisneros Cino'
 MESES = {m: i + 1 for i, m in enumerate('enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre'.split())}
-GENERADAS = ['caminos', 'fichas', 'fuentes', 'pensamiento', 'textos', 'palabras', 'acerca', 'buscar', 'lenguas', 'musica', 'arte', 'arquitectura', 'artes', 'ciencia', 'ciencias', 'tecnologia', 'computacion', 'programacion', 'ia']
+GENERADAS = ['caminos', 'fichas', 'fuentes', 'pensamiento', 'textos', 'palabras', 'acerca', 'buscar', 'lenguas', 'musica', 'arte', 'arquitectura', 'artes', 'ciencia', 'ciencias', 'medicina', 'vida', 'tecnologia', 'computacion', 'programacion', 'ia']
 
 def leer(p): return open(os.path.join(RAIZ, p), encoding='utf-8').read()
 def jl(p): return json.loads(leer(p))
@@ -177,7 +177,7 @@ def pagina(ruta, titulo, desc, cuerpo, ld=None, crumbs=(), prio='0.6', tipo='art
 <body>
 <a class="salta" href="#contenido">Saltar al contenido</a>
 <header class="cab"><div class="in"><a class="marca" href="{rel}">{SITIO}</a>
-<nav aria-label="Secciones"><a href="{rel}caminos/">Caminos</a><a href="{rel}fichas/">Fichas</a><a href="{rel}pensamiento/">Historia del pensamiento</a><a href="{rel}fuentes/">Fuentes</a><a href="{rel}textos/">Textos</a><a href="{rel}palabras/">Palabras</a><a href="{rel}lenguas/">Lenguas</a><a href="{rel}moderno/">Mundo moderno</a><a href="{rel}matematicas/">Matemáticas</a><a href="{rel}dinero/">Dinero</a><a href="{rel}artes/">Las artes</a><a href="{rel}ciencias/">Las ciencias</a><a href="{rel}acerca/">Acerca</a><a href="{rel}buscar/">Buscar</a></nav></div></header>
+<nav aria-label="Secciones"><a href="{rel}caminos/">Caminos</a><a href="{rel}fichas/">Fichas</a><a href="{rel}pensamiento/">Historia del pensamiento</a><a href="{rel}fuentes/">Fuentes</a><a href="{rel}textos/">Textos</a><a href="{rel}palabras/">Palabras</a><a href="{rel}lenguas/">Lenguas</a><a href="{rel}moderno/">Mundo moderno</a><a href="{rel}matematicas/">Matemáticas</a><a href="{rel}dinero/">Dinero</a><a href="{rel}artes/">Las artes</a><a href="{rel}ciencias/">Las ciencias</a><a href="{rel}vida/">La vida</a><a href="{rel}acerca/">Acerca</a><a href="{rel}buscar/">Buscar</a></nav></div></header>
 <main id="contenido" class="in">
 <nav class="migas" aria-label="Ruta">{nav}</nav>
 {cuerpo}
@@ -940,6 +940,26 @@ def _ciencias():
 _ciencias()
 
 
+MED = jl('datos/medicina.json')
+_mdesc2 = 'Historia de la medicina, primer capítulo de la Fase IV del atlas: %d hitos de %d zonas del mundo, de las trepanaciones del Neolítico a las vacunas de ARN mensajero, con fecha, grado de certeza y fuentes; %d vínculos y %d campos con su historia. Explica, no prescribe.' % (len(MED['hitos']), len({h['z'] for h in MED['hitos']}), len(MED['vinculos']), len(MED.get('ramas', [])))
+tema_pagina(MED, 'medicina/', 'medicina', 'Historia de la medicina',
+            'Cómo han entendido las sociedades la enfermedad y cómo aprendieron a curar: Egipto, Mesopotamia, Grecia, la India, China, el mundo islámico, África, América y Europa. Se distingue lo que una cultura practicó de lo que se ha demostrado que funciona. Los remedios se cuentan como historia, sin cantidades, preparaciones ni modos de uso; nada de esta página sustituye la atención de un profesional sanitario. Está pendiente de revisión por profesionales cualificados. Es el primer capítulo de <a href="../vida/">La vida, el cuerpo y la medicina</a>, la Fase IV del atlas.',
+            _mdesc2, 'Los campos de la medicina', 'Ocho campos: anatomía y fisiología, cirugía y anestesia, remedios y fármacos, epidemias y salud pública, microbios y vacunas, diagnóstico e imagen, hospitales, escuelas y ética, sistemas médicos de tradición.', 'Tipos', 'Campos', pag='vida/')
+# Página interactiva «La vida, el cuerpo y la medicina» (Fase IV), con la misma mecánica que «Las ciencias».
+def _vida():
+    ix = open(os.path.join(RAIZ, 'index.html'), encoding='utf-8').read()
+    css = ''.join('<style>%s</style>' % x for x in re.findall(r'<style>(.*?)</style>', ix, re.S))
+    fv = re.search(r'<script>(/\* Los datos se piden con la versión.*?)</script>', ix, re.S).group(1)
+    i = ix.index('function temaT('); j = ix.index("temaT('mt'", i)
+    ver = re.search(r'<span class="ver">(.*?)</span>', ix).group(1)
+    t = open(os.path.join(RAIZ, 'scripts', 'web', 'vida.html'), encoding='utf-8').read()
+    t = re.sub(r'<!-- Plantilla.*?-->\n', '', t, flags=re.S)
+    for k, v in (('{{CSS}}', css), ('{{FETCHV}}', fv), ('{{TEMAT}}', ix[i:j].rstrip()), ('{{VER}}', ver), ('{{VERPIE}}', 'v' + VERSION), ('{{BASE}}', BASE), ('{{NHMD}}', str(len(MED['hitos']))), ('{{NZMD}}', str(len({h['z'] for h in MED['hitos']}))), ('{{DESC}}', E(recorta('La vida, el cuerpo y la medicina, Fase IV del atlas: la historia de la medicina (%d hitos) en todo el mundo, de las trepanaciones del Neolítico a las vacunas de ARN mensajero, con fecha, grado de certeza y fuentes. Explica, no prescribe.' % len(MED['hitos']))))):
+        t = t.replace(k, v)
+    SALIDA['vida/index.html'] = t
+    PAGINAS.append(('vida/', '0.8'))
+_vida()
+
 # tabla comparativa de las lenguas del catálogo
 def _familia(l):
     c = cadena(l); f = [x for x in c if x['nivel'] == 'familia']
@@ -1484,6 +1504,8 @@ L = [f'# {SITIO}', '', f'> Atlas de religiones, mitos y pensamiento comparados, 
      '- ' + md_link('Historia de la computación', 'computacion/') + ': %d hitos por zonas del mundo con fecha, certeza y fuentes, %d vínculos y %d campos.' % (len(COM['hitos']), len(COM['vinculos']), len(COM.get('ramas', []))),
      '- ' + md_link('Historia de los lenguajes de programación', 'programacion/') + ': %d hitos por zonas del mundo con fecha, certeza y fuentes, %d vínculos y %d campos.' % (len(PRG['hitos']), len(PRG['vinculos']), len(PRG.get('ramas', []))),
      '- ' + md_link('Historia de la inteligencia artificial', 'ia/') + ': %d hitos por zonas del mundo con fecha, certeza y fuentes, %d vínculos y debates y %d campos.' % (len(IAD['hitos']), len(IAD['vinculos']), len(IAD.get('ramas', []))),
+     '- ' + md_link('La vida, el cuerpo y la medicina (Fase IV)', 'vida/') + ': página interactiva de la historia de la medicina.',
+     '- ' + md_link('Historia de la medicina', 'medicina/') + ': %d hitos por zonas del mundo con fecha, certeza y fuentes, %d vínculos entre tradiciones y %d campos. Explica, no prescribe.' % (len(MED['hitos']), len(MED['vinculos']), len(MED.get('ramas', []))),
      '- ' + md_link('Cruces entre disciplinas', 'datos/cruces.json') + ': %d cruces que unen hitos de matemáticas, dinero, música, arte, arquitectura, ciencias, el mapa, el mundo moderno y otras secciones, cada uno con su tipo y sus fuentes.' % len(jl('datos/cruces.json')['cruces']),
      '- ' + md_link('Acerca', 'acerca/') + ': método, autor, cómo citar y licencias.', '', '## Fichas', '']
 for k, n in FAM:

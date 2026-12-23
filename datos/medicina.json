@@ -1,0 +1,2193 @@
+{
+ "nota": "Historia de la medicina, primer capítulo de la Fase IV del atlas (La vida, el cuerpo y la medicina): hitos por zonas del mundo, con su fecha, su grado de certeza y sus fuentes; los vínculos entre ellos (transmisiones documentadas, paralelos y debates); los campos de la medicina con su historia y protagonistas. Explica, no prescribe: los remedios se cuentan como historia, sin cantidades, preparaciones ni modos de uso. Se distingue lo documentado como práctica histórica de lo que tiene eficacia demostrada. Nada de este capítulo sustituye la atención médica profesional; está pendiente de revisión por profesionales cualificados.",
+ "zonas": [
+  {
+   "id": "afr",
+   "n": "África",
+   "color": "#C9A227"
+  },
+  {
+   "id": "mes",
+   "n": "Mesopotamia y Levante",
+   "color": "#C8553D"
+  },
+  {
+   "id": "gre",
+   "n": "Grecia y el Mediterráneo",
+   "color": "#5B7DB1"
+  },
+  {
+   "id": "isl",
+   "n": "Persia y el mundo islámico",
+   "color": "#7FA35B"
+  },
+  {
+   "id": "ind",
+   "n": "India y Asia del Sur",
+   "color": "#E07A5F"
+  },
+  {
+   "id": "chi",
+   "n": "China y Asia oriental",
+   "color": "#3FBFB0"
+  },
+  {
+   "id": "eur",
+   "n": "Europa",
+   "color": "#8C7AE6"
+  },
+  {
+   "id": "ame",
+   "n": "América",
+   "color": "#B07AA1"
+  },
+  {
+   "id": "glo",
+   "n": "El mundo conectado",
+   "color": "#9AA5B1"
+  }
+ ],
+ "hitos": [
+  {
+   "id": "trep",
+   "t": "Las trepanaciones del Neolítico",
+   "z": "eur",
+   "a": -5500,
+   "b": -2000,
+   "c": "h",
+   "tx": "Abrir un orificio en el cráneo de una persona viva es una de las operaciones más antiguas de las que hay pruebas arqueológicas. Los cráneos trepanados aparecen desde el Neolítico; en Europa central son frecuentes. Se hacían con piedra, obsidiana, bronce o hueso. El hueso cicatrizado alrededor del agujero muestra que muchos pacientes sobrevivieron. Para qué se hacía no siempre se sabe: curar una herida de la cabeza, aliviar un mal o un motivo ritual.",
+   "fu": [
+    "wp-trepanacion"
+   ]
+  },
+  {
+   "id": "pese",
+   "t": "Peseshet y la médica que nunca existió",
+   "z": "afr",
+   "a": -2600,
+   "b": -2500,
+   "c": "h",
+   "tx": "Peseshet vivió en Egipto bajo la cuarta dinastía y llevó el título de «señora supervisora de las médicas»: prueba de que había mujeres que ejercían la medicina, aunque no se sabe si ella misma lo hacía. A menudo se repite que la primera médica fue Merit-Ptah, de hacia 2700 antes de nuestra era. (Nota del proyecto: Merit-Ptah es probablemente una invención de 1938 nacida de una confusión con Peseshet; el caso muestra cómo un dato sin fuente original se copia de libro en libro.)",
+   "fu": [
+    "wp-peseshet",
+    "wp-merit-ptah"
+   ]
+  },
+  {
+   "id": "imho",
+   "t": "Imhotep, convertido en dios sanador",
+   "z": "afr",
+   "a": -2650,
+   "c": "t",
+   "tx": "Imhotep fue canciller del faraón Djoser y quizá el arquitecto de su pirámide escalonada. Ningún texto de su tiempo lo presenta como médico; ninguno lo nombra en los 1.200 años siguientes a su muerte. Después fue glorificado poco a poco hasta ser adorado como dios; los griegos lo identificaron con Asclepio. La figura del Imhotep médico es una tradición tardía, no un dato de su vida.",
+   "fu": [
+    "wp-imhotep"
+   ]
+  },
+  {
+   "id": "edsm",
+   "t": "El papiro Edwin Smith: la cirugía de las heridas",
+   "z": "afr",
+   "a": -1600,
+   "c": "h",
+   "tx": "Es el tratado de cirugía de traumatismos más antiguo que se conoce: 48 casos de heridas, fracturas, luxaciones y tumores, cada uno con su examen, su diagnóstico y su pronóstico, sin recurrir a la magia. La copia es de hacia 1600 antes de nuestra era; el original podría remontarse al Reino Antiguo. Lleva el nombre de Edwin Smith, que lo compró en 1862.",
+   "fu": [
+    "wp-edwin-smith"
+   ]
+  },
+  {
+   "id": "ebrs",
+   "t": "El papiro Ebers",
+   "z": "afr",
+   "a": -1550,
+   "c": "h",
+   "tx": "Uno de los papiros médicos egipcios más antiguos y extensos, de hacia 1550 antes de nuestra era. Reúne remedios a base de plantas y otras sustancias junto con conjuros, para males de todo el cuerpo. Georg Ebers lo compró en Luxor en el invierno de 1873 a 1874; hoy está en la biblioteca de la Universidad de Leipzig. (Nota del proyecto: sus remedios se citan como historia; el atlas no da recetas ni modos de uso.)",
+   "fu": [
+    "wp-ebers"
+   ]
+  },
+  {
+   "id": "hamm",
+   "t": "Las leyes de Hammurabi sobre los médicos",
+   "z": "mes",
+   "a": -1754,
+   "c": "h",
+   "tx": "El código que el rey Hammurabi de Babilonia hizo grabar hacia 1754 antes de nuestra era fija los honorarios del médico y sus castigos. Si operaba con una lanceta de bronce a un hombre libre y lo salvaba, cobraba diez siclos de plata; si el paciente moría, le cortaban la mano. Los honorarios y las penas cambiaban según la condición social del enfermo: libre, subordinado o esclavo.",
+   "fu": [
+    "wp-hammurabi",
+    "oracc-cirugia"
+   ]
+  },
+  {
+   "id": "esag",
+   "t": "El manual de diagnóstico de Esagil-kin-apli",
+   "z": "mes",
+   "a": -1067,
+   "b": -1046,
+   "c": "h",
+   "tx": "Esagil-kin-apli, sabio mayor del rey babilonio Adad-apla-iddina, reunió el Sakikku, un manual que parte de los síntomas para deducir la causa del mal, muchas veces atribuida a un dios o un demonio. También da el pronóstico. Fue el texto de referencia de la medicina mesopotámica durante todo el primer milenio antes de nuestra era.",
+   "fu": [
+    "wp-esagil"
+   ]
+  },
+  {
+   "id": "hipo",
+   "t": "El corpus hipocrático",
+   "z": "gre",
+   "a": -430,
+   "b": -330,
+   "c": "h",
+   "tx": "Unas sesenta obras médicas griegas asociadas a Hipócrates de Cos, de autores en su mayoría desconocidos y de épocas, estilos y opiniones distintos. Explican la enfermedad por causas naturales, no por castigo divino. Entienden la salud como equilibrio de los humores del cuerpo. El juramento hipocrático, que obliga al médico a no hacer daño y a guardar secreto, es la expresión de ética médica más antigua de Occidente.",
+   "fu": [
+    "wp-hipocratico",
+    "wp-juramento"
+   ]
+  },
+  {
+   "id": "alej",
+   "t": "Herófilo y Erasístrato abren el cuerpo humano",
+   "z": "gre",
+   "a": -300,
+   "b": -250,
+   "c": "h",
+   "tx": "En Alejandría, bajo los Ptolomeos, Herófilo de Calcedonia fue el primero en hacer disecciones sistemáticas de cadáveres humanos; con Erasístrato describió los nervios y su papel en el movimiento. Sus obras se perdieron. Tertuliano, cristiano del siglo III, los acusó de haber hecho vivisecciones de presos; muchos historiadores lo ponen en duda.",
+   "fu": [
+    "wp-herofilo",
+    "wp-erasistrato"
+   ]
+  },
+  {
+   "id": "gale",
+   "t": "Galeno, la autoridad de catorce siglos",
+   "z": "gre",
+   "a": 160,
+   "b": 200,
+   "c": "h",
+   "tx": "Galeno de Pérgamo, médico griego en la Roma del siglo II, fue médico de varios emperadores y escribió sobre anatomía, fisiología, farmacología y lógica. Como en Roma no se diseccionaban cadáveres humanos, buena parte de su anatomía venía de animales. Sus obras fueron la base de la medicina en el mundo islámico y en Europa hasta el Renacimiento.",
+   "fu": [
+    "wp-galeno"
+   ]
+  },
+  {
+   "id": "chrk",
+   "t": "La Charaka Samhita",
+   "z": "ind",
+   "a": -100,
+   "b": 200,
+   "c": "h",
+   "tx": "Texto sánscrito de ayurveda atribuido a Charaka, que revisó entre el siglo I antes de nuestra era y el II después una obra más antigua de Agnivesha. En ocho libros explica el cuerpo, las causas y los síntomas de las enfermedades, la teoría de los tres doshas y la importancia de la dieta, la higiene y la prevención. Es, con la Sushruta Samhita, uno de los dos textos fundacionales de la medicina de la India.",
+   "fu": [
+    "wp-charaka"
+   ]
+  },
+  {
+   "id": "susr",
+   "t": "La Sushruta Samhita y la reconstrucción de la nariz",
+   "z": "ind",
+   "a": -200,
+   "b": 600,
+   "c": "d",
+   "tx": "Compendio sánscrito de medicina con capítulos únicos sobre la formación del cirujano, los instrumentos y las operaciones. Describe la reconstrucción de una nariz cortada con un colgajo de piel de la mejilla. Su fecha se discute: las propuestas van de 2000 antes de nuestra era al siglo VI; para el historiador Jan Meulenbeld se empezó a escribir en los últimos siglos antes de nuestra era y se completó después. El manuscrito más antiguo, de 878, está en Katmandú.",
+   "fu": [
+    "wp-sushruta"
+   ]
+  },
+  {
+   "id": "hdnj",
+   "t": "El Canon interno del Emperador Amarillo",
+   "z": "chi",
+   "a": -300,
+   "b": 200,
+   "c": "d",
+   "tx": "El Huangdi Neijing, en forma de diálogo entre el mítico Emperador Amarillo y sus ministros, es desde hace más de dos mil años el texto doctrinal de la medicina china: el equilibrio del yin y el yang, el qi, los canales del cuerpo y la acupuntura. Se compiló entre el siglo IV antes de nuestra era y el III después; los textos médicos hallados en Mawangdui en los años setenta cambiaron la idea que se tenía de su fecha.",
+   "fu": [
+    "wp-neijing"
+   ]
+  },
+  {
+   "id": "zhan",
+   "t": "Zhang Zhongjing y las enfermedades del frío",
+   "z": "chi",
+   "a": 200,
+   "b": 220,
+   "c": "h",
+   "tx": "Al final de la dinastía Han, Zhang Zhongjing compiló el Shanghan lun, tratado sobre las enfermedades febriles, uno de los manuales clínicos completos más antiguos del mundo. Ordena los síntomas en fases y asocia a cada una su tratamiento. Es una de las cuatro obras canónicas de la medicina tradicional china y de la japonesa.",
+   "fu": [
+    "wp-zhang-zhongjing",
+    "wp-shanghan"
+   ]
+  },
+  {
+   "id": "huat",
+   "t": "Hua Tuo y la anestesia de la que se perdió la fórmula",
+   "z": "chi",
+   "a": 200,
+   "c": "t",
+   "tx": "Según historias escritas décadas y siglos después de su muerte, el médico Hua Tuo operaba a sus pacientes tras dormirlos con vino y un preparado de plantas llamado mafeisan. La fórmula se perdió y no puede comprobarse qué contenía ni cómo actuaba. Se le atribuye también una gimnasia que imita a cinco animales.",
+   "fu": [
+    "wp-hua-tuo"
+   ]
+  },
+  {
+   "id": "ghon",
+   "t": "Ge Hong y el ajenjo dulce",
+   "z": "chi",
+   "a": 340,
+   "c": "h",
+   "tx": "El sabio taoísta Ge Hong escribió en el siglo IV las Fórmulas de urgencia al alcance del codo, considerado el origen de los primeros auxilios en la medicina china. Entre otras cosas recomienda contra las fiebres intermitentes un extracto de Artemisia annua, el ajenjo dulce. Dieciséis siglos después esa línea inspiró a Tu Youyou, que aisló de la misma planta la artemisinina contra la malaria.",
+   "fu": [
+    "wp-ge-hong"
+   ]
+  },
+  {
+   "id": "bima",
+   "t": "Los bimaristanes, hospitales del mundo islámico",
+   "z": "isl",
+   "a": 800,
+   "b": 1500,
+   "c": "h",
+   "tx": "El primer bimaristán propiamente dicho fue probablemente el que fundó en Bagdad el califa Harún al-Rashid, inspirado en el hospital y escuela de Gundishapur, donde se habían reunido las medicinas griega, persa e india. Los más conocidos estuvieron en Bagdad, Damasco y El Cairo: atendían enfermos de cualquier condición y eran también escuelas. Los detalles de la fundación de Bagdad se discuten.",
+   "fu": [
+    "wp-bimaristan"
+   ]
+  },
+  {
+   "id": "razv",
+   "t": "Al-Razi distingue la viruela del sarampión",
+   "z": "isl",
+   "a": 900,
+   "b": 925,
+   "c": "h",
+   "tx": "El médico persa Abu Bakr al-Razi, jefe de los hospitales de Bagdad y de Rayy, escribió a principios del siglo X un tratado que separa por sus síntomas dos enfermedades que entonces se confundían: la viruela y el sarampión. Es una de las primeras descripciones clínicas diferenciales. Defendía observar y comprobar; se le recuerda por atender igual a ricos y pobres.",
+   "fu": [
+    "wp-razi"
+   ]
+  },
+  {
+   "id": "cano",
+   "t": "El Canon de Avicena",
+   "z": "isl",
+   "a": 1025,
+   "c": "h",
+   "tx": "Ibn Sina, Avicena, terminó en 1025 el Canon de medicina, una enciclopedia en cinco libros que resume lo que el mundo islámico sabía de medicina, con aportes griegos, persas, indios y chinos. Traducido al latín en Toledo en el siglo XII, fue manual de las universidades europeas hasta la Edad Moderna. Sigue siendo un texto central de la medicina unani.",
+   "fu": [
+    "wp-canon"
+   ]
+  },
+  {
+   "id": "nafi",
+   "t": "Ibn al-Nafis y la circulación pulmonar",
+   "z": "isl",
+   "a": 1240,
+   "c": "h",
+   "tx": "En su Comentario a la anatomía del Canon, escrito hacia los 29 años, el médico de Damasco y El Cairo Ibn al-Nafis describió por primera vez que la sangre pasa del lado derecho del corazón al izquierdo a través de los pulmones. Galeno enseñaba que pasaba por poros del tabique.",
+   "fu": [
+    "wp-nafis"
+   ]
+  },
+  {
+   "id": "sale",
+   "t": "La escuela de Salerno",
+   "z": "eur",
+   "a": 900,
+   "b": 1200,
+   "c": "h",
+   "tx": "En Salerno, al sur de Italia, funcionó desde el siglo IX la primera escuela de medicina de Europa, la más importante entre los siglos X y XII. Unió la tradición de Hipócrates, Galeno y Dioscórides con la medicina árabe que llegaba por traducciones y por el contacto con Sicilia. Admitía mujeres: Trota de Salerno, del siglo XII, es la más conocida. (Nota del proyecto: qué obras de las llamadas Trotula escribió ella se discute.)",
+   "fu": [
+    "wp-salerno",
+    "wp-trota"
+   ]
+  },
+  {
+   "id": "cons",
+   "t": "Constantino el Africano traduce del árabe",
+   "z": "eur",
+   "a": 1077,
+   "b": 1087,
+   "c": "h",
+   "tx": "Nacido en Ifriqiya, en el norte de África, Constantino llegó a Salerno y terminó sus días como monje en Montecassino. Allí tradujo al latín tratados médicos escritos en árabe, que dieron a la escuela de Salerno y a Europa obras griegas y árabes desconocidas en latín. Su origen y su religión de nacimiento se discuten.",
+   "fu": [
+    "wp-constantino"
+   ]
+  },
+  {
+   "id": "pest",
+   "t": "La peste negra",
+   "z": "glo",
+   "a": 1346,
+   "b": 1353,
+   "c": "h",
+   "tx": "La pandemia de peste que recorrió Europa, el norte de África y Oriente Medio entre 1346 y 1353 mató a entre el 30 y el 60 % de los europeos y a cerca de un tercio de la población de Oriente Medio. La causaba la bacteria Yersinia pestis, que transmiten las pulgas, algo que nadie sabía entonces. Sus efectos sobre la población, la economía y la cultura duraron siglos.",
+   "fu": [
+    "wp-peste-negra"
+   ]
+  },
+  {
+   "id": "quar",
+   "t": "Ragusa inventa la cuarentena",
+   "z": "eur",
+   "a": 1377,
+   "c": "h",
+   "tx": "El 27 de julio de 1377 el Gran Consejo de Ragusa, la actual Dubrovnik, aprobó que quien llegara de zonas con peste esperara treinta días antes de entrar en la ciudad. Es la primera ley de aislamiento obligatorio de viajeros y mercancías que se conoce. Más tarde el plazo se alargó a cuarenta días, la quarantena que dio nombre a la medida.",
+   "fu": [
+    "wp-cuarentena",
+    "jstor-ragusa"
+   ]
+  },
+  {
+   "id": "quin",
+   "t": "La corteza de la quina",
+   "z": "ame",
+   "a": 1630,
+   "b": 1820,
+   "c": "h",
+   "tx": "Los árboles del género Cinchona, nativos de los bosques andinos, dan una corteza contra las fiebres palúdicas que los europeos conocieron en el siglo XVII y que se volvió uno de los remedios más buscados del mundo. De ella se aisló la quinina en 1820. Más tarde se plantaron cinchonas en la India y en Java. (Nota del proyecto: cómo la usaban antes los pueblos andinos se conoce mal; el atlas no da modos de uso.)",
+   "fu": [
+    "wp-quina"
+   ]
+  },
+  {
+   "id": "vesa",
+   "t": "Vesalio corrige a Galeno",
+   "z": "eur",
+   "a": 1543,
+   "c": "h",
+   "tx": "En 1543 Andrés Vesalio, profesor en Padua, publicó De humani corporis fabrica, un atlas del cuerpo humano basado en sus propias disecciones, con grabados de gran calidad. Mostró que varias afirmaciones de Galeno valían para animales pero no para personas. Es el libro que funda la anatomía moderna.",
+   "fu": [
+    "wp-vesalio"
+   ]
+  },
+  {
+   "id": "pare",
+   "t": "Ambroise Paré deja el aceite hirviendo",
+   "z": "eur",
+   "a": 1537,
+   "b": 1545,
+   "c": "h",
+   "tx": "Las heridas de arma de fuego se creían envenenadas y se cauterizaban con hierro al rojo o aceite hirviendo, lo que mataba a muchos heridos. En la campaña del Piamonte de 1537, sin aceite, el cirujano barbero Paré aplicó un vendaje frío y vio que sus pacientes se recuperaban mejor. Promovió también ligar las arterias en las amputaciones en vez de cauterizarlas, una técnica que ya habían descrito Celso y al-Zahrawi.",
+   "fu": [
+    "wp-pare"
+   ]
+  },
+  {
+   "id": "harv",
+   "t": "Harvey y la circulación de la sangre",
+   "z": "eur",
+   "a": 1628,
+   "c": "h",
+   "tx": "En 1628 el médico inglés William Harvey publicó De motu cordis: el corazón bombea la sangre, que da la vuelta completa al cuerpo por las arterias y vuelve por las venas. Lo demostró con experimentos y con cálculos de la cantidad de sangre que mueve el corazón. Acabó con la idea de Galeno de que la sangre se fabricaba sin cesar en el hígado.",
+   "fu": [
+    "wp-harvey"
+   ]
+  },
+  {
+   "id": "varo",
+   "t": "La variolización",
+   "z": "chi",
+   "a": 1567,
+   "b": 1700,
+   "c": "h",
+   "tx": "Para protegerse de la viruela se inoculaba material de enfermos con formas leves: la persona pasaba una viruela menos grave y quedaba protegida. Morían de la inoculación entre el 1 y el 2 % de los variolizados, frente al 30 % de quienes se contagiaban de forma natural. La técnica se practicó en China, la India, partes de África y Oriente Medio antes de llegar a Inglaterra y a América del Norte en la década de 1720. En China está documentada en los siglos XVI y XVII, entre otros por Wan Quan.",
+   "fu": [
+    "wp-variolacion"
+   ]
+  },
+  {
+   "id": "ones",
+   "t": "Onésimo enseña la variolización en Boston",
+   "z": "ame",
+   "a": 1721,
+   "c": "h",
+   "tx": "Onésimo, un africano esclavizado, explicó a su dueño, el pastor Cotton Mather, el método de la variolización que se practicaba en su tierra. Cuando estalló la viruela en Boston en 1721, Mather lo defendió con ese conocimiento, contra mucha oposición. La práctica se extendió a otras colonias. El mismo año, en Londres, Mary Wortley Montagu promovía la técnica que había visto en Constantinopla.",
+   "fu": [
+    "wp-onesimo",
+    "wp-montagu"
+   ]
+  },
+  {
+   "id": "lind",
+   "t": "James Lind y el escorbuto",
+   "z": "eur",
+   "a": 1747,
+   "c": "h",
+   "tx": "El médico naval escocés James Lind repartió a marineros con escorbuto en grupos con tratamientos distintos y comparó los resultados: solo mejoraron de verdad los que comieron cítricos. Es uno de los primeros ensayos clínicos de los que hay registro. La Armada británica tardó décadas en incorporar los cítricos a la dieta de sus barcos.",
+   "fu": [
+    "wp-lind"
+   ]
+  },
+  {
+   "id": "jenn",
+   "t": "Jenner y la primera vacuna",
+   "z": "eur",
+   "a": 1796,
+   "b": 1798,
+   "c": "h",
+   "tx": "En 1796 Edward Jenner mostró que una infección con la viruela de las vacas, mucho más leve, protegía contra la viruela humana. Lo publicó en 1798; de variolae vaccinae vienen las palabras vacuna y vacunación. Era mucho más segura que la variolización. En su época la viruela mataba a cerca del 10 % de la población mundial.",
+   "fu": [
+    "wp-jenner",
+    "wp-vacuna-viruela"
+   ],
+   "moderno": [
+    "jenn"
+   ]
+  },
+  {
+   "id": "hana",
+   "t": "Hanaoka Seishū opera con anestesia general",
+   "z": "chi",
+   "a": 1804,
+   "c": "h",
+   "tx": "El cirujano japonés Hanaoka Seishū, que conocía la medicina china y técnicas occidentales aprendidas por los estudios holandeses, buscó durante veinte años recrear la anestesia de Hua Tuo. El 13 de octubre de 1804 operó de un cáncer de mama a Kan Aiya, de 60 años, dormida con su preparado, el tsūsensan. Es el primer registro fiable de una operación con anestesia general. Su esposa, voluntaria en los experimentos, perdió la vista. (Nota del proyecto: la planta principal del preparado es tóxica; el atlas no da su composición.)",
+   "fu": [
+    "wp-hanaoka"
+   ]
+  },
+  {
+   "id": "mort",
+   "t": "La anestesia con éter, en Boston",
+   "z": "ame",
+   "a": 1846,
+   "c": "h",
+   "tx": "El 16 de octubre de 1846, en el Hospital General de Massachusetts, el dentista William Morton hizo la primera demostración pública de una operación con éter inhalado. La noticia corrió por el mundo en pocos meses y la anestesia se volvió parte de la cirugía. Otros, como el médico Crawford Long, la habían usado antes sin publicarlo; la prioridad se disputó durante años.",
+   "fu": [
+    "wp-morton"
+   ]
+  },
+  {
+   "id": "semm",
+   "t": "Semmelweis y las manos de los médicos",
+   "z": "eur",
+   "a": 1847,
+   "c": "h",
+   "tx": "En el Hospital General de Viena las parturientas atendidas por médicos morían de fiebre puerperal tres veces más que las atendidas por comadronas. En 1847 Ignaz Semmelweis exigió a los médicos lavarse las manos con una solución de cloruro de cal: la mortalidad bajó de cerca del 18 % a menos del 2 %. Sus colegas rechazaron la idea durante años.",
+   "fu": [
+    "wp-semmelweis"
+   ]
+  },
+  {
+   "id": "snow",
+   "t": "John Snow y la bomba de Broad Street",
+   "z": "eur",
+   "a": 1854,
+   "c": "h",
+   "tx": "Durante un brote de cólera en el Soho de Londres, que mató a 420 personas, el médico John Snow anotó las casas de los muertos en un mapa y señaló una bomba de agua de Broad Street como origen. Contra la teoría de los miasmas, sostuvo que el cólera se transmitía por el agua contaminada. Su trabajo es uno de los fundamentos de la epidemiología y llevó a reformar el agua y el alcantarillado de las ciudades.",
+   "fu": [
+    "wp-broad-street",
+    "wp-snow"
+   ]
+  },
+  {
+   "id": "nigh",
+   "t": "Florence Nightingale cuenta los muertos",
+   "z": "eur",
+   "a": 1855,
+   "b": 1860,
+   "c": "h",
+   "tx": "Durante la guerra de Crimea, Florence Nightingale dirigió a las enfermeras del hospital militar de Scutari, en Constantinopla. Mostró con estadísticas y diagramas que la mayoría de los soldados morían de enfermedades evitables más que de heridas. Fundó la enfermería moderna. En la misma guerra, la jamaicana Mary Seacole atendió a soldados enfermos en su British Hotel. (Nota del proyecto: algunos historiadores creen que la prensa de la época exageró los logros de Nightingale en Crimea.)",
+   "fu": [
+    "wp-nightingale",
+    "wp-seacole"
+   ]
+  },
+  {
+   "id": "past",
+   "t": "Pasteur y los microbios",
+   "z": "eur",
+   "a": 1857,
+   "b": 1885,
+   "c": "h",
+   "tx": "El químico Louis Pasteur demostró que la fermentación y la putrefacción las causan microorganismos vivos que vienen del aire, no la generación espontánea. De ahí salieron la pasteurización y la idea de que los gérmenes causan enfermedades. En 1885 aplicó por primera vez a una persona su vacuna contra la rabia.",
+   "fu": [
+    "wp-pasteur"
+   ]
+  },
+  {
+   "id": "list",
+   "t": "Lister y la cirugía antiséptica",
+   "z": "eur",
+   "a": 1867,
+   "c": "h",
+   "tx": "En la Royal Infirmary de Glasgow, Joseph Lister empezó a usar ácido carbólico para limpiar los instrumentos, las heridas, la piel de los pacientes y las manos de los cirujanos. Las infecciones después de operar bajaron de forma drástica. Partía de la idea de Pasteur de que la infección la causan gérmenes que vienen de fuera.",
+   "fu": [
+    "wp-lister"
+   ]
+  },
+  {
+   "id": "koch",
+   "t": "Koch y el bacilo de la tuberculosis",
+   "z": "eur",
+   "a": 1876,
+   "b": 1882,
+   "c": "h",
+   "tx": "El médico alemán Robert Koch identificó la bacteria del carbunco en 1876 y la de la tuberculosis en 1882; después, la del cólera. Probó que un germen concreto causa una enfermedad concreta y dio criterios para demostrarlo. Recibió el Nobel de Medicina en 1905.",
+   "fu": [
+    "wp-koch"
+   ]
+  },
+  {
+   "id": "felk",
+   "t": "Una cesárea en Bunyoro",
+   "z": "afr",
+   "a": 1879,
+   "c": "h",
+   "tx": "En 1879, en Kahura, en el reino de Bunyoro (hoy Uganda), el estudiante de medicina británico Robert Felkin vio cómo un sanador local hacía una cesárea a una mujer de unos veinte años. Usó vino de banana para adormecerla y para limpiarse las manos y el vientre, cerró la herida y la madre se recuperó. Felkin lo publicó en 1884 y concluyó que era una técnica asentada desde hacía tiempo. En Europa la cesárea con supervivencia de la madre era entonces todavía excepcional.",
+   "fu": [
+    "nlm-cesarea",
+    "pamj-bunyoro"
+   ]
+  },
+  {
+   "id": "fiam",
+   "t": "Finlay y el mosquito de la fiebre amarilla",
+   "z": "ame",
+   "a": 1881,
+   "b": 1900,
+   "c": "h",
+   "tx": "En 1881 el médico cubano Carlos Finlay propuso en la Conferencia Sanitaria Internacional que la fiebre amarilla la transmitía un mosquito, hoy llamado Aedes aegypti. La idea fue recibida con burlas. En 1900 la comisión del estadounidense Walter Reed la confirmó en Cuba. La lucha contra el mosquito hizo retroceder la enfermedad.",
+   "fu": [
+    "wp-finlay",
+    "wp-fiebre-amarilla"
+   ]
+  },
+  {
+   "id": "kita",
+   "t": "Kitasato y la antitoxina",
+   "z": "chi",
+   "a": 1890,
+   "b": 1894,
+   "c": "h",
+   "tx": "En Berlín, en 1890, el japonés Kitasato Shibasaburō y Emil von Behring anunciaron el suero con antitoxinas contra la difteria y el tétanos. Behring recibió el primer Nobel de Medicina en 1901; Kitasato no. En 1894, durante una epidemia en Hong Kong, Kitasato identificó el germen de la peste casi al mismo tiempo que Alexandre Yersin.",
+   "fu": [
+    "wp-kitasato"
+   ]
+  },
+  {
+   "id": "rayx",
+   "t": "Los rayos X",
+   "z": "eur",
+   "a": 1895,
+   "c": "h",
+   "tx": "El 8 de noviembre de 1895 el físico Wilhelm Röntgen descubrió unos rayos que atravesaban la carne y no el hueso. En pocos meses los hospitales los usaban para ver fracturas y cuerpos extraños: por primera vez se miraba dentro del cuerpo sin abrirlo. Röntgen recibió en 1901 el primer Nobel de Física.",
+   "fu": [
+    "wp-rontgen"
+   ],
+   "moderno": [
+    "rong"
+   ]
+  },
+  {
+   "id": "ross",
+   "t": "Ronald Ross y el mosquito de la malaria",
+   "z": "ind",
+   "a": 1897,
+   "c": "h",
+   "tx": "Trabajando en el Servicio Médico de la India, en Secunderabad, el británico Ronald Ross encontró en 1897 el parásito de la malaria en el estómago de un mosquito: probó que el mosquito transmite la enfermedad. Recibió el Nobel de Medicina en 1902.",
+   "fu": [
+    "wp-ross"
+   ]
+  },
+  {
+   "id": "salv",
+   "t": "Ehrlich, Hata y la primera bala mágica",
+   "z": "eur",
+   "a": 1909,
+   "b": 1910,
+   "c": "h",
+   "tx": "Paul Ehrlich buscaba sustancias que atacaran a un microbio sin dañar al paciente. En su laboratorio de Fráncfort, el japonés Sahachirō Hata descubrió en 1909 que el compuesto 606, sintetizado dos años antes, curaba la sífilis. Salió a la venta en 1910 como Salvarsán: el primer antimicrobiano moderno, fruto de probar cientos de compuestos uno por uno.",
+   "fu": [
+    "wp-salvarsan",
+    "wp-ehrlich"
+   ]
+  },
+  {
+   "id": "insu",
+   "t": "La insulina",
+   "z": "ame",
+   "a": 1921,
+   "b": 1923,
+   "c": "h",
+   "tx": "En la Universidad de Toronto, Frederick Banting y su estudiante Charles Best, en el laboratorio de John Macleod, aislaron la insulina. La diabetes de tipo 1, hasta entonces mortal en pocos años, pasó a poder tratarse. Banting y Macleod recibieron el Nobel en 1923; Banting compartió el premio con Best.",
+   "fu": [
+    "wp-banting"
+   ]
+  },
+  {
+   "id": "peni",
+   "t": "La penicilina",
+   "z": "eur",
+   "a": 1928,
+   "b": 1945,
+   "c": "h",
+   "tx": "En 1928, en el hospital de St Mary de Londres, Alexander Fleming vio que un moho que había contaminado un cultivo segregaba una sustancia que mataba bacterias: la penicilina. Fleming abandonó el trabajo en 1929. Desde 1939 un equipo de Oxford con Howard Florey y Ernst Chain logró purificarla y producirla; en la Segunda Guerra Mundial salvó a miles de heridos. Los tres recibieron el Nobel en 1945.",
+   "fu": [
+    "wp-penicilina",
+    "wp-fleming"
+   ]
+  },
+  {
+   "id": "ensa",
+   "t": "El ensayo clínico aleatorizado",
+   "z": "eur",
+   "a": 1948,
+   "c": "h",
+   "tx": "En 1948 el Consejo de Investigación Médica británico publicó un ensayo de la estreptomicina contra la tuberculosis en el que el azar decidía qué pacientes recibían el tratamiento. Repartir al azar evita que el médico elija, sin querer, a los pacientes con más posibilidades: es la base de los ensayos clínicos con que hoy se decide si un tratamiento funciona.",
+   "fu": [
+    "wp-ensayo-aleatorizado"
+   ]
+  },
+  {
+   "id": "polo",
+   "t": "La vacuna contra la poliomielitis",
+   "z": "ame",
+   "a": 1955,
+   "c": "h",
+   "tx": "Jonas Salk desarrolló en Pittsburgh una vacuna inyectable con el virus inactivado; tras un gran ensayo de campo, su eficacia se anunció en 1955. Después llegó la vacuna oral de virus atenuado de Albert Sabin. Las dos han eliminado la polio de la mayor parte del mundo: de unos 350.000 casos al año en 1988 se pasó a 33 en 2018.",
+   "fu": [
+    "wp-salk",
+    "wp-polio-vacuna"
+   ]
+  },
+  {
+   "id": "barn",
+   "t": "El primer trasplante de corazón",
+   "z": "afr",
+   "a": 1967,
+   "c": "h",
+   "tx": "El 3 de diciembre de 1967, en el hospital Groote Schuur de Ciudad del Cabo, el cirujano Christiaan Barnard trasplantó el corazón de Denise Darvall, muerta en un accidente, a Louis Washkansky, de 54 años. Washkansky despertó y habló con su esposa; murió 18 días después de una neumonía favorecida por los medicamentos contra el rechazo.",
+   "fu": [
+    "wp-barnard"
+   ]
+  },
+  {
+   "id": "sro",
+   "t": "La rehidratación oral",
+   "z": "ind",
+   "a": 1971,
+   "b": 1978,
+   "c": "h",
+   "tx": "En 1971, durante la guerra de independencia de Bangladesh, el cólera se extendió por los campos de refugiados y se acabaron los sueros intravenosos. El médico Dilip Mahalanabis, del centro de investigación de la Universidad Johns Hopkins en Calcuta, organizó el tratamiento con una solución oral de agua, azúcar y sales que repartían las propias familias: murió el 3,6 % de los tratados así, frente al 30 % con suero intravenoso. La rehidratación oral salva desde entonces millones de vidas. (Nota del proyecto: no es una pauta; ante una deshidratación hay que acudir a un servicio sanitario.)",
+   "fu": [
+    "wp-sro"
+   ]
+  },
+  {
+   "id": "tac",
+   "t": "La tomografía computarizada",
+   "z": "eur",
+   "a": 1971,
+   "b": 1979,
+   "c": "h",
+   "tx": "El ingeniero inglés Godfrey Hounsfield construyó el primer escáner de tomografía computarizada: un tubo de rayos X que gira alrededor del paciente y una computadora que reconstruye cortes del cuerpo. Compartió el Nobel de Medicina de 1979 con el físico Allan Cormack, nacido en Sudáfrica, que había resuelto antes la matemática de la reconstrucción.",
+   "fu": [
+    "wp-tac",
+    "wp-hounsfield"
+   ]
+  },
+  {
+   "id": "erra",
+   "t": "La viruela, erradicada",
+   "z": "glo",
+   "a": 1958,
+   "b": 1980,
+   "c": "h",
+   "tx": "Entre 1958 y 1977 la Organización Mundial de la Salud dirigió una campaña mundial de vacunación y vigilancia contra la viruela. El último caso natural se diagnosticó en Somalia en octubre de 1977 y en 1980 la OMS certificó la erradicación: es la única enfermedad humana erradicada.",
+   "fu": [
+    "wp-viruela",
+    "wp-vacuna-viruela"
+   ],
+   "moderno": [
+    "virh"
+   ]
+  },
+  {
+   "id": "vih",
+   "t": "La identificación del VIH",
+   "z": "eur",
+   "a": 1983,
+   "b": 2008,
+   "c": "h",
+   "tx": "En 1983, en el Instituto Pasteur de París, el equipo de Françoise Barré-Sinoussi y Luc Montagnier identificó el virus que hoy se llama VIH como causa del sida. Sin tratamiento, la infección lleva al fallo del sistema inmunitario. Barré-Sinoussi y Montagnier recibieron el Nobel en 2008. Los tratamientos combinados de los años noventa convirtieron la infección en una enfermedad crónica para quienes acceden a ellos.",
+   "fu": [
+    "wp-vih",
+    "wp-barre-sinoussi"
+   ]
+  },
+  {
+   "id": "geno",
+   "t": "El genoma humano",
+   "z": "glo",
+   "a": 1990,
+   "b": 2003,
+   "c": "h",
+   "tx": "El Proyecto Genoma Humano, la mayor colaboración internacional de la biología, se lanzó en 1990 y se declaró completo el 14 de abril de 2003, con alrededor del 92 % del genoma. La secuencia completa sin huecos llegó en 2022. Abrió el camino a la medicina genómica: diagnosticar enfermedades hereditarias y estudiar cómo varían los genes entre las personas.",
+   "fu": [
+    "wp-genoma"
+   ]
+  },
+  {
+   "id": "arnm",
+   "t": "Las vacunas de ARN mensajero",
+   "z": "glo",
+   "a": 2005,
+   "b": 2023,
+   "c": "h",
+   "tx": "Las vacunas de ARNm llevan a las células las instrucciones para fabricar una proteína del virus, de modo que el sistema inmunitario aprende a reconocerlo. La bioquímica húngara Katalin Karikó y el inmunólogo Drew Weissman resolvieron, contra mucho escepticismo, cómo evitar que el cuerpo rechazara ese ARN. En la pandemia de COVID-19 fueron las primeras vacunas aprobadas de este tipo. Karikó y Weissman recibieron el Nobel en 2023.",
+   "fu": [
+    "wp-arnm",
+    "wp-kariko"
+   ],
+   "moderno": [
+    "covi"
+   ]
+  }
+ ],
+ "vinculos": [
+  {
+   "id": "alma",
+   "t": "Del árabe al latín",
+   "tipo": "transmision",
+   "h": [
+    "cano",
+    "cons"
+   ],
+   "tx": "Las traducciones de Constantino el Africano en Montecassino en el siglo XI y la del Canon de Avicena en Toledo en el siglo XII llevaron a Europa la medicina del mundo islámico, con lo que este había conservado y ampliado de los griegos. El Canon fue manual de las universidades europeas durante siglos.",
+   "fu": [
+    "wp-constantino",
+    "wp-canon"
+   ]
+  },
+  {
+   "id": "circ",
+   "t": "De Ibn al-Nafis a Harvey",
+   "tipo": "debate",
+   "h": [
+    "nafi",
+    "harv"
+   ],
+   "tx": "Ibn al-Nafis describió la circulación pulmonar hacia 1240; en Europa volvieron a describirla Miguel Servet en 1553 y Realdo Colombo en 1559, antes de que Harvey explicara la circulación completa en 1628. Algunos historiadores creen que la idea pudo llegar a Italia por manuscritos o traducciones; no se ha documentado la vía.",
+   "fu": [
+    "wp-nafis",
+    "wp-harvey"
+   ]
+  },
+  {
+   "id": "vari",
+   "t": "La variolización en varios continentes",
+   "tipo": "paralelo",
+   "h": [
+    "varo",
+    "ones"
+   ],
+   "tx": "Antes de 1720 la variolización se practicaba en China, en la India, en partes de África y en Oriente Medio. Onésimo la había aprendido en África, no en China: no se ha probado que estas prácticas vinieran de un mismo origen.",
+   "fu": [
+    "wp-variolacion",
+    "wp-onesimo"
+   ]
+  },
+  {
+   "id": "vacu",
+   "t": "De la variolización a la vacuna",
+   "tipo": "transmision",
+   "h": [
+    "ones",
+    "jenn"
+   ],
+   "tx": "Desde 1721 la variolización se practicó en Boston, por el saber de Onésimo; en Inglaterra, por Mary Wortley Montagu. Jenner trabajó en esa tradición: su vacuna sustituyó la viruela humana por la de las vacas, mucho más leve, con el mismo objetivo de proteger provocando una infección controlada.",
+   "fu": [
+    "wp-onesimo",
+    "wp-montagu",
+    "wp-jenner"
+   ]
+  },
+  {
+   "id": "anes",
+   "t": "De Hua Tuo a Hanaoka",
+   "tipo": "transmision",
+   "h": [
+    "huat",
+    "hana"
+   ],
+   "tx": "Hanaoka Seishū empezó a buscar su anestésico al conocer la tradición del mafeisan de Hua Tuo, escrita en las historias chinas. La fórmula de Hua Tuo se había perdido: Hanaoka no la copió, sino que intentó recrear su idea con otras plantas.",
+   "fu": [
+    "wp-hanaoka",
+    "wp-hua-tuo"
+   ]
+  },
+  {
+   "id": "germ",
+   "t": "De Pasteur a Lister",
+   "tipo": "transmision",
+   "h": [
+    "past",
+    "list"
+   ],
+   "tx": "Lister aplicó a la cirugía la teoría de Pasteur: si la putrefacción la causan gérmenes que vienen de fuera, hay que destruirlos antes de que lleguen a la herida.",
+   "fu": [
+    "wp-lister",
+    "wp-pasteur"
+   ]
+  },
+  {
+   "id": "mosq",
+   "t": "Mosquitos que contagian",
+   "tipo": "paralelo",
+   "h": [
+    "fiam",
+    "ross"
+   ],
+   "tx": "En los mismos años, en Cuba y en la India, Finlay y Ross mostraron que un mosquito transmite una enfermedad: la fiebre amarilla y la malaria. Son dos enfermedades y dos mosquitos distintos; la idea de que un insecto puede ser el vehículo de un mal cambió la lucha contra las epidemias tropicales.",
+   "fu": [
+    "wp-finlay",
+    "wp-ross"
+   ]
+  },
+  {
+   "id": "humo",
+   "t": "Humores y doshas",
+   "tipo": "paralelo",
+   "h": [
+    "hipo",
+    "chrk"
+   ],
+   "tx": "La medicina hipocrática explicaba la salud como equilibrio de los humores; el ayurveda, como equilibrio de tres doshas. Las dos ideas se parecen y nacieron en épocas cercanas. No se ha probado que una venga de la otra.",
+   "fu": [
+    "wp-hipocratico",
+    "wp-charaka"
+   ]
+  },
+  {
+   "id": "cont",
+   "t": "Contar para curar",
+   "tipo": "paralelo",
+   "h": [
+    "snow",
+    "nigh"
+   ],
+   "tx": "En la misma década, John Snow con un mapa de los muertos del cólera y Florence Nightingale con estadísticas de los soldados mostraron que contar y situar los casos permite encontrar la causa de una muerte evitable.",
+   "fu": [
+    "wp-snow",
+    "wp-nightingale"
+   ]
+  }
+ ],
+ "ramas": [
+  {
+   "id": "anat",
+   "n": "Anatomía y fisiología",
+   "de": null,
+   "facil": "Saber cómo es el cuerpo por dentro y cómo funciona.",
+   "tx": "De las disecciones de Alejandría a Vesalio, de Galeno a la circulación de Harvey. Durante siglos se discutió si la anatomía podía aprenderse en animales; la respuesta llegó abriendo cuerpos humanos.",
+   "h": [
+    "alej",
+    "gale",
+    "nafi",
+    "vesa",
+    "harv"
+   ],
+   "fu": [
+    "wp-vesalio",
+    "wp-harvey"
+   ],
+   "sub": [
+    "disección",
+    "circulación",
+    "fisiología"
+   ]
+  },
+  {
+   "id": "ciru",
+   "n": "Cirugía y anestesia",
+   "de": null,
+   "facil": "Operar el cuerpo sin matar al paciente: cortar, coser y evitar el dolor.",
+   "tx": "De las trepanaciones a los trasplantes. Durante milenios el límite fueron el dolor y la infección; la anestesia y la antisepsis del siglo XIX los cambiaron.",
+   "h": [
+    "trep",
+    "edsm",
+    "susr",
+    "huat",
+    "pare",
+    "hana",
+    "mort",
+    "list",
+    "felk",
+    "barn"
+   ],
+   "fu": [
+    "wp-trepanacion",
+    "wp-hanaoka"
+   ],
+   "sub": [
+    "traumatismos",
+    "reconstrucción",
+    "anestesia",
+    "trasplantes"
+   ]
+  },
+  {
+   "id": "reme",
+   "n": "Remedios y fármacos",
+   "de": null,
+   "facil": "Las sustancias con que se ha intentado curar, de las plantas a las moléculas.",
+   "tx": "Los papiros, los herbarios y las farmacopeas cuentan qué se usaba; los ensayos modernos dicen qué funciona. El atlas los cuenta como historia: no da recetas ni modos de uso.",
+   "h": [
+    "ebrs",
+    "ghon",
+    "quin",
+    "salv",
+    "insu",
+    "peni"
+   ],
+   "fu": [
+    "wp-ebers",
+    "wp-penicilina"
+   ],
+   "sub": [
+    "plantas medicinales",
+    "química",
+    "antibióticos",
+    "hormonas"
+   ]
+  },
+  {
+   "id": "epid",
+   "n": "Epidemias y salud pública",
+   "de": null,
+   "facil": "Cómo se extienden las enfermedades y cómo las frenan las sociedades.",
+   "tx": "De la peste negra a la cuarentena de Ragusa, del mapa de Snow a la erradicación de la viruela. La salud de un pueblo depende del agua, de la vivienda y de las leyes tanto como de los médicos.",
+   "h": [
+    "pest",
+    "quar",
+    "semm",
+    "snow",
+    "nigh",
+    "erra",
+    "sro"
+   ],
+   "fu": [
+    "wp-cuarentena",
+    "wp-broad-street"
+   ],
+   "sub": [
+    "cuarentena",
+    "higiene",
+    "epidemiología",
+    "agua"
+   ]
+  },
+  {
+   "id": "micr",
+   "n": "Microbios y vacunas",
+   "de": null,
+   "facil": "Los seres diminutos que causan enfermedades y las defensas que se aprendió a provocar.",
+   "tx": "De la variolización a las vacunas de ARN mensajero: proteger el cuerpo enseñándole a reconocer al enemigo. La teoría de los gérmenes, en el siglo XIX, explicó por qué funcionaba.",
+   "h": [
+    "varo",
+    "ones",
+    "jenn",
+    "past",
+    "koch",
+    "kita",
+    "fiam",
+    "ross",
+    "polo",
+    "vih",
+    "arnm"
+   ],
+   "fu": [
+    "wp-variolacion",
+    "wp-koch"
+   ],
+   "sub": [
+    "variolización",
+    "vacunas",
+    "bacteriología",
+    "virología"
+   ]
+  },
+  {
+   "id": "diag",
+   "n": "Diagnóstico e imagen",
+   "de": null,
+   "facil": "Saber qué tiene un enfermo: observar, preguntar, medir y ver dentro del cuerpo.",
+   "tx": "Del manual babilónico de los síntomas a la tomografía y el genoma. Diagnosticar fue durante milenios leer los signos del cuerpo; desde 1895 también es mirar dentro de él.",
+   "h": [
+    "esag",
+    "razv",
+    "rayx",
+    "tac",
+    "geno"
+   ],
+   "fu": [
+    "wp-esagil",
+    "wp-tac"
+   ],
+   "sub": [
+    "síntomas",
+    "rayos X",
+    "tomografía",
+    "genética"
+   ]
+  },
+  {
+   "id": "inst",
+   "n": "Hospitales, escuelas y ética",
+   "de": null,
+   "facil": "Dónde se aprende la medicina, quién la ejerce y con qué reglas.",
+   "tx": "De las leyes de Hammurabi al juramento hipocrático, de los bimaristanes a la escuela de Salerno y al ensayo clínico. Quién puede curar, cuánto cobra, qué no debe hacer y cómo se demuestra que un tratamiento sirve.",
+   "h": [
+    "pese",
+    "hamm",
+    "hipo",
+    "bima",
+    "sale",
+    "cons",
+    "lind",
+    "ensa"
+   ],
+   "fu": [
+    "wp-bimaristan",
+    "wp-ensayo-aleatorizado"
+   ],
+   "sub": [
+    "hospitales",
+    "enseñanza",
+    "ética",
+    "ensayos clínicos"
+   ]
+  },
+  {
+   "id": "trad",
+   "n": "Sistemas médicos de tradición",
+   "de": null,
+   "facil": "Las grandes medicinas de cada cultura, con sus propias teorías del cuerpo.",
+   "tx": "La medicina egipcia, el ayurveda, la medicina china, la griega y la unani. El atlas las cuenta como historia del pensamiento médico; respetar una tradición no obliga a atribuirle una eficacia que no se ha demostrado.",
+   "h": [
+    "imho",
+    "chrk",
+    "susr",
+    "hdnj",
+    "zhan",
+    "cano"
+   ],
+   "fu": [
+    "wp-charaka",
+    "wp-neijing"
+   ],
+   "sub": [
+    "ayurveda",
+    "medicina china",
+    "medicina unani",
+    "medicina egipcia"
+   ]
+  }
+ ],
+ "personas": [
+  {
+   "id": "galeno",
+   "n": "Galeno",
+   "cuando": "siglo II",
+   "z": "gre",
+   "tx": "Médico griego en Roma, autoridad de la medicina durante catorce siglos.",
+   "h": [
+    "gale"
+   ],
+   "fu": [
+    "wp-galeno"
+   ]
+  },
+  {
+   "id": "zhangzj",
+   "n": "Zhang Zhongjing",
+   "cuando": "siglos II y III",
+   "z": "chi",
+   "tx": "Médico de la dinastía Han, autor del Shanghan lun.",
+   "h": [
+    "zhan"
+   ],
+   "fu": [
+    "wp-zhang-zhongjing"
+   ]
+  },
+  {
+   "id": "huatuo",
+   "n": "Hua Tuo",
+   "cuando": "hacia 145 a 220",
+   "z": "chi",
+   "tx": "Cirujano de la dinastía Han, según historias posteriores.",
+   "h": [
+    "huat"
+   ],
+   "fu": [
+    "wp-hua-tuo"
+   ]
+  },
+  {
+   "id": "razi",
+   "n": "Al-Razi",
+   "cuando": "hacia 865 a 925",
+   "z": "isl",
+   "tx": "Médico persa, jefe de hospitales en Bagdad y Rayy.",
+   "h": [
+    "razv"
+   ],
+   "fu": [
+    "wp-razi"
+   ]
+  },
+  {
+   "id": "avicena",
+   "n": "Avicena (Ibn Sina)",
+   "cuando": "980 a 1037",
+   "z": "isl",
+   "tx": "Médico y filósofo persa, autor del Canon de medicina.",
+   "h": [
+    "cano"
+   ],
+   "fu": [
+    "wp-canon"
+   ]
+  },
+  {
+   "id": "nafis",
+   "n": "Ibn al-Nafis",
+   "cuando": "hacia 1210 a 1288",
+   "z": "isl",
+   "tx": "Médico de Damasco y El Cairo, describió la circulación pulmonar.",
+   "h": [
+    "nafi"
+   ],
+   "fu": [
+    "wp-nafis"
+   ]
+  },
+  {
+   "id": "trota",
+   "n": "Trota de Salerno",
+   "cuando": "siglo XII",
+   "z": "eur",
+   "tx": "Médica de la escuela de Salerno.",
+   "h": [
+    "sale"
+   ],
+   "fu": [
+    "wp-trota"
+   ]
+  },
+  {
+   "id": "vesalio",
+   "n": "Andrés Vesalio",
+   "cuando": "1514 a 1564",
+   "z": "eur",
+   "tx": "Anatomista de Bruselas, profesor en Padua.",
+   "h": [
+    "vesa"
+   ],
+   "fu": [
+    "wp-vesalio"
+   ]
+  },
+  {
+   "id": "pare",
+   "n": "Ambroise Paré",
+   "cuando": "hacia 1510 a 1590",
+   "z": "eur",
+   "tx": "Cirujano barbero francés, cirujano de cuatro reyes.",
+   "h": [
+    "pare"
+   ],
+   "fu": [
+    "wp-pare"
+   ]
+  },
+  {
+   "id": "harvey",
+   "n": "William Harvey",
+   "cuando": "1578 a 1657",
+   "z": "eur",
+   "tx": "Médico inglés que describió la circulación de la sangre.",
+   "h": [
+    "harv"
+   ],
+   "fu": [
+    "wp-harvey"
+   ]
+  },
+  {
+   "id": "onesimo",
+   "n": "Onésimo",
+   "cuando": "siglos XVII y XVIII",
+   "z": "ame",
+   "tx": "Africano esclavizado en Boston que dio a conocer la variolización.",
+   "h": [
+    "ones"
+   ],
+   "fu": [
+    "wp-onesimo"
+   ]
+  },
+  {
+   "id": "jenner",
+   "n": "Edward Jenner",
+   "cuando": "1749 a 1823",
+   "z": "eur",
+   "tx": "Médico inglés, creador de la primera vacuna.",
+   "h": [
+    "jenn"
+   ],
+   "fu": [
+    "wp-jenner"
+   ]
+  },
+  {
+   "id": "hanaoka",
+   "n": "Hanaoka Seishū",
+   "cuando": "1760 a 1835",
+   "z": "chi",
+   "tx": "Cirujano japonés de la época Edo.",
+   "h": [
+    "hana"
+   ],
+   "fu": [
+    "wp-hanaoka"
+   ]
+  },
+  {
+   "id": "semmelweis",
+   "n": "Ignaz Semmelweis",
+   "cuando": "1818 a 1865",
+   "z": "eur",
+   "tx": "Médico húngaro, «el salvador de las madres».",
+   "h": [
+    "semm"
+   ],
+   "fu": [
+    "wp-semmelweis"
+   ]
+  },
+  {
+   "id": "nightingale",
+   "n": "Florence Nightingale",
+   "cuando": "1820 a 1910",
+   "z": "eur",
+   "tx": "Reformadora inglesa, estadística y fundadora de la enfermería moderna.",
+   "h": [
+    "nigh"
+   ],
+   "fu": [
+    "wp-nightingale"
+   ]
+  },
+  {
+   "id": "seacole",
+   "n": "Mary Seacole",
+   "cuando": "1805 a 1881",
+   "z": "ame",
+   "tx": "Enfermera y empresaria jamaicana, atendió a soldados en Crimea.",
+   "h": [
+    "nigh"
+   ],
+   "fu": [
+    "wp-seacole"
+   ]
+  },
+  {
+   "id": "kitasato",
+   "n": "Kitasato Shibasaburō",
+   "cuando": "1853 a 1931",
+   "z": "chi",
+   "tx": "Bacteriólogo japonés.",
+   "h": [
+    "kita"
+   ],
+   "fu": [
+    "wp-kitasato"
+   ]
+  },
+  {
+   "id": "finlay",
+   "n": "Carlos Finlay",
+   "cuando": "1833 a 1915",
+   "z": "ame",
+   "tx": "Epidemiólogo cubano.",
+   "h": [
+    "fiam"
+   ],
+   "fu": [
+    "wp-finlay"
+   ]
+  },
+  {
+   "id": "hata",
+   "n": "Sahachirō Hata",
+   "cuando": "1873 a 1938",
+   "z": "chi",
+   "tx": "Bacteriólogo japonés que descubrió la acción del Salvarsán.",
+   "h": [
+    "salv"
+   ],
+   "fu": [
+    "wp-salvarsan"
+   ]
+  },
+  {
+   "id": "barresinoussi",
+   "n": "Françoise Barré-Sinoussi",
+   "cuando": "nacida en 1947",
+   "z": "eur",
+   "tx": "Viróloga francesa del Instituto Pasteur.",
+   "h": [
+    "vih"
+   ],
+   "fu": [
+    "wp-barre-sinoussi"
+   ]
+  },
+  {
+   "id": "kariko",
+   "n": "Katalin Karikó",
+   "cuando": "nacida en 1955",
+   "z": "glo",
+   "tx": "Bioquímica húngara y estadounidense.",
+   "h": [
+    "arnm"
+   ],
+   "fu": [
+    "wp-kariko"
+   ]
+  }
+ ],
+ "fuentes": [
+  {
+   "id": "wp-trepanacion",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Trepanning",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Trepanning",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-peseshet",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Peseshet",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Peseshet",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-merit-ptah",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Merit-Ptah",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Merit-Ptah",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-imhotep",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Imhotep",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Imhotep",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-edwin-smith",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Edwin Smith Papyrus",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Edwin_Smith_Papyrus",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-ebers",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Ebers Papyrus",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Ebers_Papyrus",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-hammurabi",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Code of Hammurabi",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Code_of_Hammurabi",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-esagil",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Esagil-kin-apli",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Esagil-kin-apli",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-hipocratico",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Hippocratic Corpus",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Hippocratic_Corpus",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-juramento",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Hippocratic Oath",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Hippocratic_Oath",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-herofilo",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Herophilos",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Herophilos",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-erasistrato",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Erasistratus",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Erasistratus",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-galeno",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Galen",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Galen",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-charaka",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Charaka Samhita",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Charaka_Samhita",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-sushruta",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Sushruta Samhita",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Sushruta_Samhita",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-neijing",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Huangdi Neijing",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Huangdi_Neijing",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-zhang-zhongjing",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Zhang Zhongjing",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Zhang_Zhongjing",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-shanghan",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Shanghan Lun",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Shanghan_Lun",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-hua-tuo",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Hua Tuo",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Hua_Tuo",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-ge-hong",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Ge Hong",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Ge_Hong",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-bimaristan",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Bimaristan",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Bimaristan",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-razi",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Abu Bakr al-Razi",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Abu_Bakr_al-Razi",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-canon",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "The Canon of Medicine",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/The_Canon_of_Medicine",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-nafis",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Ibn al-Nafis",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Ibn_al-Nafis",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-salerno",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Schola Medica Salernitana",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Schola_Medica_Salernitana",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-trota",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Trota of Salerno",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Trota_of_Salerno",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-constantino",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Constantine the African",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Constantine_the_African",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-peste-negra",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Black Death",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Black_Death",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-cuarentena",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Quarantine",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Quarantine",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-quina",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Cinchona",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Cinchona",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-vesalio",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Andreas Vesalius",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Andreas_Vesalius",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-pare",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Ambroise Paré",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Ambroise_Par%C3%A9",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-harvey",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "William Harvey",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/William_Harvey",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-variolacion",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Variolation",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Variolation",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-onesimo",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Onesimus (Bostonian)",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Onesimus_(Bostonian)",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-montagu",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Lady Mary Wortley Montagu",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Lady_Mary_Wortley_Montagu",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-lind",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "James Lind",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/James_Lind",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-jenner",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Edward Jenner",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Edward_Jenner",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-vacuna-viruela",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Smallpox vaccine",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Smallpox_vaccine",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-hanaoka",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Hanaoka Seishū",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Hanaoka_Seish%C5%AB",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-morton",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "William T. G. Morton",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/William_T._G._Morton",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-semmelweis",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Ignaz Semmelweis",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Ignaz_Semmelweis",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-broad-street",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "1854 Broad Street cholera outbreak",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/1854_Broad_Street_cholera_outbreak",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-snow",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "John Snow",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/John_Snow",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-nightingale",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Florence Nightingale",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Florence_Nightingale",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-seacole",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Mary Seacole",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Mary_Seacole",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-pasteur",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Louis Pasteur",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Louis_Pasteur",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-lister",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Joseph Lister",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Joseph_Lister",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-koch",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Robert Koch",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Robert_Koch",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-finlay",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Carlos Finlay",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Carlos_Finlay",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-fiebre-amarilla",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Yellow fever",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Yellow_fever",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-kitasato",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Kitasato Shibasaburō",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Kitasato_Shibasabur%C5%8D",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-rontgen",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Wilhelm Röntgen",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Wilhelm_R%C3%B6ntgen",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-ross",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Ronald Ross",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Ronald_Ross",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-salvarsan",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Arsphenamine",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Arsphenamine",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-ehrlich",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Paul Ehrlich",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Paul_Ehrlich",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-banting",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Frederick Banting",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Frederick_Banting",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-penicilina",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "History of penicillin",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/History_of_penicillin",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-fleming",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Alexander Fleming",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Alexander_Fleming",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-ensayo-aleatorizado",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Randomized controlled trial",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Randomized_controlled_trial",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-salk",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Jonas Salk",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Jonas_Salk",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-polio-vacuna",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Polio vaccine",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Polio_vaccine",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-barnard",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Christiaan Barnard",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Christiaan_Barnard",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-sro",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Oral rehydration therapy",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Oral_rehydration_therapy",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-tac",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "CT scan",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/CT_scan",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-hounsfield",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Godfrey Hounsfield",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Godfrey_Hounsfield",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-viruela",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Smallpox",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Smallpox",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-vih",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "HIV",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/HIV",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-barre-sinoussi",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Françoise Barré-Sinoussi",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Fran%C3%A7oise_Barr%C3%A9-Sinoussi",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-genoma",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Human Genome Project",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Human_Genome_Project",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-arnm",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "mRNA vaccine",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/MRNA_vaccine",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-kariko",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Katalin Karikó",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Katalin_Karik%C3%B3",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "oracc-cirugia",
+   "autoria": "Nineveh Medical Project (Oracc, Universidad de Pensilvania)",
+   "titulo": "Surgery: information from texts",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://oracc.museum.upenn.edu/asbp/ninmed/surgery/informationfromtexts/index.html",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "jstor-ragusa",
+   "autoria": "Blažina Tomić, Zlata; Blažina, Vesna",
+   "titulo": "Expelling the Plague: The Health Office and the Implementation of Quarantine in Dubrovnik, 1377–1533",
+   "anio": 2015,
+   "enlace": "https://www.jstor.org/stable/j.ctt14jxt9r",
+   "licencia": "libro con derechos reservados (McGill-Queen’s University Press); se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "nlm-cesarea",
+   "autoria": "National Library of Medicine (Estados Unidos)",
+   "titulo": "Cesarean Section: A Brief History, parte 2",
+   "anio": {
+    "desconocido": "sin fecha en la página"
+   },
+   "enlace": "https://www.nlm.nih.gov/exhibition/cesarean/part2.html",
+   "licencia": "página pública de un organismo federal; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "pamj-bunyoro",
+   "autoria": "Diop, Sylvain y otros",
+   "titulo": "Overview of surgical and anesthesia practice in sub-Saharan Africa during the 19th century: the example of the people of Bunyoro (Pan African Medical Journal 40:120)",
+   "anio": 2021,
+   "enlace": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8627144/",
+   "licencia": "artículo en acceso abierto (CC BY 4.0); se cita y se resume",
+   "consulta": "2026-12-23"
+  }
+ ]
+}

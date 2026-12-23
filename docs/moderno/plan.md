@@ -1,6 +1,6 @@
 # El mundo moderno: plan del capítulo (serie 0.9)
 
-Versión 3.0.23 · 23 de diciembre de 2026
+Versión 4.0.0 · 23 de diciembre de 2026
 
 ## Por qué un capítulo propio
 
@@ -124,6 +124,7 @@ Desde la Revolución industrial los acontecimientos se multiplican (revoluciones
 | 104 | 3.0.21 | Correcciones de la revisión a fondo y el peso de Estados Unidos en la IA |
 | 105 | 3.0.22 | Enlaces rescatados, el Códice de Dresde y ayudas del teléfono |
 | 106 | 3.0.23 | Origen y licencia de las ilustraciones de cabecera |
+| 107 | 4.0.0 | Fase IV: historia de la medicina |
 | más adelante | hecho | Los dos temas transversales del cierre, matemáticas y dinero (0.9.30 a 0.9.35) |
 
 ## Etapas de la línea del tiempo (0.9.1)

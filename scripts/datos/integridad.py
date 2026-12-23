@@ -91,6 +91,7 @@ for m in _vmt.validar(jl('datos/tecnologia.json'), RAIZ): mal('tecnologia: %s' %
 for m in _vmt.validar(jl('datos/computacion.json'), RAIZ): mal('computacion: %s' % m)
 for m in _vmt.validar(jl('datos/programacion.json'), RAIZ): mal('programacion: %s' % m)
 for m in _vmt.validar(jl('datos/ia.json'), RAIZ): mal('ia: %s' % m)
+for m in _vmt.validar(jl('datos/medicina.json'), RAIZ): mal('medicina: %s' % m)
 # Cruces entre disciplinas: cada extremo existe, con su nombre y su año
 _sp3 = _iu.spec_from_file_location('validar_cz', os.path.join(RAIZ, 'scripts', 'cruces', 'validar.py')); _vcz = _iu.module_from_spec(_sp3); _sp3.loader.exec_module(_vcz)
 for m in _vcz.validar(jl('datos/cruces.json'), RAIZ): mal('cruces: %s' % m)

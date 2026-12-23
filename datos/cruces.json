@@ -4239,6 +4239,137 @@
     "wp-probabilidad",
     "wp-problema-puntos"
    ]
+  },
+  {
+   "id": "artm",
+   "t": "Del ajenjo de Ge Hong a la artemisinina",
+   "tipo": "transmision",
+   "de": [
+    {
+     "k": "medicina",
+     "id": "ghon",
+     "n": "Ge Hong y el ajenjo dulce"
+    },
+    {
+     "k": "ciencia",
+     "id": "tuyo",
+     "n": "Tu Youyou y la artemisinina"
+    }
+   ],
+   "tx": "Buscando un remedio contra la malaria, el equipo de Tu Youyou revisó textos antiguos de medicina china. La indicación de Ge Hong, del siglo IV, de usar la Artemisia annua contra las fiebres la llevó a extraer la artemisinina de esa planta. Es una de las pocas transmisiones de un texto médico antiguo a un fármaco moderno que están documentadas paso a paso.",
+   "fu": [
+    "wp-ge-hong",
+    "wp-tu-youyou"
+   ]
+  },
+  {
+   "id": "micb",
+   "t": "Del microscopio a los microbios que enferman",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "ciencia",
+     "id": "leeu",
+     "n": "Leeuwenhoek ve los microorganismos"
+    },
+    {
+     "k": "medicina",
+     "id": "koch",
+     "n": "Koch y el bacilo de la tuberculosis"
+    }
+   ],
+   "tx": "Leeuwenhoek vio los primeros microorganismos con sus lentes en 1676; dos siglos después, Koch, con microscopios mucho mejores y tinciones, probó que algunos de ellos causan enfermedades concretas. Entre los dos media la teoría de los gérmenes de Pasteur.",
+   "fu": [
+    "wp-leeuwenhoek",
+    "wp-robert-koch"
+   ]
+  },
+  {
+   "id": "gnom",
+   "t": "De la doble hélice al genoma humano",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "ciencia",
+     "id": "adn",
+     "n": "La doble hélice del ADN"
+    },
+    {
+     "k": "medicina",
+     "id": "geno",
+     "n": "El genoma humano"
+    }
+   ],
+   "tx": "Medio siglo separa la estructura del ADN, de 1953, de la lectura casi completa del genoma humano, en 2003. La primera dijo cómo se guarda la información hereditaria; la segunda la leyó entera y abrió la medicina genómica.",
+   "fu": [
+    "wp-adn",
+    "wp-genoma-humano"
+   ]
+  },
+  {
+   "id": "anti",
+   "t": "De la penicilina a la halicina",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "medicina",
+     "id": "peni",
+     "n": "La penicilina"
+    },
+    {
+     "k": "ia",
+     "id": "hali",
+     "n": "La halicina: un antibiótico encontrado por una red"
+    }
+   ],
+   "tx": "Fleming encontró la penicilina por un moho que contaminó un cultivo; noventa años después, una red neuronal eligió entre más de cien millones de moléculas la halicina, activa contra bacterias resistentes. Dos maneras de buscar antibióticos: el azar bien observado y el cribado masivo por computadora.",
+   "fu": [
+    "wp-historia-penicilina",
+    "wp-halicina"
+   ]
+  },
+  {
+   "id": "vdnt",
+   "t": "Ver dentro del cuerpo",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "medicina",
+     "id": "tac",
+     "n": "La tomografía computarizada"
+    },
+    {
+     "k": "ia",
+     "id": "idx",
+     "n": "IDx-DR: el primer diagnóstico sin médico"
+    }
+   ],
+   "tx": "La tomografía computarizada de 1971 ya necesitaba una computadora para reconstruir las imágenes del cuerpo. En 2018 un programa fue autorizado en Estados Unidos para leer por sí solo fotos del fondo del ojo y detectar la retinopatía diabética. De calcular la imagen a interpretarla.",
+   "fu": [
+    "wp-tomografia",
+    "aao-idx"
+   ]
+  },
+  {
+   "id": "razm",
+   "t": "Al-Razi, el químico y el médico",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "ciencia",
+     "id": "razi",
+     "n": "Al-Razi ordena las sustancias"
+    },
+    {
+     "k": "medicina",
+     "id": "razv",
+     "n": "Al-Razi distingue la viruela del sarampión"
+    }
+   ],
+   "tx": "El mismo Abu Bakr al-Razi que clasificó las sustancias en animales, vegetales y minerales dirigió hospitales en Bagdad y en Rayy y separó la viruela del sarampión. En su obra la química y la medicina se apoyan: observar, comparar y comprobar.",
+   "fu": [
+    "wp-al-razi"
+   ]
   }
  ],
  "fuentes": [
@@ -7239,6 +7370,114 @@
    "enlace": "https://en.wikipedia.org/wiki/Probability_theory",
    "licencia": "CC BY-SA 4.0; se cita y se resume",
    "consulta": "2026-12-17"
+  },
+  {
+   "id": "wp-ge-hong",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Ge Hong",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Ge_Hong",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-tu-youyou",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Tu Youyou",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Tu_Youyou",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-robert-koch",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Robert Koch",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Robert_Koch",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-genoma-humano",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Human Genome Project",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Human_Genome_Project",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-historia-penicilina",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "History of penicillin",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/History_of_penicillin",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-halicina",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Halicin",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Halicin",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-tomografia",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "CT scan",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/CT_scan",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-al-razi",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Abu Bakr al-Razi",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Abu_Bakr_al-Razi",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-adn",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Nucleic acid double helix",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Nucleic_acid_double_helix",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "aao-idx",
+   "autoria": "American Academy of Ophthalmology",
+   "titulo": "First AI screen for diabetic retinopathy approved by FDA",
+   "anio": 2018,
+   "enlace": "https://www.aao.org/headline/first-ai-screen-diabetic-retinopathy-approved-by-f",
+   "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
   }
  ]
 }

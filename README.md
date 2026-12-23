@@ -2,7 +2,7 @@
 
 *Un estudio histórico de las semejanzas, diferencias y conexiones entre las tradiciones humanas*
 
-**Versión 3.0.23 · borrador en verificación · 23 de diciembre de 2026**
+**Versión 4.0.0 · borrador en verificación · 23 de diciembre de 2026**
 
 Consulta en línea: **https://concordancia.ernestocisneros.art**
 
@@ -56,9 +56,13 @@ Cifras contadas en los archivos de datos de la versión 3.0.8 (22 de diciembre d
 - **Historia de los lenguajes de programación**: 38 hitos de 7 zonas, 9 vínculos, 5 campos y 19 protagonistas, con una tortuga al estilo de Logo para escribir el primer programa.
 - **Historia de la inteligencia artificial**: 126 hitos de 9 zonas, 25 vínculos y debates, 17 campos y 21 protagonistas: de Turing a los modelos de frontera, con los chips, la energía y la geopolítica, la voz, los coches autónomos, la imagen y la música, la medicina, la ciencia, la seguridad, la robótica, la traducción, la guerra (sin ninguna instrucción), la vigilancia, la educación, el clima, la agricultura, América Latina y la IA en las profesiones (derecho, periodismo, finanzas, programación, salud mental), con el caso COMPAS y los chatbots acompañantes en detalle. Ocho tarjetas para entender y tres ejemplos para tocar (una neurona, un tokenizador de juguete y el peso de los pesos).
 
+**La vida, el cuerpo y la medicina (Fase IV)**, en la página `vida/`
+
+- **Historia de la medicina**: 57 hitos de 9 zonas, 9 vínculos, 8 campos y 21 protagonistas: de las trepanaciones del Neolítico a las vacunas de ARN mensajero. Explica, no prescribe: los remedios se cuentan como historia, sin cantidades, preparaciones ni modos de uso. Pendiente de revisión por profesionales cualificados.
+
 **Lo que une todo**
 
-- **Cruces entre disciplinas**: 168 cruces, con 280 fuentes, entre las matemáticas, el dinero, la música, el arte, la arquitectura, las ciencias, la tecnología, la computación, la programación, la IA, el mapa, el mundo moderno y otras secciones (`datos/cruces.json`).
+- **Cruces entre disciplinas**: 174 cruces, con 290 fuentes, entre las matemáticas, el dinero, la música, el arte, la arquitectura, las ciencias, la tecnología, la computación, la programación, la IA, el mapa, el mundo moderno y otras secciones (`datos/cruces.json`).
 - **El buscador** (`buscar/`) y las páginas de consulta de cada ficha, fuente, escuela, obra, camino, lengua y disciplina.
 - **Para agentes de IA**: `llms.txt` y `llms-full.txt`, todos los datos en JSON con sus licencias, las reglas en [AGENTS.md](AGENTS.md), una comprobación única (`scripts/comprobar.py`) y un portero que revisa cada día las propuestas externas ([docs/portero.md](docs/portero.md)).
 
@@ -98,6 +102,7 @@ El detalle de cada versión está en [CHANGELOG.md](CHANGELOG.md); la hoja de ru
 
 ### Versiones, de la más reciente a la más antigua
 
+- 4.0.0: Fase IV, La vida, el cuerpo y la medicina: historia de la medicina.
 - 3.0.23: Origen y licencia de las ilustraciones de cabecera.
 - 3.0.22: Enlaces rescatados, el Códice de Dresde y ayudas del teléfono.
 - 3.0.21: Correcciones de la revisión a fondo y el peso de Estados Unidos en la IA.
@@ -328,4 +333,4 @@ El material de terceros conserva su licencia; no todo admite uso comercial. El d
 
 Las ilustraciones de cabecera (`img/secciones/`) las creó el autor con ChatGPT y son de dominio público.
 
-Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 3.0.23 (borrador), 2026. https://concordancia.ernestocisneros.art
+Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 4.0.0 (borrador), 2026. https://concordancia.ernestocisneros.art

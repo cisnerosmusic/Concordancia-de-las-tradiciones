@@ -39,6 +39,9 @@ Generado por `scripts/auditoria.py`; no se edita a mano.
 - ia: hitos que no están en ninguna rama o forma: ninguno.
 - ia: hitos sin vínculo (transmisión, paralelo o debate): 40 de 126.
 - ia: zonas y épocas sin ningún hito (27): nam/Antigüedad, nam/Edad Media, nam/Época moderna, eur/Antigüedad, eur/Edad Media, eur/Época moderna, asi/Antigüedad, asi/Edad Media, asi/Época moderna, lat/Antigüedad, lat/Edad Media, lat/Época moderna, afr/Antigüedad, afr/Edad Media, afr/Época moderna, glo/Antigüedad, glo/Edad Media, glo/Época moderna, sas/Antigüedad, sas/Edad Media, sas/Época moderna, ome/Antigüedad, ome/Edad Media, ome/Época moderna, rus/Antigüedad, rus/Edad Media, rus/Época moderna
+- medicina: hitos que no están en ninguna rama o forma: ninguno.
+- medicina: hitos sin vínculo (transmisión, paralelo o debate): 40 de 57.
+- medicina: zonas y épocas sin ningún hito (17): afr/Edad Media, mes/Edad Media, mes/Época moderna, mes/Siglos XX y XXI, gre/Edad Media, gre/Época moderna, gre/Siglos XX y XXI, isl/Antigüedad, isl/Época moderna, isl/Siglos XX y XXI, ind/Edad Media, chi/Edad Media, chi/Siglos XX y XXI, ame/Antigüedad, ame/Edad Media, glo/Antigüedad, glo/Época moderna
 - lenguas: lenguas o variedades sin ningún uso fechado (34 de 81): hebrea, sanscrito, maanyan, arabe-egipcio, chino-antiguo, chino-medio, mandarin, tibetano-clasico, japones, coreano, ainu-hokkaido, tamil-antiguo, tamil, vietnamita, armenio, georgiano, maori, tahitiano, rapanui, samoano, fiyiano, warlpiri, pitjantjatjara, quechua-cusco, aimara-central, lakota, inuktitut, maya-yucateco, lsf, asl, lsm, lse, lsn, kata-kolok
 
 ## Redundancias
@@ -58,6 +61,7 @@ Generado por `scripts/auditoria.py`; no se edita a mano.
 - computacion: fuentes repetidas con distinto id: ninguna.
 - programacion: fuentes repetidas con distinto id: ninguna.
 - ia: fuentes repetidas con distinto id: ninguna.
+- medicina: fuentes repetidas con distinto id: ninguna.
 - Una misma fuente con id distinto en matemáticas y dinero: ninguna.
 
 ## Posibles contradicciones
@@ -373,5 +377,36 @@ Generado por `scripts/auditoria.py`; no se edita a mano.
 - ia, ficha weaver: el año 1894 de «cuando» no aparece en sus hitos.
 - ia, ficha weaver: el año 1978 de «cuando» no aparece en sus hitos.
 - ia, ficha khan: el año 1976 de «cuando» no aparece en sus hitos.
+- medicina, ficha huatuo: el año 145 de «cuando» no aparece en sus hitos.
+- medicina, ficha huatuo: el año 220 de «cuando» no aparece en sus hitos.
+- medicina, ficha razi: el año 865 de «cuando» no aparece en sus hitos.
+- medicina, ficha avicena: el año 980 de «cuando» no aparece en sus hitos.
+- medicina, ficha avicena: el año 1037 de «cuando» no aparece en sus hitos.
+- medicina, ficha nafis: el año 1210 de «cuando» no aparece en sus hitos.
+- medicina, ficha nafis: el año 1288 de «cuando» no aparece en sus hitos.
+- medicina, ficha vesalio: el año 1514 de «cuando» no aparece en sus hitos.
+- medicina, ficha vesalio: el año 1564 de «cuando» no aparece en sus hitos.
+- medicina, ficha pare: el año 1510 de «cuando» no aparece en sus hitos.
+- medicina, ficha pare: el año 1590 de «cuando» no aparece en sus hitos.
+- medicina, ficha harvey: el año 1578 de «cuando» no aparece en sus hitos.
+- medicina, ficha harvey: el año 1657 de «cuando» no aparece en sus hitos.
+- medicina, ficha jenner: el año 1749 de «cuando» no aparece en sus hitos.
+- medicina, ficha jenner: el año 1823 de «cuando» no aparece en sus hitos.
+- medicina, ficha hanaoka: el año 1760 de «cuando» no aparece en sus hitos.
+- medicina, ficha hanaoka: el año 1835 de «cuando» no aparece en sus hitos.
+- medicina, ficha semmelweis: el año 1818 de «cuando» no aparece en sus hitos.
+- medicina, ficha semmelweis: el año 1865 de «cuando» no aparece en sus hitos.
+- medicina, ficha nightingale: el año 1820 de «cuando» no aparece en sus hitos.
+- medicina, ficha nightingale: el año 1910 de «cuando» no aparece en sus hitos.
+- medicina, ficha seacole: el año 1805 de «cuando» no aparece en sus hitos.
+- medicina, ficha seacole: el año 1881 de «cuando» no aparece en sus hitos.
+- medicina, ficha kitasato: el año 1853 de «cuando» no aparece en sus hitos.
+- medicina, ficha kitasato: el año 1931 de «cuando» no aparece en sus hitos.
+- medicina, ficha finlay: el año 1833 de «cuando» no aparece en sus hitos.
+- medicina, ficha finlay: el año 1915 de «cuando» no aparece en sus hitos.
+- medicina, ficha hata: el año 1873 de «cuando» no aparece en sus hitos.
+- medicina, ficha hata: el año 1938 de «cuando» no aparece en sus hitos.
+- medicina, ficha barresinoussi: el año 1947 de «cuando» no aparece en sus hitos.
+- medicina, ficha kariko: el año 1955 de «cuando» no aparece en sus hitos.
 
 (Nota: estas comprobaciones solo señalan candidatos; la decisión es de una persona.)

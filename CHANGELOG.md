@@ -1,5 +1,13 @@
 # Registro de cambios
 
+## v4.0.0 · 2026-12-23 · Fase IV, La vida, el cuerpo y la medicina: historia de la medicina
+
+- Fase IV: página nueva «La vida, el cuerpo y la medicina» (vida/) con la historia de la medicina: 57 hitos de 9 zonas, de las trepanaciones del Neolítico a las vacunas de ARN mensajero, con Egipto, Mesopotamia, Grecia, la India, China, el mundo islámico, África, América y Europa; 9 vínculos (transmisiones, paralelos y un debate), 8 campos y 21 protagonistas. Página de consulta medicina/.
+- La página explica y no aconseja: los remedios se cuentan como historia, sin cantidades, preparaciones ni modos de uso; se distingue lo que una cultura practicó de lo que se ha demostrado que funciona; toda la fase queda pendiente de revisión por profesionales cualificados. Un aviso lo dice en la cabecera.
+- Casos que desmontan errores repetidos: Merit-Ptah, la «primera médica», probablemente inventada en 1938; el Imhotep médico, tradición tardía; la anestesia de Hua Tuo, cuya fórmula se perdió.
+- Seis cruces nuevos (174 en total): del ajenjo de Ge Hong a la artemisinina, del microscopio de Leeuwenhoek a Koch, de la doble hélice al genoma humano, de la penicilina a la halicina, la tomografía y el diagnóstico automático, al-Razi químico y médico. Cuatro hitos enlazan con el mapa del mundo moderno.
+- La Fase III se cierra con un primer lote en sus cinco capítulos; sigue abierta a ampliaciones.
+
 ## v3.0.23 · 2026-12-23 · Origen y licencia de las ilustraciones de cabecera
 
 - Las ilustraciones de cabecera de las secciones y los capítulos (img/secciones/) las creó el autor con ChatGPT; son de dominio público. Se dice en «Cómo se hace» (portada, README y Acerca), en el apartado de licencia del README y en LICENCIAS.md.
