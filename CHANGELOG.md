@@ -1,5 +1,13 @@
 # Registro de cambios
 
+## v3.0.21 · 2026-12-23 · Correcciones de la revisión a fondo y el peso de Estados Unidos en la IA
+
+- Enlaces muertos sustituidos: el artículo de James Barr (1985) ahora enlaza a su DOI; la página del CERN sobre el nacimiento de la web y la del Grammy Museum sobre Ravi Shankar, a sus direcciones actuales; el artículo de Wikipedia sobre las iglesias de Lalibela, a su título actual.
+- Historia de la música: «Las flautas de Caral» estaba dos veces. Queda un solo hito, con las tres fuentes, la fecha aproximada del tercer milenio antes de nuestra era marcada como debate; el cruce «Caral: pirámides y flautas» apunta a él. La música pasa de 104 a 103 hitos.
+- Historia de la inteligencia artificial: la introducción explica por qué América del Norte ocupa casi la mitad de los hitos, con las cifras del AI Index 2025 de Stanford.
+- AGENTS.md, regla 11: el equilibrio se busca donde existe y no corrige la realidad; una concentración documentada se mantiene, se dice y se explica con su fuente.
+- Corregido un «, y» en la nota de la versión 3.0.20.
+
 ## v3.0.20 · 2026-12-22 · Decir cómo se sabe: las lenguas evidenciales
 
 - El mundo en lenguajes: ficha nueva sobre la evidencialidad, las lenguas que obligan a marcar de dónde viene la información (el quechua del Cuzco con -mi, -si y -chá; los dos pasados del turco; el coreano). Cifras del WALS: de 418 lenguas, 237 tienen marcas gramaticales de evidencialidad.

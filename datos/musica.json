@@ -496,10 +496,11 @@
    "a": -2600,
    "b": -2000,
    "c": "d",
-   "tx": "En el anfiteatro hundido de Caral, en el valle de Supe (Perú), el equipo de Ruth Shady halló 32 flautas traveseras hechas con huesos de pelícano y de cóndor, grabadas con monos, serpientes, aves y figuras humanas, capaces de dar siete sonidos distintos; en 2002 aparecieron además 37 cornetas de hueso de ciervo y de llama. Son del tercer milenio a. C. (Nota del proyecto: es una fecha aproximada; en fuentes secundarias circula un radiocarbono de 2170 ± 90 a. C. para las flautas que el proyecto no ha podido cotejar con la publicación original.)",
+   "tx": "En el anfiteatro hundido de Caral, en el valle de Supe (Perú), el equipo de Ruth Shady halló 32 flautas traveseras hechas con huesos de ala de pelícano y de cóndor, grabadas con monos, serpientes, aves y figuras humanas, capaces de dar siete sonidos distintos. En 2002 aparecieron además 37 cornetas de hueso de venado y de llama. Es el conjunto de flautas más antiguo que se conoce en América. El anfiteatro mismo parece pensado para reunir a muchas personas en ceremonias con música. (Nota del proyecto: es una fecha aproximada del tercer milenio antes de nuestra era; en fuentes secundarias circula un radiocarbono de 2170 ± 90 a. C. para las flautas que el proyecto no ha podido cotejar con la publicación original.)",
    "fu": [
     "met-andes",
-    "smith-caral"
+    "smith-caral",
+    "flautas-caral"
    ]
   },
   {
@@ -1296,18 +1297,6 @@
    ]
   },
   {
-   "id": "flcr",
-   "t": "Las flautas de Caral",
-   "z": "ame",
-   "a": -2500,
-   "c": "h",
-   "tx": "En el anfiteatro de Caral, la ciudad más antigua de América, el equipo de Ruth Shady encontró 32 flautas traversas hechas con huesos de ala de pelícano y de cóndor, decoradas con incisiones y figuras pintadas. En 2002 halló además 37 cornetas de hueso de venado y de llama. Es el conjunto de flautas más antiguo conocido en América. El anfiteatro mismo parece pensado para reunir a muchas personas en ceremonias con música.",
-   "fu": [
-    "smith-caral",
-    "flautas-caral"
-   ]
-  },
-  {
    "id": "shid",
    "t": "Shanghái y la primera canción pop china",
    "z": "chi",
@@ -1881,8 +1870,7 @@
     "cara",
     "pahu",
     "pttu",
-    "mevl",
-    "flcr"
+    "mevl"
    ],
    "fu": [
     "wp-hornbostel"
@@ -4315,13 +4303,13 @@
   {
    "id": "gam-shankar",
    "autoria": "Grammy Museum",
-   "titulo": "Ravi Shankar: A Life in Music",
+   "titulo": "Ravi Shankar: A Life In Music",
    "anio": {
     "desconocido": "sin fecha en la página"
    },
-   "enlace": "https://grammymuseum.org/?p=19273",
+   "enlace": "https://grammymuseum.org/exhibit/ravi-shankar-a-life-in-music/",
    "licencia": "página pública; se cita y se resume",
-   "consulta": "2026-12-22"
+   "consulta": "2026-12-23"
   },
   {
    "id": "wp-thats-all-right",

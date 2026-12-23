@@ -16,7 +16,7 @@ Generado por `scripts/auditoria.py`; no se edita a mano.
 - dinero: hitos sin vínculo (transmisión, paralelo o debate): 15 de 54.
 - dinero: zonas y épocas sin ningún hito (18): afr/Antigüedad, mes/Edad Media, mes/Época moderna, mes/Siglos XX y XXI, med/Edad Media, med/Época moderna, med/Siglos XX y XXI, ind/Edad Media, ind/Siglos XX y XXI, isl/Antigüedad, isl/Siglos XX y XXI, eur/Antigüedad, ame/Antigüedad, oce/Antigüedad, oce/Edad Media, oce/Época moderna, glo/Antigüedad, glo/Época moderna
 - musica: hitos que no están en ninguna rama o forma: natya, seik, neum, fara, guid, pero, sang, adwa, petr, zhuz, stev, orfe, bach, scot, edis, fail, odjb, a440, scha, illi, eucr, radi, sonc, sals, fess, lpco, iasu, beet, verd, wagn, debu, bart, sacr, dode, ndam, pale, gabr, fisk, samb, dors, khoo, mans, mbub, umku, rcon, fela, bhat, tago, alam, rock, aret, regg, ncan, glin, mahl, tngp, vsol
-- musica: hitos sin vínculo (transmisión, paralelo o debate): 43 de 104.
+- musica: hitos sin vínculo (transmisión, paralelo o debate): 42 de 103.
 - musica: zonas y épocas sin ningún hito (20): afr/Antigüedad, mes/Edad Media, mes/Época moderna, mes/Siglos XX y XXI, egi/Edad Media, gre/Edad Media, gre/Época moderna, gre/Siglos XX y XXI, ind/Época moderna, sea/Antigüedad, sea/Época moderna, sea/Siglos XX y XXI, isl/Antigüedad, isl/Siglos XX y XXI, asc/Edad Media, oce/Antigüedad, oce/Edad Media, oce/Siglos XX y XXI, glo/Antigüedad, glo/Edad Media
 - arte: hitos que no están en ninguna rama o forma: ninguno.
 - arte: hitos sin vínculo (transmisión, paralelo o debate): 35 de 71.

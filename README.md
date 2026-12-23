@@ -2,7 +2,7 @@
 
 *Un estudio histórico de las semejanzas, diferencias y conexiones entre las tradiciones humanas*
 
-**Versión 3.0.20 · borrador en verificación · 22 de diciembre de 2026**
+**Versión 3.0.21 · borrador en verificación · 23 de diciembre de 2026**
 
 Consulta en línea: **https://concordancia.ernestocisneros.art**
 
@@ -44,7 +44,7 @@ Cifras contadas en los archivos de datos de la versión 3.0.8 (22 de diciembre d
 
 **Las artes (Fase II)**, en la página `artes/`
 
-- **Historia de la música**: 104 hitos de 13 zonas, 28 vínculos, familias de instrumentos, 61 protagonistas y ejemplos sonoros generados en el navegador, con un artículo especial sobre el pianoforte de Cristofori.
+- **Historia de la música**: 103 hitos de 13 zonas, 28 vínculos, familias de instrumentos, 61 protagonistas y ejemplos sonoros generados en el navegador, con un artículo especial sobre el pianoforte de Cristofori.
 - **Historia del arte**: 71 hitos de 12 zonas, 17 vínculos, 8 técnicas y 36 protagonistas.
 - **Historia de la arquitectura**: 57 hitos de 11 zonas, 11 vínculos, 8 tipos y 20 protagonistas.
 
@@ -98,6 +98,7 @@ El detalle de cada versión está en [CHANGELOG.md](CHANGELOG.md); la hoja de ru
 
 ### Versiones, de la más reciente a la más antigua
 
+- 3.0.21: Correcciones de la revisión a fondo y el peso de Estados Unidos en la IA.
 - 3.0.20: Decir cómo se sabe: las lenguas evidenciales.
 - 3.0.19: Regla 11 de AGENTS.md: vigilar el equilibrio, también frente al autor.
 - 3.0.18: Más lecturas adicionales: pensamiento y música.
@@ -323,4 +324,4 @@ Las correcciones son bienvenidas, sobre todo de especialistas. Abre un *issue* i
 
 El material de terceros conserva su licencia; no todo admite uso comercial. El detalle, carpeta por carpeta, está en [LICENCIAS.md](LICENCIAS.md) y en `datos/licencias.json`, que genera `scripts/datos/exportar.py`.
 
-Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 3.0.20 (borrador), 2026. https://concordancia.ernestocisneros.art
+Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 3.0.21 (borrador), 2026. https://concordancia.ernestocisneros.art
