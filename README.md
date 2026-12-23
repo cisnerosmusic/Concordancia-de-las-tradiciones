@@ -2,7 +2,7 @@
 
 *Un estudio histórico de las semejanzas, diferencias y conexiones entre las tradiciones humanas*
 
-**Versión 4.0.6 · borrador en verificación · 23 de diciembre de 2026**
+**Versión 4.0.7 · borrador en verificación · 23 de diciembre de 2026**
 
 Consulta en línea: **https://concordancia.ernestocisneros.art**
 
@@ -60,6 +60,7 @@ Cifras contadas en los archivos de datos de la versión 3.0.8 (22 de diciembre d
 
 - **Historia de la medicina**: 82 hitos de 10 zonas, 12 vínculos, 13 campos y 29 protagonistas: de los primeros empastes del Paleolítico a las vacunas de ARN mensajero, con las medicinas indígenas de América y de Oceanía, los barberos, los alquimistas y los curanderos. Explica, no prescribe: los remedios se cuentan como historia, sin cantidades, preparaciones ni modos de uso. Pendiente de revisión por profesionales cualificados.
 - **El cuerpo humano**: ocho fichas (los sistemas nervioso, cardiovascular, respiratorio, digestivo, inmunitario y endocrino, la genética y el envejecimiento), cada una con sus cifras, su evolución, su química y su física, su historia y sus debates; tres simulaciones (Nernst, Poiseuille, Michaelis y Menten) y las etapas de la vida, de la fecundación a la muerte (`datos/cuerpo.json`). Explica, no prescribe.
+- **Entender la salud**: dieciocho fichas en cinco bloques (cómo se sabe que algo funciona; riesgos, pruebas y probabilidades; salud pública y prevención; la cultura de la salud; primeros auxilios) y cuatro simulaciones (falsos positivos, riesgo relativo y absoluto, inmunidad de grupo y el azar en un ensayo pequeño) (`datos/salud.json`). Herramientas para entender, sin recomendaciones personales.
 
 **Lo que une todo**
 
@@ -103,6 +104,7 @@ El detalle de cada versión está en [CHANGELOG.md](CHANGELOG.md); la hoja de ru
 
 ### Versiones, de la más reciente a la más antigua
 
+- 4.0.7: Fase IV: Entender la salud.
 - 4.0.6: Fase IV: el cuerpo humano y las etapas de la vida.
 - 4.0.5: Medicina: los médicos chinos de Cuba.
 - 4.0.4: Retrato: Anandibai Joshi.
@@ -340,4 +342,4 @@ El material de terceros conserva su licencia; no todo admite uso comercial. El d
 
 Las ilustraciones de cabecera (`img/secciones/`) las creó el autor con ChatGPT y son de dominio público.
 
-Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 4.0.6 (borrador), 2026. https://concordancia.ernestocisneros.art
+Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 4.0.7 (borrador), 2026. https://concordancia.ernestocisneros.art

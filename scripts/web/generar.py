@@ -966,6 +966,22 @@ def _cuerpo_html():
         if s.get('deb'): o.append('<p class="cudeb"><b>Se discute.</b> %s</p>' % E(s['deb']))
         o.append(fuentes(s['fu']) + '</details>')
     return '\n'.join(o)
+SAL = jl('datos/salud.json')
+def _salud_html():
+    MH = {h['id']: h for h in MED['hitos']}
+    FU = {f['id']: f for f in SAL['fuentes']}
+    o = ['<nav class="cuidx" aria-label="Bloques de Entender la salud">' + ' '.join('<a class="chip" href="#sa-%s">%s</a>' % (g['id'], E(g['n'])) for g in SAL['grupos']) + '</nav>']
+    for g in SAL['grupos']:
+        o.append('<h3 class="pzh" id="sa-%s">%s</h3><p class="hint" style="max-width:80ch">%s</p>' % (g['id'], E(g['n']), E(g['tx'])))
+        for t in SAL['temas']:
+            if t['g'] != g['id']: continue
+            o.append('<details class="cusis" id="sa-%s"><summary><h4>%s</h4><span>%s</span></summary><p>%s</p>' % (t['id'], E(t['n']), E(t['facil']), E(t['tx'])))
+            if t.get('cifras'): o.append('<dl class="cucif">' + ''.join('<dt>%s</dt><dd>%s</dd>' % (E(c[0]), E(c[1])) for c in t['cifras']) + '</dl>')
+            if t.get('hist'): o.append('<h5>Historia</h5><p>%s</p>' % E(t['hist']))
+            if t.get('med'): o.append('<p class="cuenl">En el atlas: ' + ' · '.join('<a href="../medicina/#%s">%s</a>' % (i, E(MH[i]['t'])) for i in t['med']) + '.</p>')
+            if t.get('deb'): o.append('<p class="cudeb"><b>Matices.</b> %s</p>' % E(t['deb']))
+            o.append('<p class="src">Fuentes: ' + '; '.join('<a href="%s">%s</a>' % (E(FU[i]['enlace']), E(FU[i]['titulo'])) for i in t['fu']) + '.</p></details>')
+    return '\n'.join(o)
 def _etapas_html():
     FU = {f['id']: f for f in CUE['fuentes']}
     o = ['<ol class="cuet">']
@@ -984,7 +1000,7 @@ def _vida():
     ver = re.search(r'<span class="ver">(.*?)</span>', ix).group(1)
     t = open(os.path.join(RAIZ, 'scripts', 'web', 'vida.html'), encoding='utf-8').read()
     t = re.sub(r'<!-- Plantilla.*?-->\n', '', t, flags=re.S)
-    for k, v in (('{{CSS}}', css), ('{{FETCHV}}', fv), ('{{TEMAT}}', ix[i:j].rstrip()), ('{{VER}}', ver), ('{{VERPIE}}', 'v' + VERSION), ('{{BASE}}', BASE), ('{{NHMD}}', str(len(MED['hitos']))), ('{{CUERPO}}', _cuerpo_html()), ('{{ETAPAS}}', _etapas_html()), ('{{NZMD}}', str(len({h['z'] for h in MED['hitos']}))), ('{{DESC}}', E(recorta('La vida, el cuerpo y la medicina, Fase IV del atlas: la historia de la medicina (%d hitos) en todo el mundo, los sistemas del cuerpo humano y las etapas de la vida, de las trepanaciones del Neolítico a las vacunas de ARN mensajero, con fecha, grado de certeza y fuentes. Explica, no prescribe.' % len(MED['hitos']))))):
+    for k, v in (('{{CSS}}', css), ('{{FETCHV}}', fv), ('{{TEMAT}}', ix[i:j].rstrip()), ('{{VER}}', ver), ('{{VERPIE}}', 'v' + VERSION), ('{{BASE}}', BASE), ('{{NHMD}}', str(len(MED['hitos']))), ('{{CUERPO}}', _cuerpo_html()), ('{{ETAPAS}}', _etapas_html()), ('{{SALUD}}', _salud_html()), ('{{NZMD}}', str(len({h['z'] for h in MED['hitos']}))), ('{{DESC}}', E(recorta('La vida, el cuerpo y la medicina, Fase IV del atlas: la historia de la medicina (%d hitos) en todo el mundo, los sistemas del cuerpo humano y las etapas de la vida, de las trepanaciones del Neolítico a las vacunas de ARN mensajero, con fecha, grado de certeza y fuentes. Explica, no prescribe.' % len(MED['hitos']))))):
         t = t.replace(k, v)
     SALIDA['vida/index.html'] = t
     PAGINAS.append(('vida/', '0.8'))
@@ -1546,7 +1562,7 @@ L = [f'# {SITIO}', '', f'> Atlas de religiones, mitos y pensamiento comparados, 
      '- ' + md_link('Historia de la computación', 'computacion/') + ': %d hitos por zonas del mundo con fecha, certeza y fuentes, %d vínculos y %d campos.' % (len(COM['hitos']), len(COM['vinculos']), len(COM.get('ramas', []))),
      '- ' + md_link('Historia de los lenguajes de programación', 'programacion/') + ': %d hitos por zonas del mundo con fecha, certeza y fuentes, %d vínculos y %d campos.' % (len(PRG['hitos']), len(PRG['vinculos']), len(PRG.get('ramas', []))),
      '- ' + md_link('Historia de la inteligencia artificial', 'ia/') + ': %d hitos por zonas del mundo con fecha, certeza y fuentes, %d vínculos y debates y %d campos.' % (len(IAD['hitos']), len(IAD['vinculos']), len(IAD.get('ramas', []))),
-     '- ' + md_link('La vida, el cuerpo y la medicina (Fase IV)', 'vida/') + ': página interactiva de la historia de la medicina, del cuerpo humano (ocho sistemas, con sus cifras, su evolución, su química y su física) y de las etapas de la vida, de la fecundación a la muerte, con retratos de científicas.',
+     '- ' + md_link('La vida, el cuerpo y la medicina (Fase IV)', 'vida/') + ': página interactiva de la historia de la medicina, del cuerpo humano (ocho sistemas, con sus cifras, su evolución, su química y su física) y de las etapas de la vida, de la fecundación a la muerte; «Entender la salud» (evidencia, riesgos, salud pública, prevención, cultura de la salud y primeros auxilios); retratos de científicas.',
      '- ' + md_link('Historia de la medicina', 'medicina/') + ': %d hitos por zonas del mundo con fecha, certeza y fuentes, %d vínculos entre tradiciones y %d campos. Explica, no prescribe.' % (len(MED['hitos']), len(MED['vinculos']), len(MED.get('ramas', []))),
      '- ' + md_link('Cruces entre disciplinas', 'datos/cruces.json') + ': %d cruces que unen hitos de matemáticas, dinero, música, arte, arquitectura, ciencias, el mapa, el mundo moderno y otras secciones, cada uno con su tipo y sus fuentes.' % len(jl('datos/cruces.json')['cruces']),
      '- ' + md_link('Acerca', 'acerca/') + ': método, autor, cómo citar y licencias.', '', '## Fichas', '']

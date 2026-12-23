@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## v4.0.7 · 2026-12-23 · Fase IV: Entender la salud
+
+- Tercer capítulo de la Fase IV, «Entender la salud», en la página La vida: en lugar de recomendaciones, herramientas para entender. Dieciocho fichas en cinco bloques: cómo se sabe que algo funciona (el ensayo aleatorizado, placebo y regresión a la media, la pirámide de la evidencia, el azar y la crisis de replicación, correlación y causa); riesgos, pruebas y probabilidades (riesgo relativo y absoluto, falsos positivos, cribado y sobrediagnóstico); la salud pública y la prevención (qué es, agua y saneamiento, vacunas e inmunidad de grupo, atención primaria y salud para todos, la transición de las infecciones a las enfermedades crónicas); la cultura de la salud (la historia de las vitaminas, el sueño, el movimiento, la alfabetización en salud y la desinformación); primeros auxilios (qué son y dónde aprenderlos, sin procedimientos).
+- Cuatro simulaciones: falsos positivos con el teorema de Bayes, riesgo relativo y absoluto con el número necesario a tratar, el umbral de la inmunidad de grupo y el azar en un ensayo pequeño.
+- Datos abiertos en datos/salud.json, con su validador (scripts/salud/validar.py) y 56 fuentes. La Fase IV tiene ya sus tres capítulos.
+
 ## v4.0.6 · 2026-12-23 · Fase IV: el cuerpo humano y las etapas de la vida
 
 - Segundo capítulo de la Fase IV, «El cuerpo humano», en la página La vida: ocho fichas, para estudiantes de ciencias, de los sistemas nervioso, cardiovascular, respiratorio, digestivo, inmunitario y endocrino, la genética y el envejecimiento. Cada una explica qué hace el sistema y da sus cifras, su evolución, la química y la física que lo mueven, su historia (con enlaces a los hitos de la medicina y de las ciencias) y lo que se discute.

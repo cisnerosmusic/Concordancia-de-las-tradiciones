@@ -1,0 +1,977 @@
+{
+ "nota": "Entender la salud (Fase IV del atlas, capítulo 4.3): herramientas para entender cómo se sabe que algo funciona, cómo leer riesgos y pruebas, qué es la salud pública y la prevención, la cultura de la salud y los primeros auxilios. En lugar de recomendaciones, herramientas para entender: no da consejos de salud ni pautas personales. Pendiente de revisión por profesionales cualificados.",
+ "grupos": [
+  {
+   "id": "evid",
+   "n": "Cómo se sabe que algo funciona",
+   "tx": "Las herramientas con las que la medicina separa lo que funciona de lo que parece funcionar."
+  },
+  {
+   "id": "ries",
+   "n": "Riesgos, pruebas y probabilidades",
+   "tx": "Cómo leer un riesgo, el resultado de una prueba o la promesa de un cribado."
+  },
+  {
+   "id": "publ",
+   "n": "La salud pública y la prevención",
+   "tx": "La salud de las poblaciones: de dónde viene, qué la decide y cómo se protege."
+  },
+  {
+   "id": "cult",
+   "n": "La cultura de la salud",
+   "tx": "La comida, el sueño y el movimiento como historia y como ciencia; también cómo defenderse de la desinformación. Sin pautas personales."
+  },
+  {
+   "id": "auxi",
+   "n": "Primeros auxilios",
+   "tx": "Qué son, por qué importan y dónde aprenderlos. El atlas no enseña procedimientos."
+  }
+ ],
+ "temas": [
+  {
+   "id": "ecr",
+   "g": "evid",
+   "n": "El ensayo clínico aleatorizado",
+   "facil": "Repartir al azar para comparar de forma justa.",
+   "tx": "Para saber si un tratamiento funciona se compara un grupo que lo recibe con otro que recibe otra cosa: un placebo, el tratamiento habitual o nada. Si quien decide quién va a cada grupo es el azar, las diferencias entre las personas, conocidas y desconocidas, se reparten por igual. Lo que cambie entre los grupos se puede atribuir al tratamiento. Cuando ni los participantes ni los médicos saben quién recibe qué (el doble ciego), sus expectativas tampoco pueden inclinar el resultado.",
+   "hist": "En 1747 James Lind comparó varios remedios contra el escorbuto en marineros, un antecedente de los ensayos. El primer ensayo aleatorizado moderno, con la estreptomicina contra la tuberculosis, se publicó en 1948.",
+   "med": [
+    "lind",
+    "ensa"
+   ],
+   "deb": "Los ensayos no eliminan todo sesgo: los participantes difieren entre sí de formas que no se controlan; además, quienes entran en un ensayo no siempre se parecen a quienes luego reciben el tratamiento.",
+   "fu": [
+    "wp-ecr",
+    "wp-placebo"
+   ]
+  },
+  {
+   "id": "plac",
+   "g": "evid",
+   "n": "Placebo, nocebo y regresión a la media",
+   "facil": "Por qué uno puede mejorar aunque el tratamiento no haga nada.",
+   "tx": "Un placebo es un tratamiento que parece real pero no tiene efecto farmacológico: una pastilla inerte, una inyección inerte, una cirugía simulada. En un ensayo, el grupo del placebo también suele mejorar, aunque no siempre por el placebo: muchas enfermedades se curan solas, otras fluctúan; quien acude al médico en su peor momento tiende a estar mejor después aunque no haga nada. Es la regresión a la media: un valor extremo suele ir seguido de otro más cercano a lo habitual. El nocebo es lo contrario del placebo: esperar un efecto dañino puede producirlo.",
+   "hist": "En 2001 un metaanálisis de Asbjørn Hróbjartsson y Peter Gøtzsche revisó ensayos en 40 condiciones distintas y encontró efectos sobre todo en el dolor y en lo que depende de la percepción del paciente, no en la enfermedad misma.",
+   "deb": "Cuánto efecto real tiene el placebo sigue en debate; está rodeado de malentendidos.",
+   "fu": [
+    "wp-placebo",
+    "wp-nocebo",
+    "wp-regresion-media"
+   ]
+  },
+  {
+   "id": "jera",
+   "g": "evid",
+   "n": "La pirámide de la evidencia",
+   "facil": "No todos los estudios pesan lo mismo.",
+   "tx": "La medicina basada en la evidencia propone decidir uniendo tres cosas: la experiencia del profesional, los valores del paciente y la mejor información científica disponible. Para ordenar esa información se usan jerarquías: arriba, las revisiones sistemáticas y los metaanálisis de ensayos aleatorizados; abajo, la opinión de expertos. Una revisión sistemática reúne todos los estudios sobre una pregunta con un método explícito, para no quedarse solo con los que convienen.",
+   "cifras": [
+    [
+     "Jerarquías de la evidencia propuestas",
+     "más de 80"
+    ],
+    [
+     "Voluntarios de Cochrane",
+     "más de 37.000, en 53 grupos de revisión"
+    ]
+   ],
+   "hist": "Cochrane, una organización internacional nacida en el Reino Unido, publica revisiones sistemáticas de tratamientos y pruebas diagnósticas que se usan en todo el mundo.",
+   "deb": "No hay una sola pirámide: se han propuesto más de 80. Además, un estudio observacional grande y bien hecho puede pesar más que un ensayo pequeño y malo.",
+   "fu": [
+    "wp-mbe",
+    "wp-jerarquia-evidencia",
+    "wp-cochrane"
+   ]
+  },
+  {
+   "id": "repl",
+   "g": "evid",
+   "n": "El azar y la crisis de replicación",
+   "facil": "Un resultado sorprendente necesita que otros lo repitan.",
+   "tx": "Con pocas personas el azar pesa mucho: un tratamiento inútil puede parecer bueno solo por suerte. La estadística mide esa suerte; el valor p, por ejemplo, indica qué tan raro sería un resultado si el tratamiento no hiciera nada. Pero un valor p bajo no prueba que algo funcione. Si se hacen muchas pruebas, alguna saldrá «significativa» por casualidad. Por eso la ciencia pide replicación: que otros equipos repitan el estudio y obtengan lo mismo.",
+   "hist": "En 2005 John Ioannidis publicó un ensayo titulado «Por qué la mayoría de los resultados de investigación publicados son falsos». A principios de la década de 2010 se habló de una crisis de replicación: muchos estudios clásicos de psicología y de medicina no se pudieron reproducir. Nació una disciplina, la metaciencia, que estudia cómo se hace la ciencia.",
+   "fu": [
+    "wp-crisis-replicacion",
+    "wp-ioannidis"
+   ]
+  },
+  {
+   "id": "caus",
+   "g": "evid",
+   "n": "Correlación y causa",
+   "facil": "Que dos cosas vayan juntas no prueba que una cause la otra.",
+   "tx": "Si dos cosas aparecen juntas, puede que una cause la otra, que sea al revés, que ambas dependan de una tercera (un factor de confusión) o que sea casualidad. Cuando no se puede hacer un ensayo (nadie va a obligar a fumar a un grupo de personas), los estudios observacionales bien diseñados, que siguen a muchas personas durante años, pueden acumular pruebas de causa.",
+   "hist": "El estudio de los médicos británicos de Richard Doll y Austin Bradford Hill siguió a médicos británicos de 1951 a 2001; en 1956 dio pruebas estadísticas convincentes de que fumar aumenta el riesgo de cáncer de pulmón. En 1965 Bradford Hill propuso nueve puntos de vista para estudiar una asociación antes de proclamar una causa.",
+   "deb": "A esos nueve puntos se les suele llamar «criterios de Bradford Hill», pero él mismo advirtió que ninguno basta ni es imprescindible.",
+   "fu": [
+    "wp-correlacion",
+    "wp-doctores-britanicos",
+    "wp-bradford-hill"
+   ]
+  },
+  {
+   "id": "rabs",
+   "g": "ries",
+   "n": "Riesgo relativo y riesgo absoluto",
+   "facil": "Reducir un riesgo «a la mitad» puede ser mucho o casi nada.",
+   "tx": "La reducción del riesgo relativo dice en qué proporción baja un riesgo; la reducción del riesgo absoluto, cuántos puntos baja. Si un tratamiento baja un riesgo del 2 % al 1 %, la reducción relativa es del 50 %, pero la absoluta es de un punto: de cada cien personas tratadas, una evita el problema. El número necesario a tratar (NNT) es la inversa de la reducción absoluta: aquí, 100. Los anuncios suelen dar el relativo, que impresiona más.",
+   "cifras": [
+    [
+     "NNT",
+     "1 / reducción del riesgo absoluto"
+    ]
+   ],
+   "hist": "El número necesario a tratar lo describieron en 1988 Andreas Laupacis, David Sackett y Robin Roberts, de la Universidad McMaster, para comunicar mejor la eficacia de un tratamiento.",
+   "fu": [
+    "wp-rrr",
+    "wp-nnt"
+   ]
+  },
+  {
+   "id": "fpos",
+   "g": "ries",
+   "n": "Falsos positivos",
+   "facil": "Una prueba muy buena puede equivocarse más de lo que acierta.",
+   "tx": "La sensibilidad de una prueba es la probabilidad de que dé positivo en quien tiene la enfermedad; la especificidad, la de que dé negativo en quien no la tiene. Pero lo que le importa a una persona con un positivo es otra cosa: la probabilidad de estar enferma. Esa depende también de lo frecuente que sea la enfermedad. Si es rara, incluso una prueba con buena especificidad da muchos más positivos falsos que verdaderos. Olvidar esa frecuencia de base es un error muy común, la falacia de la tasa base.",
+   "hist": "El razonamiento se apoya en el teorema de Bayes, del siglo XVIII. La misma falacia aparece en los tribunales, donde se llama falacia del fiscal.",
+   "fu": [
+    "wp-sensibilidad",
+    "wp-tasa-base"
+   ]
+  },
+  {
+   "id": "crib",
+   "g": "ries",
+   "n": "El cribado y el sobrediagnóstico",
+   "facil": "Buscar enfermedades en personas sanas tiene ventajas y costes.",
+   "tx": "Un cribado aplica una prueba a personas sin síntomas para encontrar enfermedades antes de que den la cara. Puede salvar vidas, pero también tiene efectos adversos: falsos positivos, falsa tranquilidad con los negativos y sobrediagnóstico, que es diagnosticar algo que nunca habría causado síntomas ni la muerte. Una persona sobrediagnosticada se convierte en paciente sin necesidad y puede recibir tratamientos que no la ayudan.",
+   "deb": "Para cada cribado se discute si sus beneficios superan sus daños; la respuesta cambia según la enfermedad, la prueba y la edad. Por eso los programas de cribado los deciden organismos sanitarios con datos, no la intuición.",
+   "fu": [
+    "wp-cribado",
+    "wp-sobrediagnostico"
+   ]
+  },
+  {
+   "id": "spub",
+   "g": "publ",
+   "n": "Qué es la salud pública",
+   "facil": "La ciencia de prevenir la enfermedad en poblaciones enteras.",
+   "tx": "La salud pública es la ciencia de prevenir la enfermedad, alargar la vida y promover la salud mediante el esfuerzo organizado de la sociedad. No mira a un paciente sino a una población: un pueblo, una ciudad o el mundo entero en una pandemia. Reúne la epidemiología, la estadística, las ciencias sociales y la gestión. La salud depende también de los determinantes sociales: el dinero, la educación, el barrio, el acceso a la atención, las condiciones en que se nace, se crece, se trabaja y se envejece.",
+   "hist": "John Graunt, un mercero de Londres, analizó en la década de 1660 los boletines semanales de entierros de la ciudad y elaboró la primera tabla de vida: es uno de los fundadores de la demografía y de la epidemiología. Rudolf Virchow estudió la epidemia de tifus de 1847 y 1848 en Alta Silesia y concluyó que la medicina es una ciencia social. En 1854 John Snow localizó en una bomba de agua de Londres el origen de un brote de cólera.",
+   "med": [
+    "snow"
+   ],
+   "deb": "Cuál de los determinantes sociales pesa más se discute.",
+   "fu": [
+    "wp-salud-publica",
+    "wp-determinantes",
+    "wp-graunt",
+    "wp-boletines",
+    "wp-virchow"
+   ]
+  },
+  {
+   "id": "sane",
+   "g": "publ",
+   "n": "Agua, saneamiento e higiene",
+   "facil": "Las cloacas y el jabón salvaron más vidas que muchos medicamentos.",
+   "tx": "El agua limpia, el saneamiento y la higiene (lo que hoy se resume como WASH) cortan el camino de muchas infecciones. El lavado de manos con agua y jabón elimina bacterias y virus; los metaanálisis muestran que reduce las infecciones respiratorias y digestivas en la vida diaria. El acceso universal al agua y al saneamiento es una de las metas de los Objetivos de Desarrollo Sostenible.",
+   "cifras": [
+    [
+     "Personas sin saneamiento básico (estimación de 2017)",
+     "unos 2.300 millones"
+    ],
+    [
+     "Personas sin agua potable segura (estimación de 2017)",
+     "unos 844 millones"
+    ]
+   ],
+   "hist": "El movimiento sanitario nació en el Reino Unido en 1838, impulsado por Edwin Chadwick: alcantarillas, calles pavimentadas, agua limpia. Se basaba en la teoría del miasma, el «aire malo», que era falsa; aun así, sus obras salvaron muchas vidas. Semmelweis exigió a los médicos lavarse las manos antes de atender partos y Florence Nightingale usó las estadísticas para limpiar los hospitales de campaña.",
+   "med": [
+    "semm",
+    "nigh",
+    "snow"
+   ],
+   "fu": [
+    "wp-movimiento-sanitario",
+    "wp-chadwick",
+    "wp-lavado-manos",
+    "wp-wash"
+   ]
+  },
+  {
+   "id": "vacg",
+   "g": "publ",
+   "n": "Vacunas, inmunidad de grupo y erradicación",
+   "facil": "Cuando bastantes personas son inmunes, el microbio deja de circular.",
+   "tx": "El número reproductivo básico, R₀, es cuántas personas contagia de media un enfermo en una población sin inmunidad. Si una fracción suficiente de la población es inmune, por vacuna o por infección previa, cada enfermo contagia a menos de una persona y la enfermedad retrocede: es la inmunidad de grupo. Esa fracción, el umbral, vale 1 − 1/R₀ en el modelo más simple. Así se protege también a quien no puede vacunarse.",
+   "cifras": [
+    [
+     "R₀ del sarampión",
+     "de 12 a 18; umbral cercano al 92-94 %"
+    ],
+    [
+     "R₀ de la poliomielitis",
+     "de 5 a 7; umbral del 80-86 %"
+    ],
+    [
+     "R₀ de la viruela",
+     "de 3,5 a 6; umbral del 71-83 %"
+    ],
+    [
+     "Enfermedades erradicadas",
+     "la viruela en los humanos (certificada en 1980) y la peste bovina en el ganado"
+    ]
+   ],
+   "hist": "El último caso natural de viruela se diagnosticó en octubre de 1977; en 1980 la OMS certificó su erradicación. Desde 1988 una campaña mundial intenta erradicar la poliomielitis.",
+   "med": [
+    "jenn",
+    "polo",
+    "erra"
+   ],
+   "deb": "El modelo supone que todos tienen la misma probabilidad de cruzarse; las poblaciones reales forman redes y grupos; el umbral real puede ser distinto. En 1998 un artículo fraudulento de Andrew Wakefield en The Lancet vinculó la vacuna triple vírica con el autismo; el vínculo se investigó a fondo y es falso. El artículo se retiró en 2010, pero hizo caer la vacunación en el Reino Unido y en Irlanda.",
+   "fu": [
+    "wp-inmunidad-grupo",
+    "wp-r0",
+    "wp-viruela",
+    "wp-polio-erradicacion",
+    "wp-wakefield"
+   ]
+  },
+  {
+   "id": "apri",
+   "g": "publ",
+   "n": "Atención primaria y salud para todos",
+   "facil": "Llevar la salud adonde vive la gente.",
+   "tx": "La OMS, fundada en 1948, define la salud como un estado de completo bienestar físico, mental y social, no solo la ausencia de enfermedad. En 1978 la conferencia de Alma-Ata, convocada por la OMS y UNICEF, puso la atención primaria en el centro del objetivo de «salud para todos». En 1986 la Carta de Ottawa definió la promoción de la salud como el proceso de dar a las personas más control sobre su salud. La cobertura sanitaria universal se alcanza con modelos muy distintos: servicios del Estado, un asegurador público único, seguros sociales obligatorios o seguros privados obligatorios.",
+   "hist": "En China, los «médicos descalzos», campesinos y curanderos con formación básica, llevaron higiene, prevención y tratamientos sencillos a las aldeas. En muchos países, los agentes comunitarios de salud cumplen hoy esa función. En Cuba el sistema sanitario es público, gratuito y estatal; desde el fin de los subsidios soviéticos en 1991 sufre salarios bajos, falta de equipos y de medicamentos. El Estado envía profesionales al extranjero en misiones que le dan ingresos e influencia.",
+   "deb": "Qué modelo de sistema sanitario funciona mejor es una cuestión política además de técnica; el atlas describe los modelos sin elegir entre ellos.",
+   "fu": [
+    "wp-oms",
+    "wp-alma-ata",
+    "wp-ottawa",
+    "wp-cobertura-universal",
+    "wp-medicos-descalzos",
+    "wp-agentes-comunitarios",
+    "wp-salud-cuba"
+   ]
+  },
+  {
+   "id": "tran",
+   "g": "publ",
+   "n": "De las infecciones a las enfermedades crónicas",
+   "facil": "Cuando la gente vive más, cambia de qué enferma.",
+   "tx": "La transición epidemiológica, propuesta por Abdel Omran en 1971, describe cómo, al mejorar la alimentación, la higiene y la medicina, las infecciones dejan paso a las enfermedades crónicas (del corazón, cáncer, diabetes) como principales causas de muerte. La transición nutricional describe el paso de dietas ricas en cereales y fibra a dietas con más azúcar, grasa y alimentos de origen animal. La prevención se clasifica en niveles (primordial, primaria, secundaria y terciaria): desde actuar sobre las condiciones que favorecen la enfermedad hasta limitar sus daños cuando ya existe.",
+   "cifras": [
+    [
+     "Muertes por causas prevenibles en Estados Unidos en 2000",
+     "cerca de la mitad, según un estudio de 2004"
+    ]
+   ],
+   "hist": "El Convenio Marco de la OMS para el Control del Tabaco, adoptado en 2003 y en vigor desde 2005, fue el primer tratado de la OMS; hoy obliga a 182 países y fue uno de los más rápidamente ratificados de la historia de la ONU.",
+   "fu": [
+    "wp-transicion-epidemiologica",
+    "wp-transicion-nutricional",
+    "wp-prevencion",
+    "wp-cmct"
+   ]
+  },
+  {
+   "id": "nutr",
+   "g": "cult",
+   "n": "La comida: la historia de las vitaminas",
+   "facil": "Enfermedades que no venían de un microbio sino de lo que faltaba en el plato.",
+   "tx": "Las vitaminas son moléculas orgánicas que el cuerpo necesita en pequeñas cantidades y no puede fabricar en cantidad suficiente; hay que obtenerlas de la comida. Las principales organizaciones sanitarias reconocen trece. Su descubrimiento cambió la idea de enfermedad: algunas no las causa un germen, sino una carencia.",
+   "hist": "En 1747 Lind relacionó el escorbuto con la dieta. El médico neerlandés Christiaan Eijkman mostró que el beriberi se debía a una mala alimentación; compartió con Frederick Hopkins el Nobel de 1929 por el descubrimiento de las vitaminas. En Estados Unidos Joseph Goldberger probó que la pelagra, hoy atribuida a la falta de niacina, se debía a una dieta pobre y defendió la relación entre pobreza y enfermedad.",
+   "med": [
+    "lind"
+   ],
+   "deb": "El atlas no da pautas de alimentación: las recomendaciones dependen de cada persona y las dan los profesionales y los organismos sanitarios.",
+   "fu": [
+    "wp-vitamina",
+    "wp-eijkman",
+    "wp-goldberger",
+    "wp-pelagra"
+   ]
+  },
+  {
+   "id": "suen",
+   "g": "cult",
+   "n": "El sueño y los relojes del cuerpo",
+   "facil": "Dormir no es apagarse: el cerebro sigue trabajando.",
+   "tx": "El sueño es un estado de actividad mental y física reducida en el que el cerebro alterna dos modos, el sueño REM (de movimientos oculares rápidos) y el no REM. Lo regula, entre otras cosas, un reloj interno: el ritmo circadiano, una oscilación de unas 24 horas que existe en animales, plantas, hongos y bacterias y que parece haber evolucionado por separado en cada reino. Durante la vigilia el cerebro gasta una quinta parte de la energía del cuerpo; hay indicios de que el sueño ayuda a retirar desechos del cerebro.",
+   "hist": "En 1984 dos equipos aislaron en la mosca de la fruta el gen period, el primero que se supo que marca un ritmo de conducta. Jeffrey Hall, Michael Rosbash y Michael Young recibieron por ello el Nobel de Medicina de 2017.",
+   "deb": "El atlas no da pautas de sueño: dependen de la edad y de cada persona.",
+   "fu": [
+    "wp-sueno",
+    "wp-ritmo-circadiano",
+    "wp-encefalo"
+   ]
+  },
+  {
+   "id": "acti",
+   "g": "cult",
+   "n": "El movimiento: los cobradores de Londres",
+   "facil": "Cómo se descubrió que moverse protege el corazón.",
+   "tx": "La actividad física es cualquier movimiento de los músculos que gaste energía: no solo el deporte, también caminar, trabajar o subir escaleras. La falta de actividad se asocia con peor salud física y mental; más actividad mejora la salud cardiovascular y cognitiva.",
+   "hist": "En 1949 el epidemiólogo escocés Jerry Morris notó que los conductores de los autobuses de dos pisos de Londres, sentados todo el día, sufrían más enfermedades del corazón que los cobradores, que subían y bajaban las escaleras. Los carteros que repartían a pie o en bicicleta tenían menos infartos que los empleados de ventanilla. Lo publicó en The Lancet en 1953.",
+   "deb": "El estudio de Morris era observacional: los conductores y los cobradores podían diferir en otras cosas. Hoy la relación entre actividad física y salud cardiovascular está muy estudiada. El atlas no da pautas de ejercicio.",
+   "fu": [
+    "wp-morris",
+    "wp-actividad-fisica"
+   ]
+  },
+  {
+   "id": "desi",
+   "g": "cult",
+   "n": "Alfabetización en salud y desinformación",
+   "facil": "Saber leer una noticia de salud también es salud.",
+   "tx": "La alfabetización en salud es la capacidad de conseguir, leer, entender y usar información sanitaria para tomar decisiones. Una infodemia es la difusión rápida y masiva de información, verdadera y falsa, sobre un tema; el término se acuñó en 2003 y se hizo común en 2020, durante la pandemia de COVID-19. Ante una afirmación sanitaria conviene preguntarse: quién la dice y qué gana con ello; si viene de un estudio en personas o en animales o células; cuántas personas participaron y si hubo grupo de control; si el beneficio se da en riesgo absoluto o solo relativo; si otros estudios y revisiones lo confirman; qué dicen los organismos sanitarios.",
+   "deb": "(Nota del proyecto: la lista de preguntas la ha elaborado el proyecto a partir de las fichas de este capítulo; no es un instrumento validado.)",
+   "fu": [
+    "wp-alfabetizacion-salud",
+    "wp-infodemia"
+   ]
+  },
+  {
+   "id": "paux",
+   "g": "auxi",
+   "n": "Primeros auxilios",
+   "facil": "Lo que cualquiera puede hacer mientras llega la ayuda profesional.",
+   "tx": "Los primeros auxilios son la atención inmediata a una persona en una emergencia médica, para preservar la vida, evitar que empeore o ayudar a su recuperación hasta que llegan los servicios sanitarios. Hay también primeros auxilios psicológicos y de salud mental. Muchos países obligan por ley a que haya personas formadas y material en ciertos lugares de trabajo. Se aprenden en cursos con práctica, impartidos por quien certifica: la Cruz Roja o la Media Luna Roja de cada país, los servicios de emergencias y los organismos sanitarios. Ante una emergencia, lo primero es llamar al número de emergencias del país.",
+   "cifras": [
+    [
+     "Voluntarios, miembros y personal del Movimiento de la Cruz Roja y de la Media Luna Roja",
+     "unos 17 millones"
+    ],
+    [
+     "Principios del Movimiento",
+     "siete: humanidad, imparcialidad, neutralidad, independencia, voluntariado, unidad y universalidad"
+    ]
+   ],
+   "deb": "El atlas no enseña maniobras paso a paso: leídas en una página no sustituyen la práctica guiada. Además, las recomendaciones cambian con las revisiones de los organismos que las publican.",
+   "fu": [
+    "wp-primeros-auxilios",
+    "wp-cruz-roja"
+   ]
+  }
+ ],
+ "fuentes": [
+  {
+   "id": "wp-ecr",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Randomized controlled trial",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Randomized_controlled_trial",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-placebo",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Placebo",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Placebo",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-nocebo",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Nocebo",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Nocebo",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-regresion-media",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Regression toward the mean",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Regression_toward_the_mean",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-jerarquia-evidencia",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Hierarchy of evidence",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Hierarchy_of_evidence",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-mbe",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Evidence-based medicine",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Evidence-based_medicine",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-cochrane",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Cochrane (organisation)",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Cochrane_(organisation)",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-crisis-replicacion",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Replication crisis",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Replication_crisis",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-ioannidis",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Why Most Published Research Findings Are False",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Why_Most_Published_Research_Findings_Are_False",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-correlacion",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Correlation does not imply causation",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Correlation_does_not_imply_causation",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-doctores-britanicos",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "British Doctors Study",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/British_Doctors_Study",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-bradford-hill",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Bradford Hill criteria",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Bradford_Hill_criteria",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-rrr",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Relative risk reduction",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Relative_risk_reduction",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-nnt",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Number needed to treat",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Number_needed_to_treat",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-sensibilidad",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Sensitivity and specificity",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Sensitivity_and_specificity",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-tasa-base",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Base rate fallacy",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Base_rate_fallacy",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-cribado",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Screening (medicine)",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Screening_(medicine)",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-sobrediagnostico",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Overdiagnosis",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Overdiagnosis",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-salud-publica",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Public health",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Public_health",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-determinantes",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Social determinants of health",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Social_determinants_of_health",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-graunt",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "John Graunt",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/John_Graunt",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-boletines",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Bills of mortality",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Bills_of_mortality",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-virchow",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Rudolf Virchow",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Rudolf_Virchow",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-movimiento-sanitario",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Sanitary movement",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Sanitary_movement",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-chadwick",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Edwin Chadwick",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Edwin_Chadwick",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-lavado-manos",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Hand washing",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Hand_washing",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-wash",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "WASH",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/WASH",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-inmunidad-grupo",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Herd immunity",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Herd_immunity",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-r0",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Basic reproduction number",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Basic_reproduction_number",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-viruela",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Smallpox",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Smallpox",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-polio-erradicacion",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Polio eradication",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Polio_eradication",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-wakefield",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "MMR vaccine and autism",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/MMR_vaccine_and_autism",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-oms",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "World Health Organization",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/World_Health_Organization",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-alma-ata",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Declaration of Alma-Ata",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Declaration_of_Alma-Ata",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-medicos-descalzos",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Barefoot doctor",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Barefoot_doctor",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-agentes-comunitarios",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Community health worker",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Community_health_worker",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-ottawa",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Ottawa Charter for Health Promotion",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Ottawa_Charter_for_Health_Promotion",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-cobertura-universal",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Universal health care",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Universal_health_care",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-salud-cuba",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Healthcare in Cuba",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Healthcare_in_Cuba",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-transicion-epidemiologica",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Epidemiological transition",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Epidemiological_transition",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-transicion-nutricional",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Nutrition transition",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Nutrition_transition",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-prevencion",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Preventive healthcare",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Preventive_healthcare",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-cmct",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "WHO Framework Convention on Tobacco Control",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/WHO_Framework_Convention_on_Tobacco_Control",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-vitamina",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Vitamin",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Vitamin",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-eijkman",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Christiaan Eijkman",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Christiaan_Eijkman",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-goldberger",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Joseph Goldberger",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Joseph_Goldberger",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-pelagra",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Pellagra",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Pellagra",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-ritmo-circadiano",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Circadian rhythm",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Circadian_rhythm",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-encefalo",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Human brain",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Human_brain",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-sueno",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Sleep",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Sleep",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-morris",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Jerry Morris",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Jerry_Morris",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-actividad-fisica",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Physical activity",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Physical_activity",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-alfabetizacion-salud",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Health literacy",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Health_literacy",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-infodemia",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Infodemic",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Infodemic",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-primeros-auxilios",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "First aid",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/First_aid",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-cruz-roja",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "International Red Cross and Red Crescent Movement",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/International_Red_Cross_and_Red_Crescent_Movement",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  }
+ ]
+}
