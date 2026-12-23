@@ -1,5 +1,10 @@
 # Registro de cambios
 
+## v3.0.17 · 2026-12-22 · Lecturas adicionales con miradas distintas
+
+- Cinco capítulos (matemáticas, cristianismo, orishas, historia de las ciencias e inteligencia artificial) terminan con un recuadro plegado de «Lecturas adicionales»: ensayos y estudios de varios autores con enfoques distintos (Joseph y Kline; Meier y Ehrman; Cabrera y Matory; Needham, Saliba y Weinberg; Mitchell, Russell y Crawford), más el libro del autor del atlas que corresponde (HUELLA o La Necesidad de Creer), enlazado en Zenodo.
+- Son interpretaciones y opiniones, no fuentes de los datos: el recuadro lo dice. Los libros del autor solo se enlazan; no se copia su texto.
+
 ## v3.0.16 · 2026-12-22 · Una versión para el teléfono
 
 - En pantallas de hasta 700 píxeles de ancho, el atlas se simplifica. Los capítulos de la portada, de «Las artes» y de «Las ciencias» aparecen plegados, con su título y su primer párrafo; se abren al tocarlos o al llegar por un enlace. La portada pasa de unos 218.000 a unos 44.000 píxeles de alto.
