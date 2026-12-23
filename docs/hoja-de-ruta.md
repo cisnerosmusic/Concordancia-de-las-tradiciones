@@ -247,6 +247,8 @@ Prácticas curativas prehistóricas; medicina en las civilizaciones antiguas; tr
 
 Se distinguen las prácticas documentadas históricamente de las que tienen eficacia demostrada con métodos científicos. Respetar una tradición cultural no obliga a atribuirle eficacia terapéutica. Los remedios históricos se describen como historia, sin cantidades, preparaciones ni modo de uso.
 
+**Retratos** (decisión del autor, 4.0.3): una serie de artículos sobre personas cuya vida es un ejemplo de ciencia viva, empezando por Katalin Karikó (`vida/kariko/`). Las voces importan tanto como los hitos: una vida que un joven pueda comparar con la propia vale como ejemplo. Cada retrato lleva sus fuentes, marca lo que se discute y busca el equilibrio entre culturas, épocas y oficios.
+
 ### 4.2. El cuerpo humano
 
 Anatomía, fisiología y los sistemas nervioso, cardiovascular, respiratorio, digestivo, inmunitario y endocrino; genética y envejecimiento. Se relacionan con la evolución biológica, la química, la física y la historia de la medicina.

@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## v4.0.3 · 2026-12-23 · Retratos como serie; fechas orientativas declaradas
+
+- Retratos: la serie queda aprobada por el autor y anotada en la hoja de ruta. La página «La vida» explica por qué: las voces importan tanto como los hitos.
+- Retrato de Katalin Karikó: se quita la nota sobre la cantidad de dinero del osito, un detalle irrelevante.
+- Medicina: los hitos de los ngangkari y de la ceremonia del humo declaran, como ya hacían la medicina del monte y los médicos indígenas de Norteamérica, que su fecha es orientativa.
+
 ## v4.0.2 · 2026-12-23 · Retrato: Katalin Karikó, la ciencia que no se rinde
 
 - Primer retrato de la Fase IV: «Katalin Karikó: la ciencia que no se rinde» (vida/kariko/), un artículo de unas 1.250 palabras sobre su vida y su trabajo: la infancia en Kisújszállás, la salida de Hungría en 1985, los años sin becas en Pensilvania, la colaboración con Drew Weissman, el hallazgo de 2005 sobre los nucleósidos modificados, las vacunas de 2020 y el Nobel de 2023. Cierra con por qué es un ejemplo de ciencia viva y con sus fuentes (Wikipedia, la Fundación Nobel y el artículo de Immunity de 2005).

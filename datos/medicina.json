@@ -82,7 +82,7 @@
    "a": -10000,
    "b": 2013,
    "c": "t",
-   "tx": "Los ngangkari son los sanadores tradicionales de los anangu, en el desierto occidental de Australia. Atienden el cuerpo y el espíritu desde hace miles de años. Hoy trabajan en algunos lugares junto a la medicina occidental, por ejemplo en el Royal Adelaide Hospital, sobre todo en el alivio del dolor y el bienestar. En 2013 el Consejo de Mujeres NPY publicó un libro escrito con ellos. (Nota del proyecto: la antigüedad es una tradición.)",
+   "tx": "Los ngangkari son los sanadores tradicionales de los anangu, en el desierto occidental de Australia. Atienden el cuerpo y el espíritu desde hace miles de años. Hoy trabajan en algunos lugares junto a la medicina occidental, por ejemplo en el Royal Adelaide Hospital, sobre todo en el alivio del dolor y el bienestar. En 2013 el Consejo de Mujeres NPY publicó un libro escrito con ellos. (Nota del proyecto: la fecha es orientativa; la antigüedad de la práctica es una tradición, no un dato fechado.)",
    "fu": [
     "wp-ngangkari"
    ]
@@ -93,7 +93,7 @@
    "z": "oce",
    "a": -10000,
    "c": "t",
-   "tx": "Algunos pueblos aborígenes australianos queman hojas de plantas nativas para producir un humo que, según su tradición, limpia el cuerpo y el espíritu. Se hace, por ejemplo, tras un parto. Un estudio encontró que el humo de una de esas plantas, el arbusto emú, tiene un efecto antimicrobiano que las hojas no tienen antes de quemarse. (Nota del proyecto: el atlas no describe cómo hacerlo; un hallazgo de laboratorio no convierte la ceremonia en tratamiento.)",
+   "tx": "Algunos pueblos aborígenes australianos queman hojas de plantas nativas para producir un humo que, según su tradición, limpia el cuerpo y el espíritu. Se hace, por ejemplo, tras un parto. Un estudio encontró que el humo de una de esas plantas, el arbusto emú, tiene un efecto antimicrobiano que las hojas no tienen antes de quemarse. (Nota del proyecto: la fecha es orientativa, porque la práctica no tiene un origen fechado. El atlas no describe cómo hacerlo; un hallazgo de laboratorio no convierte la ceremonia en tratamiento.)",
    "fu": [
     "wp-ceremonia-humo"
    ]
