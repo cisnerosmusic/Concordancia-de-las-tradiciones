@@ -959,6 +959,17 @@ def _vida():
     SALIDA['vida/index.html'] = t
     PAGINAS.append(('vida/', '0.8'))
 _vida()
+def _kariko():
+    ix = open(os.path.join(RAIZ, 'index.html'), encoding='utf-8').read()
+    css = ''.join('<style>%s</style>' % x for x in re.findall(r'<style>(.*?)</style>', ix, re.S))
+    ver = re.search(r'<span class="ver">(.*?)</span>', ix).group(1)
+    t = open(os.path.join(RAIZ, 'scripts', 'web', 'kariko.html'), encoding='utf-8').read()
+    t = re.sub(r'<!-- Plantilla.*?-->\n', '', t, flags=re.S)
+    for k, v in (('{{CSS}}', css), ('{{VER}}', ver), ('{{VERPIE}}', 'v' + VERSION), ('{{BASE}}', BASE)):
+        t = t.replace(k, v)
+    SALIDA['vida/kariko/index.html'] = t
+    PAGINAS.append(('vida/kariko/', '0.6'))
+_kariko()
 
 # tabla comparativa de las lenguas del catálogo
 def _familia(l):

@@ -1,5 +1,10 @@
 # Registro de cambios
 
+## v4.0.2 · 2026-12-23 · Retrato: Katalin Karikó, la ciencia que no se rinde
+
+- Primer retrato de la Fase IV: «Katalin Karikó: la ciencia que no se rinde» (vida/kariko/), un artículo de unas 1.250 palabras sobre su vida y su trabajo: la infancia en Kisújszállás, la salida de Hungría en 1985, los años sin becas en Pensilvania, la colaboración con Drew Weissman, el hallazgo de 2005 sobre los nucleósidos modificados, las vacunas de 2020 y el Nobel de 2023. Cierra con por qué es un ejemplo de ciencia viva y con sus fuentes (Wikipedia, la Fundación Nobel y el artículo de Immunity de 2005).
+- La página «La vida» enlaza el retrato desde su menú y desde un apartado nuevo, «Retratos».
+
 ## v4.0.1 · 2026-12-23 · Medicina: los pueblos indígenas, los otros oficios de curar, la salud mental, las mujeres y la discapacidad
 
 - Historia de la medicina: de 57 a 81 hitos y de 9 a 10 zonas (nueva: Oceanía). Medicinas indígenas: la medicina del monte de los aborígenes australianos, los ngangkari, la ceremonia del humo, el rongoā maorí, los hombres y mujeres de medicina de Norteamérica (Midewiwin, hatááłii navajos), el annedda de los iroqueses que curó el escorbuto de Cartier, los kallawaya de Bolivia y la ley de 1978 que devolvió a los pueblos indígenas de Estados Unidos el derecho a sus ceremonias.
