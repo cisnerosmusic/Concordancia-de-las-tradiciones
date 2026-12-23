@@ -2,7 +2,7 @@
 
 *Un estudio histórico de las semejanzas, diferencias y conexiones entre las tradiciones humanas*
 
-**Versión 4.0.7 · borrador en verificación · 23 de diciembre de 2026**
+**Versión 4.0.8 · borrador en verificación · 23 de diciembre de 2026**
 
 Consulta en línea: **https://concordancia.ernestocisneros.art**
 
@@ -104,6 +104,7 @@ El detalle de cada versión está en [CHANGELOG.md](CHANGELOG.md); la hoja de ru
 
 ### Versiones, de la más reciente a la más antigua
 
+- 4.0.8: Entender la salud: fuera el caso de Cuba.
 - 4.0.7: Fase IV: Entender la salud.
 - 4.0.6: Fase IV: el cuerpo humano y las etapas de la vida.
 - 4.0.5: Medicina: los médicos chinos de Cuba.
@@ -342,4 +343,4 @@ El material de terceros conserva su licencia; no todo admite uso comercial. El d
 
 Las ilustraciones de cabecera (`img/secciones/`) las creó el autor con ChatGPT y son de dominio público.
 
-Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 4.0.7 (borrador), 2026. https://concordancia.ernestocisneros.art
+Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 4.0.8 (borrador), 2026. https://concordancia.ernestocisneros.art

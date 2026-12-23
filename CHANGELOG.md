@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## v4.0.8 · 2026-12-23 · Entender la salud: fuera el caso de Cuba
+
+- Decisión del autor: la ficha «Atención primaria y salud para todos» deja de tratar el sistema sanitario de Cuba, un tema que el atlas prefiere no abordar para que no se convierta en motivo de batallas políticas. Se retira también su fuente. La ficha sigue describiendo los modelos de cobertura universal sin elegir entre ellos.
+
 ## v4.0.7 · 2026-12-23 · Fase IV: Entender la salud
 
 - Tercer capítulo de la Fase IV, «Entender la salud», en la página La vida: en lugar de recomendaciones, herramientas para entender. Dieciocho fichas en cinco bloques: cómo se sabe que algo funciona (el ensayo aleatorizado, placebo y regresión a la media, la pirámide de la evidencia, el azar y la crisis de replicación, correlación y causa); riesgos, pruebas y probabilidades (riesgo relativo y absoluto, falsos positivos, cribado y sobrediagnóstico); la salud pública y la prevención (qué es, agua y saneamiento, vacunas e inmunidad de grupo, atención primaria y salud para todos, la transición de las infecciones a las enfermedades crónicas); la cultura de la salud (la historia de las vitaminas, el sueño, el movimiento, la alfabetización en salud y la desinformación); primeros auxilios (qué son y dónde aprenderlos, sin procedimientos).
