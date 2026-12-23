@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## v3.0.15 · 2026-12-22 · El mapa del mundo moderno vuelve a cargar
+
+- Corrección: desde la versión 2.0.10 el mapa del capítulo «El mundo moderno» en la portada no cargaba (pedía sus datos a una dirección mal formada). Vuelve a funcionar en el ordenador y en el teléfono.
+
 ## v3.0.14 · 2026-12-22 · Unas palabras del autor en la historia de la música
 
 - Historia de la música: la introducción se abre con unas palabras del autor sobre la definición de música que le dio su profesor de piano a los seis años y sobre la música, las matemáticas, la física y la filosofía como arte y ciencia a la vez.
