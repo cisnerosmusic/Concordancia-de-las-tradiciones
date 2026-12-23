@@ -654,6 +654,19 @@
    ]
   },
   {
+   "id": "mchi",
+   "t": "Los médicos chinos de Cuba: «no lo salva ni el médico chino»",
+   "z": "ame",
+   "a": 1847,
+   "b": 1885,
+   "c": "h",
+   "tx": "Desde 1847 llegaron a Cuba entre 200.000 y 250.000 trabajadores chinos contratados, los culíes. Entre ellos venían herbolarios y médicos que atendían a sus compatriotas en los ingenios y en las ciudades. El más célebre fue Chang Pon Piang, al que los cubanos llamaron Juan Cham Bom-Biá: llegó a La Habana hacia 1858, trabajó de tabaquero y abrió una consulta adonde acudían pacientes de todas las clases sociales. Combinaba la medicina botánica china, las plantas de Cuba y la medicina occidental. En 1863 lo procesaron por ejercicio ilegal de la medicina y tuvo que irse de La Habana; murió en Cárdenas en 1872, en circunstancias que nunca se aclararon. Otros, como Kan Shi Kong en La Habana o Siam en Puerto Príncipe, también fueron famosos. De su fama de curar a los desahuciados nació el dicho cubano «A ese no lo salva ni el médico chino», que se dice de un enfermo sin remedio y, por extensión, de un problema sin solución. (Nota del proyecto: qué médico dio origen a la frase se ha discutido; la mayoría de los autores lo atribuyen a Cham Bom-Biá. Una investigadora la relaciona además con el dicho canario «A ese no lo salva ni Dios». Las fuentes no coinciden en el año de su llegada.)",
+   "fu": [
+    "vega-chambombian",
+    "alpizar-medico-chino"
+   ]
+  },
+  {
    "id": "blac",
    "t": "Elizabeth Blackwell, la primera médica titulada de Estados Unidos",
    "z": "ame",
@@ -1194,6 +1207,20 @@
     "wp-rongoa",
     "wp-airfa"
    ]
+  },
+  {
+   "id": "chcu",
+   "t": "La medicina china llega a Cuba",
+   "tipo": "transmision",
+   "h": [
+    "hdnj",
+    "mchi"
+   ],
+   "tx": "La tradición médica china, cuyas bases se fijaron en el Canon interno del Emperador Amarillo, cruzó el Pacífico con los trabajadores contratados del siglo XIX. En Cuba se mezcló con las plantas de la isla y con la medicina occidental; dejó médicos célebres y un dicho que todavía se usa.",
+   "fu": [
+    "vega-chambombian",
+    "alpizar-medico-chino"
+   ]
   }
  ],
  "ramas": [
@@ -1405,7 +1432,8 @@
     "ngan",
     "humo",
     "mede",
-    "airf"
+    "airf",
+    "mchi"
    ],
    "fu": [
     "wp-charaka",
@@ -1512,7 +1540,8 @@
     "barb",
     "para",
     "brux",
-    "sauc"
+    "sauc",
+    "mchi"
    ],
    "fu": [
     "wp-barbero-cirujano",
@@ -1889,6 +1918,20 @@
    ],
    "fu": [
     "wp-paracelso"
+   ]
+  },
+  {
+   "id": "chambombia",
+   "n": "Juan Cham Bom-Biá (Chang Pon Piang)",
+   "cuando": "murió en 1872",
+   "z": "ame",
+   "tx": "Médico herbolario chino en La Habana y Cárdenas; de su fama nació el dicho «no lo salva ni el médico chino».",
+   "h": [
+    "mchi"
+   ],
+   "fu": [
+    "vega-chambombian",
+    "alpizar-medico-chino"
    ]
   }
  ],
@@ -3108,6 +3151,24 @@
    },
    "enlace": "https://en.wikipedia.org/wiki/Aspirin",
    "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "vega-chambombian",
+   "autoria": "Junior Vega Jiménez",
+   "titulo": "Juan Cham-Bom-Bian: recorrido del «médico chino» desde La Habana hacia Cárdenas. Breves apuntes históricos, Revista Habanera de Ciencias Médicas 14 (5), pp. 551 a 557",
+   "anio": 2015,
+   "enlace": "https://revhabanera.sld.cu/index.php/rhab/article/view/938",
+   "licencia": "acceso abierto; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "alpizar-medico-chino",
+   "autoria": "Lourdes Bárbara Alpizar Caballero",
+   "titulo": "Leyenda y realidad de la frase «A ese no lo salva ni el médico chino», Humanidades Médicas 17 (3), pp. 604 a 619",
+   "anio": 2017,
+   "enlace": "https://humanidadesmedicas.sld.cu/index.php/hm/article/download/1152/pdf_22",
+   "licencia": "acceso abierto; se cita y se resume",
    "consulta": "2026-12-23"
   }
  ]

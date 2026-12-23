@@ -1,5 +1,10 @@
 # Registro de cambios
 
+## v4.0.5 · 2026-12-23 · Medicina: los médicos chinos de Cuba
+
+- Hito nuevo: los médicos chinos de Cuba y el dicho «A ese no lo salva ni el médico chino». Con los culíes llegados desde 1847 vinieron herbolarios y médicos; el más célebre, Juan Cham Bom-Biá (Chang Pon Piang), procesado en 1863 por ejercicio ilegal de la medicina y muerto en Cárdenas en 1872. Se marca el debate sobre el origen de la frase. Fuentes: Vega Jiménez (Revista Habanera de Ciencias Médicas, 2015) y Alpizar Caballero (Humanidades Médicas, 2017).
+- Un vínculo de transmisión, «La medicina china llega a Cuba», y un protagonista nuevo. La historia de la medicina suma 82 hitos.
+
 ## v4.0.4 · 2026-12-23 · Retrato: Anandibai Joshi, la médica que cruzó el mundo
 
 - Segundo retrato de la serie: «Anandibai Joshi, la médica que cruzó el mundo» (vida/joshi/), unas 1.200 palabras: casada a los nueve años, madre a los catorce de un hijo que murió por falta de atención médica, su discurso de Serampore en 1883, el viaje a Filadelfia, el título de 1886 con una tesis que unía el ayurveda y la medicina estadounidense, el regreso y su muerte a los veintiún años. Cuenta las dos caras de su marido, marca que Kadambini Ganguly se tituló el mismo año y explica cómo ha cambiado la forma de contar su vida. Fuentes: Wikipedia y el Journal of Medical Biography (2024); lecturas adicionales de Dall (1888) y Kosambi (2019).

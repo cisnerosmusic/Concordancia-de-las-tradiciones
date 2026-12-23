@@ -2,7 +2,7 @@
 
 *Un estudio histórico de las semejanzas, diferencias y conexiones entre las tradiciones humanas*
 
-**Versión 4.0.4 · borrador en verificación · 23 de diciembre de 2026**
+**Versión 4.0.5 · borrador en verificación · 23 de diciembre de 2026**
 
 Consulta en línea: **https://concordancia.ernestocisneros.art**
 
@@ -58,7 +58,7 @@ Cifras contadas en los archivos de datos de la versión 3.0.8 (22 de diciembre d
 
 **La vida, el cuerpo y la medicina (Fase IV)**, en la página `vida/`
 
-- **Historia de la medicina**: 81 hitos de 10 zonas, 11 vínculos, 13 campos y 28 protagonistas: de los primeros empastes del Paleolítico a las vacunas de ARN mensajero, con las medicinas indígenas de América y de Oceanía, los barberos, los alquimistas y los curanderos. Explica, no prescribe: los remedios se cuentan como historia, sin cantidades, preparaciones ni modos de uso. Pendiente de revisión por profesionales cualificados.
+- **Historia de la medicina**: 82 hitos de 10 zonas, 12 vínculos, 13 campos y 29 protagonistas: de los primeros empastes del Paleolítico a las vacunas de ARN mensajero, con las medicinas indígenas de América y de Oceanía, los barberos, los alquimistas y los curanderos. Explica, no prescribe: los remedios se cuentan como historia, sin cantidades, preparaciones ni modos de uso. Pendiente de revisión por profesionales cualificados.
 
 **Lo que une todo**
 
@@ -102,6 +102,7 @@ El detalle de cada versión está en [CHANGELOG.md](CHANGELOG.md); la hoja de ru
 
 ### Versiones, de la más reciente a la más antigua
 
+- 4.0.5: Medicina: los médicos chinos de Cuba.
 - 4.0.4: Retrato: Anandibai Joshi.
 - 4.0.3: Retratos como serie; fechas orientativas declaradas.
 - 4.0.2: Retrato: Katalin Karikó.
@@ -337,4 +338,4 @@ El material de terceros conserva su licencia; no todo admite uso comercial. El d
 
 Las ilustraciones de cabecera (`img/secciones/`) las creó el autor con ChatGPT y son de dominio público.
 
-Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 4.0.4 (borrador), 2026. https://concordancia.ernestocisneros.art
+Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 4.0.5 (borrador), 2026. https://concordancia.ernestocisneros.art

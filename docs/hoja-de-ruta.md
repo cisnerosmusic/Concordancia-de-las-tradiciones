@@ -12,7 +12,7 @@
 | I. Consolidación de los fundamentos | 1.0.0 a 1.0.26 | Abierta en paralelo a las siguientes. Pendientes: usos fechados de 34 lenguas, el seguimiento de las fronteras de 2026, el informe de revisión continua, la prueba del criterio «en espera» del portero, la capa de Síncelo del Enoc griego y la revisión por especialistas. |
 | II. Las artes | 2.0.0 a 2.0.18 | Cerrada con un primer lote en música (103 hitos), arte (71) y arquitectura (57); abierta a ampliaciones. |
 | III. Ciencia, tecnología y computación | 3.0.0 a 3.0.23 | Cerrada con un primer lote: ciencias (58 hitos), tecnología (49), computación (37), lenguajes de programación (38) e inteligencia artificial (126); abierta a ampliaciones. Los pendientes de cada capítulo están en la hoja de ruta de la portada. |
-| IV. La vida, el cuerpo y la medicina | 4.0.0 en adelante | En curso: historia de la medicina (81 hitos). Siguen el cuerpo humano y «Entender la salud». Pendiente de revisión por profesionales. |
+| IV. La vida, el cuerpo y la medicina | 4.0.0 en adelante | En curso: historia de la medicina (82 hitos). Siguen el cuerpo humano y «Entender la salud». Pendiente de revisión por profesionales. |
 | V. La curiosidad | 5.0 | Por empezar. |
 
 Los cruces entre disciplinas (`datos/cruces.json`) suman 175. La tabla de la Fase I que sigue es la de la versión 1.0.11 y se conserva como registro; lo hecho después está en el registro de cambios.
