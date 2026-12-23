@@ -2,7 +2,7 @@
 
 *Un estudio histórico de las semejanzas, diferencias y conexiones entre las tradiciones humanas*
 
-**Versión 3.0.15 · borrador en verificación · 22 de diciembre de 2026**
+**Versión 3.0.16 · borrador en verificación · 22 de diciembre de 2026**
 
 Consulta en línea: **https://concordancia.ernestocisneros.art**
 
@@ -11,6 +11,8 @@ Consulta en línea: **https://concordancia.ernestocisneros.art**
 **Proyecto en construcción y abierto.** Es una investigación en borrador, en verificación continua. Quien quiera colaborar de buena fe (ideas, fuentes, correcciones, información) es bienvenido: lee [CONTRIBUTING.md](CONTRIBUTING.md). Los agentes de IA que trabajen en el repositorio deben seguir [AGENTS.md](AGENTS.md). El método y el significado de cada campo están en [METODOLOGIA.md](METODOLOGIA.md); la historia de cada versión, en [CHANGELOG.md](CHANGELOG.md).
 
 **Cómo se hace.** El atlas lo dirige y lo revisa Ernesto Cisneros Cino con el apoyo de agentes de inteligencia artificial, que buscan fuentes, redactan borradores, escriben el código y pasan las comprobaciones automáticas. Las decisiones de método, alcance y estructura son del autor. El acuerdo entre sistemas de IA no cuenta como verificación: cada dato remite a una fuente que cualquiera puede consultar.
+
+**En el teléfono.** En pantallas de hasta 700 píxeles de ancho el atlas se simplifica: los capítulos aparecen plegados (título y primer párrafo); los mapas y los gráficos anchos se ocultan con un aviso; las líneas del tiempo se leen como lista filtrable por época; las tablas anchas se apilan en tarjetas. La experiencia en PC contiene mapas, tablas y ejercicios interactivos.
 
 El proyecto se llamó antes «Concordancia de las tradiciones»; el dominio y el nombre del repositorio se conservan.
 
@@ -96,6 +98,7 @@ El detalle de cada versión está en [CHANGELOG.md](CHANGELOG.md); la hoja de ru
 
 ### Versiones, de la más reciente a la más antigua
 
+- 3.0.16: Una versión para el teléfono: capítulos plegados, mapas ocultos con aviso, líneas del tiempo como listas y tablas en tarjetas.
 - 3.0.15: El mapa del mundo moderno vuelve a cargar.
 - 3.0.14: Unas palabras del autor en la historia de la música.
 - 3.0.13: Las líneas del tiempo empiezan donde empiezan los hechos de cada capítulo.
@@ -316,4 +319,4 @@ Las correcciones son bienvenidas, sobre todo de especialistas. Abre un *issue* i
 
 El material de terceros conserva su licencia; no todo admite uso comercial. El detalle, carpeta por carpeta, está en [LICENCIAS.md](LICENCIAS.md) y en `datos/licencias.json`, que genera `scripts/datos/exportar.py`.
 
-Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 3.0.15 (borrador), 2026. https://concordancia.ernestocisneros.art
+Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 3.0.16 (borrador), 2026. https://concordancia.ernestocisneros.art

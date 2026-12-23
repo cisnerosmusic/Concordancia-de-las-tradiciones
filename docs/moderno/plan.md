@@ -1,6 +1,6 @@
 # El mundo moderno: plan del capítulo (serie 0.9)
 
-Versión 3.0.15 · 22 de diciembre de 2026
+Versión 3.0.16 · 22 de diciembre de 2026
 
 ## Por qué un capítulo propio
 
@@ -116,6 +116,7 @@ Desde la Revolución industrial los acontecimientos se multiplican (revoluciones
 | 96 | 3.0.13 | Las líneas del tiempo empiezan donde empiezan los hechos |
 | 97 | 3.0.14 | Unas palabras del autor en la historia de la música |
 | 98 | 3.0.15 | Corrección del mapa del mundo moderno |
+| 99 | 3.0.16 | Una versión para el teléfono |
 | más adelante | hecho | Los dos temas transversales del cierre, matemáticas y dinero (0.9.30 a 0.9.35) |
 
 ## Etapas de la línea del tiempo (0.9.1)

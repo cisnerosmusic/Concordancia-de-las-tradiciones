@@ -1,5 +1,14 @@
 # Registro de cambios
 
+## v3.0.16 · 2026-12-22 · Una versión para el teléfono
+
+- En pantallas de hasta 700 píxeles de ancho, el atlas se simplifica. Los capítulos de la portada, de «Las artes» y de «Las ciencias» aparecen plegados, con su título y su primer párrafo; se abren al tocarlos o al llegar por un enlace. La portada pasa de unos 218.000 a unos 44.000 píxeles de alto.
+- Los tres mapas (el mundo en el tiempo, el mundo moderno, las lenguas) se ocultan en el teléfono con un aviso: la experiencia en PC contiene mapas, tablas y ejercicios interactivos. Las listas que dependen del año (hechos del mundo moderno, lenguas de cada fecha) siguen, con su barra del tiempo.
+- Las líneas del tiempo anchas (temas, capas del tiempo, temas transversales, pensamiento, árbol del cristianismo) se ocultan con un aviso que dice dónde está el mismo contenido. En los temas, la lista de hitos aparece abierta y los botones de época la filtran.
+- Las tablas anchas (las de lenguas, la de países) se apilan en tarjetas.
+- Corrección: el mundo moderno y las lenguas arrancan al llegar a su sección, no a su mapa, para que en el teléfono carguen sus listas y tablas.
+- En el ordenador no cambia nada.
+
 ## v3.0.15 · 2026-12-22 · El mapa del mundo moderno vuelve a cargar
 
 - Corrección: desde la versión 2.0.10 el mapa del capítulo «El mundo moderno» en la portada no cargaba (pedía sus datos a una dirección mal formada). Vuelve a funcionar en el ordenador y en el teléfono.
