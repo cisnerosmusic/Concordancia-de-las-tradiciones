@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## v3.0.18 · 2026-12-22 · Más lecturas adicionales: pensamiento y música
+
+- Historia del pensamiento: lecturas adicionales de Jaspers (la Era Axial), Mary Boyce (a favor de una influencia profunda del zoroastrismo) y James Barr (qué hace falta para probar una influencia entre religiones), con La Necesidad de Creer, capítulos 5 y 9. Así la tesis del libro sobre el zoroastrismo aparece junto a un análisis de cómo se prueba una influencia.
+- Historia de la música: lecturas adicionales de Bruno Nettl (la etnomusicología) y Ted Gioia, con HUELLA, capítulos 4 y 10.
+- Siete capítulos tienen ya este recuadro; los libros del autor se enlazan, no se copian, y nunca cuentan como fuente.
+
 ## v3.0.17 · 2026-12-22 · Lecturas adicionales con miradas distintas
 
 - Cinco capítulos (matemáticas, cristianismo, orishas, historia de las ciencias e inteligencia artificial) terminan con un recuadro plegado de «Lecturas adicionales»: ensayos y estudios de varios autores con enfoques distintos (Joseph y Kline; Meier y Ehrman; Cabrera y Matory; Needham, Saliba y Weinberg; Mitchell, Russell y Crawford), más el libro del autor del atlas que corresponde (HUELLA o La Necesidad de Creer), enlazado en Zenodo.
