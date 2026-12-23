@@ -4370,6 +4370,29 @@
    "fu": [
     "wp-al-razi"
    ]
+  },
+  {
+   "id": "alqm",
+   "t": "De la alquimia a la química médica",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "ciencia",
+     "id": "jabi",
+     "n": "El corpus de Jabir"
+    },
+    {
+     "k": "medicina",
+     "id": "para",
+     "n": "Paracelso y la química en la medicina"
+    }
+   ],
+   "tx": "Los tratados árabes atribuidos a Jabir enseñaron a Europa a destilar y a clasificar sustancias; siglos después, Paracelso, médico y alquimista, quiso usar esas técnicas para fabricar remedios. La iatroquímica que nació de él es uno de los puentes entre la alquimia y la química moderna. (Nota del proyecto: es un contexto común, no una línea directa de maestro a discípulo.)",
+   "fu": [
+    "wp-jabir",
+    "wp-paracelso",
+    "wp-iatroquimica"
+   ]
   }
  ],
  "fuentes": [
@@ -7477,6 +7500,39 @@
    "anio": 2018,
    "enlace": "https://www.aao.org/headline/first-ai-screen-diabetic-retinopathy-approved-by-f",
    "licencia": "página pública; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-paracelso",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Paracelsus",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Paracelsus",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-iatroquimica",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Iatrochemistry",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Iatrochemistry",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-jabir",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Jabir ibn Hayyan",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Jabir_ibn_Hayyan",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
    "consulta": "2026-12-22"
   }
  ]

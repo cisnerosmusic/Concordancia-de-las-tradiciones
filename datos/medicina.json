@@ -1,5 +1,5 @@
 {
- "nota": "Historia de la medicina, primer capítulo de la Fase IV del atlas (La vida, el cuerpo y la medicina): hitos por zonas del mundo, con su fecha, su grado de certeza y sus fuentes; los vínculos entre ellos (transmisiones documentadas, paralelos y debates); los campos de la medicina con su historia y protagonistas. Explica, no prescribe: los remedios se cuentan como historia, sin cantidades, preparaciones ni modos de uso. Se distingue lo documentado como práctica histórica de lo que tiene eficacia demostrada. Nada de este capítulo sustituye la atención médica profesional; está pendiente de revisión por profesionales cualificados.",
+ "nota": "Historia de la medicina, primer capítulo de la Fase IV del atlas (La vida, el cuerpo y la medicina): hitos por zonas del mundo, con su fecha, su grado de certeza y sus fuentes; los vínculos entre ellos (transmisiones documentadas, paralelos y debates); los campos de la medicina con su historia y protagonistas, entre ellos la salud mental, las mujeres en la medicina, la odontología y la discapacidad. Explica, no prescribe: los remedios se cuentan como historia, sin cantidades, preparaciones ni modos de uso. Se distingue lo documentado como práctica histórica de lo que tiene eficacia demostrada. Nada de este capítulo sustituye la atención médica profesional; está pendiente de revisión por profesionales cualificados.",
  "zonas": [
   {
    "id": "afr",
@@ -45,9 +45,59 @@
    "id": "glo",
    "n": "El mundo conectado",
    "color": "#9AA5B1"
+  },
+  {
+   "id": "oce",
+   "n": "Oceanía",
+   "color": "#4FA3D1"
   }
  ],
  "hitos": [
+  {
+   "id": "bush",
+   "t": "La medicina del monte de los aborígenes australianos",
+   "z": "oce",
+   "a": -50000,
+   "c": "t",
+   "tx": "Los pueblos aborígenes y de las islas del estrecho de Torres usan desde hace miles de años plantas y algunos animales de Australia como remedio, por ejemplo la resina del eucalipto, rica en taninos. El saber se transmite de forma oral, con cantos y danzas. La colonización y políticas como las Generaciones Robadas hicieron que se perdiera gran parte de él. (Nota del proyecto: la fecha es orientativa; marca la llegada de los pueblos aborígenes a Australia, no un remedio fechado.)",
+   "fu": [
+    "wp-bush-medicine"
+   ]
+  },
+  {
+   "id": "odon",
+   "t": "Los primeros empastes dentales",
+   "z": "eur",
+   "a": -11000,
+   "c": "h",
+   "tx": "El uso más antiguo conocido de un empaste después de retirar la pulpa enferma de un diente se ha encontrado en un hombre del Paleolítico que vivió cerca de la actual Toscana hace entre 13.000 y 12.740 años. Hay indicios de manipulación de caries todavía más antiguos. Cuidar los dientes es una de las formas más viejas de la medicina.",
+   "fu": [
+    "wp-odontologia"
+   ]
+  },
+  {
+   "id": "ngan",
+   "t": "Los ngangkari del desierto central",
+   "z": "oce",
+   "a": -10000,
+   "b": 2013,
+   "c": "t",
+   "tx": "Los ngangkari son los sanadores tradicionales de los anangu, en el desierto occidental de Australia. Atienden el cuerpo y el espíritu desde hace miles de años. Hoy trabajan en algunos lugares junto a la medicina occidental, por ejemplo en el Royal Adelaide Hospital, sobre todo en el alivio del dolor y el bienestar. En 2013 el Consejo de Mujeres NPY publicó un libro escrito con ellos. (Nota del proyecto: la antigüedad es una tradición.)",
+   "fu": [
+    "wp-ngangkari"
+   ]
+  },
+  {
+   "id": "humo",
+   "t": "La ceremonia del humo",
+   "z": "oce",
+   "a": -10000,
+   "c": "t",
+   "tx": "Algunos pueblos aborígenes australianos queman hojas de plantas nativas para producir un humo que, según su tradición, limpia el cuerpo y el espíritu. Se hace, por ejemplo, tras un parto. Un estudio encontró que el humo de una de esas plantas, el arbusto emú, tiene un efecto antimicrobiano que las hojas no tienen antes de quemarse. (Nota del proyecto: el atlas no describe cómo hacerlo; un hallazgo de laboratorio no convierte la ceremonia en tratamiento.)",
+   "fu": [
+    "wp-ceremonia-humo"
+   ]
+  },
   {
    "id": "trep",
    "t": "Las trepanaciones del Neolítico",
@@ -58,6 +108,17 @@
    "tx": "Abrir un orificio en el cráneo de una persona viva es una de las operaciones más antiguas de las que hay pruebas arqueológicas. Los cráneos trepanados aparecen desde el Neolítico; en Europa central son frecuentes. Se hacían con piedra, obsidiana, bronce o hueso. El hueso cicatrizado alrededor del agujero muestra que muchos pacientes sobrevivieron. Para qué se hacía no siempre se sabe: curar una herida de la cabeza, aliviar un mal o un motivo ritual.",
    "fu": [
     "wp-trepanacion"
+   ]
+  },
+  {
+   "id": "imho",
+   "t": "Imhotep, convertido en dios sanador",
+   "z": "afr",
+   "a": -2650,
+   "c": "t",
+   "tx": "Imhotep fue canciller del faraón Djoser y quizá el arquitecto de su pirámide escalonada. Ningún texto de su tiempo lo presenta como médico; ninguno lo nombra en los 1.200 años siguientes a su muerte. Después fue glorificado poco a poco hasta ser adorado como dios; los griegos lo identificaron con Asclepio. La figura del Imhotep médico es una tradición tardía, no un dato de su vida.",
+   "fu": [
+    "wp-imhotep"
    ]
   },
   {
@@ -74,14 +135,15 @@
    ]
   },
   {
-   "id": "imho",
-   "t": "Imhotep, convertido en dios sanador",
-   "z": "afr",
-   "a": -2650,
-   "c": "t",
-   "tx": "Imhotep fue canciller del faraón Djoser y quizá el arquitecto de su pirámide escalonada. Ningún texto de su tiempo lo presenta como médico; ninguno lo nombra en los 1.200 años siguientes a su muerte. Después fue glorificado poco a poco hasta ser adorado como dios; los griegos lo identificaron con Asclepio. La figura del Imhotep médico es una tradición tardía, no un dato de su vida.",
+   "id": "hamm",
+   "t": "Las leyes de Hammurabi sobre los médicos",
+   "z": "mes",
+   "a": -1754,
+   "c": "h",
+   "tx": "El código que el rey Hammurabi de Babilonia hizo grabar hacia 1754 antes de nuestra era fija los honorarios del médico y sus castigos. Si operaba con una lanceta de bronce a un hombre libre y lo salvaba, cobraba diez siclos de plata; si el paciente moría, le cortaban la mano. Los honorarios y las penas cambiaban según la condición social del enfermo: libre, subordinado o esclavo.",
    "fu": [
-    "wp-imhotep"
+    "wp-hammurabi",
+    "oracc-cirugia"
    ]
   },
   {
@@ -107,18 +169,6 @@
    ]
   },
   {
-   "id": "hamm",
-   "t": "Las leyes de Hammurabi sobre los médicos",
-   "z": "mes",
-   "a": -1754,
-   "c": "h",
-   "tx": "El código que el rey Hammurabi de Babilonia hizo grabar hacia 1754 antes de nuestra era fija los honorarios del médico y sus castigos. Si operaba con una lanceta de bronce a un hombre libre y lo salvaba, cobraba diez siclos de plata; si el paciente moría, le cortaban la mano. Los honorarios y las penas cambiaban según la condición social del enfermo: libre, subordinado o esclavo.",
-   "fu": [
-    "wp-hammurabi",
-    "oracc-cirugia"
-   ]
-  },
-  {
    "id": "esag",
    "t": "El manual de diagnóstico de Esagil-kin-apli",
    "z": "mes",
@@ -128,6 +178,20 @@
    "tx": "Esagil-kin-apli, sabio mayor del rey babilonio Adad-apla-iddina, reunió el Sakikku, un manual que parte de los síntomas para deducir la causa del mal, muchas veces atribuida a un dios o un demonio. También da el pronóstico. Fue el texto de referencia de la medicina mesopotámica durante todo el primer milenio antes de nuestra era.",
    "fu": [
     "wp-esagil"
+   ]
+  },
+  {
+   "id": "mede",
+   "t": "Los médicos indígenas de Norteamérica",
+   "z": "ame",
+   "a": -1000,
+   "c": "t",
+   "tx": "En muchos pueblos indígenas de Norteamérica, la palabra medicina se refiere sobre todo a la curación espiritual. Los hombres y mujeres de medicina conocen a fondo las plantas, aunque el uso de hierbas también es común en las casas. Entre los ojibwe y otros pueblos de los Grandes Lagos, la sociedad Midewiwin guarda sus enseñanzas en rollos de corteza de abedul; entre los navajos, los hatááłii aprenden como aprendices de un cantor mayor y curan con ceremonias. (Nota del proyecto: la fecha es orientativa; cada pueblo tiene su propia historia.)",
+   "fu": [
+    "wp-medicine-man",
+    "wp-midewiwin",
+    "wp-navajo-medicina",
+    "wp-etnobotanica-na"
    ]
   },
   {
@@ -144,6 +208,18 @@
    ]
   },
   {
+   "id": "sauc",
+   "t": "La corteza del sauce, de remedio antiguo a aspirina",
+   "z": "glo",
+   "a": -400,
+   "b": 1897,
+   "c": "h",
+   "tx": "La corteza del sauce contiene salicina, que el cuerpo convierte en ácido salicílico; se ha usado contra el dolor y la fiebre desde hace al menos 2.400 años, en muchas culturas. La química buscó una versión sintética: en 1853 Charles Gerhardt obtuvo por primera vez el ácido acetilsalicílico; en 1897 Felix Hoffmann (o quizá Arthur Eichengrün), de la empresa Bayer, lo produjo en forma pura. Es la aspirina.",
+   "fu": [
+    "wp-aspirina"
+   ]
+  },
+  {
    "id": "alej",
    "t": "Herófilo y Erasístrato abren el cuerpo humano",
    "z": "gre",
@@ -157,27 +233,15 @@
    ]
   },
   {
-   "id": "gale",
-   "t": "Galeno, la autoridad de catorce siglos",
-   "z": "gre",
-   "a": 160,
+   "id": "hdnj",
+   "t": "El Canon interno del Emperador Amarillo",
+   "z": "chi",
+   "a": -300,
    "b": 200,
-   "c": "h",
-   "tx": "Galeno de Pérgamo, médico griego en la Roma del siglo II, fue médico de varios emperadores y escribió sobre anatomía, fisiología, farmacología y lógica. Como en Roma no se diseccionaban cadáveres humanos, buena parte de su anatomía venía de animales. Sus obras fueron la base de la medicina en el mundo islámico y en Europa hasta el Renacimiento.",
+   "c": "d",
+   "tx": "El Huangdi Neijing, en forma de diálogo entre el mítico Emperador Amarillo y sus ministros, es desde hace más de dos mil años el texto doctrinal de la medicina china: el equilibrio del yin y el yang, el qi, los canales del cuerpo y la acupuntura. Se compiló entre el siglo IV antes de nuestra era y el III después; los textos médicos hallados en Mawangdui en los años setenta cambiaron la idea que se tenía de su fecha.",
    "fu": [
-    "wp-galeno"
-   ]
-  },
-  {
-   "id": "chrk",
-   "t": "La Charaka Samhita",
-   "z": "ind",
-   "a": -100,
-   "b": 200,
-   "c": "h",
-   "tx": "Texto sánscrito de ayurveda atribuido a Charaka, que revisó entre el siglo I antes de nuestra era y el II después una obra más antigua de Agnivesha. En ocho libros explica el cuerpo, las causas y los síntomas de las enfermedades, la teoría de los tres doshas y la importancia de la dieta, la higiene y la prevención. Es, con la Sushruta Samhita, uno de los dos textos fundacionales de la medicina de la India.",
-   "fu": [
-    "wp-charaka"
+    "wp-neijing"
    ]
   },
   {
@@ -193,15 +257,27 @@
    ]
   },
   {
-   "id": "hdnj",
-   "t": "El Canon interno del Emperador Amarillo",
-   "z": "chi",
-   "a": -300,
+   "id": "chrk",
+   "t": "La Charaka Samhita",
+   "z": "ind",
+   "a": -100,
    "b": 200,
-   "c": "d",
-   "tx": "El Huangdi Neijing, en forma de diálogo entre el mítico Emperador Amarillo y sus ministros, es desde hace más de dos mil años el texto doctrinal de la medicina china: el equilibrio del yin y el yang, el qi, los canales del cuerpo y la acupuntura. Se compiló entre el siglo IV antes de nuestra era y el III después; los textos médicos hallados en Mawangdui en los años setenta cambiaron la idea que se tenía de su fecha.",
+   "c": "h",
+   "tx": "Texto sánscrito de ayurveda atribuido a Charaka, que revisó entre el siglo I antes de nuestra era y el II después una obra más antigua de Agnivesha. En ocho libros explica el cuerpo, las causas y los síntomas de las enfermedades, la teoría de los tres doshas y la importancia de la dieta, la higiene y la prevención. Es, con la Sushruta Samhita, uno de los dos textos fundacionales de la medicina de la India.",
    "fu": [
-    "wp-neijing"
+    "wp-charaka"
+   ]
+  },
+  {
+   "id": "gale",
+   "t": "Galeno, la autoridad de catorce siglos",
+   "z": "gre",
+   "a": 160,
+   "b": 200,
+   "c": "h",
+   "tx": "Galeno de Pérgamo, médico griego en la Roma del siglo II, fue médico de varios emperadores y escribió sobre anatomía, fisiología, farmacología y lógica. Como en Roma no se diseccionaban cadáveres humanos, buena parte de su anatomía venía de animales. Sus obras fueron la base de la medicina en el mundo islámico y en Europa hasta el Renacimiento.",
+   "fu": [
+    "wp-galeno"
    ]
   },
   {
@@ -240,6 +316,18 @@
    ]
   },
   {
+   "id": "nubi",
+   "t": "La tetraciclina de los nubios",
+   "z": "afr",
+   "a": 350,
+   "b": 550,
+   "c": "d",
+   "tx": "Los huesos de momias de Nubia de entre los años 350 y 550 brillan bajo la luz ultravioleta con el mismo patrón que dejan hoy los huesos de quien ha tomado tetraciclina, un antibiótico. Se ha propuesto que venía de la cerveza que fabricaban los nubios. (Nota del proyecto: si lo tomaban a propósito como remedio o era un efecto de su dieta se discute.)",
+   "fu": [
+    "wp-tetraciclina"
+   ]
+  },
+  {
    "id": "bima",
    "t": "Los bimaristanes, hospitales del mundo islámico",
    "z": "isl",
@@ -264,6 +352,31 @@
    ]
   },
   {
+   "id": "sale",
+   "t": "La escuela de Salerno",
+   "z": "eur",
+   "a": 900,
+   "b": 1200,
+   "c": "h",
+   "tx": "En Salerno, al sur de Italia, funcionó desde el siglo IX la primera escuela de medicina de Europa, la más importante entre los siglos X y XII. Unió la tradición de Hipócrates, Galeno y Dioscórides con la medicina árabe que llegaba por traducciones y por el contacto con Sicilia. Admitía mujeres: Trota de Salerno, del siglo XII, es la más conocida. (Nota del proyecto: qué obras de las llamadas Trotula escribió ella se discute.)",
+   "fu": [
+    "wp-salerno",
+    "wp-trota"
+   ]
+  },
+  {
+   "id": "kall",
+   "t": "Los kallawaya, médicos caminantes de los Andes",
+   "z": "ame",
+   "a": 1000,
+   "b": 2003,
+   "c": "t",
+   "tx": "Los kallawaya, de la provincia boliviana de Bautista Saavedra, son sanadores que recorren a pie los Andes para atender a sus pacientes, con un gran conocimiento de las plantas. Según el proyecto de salvaguarda de la UNESCO, que reconoció su cosmovisión en 2003, descienden de culturas anteriores a los incas y su tradición tiene unos mil años. (Nota del proyecto: la antigüedad es una tradición; el reconocimiento de la UNESCO protege un saber cultural y no certifica la eficacia de sus remedios.)",
+   "fu": [
+    "wp-kallawaya"
+   ]
+  },
+  {
    "id": "cano",
    "t": "El Canon de Avicena",
    "z": "isl",
@@ -272,6 +385,31 @@
    "tx": "Ibn Sina, Avicena, terminó en 1025 el Canon de medicina, una enciclopedia en cinco libros que resume lo que el mundo islámico sabía de medicina, con aportes griegos, persas, indios y chinos. Traducido al latín en Toledo en el siglo XII, fue manual de las universidades europeas hasta la Edad Moderna. Sigue siendo un texto central de la medicina unani.",
    "fu": [
     "wp-canon"
+   ]
+  },
+  {
+   "id": "cons",
+   "t": "Constantino el Africano traduce del árabe",
+   "z": "eur",
+   "a": 1077,
+   "b": 1087,
+   "c": "h",
+   "tx": "Nacido en Ifriqiya, en el norte de África, Constantino llegó a Salerno y terminó sus días como monje en Montecassino. Allí tradujo al latín tratados médicos escritos en árabe, que dieron a la escuela de Salerno y a Europa obras griegas y árabes desconocidas en latín. Su origen y su religión de nacimiento se discuten.",
+   "fu": [
+    "wp-constantino"
+   ]
+  },
+  {
+   "id": "barb",
+   "t": "Los barberos cirujanos",
+   "z": "eur",
+   "a": 1100,
+   "b": 1745,
+   "c": "h",
+   "tx": "En la Europa medieval la cirugía la hacían sobre todo los barberos, que tenían navajas y destreza: cortaban el pelo, sacaban muelas, hacían sangrías y amputaban miembros, muchas veces en las guerras. Los médicos de universidad se consideraban por encima de la cirugía. En Londres, barberos y cirujanos se unieron en un solo gremio en 1540; los cirujanos se separaron en 1745, en el origen del Real Colegio de Cirujanos.",
+   "fu": [
+    "wp-barbero-cirujano",
+    "wp-barberos-londres"
    ]
   },
   {
@@ -286,28 +424,14 @@
    ]
   },
   {
-   "id": "sale",
-   "t": "La escuela de Salerno",
+   "id": "geel",
+   "t": "Geel: los enfermos acogidos en las casas",
    "z": "eur",
-   "a": 900,
-   "b": 1200,
+   "a": 1250,
    "c": "h",
-   "tx": "En Salerno, al sur de Italia, funcionó desde el siglo IX la primera escuela de medicina de Europa, la más importante entre los siglos X y XII. Unió la tradición de Hipócrates, Galeno y Dioscórides con la medicina árabe que llegaba por traducciones y por el contacto con Sicilia. Admitía mujeres: Trota de Salerno, del siglo XII, es la más conocida. (Nota del proyecto: qué obras de las llamadas Trotula escribió ella se discute.)",
+   "tx": "Hacia mediados del siglo XIII se escribió la vida de santa Dimpna, una irlandesa que según la tradición murió en Geel, en el actual Flandes. Su culto atrajo peregrinos, muchos de ellos personas con enfermedades mentales. La ciudad desarrolló una forma pionera de atenderlas fuera de las instituciones, en la vida de la comunidad. Esa tradición sigue viva y se estudia como modelo.",
    "fu": [
-    "wp-salerno",
-    "wp-trota"
-   ]
-  },
-  {
-   "id": "cons",
-   "t": "Constantino el Africano traduce del árabe",
-   "z": "eur",
-   "a": 1077,
-   "b": 1087,
-   "c": "h",
-   "tx": "Nacido en Ifriqiya, en el norte de África, Constantino llegó a Salerno y terminó sus días como monje en Montecassino. Allí tradujo al latín tratados médicos escritos en árabe, que dieron a la escuela de Salerno y a Europa obras griegas y árabes desconocidas en latín. Su origen y su religión de nacimiento se discuten.",
-   "fu": [
-    "wp-constantino"
+    "wp-geel"
    ]
   },
   {
@@ -335,26 +459,42 @@
    ]
   },
   {
-   "id": "quin",
-   "t": "La corteza de la quina",
-   "z": "ame",
-   "a": 1630,
-   "b": 1820,
+   "id": "brux",
+   "t": "Curanderos y brujas en Europa",
+   "z": "eur",
+   "a": 1400,
+   "b": 1775,
    "c": "h",
-   "tx": "Los árboles del género Cinchona, nativos de los bosques andinos, dan una corteza contra las fiebres palúdicas que los europeos conocieron en el siglo XVII y que se volvió uno de los remedios más buscados del mundo. De ella se aisló la quinina en 1820. Más tarde se plantaron cinchonas en la India y en Java. (Nota del proyecto: cómo la usaban antes los pueblos andinos se conoce mal; el atlas no da modos de uso.)",
+   "tx": "Desde la Edad Media hasta el siglo XX, en toda Europa los sanadores populares (los cunning folk ingleses, las Kräuterhexen alemanas, los devins-guérisseurs franceses) curaban con hierbas, ensalmos y adivinación. También prometían deshacer hechizos. Entre 1400 y 1775 unas 100.000 personas fueron procesadas por brujería en Europa y la América británica; entre 40.000 y 60.000 fueron ejecutadas, cerca del 80 % mujeres. Algunos curanderos fueron acusados, aunque fueron una minoría de los procesados.",
    "fu": [
-    "wp-quina"
+    "wp-cunning-folk",
+    "wp-cazas-brujas"
    ]
   },
   {
-   "id": "vesa",
-   "t": "Vesalio corrige a Galeno",
+   "id": "para",
+   "t": "Paracelso y la química en la medicina",
    "z": "eur",
-   "a": 1543,
+   "a": 1527,
+   "b": 1660,
    "c": "h",
-   "tx": "En 1543 Andrés Vesalio, profesor en Padua, publicó De humani corporis fabrica, un atlas del cuerpo humano basado en sus propias disecciones, con grabados de gran calidad. Mostró que varias afirmaciones de Galeno valían para animales pero no para personas. Es el libro que funda la anatomía moderna.",
+   "tx": "En 1527 el médico y alquimista suizo Paracelso quemó en público, en Basilea, el Canon de Avicena, para mostrar su desprecio por la medicina de los libros. Defendía la observación y el uso de sustancias químicas como remedio; se le atribuye la idea de que la dosis hace el veneno y se le llama padre de la toxicología. De él nació la iatroquímica, que buscó curas químicas entre 1525 y 1660 y abrió el paso de la alquimia a la química.",
    "fu": [
-    "wp-vesalio"
+    "wp-paracelso",
+    "wp-iatroquimica",
+    "wp-alquimia"
+   ]
+  },
+  {
+   "id": "cart",
+   "t": "El annedda: los iroqueses curan el escorbuto de Cartier",
+   "z": "ame",
+   "a": 1535,
+   "b": 1536,
+   "c": "h",
+   "tx": "En el invierno de 1535 a 1536, la expedición de Jacques Cartier, varada en el río San Lorenzo, sufría de escorbuto. Los iroqueses de Stadacona les enseñaron a preparar el annedda, un árbol que curó a los enfermos. Se cree que era el cedro blanco del norte, rico en vitamina C. (Nota del proyecto: la planta contiene un compuesto tóxico; el atlas no da modos de uso.)",
+   "fu": [
+    "wp-thuja"
    ]
   },
   {
@@ -370,14 +510,14 @@
    ]
   },
   {
-   "id": "harv",
-   "t": "Harvey y la circulación de la sangre",
+   "id": "vesa",
+   "t": "Vesalio corrige a Galeno",
    "z": "eur",
-   "a": 1628,
+   "a": 1543,
    "c": "h",
-   "tx": "En 1628 el médico inglés William Harvey publicó De motu cordis: el corazón bombea la sangre, que da la vuelta completa al cuerpo por las arterias y vuelve por las venas. Lo demostró con experimentos y con cálculos de la cantidad de sangre que mueve el corazón. Acabó con la idea de Galeno de que la sangre se fabricaba sin cesar en el hígado.",
+   "tx": "En 1543 Andrés Vesalio, profesor en Padua, publicó De humani corporis fabrica, un atlas del cuerpo humano basado en sus propias disecciones, con grabados de gran calidad. Mostró que varias afirmaciones de Galeno valían para animales pero no para personas. Es el libro que funda la anatomía moderna.",
    "fu": [
-    "wp-harvey"
+    "wp-vesalio"
    ]
   },
   {
@@ -393,6 +533,29 @@
    ]
   },
   {
+   "id": "harv",
+   "t": "Harvey y la circulación de la sangre",
+   "z": "eur",
+   "a": 1628,
+   "c": "h",
+   "tx": "En 1628 el médico inglés William Harvey publicó De motu cordis: el corazón bombea la sangre, que da la vuelta completa al cuerpo por las arterias y vuelve por las venas. Lo demostró con experimentos y con cálculos de la cantidad de sangre que mueve el corazón. Acabó con la idea de Galeno de que la sangre se fabricaba sin cesar en el hígado.",
+   "fu": [
+    "wp-harvey"
+   ]
+  },
+  {
+   "id": "quin",
+   "t": "La corteza de la quina",
+   "z": "ame",
+   "a": 1630,
+   "b": 1820,
+   "c": "h",
+   "tx": "Los árboles del género Cinchona, nativos de los bosques andinos, dan una corteza contra las fiebres palúdicas que los europeos conocieron en el siglo XVII y que se volvió uno de los remedios más buscados del mundo. De ella se aisló la quinina en 1820. Más tarde se plantaron cinchonas en la India y en Java. (Nota del proyecto: cómo la usaban antes los pueblos andinos se conoce mal; el atlas no da modos de uso.)",
+   "fu": [
+    "wp-quina"
+   ]
+  },
+  {
    "id": "ones",
    "t": "Onésimo enseña la variolización en Boston",
    "z": "ame",
@@ -405,6 +568,18 @@
    ]
   },
   {
+   "id": "fauc",
+   "t": "Fauchard funda la odontología moderna",
+   "z": "eur",
+   "a": 1728,
+   "c": "h",
+   "tx": "En 1728 el médico francés Pierre Fauchard publicó Le Chirurgien Dentiste, la primera descripción científica completa de la odontología: anatomía de la boca, enfermedades, cómo quitar la caries y restaurar los dientes, las encías, la ortodoncia y las prótesis. Por eso se le llama padre de la odontología moderna.",
+   "fu": [
+    "wp-fauchard",
+    "wp-odontologia"
+   ]
+  },
+  {
    "id": "lind",
    "t": "James Lind y el escorbuto",
    "z": "eur",
@@ -413,6 +588,20 @@
    "tx": "El médico naval escocés James Lind repartió a marineros con escorbuto en grupos con tratamientos distintos y comparó los resultados: solo mejoraron de verdad los que comieron cítricos. Es uno de los primeros ensayos clínicos de los que hay registro. La Armada británica tardó décadas en incorporar los cítricos a la dieta de sus barcos.",
    "fu": [
     "wp-lind"
+   ]
+  },
+  {
+   "id": "pine",
+   "t": "Pinel, los Pussin y las cadenas",
+   "z": "eur",
+   "a": 1793,
+   "b": 1800,
+   "c": "d",
+   "tx": "En 1793 Philippe Pinel llegó como médico al hospital de Bicêtre, en París, donde había unos doscientos enfermos mentales. Allí aprendió del encargado Jean-Baptiste Pussin y de su esposa Marguerite, que ya trataban a los internos con un trato humano y sin cadenas. De ahí nació el tratamiento moral, que se extendió por Europa y América. (Nota del proyecto: el cuadro de Pinel liberando a los locos de sus cadenas simplifica la historia; la iniciativa fue en buena parte de los Pussin.)",
+   "fu": [
+    "wp-pinel",
+    "wp-pussin",
+    "wp-tratamiento-moral"
    ]
   },
   {
@@ -462,6 +651,17 @@
    "tx": "En el Hospital General de Viena las parturientas atendidas por médicos morían de fiebre puerperal tres veces más que las atendidas por comadronas. En 1847 Ignaz Semmelweis exigió a los médicos lavarse las manos con una solución de cloruro de cal: la mortalidad bajó de cerca del 18 % a menos del 2 %. Sus colegas rechazaron la idea durante años.",
    "fu": [
     "wp-semmelweis"
+   ]
+  },
+  {
+   "id": "blac",
+   "t": "Elizabeth Blackwell, la primera médica titulada de Estados Unidos",
+   "z": "ame",
+   "a": 1849,
+   "c": "h",
+   "tx": "Nacida en Inglaterra, Elizabeth Blackwell fue la primera mujer que obtuvo un título de medicina en Estados Unidos y la primera inscrita en el registro médico del Reino Unido. Dedicó su vida a abrir la carrera de medicina a las mujeres.",
+   "fu": [
+    "wp-blackwell"
    ]
   },
   {
@@ -550,6 +750,17 @@
    ]
   },
   {
+   "id": "anan",
+   "t": "Anandibai Joshi y Kadambini Ganguly",
+   "z": "ind",
+   "a": 1886,
+   "c": "h",
+   "tx": "En 1886 dos mujeres de la India se titularon en medicina occidental. Anandibai Joshi viajó de Calcuta a Estados Unidos para estudiar y fue la primera india con título certificado; Kadambini Ganguly fue la primera que llegó a ejercer.",
+   "fu": [
+    "wp-joshi"
+   ]
+  },
+  {
    "id": "kita",
    "t": "Kitasato y la antitoxina",
    "z": "chi",
@@ -584,6 +795,18 @@
    "tx": "Trabajando en el Servicio Médico de la India, en Secunderabad, el británico Ronald Ross encontró en 1897 el parásito de la malaria en el estómago de un mosquito: probó que el mosquito transmite la enfermedad. Recibió el Nobel de Medicina en 1902.",
    "fu": [
     "wp-ross"
+   ]
+  },
+  {
+   "id": "rong",
+   "t": "El rongoā maorí, prohibido y recuperado",
+   "z": "oce",
+   "a": 1907,
+   "b": 1962,
+   "c": "h",
+   "tx": "El rongoā es la medicina tradicional maorí de Nueva Zelanda: plantas, terapias físicas y prácticas espirituales enseñadas de forma oral por expertos, los tohunga. La Ley de Supresión de los Tohunga de 1907 la persiguió; la prohibición se levantó en 1962. Desde finales del siglo XX ha renacido y hoy se integra en parte en el sistema público de salud.",
+   "fu": [
+    "wp-rongoa"
    ]
   },
   {
@@ -625,6 +848,31 @@
    ]
   },
   {
+   "id": "tusk",
+   "t": "El estudio de Tuskegee",
+   "z": "ame",
+   "a": 1932,
+   "b": 1972,
+   "c": "h",
+   "tx": "Entre 1932 y 1972 el Servicio de Salud Pública de Estados Unidos siguió a 399 hombres afroamericanos con sífilis para observar la enfermedad sin tratar, sin decirles qué tenían. No se les dio penicilina aunque desde finales de los años cuarenta era el tratamiento habitual. Una filtración a la prensa lo detuvo en 1972; para entonces 28 habían muerto de sífilis y 100 de sus complicaciones; 40 esposas se habían contagiado. Es uno de los casos que fundan la ética de la investigación con personas.",
+   "fu": [
+    "wp-tuskegee"
+   ]
+  },
+  {
+   "id": "gutt",
+   "t": "Guttmann y los primeros Juegos Paralímpicos",
+   "z": "eur",
+   "a": 1944,
+   "b": 1960,
+   "c": "h",
+   "tx": "En 1944 el neurólogo Ludwig Guttmann, judío huido de la Alemania nazi, abrió en Stoke Mandeville, Inglaterra, la primera unidad británica de lesiones de la médula espinal. Usó el deporte como terapia y en 1948 organizó unos juegos para veteranos en silla de ruedas. De ahí nacieron los Juegos Paralímpicos: los de Roma de 1960, propuestos por el médico Antonio Maglio, reunieron a 400 atletas de 23 países.",
+   "fu": [
+    "wp-guttmann",
+    "wp-paralimpicos"
+   ]
+  },
+  {
    "id": "ensa",
    "t": "El ensayo clínico aleatorizado",
    "z": "eur",
@@ -633,6 +881,18 @@
    "tx": "En 1948 el Consejo de Investigación Médica británico publicó un ensayo de la estreptomicina contra la tuberculosis en el que el azar decidía qué pacientes recibían el tratamiento. Repartir al azar evita que el médico elija, sin querer, a los pacientes con más posibilidades: es la base de los ensayos clínicos con que hoy se decide si un tratamiento funciona.",
    "fu": [
     "wp-ensayo-aleatorizado"
+   ]
+  },
+  {
+   "id": "clor",
+   "t": "La clorpromazina y la psiquiatría",
+   "z": "eur",
+   "a": 1951,
+   "b": 1952,
+   "c": "h",
+   "tx": "La clorpromazina, sintetizada en Francia en 1950, se probó primero en cirugía, donde el cirujano Henri Laborit observó que calmaba a los pacientes. Desde noviembre de 1951 se ensayó en hospitales psiquiátricos de París. Fue el primero de los antipsicóticos y cambió el tratamiento de la esquizofrenia; contribuyó a que muchos pacientes pudieran salir de los asilos.",
+   "fu": [
+    "wp-clorpromazina"
    ]
   },
   {
@@ -645,6 +905,34 @@
    "fu": [
     "wp-salk",
     "wp-polio-vacuna"
+   ]
+  },
+  {
+   "id": "pild",
+   "t": "La píldora anticonceptiva",
+   "z": "ame",
+   "a": 1956,
+   "b": 1960,
+   "c": "h",
+   "tx": "El primer ensayo anticonceptivo de la píldora combinada empezó en abril de 1956 en Río Piedras, Puerto Rico; la aprobaron en Estados Unidos en 1960. Permitió a las mujeres decidir cuándo tener hijos con un método fiable. Hoy la usan más de cien millones de mujeres en el mundo.",
+   "fu": [
+    "wp-pildora"
+   ]
+  },
+  {
+   "id": "erra",
+   "t": "La viruela, erradicada",
+   "z": "glo",
+   "a": 1958,
+   "b": 1980,
+   "c": "h",
+   "tx": "Entre 1958 y 1977 la Organización Mundial de la Salud dirigió una campaña mundial de vacunación y vigilancia contra la viruela. El último caso natural se diagnosticó en Somalia en octubre de 1977 y en 1980 la OMS certificó la erradicación: es la única enfermedad humana erradicada.",
+   "fu": [
+    "wp-viruela",
+    "wp-vacuna-viruela"
+   ],
+   "moderno": [
+    "virh"
    ]
   },
   {
@@ -684,19 +972,14 @@
    ]
   },
   {
-   "id": "erra",
-   "t": "La viruela, erradicada",
-   "z": "glo",
-   "a": 1958,
-   "b": 1980,
+   "id": "airf",
+   "t": "La Ley de libertad religiosa de los indígenas estadounidenses",
+   "z": "ame",
+   "a": 1978,
    "c": "h",
-   "tx": "Entre 1958 y 1977 la Organización Mundial de la Salud dirigió una campaña mundial de vacunación y vigilancia contra la viruela. El último caso natural se diagnosticó en Somalia en octubre de 1977 y en 1980 la OMS certificó la erradicación: es la única enfermedad humana erradicada.",
+   "tx": "Antes de 1978 muchas prácticas religiosas y culturales de los pueblos indígenas de Estados Unidos, entre ellas ceremonias de curación, estaban prohibidas por la ley. La ley de 1978 les devolvió el derecho a practicarlas, a usar objetos sagrados y a acceder a sus lugares sagrados. También reconoció que ese derecho se había violado.",
    "fu": [
-    "wp-viruela",
-    "wp-vacuna-viruela"
-   ],
-   "moderno": [
-    "virh"
+    "wp-airfa"
    ]
   },
   {
@@ -738,6 +1021,19 @@
    ],
    "moderno": [
     "covi"
+   ]
+  },
+  {
+   "id": "cdpd",
+   "t": "La Convención sobre los derechos de las personas con discapacidad",
+   "z": "glo",
+   "a": 2006,
+   "b": 2008,
+   "c": "h",
+   "tx": "La ONU aprobó la Convención el 13 de diciembre de 2006 y entró en vigor en 2008. Recoge el cambio que impulsó el movimiento por los derechos de las personas con discapacidad desde los años sesenta: dejar de verlas como objeto de caridad o de tratamiento médico y verlas como titulares de derechos. Según el modelo social, lo que discapacita son sobre todo las barreras de la sociedad.",
+   "fu": [
+    "wp-cdpd",
+    "wp-modelo-social"
    ]
   }
  ],
@@ -868,6 +1164,36 @@
     "wp-snow",
     "wp-nightingale"
    ]
+  },
+  {
+   "id": "escu",
+   "t": "Dos curas del escorbuto",
+   "tipo": "paralelo",
+   "h": [
+    "cart",
+    "lind"
+   ],
+   "tx": "Dos siglos antes del ensayo de Lind, los iroqueses de Stadacona curaron el escorbuto de los hombres de Cartier con el annedda. El saber indígena no entró en la medicina europea: Lind tuvo que redescubrir con su experimento que el remedio estaba en la comida.",
+   "fu": [
+    "wp-thuja",
+    "wp-lind"
+   ]
+  },
+  {
+   "id": "brjs",
+   "t": "Curar o ser acusada",
+   "tipo": "paralelo",
+   "h": [
+    "brux",
+    "rong",
+    "airf"
+   ],
+   "tx": "En Europa, en Nueva Zelanda y en Estados Unidos, la ley persiguió en distintas épocas a quienes curaban con plantas y ceremonias fuera de la medicina oficial: los procesos por brujería, la ley contra los tohunga de 1907 y las prohibiciones de ceremonias indígenas que levantó la ley de 1978.",
+   "fu": [
+    "wp-cazas-brujas",
+    "wp-rongoa",
+    "wp-airfa"
+   ]
   }
  ],
  "ramas": [
@@ -910,7 +1236,8 @@
     "mort",
     "list",
     "felk",
-    "barn"
+    "barn",
+    "barb"
    ],
    "fu": [
     "wp-trepanacion",
@@ -935,7 +1262,10 @@
     "quin",
     "salv",
     "insu",
-    "peni"
+    "peni",
+    "nubi",
+    "cart",
+    "sauc"
    ],
    "fu": [
     "wp-ebers",
@@ -1042,7 +1372,8 @@
     "sale",
     "cons",
     "lind",
-    "ensa"
+    "ensa",
+    "tusk"
    ],
    "fu": [
     "wp-bimaristan",
@@ -1067,7 +1398,14 @@
     "susr",
     "hdnj",
     "zhan",
-    "cano"
+    "cano",
+    "kall",
+    "rong",
+    "bush",
+    "ngan",
+    "humo",
+    "mede",
+    "airf"
    ],
    "fu": [
     "wp-charaka",
@@ -1078,6 +1416,113 @@
     "medicina china",
     "medicina unani",
     "medicina egipcia"
+   ]
+  },
+  {
+   "id": "ment",
+   "n": "Salud mental",
+   "de": null,
+   "facil": "Cómo se ha entendido y tratado el sufrimiento de la mente.",
+   "tx": "De la acogida en las familias de Geel al tratamiento moral de los Pussin y Pinel hasta los primeros fármacos de los años cincuenta. Una historia de encierros y de liberaciones, en la que la forma de tratar a las personas pesó tanto como las teorías.",
+   "h": [
+    "geel",
+    "pine",
+    "clor"
+   ],
+   "fu": [
+    "wp-tratamiento-moral",
+    "wp-clorpromazina"
+   ],
+   "sub": [
+    "psiquiatría",
+    "asilos",
+    "psicofármacos"
+   ]
+  },
+  {
+   "id": "muje",
+   "n": "Las mujeres en la medicina",
+   "de": null,
+   "facil": "Las mujeres que ejercieron la medicina y la salud propia de las mujeres.",
+   "tx": "De Peseshet y Trota a Blackwell, Joshi y Ganguly; de las parteras a la píldora. Durante siglos las mujeres cuidaron y curaron sin título; conseguirlo costó luchas en cada país.",
+   "h": [
+    "pese",
+    "sale",
+    "blac",
+    "anan",
+    "pild"
+   ],
+   "fu": [
+    "wp-blackwell",
+    "wp-joshi"
+   ],
+   "sub": [
+    "médicas",
+    "parteras",
+    "anticoncepción"
+   ]
+  },
+  {
+   "id": "dent",
+   "n": "Odontología",
+   "de": null,
+   "facil": "El cuidado de los dientes y de la boca.",
+   "tx": "De los empastes del Paleolítico al tratado de Fauchard. Es una de las prácticas médicas más antiguas de las que hay pruebas.",
+   "h": [
+    "odon",
+    "fauc"
+   ],
+   "fu": [
+    "wp-odontologia",
+    "wp-fauchard"
+   ],
+   "sub": [
+    "caries",
+    "prótesis",
+    "ortodoncia"
+   ]
+  },
+  {
+   "id": "disc",
+   "n": "Discapacidad y derechos",
+   "de": null,
+   "facil": "Cómo se ha visto a las personas con discapacidad y qué derechos se han reconocido.",
+   "tx": "De la rehabilitación por el deporte de Guttmann a la Convención de la ONU de 2006: el paso de un modelo médico, que busca arreglar el cuerpo, a un modelo social, que busca quitar las barreras.",
+   "h": [
+    "gutt",
+    "cdpd"
+   ],
+   "fu": [
+    "wp-guttmann",
+    "wp-cdpd"
+   ],
+   "sub": [
+    "rehabilitación",
+    "deporte adaptado",
+    "derechos"
+   ]
+  },
+  {
+   "id": "ofic",
+   "n": "Los otros oficios de curar",
+   "de": null,
+   "facil": "Barberos, alquimistas, curanderos y brujos: la medicina no nació solo en las universidades.",
+   "tx": "La medicina actual mezcla la investigación con saberes de oficios que estuvieron fuera de ella o en su borde: los barberos que operaban, los alquimistas que destilaban sustancias, los curanderos de pueblo que conocían las plantas. Muchos de ellos fueron despreciados o perseguidos; parte de lo que sabían pasó, con el tiempo, a la medicina con título.",
+   "h": [
+    "barb",
+    "para",
+    "brux",
+    "sauc"
+   ],
+   "fu": [
+    "wp-barbero-cirujano",
+    "wp-iatroquimica",
+    "wp-cunning-folk"
+   ],
+   "sub": [
+    "cirugía de oficio",
+    "alquimia",
+    "curanderismo"
    ]
   }
  ],
@@ -1353,6 +1798,97 @@
    ],
    "fu": [
     "wp-kariko"
+   ]
+  },
+  {
+   "id": "pussin",
+   "n": "Jean-Baptiste Pussin",
+   "cuando": "1746 a 1811",
+   "z": "eur",
+   "tx": "Encargado de los enfermos mentales de Bicêtre; con su esposa Marguerite introdujo un trato humano.",
+   "h": [
+    "pine"
+   ],
+   "fu": [
+    "wp-pussin"
+   ]
+  },
+  {
+   "id": "pinel",
+   "n": "Philippe Pinel",
+   "cuando": "1745 a 1826",
+   "z": "eur",
+   "tx": "Médico francés, precursor de la psiquiatría.",
+   "h": [
+    "pine"
+   ],
+   "fu": [
+    "wp-pinel"
+   ]
+  },
+  {
+   "id": "fauchard",
+   "n": "Pierre Fauchard",
+   "cuando": "1679 a 1761",
+   "z": "eur",
+   "tx": "Médico francés, padre de la odontología moderna.",
+   "h": [
+    "fauc"
+   ],
+   "fu": [
+    "wp-fauchard"
+   ]
+  },
+  {
+   "id": "blackwell",
+   "n": "Elizabeth Blackwell",
+   "cuando": "1821 a 1910",
+   "z": "ame",
+   "tx": "Médica angloestadounidense, pionera de la educación médica de las mujeres.",
+   "h": [
+    "blac"
+   ],
+   "fu": [
+    "wp-blackwell"
+   ]
+  },
+  {
+   "id": "joshi",
+   "n": "Anandibai Joshi",
+   "cuando": "1865 a 1887",
+   "z": "ind",
+   "tx": "Médica india, titulada en Estados Unidos en 1886.",
+   "h": [
+    "anan"
+   ],
+   "fu": [
+    "wp-joshi"
+   ]
+  },
+  {
+   "id": "guttmann",
+   "n": "Ludwig Guttmann",
+   "cuando": "1899 a 1980",
+   "z": "eur",
+   "tx": "Neurólogo germano-británico, creador de los juegos de Stoke Mandeville.",
+   "h": [
+    "gutt"
+   ],
+   "fu": [
+    "wp-guttmann"
+   ]
+  },
+  {
+   "id": "paracelso",
+   "n": "Paracelso",
+   "cuando": "1493 a 1541",
+   "z": "eur",
+   "tx": "Médico, alquimista y filósofo suizo, padre de la toxicología.",
+   "h": [
+    "para"
+   ],
+   "fu": [
+    "wp-paracelso"
    ]
   }
  ],
@@ -2187,6 +2723,391 @@
    "anio": 2021,
    "enlace": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8627144/",
    "licencia": "artículo en acceso abierto (CC BY 4.0); se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-odontologia",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "History of dental treatments",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/History_of_dental_treatments",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-fauchard",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Pierre Fauchard",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Pierre_Fauchard",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-tetraciclina",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Tetracycline",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Tetracycline",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-kallawaya",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Kallawaya",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Kallawaya",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-thuja",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Thuja occidentalis",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Thuja_occidentalis",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-rongoa",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Rongoā",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Rongo%C4%81",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-geel",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Geel",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Geel",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-pinel",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Philippe Pinel",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Philippe_Pinel",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-pussin",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Jean-Baptiste Pussin",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Jean-Baptiste_Pussin",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-tratamiento-moral",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Moral treatment",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Moral_treatment",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-clorpromazina",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Chlorpromazine",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Chlorpromazine",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-blackwell",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Elizabeth Blackwell",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Elizabeth_Blackwell",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-joshi",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Anandi Gopal Joshi",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Anandi_Gopal_Joshi",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-pildora",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Combined oral contraceptive pill",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Combined_oral_contraceptive_pill",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-guttmann",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Ludwig Guttmann",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Ludwig_Guttmann",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-paralimpicos",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Paralympic Games",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Paralympic_Games",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-tuskegee",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Tuskegee Syphilis Study",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Tuskegee_Syphilis_Study",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-cdpd",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Convention on the Rights of Persons with Disabilities",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Convention_on_the_Rights_of_Persons_with_Disabilities",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-modelo-social",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Social model of disability",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Social_model_of_disability",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-bush-medicine",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Bush medicine",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Bush_medicine",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-ngangkari",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Ngangkari",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Ngangkari",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-ceremonia-humo",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Smoking ceremony",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Smoking_ceremony",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-barbero-cirujano",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Barber surgeon",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Barber_surgeon",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-barberos-londres",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Worshipful Company of Barbers",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Worshipful_Company_of_Barbers",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-paracelso",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Paracelsus",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Paracelsus",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-iatroquimica",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Iatrochemistry",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Iatrochemistry",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-alquimia",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Alchemy",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Alchemy",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-cunning-folk",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Cunning folk",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Cunning_folk",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-cazas-brujas",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Witch trials in the early modern period",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Witch_trials_in_the_early_modern_period",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-medicine-man",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Medicine man (Native American)",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Medicine_man_(Native_American)",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-midewiwin",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Midewiwin",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Midewiwin",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-navajo-medicina",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Navajo medicine",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Navajo_medicine",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-etnobotanica-na",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Native American ethnobotany",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Native_American_ethnobotany",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-airfa",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "American Indian Religious Freedom Act",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/American_Indian_Religious_Freedom_Act",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-aspirina",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Aspirin",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Aspirin",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
    "consulta": "2026-12-23"
   }
  ]

@@ -40,8 +40,8 @@ Generado por `scripts/auditoria.py`; no se edita a mano.
 - ia: hitos sin vínculo (transmisión, paralelo o debate): 40 de 126.
 - ia: zonas y épocas sin ningún hito (27): nam/Antigüedad, nam/Edad Media, nam/Época moderna, eur/Antigüedad, eur/Edad Media, eur/Época moderna, asi/Antigüedad, asi/Edad Media, asi/Época moderna, lat/Antigüedad, lat/Edad Media, lat/Época moderna, afr/Antigüedad, afr/Edad Media, afr/Época moderna, glo/Antigüedad, glo/Edad Media, glo/Época moderna, sas/Antigüedad, sas/Edad Media, sas/Época moderna, ome/Antigüedad, ome/Edad Media, ome/Época moderna, rus/Antigüedad, rus/Edad Media, rus/Época moderna
 - medicina: hitos que no están en ninguna rama o forma: ninguno.
-- medicina: hitos sin vínculo (transmisión, paralelo o debate): 40 de 57.
-- medicina: zonas y épocas sin ningún hito (17): afr/Edad Media, mes/Edad Media, mes/Época moderna, mes/Siglos XX y XXI, gre/Edad Media, gre/Época moderna, gre/Siglos XX y XXI, isl/Antigüedad, isl/Época moderna, isl/Siglos XX y XXI, ind/Edad Media, chi/Edad Media, chi/Siglos XX y XXI, ame/Antigüedad, ame/Edad Media, glo/Antigüedad, glo/Época moderna
+- medicina: hitos sin vínculo (transmisión, paralelo o debate): 59 de 81.
+- medicina: zonas y épocas sin ningún hito (16): afr/Edad Media, mes/Edad Media, mes/Época moderna, mes/Siglos XX y XXI, gre/Edad Media, gre/Época moderna, gre/Siglos XX y XXI, isl/Antigüedad, isl/Época moderna, isl/Siglos XX y XXI, ind/Edad Media, chi/Edad Media, chi/Siglos XX y XXI, glo/Época moderna, oce/Edad Media, oce/Época moderna
 - lenguas: lenguas o variedades sin ningún uso fechado (34 de 81): hebrea, sanscrito, maanyan, arabe-egipcio, chino-antiguo, chino-medio, mandarin, tibetano-clasico, japones, coreano, ainu-hokkaido, tamil-antiguo, tamil, vietnamita, armenio, georgiano, maori, tahitiano, rapanui, samoano, fiyiano, warlpiri, pitjantjatjara, quechua-cusco, aimara-central, lakota, inuktitut, maya-yucateco, lsf, asl, lsm, lse, lsn, kata-kolok
 
 ## Redundancias
@@ -408,5 +408,19 @@ Generado por `scripts/auditoria.py`; no se edita a mano.
 - medicina, ficha hata: el año 1938 de «cuando» no aparece en sus hitos.
 - medicina, ficha barresinoussi: el año 1947 de «cuando» no aparece en sus hitos.
 - medicina, ficha kariko: el año 1955 de «cuando» no aparece en sus hitos.
+- medicina, ficha pussin: el año 1746 de «cuando» no aparece en sus hitos.
+- medicina, ficha pussin: el año 1811 de «cuando» no aparece en sus hitos.
+- medicina, ficha pinel: el año 1745 de «cuando» no aparece en sus hitos.
+- medicina, ficha pinel: el año 1826 de «cuando» no aparece en sus hitos.
+- medicina, ficha fauchard: el año 1679 de «cuando» no aparece en sus hitos.
+- medicina, ficha fauchard: el año 1761 de «cuando» no aparece en sus hitos.
+- medicina, ficha blackwell: el año 1821 de «cuando» no aparece en sus hitos.
+- medicina, ficha blackwell: el año 1910 de «cuando» no aparece en sus hitos.
+- medicina, ficha joshi: el año 1865 de «cuando» no aparece en sus hitos.
+- medicina, ficha joshi: el año 1887 de «cuando» no aparece en sus hitos.
+- medicina, ficha guttmann: el año 1899 de «cuando» no aparece en sus hitos.
+- medicina, ficha guttmann: el año 1980 de «cuando» no aparece en sus hitos.
+- medicina, ficha paracelso: el año 1493 de «cuando» no aparece en sus hitos.
+- medicina, ficha paracelso: el año 1541 de «cuando» no aparece en sus hitos.
 
 (Nota: estas comprobaciones solo señalan candidatos; la decisión es de una persona.)

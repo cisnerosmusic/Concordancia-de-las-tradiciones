@@ -1,5 +1,12 @@
 # Registro de cambios
 
+## v4.0.1 · 2026-12-23 · Medicina: los pueblos indígenas, los otros oficios de curar, la salud mental, las mujeres y la discapacidad
+
+- Historia de la medicina: de 57 a 81 hitos y de 9 a 10 zonas (nueva: Oceanía). Medicinas indígenas: la medicina del monte de los aborígenes australianos, los ngangkari, la ceremonia del humo, el rongoā maorí, los hombres y mujeres de medicina de Norteamérica (Midewiwin, hatááłii navajos), el annedda de los iroqueses que curó el escorbuto de Cartier, los kallawaya de Bolivia y la ley de 1978 que devolvió a los pueblos indígenas de Estados Unidos el derecho a sus ceremonias.
+- Los otros oficios de curar: los barberos cirujanos, Paracelso y la iatroquímica, los curanderos de Europa y los procesos por brujería; la corteza del sauce y la aspirina.
+- Salud mental (Geel, los Pussin y Pinel, la clorpromazina), las mujeres en la medicina (Blackwell, Joshi y Ganguly, la píldora y los ensayos de Puerto Rico), la odontología (los primeros empastes, Fauchard), la ética de la investigación (Tuskegee) y la discapacidad (Guttmann y los Paralímpicos, la Convención de la ONU de 2006). La tetraciclina de los nubios, marcada como debate.
+- Cinco campos nuevos, siete protagonistas y dos vínculos (dos curas del escorbuto; curar o ser acusada). Un cruce nuevo con las ciencias: de la alquimia de Jabir a la química médica (175 en total).
+
 ## v4.0.0 · 2026-12-23 · Fase IV, La vida, el cuerpo y la medicina: historia de la medicina
 
 - Fase IV: página nueva «La vida, el cuerpo y la medicina» (vida/) con la historia de la medicina: 57 hitos de 9 zonas, de las trepanaciones del Neolítico a las vacunas de ARN mensajero, con Egipto, Mesopotamia, Grecia, la India, China, el mundo islámico, África, América y Europa; 9 vínculos (transmisiones, paralelos y un debate), 8 campos y 21 protagonistas. Página de consulta medicina/.

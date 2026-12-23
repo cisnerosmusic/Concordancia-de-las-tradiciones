@@ -2,7 +2,7 @@
 
 *Un estudio histórico de las semejanzas, diferencias y conexiones entre las tradiciones humanas*
 
-**Versión 4.0.0 · borrador en verificación · 23 de diciembre de 2026**
+**Versión 4.0.1 · borrador en verificación · 23 de diciembre de 2026**
 
 Consulta en línea: **https://concordancia.ernestocisneros.art**
 
@@ -58,11 +58,11 @@ Cifras contadas en los archivos de datos de la versión 3.0.8 (22 de diciembre d
 
 **La vida, el cuerpo y la medicina (Fase IV)**, en la página `vida/`
 
-- **Historia de la medicina**: 57 hitos de 9 zonas, 9 vínculos, 8 campos y 21 protagonistas: de las trepanaciones del Neolítico a las vacunas de ARN mensajero. Explica, no prescribe: los remedios se cuentan como historia, sin cantidades, preparaciones ni modos de uso. Pendiente de revisión por profesionales cualificados.
+- **Historia de la medicina**: 81 hitos de 10 zonas, 11 vínculos, 13 campos y 28 protagonistas: de los primeros empastes del Paleolítico a las vacunas de ARN mensajero, con las medicinas indígenas de América y de Oceanía, los barberos, los alquimistas y los curanderos. Explica, no prescribe: los remedios se cuentan como historia, sin cantidades, preparaciones ni modos de uso. Pendiente de revisión por profesionales cualificados.
 
 **Lo que une todo**
 
-- **Cruces entre disciplinas**: 174 cruces, con 290 fuentes, entre las matemáticas, el dinero, la música, el arte, la arquitectura, las ciencias, la tecnología, la computación, la programación, la IA, el mapa, el mundo moderno y otras secciones (`datos/cruces.json`).
+- **Cruces entre disciplinas**: 175 cruces, con 293 fuentes, entre las matemáticas, el dinero, la música, el arte, la arquitectura, las ciencias, la tecnología, la computación, la programación, la IA, el mapa, el mundo moderno y otras secciones (`datos/cruces.json`).
 - **El buscador** (`buscar/`) y las páginas de consulta de cada ficha, fuente, escuela, obra, camino, lengua y disciplina.
 - **Para agentes de IA**: `llms.txt` y `llms-full.txt`, todos los datos en JSON con sus licencias, las reglas en [AGENTS.md](AGENTS.md), una comprobación única (`scripts/comprobar.py`) y un portero que revisa cada día las propuestas externas ([docs/portero.md](docs/portero.md)).
 
@@ -76,7 +76,7 @@ El detalle de cada versión está en [CHANGELOG.md](CHANGELOG.md); la hoja de ru
 | Fase I | 1.0.0 a 1.0.26 | Abierta: quedan los pendientes de abajo | Consolidación, matemáticas y dinero para aprender, apertura a agentes de IA, el portero. |
 | Fase II | 2.0.0 a 2.0.18 | Cerrada con un primer lote en cada capítulo; abierta a ampliaciones | Las artes: música, arte y arquitectura. |
 | Fase III | 3.0.0 a 3.0.10 | En curso | Las ciencias: ciencias, tecnología, computación, lenguajes de programación e inteligencia artificial. |
-| Fase IV | 4.0 | Por empezar | La vida, el cuerpo y la medicina, que se explican y no se prescriben. |
+| Fase IV | 4.0 | En curso | La vida, el cuerpo y la medicina, que se explican y no se prescriben. |
 | Fase V | 5.0 | Por empezar | La curiosidad como puerta: humor, leyes insólitas, el error, paradojas y un laboratorio. |
 
 ### Pendiente
@@ -102,6 +102,7 @@ El detalle de cada versión está en [CHANGELOG.md](CHANGELOG.md); la hoja de ru
 
 ### Versiones, de la más reciente a la más antigua
 
+- 4.0.1: Medicina: pueblos indígenas, barberos, alquimistas y curanderos, salud mental, mujeres y discapacidad.
 - 4.0.0: Fase IV, La vida, el cuerpo y la medicina: historia de la medicina.
 - 3.0.23: Origen y licencia de las ilustraciones de cabecera.
 - 3.0.22: Enlaces rescatados, el Códice de Dresde y ayudas del teléfono.
@@ -333,4 +334,4 @@ El material de terceros conserva su licencia; no todo admite uso comercial. El d
 
 Las ilustraciones de cabecera (`img/secciones/`) las creó el autor con ChatGPT y son de dominio público.
 
-Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 4.0.0 (borrador), 2026. https://concordancia.ernestocisneros.art
+Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 4.0.1 (borrador), 2026. https://concordancia.ernestocisneros.art
