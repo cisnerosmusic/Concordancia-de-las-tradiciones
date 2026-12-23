@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## v3.0.19 · 2026-12-22 · Regla 11: vigilar el equilibrio, también frente al autor
+
+- AGENTS.md suma la regla 11, a petición del autor: los agentes vigilan el equilibrio del atlas y avisan cuando una sección se inclina hacia una tradición, una escuela, una época o una opinión, incluidas las del autor. Sus libros van solo como lecturas adicionales, junto a otras miradas, nunca como fuente. Una idea no es más cierta por estar mejor contada.
+
 ## v3.0.18 · 2026-12-22 · Más lecturas adicionales: pensamiento y música
 
 - Historia del pensamiento: lecturas adicionales de Jaspers (la Era Axial), Mary Boyce (a favor de una influencia profunda del zoroastrismo) y James Barr (qué hace falta para probar una influencia entre religiones), con La Necesidad de Creer, capítulos 5 y 9. Así la tesis del libro sobre el zoroastrismo aparece junto a un análisis de cómo se prueba una influencia.

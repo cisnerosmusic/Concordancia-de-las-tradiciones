@@ -2,7 +2,7 @@
 
 *Un estudio histórico de las semejanzas, diferencias y conexiones entre las tradiciones humanas*
 
-**Versión 3.0.18 · borrador en verificación · 22 de diciembre de 2026**
+**Versión 3.0.19 · borrador en verificación · 22 de diciembre de 2026**
 
 Consulta en línea: **https://concordancia.ernestocisneros.art**
 
@@ -98,6 +98,7 @@ El detalle de cada versión está en [CHANGELOG.md](CHANGELOG.md); la hoja de ru
 
 ### Versiones, de la más reciente a la más antigua
 
+- 3.0.19: Regla 11 de AGENTS.md: vigilar el equilibrio, también frente al autor.
 - 3.0.18: Más lecturas adicionales: pensamiento y música.
 - 3.0.17: Lecturas adicionales con miradas distintas en cinco capítulos.
 - 3.0.16: Una versión para el teléfono: capítulos plegados, mapas ocultos con aviso, líneas del tiempo como listas y tablas en tarjetas.
@@ -321,4 +322,4 @@ Las correcciones son bienvenidas, sobre todo de especialistas. Abre un *issue* i
 
 El material de terceros conserva su licencia; no todo admite uso comercial. El detalle, carpeta por carpeta, está en [LICENCIAS.md](LICENCIAS.md) y en `datos/licencias.json`, que genera `scripts/datos/exportar.py`.
 
-Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 3.0.18 (borrador), 2026. https://concordancia.ernestocisneros.art
+Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 3.0.19 (borrador), 2026. https://concordancia.ernestocisneros.art
