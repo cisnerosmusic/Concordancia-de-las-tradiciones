@@ -92,6 +92,9 @@ for m in _vmt.validar(jl('datos/computacion.json'), RAIZ): mal('computacion: %s'
 for m in _vmt.validar(jl('datos/programacion.json'), RAIZ): mal('programacion: %s' % m)
 for m in _vmt.validar(jl('datos/ia.json'), RAIZ): mal('ia: %s' % m)
 for m in _vmt.validar(jl('datos/medicina.json'), RAIZ): mal('medicina: %s' % m)
+# El cuerpo humano (Fase IV): fichas de sistemas y etapas de la vida
+_spcu = _iu.spec_from_file_location('validar_cu', os.path.join(RAIZ, 'scripts', 'cuerpo', 'validar.py')); _vcu = _iu.module_from_spec(_spcu); _spcu.loader.exec_module(_vcu)
+for m in _vcu.validar(jl('datos/cuerpo.json'), RAIZ): mal('cuerpo: %s' % m)
 # Cruces entre disciplinas: cada extremo existe, con su nombre y su año
 _sp3 = _iu.spec_from_file_location('validar_cz', os.path.join(RAIZ, 'scripts', 'cruces', 'validar.py')); _vcz = _iu.module_from_spec(_sp3); _sp3.loader.exec_module(_vcz)
 for m in _vcz.validar(jl('datos/cruces.json'), RAIZ): mal('cruces: %s' % m)

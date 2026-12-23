@@ -41,6 +41,18 @@
 .apr canvas{display:block;width:100%;max-width:480px;height:auto;border:1px solid var(--line);border-radius:8px;margin:6px 0 10px}
 .apr select{display:block;min-width:12em;max-width:100%;padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:inherit;font:inherit;margin:2px 0 8px}
 .medav{max-width:80ch;margin:14px 0 6px;padding:12px 16px;border:1px solid var(--line);border-left:4px solid #C9A227;border-radius:10px;font-size:15.5px;line-height:1.55}
+.cuidx{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 14px}
+.cusis{max-width:80ch;border:1px solid var(--line);border-radius:12px;padding:4px 16px;margin:10px 0}
+.cusis summary{cursor:pointer;padding:8px 0;list-style-position:outside}
+.cusis summary h4{display:inline;margin:0;font-size:20px}.cusis summary span{display:block;color:var(--mute);font-size:15.5px;margin:2px 0 0}
+.cusis h5{font-size:16px;margin:14px 0 4px;letter-spacing:.02em}
+.cusis p,.cuet p{line-height:1.6}
+.cucif{display:grid;grid-template-columns:minmax(9em,1fr) 2fr;gap:4px 14px;margin:10px 0;font-size:15.5px}.cucif dt{color:var(--mute)}.cucif dd{margin:0}
+.cudeb{border-left:3px solid #C9A227;padding:4px 10px;font-size:15.5px}
+.cuenl,.cusis .src,.cuet .src{font-size:14.5px;color:var(--mute)}
+.cuet{max-width:80ch;padding-left:1.4em}.cuet>li{margin:0 0 18px}.cuet h4{margin:0 0 4px;font-size:19px}.cuet h4 small{font-weight:400;color:var(--mute);font-size:14.5px;margin-left:6px}
+.cuhit{font-size:15.5px;line-height:1.5}
+@media (max-width:560px){.cucif{grid-template-columns:1fr}.cucif dd{margin:0 0 6px}}
 .arpie{padding:22px max(5vw,16px);border-top:1px solid var(--line);color:var(--mute);font-size:14.5px}
 </style>
 <script>{{FETCHV}}</script>
@@ -52,7 +64,7 @@
 <h1>La vida, el cuerpo y la medicina</h1>
 <p class="lead">Fase IV del atlas: cómo las sociedades han entendido la vida, el cuerpo humano y la enfermedad, y cómo aprendieron a curar. Cada hito lleva su fecha, su grado de certeza y sus fuentes; un parecido entre dos tradiciones no prueba un contacto. Se distingue lo que una cultura practicó de lo que se ha demostrado que funciona: respetar una tradición no obliga a atribuirle una eficacia que nadie ha probado.</p>
 <p class="medav" role="note"><b>Esta página explica; no aconseja.</b> Los remedios de la historia se cuentan como historia, sin cantidades, preparaciones ni modos de uso. Nada de lo que aquí se dice sustituye la atención de un profesional sanitario: ante un problema de salud, acude a un servicio de salud. Toda la fase está pendiente de revisión por profesionales cualificados.</p>
-<nav class="arnav" aria-label="Capítulos de la Fase IV"><a href="#medicina">Historia de la medicina</a> <a href="kariko/">Retrato: Katalin Karikó</a> <a href="joshi/">Retrato: Anandibai Joshi</a> <a href="../medicina/">Consulta: medicina</a> <a href="../#hoja">Hoja de ruta</a></nav>
+<nav class="arnav" aria-label="Capítulos de la Fase IV"><a href="#medicina">Historia de la medicina</a> <a href="#cuerpo">El cuerpo humano</a> <a href="#etapas">Las etapas de la vida</a> <a href="kariko/">Retrato: Katalin Karikó</a> <a href="joshi/">Retrato: Anandibai Joshi</a> <a href="../medicina/">Consulta: medicina</a> <a href="../#hoja">Hoja de ruta</a></nav>
 </div></header>
 <main>
 <section class="band" id="medicina"><div class="in">
@@ -79,10 +91,37 @@
 <details class="pzl"><summary>Todos los hitos, por zonas</summary><div id="mcl"></div></details>
 <p class="hint" style="max-width:80ch">{{NHMD}} hitos de {{NZMD}} zonas del mundo. Incluye las medicinas indígenas de América y de Oceanía, los barberos cirujanos, los alquimistas, los curanderos perseguidos como brujos, la odontología, la salud mental, la salud de las mujeres, la ética de la investigación y la discapacidad. Faltan, entre otros, más medicina del África subsahariana antes del siglo XIX y del sudeste de Asia. Página de consulta: <a href="../medicina/">Historia de la medicina</a>. Estado: borrador, pendiente de revisión por profesionales.</p>
 </div></section>
+<section class="band" id="cuerpo"><div class="in">
+<h2>El cuerpo humano</h2>
+<p class="lead" style="max-width:80ch">Los grandes sistemas del cuerpo, uno por uno: qué hacen, algunas cifras, de dónde vienen en la evolución, la química y la física que los mueven y cómo se descubrieron. Cada ficha enlaza con los hitos de la historia de la medicina y de las ciencias. El cuerpo funciona como un todo: los sistemas se separan para estudiarlos, no porque trabajen solos.</p>
+{{CUERPO}}
+<h3 class="pzh" id="cuapr">Para aprender</h3>
+<p class="hint" style="max-width:80ch">Tres leyes de la química y la física que explican el cuerpo. Los cálculos los hace tu navegador; nada se envía. Son modelos de libro de texto, no mediciones de ninguna persona.</p>
+<div class="apr">
+<div class="card"><h4>La ecuación de Nernst</h4><p>¿Por qué el interior de una neurona es negativo? Cada ion tiende a moverse a favor de su concentración hasta que el voltaje lo frena. El voltaje de equilibrio es <i>E</i> = (<i>RT</i>/<i>zF</i>) · ln([fuera]/[dentro]). Elige un ion y cambia las concentraciones o la temperatura.</p>
+<label for="cuNi">Ion</label><select id="cuNi"><option value="k">Potasio (K⁺): 5 mM fuera, 140 mM dentro</option><option value="na">Sodio (Na⁺): 140 mM fuera, 12 mM dentro</option></select>
+<div class="arm"><label for="cuNo">Fuera (mM)</label><input type="range" id="cuNo" min="1" max="200" step="1" value="5"><span id="cuNov"></span></div>
+<div class="arm"><label for="cuNd">Dentro (mM)</label><input type="range" id="cuNd" min="1" max="200" step="1" value="140"><span id="cuNdv"></span></div>
+<div class="arm"><label for="cuNt">Temperatura</label><input type="range" id="cuNt" min="0" max="45" step="1" value="37"><span id="cuNtv"></span></div>
+<div class="out" id="cuNout" aria-live="polite"></div><p class="src">Concentraciones típicas de una neurona según el artículo «Membrane potential» de Wikipedia. <i>R</i> = 8,314 J/(mol·K); <i>F</i> = 96.485 C/mol.</p></div>
+<div class="card"><h4>La ley de Poiseuille</h4><p>El caudal que pasa por un tubo crece con la cuarta potencia de su radio. Estrecha o ensancha un vaso sanguíneo con la misma presión y mira cuánta sangre pasa.</p>
+<div class="arm"><label for="cuPr">Radio</label><input type="range" id="cuPr" min="50" max="150" step="1" value="80"><span id="cuPrv"></span></div>
+<div class="out" id="cuPout" aria-live="polite"></div><p class="src">Ley de Hagen y Poiseuille para un fluido en flujo laminar por un tubo largo; la sangre y los vasos reales se apartan de ese modelo.</p></div>
+<div class="card"><h4>La cinética de Michaelis y Menten</h4><p>Una enzima acelera una reacción, pero tiene un límite: cuando todas sus moléculas están ocupadas, añadir más sustrato ya no la hace ir más rápido. La velocidad es <i>v</i> = <i>V</i><sub>máx</sub> · [S] / (<i>K</i><sub>m</sub> + [S]); <i>K</i><sub>m</sub> es la concentración a la que va a media velocidad.</p>
+<canvas id="cuMc" width="480" height="220" role="img" aria-label="Curva de la velocidad de una enzima frente a la concentración de sustrato, con el punto elegido marcado"></canvas>
+<div class="arm"><label for="cuMk">K<sub>m</sub></label><input type="range" id="cuMk" min="0.5" max="20" step="0.5" value="4"><span id="cuMkv"></span></div>
+<div class="arm"><label for="cuMs">[S]</label><input type="range" id="cuMs" min="0" max="50" step="0.5" value="8"><span id="cuMsv"></span></div>
+<div class="out" id="cuMout" aria-live="polite"></div><p class="src">Unidades arbitrarias de concentración. Modelo de Michaelis y Menten (1913), a partir de la ecuación de Victor Henri (1902).</p></div>
+</div>
+</div></section>
+<section class="band" id="etapas"><div class="in">
+<h2>Las etapas de la vida</h2>
+<p class="lead" style="max-width:80ch">Qué le pasa al cuerpo de la fecundación a la muerte: los hitos del «hardware» humano en cada etapa. Las edades son medias con mucha variación entre personas; las fronteras entre etapas de la vida adulta son en parte una convención.</p>
+{{ETAPAS}}
+</div></section>
 <section class="band" id="vproximo"><div class="in">
 <h2>Lo que viene en esta fase</h2>
 <ul class="arprox">
-<li><b>El cuerpo humano.</b> Anatomía, fisiología y los grandes sistemas del cuerpo, relacionados con la evolución, la química y la física.</li>
 <li><b>Entender la salud.</b> Cómo se sabe que algo funciona (ensayos, placebo, tamaño de la muestra), riesgos y probabilidades, cómo leer con espíritu crítico una afirmación sanitaria. Sin recomendaciones personales.</li>
 </ul>
 </div></section>
@@ -91,6 +130,30 @@
 <script>
 {{TEMAT}}
 temaT('mc','medicina','../datos/medicina.json','Campos');
+</script>
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)};
+var N={k:[5,140],na:[140,12]};
+function fmt(x,d){return x.toFixed(d).replace('.',',')}
+function nernst(){var o=+$('cuNo').value,d=+$('cuNd').value,t=+$('cuNt').value;$('cuNov').textContent=o+' mM';$('cuNdv').textContent=d+' mM';$('cuNtv').textContent=t+' °C';
+var E=8.314*(t+273.15)/96485*Math.log(o/d)*1000;$('cuNout').textContent='Voltaje de equilibrio: '+(E>0?'+':'')+fmt(E,1)+' mV'+(E<0?' (el interior queda negativo).':' (el interior queda positivo).');}
+$('cuNi').addEventListener('change',function(){var v=N[this.value];$('cuNo').value=v[0];$('cuNd').value=v[1];nernst()});
+['cuNo','cuNd','cuNt'].forEach(function(i){$(i).addEventListener('input',nernst)});nernst();
+function pois(){var r=+$('cuPr').value/100;$('cuPrv').textContent=Math.round(r*100)+' %';$('cuPout').textContent='Con el '+Math.round(r*100)+' % del radio pasa el '+fmt(Math.pow(r,4)*100,0)+' % del caudal.';}
+$('cuPr').addEventListener('input',pois);pois();
+var cv=$('cuMc'),cx=cv.getContext('2d');
+function mm(){var K=+$('cuMk').value,S=+$('cuMs').value;$('cuMkv').textContent=fmt(K,1);$('cuMsv').textContent=fmt(S,1);
+var st=getComputedStyle(document.body),ink=st.getPropertyValue('--ink')||'#ddd',mu=st.getPropertyValue('--mute')||'#999';
+var W=cv.width,H=cv.height,p=28;cx.clearRect(0,0,W,H);cx.strokeStyle=mu;cx.lineWidth=1;cx.beginPath();cx.moveTo(p,8);cx.lineTo(p,H-p);cx.lineTo(W-8,H-p);cx.stroke();
+cx.setLineDash([4,4]);cx.beginPath();cx.moveTo(p,8+10);cx.lineTo(W-8,8+10);cx.stroke();cx.setLineDash([]);
+cx.fillStyle=mu;cx.font='12px sans-serif';cx.fillText('Vmáx',p+4,14);cx.fillText('[S]',W-28,H-10);
+function X(s){return p+(W-8-p)*s/50}function Y(v){return H-p-(H-p-18)*v}
+cx.strokeStyle='#C9A227';cx.lineWidth=2;cx.beginPath();for(var s=0;s<=50;s+=0.25){var v=s/(K+s);s?cx.lineTo(X(s),Y(v)):cx.moveTo(X(s),Y(v))}cx.stroke();
+var v=S/(K+S);cx.fillStyle=ink;cx.beginPath();cx.arc(X(S),Y(v),5,0,7);cx.fill();
+$('cuMout').textContent='Velocidad: '+fmt(v*100,0)+' % de la máxima.'+(Math.abs(S-K)<0.26?' Justo en Km: la mitad.':'');}
+['cuMk','cuMs'].forEach(function(i){$(i).addEventListener('input',mm)});mm();
+})();
 </script>
 </body>
 </html>

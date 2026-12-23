@@ -1,5 +1,12 @@
 # Registro de cambios
 
+## v4.0.6 · 2026-12-23 · Fase IV: el cuerpo humano y las etapas de la vida
+
+- Segundo capítulo de la Fase IV, «El cuerpo humano», en la página La vida: ocho fichas, para estudiantes de ciencias, de los sistemas nervioso, cardiovascular, respiratorio, digestivo, inmunitario y endocrino, la genética y el envejecimiento. Cada una explica qué hace el sistema y da sus cifras, su evolución, la química y la física que lo mueven, su historia (con enlaces a los hitos de la medicina y de las ciencias) y lo que se discute.
+- Tres simulaciones en el navegador: la ecuación de Nernst (por qué el interior de una neurona es negativo), la ley de Poiseuille (el caudal según el radio de un vaso) y la cinética de Michaelis y Menten (la velocidad de una enzima).
+- «Las etapas de la vida»: qué le pasa al cuerpo en la cópula y la fecundación, la gestación, la infancia, la adolescencia, la juventud, la madurez, la vejez y la muerte, con sus hitos y los mitos que se repiten (el cerebro que «madura a los 25», la esperanza de vida de la Edad del Bronce).
+- Datos abiertos en datos/cuerpo.json, con su validador (scripts/cuerpo/validar.py) y 49 fuentes.
+
 ## v4.0.5 · 2026-12-23 · Medicina: los médicos chinos de Cuba
 
 - Hito nuevo: los médicos chinos de Cuba y el dicho «A ese no lo salva ni el médico chino». Con los culíes llegados desde 1847 vinieron herbolarios y médicos; el más célebre, Juan Cham Bom-Biá (Chang Pon Piang), procesado en 1863 por ejercicio ilegal de la medicina y muerto en Cárdenas en 1872. Se marca el debate sobre el origen de la frase. Fuentes: Vega Jiménez (Revista Habanera de Ciencias Médicas, 2015) y Alpizar Caballero (Humanidades Médicas, 2017).

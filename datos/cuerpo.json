@@ -1,0 +1,957 @@
+{
+ "nota": "El cuerpo humano (Fase IV del atlas, capítulo 4.2): fichas de los grandes sistemas del cuerpo, con su funcionamiento, sus cifras, su evolución, la química y la física que los mueven y su historia; y las etapas de la vida, de la fecundación a la muerte. Explica, no prescribe: no da consejos de salud ni pautas personales. Pendiente de revisión por profesionales cualificados.",
+ "sistemas": [
+  {
+   "id": "nerv",
+   "n": "El sistema nervioso",
+   "facil": "Recibe información, la integra y ordena respuestas en milésimas de segundo.",
+   "tx": "Se divide en el sistema nervioso central (encéfalo y médula espinal) y el periférico (los nervios). Su unidad es la neurona: la señal viaja a lo largo del axón como un impulso eléctrico (el potencial de acción) y pasa a la neurona siguiente en la sinapsis como una señal química (los neurotransmisores). Las células gliales, que con otras células suman un número parecido al de las neuronas, las sostienen, las aíslan con mielina y forman parte de la barrera entre la sangre y el encéfalo.",
+   "cifras": [
+    [
+     "Neuronas en el encéfalo",
+     "más de 86.000 millones, con un número parecido de otras células"
+    ],
+    [
+     "Masa del encéfalo adulto",
+     "de 1,2 a 1,4 kg, cerca del 2 % del peso del cuerpo"
+    ],
+    [
+     "Energía que consume",
+     "hasta el 20 % de la que usa todo el cuerpo"
+    ],
+    [
+     "Potencial de reposo de una neurona",
+     "unos −70 mV"
+    ],
+    [
+     "Velocidad del impulso nervioso",
+     "de unos 0,5 m/s a más de 120 m/s"
+    ]
+   ],
+   "evol": "Las neuronas surgieron en los animales pluricelulares como células especializadas en señales eléctricas, aprovechando un mecanismo de potencial de acción que ya existía en algunos eucariotas unicelulares. Los cnidarios, como las medusas, tienen redes nerviosas difusas; las esponjas no tienen nervios. En los vertebrados el encéfalo creció de forma desigual: el tamaño del encéfalo sigue al del cuerpo, pero los humanos quedan muy por encima de lo que se esperaría para un primate de su tamaño.",
+   "quim": "El potencial de reposo existe porque la membrana deja pasar mucho más el potasio que los demás iones; la bomba de sodio y potasio, que gasta ATP, saca tres iones de sodio por cada dos de potasio que mete. La ecuación de Nernst, publicada en 1889, da el voltaje de equilibrio de cada ion según sus concentraciones dentro y fuera de la célula. En 1952 Hodgkin y Huxley describieron con ecuaciones diferenciales cómo se genera el potencial de acción en el axón gigante del calamar. La mielina permite que el impulso salte de un tramo a otro del axón, mucho más rápido.",
+   "hist": "Herófilo y Erasístrato describieron los nervios en Alejandría; Galeno fijó durante siglos su papel. A finales del siglo XIX Santiago Ramón y Cajal mostró con el microscopio que el sistema nervioso está hecho de células separadas, las neuronas: es la doctrina de la neurona. La clorpromazina de 1952 abrió la farmacología del cerebro.",
+   "med": [
+    "alej",
+    "gale",
+    "clor"
+   ],
+   "cien": [],
+   "deb": "El orden en que aparecieron los primeros sistemas nerviosos en los animales se discute: los ctenóforos tienen red nerviosa, las esponjas no, pero los genes neurales aparecen en grupos muy antiguos.",
+   "fu": [
+    "wp-encefalo",
+    "wp-evol-nervioso",
+    "wp-evol-cerebro",
+    "wp-potencial-reposo",
+    "wp-potencial-membrana",
+    "wp-nernst",
+    "wp-hodgkin-huxley",
+    "wp-velocidad-nerviosa",
+    "wp-doctrina-neurona"
+   ]
+  },
+  {
+   "id": "card",
+   "n": "El sistema cardiovascular",
+   "facil": "Una bomba y una red de tubos que llevan oxígeno y nutrientes a cada célula.",
+   "tx": "El corazón tiene dos mitades con dos cavidades cada una. El lado derecho envía la sangre a los pulmones (la circulación pulmonar); el izquierdo, al resto del cuerpo (la circulación sistémica). Las arterias se ramifican hasta los capilares, donde la sangre cede oxígeno a los tejidos y recoge dióxido de carbono; las venas la devuelven al corazón. El oxígeno viaja unido a la hemoglobina de los glóbulos rojos: cada molécula puede llevar cuatro moléculas de oxígeno, lo que multiplica por setenta lo que la sangre podría transportar disuelto.",
+   "cifras": [
+    [
+     "Frecuencia en reposo de un adulto",
+     "cerca de 72 latidos por minuto"
+    ],
+    [
+     "Gasto cardíaco",
+     "frecuencia × volumen por latido: con unos 70 mL por latido, unos 5,25 L por minuto (entre 4 y 8 es normal)"
+    ],
+    [
+     "Oxígeno por gramo de hemoglobina",
+     "1,34 mL"
+    ],
+    [
+     "Primer latido del embrión",
+     "hacia el día 22 después de la concepción"
+    ]
+   ],
+   "evol": "La frecuencia del corazón varía mucho entre animales: unos 20 latidos por minuto en el bacalao, unos 600 en los colibríes. Los anfibios adultos y la mayoría de los reptiles tienen una circulación doble, con un ventrículo no del todo dividido, de modo que la sangre de los pulmones y la del cuerpo pueden mezclarse en parte. En aves y mamíferos las dos mitades del corazón están separadas.",
+   "quim": "El caudal por un tubo depende de la cuarta potencia de su radio: es la ley de Hagen y Poiseuille, medida entre 1838 y 1846. Por eso un vaso un poco más estrecho deja pasar mucha menos sangre con la misma presión. La hemoglobina es una proteína con hierro que une el oxígeno en los pulmones y lo suelta en los tejidos.",
+   "hist": "Galeno enseñaba que la sangre pasaba del lado derecho al izquierdo del corazón por poros del tabique. En el siglo XIII Ibn al-Nafis describió que pasa a través de los pulmones; en 1628 William Harvey demostró que la sangre circula en un circuito cerrado. En 1967 se hizo el primer trasplante de corazón.",
+   "med": [
+    "gale",
+    "nafi",
+    "harv",
+    "barn"
+   ],
+   "cien": [],
+   "fu": [
+    "wp-corazon",
+    "wp-hemoglobina",
+    "wp-poiseuille"
+   ]
+  },
+  {
+   "id": "resp",
+   "n": "El sistema respiratorio",
+   "facil": "Mete oxígeno en la sangre y saca el dióxido de carbono.",
+   "tx": "El aire baja por la tráquea, los bronquios y los bronquiolos, que se ramifican hasta los alvéolos, pequeños sacos donde ocurre el intercambio de gases. La pared de los alvéolos está hecha de células muy delgadas (las de tipo I); otras (las de tipo II) fabrican el surfactante. El oxígeno pasa por difusión del aire a la sangre de los capilares y el dióxido de carbono hace el camino inverso.",
+   "cifras": [
+    [
+     "Vías aéreas en los dos pulmones",
+     "unos 2.400 km"
+    ],
+    [
+     "Alvéolos",
+     "de 300 a 500 millones"
+    ],
+    [
+     "Superficie de intercambio",
+     "de 50 a 75 m² según las estimaciones (se suele decir que es una cancha de tenis, una exageración)"
+    ]
+   ],
+   "evol": "La vejiga natatoria de los peces óseos y los pulmones de los tetrápodos y de los peces pulmonados son órganos homólogos: tienen el mismo origen. Darwin pensó que el pulmón venía de una vejiga natatoria primitiva.",
+   "quim": "La ley de Fick (1855) dice que la difusión es proporcional a la diferencia de concentración, a la superficie e inversamente proporcional al grosor de la barrera. Eso explica el diseño del pulmón: una superficie enorme y una pared finísima. El surfactante, una mezcla de lípidos y proteínas, reduce la tensión superficial del agua que recubre los alvéolos.",
+   "hist": "La circulación pulmonar de Ibn al-Nafis unió la respiración con la sangre. A finales del siglo XVIII Lavoisier entendió la combustión como una unión con el oxígeno, el camino para entender que respirar es quemar alimento de forma lenta.",
+   "med": [
+    "nafi"
+   ],
+   "cien": [
+    "lavo"
+   ],
+   "deb": "La dirección del cambio entre vejiga natatoria y pulmón se ha discutido desde Darwin; lo que no se discute es que son homólogos.",
+   "fu": [
+    "wp-pulmon",
+    "wp-vejiga-natatoria",
+    "wp-fick",
+    "wp-surfactante"
+   ]
+  },
+  {
+   "id": "dige",
+   "n": "El sistema digestivo",
+   "facil": "Rompe la comida en moléculas pequeñas que la sangre puede absorber.",
+   "tx": "La digestión tiene tres fases. En la cefálica, la vista y el olor de la comida ya ponen en marcha las secreciones; en la boca, masticar rompe el alimento y la saliva aporta enzimas como la amilasa. En la fase gástrica el estómago añade ácido clorhídrico, que activa las enzimas que rompen las proteínas y mata patógenos. En la intestinal, el intestino delgado, el tramo más largo, hace la mayor parte de la digestión y la absorción con la ayuda del páncreas y de la bilis del hígado; el intestino grueso absorbe agua y sales.",
+   "cifras": [
+    [
+     "pH del jugo gástrico",
+     "entre 1 y 3"
+    ],
+    [
+     "Bacterias de la microbiota intestinal",
+     "de 10 a 100 billones (entre 10¹³ y 10¹⁴)"
+    ],
+    [
+     "Especies en el colon",
+     "entre 300 y 1.000"
+    ]
+   ],
+   "evol": "La acidez del estómago humano es mucho mayor que la de la mayoría de los animales y se parece a la de los carnívoros carroñeros, que necesitan protegerse de los patógenos de la carne. La microbiota se instala al nacer y se parece a la de un adulto hacia los dos o tres años.",
+   "quim": "Las enzimas digestivas son catalizadores: aceleran reacciones sin gastarse. Su velocidad sigue la cinética de Michaelis y Menten (1913): crece con la cantidad de sustrato hasta un máximo. El pH del intestino se regula con hormonas: la secretina frena el ácido del estómago y hace que el páncreas libere bicarbonato.",
+   "hist": "En 1902 Bayliss y Starling descubrieron la secretina estudiando el páncreas: una sustancia que viajaba por la sangre y daba una orden a otro órgano. En el siglo XX la rehidratación oral, una solución simple de agua, sales y azúcar, salvó millones de vidas frente a las diarreas.",
+   "med": [
+    "sro"
+   ],
+   "cien": [],
+   "deb": "Los desequilibrios de la microbiota se han asociado con muchas enfermedades. Asociación no es causa: en muchos casos no se sabe qué viene primero.",
+   "fu": [
+    "wp-digestivo",
+    "wp-acido-gastrico",
+    "wp-microbiota",
+    "wp-michaelis-menten",
+    "wp-secretina"
+   ]
+  },
+  {
+   "id": "inmu",
+   "n": "El sistema inmunitario",
+   "facil": "Distingue lo propio de lo extraño y recuerda a los enemigos.",
+   "tx": "Tiene dos ramas. La inmunidad innata responde rápido y de forma general. La adaptativa es específica y tiene memoria: los linfocitos B fabrican anticuerpos (inmunoglobulinas) que se unen a los antígenos extraños; los linfocitos T se encargan de la respuesta celular. Tras un primer encuentro quedan células de memoria que responden mucho más rápido la vez siguiente. En esa memoria se basan las vacunas.",
+   "cifras": [
+    [
+     "Tipos de linfocitos de la inmunidad adaptativa",
+     "B y T"
+    ],
+    [
+     "Fuentes de diversidad de los anticuerpos",
+     "la recombinación V(D)J y la hipermutación somática"
+    ]
+   ],
+   "evol": "La inmunidad adaptativa es propia de los vertebrados. Las lampreas y los mixinos, vertebrados sin mandíbula, tienen un sistema adaptativo distinto, con tres linajes de células emparentados con los B y los T. Los genes RAG, que cortan y pegan los genes de los anticuerpos, parecen descender de transposones, genes saltarines: se han encontrado transposones parecidos en el anfioxo y en una polilla.",
+   "quim": "Cada linfocito elige al azar un segmento V, uno D y uno J entre muchos y los une: con pocas piezas se obtiene una variedad enorme de anticuerpos. Es combinatoria aplicada a la química de las proteínas.",
+   "hist": "La variolización (practicada en China, la India, partes de África y Oriente Medio) y la vacuna de Jenner de 1796 usaron la memoria inmunitaria antes de que nadie la entendiera. Onésimo la enseñó en Boston; Kitasato y Behring descubrieron las antitoxinas en 1890. Siguieron la vacuna de la polio, la identificación del VIH y las vacunas de ARN mensajero.",
+   "med": [
+    "varo",
+    "ones",
+    "jenn",
+    "kita",
+    "polo",
+    "vih",
+    "arnm"
+   ],
+   "cien": [],
+   "fu": [
+    "wp-inmunidad-adaptativa",
+    "wp-rag"
+   ]
+  },
+  {
+   "id": "endo",
+   "n": "El sistema endocrino",
+   "facil": "Mensajes químicos que viajan por la sangre y regulan órganos lejanos.",
+   "tx": "Las glándulas endocrinas vierten hormonas a la sangre. Funcionan en bucles de retroalimentación: el hipotálamo, en el encéfalo, conecta el sistema nervioso con la hipófisis, que a su vez regula otras glándulas. La tiroides produce tiroxina; la hipófisis, la hormona del crecimiento; la glándula pineal, melatonina; los ovarios y los testículos, hormonas sexuales. Otros órganos también lo hacen: el riñón produce eritropoyetina. La insulina, de las células beta del páncreas, hace que el hígado, los músculos y la grasa capten glucosa de la sangre.",
+   "cifras": [
+    [
+     "Tipos químicos de hormonas",
+     "derivados de aminoácidos y péptidos, esteroides, eicosanoides, leucotrienos y prostaglandinas"
+    ]
+   ],
+   "evol": "La homeostasis, mantener estables la temperatura, la glucosa, el pH o la presión dentro de un margen, es una propiedad de todos los seres vivos. En los vertebrados la reparten el sistema nervioso y el endocrino, conectados a través del hipotálamo.",
+   "quim": "La mayoría de las regulaciones son retroalimentaciones negativas: un sensor detecta una desviación, un centro de control la compara con un valor de referencia y un efector la corrige, como un termostato. El valor de referencia puede cambiar: sube con la fiebre.",
+   "hist": "En 1894 y 1895 George Oliver y Edward Schäfer mostraron que un extracto de la glándula suprarrenal subía la presión y el pulso: la adrenalina. En 1902 Bayliss y Starling descubrieron la secretina; en 1905 Starling acuñó la palabra «hormona». Después llegaron la insulina en 1921 y el Nobel del argentino Bernardo Houssay, en 1947, por el papel de la hipófisis en el metabolismo del azúcar.",
+   "med": [
+    "insu"
+   ],
+   "cien": [
+    "hous"
+   ],
+   "deb": "A menudo se dice que la secretina fue la primera hormona descubierta. No es así: el trabajo de Oliver y Schäfer sobre la adrenalina es anterior.",
+   "fu": [
+    "wp-endocrino",
+    "wp-insulina",
+    "wp-homeostasis",
+    "wp-secretina"
+   ]
+  },
+  {
+   "id": "gene",
+   "n": "La genética",
+   "facil": "Las instrucciones para construir y mantener el cuerpo, escritas en ADN.",
+   "tx": "El genoma humano está en 22 pares de autosomas y dos cromosomas sexuales. Cada célula guarda dos copias, una de cada progenitor. Solo una pequeña parte son genes que codifican proteínas; el empalme alternativo permite que un mismo gen dé varias proteínas. Entre dos personas cualesquiera las diferencias son pequeñas; con los chimpancés y los bonobos, nuestros parientes vivos más cercanos, algo mayores.",
+   "cifras": [
+    [
+     "Pares de bases del genoma de referencia",
+     "unos 3.100 millones por juego de cromosomas; unos 6.200 millones en una célula"
+    ],
+    [
+     "Genes que codifican proteínas",
+     "entre 19.000 y 20.000"
+    ],
+    [
+     "Diferencias entre dos personas",
+     "cerca del 0,1 % en letras sueltas; 0,6 % contando inserciones y deleciones"
+    ],
+    [
+     "Diferencias con chimpancés y bonobos",
+     "cerca del 1,1 % en letras fijas; 4 % contando inserciones y deleciones"
+    ]
+   ],
+   "evol": "Que compartamos casi todo el genoma con chimpancés y bonobos es una de las pruebas más directas de nuestro origen común. En 2023 se publicó un primer borrador de pangenoma humano basado en 47 genomas de personas de orígenes diversos, para que la referencia no dependa de unos pocos individuos.",
+   "quim": "El ADN es una doble hélice: dos cadenas unidas por pares de bases que se reconocen por puentes de hidrógeno. Esa complementariedad permite copiarlo y leerlo.",
+   "hist": "Mendel describió en 1866 las leyes de la herencia; Watson y Crick, con los datos de Rosalind Franklin, la doble hélice en 1953. El Proyecto Genoma Humano se declaró completo en 2003 con alrededor del 92 % del genoma; en 2021 se completó un genoma femenino y en 2022 el cromosoma Y. CRISPR, desde 2012, permite editar genes.",
+   "med": [
+    "geno"
+   ],
+   "cien": [
+    "mend",
+    "adn",
+    "crsp"
+   ],
+   "deb": "Cuánto del genoma no tiene función, el llamado ADN basura, sigue sin consenso.",
+   "fu": [
+    "wp-genoma"
+   ]
+  },
+  {
+   "id": "enve",
+   "n": "El envejecimiento",
+   "facil": "Una pérdida progresiva de la integridad del cuerpo, con causas que se estudian.",
+   "tx": "El envejecimiento biológico es una pérdida progresiva de la integridad fisiológica que aumenta la vulnerabilidad a la enfermedad y a la muerte. En 2013 un equipo encabezado por Carlos López-Otín propuso nueve «marcas del envejecimiento», cambios bioquímicos presentes en todos los organismos que envejecen; en 2023 los mismos autores las ampliaron a doce, al añadir la pérdida de la autofagia, la inflamación crónica y la disbiosis. Los telómeros, secuencias repetidas en los extremos de los cromosomas, protegen el ADN; se acortan con las divisiones celulares.",
+   "cifras": [
+    [
+     "Límite de Hayflick",
+     "unas 50 divisiones de una célula humana normal en cultivo (1961)"
+    ],
+    [
+     "Marcas del envejecimiento",
+     "9 en 2013; 12 en 2023"
+    ]
+   ],
+   "evol": "Si la selección natural favorece a los más aptos, ¿por qué envejecemos? Porque se seleccionan los rasgos que ayudan a sobrevivir y reproducirse pronto aunque acorten la vida después. Un mismo gen puede ayudar en la juventud y dañar en la vejez (la pleiotropía antagónica, propuesta por George Williams en 1957); o el cuerpo puede gastar sus recursos en reproducirse antes que en repararse (la teoría del soma desechable).",
+   "quim": "Las marcas incluyen la inestabilidad del genoma, el acortamiento de los telómeros, los cambios epigenéticos, la pérdida del control de las proteínas y el agotamiento de las células madre: daños químicos que se acumulan.",
+   "hist": "Leonard Hayflick descubrió en 1961 que las células humanas normales tienen un número limitado de divisiones; hasta entonces se creía que en cultivo podían dividirse sin fin.",
+   "med": [],
+   "cien": [],
+   "deb": "Los propios autores de las marcas advierten que son una simplificación que hay que revisar a medida que llegan pruebas.",
+   "fu": [
+    "wp-envejecimiento",
+    "wp-marcas-envejecimiento",
+    "wp-telomero"
+   ]
+  }
+ ],
+ "etapas": [
+  {
+   "id": "fecu",
+   "n": "La cópula y la fecundación",
+   "cuando": "día 0",
+   "tx": "En la secuencia más común, la cópula deposita los espermatozoides, la ovulación libera el ovocito y la fecundación ocurre en la trompa de Falopio, en su parte llamada ampolla. Las enzimas del acrosoma, en la cabeza del espermatozoide, abren paso a través de la zona pelúcida que envuelve al ovocito; las membranas se fusionan y los núcleos se unen. Hay otras vías, como la inseminación artificial o la fecundación in vitro. La dinámica de la fecundación humana se descubrió en el siglo XIX.",
+   "hitos": [
+    "Cada gameto lleva 23 cromosomas; el cigoto, 46.",
+    "La recombinación genética hace que cada cigoto sea una combinación nueva."
+   ],
+   "fu": [
+    "wp-fecundacion",
+    "wp-reproduccion"
+   ]
+  },
+  {
+   "id": "gest",
+   "n": "La gestación",
+   "cuando": "unas 38 semanas desde la fecundación (40 desde la última menstruación)",
+   "tx": "Durante unos diez días el cigoto se divide (la segmentación): a las dieciséis células es una mórula; después, un blastocisto con una capa externa y una masa interna, que en el sexto día sale de la zona pelúcida y se implanta en el útero, de media entre 8 y 9 días después de la fecundación. En la gastrulación se forman las tres capas germinales de las que saldrán todos los tejidos; siguen la formación del sistema nervioso y la de los órganos. Al final de la décima semana de edad gestacional el embrión tiene su forma básica y pasa a llamarse feto. El embarazo se divide en tres trimestres; el parto tiene tres etapas: la dilatación, la salida del bebé y la expulsión de la placenta.",
+   "hitos": [
+    "Hacia el día 22 después de la concepción el corazón empieza a latir, a unos 75 u 80 latidos por minuto; a comienzos de la séptima semana llega a 165 o 185.",
+    "Se considera prematuro el nacimiento antes de las 37 semanas.",
+    "En 2023 hubo unos 132 millones de nacimientos en el mundo."
+   ],
+   "fu": [
+    "wp-desarrollo-embrionario",
+    "wp-desarrollo-prenatal",
+    "wp-embarazo",
+    "wp-corazon",
+    "wp-parto",
+    "wp-lactante"
+   ]
+  },
+  {
+   "id": "infa",
+   "n": "La infancia",
+   "cuando": "del nacimiento a la pubertad",
+   "tx": "Un recién nacido es, en medicina, un bebé en sus primeros 28 días. Las fontanelas, zonas blandas entre los huesos del cráneo, permiten que la cabeza se deforme al nacer y que el encéfalo crezca más rápido que el hueso. El número de neuronas apenas cambia: lo que crece son las conexiones entre ellas y la mielina. En la primera infancia, hasta los seis años, llegan las primeras palabras, el gatear y el andar.",
+   "hitos": [
+    "El encéfalo llega al 90 % de su tamaño adulto hacia los seis años; del nacimiento a la edad adulta puede multiplicar su tamaño hasta por cinco.",
+    "La poda sináptica, que elimina conexiones poco usadas, es más intensa entre la primera infancia y la pubertad."
+   ],
+   "fu": [
+    "wp-lactante",
+    "wp-fontanela",
+    "wp-desarrollo-infantil",
+    "wp-poda-sinaptica",
+    "wp-adolescencia"
+   ]
+  },
+  {
+   "id": "adol",
+   "n": "La adolescencia",
+   "cuando": "de los 10 a los 19 años, según la OMS",
+   "tx": "La pubertad empieza con señales hormonales del encéfalo a las gónadas (los ovarios o los testículos), que responden con hormonas que transforman huesos, músculos, piel, vello y órganos sexuales. El crecimiento en altura se acelera en la primera mitad. En el encéfalo aumenta la sustancia blanca, mientras la gris se reduce por la poda: el cerebro no pierde capacidad, gana eficiencia. La corteza prefrontal, que interviene en las decisiones y el control de los impulsos, es de las últimas regiones en madurar.",
+   "hitos": [
+    "De media, las chicas empiezan la pubertad hacia los 10 años y medio y los chicos entre los 11 y medio y los 12.",
+    "La primera menstruación llega hacia los 12 o 13 años, con mucha variación; la primera eyaculación, hacia los 13.",
+    "Hoy la pubertad llega antes que en el siglo XIX, cuando aparecía hacia los 15 años en las chicas y los 17 en los chicos."
+   ],
+   "nota": "Es un error común decir que el cerebro madura a los 25 años y que antes es inmaduro: el desarrollo es gradual y no hay una edad exacta. Tampoco hay estudios que prueben que la maduración de la corteza prefrontal cause las conductas arriesgadas de los adolescentes.",
+   "fu": [
+    "wp-pubertad",
+    "wp-adolescencia",
+    "wp-desarrollo-infantil"
+   ]
+  },
+  {
+   "id": "juve",
+   "n": "La juventud",
+   "cuando": "de los 20 a los 30 años, aproximadamente",
+   "tx": "El cuerpo termina de construirse. Los huesos alcanzan la masa máxima que tendrán en toda la vida. La poda de conexiones en el cerebro sigue hasta el final de la veintena. La biología no marca un día en que termina la juventud: las etapas de la vida adulta son en buena parte una convención social.",
+   "hitos": [
+    "La masa ósea máxima se alcanza hacia el comienzo de la veintena en las mujeres y hacia el final en los hombres."
+   ],
+   "fu": [
+    "wp-masa-osea",
+    "wp-poda-sinaptica"
+   ]
+  },
+  {
+   "id": "madu",
+   "n": "La madurez",
+   "cuando": "de los 40 a los 60 años, aproximadamente",
+   "tx": "En las mujeres, la menopausia marca el fin de la etapa reproductiva: los ovarios producen menos estrógeno y progesterona y la menstruación cesa para siempre. Pasa por tres fases, la perimenopausia, la menopausia y la posmenopausia; en los años anteriores los ciclos se vuelven irregulares. Las marcas del envejecimiento llevan tiempo actuando en todo el cuerpo.",
+   "hitos": [
+    "La menopausia natural ocurre entre los 45 y los 59 años; fumar puede adelantarla."
+   ],
+   "fu": [
+    "wp-menopausia",
+    "wp-marcas-envejecimiento"
+   ]
+  },
+  {
+   "id": "veje",
+   "n": "La vejez",
+   "cuando": "desde los 60 o 65 años, según la convención",
+   "tx": "Las marcas del envejecimiento se hacen visibles. La sarcopenia, la pérdida de masa, calidad y fuerza muscular con la edad o la inmovilidad, depende del ejercicio, de la nutrición y de otras enfermedades; aumenta el riesgo de caídas y fracturas. La proporción de grasa en el cuerpo tiende a subir.",
+   "hitos": [
+    "La vida humana más larga verificada es la de Jeanne Calment: 122 años y 164 días.",
+    "En 2019 la esperanza de vida al nacer en el mundo era de 73,3 años."
+   ],
+   "nota": "Una esperanza de vida de 24 años en la Edad del Bronce no significa que la gente muriera a los 24: la bajaban sobre todo las muertes de bebés y de jóvenes. Quien superaba la infancia podía vivir mucho más.",
+   "fu": [
+    "wp-sarcopenia",
+    "wp-esperanza-vida",
+    "wp-calment"
+   ]
+  },
+  {
+   "id": "muer",
+   "n": "La muerte",
+   "cuando": "puede llegar en cualquier etapa",
+   "tx": "La muerte es el cese irreversible de las funciones biológicas que mantienen vivo a un organismo. La muerte clínica, cuando se detienen el corazón y la respiración, a veces puede revertirse. La muerte encefálica, la pérdida permanente, irreversible y completa de la función del encéfalo, es el criterio más seguro de que una persona ha muerto y en muchos países es la definición legal. Después, el cuerpo se descompone por procesos físicos y químicos.",
+   "hitos": [
+    "La muerte encefálica es distinta del estado vegetativo persistente y del coma: en ellos se mantienen funciones del encéfalo."
+   ],
+   "nota": "La muerte encefálica se define de forma distinta según los países y se discute si basta con que dejen de funcionar algunas partes del encéfalo.",
+   "fu": [
+    "wp-muerte",
+    "wp-muerte-cerebral"
+   ]
+  }
+ ],
+ "fuentes": [
+  {
+   "id": "wp-encefalo",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Human brain",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Human_brain",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-evol-nervioso",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Evolution of nervous systems",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Evolution_of_nervous_systems",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-evol-cerebro",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Evolution of the brain",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Evolution_of_the_brain",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-potencial-reposo",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Resting potential",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Resting_potential",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-potencial-membrana",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Membrane potential",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Membrane_potential",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-nernst",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Nernst equation",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Nernst_equation",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-hodgkin-huxley",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Hodgkin–Huxley model",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Hodgkin%E2%80%93Huxley_model",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-velocidad-nerviosa",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Nerve conduction velocity",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Nerve_conduction_velocity",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-doctrina-neurona",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Neuron doctrine",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Neuron_doctrine",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-corazon",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Heart",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Heart",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-hemoglobina",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Hemoglobin",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Hemoglobin",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-poiseuille",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Hagen–Poiseuille equation",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Hagen%E2%80%93Poiseuille_equation",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-pulmon",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Lung",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Lung",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-vejiga-natatoria",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Swim bladder",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Swim_bladder",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-fick",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Fick's laws of diffusion",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Fick's_laws_of_diffusion",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-surfactante",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Pulmonary surfactant",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Pulmonary_surfactant",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-digestivo",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Human digestive system",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Human_digestive_system",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-acido-gastrico",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Gastric acid",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Gastric_acid",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-microbiota",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Gut microbiota",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Gut_microbiota",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-michaelis-menten",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Michaelis–Menten kinetics",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Michaelis%E2%80%93Menten_kinetics",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-secretina",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Secretin",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Secretin",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-inmunidad-adaptativa",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Adaptive immune system",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Adaptive_immune_system",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-rag",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Recombination-activating gene",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Recombination-activating_gene",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-endocrino",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Endocrine system",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Endocrine_system",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-insulina",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Insulin",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Insulin",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-homeostasis",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Homeostasis",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Homeostasis",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-genoma",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Human genome",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Human_genome",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-envejecimiento",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Ageing",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Ageing",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-marcas-envejecimiento",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Hallmarks of aging",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Hallmarks_of_aging",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-telomero",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Telomere",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Telomere",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-fecundacion",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Human fertilization",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Human_fertilization",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-reproduccion",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Human reproduction",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Human_reproduction",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-desarrollo-embrionario",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Human embryonic development",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Human_embryonic_development",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-desarrollo-prenatal",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Prenatal development",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Prenatal_development",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-embarazo",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Pregnancy",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Pregnancy",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-parto",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Childbirth",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Childbirth",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-lactante",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Infant",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Infant",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-fontanela",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Fontanelle",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Fontanelle",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-desarrollo-infantil",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Child development",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Child_development",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-poda-sinaptica",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Synaptic pruning",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Synaptic_pruning",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-pubertad",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Puberty",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Puberty",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-adolescencia",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Adolescence",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Adolescence",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-masa-osea",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Peak bone mass",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Peak_bone_mass",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-menopausia",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Menopause",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Menopause",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-sarcopenia",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Sarcopenia",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Sarcopenia",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-esperanza-vida",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Life expectancy",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Life_expectancy",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-calment",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Jeanne Calment",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Jeanne_Calment",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-muerte",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Death",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Death",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  },
+  {
+   "id": "wp-muerte-cerebral",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Brain death",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Brain_death",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-23"
+  }
+ ]
+}
