@@ -1,6 +1,6 @@
 # El mundo moderno: plan del capítulo (serie 0.9)
 
-Versión 4.0.3 · 23 de diciembre de 2026
+Versión 4.0.4 · 23 de diciembre de 2026
 
 ## Por qué un capítulo propio
 
@@ -128,6 +128,7 @@ Desde la Revolución industrial los acontecimientos se multiplican (revoluciones
 | 108 | 4.0.1 | Medicina: indígenas, oficios de curar, salud mental, mujeres y discapacidad |
 | 109 | 4.0.2 | Retrato de Katalin Karikó |
 | 110 | 4.0.3 | Retratos como serie; fechas orientativas |
+| 111 | 4.0.4 | Retrato de Anandibai Joshi |
 | más adelante | hecho | Los dos temas transversales del cierre, matemáticas y dinero (0.9.30 a 0.9.35) |
 
 ## Etapas de la línea del tiempo (0.9.1)

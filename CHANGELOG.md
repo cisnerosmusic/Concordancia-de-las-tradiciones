@@ -1,5 +1,10 @@
 # Registro de cambios
 
+## v4.0.4 · 2026-12-23 · Retrato: Anandibai Joshi, la médica que cruzó el mundo
+
+- Segundo retrato de la serie: «Anandibai Joshi, la médica que cruzó el mundo» (vida/joshi/), unas 1.200 palabras: casada a los nueve años, madre a los catorce de un hijo que murió por falta de atención médica, su discurso de Serampore en 1883, el viaje a Filadelfia, el título de 1886 con una tesis que unía el ayurveda y la medicina estadounidense, el regreso y su muerte a los veintiún años. Cuenta las dos caras de su marido, marca que Kadambini Ganguly se tituló el mismo año y explica cómo ha cambiado la forma de contar su vida. Fuentes: Wikipedia y el Journal of Medical Biography (2024); lecturas adicionales de Dall (1888) y Kosambi (2019).
+- Los retratos se enlazan entre sí y desde la página «La vida». El generador produce todos los retratos con una sola función.
+
 ## v4.0.3 · 2026-12-23 · Retratos como serie; fechas orientativas declaradas
 
 - Retratos: la serie queda aprobada por el autor y anotada en la hoja de ruta. La página «La vida» explica por qué: las voces importan tanto como los hitos.
