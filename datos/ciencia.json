@@ -131,7 +131,8 @@
    "id": "dres",
    "t": "Las tablas de Venus del Códice de Dresde",
    "z": "ame",
-   "a": 1200,
+   "a": 1000,
+   "b": 1350,
    "c": "d",
    "tx": "Uno de los pocos libros mayas que sobrevivieron a la conquista, el Códice de Dresde, contiene tablas que siguen los ciclos del planeta Venus durante más de un siglo, con correcciones acumuladas para que no se desfasen, además de tablas de eclipses. Los mayas registraban esos ciclos con su sistema de numeración de base 20 y su cero. (Nota del proyecto: la fecha del códice se discute; suele situarse entre los siglos XI y XIV, como copia de tablas más antiguas.)",
    "fu": [

@@ -1,6 +1,6 @@
 # El mundo moderno: plan del capítulo (serie 0.9)
 
-Versión 3.0.21 · 23 de diciembre de 2026
+Versión 3.0.22 · 23 de diciembre de 2026
 
 ## Por qué un capítulo propio
 
@@ -122,6 +122,7 @@ Desde la Revolución industrial los acontecimientos se multiplican (revoluciones
 | 102 | 3.0.19 | Regla 11: vigilar el equilibrio |
 | 103 | 3.0.20 | Decir cómo se sabe: las lenguas evidenciales |
 | 104 | 3.0.21 | Correcciones de la revisión a fondo y el peso de Estados Unidos en la IA |
+| 105 | 3.0.22 | Enlaces rescatados, el Códice de Dresde y ayudas del teléfono |
 | más adelante | hecho | Los dos temas transversales del cierre, matemáticas y dinero (0.9.30 a 0.9.35) |
 
 ## Etapas de la línea del tiempo (0.9.1)

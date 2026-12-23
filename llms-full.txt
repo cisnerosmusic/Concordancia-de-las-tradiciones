@@ -1,6 +1,6 @@
 # Atlas Comparado de las Culturas: texto completo
 
-Versión 3.0.21 (2026-12-23). Autor: Ernesto Cisneros Cino. Licencia de la obra del proyecto: CC BY 4.0. Fuente: https://concordancia.ernestocisneros.art
+Versión 3.0.22 (2026-12-23). Autor: Ernesto Cisneros Cino. Licencia de la obra del proyecto: CC BY 4.0. Fuente: https://concordancia.ernestocisneros.art
 
 Este archivo reúne solo la obra del proyecto (fichas, fuentes, escuelas, preguntas y comparaciones): no reproduce los textos de terceros de uso no comercial. Las menciones del Talmud, el Documento de Damasco o el Zhuangzi que aparecen aquí son referencias y resúmenes del proyecto, no esos textos.
 
@@ -3414,7 +3414,7 @@ Del telégrafo a la inteligencia artificial: vacunas, electricidad, evolución, 
 
 De La riqueza de las naciones a la Gran Recesión: bolsas de valores, bancos centrales, crisis (1873, 1929, 1973, 2008), Bretton Woods, el fin del patrón oro, el Mercado Común y el euro.
 
-- **La riqueza de las naciones** (9 de marzo de 1776): Los editores William Strahan y Thomas Cadell publican en Londres, en dos volúmenes, la Investigación sobre la naturaleza y causas de la riqueza de las naciones de Adam Smith. Le había llevado unos doce años escribirlo; la primera edición se agotó. [Rae 1895, Online Library of Liberty; documentado]
+- **La riqueza de las naciones** (9 de marzo de 1776): Los editores William Strahan y Thomas Cadell publican en Londres, en dos volúmenes, la Investigación sobre la naturaleza y causas de la riqueza de las naciones de Adam Smith. Le había llevado unos doce años escribirlo; la primera edición se agotó. [Rae 1895, Rae 1895; documentado]
 - **El acuerdo de Buttonwood: nace la Bolsa de Nueva York** (17 de mayo de 1792): Veinticuatro corredores y comerciantes firman en Wall Street un acuerdo para negociar valores entre ellos con comisiones fijas, después de la primera crisis financiera del país. La Bolsa de Nueva York lo celebra como su fundación. Según la tradición, lo firmaron bajo un sicomoro (buttonwood). [New York Stock Exchange, Terrell 2007; documentado]
 - **El capital de Marx** (14 de septiembre de 1867): El editor Otto Meissner pone a la venta en Hamburgo el primer tomo de El capital de Karl Marx, la crítica del modo de producción capitalista. Es el único tomo que salió en vida de Marx: el segundo (1885) y el tercero (1894) fueron póstumos. [HistoryofInformation.com, German History in Documents and Images; documentado]
 - **El patrón oro internacional** (1873 – 1914): Gran Bretaña usa el oro como patrón desde la reforma monetaria de 1816. En 1873 el Imperio alemán adopta el marco oro, los Estados Unidos aprueban su ley de acuñación y la Unión Monetaria Latina limita la plata: nace el patrón oro internacional clásico, que dura hasta la Primera Guerra Mundial. Gran Bretaña vuelve al oro en 1925 y lo abandona en 1931; a finales de 1932 el sistema ha desaparecido. [Wikipedia; documentado]

@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## v3.0.22 · 2026-12-23 · Enlaces rescatados, el Códice de Dresde y ayudas del teléfono
+
+- Fuentes con enlace muerto sustituidas por su dirección actual: la nota de prensa del CERN sobre el bosón de Higgs (2012), el folleto de Wiener Wohnen sobre la vivienda municipal de Viena (edición inglesa vigente), el artículo de Ivor Miller sobre la sociedad Abakuá (2000) y la vida de Adam Smith de John Rae (1895), ahora en Econlib, de la misma fundación.
+- El Códice de Dresde tenía dos fechas distintas en el arte y en las ciencias. Ahora las dos fichas dicen lo mismo: su fecha se discute y se sitúa entre los siglos XI y XIV.
+- En el teléfono ya no aparecen las frases que remiten a gráficos o mapas que allí no se muestran, ni los botones «En el gráfico» de las tablas de ramas, que en el teléfono no hacían nada.
+
 ## v3.0.21 · 2026-12-23 · Correcciones de la revisión a fondo y el peso de Estados Unidos en la IA
 
 - Enlaces muertos sustituidos: el artículo de James Barr (1985) ahora enlaza a su DOI; la página del CERN sobre el nacimiento de la web y la del Grammy Museum sobre Ravi Shankar, a sus direcciones actuales; el artículo de Wikipedia sobre las iglesias de Lalibela, a su título actual.

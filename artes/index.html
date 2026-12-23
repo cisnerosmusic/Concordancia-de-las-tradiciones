@@ -66,7 +66,7 @@ button{font:inherit;color:inherit}:focus-visible{outline:2px solid var(--ver);ou
 .lgcols{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}.lgdl dt{font-weight:600;color:var(--ink);margin-top:10px}.lgdl dd{margin:2px 0 0;color:var(--mute)}.lgln li{margin:6px 0}
 .aviso-pc{display:none}
 @media (max-width:700px){.aviso-pc{display:block;margin:14px 0;padding:12px 14px;border:1px solid var(--line);border-radius:12px;font-size:15px;line-height:1.55;color:var(--mute)}
-#geoW,#mundo .geoguia,#mundo .geoctl,#geoLp,#geoR2,#mundo .geofil,#mundo .geoleg,#mundo .geotl,#geoR,#geoP,#lgW,#lenguas .lgctl,#lenguas .lgfam,#lgLecT,#lgLp,#lgR2,#mdW,#mdLg,#moderno .geoctl,#tlw,#tlw+p.hint,#mapa .tlleg,#thw,#thf,#pzw,#crw,.pzleg,.crleg,.solopc,.scroll:has(>svg.tmsvg),.hint.swipe,.mtleg{display:none!important}
+#geoW,#mundo .geoguia,#mundo .geoctl,#geoLp,#geoR2,#mundo .geofil,#mundo .geoleg,#mundo .geotl,#geoR,#geoP,#lgW,#lenguas .lgctl,#lenguas .lgfam,#lgLecT,#lgLp,#lgR2,#mdW,#mdLg,#moderno .geoctl,#tlw,#tlw+p.hint,#mapa .tlleg,#thw,#thf,#pzw,#crw,.pzleg,.crleg,.solopc,.mtrn~button[data-r],.scroll:has(>svg.tmsvg),.hint.swipe,.mtleg{display:none!important}
 .plh{display:none!important}section.plg .aviso-pc{display:none!important}.plb{margin:6px 0 4px}}
 </style><style>
 .hd{background:var(--band);color:#D9C7A3;border-bottom:1px solid #3E5A3F;padding-bottom:26px}
@@ -359,7 +359,7 @@ document.readyState==='loading'?document.addEventListener('DOMContentLoaded',ini
 <body>
 <header class="arhd"><div class="in">
 <p class="armig"><a href="../">Atlas Comparado de las Culturas</a> <span aria-hidden="true">›</span> Las artes</p>
-<span class="ver">v3.0.21 · borrador en verificación · 23 dic 2026</span>
+<span class="ver">v3.0.22 · borrador en verificación · 23 dic 2026</span>
 <h1>Las artes</h1>
 <p class="lead">Fase II del atlas: la historia de la música, del arte y de la arquitectura en todo el mundo, con el mismo método que el resto del proyecto. Cada hito lleva su fecha, su grado de certeza y sus fuentes; un parecido entre dos tradiciones no prueba un contacto. Las imágenes de obras y edificios se enlazan a sus fuentes, no se copian aquí. Los sonidos y los dibujos de los ejemplos los genera tu navegador en el momento.</p>
 <nav class="arnav" aria-label="Capítulos de la Fase II"><a href="#musica">Historia de la música</a> <a href="#arte">Historia del arte</a> <a href="#arquitectura">Historia de la arquitectura</a> <a href="../musica/">Consulta: música</a> <a href="../arte/">Consulta: arte</a> <a href="../arquitectura/">Consulta: arquitectura</a> <a href="../#hoja">Hoja de ruta</a></nav>
@@ -374,16 +374,16 @@ document.readyState==='loading'?document.addEventListener('DOMContentLoaded',ini
 <p class="hint mtleg"><span><i class="mth"></i>Documentado</span><span><i class="mtd"></i>Fecha o alcance en debate</span><span><i class="mtt"></i>Tradición sin confirmar</span><span><i class="mtb"></i>Periodo</span></p>
 <div id="mux" aria-live="polite"></div>
 <h3 class="pzh">Transmisiones, paralelos y debates</h3>
-<p class="hint" style="max-width:80ch">Lo que pasó de una tradición a otra cuando hay pruebas; también lo que solo se parece. Elige uno: el gráfico une sus hitos con una línea continua (transmisión documentada), discontinua (paralelo sin contacto probado) o de puntos (se discute).</p>
+<p class="hint" style="max-width:80ch">Lo que pasó de una tradición a otra cuando hay pruebas; también lo que solo se parece.<span class="solopc"> Elige uno: el gráfico une sus hitos con una línea continua (transmisión documentada), discontinua (paralelo sin contacto probado) o de puntos (se discute).</span></p>
 <div id="muv" class="mtg"></div>
 <h3 class="pzh">Cruces con otras disciplinas</h3>
 <p class="hint" style="max-width:80ch">Lo que esta historia comparte con las otras del atlas: la misma época, el mismo lugar, la misma gente, una técnica que pasa de un campo a otro. Cada cruce dice si es una transmisión documentada, un paralelo, un debate o un contexto común. Además enlaza con los hitos de las otras disciplinas.</p>
 <div id="muk" class="mtk"></div>
 <h3 class="pzh">Las familias de instrumentos</h3>
-<p class="hint" style="max-width:80ch">La clasificación de Erich von Hornbostel y Curt Sachs (1914), con la quinta familia que Sachs añadió en 1940, ordena los instrumentos por lo que vibra: el propio cuerpo, una membrana, una cuerda, el aire o un circuito. Pulsa «En el gráfico» para ver los hitos de cada familia.</p>
+<p class="hint" style="max-width:80ch">La clasificación de Erich von Hornbostel y Curt Sachs (1914), con la quinta familia que Sachs añadió en 1940, ordena los instrumentos por lo que vibra: el propio cuerpo, una membrana, una cuerda, el aire o un circuito.<span class="solopc"> Pulsa «En el gráfico» para ver los hitos de cada familia.</span></p>
 <div class="mtrw"><table class="mtr" id="mur"><thead><tr><th scope="col">Familia</th><th scope="col">Qué vibra y de dónde viene</th><th scope="col">Tipos</th><th scope="col">Hitos</th></tr></thead><tbody></tbody></table></div>
 <h3 class="pzh" id="mupe">Protagonistas</h3>
-<p class="hint" style="max-width:80ch">Quiénes están detrás de algunos de estos hitos, en una línea. Cada ficha resume sus hitos y usa sus mismas fuentes; pulsa un hito para verlo en el gráfico. Muchas músicas no tienen autor conocido: las hicieron comunidades enteras.</p>
+<p class="hint" style="max-width:80ch">Quiénes están detrás de algunos de estos hitos, en una línea. Cada ficha resume sus hitos y usa sus mismas fuentes<span class="solopc">; pulsa un hito para verlo en el gráfico</span>. Muchas músicas no tienen autor conocido: las hicieron comunidades enteras.</p>
 <div id="mup" class="mtg mtpp"></div>
 <h3 class="pzh" id="mucris">Artículo especial: el pianoforte de Bartolomeo Cristofori (hacia 1700)</h3>
 <div class="card" style="max-width:80ch">
@@ -423,13 +423,13 @@ document.readyState==='loading'?document.addEventListener('DOMContentLoaded',ini
 <p class="hint mtleg"><span><i class="mth"></i>Documentado</span><span><i class="mtd"></i>Fecha o alcance en debate</span><span><i class="mtt"></i>Tradición sin confirmar</span><span><i class="mtb"></i>Periodo</span></p>
 <div id="arx" aria-live="polite"></div>
 <h3 class="pzh">Transmisiones, paralelos y debates</h3>
-<p class="hint" style="max-width:80ch">Lo que pasó de una tradición a otra cuando hay pruebas; también lo que solo se parece. Elige uno: el gráfico une sus hitos con una línea continua (transmisión documentada), discontinua (paralelo sin contacto probado) o de puntos (se discute).</p>
+<p class="hint" style="max-width:80ch">Lo que pasó de una tradición a otra cuando hay pruebas; también lo que solo se parece.<span class="solopc"> Elige uno: el gráfico une sus hitos con una línea continua (transmisión documentada), discontinua (paralelo sin contacto probado) o de puntos (se discute).</span></p>
 <div id="arv" class="mtg"></div>
 <h3 class="pzh">Cruces con otras disciplinas</h3>
 <p class="hint" style="max-width:80ch">Lo que esta historia comparte con las otras del atlas: la misma época, el mismo lugar, la misma gente, una técnica que pasa de un campo a otro. Cada cruce dice si es una transmisión documentada, un paralelo, un debate o un contexto común. Además enlaza con los hitos de las otras disciplinas.</p>
 <div id="ark" class="mtk"></div>
 <h3 class="pzh">Las técnicas</h3>
-<p class="hint" style="max-width:80ch">Ocho grandes maneras de hacer imágenes y objetos, de la pintura en roca al arte generativo. Pulsa «En el gráfico» para ver los hitos de cada técnica.</p>
+<p class="hint" style="max-width:80ch">Ocho grandes maneras de hacer imágenes y objetos, de la pintura en roca al arte generativo.<span class="solopc"> Pulsa «En el gráfico» para ver los hitos de cada técnica.</span></p>
 <div class="mtrw"><table class="mtr" id="arr"><thead><tr><th scope="col">Técnica</th><th scope="col">Qué es y de dónde viene</th><th scope="col">Tipos</th><th scope="col">Hitos</th></tr></thead><tbody></tbody></table></div>
 <h3 class="pzh" id="arpe">Protagonistas</h3>
 <p class="hint" style="max-width:80ch">Quiénes están detrás de algunos de estos hitos, en una línea. Cada ficha resume sus hitos y usa sus mismas fuentes. La mayor parte del arte de esta historia no tiene autor conocido: lo hicieron talleres y comunidades.</p>
@@ -452,13 +452,13 @@ document.readyState==='loading'?document.addEventListener('DOMContentLoaded',ini
 <p class="hint mtleg"><span><i class="mth"></i>Documentado</span><span><i class="mtd"></i>Fecha o alcance en debate</span><span><i class="mtt"></i>Tradición sin confirmar</span><span><i class="mtb"></i>Periodo</span></p>
 <div id="aqx" aria-live="polite"></div>
 <h3 class="pzh">Transmisiones, paralelos y debates</h3>
-<p class="hint" style="max-width:80ch">Lo que pasó de una tradición a otra cuando hay pruebas; también lo que solo se parece. Elige uno: el gráfico une sus hitos con una línea continua (transmisión documentada), discontinua (paralelo sin contacto probado) o de puntos (se discute).</p>
+<p class="hint" style="max-width:80ch">Lo que pasó de una tradición a otra cuando hay pruebas; también lo que solo se parece.<span class="solopc"> Elige uno: el gráfico une sus hitos con una línea continua (transmisión documentada), discontinua (paralelo sin contacto probado) o de puntos (se discute).</span></p>
 <div id="aqv" class="mtg"></div>
 <h3 class="pzh">Cruces con otras disciplinas</h3>
 <p class="hint" style="max-width:80ch">Lo que esta historia comparte con las otras del atlas: la misma época, el mismo lugar, la misma gente, una técnica que pasa de un campo a otro. Cada cruce dice si es una transmisión documentada, un paralelo, un debate o un contexto común. Además enlaza con los hitos de las otras disciplinas.</p>
 <div id="aqk" class="mtk"></div>
 <h3 class="pzh">Los tipos de arquitectura</h3>
-<p class="hint" style="max-width:80ch">Ocho grandes familias de edificios, de la casa al rascacielos. Pulsa «En el gráfico» para ver los hitos de cada tipo.</p>
+<p class="hint" style="max-width:80ch">Ocho grandes familias de edificios, de la casa al rascacielos.<span class="solopc"> Pulsa «En el gráfico» para ver los hitos de cada tipo.</span></p>
 <div class="mtrw"><table class="mtr" id="aqr"><thead><tr><th scope="col">Tipo</th><th scope="col">Qué es y de dónde viene</th><th scope="col">Tipos</th><th scope="col">Hitos</th></tr></thead><tbody></tbody></table></div>
 <h3 class="pzh" id="aqpe">Protagonistas</h3>
 <p class="hint" style="max-width:80ch">Quiénes están detrás de algunos de estos hitos, en una línea. Cada ficha resume sus hitos y usa sus mismas fuentes. La mayor parte de la arquitectura de esta historia no tiene autor conocido: la levantaron comunidades, gremios y obreros sin nombre.</p>
@@ -474,7 +474,7 @@ document.readyState==='loading'?document.addEventListener('DOMContentLoaded',ini
 <p class="hint" style="max-width:80ch">Hasta ahora: 57 hitos de 11 zonas del mundo. Los vacíos señalados en la hoja de ruta ya tienen su primer lote; quedan muchas épocas y regiones por ampliar, que llegarán en las próximas revisiones. Donde los datos no alcanzan, la ficha lo dice en una nota del proyecto. Página de consulta: <a href="../arquitectura/">Historia de la arquitectura</a>. Estado: borrador, abierto a revisión.</p>
 </div></section>
 </main>
-<footer class="arpie"><div class="in">Atlas Comparado de las Culturas · Las artes · v3.0.21 · © 2026 Ernesto Cisneros Cino · <a href="https://creativecommons.org/licenses/by/4.0/deed.es" rel="license">CC BY 4.0</a> · <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones">Repositorio</a> · <a href="../">Volver al atlas</a></div></footer>
+<footer class="arpie"><div class="in">Atlas Comparado de las Culturas · Las artes · v3.0.22 · © 2026 Ernesto Cisneros Cino · <a href="https://creativecommons.org/licenses/by/4.0/deed.es" rel="license">CC BY 4.0</a> · <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones">Repositorio</a> · <a href="../">Volver al atlas</a></div></footer>
 <script>
 function temaT(P,SEC,FILE,RL){const $=i=>document.getElementById(i),w=$(P+'w'),svg=$(P),X0=$(P+'x'),VV=$(P+'v'),LS=$(P+'l'),Fi=$(P+'f'),NS='http://www.w3.org/2000/svg';
 const esc=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));

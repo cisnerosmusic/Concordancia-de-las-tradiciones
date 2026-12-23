@@ -636,9 +636,9 @@
    "t": "El Códice de Dresde",
    "z": "ame",
    "a": 1000,
-   "b": 1200,
+   "b": 1350,
    "c": "d",
-   "tx": "Es uno de los cuatro libros jeroglíficos mayas que sobrevivieron a la conquista: una tira de papel de corteza plegada como un biombo, pintada a pincel, de unos tres metros y medio. Se fecha en el siglo XI o XII y probablemente viene de la región de Chichén Itzá. Junto a almanaques rituales trae tablas de Venus y de eclipses. Está en Dresde desde mediados del siglo XVIII. (Nota del proyecto: otro códice, el maya de México, antes llamado Grolier, resultó ser más antiguo.)",
+   "tx": "Es uno de los cuatro libros jeroglíficos mayas que sobrevivieron a la conquista: una tira de papel de corteza plegada como un biombo, pintada a pincel, de unos tres metros y medio. Probablemente viene de la región de Chichén Itzá; su fecha se discute (se sitúa entre los siglos XI y XIV). Junto a almanaques rituales trae tablas de Venus y de eclipses. Está en Dresde desde mediados del siglo XVIII. (Nota del proyecto: otro códice, el maya de México, antes llamado Grolier, resultó ser más antiguo.)",
    "fu": [
     "wp-codice-dresde",
     "artnet-dresde"

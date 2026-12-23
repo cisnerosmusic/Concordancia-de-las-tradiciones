@@ -66,7 +66,7 @@ button{font:inherit;color:inherit}:focus-visible{outline:2px solid var(--ver);ou
 .lgcols{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}.lgdl dt{font-weight:600;color:var(--ink);margin-top:10px}.lgdl dd{margin:2px 0 0;color:var(--mute)}.lgln li{margin:6px 0}
 .aviso-pc{display:none}
 @media (max-width:700px){.aviso-pc{display:block;margin:14px 0;padding:12px 14px;border:1px solid var(--line);border-radius:12px;font-size:15px;line-height:1.55;color:var(--mute)}
-#geoW,#mundo .geoguia,#mundo .geoctl,#geoLp,#geoR2,#mundo .geofil,#mundo .geoleg,#mundo .geotl,#geoR,#geoP,#lgW,#lenguas .lgctl,#lenguas .lgfam,#lgLecT,#lgLp,#lgR2,#mdW,#mdLg,#moderno .geoctl,#tlw,#tlw+p.hint,#mapa .tlleg,#thw,#thf,#pzw,#crw,.pzleg,.crleg,.solopc,.scroll:has(>svg.tmsvg),.hint.swipe,.mtleg{display:none!important}
+#geoW,#mundo .geoguia,#mundo .geoctl,#geoLp,#geoR2,#mundo .geofil,#mundo .geoleg,#mundo .geotl,#geoR,#geoP,#lgW,#lenguas .lgctl,#lenguas .lgfam,#lgLecT,#lgLp,#lgR2,#mdW,#mdLg,#moderno .geoctl,#tlw,#tlw+p.hint,#mapa .tlleg,#thw,#thf,#pzw,#crw,.pzleg,.crleg,.solopc,.mtrn~button[data-r],.scroll:has(>svg.tmsvg),.hint.swipe,.mtleg{display:none!important}
 .plh{display:none!important}section.plg .aviso-pc{display:none!important}.plb{margin:6px 0 4px}}
 </style><style>
 .hd{background:var(--band);color:#D9C7A3;border-bottom:1px solid #3E5A3F;padding-bottom:26px}
@@ -359,7 +359,7 @@ document.readyState==='loading'?document.addEventListener('DOMContentLoaded',ini
 <body>
 <header class="arhd"><div class="in">
 <p class="armig"><a href="../">Atlas Comparado de las Culturas</a> <span aria-hidden="true">›</span> Las ciencias</p>
-<span class="ver">v3.0.21 · borrador en verificación · 23 dic 2026</span>
+<span class="ver">v3.0.22 · borrador en verificación · 23 dic 2026</span>
 <h1>Las ciencias</h1>
 <p class="lead">Fase III del atlas: cómo los seres humanos aprendieron a observar, medir y explicar el mundo, en todas las culturas y con el mismo método que el resto del proyecto. Cada hito lleva su fecha, su grado de certeza y sus fuentes; un parecido entre dos tradiciones no prueba un contacto. Se distingue lo que está consolidado de lo que es hipótesis o se discute. Las simulaciones las hace tu navegador en el momento; ningún ejemplo pide materiales ni experimentos peligrosos.</p>
 <nav class="arnav" aria-label="Capítulos de la Fase III"><a href="#ciencia">Historia de las ciencias</a> <a href="#tecnologia">Historia de la tecnología</a> <a href="../ciencia/">Consulta: ciencias</a> <a href="#computacion">Historia de la computación</a> <a href="../tecnologia/">Consulta: tecnología</a> <a href="#programacion">Lenguajes de programación</a> <a href="../computacion/">Consulta: computación</a> <a href="#ia">Inteligencia artificial</a> <a href="../programacion/">Consulta: lenguajes</a> <a href="../ia/">Consulta: IA</a> <a href="../#hoja">Hoja de ruta</a></nav>
@@ -373,13 +373,13 @@ document.readyState==='loading'?document.addEventListener('DOMContentLoaded',ini
 <p class="hint mtleg"><span><i class="mth"></i>Documentado</span><span><i class="mtd"></i>Fecha o alcance en debate</span><span><i class="mtt"></i>Tradición sin confirmar</span><span><i class="mtb"></i>Periodo</span></p>
 <div id="cix" aria-live="polite"></div>
 <h3 class="pzh">Transmisiones, paralelos y debates</h3>
-<p class="hint" style="max-width:80ch">Lo que pasó de una tradición a otra cuando hay pruebas; también lo que solo se parece. Elige uno: el gráfico une sus hitos con una línea continua (transmisión documentada), discontinua (paralelo sin contacto probado) o de puntos (se discute).</p>
+<p class="hint" style="max-width:80ch">Lo que pasó de una tradición a otra cuando hay pruebas; también lo que solo se parece.<span class="solopc"> Elige uno: el gráfico une sus hitos con una línea continua (transmisión documentada), discontinua (paralelo sin contacto probado) o de puntos (se discute).</span></p>
 <div id="civ" class="mtg"></div>
 <h3 class="pzh">Cruces con otras disciplinas</h3>
 <p class="hint" style="max-width:80ch">Lo que esta historia comparte con las otras del atlas: la misma época, el mismo lugar, la misma gente, una técnica que pasa de un campo a otro. Cada cruce dice si es una transmisión documentada, un paralelo, un debate o un contexto común. Además enlaza con los hitos de las otras disciplinas.</p>
 <div id="cik" class="mtk"></div>
 <h3 class="pzh">Las disciplinas</h3>
-<p class="hint" style="max-width:80ch">Seis grandes campos, con sus ramas. Pulsa «En el gráfico» para ver los hitos de cada disciplina.</p>
+<p class="hint" style="max-width:80ch">Seis grandes campos, con sus ramas.<span class="solopc"> Pulsa «En el gráfico» para ver los hitos de cada disciplina.</span></p>
 <div class="mtrw"><table class="mtr" id="cir"><thead><tr><th scope="col">Disciplina</th><th scope="col">Qué es y de dónde viene</th><th scope="col">Ramas</th><th scope="col">Hitos</th></tr></thead><tbody></tbody></table></div>
 <h3 class="pzh" id="cipe">Protagonistas</h3>
 <p class="hint" style="max-width:80ch">Quiénes están detrás de algunos de estos hitos, en una línea. Cada ficha resume sus hitos y usa sus mismas fuentes. Detrás de cada nombre hay ayudantes, traductores, informantes y comunidades que no siempre quedaron registrados.</p>
@@ -403,13 +403,13 @@ document.readyState==='loading'?document.addEventListener('DOMContentLoaded',ini
 <p class="hint mtleg"><span><i class="mth"></i>Documentado</span><span><i class="mtd"></i>Fecha o alcance en debate</span><span><i class="mtt"></i>Tradición sin confirmar</span><span><i class="mtb"></i>Periodo</span></p>
 <div id="tex" aria-live="polite"></div>
 <h3 class="pzh">Transmisiones, paralelos y debates</h3>
-<p class="hint" style="max-width:80ch">Lo que pasó de una tradición a otra cuando hay pruebas; también lo que solo se parece. Elige uno: el gráfico une sus hitos con una línea continua (transmisión documentada), discontinua (paralelo sin contacto probado) o de puntos (se discute).</p>
+<p class="hint" style="max-width:80ch">Lo que pasó de una tradición a otra cuando hay pruebas; también lo que solo se parece.<span class="solopc"> Elige uno: el gráfico une sus hitos con una línea continua (transmisión documentada), discontinua (paralelo sin contacto probado) o de puntos (se discute).</span></p>
 <div id="tev" class="mtg"></div>
 <h3 class="pzh">Cruces con otras disciplinas</h3>
 <p class="hint" style="max-width:80ch">Lo que esta historia comparte con las otras del atlas: la misma época, el mismo lugar, la misma gente, una técnica que pasa de un campo a otro. Cada cruce dice si es una transmisión documentada, un paralelo, un debate o un contexto común. Además enlaza con los hitos de las otras disciplinas.</p>
 <div id="tek" class="mtk"></div>
 <h3 class="pzh">Los campos de la técnica</h3>
-<p class="hint" style="max-width:80ch">Siete grandes campos, con sus ramas. Pulsa «En el gráfico» para ver los hitos de cada campo.</p>
+<p class="hint" style="max-width:80ch">Siete grandes campos, con sus ramas.<span class="solopc"> Pulsa «En el gráfico» para ver los hitos de cada campo.</span></p>
 <div class="mtrw"><table class="mtr" id="ter"><thead><tr><th scope="col">Campo</th><th scope="col">Qué es y de dónde viene</th><th scope="col">Ramas</th><th scope="col">Hitos</th></tr></thead><tbody></tbody></table></div>
 <h3 class="pzh" id="tepe">Protagonistas</h3>
 <p class="hint" style="max-width:80ch">Quiénes están detrás de algunos de estos hitos, en una línea. La mayor parte de la tecnología de esta historia no tiene autor conocido: la hicieron agricultores, artesanos y obreros sin nombre.</p>
@@ -430,13 +430,13 @@ document.readyState==='loading'?document.addEventListener('DOMContentLoaded',ini
 <p class="hint mtleg"><span><i class="mth"></i>Documentado</span><span><i class="mtd"></i>Fecha o alcance en debate</span><span><i class="mtt"></i>Tradición sin confirmar</span><span><i class="mtb"></i>Periodo</span></p>
 <div id="cox" aria-live="polite"></div>
 <h3 class="pzh">Transmisiones, paralelos y debates</h3>
-<p class="hint" style="max-width:80ch">Lo que pasó de un equipo a otro cuando hay pruebas; también lo que se inventó a la vez en lugares distintos. Elige uno: el gráfico une sus hitos con una línea continua (transmisión documentada), discontinua (paralelo sin contacto probado) o de puntos (se discute).</p>
+<p class="hint" style="max-width:80ch">Lo que pasó de un equipo a otro cuando hay pruebas; también lo que se inventó a la vez en lugares distintos.<span class="solopc"> Elige uno: el gráfico une sus hitos con una línea continua (transmisión documentada), discontinua (paralelo sin contacto probado) o de puntos (se discute).</span></p>
 <div id="cov" class="mtg"></div>
 <h3 class="pzh">Cruces con otras disciplinas</h3>
 <p class="hint" style="max-width:80ch">Lo que esta historia comparte con las otras del atlas: la misma época, el mismo lugar, la misma gente, una idea que pasa de un campo a otro. Cada cruce dice si es una transmisión documentada, un paralelo, un debate o un contexto común. Además enlaza con los hitos de las otras disciplinas.</p>
 <div id="cok" class="mtk"></div>
 <h3 class="pzh">Los campos</h3>
-<p class="hint" style="max-width:80ch">Siete grandes campos, con sus ramas. Pulsa «En el gráfico» para ver los hitos de cada campo.</p>
+<p class="hint" style="max-width:80ch">Siete grandes campos, con sus ramas.<span class="solopc"> Pulsa «En el gráfico» para ver los hitos de cada campo.</span></p>
 <div class="mtrw"><table class="mtr" id="cor"><thead><tr><th scope="col">Campo</th><th scope="col">Qué es y de dónde viene</th><th scope="col">Ramas</th><th scope="col">Hitos</th></tr></thead><tbody></tbody></table></div>
 <h3 class="pzh" id="cope">Protagonistas</h3>
 <p class="hint" style="max-width:80ch">Quiénes están detrás de algunos de estos hitos, en una línea. Muchas personas que programaron las primeras máquinas, sobre todo mujeres, tardaron décadas en aparecer en las crónicas.</p>
@@ -458,13 +458,13 @@ document.readyState==='loading'?document.addEventListener('DOMContentLoaded',ini
 <p class="hint mtleg"><span><i class="mth"></i>Documentado</span><span><i class="mtd"></i>Fecha o alcance en debate</span><span><i class="mtt"></i>Tradición sin confirmar</span><span><i class="mtb"></i>Periodo</span></p>
 <div id="lpx" aria-live="polite"></div>
 <h3 class="pzh">Familias, paralelos y debates</h3>
-<p class="hint" style="max-width:80ch">Los lenguajes tienen padres y abuelos: unos toman ideas de otros. Elige uno: el gráfico une sus hitos con una línea continua (transmisión documentada), discontinua (paralelo sin contacto probado) o de puntos (se discute).</p>
+<p class="hint" style="max-width:80ch">Los lenguajes tienen padres y abuelos: unos toman ideas de otros.<span class="solopc"> Elige uno: el gráfico une sus hitos con una línea continua (transmisión documentada), discontinua (paralelo sin contacto probado) o de puntos (se discute).</span></p>
 <div id="lpv" class="mtg"></div>
 <h3 class="pzh">Cruces con otras disciplinas</h3>
 <p class="hint" style="max-width:80ch">Lo que esta historia comparte con las otras del atlas: la misma época, el mismo lugar, la misma gente, una idea que pasa de un campo a otro. Cada cruce dice si es una transmisión documentada, un paralelo, un debate o un contexto común. Además enlaza con los hitos de las otras disciplinas.</p>
 <div id="lpk" class="mtk"></div>
 <h3 class="pzh">Los campos</h3>
-<p class="hint" style="max-width:80ch">Cinco grandes campos, con sus ramas. Pulsa «En el gráfico» para ver los hitos de cada campo.</p>
+<p class="hint" style="max-width:80ch">Cinco grandes campos, con sus ramas.<span class="solopc"> Pulsa «En el gráfico» para ver los hitos de cada campo.</span></p>
 <div class="mtrw"><table class="mtr" id="lpr"><thead><tr><th scope="col">Campo</th><th scope="col">Qué es y de dónde viene</th><th scope="col">Ramas</th><th scope="col">Hitos</th></tr></thead><tbody></tbody></table></div>
 <h3 class="pzh" id="lppe">Protagonistas</h3>
 <p class="hint" style="max-width:80ch">Quiénes crearon algunos de estos lenguajes, en una línea. Detrás de cada uno hay además miles de personas que los usan, los enseñan y los mejoran.</p>
@@ -501,13 +501,13 @@ document.readyState==='loading'?document.addEventListener('DOMContentLoaded',ini
 <p class="hint mtleg"><span><i class="mth"></i>Documentado</span><span><i class="mtd"></i>Fecha o alcance en debate</span><span><i class="mtt"></i>Tradición sin confirmar</span><span><i class="mtb"></i>Periodo</span></p>
 <div id="aix" aria-live="polite"></div>
 <h3 class="pzh">Transmisiones, paralelos y debates</h3>
-<p class="hint" style="max-width:80ch">Lo que pasó de un equipo a otro cuando hay pruebas, lo que se buscó a la vez por caminos distintos y lo que se discute. Elige uno: el gráfico une sus hitos con una línea continua (transmisión documentada), discontinua (paralelo sin contacto probado) o de puntos (se discute).</p>
+<p class="hint" style="max-width:80ch">Lo que pasó de un equipo a otro cuando hay pruebas, lo que se buscó a la vez por caminos distintos y lo que se discute.<span class="solopc"> Elige uno: el gráfico une sus hitos con una línea continua (transmisión documentada), discontinua (paralelo sin contacto probado) o de puntos (se discute).</span></p>
 <div id="aiv" class="mtg"></div>
 <h3 class="pzh">Cruces con otras disciplinas</h3>
 <p class="hint" style="max-width:80ch">Lo que esta historia comparte con las otras del atlas: las matemáticas que la hicieron posible, el arte y la música que hoy la usan, el dinero y la técnica. Cada cruce dice si es una transmisión documentada, un paralelo, un debate o un contexto común. Además enlaza con los hitos de las otras disciplinas.</p>
 <div id="aik" class="mtk"></div>
 <h3 class="pzh">Los campos</h3>
-<p class="hint" style="max-width:80ch">Diecisiete grandes campos, con sus ramas. Pulsa «En el gráfico» para ver los hitos de cada campo.</p>
+<p class="hint" style="max-width:80ch">Diecisiete grandes campos, con sus ramas.<span class="solopc"> Pulsa «En el gráfico» para ver los hitos de cada campo.</span></p>
 <div class="mtrw"><table class="mtr" id="air"><thead><tr><th scope="col">Campo</th><th scope="col">Qué es y de dónde viene</th><th scope="col">Ramas</th><th scope="col">Hitos</th></tr></thead><tbody></tbody></table></div>
 <h3 class="pzh" id="aipe">Protagonistas</h3>
 <p class="hint" style="max-width:80ch">Algunas personas detrás de estos hitos, en una línea. Los modelos actuales los hacen equipos de cientos o miles de personas; detrás de los datos hay además millones de autores de textos y miles de trabajadores que etiquetan ejemplos.</p>
@@ -532,7 +532,7 @@ document.readyState==='loading'?document.addEventListener('DOMContentLoaded',ini
 <details class="lectura" style="margin:26px 0 0;max-width:80ch"><summary>Lecturas adicionales</summary><p class="hint" style="margin:.5rem 0 .3rem">Ensayos y estudios con miradas distintas. Son interpretaciones y opiniones de sus autores, no fuentes de los datos de este capítulo.</p><ul style="margin:.2rem 0 0;padding-left:1.2rem;line-height:1.55"><li>Melanie Mitchell, <a href="https://en.wikipedia.org/wiki/Artificial_Intelligence:_A_Guide_for_Thinking_Humans"><cite>Artificial Intelligence: A Guide for Thinking Humans</cite></a> (2019): qué hace la IA de verdad y qué no, explicado por una investigadora del campo.</li><li>Stuart Russell, <a href="https://en.wikipedia.org/wiki/Human_Compatible"><cite>Human Compatible</cite></a> (2019): los riesgos de una IA avanzada y cómo hacer que sirva a los fines humanos.</li><li>Kate Crawford, <a href="https://en.wikipedia.org/wiki/Atlas_of_AI"><cite>Atlas of AI</cite></a> (2021): los costes materiales, laborales y políticos de la IA.</li><li>Ernesto Cisneros Cino, <a href="https://zenodo.org/records/19589185"><cite>HUELLA. Un viaje por la historia del conocimiento humano</cite></a> (2026), capítulo 21 («La inteligencia creada»), de McCarthy a ChatGPT: ensayo del autor del atlas, de libre acceso en Zenodo.</li></ul></details>
 </div></section>
 </main>
-<footer class="arpie"><div class="in">Atlas Comparado de las Culturas · Las ciencias · v3.0.21 · © 2026 Ernesto Cisneros Cino · <a href="https://creativecommons.org/licenses/by/4.0/deed.es" rel="license">CC BY 4.0</a> · <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones">Repositorio</a> · <a href="../">Volver al atlas</a></div></footer>
+<footer class="arpie"><div class="in">Atlas Comparado de las Culturas · Las ciencias · v3.0.22 · © 2026 Ernesto Cisneros Cino · <a href="https://creativecommons.org/licenses/by/4.0/deed.es" rel="license">CC BY 4.0</a> · <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones">Repositorio</a> · <a href="../">Volver al atlas</a></div></footer>
 <script>
 function temaT(P,SEC,FILE,RL){const $=i=>document.getElementById(i),w=$(P+'w'),svg=$(P),X0=$(P+'x'),VV=$(P+'v'),LS=$(P+'l'),Fi=$(P+'f'),NS='http://www.w3.org/2000/svg';
 const esc=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));

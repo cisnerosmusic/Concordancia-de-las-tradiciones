@@ -1588,9 +1588,9 @@
    "autoria": "CERN",
    "titulo": "CERN experiments observe particle consistent with long-sought Higgs boson (nota de prensa)",
    "anio": 2012,
-   "enlace": "https://home.cern/news/press-release/cern/cern-experiments-observe-particle-consistent-long-sought-higgs-boson",
+   "enlace": "https://home.cern/cern-experiments-observe-particle-consistent-with-long-sought-higgs-boson/",
    "licencia": "página pública; se cita y se resume",
-   "consulta": "2026-12-17"
+   "consulta": "2026-12-23"
   },
   {
    "id": "cern-higgs70",
@@ -1640,14 +1640,12 @@
   },
   {
    "id": "oll-smith",
-   "autoria": "Online Library of Liberty",
-   "titulo": "Rae on the publication of the Wealth of Nations (1776)",
-   "anio": {
-    "desconocido": "la página no da el año"
-   },
-   "enlace": "https://oll.libertyfund.org/page/rae-on-the-publication-of-the-wealth-of-nations-1776",
+   "autoria": "Rae, John (Econlib, Liberty Fund)",
+   "titulo": "Life of Adam Smith (1895), capítulo XVIII: «The Wealth of Nations», 1776",
+   "anio": 1895,
+   "enlace": "https://www.econlib.org/library/YPDBooks/Rae/raeLS.html?chapter_num=19",
    "licencia": "página pública; se cita y se resume",
-   "consulta": "2026-12-17"
+   "consulta": "2026-12-23"
   },
   {
    "id": "ah-bell",
