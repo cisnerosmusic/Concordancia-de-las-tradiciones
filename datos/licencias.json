@@ -865,6 +865,10 @@
    "clase": "cc-by",
    "nota": "Lenguas habladas (australia) según Glottolog 5.4 (Hammarström, Forkel, Haspelmath y Bank; CLDF v5.4, CC BY 4.0): nombre, rama, punto de referencia, estado de peligro y años de documentación. Selección, agrupación por ramas y traducción de nombres, del proyecto. Generado por scripts/lenguas/habladas.py."
   },
+  "img/secciones/": {
+   "clase": "dp",
+   "nota": "Ilustraciones de cabecera de las secciones y capítulos: las creó el autor con ChatGPT; son de dominio público."
+  },
   "datos/lenguas/hablantes.json": {
    "clase": "dp",
    "nota": "Cifras de hablantes (propiedad P1098) y nombres en español de las lenguas según Wikidata (CC0), con su año y su fuente cuando constan; una cifra por lengua elegida con la regla del proyecto. Generado por scripts/lenguas/hablantes.py."

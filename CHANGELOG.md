@@ -1,5 +1,10 @@
 # Registro de cambios
 
+## v3.0.23 · 2026-12-23 · Origen y licencia de las ilustraciones de cabecera
+
+- Las ilustraciones de cabecera de las secciones y los capítulos (img/secciones/) las creó el autor con ChatGPT; son de dominio público. Se dice en «Cómo se hace» (portada, README y Acerca), en el apartado de licencia del README y en LICENCIAS.md.
+- Los datos estructurados de la portada declaran esas imágenes con la marca de dominio público (Public Domain Mark 1.0) en lugar de CC BY 4.0, con el crédito «Ernesto Cisneros Cino, con ChatGPT».
+
 ## v3.0.22 · 2026-12-23 · Enlaces rescatados, el Códice de Dresde y ayudas del teléfono
 
 - Fuentes con enlace muerto sustituidas por su dirección actual: la nota de prensa del CERN sobre el bosón de Higgs (2012), el folleto de Wiener Wohnen sobre la vivienda municipal de Viena (edición inglesa vigente), el artículo de Ivor Miller sobre la sociedad Abakuá (2000) y la vida de Adam Smith de John Rae (1895), ahora en Econlib, de la misma fundación.

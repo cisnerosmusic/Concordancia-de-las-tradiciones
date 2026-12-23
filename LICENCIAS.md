@@ -94,6 +94,7 @@ Dominio público o CC0: sin restricciones.
 | `datos/moderno/independencias.json` | Independencias y fechas nacionales de los países desde 1760, del campo «Independence» del World Factbook de la CIA (dominio público; copia abierta factbook.json, CC0). Las frases en español las genera scripts/moderno/independencias.py. |
 | `datos/moderno/coldat.json` | Díadas país-potencia del Colonial Dates Dataset (COLDAT) de Bastian Becker, versión 3 (Harvard Dataverse, doi:10.7910/DVN/T9SDEW), CC0 1.0. Generado por scripts/moderno/coldat.py. |
 | `datos/mapa-base.json` | Contornos de tierra derivados de Natural Earth (dominio público); tierras emergidas del tiempo profundo calculadas con el relieve ETOPO5 de la NOAA (dominio público), en la copia a 20 minutos de arco del proyecto matplotlib/basemap. Los contornos de los hielos glaciales y del Sahara verde son esquemas del proyecto (CC BY 4.0), según la bibliografía citada en scripts/mapa/clima.py. |
+| `img/secciones/` | Ilustraciones de cabecera de las secciones y capítulos: las creó el autor con ChatGPT; son de dominio público. |
 | `datos/lenguas/hablantes.json` | Cifras de hablantes (propiedad P1098) y nombres en español de las lenguas según Wikidata (CC0), con su año y su fuente cuando constan; una cifra por lengua elegida con la regla del proyecto. Generado por scripts/lenguas/hablantes.py. |
 
 ## Obra del proyecto (CC BY 4.0)
