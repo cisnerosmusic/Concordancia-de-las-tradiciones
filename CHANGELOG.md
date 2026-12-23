@@ -1,5 +1,10 @@
 # Registro de cambios
 
+## v3.0.20 · 2026-12-22 · Decir cómo se sabe: las lenguas evidenciales
+
+- El mundo en lenguajes: ficha nueva sobre la evidencialidad, las lenguas que obligan a marcar de dónde viene la información (el quechua del Cuzco con -mi, -si y -chá; los dos pasados del turco; el coreano). Cifras del WALS: de 418 lenguas, 237 tienen marcas gramaticales de evidencialidad.
+- La ficha discute si eso hace más honestos a sus hablantes: la marca dice de dónde viene la información, no si es verdad; los estudios con niños coreanos y turcos muestran que la lengua no crea la idea de «cómo lo sé», sino que la vuelve obligatoria. Enlaza con las marcas del propio atlas (documentado, inferido, en debate).
+
 ## v3.0.19 · 2026-12-22 · Regla 11: vigilar el equilibrio, también frente al autor
 
 - AGENTS.md suma la regla 11, a petición del autor: los agentes vigilan el equilibrio del atlas y avisan cuando una sección se inclina hacia una tradición, una escuela, una época o una opinión, incluidas las del autor. Sus libros van solo como lecturas adicionales, junto a otras miradas, nunca como fuente. Una idea no es más cierta por estar mejor contada.
