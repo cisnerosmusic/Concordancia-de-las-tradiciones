@@ -793,6 +793,10 @@
    "clase": "proyecto",
    "nota": "Historia de la química y de los elementos (Fase III): zonas, hitos con fecha, certeza y fuentes, vínculos entre tradiciones, campos, protagonistas y tres fichas que explican qué es un elemento, la tabla periódica y la combustión. Datos del proyecto con fuentes enlazadas."
   },
+  "datos/estrellas.json": {
+   "clase": "proyecto",
+   "nota": "Las estrellas y el origen de los átomos (Fase III): zonas, hitos con fecha, certeza y fuentes, vínculos entre tradiciones, campos, protagonistas y tres fichas sobre la vida de las estrellas, el origen de los elementos y la luz. Datos del proyecto con fuentes enlazadas."
+  },
   "datos/ia.json": {
    "clase": "proyecto",
    "nota": "Historia de la inteligencia artificial (Fase III): zonas, hitos con fecha, certeza y fuentes, vínculos y debates, campos (incluidos chips, energía y geopolítica) y protagonistas."

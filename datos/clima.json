@@ -2072,8 +2072,23 @@
      "El oxígeno que la planta suelta al aire no viene del dióxido de carbono sino del agua, como mostraron Samuel Ruben y Martin Kamen con isótopos. El oxígeno que queda en la madera viene, en cambio, del dióxido de carbono. Así que el carbono y el oxígeno de la madera, más de nueve décimas partes de su peso seco, llegaron por el aire; el hidrógeno, con el agua; y solo un par de centésimas, con los minerales del suelo. (Nota del proyecto: la proporción es un cálculo del proyecto a partir de la composición de la madera y del origen de cada elemento en la fotosíntesis.)",
      "Por eso un bosque es, literalmente, aire convertido en madera. Por eso también, al quemarse o pudrirse, devuelve ese carbono al aire. Los átomos tienen una historia aún más larga: el hidrógeno se formó en los primeros minutos del universo; el carbono y el oxígeno, mucho después, en el interior de las estrellas, que los esparcieron al morir. La madera de un árbol está hecha de aire, agua, luz y restos de estrellas."
     ],
-    "futuro": [
-     "Las estrellas y el origen de los átomos"
+    "conecta": [
+     [
+      "quimica",
+      "lavo"
+     ],
+     [
+      "quimica",
+      "mend"
+     ],
+     [
+      "estrellas",
+      "hoyl"
+     ],
+     [
+      "estrellas",
+      "b2fh"
+     ]
     ]
    },
    "hitos": [

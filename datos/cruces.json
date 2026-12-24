@@ -4824,6 +4824,28 @@
    "tx": "La penicilina y la insulina cambiaron la medicina. Dorothy Hodgkin confirmó con rayos X la estructura de la penicilina; en 1969, tras 35 años de trabajo, resolvió la de la insulina. Saber cómo es una molécula ayuda a fabricarla y a mejorarla."
   },
   {
+   "id": "qutp",
+   "t": "La tabla periódica en dos capítulos",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "quimica",
+     "id": "mend",
+     "n": "La tabla de Mendeléiev"
+    },
+    {
+     "k": "ciencia",
+     "id": "tper",
+     "n": "Mendeléiev y la tabla periódica"
+    }
+   ],
+   "fu": [
+    "q-mendeleiev",
+    "q-tabla"
+   ],
+   "tx": "La historia de las ciencias recoge la tabla de Mendeléiev como uno de los grandes hitos del conocimiento; este capítulo la sigue desde los elementos clásicos hasta el elemento 118. Es el mismo hito visto desde dos alturas."
+  },
+  {
    "id": "qucu",
    "t": "Marie Curie en dos historias",
    "tipo": "contexto",
@@ -4870,6 +4892,144 @@
     "q-flogisto"
    ],
    "tx": "Van Helmont pesó un sauce y su tierra en el siglo XVII; Priestley vio en el XVIII que una planta devuelve al aire lo que le quita una vela; Lavoisier convirtió la balanza en el instrumento central de la química. Los tres buscaban lo mismo: qué gana y qué pierde la materia cuando cambia. La respuesta completa reunió la química y la vida de las plantas."
+  },
+  {
+   "id": "esle",
+   "t": "La regla de Leavitt y el universo que se expande",
+   "tipo": "transmision",
+   "de": [
+    {
+     "k": "estrellas",
+     "id": "leav",
+     "n": "Leavitt y la regla para medir el universo"
+    },
+    {
+     "k": "ciencia",
+     "id": "hubl",
+     "n": "El universo se expande"
+    }
+   ],
+   "fu": [
+    "e-leavitt",
+    "wp-hubble-lemaitre"
+   ],
+   "tx": "La relación entre periodo y brillo de las cefeidas que halló Henrietta Leavitt fue la primera «vela estándar» para medir distancias a otras galaxias. Con distancias así se pudo comparar lo lejos que están las galaxias con la velocidad a la que se alejan: el universo se expande."
+  },
+  {
+   "id": "escm",
+   "t": "El Big Bang en dos capítulos",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "estrellas",
+     "id": "abg",
+     "n": "El artículo alfa, beta, gamma"
+    },
+    {
+     "k": "ciencia",
+     "id": "cmb",
+     "n": "El eco del origen del universo"
+    }
+   ],
+   "fu": [
+    "e-bbn",
+    "wp-fondo-microondas"
+   ],
+   "tx": "El mismo comienzo caliente del universo explica dos cosas que cuentan capítulos distintos: los núcleos ligeros formados en los primeros minutos y el eco de radiación que llena todavía el cielo."
+  },
+  {
+   "id": "eshe",
+   "t": "Un elemento que llegó del cielo a la tabla",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "estrellas",
+     "id": "heli",
+     "n": "Un elemento visto antes en el Sol"
+    },
+    {
+     "k": "quimica",
+     "id": "mend",
+     "n": "La tabla de Mendeléiev"
+    }
+   ],
+   "fu": [
+    "e-helio",
+    "q-tabla"
+   ],
+   "tx": "El helio se vio en la luz del Sol en 1868, un año antes de la tabla de Mendeléiev, cuando nadie lo había tocado en la Tierra. Es el segundo elemento de la tabla y el segundo más abundante del universo."
+  },
+  {
+   "id": "esor",
+   "t": "El oro de los Andes y el oro de las estrellas",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "quimica",
+     "id": "anor",
+     "n": "El oro de los Andes"
+    },
+    {
+     "k": "estrellas",
+     "id": "kilo",
+     "n": "Oro de una colisión de estrellas"
+    }
+   ],
+   "fu": [
+    "q-metal-america",
+    "e-gw170817"
+   ],
+   "tx": "Los orfebres andinos trabajaron el oro hace más de cuatro mil años. Ese oro, como todo el de la Tierra, se formó mucho antes, en sucesos violentos del espacio: según lo aprendido en 2017, sobre todo en choques de estrellas de neutrones."
+  },
+  {
+   "id": "esma",
+   "t": "La madera, hecha de aire y de estrellas",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "clima",
+     "id": "helm",
+     "n": "El sauce de van Helmont"
+    },
+    {
+     "k": "estrellas",
+     "id": "b2fh",
+     "n": "B²FH: la síntesis de los elementos en las estrellas"
+    }
+   ],
+   "fu": [
+    "wp-fotosintesis",
+    "e-hoyle"
+   ],
+   "tx": "El carbono y el oxígeno que forman casi toda la madera llegan al árbol desde el aire; antes de eso se forjaron dentro de estrellas. La lectura y el camino «¿De qué está hecha la madera?» unen las dos historias."
+  },
+  {
+   "id": "esca",
+   "t": "Las estrellas como calendario",
+   "tipo": "paralelo",
+   "de": [
+    {
+     "k": "estrellas",
+     "id": "deca",
+     "n": "Los decanos de Egipto"
+    },
+    {
+     "k": "estrellas",
+     "id": "mula",
+     "n": "El MUL.APIN"
+    },
+    {
+     "k": "clima",
+     "id": "ande",
+     "n": "Las Pléyades y El Niño en los Andes"
+    }
+   ],
+   "fu": [
+    "e-decanos",
+    "e-mulapin",
+    "orlove2000"
+   ],
+   "tx": "En Egipto los decanos marcaban las horas de la noche y los días del año; en Babilonia el MUL.APIN anotaba cuándo salían las estrellas; en los Andes los campesinos miran las Pléyades para prever las lluvias. Usos parecidos del cielo, sin contacto entre ellos."
   }
  ],
  "fuentes": [
@@ -8328,6 +8488,136 @@
     "desconocido": "artículo colaborativo, sin año"
    },
    "enlace": "https://en.wikipedia.org/wiki/Phlogiston_theory",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "e-leavitt",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Henrietta Swan Leavitt",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Henrietta_Swan_Leavitt",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "wp-hubble-lemaitre",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Hubble’s law",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Hubble%27s_law",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "e-bbn",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Big Bang nucleosynthesis",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Big_Bang_nucleosynthesis",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "wp-fondo-microondas",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Discovery of cosmic microwave background radiation",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Discovery_of_cosmic_microwave_background_radiation",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "e-helio",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Helium",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Helium",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "q-tabla",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Periodic table",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Periodic_table",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "e-gw170817",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "GW170817",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/GW170817",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "e-hoyle",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Stellar nucleosynthesis",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Stellar_nucleosynthesis",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "e-decanos",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Decan",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Decan",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "e-mulapin",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "MUL.APIN",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/MUL.APIN",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "orlove2000",
+   "autoria": "Orlove, Benjamin S.; Chiang, John C. H.; Cane, Mark A.",
+   "titulo": "Forecasting Andean rainfall and crop yield from the influence of El Niño on Pleiades visibility. Nature 403, 68–71",
+   "anio": 2000,
+   "enlace": "https://doi.org/10.1038/47456",
+   "licencia": "se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "q-mendeleiev",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Dmitri Mendeleev",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Dmitri_Mendeleev",
    "licencia": "CC BY-SA 4.0; se cita y se resume",
    "consulta": "2026-12-24"
   }

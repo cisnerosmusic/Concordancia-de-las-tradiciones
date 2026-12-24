@@ -1,0 +1,1314 @@
+{
+ "nota": "Las estrellas y el origen de los átomos, octavo capítulo de la Fase III del atlas: hitos por zonas del mundo, con su fecha, su grado de certeza y sus fuentes; vínculos entre ellos (transmisiones documentadas, paralelos y debates); campos con su historia; protagonistas; y tres fichas que explican la vida de una estrella, el origen de cada elemento y lo que dice la luz. Un parecido no es una influencia.",
+ "zonas": [
+  {
+   "id": "afr",
+   "n": "África",
+   "color": "#C9A227"
+  },
+  {
+   "id": "mes",
+   "n": "Mesopotamia y Egipto",
+   "color": "#B5733F"
+  },
+  {
+   "id": "gre",
+   "n": "Grecia y el Mediterráneo",
+   "color": "#5B7DB1"
+  },
+  {
+   "id": "isl",
+   "n": "El mundo islámico",
+   "color": "#3F8F7A"
+  },
+  {
+   "id": "ind",
+   "n": "India",
+   "color": "#C4683E"
+  },
+  {
+   "id": "chi",
+   "n": "China y Asia oriental",
+   "color": "#B2453C"
+  },
+  {
+   "id": "eur",
+   "n": "Europa",
+   "color": "#7B6BA8"
+  },
+  {
+   "id": "ame",
+   "n": "América",
+   "color": "#6F9A4A"
+  },
+  {
+   "id": "glo",
+   "n": "Colaboración internacional",
+   "color": "#8C8C8C"
+  }
+ ],
+ "hitos": [
+  {
+   "id": "nabt",
+   "t": "Las piedras de Nabta Playa",
+   "z": "afr",
+   "a": -5000,
+   "c": "d",
+   "fu": [
+    "e-nabta"
+   ],
+   "tx": "En Nabta Playa, en el desierto de Nubia, al sur de Egipto, los pueblos del Neolítico levantaron en el quinto milenio antes de nuestra era alineaciones de piedras y un «círculo calendario». Podrían ser de los dispositivos astronómicos más antiguos del mundo: algunas alineaciones quizá señalaban la salida de ciertas estrellas; el círculo, la dirección del amanecer en el solsticio de verano. Es una interpretación discutida: un inventario para la UNESCO habla de alineaciones «hipotéticas»."
+  },
+  {
+   "id": "deca",
+   "t": "Los decanos de Egipto",
+   "z": "mes",
+   "a": -2100,
+   "c": "h",
+   "fu": [
+    "e-decanos"
+   ],
+   "tx": "Los egipcios dividieron el cielo en 36 grupos de estrellas, los decanos. Cada uno salía por el horizonte a lo largo de la noche y marcaba el comienzo de una «hora»; cada diez días aparecía uno nuevo al amanecer. Se usaban así al menos desde la IX o la X dinastía, en el siglo XXI antes de nuestra era. Los griegos los llamaron «décimos»."
+  },
+  {
+   "id": "mula",
+   "t": "El MUL.APIN",
+   "z": "mes",
+   "a": -1000,
+   "c": "d",
+   "fu": [
+    "e-mulapin"
+   ],
+   "tx": "El MUL.APIN es un compendio babilonio de astronomía y astrología, compilado probablemente hacia el año 1000 antes de nuestra era a partir de catálogos más antiguos. Da los nombres de 66 estrellas y constelaciones con sus fechas de salida, puesta y culminación: permite reconstruir el mapa del cielo de Babilonia. Se conserva en una copia del siglo VII a. C. en dos tablillas."
+  },
+  {
+   "id": "hipa",
+   "t": "El catálogo de Hiparco",
+   "z": "gre",
+   "a": -135,
+   "c": "d",
+   "fu": [
+    "e-hiparco"
+   ],
+   "tx": "Hiparco de Nicea, activo entre 162 y 127 antes de nuestra era, está considerado el mayor observador astronómico de la Antigüedad. Hacia el final de su vida, quizá hacia 135 a. C., compiló el primer catálogo completo de estrellas conocido en Occidente. Según Plinio, lo movió a ello la aparición de una estrella nueva. Aprovechó observaciones acumuladas durante siglos por los babilonios."
+  },
+  {
+   "id": "almg",
+   "t": "El Almagesto de Ptolomeo",
+   "z": "gre",
+   "a": 150,
+   "c": "h",
+   "fu": [
+    "e-almagesto"
+   ],
+   "tx": "Claudio Ptolomeo, en Egipto, terminó hacia el año 150 el Almagesto, un tratado en griego sobre los movimientos aparentes de las estrellas y los planetas. Incluía un catálogo de estrellas que recogía el de Hiparco. Consagró un universo con la Tierra en el centro, aceptado durante más de 1.200 años en Bizancio, en el mundo islámico y en Europa."
+  },
+  {
+   "id": "s185",
+   "t": "La estrella invitada del año 185",
+   "z": "chi",
+   "a": 185,
+   "c": "h",
+   "fu": [
+    "e-sn185"
+   ],
+   "tx": "En el año 185 los astrónomos chinos anotaron en el Libro de los Han posteriores una «estrella invitada» en la dirección de Alfa Centauri. Siguió visible ocho meses. Probablemente fue una supernova: sería la primera de la que se conservan registros."
+  },
+  {
+   "id": "dunh",
+   "t": "El mapa estelar de Dunhuang",
+   "z": "chi",
+   "a": 618,
+   "b": 907,
+   "c": "h",
+   "fu": [
+    "e-dunhuang"
+   ],
+   "tx": "Entre los manuscritos de Dunhuang, en la ruta de la seda, apareció un mapa de las estrellas de la dinastía Tang (618 a 907). Es una de las primeras representaciones gráficas del cielo de la astronomía china y el atlas estelar completo más antiguo que se conserva en el mundo. Confirma observaciones de los textos chinos que antes se ponían en duda."
+  },
+  {
+   "id": "sufi",
+   "t": "El libro de las estrellas fijas de al-Sufi",
+   "z": "isl",
+   "a": 964,
+   "c": "h",
+   "fu": [
+    "e-sufi"
+   ],
+   "tx": "El astrónomo persa Abd al-Rahman al-Sufi terminó en 964, en Isfahán, su Libro de las figuras de las estrellas fijas, con textos y dibujos. Partía del Almagesto de Ptolomeo: corrigió su lista de estrellas, estimó de nuevo sus brillos y emparejó las constelaciones griegas con las árabes. Hizo además la primera observación conocida de la galaxia de Andrómeda, a la que llamó «pequeña nube»."
+  },
+  {
+   "id": "dres",
+   "t": "El Códice de Dresde",
+   "z": "ame",
+   "a": 1000,
+   "b": 1200,
+   "c": "d",
+   "fu": [
+    "e-dresde"
+   ],
+   "tx": "El Códice de Dresde, libro maya de la región de Chichén Itzá, es uno de los libros más antiguos que se conservan de América: data de los siglos XI o XII y copia un original de tres o cuatro siglos antes. Contiene tablas astronómicas y astrológicas, las estaciones y las conjunciones de los planetas. Se escribió en jeroglíficos mayas sobre papel amate."
+  },
+  {
+   "id": "s054",
+   "t": "La supernova de 1054",
+   "z": "chi",
+   "a": 1054,
+   "c": "h",
+   "fu": [
+    "e-sn1054"
+   ],
+   "tx": "A comienzos de julio de 1054 apareció en el cielo una estrella nueva, visible casi dos años. La registraron los astrónomos chinos de la época; también la mencionan un documento japonés posterior y otro del mundo islámico. Sus restos son la nebulosa del Cangrejo, que guarda en su centro un púlsar: lo que quedó del núcleo de la estrella que estalló."
+  },
+  {
+   "id": "pena",
+   "t": "¿La supernova en Peñasco Blanco?",
+   "z": "ame",
+   "a": 1054,
+   "c": "d",
+   "fu": [
+    "e-sn1054"
+   ],
+   "tx": "Junto al sitio de Peñasco Blanco, en Nuevo México, hay un pictograma de los pueblos ancestrales del suroeste. Se ha propuesto que representa la supernova de 1054. También se ha sugerido que las pirámides de Cahokia, en el medio oeste de Estados Unidos, se construyeron en respuesta a ella. Son hipótesis."
+  },
+  {
+   "id": "ulug",
+   "t": "El observatorio de Ulugh Beg",
+   "z": "isl",
+   "a": 1424,
+   "b": 1429,
+   "c": "h",
+   "fu": [
+    "e-ulugh"
+   ],
+   "tx": "Ulugh Beg, sultán timúrida, astrónomo y matemático, levantó entre 1424 y 1429 un gran observatorio en Samarcanda, el mayor de Asia central y uno de los mejores del mundo islámico. Muchos lo consideran el observador más importante del siglo XV."
+  },
+  {
+   "id": "s572",
+   "t": "La estrella nueva de 1572",
+   "z": "eur",
+   "a": 1572,
+   "c": "h",
+   "fu": [
+    "e-sn1572"
+   ],
+   "tx": "A comienzos de noviembre de 1572 apareció en Casiopea una estrella nueva, una supernova que descubrieron por su cuenta muchas personas. Hoy sus restos llevan el nombre de Tycho Brahe, que la estudió. Que el cielo de las estrellas fijas pudiera cambiar contradecía la idea heredada de un firmamento inmutable."
+  },
+  {
+   "id": "s604",
+   "t": "La supernova de Kepler",
+   "z": "eur",
+   "a": 1604,
+   "c": "h",
+   "fu": [
+    "e-sn1604",
+    "e-supernova"
+   ],
+   "tx": "En octubre de 1604 apareció en Ofiuco una supernova que Johannes Kepler describió en De Stella Nova. Es la más reciente de nuestra galaxia vista sin duda a simple vista. Según los cálculos, en la Vía Láctea debería estallar una cada 61 años de media."
+  },
+  {
+   "id": "frau",
+   "t": "Las líneas de Fraunhofer",
+   "z": "eur",
+   "a": 1814,
+   "c": "h",
+   "fu": [
+    "e-fraunhofer"
+   ],
+   "tx": "En 1814 Joseph von Fraunhofer vio que el espectro de la luz del Sol está cruzado por líneas oscuras. Se forman cuando los átomos de la atmósfera del Sol absorben parte de la luz que sale de más abajo. Cada tipo de átomo deja las suyas."
+  },
+  {
+   "id": "kirc",
+   "t": "Bunsen, Kirchhoff y las huellas de los átomos",
+   "z": "eur",
+   "a": 1860,
+   "c": "h",
+   "fu": [
+    "e-bunsen",
+    "e-kirchhoff",
+    "e-linea"
+   ],
+   "tx": "Robert Bunsen y Gustav Kirchhoff estudiaron la luz que emiten los elementos al calentarse. Con ese método descubrieron el cesio en 1860 y el rubidio en 1861. Las líneas del espectro son huellas: al compararlas con las de cada átomo en el laboratorio se puede saber de qué están hechas las estrellas, algo que antes parecía imposible."
+  },
+  {
+   "id": "heli",
+   "t": "Un elemento visto antes en el Sol",
+   "z": "ind",
+   "a": 1868,
+   "c": "h",
+   "fu": [
+    "e-helio",
+    "e-janssen"
+   ],
+   "tx": "Durante un eclipse total de Sol, el 18 de agosto de 1868, el astrónomo francés Jules Janssen observó desde Guntur, en la India, una línea amarilla desconocida en la luz del Sol; otros la vieron en el mismo eclipse. Con el inglés Joseph Norman Lockyer se le atribuye el descubrimiento de un elemento nuevo que tomó su nombre del Sol, en griego helios: el helio. Se conoció en el cielo antes que en la Tierra."
+  },
+  {
+   "id": "cann",
+   "t": "Annie Jump Cannon clasifica las estrellas",
+   "z": "ame",
+   "a": 1901,
+   "c": "h",
+   "fu": [
+    "e-cannon"
+   ],
+   "tx": "Annie Jump Cannon, en el observatorio de Harvard, creó con Edward Pickering la clasificación de Harvard: el primer intento serio de ordenar las estrellas por su temperatura y su tipo de espectro. Es la base de la clasificación actual. Era casi sorda desde una escarlatina y militó por el voto femenino."
+  },
+  {
+   "id": "hert",
+   "t": "Hertzsprung ordena las estrellas",
+   "z": "eur",
+   "a": 1911,
+   "c": "h",
+   "fu": [
+    "e-hr"
+   ],
+   "tx": "En 1911 el danés Ejnar Hertzsprung dibujó las estrellas según su brillo real y su color o temperatura. Aparecieron agrupadas, no al azar: ese gráfico fue un paso decisivo para entender cómo cambian las estrellas a lo largo de su vida."
+  },
+  {
+   "id": "leav",
+   "t": "Leavitt y la regla para medir el universo",
+   "z": "ame",
+   "a": 1912,
+   "c": "h",
+   "fu": [
+    "e-leavitt"
+   ],
+   "tx": "Henrietta Swan Leavitt trabajaba como «computadora humana» en Harvard: medía en placas fotográficas la posición y el brillo de las estrellas. Así descubrió que en las estrellas variables llamadas cefeidas el brillo real depende del periodo con que varían. Fue la primera «vela estándar»: permitió medir distancias a otras galaxias, mucho más allá de lo que alcanzaba el paralaje."
+  },
+  {
+   "id": "russ",
+   "t": "Russell llega al mismo gráfico",
+   "z": "ame",
+   "a": 1913,
+   "c": "h",
+   "fu": [
+    "e-hr"
+   ],
+   "tx": "En 1913 el estadounidense Henry Norris Russell publicó por su cuenta el mismo tipo de gráfico que Hertzsprung. Hoy se llama diagrama de Hertzsprung-Russell y sigue siendo la herramienta básica para estudiar la evolución de las estrellas."
+  },
+  {
+   "id": "edd",
+   "t": "Eddington: las estrellas funden hidrógeno",
+   "z": "eur",
+   "a": 1920,
+   "c": "h",
+   "fu": [
+    "e-eddington"
+   ],
+   "tx": "Hacia 1920, en «La constitución interna de las estrellas», Arthur Eddington propuso que la energía de las estrellas venía de la fusión del hidrógeno en helio. Hasta entonces era un misterio completo. Eddington fue el primero en acertar con esa idea."
+  },
+  {
+   "id": "saha",
+   "t": "Saha y la temperatura de las estrellas",
+   "z": "ind",
+   "a": 1920,
+   "c": "h",
+   "fu": [
+    "e-saha"
+   ],
+   "tx": "El astrofísico indio Meghnad Saha ayudó a formular la teoría de la ionización térmica. Su ecuación permitió relacionar los tipos de espectro de las estrellas con su temperatura real. Fue también político."
+  },
+  {
+   "id": "payn",
+   "t": "Cecilia Payne: el Sol es hidrógeno",
+   "z": "ame",
+   "a": 1925,
+   "c": "h",
+   "fu": [
+    "e-payne"
+   ],
+   "tx": "En su tesis doctoral de 1925, en Harvard, Cecilia Payne concluyó que las estrellas están hechas sobre todo de hidrógeno y helio. Astrofísicos como Henry Norris Russell lo rechazaron al principio: se creía que el Sol y la Tierra tenían una composición parecida. Observaciones independientes le dieron la razón. Por ser mujer no pudo recibir el título de Cambridge, donde había estudiado, ni el doctorado de Harvard: lo recibió de Radcliffe College."
+  },
+  {
+   "id": "chan",
+   "t": "El límite de Chandrasekhar",
+   "z": "ind",
+   "a": 1931,
+   "c": "h",
+   "fu": [
+    "e-chandra",
+    "e-limite"
+   ],
+   "tx": "En su primer año en Cambridge, adonde llegó desde Madrás en 1930, Subrahmanyan Chandrasekhar calculó un modelo mejorado de la masa máxima de una estrella degenerada. Hoy se llama límite de Chandrasekhar: una enana blanca no puede tener más de unas 1,44 masas solares sin hundirse por su propia gravedad. Compartió el Nobel de Física de 1983."
+  },
+  {
+   "id": "beth",
+   "t": "Bethe y el ciclo CNO",
+   "z": "ame",
+   "a": 1939,
+   "c": "h",
+   "fu": [
+    "e-bethe"
+   ],
+   "tx": "En 1939 Hans Bethe, físico alemán y estadounidense de la Universidad Cornell, publicó cómo el ciclo del carbono, el nitrógeno y el oxígeno (ciclo CNO) es la principal fuente de energía de las estrellas de la secuencia principal más pesadas que el Sol. Recibió por ello el Nobel de Física de 1967."
+  },
+  {
+   "id": "hoyl",
+   "t": "Hoyle: los elementos se forjan en las estrellas",
+   "z": "eur",
+   "a": 1946,
+   "b": 1954,
+   "c": "h",
+   "fu": [
+    "e-hoyle"
+   ],
+   "tx": "En 1946 Fred Hoyle propuso que los elementos químicos se crean por reacciones nucleares dentro de las estrellas; en 1954 refinó la teoría. Las estrellas cambian a lo largo de su vida porque cambia su composición: primero queman hidrógeno, luego helio y después elementos cada vez más pesados."
+  },
+  {
+   "id": "abg",
+   "t": "El artículo alfa, beta, gamma",
+   "z": "ame",
+   "a": 1948,
+   "c": "h",
+   "fu": [
+    "e-abg",
+    "e-bbn"
+   ],
+   "tx": "En abril de 1948 Ralph Alpher, su director George Gamow y Hans Bethe publicaron «El origen de los elementos químicos». Sostenían que el Big Bang habría creado el hidrógeno, el helio y los elementos más pesados en las proporciones observadas. Lo de los elementos pesados no se sostuvo: hoy se sabe que el Big Bang formó sobre todo los núcleos más ligeros, en sus primeros veinte minutos. Para lo demás hacían falta las estrellas."
+  },
+  {
+   "id": "b2fh",
+   "t": "B²FH: la síntesis de los elementos en las estrellas",
+   "z": "glo",
+   "a": 1957,
+   "c": "h",
+   "fu": [
+    "e-b2fh",
+    "e-hoyle"
+   ],
+   "tx": "Margaret Burbidge, Geoffrey Burbidge, William Fowler y Fred Hoyle escribieron entre 1955 y 1956, en Cambridge y en el Caltech, «Síntesis de los elementos en las estrellas», publicado en 1957. Explicaba con datos astronómicos y de laboratorio los procesos que producen los elementos más pesados que el hierro, sobre todo por captura de neutrones. Es uno de los artículos más citados de la historia de la astrofísica."
+  },
+  {
+   "id": "bell",
+   "t": "Jocelyn Bell y el primer púlsar",
+   "z": "eur",
+   "a": 1967,
+   "c": "h",
+   "fu": [
+    "e-bell"
+   ],
+   "tx": "En 1967, mientras preparaba su doctorado, la norirlandesa Jocelyn Bell descubrió el primer púlsar, una estrella de neutrones que gira y emite pulsos regulares de radio. El hallazgo se premió con el Nobel de Física de 1974, pero ella no estuvo entre los premiados, algo muy discutido. En 2018 donó el premio Breakthrough para becar a estudiantes mujeres, de minorías y refugiados."
+  },
+  {
+   "id": "s87a",
+   "t": "La supernova de 1987",
+   "z": "glo",
+   "a": 1987,
+   "c": "h",
+   "fu": [
+    "e-sn1987a"
+   ],
+   "tx": "El 23 de febrero de 1987 llegaron a la Tierra la luz y los neutrinos de una supernova en la Gran Nube de Magallanes, la más cercana observada desde 1604. Los neutrinos se detectaron en tres observatorios unas dos o tres horas antes que la luz. Fue la primera supernova estudiada en detalle: confirmó que el brillo que dura meses tras la explosión viene de elementos radiactivos recién creados."
+  },
+  {
+   "id": "salt",
+   "t": "El gran telescopio de África austral",
+   "z": "afr",
+   "a": 2005,
+   "c": "h",
+   "fu": [
+    "e-salt"
+   ],
+   "tx": "En 2005 se inauguró cerca de Sutherland, en el Karoo sudafricano, el Gran Telescopio de África Austral (SALT), de 9,2 metros: el mayor telescopio óptico del hemisferio sur. Está pensado sobre todo para la espectroscopia, es decir, para descomponer la luz de estrellas y galaxias del cielo austral."
+  },
+  {
+   "id": "kilo",
+   "t": "Oro de una colisión de estrellas",
+   "z": "glo",
+   "a": 2017,
+   "c": "h",
+   "fu": [
+    "e-gw170817"
+   ],
+   "tx": "El 17 de agosto de 2017 los detectores LIGO y Virgo captaron las ondas gravitacionales del choque de dos estrellas de neutrones a unos 134 millones de años luz. Setenta observatorios de los siete continentes y del espacio siguieron después su luz. La explosión, una kilonova, fabricó elementos pesados: se calcula que unas diez veces la masa de la Tierra solo en oro y platino. Estos choques parecen ser la principal fuente de los elementos más pesados que el hierro que se forman por captura rápida de neutrones."
+  }
+ ],
+ "vinculos": [
+  {
+   "id": "vcat",
+   "t": "De Hiparco a al-Sufi",
+   "tipo": "transmision",
+   "h": [
+    "hipa",
+    "almg",
+    "sufi"
+   ],
+   "fu": [
+    "e-hiparco",
+    "e-sufi"
+   ],
+   "tx": "El catálogo de estrellas de Hiparco pasó al de Ptolomeo en el Almagesto. Ocho siglos después al-Sufi tradujo y amplió el Almagesto en Isfahán: corrigió la lista y midió de nuevo los brillos."
+  },
+  {
+   "id": "vsup",
+   "t": "Una estrella nueva vista desde varios mundos",
+   "tipo": "paralelo",
+   "h": [
+    "s054",
+    "pena"
+   ],
+   "fu": [
+    "e-sn1054"
+   ],
+   "tx": "La supernova de 1054 quedó registrada en China y aparece en documentos de Japón y del mundo islámico. Se ha propuesto que también la dibujaron en Nuevo México. Cada cultura la anotó por su cuenta, a su manera."
+  },
+  {
+   "id": "vhr",
+   "t": "El mismo gráfico, dos veces",
+   "tipo": "paralelo",
+   "h": [
+    "hert",
+    "russ"
+   ],
+   "fu": [
+    "e-hr"
+   ],
+   "tx": "Hertzsprung en 1911 y Russell en 1913 llegaron por separado al gráfico que ordena las estrellas por brillo y temperatura."
+  },
+  {
+   "id": "vnuc",
+   "t": "De Hoyle a B²FH",
+   "tipo": "transmision",
+   "h": [
+    "hoyl",
+    "b2fh"
+   ],
+   "fu": [
+    "e-hoyle"
+   ],
+   "tx": "La teoría de Hoyle de 1946 y 1954 fue la base del artículo B²FH de 1957, que la desarrolló para los elementos más pesados que el hierro."
+  },
+  {
+   "id": "vorg",
+   "t": "¿El Big Bang o las estrellas?",
+   "tipo": "debate",
+   "h": [
+    "abg",
+    "hoyl",
+    "b2fh"
+   ],
+   "fu": [
+    "e-abg",
+    "e-bbn",
+    "e-hoyle"
+   ],
+   "tx": "En 1948 Alpher, Bethe y Gamow quisieron sacar casi todos los elementos del Big Bang; Hoyle los buscaba en las estrellas. El debate se resolvió repartiendo: el Big Bang hizo el hidrógeno, el helio y algo de litio; las estrellas, todo lo demás."
+  }
+ ],
+ "ramas": [
+  {
+   "id": "ciel",
+   "n": "Mapas y catálogos del cielo",
+   "de": null,
+   "facil": "Nombrar las estrellas, agruparlas y anotar dónde y cuándo salen: el primer paso para estudiarlas.",
+   "tx": "De los decanos egipcios y el MUL.APIN babilonio a los catálogos de Hiparco, Ptolomeo, al-Sufi y Ulugh Beg, el mapa de Dunhuang y las tablas mayas.",
+   "h": [
+    "nabt",
+    "deca",
+    "mula",
+    "hipa",
+    "almg",
+    "dunh",
+    "sufi",
+    "dres",
+    "ulug"
+   ],
+   "fu": [
+    "e-decanos",
+    "e-mulapin",
+    "e-almagesto"
+   ],
+   "sub": [
+    "constelaciones",
+    "catálogos de estrellas",
+    "calendarios"
+   ]
+  },
+  {
+   "id": "nuev",
+   "n": "Estrellas nuevas",
+   "de": null,
+   "facil": "A veces aparece en el cielo una estrella que no estaba: casi siempre es una estrella que muere.",
+   "tx": "Las «estrellas invitadas» de China, las supernovas de 1054, 1572 y 1604, la de 1987 y el choque de estrellas de neutrones de 2017.",
+   "h": [
+    "s185",
+    "s054",
+    "pena",
+    "s572",
+    "s604",
+    "s87a",
+    "kilo"
+   ],
+   "fu": [
+    "e-supernova",
+    "e-sn1054"
+   ],
+   "sub": [
+    "supernovas",
+    "púlsares",
+    "kilonovas"
+   ]
+  },
+  {
+   "id": "luzz",
+   "n": "La luz de las estrellas",
+   "de": null,
+   "facil": "La luz de una estrella trae escrito de qué está hecha y qué temperatura tiene.",
+   "tx": "De las líneas de Fraunhofer y las huellas de Bunsen y Kirchhoff al helio del eclipse de Guntur, la clasificación de Harvard, el diagrama de Hertzsprung y Russell, las cefeidas de Leavitt, la ecuación de Saha y la tesis de Cecilia Payne.",
+   "h": [
+    "frau",
+    "kirc",
+    "heli",
+    "cann",
+    "hert",
+    "leav",
+    "russ",
+    "saha",
+    "payn",
+    "salt"
+   ],
+   "fu": [
+    "e-linea",
+    "e-fraunhofer",
+    "e-hr"
+   ],
+   "sub": [
+    "espectroscopia",
+    "clasificación estelar",
+    "distancias"
+   ]
+  },
+  {
+   "id": "ener",
+   "n": "La energía y la vida de las estrellas",
+   "de": null,
+   "facil": "Las estrellas brillan porque funden núcleos de átomos; según su masa, mueren de una manera u otra.",
+   "tx": "La fusión del hidrógeno de Eddington, el ciclo CNO de Bethe, el límite de Chandrasekhar y el púlsar de Jocelyn Bell.",
+   "h": [
+    "edd",
+    "beth",
+    "chan",
+    "bell"
+   ],
+   "fu": [
+    "e-evolucion",
+    "e-eddington"
+   ],
+   "sub": [
+    "fusión nuclear",
+    "enanas blancas",
+    "estrellas de neutrones"
+   ]
+  },
+  {
+   "id": "atom",
+   "n": "El origen de los átomos",
+   "de": null,
+   "facil": "El hidrógeno y el helio vienen del Big Bang; casi todo lo demás, de las estrellas.",
+   "tx": "Del artículo alfa, beta, gamma a la teoría de Hoyle, el artículo B²FH y el oro de la kilonova de 2017.",
+   "h": [
+    "abg",
+    "hoyl",
+    "b2fh",
+    "kilo"
+   ],
+   "fu": [
+    "e-bbn",
+    "e-hoyle",
+    "e-abundancia"
+   ],
+   "sub": [
+    "nucleosíntesis primordial",
+    "nucleosíntesis estelar",
+    "captura de neutrones"
+   ]
+  }
+ ],
+ "personas": [
+  {
+   "id": "sufi",
+   "n": "Abd al-Rahman al-Sufi",
+   "cuando": "903 a 986",
+   "z": "isl",
+   "tx": "Astrónomo persa; corrigió el catálogo de Ptolomeo y vio por primera vez la galaxia de Andrómeda.",
+   "h": [
+    "sufi"
+   ],
+   "fu": [
+    "e-sufi"
+   ]
+  },
+  {
+   "id": "ulughbeg",
+   "n": "Ulugh Beg",
+   "cuando": "1394 a 1449",
+   "z": "isl",
+   "tx": "Sultán timúrida y astrónomo; construyó el observatorio de Samarcanda.",
+   "h": [
+    "ulug"
+   ],
+   "fu": [
+    "e-ulugh"
+   ]
+  },
+  {
+   "id": "cannon",
+   "n": "Annie Jump Cannon",
+   "cuando": "1863 a 1941",
+   "z": "ame",
+   "tx": "Astrónoma estadounidense; creó la clasificación de Harvard de las estrellas.",
+   "h": [
+    "cann"
+   ],
+   "fu": [
+    "e-cannon"
+   ]
+  },
+  {
+   "id": "leavitt",
+   "n": "Henrietta Swan Leavitt",
+   "cuando": "1868 a 1921",
+   "z": "ame",
+   "tx": "Astrónoma estadounidense; descubrió la relación entre periodo y brillo de las cefeidas.",
+   "h": [
+    "leav"
+   ],
+   "fu": [
+    "e-leavitt"
+   ]
+  },
+  {
+   "id": "saha",
+   "n": "Meghnad Saha",
+   "cuando": "1893 a 1956",
+   "z": "ind",
+   "tx": "Astrofísico indio; su ecuación une el espectro de una estrella con su temperatura.",
+   "h": [
+    "saha"
+   ],
+   "fu": [
+    "e-saha"
+   ]
+  },
+  {
+   "id": "payne",
+   "n": "Cecilia Payne-Gaposchkin",
+   "cuando": "1900 a 1979",
+   "z": "ame",
+   "tx": "Astrónoma británica y estadounidense; mostró que las estrellas son sobre todo hidrógeno y helio.",
+   "h": [
+    "payn"
+   ],
+   "fu": [
+    "e-payne"
+   ]
+  },
+  {
+   "id": "chandrasekhar",
+   "n": "Subrahmanyan Chandrasekhar",
+   "cuando": "1910 a 1995",
+   "z": "ind",
+   "tx": "Astrofísico indio y estadounidense; calculó la masa máxima de una enana blanca.",
+   "h": [
+    "chan"
+   ],
+   "fu": [
+    "e-chandra"
+   ]
+  },
+  {
+   "id": "mburbidge",
+   "n": "Margaret Burbidge",
+   "cuando": "1919 a 2020",
+   "z": "glo",
+   "tx": "Astrónoma británica y estadounidense; coautora del artículo B²FH.",
+   "h": [
+    "b2fh"
+   ],
+   "fu": [
+    "e-b2fh"
+   ]
+  },
+  {
+   "id": "bell",
+   "n": "Jocelyn Bell Burnell",
+   "cuando": "nacida en 1943",
+   "z": "eur",
+   "tx": "Astrofísica norirlandesa; descubrió el primer púlsar.",
+   "h": [
+    "bell"
+   ],
+   "fu": [
+    "e-bell"
+   ]
+  }
+ ],
+ "fuentes": [
+  {
+   "id": "e-nabta",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Nabta Playa",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Nabta_Playa",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "e-decanos",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Decan",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Decan",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "e-mulapin",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "MUL.APIN",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/MUL.APIN",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "e-hiparco",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Hipparchus",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Hipparchus",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "e-almagesto",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Almagest",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Almagest",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "e-sn185",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "SN 185",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/SN_185",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "e-dunhuang",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Dunhuang Star Chart",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Dunhuang_Star_Chart",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "e-sufi",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Abd al-Rahman al-Sufi",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Abd_al-Rahman_al-Sufi",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "e-sn1054",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "SN 1054",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/SN_1054",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "e-dresde",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Dresden Codex",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Dresden_Codex",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "e-ulugh",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Ulugh Beg",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Ulugh_Beg",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "e-sn1572",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "SN 1572",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/SN_1572",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "e-sn1604",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Kepler's Supernova",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Kepler%27s_Supernova",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "e-fraunhofer",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Fraunhofer lines",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Fraunhofer_lines",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "e-bunsen",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Robert Bunsen",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Robert_Bunsen",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "e-kirchhoff",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Gustav Kirchhoff",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Gustav_Kirchhoff",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "e-linea",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Spectral line",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Spectral_line",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "e-helio",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Helium",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Helium",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "e-janssen",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Pierre Janssen",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Pierre_Janssen",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "e-cannon",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Annie Jump Cannon",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Annie_Jump_Cannon",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "e-hr",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Hertzsprung–Russell diagram",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Hertzsprung%E2%80%93Russell_diagram",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "e-leavitt",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Henrietta Swan Leavitt",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Henrietta_Swan_Leavitt",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "e-eddington",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Arthur Eddington",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Arthur_Eddington",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "e-saha",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Meghnad Saha",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Meghnad_Saha",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "e-payne",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Cecilia Payne-Gaposchkin",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Cecilia_Payne-Gaposchkin",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "e-chandra",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Subrahmanyan Chandrasekhar",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Subrahmanyan_Chandrasekhar",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "e-limite",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Chandrasekhar limit",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Chandrasekhar_limit",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "e-bethe",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Hans Bethe",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Hans_Bethe",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "e-hoyle",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Stellar nucleosynthesis",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Stellar_nucleosynthesis",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "e-abg",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Alpher–Bethe–Gamow paper",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Alpher%E2%80%93Bethe%E2%80%93Gamow_paper",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "e-b2fh",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "B2FH paper",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/B2FH_paper",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "e-bell",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Jocelyn Bell Burnell",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Jocelyn_Bell_Burnell",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "e-sn1987a",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "SN 1987A",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/SN_1987A",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "e-salt",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Southern African Large Telescope",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Southern_African_Large_Telescope",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "e-gw170817",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "GW170817",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/GW170817",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "e-evolucion",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Stellar evolution",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Stellar_evolution",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "e-supernova",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Supernova",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Supernova",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "e-bbn",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Big Bang nucleosynthesis",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Big_Bang_nucleosynthesis",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "e-abundancia",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Abundance of the chemical elements",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Abundance_of_the_chemical_elements",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "e-sol",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Sun",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Sun",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  }
+ ],
+ "fichas": [
+  {
+   "id": "vida",
+   "n": "La vida de una estrella",
+   "facil": "Una estrella nace de una nube de gas, vive fundiendo hidrógeno y muere de una forma que depende de su masa.",
+   "tx": "Todas las estrellas nacen de nubes de gas y polvo que se contraen. Durante millones de años la protoestrella se asienta hasta alcanzar un equilibrio: entra en la secuencia principal. La fusión nuclear la alimenta casi toda su vida, primero con hidrógeno en el núcleo. Cuando ese núcleo se llena de helio, las estrellas como el Sol queman hidrógeno en una capa a su alrededor: crecen hasta convertirse en gigantes rojas. Las más masivas terminan en una supernova, que deja una estrella de neutrones o un agujero negro. Las de masa como el Sol acaban como enanas blancas, que no pueden superar el límite de Chandrasekhar.",
+   "cifras": [
+    [
+     "Vida de una estrella",
+     "de unos millones de años las más masivas a billones de años las más pequeñas"
+    ],
+    [
+     "Masa máxima de una enana blanca",
+     "unas 1,44 masas solares"
+    ],
+    [
+     "Supernovas esperadas en la Vía Láctea",
+     "una cada 61 años de media"
+    ],
+    [
+     "Última vista en nuestra galaxia",
+     "la de 1604"
+    ]
+   ],
+   "fis": "Una estrella es un equilibrio entre dos fuerzas: la gravedad, que la aprieta hacia dentro, frente a la presión del gas caliente, que empuja hacia fuera. La fusión del núcleo mantiene el calor. Cuando el combustible se acaba, la gravedad gana: la estrella se encoge. En una enana blanca lo que resiste es la presión de los electrones apretados; por encima del límite de Chandrasekhar, ni eso basta.",
+   "hitos": [
+    "chan",
+    "edd",
+    "s604",
+    "s87a",
+    "bell"
+   ],
+   "cien": [],
+   "deb": "",
+   "fu": [
+    "e-evolucion",
+    "e-supernova",
+    "e-limite"
+   ]
+  },
+  {
+   "id": "orig",
+   "n": "¿De dónde viene cada elemento?",
+   "facil": "El hidrógeno y el helio vienen del Big Bang. El carbono, el oxígeno y el hierro, de las estrellas. El oro, sobre todo de choques de estrellas de neutrones.",
+   "tx": "En sus primeros veinte minutos el universo formó los núcleos más ligeros: hidrógeno, helio y algo de litio. Los elementos más pesados que el litio se crearon después en las estrellas, a lo largo de su nacimiento, su vida y su muerte. Dentro de ellas, tres núcleos de helio se funden en uno de carbono; reacciones parecidas dan el oxígeno y los demás elementos hasta el hierro. Los más pesados que el hierro se forman sobre todo cuando los núcleos capturan neutrones. Las estrellas devuelven esos átomos al espacio con sus vientos o al estallar. De ese material se formaron el Sol, la Tierra y todo lo que hay en ella.",
+   "cifras": [
+    [
+     "Helio en la masa de los elementos del universo",
+     "cerca del 24 %"
+    ],
+    [
+     "Helio frente a todos los elementos pesados juntos",
+     "más de 12 veces su masa"
+    ],
+    [
+     "Elementos distintos del hidrógeno y el helio",
+     "cerca del 2 % del universo"
+    ],
+    [
+     "Oro y platino de la kilonova de 2017",
+     "unas 10 masas terrestres"
+    ]
+   ],
+   "fis": "Fundir núcleos ligeros libera energía hasta llegar al hierro, cuyo núcleo es de los más estables. Para hacer núcleos más pesados hay que poner energía: por eso no se forman en la fusión normal de las estrellas sino capturando neutrones, en condiciones extremas.",
+   "hitos": [
+    "abg",
+    "hoyl",
+    "b2fh",
+    "kilo",
+    "heli"
+   ],
+   "cien": [
+    "cmb"
+   ],
+   "deb": "Qué parte de los elementos más pesados que el hierro viene de las supernovas y qué parte de los choques de estrellas de neutrones sigue en estudio. Tras 2017 se cree que los choques son la fuente principal de los que se forman por captura rápida de neutrones, como el oro y el platino.",
+   "fu": [
+    "e-bbn",
+    "e-hoyle",
+    "e-abundancia",
+    "e-gw170817",
+    "e-helio"
+   ]
+  },
+  {
+   "id": "luz",
+   "n": "Lo que dice la luz de una estrella",
+   "facil": "Al descomponer la luz de una estrella aparecen líneas: son las huellas de los átomos que la forman.",
+   "tx": "Cuando la luz pasa por un prisma se abre en un arco de colores, el espectro. En el de una estrella aparecen líneas oscuras o brillantes en lugares muy concretos. Cada tipo de átomo o de molécula deja las suyas: comparándolas con las que se miden en el laboratorio se sabe de qué está hecha una estrella sin ir hasta ella. El aspecto del espectro depende también de la temperatura: por eso las estrellas se clasifican por tipos de espectro y, desde Saha, se sabe a qué temperatura corresponde cada uno.",
+   "cifras": [
+    [
+     "Distancia media del Sol",
+     "unos 150 millones de km, unos 8 minutos luz"
+    ],
+    [
+     "Diámetro del Sol",
+     "unas 109 veces el de la Tierra"
+    ],
+    [
+     "Masa del sistema solar que está en el Sol",
+     "el 99,86 %"
+    ],
+    [
+     "Telescopio óptico mayor del hemisferio sur",
+     "SALT, 9,2 m"
+    ]
+   ],
+   "fis": "Un átomo solo absorbe o emite luz de ciertas energías, que dependen de cómo están ordenados sus electrones. La luz de cada energía tiene un color: por eso cada átomo deja líneas en lugares fijos del espectro.",
+   "hitos": [
+    "frau",
+    "kirc",
+    "heli",
+    "cann",
+    "saha",
+    "payn",
+    "salt"
+   ],
+   "cien": [],
+   "deb": "",
+   "fu": [
+    "e-linea",
+    "e-fraunhofer",
+    "e-sol",
+    "e-saha"
+   ]
+  }
+ ]
+}

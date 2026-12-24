@@ -1,5 +1,12 @@
 # Registro de cambios
 
+## v4.0.26 · 2026-12-24 · Las estrellas y el origen de los átomos
+
+- Nuevo capítulo de Las ciencias: «Las estrellas y el origen de los átomos», con 33 hitos de 9 zonas del mundo, 5 vínculos, 5 campos y 9 protagonistas. Va de las piedras de Nabta Playa, los decanos de Egipto y el MUL.APIN de Babilonia a los catálogos de Hiparco, Ptolomeo y al-Sufi, las estrellas invitadas de China, el helio del eclipse de Guntur, las astrónomas de Harvard, Saha y Chandrasekhar, la teoría de Hoyle, el artículo B²FH y el oro de una colisión de estrellas de neutrones.
+- Tres fichas para entender: la vida de una estrella, de dónde viene cada elemento y lo que dice la luz de una estrella.
+- Seis cruces con otras disciplinas, entre ellos la regla de Leavitt y el universo que se expande, el helio en la tabla periódica y el oro de los Andes y el de las estrellas.
+- La lectura de la madera enlaza ahora con hitos de la química y de las estrellas; su camino, con el artículo B²FH.
+
 ## v4.0.25 · 2026-12-24 · Historia de la química y de los elementos
 
 - Nuevo capítulo de Las ciencias: «Historia de la química y de los elementos», con 38 hitos de 9 zonas del mundo, 5 vínculos, 5 campos y 11 protagonistas. Va del oro de los Andes, el hierro de África, el acero wootz y las perfumistas de Asur a la alquimia de Alejandría, China, la India y el mundo islámico, la química que pesa de Lavoisier, la tabla de Mendeléiev y la tabla completa hasta el elemento 118.

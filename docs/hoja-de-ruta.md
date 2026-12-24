@@ -5,13 +5,13 @@
 **Documento de planificación estratégica y metodológica. Aprobado en diciembre de 2026 (versión 0.9.38).**
 **Punto de partida: versión 0.9.37.**
 
-## Estado de las fases (versión 4.0.25, 24 de diciembre de 2026)
+## Estado de las fases (versión 4.0.26, 24 de diciembre de 2026)
 
 | Fase | Versiones | Estado |
 |---|---|---|
 | I. Consolidación de los fundamentos | 1.0.0 a 1.0.26 | Abierta en paralelo a las siguientes. Pendientes: usos fechados de 34 lenguas, el seguimiento de las fronteras de 2026, el informe de revisión continua, la prueba del criterio «en espera» del portero, la capa de Síncelo del Enoc griego y la revisión por especialistas. |
 | II. Las artes | 2.0.0 a 2.0.18 | Cerrada con un primer lote en música (103 hitos), arte (71) y arquitectura (57); abierta a ampliaciones. |
-| III. Ciencia, tecnología y computación | 3.0.0 a 3.0.23 | Cerrada con un primer lote: ciencias (58 hitos), tecnología (49), computación (37), lenguajes de programación (38) e inteligencia artificial (126); abierta. En la 4.0.20 se suma un sexto capítulo, «El clima y la Tierra» (40 hitos y 8 fichas); en la 4.0.25, un séptimo, la «Historia de la química y de los elementos» (38 hitos y 3 fichas); abierta a ampliaciones. Los pendientes de cada capítulo están en la hoja de ruta de la portada. |
+| III. Ciencia, tecnología y computación | 3.0.0 a 3.0.23 | Cerrada con un primer lote: ciencias (58 hitos), tecnología (49), computación (37), lenguajes de programación (38) e inteligencia artificial (126); abierta. En la 4.0.20 se suma un sexto capítulo, «El clima y la Tierra» (40 hitos y 8 fichas); en la 4.0.25, un séptimo, la «Historia de la química y de los elementos» (38 hitos y 3 fichas); en la 4.0.26, un octavo, «Las estrellas y el origen de los átomos» (33 hitos y 3 fichas); abierta a ampliaciones. Los pendientes de cada capítulo están en la hoja de ruta de la portada. |
 | IV. La vida, el cuerpo y la medicina | 4.0.0 en adelante | En curso: historia de la medicina (82 hitos), el cuerpo humano (8 sistemas y 8 etapas de la vida, 4.0.6) y «Entender la salud» (18 fichas, 4.0.7). Primer lote de los tres capítulos. Pendiente de revisión por profesionales. |
 | V. La curiosidad | 5.0 | Por empezar. |
 
@@ -242,7 +242,7 @@ Aprobado el 24 de diciembre de 2026, a propuesta del autor. La presión y el vie
 
 **Lecturas y caminos de entrada** (4.0.23, a propuesta del autor): la ficha de los bosques incluye la lectura «¿De qué está hecha la madera?», con su camino para curiosos del mismo nombre. Explica por qué la mayor parte de la masa seca de un árbol llega del aire y no del suelo.
 
-**Semillas para capítulos futuros** (aprobadas el 24 de diciembre de 2026): la historia de la química y de los elementos (3.7, hecha en la 4.0.25) y las estrellas y el origen de los átomos (3.8, en preparación). El tipo de enlace «ciencia» de los caminos apunta ya a sus hitos.
+**Semillas para capítulos futuros** (aprobadas el 24 de diciembre de 2026): la historia de la química y de los elementos (3.7, hecha en la 4.0.25) y las estrellas y el origen de los átomos (3.8, hecha en la 4.0.26). El tipo de enlace «ciencia» de los caminos apunta ya a sus hitos.
 
 ### 3.7. Historia de la química y de los elementos
 
@@ -252,7 +252,9 @@ Aprobado el 24 de diciembre de 2026, a propuesta del autor. Metales y materiales
 
 ### 3.8. Las estrellas y el origen de los átomos
 
-Aprobado el 24 de diciembre de 2026, a propuesta del autor. La astronomía estelar de distintas tradiciones, la espectroscopia, la clasificación de las estrellas, la composición del Sol, la energía de las estrellas, la nucleosíntesis, las supernovas y la fusión de estrellas de neutrones.
+Aprobado el 24 de diciembre de 2026, a propuesta del autor. La astronomía estelar de distintas tradiciones, la espectroscopia, la clasificación de las estrellas, la composición del Sol, la energía de las estrellas, la nucleosíntesis, las supernovas y la fusión de estrellas de neutrones. Tres fichas: la vida de una estrella, de dónde viene cada elemento y lo que dice la luz de una estrella.
+
+**Pendientes:** la astronomía de los pueblos aborígenes de Australia y la navegación por las estrellas de Polinesia (falta una fecha bien fundada para cada hito), los nakshatras de la India, la astronomía andina y la del África subsahariana, los observatorios de Chile.
 
 # Fase IV
 ## Versión 4.0.xx: la vida, el cuerpo y la medicina
