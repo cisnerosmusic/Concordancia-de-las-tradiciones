@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## v4.0.21 · 2026-12-24 · Ilustración de «El clima y la Tierra»
+
+- «El clima y la Tierra» estrena ilustración de cabecera: la Tierra vista desde el espacio, con las nubes, las líneas del viento y un huracán en el Atlántico. La creó el autor con ChatGPT y es de dominio público. Se sirve en WebP.
+
 ## v4.0.20 · 2026-12-24 · El clima y la Tierra
 
 - Nuevo capítulo de Las ciencias, «El clima y la Tierra», en la página Las ciencias y con página de consulta propia (clima/). Ocho fichas explican cómo funcionan la atmósfera y la presión, el viento y la gran circulación, las nubes y la lluvia, las tormentas y los huracanes, los océanos y sus corrientes, los bosques, la Luna con las mareas y el clima como sistema, con cifras, la física de cada fenómeno y los debates abiertos.
