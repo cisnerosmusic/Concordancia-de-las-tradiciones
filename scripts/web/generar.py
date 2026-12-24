@@ -15,7 +15,7 @@ BASE = 'https://concordancia.ernestocisneros.art'
 SITIO = 'Atlas Comparado de las Culturas'
 AUTOR = 'Ernesto Cisneros Cino'
 MESES = {m: i + 1 for i, m in enumerate('enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre'.split())}
-GENERADAS = ['caminos', 'fichas', 'fuentes', 'pensamiento', 'textos', 'palabras', 'acerca', 'buscar', 'lenguas', 'musica', 'arte', 'arquitectura', 'artes', 'ciencia', 'ciencias', 'medicina', 'vida', 'tecnologia', 'computacion', 'programacion', 'ia']
+GENERADAS = ['caminos', 'fichas', 'fuentes', 'pensamiento', 'textos', 'palabras', 'acerca', 'buscar', 'lenguas', 'musica', 'arte', 'arquitectura', 'artes', 'ciencia', 'ciencias', 'clima', 'medicina', 'vida', 'tecnologia', 'computacion', 'programacion', 'ia']
 
 def leer(p): return open(os.path.join(RAIZ, p), encoding='utf-8').read()
 def jl(p): return json.loads(leer(p))
@@ -942,6 +942,27 @@ _idesc = 'Historia de la inteligencia artificial, quinto capítulo de la Fase II
 tema_pagina(IAD, 'ia/', 'ia', 'Historia de la inteligencia artificial',
             'De la pregunta de Turing a los modelos de lenguaje de frontera: las ideas, las máquinas, la energía que consumen y la disputa entre Estados y empresas por los chips. Se explican las redes neuronales, los pesos, los tokens y los transformers para quien no es especialista. Incluye la voz, los coches autónomos, la creación de imágenes y música, la medicina (del fondo del ojo a las mamografías), la ciencia, la seguridad de los modelos, el trabajo de quienes etiquetan los datos, los derechos de autor, la robótica, la traducción, la vigilancia, la educación, el clima, la agricultura, los usos militares (sin ninguna instrucción) y la IA en la India, el mundo árabe, Rusia, Japón y Corea. La geopolítica se describe sin tomar partido; los hechos recientes cambian rápido y llevan su fecha. Es el quinto capítulo de <a href="../ciencias/">Las ciencias</a>, la Fase III del atlas.',
             _idesc, 'Los campos', 'Dieciséis campos: la IA de las reglas, las redes que aprenden, los modelos de lenguaje, ver, oír y conducir, crear imágenes y música, la medicina, la IA en la ciencia, chips y energía, empresas, Estados y leyes, seguridad, trabajo y derechos, robots, traducir, la IA en la guerra, vigilancia y reconocimiento facial, enseñar y aprender, clima y agricultura.', 'Tipos', 'Campos', pag='ciencias/')
+CLI = jl('datos/clima.json')
+_cldesc = 'El clima y la Tierra, sexto capítulo de la Fase III del atlas: %d hitos de %d zonas del mundo, de la Meteorológica de Aristóteles y los nilómetros a los satélites y los modelos del clima, con fecha, grado de certeza y fuentes; %d vínculos, %d campos y ocho fichas que explican cómo funciona el clima.' % (len(CLI['hitos']), len({h['z'] for h in CLI['hitos']}), len(CLI['vinculos']), len(CLI.get('ramas', [])))
+tema_pagina(CLI, 'clima/', 'clima', 'El clima y la Tierra',
+            'La presión y el viento, las nubes y la lluvia, los huracanes, los océanos, los bosques, las mareas y el clima como sistema, contados con la historia de quienes aprendieron a leerlos: de los nilómetros de Egipto y los términos solares de China a las Pléyades de los Andes, el observatorio de Belén y los satélites. Explica, no prescribe. Es el sexto capítulo de <a href="../ciencias/">Las ciencias</a>, la Fase III del atlas.',
+            _cldesc, 'Los campos', 'Seis campos: presión y viento, nubes y lluvia, tormentas y huracanes, océanos, monzones y mareas, el clima como sistema, saberes y pronóstico.', 'Tipos', 'Campos', pag='ciencias/')
+def _clima_html(rel='../'):
+    TH = {h['id']: h for h in CLI['hitos']}; CH = {h['id']: h for h in CIE['hitos']}; FU = {f['id']: f for f in CLI['fuentes']}
+    o = ['<nav class="cuidx" aria-label="Fichas del clima">' + ' '.join('<a class="chip" href="#cl-%s">%s</a>' % (x['id'], E(x['n'])) for x in CLI['fichas']) + '</nav>']
+    for x in CLI['fichas']:
+        o.append('<details class="cusis" id="cl-%s"><summary><h4>%s</h4><span>%s</span></summary><p>%s</p>' % (x['id'], E(x['n']), E(x['facil']), E(x['tx'])))
+        if x.get('cifras'): o.append('<dl class="cucif">' + ''.join('<dt>%s</dt><dd>%s</dd>' % (E(c[0]), E(c[1])) for c in x['cifras']) + '</dl>')
+        if x.get('fis'): o.append('<h5>La física</h5><p>%s</p>' % E(x['fis']))
+        enl = ['<a href="%sclima/#%s">%s</a>' % (rel, i, E(TH[i]['t'])) for i in x.get('hitos', [])] + ['<a href="%sciencia/#%s">%s</a>' % (rel, i, E(CH[i]['t'])) for i in x.get('cien', [])]
+        if enl: o.append('<p class="cuenl">En el atlas: ' + ' · '.join(enl) + '.</p>')
+        if x.get('deb'): o.append('<p class="cudeb"><b>Se discute.</b> %s</p>' % E(x['deb']))
+        o.append('<p class="src">Fuentes: ' + '; '.join('<a href="%s">%s</a>' % (E(FU[f]['enlace']), E(FU[f]['titulo'])) for f in x['fu']) + '.</p></details>')
+    return '\n'.join(o)
+# las fichas también en la página estática del capítulo, antes de los hitos
+_clp = SALIDA['clima/index.html']; _cli = _clp.find('<h2')
+SALIDA['clima/index.html'] = _clp[:_cli] + '<h2 id="fichas">Cómo funciona</h2>\n<style>.cuidx{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 12px}.cusis{border:1px solid var(--line,#2a3a2a);border-radius:12px;padding:4px 16px;margin:10px 0}.cusis summary{cursor:pointer;padding:8px 0}.cusis summary h4{display:inline;margin:0}.cusis summary span{display:block;opacity:.8}.cucif{display:grid;grid-template-columns:minmax(10em,1fr) 2fr;gap:4px 14px}.cucif dt{opacity:.8}.cucif dd{margin:0}</style>\n' + _clima_html('../') + '\n' + _clp[_cli:]
+
 # Página interactiva «Las ciencias» (Fase III): la plantilla scripts/web/ciencias.html más los estilos, la carga de datos y el gráfico de hitos de index.html.
 def _ciencias():
     ix = open(os.path.join(RAIZ, 'index.html'), encoding='utf-8').read()
@@ -951,7 +972,7 @@ def _ciencias():
     ver = re.search(r'<span class="ver">(.*?)</span>', ix).group(1)
     t = open(os.path.join(RAIZ, 'scripts', 'web', 'ciencias.html'), encoding='utf-8').read()
     t = re.sub(r'<!-- Plantilla.*?-->\n', '', t, flags=re.S)
-    for k, v in (('{{CSS}}', css), ('{{FETCHV}}', fv), ('{{TEMAT}}', ix[i:j].rstrip()), ('{{VER}}', ver), ('{{VERPIE}}', 'v' + VERSION), ('{{BASE}}', BASE), ('{{NHC}}', str(len(CIE['hitos']))), ('{{NHT}}', str(len(TEC['hitos']))), ('{{NZT}}', str(len({h['z'] for h in TEC['hitos']}))), ('{{NHK}}', str(len(COM['hitos']))), ('{{NZK}}', str(len({h['z'] for h in COM['hitos']}))), ('{{NHP}}', str(len(PRG['hitos']))), ('{{NZP}}', str(len({h['z'] for h in PRG['hitos']}))), ('{{NHI}}', str(len(IAD['hitos']))), ('{{NZI}}', str(len({h['z'] for h in IAD['hitos']}))), ('{{NZC}}', str(len({h['z'] for h in CIE['hitos']}))), ('{{DESC}}', E(recorta('Las ciencias, Fase III del atlas: la historia de las ciencias (%d hitos), de la tecnología (%d hitos), de la computación (%d hitos), de los lenguajes de programación (%d hitos) y de la inteligencia artificial (%d hitos) en todo el mundo, con fecha, grado de certeza y fuentes, vínculos entre tradiciones, cruces con las otras disciplinas y simulaciones que genera el navegador.' % (len(CIE['hitos']), len(TEC['hitos']), len(COM['hitos']), len(PRG['hitos']), len(IAD['hitos'])))))):
+    for k, v in (('{{CSS}}', css), ('{{FETCHV}}', fv), ('{{TEMAT}}', ix[i:j].rstrip()), ('{{VER}}', ver), ('{{VERPIE}}', 'v' + VERSION), ('{{BASE}}', BASE), ('{{NHC}}', str(len(CIE['hitos']))), ('{{NHT}}', str(len(TEC['hitos']))), ('{{NZT}}', str(len({h['z'] for h in TEC['hitos']}))), ('{{NHK}}', str(len(COM['hitos']))), ('{{NZK}}', str(len({h['z'] for h in COM['hitos']}))), ('{{NHP}}', str(len(PRG['hitos']))), ('{{NZP}}', str(len({h['z'] for h in PRG['hitos']}))), ('{{NHI}}', str(len(IAD['hitos']))), ('{{NHL}}', str(len(CLI['hitos']))), ('{{NZL}}', str(len({h['z'] for h in CLI['hitos']}))), ('{{CLIMA}}', _clima_html('../')), ('{{NZI}}', str(len({h['z'] for h in IAD['hitos']}))), ('{{NZC}}', str(len({h['z'] for h in CIE['hitos']}))), ('{{DESC}}', E(recorta('Las ciencias, Fase III del atlas: la historia de las ciencias (%d hitos), de la tecnología (%d hitos), de la computación (%d hitos), de los lenguajes de programación (%d hitos) de la inteligencia artificial (%d hitos) y del clima (%d hitos) en todo el mundo, con fecha, grado de certeza y fuentes, vínculos entre tradiciones, cruces con las otras disciplinas y simulaciones que genera el navegador.' % (len(CIE['hitos']), len(TEC['hitos']), len(COM['hitos']), len(PRG['hitos']), len(IAD['hitos']), len(CLI['hitos'])))))):
         t = t.replace(k, v)
     SALIDA['ciencias/index.html'] = t
     PAGINAS.append(('ciencias/', '0.8'))
@@ -1373,7 +1394,7 @@ for m in TEM['orishas_santos']:
 # las historias de cada disciplina (hitos, campos, vínculos y protagonistas), los cruces y la Fase IV
 HIST_B = [(MAT, 'matematicas', 'Historia de las matemáticas'), (DIN, 'dinero', 'El dinero'), (MUS, 'musica', 'Historia de la música'), (ART, 'arte', 'Historia del arte'),
           (ARQ, 'arquitectura', 'Historia de la arquitectura'), (CIE, 'ciencia', 'Historia de las ciencias'), (TEC, 'tecnologia', 'Historia de la tecnología'),
-          (COM, 'computacion', 'Historia de la computación'), (PRG, 'programacion', 'Historia de los lenguajes de programación'), (IAD, 'ia', 'Historia de la inteligencia artificial'),
+          (COM, 'computacion', 'Historia de la computación'), (PRG, 'programacion', 'Historia de los lenguajes de programación'), (IAD, 'ia', 'Historia de la inteligencia artificial'), (CLI, 'clima', 'El clima y la Tierra'),
           (MED, 'medicina', 'Historia de la medicina')]
 NOMB_T = {}
 for T_, k_, nt_ in HIST_B:
@@ -1394,6 +1415,8 @@ for x in CUE['sistemas']:
     doc('v', x['n'], 'La vida · el cuerpo humano', ' '.join([x['facil'], x['tx'], x['evol'], x['quim'], x['hist']]), [c[0] for c in x.get('cifras', [])], 'vida/#cu-%s' % x['id'])
 for x in CUE['etapas']:
     doc('v', x['n'], 'La vida · las etapas de la vida · %s' % x['cuando'], x['tx'] + ' ' + ' '.join(x.get('hitos', [])), [], 'vida/#cu-%s' % x['id'])
+for x in CLI['fichas']:
+    doc('b', x['n'], 'El clima y la Tierra · ficha', ' '.join([x['facil'], x['tx'], x.get('fis', '')]), [c[0] for c in x.get('cifras', [])], 'ciencias/#cl-%s' % x['id'])
 SGN = {g['id']: g['n'] for g in SAL['grupos']}
 for x in SAL['temas']:
     doc('v', x['n'], 'La vida · Entender la salud · %s' % SGN[x['g']], ' '.join([x['facil'], x['tx'], x.get('hist', '')]), [], 'vida/#sa-%s' % x['id'])

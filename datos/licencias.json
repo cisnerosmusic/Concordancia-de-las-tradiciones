@@ -785,6 +785,10 @@
    "clase": "proyecto",
    "nota": "Historia de la medicina (Fase IV): zonas, hitos con fecha, certeza y fuentes, vínculos entre tradiciones, campos de la medicina y protagonistas. Explica, no prescribe: sin cantidades, preparaciones ni modos de uso."
   },
+  "datos/clima.json": {
+   "clase": "proyecto",
+   "nota": "El clima y la Tierra (Fase III): zonas, hitos con fecha, certeza y fuentes, vínculos entre tradiciones, campos, protagonistas y ocho fichas que explican la atmósfera, el agua, los huracanes, los océanos, los bosques, las mareas y el clima como sistema. Explica, no prescribe."
+  },
   "datos/ia.json": {
    "clase": "proyecto",
    "nota": "Historia de la inteligencia artificial (Fase III): zonas, hitos con fecha, certeza y fuentes, vínculos y debates, campos (incluidos chips, energía y geopolítica) y protagonistas."

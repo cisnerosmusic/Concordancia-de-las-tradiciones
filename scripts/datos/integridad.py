@@ -91,6 +91,7 @@ for m in _vmt.validar(jl('datos/tecnologia.json'), RAIZ): mal('tecnologia: %s' %
 for m in _vmt.validar(jl('datos/computacion.json'), RAIZ): mal('computacion: %s' % m)
 for m in _vmt.validar(jl('datos/programacion.json'), RAIZ): mal('programacion: %s' % m)
 for m in _vmt.validar(jl('datos/ia.json'), RAIZ): mal('ia: %s' % m)
+for m in _vmt.validar(jl('datos/clima.json'), RAIZ): mal('clima: %s' % m)
 for m in _vmt.validar(jl('datos/medicina.json'), RAIZ): mal('medicina: %s' % m)
 # El cuerpo humano (Fase IV): fichas de sistemas y etapas de la vida
 _spcu = _iu.spec_from_file_location('validar_cu', os.path.join(RAIZ, 'scripts', 'cuerpo', 'validar.py')); _vcu = _iu.module_from_spec(_spcu); _spcu.loader.exec_module(_vcu)

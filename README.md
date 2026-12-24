@@ -2,7 +2,7 @@
 
 *Un estudio histórico de las semejanzas, diferencias y conexiones entre las tradiciones humanas*
 
-**Versión 4.0.19 · borrador en verificación · 24 de diciembre de 2026**
+**Versión 4.0.20 · borrador en verificación · 24 de diciembre de 2026**
 
 Consulta en línea: **https://concordancia.ernestocisneros.art**
 
@@ -22,7 +22,7 @@ A partir de la versión 1.0 el atlas se amplía por fases (plan en [docs/hoja-de
 
 ## Qué hay en el sitio
 
-Cifras contadas en los archivos de datos de la versión 4.0.19 (24 de diciembre de 2026).
+Cifras contadas en los archivos de datos de la versión 4.0.20 (24 de diciembre de 2026).
 
 **El núcleo del atlas (versiones 0.1 a 0.9)**
 
@@ -55,6 +55,7 @@ Cifras contadas en los archivos de datos de la versión 4.0.19 (24 de diciembre 
 - **Historia de la computación**: 37 hitos de 6 zonas, 9 vínculos, 7 campos y 14 protagonistas, con un byte para contar en binario.
 - **Historia de los lenguajes de programación**: 38 hitos de 7 zonas, 9 vínculos, 5 campos y 19 protagonistas, con una tortuga al estilo de Logo para escribir el primer programa.
 - **Historia de la inteligencia artificial**: 126 hitos de 9 zonas, 25 vínculos y debates, 17 campos y 21 protagonistas: de Turing a los modelos de frontera, con los chips, la energía y la geopolítica, la voz, los coches autónomos, la imagen y la música, la medicina, la ciencia, la seguridad, la robótica, la traducción, la guerra (sin ninguna instrucción), la vigilancia, la educación, el clima, la agricultura, América Latina y la IA en las profesiones (derecho, periodismo, finanzas, programación, salud mental), con el caso COMPAS y los chatbots acompañantes en detalle. Ocho tarjetas para entender y tres ejemplos para tocar (una neurona, un tokenizador de juguete y el peso de los pesos).
+- **El clima y la Tierra**: 40 hitos de 9 zonas, 7 vínculos, 6 campos, 9 protagonistas y 8 fichas que explican la presión y el viento, las nubes y la lluvia, los huracanes, los océanos, los bosques, las mareas y el clima como sistema: de los nilómetros de Egipto y las Pléyades de los Andes al observatorio de Belén y los satélites (`datos/clima.json`). Explica, no prescribe.
 
 **La vida, el cuerpo y la medicina (Fase IV)**, en la página `vida/`
 
@@ -77,7 +78,7 @@ El detalle de cada versión está en [CHANGELOG.md](CHANGELOG.md); la hoja de ru
 | Núcleo del atlas | 0.1 a 0.9.40 | Cerradas | Figuras, Biblioteca, originales, mapa, fichas, pensamiento, lenguas y mundo moderno. |
 | Fase I | 1.0.0 a 1.0.26 | Abierta: quedan los pendientes de abajo | Consolidación, matemáticas y dinero para aprender, apertura a agentes de IA, el portero. |
 | Fase II | 2.0.0 a 2.0.18 | Cerrada con un primer lote en cada capítulo; abierta a ampliaciones | Las artes: música, arte y arquitectura. |
-| Fase III | 3.0.0 a 3.0.23 | Cerrada con un primer lote en cada capítulo; abierta a ampliaciones | Las ciencias: ciencias, tecnología, computación, lenguajes de programación e inteligencia artificial. |
+| Fase III | 3.0.0 a 3.0.23 | Cerrada con un primer lote en cada capítulo; abierta a ampliaciones (en la 4.0.20 se suma «El clima y la Tierra») | Las ciencias: ciencias, tecnología, computación, lenguajes de programación, inteligencia artificial y clima. |
 | Fase IV | 4.0.0 en adelante | En curso: primer lote de sus tres capítulos | La vida: la historia de la medicina, el cuerpo humano y «Entender la salud», que se explican y no se prescriben. |
 | Fase V | 5.0 | Por empezar | La curiosidad como puerta: humor, leyes insólitas, el error, paradojas y un laboratorio. |
 
@@ -104,6 +105,7 @@ El detalle de cada versión está en [CHANGELOG.md](CHANGELOG.md); la hoja de ru
 
 ### Versiones, de la más reciente a la más antigua
 
+- 4.0.20: Nuevo capítulo de Las ciencias: «El clima y la Tierra», con 8 fichas y 40 hitos.
 - 4.0.19: Ilustración de cabecera para «Historia de la tecnología».
 - 4.0.18: Aviso del cierre de fin de año del Human Organ Atlas.
 - 4.0.17: Nueva sección de La vida con dos mapas científicos del cuerpo en 3D, presentados y enlazados.
@@ -354,4 +356,4 @@ El material de terceros conserva su licencia; no todo admite uso comercial. El d
 
 Las ilustraciones de cabecera (`img/secciones/`) las creó el autor con ChatGPT y son de dominio público.
 
-Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 4.0.19 (borrador), 2026. https://concordancia.ernestocisneros.art
+Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 4.0.20 (borrador), 2026. https://concordancia.ernestocisneros.art

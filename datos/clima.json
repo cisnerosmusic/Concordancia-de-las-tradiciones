@@ -1,0 +1,1882 @@
+{
+ "nota": "El clima y la Tierra, sexto capítulo de la Fase III del atlas: hitos por zonas del mundo, con su fecha, su grado de certeza y sus fuentes; vínculos entre ellos (transmisiones documentadas, paralelos y debates); campos con su historia; protagonistas; y ocho fichas que explican cómo funcionan la atmósfera, el agua, los huracanes, los océanos, los bosques, las mareas y el clima como sistema. Explica, no prescribe. Un parecido no es una influencia.",
+ "zonas": [
+  {
+   "id": "afr",
+   "n": "África",
+   "color": "#C9A227"
+  },
+  {
+   "id": "gre",
+   "n": "Grecia y el Mediterráneo",
+   "color": "#5B7DB1"
+  },
+  {
+   "id": "isl",
+   "n": "Persia y el mundo islámico",
+   "color": "#7FA35B"
+  },
+  {
+   "id": "ind",
+   "n": "India y el océano Índico",
+   "color": "#E07A5F"
+  },
+  {
+   "id": "chi",
+   "n": "China y Asia oriental",
+   "color": "#3FBFB0"
+  },
+  {
+   "id": "eur",
+   "n": "Europa",
+   "color": "#8C7AE6"
+  },
+  {
+   "id": "ame",
+   "n": "América",
+   "color": "#B07AA1"
+  },
+  {
+   "id": "oce",
+   "n": "Sudeste asiático y Oceanía",
+   "color": "#4FA3A5"
+  },
+  {
+   "id": "glo",
+   "n": "El mundo conectado",
+   "color": "#9AA5B1"
+  }
+ ],
+ "hitos": [
+  {
+   "id": "arme",
+   "t": "La Meteorológica de Aristóteles",
+   "z": "gre",
+   "a": -340,
+   "c": "h",
+   "fu": [
+    "wp-meteorologica"
+   ],
+   "tx": "Hacia el año 340 antes de nuestra era Aristóteles escribió la Meteorológica, el tratado más antiguo que se conserva dedicado por entero al tiempo y a la Tierra: habla de la evaporación del agua, los vientos, las lluvias, el rayo y también de los terremotos. Lo explica todo con la teoría de los cuatro elementos, hoy superada. Fue la base de los libros de meteorología en Europa y el mundo islámico hasta el siglo XVII; de ella viene la palabra «meteorología»."
+  },
+  {
+   "id": "arth",
+   "t": "La lluvia medida en la India",
+   "z": "ind",
+   "a": -300,
+   "c": "d",
+   "fu": [
+    "wp-pluviometro"
+   ],
+   "tx": "En la India se empezó a registrar la lluvia hace unos 2.400 años. El Arthashastra, el tratado de gobierno atribuido a Kautilya, dice que cada almacén del Estado debía tener un recipiente para medir la lluvia: con esas lecturas se calculaba cuánto grano podía dar cada tierra y cuánto debía pagar de impuestos. La fecha del Arthashastra se discute: sus partes pudieron escribirse entre el siglo IV antes de nuestra era y los primeros siglos después."
+  },
+  {
+   "id": "jiqi",
+   "t": "Los veinticuatro términos solares",
+   "z": "chi",
+   "a": -104,
+   "c": "h",
+   "fu": [
+    "wp-terminos-solares"
+   ],
+   "tx": "El calendario chino divide el año en veinticuatro «términos solares», uno cada 15 grados del recorrido aparente del Sol, con nombres que anuncian el tiempo que hace: «lluvia de los cereales», «rocío blanco», «gran calor», «pequeña nieve». Servían para que el calendario lunar no se separara de las estaciones, algo vital para los campesinos. Según el Libro de los documentos el primero se fijó con un reloj de sombra en tiempos de los Zhou; los veinticuatro entraron juntos en el calendario oficial con el calendario Taichu del año 104 antes de nuestra era."
+  },
+  {
+   "id": "hipa",
+   "t": "Hipalo y el viento del monzón",
+   "z": "ind",
+   "a": -50,
+   "c": "d",
+   "fu": [
+    "wp-hipalo",
+    "wp-monzon"
+   ],
+   "tx": "El Periplo del mar Eritreo, una guía de navegación del siglo I, atribuye al navegante griego Hipalo el descubrimiento de la ruta directa del mar Rojo a la India a través del océano: en lugar de seguir la costa, los barcos cruzaban el mar Arábigo empujados por los vientos del monzón, que soplan en un sentido en verano y en el contrario en invierno. Plinio el Viejo dice que lo que descubrió fue el viento mismo, al que se llamó «hipalo». Hipalo fue probablemente el primero en Occidente en entender que la costa occidental de la India corre de norte a sur, lo que hacía más corto cruzar el mar. La palabra «monzón» viene del árabe mawsim, «estación»."
+  },
+  {
+   "id": "wang",
+   "t": "Wang Chong y el ciclo del agua",
+   "z": "chi",
+   "a": 80,
+   "c": "h",
+   "fu": [
+    "wp-wang-chong"
+   ],
+   "tx": "En el siglo I, el filósofo Wang Chong escribió el Lunheng, un libro que discute con razones las creencias de su tiempo. Allí describe con acierto el ciclo del agua: la lluvia no cae del cielo por voluntad de nadie, sino que viene del vapor que sube de la tierra y se condensa. Es una explicación natural y sin dioses, rara en su época. Wang vivió buena parte de su vida en la pobreza."
+  },
+  {
+   "id": "bede",
+   "t": "Beda y las mareas",
+   "z": "eur",
+   "a": 725,
+   "c": "h",
+   "fu": [
+    "wp-beda-tiempo",
+    "wp-marea"
+   ],
+   "tx": "En el año 725 el monje inglés Beda escribió La medida del tiempo, un tratado sobre el calendario. Allí relaciona las dos mareas de cada día con la Luna: igual que la Luna sale cada día unos cuatro quintos de hora más tarde, la marea también se retrasa. Observó además que la altura de las mareas cambia con las fases de la Luna y que la hora de la pleamar varía de un puerto a otro."
+  },
+  {
+   "id": "abum",
+   "t": "Abu Maʿshar y la Luna que mueve el mar",
+   "z": "isl",
+   "a": 850,
+   "c": "d",
+   "fu": [
+    "wp-abu-mashar",
+    "wp-marea"
+   ],
+   "tx": "Abu Maʿshar, el gran astrólogo de la corte abasí de Bagdad, que murió hacia el año 886, enseñó en su Introducción a la astronomía que la Luna causa el flujo y el reflujo de las mareas. Analizó también cómo influyen el viento y la posición de la Luna respecto al Sol. Traducido al latín en el siglo XII, fue una de las obras con las que la Europa medieval aprendió sobre las mareas."
+  },
+  {
+   "id": "nilo",
+   "t": "El nilómetro de la isla de Roda",
+   "z": "afr",
+   "a": 861,
+   "c": "h",
+   "fu": [
+    "wp-nilometro"
+   ],
+   "tx": "Egipto vivía de la crecida anual del Nilo. Desde tiempos de los faraones se medía con nilómetros: columnas, escaleras o pozos marcados en codos. Si el agua subía poco, las cosechas eran malas; si subía demasiado, destruía. El de la isla de Roda, en El Cairo, que todavía se conserva, se construyó en 861 por orden del califa abasí al-Mutawakkil, bajo la dirección del astrónomo al-Farghani. Los nilómetros se usaron hasta que la presa de Asuán los dejó sin función en los años sesenta."
+  },
+  {
+   "id": "qian",
+   "t": "La tabla de mareas del Qiantang",
+   "z": "chi",
+   "a": 1056,
+   "c": "h",
+   "fu": [
+    "wp-marea"
+   ],
+   "tx": "La primera tabla de mareas conocida de China se hizo en 1056 para los visitantes que querían ver el macareo del río Qiantang, una ola que remonta el río con la marea alta y que todavía hoy atrae a miles de personas. Las tablas británicas más antiguas que se conocen son de más de un siglo después."
+  },
+  {
+   "id": "shen",
+   "t": "Shen Kuo y el bambú de piedra",
+   "z": "chi",
+   "a": 1088,
+   "c": "h",
+   "fu": [
+    "wp-shen-kuo",
+    "geolsoc-shen"
+   ],
+   "tx": "El sabio Shen Kuo cuenta en sus Ensayos del lago de los sueños, de 1088, que tras un derrumbe en la orilla de un río, en Yanzhou, en el norte seco de China, apareció un bosque de brotes de bambú petrificados. Como allí no crece el bambú, dedujo que en tiempos muy antiguos esa región había sido más cálida y húmeda. Se considera una de las primeras inferencias escritas de que el clima de un lugar cambia con los siglos."
+  },
+  {
+   "id": "qinj",
+   "t": "Los pluviómetros de Qin Jiushao",
+   "z": "chi",
+   "a": 1247,
+   "c": "h",
+   "fu": [
+    "wp-pluviometro"
+   ],
+   "tx": "En 1247 el matemático Qin Jiushao, de la China Song, describió recipientes para medir la lluvia y la nieve y otros datos del tiempo, los llamados «estanques celestes». Dos siglos después Corea instaló la primera red de pluviómetros normalizados."
+  },
+  {
+   "id": "majd",
+   "t": "Ibn Mayid, el maestro de los monzones",
+   "z": "isl",
+   "a": 1490,
+   "c": "d",
+   "fu": [
+    "wp-ibn-majid"
+   ],
+   "tx": "Ahmad ibn Mayid, nacido hacia 1432 en Julfar, en la actual Ras al-Jaima, fue uno de los pilotos más célebres del océano Índico. En su Libro de los beneficios sobre los principios de la navegación, escrito en la segunda mitad del siglo XV, reunió lo que sabían generaciones de marinos árabes: la navegación por las estrellas, los puertos de África oriental a Indonesia, los monzones y los demás vientos de temporada o los tifones. Durante mucho tiempo se dijo que guió a Vasco da Gama hasta la India en 1498; la investigación actual lo descarta: el piloto fue un gujaratí."
+  },
+  {
+   "id": "hura",
+   "t": "Huracán, el dios del Popol Vuh",
+   "z": "ame",
+   "a": 1554,
+   "c": "d",
+   "fu": [
+    "wp-huracan",
+    "wp-popol-vuh"
+   ],
+   "tx": "En el Popol Vuh, el libro sagrado de los kʼicheʼ de Guatemala, puesto por escrito con letras latinas hacia 1554 a 1558 según la datación de Recinos y Tedlock, Huracán, el «Corazón del Cielo», es un dios del viento, la tormenta y el fuego que participa en la creación y envía el gran diluvio. La palabra «huracán» llegó al español desde las lenguas del Caribe; el parecido con el nombre del dios maya se discute: puede venir de la misma raíz caribe o ser una coincidencia."
+  },
+  {
+   "id": "ande",
+   "t": "Las Pléyades y El Niño en los Andes",
+   "z": "ame",
+   "a": 1600,
+   "c": "t",
+   "fu": [
+    "orlove2000",
+    "nasa-pleyades"
+   ],
+   "tx": "Desde hace al menos cuatro siglos, campesinos quechuas y aimaras de Perú y Bolivia suben a los cerros antes del amanecer, en los días de San Juan, a finales de junio, para mirar las Pléyades. Si las estrellas se ven pequeñas y apagadas, esperan pocas lluvias y retrasan la siembra de la papa. En el año 2000 tres investigadores mostraron en la revista Nature que el método funciona: unas nubes altas y finas, casi invisibles, que velan las Pléyades en junio, anuncian un año de El Niño, que en el altiplano trae menos lluvia meses después. La fecha del hito es orientativa: marca la primera noticia escrita de la costumbre."
+  },
+  {
+   "id": "hall",
+   "t": "Halley dibuja los vientos alisios",
+   "z": "eur",
+   "a": 1686,
+   "c": "h",
+   "fu": [
+    "wp-cronologia-meteo",
+    "wp-celda-hadley"
+   ],
+   "tx": "En 1686 el astrónomo inglés Edmond Halley publicó un estudio de los vientos alisios y los monzones con un mapa que señalaba la dirección de los vientos en los océanos. Atribuyó su causa al calor del Sol, que calienta la Tierra de forma desigual. Su explicación de por qué los alisios soplan del este no convenció ni a sus amigos; la corrigió Hadley medio siglo después."
+  },
+  {
+   "id": "hadl",
+   "t": "Hadley explica los alisios",
+   "z": "eur",
+   "a": 1735,
+   "c": "h",
+   "fu": [
+    "wp-hadley",
+    "wp-celda-hadley"
+   ],
+   "tx": "En 1735 George Hadley, un abogado inglés aficionado a la meteorología, explicó por qué los alisios soplan del nordeste y del sudeste en lugar de directamente hacia el ecuador. El aire caliente sube en el ecuador, viaja en altura hacia los polos y baja hacia los trópicos; al volver por la superficie hacia el ecuador, la rotación de la Tierra lo desvía hacia el oeste. Esa gran rueda de aire se llama hoy célula de Hadley."
+  },
+  {
+   "id": "fran",
+   "t": "Franklin dibuja la corriente del Golfo",
+   "z": "ame",
+   "a": 1769,
+   "c": "h",
+   "fu": [
+    "wp-corriente-golfo"
+   ],
+   "tx": "En 1768, estando en Inglaterra, Benjamin Franklin oyó que los barcos correo británicos tardaban semanas más en cruzar el Atlántico que los mercantes de Nueva Inglaterra. Su primo Timothy Folger, capitán ballenero de Nantucket, le explicó que los balleneros conocían una gran corriente, que reconocían por las ballenas, el color y la temperatura del agua. Los balleneros la evitaban. Franklin hizo que Folger la dibujara y publicó el mapa en Londres en 1769. Los capitanes británicos lo ignoraron. Los marinos españoles usaban la corriente desde la expedición de Ponce de León de 1513."
+  },
+  {
+   "id": "howa",
+   "t": "Howard da nombre a las nubes",
+   "z": "eur",
+   "a": 1802,
+   "c": "h",
+   "fu": [
+    "wp-howard",
+    "wp-nube-meteo"
+   ],
+   "tx": "En 1802 Luke Howard, un químico londinense aficionado al cielo, propuso nombres en latín para las nubes según su forma: cirrus (rizo) para las altas y deshilachadas, cumulus (montón) para las que crecen en cúmulos y stratus (capa) para las que se extienden en mantos, más nimbus para las que dan lluvia. Sus nombres, combinables entre sí, se impusieron en todo el mundo y son la base de la clasificación oficial actual, con diez géneros."
+  },
+  {
+   "id": "beau",
+   "t": "La escala de Beaufort",
+   "z": "eur",
+   "a": 1805,
+   "c": "h",
+   "fu": [
+    "wp-beaufort",
+    "wp-cronologia-meteo"
+   ],
+   "tx": "En 1805 Francis Beaufort, hidrógrafo de la Marina británica, ideó una escala que relaciona la fuerza del viento con lo que se ve en el mar o en tierra: de 0, calma, en la que el humo sube recto, a 12, huracán. Permitía a cualquier marino estimar el viento sin instrumentos. La adoptó la Marina británica y después se extendió por todo el mundo. Algunas cronologías la fechan en 1806."
+  },
+  {
+   "id": "tamb",
+   "t": "Tambora y el año sin verano",
+   "z": "oce",
+   "a": 1815,
+   "c": "h",
+   "fu": [
+    "wp-ano-sin-verano"
+   ],
+   "tx": "En abril de 1815 estalló el volcán Tambora, en la isla de Sumbawa, en la actual Indonesia: la mayor erupción en al menos 1.300 años. Sus cenizas y gases taparon parte de la luz del Sol y bajaron la temperatura media del planeta entre 0,4 y 0,7 grados. El verano de 1816 fue el más frío registrado en Europa entre 1766 y 2000: se perdieron cosechas, hubo hambre y motines en Europa y heladas en pleno verano en Nueva Inglaterra. Mostró que un suceso en un lugar puede cambiar el clima de todo el mundo."
+  },
+  {
+   "id": "redf",
+   "t": "Redfield: los huracanes giran",
+   "z": "ame",
+   "a": 1831,
+   "c": "h",
+   "fu": [
+    "aoml-redfield",
+    "wp-redfield"
+   ],
+   "tx": "En julio de 1831 el estadounidense William Redfield, un hombre de negocios aficionado a la ciencia, publicó en el American Journal of Science que los vientos de un huracán de 1821 giraban en círculo: lo mostraban los árboles derribados, caídos en direcciones que solo un torbellino que gira en sentido contrario a las agujas del reloj podía explicar. Otros lo habían propuesto antes; él aportó las pruebas y reconstruyó la trayectoria de una tormenta de 1830. Saber hacia dónde gira la tormenta permitió a los barcos apartarse de su centro."
+  },
+  {
+   "id": "cori",
+   "t": "Coriolis y la fuerza de la rotación",
+   "z": "eur",
+   "a": 1835,
+   "c": "h",
+   "fu": [
+    "wp-coriolis"
+   ],
+   "tx": "En 1835 el ingeniero francés Gaspard-Gustave de Coriolis publicó, estudiando las ruedas hidráulicas, la fórmula de una fuerza aparente que aparece en todo lo que gira. Sobre la Tierra desvía hacia la derecha lo que se mueve en el hemisferio norte y hacia la izquierda en el sur. A principios del siglo XX los meteorólogos adoptaron su nombre para explicar por qué los vientos y las corrientes no van en línea recta y por qué las borrascas giran."
+  },
+  {
+   "id": "foot",
+   "t": "Eunice Foote y el gas que calienta",
+   "z": "ame",
+   "a": 1856,
+   "c": "h",
+   "fu": [
+    "wp-foote",
+    "wp-historia-cc"
+   ],
+   "tx": "En 1856 la científica estadounidense Eunice Newton Foote puso al sol cilindros de vidrio con distintos gases y midió su temperatura: el aire húmedo se calentaba más que el seco; el dióxido de carbono, más que ninguno. Concluyó que una atmósfera con más dióxido de carbono daría a la Tierra una temperatura más alta. Fue la primera en proponerlo. Foote fue también firmante de la Declaración de Seneca Falls de 1848, el texto fundacional del movimiento por los derechos de las mujeres en Estados Unidos."
+  },
+  {
+   "id": "tynd",
+   "t": "Tyndall mide el efecto invernadero",
+   "z": "eur",
+   "a": 1859,
+   "c": "h",
+   "fu": [
+    "wp-tyndall",
+    "wp-historia-cc"
+   ],
+   "tx": "Desde 1859 el físico irlandés John Tyndall midió en Londres cuánta radiación infrarroja, el calor que emite la tierra, absorben distintos gases. El oxígeno y el nitrógeno, que forman casi todo el aire, apenas la absorben; el vapor de agua, el dióxido de carbono y el metano sí. Entendió que sin esos gases la Tierra se helaría: es lo que hoy llamamos efecto invernadero."
+  },
+  {
+   "id": "vine",
+   "t": "El padre Viñes avisa del primer huracán",
+   "z": "ame",
+   "a": 1875,
+   "c": "h",
+   "fu": [
+    "wp-vines"
+   ],
+   "tx": "El jesuita catalán Benito Viñes llegó a La Habana en 1870 para dirigir el observatorio del Colegio de Belén, que guardaba registros del tiempo desde su fundación, en 1854. Estudió las nubes altas, el oleaje y el barómetro. El 11 de septiembre de 1875 publicó en los periódicos y comunicó al capitán del puerto que se acercaba un ciclón: muy probablemente, el primer aviso de huracán de la historia. Desde 1876 organizó una red de observatorios por el Caribe unida por telégrafo. Su libro de consejos sobre los huracanes de las Antillas lo tradujo al inglés la Marina de Estados Unidos."
+  },
+  {
+   "id": "imdi",
+   "t": "Nace el servicio meteorológico de la India",
+   "z": "ind",
+   "a": 1875,
+   "c": "h",
+   "fu": [
+    "wp-cronologia-meteo"
+   ],
+   "tx": "En 1875 se creó el Departamento Meteorológico de la India, tras el ciclón que arrasó Calcuta en 1864 y los fallos del monzón de 1866 y 1871, que trajeron hambrunas. Pronosticar el monzón era una cuestión de vida o muerte para millones de campesinos. Hoy es uno de los seis centros regionales de la Organización Meteorológica Mundial y se encarga de avisar de los ciclones del norte del océano Índico y de ponerles nombre."
+  },
+  {
+   "id": "arrh",
+   "t": "Arrhenius calcula el calentamiento",
+   "z": "eur",
+   "a": 1896,
+   "c": "h",
+   "fu": [
+    "wp-arrhenius",
+    "wp-historia-cc"
+   ],
+   "tx": "En 1896 el sueco Svante Arrhenius calculó cuánto cambiaría la temperatura de la Tierra si variara el dióxido de carbono del aire: si se duplicaba, calculó que subiría entre 5 y 6 grados. Buscaba explicar las glaciaciones. Vio también que la quema de carbón añadía dióxido de carbono, pero creyó que el calentamiento tardaría miles de años y que sería beneficioso."
+  },
+  {
+   "id": "bjer",
+   "t": "Bjerknes: el tiempo se puede calcular",
+   "z": "eur",
+   "a": 1904,
+   "c": "h",
+   "fu": [
+    "wp-cronologia-meteo"
+   ],
+   "tx": "En 1904 el noruego Vilhelm Bjerknes propuso que el tiempo de mañana podía calcularse con las leyes de la física si se conocía bien el estado de la atmósfera hoy. En 1922 el inglés Lewis Fry Richardson hizo el primer experimento de pronóstico numérico. Faltaban las computadoras para hacer las cuentas a tiempo: llegaron en 1950."
+  },
+  {
+   "id": "mila",
+   "t": "Milankovitch y los ritmos de la órbita",
+   "z": "eur",
+   "a": 1920,
+   "c": "h",
+   "fu": [
+    "wp-milankovitch",
+    "wp-cronologia-meteo"
+   ],
+   "tx": "En los años veinte el serbio Milutin Milanković calculó cómo cambian, en ciclos de decenas de miles de años, la forma de la órbita de la Tierra, la inclinación de su eje y la dirección hacia la que apunta. Esos cambios reparten de otro modo la luz del Sol entre estaciones y latitudes: marcan así el ritmo de las glaciaciones. Completaba una idea anterior del escocés James Croll. La prueba llegó en 1976, con los sedimentos del fondo del mar."
+  },
+  {
+   "id": "walk",
+   "t": "Walker descubre la Oscilación del Sur",
+   "z": "ind",
+   "a": 1924,
+   "c": "h",
+   "fu": [
+    "wp-walker",
+    "wp-cronologia-meteo"
+   ],
+   "tx": "Gilbert Walker, un matemático inglés sin formación en meteorología, fue contratado por el servicio meteorológico de la India para pronosticar el monzón. Buscando con estadística qué lo anunciaba, descubrió un balancín gigante de presión entre el océano Pacífico oriental y el occidental, al que en 1924 llamó Oscilación del Sur. Su explicación no fue correcta: medio siglo después se supo que es la otra cara de El Niño."
+  },
+  {
+   "id": "tiro",
+   "t": "TIROS-1, el primer satélite del tiempo",
+   "z": "glo",
+   "a": 1960,
+   "c": "h",
+   "fu": [
+    "wp-tiros",
+    "wp-cronologia-meteo"
+   ],
+   "tx": "El 1 de abril de 1960 Estados Unidos lanzó TIROS-1, el primer satélite meteorológico que funcionó: envió las primeras imágenes de televisión de las nubes vistas desde el espacio. Desde entonces ningún huracán pasa sin ser visto, aunque se forme en medio del océano."
+  },
+  {
+   "id": "lore",
+   "t": "Lorenz y el efecto mariposa",
+   "z": "ame",
+   "a": 1961,
+   "c": "h",
+   "fu": [
+    "wp-lorenz",
+    "wp-cronologia-meteo"
+   ],
+   "tx": "En 1961 el meteorólogo estadounidense Edward Lorenz, trabajando en un pronóstico numérico del tiempo con computadora, descubrió por accidente el caos: en algunos sistemas una diferencia mínima al principio crece hasta cambiarlo todo. Por eso los pronósticos pierden precisión pasados unos días, por buenos que sean los datos."
+  },
+  {
+   "id": "mana",
+   "t": "Manabe simula el clima",
+   "z": "ame",
+   "a": 1967,
+   "c": "h",
+   "fu": [
+    "wp-manabe",
+    "wp-historia-cc",
+    "wp-cronologia-meteo"
+   ],
+   "tx": "En 1967 el japonés Syukuro Manabe, que trabajaba en Estados Unidos, hizo con Richard Wetherald el primer cálculo detallado con computadora del efecto invernadero y calculó qué pasaría si se duplicara el dióxido de carbono. En 1975 su modelo tridimensional del clima dio unos 2 grados de calentamiento para esa duplicación. Manabe recibió el Nobel de Física en 2021."
+  },
+  {
+   "id": "jbje",
+   "t": "Jacob Bjerknes une El Niño y el viento",
+   "z": "glo",
+   "a": 1969,
+   "c": "h",
+   "fu": [
+    "wp-cronologia-meteo",
+    "wp-enso"
+   ],
+   "tx": "En 1969 Jacob Bjerknes explicó cómo se alimentan entre sí el mar y el aire del Pacífico ecuatorial: si el agua se calienta en el este, los alisios se debilitan; si los alisios se debilitan, el agua caliente se acumula aún más en el este. Así unió El Niño, el calentamiento del mar en el Pacífico oriental, con la Oscilación del Sur de Walker. Hoy se habla de un solo fenómeno, El Niño-Oscilación del Sur."
+  },
+  {
+   "id": "saff",
+   "t": "La escala Saffir-Simpson",
+   "z": "ame",
+   "a": 1969,
+   "c": "d",
+   "fu": [
+    "wp-saffir",
+    "wp-cronologia-meteo"
+   ],
+   "tx": "El ingeniero Herbert Saffir y el meteorólogo Robert Simpson crearon una escala que clasifica los huracanes en cinco categorías según la velocidad de su viento sostenido: desde 119 kilómetros por hora para la categoría 1 hasta 252 o más para la categoría 5. Sirve para anunciar en pocas palabras el daño que puede causar una tormenta. Las fuentes la fechan entre 1969 y 1971. No mide la marea de tormenta ni la lluvia, que a menudo matan más que el viento."
+  },
+  {
+   "id": "bhol",
+   "t": "El ciclón Bhola y la preparación de Bangladés",
+   "z": "ind",
+   "a": 1970,
+   "c": "h",
+   "fu": [
+    "wp-bhola",
+    "oms-bangladesh"
+   ],
+   "tx": "El 12 de noviembre de 1970 el ciclón Bhola golpeó el delta del Ganges, en el entonces Pakistán Oriental: la marea de tormenta inundó las islas bajas y murieron al menos 300.000 personas, quizá medio millón. Es el ciclón más mortífero registrado. Bangladés, independiente desde 1971, creó una red de avisos, refugios y voluntarios. Según un estudio publicado por la Organización Mundial de la Salud, la mortalidad por ciclones bajó más de cien veces: el ciclón Sidr de 2007, de fuerza parecida, causó 4.234 muertes."
+  },
+  {
+   "id": "fuji",
+   "t": "Fujita mide los tornados",
+   "z": "ame",
+   "a": 1971,
+   "c": "h",
+   "fu": [
+    "wp-fujita",
+    "wp-cronologia-meteo"
+   ],
+   "tx": "En 1971 el meteorólogo japonés Tetsuya Fujita, que trabajaba en la Universidad de Chicago, creó una escala para clasificar los tornados según los daños que dejan, porque su viento casi nunca se puede medir directamente. También descubrió las ráfagas descendentes, corrientes de aire que caen de las tormentas y son peligrosas para los aviones. En 2007 su escala se sustituyó por una versión mejorada que lleva su nombre."
+  },
+  {
+   "id": "muve",
+   "t": "La Gran Muralla Verde",
+   "z": "afr",
+   "a": 2007,
+   "c": "h",
+   "fu": [
+    "wp-muralla-verde"
+   ],
+   "tx": "En 2007 la Unión Africana aprobó la Gran Muralla Verde del Sáhara y el Sahel: una franja de árboles de unos 7.775 kilómetros de largo de Dakar a Yibuti para frenar el avance del desierto tras décadas de sequías. Con el tiempo el proyecto cambió: más que una muralla, busca un mosaico de tierras recuperadas con técnicas campesinas para recoger el agua y proteger la vegetación. Su meta para 2030 es recuperar 100 millones de hectáreas."
+  },
+  {
+   "id": "riov",
+   "t": "Los ríos voladores del Amazonas",
+   "z": "ame",
+   "a": 2009,
+   "c": "h",
+   "fu": [
+    "wp-rio-volador"
+   ],
+   "tx": "Un árbol grande del Amazonas puede soltar unos mil litros de agua al día por sus hojas. Ese vapor forma corrientes que viajan por el aire hacia el sur del continente: los «ríos voladores». En 2009 el climatólogo brasileño Antonio Nobre afirmó que sin ellos gran parte del sur de Brasil, que produce cerca del 70 % de la riqueza del país, sería un desierto. Talar la selva puede secar tierras a miles de kilómetros."
+  },
+  {
+   "id": "aust",
+   "t": "Las estaciones de los pueblos aborígenes",
+   "z": "oce",
+   "a": 2011,
+   "c": "h",
+   "fu": [
+    "bom-calendarios",
+    "wp-estaciones-aborigenes"
+   ],
+   "tx": "Los pueblos aborígenes de Australia y del estrecho de Torres no dividen el año en cuatro estaciones: según la región, sus calendarios tienen hasta seis o siete, marcadas por la floración de una planta, la llegada de un animal, el viento o la lluvia. Es un saber local, distinto en cada pueblo, transmitido durante miles de años. La Oficina de Meteorología de Australia reúne desde hace años, con permiso de las comunidades, varios de esos calendarios; en 2011 ya los presentaba como un complemento de la ciencia moderna. La fecha del hito marca esa publicación, no el origen del saber."
+  }
+ ],
+ "vinculos": [
+  {
+   "id": "vmar",
+   "t": "La Luna y las mareas en tres tradiciones",
+   "tipo": "paralelo",
+   "h": [
+    "bede",
+    "abum",
+    "qian"
+   ],
+   "fu": [
+    "wp-marea"
+   ],
+   "tx": "En el siglo VIII Beda en Inglaterra, en el IX Abu Maʿshar en Bagdad y en el XI los autores de las tablas del Qiantang en China relacionaron las mareas con la Luna o las predijeron por su ritmo, sin que conste que se conocieran. Antes lo habían hecho Seleuco y Plinio en el Mediterráneo. La explicación por la gravedad llegó con Newton en 1687."
+  },
+  {
+   "id": "vplu",
+   "t": "Medir la lluvia: India, China, Corea",
+   "tipo": "paralelo",
+   "h": [
+    "arth",
+    "qinj"
+   ],
+   "fu": [
+    "wp-pluviometro"
+   ],
+   "tx": "Las tres sociedades medían la lluvia por la misma razón: saber qué cosecha esperar y cuánto podían pagar los campesinos. No consta que unas copiaran de otras. La red coreana de 1441 está en la historia de las ciencias del atlas."
+  },
+  {
+   "id": "valh",
+   "t": "De Halley a Hadley",
+   "tipo": "transmision",
+   "h": [
+    "hall",
+    "hadl"
+   ],
+   "fu": [
+    "wp-celda-hadley"
+   ],
+   "tx": "Hadley partió del problema que Halley había dejado abierto: por qué los alisios soplan del este si el aire caliente sube en el ecuador. Su respuesta, la rotación de la Tierra, corrigió la de Halley y es la base de la explicación actual."
+  },
+  {
+   "id": "vgas",
+   "t": "Foote y Tyndall: el mismo gas con tres años de diferencia",
+   "tipo": "paralelo",
+   "h": [
+    "foot",
+    "tynd"
+   ],
+   "fu": [
+    "wp-historia-cc",
+    "wp-foote"
+   ],
+   "tx": "Foote en 1856 con cilindros al sol, Tyndall desde 1859 con radiación infrarroja y un aparato mucho más preciso: los dos llegaron a que el dióxido de carbono y el vapor de agua retienen el calor. Hoy se reconoce a Foote como la primera en proponerlo."
+  },
+  {
+   "id": "vtar",
+   "t": "De Tyndall a Arrhenius",
+   "tipo": "transmision",
+   "h": [
+    "tynd",
+    "arrh"
+   ],
+   "fu": [
+    "wp-historia-cc"
+   ],
+   "tx": "Arrhenius partió de las mediciones de absorción de Tyndall y de otros físicos para calcular cuánto calentaría o enfriaría la Tierra un cambio del dióxido de carbono."
+  },
+  {
+   "id": "vwal",
+   "t": "De Walker a Bjerknes",
+   "tipo": "transmision",
+   "h": [
+    "walk",
+    "jbje"
+   ],
+   "fu": [
+    "wp-cronologia-meteo",
+    "wp-enso"
+   ],
+   "tx": "Jacob Bjerknes explicó en 1969 el balancín de presión que Walker había descubierto en 1924 y dio su nombre a la circulación de Walker, la gran rueda de aire sobre el Pacífico ecuatorial."
+  },
+  {
+   "id": "vnin",
+   "t": "El Niño visto desde los cerros y desde la ciencia",
+   "tipo": "paralelo",
+   "h": [
+    "ande",
+    "jbje"
+   ],
+   "fu": [
+    "orlove2000"
+   ],
+   "tx": "Los campesinos andinos anunciaban los años de El Niño mirando las Pléyades siglos antes de que la meteorología explicara el fenómeno. Los dos saberes llegan al mismo hecho por caminos distintos: uno por la observación de muchas generaciones, otro por la física del mar y del aire. El estudio de 2000 los puso en contacto."
+  }
+ ],
+ "ramas": [
+  {
+   "id": "pres",
+   "n": "Presión y viento",
+   "de": null,
+   "facil": "El aire pesa y va de donde pesa más a donde pesa menos: eso es el viento.",
+   "tx": "Medir la presión y entender por qué el aire se mueve: del barómetro a los alisios, la rotación de la Tierra y las grandes células de la atmósfera.",
+   "h": [
+    "hall",
+    "hadl",
+    "beau",
+    "cori"
+   ],
+   "fu": [
+    "wp-presion",
+    "wp-celda-hadley"
+   ],
+   "sub": [
+    "presión",
+    "vientos",
+    "circulación general"
+   ]
+  },
+  {
+   "id": "nube",
+   "n": "Nubes y lluvia",
+   "de": null,
+   "facil": "El agua sube como vapor invisible, se enfría, forma gotas y vuelve a caer.",
+   "tx": "El ciclo del agua, los nombres de las nubes y la medida de la lluvia, que importaba porque de ella dependían las cosechas y los impuestos.",
+   "h": [
+    "wang",
+    "arth",
+    "qinj",
+    "howa",
+    "riov"
+   ],
+   "fu": [
+    "wp-ciclo-agua",
+    "wp-nube-meteo"
+   ],
+   "sub": [
+    "ciclo del agua",
+    "nubes",
+    "pluviometría"
+   ]
+  },
+  {
+   "id": "torm",
+   "n": "Tormentas y huracanes",
+   "de": null,
+   "facil": "Torbellinos enormes que sacan su fuerza del mar caliente.",
+   "tx": "Cómo se descubrió que los huracanes giran, cómo se aprendió a avisarlos y a medirlos, cómo se preparan las sociedades para ellos.",
+   "h": [
+    "hura",
+    "redf",
+    "vine",
+    "saff",
+    "bhol",
+    "fuji",
+    "tiro"
+   ],
+   "fu": [
+    "wp-ciclon-tropical",
+    "wp-vines"
+   ],
+   "sub": [
+    "huracanes y ciclones",
+    "tornados",
+    "avisos"
+   ]
+  },
+  {
+   "id": "ocea",
+   "n": "Océanos, monzones y mareas",
+   "de": null,
+   "facil": "El mar guarda calor, lo transporta y sube y baja con la Luna.",
+   "tx": "Las corrientes, los monzones que movieron el comercio del océano Índico, el Nilo y las mareas, con las tradiciones que aprendieron a leerlos.",
+   "h": [
+    "hipa",
+    "majd",
+    "nilo",
+    "fran",
+    "bede",
+    "abum",
+    "qian"
+   ],
+   "fu": [
+    "wp-monzon",
+    "wp-marea"
+   ],
+   "sub": [
+    "corrientes",
+    "monzones",
+    "mareas"
+   ]
+  },
+  {
+   "id": "sist",
+   "n": "El clima como sistema",
+   "de": null,
+   "facil": "Aire, mar, hielo, vida y Sol están conectados: si uno cambia, cambian los demás.",
+   "tx": "El efecto invernadero, los ritmos de la órbita, los volcanes, El Niño y los modelos que calculan el clima, hasta el calentamiento actual.",
+   "h": [
+    "shen",
+    "tamb",
+    "foot",
+    "tynd",
+    "arrh",
+    "mila",
+    "walk",
+    "jbje",
+    "mana",
+    "lore",
+    "muve"
+   ],
+   "fu": [
+    "wp-historia-cc",
+    "wp-efecto-invernadero"
+   ],
+   "sub": [
+    "efecto invernadero",
+    "paleoclima",
+    "El Niño",
+    "modelos"
+   ]
+  },
+  {
+   "id": "sabe",
+   "n": "Saberes y pronóstico",
+   "de": null,
+   "facil": "Leer el cielo para saber qué tiempo hará: con estrellas, plantas o ecuaciones.",
+   "tx": "Los calendarios que anuncian el tiempo, los saberes campesinos y marineros, la ciencia del pronóstico de Aristóteles a las computadoras.",
+   "h": [
+    "arme",
+    "jiqi",
+    "ande",
+    "aust",
+    "imdi",
+    "bjer"
+   ],
+   "fu": [
+    "wp-terminos-solares",
+    "orlove2000",
+    "wp-cronologia-meteo"
+   ],
+   "sub": [
+    "calendarios",
+    "saberes tradicionales",
+    "pronóstico"
+   ]
+  }
+ ],
+ "personas": [
+  {
+   "id": "wangchong",
+   "n": "Wang Chong",
+   "cuando": "27 a hacia 97",
+   "z": "chi",
+   "tx": "Filósofo de la dinastía Han oriental que explicó la lluvia sin dioses.",
+   "h": [
+    "wang"
+   ],
+   "fu": [
+    "wp-wang-chong"
+   ]
+  },
+  {
+   "id": "shenkuo",
+   "n": "Shen Kuo",
+   "cuando": "1031 a 1095",
+   "z": "chi",
+   "tx": "Sabio y funcionario de la China Song; dedujo del bambú fósil que el clima cambia.",
+   "h": [
+    "shen"
+   ],
+   "fu": [
+    "wp-shen-kuo"
+   ]
+  },
+  {
+   "id": "ibnmajid",
+   "n": "Ahmad ibn Mayid",
+   "cuando": "hacia 1432 a hacia 1500",
+   "z": "isl",
+   "tx": "Piloto y autor de manuales de navegación del océano Índico.",
+   "h": [
+    "majd"
+   ],
+   "fu": [
+    "wp-ibn-majid"
+   ]
+  },
+  {
+   "id": "howard",
+   "n": "Luke Howard",
+   "cuando": "1772 a 1864",
+   "z": "eur",
+   "tx": "Químico londinense que dio nombre a las nubes.",
+   "h": [
+    "howa"
+   ],
+   "fu": [
+    "wp-howard"
+   ]
+  },
+  {
+   "id": "foote",
+   "n": "Eunice Newton Foote",
+   "cuando": "1819 a 1888",
+   "z": "ame",
+   "tx": "Científica y defensora de los derechos de las mujeres; la primera en relacionar el dióxido de carbono con la temperatura de la Tierra.",
+   "h": [
+    "foot"
+   ],
+   "fu": [
+    "wp-foote"
+   ]
+  },
+  {
+   "id": "vines",
+   "n": "Benito Viñes",
+   "cuando": "1837 a 1893",
+   "z": "ame",
+   "tx": "Jesuita catalán, director del observatorio de Belén en La Habana; pionero de los avisos de huracán.",
+   "h": [
+    "vine"
+   ],
+   "fu": [
+    "wp-vines"
+   ]
+  },
+  {
+   "id": "walker",
+   "n": "Gilbert Walker",
+   "cuando": "1868 a 1958",
+   "z": "ind",
+   "tx": "Matemático inglés al servicio de la meteorología de la India; descubrió la Oscilación del Sur.",
+   "h": [
+    "walk"
+   ],
+   "fu": [
+    "wp-walker"
+   ]
+  },
+  {
+   "id": "manabe",
+   "n": "Syukuro Manabe",
+   "cuando": "1931",
+   "z": "ame",
+   "tx": "Climatólogo japonés en Estados Unidos, pionero de los modelos del clima; Nobel de Física en 2021.",
+   "h": [
+    "mana"
+   ],
+   "fu": [
+    "wp-manabe"
+   ]
+  },
+  {
+   "id": "fujita",
+   "n": "Tetsuya Fujita",
+   "cuando": "1920 a 1998",
+   "z": "ame",
+   "tx": "Meteorólogo japonés en Chicago; midió los tornados y descubrió las ráfagas descendentes.",
+   "h": [
+    "fuji"
+   ],
+   "fu": [
+    "wp-fujita"
+   ]
+  }
+ ],
+ "fuentes": [
+  {
+   "id": "wp-meteorologica",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Meteorology (Aristotle)",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Meteorology_(Aristotle)",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "wp-pluviometro",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Rain gauge",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Rain_gauge",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "wp-wang-chong",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Wang Chong",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Wang_Chong",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "wp-terminos-solares",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Solar term",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Solar_term",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "wp-hipalo",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Hippalus",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Hippalus",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "wp-beda-tiempo",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "The Reckoning of Time",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/The_Reckoning_of_Time",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "wp-marea",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Tide",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Tide",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "wp-abu-mashar",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Abu Ma'shar al-Balkhi",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Abu_Ma%27shar_al-Balkhi",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "wp-shen-kuo",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Shen Kuo",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Shen_Kuo",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "geolsoc-shen",
+   "autoria": "Geological Society of London",
+   "titulo": "The first evidence for climate change",
+   "anio": 2014,
+   "enlace": "https://blog.geolsoc.org.uk/2014/03/03/the-first-evidence-for-climate-change/",
+   "licencia": "se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "wp-nilometro",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Nilometer",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Nilometer",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "wp-ibn-majid",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Ahmad ibn Majid",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Ahmad_ibn_Majid",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "orlove2000",
+   "autoria": "Orlove, Benjamin S.; Chiang, John C. H.; Cane, Mark A.",
+   "titulo": "Forecasting Andean rainfall and crop yield from the influence of El Niño on Pleiades visibility. Nature 403, 68–71",
+   "anio": 2000,
+   "enlace": "https://doi.org/10.1038/47456",
+   "licencia": "se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "nasa-pleyades",
+   "autoria": "NASA Earth Observatory",
+   "titulo": "Stars, Clouds, Crops",
+   "anio": 2000,
+   "enlace": "https://science.nasa.gov/earth/earth-observatory/stars-clouds-crops/",
+   "licencia": "dominio público (NASA); se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "bom-calendarios",
+   "autoria": "Bureau of Meteorology (Australia)",
+   "titulo": "Indigenous Weather Knowledge",
+   "anio": 2011,
+   "enlace": "https://media.bom.gov.au/social/blog/9/indigenous-weather-knowledge",
+   "licencia": "se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "wp-estaciones-aborigenes",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Indigenous Australian seasons",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Indigenous_Australian_seasons",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "wp-celda-hadley",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Hadley cell",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Hadley_cell",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "wp-hadley",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "George Hadley",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/George_Hadley",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "wp-cronologia-meteo",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Timeline of meteorology",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Timeline_of_meteorology",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "wp-corriente-golfo",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Gulf Stream",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Gulf_Stream",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "wp-howard",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Luke Howard (meteorologist)",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Luke_Howard_(meteorologist)",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "wp-beaufort",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Beaufort scale",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Beaufort_scale",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "wp-ano-sin-verano",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Year Without a Summer",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Year_Without_a_Summer",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "wp-redfield",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "William Charles Redfield",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/William_Charles_Redfield",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "wp-coriolis",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Coriolis force",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Coriolis_force",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "wp-foote",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Eunice Newton Foote",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Eunice_Newton_Foote",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "wp-tyndall",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "John Tyndall",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/John_Tyndall",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "wp-historia-cc",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "History of climate change science",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/History_of_climate_change_science",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "wp-vines",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Benito Viñes",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Benito_Vi%C3%B1es",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "wp-arrhenius",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Svante Arrhenius",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Svante_Arrhenius",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "wp-milankovitch",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Milankovitch cycles",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Milankovitch_cycles",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "wp-walker",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Gilbert Walker (physicist)",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Gilbert_Walker_(physicist)",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "wp-enso",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "El Niño–Southern Oscillation",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/El_Ni%C3%B1o%E2%80%93Southern_Oscillation",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "wp-tiros",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "TIROS-1",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/TIROS-1",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "wp-lorenz",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Edward Norton Lorenz",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Edward_Norton_Lorenz",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "wp-manabe",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Syukuro Manabe",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Syukuro_Manabe",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "wp-saffir",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Saffir–Simpson scale",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Saffir%E2%80%93Simpson_scale",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "wp-fujita",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Ted Fujita",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Ted_Fujita",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "wp-bhola",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "1970 Bhola cyclone",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/1970_Bhola_cyclone",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "oms-bangladesh",
+   "autoria": "Bulletin of the World Health Organization",
+   "titulo": "Reduced death rates from cyclones in Bangladesh: what more needs to be done?",
+   "anio": 2012,
+   "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3302549",
+   "licencia": "acceso abierto; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "wp-muralla-verde",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Great Green Wall (Africa)",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Great_Green_Wall_(Africa)",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "wp-rio-volador",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Flying river",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Flying_river",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "wp-huracan",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Huracan",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Huracan",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "wp-ciclon-tropical",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Tropical cyclone",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Tropical_cyclone",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "wp-presion",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Atmospheric pressure",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Atmospheric_pressure",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "wp-baja-presion",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Low-pressure area",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Low-pressure_area",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "wp-troposfera",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Troposphere",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Troposphere",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "wp-nube-meteo",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Cloud",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Cloud",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "wp-precipitacion",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Precipitation",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Precipitation",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "wp-ciclo-agua",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Water cycle",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Water_cycle",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "wp-monzon",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Monsoon",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Monsoon",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "wp-circulacion-termohalina",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Thermohaline circulation",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Thermohaline_circulation",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "wp-fundy",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Bay of Fundy",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Bay_of_Fundy",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "wp-fuerza-marea",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Tidal force",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Tidal_force",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "wp-albedo",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Albedo",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Albedo",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "wp-efecto-invernadero",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Greenhouse effect",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Greenhouse_effect",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "wp-retroalimentaciones",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Climate change feedbacks",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Climate_change_feedbacks",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "wp-cambio-climatico",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Climate change",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Climate_change",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "wp-marea-tormenta",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Storm surge",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Storm_surge",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "noaa-co2",
+   "autoria": "NOAA Global Monitoring Laboratory",
+   "titulo": "Trends in Atmospheric Carbon Dioxide (Mauna Loa)",
+   "anio": 2026,
+   "enlace": "https://gml.noaa.gov/ccgg/trends/",
+   "licencia": "dominio público (NOAA); se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "scripps-2026",
+   "autoria": "Scripps Institution of Oceanography (UC San Diego)",
+   "titulo": "Annual Carbon Dioxide Peak Reaches 432 Parts per Million",
+   "anio": 2026,
+   "enlace": "https://today.ucsd.edu/story/annual-carbon-dioxide-peak-reaches-432-parts-per-million",
+   "licencia": "se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "wp-popol-vuh",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Popol Vuh",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Popol_Vuh",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "aoml-redfield",
+   "autoria": "NOAA Atlantic Oceanographic and Meteorological Laboratory",
+   "titulo": "185th Anniversary of Redfield’s article on hurricane circulation",
+   "anio": 2016,
+   "enlace": "https://www.aoml.noaa.gov/hurricane_blog/185th-anniversary-of-redfields-article-on-hurricane-circulation",
+   "licencia": "dominio público (NOAA); se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "wp-amazonia",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Amazon rainforest",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Amazon_rainforest",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  }
+ ],
+ "fichas": [
+  {
+   "id": "pres",
+   "n": "La atmósfera y la presión",
+   "facil": "El aire pesa. Encima de cada uno de nosotros hay decenas de kilómetros de aire: su peso es la presión atmosférica.",
+   "tx": "Casi todo el tiempo que vivimos ocurre en la troposfera, la capa más baja de la atmósfera, que guarda el 80 % de la masa del aire y casi todo su vapor de agua. Al nivel del mar el aire empuja con una presión media de 1013,25 hectopascales: lo mismo que una columna de agua de unos 10 metros. Al subir queda menos aire encima y la presión baja. Las diferencias de presión entre unas zonas y otras ponen el aire en movimiento. Las bajas presiones, o borrascas, suelen traer nubes y mal tiempo; las altas, o anticiclones, vientos suaves y cielos despejados.",
+   "cifras": [
+    [
+     "Presión media al nivel del mar",
+     "1013,25 hPa (una atmósfera)"
+    ],
+    [
+     "Columna de agua equivalente",
+     "unos 10,3 m"
+    ],
+    [
+     "Altura media de la troposfera",
+     "18 km en los trópicos, 11 km en latitudes medias, 6 km en los polos en invierno"
+    ],
+    [
+     "Masa del aire en la troposfera",
+     "el 80 %"
+    ]
+   ],
+   "fis": "La presión es el peso del aire por unidad de superficie. Como el aire se comprime, la mayor parte de su masa está cerca del suelo y la presión baja rápido al subir. En una borrasca el aire sube desde la superficie; al subir se enfría y su vapor se condensa en nubes. En el hemisferio norte los vientos giran alrededor de las borrascas en sentido contrario a las agujas del reloj; en el sur, al revés.",
+   "hitos": [
+    "hall"
+   ],
+   "cien": [
+    "torr"
+   ],
+   "deb": "",
+   "fu": [
+    "wp-troposfera",
+    "wp-presion",
+    "wp-baja-presion"
+   ]
+  },
+  {
+   "id": "vien",
+   "n": "El viento y la gran circulación",
+   "facil": "El Sol calienta más el ecuador que los polos; el aire intenta repartir ese calor y la rotación de la Tierra lo desvía.",
+   "tx": "El aire caliente del ecuador sube hasta 12 o 15 kilómetros, viaja en altura hacia los polos y baja hacia los trópicos de Cáncer y de Capricornio. De vuelta por la superficie forma los alisios, los vientos más regulares del planeta, que llevaron a los veleros de Europa a América. Donde se juntan los alisios de los dos hemisferios, cerca del ecuador, el aire sube y llueve mucho: es la zona de convergencia intertropical. Los monzones son vientos que cambian de dirección con las estaciones porque la tierra se calienta y se enfría más deprisa que el mar.",
+   "cifras": [
+    [
+     "Altura de la célula de Hadley",
+     "de 12 a 15 km"
+    ],
+    [
+     "Extensión de la célula de Hadley",
+     "casi la mitad de la superficie de la Tierra"
+    ],
+    [
+     "Origen de la palabra «monzón»",
+     "árabe mawsim, «estación»"
+    ]
+   ],
+   "fis": "El efecto de Coriolis es la desviación aparente de todo lo que se mueve sobre una Tierra que gira: hacia la derecha en el hemisferio norte y hacia la izquierda en el sur. No se nota en el agua de un lavabo, pero sí en los vientos y las corrientes, que recorren miles de kilómetros. Por eso los alisios soplan del nordeste y del sudeste en lugar de ir directamente hacia el ecuador.",
+   "hitos": [
+    "hipa",
+    "hall",
+    "hadl",
+    "cori",
+    "majd"
+   ],
+   "cien": [],
+   "deb": "",
+   "fu": [
+    "wp-celda-hadley",
+    "wp-coriolis",
+    "wp-monzon"
+   ]
+  },
+  {
+   "id": "agua",
+   "n": "El agua del cielo: nubes y lluvia",
+   "facil": "El agua del mar y de las plantas sube como vapor, se enfría en altura, forma gotas o cristales de hielo y cae.",
+   "tx": "El océano aporta el 86 % de toda la evaporación de la Tierra. El vapor es invisible; se convierte en nube cuando el aire sube y se enfría hasta saturarse, sea porque se calienta desde el suelo, porque choca con una montaña o porque lo empuja un frente. Las nubes se clasifican desde 1802 con los nombres latinos de Luke Howard en diez géneros: altas (cirros, cirrocúmulos, cirrostratos), medias (altocúmulos, altostratos, nimbostratos), bajas (estratocúmulos, estratos) y de desarrollo vertical (cúmulos y cumulonimbos, las de tormenta). Llueve cuando las gotas crecen tanto que el aire ya no puede sostenerlas. La niebla es una nube a ras del suelo y no cuenta como precipitación.",
+   "cifras": [
+    [
+     "Parte de la evaporación que viene del mar",
+     "el 86 %"
+    ],
+    [
+     "Géneros de nubes",
+     "10"
+    ],
+    [
+     "Año de la clasificación de Howard",
+     "1802"
+    ]
+   ],
+   "fis": "Al evaporarse, el agua absorbe calor; al condensarse en las nubes lo devuelve. Ese calor latente es el combustible de las tormentas y los huracanes. Es también una de las formas en que la atmósfera lleva calor del ecuador a los polos.",
+   "hitos": [
+    "wang",
+    "arth",
+    "qinj",
+    "howa",
+    "jiqi"
+   ],
+   "cien": [
+    "core"
+   ],
+   "deb": "",
+   "fu": [
+    "wp-ciclo-agua",
+    "wp-nube-meteo",
+    "wp-precipitacion"
+   ]
+  },
+  {
+   "id": "hura",
+   "n": "Tormentas y huracanes",
+   "facil": "Un huracán es una máquina de calor: toma la energía del mar caliente y la convierte en viento.",
+   "tx": "Los huracanes, llamados tifones en el Pacífico occidental y ciclones en el Índico, nacen sobre mares tropicales de al menos 26 o 27 grados. El aire húmedo sube, su vapor se condensa y suelta calor, el aire calentado sube más deprisa y desde abajo entra más aire húmedo. La rotación de la Tierra hace que el conjunto gire: en sentido contrario a las agujas del reloj en el hemisferio norte. En el centro queda el ojo, una zona de calma. Necesitan además poco cambio del viento con la altura. Se debilitan sobre tierra o sobre aguas frías porque pierden su combustible. Lo que más mata suele ser la marea de tormenta: el viento empuja el mar contra la costa.",
+   "cifras": [
+    [
+     "Temperatura mínima del mar para formarse",
+     "unos 26 a 27 °C"
+    ],
+    [
+     "Huracán de categoría 1",
+     "viento sostenido desde 119 km/h"
+    ],
+    [
+     "Huracán de categoría 5",
+     "desde 252 km/h"
+    ],
+    [
+     "Ciclón más mortífero registrado",
+     "Bhola, 1970: al menos 300.000 muertes"
+    ]
+   ],
+   "fis": "El daño del viento crece mucho más deprisa que su velocidad, porque la fuerza que ejerce el viento aumenta con el cuadrado de la velocidad. Un aire más cálido puede contener cerca de un 7 % más de vapor de agua por cada grado, según la relación de Clausius-Clapeyron: por eso se espera que las tormentas de un mundo más cálido den más lluvia.",
+   "hitos": [
+    "hura",
+    "redf",
+    "vine",
+    "saff",
+    "bhol",
+    "fuji",
+    "tiro"
+   ],
+   "cien": [],
+   "deb": "Cuánto influye el calentamiento actual en el número de huracanes es todavía objeto de estudio; hay más acuerdo en que aumenta su lluvia y la proporción de los más intensos.",
+   "fu": [
+    "wp-ciclon-tropical",
+    "wp-saffir",
+    "wp-marea-tormenta"
+   ]
+  },
+  {
+   "id": "ocea",
+   "n": "Los océanos y sus corrientes",
+   "facil": "El mar es el gran depósito de calor del planeta y lo reparte con sus corrientes.",
+   "tx": "Los vientos mueven las corrientes de superficie, como la del Golfo, que lleva agua cálida desde el golfo de México hacia el Atlántico norte y suaviza el clima del noroeste de Europa. Debajo funciona una circulación lenta movida por diferencias de temperatura y de sal: el agua fría y salada del Atlántico norte se hunde y recorre los fondos de todos los océanos. Se le llama la cinta transportadora oceánica. En el Pacífico ecuatorial, cada dos a siete años, los alisios se debilitan y el agua caliente se desplaza hacia América: es El Niño, que cambia lluvias y sequías en medio mundo. Su fase opuesta, con alisios fuertes y agua fría frente a Perú, es La Niña.",
+   "cifras": [
+    [
+     "Frecuencia de El Niño",
+     "cada dos a siete años, de forma irregular"
+    ],
+    [
+     "Duración de un episodio",
+     "de nueve meses a dos años"
+    ]
+   ],
+   "fis": "La densidad del agua de mar depende de su temperatura y de su sal: la fría y salada es más densa y se hunde. El océano superficial y la atmósfera se empujan mutuamente: en El Niño, menos viento significa agua más caliente en el este; agua más caliente significa todavía menos viento.",
+   "hitos": [
+    "fran",
+    "walk",
+    "jbje",
+    "ande"
+   ],
+   "cien": [],
+   "deb": "Los especialistas discuten si la circulación profunda del Atlántico se está debilitando con el calentamiento, cuánto y con qué riesgo de colapso.",
+   "fu": [
+    "wp-corriente-golfo",
+    "wp-circulacion-termohalina",
+    "wp-enso",
+    "wp-cambio-climatico"
+   ]
+  },
+  {
+   "id": "bosq",
+   "n": "Los bosques y el clima",
+   "facil": "Los árboles beben agua del suelo y la sueltan al aire: un bosque fabrica lluvia.",
+   "tx": "Un árbol grande de la selva amazónica puede soltar unos mil litros de agua al día por sus hojas. Un metro cuadrado de bosque evapora unas ocho veces más agua que uno de mar, por las muchas capas de hojas. Ese vapor viaja por el aire y vuelve a caer como lluvia lejos de allí: son los «ríos voladores» que riegan el sur de Sudamérica. Los bosques guardan además carbono en su madera y en su suelo. Su color oscuro absorbe más luz que la nieve o la tierra desnuda. Cuando se talan, la lluvia que generaban falta en otras tierras.",
+   "cifras": [
+    [
+     "Agua que suelta al día un árbol grande del Amazonas",
+     "unos 1.000 litros"
+    ],
+    [
+     "Evaporación de un bosque frente al mar",
+     "unas ocho veces más por metro cuadrado"
+    ],
+    [
+     "Amazonía deforestada en 2022",
+     "cerca del 20 %, con otro 6 % muy degradado"
+    ]
+   ],
+   "fis": "El albedo es la parte de la luz del Sol que una superficie refleja, de 0 a 1. El hielo refleja mucho; el bosque y el mar, poco. Al transpirar, los árboles enfrían el aire como el sudor enfría la piel.",
+   "hitos": [
+    "riov",
+    "muve"
+   ],
+   "cien": [
+    "maat"
+   ],
+   "deb": "Los científicos discuten a partir de qué grado de deforestación, entre el 20 y el 40 % según los estudios, una parte del Amazonas dejaría de producir su propia lluvia y se convertiría en sabana.",
+   "fu": [
+    "wp-rio-volador",
+    "wp-albedo",
+    "wp-amazonia"
+   ]
+  },
+  {
+   "id": "mare",
+   "n": "La Luna, la gravedad y las mareas",
+   "facil": "La Luna tira más del lado de la Tierra que tiene más cerca que del lado opuesto: así estira los océanos.",
+   "tx": "La gravedad de la Luna es un poco más fuerte en la cara de la Tierra que mira hacia ella y un poco más débil en la cara opuesta. Esa diferencia, la fuerza de marea, estira la Tierra y forma dos abultamientos de agua, uno a cada lado. Como la Tierra gira bajo ellos, en la mayoría de las costas hay dos pleamares y dos bajamares al día. La Luna tarda unas 24 horas y 50 minutos en volver al mismo punto del cielo: por eso las mareas se retrasan cada día. El Sol también produce mareas, de un 46 % de la fuerza de las lunares. En luna nueva y luna llena el Sol y la Luna tiran en línea y las mareas son mayores (mareas vivas); en cuarto creciente y menguante se contrarrestan (mareas muertas). La forma de cada costa amplifica o apaga la marea: en la bahía de Fundy, en Canadá, sube unos 16 metros; la media mundial es de un metro.",
+   "cifras": [
+    [
+     "Periodo de la marea principal",
+     "unas 12 horas y 25 minutos"
+    ],
+    [
+     "Fuerza de marea del Sol",
+     "un 46 % de la de la Luna"
+    ],
+    [
+     "Marea en la bahía de Fundy",
+     "unos 16 m"
+    ],
+    [
+     "Marea media en el mundo",
+     "un metro"
+    ]
+   ],
+   "fis": "La fuerza de marea no depende de lo fuerte que atrae un astro, sino de cuánto cambia esa atracción de un lado a otro de la Tierra. El Sol atrae mucho más que la Luna, pero está tan lejos que la diferencia entre las dos caras de la Tierra es menor. Newton lo explicó en 1687 con su ley de la gravitación.",
+   "hitos": [
+    "bede",
+    "abum",
+    "qian"
+   ],
+   "cien": [
+    "prin"
+   ],
+   "deb": "",
+   "fu": [
+    "wp-marea",
+    "wp-fuerza-marea",
+    "wp-fundy"
+   ]
+  },
+  {
+   "id": "sist",
+   "n": "El clima como sistema",
+   "facil": "El clima es el tiempo de muchos años. Depende del Sol, del aire, del mar, del hielo y de la vida, que se influyen unos a otros.",
+   "tx": "Sin efecto invernadero la Tierra tendría una temperatura media de unos 18 grados bajo cero, en lugar de unos 14 o 15 sobre cero: el vapor de agua, el dióxido de carbono y el metano retienen parte del calor que la superficie emite. El clima cambia por causas naturales: los ritmos de la órbita marcan las glaciaciones, los volcanes como el Tambora lo enfrían por unos años, El Niño lo altera de un año a otro. Las retroalimentaciones amplifican o frenan los cambios: menos hielo refleja menos luz y calienta más; un aire más cálido guarda más vapor, que también calienta. Desde la Revolución Industrial la quema de carbón, petróleo y gas ha aumentado el dióxido de carbono del aire en cerca de un 50 %. La temperatura media ha subido cerca de 1,5 grados. Es el consenso de la ciencia del clima, que reúne y evalúa el IPCC.",
+   "cifras": [
+    [
+     "Temperatura media sin efecto invernadero",
+     "unos −18 °C"
+    ],
+    [
+     "Temperatura media en el siglo XX",
+     "unos 14 °C"
+    ],
+    [
+     "Aumento del dióxido de carbono desde 1750",
+     "cerca del 50 % (dato de 2022)"
+    ],
+    [
+     "Máximo de dióxido de carbono en Mauna Loa, mayo de 2026",
+     "unas 432 partes por millón"
+    ],
+    [
+     "Año más cálido registrado hasta 2024",
+     "2024, con unos 1,6 °C sobre 1850"
+    ]
+   ],
+   "fis": "La Tierra recibe energía del Sol como luz y la devuelve al espacio como calor infrarrojo. Si algo retiene una parte de ese calor, la superficie se calienta hasta que vuelve a equilibrar lo que entra con lo que sale. Toda materia emite más calor cuanto más caliente está: por eso el sistema siempre busca un nuevo equilibrio.",
+   "hitos": [
+    "shen",
+    "tamb",
+    "foot",
+    "tynd",
+    "arrh",
+    "mila",
+    "mana",
+    "lore"
+   ],
+   "cien": [
+    "keel",
+    "ipcc",
+    "ozon"
+   ],
+   "deb": "El aumento de la temperatura y su origen humano no se discuten en la ciencia del clima. Lo que sigue en estudio es la sensibilidad exacta del clima al dióxido de carbono, la respuesta de las nubes y en qué punto se cruzarían umbrales como el deshielo de Groenlandia o el del Amazonas. Las decisiones sobre qué hacer son políticas: este atlas explica, no prescribe.",
+   "fu": [
+    "wp-efecto-invernadero",
+    "wp-retroalimentaciones",
+    "wp-cambio-climatico",
+    "scripps-2026",
+    "noaa-co2"
+   ]
+  }
+ ]
+}

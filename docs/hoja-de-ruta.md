@@ -5,17 +5,17 @@
 **Documento de planificación estratégica y metodológica. Aprobado en diciembre de 2026 (versión 0.9.38).**
 **Punto de partida: versión 0.9.37.**
 
-## Estado de las fases (versión 4.0.19, 24 de diciembre de 2026)
+## Estado de las fases (versión 4.0.20, 24 de diciembre de 2026)
 
 | Fase | Versiones | Estado |
 |---|---|---|
 | I. Consolidación de los fundamentos | 1.0.0 a 1.0.26 | Abierta en paralelo a las siguientes. Pendientes: usos fechados de 34 lenguas, el seguimiento de las fronteras de 2026, el informe de revisión continua, la prueba del criterio «en espera» del portero, la capa de Síncelo del Enoc griego y la revisión por especialistas. |
 | II. Las artes | 2.0.0 a 2.0.18 | Cerrada con un primer lote en música (103 hitos), arte (71) y arquitectura (57); abierta a ampliaciones. |
-| III. Ciencia, tecnología y computación | 3.0.0 a 3.0.23 | Cerrada con un primer lote: ciencias (58 hitos), tecnología (49), computación (37), lenguajes de programación (38) e inteligencia artificial (126); abierta a ampliaciones. Los pendientes de cada capítulo están en la hoja de ruta de la portada. |
+| III. Ciencia, tecnología y computación | 3.0.0 a 3.0.23 | Cerrada con un primer lote: ciencias (58 hitos), tecnología (49), computación (37), lenguajes de programación (38) e inteligencia artificial (126); abierta. En la 4.0.20 se suma un sexto capítulo, «El clima y la Tierra» (40 hitos y 8 fichas); abierta a ampliaciones. Los pendientes de cada capítulo están en la hoja de ruta de la portada. |
 | IV. La vida, el cuerpo y la medicina | 4.0.0 en adelante | En curso: historia de la medicina (82 hitos), el cuerpo humano (8 sistemas y 8 etapas de la vida, 4.0.6) y «Entender la salud» (18 fichas, 4.0.7). Primer lote de los tres capítulos. Pendiente de revisión por profesionales. |
 | V. La curiosidad | 5.0 | Por empezar. |
 
-Los cruces entre disciplinas (`datos/cruces.json`) suman 175. La tabla de la Fase I que sigue es la de la versión 1.0.11 y se conserva como registro; lo hecho después está en el registro de cambios.
+Los cruces entre disciplinas (`datos/cruces.json`) suman 184. La tabla de la Fase I que sigue es la de la versión 1.0.11 y se conserva como registro; lo hecho después está en el registro de cambios.
 
 ## 1. Definición del proyecto
 
@@ -233,6 +233,12 @@ El propósito no es decidir cuál es el mejor lenguaje, sino entender por qué e
 Antecedentes filosóficos, lógica y computabilidad, IA simbólica, redes neuronales, aprendizaje automático y profundo, modelos generativos, sistemas de agentes, robótica inteligente, limitaciones técnicas y epistemológicas. Experiencias didácticas que no exijan formación matemática avanzada. Se distinguen las capacidades demostradas de las afirmaciones comerciales, las predicciones y las especulaciones.
 
 ---
+
+### 3.6. El clima y la Tierra
+
+Aprobado el 24 de diciembre de 2026, a propuesta del autor. La presión y el viento, las nubes y la lluvia, los huracanes, los océanos y sus corrientes, la influencia de los bosques, la Luna con la gravedad y las mareas, el clima como sistema de partes conectadas. Ocho fichas explican cómo funciona; la línea del tiempo cuenta quién aprendió a leerlo, con equilibrio entre culturas (los nilómetros de Egipto, los términos solares de China, los monzones del océano Índico, las Pléyades de los Andes, el observatorio de Belén en La Habana). Sobre el calentamiento actual se da lo que establece la ciencia y se marcan como debate solo los puntos discutidos; lo político queda fuera. Terremotos y volcanes, salvo su efecto en el clima, quedan para otro capítulo.
+
+**Aprendizaje:** simulaciones de la presión con la altura, las mareas según la Luna y el Sol, el efecto de Coriolis y un balance de energía sencillo para el efecto invernadero.
 
 # Fase IV
 ## Versión 4.0.xx: la vida, el cuerpo y la medicina

@@ -1,5 +1,12 @@
 # Registro de cambios
 
+## v4.0.20 · 2026-12-24 · El clima y la Tierra
+
+- Nuevo capítulo de Las ciencias, «El clima y la Tierra», en la página Las ciencias y con página de consulta propia (clima/). Ocho fichas explican cómo funcionan la atmósfera y la presión, el viento y la gran circulación, las nubes y la lluvia, las tormentas y los huracanes, los océanos y sus corrientes, los bosques, la Luna con las mareas y el clima como sistema, con cifras, la física de cada fenómeno y los debates abiertos.
+- Primer lote de 40 hitos de 9 zonas del mundo, con 7 vínculos, 6 campos y 9 protagonistas: de la Meteorológica de Aristóteles, la lluvia medida en la India, los términos solares chinos, Hipalo y el monzón, el nilómetro de Roda, Shen Kuo e Ibn Mayid a las Pléyades de los Andes, el padre Viñes y el primer aviso de huracán en el observatorio de Belén, Eunice Foote, el ciclón Bhola, la Gran Muralla Verde y los ríos voladores del Amazonas.
+- Nueve cruces nuevos con las otras disciplinas (184 en total): del barómetro de Torricelli al aviso de huracán, la gravedad de Newton y las mareas, de Arrhenius a la curva de Keeling, pronosticar con máquinas, entre otros. El buscador indexa el capítulo y sus fichas.
+- Sobre el calentamiento actual se da lo que establece la ciencia; se marcan como debate solo los puntos que se discuten. Explica, no prescribe.
+
 ## v4.0.19 · 2026-12-24 · Ilustración de «Historia de la tecnología»
 
 - «Historia de la tecnología» estrena ilustración de cabecera: la Estación Espacial Internacional en órbita sobre la Tierra, en tonos dorados. La creó el autor con ChatGPT y es de dominio público. Se sirve en WebP (66 KB).

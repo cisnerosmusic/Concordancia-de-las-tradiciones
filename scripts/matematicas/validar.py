@@ -103,13 +103,25 @@ def validar(D, raiz=RAIZ):
             elif f not in hfu: e('persona %s: la fuente %s no es de ninguno de sus hitos (las fichas resumen sus hitos)' % (i, f))
             usadas.add(f)
         estilo('persona ' + i, {k: v for k, v in x.items() if isinstance(v, str)})
+    # fichas explicativas (solo en algunos temas, como el clima): cada una cita fuentes del tema y hitos existentes
+    for x in D.get('fichas', []):
+        i = x.get('id', '?')
+        for k in ('n', 'facil', 'tx', 'fu'):
+            if x.get(k) in (None, '', []): e('ficha %s: falta «%s»' % (i, k))
+        for h in x.get('hitos', []):
+            if h not in hid: e('ficha %s: el hito %s no existe' % (i, h))
+        for f in x.get('fu', []):
+            if f not in fu: e('ficha %s: la fuente %s no existe' % (i, f))
+            usadas.add(f)
+        estilo('ficha ' + i, {k: v for k, v in x.items() if isinstance(v, str)})
+        for c in x.get('cifras', []): estilo('ficha ' + i, {'cifras': ' '.join(c)})
     for f in fu:
         if f not in usadas: e('la fuente %s no se usa' % f)
     return err
 
 if __name__ == '__main__':
     mal = False
-    for ruta in sys.argv[1:] or ['datos/matematicas.json', 'datos/dinero.json', 'datos/musica.json', 'datos/arte.json', 'datos/arquitectura.json', 'datos/ciencia.json', 'datos/tecnologia.json', 'datos/computacion.json', 'datos/programacion.json', 'datos/ia.json', 'datos/medicina.json']:
+    for ruta in sys.argv[1:] or ['datos/matematicas.json', 'datos/dinero.json', 'datos/musica.json', 'datos/arte.json', 'datos/arquitectura.json', 'datos/ciencia.json', 'datos/tecnologia.json', 'datos/computacion.json', 'datos/programacion.json', 'datos/ia.json', 'datos/clima.json', 'datos/medicina.json']:
         D = json.load(open(os.path.join(RAIZ, ruta), encoding='utf-8'))
         err = validar(D)
         for m in err: print('ERROR', ruta, m)

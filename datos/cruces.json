@@ -4393,6 +4393,261 @@
     "wp-paracelso",
     "wp-iatroquimica"
    ]
+  },
+  {
+   "id": "clpb",
+   "t": "Del barómetro de Torricelli al aviso de huracán",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "ciencia",
+     "id": "torr",
+     "n": "El barómetro de Torricelli"
+    },
+    {
+     "k": "clima",
+     "id": "vine",
+     "n": "El padre Viñes avisa del primer huracán"
+    }
+   ],
+   "fu": [
+    "wp-torricelli",
+    "wp-vines"
+   ],
+   "tx": "El tubo de mercurio de Torricelli, de 1643, se convirtió en el instrumento central de la meteorología: la presión que baja anuncia la tormenta. Más de dos siglos después, en La Habana, Viñes analizó los registros del barómetro del observatorio de Belén junto con las nubes y el oleaje para dar el primer aviso de huracán."
+  },
+  {
+   "id": "clpv",
+   "t": "Tres maneras de medir la lluvia",
+   "tipo": "paralelo",
+   "de": [
+    {
+     "k": "clima",
+     "id": "arth",
+     "n": "La lluvia medida en la India"
+    },
+    {
+     "k": "clima",
+     "id": "qinj",
+     "n": "Los pluviómetros de Qin Jiushao"
+    },
+    {
+     "k": "ciencia",
+     "id": "core",
+     "n": "Los pluviómetros de Corea"
+    }
+   ],
+   "fu": [
+    "wp-pluviometro",
+    "wp-cheugugi"
+   ],
+   "tx": "La India del Arthashastra, la China de Qin Jiushao y la Corea de Sejong midieron la lluvia con recipientes por la misma razón práctica: prever las cosechas y repartir los impuestos. No consta que una copiara a otra."
+  },
+  {
+   "id": "clpr",
+   "t": "Los primeros servicios del tiempo",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "ciencia",
+     "id": "fitz",
+     "n": "FitzRoy inventa el pronóstico"
+    },
+    {
+     "k": "clima",
+     "id": "vine",
+     "n": "El padre Viñes avisa del primer huracán"
+    },
+    {
+     "k": "clima",
+     "id": "imdi",
+     "n": "Nace el servicio meteorológico de la India"
+    }
+   ],
+   "fu": [
+    "wp-fitzroy",
+    "wp-vines",
+    "wp-cronologia-meteo"
+   ],
+   "tx": "En apenas quince años, gracias al telégrafo, nacieron los avisos del tiempo en tres lugares: FitzRoy en Gran Bretaña en 1861, el observatorio de Belén en La Habana y el servicio meteorológico de la India, los dos en 1875. En los tres casos el motivo fue salvar barcos y cosechas."
+  },
+  {
+   "id": "clgr",
+   "t": "De la gravedad de Newton a las tablas de mareas",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "ciencia",
+     "id": "prin",
+     "n": "Los Principia de Newton"
+    },
+    {
+     "k": "clima",
+     "id": "bede",
+     "n": "Beda y las mareas"
+    },
+    {
+     "k": "clima",
+     "id": "abum",
+     "n": "Abu Maʿshar y la Luna que mueve el mar"
+    },
+    {
+     "k": "clima",
+     "id": "qian",
+     "n": "La tabla de mareas del Qiantang"
+    }
+   ],
+   "fu": [
+    "wp-principia",
+    "wp-marea"
+   ],
+   "tx": "Durante siglos Beda, Abu Maʿshar y los autores de la tabla del Qiantang relacionaron las mareas con la Luna o las predijeron por su ritmo. En 1687 los Principia de Newton dieron la causa: la gravitación de la Luna y del Sol. El saber práctico de los puertos llegó antes que la explicación."
+  },
+  {
+   "id": "clco",
+   "t": "Del dióxido de carbono de Arrhenius a la curva de Keeling",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "clima",
+     "id": "arrh",
+     "n": "Arrhenius calcula el calentamiento"
+    },
+    {
+     "k": "clima",
+     "id": "mana",
+     "n": "Manabe simula el clima"
+    },
+    {
+     "k": "ciencia",
+     "id": "keel",
+     "n": "La curva de Keeling"
+    },
+    {
+     "k": "ciencia",
+     "id": "ipcc",
+     "n": "El IPCC y el clima"
+    }
+   ],
+   "fu": [
+    "wp-historia-cc",
+    "wp-keeling",
+    "wp-ipcc"
+   ],
+   "tx": "Arrhenius calculó en 1896 lo que pasaría si cambiaba el dióxido de carbono; Keeling midió desde 1958 que estaba subiendo; Manabe lo metió en un modelo del clima en 1967. Con esas piezas trabaja desde 1988 el IPCC, que reúne y evalúa lo que publica la ciencia del clima."
+  },
+  {
+   "id": "clmq",
+   "t": "Pronosticar con máquinas",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "clima",
+     "id": "bjer",
+     "n": "Bjerknes: el tiempo se puede calcular"
+    },
+    {
+     "k": "ciencia",
+     "id": "char",
+     "n": "La primera predicción por computadora"
+    },
+    {
+     "k": "clima",
+     "id": "lore",
+     "n": "Lorenz y el efecto mariposa"
+    },
+    {
+     "k": "ia",
+     "id": "grap",
+     "n": "El tiempo de mañana"
+    },
+    {
+     "k": "ia",
+     "id": "flod",
+     "n": "Avisos de inundación en todo el mundo"
+    }
+   ],
+   "fu": [
+    "wp-cronologia-meteo",
+    "wp-nwp",
+    "wp-lorenz",
+    "sci-graphcast",
+    "g-flood"
+   ],
+   "tx": "Bjerknes propuso en 1904 calcular el tiempo con las leyes de la física. La primera predicción por computadora llegó en 1950. Lorenz mostró en 1961 que el caos pone un límite a cuántos días se puede prever. En los años veinte de este siglo los modelos de inteligencia artificial aprendieron a pronosticar el tiempo y las inundaciones a partir de décadas de datos."
+  },
+  {
+   "id": "clvi",
+   "t": "Navegar con el viento, moler con el viento",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "clima",
+     "id": "hipa",
+     "n": "Hipalo y el viento del monzón"
+    },
+    {
+     "k": "clima",
+     "id": "majd",
+     "n": "Ibn Mayid, el maestro de los monzones"
+    },
+    {
+     "k": "tecnologia",
+     "id": "moli",
+     "n": "Molinos de agua y de viento"
+    }
+   ],
+   "fu": [
+    "wp-hipalo",
+    "wp-ibn-majid",
+    "wp-windmill"
+   ],
+   "tx": "Los mismos vientos regulares que llevaban los barcos del mar Rojo a la India y que Ibn Mayid enseñó a usar movieron también, en tierra, los molinos de viento, descritos por primera vez con seguridad en Sistán, entre Irán y Afganistán, hacia el siglo IX. Conocer el viento era una técnica de transporte y de energía."
+  },
+  {
+   "id": "clar",
+   "t": "Plantar árboles contra el desierto",
+   "tipo": "paralelo",
+   "de": [
+    {
+     "k": "ciencia",
+     "id": "maat",
+     "n": "El Movimiento Cinturón Verde"
+    },
+    {
+     "k": "clima",
+     "id": "muve",
+     "n": "La Gran Muralla Verde"
+    }
+   ],
+   "fu": [
+    "wp-greenbelt",
+    "wp-muralla-verde"
+   ],
+   "tx": "Wangari Maathai fundó en Kenia en 1977 el Movimiento Cinturón Verde; la Unión Africana aprobó en 2007 la Gran Muralla Verde del Sahel. Los dos buscan lo mismo con escalas distintas: recuperar tierras plantando árboles con las comunidades locales."
+  },
+  {
+   "id": "clnb",
+   "t": "La nube: de Howard a los centros de datos",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "clima",
+     "id": "howa",
+     "n": "Howard da nombre a las nubes"
+    },
+    {
+     "k": "computacion",
+     "id": "nube",
+     "n": "La nube"
+    }
+   ],
+   "fu": [
+    "wp-howard",
+    "wp-nube-meteo",
+    "wp-nube"
+   ],
+   "tx": "La palabra que Luke Howard ordenó en latín en 1802 para el cielo pasó a nombrar, dos siglos después, los centros de datos que guardan y procesan la información de medio mundo. El parecido es solo de nombre; el paso de una a otra es una metáfora."
   }
  ],
  "fuentes": [
@@ -7532,6 +7787,193 @@
     "desconocido": "artículo colaborativo, sin año"
    },
    "enlace": "https://en.wikipedia.org/wiki/Jabir_ibn_Hayyan",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-torricelli",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Evangelista Torricelli",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Evangelista_Torricelli",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-vines",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Benito Viñes",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Benito_Vi%C3%B1es",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "wp-pluviometro",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Rain gauge",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Rain_gauge",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "wp-cheugugi",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Cheugugi",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Cheugugi",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-fitzroy",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Robert FitzRoy",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Robert_FitzRoy",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-cronologia-meteo",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Timeline of meteorology",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Timeline_of_meteorology",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "wp-marea",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Tide",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Tide",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "wp-historia-cc",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "History of climate change science",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/History_of_climate_change_science",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "wp-ipcc",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Intergovernmental Panel on Climate Change",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Intergovernmental_Panel_on_Climate_Change",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-lorenz",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Edward Norton Lorenz",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Edward_Norton_Lorenz",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "wp-hipalo",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Hippalus",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Hippalus",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "wp-ibn-majid",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Ahmad ibn Majid",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Ahmad_ibn_Majid",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "wp-windmill",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Windmill",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Windmill",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
+  },
+  {
+   "id": "wp-muralla-verde",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Great Green Wall (Africa)",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Great_Green_Wall_(Africa)",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "wp-howard",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Luke Howard (meteorologist)",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Luke_Howard_(meteorologist)",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "wp-nube-meteo",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Cloud",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Cloud",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "wp-nube",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Cloud computing",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Cloud_computing",
    "licencia": "CC BY-SA 4.0; se cita y se resume",
    "consulta": "2026-12-22"
   }

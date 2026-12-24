@@ -56,6 +56,9 @@ def main():
         s = sub1('index.html', r'Hecho, de la %s\.0 a la %s\.' % (re.escape(serie(pv)), e), 'Hecho, de la %s.0 a la %s.' % (serie(v), v), s)
     if c.get('li'):
         m = re.search(r'<li><strong>[^<]*</strong> \(%s\)' % e, s)
+        if not m:  # la versión anterior no tuvo línea propia: se busca la última línea de la serie en curso
+            ms = list(re.finditer(r'<li><strong>[^<]*</strong> \(%s\.\d+\)' % re.escape(serie(pv)), s))
+            m = ms[-1] if ms else None
         if not m: sys.exit('No encuentro en la hoja de ruta la línea de la versión %s' % pv)
         j = s.index('</li>', m.start()) + 5
         s = s[:j] + '\n' + c['li'] + s[j:]
