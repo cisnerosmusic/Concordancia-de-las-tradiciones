@@ -1,5 +1,10 @@
 # Registro de cambios
 
+## v4.0.24 · 2026-12-24 · Imagen del camino de la madera
+
+- El camino «¿De qué está hecha la madera?» tiene su ilustración de cabecera: un tronco cortado que se abre en la trama ampliada de sus fibras.
+- La carpeta img/caminos/ queda registrada en las licencias como ilustraciones del autor hechas con ChatGPT, de dominio público.
+
 ## v4.0.23 · 2026-12-24 · ¿De qué está hecha la madera?
 
 - La ficha «Los bosques y el clima» incluye la lectura «¿De qué está hecha la madera?». Cuenta por qué la mayor parte de la masa seca de un árbol llega del aire, en forma de dióxido de carbono, y no del suelo.

@@ -1,6 +1,6 @@
 # El mundo moderno: plan del capítulo (serie 0.9)
 
-Versión 4.0.23 · 24 de diciembre de 2026
+Versión 4.0.24 · 24 de diciembre de 2026
 
 ## Por qué un capítulo propio
 
@@ -148,6 +148,7 @@ Desde la Revolución industrial los acontecimientos se multiplican (revoluciones
 | 128 | 4.0.21 | Ilustración del clima |
 | 129 | 4.0.22 | Gráfico de nubes |
 | 130 | 4.0.23 | Lectura de la madera |
+| 131 | 4.0.24 | Imagen del camino de la madera |
 | más adelante | hecho | Los dos temas transversales del cierre, matemáticas y dinero (0.9.30 a 0.9.35) |
 
 ## Etapas de la línea del tiempo (0.9.1)

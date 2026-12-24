@@ -3532,6 +3532,10 @@
   {
    "id": "madera",
    "t": "¿De qué está hecha la madera?",
+   "img": {
+    "f": "de-que-esta-hecha-la-madera",
+    "alt": "Un tronco cortado muestra sus anillos y su corteza; de un lado, la madera se abre en una trama ampliada de fibras y conductos, como vista al microscopio."
+   },
    "q": "Si un árbol enorme crece en el mismo trozo de tierra durante siglos, ¿de dónde saca toda esa materia?",
    "intro": "Es una pregunta que parece tener una respuesta obvia: de la tierra. La respuesta real es otra, sorprendente, que tardó más de siglo y medio en armarse. Este camino va del sauce de un químico de Bruselas a lo que ocurre dentro de las hojas. Termina en el interior de las estrellas.",
    "etapas": [
