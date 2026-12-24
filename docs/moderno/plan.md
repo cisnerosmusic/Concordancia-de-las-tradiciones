@@ -1,6 +1,6 @@
 # El mundo moderno: plan del capítulo (serie 0.9)
 
-Versión 4.0.10 · 23 de diciembre de 2026
+Versión 4.0.11 · 24 de diciembre de 2026
 
 ## Por qué un capítulo propio
 
@@ -135,6 +135,7 @@ Desde la Revolución industrial los acontecimientos se multiplican (revoluciones
 | 115 | 4.0.8 | Fuera el caso de Cuba |
 | 116 | 4.0.9 | Entrada a «La vida» en la portada |
 | 117 | 4.0.10 | Ilustraciones de cabecera de La vida |
+| 118 | 4.0.11 | Buscador ampliado |
 | más adelante | hecho | Los dos temas transversales del cierre, matemáticas y dinero (0.9.30 a 0.9.35) |
 
 ## Etapas de la línea del tiempo (0.9.1)

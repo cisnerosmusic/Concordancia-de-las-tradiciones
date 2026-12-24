@@ -1348,14 +1348,44 @@ for m in TEM['orishas_tradiciones']:
     doc('t', '%s (%s)' % (m['tradicion'], m['pais']), 'Los orishas cruzan el Atlántico', m['rasgos'], [m.get('origen', '')], '#orishas')
 for m in TEM['orishas_santos']:
     doc('t', m['orisha'], 'Los orishas cruzan el Atlántico · santos', '%s. Cuba: %s. Brasil: %s.' % (m['ambito'], m['cuba'], m['brasil']), [], '#orishas')
+# las historias de cada disciplina (hitos, campos, vínculos y protagonistas), los cruces y la Fase IV
+HIST_B = [(MAT, 'matematicas', 'Historia de las matemáticas'), (DIN, 'dinero', 'El dinero'), (MUS, 'musica', 'Historia de la música'), (ART, 'arte', 'Historia del arte'),
+          (ARQ, 'arquitectura', 'Historia de la arquitectura'), (CIE, 'ciencia', 'Historia de las ciencias'), (TEC, 'tecnologia', 'Historia de la tecnología'),
+          (COM, 'computacion', 'Historia de la computación'), (PRG, 'programacion', 'Historia de los lenguajes de programación'), (IAD, 'ia', 'Historia de la inteligencia artificial'),
+          (MED, 'medicina', 'Historia de la medicina')]
+NOMB_T = {}
+for T_, k_, nt_ in HIST_B:
+    TZ_ = {z['id']: z['n'] for z in T_['zonas']}
+    for h in T_['hitos']:
+        NOMB_T[(k_, h['id'])] = h['t']
+        doc('i', h['t'], '%s · %s · %s' % (nt_, TZ_.get(h['z'], ''), tm_fecha(h)), h['tx'], [], '%s/#%s' % (k_, h['id']))
+    for r in T_.get('ramas', []):
+        doc('b', r['n'], '%s · campo' % nt_, (r.get('facil', '') + ' ' + r.get('tx', '')).strip(), r.get('sub', []), '%s/#r-%s' % (k_, r['id']))
+    for v in T_.get('vinculos', []):
+        doc('b', v['t'], '%s · vínculo' % nt_, v['tx'], [], '%s/#v-%s' % (k_, v['id']))
+    for x in T_.get('personas', []):
+        doc('p', x['n'], '%s · %s · %s' % (nt_, TZ_.get(x['z'], ''), x['cuando']), x['tx'], [], '%s/#p-%s' % (k_, x['id']))
+for c in jl('datos/cruces.json')['cruces']:
+    ee = [e for e in c['de'] if (e['k'], e['id']) in NOMB_T]
+    doc('x', c['t'], 'Cruce entre disciplinas · ' + ' ↔ '.join(e['n'] for e in c['de']), c['tx'], [e['k'] for e in c['de']], '%s/#%s' % (ee[0]['k'], ee[0]['id']) if ee else '')
+for x in CUE['sistemas']:
+    doc('v', x['n'], 'La vida · el cuerpo humano', ' '.join([x['facil'], x['tx'], x['evol'], x['quim'], x['hist']]), [c[0] for c in x.get('cifras', [])], 'vida/#cu-%s' % x['id'])
+for x in CUE['etapas']:
+    doc('v', x['n'], 'La vida · las etapas de la vida · %s' % x['cuando'], x['tx'] + ' ' + ' '.join(x.get('hitos', [])), [], 'vida/#cu-%s' % x['id'])
+SGN = {g['id']: g['n'] for g in SAL['grupos']}
+for x in SAL['temas']:
+    doc('v', x['n'], 'La vida · Entender la salud · %s' % SGN[x['g']], ' '.join([x['facil'], x['tx'], x.get('hist', '')]), [], 'vida/#sa-%s' % x['id'])
+for slug_, n_, d_ in (('kariko', 'Katalin Karikó: la ciencia que no se rinde', 'La bioquímica húngara del ARN mensajero: de Kisújszállás al Nobel de 2023, pasando por los rechazos, Drew Weissman y las vacunas de 2020.'),
+                      ('joshi', 'Anandibai Joshi, la médica que cruzó el mundo', 'De Kalyan a Filadelfia: casada a los nueve años, se tituló en medicina en 1886, una de las dos primeras médicas de la India.')):
+    doc('v', n_, 'La vida · retrato', d_, ['retrato', 'ciencia viva'], 'vida/%s/' % slug_)
 # las lenguas habladas del mundo no van en este índice: el buscador las lee, solo si hace falta, de datos/lenguas/arbol.json y hablantes.json;
 # «g» son los glottocodes que ya tienen página propia en el capítulo, para no repetirlos
 SALIDA['buscador.json'] = json.dumps({'v': VERSION, 'd': BUS, 'g': sorted(GC_CAT)}, ensure_ascii=False, separators=(',', ':')) + '\n'
 
 BUSCAR_JS = r'''<script>
 (()=>{
-const TIPOS={k:'Caminos',f:'Fichas',r:'En las fichas',s:'Fuentes',e:'Pensamiento',q:'Preguntas',c:'Comparaciones',o:'Biblioteca',w:'Palabras',l:'Lenguas',h:'Lenguas del mundo',t:'Temas'};
-const PESO={k:6,f:6,l:12,e:4,s:4,q:3,c:3,o:3,w:3,t:2,r:1,h:1};
+const TIPOS={k:'Caminos',f:'Fichas',r:'En las fichas',s:'Fuentes',e:'Pensamiento',q:'Preguntas',c:'Comparaciones',o:'Biblioteca',w:'Palabras',l:'Lenguas',h:'Lenguas del mundo',t:'Temas',i:'Historias',p:'Protagonistas',b:'Campos y vínculos',x:'Cruces',v:'La vida'};
+const PESO={k:6,f:6,l:12,e:4,s:4,q:3,c:3,o:3,w:3,t:2,r:1,h:1,i:3,p:5,b:3,x:2,v:4};
 const $=s=>document.querySelector(s),inp=$('#q'),out=$('#res'),est=$('#est'),flt=$('#flt');
 // minúsculas, sin tildes ni puntos vocálicos; el resultado conserva la longitud del original para poder resaltar
 const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f\u0591-\u05c7\u0610-\u061a\u064b-\u065f\u0670\u02be\u02bf\u02bc\u2019\u02b9]/g,'').toLowerCase();
@@ -1428,10 +1458,10 @@ BUSCAR_CSS = '''<style>
 #res{list-style:none;padding:0}#res li{border-top:1px solid var(--p2);padding:14px 0 10px;margin:0}#res h3{font-size:21px;margin:2px 0 4px}#res h3 a{text-decoration:none}
 #res p{margin:0;font-size:16px}#res li>p:last-child{color:var(--mute)}mark{background:color-mix(in srgb,#B08D57 38%,transparent);color:var(--ink);border-radius:3px;padding:0 1px}
 </style>'''
-desc = 'Buscador del atlas: fichas, filas de cada ficha, fuentes, escuelas de pensamiento, preguntas, textos de la Biblioteca, palabras, lenguas y temas transversales.'
+desc = 'Buscador del atlas: fichas, filas de cada ficha, fuentes, escuelas de pensamiento, preguntas, textos de la Biblioteca, palabras, lenguas, temas transversales, las historias de cada disciplina, los cruces y La vida.'
 cuerpo = f'''{BUSCAR_CSS}<h1>Buscar en el atlas</h1>
-<p class="resp">Busca a la vez en las {len(FIG)} fichas y sus filas, las {len(FUENTES)} fuentes, las {len(ESC)} escuelas de pensamiento, la Biblioteca, las palabras, los temas transversales y las lenguas: las {len(LCAT['lenguas'])} del capítulo «El mundo en lenguajes» y las {_tot} lenguas habladas del mundo. No distingue mayúsculas ni tildes.</p>
-<form id="fb" role="search" action="./" method="get"><label for="q" class="salta">Buscar</label><input id="q" name="q" type="search" autocomplete="off" spellcheck="false" placeholder="Diluvio, Ziusudra, Gn 6:14, karma…" autofocus><button type="submit">Buscar</button></form>
+<p class="resp">Busca a la vez en las {len(FIG)} fichas y sus filas, las {len(FUENTES)} fuentes, las {len(ESC)} escuelas de pensamiento, la Biblioteca, las palabras, los temas transversales, los {sum(len(T_['hitos']) for T_, _, _ in HIST_B)} hitos de las historias (matemáticas, dinero, música, arte, arquitectura, ciencias, tecnología, computación, programación, inteligencia artificial y medicina) con sus campos y protagonistas, los cruces entre disciplinas, el cuerpo humano, «Entender la salud», los retratos y las lenguas: las {len(LCAT['lenguas'])} del capítulo «El mundo en lenguajes» y las {_tot} lenguas habladas del mundo. No distingue mayúsculas ni tildes.</p>
+<form id="fb" role="search" action="./" method="get"><label for="q" class="salta">Buscar</label><input id="q" name="q" type="search" autocomplete="off" spellcheck="false" placeholder="Diluvio, Ziusudra, karma, piano, vacuna…" autofocus><button type="submit">Buscar</button></form>
 <p id="est" role="status" aria-live="polite"></p><div id="flt" role="group" aria-label="Filtrar por tipo" hidden></div><ol id="res"></ol>
 <noscript><p class="nota">El buscador necesita JavaScript. Sin él puedes recorrer las <a href="../fichas/">fichas</a>, las <a href="../fuentes/">fuentes</a> o el <a href="../llms-full.txt">texto completo</a>.</p></noscript>
 {BUSCAR_JS}'''

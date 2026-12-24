@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Buscar en el atlas · Atlas Comparado de las Culturas</title>
-<meta name="description" content="Buscador del atlas: fichas, filas de cada ficha, fuentes, escuelas de pensamiento, preguntas, textos de la Biblioteca, palabras, lenguas y temas transversales.">
+<meta name="description" content="Buscador del atlas: fichas, filas de cada ficha, fuentes, escuelas de pensamiento, preguntas, textos de la Biblioteca, palabras, lenguas, temas transversales, las historias de cada disciplina, los cruces y La vida.">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 <meta name="author" content="Ernesto Cisneros Cino">
 <link rel="canonical" href="https://concordancia.ernestocisneros.art/buscar/">
@@ -20,7 +20,7 @@
 <meta property="og:site_name" content="Atlas Comparado de las Culturas">
 <meta property="og:locale" content="es_ES">
 <meta property="og:title" content="Buscar en el atlas">
-<meta property="og:description" content="Buscador del atlas: fichas, filas de cada ficha, fuentes, escuelas de pensamiento, preguntas, textos de la Biblioteca, palabras, lenguas y temas transversales.">
+<meta property="og:description" content="Buscador del atlas: fichas, filas de cada ficha, fuentes, escuelas de pensamiento, preguntas, textos de la Biblioteca, palabras, lenguas, temas transversales, las historias de cada disciplina, los cruces y La vida.">
 <meta property="og:url" content="https://concordancia.ernestocisneros.art/buscar/">
 <meta property="og:image" content="https://concordancia.ernestocisneros.art/og.png">
 <meta property="og:image:width" content="1200">
@@ -28,7 +28,7 @@
 <meta property="og:image:alt" content="Atlas Comparado de las Culturas">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Buscar en el atlas">
-<meta name="twitter:description" content="Buscador del atlas: fichas, filas de cada ficha, fuentes, escuelas de pensamiento, preguntas, textos de la Biblioteca, palabras, lenguas y temas transversales.">
+<meta name="twitter:description" content="Buscador del atlas: fichas, filas de cada ficha, fuentes, escuelas de pensamiento, preguntas, textos de la Biblioteca, palabras, lenguas, temas transversales, las historias de cada disciplina, los cruces y La vida.">
 <meta name="twitter:image" content="https://concordancia.ernestocisneros.art/og.png">
 <link rel="preload" href="../fonts/spectral-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../fonts/tipografias.css">
@@ -50,14 +50,14 @@
 #res{list-style:none;padding:0}#res li{border-top:1px solid var(--p2);padding:14px 0 10px;margin:0}#res h3{font-size:21px;margin:2px 0 4px}#res h3 a{text-decoration:none}
 #res p{margin:0;font-size:16px}#res li>p:last-child{color:var(--mute)}mark{background:color-mix(in srgb,#B08D57 38%,transparent);color:var(--ink);border-radius:3px;padding:0 1px}
 </style><h1>Buscar en el atlas</h1>
-<p class="resp">Busca a la vez en las 59 fichas y sus filas, las 245 fuentes, las 104 escuelas de pensamiento, la Biblioteca, las palabras, los temas transversales y las lenguas: las 128 del capítulo «El mundo en lenguajes» y las 7828 lenguas habladas del mundo. No distingue mayúsculas ni tildes.</p>
-<form id="fb" role="search" action="./" method="get"><label for="q" class="salta">Buscar</label><input id="q" name="q" type="search" autocomplete="off" spellcheck="false" placeholder="Diluvio, Ziusudra, Gn 6:14, karma…" autofocus><button type="submit">Buscar</button></form>
+<p class="resp">Busca a la vez en las 59 fichas y sus filas, las 245 fuentes, las 104 escuelas de pensamiento, la Biblioteca, las palabras, los temas transversales, los 756 hitos de las historias (matemáticas, dinero, música, arte, arquitectura, ciencias, tecnología, computación, programación, inteligencia artificial y medicina) con sus campos y protagonistas, los cruces entre disciplinas, el cuerpo humano, «Entender la salud», los retratos y las lenguas: las 128 del capítulo «El mundo en lenguajes» y las 7828 lenguas habladas del mundo. No distingue mayúsculas ni tildes.</p>
+<form id="fb" role="search" action="./" method="get"><label for="q" class="salta">Buscar</label><input id="q" name="q" type="search" autocomplete="off" spellcheck="false" placeholder="Diluvio, Ziusudra, karma, piano, vacuna…" autofocus><button type="submit">Buscar</button></form>
 <p id="est" role="status" aria-live="polite"></p><div id="flt" role="group" aria-label="Filtrar por tipo" hidden></div><ol id="res"></ol>
 <noscript><p class="nota">El buscador necesita JavaScript. Sin él puedes recorrer las <a href="../fichas/">fichas</a>, las <a href="../fuentes/">fuentes</a> o el <a href="../llms-full.txt">texto completo</a>.</p></noscript>
 <script>
 (()=>{
-const TIPOS={k:'Caminos',f:'Fichas',r:'En las fichas',s:'Fuentes',e:'Pensamiento',q:'Preguntas',c:'Comparaciones',o:'Biblioteca',w:'Palabras',l:'Lenguas',h:'Lenguas del mundo',t:'Temas'};
-const PESO={k:6,f:6,l:12,e:4,s:4,q:3,c:3,o:3,w:3,t:2,r:1,h:1};
+const TIPOS={k:'Caminos',f:'Fichas',r:'En las fichas',s:'Fuentes',e:'Pensamiento',q:'Preguntas',c:'Comparaciones',o:'Biblioteca',w:'Palabras',l:'Lenguas',h:'Lenguas del mundo',t:'Temas',i:'Historias',p:'Protagonistas',b:'Campos y vínculos',x:'Cruces',v:'La vida'};
+const PESO={k:6,f:6,l:12,e:4,s:4,q:3,c:3,o:3,w:3,t:2,r:1,h:1,i:3,p:5,b:3,x:2,v:4};
 const $=s=>document.querySelector(s),inp=$('#q'),out=$('#res'),est=$('#est'),flt=$('#flt');
 // minúsculas, sin tildes ni puntos vocálicos; el resultado conserva la longitud del original para poder resaltar
 const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f\u0591-\u05c7\u0610-\u061a\u064b-\u065f\u0670\u02be\u02bf\u02bc\u2019\u02b9]/g,'').toLowerCase();
@@ -123,7 +123,7 @@ document.addEventListener('keydown',e=>{if(e.key==='/'&&document.activeElement!=
 </script>
 
 </main>
-<footer class="pie"><div class="in"><p>Atlas Comparado de las Culturas · v4.0.10 · borrador en verificación · actualizado el <time datetime="2026-12-23">23 de diciembre de 2026</time>.</p>
+<footer class="pie"><div class="in"><p>Atlas Comparado de las Culturas · v4.0.11 · borrador en verificación · actualizado el <time datetime="2026-12-24">24 de diciembre de 2026</time>.</p>
 <p>© 2026 <a href="../acerca/">Ernesto Cisneros Cino</a> · <a href="../acerca/#aviso">Aviso</a> · <a href="https://creativecommons.org/licenses/by/4.0/deed.es" rel="license">CC BY 4.0</a> (obra del proyecto; algunos textos de terceros solo admiten uso no comercial: <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones/blob/main/LICENCIAS.md">licencias</a>) · <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones">Repositorio</a> · <a href="../llms.txt">llms.txt</a></p></div></footer>
 </body>
 </html>

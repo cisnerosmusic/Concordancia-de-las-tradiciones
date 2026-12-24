@@ -1,5 +1,10 @@
 # Registro de cambios
 
+## v4.0.11 · 2026-12-24 · Buscador: las historias, los cruces y La vida
+
+- El buscador busca ahora también en las historias de cada disciplina: los 756 hitos de las matemáticas, el dinero, la música, el arte, la arquitectura, las ciencias, la tecnología, la computación, los lenguajes de programación, la inteligencia artificial y la medicina, con sus campos, sus vínculos y sus protagonistas; en los 175 cruces entre disciplinas; en las fichas del cuerpo humano, las etapas de la vida y «Entender la salud»; en los retratos. Cada resultado enlaza con su ficha en la página de consulta o en La vida.
+- Nuevos filtros por tipo: Historias, Protagonistas, Campos y vínculos, Cruces y La vida. El índice pasa de 2.442 a 3.939 entradas.
+
 ## v4.0.10 · 2026-12-23 · La vida: ilustraciones de cabecera
 
 - Dos ilustraciones de cabecera nuevas del autor, hechas con ChatGPT y de dominio público como las demás: «Historia de la medicina» (img/secciones/medicina.webp) y «Las etapas de la vida» (img/secciones/etapas.webp). Se adaptaron al formato de las cabeceras del atlas (1440 × 480, la ilustración a la derecha y un fondo verde oscuro a la izquierda para el texto) y aparecen con la misma animación suave que en las artes y las ciencias. Cada una lleva su descripción para quien no ve la imagen.
