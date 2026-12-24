@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## v4.0.17 · 2026-12-24 · Mapas del cuerpo en 3D
+
+- La página de La vida cierra con «Para explorar: mapas del cuerpo en 3D», que presenta dos atlas científicos abiertos y enlaza a sus sitios oficiales: el Human Organ Atlas (UCL y Sincrotrón Europeo, *Science Advances*, marzo de 2026), con 56 órganos donados escaneados con rayos X de sincrotrón, y FOCUS (*Neuron*, diciembre de 2026), un atlas en 3D de 180 estructuras profundas del cerebro. Cada nota dice quién lo hizo, qué contiene, en qué condiciones se puede usar y con qué apartados de «El cuerpo humano» conecta. El atlas no aloja ni copia sus imágenes.
+
 ## v4.0.16 · 2026-12-24 · Ilustraciones de los sistemas del cuerpo
 
 - Cada uno de los ocho apartados de «El cuerpo humano» lleva su ilustración al abrirlo: el cerebro, el corazón, el pulmón, el aparato digestivo, un glóbulo blanco ante unas bacterias, las glándulas endocrinas, la doble hélice del ADN y una célula envejecida. Se sirven en WebP (800 × 600, de 42 a 99 KB) y solo se descargan cuando se abre el apartado. Las creó el autor con ChatGPT y son de dominio público.
