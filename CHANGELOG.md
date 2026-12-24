@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## v4.0.15 · 2026-12-24 · Ilustración de «El cuerpo humano»
+
+- «El cuerpo humano» estrena ilustración de cabecera, como «Historia de la medicina» y «Etapas de la vida»: un torso de perfil abierto como una lámina de anatomía antigua, con una neurona, los huesos de la mano y cortes de tejido alrededor. La creó el autor con ChatGPT y es de dominio público.
+
 ## v4.0.14 · 2026-12-24 · Estadísticas de visitas sin cookies
 
 - El atlas cuenta las visitas con Cloudflare Web Analytics, un servicio que según Cloudflare no usa cookies ni recoge datos personales. El script se añade a todas las páginas desde el generador y se quita de todas a la vez si se vacía una sola línea.
