@@ -121,6 +121,7 @@ PAGINAS = []  # (ruta, prioridad)
 def migas(c):
     return {'@type': 'BreadcrumbList', 'itemListElement': [{'@type': 'ListItem', 'position': i + 1, 'name': n, 'item': BASE + '/' + r} for i, (n, r) in enumerate(c)]}
 
+_TITULOS = set()  # títulos ya usados, para no repetir uno al acortarlo
 def pagina(ruta, titulo, desc, cuerpo, ld=None, crumbs=(), prio='0.6', tipo='article', abrir=None, og=None, oculta=False):  # oculta: sin indexar ni entrar en el mapa del sitio
     ogu, ogw, ogh, oga = og or (BASE + '/og.png', 1200, 630, SITIO)
     prof = ruta.count('/'); rel = '../' * prof
@@ -130,7 +131,16 @@ def pagina(ruta, titulo, desc, cuerpo, ld=None, crumbs=(), prio='0.6', tipo='art
         if 'dateModified' in x and x.get('@type') != 'Dataset': x['datePublished'], x['dateModified'] = pub, mod
     if ruta and tipo == 'article':
         cuerpo += '\n<aside class="cita"><h2>Cómo citar esta página</h2><p>Cisneros Cino, Ernesto. «%s». <i>%s</i>, versión %s, actualizado el <time datetime="%s">%s</time>. <a href="%s">%s</a></p></aside>' % (E(titulo), SITIO, VERSION, mod, fecha_larga(mod), canon, canon)
-    tit = titulo if len(titulo) <= 62 else titulo[:60].rsplit(' ', 1)[0] + '…'
+    tit = titulo
+    # si no cabe, se quita primero el añadido genérico tras los dos puntos («: texto e introducción», «: fuentes y paralelos»…);
+    # solo si aun así no cabe se corta en una palabra. Cambia el <title>, no la dirección ni el nombre de la página.
+    if len(tit) > 62 and ': ' in tit and len(tit.rsplit(': ', 1)[0]) >= 12 and tit.rsplit(': ', 1)[0] not in _TITULOS: tit = tit.rsplit(': ', 1)[0]
+    if len(tit) > 62 and ' (' in tit: tit = re.sub(r' \([^)]*\)', '', tit)
+    if len(tit) > 62:
+        w = tit[:60].rsplit(' ', 1)[0].rstrip(',;:').split(' ')
+        while len(w) > 3 and w[-1].lower().strip('(') in ('de', 'del', 'la', 'las', 'los', 'el', 'y', 'e', 'en', 'a', 'o', 'u', 'con', 'por'): w.pop()
+        tit = ' '.join(w).rstrip(',;:(') + '…'
+    _TITULOS.add(tit)
     # el nombre del sitio solo se añade si cabe: los buscadores recortan hacia los 60 caracteres y ya muestran el sitio aparte
     tcompleto = ('%s · %s' % (tit, SITIO) if len(tit) + len(SITIO) + 3 <= 65 else tit) if ruta else titulo
     c = [('Inicio', '')] + list(crumbs)
@@ -245,7 +255,8 @@ CAPA_DE['rv'] = ['heb', 'grc', 'lxx']
 CAPA_NOMBRE = {'gez': '1 Enoc en geʽez (texto de Dillmann)', 'heb': 'Biblia hebrea: Códice de Leningrado', 'grc': 'Nuevo Testamento griego (Nestle, 1904)',
                'lxx': 'Septuaginta (edición de Swete)', 'cop': 'Evangelio de Tomás en copto (Códice II de Nag Hammadi)', 'pli': 'Textos pali del canon (edición Mahāsaṅgīti)',
                'san': 'Bhagavad Gita en sánscrito', 'ave': 'Avesta en avéstico (edición de Geldner)', 'kum': 'Sutra del Diamante en chino (Kumarajiva, 402)',
-               'tlm': 'Talmud de Babilonia: texto arameo y hebreo', 'upn': 'Upanishads en sánscrito', 'avh': 'Pirqé Avot en hebreo (Vilna, 1913)', 'plt': 'Timeo en griego (edición de Burnet)'}
+               'tlm': 'Talmud de Babilonia: texto arameo y hebreo', 'upn': 'Upanishads en sánscrito', 'avh': 'Pirqé Avot en hebreo (Vilna, 1913)', 'plt': 'Timeo en griego (edición de Burnet)',
+               'pan': '1 Enoc en griego: Códice de Panópolis', 'syn': '1 Enoc en griego: extractos de Jorge Síncelo'}
 CAPAS = {k: v for k, v in IND['obras'].items() if k in CAPA_NOMBRE and v.get('intro')}
 TRAD_DE = {}
 for o, c in CAPA_DE.items():
@@ -813,7 +824,7 @@ for x in MODD.get('estados', []):
         x['id'], E(x['nombre']), 'antes de 1760' if x.get('antes_de_1760') else E(fecha_es(x['desde'])), E(fecha_es(x['hasta'])), ' (fechas discutidas)' if x['certeza'] == 'd' else '', E(x['nota']),
         ', '.join('<a href="#%s">%s</a>' % (c, E(_PN[c])) for c in x['sucesores'] if c in _PN) or 'no consta', mfu_corta(x['fuentes']))
 _pdesc = 'Los %d países del mundo moderno (capital, idiomas, religiones, rasgos culturales, población, bandera, síntesis histórica e independencia, con datos del World Factbook de la CIA, además de sus sitios del Patrimonio Mundial según la UNESCO) y %d Estados desaparecidos desde 1760.' % (len(PAD['paises']), len(MODD.get('estados', [])))
-pagina('moderno/paises/', 'Los países del mundo moderno', _pdesc,
+pagina('moderno/paises/', 'Los países del mundo moderno', 'Los %d países del mundo moderno con capital, idiomas, religiones, población, historia e independencia, además de %d Estados desaparecidos desde 1760.' % (len(PAD['paises']), len(MODD.get('estados', []))),
        ('<article><p class="kick">El mundo moderno · tabla de países</p><h1>Los países</h1><p class="resp">%s</p><p>Los datos vienen del World Factbook de la CIA (dominio público), en su copia abierta <a href="https://github.com/factbook/factbook.json">factbook.json</a>; la capital, los idiomas, las religiones y los rasgos culturales (símbolos, colores e himno) van traducidos por el proyecto; la síntesis histórica y la descripción de la bandera también, por regiones, de la 0.9.12 a la 0.9.17; los sitios del Patrimonio Mundial vienen de la lista de la UNESCO (<a href="https://data.unesco.org/explore/dataset/whc001/">datos abiertos</a>, CC BY-SA 4.0, al ' + E(fecha_es(PATD['fuente']['datos_al'])) + '), con sus nombres oficiales en español, ordenados por año de inscripción; ' + str(sum(1 for z in PATD['sitios'] if not z['es'])) + ' que la UNESCO solo nombra en inglés quedan en inglés; ' + str(sum(1 for z in PATD['sitios'] if z.get('corregido'))) + ' erratas tipográficas de sus nombres están corregidas y marcadas en los datos. Las erratas del Factbook y los hechos que no recoge se señalan en notas del proyecto, reunidas en <a href="avisos/">erratas y hechos que la fuente no recoge</a>. La síntesis histórica es la del Factbook, publicación del gobierno de los Estados Unidos: sus juicios y su selección de hechos son los de la fuente, no del proyecto. En el <a href="../../#moderno">mapa interactivo</a> la tabla se filtra por año y se conecta con el mapa.</p><p>%s</p>%s</article>') % (
            E(_pdesc), ' · '.join('<a href="#%s">%s</a>' % (p['id'], E(p['nombre'])) for p in PAD['paises']), _pl),
        [articulo('Los países del mundo moderno', _pdesc, 'moderno/paises/')], [('El mundo moderno', 'moderno/'), ('Los países', 'moderno/paises/')], '0.5', abrir=('#moderno', 'Abrir el mapa interactivo'))
@@ -1058,7 +1069,7 @@ _filas = ''.join('<tr><td><a href="../%s/">%s</a></td><td>%s</td><td>%s</td><td 
     E(_est_txt(t['s'])), 'sí' if t['r'] else 'no', t['h'][0] if t['h'] else -1, E(hablantes_txt(t['h'], False)) if t['h'] else '<small>sin cifra</small>',
     ('%d lugares' % t['m'] if t['m'] > 1 else '1 lugar' if t['m'] else '') + ((' · pendiente: ' if t['m'] else 'pendiente: ') + E('; '.join(t['pa'])) if t['pa'] else '') or '<small>sin enlace</small>') for t in TABLA)
 _npend = sum(1 for t in TABLA if t['pa'])
-desc = 'Tabla comparativa de las %d lenguas del capítulo «El mundo en lenguajes»: familia, escritura, primer uso fechado, estado, uso religioso, hablantes y presencia en el mapa del atlas.' % len(TABLA)
+desc = 'Las %d lenguas del capítulo «El mundo en lenguajes» comparadas: familia, escritura, primer uso fechado, estado, uso religioso y hablantes.' % len(TABLA)
 cuerpo = ('<article><p class="kick">El mundo en lenguajes · tabla comparativa</p><h1>Las lenguas del capítulo, comparadas</h1><p class="resp">%s</p>'
           '<p class="nota">Cómo leerla: la familia es la de Glottolog 5.4. La primera fecha es la más antigua que el catálogo tiene con su fuente (un estado de la lengua, un uso o un testimonio), no el nacimiento de la lengua. El estado es el último que registra el catálogo o, si no lo hay, el de Glottolog. «Uso religioso» marca las lenguas de lo sagrado y las que tienen usos de culto, recitación o canto. Los hablantes son la cifra de Wikidata. La última columna cuenta los pueblos, reinos y acontecimientos del mapa general enlazados con la lengua; «pendiente» señala las culturas que el atlas aún debe incluir (%d lenguas). Pulse una cabecera para ordenar.</p>'
           '<div class="tabla"><table id="tcomp"><thead><tr><th>Lengua</th><th>Familia</th><th>Escritura</th><th>Primera fecha</th><th>Estado</th><th>Uso religioso</th><th>Hablantes</th><th>En el atlas</th></tr></thead><tbody>%s</tbody></table></div>'
@@ -1092,7 +1103,7 @@ for reg in AREG:
                    ''.join(item(f) for f in sorted(por[gi], key=lambda f: unicodedata.normalize('NFD', HABL['E'].get(f[0]) or f[1]).lower()))) for gi, g in enumerate(D['grupos']) if gi in por)
     conh = sum(1 for f in filas if f[0] in HABL['H'])
     ind = ' · '.join('<a href="#g%d">%s</a>' % (gi, E(g[0])) for gi, g in enumerate(D['grupos']) if gi in por)
-    desc = 'Las %d lenguas habladas de %s según Glottolog 5.4, por familias y ramas: estado de peligro, años de documentación y número de hablantes según Wikidata.' % (len(filas), nomr)
+    desc = 'Las %d lenguas habladas de %s según Glottolog 5.4, por familias y ramas, con su estado de peligro y sus hablantes.' % (len(filas), nomr); desc = recorta(desc)
     cuerpo = f'''<style>.lmund{{list-style:none;padding:0;columns:22em;column-gap:28px}}.lmund li{{break-inside:avoid;margin:0 0 6px;font-size:15px}}.lmund small{{color:var(--mute)}}</style>
 <article><p class="kick">El mundo en lenguajes · lenguas habladas</p><h1>Lenguas de {E(nomr)}</h1>
 <p class="resp">{len(filas)} lenguas según Glottolog 5.4, agrupadas por familias y ramas como en el mapa del capítulo. {conh} tienen cifra de hablantes en Wikidata, con su año cuando consta. Los nombres en español vienen de Wikidata; a su lado queda el de Glottolog.{' En América solo se cuentan las lenguas indígenas.' if reg in ('norteamerica', 'mesoamerica', 'sudamerica') else ''}</p>
@@ -1115,7 +1126,7 @@ def arbol_cat(ids, rel):
 _raices = [l['id'] for l in LCAT['lenguas'] if not l.get('padre')]
 _nl = sum(1 for l in LCAT['lenguas'] if l['nivel'] in ('lengua', 'sin_clasificar'))
 _lt = 'El mundo en lenguajes'
-desc = 'Capítulo del atlas sobre las lenguas habladas y escritas: %d lenguas con su historia y sus usos, las lenguas de lo sagrado y las %d lenguas habladas del mundo.' % (_nl, _tot)
+desc = 'Las lenguas habladas y escritas: %d lenguas con su historia y sus usos, las lenguas de lo sagrado y las %d lenguas habladas del mundo.' % (_nl, _tot)
 cuerpo = ('<article><p class="kick">Capítulo transversal · en construcción</p><h1>%s</h1><p class="cq">¿Cuántas veces cambió de lengua una historia antes de llegar a nosotros?</p>'
           '<p class="resp">La historia de las lenguas habladas y escritas, ligada a las fuentes, las fichas y los textos del atlas: en qué lengua se compuso cada texto, en cuáles se tradujo, cuáles quedaron solo para el rito y cuáles se dejaron de hablar. El capítulo interactivo tiene su propio mapa (las escrituras del mundo en el tiempo y las lenguas habladas, región por región), las líneas de vida de las lenguas, un árbol de las familias y las cifras de hablantes.</p>'
           '<p class="abrir"><a class="btn" href="../#lenguas">Abrir el capítulo interactivo</a></p>'
@@ -1179,7 +1190,9 @@ cuerpo = f'''<article><h1>Acerca del atlas</h1>
 <h2>Datos abiertos y licencias</h2>
 <p>Los datos están en el <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones">repositorio público</a> en formatos abiertos (JSON y CSV). La obra del proyecto es CC BY 4.0. El material de terceros conserva su licencia: cinco carpetas de la Biblioteca (el Talmud en español y en arameo, el Documento de Damasco, el ge’ez de 1 Enoc y el Zhuangzi) y los pasajes que proceden de ellas solo admiten uso no comercial (véase <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones/blob/main/LICENCIAS.md">LICENCIAS.md</a>). Los buscadores y los asistentes de IA son bienvenidos: véanse <a href="../llms.txt">llms.txt</a> y <a href="../robots.txt">robots.txt</a>.</p>
 <h2>Privacidad</h2>
-<p>Este sitio no usa cookies, analítica ni servicios de terceros: las tipografías se sirven desde el propio dominio. La página interactiva solo guarda en el navegador la preferencia de mostrar el hebreo, solo si se activa. El alojamiento (GitHub Pages) registra las visitas por su cuenta, según su propia política.</p>
+<p>Este sitio no usa cookies, analítica ni servicios de terceros: no carga nada de otros dominios y las tipografías se sirven desde el propio sitio. No hay formularios ni cuentas: el atlas no recoge datos de quien lo lee.</p>
+<p>La página interactiva guarda en el navegador tres preferencias de lectura de la Biblioteca (mostrar el hebreo, mostrar la Septuaginta y el modo del texto interlineal), solo cuando se cambian. Se quedan en el navegador de cada lector, no se envían a ninguna parte y se borran al borrar los datos del sitio.</p>
+<p>El alojamiento, GitHub Pages, registra las visitas por su cuenta (por ejemplo, las direcciones IP, por seguridad), según la <a href="https://docs.github.com/es/site-policy/privacy-policies/github-general-privacy-statement">declaración de privacidad de GitHub</a>. El sitio está dado de alta en Google Search Console, que informa al autor de cómo aparece el sitio en el buscador de Google (búsquedas y clics, en cifras agregadas que da Google); no añade nada a estas páginas. Si algún día se añade una herramienta de estadísticas, se dirá aquí antes, con lo que mide y lo que no.</p>
 </article>'''
 desc = 'Qué es el Atlas Comparado de las Culturas, cómo se construye, quién lo escribe, cómo citarlo y con qué licencias se pueden reutilizar sus datos.'
 pagina('acerca/', 'Acerca del atlas', desc, cuerpo, [{'@type': 'AboutPage', 'url': BASE + '/acerca/', 'name': 'Acerca del atlas', 'inLanguage': 'es', 'mainEntity': {'@id': BASE + '/acerca/#autor'}},
@@ -1465,7 +1478,7 @@ BUSCAR_CSS = '''<style>
 #res{list-style:none;padding:0}#res li{border-top:1px solid var(--p2);padding:14px 0 10px;margin:0}#res h3{font-size:21px;margin:2px 0 4px}#res h3 a{text-decoration:none}
 #res p{margin:0;font-size:16px}#res li>p:last-child{color:var(--mute)}mark{background:color-mix(in srgb,#B08D57 38%,transparent);color:var(--ink);border-radius:3px;padding:0 1px}
 </style>'''
-desc = 'Buscador del atlas: fichas, filas de cada ficha, fuentes, escuelas de pensamiento, preguntas, textos de la Biblioteca, palabras, lenguas, temas transversales, las historias de cada disciplina, los cruces y La vida.'
+desc = 'Busca a la vez en las fichas, las fuentes, el pensamiento, la Biblioteca, las lenguas, las historias de cada disciplina, los cruces y La vida.'
 cuerpo = f'''{BUSCAR_CSS}<h1>Buscar en el atlas</h1>
 <p class="resp">Busca a la vez en las {len(FIG)} fichas y sus filas, las {len(FUENTES)} fuentes, las {len(ESC)} escuelas de pensamiento, la Biblioteca, las palabras, los temas transversales, los {sum(len(T_['hitos']) for T_, _, _ in HIST_B)} hitos de las historias (matemáticas, dinero, música, arte, arquitectura, ciencias, tecnología, computación, programación, inteligencia artificial y medicina) con sus campos y protagonistas, los cruces entre disciplinas, el cuerpo humano, «Entender la salud», los retratos y las lenguas: las {len(LCAT['lenguas'])} del capítulo «El mundo en lenguajes» y las {_tot} lenguas habladas del mundo. No distingue mayúsculas ni tildes.</p>
 <form id="fb" role="search" action="./" method="get"><label for="q" class="salta">Buscar</label><input id="q" name="q" type="search" autocomplete="off" spellcheck="false" placeholder="Diluvio, Ziusudra, karma, piano, vacuna…" autofocus><button type="submit">Buscar</button></form>

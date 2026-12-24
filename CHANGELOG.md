@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## v4.0.13 · 2026-12-24 · Introducciones completas, títulos más claros y privacidad
+
+- La Biblioteca completa sus introducciones de ocho campos: la Biblia Reina-Valera 1909 tiene ya su página (textos/biblia/) y las dos capas griegas de 1 Enoc, el Códice de Panópolis y los extractos de Jorge Síncelo, tienen la suya. La Biblioteca cuenta ahora 93 obras y 15 capas en lengua original.
+- Los títulos que no cabían en los buscadores ya no se cortan a media frase: primero se quita el añadido genérico tras los dos puntos y, si hace falta, el paréntesis; solo cuatro nombres muy largos se acortan con puntos suspensivos. Las direcciones de las páginas no cambian. Se acortan también las descripciones que pasaban de 160 caracteres.
+- La sección de privacidad de «Acerca de» dice con exactitud qué guarda la página en el navegador (tres preferencias de lectura, que no salen de él), qué registra GitHub Pages y que el sitio está dado de alta en Google Search Console.
+
 ## v4.0.12 · 2026-12-24 · Revisión externa: enlaces, accesibilidad y documentos
 
 - Atiende una revisión externa del sitio. Los enlaces directos a una pregunta, una coincidencia o una zona de la Historia del pensamiento (#pz-, #pzq-, #pzco-) ya llevan a su sitio al abrir la página: antes la carga de lo que había encima los desplazaba.
