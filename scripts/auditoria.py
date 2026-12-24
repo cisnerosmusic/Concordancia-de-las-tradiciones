@@ -98,12 +98,24 @@ def main():
         fechas = {(a, b) for a, b, _ in v}
         if len(fechas) > 1:
             hay = True; p('- %s aparece con fechas de vida distintas: %s' % (nm, '; '.join('%s–%s en %s' % x for x in sorted(v))))
+    # una persona con años de vida («1567 a 1643») y un hito suyo fechado antes de nacer o mucho después de morir;
+    # que los años de vida no aparezcan en los hitos no es una contradicción (nacer y morir no suelen ser hitos)
+    def vida(c):
+        if 'siglo' in c: return None
+        t = re.findall(r'(\d{1,4})( a\. C\.)?', c)
+        if len(t) != 2: return None
+        if c.rstrip().endswith('a. C.') and c.count('a. C.') == 1: ys = [-int(x) for x, _ in t]
+        else: ys = [-int(x) if bc else int(x) for x, bc in t]
+        return (min(ys), max(ys))
     for n, D in TEMAS.items():
         H = {h['id']: h for h in D['hitos']}
         for q in D.get('personas', []):
-            for a in re.findall(r'\b(\d{3,4})\b', q['cuando']):
-                if not any(a in H[h]['tx'] or str(H[h]['a']) == a or str(H[h].get('b')) == a for h in q['h']):
-                    hay = True; p('- %s, ficha %s: el año %s de «cuando» no aparece en sus hitos.' % (n, q['id'], a))
+            v = vida(q['cuando'])
+            if not v: continue
+            for i in q['h']:
+                a = H[i]['a']
+                if a < v[0] - 5 or a > v[1] + 60:
+                    hay = True; p('- %s, ficha %s (%s): el hito %s está fechado en %s, fuera de su vida.' % (n, q['id'], q['cuando'], i, a))
     if not hay: p('- Ninguna detectada por las comprobaciones automáticas.')
     p('\n(Nota: estas comprobaciones solo señalan candidatos; la decisión es de una persona.)')
     texto = '\n'.join(out) + '\n'

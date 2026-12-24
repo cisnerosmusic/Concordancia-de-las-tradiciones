@@ -2,7 +2,7 @@
 
 *Un estudio histórico de las semejanzas, diferencias y conexiones entre las tradiciones humanas*
 
-**Versión 4.0.11 · borrador en verificación · 24 de diciembre de 2026**
+**Versión 4.0.12 · borrador en verificación · 24 de diciembre de 2026**
 
 Consulta en línea: **https://concordancia.ernestocisneros.art**
 
@@ -22,7 +22,7 @@ A partir de la versión 1.0 el atlas se amplía por fases (plan en [docs/hoja-de
 
 ## Qué hay en el sitio
 
-Cifras contadas en los archivos de datos de la versión 3.0.8 (22 de diciembre de 2026).
+Cifras contadas en los archivos de datos de la versión 4.0.12 (24 de diciembre de 2026).
 
 **El núcleo del atlas (versiones 0.1 a 0.9)**
 
@@ -34,7 +34,7 @@ Cifras contadas en los archivos de datos de la versión 3.0.8 (22 de diciembre d
 - **Palabras que se pierden al traducir**: 14 palabras.
 - **El mundo en lenguajes**: las lenguas habladas y escritas, con su propio mapa en cuatro lecturas (escrituras y usos, lenguas habladas por familias, expansión y contacto, evidencia y silencios) y lupa temporal. Reúne 128 registros de lenguas, ramas y familias (incluidas seis lenguas de señas), 67 usos fechados con su fuente, 45 escrituras con su árbol de derivación, las vidas de las lenguas de lo sagrado, las 7828 lenguas habladas de Glottolog 5.4 con su árbol y los hablantes según Wikidata. Incluye una tabla comparativa de 87 lenguas. Cada lengua enlaza los pueblos y reinos del mapa general donde se habló.
 - **El mundo moderno**: de la máquina de vapor a hoy, con su propio mapa por capas (12: Revolución industrial; revoluciones e independencias; Napoleón; colonias y descolonización; guerras mundiales; Guerra Fría; ciencia y técnica; economía; actualidad; religiones; independencias; raíces medievales), un mapa político de fondo y una página de consulta. Son 197 elementos (142 hechos, 47 periodos, 6 zonas y 2 rutas) con 369 fuentes, las 184 independencias desde 1760 y una tabla de 197 países con 31 Estados desaparecidos. Se solapa con «El mundo en el tiempo» entre 1760 y 1850.
-- **La Biblioteca**: 108 obras en español, la mayoría traducidas por el proyecto desde ediciones de dominio público, muchas con su lengua original en paralelo (hebreo, arameo, griego, árabe, avéstico, ge’ez, copto, sánscrito, pali, chino clásico, nórdico antiguo y otras). Cada obra lleva una introducción de contexto. 1 Enoc tiene además su texto griego del Códice de Panópolis (capítulos 1 a 32) y parte de la capa de Síncelo.
+- **La Biblioteca**: 92 obras en español, la mayoría traducidas por el proyecto desde ediciones de dominio público, muchas con su lengua original en paralelo (hebreo, arameo, griego, árabe, avéstico, ge’ez, copto, sánscrito, pali, chino clásico, nórdico antiguo y otras). Cada obra lleva una introducción de contexto. (Nota del proyecto: el índice `biblioteca/rv/indice.json` tiene 108 entradas porque, junto a las 92 obras, guarda 13 capas en lengua original que acompañan a otras obras, como el hebreo, el griego de la Septuaginta o el sánscrito. Quedan 3 entradas que todavía no tienen la introducción de contexto y por eso no entran en la cuenta: la Biblia Reina-Valera 1909 y las dos capas griegas de 1 Enoc, la del Códice de Panópolis y la de Síncelo.) 1 Enoc tiene además su texto griego del Códice de Panópolis (capítulos 1 a 32) y parte de la capa de Síncelo.
 - **Caminos para curiosos**: 19 recorridos guiados que parten de una pregunta.
 
 **Temas transversales (Fase I)**
@@ -77,8 +77,8 @@ El detalle de cada versión está en [CHANGELOG.md](CHANGELOG.md); la hoja de ru
 | Núcleo del atlas | 0.1 a 0.9.40 | Cerradas | Figuras, Biblioteca, originales, mapa, fichas, pensamiento, lenguas y mundo moderno. |
 | Fase I | 1.0.0 a 1.0.26 | Abierta: quedan los pendientes de abajo | Consolidación, matemáticas y dinero para aprender, apertura a agentes de IA, el portero. |
 | Fase II | 2.0.0 a 2.0.18 | Cerrada con un primer lote en cada capítulo; abierta a ampliaciones | Las artes: música, arte y arquitectura. |
-| Fase III | 3.0.0 a 3.0.10 | En curso | Las ciencias: ciencias, tecnología, computación, lenguajes de programación e inteligencia artificial. |
-| Fase IV | 4.0 | En curso | La vida, el cuerpo y la medicina, que se explican y no se prescriben. |
+| Fase III | 3.0.0 a 3.0.23 | Cerrada con un primer lote en cada capítulo; abierta a ampliaciones | Las ciencias: ciencias, tecnología, computación, lenguajes de programación e inteligencia artificial. |
+| Fase IV | 4.0.0 en adelante | En curso: primer lote de sus tres capítulos | La vida: la historia de la medicina, el cuerpo humano y «Entender la salud», que se explican y no se prescriben. |
 | Fase V | 5.0 | Por empezar | La curiosidad como puerta: humor, leyes insólitas, el error, paradojas y un laboratorio. |
 
 ### Pendiente
@@ -104,6 +104,7 @@ El detalle de cada versión está en [CHANGELOG.md](CHANGELOG.md); la hoja de ru
 
 ### Versiones, de la más reciente a la más antigua
 
+- 4.0.12: Revisión externa: enlaces directos, accesibilidad, datos estructurados, fichas enlazadas con sus caminos y documentos al día.
 - 4.0.11: Buscador: las historias, los cruces y La vida.
 - 4.0.10: La vida: ilustraciones de cabecera.
 - 4.0.9: Portada: entrada a «La vida».
@@ -346,4 +347,4 @@ El material de terceros conserva su licencia; no todo admite uso comercial. El d
 
 Las ilustraciones de cabecera (`img/secciones/`) las creó el autor con ChatGPT y son de dominio público.
 
-Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 4.0.11 (borrador), 2026. https://concordancia.ernestocisneros.art
+Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 4.0.12 (borrador), 2026. https://concordancia.ernestocisneros.art

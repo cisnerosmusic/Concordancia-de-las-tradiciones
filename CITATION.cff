@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "Si usas el Atlas Comparado de las Culturas, cítalo con estos datos."
+title: "Atlas Comparado de las Culturas"
+abstract: "Atlas comparado de figuras, mitos, ideas, prácticas, artes, ciencias y medicina en las fuentes de las culturas del mundo, con la fecha, la autoría y el grado de certeza de cada una. Borrador en verificación continua, hecho con el apoyo de agentes de inteligencia artificial."
+type: dataset
+authors:
+  - family-names: "Cisneros Cino"
+    given-names: "Ernesto"
+    orcid: "https://orcid.org/0009-0002-2833-1787"
+version: "4.0.12"
+date-released: "2026-12-24"
+license: CC-BY-4.0
+url: "https://concordancia.ernestocisneros.art"
+repository-code: "https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones"
+languages:
+  - es
+keywords:
+  - historia comparada
+  - religiones comparadas
+  - historia de la ciencia
+  - historia de la medicina
+  - humanidades digitales

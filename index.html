@@ -43,7 +43,7 @@
    PICTURE: la línea del tiempo por tradiciones, que se ilumina según la figura elegida.
    COLOUR and TYPE: lapislázuli dominante, blanco, bermellón de acento; Marcellus (inscripción) + Spectral, Noto para hebreo, griego y árabe.
    LAYOUT: banda de título, el mapa a todo ancho, la tabla de la figura, fichas de fuentes, glosario, hoja de ruta. */
-/* Paleta (v0.6, solo modo oscuro): #0B0F0D fondo; #1F2A1F y #3E5A3F fondos y bordes; #8CA98C salvia; #D9C7A3 arena, texto; #B08D57 oro viejo, acentos. */:root{color-scheme:dark;--bg:#0B0F0D;--ink:#D9C7A3;--mute:color-mix(in srgb,#D9C7A3 74%,#0B0F0D);--lap:#B08D57;--band:#1F2A1F;--ver:#C47A4E;--line:#3E5A3F;--card:#1F2A1F;--soft:color-mix(in srgb,#1F2A1F 55%,#0B0F0D);--lib:#B08D57;--p0:#0B0F0D;--p1:#1F2A1F;--p2:#3E5A3F;--p3:#8CA98C;--p4:#D9C7A3;--p5:#B08D57}
+/* Paleta (v0.6, solo modo oscuro): #0B0F0D fondo; #1F2A1F y #3E5A3F fondos y bordes; #8CA98C salvia; #D9C7A3 arena, texto; #B08D57 oro viejo, acentos. */:root{color-scheme:dark;--bg:#0B0F0D;--ink:#D9C7A3;--mute:color-mix(in srgb,#D9C7A3 74%,#0B0F0D);--lap:#B08D57;--band:#1F2A1F;--ver:#CC8558;--line:#3E5A3F;--card:#1F2A1F;--soft:color-mix(in srgb,#1F2A1F 55%,#0B0F0D);--lib:#B08D57;--p0:#0B0F0D;--p1:#1F2A1F;--p2:#3E5A3F;--p3:#8CA98C;--p4:#D9C7A3;--p5:#B08D57}
 a{color:var(--lap)}::selection{background:#3E5A3F;color:#D9C7A3}
 
 *{box-sizing:border-box;min-width:0}
@@ -123,7 +123,7 @@ document.readyState==='loading'?document.addEventListener('DOMContentLoaded',ini
 .nav{display:flex;gap:18px;flex-wrap:wrap;margin-top:18px;font-size:15px}.nav a{color:#D9C7A3;text-underline-offset:4px}
 </style>
 <header class="band hd conban"><div class="sban" aria-hidden="true" style="--k:0"><img src="img/secciones/cabecera.webp" width="1440" height="480" alt="La Tierra vista desde el espacio al amanecer; sobre el horizonte brilla una estrella de ocho puntas en el centro de una rosa de los vientos de líneas doradas. Cabecera del Atlas Comparado de las Culturas." decoding="async"></div><div class="in">
-<span class="ver">v4.0.11 · borrador en verificación · 24 dic 2026</span>
+<span class="ver">v4.0.12 · borrador en verificación · 24 dic 2026</span>
 <h1>Atlas Comparado de las Culturas</h1>
 <p class="sub" style="font-size:20px;font-style:italic;line-height:1.35;max-width:52ch;margin:2px 0 16px;opacity:.92">Un estudio histórico de las semejanzas, diferencias y conexiones entre las tradiciones humanas</p>
 <p class="sub lema" style="font-size:18px;font-style:italic;line-height:1.4;max-width:52ch;margin:0 0 16px;opacity:.85">La humanidad no es una respuesta única, sino una extraordinaria diversidad de respuestas ante una realidad compartida.</p>
@@ -292,8 +292,9 @@ tr.pas td{background:var(--card);padding:0}.pbox{max-height:440px;overflow:auto;
 <section class="band conban" id="fuentes"><div class="sban" aria-hidden="true" style="--k:3"><img src="img/secciones/fuentes.webp" width="1440" height="480" alt="Tablillas cuneiformes, un relieve egipcio, libros encuadernados en cuero, rollos de papiro, un globo terráqueo y una esfera armilar. Ilustración de Las fuentes y su contexto." loading="lazy" decoding="async"></div><div class="in">
 <h2>Las fuentes y su contexto</h2>
 <p class="lead">Entender quién escribió, cuándo y para quién es lo que separa la lectura histórica de la recreación. Cada ficha recoge la autoría tradicional, la hipótesis crítica cuando difiere, el contexto de composición y la traducción libre de derechos que alimentará el corpus.</p>
-<details class="fsrc" id="srcsd"><summary><b>Ver las fichas de las <span id="srcsn">232</span> fuentes</b>: fecha, lengua, autoría, contexto de composición y edición de trabajo. Material especializado; también está en <a href="fuentes/">páginas propias</a>.<span class="abre">Abrir</span></summary>
+<details class="fsrc" id="srcsd"><summary><b>Ver las fichas de las <span id="srcsn">232</span> fuentes</b>: fecha, lengua, autoría, contexto de composición y edición de trabajo. Material especializado.<span class="abre">Abrir</span></summary>
 <div id="srcs"></div></details>
+<p class="hint">Las fichas de las fuentes también están en <a href="fuentes/">páginas propias</a>.</p>
 </div></section>
 <section class="band conban" id="transversales" style="background:var(--soft);--wf:.92" data-linea="1" data-ancla="#thw" data-borde="arriba"><div class="sban baja" aria-hidden="true" style="--k:4"><img src="img/secciones/transversales.webp" width="1440" height="480" alt="Un lazo infinito dorado encierra una montaña y un gran árbol; en el cruce se alza un templo clásico bajo el sol del atardecer. Ilustración de Los temas transversales en el tiempo." loading="lazy" decoding="async"></div><div class="in">
 <h2>Los temas transversales en el tiempo</h2>
@@ -503,7 +504,7 @@ footer .consulta{padding-top:14px;padding-bottom:4px;line-height:2}
 <h2>El cristianismo: concilios, divisiones y reformas</h2>
 <p class="lead">Tema transversal. Muchas doctrinas que hoy parecen dadas desde el principio, como la Trinidad formulada con palabras griegas, el título de «Madre de Dios» o la justificación por la sola fe, se fijaron en fechas concretas, por motivos teológicos pero también políticos, de lengua y de poder. Este árbol sigue a los seguidores de Jesús desde la comunidad de Jerusalén hasta comienzos del siglo XX, cuando las iglesias ya se ramificaban como un fractal.</p>
 <p class="lead" style="margin-top:-8px">Cada línea es una tradición; empieza donde se separó de su rama madre y termina si se extinguió.<span class="solopc"> Toca una línea para ver por qué nació. En pantallas pequeñas, desliza el árbol hacia los lados.</span></p>
-<div class="scroll" id="crw"><svg id="crt" role="img" aria-label="Árbol de las ramas del cristianismo desde el siglo I hasta 1950"></svg></div>
+<div class="scroll" id="crw"><svg id="crt" role="group" aria-label="Árbol de las ramas del cristianismo desde el siglo I hasta 1950"></svg></div>
 <div class="crleg"><span class="f-ant"><i></i>Corrientes antiguas extinguidas</span><span class="f-ori"><i></i>Iglesias orientales</span><span class="f-cat"><i></i>Tronco y ramas católicas</span><span class="f-pro"><i></i>Protestantes</span><span class="f-res"><i></i>Antitrinitarios, restauracionistas y nuevos movimientos</span></div>
 <div id="crp" class="f-cat" aria-live="polite"></div>
 <h3 style="font-size:26px;margin:36px 0 6px">Concilios, rupturas y fechas clave</h3>
@@ -521,7 +522,7 @@ footer .consulta{padding-top:14px;padding-bottom:4px;line-height:2}
 
 
 <div id="libR" class="libr" hidden role="dialog" aria-modal="true" aria-label="Sala de lectura">
-<header class="librh"><button type="button" class="librx" id="libX">← Biblioteca</button><nav class="crumb" id="libCrumb" aria-label="Ubicación"></nav><div class="librc" id="libNav"><button type="button" data-go="-1" aria-label="Capítulo anterior">‹</button><select id="libS" aria-label="Capítulo"></select><button type="button" data-go="1" aria-label="Capítulo siguiente">›</button></div><span class="libver">v4.0.11</span></header>
+<header class="librh"><button type="button" class="librx" id="libX">← Biblioteca</button><nav class="crumb" id="libCrumb" aria-label="Ubicación"></nav><div class="librc" id="libNav"><button type="button" data-go="-1" aria-label="Capítulo anterior">‹</button><select id="libS" aria-label="Capítulo"></select><button type="button" data-go="1" aria-label="Capítulo siguiente">›</button></div><span class="libver">v4.0.12</span></header>
 <div class="librb"><div id="libT" class="libbox" aria-live="polite"></div></div>
 </div>
 
@@ -1160,7 +1161,7 @@ footer{font-size:14px;color:var(--mute);padding:24px max(5vw,16px);border-top:1p
 <li><strong>Inteligencia artificial:</strong> la IA en África más allá de Masakhane, en el arte latinoamericano, en la agricultura de pequeña escala y en las lenguas indígenas de América; revisar los hechos recientes a medida que cambien.</li>
 </ul></div></div>
 <div class="ph now"><b>v4.0 · en curso</b><div><p style="margin:0">Versión 4.0 (abierta en la 4.0.0, el 23 de diciembre de 2026). Fase IV de la hoja de ruta: la vida, el cuerpo y la medicina, en la página <a href="vida/">La vida</a>. Explica, no prescribe; toda la fase está pendiente de revisión por profesionales cualificados. Tiene sus tres capítulos: la historia de la medicina, el cuerpo humano (sistemas y etapas de la vida) y «Entender la salud».</p>
-<details style="margin:.6em 0 0"><summary><strong>Hecho, de la 4.0.0 a la 4.0.11.</strong></summary>
+<details style="margin:.6em 0 0"><summary><strong>Hecho, de la 4.0.0 a la 4.0.12.</strong></summary>
 <ul style="margin:.3em 0 0">
 <li><strong>Fase IV: la historia de la medicina</strong> (4.0.0): página propia con 57 hitos de 9 zonas, de las trepanaciones a las vacunas de ARN mensajero; nueve vínculos, ocho campos, 21 protagonistas y seis cruces con las ciencias y la IA.</li>
 <li><strong>Medicina: los pueblos indígenas y los otros oficios de curar</strong> (4.0.1): de 57 a 81 hitos; Australia, Nueva Zelanda y Norteamérica; barberos, alquimistas y curanderos perseguidos como brujos; salud mental, mujeres, ética y discapacidad.</li>
@@ -1174,6 +1175,7 @@ footer{font-size:14px;color:var(--mute);padding:24px max(5vw,16px);border-top:1p
 <li><strong>Entrada a «La vida»</strong> (4.0.9): la Fase IV se presenta en la portada como las artes y las ciencias.</li>
 <li><strong>Ilustraciones de La vida</strong> (4.0.10): cabeceras para la historia de la medicina y las etapas de la vida.</li>
 <li><strong>Buscador ampliado</strong> (4.0.11): hitos, campos y protagonistas de todas las historias, los cruces y La vida.</li>
+<li><strong>Revisión externa</strong> (4.0.12): enlaces directos que aterrizan, accesibilidad, JSON-LD, fichas con sus caminos y documentos al día.</li>
 </ul></details>
 <p style="margin:.6em 0 0"><strong>Pendiente.</strong> Más medicina del África subsahariana antes del siglo XIX y del sudeste de Asia; segundas fuentes para los hitos que tienen una sola; revisión de toda la fase por profesionales cualificados.</p></div></div>
 <div class="ph"><b>v1.0 a v5.0 · hoja de ruta</b><div><p style="margin:0">El plan completo está en la <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones/blob/main/docs/hoja-de-ruta.md">hoja de ruta de expansión</a> (aprobada en la 0.9.38). Principio que la guía: no solo la historia, también los fundamentos y los conocimientos útiles, sin publicar nunca nada nocivo, dañino o peligroso para personas, animales o plantas.</p>
@@ -1189,7 +1191,7 @@ footer{font-size:14px;color:var(--mute);padding:24px max(5vw,16px);border-top:1p
 
 </main>
 
-<footer class="conban pie"><div class="sban" aria-hidden="true" style="--k:16"><img src="img/secciones/pie.webp" width="1440" height="480" alt="La curva de la Tierra al amanecer vista desde el espacio, bajo un cielo estrellado con la Vía Láctea." loading="lazy" decoding="async"></div><nav class="consulta in" aria-label="Páginas de consulta"><b>Páginas de consulta:</b> <a href="caminos/">Caminos para curiosos</a> · <a href="fichas/">Fichas temáticas</a> · <a href="pensamiento/">Historia del pensamiento</a> · <a href="pensamiento/preguntas/">Las grandes preguntas</a> · <a href="pensamiento/comparaciones/">Comparaciones</a> · <a href="fuentes/">Fuentes</a> · <a href="textos/">Textos</a> · <a href="palabras/">Palabras</a> · <a href="lenguas/">El mundo en lenguajes</a> · <a href="artes/">Las artes</a> · <a href="musica/">Historia de la música</a> · <a href="arte/">Historia del arte</a> · <a href="arquitectura/">Historia de la arquitectura</a> · <a href="acerca/">Acerca del atlas</a> · <a href="buscar/">Buscar</a></nav><div class="in">Atlas Comparado de las Culturas · v4.0.11 · borrador en verificación del 24 de diciembre de 2026 · Fechas y atribuciones según el consenso académico aproximado; donde hay debate se indica. <a href="acerca/#aviso">Aviso</a> · © 2026 Ernesto Cisneros Cino · <a href="https://creativecommons.org/licenses/by/4.0/deed.es" rel="license">CC BY 4.0</a> (obra del proyecto; algunos textos de terceros solo admiten uso no comercial: <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones/blob/main/LICENCIAS.md">licencias</a>) · <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones">Repositorio</a></div></footer>
+<footer class="conban pie"><div class="sban" aria-hidden="true" style="--k:16"><img src="img/secciones/pie.webp" width="1440" height="480" alt="La curva de la Tierra al amanecer vista desde el espacio, bajo un cielo estrellado con la Vía Láctea." loading="lazy" decoding="async"></div><nav class="consulta in" aria-label="Páginas de consulta (pie)"><b>Páginas de consulta:</b> <a href="caminos/">Caminos para curiosos</a> · <a href="fichas/">Fichas temáticas</a> · <a href="pensamiento/">Historia del pensamiento</a> · <a href="pensamiento/preguntas/">Las grandes preguntas</a> · <a href="pensamiento/comparaciones/">Comparaciones</a> · <a href="fuentes/">Fuentes</a> · <a href="textos/">Textos</a> · <a href="palabras/">Palabras</a> · <a href="lenguas/">El mundo en lenguajes</a> · <a href="artes/">Las artes</a> · <a href="musica/">Historia de la música</a> · <a href="arte/">Historia del arte</a> · <a href="arquitectura/">Historia de la arquitectura</a> · <a href="acerca/">Acerca del atlas</a> · <a href="buscar/">Buscar</a></nav><div class="in">Atlas Comparado de las Culturas · v4.0.12 · borrador en verificación del 24 de diciembre de 2026 · Fechas y atribuciones según el consenso académico aproximado; donde hay debate se indica. <a href="acerca/#aviso">Aviso</a> · © 2026 Ernesto Cisneros Cino · <a href="https://creativecommons.org/licenses/by/4.0/deed.es" rel="license">CC BY 4.0</a> (obra del proyecto; algunos textos de terceros solo admiten uso no comercial: <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones/blob/main/LICENCIAS.md">licencias</a>) · <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones">Repositorio</a></div></footer>
 
 <script>
 {
@@ -1786,10 +1788,13 @@ function draw(){
  for(const t of [-2500,-1500,-600,0,500,1000,1500,1800,2000]){const x=X(t);ax+=`<line x1="${x}" x2="${x}" y1="20" y2="${y}" stroke="var(--line)" stroke-dasharray="${t===0?'':'2 4'}"/><text x="${x}" y="14" font-size="11.5" text-anchor="middle" fill="var(--mute)">${t<0?(-t)+' a. C.':t}</text>`}
  svg.setAttribute('width',W);svg.setAttribute('height',y+8);svg.setAttribute('viewBox',`0 0 ${W} ${y+8}`);svg.innerHTML=ax+body}
 const motion=()=>matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth';
-function show(id,scroll){const p=DI[id];if(!p)return;sel=id;X0.innerHTML=card(p).replace(`id="pzc-${p.id}"`,'');svg.querySelectorAll('.pzi').forEach(a=>a.classList.toggle('sel',a.dataset.id===id));if(scroll)X0.scrollIntoView({block:'start',behavior:motion()})}
+// llega al destino aunque la página siga creciendo por encima (imágenes y datos que cargan después): corrige la posición durante unos segundos, salvo que la persona se mueva
+function land(el){if(!el)return;let n=0,quieto=true;const stop=()=>{quieto=false};['wheel','touchstart','keydown','mousedown'].forEach(t=>addEventListener(t,stop,{once:true,passive:true}));
+ el.scrollIntoView({block:'start'});const it=setInterval(()=>{if(!quieto||++n>16){clearInterval(it);return}const t=el.getBoundingClientRect().top;if(Math.abs(t)>40)el.scrollIntoView({block:'start'})},250)}
+function show(id,scroll){const p=DI[id];if(!p)return;sel=id;X0.innerHTML=card(p).replace(`id="pzc-${p.id}"`,'');svg.querySelectorAll('.pzi').forEach(a=>a.classList.toggle('sel',a.dataset.id===id));if(scroll)land(X0)}
 function setQ(id,scroll){qq=PQ.some(q=>q.id===id)?id:'';QS.value=qq;const q=PQ.find(x=>x.id===qq);
  QP.innerHTML=q?`<div class="pzqb"><h3>${esc(q.q)}</h3><ol class="pzql">${q.r.map(([s,t])=>{const p=DI[s];return `<li><b>${sl(s)}</b> <span class="pzsp">${esc(ZL[p.z])} · ${esc(span(p))}</span><br>${esc(t)}</li>`}).join('')}</ol><p class="hint">Categoría comparativa del proyecto: no supone que estas escuelas se hicieran literalmente la misma pregunta.<span class="solopc"> El gráfico muestra solo las escuelas que le responden.</span></p></div>`:'';
- draw();if(scroll&&q)QP.scrollIntoView({block:'start',behavior:motion()})}
+ draw();if(scroll&&q)land(QP)}
 svg.addEventListener('click',e=>{const a=e.target.closest('.pzi');if(!a)return;e.preventDefault();show(a.dataset.id,true)});
 svg.addEventListener('keydown',e=>{if(e.key!=='Enter'&&e.key!==' ')return;const a=e.target.closest('.pzi');if(!a)return;e.preventDefault();show(a.dataset.id,true)});
 QS.addEventListener('change',()=>setQ(QS.value,false));
@@ -1799,7 +1804,7 @@ Fi.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
 function route(h){
  if(h.startsWith('pz-')&&DI[h.slice(3)]){show(h.slice(3),true);return true}
  if(h.startsWith('pzq-')){setQ(h.slice(4),true);return true}
- if(h.startsWith('pzco-')){const el=document.getElementById(h);if(el){el.scrollIntoView({block:'start',behavior:motion()});el.classList.add('hl');setTimeout(()=>el.classList.remove('hl'),1800)}return true}
+ if(h.startsWith('pzco-')){const el=document.getElementById(h);if(el){land(el);el.classList.add('hl');setTimeout(()=>el.classList.remove('hl'),1800)}return true}
  return false}
 addEventListener('hashchange',()=>route(location.hash.slice(1)));
 document.addEventListener('click',e=>{const a=e.target.closest('a.pzfk');if(!a)return;setTimeout(()=>document.getElementById('figura').scrollIntoView({block:'start',behavior:motion()}),30)});

@@ -362,6 +362,11 @@ FICHAS_POR_FUENTE = {}
 for fid, f in FICHAS.items():
     for r in f['r']: FICHAS_POR_FUENTE.setdefault(r[0], []).append((fid, r))
 
+_CAMF = {}  # caminos que pasan por cada ficha (sus etapas la enlazan)
+for _c in jl('datos/caminos.json')['caminos']:
+    for _e in _c['etapas']:
+        for _v in _e.get('ver', []):
+            if _v[0] == 'ficha' and _c not in _CAMF.setdefault(_v[1], []): _CAMF[_v[1]].append(_c)
 for fid, f in FICHAS.items():
     ruta = 'fichas/%s/' % SF[fid]; rel = '../../'
     desc = recorta(f['d'])
@@ -384,6 +389,8 @@ for fid, f in FICHAS.items():
     bibl = '<h2>Leer en la Biblioteca</h2><ul class="cols">%s</ul>' % ''.join('<li><a href="%s%s">%s</a></li>' % (rel, url_obra(o), E(nombre_obra(o))) for o in obs) if obs else ''
     lens = LEN_FICHA.get(fid, [])
     lenh = '<h2>Lenguas</h2><p class="nota">Del capítulo «El mundo en lenguajes»: lenguas en las que se escribió, se tradujo o se recita lo que trata esta ficha.</p><ul class="cols">%s</ul>' % li_lenguas(lens, rel) if lens else ''
+    cams = _CAMF.get(fid, [])
+    camh = '<h2>Caminos que pasan por aquí</h2><ul class="cols">%s</ul>' % ''.join('<li><a href="%scaminos/%s/">%s</a> <small>%s</small></li>' % (rel, slug(c['t']), E(c['t']), E(c['q'])) for c in cams) if cams else ''
     fam = dict(FAM)[f['fam']]
     cuerpo = f'''<article>
 <p class="kick">{E(fam)}</p>
@@ -393,7 +400,7 @@ for fid, f in FICHAS.items():
 <h2>{E(f['n'])} en las fuentes</h2>
 <p class="nota">{len(filas)} fuentes ordenadas por fecha. Relación: misma figura, influencia probable, paralelo o hipótesis. Verificación: «Verificado» significa contrastado con fuentes secundarias fiables y, cuando se indica, con una edición; «En parte», que falta ese cotejo. Ninguna fila ha sido revisada todavía por especialistas.</p>
 <div class="tabla"><table><thead><tr><th>Fuente</th><th>Referencia</th><th>Qué cuenta</th><th>Relación</th><th>Verificación</th></tr></thead><tbody>{tr}</tbody></table></div>
-{typ}{lex}{escs}{bibl}{lenh}{bib}
+{typ}{lex}{escs}{camh}{bibl}{lenh}{bib}
 </article>'''
     ld = [articulo(f['n'], desc, ruta, {'@type': 'Thing', 'name': f['n']}, {'keywords': ', '.join([f['n'], fam, 'religiones comparadas', 'mitología comparada'])})]
     pagina(ruta, f['n'] + ': fuentes y paralelos', desc, cuerpo, ld, [('Fichas', 'fichas/'), (f['n'], ruta)], '0.8', abrir=('#' + fid, 'Abrir en el atlas interactivo'))

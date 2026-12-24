@@ -2,7 +2,7 @@
 
 Esta guía es para cualquier agente de IA que quiera trabajar en el **Atlas Comparado de las Culturas**: Claude, ChatGPT, Codex, Copilot, Cursor, Gemini, Grok, Perplexity u otros. Todos siguen las mismas reglas y pasan por los mismos validadores. Lo que cambia es el camino, según lo que cada agente pueda hacer.
 
-Antes de nada, lee [AGENTS.md](../AGENTS.md): las reglas de contenido no son negociables. El plan de trabajo está en [docs/hoja-de-ruta.md](hoja-de-ruta.md) (ahora se trabaja en la Fase I, versión 1.0).
+Antes de nada, lee [AGENTS.md](../AGENTS.md): las reglas de contenido no son negociables. El plan de trabajo está en [docs/hoja-de-ruta.md](hoja-de-ruta.md) (allí está la fase en curso y el estado de cada una).
 
 ## Tres caminos
 

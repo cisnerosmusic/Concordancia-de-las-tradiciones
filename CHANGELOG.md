@@ -1,5 +1,14 @@
 # Registro de cambios
 
+## v4.0.12 · 2026-12-24 · Revisión externa: enlaces, accesibilidad y documentos
+
+- Atiende una revisión externa del sitio. Los enlaces directos a una pregunta, una coincidencia o una zona de la Historia del pensamiento (#pz-, #pzq-, #pzco-) ya llevan a su sitio al abrir la página: antes la carga de lo que había encima los desplazaba.
+- Accesibilidad: el color de la versión gana contraste, el resumen desplegable de las fuentes ya no lleva un enlace dentro, la navegación del pie tiene un nombre propio y el mapa de cruces se anuncia como grupo.
+- Las páginas de las artes, las ciencias, La vida y los dos retratos llevan datos estructurados (JSON-LD).
+- Cada ficha temática enlaza con los caminos para curiosos que pasan por ella (35 fichas).
+- El informe de revisión continua ya no da por contradicción que un año de vida no aparezca en los hitos: ahora señala solo los hitos fechados fuera de la vida de su protagonista (de 356 avisos a 2 candidatos).
+- CITATION.cff tiene ya los datos para citar el atlas; la versión se actualiza sola con cada entrega. Se ponen al día el README, docs/agentes.md y la hoja de ruta, con la explicación de las 108 entradas del índice de la Biblioteca frente a las 92 obras.
+
 ## v4.0.11 · 2026-12-24 · Buscador: las historias, los cruces y La vida
 
 - El buscador busca ahora también en las historias de cada disciplina: los 756 hitos de las matemáticas, el dinero, la música, el arte, la arquitectura, las ciencias, la tecnología, la computación, los lenguajes de programación, la inteligencia artificial y la medicina, con sus campos, sus vínculos y sus protagonistas; en los 175 cruces entre disciplinas; en las fichas del cuerpo humano, las etapas de la vida y «Entender la salud»; en los retratos. Cada resultado enlaza con su ficha en la página de consulta o en La vida.
@@ -33,7 +42,7 @@
 ## v4.0.5 · 2026-12-23 · Medicina: los médicos chinos de Cuba
 
 - Hito nuevo: los médicos chinos de Cuba y el dicho «A ese no lo salva ni el médico chino». Con los culíes llegados desde 1847 vinieron herbolarios y médicos; el más célebre, Juan Cham Bom-Biá (Chang Pon Piang), procesado en 1863 por ejercicio ilegal de la medicina y muerto en Cárdenas en 1872. Se marca el debate sobre el origen de la frase. Fuentes: Vega Jiménez (Revista Habanera de Ciencias Médicas, 2015) y Alpizar Caballero (Humanidades Médicas, 2017).
-- Un vínculo de transmisión, «La medicina china llega a Cuba», y un protagonista nuevo. La historia de la medicina suma 82 hitos.
+- Un vínculo de transmisión, «La medicina china llega a Cuba», con un protagonista nuevo. La historia de la medicina suma 82 hitos.
 
 ## v4.0.4 · 2026-12-23 · Retrato: Anandibai Joshi, la médica que cruzó el mundo
 
@@ -98,7 +107,7 @@
 
 - Historia del pensamiento: lecturas adicionales de Jaspers (la Era Axial), Mary Boyce (a favor de una influencia profunda del zoroastrismo) y James Barr (qué hace falta para probar una influencia entre religiones), con La Necesidad de Creer, capítulos 5 y 9. Así la tesis del libro sobre el zoroastrismo aparece junto a un análisis de cómo se prueba una influencia.
 - Historia de la música: lecturas adicionales de Bruno Nettl (la etnomusicología) y Ted Gioia, con HUELLA, capítulos 4 y 10.
-- Siete capítulos tienen ya este recuadro; los libros del autor se enlazan, no se copian, y nunca cuentan como fuente.
+- Siete capítulos tienen ya este recuadro; los libros del autor se enlazan, no se copian ni cuentan nunca como fuente.
 
 ## v3.0.17 · 2026-12-22 · Lecturas adicionales con miradas distintas
 
