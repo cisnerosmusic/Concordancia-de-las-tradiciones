@@ -1189,10 +1189,11 @@ cuerpo = f'''<article><h1>Acerca del atlas</h1>
 <p>Cada página de consulta lleva al final su propia forma de cita, con su fecha de actualización. Los metadatos de cita del repositorio están en <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones/blob/main/CITATION.cff">CITATION.cff</a>.</p>
 <h2>Datos abiertos y licencias</h2>
 <p>Los datos están en el <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones">repositorio público</a> en formatos abiertos (JSON y CSV). La obra del proyecto es CC BY 4.0. El material de terceros conserva su licencia: cinco carpetas de la Biblioteca (el Talmud en español y en arameo, el Documento de Damasco, el ge’ez de 1 Enoc y el Zhuangzi) y los pasajes que proceden de ellas solo admiten uso no comercial (véase <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones/blob/main/LICENCIAS.md">LICENCIAS.md</a>). Los buscadores y los asistentes de IA son bienvenidos: véanse <a href="../llms.txt">llms.txt</a> y <a href="../robots.txt">robots.txt</a>.</p>
-<h2>Privacidad</h2>
-<p>Este sitio no usa cookies, analítica ni servicios de terceros: no carga nada de otros dominios y las tipografías se sirven desde el propio sitio. No hay formularios ni cuentas: el atlas no recoge datos de quien lo lee.</p>
+<h2 id="privacidad">Privacidad</h2>
+<p>Este sitio no usa cookies, no tiene formularios ni cuentas y no recoge datos de quien lo lee. Las tipografías se sirven desde el propio sitio. Desde el 24 de diciembre de 2026 hay una sola excepción a la regla de no cargar nada de otros dominios: las estadísticas de visitas.</p>
+<p><strong>Estadísticas.</strong> Cada página carga un pequeño script de <a href="https://www.cloudflare.com/web-analytics/">Cloudflare Web Analytics</a> desde static.cloudflareinsights.com, que envía a Cloudflare datos de la visita: la página vista, el sitio desde el que se llega, el país, el tipo de dispositivo, el navegador, el sistema operativo y los tiempos de carga. El autor ve solo esas cifras sumadas. Según Cloudflare, el servicio no usa cookies ni almacenamiento en el navegador, no reconoce a una persona por su dirección IP, su navegador ni otros rasgos, y no recoge datos personales; el atlas no puede comprobarlo por dentro y remite a la <a href="https://developers.cloudflare.com/web-analytics/about/">documentación del servicio</a> y a la <a href="https://www.cloudflare.com/privacypolicy/">política de privacidad de Cloudflare</a>. Si se bloquea el script, el atlas funciona igual.</p>
 <p>La página interactiva guarda en el navegador tres preferencias de lectura de la Biblioteca (mostrar el hebreo, mostrar la Septuaginta y el modo del texto interlineal), solo cuando se cambian. Se quedan en el navegador de cada lector, no se envían a ninguna parte y se borran al borrar los datos del sitio.</p>
-<p>El alojamiento, GitHub Pages, registra las visitas por su cuenta (por ejemplo, las direcciones IP, por seguridad), según la <a href="https://docs.github.com/es/site-policy/privacy-policies/github-general-privacy-statement">declaración de privacidad de GitHub</a>. El sitio está dado de alta en Google Search Console, que informa al autor de cómo aparece el sitio en el buscador de Google (búsquedas y clics, en cifras agregadas que da Google); no añade nada a estas páginas. Si algún día se añade una herramienta de estadísticas, se dirá aquí antes, con lo que mide y lo que no.</p>
+<p>El alojamiento, GitHub Pages, registra las visitas por su cuenta (por ejemplo, las direcciones IP, por seguridad), según la <a href="https://docs.github.com/es/site-policy/privacy-policies/github-general-privacy-statement">declaración de privacidad de GitHub</a>. El sitio está dado de alta en Google Search Console, que informa al autor de cómo aparece el sitio en el buscador de Google (búsquedas y clics, en cifras agregadas que da Google); no añade nada a estas páginas. Cualquier otro cambio en lo que se mide se dirá aquí antes, con lo que mide y lo que no.</p>
 </article>'''
 desc = 'Qué es el Atlas Comparado de las Culturas, cómo se construye, quién lo escribe, cómo citarlo y con qué licencias se pueden reutilizar sus datos.'
 pagina('acerca/', 'Acerca del atlas', desc, cuerpo, [{'@type': 'AboutPage', 'url': BASE + '/acerca/', 'name': 'Acerca del atlas', 'inLanguage': 'es', 'mainEntity': {'@id': BASE + '/acerca/#autor'}},
@@ -1565,7 +1566,7 @@ Y a todos los editores, traductores y estudiosos citados en las bibliografías d
 Versión: {VERSION}
 Idioma: español
 Estándares: HTML5, CSS3, SVG, JSON-LD (schema.org), WCAG 2.2 (objetivo AA)
-Privacidad: sin cookies, sin analítica, sin servicios de terceros
+Privacidad: sin cookies; estadísticas de visitas con Cloudflare Web Analytics, sin cookies ni datos personales según Cloudflare (detalles en /acerca/#privacidad)
 Componentes: JavaScript sin bibliotecas, Python para los generadores
 Tipografías: Marcellus, Spectral y la familia Noto (OFL), alojadas en el propio dominio
 Alojamiento: GitHub Pages
@@ -1661,6 +1662,17 @@ F_ += ['# Fuentes', '']
 for s in sorted(FUENTES, key=lambda s: s['a']):
     F_ += ['## %s' % s['n'], '', '- Tradición: %s' % LANES.get(s['l'], ''), '- Fecha: %s' % cuando(s)] + ['- %s: %s' % (a, s[b]) for a, b in (('Lengua', 'lg'), ('Autoría', 'au'), ('Contexto', 'cx'), ('Texto', 'tx')) if s.get(b)] + ['']
 SALIDA['llms-full.txt'] = '\n'.join(F_) + '\n'
+
+# ---------- estadísticas ----------
+# Cloudflare Web Analytics (sin cookies, según Cloudflare; ver «Acerca de → Privacidad»). Se añade a cada página
+# antes de </body>; para quitarlo de todo el sitio basta con dejar CF_BEACON vacío y regenerar.
+CF_BEACON = '''<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "961d1e8ab376412c997d12e5f0a0f6d7"}'></script><!-- End Cloudflare Web Analytics -->'''
+def con_beacon(txt):
+    if not CF_BEACON or '</body>' not in txt or 'noindex' in txt[:800] or 'cloudflareinsights' in txt: return txt
+    i = txt.rfind('</body>')
+    return txt[:i] + CF_BEACON + '\n' + txt[i:]
+for _r in list(SALIDA):
+    if _r.endswith('.html'): SALIDA[_r] = con_beacon(SALIDA[_r])
 
 # ---------- escritura o comprobación ----------
 def main():

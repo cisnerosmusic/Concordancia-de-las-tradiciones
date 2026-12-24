@@ -1,5 +1,10 @@
 # Registro de cambios
 
+## v4.0.14 · 2026-12-24 · Estadísticas de visitas sin cookies
+
+- El atlas cuenta las visitas con Cloudflare Web Analytics, un servicio que según Cloudflare no usa cookies ni recoge datos personales. El script se añade a todas las páginas desde el generador y se quita de todas a la vez si se vacía una sola línea.
+- «Acerca de → Privacidad» explica qué se envía a Cloudflare (página vista, sitio de procedencia, país, dispositivo, navegador, sistema operativo y tiempos de carga), qué afirma Cloudflare y qué no puede comprobar el atlas, con enlaces a su documentación y a su política de privacidad. llms.txt dice lo mismo en una línea.
+
 ## v4.0.13 · 2026-12-24 · Introducciones completas, títulos más claros y privacidad
 
 - La Biblioteca completa sus introducciones de ocho campos: la Biblia Reina-Valera 1909 tiene ya su página (textos/biblia/) y las dos capas griegas de 1 Enoc, el Códice de Panópolis y los extractos de Jorge Síncelo, tienen la suya. La Biblioteca cuenta ahora 93 obras y 15 capas en lengua original.
