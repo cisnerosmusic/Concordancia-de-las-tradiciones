@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## v4.0.19 · 2026-12-24 · Ilustración de «Historia de la tecnología»
+
+- «Historia de la tecnología» estrena ilustración de cabecera: la Estación Espacial Internacional en órbita sobre la Tierra, en tonos dorados. La creó el autor con ChatGPT y es de dominio público. Se sirve en WebP (66 KB).
+
 ## v4.0.18 · 2026-12-24 · Aviso del cierre del Human Organ Atlas
 
 - La nota del Human Organ Atlas avisa de que el portal se apaga en los cierres de temporada del Sincrotrón Europeo: en el de fin de año, del 24 de diciembre de 2026 al 4 de enero de 2027, muestra un aviso en lugar del atlas y vuelve a funcionar el 5 de enero. Mientras tanto remite a la nota de prensa en EurekAlert, que trae un vídeo del proyecto.
