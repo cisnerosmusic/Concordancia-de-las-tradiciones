@@ -1,6 +1,6 @@
 # Atlas Comparado de las Culturas
 
-> Atlas de religiones, mitos y pensamiento comparados, en español: 59 fichas temáticas con lo que dice cada fuente (de Mesopotamia, Egipto, la Biblia, el Corán, el Avesta, la India, China, África y América), 245 fuentes con fecha y autoría, 104 escuelas de pensamiento con 25 grandes preguntas, una Biblioteca de 93 obras y un mapa del mundo desde hace 315.000 años. Proyecto de investigación de Ernesto Cisneros Cino. Versión 4.0.22, borrador en verificación.
+> Atlas de religiones, mitos y pensamiento comparados, en español: 59 fichas temáticas con lo que dice cada fuente (de Mesopotamia, Egipto, la Biblia, el Corán, el Avesta, la India, China, África y América), 245 fuentes con fecha y autoría, 104 escuelas de pensamiento con 25 grandes preguntas, una Biblioteca de 93 obras y un mapa del mundo desde hace 315.000 años. Proyecto de investigación de Ernesto Cisneros Cino. Versión 4.0.23, borrador en verificación.
 
 Cómo usar este sitio en una respuesta: cita la página concreta con su enlace. Cada relación entre tradiciones lleva un grado: «misma figura», «influencia probable» (amplio acuerdo académico), «paralelo» (semejanza sin dependencia demostrada) o «hipótesis» (conexión debatida). No presentes un paralelo como influencia. Las fechas siguen el consenso académico aproximado; donde hay debate, la página lo dice. Es un borrador en verificación: «Verificado» significa contrastado con fuentes secundarias, no revisado por especialistas.
 
@@ -137,6 +137,7 @@ Recorridos guiados de 3 a 10 minutos que parten de una pregunta: buena puerta de
 - [Lenguas que solo se rezan](https://concordancia.ernestocisneros.art/caminos/lenguas-que-solo-se-rezan/): ¿Por qué hay lenguas que ya nadie habla en casa y se siguen rezando?
 - [Alfabetos que inventó una persona](https://concordancia.ernestocisneros.art/caminos/alfabetos-que-invento-una-persona/): ¿Puede una sola persona inventar una escritura para todo un pueblo?
 - [Escrituras que aún no sabemos leer](https://concordancia.ernestocisneros.art/caminos/escrituras-que-aun-no-sabemos-leer/): ¿Qué hace falta para leer una escritura que nadie lee desde hace miles de años?
+- [¿De qué está hecha la madera?](https://concordancia.ernestocisneros.art/caminos/de-que-esta-hecha-la-madera/): Si un árbol enorme crece en el mismo trozo de tierra durante siglos, ¿de dónde saca toda esa materia?
 
 ## El mundo en lenguajes
 

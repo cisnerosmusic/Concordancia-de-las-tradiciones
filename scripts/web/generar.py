@@ -998,14 +998,22 @@ def _clima_html(rel='../'):
         if x.get('cifras'): o.append('<dl class="cucif">' + ''.join('<dt>%s</dt><dd>%s</dd>' % (E(c[0]), E(c[1])) for c in x['cifras']) + '</dl>')
         if x.get('nubes'): o.append('<h5>Los diez tipos de nubes</h5>' + _nubes_html(x['nubes']))
         if x.get('fis'): o.append('<h5>La física</h5><p>%s</p>' % E(x['fis']))
+        L = x.get('lectura')
+        if L:
+            o.append('<div class="cllec" id="cl-%s-lectura"><h5>Lectura: %s</h5>%s' % (x['id'], E(L['t']), ''.join('<p>%s</p>' % E(t) for t in L['p'])))
+            if L.get('camino'): o.append('<p class="cuenl">Para seguir paso a paso: el camino <a href="%scaminos/%s/">%s</a>.</p>' % (rel, _SK[L['camino']], E(_CI[L['camino']]['t'])))
+            if L.get('futuro'): o.append('<p class="cuenl">Conexiones preparadas para capítulos futuros del atlas: %s.</p>' % ' · '.join(E(t) for t in L['futuro']))
+            o.append('<p class="src">Fuentes de la lectura: ' + '; '.join('<a href="%s">%s</a>' % (E(FU[f]['enlace']), E(FU[f]['titulo'])) for f in L['fu']) + '.</p></div>')
         enl = ['<a href="%sclima/#%s">%s</a>' % (rel, i, E(TH[i]['t'])) for i in x.get('hitos', [])] + ['<a href="%sciencia/#%s">%s</a>' % (rel, i, E(CH[i]['t'])) for i in x.get('cien', [])]
         if enl: o.append('<p class="cuenl">En el atlas: ' + ' · '.join(enl) + '.</p>')
         if x.get('deb'): o.append('<p class="cudeb"><b>Se discute.</b> %s</p>' % E(x['deb']))
         o.append('<p class="src">Fuentes: ' + '; '.join('<a href="%s">%s</a>' % (E(FU[f]['enlace']), E(FU[f]['titulo'])) for f in x['fu']) + '.</p></details>')
+    # un enlace a una ficha o a su lectura abre los desplegables que la contienen
+    o.append("<script>(()=>{if(window._clAbre)return;const f=()=>{const h=decodeURIComponent(location.hash.slice(1).split('?')[0]);const e=h&&h.startsWith('cl-')&&document.getElementById(h);if(!e)return;let d=e.closest('details');while(d){d.open=true;d=d.parentElement.closest('details')}setTimeout(()=>e.scrollIntoView(),60)};window._clAbre=f;addEventListener('hashchange',f);addEventListener('load',f)})()</script>")
     return '\n'.join(o)
 # las fichas también en la página estática del capítulo, antes de los hitos
 _clp = SALIDA['clima/index.html']; _cli = _clp.find('<h2')
-SALIDA['clima/index.html'] = _clp[:_cli] + '<h2 id="fichas">Cómo funciona</h2>\n<style>.nubes{margin:12px 0}.nubesvg{width:100%;min-width:640px;height:auto;display:block}.nubesvg .nbs{font-size:12.5px;fill:#AFB8AC}.nubesvg .nbn{font-size:14.5px;fill:#E8E2CF;font-weight:600}.nubesvg .nbz{font-size:13px;fill:#8FA38F;letter-spacing:.04em}.nubesvg .nbax{stroke:#5E6B5E;stroke-width:1}.nubesvg .nbtp{stroke:#C9A227;stroke-width:1;stroke-dasharray:5 4}.nubesvg .nbci{fill:none;stroke:#EDE9DD;stroke-width:2;stroke-linecap:round;opacity:.9}.nubesvg .nbll{stroke:#7FA0C8;stroke-width:1.2;opacity:.7}.nubesvg .nbray{fill:none;stroke:#F2D16B;stroke-width:2.2}.nubesvg .nbhalo{fill:none;stroke:#EDE9DD;stroke-width:1.2;opacity:.6}.nbtab summary{cursor:pointer;color:var(--lap,#C9A227);font-weight:600;margin:6px 0}.nbtw{overflow-x:auto}.nbt{border-collapse:collapse;font-size:14.5px;width:100%}.nbt th,.nbt td{border-bottom:1px solid #2a3a2a;padding:6px 8px;text-align:left;vertical-align:top}.nbt thead th{color:#AFB8AC;font-weight:600}.nbt small{color:#AFB8AC;display:block;font-weight:400}.cuidx{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 12px}.cusis{border:1px solid var(--line,#2a3a2a);border-radius:12px;padding:4px 16px;margin:10px 0}.cusis summary{cursor:pointer;padding:8px 0}.cusis summary h4{display:inline;margin:0}.cusis summary span{display:block;opacity:.8}.cucif{display:grid;grid-template-columns:minmax(10em,1fr) 2fr;gap:4px 14px}.cucif dt{opacity:.8}.cucif dd{margin:0}</style>\n' + _clima_html('../') + '\n' + _clp[_cli:]
+SALIDA['clima/index.html'] = _clp[:_cli] + '<h2 id="fichas">Cómo funciona</h2>\n<style>.nubes{margin:12px 0}.nubesvg{width:100%;min-width:640px;height:auto;display:block}.nubesvg .nbs{font-size:12.5px;fill:#AFB8AC}.nubesvg .nbn{font-size:14.5px;fill:#E8E2CF;font-weight:600}.nubesvg .nbz{font-size:13px;fill:#8FA38F;letter-spacing:.04em}.nubesvg .nbax{stroke:#5E6B5E;stroke-width:1}.nubesvg .nbtp{stroke:#C9A227;stroke-width:1;stroke-dasharray:5 4}.nubesvg .nbci{fill:none;stroke:#EDE9DD;stroke-width:2;stroke-linecap:round;opacity:.9}.nubesvg .nbll{stroke:#7FA0C8;stroke-width:1.2;opacity:.7}.nubesvg .nbray{fill:none;stroke:#F2D16B;stroke-width:2.2}.nubesvg .nbhalo{fill:none;stroke:#EDE9DD;stroke-width:1.2;opacity:.6}.cllec{border-left:3px solid #7FA35B;padding:2px 0 2px 14px;margin:14px 0}.nbtab summary{cursor:pointer;color:var(--lap,#C9A227);font-weight:600;margin:6px 0}.nbtw{overflow-x:auto}.nbt{border-collapse:collapse;font-size:14.5px;width:100%}.nbt th,.nbt td{border-bottom:1px solid #2a3a2a;padding:6px 8px;text-align:left;vertical-align:top}.nbt thead th{color:#AFB8AC;font-weight:600}.nbt small{color:#AFB8AC;display:block;font-weight:400}.cuidx{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 12px}.cusis{border:1px solid var(--line,#2a3a2a);border-radius:12px;padding:4px 16px;margin:10px 0}.cusis summary{cursor:pointer;padding:8px 0}.cusis summary h4{display:inline;margin:0}.cusis summary span{display:block;opacity:.8}.cucif{display:grid;grid-template-columns:minmax(10em,1fr) 2fr;gap:4px 14px}.cucif dt{opacity:.8}.cucif dd{margin:0}</style>\n' + _clima_html('../') + '\n' + _clp[_cli:]
 
 # Página interactiva «Las ciencias» (Fase III): la plantilla scripts/web/ciencias.html más los estilos, la carga de datos y el gráfico de hitos de index.html.
 def _ciencias():
@@ -1296,6 +1304,9 @@ def enlace(tipo, ref, rel):
         if tipo == 'lib':
             if ref.split('-')[0] not in LIBCOD: raise KeyError(ref)
             return rel + '#lib-' + ref
+        if tipo == 'ciencia':
+            if ref not in _CIENREF: raise KeyError(ref)
+            return rel + _CIENREF[ref]
         if tipo == 'sec': return rel + '#' + ref
         if tipo == 'mapa':
             from urllib.parse import parse_qs
@@ -1312,7 +1323,12 @@ def palabras_camino(c):
     return len(re.findall(r'\w+', t))
 def minutos(c): return max(3, -(-palabras_camino(c) // 180))
 _M = jl('datos/mapa.json'); MAPA_IDS = {x[0] for x in _M['Z'] + _M['E'] + _M['R']}; MAPA_TEMAS = {t[0] for t in _M.get('T', [])}
-TIPO_VER = {'mapa': 'En el mapa', 'ficha': 'Ficha', 'fuente': 'Fuente', 'escuela': 'Pensamiento', 'pregunta': 'Gran pregunta', 'comparacion': 'Comparación', 'texto': 'Biblioteca', 'lib': 'Leer', 'sec': 'Atlas interactivo', 'camino': 'Otro camino', 'lengua': 'Lengua', 'ext': 'Fuera del atlas'}
+# enlaces a las páginas de ciencias: hitos de la historia de las ciencias, hitos del clima, fichas del clima y sus lecturas
+_CIENREF = {h['id']: 'ciencia/#' + h['id'] for h in jl('datos/ciencia.json')['hitos']}
+_CIENREF.update({'clima-' + h['id']: 'clima/#' + h['id'] for h in jl('datos/clima.json')['hitos']})
+_CIENREF.update({'ficha-' + x['id']: 'clima/#cl-' + x['id'] for x in jl('datos/clima.json').get('fichas', [])})
+_CIENREF.update({'lectura-' + x['id']: 'clima/#cl-%s-lectura' % x['id'] for x in jl('datos/clima.json').get('fichas', []) if x.get('lectura')})
+TIPO_VER = {'ciencia': 'Ciencias', 'mapa': 'En el mapa', 'ficha': 'Ficha', 'fuente': 'Fuente', 'escuela': 'Pensamiento', 'pregunta': 'Gran pregunta', 'comparacion': 'Comparación', 'texto': 'Biblioteca', 'lib': 'Leer', 'sec': 'Atlas interactivo', 'camino': 'Otro camino', 'lengua': 'Lengua', 'ext': 'Fuera del atlas'}
 CAMINO_JS = r"""<script>
 (()=>{const es=[...document.querySelectorAll('.etapa,#destino')],bar=document.getElementById('cprog');if(!bar||!('IntersectionObserver' in window))return;
 const txt=bar.querySelector('span'),fill=bar.querySelector('i'),pa=bar.querySelector('.pa'),T=es.length-1;

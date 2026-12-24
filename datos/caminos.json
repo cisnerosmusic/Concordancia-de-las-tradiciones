@@ -1,5 +1,5 @@
 {
- "nota": "Caminos para curiosos: recorridos guiados por el atlas. Fuente de verdad de los caminos (se edita a mano). Enlaces: [tipo, referencia, etiqueta]; tipos: ficha, fuente, escuela, pregunta, comparacion, texto (carpeta de la Biblioteca), lib (libro-capítulo del lector), sec (sección de la página interactiva), camino, lengua (página de una lengua del capítulo «El mundo en lenguajes»), mapa (vista del mapa: parámetros de #mundo?, como a=-1640&t=dil), ext (dirección externa).",
+ "nota": "Caminos para curiosos: recorridos guiados por el atlas. Fuente de verdad de los caminos (se edita a mano). Enlaces: [tipo, referencia, etiqueta]; tipos: ficha, fuente, escuela, pregunta, comparacion, texto (carpeta de la Biblioteca), lib (libro-capítulo del lector), ciencia (páginas de ciencias: id de hito de ciencia, clima-<hito>, ficha-<ficha del clima>, lectura-<ficha>), sec (sección de la página interactiva), camino, lengua (página de una lengua del capítulo «El mundo en lenguajes»), mapa (vista del mapa: parámetros de #mundo?, como a=-1640&t=dil), ext (dirección externa).",
  "caminos": [
   {
    "id": "biblia",
@@ -3527,6 +3527,127 @@
     "Open Khipu Research Laboratory. <i>The Open Khipu Repository</i>, versión 2.0.0. Zenodo, 2022.",
     "Rilly, C. «Meroitic». <i>UCLA Encyclopedia of Egyptology</i>, 2016.",
     "Saturno, W. A.; Stuart, D.; Beltrán, B. «Early Maya Writing at San Bartolo, Guatemala». <i>Science</i> 311 (2006), pp. 1281–1283."
+   ]
+  },
+  {
+   "id": "madera",
+   "t": "¿De qué está hecha la madera?",
+   "q": "Si un árbol enorme crece en el mismo trozo de tierra durante siglos, ¿de dónde saca toda esa materia?",
+   "intro": "Es una pregunta que parece tener una respuesta obvia: de la tierra. La respuesta real es otra, sorprendente, que tardó más de siglo y medio en armarse. Este camino va del sauce de un químico de Bruselas a lo que ocurre dentro de las hojas. Termina en el interior de las estrellas.",
+   "etapas": [
+    {
+     "t": "Un sauce en una maceta",
+     "p": [
+      "En la primera mitad del siglo XVII, Jan Baptist van Helmont plantó un sauce pequeño en una maceta con tierra bien pesada. Durante cinco años solo le echó agua. Al final el árbol había ganado unos 74 kilos; la tierra había perdido apenas 57 gramos.",
+      "Su conclusión fue que el árbol estaba hecho de agua. Era un error a medias. Pero el método, medir antes y después, fue un paso importante: la tierra, contra lo que dicta la intuición, casi no había aportado nada."
+     ],
+     "ver": [
+      [
+       "ciencia",
+       "clima-helm",
+       "El sauce de van Helmont"
+      ],
+      [
+       "ciencia",
+       "ficha-bosq",
+       "Los bosques y el clima"
+      ]
+     ]
+    },
+    {
+     "t": "El aire que las plantas cambian",
+     "p": [
+      "En el siglo XVIII se descubrió que las plantas modifican el aire. Joseph Priestley vio que una planta devolvía al aire lo que una vela o un ratón le habían quitado. En 1779 Jan Ingenhousz mostró que para eso hacía falta la luz del Sol. En 1796 Jean Senebier probó que las plantas toman dióxido de carbono y sueltan oxígeno.",
+      "Poco después Nicolas-Théodore de Saussure cerró el círculo: el aumento de peso de una planta viene del dióxido de carbono del aire más el agua. Van Helmont había acertado con el agua; le faltaba el aire."
+     ],
+     "ver": [
+      [
+       "ciencia",
+       "lavo",
+       "Lavoisier y la química moderna"
+      ]
+     ]
+    },
+    {
+     "t": "Lo que pasa dentro de una hoja",
+     "p": [
+      "El dióxido de carbono entra por los estomas, unos poros diminutos de las hojas. Con la energía de la luz, la planta rompe moléculas de agua y usa su hidrógeno para convertir el dióxido de carbono en azúcares. La enzima que atrapa el dióxido de carbono, la rubisco, es la más abundante de la Tierra.",
+      "A fines de la década de 1940, en Berkeley, Melvin Calvin, Andrew Benson y James Bassham siguieron paso a paso el camino del carbono con carbono 14. Antes, Samuel Ruben y Martin Kamen habían usado isótopos para mostrar que el oxígeno que la planta suelta viene del agua."
+     ],
+     "ver": [
+      [
+       "ciencia",
+       "lectura-bosq",
+       "Lectura: ¿de qué está hecha la madera?"
+      ]
+     ]
+    },
+    {
+     "t": "Aire convertido en madera",
+     "p": [
+      "La madera seca es, más o menos, un 50 % de carbono, un 42 % de oxígeno, un 6 % de hidrógeno y un 2 % de nitrógeno y minerales. El carbono y el oxígeno llegaron por el aire, en forma de dióxido de carbono. El hidrógeno llegó con el agua. Solo esa pequeña parte final salió del suelo.",
+      "(Nota del proyecto: la cuenta de que más de nueve décimas partes del peso seco vienen del aire es del proyecto, a partir de la composición de la madera y del origen de cada elemento.) Con los azúcares la planta fabrica celulosa, el polímero orgánico más abundante del planeta, además de hemicelulosa y lignina."
+     ],
+     "cautela": "Las proporciones cambian algo según la especie y la parte del árbol; son valores medios de madera seca.",
+     "ver": [
+      [
+       "ciencia",
+       "ficha-bosq",
+       "Los bosques y el clima"
+      ],
+      [
+       "ciencia",
+       "tper",
+       "Mendeléiev y la tabla periódica"
+      ]
+     ]
+    },
+    {
+     "t": "Átomos más viejos que la Tierra",
+     "p": [
+      "Los átomos de la madera tienen una historia mucho más larga que el árbol. El hidrógeno se formó en los primeros minutos del universo, junto con el helio y algo de litio. Los elementos más pesados vinieron después.",
+      "El carbono nace en el interior de las estrellas cuando tres núcleos de helio se funden en uno; el oxígeno, en reacciones parecidas. Fred Hoyle propuso la idea en 1946. En 1957 la desarrollaron Margaret y Geoffrey Burbidge, William Fowler y el propio Hoyle. Las estrellas sueltan esos átomos con sus vientos o al estallar como supernovas: de ese polvo se formaron más tarde el Sol, la Tierra, el aire y los árboles."
+     ],
+     "ver": [
+      [
+       "ciencia",
+       "hubl",
+       "El universo se expande"
+      ],
+      [
+       "ciencia",
+       "cmb",
+       "El eco del origen del universo"
+      ]
+     ]
+    }
+   ],
+   "preguntas": [
+    "Si casi toda la madera viene del aire, ¿qué pasa con ese carbono cuando el árbol se quema o se pudre?",
+    "¿Por qué crees que la intuición de que el árbol «come tierra» resulta tan convincente?",
+    "Van Helmont midió bien y concluyó a medias. ¿Qué le faltaba para dar con la respuesta completa?"
+   ],
+   "sigue": [
+    [
+     "ciencia",
+     "ficha-agua",
+     "El agua del cielo: nubes y lluvia"
+    ],
+    [
+     "camino",
+     "cielo",
+     "El primer libro del hombre: el cielo"
+    ],
+    [
+     "camino",
+     "invisible",
+     "El universo invisible"
+    ]
+   ],
+   "bib": [
+    "Van Helmont, J. B. <i>Ortus medicinae</i>. Ámsterdam, 1648 (obra póstuma).",
+    "Wikipedia. «Photosynthesis», «Wood», «Cellulose», «RuBisCO», «Stellar nucleosynthesis», «Big Bang nucleosynthesis», «Triple-alpha process». Consultadas en diciembre de 2026.",
+    "Burbidge, E. M.; Burbidge, G. R.; Fowler, W. A.; Hoyle, F. «Synthesis of the Elements in Stars». <i>Reviews of Modern Physics</i> 29 (1957), pp. 547–650."
    ]
   }
  ],

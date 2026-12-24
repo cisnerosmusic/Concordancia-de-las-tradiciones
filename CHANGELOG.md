@@ -1,5 +1,13 @@
 # Registro de cambios
 
+## v4.0.23 · 2026-12-24 · ¿De qué está hecha la madera?
+
+- La ficha «Los bosques y el clima» incluye la lectura «¿De qué está hecha la madera?». Cuenta por qué la mayor parte de la masa seca de un árbol llega del aire, en forma de dióxido de carbono, y no del suelo.
+- Nuevo camino para curiosos con el mismo nombre, en cinco etapas: del sauce de van Helmont a la fotosíntesis, la composición de la madera y el origen de sus átomos en las estrellas.
+- Nuevo hito del clima, «El sauce de van Helmont» (1648), con su ficha de persona.
+- Los caminos tienen un tipo de enlace nuevo, «ciencia», que apunta a hitos de la historia de las ciencias, del clima y a las fichas y lecturas del clima.
+- La hoja de ruta registra dos semillas para capítulos futuros: la historia de la química y de los elementos; las estrellas y el origen de los átomos.
+
 ## v4.0.22 · 2026-12-24 · Gráfico de los tipos de nubes
 
 - La ficha «El agua del cielo: nubes y lluvia» incluye un gráfico con los diez géneros de nubes dibujados a su altura (bajas, medias y altas, en latitudes templadas), la tropopausa y la temperatura de la atmósfera estándar internacional a cada altura. Debajo, una tabla con el nombre en español y en latín, el nivel y la altura, de qué está hecha cada nube, qué precipitación da y cómo se reconoce.

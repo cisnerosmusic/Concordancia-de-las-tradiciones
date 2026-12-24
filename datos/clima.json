@@ -209,6 +209,18 @@
    "tx": "Desde hace al menos cuatro siglos, campesinos quechuas y aimaras de Perú y Bolivia suben a los cerros antes del amanecer, en los días de San Juan, a finales de junio, para mirar las Pléyades. Si las estrellas se ven pequeñas y apagadas, esperan pocas lluvias y retrasan la siembra de la papa. En el año 2000 tres investigadores mostraron en la revista Nature que el método funciona: unas nubes altas y finas, casi invisibles, que velan las Pléyades en junio, anuncian un año de El Niño, que en el altiplano trae menos lluvia meses después. La fecha del hito es orientativa: marca la primera noticia escrita de la costumbre."
   },
   {
+   "id": "helm",
+   "t": "El sauce de van Helmont",
+   "z": "eur",
+   "a": 1648,
+   "c": "h",
+   "fu": [
+    "wp-van-helmont",
+    "wp-fotosintesis"
+   ],
+   "tx": "Jan Baptist van Helmont, químico y médico de Bruselas, plantó un sauce en una maceta, pesó la tierra y regó solo con agua durante cinco años. El árbol ganó unos 74 kilos; la tierra perdió apenas 57 gramos. Dedujo que el árbol estaba hecho de agua. Se equivocaba a medias, pero fue uno de los primeros estudios con medidas sobre cómo crecen las plantas; se publicó en 1648, después de su muerte. Hizo falta más de un siglo para completar la respuesta: en 1779 Jan Ingenhousz mostró que las plantas necesitan luz para renovar el aire, en 1796 Jean Senebier que consumen dióxido de carbono y sueltan oxígeno. Poco después Nicolas-Théodore de Saussure mostró que su peso viene del dióxido de carbono y del agua. Van Helmont, por cierto, inventó la palabra «gas»."
+  },
+  {
    "id": "hall",
    "t": "Halley dibuja los vientos alisios",
    "z": "eur",
@@ -644,7 +656,8 @@
     "arth",
     "qinj",
     "howa",
-    "riov"
+    "riov",
+    "helm"
    ],
    "fu": [
     "wp-ciclo-agua",
@@ -800,6 +813,19 @@
    ],
    "fu": [
     "wp-ibn-majid"
+   ]
+  },
+  {
+   "id": "vanhelmont",
+   "n": "Jan Baptist van Helmont",
+   "cuando": "1580 a 1644",
+   "z": "eur",
+   "tx": "Químico y médico de Bruselas; midió cuánto pesaba un sauce y su tierra durante cinco años.",
+   "h": [
+    "helm"
+   ],
+   "fu": [
+    "wp-van-helmont"
    ]
   },
   {
@@ -1423,6 +1449,105 @@
    "consulta": "2026-12-24"
   },
   {
+   "id": "wp-van-helmont",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Jan Baptist van Helmont",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Jan_Baptist_van_Helmont",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "wp-fotosintesis",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Photosynthesis",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Photosynthesis",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "wp-madera",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Wood",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Wood",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "wp-celulosa",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Cellulose",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Cellulose",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "wp-rubisco",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "RuBisCO",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/RuBisCO",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "wp-estoma",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Stoma",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Stoma",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "wp-nucleosintesis",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Stellar nucleosynthesis",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Stellar_nucleosynthesis",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "wp-nucleosintesis-bb",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Big Bang nucleosynthesis",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Big_Bang_nucleosynthesis",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "wp-triple-alfa",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Triple-alpha process",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Triple-alpha_process",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
    "id": "wp-atm-estandar",
    "autoria": "Wikipedia (inglés)",
    "titulo": "International Standard Atmosphere",
@@ -1927,9 +2052,35 @@
     ]
    ],
    "fis": "El albedo es la parte de la luz del Sol que una superficie refleja, de 0 a 1. El hielo refleja mucho; el bosque y el mar, poco. Al transpirar, los árboles enfrían el aire como el sudor enfría la piel.",
+   "lectura": {
+    "t": "¿De qué está hecha la madera?",
+    "camino": "madera",
+    "fu": [
+     "wp-van-helmont",
+     "wp-fotosintesis",
+     "wp-madera",
+     "wp-celulosa",
+     "wp-rubisco",
+     "wp-estoma",
+     "wp-nucleosintesis",
+     "wp-nucleosintesis-bb",
+     "wp-triple-alfa"
+    ],
+    "p": [
+     "Lo natural es pensar que un árbol se hace con la tierra en la que hunde sus raíces. No es así. La madera seca es, más o menos, un 50 % de carbono, un 42 % de oxígeno, un 6 % de hidrógeno, un 1 % de nitrógeno y un 1 % de otros elementos como calcio, potasio, magnesio o hierro. El carbono no sale del suelo: sale del aire.",
+     "Las hojas tienen poros diminutos, los estomas, por los que entra el dióxido de carbono del aire. Dentro de la hoja, con la energía de la luz del Sol, la planta rompe moléculas de agua que han subido desde las raíces y usa su hidrógeno para convertir el dióxido de carbono en azúcares. La enzima que captura el dióxido de carbono, la rubisco, es la más abundante de la Tierra. Con esos azúcares la planta fabrica celulosa (entre el 40 y el 50 % de la madera), hemicelulosa y lignina: el armazón del tronco.",
+     "El oxígeno que la planta suelta al aire no viene del dióxido de carbono sino del agua, como mostraron Samuel Ruben y Martin Kamen con isótopos. El oxígeno que queda en la madera viene, en cambio, del dióxido de carbono. Así que el carbono y el oxígeno de la madera, más de nueve décimas partes de su peso seco, llegaron por el aire; el hidrógeno, con el agua; y solo un par de centésimas, con los minerales del suelo. (Nota del proyecto: la proporción es un cálculo del proyecto a partir de la composición de la madera y del origen de cada elemento en la fotosíntesis.)",
+     "Por eso un bosque es, literalmente, aire convertido en madera. Por eso también, al quemarse o pudrirse, devuelve ese carbono al aire. Los átomos tienen una historia aún más larga: el hidrógeno se formó en los primeros minutos del universo; el carbono y el oxígeno, mucho después, en el interior de las estrellas, que los esparcieron al morir. La madera de un árbol está hecha de aire, agua, luz y restos de estrellas."
+    ],
+    "futuro": [
+     "Historia de la química y de los elementos",
+     "Las estrellas y el origen de los átomos"
+    ]
+   },
    "hitos": [
     "riov",
-    "muve"
+    "muve",
+    "helm"
    ],
    "cien": [
     "maat"

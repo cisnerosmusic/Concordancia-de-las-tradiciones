@@ -5,7 +5,7 @@
 **Documento de planificación estratégica y metodológica. Aprobado en diciembre de 2026 (versión 0.9.38).**
 **Punto de partida: versión 0.9.37.**
 
-## Estado de las fases (versión 4.0.22, 24 de diciembre de 2026)
+## Estado de las fases (versión 4.0.23, 24 de diciembre de 2026)
 
 | Fase | Versiones | Estado |
 |---|---|---|
@@ -239,6 +239,10 @@ Antecedentes filosóficos, lógica y computabilidad, IA simbólica, redes neuron
 Aprobado el 24 de diciembre de 2026, a propuesta del autor. La presión y el viento, las nubes y la lluvia, los huracanes, los océanos y sus corrientes, la influencia de los bosques, la Luna con la gravedad y las mareas, el clima como sistema de partes conectadas. Ocho fichas explican cómo funciona; la línea del tiempo cuenta quién aprendió a leerlo, con equilibrio entre culturas (los nilómetros de Egipto, los términos solares de China, los monzones del océano Índico, las Pléyades de los Andes, el observatorio de Belén en La Habana). Sobre el calentamiento actual se da lo que establece la ciencia y se marcan como debate solo los puntos discutidos; lo político queda fuera. Terremotos y volcanes, salvo su efecto en el clima, quedan para otro capítulo.
 
 **Aprendizaje:** simulaciones de la presión con la altura, las mareas según la Luna y el Sol, el efecto de Coriolis y un balance de energía sencillo para el efecto invernadero.
+
+**Lecturas y caminos de entrada** (4.0.23, a propuesta del autor): la ficha de los bosques incluye la lectura «¿De qué está hecha la madera?», con su camino para curiosos del mismo nombre. Explica por qué la mayor parte de la masa seca de un árbol llega del aire y no del suelo.
+
+**Semillas para capítulos futuros** (por decidir, sin fecha): la lectura ya deja preparadas dos conexiones que hoy no tienen capítulo propio en el atlas. Una es la historia de la química y de los elementos (de Lavoisier y Mendeléiev a la estructura del átomo). La otra trata de las estrellas y el origen de los átomos (nucleosíntesis del Big Bang, nucleosíntesis estelar, supernovas). El tipo de enlace «ciencia» de los caminos permite apuntar a sus hitos en cuanto existan.
 
 # Fase IV
 ## Versión 4.0.xx: la vida, el cuerpo y la medicina

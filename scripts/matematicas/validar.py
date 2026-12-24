@@ -115,6 +115,12 @@ def validar(D, raiz=RAIZ):
             usadas.add(f)
         estilo('ficha ' + i, {k: v for k, v in x.items() if isinstance(v, str)})
         for c in x.get('cifras', []): estilo('ficha ' + i, {'cifras': ' '.join(c)})
+        L = x.get('lectura')
+        if L:
+            for f in L.get('fu', []):
+                if f not in fu: e('ficha %s, lectura: la fuente %s no existe' % (i, f))
+                usadas.add(f)
+            estilo('ficha %s, lectura' % i, {'t': L.get('t', ''), 'p': ' '.join(L.get('p', []))})
     for f in fu:
         if f not in usadas: e('la fuente %s no se usa' % f)
     return err
