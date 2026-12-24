@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## v4.0.22 · 2026-12-24 · Gráfico de los tipos de nubes
+
+- La ficha «El agua del cielo: nubes y lluvia» incluye un gráfico con los diez géneros de nubes dibujados a su altura (bajas, medias y altas, en latitudes templadas), la tropopausa y la temperatura de la atmósfera estándar internacional a cada altura. Debajo, una tabla con el nombre en español y en latín, el nivel y la altura, de qué está hecha cada nube, qué precipitación da y cómo se reconoce.
+
 ## v4.0.21 · 2026-12-24 · Ilustración de «El clima y la Tierra»
 
 - «El clima y la Tierra» estrena ilustración de cabecera: la Tierra vista desde el espacio, con las nubes, las líneas del viento y un huracán en el Atlántico. La creó el autor con ChatGPT y es de dominio público. Se sirve en WebP.

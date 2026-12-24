@@ -1423,6 +1423,17 @@
    "consulta": "2026-12-24"
   },
   {
+   "id": "wp-atm-estandar",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "International Standard Atmosphere",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/International_Standard_Atmosphere",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
    "id": "wp-monzon",
    "autoria": "Wikipedia (inglés)",
    "titulo": "Monsoon",
@@ -1678,7 +1689,150 @@
    "fu": [
     "wp-ciclo-agua",
     "wp-nube-meteo",
-    "wp-precipitacion"
+    "wp-precipitacion",
+    "wp-atm-estandar"
+   ],
+   "nubes": [
+    {
+     "id": "ci",
+     "alt": "de 5 a 12,2 km (de 3 a 7,6 en los polos; de 6,1 a 18,3 en los trópicos)",
+     "n": "Cirros",
+     "la": "Cirrus (Ci)",
+     "nivel": "alta",
+     "km": [
+      5,
+      12.2
+     ],
+     "comp": "cristales de hielo",
+     "llu": "no precipitan",
+     "tx": "Fibras blancas y delicadas; suelen anunciar un frente."
+    },
+    {
+     "id": "cc",
+     "alt": "como los cirros",
+     "n": "Cirrocúmulos",
+     "la": "Cirrocumulus (Cc)",
+     "nivel": "alta",
+     "km": [
+      5,
+      12.2
+     ],
+     "comp": "hielo o gotas sobreenfriadas",
+     "llu": "no precipitan",
+     "tx": "Bolitas blancas en hileras, como ondas en la arena."
+    },
+    {
+     "id": "cs",
+     "alt": "como los cirros",
+     "n": "Cirrostratos",
+     "la": "Cirrostratus (Cs)",
+     "nivel": "alta",
+     "km": [
+      5,
+      12.2
+     ],
+     "comp": "cristales de hielo",
+     "llu": "no precipitan",
+     "tx": "Velo fino que forma halos alrededor del Sol o la Luna."
+    },
+    {
+     "id": "ac",
+     "alt": "base desde 2 km; puede estar hasta a 7 km en latitudes medias",
+     "n": "Altocúmulos",
+     "la": "Altocumulus (Ac)",
+     "nivel": "media",
+     "km": [
+      2,
+      7
+     ],
+     "comp": "gotas de agua y cristales de hielo",
+     "llu": "muy ligera, que suele evaporarse antes de llegar al suelo (virga)",
+     "tx": "Manchas o capas de copos en grupos, líneas u ondas."
+    },
+    {
+     "id": "as",
+     "alt": "como los altocúmulos",
+     "n": "Altostratos",
+     "la": "Altostratus (As)",
+     "nivel": "media",
+     "km": [
+      2,
+      7
+     ],
+     "comp": "gotas de agua; hielo en lo alto",
+     "llu": "lluvia ligera y extensa",
+     "tx": "Velo gris azulado; suele llegar con los frentes cálidos."
+    },
+    {
+     "id": "ns",
+     "alt": "base del suelo a unos 2,4 km; la cima llega al nivel medio o más arriba",
+     "n": "Nimbostratos",
+     "la": "Nimbostratus (Ns)",
+     "nivel": "varios niveles",
+     "km": [
+      0.3,
+      6
+     ],
+     "comp": "gotas, hielo y copos",
+     "llu": "lluvia o nieve moderada a fuerte",
+     "tx": "Capa gris oscura y extensa; la base puede bajar casi al suelo."
+    },
+    {
+     "id": "sc",
+     "alt": "del suelo a 2 km",
+     "n": "Estratocúmulos",
+     "la": "Stratocumulus (Sc)",
+     "nivel": "baja",
+     "km": [
+      0.5,
+      2
+     ],
+     "comp": "gotas de agua",
+     "llu": "muy ligera",
+     "tx": "Capa de copos grandes con sombras grises."
+    },
+    {
+     "id": "st",
+     "alt": "del suelo a 2 km (a ras del suelo, niebla)",
+     "n": "Estratos",
+     "la": "Stratus (St)",
+     "nivel": "baja",
+     "km": [
+      0,
+      2
+     ],
+     "comp": "gotas de agua",
+     "llu": "llovizna",
+     "tx": "Capa gris y plana; a ras del suelo se llama niebla."
+    },
+    {
+     "id": "cu",
+     "alt": "base baja; los más grandes crecen hasta el nivel medio",
+     "n": "Cúmulos",
+     "la": "Cumulus (Cu)",
+     "nivel": "baja o varios niveles",
+     "km": [
+      0.6,
+      6
+     ],
+     "comp": "gotas de agua",
+     "llu": "de ninguna a chubascos",
+     "tx": "Algodones de base plana; los altos dan chubascos."
+    },
+    {
+     "id": "cb",
+     "alt": "base baja; la cima puede entrar en la estratosfera",
+     "n": "Cumulonimbos",
+     "la": "Cumulonimbus (Cb)",
+     "nivel": "todos los niveles",
+     "km": [
+      0.6,
+      12
+     ],
+     "comp": "gotas abajo, hielo arriba",
+     "llu": "aguaceros, granizo, rayos",
+     "tx": "Torre enorme, a veces con yunque; la nube de tormenta."
+    }
    ]
   },
   {

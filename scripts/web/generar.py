@@ -947,12 +947,56 @@ _cldesc = 'El clima y la Tierra, sexto capítulo de la Fase III del atlas: %d hi
 tema_pagina(CLI, 'clima/', 'clima', 'El clima y la Tierra',
             'La presión y el viento, las nubes y la lluvia, los huracanes, los océanos, los bosques, las mareas y el clima como sistema, contados con la historia de quienes aprendieron a leerlos: de los nilómetros de Egipto y los términos solares de China a las Pléyades de los Andes, el observatorio de Belén y los satélites. Explica, no prescribe. Es el sexto capítulo de <a href="../ciencias/">Las ciencias</a>, la Fase III del atlas.',
             _cldesc, 'Los campos', 'Seis campos: presión y viento, nubes y lluvia, tormentas y huracanes, océanos, monzones y mareas, el clima como sistema, saberes y pronóstico.', 'Tipos', 'Campos', pag='ciencias/')
+def _nubes_html(NB):
+    """Esquema de los diez géneros de nubes por altura, con la temperatura de la atmósfera estándar, y su tabla."""
+    Y = lambda km: 440 - km * 30
+    o = ['<figure class="nubes"><div class="scroll"><svg class="nubesvg" viewBox="0 0 790 470" role="img" aria-labelledby="nbT nbD">',
+         '<title id="nbT">Los diez géneros de nubes según su altura</title><desc id="nbD">Esquema: nubes bajas hasta 2 km, medias entre 2 y 7 km y altas entre 5 y 12 km en latitudes templadas, con la temperatura de la atmósfera estándar a la derecha. La tabla de abajo da los mismos datos.</desc>']
+    for a, b, n, c in ((0, 2, 'Nubes bajas', '#1c2a20'), (2, 5, 'Nubes medias', '#17241b'), (5, 12.2, 'Nubes altas', '#131f17')):
+        o.append('<rect x="50" y="%d" width="660" height="%d" fill="%s"/><text x="702" y="%d" class="nbz" text-anchor="end">%s</text>' % (Y(b), Y(a) - Y(b), c, Y(b) + 17, n))
+    o.append('<line x1="50" y1="%d" x2="710" y2="%d" class="nbtp"/><text x="58" y="%d" class="nbs">Tropopausa (11 km en la atmósfera estándar)</text>' % (Y(11), Y(11), Y(11) - 6))
+    for k in range(0, 14):
+        o.append('<line x1="46" y1="%d" x2="50" y2="%d" class="nbax"/>' % (Y(k), Y(k)))
+        if k % 2 == 0: o.append('<text x="42" y="%d" class="nbs" text-anchor="end">%d km</text>' % (Y(k) + 4, k))
+    for k in (0, 2, 5, 8, 11):
+        t = 15 - 6.5 * k
+        o.append('<line x1="710" y1="%d" x2="714" y2="%d" class="nbax"/><text x="718" y="%d" class="nbs">%s °C</text>' % (Y(k), Y(k), Y(k) + 4, ('%+.1f' % t).replace('.0', '').replace('.', ',').replace('-', '−')))
+    o.append('<line x1="50" y1="440" x2="710" y2="440" class="nbax"/><line x1="50" y1="40" x2="50" y2="440" class="nbax"/><line x1="710" y1="40" x2="710" y2="440" class="nbax"/>')
+    def puffs(pts, f, op=1):
+        return ''.join('<circle cx="%d" cy="%d" r="%d" fill="%s" opacity="%s"/>' % (x, y, r, f, op) for x, y, r in pts)
+    def lab(x, y, n, ab):
+        return '<text x="%d" y="%d" class="nbn" text-anchor="middle">%s <tspan class="nbs">(%s)</tspan></text>' % (x, y, n, ab)
+    g = {}
+    x, y = 150, Y(9.9); g['ci'] = ''.join('<path d="M%d %d q30 -14 60 -4 q18 6 34 -6" class="nbci"/>' % (x - 50 + i * 8, y + i * 9) for i in range(3)) + lab(x, y + 40, 'Cirros', 'Ci')
+    x, y = 300, Y(8.6); g['cc'] = puffs([(x - 36 + 12 * i, y - 8 + 9 * j, 4) for i in range(7) for j in range(3)], '#EDE9DD', .9) + lab(x, y + 30, 'Cirrocúmulos', 'Cc')
+    x, y = 610, Y(9.4); g['cs'] = '<ellipse cx="%d" cy="%d" rx="80" ry="8" fill="#EDE9DD" opacity=".45"/><circle cx="%d" cy="%d" r="15" class="nbhalo"/>' % (x, y, x + 50, y - 2) + lab(x, y + 28, 'Cirrostratos', 'Cs')
+    x, y = 600, Y(6.3); g['as'] = '<rect x="%d" y="%d" width="120" height="16" rx="8" fill="#B9BEB5" opacity=".75"/>' % (x - 60, y - 8) + lab(x, y + 26, 'Altostratos', 'As')
+    x, y = 645, Y(3.6); g['ac'] = puffs([(x - 30 + 15 * i, y + (6 if i % 2 else 0), 8) for i in range(5)] + [(x - 22 + 15 * i, y - 10, 7) for i in range(4)], '#D6D8D0', .9) + lab(x, y + 28, 'Altocúmulos', 'Ac')
+    x = 355; g['ns'] = '<rect x="%d" y="%d" width="80" height="%d" rx="10" fill="#6F786F"/>' % (x - 40, Y(4.6), Y(0.4) - Y(4.6)) + ''.join('<line x1="%d" y1="%d" x2="%d" y2="438" class="nbll"/>' % (x - 32 + 10 * i, Y(0.4), x - 36 + 10 * i) for i in range(8)) + lab(x, Y(4.6) - 8, 'Nimbostratos', 'Ns')
+    x, y = 205, Y(1.4); g['sc'] = puffs([(x - 44 + 22 * i, y, 13) for i in range(5)], '#A9AFA6', .95) + lab(x, y - 20, 'Estratocúmulos', 'Sc')
+    x, y = 105, Y(0.45); g['st'] = '<rect x="%d" y="%d" width="100" height="12" rx="6" fill="#8E968D"/>' % (x - 50, y - 6) + lab(x, y - 12, 'Estratos', 'St')
+    x = 290; g['cu'] = puffs([(x - 22, Y(1.0), 13), (x, Y(1.3), 18), (x + 22, Y(1.05), 13), (x - 6, Y(1.8), 13), (x + 10, Y(2.1), 11)], '#EDE9DD', .95) + '<rect x="%d" y="%d" width="56" height="8" fill="#EDE9DD" opacity=".95"/>' % (x - 28, Y(0.95) - 4) + lab(x, Y(2.6), 'Cúmulos', 'Cu')
+    x = 475
+    g['cb'] = ('<path d="M%d %d L%d %d Q%d %d %d %d L%d %d Z" fill="#C3C8BF"/>' % (x - 85, Y(10.9), x + 95, Y(10.9), x + 40, Y(10.2), x + 26, Y(9.3), x - 26, Y(9.3))
+               + '<path d="M%d %d L%d %d Q%d %d %d %d Z" fill="#C3C8BF"/>' % (x - 26, Y(9.3), x - 85, Y(10.9), x - 50, Y(10.2), x - 26, Y(9.4))
+               + '<rect x="%d" y="%d" width="56" height="%d" rx="6" fill="#C3C8BF"/>' % (x - 28, Y(9.4), Y(0.8) - Y(9.4))
+               + puffs([(x - 28 + (i % 2) * 56, Y(1.6 + 1.1 * i), 13 - i // 3) for i in range(7)], '#C3C8BF')
+               + '<rect x="%d" y="%d" width="70" height="12" rx="4" fill="#6F786F"/>' % (x - 35, Y(0.8) - 6)
+               + ''.join('<line x1="%d" y1="%d" x2="%d" y2="438" class="nbll"/>' % (x - 28 + 10 * i, Y(0.8) + 6, x - 32 + 10 * i) for i in range(6))
+               + '<path d="M%d %d l-10 22 h10 l-8 22" class="nbray"/>' % (x + 8, Y(2.9)) + lab(x + 5, Y(11.15), 'Cumulonimbos', 'Cb'))
+    o.extend(g[n['id']] for n in NB)
+    o.append('</svg></div><figcaption class="hint">Esquema de las alturas en latitudes templadas; las posiciones del dibujo son orientativas. La temperatura de la derecha es la de la atmósfera estándar internacional (15 °C al nivel del mar y 6,5 °C menos por cada kilómetro hasta los 11 km); la real cambia con la latitud, la estación y el día.</figcaption>')
+    o.append('<details class="nbtab"><summary>Las diez nubes en una tabla</summary><div class="nbtw"><table class="nbt"><thead><tr><th scope="col">Nube</th><th scope="col">Nivel y altura</th><th scope="col">De qué está hecha</th><th scope="col">Precipitación</th><th scope="col">Cómo se reconoce</th></tr></thead><tbody>'
+             + ''.join('<tr><th scope="row">%s <small>%s</small></th><td>%s: %s</td><td>%s</td><td>%s</td><td>%s</td></tr>' % (E(n['n']), E(n['la']), E(n['nivel']), E(n['alt']), E(n['comp']), E(n['llu']), E(n['tx'])) for n in NB)
+             + '</tbody></table></div></details></figure>')
+    return ''.join(o)
 def _clima_html(rel='../'):
     TH = {h['id']: h for h in CLI['hitos']}; CH = {h['id']: h for h in CIE['hitos']}; FU = {f['id']: f for f in CLI['fuentes']}
     o = ['<nav class="cuidx" aria-label="Fichas del clima">' + ' '.join('<a class="chip" href="#cl-%s">%s</a>' % (x['id'], E(x['n'])) for x in CLI['fichas']) + '</nav>']
     for x in CLI['fichas']:
         o.append('<details class="cusis" id="cl-%s"><summary><h4>%s</h4><span>%s</span></summary><p>%s</p>' % (x['id'], E(x['n']), E(x['facil']), E(x['tx'])))
         if x.get('cifras'): o.append('<dl class="cucif">' + ''.join('<dt>%s</dt><dd>%s</dd>' % (E(c[0]), E(c[1])) for c in x['cifras']) + '</dl>')
+        if x.get('nubes'): o.append('<h5>Los diez tipos de nubes</h5>' + _nubes_html(x['nubes']))
         if x.get('fis'): o.append('<h5>La física</h5><p>%s</p>' % E(x['fis']))
         enl = ['<a href="%sclima/#%s">%s</a>' % (rel, i, E(TH[i]['t'])) for i in x.get('hitos', [])] + ['<a href="%sciencia/#%s">%s</a>' % (rel, i, E(CH[i]['t'])) for i in x.get('cien', [])]
         if enl: o.append('<p class="cuenl">En el atlas: ' + ' · '.join(enl) + '.</p>')
@@ -961,7 +1005,7 @@ def _clima_html(rel='../'):
     return '\n'.join(o)
 # las fichas también en la página estática del capítulo, antes de los hitos
 _clp = SALIDA['clima/index.html']; _cli = _clp.find('<h2')
-SALIDA['clima/index.html'] = _clp[:_cli] + '<h2 id="fichas">Cómo funciona</h2>\n<style>.cuidx{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 12px}.cusis{border:1px solid var(--line,#2a3a2a);border-radius:12px;padding:4px 16px;margin:10px 0}.cusis summary{cursor:pointer;padding:8px 0}.cusis summary h4{display:inline;margin:0}.cusis summary span{display:block;opacity:.8}.cucif{display:grid;grid-template-columns:minmax(10em,1fr) 2fr;gap:4px 14px}.cucif dt{opacity:.8}.cucif dd{margin:0}</style>\n' + _clima_html('../') + '\n' + _clp[_cli:]
+SALIDA['clima/index.html'] = _clp[:_cli] + '<h2 id="fichas">Cómo funciona</h2>\n<style>.nubes{margin:12px 0}.nubesvg{width:100%;min-width:640px;height:auto;display:block}.nubesvg .nbs{font-size:12.5px;fill:#AFB8AC}.nubesvg .nbn{font-size:14.5px;fill:#E8E2CF;font-weight:600}.nubesvg .nbz{font-size:13px;fill:#8FA38F;letter-spacing:.04em}.nubesvg .nbax{stroke:#5E6B5E;stroke-width:1}.nubesvg .nbtp{stroke:#C9A227;stroke-width:1;stroke-dasharray:5 4}.nubesvg .nbci{fill:none;stroke:#EDE9DD;stroke-width:2;stroke-linecap:round;opacity:.9}.nubesvg .nbll{stroke:#7FA0C8;stroke-width:1.2;opacity:.7}.nubesvg .nbray{fill:none;stroke:#F2D16B;stroke-width:2.2}.nubesvg .nbhalo{fill:none;stroke:#EDE9DD;stroke-width:1.2;opacity:.6}.nbtab summary{cursor:pointer;color:var(--lap,#C9A227);font-weight:600;margin:6px 0}.nbtw{overflow-x:auto}.nbt{border-collapse:collapse;font-size:14.5px;width:100%}.nbt th,.nbt td{border-bottom:1px solid #2a3a2a;padding:6px 8px;text-align:left;vertical-align:top}.nbt thead th{color:#AFB8AC;font-weight:600}.nbt small{color:#AFB8AC;display:block;font-weight:400}.cuidx{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 12px}.cusis{border:1px solid var(--line,#2a3a2a);border-radius:12px;padding:4px 16px;margin:10px 0}.cusis summary{cursor:pointer;padding:8px 0}.cusis summary h4{display:inline;margin:0}.cusis summary span{display:block;opacity:.8}.cucif{display:grid;grid-template-columns:minmax(10em,1fr) 2fr;gap:4px 14px}.cucif dt{opacity:.8}.cucif dd{margin:0}</style>\n' + _clima_html('../') + '\n' + _clp[_cli:]
 
 # Página interactiva «Las ciencias» (Fase III): la plantilla scripts/web/ciencias.html más los estilos, la carga de datos y el gráfico de hitos de index.html.
 def _ciencias():
