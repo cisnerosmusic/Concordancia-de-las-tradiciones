@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## v4.0.10 · 2026-12-23 · La vida: ilustraciones de cabecera
+
+- Dos ilustraciones de cabecera nuevas del autor, hechas con ChatGPT y de dominio público como las demás: «Historia de la medicina» (img/secciones/medicina.webp) y «Las etapas de la vida» (img/secciones/etapas.webp). Se adaptaron al formato de las cabeceras del atlas (1440 × 480, la ilustración a la derecha y un fondo verde oscuro a la izquierda para el texto) y aparecen con la misma animación suave que en las artes y las ciencias. Cada una lleva su descripción para quien no ve la imagen.
+
 ## v4.0.9 · 2026-12-23 · Portada: entrada a «La vida»
 
 - La portada tiene ahora la entrada a la Fase IV, «La vida: Fase IV», a continuación de las ciencias y con el mismo formato que las artes y las ciencias: un resumen de sus tres capítulos (la historia de la medicina, el cuerpo humano y «Entender la salud») y enlaces a la página, a la consulta de medicina y a los dos retratos. En el teléfono se muestra plegada, como las otras fases.

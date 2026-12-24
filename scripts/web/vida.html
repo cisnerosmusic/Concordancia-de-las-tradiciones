@@ -67,7 +67,7 @@
 <nav class="arnav" aria-label="Capítulos de la Fase IV"><a href="#medicina">Historia de la medicina</a> <a href="#cuerpo">El cuerpo humano</a> <a href="#etapas">Las etapas de la vida</a> <a href="#salud">Entender la salud</a> <a href="kariko/">Retrato: Katalin Karikó</a> <a href="joshi/">Retrato: Anandibai Joshi</a> <a href="../medicina/">Consulta: medicina</a> <a href="../#hoja">Hoja de ruta</a></nav>
 </div></header>
 <main>
-<section class="band" id="medicina"><div class="in">
+<section class="band conban" id="medicina"><div class="sban" aria-hidden="true"><img src="../img/secciones/medicina.webp" width="1440" height="480" alt="Un cuerpo humano con los brazos abiertos, mitad músculos y mitad esqueleto; a su alrededor, un corazón, unos pulmones, la hélice del ADN, un cerebro, un embrión, el caduceo, sabios de Grecia, Egipto, el mundo islámico y el Renacimiento, un médico de la peste con máscara de pico, un mortero con hierbas, frascos, libros, un microscopio, instrumentos de cirugía, un estetoscopio, una cirujana, un escáner y virus. Ilustración de la historia de la medicina." loading="lazy" decoding="async"></div><div class="in">
 <h2>Historia de la medicina</h2>
 <p class="lead">De los primeros empastes del Paleolítico a las vacunas de ARN mensajero: cómo se ha intentado entender y curar la enfermedad en Egipto, Mesopotamia, Grecia, la India, China, el mundo islámico, África, América, Oceanía y Europa. No solo en las universidades: también con barberos, alquimistas, curanderos y sanadores de cada pueblo. Hay prácticas que funcionaron, otras que hacían daño y muchas de las que no se sabe; lo que vale para curar lo decide la prueba, no la antigüedad ni el prestigio. El tiempo corre de izquierda a derecha y cada franja es una zona del mundo; la escala no es uniforme. Toca un hito para leer su ficha.</p>
 <div class="chips" id="mcf" role="group" aria-label="Épocas"></div>
@@ -114,7 +114,7 @@
 <div class="out" id="cuMout" aria-live="polite"></div><p class="src">Unidades arbitrarias de concentración. Modelo de Michaelis y Menten (1913), a partir de la ecuación de Victor Henri (1902).</p></div>
 </div>
 </div></section>
-<section class="band" id="etapas"><div class="in">
+<section class="band conban" id="etapas" style="--wf:.8"><div class="sban" aria-hidden="true"><img src="../img/secciones/etapas.webp" width="1440" height="480" alt="Una cadena de círculos dorados muestra la fecundación, las primeras divisiones del embrión, el feto y un recién nacido; debajo, de perfil y mirando al cielo, un bebé que gatea, un niño, un adolescente, un joven, un hombre maduro y un anciano; al final, una figura que se desvanece. Abajo, tres árboles: uno joven, uno frondoso y uno seco. Ilustración de las etapas de la vida." loading="lazy" decoding="async"></div><div class="in">
 <h2>Las etapas de la vida</h2>
 <p class="lead" style="max-width:80ch">Qué le pasa al cuerpo de la fecundación a la muerte: los hitos del «hardware» humano en cada etapa. Las edades son medias con mucha variación entre personas; las fronteras entre etapas de la vida adulta son en parte una convención.</p>
 {{ETAPAS}}
@@ -196,5 +196,6 @@ $('saAb').addEventListener('click',function(){var k=+$('saAn').value,c=0;for(var
 $('saAout').textContent='En '+c+' de 1.000 ensayos con '+k+' personas por grupo, el tratamiento inútil «mejoró» al menos 15 puntos más que el control. '+(k<=40?'Con grupos tan pequeños, la suerte engaña a menudo.':(k>=200?'Con grupos grandes, la suerte casi nunca engaña tanto.':'Cuanto más grande el grupo, menos engaña la suerte.'));});
 })();
 </script>
+<script>(()=>{const B=[...document.querySelectorAll('.sban')];if(!B.length)return;if(!('IntersectionObserver' in window)){B.forEach(b=>b.classList.add('vis'));return}const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('vis');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px',threshold:.12});B.forEach(b=>io.observe(b))})();</script>
 </body>
 </html>
