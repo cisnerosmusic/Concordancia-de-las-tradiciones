@@ -4648,6 +4648,228 @@
     "wp-nube"
    ],
    "tx": "La palabra que Luke Howard ordenó en latín en 1802 para el cielo pasó a nombrar, dos siglos después, los centros de datos que guardan y procesan la información de medio mundo. El parecido es solo de nombre; el paso de una a otra es una metáfora."
+  },
+  {
+   "id": "qual",
+   "t": "La alquimia en dos capítulos",
+   "tipo": "debate",
+   "de": [
+    {
+     "k": "quimica",
+     "id": "jabi",
+     "n": "El corpus de Jabir"
+    },
+    {
+     "k": "ciencia",
+     "id": "jabi",
+     "n": "El corpus de Jabir"
+    },
+    {
+     "k": "quimica",
+     "id": "polv",
+     "n": "La pólvora"
+    },
+    {
+     "k": "ciencia",
+     "id": "wdan",
+     "n": "La alquimia china y la pólvora"
+    },
+    {
+     "k": "quimica",
+     "id": "naga",
+     "n": "La rasashastra"
+    },
+    {
+     "k": "ciencia",
+     "id": "rasa",
+     "n": "El rasaśāstra, la alquimia de la India"
+    }
+   ],
+   "fu": [
+    "q-jabir",
+    "q-polvora",
+    "q-rasashastra"
+   ],
+   "tx": "La historia de las ciencias cuenta la alquimia del mundo islámico, de China y de la India como parte de la historia del conocimiento; este capítulo la sigue como origen de las técnicas químicas. Son los mismos textos vistos con preguntas distintas. Las fechas del corpus de Jabir se discuten: la tradición lo sitúa en el siglo VIII; la investigación actual tiende a fecharlo entre 850 y 950."
+  },
+  {
+   "id": "quhi",
+   "t": "¿Desde cuándo se funde hierro en África?",
+   "tipo": "debate",
+   "de": [
+    {
+     "k": "quimica",
+     "id": "hiaf",
+     "n": "El hierro de África"
+    },
+    {
+     "k": "tecnologia",
+     "id": "hafr",
+     "n": "El hierro en África"
+    }
+   ],
+   "fu": [
+    "q-hierro-africa"
+   ],
+   "tx": "La historia de la tecnología parte de lo que está bien asentado: hierro fundido en África occidental al menos desde mediados del primer milenio antes de nuestra era. Aquí se recogen dataciones más antiguas, de Nigeria y de la República Centroafricana, que llegan al tercer milenio. Esas fechas se discuten; lo que no se discute es que al sur del Sahara el hierro no vino después del cobre."
+  },
+  {
+   "id": "qume",
+   "t": "Del cobre de los Balcanes al oro de los Andes",
+   "tipo": "paralelo",
+   "de": [
+    {
+     "k": "tecnologia",
+     "id": "cobr",
+     "n": "El cobre fundido de Belovode"
+    },
+    {
+     "k": "quimica",
+     "id": "anor",
+     "n": "El oro de los Andes"
+    }
+   ],
+   "fu": [
+    "q-metal-america"
+   ],
+   "tx": "La fundición del cobre en los Balcanes y la metalurgia del oro en los Andes surgieron a miles de kilómetros y de años de distancia, sin contacto. En los dos casos hizo falta aprender a reconocer los minerales y a dominar el fuego."
+  },
+  {
+   "id": "quha",
+   "t": "El amoníaco de Haber y Bosch",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "quimica",
+     "id": "habe",
+     "n": "Haber y Bosch: abono sacado del aire"
+    },
+    {
+     "k": "tecnologia",
+     "id": "habe",
+     "n": "El amoníaco de Haber y Bosch"
+    }
+   ],
+   "fu": [
+    "q-haber"
+   ],
+   "tx": "La misma invención en dos historias: para la química es el triunfo de un catalizador que une el nitrógeno del aire con hidrógeno; para la técnica, una industria que fabrica abonos para medio mundo y que en la Primera Guerra Mundial fabricó explosivos."
+  },
+  {
+   "id": "qupa",
+   "t": "Paracelso entre la alquimia y la medicina",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "quimica",
+     "id": "para",
+     "n": "Paracelso"
+    },
+    {
+     "k": "medicina",
+     "id": "para",
+     "n": "Paracelso y la química en la medicina"
+    }
+   ],
+   "fu": [
+    "q-paracelso"
+   ],
+   "tx": "Paracelso fue médico y alquimista a la vez. La historia de la medicina lo recuerda por llevar la química a los remedios; la de la química, por su apuesta por la observación. Se le llama padre de la toxicología."
+  },
+  {
+   "id": "quoz",
+   "t": "Los CFC y el agujero de ozono",
+   "tipo": "transmision",
+   "de": [
+    {
+     "k": "quimica",
+     "id": "moli",
+     "n": "Molina y la capa de ozono"
+    },
+    {
+     "k": "ciencia",
+     "id": "ozon",
+     "n": "El agujero de ozono"
+    }
+   ],
+   "fu": [
+    "q-molina"
+   ],
+   "tx": "Mario Molina mostró el peligro de los clorofluorocarbonos para la capa de ozono y tuvo un papel central en el descubrimiento del agujero sobre la Antártida. La química de laboratorio explicó lo que luego midieron los observadores del cielo antártico."
+  },
+  {
+   "id": "quho",
+   "t": "Dorothy Hodgkin y las moléculas de la medicina",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "quimica",
+     "id": "hodg",
+     "n": "Dorothy Hodgkin y los cristales"
+    },
+    {
+     "k": "medicina",
+     "id": "peni",
+     "n": "La penicilina"
+    },
+    {
+     "k": "medicina",
+     "id": "insu",
+     "n": "La insulina"
+    }
+   ],
+   "fu": [
+    "q-hodgkin"
+   ],
+   "tx": "La penicilina y la insulina cambiaron la medicina. Dorothy Hodgkin confirmó con rayos X la estructura de la penicilina; en 1969, tras 35 años de trabajo, resolvió la de la insulina. Saber cómo es una molécula ayuda a fabricarla y a mejorarla."
+  },
+  {
+   "id": "qucu",
+   "t": "Marie Curie en dos historias",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "quimica",
+     "id": "curi",
+     "n": "Marie Curie: polonio y radio"
+    },
+    {
+     "k": "ciencia",
+     "id": "curi",
+     "n": "Marie Curie y la radiactividad"
+    }
+   ],
+   "fu": [
+    "q-curie"
+   ],
+   "tx": "Para la historia de las ciencias, Marie Curie abre la física de la radiactividad; para la de la química, añade dos elementos a la tabla, el polonio y el radio. Sus dos premios Nobel, de Física y de Química, reflejan esas dos caras."
+  },
+  {
+   "id": "quai",
+   "t": "Pesar el aire: del sauce de van Helmont a Lavoisier",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "clima",
+     "id": "helm",
+     "n": "El sauce de van Helmont"
+    },
+    {
+     "k": "quimica",
+     "id": "oxig",
+     "n": "El oxígeno, descubierto dos veces"
+    },
+    {
+     "k": "quimica",
+     "id": "lavo",
+     "n": "Lavoisier: la química se mide"
+    }
+   ],
+   "fu": [
+    "wp-fotosintesis",
+    "q-flogisto"
+   ],
+   "tx": "Van Helmont pesó un sauce y su tierra en el siglo XVII; Priestley vio en el XVIII que una planta devuelve al aire lo que le quita una vela; Lavoisier convirtió la balanza en el instrumento central de la química. Los tres buscaban lo mismo: qué gana y qué pierde la materia cuando cambia. La respuesta completa reunió la química y la vida de las plantas."
   }
  ],
  "fuentes": [
@@ -7976,6 +8198,138 @@
    "enlace": "https://en.wikipedia.org/wiki/Cloud_computing",
    "licencia": "CC BY-SA 4.0; se cita y se resume",
    "consulta": "2026-12-22"
+  },
+  {
+   "id": "q-jabir",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Jabir ibn Hayyan",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Jabir_ibn_Hayyan",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "q-polvora",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "History of gunpowder",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/History_of_gunpowder",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "q-rasashastra",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Rasashastra",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Rasashastra",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "q-hierro-africa",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Iron metallurgy in Africa",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Iron_metallurgy_in_Africa",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "q-metal-america",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Metallurgy in pre-Columbian America",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Metallurgy_in_pre-Columbian_America",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "q-haber",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Haber–Bosch process",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Haber%E2%80%93Bosch_process",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "q-paracelso",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Paracelsus",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Paracelsus",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "q-molina",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Mario Molina",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Mario_Molina",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "q-hodgkin",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Dorothy Hodgkin",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Dorothy_Hodgkin",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "q-curie",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Marie Curie",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Marie_Curie",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "wp-fotosintesis",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Photosynthesis",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Photosynthesis",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "q-flogisto",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Phlogiston theory",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Phlogiston_theory",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
   }
  ]
 }

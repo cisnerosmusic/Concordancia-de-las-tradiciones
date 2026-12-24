@@ -789,6 +789,10 @@
    "clase": "proyecto",
    "nota": "El clima y la Tierra (Fase III): zonas, hitos con fecha, certeza y fuentes, vínculos entre tradiciones, campos, protagonistas y ocho fichas que explican la atmósfera, el agua, los huracanes, los océanos, los bosques, las mareas y el clima como sistema. Explica, no prescribe."
   },
+  "datos/quimica.json": {
+   "clase": "proyecto",
+   "nota": "Historia de la química y de los elementos (Fase III): zonas, hitos con fecha, certeza y fuentes, vínculos entre tradiciones, campos, protagonistas y tres fichas que explican qué es un elemento, la tabla periódica y la combustión. Datos del proyecto con fuentes enlazadas."
+  },
   "datos/ia.json": {
    "clase": "proyecto",
    "nota": "Historia de la inteligencia artificial (Fase III): zonas, hitos con fecha, certeza y fuentes, vínculos y debates, campos (incluidos chips, energía y geopolítica) y protagonistas."

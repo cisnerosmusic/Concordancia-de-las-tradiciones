@@ -127,7 +127,7 @@ def validar(D, raiz=RAIZ):
 
 if __name__ == '__main__':
     mal = False
-    for ruta in sys.argv[1:] or ['datos/matematicas.json', 'datos/dinero.json', 'datos/musica.json', 'datos/arte.json', 'datos/arquitectura.json', 'datos/ciencia.json', 'datos/tecnologia.json', 'datos/computacion.json', 'datos/programacion.json', 'datos/ia.json', 'datos/clima.json', 'datos/medicina.json']:
+    for ruta in sys.argv[1:] or ['datos/matematicas.json', 'datos/dinero.json', 'datos/musica.json', 'datos/arte.json', 'datos/arquitectura.json', 'datos/ciencia.json', 'datos/tecnologia.json', 'datos/computacion.json', 'datos/programacion.json', 'datos/ia.json', 'datos/clima.json', 'datos/quimica.json', 'datos/medicina.json']:
         D = json.load(open(os.path.join(RAIZ, ruta), encoding='utf-8'))
         err = validar(D)
         for m in err: print('ERROR', ruta, m)

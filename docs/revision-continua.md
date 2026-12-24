@@ -42,6 +42,9 @@ Generado por `scripts/auditoria.py`; no se edita a mano.
 - clima: hitos que no están en ninguna rama o forma: ninguno.
 - clima: hitos sin vínculo (transmisión, paralelo o debate): 28 de 41.
 - clima: zonas y épocas sin ningún hito (19): afr/Antigüedad, afr/Época moderna, gre/Edad Media, gre/Época moderna, gre/Siglos XX y XXI, isl/Antigüedad, isl/Época moderna, isl/Siglos XX y XXI, ind/Edad Media, chi/Época moderna, chi/Siglos XX y XXI, eur/Antigüedad, ame/Antigüedad, ame/Edad Media, oce/Antigüedad, oce/Edad Media, glo/Antigüedad, glo/Edad Media, glo/Época moderna
+- quimica: hitos que no están en ninguna rama o forma: ninguno.
+- quimica: hitos sin vínculo (transmisión, paralelo o debate): 26 de 38.
+- quimica: zonas y épocas sin ningún hito (18): afr/Edad Media, afr/Época moderna, mes/Edad Media, mes/Época moderna, mes/Siglos XX y XXI, gre/Edad Media, gre/Época moderna, gre/Siglos XX y XXI, isl/Antigüedad, isl/Época moderna, isl/Siglos XX y XXI, ind/Época moderna, chi/Época moderna, eur/Antigüedad, ame/Edad Media, glo/Antigüedad, glo/Edad Media, glo/Época moderna
 - medicina: hitos que no están en ninguna rama o forma: ninguno.
 - medicina: hitos sin vínculo (transmisión, paralelo o debate): 58 de 82.
 - medicina: zonas y épocas sin ningún hito (16): afr/Edad Media, mes/Edad Media, mes/Época moderna, mes/Siglos XX y XXI, gre/Edad Media, gre/Época moderna, gre/Siglos XX y XXI, isl/Antigüedad, isl/Época moderna, isl/Siglos XX y XXI, ind/Edad Media, chi/Edad Media, chi/Siglos XX y XXI, glo/Época moderna, oce/Edad Media, oce/Época moderna
@@ -51,7 +54,9 @@ Generado por `scripts/auditoria.py`; no se edita a mano.
 
 - Hitos que se parecen mucho (mismas palabras y fechas cercanas): 
   - computacion:cid y programacion:leal (0.44)
+  - ciencia:tper y quimica:mend (0.36)
   - musica:iasu y ia:suno (0.35)
+  - tecnologia:habe y quimica:habe (0.35)
   - dinero:mpes y tecnologia:mpsa (0.31)
   - arte:izni y arquitectura:sule (0.22)
 - matematicas: fuentes repetidas con distinto id: ninguna.
@@ -65,6 +70,7 @@ Generado por `scripts/auditoria.py`; no se edita a mano.
 - programacion: fuentes repetidas con distinto id: ninguna.
 - ia: fuentes repetidas con distinto id: ninguna.
 - clima: fuentes repetidas con distinto id: ninguna.
+- quimica: fuentes repetidas con distinto id: ninguna.
 - medicina: fuentes repetidas con distinto id: ninguna.
 - Una misma fuente con id distinto en matemáticas y dinero: ninguna.
 

@@ -1,5 +1,13 @@
 # Registro de cambios
 
+## v4.0.25 · 2026-12-24 · Historia de la química y de los elementos
+
+- Nuevo capítulo de Las ciencias: «Historia de la química y de los elementos», con 38 hitos de 9 zonas del mundo, 5 vínculos, 5 campos y 11 protagonistas. Va del oro de los Andes, el hierro de África, el acero wootz y las perfumistas de Asur a la alquimia de Alejandría, China, la India y el mundo islámico, la química que pesa de Lavoisier, la tabla de Mendeléiev y la tabla completa hasta el elemento 118.
+- Tres fichas para entender: qué es un elemento, cómo se lee la tabla periódica y qué pasa cuando algo arde.
+- Nueve cruces con otras disciplinas: la alquimia en dos capítulos, las fechas del hierro africano, los CFC y el agujero de ozono, Dorothy Hodgkin y la medicina, entre otros.
+- Las fichas explicativas de los capítulos usan ahora un mismo generador, con un desplegable que se abre solo al llegar desde un enlace.
+- El camino «¿De qué está hecha la madera?» enlaza con el nuevo capítulo.
+
 ## v4.0.24 · 2026-12-24 · Imagen del camino de la madera
 
 - El camino «¿De qué está hecha la madera?» tiene su ilustración de cabecera: un tronco cortado que se abre en la trama ampliada de sus fibras.

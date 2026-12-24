@@ -1,0 +1,1535 @@
+{
+ "nota": "Historia de la química y de los elementos, séptimo capítulo de la Fase III del atlas: hitos por zonas del mundo, con su fecha, su grado de certeza y sus fuentes; vínculos entre ellos (transmisiones documentadas, paralelos y debates); campos con su historia; protagonistas; y tres fichas que explican qué es un elemento, cómo se lee la tabla periódica y qué pasa cuando algo arde. Un parecido no es una influencia.",
+ "zonas": [
+  {
+   "id": "afr",
+   "n": "África",
+   "color": "#C9A227"
+  },
+  {
+   "id": "mes",
+   "n": "Mesopotamia y Egipto",
+   "color": "#B5733F"
+  },
+  {
+   "id": "gre",
+   "n": "Grecia y el Mediterráneo",
+   "color": "#5B7DB1"
+  },
+  {
+   "id": "isl",
+   "n": "El mundo islámico",
+   "color": "#3F8F7A"
+  },
+  {
+   "id": "ind",
+   "n": "India",
+   "color": "#C4683E"
+  },
+  {
+   "id": "chi",
+   "n": "China y Asia oriental",
+   "color": "#B2453C"
+  },
+  {
+   "id": "eur",
+   "n": "Europa",
+   "color": "#7B6BA8"
+  },
+  {
+   "id": "ame",
+   "n": "América",
+   "color": "#6F9A4A"
+  },
+  {
+   "id": "glo",
+   "n": "Colaboración internacional",
+   "color": "#8C8C8C"
+  }
+ ],
+ "hitos": [
+  {
+   "id": "vidr",
+   "t": "El primer vidrio",
+   "z": "mes",
+   "a": -2500,
+   "c": "d",
+   "fu": [
+    "q-vidrio"
+   ],
+   "tx": "El vidrio verdadero se fabricó por primera vez hacia mediados del tercer milenio antes de nuestra era, en Siria, en Mesopotamia o en Egipto: no se sabe dónde con certeza. Los objetos más antiguos son cuentas, quizá nacidas como residuo del trabajo del metal o de la fayenza, una cerámica vidriada. En la India la técnica del vidrio pudo empezar hacia 1730 a. C."
+  },
+  {
+   "id": "hiaf",
+   "t": "El hierro de África",
+   "z": "afr",
+   "a": -2500,
+   "b": -1000,
+   "c": "d",
+   "fu": [
+    "q-hierro-africa"
+   ],
+   "tx": "En África occidental y central el trabajo del hierro empezó entre 2500 y 1000 antes de nuestra era, según las dataciones; algunas de Nigeria y de la República Centroafricana llegan al tercer milenio y se discuten. Al sur del Sahara el cobre no precedió al hierro, como ocurrió en el Próximo Oriente o en Europa: allí no sirve el esquema de las edades de piedra, bronce y hierro. Los agricultores del complejo Chifumbaze llevaron la técnica al este y al sur del continente antes del final del primer milenio."
+  },
+  {
+   "id": "anor",
+   "t": "El oro de los Andes",
+   "z": "ame",
+   "a": -2155,
+   "b": -1936,
+   "c": "h",
+   "fu": [
+    "q-metal-america",
+    "q-tumbaga"
+   ],
+   "tx": "Los objetos de oro más antiguos de la región andina se fechan entre 2155 y 1936 antes de nuestra era. En América del Norte se trabajaba el cobre nativo desde hacia el 5000 a. C., a martillo, sin fundirlo. En Sudamérica hubo en cambio una metalurgia completa: se fundían minerales y se hacían aleaciones a propósito, como la tumbaga de oro y cobre a la que los españoles dieron nombre. La de Mesoamérica pudo llegar más tarde con los comerciantes marinos de Ecuador."
+  },
+  {
+   "id": "tapp",
+   "t": "Tapputi, perfumista de Asur",
+   "z": "mes",
+   "a": -1200,
+   "c": "h",
+   "fu": [
+    "q-tapputi"
+   ],
+   "tx": "Una tablilla cuneiforme de hacia 1200 a. C. nombra a Tapputi-Belet-Ekallim, perfumista en Asur durante el reinado de Tukulti-Ninurta I. Usaba flores, aceite, cálamo, juncia, mirra y bálsamo; les añadía agua y otros disolventes, los destilaba y los filtraba varias veces. Dirigía un grupo de perfumistas mujeres y supervisaba el palacio real. Es una de las primeras personas dedicadas a la química cuyo nombre se conoce."
+  },
+  {
+   "id": "kana",
+   "t": "Kanada y los paramanu",
+   "z": "ind",
+   "a": -600,
+   "b": -200,
+   "c": "d",
+   "fu": [
+    "q-kanada"
+   ],
+   "tx": "Kanada, fundador de la escuela vaisheshika de la filosofía india, vivió en algún momento entre los siglos VI y II antes de nuestra era; poco más se sabe de él. Su nombre significa «comedor de átomos». Propuso que la división de la materia no puede seguir para siempre: tiene que haber partículas mínimas, los paramanu, eternas e indivisibles, que se agregan de maneras distintas para formar las cosas."
+  },
+  {
+   "id": "wotz",
+   "t": "El acero wootz",
+   "z": "ind",
+   "a": -500,
+   "c": "d",
+   "fu": [
+    "q-wootz"
+   ],
+   "tx": "En el sur de la India se desarrolló hacia mediados del primer milenio antes de nuestra era el acero wootz: un acero de crisol con mucho carbono que muestra un dibujo de bandas, formadas por láminas microscópicas de carburos. Se exportó a medio mundo."
+  },
+  {
+   "id": "empe",
+   "t": "Los cuatro elementos de Empédocles",
+   "z": "gre",
+   "a": -450,
+   "c": "h",
+   "fu": [
+    "q-empedocles",
+    "q-elemento-clasico"
+   ],
+   "tx": "Empédocles de Acragas, en Sicilia, propuso hacia el siglo V antes de nuestra era que todo está hecho de cuatro raíces: fuego, aire, agua y tierra, que el Amor une y la Discordia separa. Listas parecidas de elementos aparecen en la India, en el Tíbet, en Mali o en Angola, con explicaciones distintas. En Europa la de los cuatro elementos siguió vigente hasta que Robert Boyle la discutió en 1661."
+  },
+  {
+   "id": "demo",
+   "t": "Demócrito y los átomos",
+   "z": "gre",
+   "a": -420,
+   "c": "h",
+   "fu": [
+    "q-democrito"
+   ],
+   "tx": "Demócrito de Abdera sostuvo que el universo está hecho de átomos, partículas que no se pueden dividir, moviéndose en el vacío. No se conserva ninguna obra suya: se le conoce por lo que citan otros, sobre todo Aristóteles, que lo veía como rival. La palabra «átomo» significa en griego «lo que no se corta»."
+  },
+  {
+   "id": "mari",
+   "t": "María la Judía",
+   "z": "gre",
+   "a": 100,
+   "b": 300,
+   "c": "d",
+   "fu": [
+    "q-maria"
+   ],
+   "tx": "María la Judía, también llamada María la Profetisa, se conoce por los escritos de Zósimo de Panópolis. Según él vivió en Alejandría entre los siglos I y III. Se le atribuye la invención de varios aparatos de laboratorio. Describía los metales con cuerpo, alma y espíritu. Pensaba que uniendo sus dos «sexos» nacía una sustancia nueva."
+  },
+  {
+   "id": "cant",
+   "t": "El Cantong qi",
+   "z": "chi",
+   "a": 150,
+   "c": "d",
+   "fu": [
+    "q-cantong"
+   ],
+   "tx": "Según la opinión más extendida en China, Wei Boyang compuso a mediados del siglo II el Cantong qi, que pasa por ser el libro de alquimia más antiguo de China. Su título se ha traducido como «El parentesco de los tres»: une cosmología, taoísmo y alquimia, sobre todo la alquimia interior o neidan."
+  },
+  {
+   "id": "zosi",
+   "t": "Zósimo de Panópolis",
+   "z": "gre",
+   "a": 300,
+   "c": "h",
+   "fu": [
+    "q-zosimo"
+   ],
+   "tx": "Zósimo, nacido en Panópolis, en Egipto, escribió hacia el año 300 los libros de alquimia más antiguos que se conocen, a los que llamó Cheirokmeta, «cosas hechas a mano». Se conservan fragmentos en griego y traducciones al siríaco y al árabe. Sus textos entraron en una compilación de unos cuarenta autores alquimistas reunida probablemente en Constantinopla en los siglos VII u VIII."
+  },
+  {
+   "id": "polv",
+   "t": "La pólvora",
+   "z": "chi",
+   "a": 850,
+   "c": "d",
+   "fu": [
+    "q-polvora",
+    "q-polvora-mezcla"
+   ],
+   "tx": "La pólvora, mezcla de azufre, carbón y salitre, es el primer explosivo químico conocido. Se inventó en China a fines de la dinastía Tang; la fórmula escrita más antigua es de la dinastía Song. Se usó en la guerra al menos desde el siglo X, en flechas de fuego, bombas y lanzas de fuego, antes de que apareciera el arma de fuego en el siglo XIII."
+  },
+  {
+   "id": "jabi",
+   "t": "El corpus de Jabir",
+   "z": "isl",
+   "a": 850,
+   "b": 950,
+   "c": "d",
+   "fu": [
+    "q-jabir",
+    "q-alquimia-islam"
+   ],
+   "tx": "Unos 215 tratados en árabe atribuidos a Jabir ibn Hayyan, fechados con cautela entre 850 y 950, contienen la clasificación sistemática de sustancias químicas más antigua que se conoce. Traen también las primeras instrucciones conocidas para obtener un compuesto inorgánico a partir de sustancias orgánicas. Exponen una de las primeras versiones de la teoría del azufre y el mercurio para explicar los metales. Quién los escribió sigue en debate. La palabra «alquimia» viene del árabe al-kimiya."
+  },
+  {
+   "id": "naga",
+   "t": "La rasashastra",
+   "z": "ind",
+   "a": 1000,
+   "c": "t",
+   "fu": [
+    "q-rasashastra",
+    "q-nagarjuna"
+   ],
+   "tx": "La rasashastra es la rama de la medicina ayurvédica que trata los metales y los minerales, sobre todo el mercurio, para purificarlos y combinarlos con hierbas. En algunas tradiciones se atribuye a un Nagarjuna metalúrgico y alquimista del siglo X. Aquí se cuenta como historia de la química, no como tratamiento."
+  },
+  {
+   "id": "hasa",
+   "t": "La pólvora llega al Oriente Próximo",
+   "z": "isl",
+   "a": 1240,
+   "b": 1280,
+   "c": "h",
+   "fu": [
+    "q-polvora"
+   ],
+   "tx": "Entre 1240 y 1280 Hasan al-Rammah puso por escrito fórmulas de pólvora en un tratado sobre la guerra: son las primeras de Oriente Próximo. En Europa aparecen en 1267, en el Opus Majus de Roger Bacon. El conocimiento de la pólvora cruzó Eurasia muy deprisa, quizá con las conquistas mongolas del siglo XIII."
+  },
+  {
+   "id": "para",
+   "t": "Paracelso",
+   "z": "eur",
+   "a": 1493,
+   "b": 1541,
+   "c": "h",
+   "fu": [
+    "q-paracelso"
+   ],
+   "tx": "Teofrasto de Hohenheim, llamado Paracelso, médico y alquimista suizo, defendió el valor de la observación junto al saber heredado. Se le llama padre de la toxicología. Sus obras inspiraron un movimiento médico, el paracelsismo."
+  },
+  {
+   "id": "boyl",
+   "t": "El químico escéptico",
+   "z": "eur",
+   "a": 1661,
+   "c": "h",
+   "fu": [
+    "q-boyle"
+   ],
+   "tx": "En 1661 Robert Boyle publicó en Londres The Sceptical Chymist, un diálogo entre cinco personajes en un jardín. Sostenía que la materia está hecha de corpúsculos en movimiento. Discutía las definiciones de elemento de Aristóteles y de Paracelso: para él un elemento era un cuerpo «perfectamente sin mezcla». Por eso a veces se le llama fundador de la química moderna."
+  },
+  {
+   "id": "bran",
+   "t": "Brand encuentra el fósforo",
+   "z": "eur",
+   "a": 1669,
+   "c": "h",
+   "fu": [
+    "q-brand"
+   ],
+   "tx": "En 1669 Hennig Brand, alquimista de Hamburgo, buscaba la piedra filosofal, que según se creía convertía los metales en oro. Encontró por accidente un elemento nuevo que brillaba en la oscuridad: el fósforo."
+  },
+  {
+   "id": "oxig",
+   "t": "El oxígeno, descubierto dos veces",
+   "z": "eur",
+   "a": 1774,
+   "c": "h",
+   "fu": [
+    "q-priestley",
+    "q-scheele",
+    "q-flogisto"
+   ],
+   "tx": "En 1774 Joseph Priestley aisló un gas calentando óxido de mercurio; lo llamó «aire desflogistizado», porque creía en el flogisto, una sustancia de fuego que los cuerpos soltarían al arder. Carl Wilhelm Scheele, boticario en Suecia, había descubierto el mismo gas por su cuenta. Lavoisier le dio el nombre de oxígeno. Priestley defendió el flogisto hasta el final."
+  },
+  {
+   "id": "lavo",
+   "t": "Lavoisier: la química se mide",
+   "z": "eur",
+   "a": 1783,
+   "c": "h",
+   "fu": [
+    "q-lavoisier",
+    "q-paulze"
+   ],
+   "tx": "Antoine Lavoisier cambió la química de cualitativa a cuantitativa. Explicó la combustión por el oxígeno, contra la teoría del flogisto. En 1783 reconoció el hidrógeno como elemento. Con medidas más precisas que las de nadie antes confirmó que, en un sistema cerrado, la masa no cambia aunque la materia cambie de forma. Escribió la primera lista extensa de elementos. Marie-Anne Paulze Lavoisier fue su compañera de laboratorio: redactó y tradujo sus trabajos y los dio a conocer fuera de Francia."
+  },
+  {
+   "id": "elhu",
+   "t": "Los Elhuyar y el wolframio",
+   "z": "eur",
+   "a": 1783,
+   "c": "h",
+   "fu": [
+    "q-elhuyar"
+   ],
+   "tx": "En 1783 los hermanos Fausto y Juan José Elhuyar aislaron por primera vez el wolframio, también llamado tungsteno. Fausto organizó después, por encargo del rey de España, la Escuela de Minas de la Ciudad de México y levantó el Palacio de Minería. Dejó México tras la guerra de independencia."
+  },
+  {
+   "id": "volt",
+   "t": "La pila de Volta",
+   "z": "eur",
+   "a": 1800,
+   "c": "h",
+   "fu": [
+    "q-volta",
+    "q-davy"
+   ],
+   "tx": "Alessandro Volta inventó la pila eléctrica en 1799 y la dio a conocer en 1800: la electricidad podía producirse por medios químicos. Con la electricidad Humphry Davy aisló por primera vez el potasio y el sodio en 1807. Al año siguiente hizo lo mismo con el calcio, el estroncio, el bario, el magnesio y el boro. Así nació la electroquímica."
+  },
+  {
+   "id": "delr",
+   "t": "Del Río y el vanadio",
+   "z": "ame",
+   "a": 1801,
+   "c": "h",
+   "fu": [
+    "q-del-rio"
+   ],
+   "tx": "En 1801 Andrés Manuel del Río, científico español que trabajaba en México, descubrió compuestos de un elemento nuevo. Lo llamó primero pancromio y luego eritronio. No se le reconoció entonces y sus nombres no se usaron: hoy ese elemento se llama vanadio."
+  },
+  {
+   "id": "dalt",
+   "t": "Dalton y los pesos atómicos",
+   "z": "eur",
+   "a": 1808,
+   "c": "h",
+   "fu": [
+    "q-dalton"
+   ],
+   "tx": "John Dalton propuso que cada elemento está hecho de átomos iguales con un peso característico, que se combinan en proporciones fijas de números enteros. Su New System of Chemical Philosophy (1808) daba pesos atómicos relativos y una notación con símbolos. Dalton fue también meteorólogo: anotó el tiempo cada día durante más de cincuenta años."
+  },
+  {
+   "id": "wohl",
+   "t": "Wöhler y la urea",
+   "z": "eur",
+   "a": 1828,
+   "c": "h",
+   "fu": [
+    "q-wohler"
+   ],
+   "tx": "En 1828 Friedrich Wöhler obtuvo urea, una sustancia que fabrican los seres vivos, a partir de cianato de amonio, una sal mineral. Se suele citar como el punto de partida de la química orgánica moderna."
+  },
+  {
+   "id": "karl",
+   "t": "El congreso de Karlsruhe",
+   "z": "eur",
+   "a": 1860,
+   "c": "h",
+   "fu": [
+    "q-karlsruhe"
+   ],
+   "tx": "Del 3 al 5 de septiembre de 1860 se reunieron en Karlsruhe 140 químicos en el primer congreso internacional de química. Stanislao Cannizzaro mostró con la hipótesis de Avogadro que algunos gases están hechos de moléculas de dos átomos. De ahí salieron unos pesos atómicos comunes. Según el historiador Aaron Ihde, la reunión llevó con el tiempo a fundar la Unión Internacional de Química Pura y Aplicada (IUPAC)."
+  },
+  {
+   "id": "mend",
+   "t": "La tabla de Mendeléiev",
+   "z": "eur",
+   "a": 1869,
+   "c": "h",
+   "fu": [
+    "q-mendeleiev",
+    "q-tabla",
+    "q-galio",
+    "q-tecnecio"
+   ],
+   "tx": "En 1869 Dmitri Mendeléiev publicó la primera tabla periódica aceptada en general: ordenó los elementos por su masa atómica y vio que sus propiedades se repetían. Corrigió datos de elementos conocidos, como el uranio. Dejó huecos para tres que faltaban, con sus propiedades previstas. En 1875 Paul-Émile Lecoq de Boisbaudran descubrió el galio en París. Para otro hueco, el «ekamanganeso», hubo que esperar a 1937: el tecnecio fue el primer elemento obtenido sobre todo de forma artificial."
+  },
+  {
+   "id": "curi",
+   "t": "Marie Curie: polonio y radio",
+   "z": "eur",
+   "a": 1898,
+   "c": "h",
+   "fu": [
+    "q-curie"
+   ],
+   "tx": "Marie Curie, nacida en Varsovia, descubrió con Pierre Curie los elementos polonio y radio. Compartió en 1903 el Nobel de Física por sus investigaciones sobre la radiactividad. En 1911 recibió sola el de Química por el descubrimiento del radio y el polonio. Es la única persona premiada con el Nobel en dos ciencias distintas."
+  },
+  {
+   "id": "ikea",
+   "t": "Ikeda y el umami",
+   "z": "chi",
+   "a": 1908,
+   "c": "h",
+   "fu": [
+    "q-ikeda"
+   ],
+   "tx": "En 1908 Kikunae Ikeda, profesor de química de la Universidad Imperial de Tokio, encontró la base química de un sabor que llamó umami. Hoy se cuenta entre los cinco sabores básicos, junto al dulce, el amargo, el ácido y el salado."
+  },
+  {
+   "id": "habe",
+   "t": "Haber y Bosch: abono sacado del aire",
+   "z": "eur",
+   "a": 1909,
+   "b": 1913,
+   "c": "h",
+   "fu": [
+    "q-haber"
+   ],
+   "tx": "En 1909 Fritz Haber mostró en el laboratorio cómo unir el nitrógeno del aire con hidrógeno sobre un catalizador de hierro para obtener amoníaco. Carl Bosch lo llevó a la industria para la empresa BASF: la primera planta abrió en 1913 en Oppau. La mayor parte de ese amoníaco se usa para abonos. En la Primera Guerra Mundial Alemania lo usó para fabricar explosivos."
+  },
+  {
+   "id": "ruth",
+   "t": "El núcleo del átomo",
+   "z": "eur",
+   "a": 1911,
+   "c": "h",
+   "fu": [
+    "q-rutherford",
+    "q-modelo-rutherford",
+    "q-moseley"
+   ],
+   "tx": "En 1909 Hans Geiger y Ernest Marsden lanzaron partículas alfa contra una lámina de oro bajo la dirección de Ernest Rutherford, físico y químico nacido en Nueva Zelanda. Algunas rebotaban. En 1911 Rutherford propuso que la carga positiva y casi toda la masa del átomo se concentran en un núcleo diminuto. Poco después Henry Moseley mostró con los rayos X que el número de cada elemento en la tabla corresponde a la carga de su núcleo: el número atómico."
+  },
+  {
+   "id": "ball",
+   "t": "Alice Ball y la lepra",
+   "z": "ame",
+   "a": 1915,
+   "c": "h",
+   "fu": [
+    "q-ball"
+   ],
+   "tx": "Alice Ball, química afroamericana nacida en Seattle, logró el primer tratamiento eficaz contra la enfermedad de Hansen, la lepra. En 1915 fue la primera mujer que obtuvo un máster en química en el College of Hawaii."
+  },
+  {
+   "id": "chat",
+   "t": "Asima Chatterjee",
+   "z": "ind",
+   "a": 1944,
+   "c": "h",
+   "fu": [
+    "q-chatterjee"
+   ],
+   "tx": "Asima Chatterjee, química orgánica india, fue la primera mujer en recibir un doctorado en ciencias de una universidad india. Estudió los alcaloides de la vinca y las plantas medicinales del subcontinente. Contribuyó a desarrollar fármacos contra la epilepsia y contra la malaria."
+  },
+  {
+   "id": "hodg",
+   "t": "Dorothy Hodgkin y los cristales",
+   "z": "eur",
+   "a": 1964,
+   "c": "h",
+   "fu": [
+    "q-hodgkin"
+   ],
+   "tx": "Dorothy Hodgkin perfeccionó la cristalografía de rayos X para ver la estructura de las moléculas de la vida. Confirmó la de la penicilina y trazó la de la vitamina B12: por ello recibió el Nobel de Química de 1964, la tercera mujer en lograrlo. En 1969, tras 35 años de trabajo, resolvió la de la insulina."
+  },
+  {
+   "id": "moli",
+   "t": "Molina y la capa de ozono",
+   "z": "ame",
+   "a": 1995,
+   "c": "h",
+   "fu": [
+    "q-molina"
+   ],
+   "tx": "El químico mexicano Mario Molina compartió el Nobel de Química de 1995 por mostrar la amenaza que los gases clorofluorocarbonos (CFC) suponían para la capa de ozono de la Tierra. Fue el primer científico nacido en México premiado con el Nobel de Química."
+  },
+  {
+   "id": "zewa",
+   "t": "Zewail y la femtoquímica",
+   "z": "afr",
+   "a": 1999,
+   "c": "h",
+   "fu": [
+    "q-zewail"
+   ],
+   "tx": "Ahmed Zewail, químico egipcio y estadounidense, recibió el Nobel de Química de 1999 por la femtoquímica, que sigue las reacciones químicas en intervalos de femtosegundos. Fue el primer egipcio y el primer árabe con un Nobel científico. También fue el primer africano premiado con el Nobel de Química."
+  },
+  {
+   "id": "ogan",
+   "t": "La tabla, completa hasta el 118",
+   "z": "glo",
+   "a": 2016,
+   "c": "h",
+   "fu": [
+    "q-oganeson"
+   ],
+   "tx": "El oganesón, elemento 118, se sintetizó por primera vez en 2002 en Dubna, cerca de Moscú, por un equipo ruso y estadounidense. En 2015 se reconoció entre cuatro elementos nuevos. Recibió su nombre en 2016, en honor del físico Yuri Oganessian. Es el último de la séptima fila de la tabla periódica: con él la fila queda completa."
+  },
+  {
+   "id": "yagh",
+   "t": "Las redes metal-orgánicas",
+   "z": "glo",
+   "a": 2025,
+   "c": "h",
+   "fu": [
+    "q-yaghi"
+   ],
+   "tx": "El Nobel de Química de 2025 fue para Omar Yaghi, Richard Robson y Susumu Kitagawa por las redes metal-orgánicas (MOF) y la química reticular: materiales construidos como andamios, pieza a pieza, a partir de metales y moléculas orgánicas."
+  }
+ ],
+ "vinculos": [
+  {
+   "id": "vato",
+   "t": "Átomos en Grecia y en la India",
+   "tipo": "paralelo",
+   "h": [
+    "demo",
+    "kana"
+   ],
+   "fu": [
+    "q-democrito",
+    "q-kanada"
+   ],
+   "tx": "Demócrito en Grecia y Kanada en la India propusieron que la materia termina en partículas indivisibles. No consta que una idea viniera de la otra: las fechas de Kanada son demasiado inciertas para saberlo."
+  },
+  {
+   "id": "vmet",
+   "t": "Metalurgias propias",
+   "tipo": "paralelo",
+   "h": [
+    "anor",
+    "hiaf",
+    "wotz"
+   ],
+   "fu": [
+    "q-metal-america",
+    "q-hierro-africa",
+    "q-wootz"
+   ],
+   "tx": "El oro y las aleaciones de los Andes, el hierro de África occidental y central y el acero de crisol del sur de la India se desarrollaron por caminos propios. En África el hierro no vino después del cobre: el orden de las «edades» de los metales no es universal."
+  },
+  {
+   "id": "vzos",
+   "t": "Los alquimistas de Alejandría en árabe",
+   "tipo": "transmision",
+   "h": [
+    "mari",
+    "zosi",
+    "jabi"
+   ],
+   "fu": [
+    "q-zosimo",
+    "q-maria",
+    "q-alquimia-islam"
+   ],
+   "tx": "Lo que se sabe de María la Judía llegó a través de Zósimo. Los textos de Zósimo se tradujeron al siríaco y al árabe. Tras la conquista islámica de Egipto, el centro de la alquimia pasó al mundo islámico."
+  },
+  {
+   "id": "vpol",
+   "t": "El viaje de la pólvora",
+   "tipo": "transmision",
+   "h": [
+    "polv",
+    "hasa"
+   ],
+   "fu": [
+    "q-polvora"
+   ],
+   "tx": "La pólvora nació en China. Sus fórmulas escritas aparecen en Oriente Próximo entre 1240 y 1280 y en Europa en 1267. El camino exacto se discute: quizá lo abrieron las conquistas mongolas."
+  },
+  {
+   "id": "vflo",
+   "t": "Del flogisto al oxígeno",
+   "tipo": "transmision",
+   "h": [
+    "oxig",
+    "lavo"
+   ],
+   "fu": [
+    "q-flogisto"
+   ],
+   "tx": "La teoría del flogisto llevó a los experimentos con los que se identificó el oxígeno. Priestley lo aisló creyendo en el flogisto; Lavoisier lo usó para derribar esa teoría."
+  }
+ ],
+ "ramas": [
+  {
+   "id": "meta",
+   "n": "Metales y materiales",
+   "de": null,
+   "facil": "Sacar metales de las piedras, mezclarlos y fundir arena para hacer vidrio: la química empezó en el taller.",
+   "tx": "La química práctica más antigua: el oro y el cobre, el hierro, el acero, el vidrio. Cada región tuvo su camino. Más tarde la minería de México y de España dio elementos nuevos.",
+   "h": [
+    "anor",
+    "vidr",
+    "hiaf",
+    "wotz",
+    "elhu",
+    "delr"
+   ],
+   "fu": [
+    "q-metal-america",
+    "q-hierro-africa",
+    "q-vidrio"
+   ],
+   "sub": [
+    "metalurgia",
+    "aleaciones",
+    "vidrio",
+    "minería"
+   ]
+  },
+  {
+   "id": "alqu",
+   "n": "Alquimia y artes del fuego",
+   "de": null,
+   "facil": "Destilar, filtrar y calentar para transformar las sustancias: perfumes, medicinas, pólvora y el sueño de fabricar oro.",
+   "tx": "De las perfumistas de Asur a los alquimistas de Alejandría, de China, de la India y del mundo islámico, hasta Paracelso. Mezcló técnicas de laboratorio muy precisas con ideas religiosas y filosóficas.",
+   "h": [
+    "tapp",
+    "mari",
+    "cant",
+    "zosi",
+    "polv",
+    "jabi",
+    "naga",
+    "hasa",
+    "para",
+    "bran"
+   ],
+   "fu": [
+    "q-tapputi",
+    "q-zosimo",
+    "q-alquimia-islam",
+    "q-cantong"
+   ],
+   "sub": [
+    "destilación",
+    "alquimia interior",
+    "teoría del azufre y el mercurio"
+   ]
+  },
+  {
+   "id": "elem",
+   "n": "La idea de elemento",
+   "de": null,
+   "facil": "¿De qué están hechas las cosas? De cuatro raíces, de átomos, de elementos con un número: la respuesta cambió muchas veces.",
+   "tx": "De los cuatro elementos y los átomos de los filósofos a los elementos de Boyle y de Lavoisier, los pesos de Dalton, la tabla de Mendeléiev y los elementos sintéticos.",
+   "h": [
+    "empe",
+    "demo",
+    "kana",
+    "boyl",
+    "oxig",
+    "lavo",
+    "dalt",
+    "karl",
+    "mend",
+    "ogan"
+   ],
+   "fu": [
+    "q-elemento-clasico",
+    "q-boyle",
+    "q-tabla"
+   ],
+   "sub": [
+    "elementos clásicos",
+    "atomismo",
+    "pesos atómicos",
+    "tabla periódica"
+   ]
+  },
+  {
+   "id": "nucl",
+   "n": "Electricidad, radiactividad y núcleo",
+   "de": null,
+   "facil": "La electricidad separa los elementos; la radiactividad muestra que los átomos cambian; el núcleo explica por qué.",
+   "tx": "De la pila de Volta y la electroquímica de Davy a la radiactividad de Marie Curie y el núcleo de Rutherford, que dio sentido al número atómico.",
+   "h": [
+    "volt",
+    "curi",
+    "ruth"
+   ],
+   "fu": [
+    "q-volta",
+    "q-curie",
+    "q-modelo-rutherford"
+   ],
+   "sub": [
+    "electroquímica",
+    "radiactividad",
+    "número atómico"
+   ]
+  },
+  {
+   "id": "vida",
+   "n": "La química de la vida y de la industria",
+   "de": null,
+   "facil": "Las mismas leyes rigen lo vivo y lo inerte: de ahí salen abonos, medicinas, sabores y materiales nuevos.",
+   "tx": "Desde la urea de Wöhler: la química orgánica, los abonos del aire, los fármacos, la estructura de las moléculas de la vida, la química de la atmósfera y los materiales diseñados átomo a átomo.",
+   "h": [
+    "wohl",
+    "ikea",
+    "habe",
+    "ball",
+    "chat",
+    "hodg",
+    "moli",
+    "zewa",
+    "yagh"
+   ],
+   "fu": [
+    "q-wohler",
+    "q-haber",
+    "q-hodgkin"
+   ],
+   "sub": [
+    "química orgánica",
+    "industria química",
+    "química de la atmósfera",
+    "materiales"
+   ]
+  }
+ ],
+ "personas": [
+  {
+   "id": "tapputi",
+   "n": "Tapputi-Belet-Ekallim",
+   "cuando": "hacia 1200 a. C.",
+   "z": "mes",
+   "tx": "Perfumista de Asur; una de las primeras personas químicas con nombre conocido.",
+   "h": [
+    "tapp"
+   ],
+   "fu": [
+    "q-tapputi"
+   ]
+  },
+  {
+   "id": "kanada",
+   "n": "Kanada",
+   "cuando": "entre los siglos VI y II a. C.",
+   "z": "ind",
+   "tx": "Fundador de la escuela vaisheshika; pensó la materia en partículas indivisibles.",
+   "h": [
+    "kana"
+   ],
+   "fu": [
+    "q-kanada"
+   ]
+  },
+  {
+   "id": "zosimo",
+   "n": "Zósimo de Panópolis",
+   "cuando": "hacia el año 300",
+   "z": "gre",
+   "tx": "Alquimista egipcio; autor de los libros de alquimia más antiguos que se conocen.",
+   "h": [
+    "zosi"
+   ],
+   "fu": [
+    "q-zosimo"
+   ]
+  },
+  {
+   "id": "paulze",
+   "n": "Marie-Anne Paulze Lavoisier",
+   "cuando": "1758 a 1836",
+   "z": "eur",
+   "tx": "Química y traductora; compañera de laboratorio de Antoine Lavoisier.",
+   "h": [
+    "lavo"
+   ],
+   "fu": [
+    "q-paulze"
+   ]
+  },
+  {
+   "id": "delrio",
+   "n": "Andrés Manuel del Río",
+   "cuando": "1764 a 1849",
+   "z": "ame",
+   "tx": "Científico y naturalista que descubrió el vanadio en México y no fue reconocido a tiempo.",
+   "h": [
+    "delr"
+   ],
+   "fu": [
+    "q-del-rio"
+   ]
+  },
+  {
+   "id": "mendeleiev",
+   "n": "Dmitri Mendeléiev",
+   "cuando": "1834 a 1907",
+   "z": "eur",
+   "tx": "Químico ruso; formuló la ley periódica y predijo elementos que aún no se conocían.",
+   "h": [
+    "mend"
+   ],
+   "fu": [
+    "q-mendeleiev"
+   ]
+  },
+  {
+   "id": "curie",
+   "n": "Marie Curie",
+   "cuando": "1867 a 1934",
+   "z": "eur",
+   "tx": "Física y química polaca y francesa; descubrió el polonio y el radio.",
+   "h": [
+    "curi"
+   ],
+   "fu": [
+    "q-curie"
+   ]
+  },
+  {
+   "id": "ikeda",
+   "n": "Kikunae Ikeda",
+   "cuando": "1864 a 1936",
+   "z": "chi",
+   "tx": "Químico japonés; dio nombre al umami.",
+   "h": [
+    "ikea"
+   ],
+   "fu": [
+    "q-ikeda"
+   ]
+  },
+  {
+   "id": "aliceball",
+   "n": "Alice Ball",
+   "cuando": "1892 a 1916",
+   "z": "ame",
+   "tx": "Química afroamericana; logró el primer tratamiento eficaz contra la lepra.",
+   "h": [
+    "ball"
+   ],
+   "fu": [
+    "q-ball"
+   ]
+  },
+  {
+   "id": "chatterjee",
+   "n": "Asima Chatterjee",
+   "cuando": "1917 a 2006",
+   "z": "ind",
+   "tx": "Química orgánica india; estudió plantas medicinales del subcontinente.",
+   "h": [
+    "chat"
+   ],
+   "fu": [
+    "q-chatterjee"
+   ]
+  },
+  {
+   "id": "zewail",
+   "n": "Ahmed Zewail",
+   "cuando": "1946 a 2016",
+   "z": "afr",
+   "tx": "Químico egipcio y estadounidense; padre de la femtoquímica.",
+   "h": [
+    "zewa"
+   ],
+   "fu": [
+    "q-zewail"
+   ]
+  }
+ ],
+ "fuentes": [
+  {
+   "id": "q-metal-america",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Metallurgy in pre-Columbian America",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Metallurgy_in_pre-Columbian_America",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "q-tumbaga",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Tumbaga",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Tumbaga",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "q-vidrio",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "History of glass",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/History_of_glass",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "q-hierro-africa",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Iron metallurgy in Africa",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Iron_metallurgy_in_Africa",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "q-tapputi",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Tapputi",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Tapputi",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "q-empedocles",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Empedocles",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Empedocles",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "q-elemento-clasico",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Classical element",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Classical_element",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "q-democrito",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Democritus",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Democritus",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "q-kanada",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Kaṇāda",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Ka%E1%B9%87%C4%81da",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "q-wootz",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Wootz steel",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Wootz_steel",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "q-maria",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Mary the Jewess",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Mary_the_Jewess",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "q-cantong",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Cantong qi",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Cantong_qi",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "q-zosimo",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Zosimos of Panopolis",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Zosimos_of_Panopolis",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "q-jabir",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Jabir ibn Hayyan",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Jabir_ibn_Hayyan",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "q-alquimia-islam",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Alchemy in the medieval Islamic world",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Alchemy_in_the_medieval_Islamic_world",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "q-polvora",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "History of gunpowder",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/History_of_gunpowder",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "q-polvora-mezcla",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Gunpowder",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Gunpowder",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "q-rasashastra",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Rasashastra",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Rasashastra",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "q-nagarjuna",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Nagarjuna (metallurgist)",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Nagarjuna_(metallurgist)",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "q-paracelso",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Paracelsus",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Paracelsus",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "q-boyle",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "The Sceptical Chymist",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/The_Sceptical_Chymist",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "q-brand",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Hennig Brand",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Hennig_Brand",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "q-flogisto",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Phlogiston theory",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Phlogiston_theory",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "q-priestley",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Joseph Priestley",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Joseph_Priestley",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "q-scheele",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Carl Wilhelm Scheele",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Carl_Wilhelm_Scheele",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "q-lavoisier",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Antoine Lavoisier",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Antoine_Lavoisier",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "q-paulze",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Marie-Anne Paulze Lavoisier",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Marie-Anne_Paulze_Lavoisier",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "q-elhuyar",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Fausto Elhuyar",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Fausto_Elhuyar",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "q-del-rio",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Andrés Manuel del Río",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Andr%C3%A9s_Manuel_del_R%C3%ADo",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "q-volta",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Alessandro Volta",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Alessandro_Volta",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "q-davy",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Humphry Davy",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Humphry_Davy",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "q-dalton",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "John Dalton",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/John_Dalton",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "q-wohler",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Wöhler synthesis",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/W%C3%B6hler_synthesis",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "q-karlsruhe",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Karlsruhe Congress",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Karlsruhe_Congress",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "q-mendeleiev",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Dmitri Mendeleev",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Dmitri_Mendeleev",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "q-tabla",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Periodic table",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Periodic_table",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "q-galio",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Gallium",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Gallium",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "q-tecnecio",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Technetium",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Technetium",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "q-curie",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Marie Curie",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Marie_Curie",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "q-rutherford",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Ernest Rutherford",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Ernest_Rutherford",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "q-modelo-rutherford",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Rutherford model",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Rutherford_model",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "q-moseley",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Henry Moseley",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Henry_Moseley",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "q-haber",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Haber–Bosch process",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Haber%E2%80%93Bosch_process",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "q-ikeda",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Kikunae Ikeda",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Kikunae_Ikeda",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "q-ball",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Alice Ball",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Alice_Ball",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "q-chatterjee",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Asima Chatterjee",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Asima_Chatterjee",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "q-hodgkin",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Dorothy Hodgkin",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Dorothy_Hodgkin",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "q-molina",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Mario Molina",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Mario_Molina",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "q-zewail",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Ahmed Zewail",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Ahmed_Zewail",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "q-oganeson",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Oganesson",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Oganesson",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "q-yaghi",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Omar M. Yaghi",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Omar_M._Yaghi",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "q-elemento",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Chemical element",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Chemical_element",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "q-atomo",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Atom",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Atom",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  }
+ ],
+ "fichas": [
+  {
+   "id": "elem",
+   "n": "¿Qué es un elemento?",
+   "facil": "Un elemento es un tipo de átomo. Lo que lo define es cuántos protones tiene en el núcleo.",
+   "tx": "Todo átomo tiene un núcleo de protones y, casi siempre, neutrones, rodeado de electrones. El número de protones es el número atómico y decide de qué elemento se trata: todo átomo con 8 protones es oxígeno; con 11, sodio; con 29, cobre. Los átomos de un mismo elemento pueden tener distinto número de neutrones: son sus isótopos. Durante siglos se llamó elemento a la sustancia que no se puede descomponer en otras por reacciones químicas. Esa definición sigue sirviendo en la práctica. Pero un elemento sí puede convertirse en otro en una reacción nuclear, que cambia el número de protones: el viejo sueño de los alquimistas, por un camino que no imaginaban.",
+   "cifras": [
+    [
+     "Elementos conocidos",
+     "118"
+    ],
+    [
+     "Protones del oxígeno",
+     "8"
+    ],
+    [
+     "Parte de la masa del átomo que está en el núcleo",
+     "más del 99,94 %"
+    ],
+    [
+     "Tamaño típico de un átomo",
+     "unos 100 picómetros"
+    ]
+   ],
+   "fis": "Los átomos son más pequeños que la longitud de onda más corta de la luz visible: no se pueden ver con un microscopio óptico. El ancho de un pelo humano equivale a cerca de un millón de átomos de carbono. Los protones tienen carga positiva y los neutrones no tienen carga: por eso el núcleo es positivo y atrae a los electrones, que son negativos.",
+   "hitos": [
+    "empe",
+    "demo",
+    "kana",
+    "boyl",
+    "ruth"
+   ],
+   "cien": [
+    "lavo"
+   ],
+   "deb": "",
+   "fu": [
+    "q-elemento",
+    "q-atomo"
+   ]
+  },
+  {
+   "id": "tabl",
+   "n": "Cómo se lee la tabla periódica",
+   "facil": "Las filas se llaman periodos y las columnas, grupos. Los elementos de una misma columna se parecen.",
+   "tx": "La tabla periódica ordena los elementos en filas y columnas. Los de un mismo grupo tienden a comportarse de forma parecida en las reacciones químicas. La tabla se divide además en cuatro bloques más o menos rectangulares. Hacia abajo y hacia la izquierda los elementos son más metálicos; hacia arriba y hacia la derecha, menos. Detrás está la ley periódica: si se ordenan los elementos por su número atómico, sus propiedades se repiten de forma aproximada.",
+   "cifras": [
+    [
+     "Filas o periodos",
+     "7"
+    ],
+    [
+     "Columnas o grupos",
+     "18"
+    ],
+    [
+     "Bloques",
+     "4"
+    ],
+    [
+     "Último elemento",
+     "el oganesón, número 118"
+    ]
+   ],
+   "fis": "Mendeléiev ordenó los elementos por su masa atómica en 1869. Hoy se ordenan por el número atómico, la carga del núcleo, desde que Henry Moseley la midió con los rayos X. Las dos ordenaciones casi coinciden, pero no siempre: el número atómico explica los pocos casos en que la masa daba un orden equivocado.",
+   "hitos": [
+    "mend",
+    "ruth",
+    "ogan"
+   ],
+   "cien": [
+    "tper"
+   ],
+   "deb": "",
+   "fu": [
+    "q-tabla",
+    "q-oganeson",
+    "q-moseley"
+   ]
+  },
+  {
+   "id": "aire",
+   "n": "Pesar el aire: qué pasa cuando algo arde",
+   "facil": "Cuando algo arde no suelta una sustancia de fuego: se une al oxígeno del aire.",
+   "tx": "Durante buena parte del siglo XVIII se pensó que los cuerpos que arden contienen flogisto, una sustancia de fuego que sueltan al quemarse. La teoría la propuso Johann Joachim Becher en 1669 y la ordenó Georg Ernst Stahl en 1697. Explicaba la combustión y la herrumbre, que hoy llamamos oxidación. Pero había un problema: al calentarse en el aire, los metales ganan peso. Los experimentos de Lavoisier en la década de 1770 mostraron que lo que se gana viene del aire: del oxígeno. A fines de siglo el flogisto se había abandonado.",
+   "fis": "En una reacción química los átomos se reordenan, pero no se crean ni se destruyen. Por eso la masa total de un sistema cerrado no cambia: lo que parece desaparecer al arder se ha ido al aire como gas; lo que un metal gana al oxidarse lo ha tomado del aire.",
+   "hitos": [
+    "oxig",
+    "lavo"
+   ],
+   "cien": [
+    "lavo"
+   ],
+   "deb": "",
+   "fu": [
+    "q-flogisto",
+    "q-lavoisier"
+   ]
+  }
+ ]
+}

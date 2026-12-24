@@ -15,7 +15,7 @@ BASE = 'https://concordancia.ernestocisneros.art'
 SITIO = 'Atlas Comparado de las Culturas'
 AUTOR = 'Ernesto Cisneros Cino'
 MESES = {m: i + 1 for i, m in enumerate('enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre'.split())}
-GENERADAS = ['caminos', 'fichas', 'fuentes', 'pensamiento', 'textos', 'palabras', 'acerca', 'buscar', 'lenguas', 'musica', 'arte', 'arquitectura', 'artes', 'ciencia', 'ciencias', 'clima', 'medicina', 'vida', 'tecnologia', 'computacion', 'programacion', 'ia']
+GENERADAS = ['caminos', 'fichas', 'fuentes', 'pensamiento', 'textos', 'palabras', 'acerca', 'buscar', 'lenguas', 'musica', 'arte', 'arquitectura', 'artes', 'ciencia', 'ciencias', 'clima', 'quimica', 'medicina', 'vida', 'tecnologia', 'computacion', 'programacion', 'ia']
 
 def leer(p): return open(os.path.join(RAIZ, p), encoding='utf-8').read()
 def jl(p): return json.loads(leer(p))
@@ -947,6 +947,11 @@ _cldesc = 'El clima y la Tierra, sexto capítulo de la Fase III del atlas: %d hi
 tema_pagina(CLI, 'clima/', 'clima', 'El clima y la Tierra',
             'La presión y el viento, las nubes y la lluvia, los huracanes, los océanos, los bosques, las mareas y el clima como sistema, contados con la historia de quienes aprendieron a leerlos: de los nilómetros de Egipto y los términos solares de China a las Pléyades de los Andes, el observatorio de Belén y los satélites. Explica, no prescribe. Es el sexto capítulo de <a href="../ciencias/">Las ciencias</a>, la Fase III del atlas.',
             _cldesc, 'Los campos', 'Seis campos: presión y viento, nubes y lluvia, tormentas y huracanes, océanos, monzones y mareas, el clima como sistema, saberes y pronóstico.', 'Tipos', 'Campos', pag='ciencias/')
+QUI = jl('datos/quimica.json')
+_qudesc = 'Historia de la química y de los elementos, séptimo capítulo de la Fase III del atlas: %d hitos de %d zonas del mundo, del oro de los Andes y el hierro de África a la tabla periódica completa, con fecha, grado de certeza y fuentes; %d vínculos, %d campos y tres fichas que explican qué es un elemento.' % (len(QUI['hitos']), len({h['z'] for h in QUI['hitos']}), len(QUI['vinculos']), len(QUI.get('ramas', [])))
+tema_pagina(QUI, 'quimica/', 'quimica', 'Historia de la química y de los elementos',
+            'De qué están hechas las cosas y cómo se aprendió a transformarlas: los metales de los Andes, de África y de la India, las perfumistas de Asur, la alquimia de Alejandría, de China, de la India y del mundo islámico, la química que pesa de Lavoisier, la tabla de Mendeléiev y los elementos que se fabrican en el laboratorio. Es el séptimo capítulo de <a href="../ciencias/">Las ciencias</a>.',
+            _qudesc, 'Los campos', 'Cinco campos: metales y materiales, alquimia y artes del fuego, la idea de elemento, electricidad y núcleo, la química de la vida y de la industria.', 'Tipos', 'Campos', pag='ciencias/')
 def _nubes_html(NB):
     """Esquema de los diez géneros de nubes por altura, con la temperatura de la atmósfera estándar, y su tabla."""
     Y = lambda km: 440 - km * 30
@@ -990,30 +995,34 @@ def _nubes_html(NB):
              + ''.join('<tr><th scope="row">%s <small>%s</small></th><td>%s: %s</td><td>%s</td><td>%s</td><td>%s</td></tr>' % (E(n['n']), E(n['la']), E(n['nivel']), E(n['alt']), E(n['comp']), E(n['llu']), E(n['tx'])) for n in NB)
              + '</tbody></table></div></details></figure>')
     return ''.join(o)
-def _clima_html(rel='../'):
-    TH = {h['id']: h for h in CLI['hitos']}; CH = {h['id']: h for h in CIE['hitos']}; FU = {f['id']: f for f in CLI['fuentes']}
-    o = ['<nav class="cuidx" aria-label="Fichas del clima">' + ' '.join('<a class="chip" href="#cl-%s">%s</a>' % (x['id'], E(x['n'])) for x in CLI['fichas']) + '</nav>']
-    for x in CLI['fichas']:
-        o.append('<details class="cusis" id="cl-%s"><summary><h4>%s</h4><span>%s</span></summary><p>%s</p>' % (x['id'], E(x['n']), E(x['facil']), E(x['tx'])))
+def _fichas_html(T, pref, ruta, nombre, rel='../'):
+    TH = {h['id']: h for h in T['hitos']}; CH = {h['id']: h for h in CIE['hitos']}; FU = {f['id']: f for f in T['fuentes']}
+    o = ['<nav class="cuidx" aria-label="Fichas: %s">' % nombre + ' '.join('<a class="chip" href="#%s-%s">%s</a>' % (pref, x['id'], E(x['n'])) for x in T['fichas']) + '</nav>']
+    for x in T['fichas']:
+        o.append('<details class="cusis" id="%s-%s"><summary><h4>%s</h4><span>%s</span></summary><p>%s</p>' % (pref, x['id'], E(x['n']), E(x['facil']), E(x['tx'])))
         if x.get('cifras'): o.append('<dl class="cucif">' + ''.join('<dt>%s</dt><dd>%s</dd>' % (E(c[0]), E(c[1])) for c in x['cifras']) + '</dl>')
         if x.get('nubes'): o.append('<h5>Los diez tipos de nubes</h5>' + _nubes_html(x['nubes']))
         if x.get('fis'): o.append('<h5>La física</h5><p>%s</p>' % E(x['fis']))
         L = x.get('lectura')
         if L:
-            o.append('<div class="cllec" id="cl-%s-lectura"><h5>Lectura: %s</h5>%s' % (x['id'], E(L['t']), ''.join('<p>%s</p>' % E(t) for t in L['p'])))
+            o.append('<div class="cllec" id="%s-%s-lectura"><h5>Lectura: %s</h5>%s' % (pref, x['id'], E(L['t']), ''.join('<p>%s</p>' % E(t) for t in L['p'])))
             if L.get('camino'): o.append('<p class="cuenl">Para seguir paso a paso: el camino <a href="%scaminos/%s/">%s</a>.</p>' % (rel, _SK[L['camino']], E(_CI[L['camino']]['t'])))
             if L.get('futuro'): o.append('<p class="cuenl">Conexiones preparadas para capítulos futuros del atlas: %s.</p>' % ' · '.join(E(t) for t in L['futuro']))
             o.append('<p class="src">Fuentes de la lectura: ' + '; '.join('<a href="%s">%s</a>' % (E(FU[f]['enlace']), E(FU[f]['titulo'])) for f in L['fu']) + '.</p></div>')
-        enl = ['<a href="%sclima/#%s">%s</a>' % (rel, i, E(TH[i]['t'])) for i in x.get('hitos', [])] + ['<a href="%sciencia/#%s">%s</a>' % (rel, i, E(CH[i]['t'])) for i in x.get('cien', [])]
+        enl = ['<a href="%s%s#%s">%s</a>' % (rel, ruta, i, E(TH[i]['t'])) for i in x.get('hitos', [])] + ['<a href="%sciencia/#%s">%s</a>' % (rel, i, E(CH[i]['t'])) for i in x.get('cien', [])]
         if enl: o.append('<p class="cuenl">En el atlas: ' + ' · '.join(enl) + '.</p>')
         if x.get('deb'): o.append('<p class="cudeb"><b>Se discute.</b> %s</p>' % E(x['deb']))
         o.append('<p class="src">Fuentes: ' + '; '.join('<a href="%s">%s</a>' % (E(FU[f]['enlace']), E(FU[f]['titulo'])) for f in x['fu']) + '.</p></details>')
     # un enlace a una ficha o a su lectura abre los desplegables que la contienen
-    o.append("<script>(()=>{if(window._clAbre)return;const f=()=>{const h=decodeURIComponent(location.hash.slice(1).split('?')[0]);const e=h&&h.startsWith('cl-')&&document.getElementById(h);if(!e)return;let d=e.closest('details');while(d){d.open=true;d=d.parentElement.closest('details')}setTimeout(()=>e.scrollIntoView(),60)};window._clAbre=f;addEventListener('hashchange',f);addEventListener('load',f)})()</script>")
+    o.append("<script>(()=>{if(window._fiAbre)return;const f=()=>{const h=decodeURIComponent(location.hash.slice(1).split('?')[0]);const e=h&&document.getElementById(h);if(!e||!e.closest('details.cusis'))return;let d=e.closest('details');while(d){d.open=true;d=d.parentElement.closest('details')}setTimeout(()=>e.scrollIntoView(),60)};window._fiAbre=f;addEventListener('hashchange',f);addEventListener('load',f)})()</script>")
     return '\n'.join(o)
+def _clima_html(rel='../'): return _fichas_html(CLI, 'cl', 'clima/', 'el clima', rel)
+def _quimica_html(rel='../'): return _fichas_html(QUI, 'qu', 'quimica/', 'la química', rel)
 # las fichas también en la página estática del capítulo, antes de los hitos
 _clp = SALIDA['clima/index.html']; _cli = _clp.find('<h2')
 SALIDA['clima/index.html'] = _clp[:_cli] + '<h2 id="fichas">Cómo funciona</h2>\n<style>.nubes{margin:12px 0}.nubesvg{width:100%;min-width:640px;height:auto;display:block}.nubesvg .nbs{font-size:12.5px;fill:#AFB8AC}.nubesvg .nbn{font-size:14.5px;fill:#E8E2CF;font-weight:600}.nubesvg .nbz{font-size:13px;fill:#8FA38F;letter-spacing:.04em}.nubesvg .nbax{stroke:#5E6B5E;stroke-width:1}.nubesvg .nbtp{stroke:#C9A227;stroke-width:1;stroke-dasharray:5 4}.nubesvg .nbci{fill:none;stroke:#EDE9DD;stroke-width:2;stroke-linecap:round;opacity:.9}.nubesvg .nbll{stroke:#7FA0C8;stroke-width:1.2;opacity:.7}.nubesvg .nbray{fill:none;stroke:#F2D16B;stroke-width:2.2}.nubesvg .nbhalo{fill:none;stroke:#EDE9DD;stroke-width:1.2;opacity:.6}.cllec{border-left:3px solid #7FA35B;padding:2px 0 2px 14px;margin:14px 0}.nbtab summary{cursor:pointer;color:var(--lap,#C9A227);font-weight:600;margin:6px 0}.nbtw{overflow-x:auto}.nbt{border-collapse:collapse;font-size:14.5px;width:100%}.nbt th,.nbt td{border-bottom:1px solid #2a3a2a;padding:6px 8px;text-align:left;vertical-align:top}.nbt thead th{color:#AFB8AC;font-weight:600}.nbt small{color:#AFB8AC;display:block;font-weight:400}.cuidx{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 12px}.cusis{border:1px solid var(--line,#2a3a2a);border-radius:12px;padding:4px 16px;margin:10px 0}.cusis summary{cursor:pointer;padding:8px 0}.cusis summary h4{display:inline;margin:0}.cusis summary span{display:block;opacity:.8}.cucif{display:grid;grid-template-columns:minmax(10em,1fr) 2fr;gap:4px 14px}.cucif dt{opacity:.8}.cucif dd{margin:0}</style>\n' + _clima_html('../') + '\n' + _clp[_cli:]
+_qup = SALIDA['quimica/index.html']; _qui = _qup.find('<h2')
+SALIDA['quimica/index.html'] = _qup[:_qui] + '<h2 id="fichas">Para entender</h2>\n<style>.nubes{margin:12px 0}.nubesvg{width:100%;min-width:640px;height:auto;display:block}.nubesvg .nbs{font-size:12.5px;fill:#AFB8AC}.nubesvg .nbn{font-size:14.5px;fill:#E8E2CF;font-weight:600}.nubesvg .nbz{font-size:13px;fill:#8FA38F;letter-spacing:.04em}.nubesvg .nbax{stroke:#5E6B5E;stroke-width:1}.nubesvg .nbtp{stroke:#C9A227;stroke-width:1;stroke-dasharray:5 4}.nubesvg .nbci{fill:none;stroke:#EDE9DD;stroke-width:2;stroke-linecap:round;opacity:.9}.nubesvg .nbll{stroke:#7FA0C8;stroke-width:1.2;opacity:.7}.nubesvg .nbray{fill:none;stroke:#F2D16B;stroke-width:2.2}.nubesvg .nbhalo{fill:none;stroke:#EDE9DD;stroke-width:1.2;opacity:.6}.cllec{border-left:3px solid #7FA35B;padding:2px 0 2px 14px;margin:14px 0}.nbtab summary{cursor:pointer;color:var(--lap,#C9A227);font-weight:600;margin:6px 0}.nbtw{overflow-x:auto}.nbt{border-collapse:collapse;font-size:14.5px;width:100%}.nbt th,.nbt td{border-bottom:1px solid #2a3a2a;padding:6px 8px;text-align:left;vertical-align:top}.nbt thead th{color:#AFB8AC;font-weight:600}.nbt small{color:#AFB8AC;display:block;font-weight:400}.cuidx{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 12px}.cusis{border:1px solid var(--line,#2a3a2a);border-radius:12px;padding:4px 16px;margin:10px 0}.cusis summary{cursor:pointer;padding:8px 0}.cusis summary h4{display:inline;margin:0}.cusis summary span{display:block;opacity:.8}.cucif{display:grid;grid-template-columns:minmax(10em,1fr) 2fr;gap:4px 14px}.cucif dt{opacity:.8}.cucif dd{margin:0}</style>\n' + _quimica_html('../') + '\n' + _qup[_qui:]
 
 # Página interactiva «Las ciencias» (Fase III): la plantilla scripts/web/ciencias.html más los estilos, la carga de datos y el gráfico de hitos de index.html.
 def _ciencias():
@@ -1024,7 +1033,7 @@ def _ciencias():
     ver = re.search(r'<span class="ver">(.*?)</span>', ix).group(1)
     t = open(os.path.join(RAIZ, 'scripts', 'web', 'ciencias.html'), encoding='utf-8').read()
     t = re.sub(r'<!-- Plantilla.*?-->\n', '', t, flags=re.S)
-    for k, v in (('{{CSS}}', css), ('{{FETCHV}}', fv), ('{{TEMAT}}', ix[i:j].rstrip()), ('{{VER}}', ver), ('{{VERPIE}}', 'v' + VERSION), ('{{BASE}}', BASE), ('{{NHC}}', str(len(CIE['hitos']))), ('{{NHT}}', str(len(TEC['hitos']))), ('{{NZT}}', str(len({h['z'] for h in TEC['hitos']}))), ('{{NHK}}', str(len(COM['hitos']))), ('{{NZK}}', str(len({h['z'] for h in COM['hitos']}))), ('{{NHP}}', str(len(PRG['hitos']))), ('{{NZP}}', str(len({h['z'] for h in PRG['hitos']}))), ('{{NHI}}', str(len(IAD['hitos']))), ('{{NHL}}', str(len(CLI['hitos']))), ('{{NZL}}', str(len({h['z'] for h in CLI['hitos']}))), ('{{CLIMA}}', _clima_html('../')), ('{{NZI}}', str(len({h['z'] for h in IAD['hitos']}))), ('{{NZC}}', str(len({h['z'] for h in CIE['hitos']}))), ('{{DESC}}', E(recorta('Las ciencias, Fase III del atlas: la historia de las ciencias (%d hitos), de la tecnología (%d hitos), de la computación (%d hitos), de los lenguajes de programación (%d hitos) de la inteligencia artificial (%d hitos) y del clima (%d hitos) en todo el mundo, con fecha, grado de certeza y fuentes, vínculos entre tradiciones, cruces con las otras disciplinas y simulaciones que genera el navegador.' % (len(CIE['hitos']), len(TEC['hitos']), len(COM['hitos']), len(PRG['hitos']), len(IAD['hitos']), len(CLI['hitos'])))))):
+    for k, v in (('{{CSS}}', css), ('{{FETCHV}}', fv), ('{{TEMAT}}', ix[i:j].rstrip()), ('{{VER}}', ver), ('{{VERPIE}}', 'v' + VERSION), ('{{BASE}}', BASE), ('{{NHC}}', str(len(CIE['hitos']))), ('{{NHT}}', str(len(TEC['hitos']))), ('{{NZT}}', str(len({h['z'] for h in TEC['hitos']}))), ('{{NHK}}', str(len(COM['hitos']))), ('{{NZK}}', str(len({h['z'] for h in COM['hitos']}))), ('{{NHP}}', str(len(PRG['hitos']))), ('{{NZP}}', str(len({h['z'] for h in PRG['hitos']}))), ('{{NHI}}', str(len(IAD['hitos']))), ('{{NHL}}', str(len(CLI['hitos']))), ('{{NZL}}', str(len({h['z'] for h in CLI['hitos']}))), ('{{CLIMA}}', _clima_html('../')), ('{{QUIMICA}}', _quimica_html('../')), ('{{NHQ}}', str(len(QUI['hitos']))), ('{{NZQ}}', str(len({h['z'] for h in QUI['hitos']}))), ('{{NZI}}', str(len({h['z'] for h in IAD['hitos']}))), ('{{NZC}}', str(len({h['z'] for h in CIE['hitos']}))), ('{{DESC}}', E(recorta('Las ciencias, Fase III del atlas: la historia de las ciencias (%d hitos), de la tecnología (%d hitos), de la computación (%d hitos), de los lenguajes de programación (%d hitos) de la inteligencia artificial (%d hitos) y del clima (%d hitos) en todo el mundo, con fecha, grado de certeza y fuentes, vínculos entre tradiciones, cruces con las otras disciplinas y simulaciones que genera el navegador.' % (len(CIE['hitos']), len(TEC['hitos']), len(COM['hitos']), len(PRG['hitos']), len(IAD['hitos']), len(CLI['hitos'])))))):
         t = t.replace(k, v)
     SALIDA['ciencias/index.html'] = t
     PAGINAS.append(('ciencias/', '0.8'))
@@ -1327,6 +1336,7 @@ _M = jl('datos/mapa.json'); MAPA_IDS = {x[0] for x in _M['Z'] + _M['E'] + _M['R'
 _CIENREF = {h['id']: 'ciencia/#' + h['id'] for h in jl('datos/ciencia.json')['hitos']}
 _CIENREF.update({'clima-' + h['id']: 'clima/#' + h['id'] for h in jl('datos/clima.json')['hitos']})
 _CIENREF.update({'ficha-' + x['id']: 'clima/#cl-' + x['id'] for x in jl('datos/clima.json').get('fichas', [])})
+_CIENREF.update({'quimica-' + h['id']: 'quimica/#' + h['id'] for h in jl('datos/quimica.json')['hitos']})
 _CIENREF.update({'lectura-' + x['id']: 'clima/#cl-%s-lectura' % x['id'] for x in jl('datos/clima.json').get('fichas', []) if x.get('lectura')})
 TIPO_VER = {'ciencia': 'Ciencias', 'mapa': 'En el mapa', 'ficha': 'Ficha', 'fuente': 'Fuente', 'escuela': 'Pensamiento', 'pregunta': 'Gran pregunta', 'comparacion': 'Comparación', 'texto': 'Biblioteca', 'lib': 'Leer', 'sec': 'Atlas interactivo', 'camino': 'Otro camino', 'lengua': 'Lengua', 'ext': 'Fuera del atlas'}
 CAMINO_JS = r"""<script>
@@ -1454,7 +1464,7 @@ for m in TEM['orishas_santos']:
 # las historias de cada disciplina (hitos, campos, vínculos y protagonistas), los cruces y la Fase IV
 HIST_B = [(MAT, 'matematicas', 'Historia de las matemáticas'), (DIN, 'dinero', 'El dinero'), (MUS, 'musica', 'Historia de la música'), (ART, 'arte', 'Historia del arte'),
           (ARQ, 'arquitectura', 'Historia de la arquitectura'), (CIE, 'ciencia', 'Historia de las ciencias'), (TEC, 'tecnologia', 'Historia de la tecnología'),
-          (COM, 'computacion', 'Historia de la computación'), (PRG, 'programacion', 'Historia de los lenguajes de programación'), (IAD, 'ia', 'Historia de la inteligencia artificial'), (CLI, 'clima', 'El clima y la Tierra'),
+          (COM, 'computacion', 'Historia de la computación'), (PRG, 'programacion', 'Historia de los lenguajes de programación'), (IAD, 'ia', 'Historia de la inteligencia artificial'), (CLI, 'clima', 'El clima y la Tierra'), (QUI, 'quimica', 'Historia de la química y de los elementos'),
           (MED, 'medicina', 'Historia de la medicina')]
 NOMB_T = {}
 for T_, k_, nt_ in HIST_B:
@@ -1477,6 +1487,8 @@ for x in CUE['etapas']:
     doc('v', x['n'], 'La vida · las etapas de la vida · %s' % x['cuando'], x['tx'] + ' ' + ' '.join(x.get('hitos', [])), [], 'vida/#cu-%s' % x['id'])
 for x in CLI['fichas']:
     doc('b', x['n'], 'El clima y la Tierra · ficha', ' '.join([x['facil'], x['tx'], x.get('fis', '')]), [c[0] for c in x.get('cifras', [])], 'ciencias/#cl-%s' % x['id'])
+for x in QUI['fichas']:
+    doc('b', x['n'], 'Historia de la química · ficha', ' '.join([x['facil'], x['tx'], x.get('fis', '')]), [c[0] for c in x.get('cifras', [])], 'ciencias/#qu-%s' % x['id'])
 SGN = {g['id']: g['n'] for g in SAL['grupos']}
 for x in SAL['temas']:
     doc('v', x['n'], 'La vida · Entender la salud · %s' % SGN[x['g']], ' '.join([x['facil'], x['tx'], x.get('hist', '')]), [], 'vida/#sa-%s' % x['id'])
