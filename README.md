@@ -2,7 +2,7 @@
 
 *Un estudio histórico de las semejanzas, diferencias y conexiones entre las tradiciones humanas*
 
-**Versión 4.0.17 · borrador en verificación · 24 de diciembre de 2026**
+**Versión 4.0.18 · borrador en verificación · 24 de diciembre de 2026**
 
 Consulta en línea: **https://concordancia.ernestocisneros.art**
 
@@ -22,7 +22,7 @@ A partir de la versión 1.0 el atlas se amplía por fases (plan en [docs/hoja-de
 
 ## Qué hay en el sitio
 
-Cifras contadas en los archivos de datos de la versión 4.0.17 (24 de diciembre de 2026).
+Cifras contadas en los archivos de datos de la versión 4.0.18 (24 de diciembre de 2026).
 
 **El núcleo del atlas (versiones 0.1 a 0.9)**
 
@@ -104,6 +104,7 @@ El detalle de cada versión está en [CHANGELOG.md](CHANGELOG.md); la hoja de ru
 
 ### Versiones, de la más reciente a la más antigua
 
+- 4.0.18: Aviso del cierre de fin de año del Human Organ Atlas.
 - 4.0.17: Nueva sección de La vida con dos mapas científicos del cuerpo en 3D, presentados y enlazados.
 - 4.0.16: Ilustraciones para los ocho sistemas de «El cuerpo humano».
 - 4.0.15: Ilustración de cabecera para «El cuerpo humano».
@@ -352,4 +353,4 @@ El material de terceros conserva su licencia; no todo admite uso comercial. El d
 
 Las ilustraciones de cabecera (`img/secciones/`) las creó el autor con ChatGPT y son de dominio público.
 
-Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 4.0.17 (borrador), 2026. https://concordancia.ernestocisneros.art
+Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 4.0.18 (borrador), 2026. https://concordancia.ernestocisneros.art

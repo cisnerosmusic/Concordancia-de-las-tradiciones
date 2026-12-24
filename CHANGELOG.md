@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## v4.0.18 · 2026-12-24 · Aviso del cierre del Human Organ Atlas
+
+- La nota del Human Organ Atlas avisa de que el portal se apaga en los cierres de temporada del Sincrotrón Europeo: en el de fin de año, del 24 de diciembre de 2026 al 4 de enero de 2027, muestra un aviso en lugar del atlas y vuelve a funcionar el 5 de enero. Mientras tanto remite a la nota de prensa en EurekAlert, que trae un vídeo del proyecto.
+
 ## v4.0.17 · 2026-12-24 · Mapas del cuerpo en 3D
 
 - La página de La vida cierra con «Para explorar: mapas del cuerpo en 3D», que presenta dos atlas científicos abiertos y enlaza a sus sitios oficiales: el Human Organ Atlas (UCL y Sincrotrón Europeo, *Science Advances*, marzo de 2026), con 56 órganos donados escaneados con rayos X de sincrotrón, y FOCUS (*Neuron*, diciembre de 2026), un atlas en 3D de 180 estructuras profundas del cerebro. Cada nota dice quién lo hizo, qué contiene, en qué condiciones se puede usar y con qué apartados de «El cuerpo humano» conecta. El atlas no aloja ni copia sus imágenes.
