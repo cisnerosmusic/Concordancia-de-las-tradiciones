@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## v4.0.9 · 2026-12-23 · Portada: entrada a «La vida»
+
+- La portada tiene ahora la entrada a la Fase IV, «La vida: Fase IV», a continuación de las ciencias y con el mismo formato que las artes y las ciencias: un resumen de sus tres capítulos (la historia de la medicina, el cuerpo humano y «Entender la salud») y enlaces a la página, a la consulta de medicina y a los dos retratos. En el teléfono se muestra plegada, como las otras fases.
+
 ## v4.0.8 · 2026-12-23 · Entender la salud: fuera el caso de Cuba
 
 - Decisión del autor: la ficha «Atención primaria y salud para todos» deja de tratar el sistema sanitario de Cuba, un tema que el atlas prefiere no abordar para que no se convierta en motivo de batallas políticas. Se retira también su fuente. La ficha sigue describiendo los modelos de cobertura universal sin elegir entre ellos.
