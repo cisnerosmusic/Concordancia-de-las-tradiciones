@@ -48,7 +48,9 @@
     "wp-hodgkin-huxley",
     "wp-velocidad-nerviosa",
     "wp-doctrina-neurona"
-   ]
+   ],
+   "img": "img/cuerpo/nerv.webp",
+   "img_alt": "Corte del cerebro por la mitad, visto de lado: la corteza con sus pliegues, el cuerpo calloso, el tronco del encéfalo y el cerebelo con su dibujo en forma de árbol."
   },
   {
    "id": "card",
@@ -87,7 +89,9 @@
     "wp-corazon",
     "wp-hemoglobina",
     "wp-poiseuille"
-   ]
+   ],
+   "img": "img/cuerpo/card.webp",
+   "img_alt": "Un corazón humano con los grandes vasos que salen de él y las arterias coronarias sobre su superficie."
   },
   {
    "id": "resp",
@@ -123,7 +127,9 @@
     "wp-vejiga-natatoria",
     "wp-fick",
     "wp-surfactante"
-   ]
+   ],
+   "img": "img/cuerpo/resp.webp",
+   "img_alt": "Un pulmón con la tráquea y el árbol de los bronquios que se ramifica dentro de él."
   },
   {
    "id": "dige",
@@ -158,7 +164,9 @@
     "wp-microbiota",
     "wp-michaelis-menten",
     "wp-secretina"
-   ]
+   ],
+   "img": "img/cuerpo/dige.webp",
+   "img_alt": "El hígado, la vesícula biliar, el estómago, el páncreas y los intestinos delgado y grueso, cada uno en su sitio."
   },
   {
    "id": "inmu",
@@ -191,7 +199,9 @@
    "fu": [
     "wp-inmunidad-adaptativa",
     "wp-rag"
-   ]
+   ],
+   "img": "img/cuerpo/inmu.webp",
+   "img_alt": "Un glóbulo blanco de núcleo lobulado extiende sus prolongaciones hacia unas bacterias alargadas, entre otras células."
   },
   {
    "id": "endo",
@@ -219,7 +229,9 @@
     "wp-insulina",
     "wp-homeostasis",
     "wp-secretina"
-   ]
+   ],
+   "img": "img/cuerpo/endo.webp",
+   "img_alt": "Una figura humana de perfil con las glándulas endocrinas resaltadas en dorado en la cabeza, el cuello y el abdomen."
   },
   {
    "id": "gene",
@@ -258,7 +270,9 @@
    "deb": "Cuánto del genoma no tiene función, el llamado ADN basura, sigue sin consenso.",
    "fu": [
     "wp-genoma"
-   ]
+   ],
+   "img": "img/cuerpo/gene.webp",
+   "img_alt": "La doble hélice del ADN: dos hebras enrolladas unidas por los pares de bases, como los peldaños de una escalera."
   },
   {
    "id": "enve",
@@ -285,7 +299,9 @@
     "wp-envejecimiento",
     "wp-marcas-envejecimiento",
     "wp-telomero"
-   ]
+   ],
+   "img": "img/cuerpo/enve.webp",
+   "img_alt": "Una célula de contorno irregular con su núcleo y sus mitocondrias, en la manera de una lámina de microscopio antigua."
   }
  ],
  "etapas": [

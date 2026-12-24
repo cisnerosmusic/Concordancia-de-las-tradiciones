@@ -877,6 +877,10 @@
    "clase": "cc-by",
    "nota": "Lenguas habladas (australia) según Glottolog 5.4 (Hammarström, Forkel, Haspelmath y Bank; CLDF v5.4, CC BY 4.0): nombre, rama, punto de referencia, estado de peligro y años de documentación. Selección, agrupación por ramas y traducción de nombres, del proyecto. Generado por scripts/lenguas/habladas.py."
   },
+  "img/cuerpo/": {
+   "clase": "dp",
+   "nota": "Ilustraciones de los sistemas del cuerpo humano: las creó el autor con ChatGPT; son de dominio público."
+  },
   "img/secciones/": {
    "clase": "dp",
    "nota": "Ilustraciones de cabecera de las secciones y capítulos: las creó el autor con ChatGPT; son de dominio público."

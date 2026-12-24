@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## v4.0.16 · 2026-12-24 · Ilustraciones de los sistemas del cuerpo
+
+- Cada uno de los ocho apartados de «El cuerpo humano» lleva su ilustración al abrirlo: el cerebro, el corazón, el pulmón, el aparato digestivo, un glóbulo blanco ante unas bacterias, las glándulas endocrinas, la doble hélice del ADN y una célula envejecida. Se sirven en WebP (800 × 600, de 42 a 99 KB) y solo se descargan cuando se abre el apartado. Las creó el autor con ChatGPT y son de dominio público.
+
 ## v4.0.15 · 2026-12-24 · Ilustración de «El cuerpo humano»
 
 - «El cuerpo humano» estrena ilustración de cabecera, como «Historia de la medicina» y «Etapas de la vida»: un torso de perfil abierto como una lámina de anatomía antigua, con una neurona, los huesos de la mano y cortes de tejido alrededor. La creó el autor con ChatGPT y es de dominio público.

@@ -974,6 +974,7 @@ def _cuerpo_html():
     o = ['<nav class="cuidx" aria-label="Sistemas del cuerpo">' + ' '.join('<a class="chip" href="#cu-%s">%s</a>' % (s['id'], E(s['n'])) for s in CUE['sistemas']) + '</nav>']
     for s in CUE['sistemas']:
         o.append('<details class="cusis" id="cu-%s"><summary><h4>%s</h4><span>%s</span></summary>' % (s['id'], E(s['n']), E(s['facil'])))
+        if s.get('img'): o.append('<img class="cuimg" src="../%s" width="800" height="600" alt="%s" loading="lazy" decoding="async">' % (E(s['img']), E(s['img_alt'])))
         o.append('<p>%s</p>' % E(s['tx']))
         if s.get('cifras'):
             o.append('<dl class="cucif">' + ''.join('<dt>%s</dt><dd>%s</dd>' % (E(c[0]), E(c[1])) for c in s['cifras']) + '</dl>')
