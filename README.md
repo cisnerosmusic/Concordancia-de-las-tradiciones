@@ -2,7 +2,7 @@
 
 *Un estudio histórico de las semejanzas, diferencias y conexiones entre las tradiciones humanas*
 
-**Versión 4.0.29 · borrador en verificación · 25 de diciembre de 2026**
+**Versión 4.0.30 · borrador en verificación · 25 de diciembre de 2026**
 
 Consulta en línea: **https://concordancia.ernestocisneros.art**
 
@@ -22,7 +22,7 @@ A partir de la versión 1.0 el atlas se amplía por fases (plan en [docs/hoja-de
 
 ## Qué hay en el sitio
 
-Cifras contadas en los archivos de datos de la versión 4.0.29 (25 de diciembre de 2026).
+Cifras contadas en los archivos de datos de la versión 4.0.30 (25 de diciembre de 2026).
 
 **El núcleo del atlas (versiones 0.1 a 0.9)**
 
@@ -56,8 +56,8 @@ Cifras contadas en los archivos de datos de la versión 4.0.29 (25 de diciembre 
 - **Historia de los lenguajes de programación**: 38 hitos de 7 zonas, 9 vínculos, 5 campos y 19 protagonistas, con una tortuga al estilo de Logo para escribir el primer programa.
 - **Historia de la inteligencia artificial**: 126 hitos de 9 zonas, 25 vínculos y debates, 17 campos y 21 protagonistas: de Turing a los modelos de frontera, con los chips, la energía y la geopolítica, la voz, los coches autónomos, la imagen y la música, la medicina, la ciencia, la seguridad, la robótica, la traducción, la guerra (sin ninguna instrucción), la vigilancia, la educación, el clima, la agricultura, América Latina y la IA en las profesiones (derecho, periodismo, finanzas, programación, salud mental), con el caso COMPAS y los chatbots acompañantes en detalle. Ocho tarjetas para entender y tres ejemplos para tocar (una neurona, un tokenizador de juguete y el peso de los pesos).
 - **El clima y la Tierra**: 40 hitos de 9 zonas, 7 vínculos, 6 campos, 9 protagonistas y 8 fichas que explican la presión y el viento, las nubes y la lluvia, los huracanes, los océanos, los bosques, las mareas y el clima como sistema: de los nilómetros de Egipto y las Pléyades de los Andes al observatorio de Belén y los satélites (`datos/clima.json`). Explica, no prescribe.
-- **Historia de la química y de los elementos**: 38 hitos de 9 zonas, 5 vínculos y debates, 5 campos, 11 protagonistas y 3 fichas (qué es un elemento, cómo se lee la tabla periódica, qué pasa cuando algo arde): del oro de los Andes y el hierro de África a la tabla completa hasta el elemento 118.
-- **Las estrellas y el origen de los átomos**: 33 hitos de 9 zonas, 5 vínculos y debates, 5 campos, 9 protagonistas y 3 fichas (la vida de una estrella, de dónde viene cada elemento, lo que dice la luz): de los decanos de Egipto y la supernova de 1054 a la nucleosíntesis y el oro de una colisión de estrellas de neutrones.
+- **Historia de la química y de los elementos**: 39 hitos de 9 zonas, 5 vínculos y debates, 5 campos, 11 protagonistas y 3 fichas (qué es un elemento, cómo se lee la tabla periódica, qué pasa cuando algo arde): del oro de los Andes y el hierro de África a la tabla completa hasta el elemento 118.
+- **Las estrellas y el origen de los átomos**: 34 hitos de 9 zonas, 5 vínculos y debates, 5 campos, 9 protagonistas, 3 fichas (la vida de una estrella, de dónde viene cada elemento, lo que dice la luz) y 4 tradiciones sin fecha segura contadas aparte (los pueblos aborígenes de Australia, la navegación polinesia, los dogón y Sirio, las Pléyades): de los decanos de Egipto y la supernova de 1054 a la nucleosíntesis y el oro de una colisión de estrellas de neutrones.
 
 **La vida, el cuerpo y la medicina (Fase IV)**, en la página `vida/`
 
@@ -107,6 +107,7 @@ El detalle de cada versión está en [CHANGELOG.md](CHANGELOG.md); la hoja de ru
 
 ### Versiones, de la más reciente a la más antigua
 
+- 4.0.30: Apartado de tradiciones sin fecha segura en el capítulo de las estrellas.
 - 4.0.29: Diagrama de la vida de una estrella en su ficha.
 - 4.0.28: Cuadro del origen de los elementos en la ficha correspondiente.
 - 4.0.27: Diagrama del espectrógrafo en la ficha de la luz de las estrellas.
@@ -367,4 +368,4 @@ El material de terceros conserva su licencia; no todo admite uso comercial. El d
 
 Las ilustraciones de cabecera (`img/secciones/`) las creó el autor con ChatGPT y son de dominio público.
 
-Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 4.0.29 (borrador), 2026. https://concordancia.ernestocisneros.art
+Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 4.0.30 (borrador), 2026. https://concordancia.ernestocisneros.art

@@ -121,6 +121,17 @@ def validar(D, raiz=RAIZ):
                 if f not in fu: e('ficha %s, lectura: la fuente %s no existe' % (i, f))
                 usadas.add(f)
             estilo('ficha %s, lectura' % i, {'t': L.get('t', ''), 'p': ' '.join(L.get('p', []))})
+    # tradiciones sin fecha segura: se cuentan aparte, fuera de la línea del tiempo
+    for x in D.get('sinfecha', []):
+        i = x.get('id', '?')
+        for k in ('t', 'donde', 'cuando', 'tx', 'fu'):
+            if x.get(k) in (None, '', []): e('sin fecha %s: falta «%s»' % (i, k))
+        for h in x.get('hitos', []):
+            if h not in hid: e('sin fecha %s: el hito %s no existe' % (i, h))
+        for f in x.get('fu', []):
+            if f not in fu: e('sin fecha %s: la fuente %s no existe' % (i, f))
+            usadas.add(f)
+        estilo('sin fecha ' + i, {k: v for k, v in x.items() if isinstance(v, str)})
     for f in fu:
         if f not in usadas: e('la fuente %s no se usa' % f)
     return err

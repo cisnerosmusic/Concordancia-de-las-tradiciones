@@ -43,11 +43,11 @@ Generado por `scripts/auditoria.py`; no se edita a mano.
 - clima: hitos sin vínculo (transmisión, paralelo o debate): 28 de 41.
 - clima: zonas y épocas sin ningún hito (19): afr/Antigüedad, afr/Época moderna, gre/Edad Media, gre/Época moderna, gre/Siglos XX y XXI, isl/Antigüedad, isl/Época moderna, isl/Siglos XX y XXI, ind/Edad Media, chi/Época moderna, chi/Siglos XX y XXI, eur/Antigüedad, ame/Antigüedad, ame/Edad Media, oce/Antigüedad, oce/Edad Media, glo/Antigüedad, glo/Edad Media, glo/Época moderna
 - quimica: hitos que no están en ninguna rama o forma: ninguno.
-- quimica: hitos sin vínculo (transmisión, paralelo o debate): 26 de 38.
+- quimica: hitos sin vínculo (transmisión, paralelo o debate): 27 de 39.
 - quimica: zonas y épocas sin ningún hito (18): afr/Edad Media, afr/Época moderna, mes/Edad Media, mes/Época moderna, mes/Siglos XX y XXI, gre/Edad Media, gre/Época moderna, gre/Siglos XX y XXI, isl/Antigüedad, isl/Época moderna, isl/Siglos XX y XXI, ind/Época moderna, chi/Época moderna, eur/Antigüedad, ame/Edad Media, glo/Antigüedad, glo/Edad Media, glo/Época moderna
 - estrellas: hitos que no están en ninguna rama o forma: ninguno.
-- estrellas: hitos sin vínculo (transmisión, paralelo o debate): 23 de 33.
-- estrellas: zonas y épocas sin ningún hito (22): afr/Edad Media, afr/Época moderna, mes/Edad Media, mes/Época moderna, mes/Siglos XX y XXI, gre/Edad Media, gre/Época moderna, gre/Siglos XX y XXI, isl/Antigüedad, isl/Época moderna, isl/Siglos XX y XXI, ind/Antigüedad, ind/Edad Media, chi/Época moderna, chi/Siglos XX y XXI, eur/Antigüedad, eur/Edad Media, ame/Antigüedad, ame/Época moderna, glo/Antigüedad, glo/Edad Media, glo/Época moderna
+- estrellas: hitos sin vínculo (transmisión, paralelo o debate): 24 de 34.
+- estrellas: zonas y épocas sin ningún hito (21): afr/Edad Media, afr/Época moderna, mes/Edad Media, mes/Época moderna, mes/Siglos XX y XXI, gre/Edad Media, gre/Época moderna, gre/Siglos XX y XXI, isl/Antigüedad, isl/Época moderna, isl/Siglos XX y XXI, ind/Edad Media, chi/Época moderna, chi/Siglos XX y XXI, eur/Antigüedad, eur/Edad Media, ame/Antigüedad, ame/Época moderna, glo/Antigüedad, glo/Edad Media, glo/Época moderna
 - medicina: hitos que no están en ninguna rama o forma: ninguno.
 - medicina: hitos sin vínculo (transmisión, paralelo o debate): 58 de 82.
 - medicina: zonas y épocas sin ningún hito (16): afr/Edad Media, mes/Edad Media, mes/Época moderna, mes/Siglos XX y XXI, gre/Edad Media, gre/Época moderna, gre/Siglos XX y XXI, isl/Antigüedad, isl/Época moderna, isl/Siglos XX y XXI, ind/Edad Media, chi/Edad Media, chi/Siglos XX y XXI, glo/Época moderna, oce/Edad Media, oce/Época moderna

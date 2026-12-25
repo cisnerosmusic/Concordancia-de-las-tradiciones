@@ -1,5 +1,5 @@
 {
- "nota": "Las estrellas y el origen de los átomos, octavo capítulo de la Fase III del atlas: hitos por zonas del mundo, con su fecha, su grado de certeza y sus fuentes; vínculos entre ellos (transmisiones documentadas, paralelos y debates); campos con su historia; protagonistas; y tres fichas que explican la vida de una estrella, el origen de cada elemento y lo que dice la luz. Un parecido no es una influencia.",
+ "nota": "Las estrellas y el origen de los átomos, octavo capítulo de la Fase III del atlas: hitos por zonas del mundo, con su fecha, su grado de certeza y sus fuentes; vínculos entre ellos (transmisiones documentadas, paralelos y debates); campos con su historia; protagonistas; tres fichas que explican la vida de una estrella, el origen de cada elemento y lo que dice la luz; y las tradiciones sin fecha segura, contadas aparte. Un parecido no es una influencia.",
  "zonas": [
   {
    "id": "afr",
@@ -69,6 +69,19 @@
     "e-decanos"
    ],
    "tx": "Los egipcios dividieron el cielo en 36 grupos de estrellas, los decanos. Cada uno salía por el horizonte a lo largo de la noche y marcaba el comienzo de una «hora»; cada diez días aparecía uno nuevo al amanecer. Se usaban así al menos desde la IX o la X dinastía, en el siglo XXI antes de nuestra era. Los griegos los llamaron «décimos»."
+  },
+  {
+   "id": "naks",
+   "t": "Los nakshatras y el Vedanga Jyotisha",
+   "z": "ind",
+   "a": -1400,
+   "b": -100,
+   "c": "d",
+   "fu": [
+    "e-nakshatra",
+    "e-vedanga"
+   ],
+   "tx": "La astronomía india dividió el camino de la Luna por el cielo en 27 sectores, los nakshatras o «mansiones lunares», cada uno con el nombre de una estrella o un grupo de estrellas destacado. En los Vedas la lista empieza por Krittika, las Pléyades. El primer texto astronómico que los enumera es el Vedanga Jyotisha, atribuido a Lagadha. Su fecha se discute mucho: el texto conservado es de los últimos siglos antes de nuestra era, quizá basado en una tradición del 700 al 600 a. C.; algunos autores lo llevan al 1400 a 1200 a. C."
   },
   {
    "id": "mula",
@@ -506,6 +519,7 @@
     "nabt",
     "deca",
     "mula",
+    "naks",
     "hipa",
     "almg",
     "dunh",
@@ -1183,6 +1197,92 @@
    "enlace": "https://en.wikipedia.org/wiki/Sun",
    "licencia": "CC BY-SA 4.0; se cita y se resume",
    "consulta": "2026-12-24"
+  },
+  {
+   "id": "e-aborigen",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Australian Aboriginal astronomy",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Australian_Aboriginal_astronomy",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "e-polinesia",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Polynesian navigation",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Polynesian_navigation",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "e-matariki",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Matariki",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Matariki",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "e-nakshatra",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Nakshatra",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Nakshatra",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "e-vedanga",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Vedanga Jyotisha",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Vedanga_Jyotisha",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "e-dogon",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Dogon people",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Dogon_people",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "e-pleyades",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Pleiades in folklore and literature",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Pleiades_in_folklore_and_literature",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "orlove2000",
+   "autoria": "Orlove, Benjamin S.; Chiang, John C. H.; Cane, Mark A.",
+   "titulo": "Forecasting Andean rainfall and crop yield from the influence of El Niño on Pleiades visibility. Nature 403, 68–71",
+   "anio": 2000,
+   "enlace": "https://doi.org/10.1038/47456",
+   "licencia": "se cita y se resume",
+   "consulta": "2026-12-24"
   }
  ],
  "fichas": [
@@ -1318,6 +1418,63 @@
     "e-fraunhofer",
     "e-sol",
     "e-saha"
+   ]
+  }
+ ],
+ "sinfecha": [
+  {
+   "id": "aus",
+   "t": "La astronomía de los pueblos aborígenes de Australia",
+   "donde": "Australia",
+   "cuando": "tradición oral de antigüedad desconocida; algunos episodios sí se fechan",
+   "tx": "Los pueblos aborígenes de Australia transmitieron su astronomía de forma oral, en ceremonias y en el arte. Usaban el cielo como calendario y para orientarse por el continente y por el mar. No hay una sola tradición: cada pueblo tiene su cosmología. Además de constelaciones de estrellas, como las Pléyades, ven figuras en las manchas oscuras de la Vía Láctea: la más extendida es el Emú del cielo, con la cabeza en la nebulosa oscura del Saco de Carbón, junto a la Cruz del Sur. Cuando el emú está cerca del horizonte al ponerse el Sol es tiempo de recoger sus huevos. Muchos pueblos del norte usan un calendario de seis estaciones marcadas por las estrellas que se ven en cada una. Un grabado en roca cerca de Sídney muestra un emú en la misma postura que la constelación. Algunos episodios se pueden fechar: en 2010 Duane Hamacher y David Frew mostraron que los boorong del noroeste de Victoria vieron el estallido de la estrella Eta Carinae en la década de 1840 y lo incorporaron a sus relatos.",
+   "deb": "La edad de estas tradiciones no se puede fijar con los métodos de la historia escrita. Interpretar grabados y relatos como observaciones astronómicas concretas exige cautela: algunas lecturas, como la de un eclipse en un grabado, se discuten.",
+   "fu": [
+    "e-aborigen"
+   ]
+  },
+  {
+   "id": "pol",
+   "t": "Navegar por las estrellas en Polinesia",
+   "donde": "el océano Pacífico",
+   "cuando": "durante miles de años; la cronología del poblamiento se discute",
+   "tx": "Los navegantes polinesios cruzaron miles de kilómetros de océano abierto en canoas de dos cascos o con balancín y llegaron a casi todas las islas del gran triángulo polinesio. Se orientaban por los puntos del horizonte por donde salen y se ponen las estrellas, por el oleaje, las aves y los vientos, con un enorme saber transmitido de forma oral. Algunas «brújulas de estrellas» señalan hasta 150 estrellas con su rumbo conocido; la mayoría usa unas pocas decenas. Cerca del ecuador las estrellas salen casi en vertical, lo que hace más fiables esos puntos. Entre los maoríes de Nueva Zelanda, la primera salida de las Pléyades, Matariki, a fines de junio o comienzos de julio, abre el año nuevo. La celebración decayó en el siglo XX, revivió desde los años noventa y es fiesta oficial desde el 24 de junio de 2022.",
+   "deb": "Cuándo y en qué orden se poblaron las islas del Pacífico se sigue investigando. Las técnicas de navegación se conocen sobre todo por la tradición oral y por navegantes del siglo XX que las conservaban.",
+   "fu": [
+    "e-polinesia",
+    "e-matariki"
+   ]
+  },
+  {
+   "id": "dog",
+   "t": "Los dogón y la estrella Sirio",
+   "donde": "Malí",
+   "cuando": "conocido por estudios etnográficos de las décadas de 1930 y 1940",
+   "tx": "Los antropólogos franceses Marcel Griaule y Germaine Dieterlen, que trabajaron con los dogón de Malí en las décadas de 1930 y 1940, describieron un sistema de signos con miles de elementos, que incluía astronomía y calendarios propios. Según esos informes, el Sigui, una fiesta que se celebraba cada sesenta años, celebraba la enana blanca Sirio B, una compañera de Sirio que no se ve a simple vista.",
+   "deb": "Es uno de los casos más discutidos de la astronomía cultural. Se ha especulado mucho sobre el origen de esos conocimientos. Lo que se sabe depende sobre todo de los informes de Griaule y Dieterlen.",
+   "fu": [
+    "e-dogon"
+   ]
+  },
+  {
+   "id": "ple",
+   "t": "Las Pléyades, siete hermanas en muchas culturas",
+   "donde": "en casi todo el mundo",
+   "cuando": "sin fecha; una hipótesis lleva su origen a hace unos 100.000 años",
+   "tx": "Las Pléyades se ven bien a simple vista y están cerca del camino del Sol por el cielo. Por eso muchas culturas, antiguas y modernas, se fijaron en ellas: su primera aparición al amanecer marcaba fiestas, siembras o el año nuevo. Casi siempre se imaginaron como siete hermanas, con mitos que explican por qué solo se ven seis. Son Krittika en los Vedas, Matariki para los maoríes y parte de los relatos de las Siete Hermanas de los pueblos aborígenes de Australia. En los Andes, los campesinos miran su brillo a fines de junio para prever las lluvias.",
+   "deb": "Algunos científicos sugieren que la historia de la séptima hermana perdida podría venir de observaciones muy antiguas, de cuando dos de sus estrellas se veían más separadas, hace hasta 100.000 años. Es una hipótesis.",
+   "hitos": [
+    "naks"
+   ],
+   "ver": [
+    [
+     "clima/#ande",
+     "Las Pléyades y la lluvia en los Andes"
+    ]
+   ],
+   "fu": [
+    "e-pleyades",
+    "orlove2000"
    ]
   }
  ]

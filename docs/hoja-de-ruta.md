@@ -5,7 +5,7 @@
 **Documento de planificación estratégica y metodológica. Aprobado en diciembre de 2026 (versión 0.9.38).**
 **Punto de partida: versión 0.9.37.**
 
-## Estado de las fases (versión 4.0.29, 25 de diciembre de 2026)
+## Estado de las fases (versión 4.0.30, 25 de diciembre de 2026)
 
 | Fase | Versiones | Estado |
 |---|---|---|
@@ -248,13 +248,15 @@ Aprobado el 24 de diciembre de 2026, a propuesta del autor. La presión y el vie
 
 Aprobado el 24 de diciembre de 2026, a propuesta del autor. Metales y materiales, alquimia y artes del fuego, la idea de elemento, electricidad, radiactividad y núcleo, la química de la vida y de la industria. Tres fichas: qué es un elemento, cómo se lee la tabla periódica y qué pasa cuando algo arde.
 
-**Pendientes:** más alquimia del mundo islámico (al-Razi, al-Kindi), las cinco fases de China, la metalurgia de China y del sureste de Asia, Oceanía y la química del siglo XX fuera de Europa y Estados Unidos. La química moderna se hizo en buena parte en Europa: el equilibrio se vigila con más hitos de otras zonas, no quitando los europeos.
+**Pendientes:** más alquimia del mundo islámico (al-Razi, al-Kindi), la metalurgia de China y del sureste de Asia, Oceanía y la química del siglo XX fuera de Europa y Estados Unidos. La química moderna se hizo en buena parte en Europa: el equilibrio se vigila con más hitos de otras zonas, no quitando los europeos.
 
 ### 3.8. Las estrellas y el origen de los átomos
 
 Aprobado el 24 de diciembre de 2026, a propuesta del autor. La astronomía estelar de distintas tradiciones, la espectroscopia, la clasificación de las estrellas, la composición del Sol, la energía de las estrellas, la nucleosíntesis, las supernovas y la fusión de estrellas de neutrones. Tres fichas: la vida de una estrella, de dónde viene cada elemento y lo que dice la luz de una estrella.
 
-**Pendientes:** la astronomía de los pueblos aborígenes de Australia y la navegación por las estrellas de Polinesia (falta una fecha bien fundada para cada hito), los nakshatras de la India, la astronomía andina y la del África subsahariana, los observatorios de Chile.
+**Tradiciones sin fecha segura** (4.0.30, a propuesta del autor): no mencionarlas sería un error aunque falten datos. Se cuentan en un apartado propio, junto a la línea del tiempo, con dónde, cuándo (lo que se sabe), qué se supone y el debate: la astronomía de los pueblos aborígenes de Australia, la navegación polinesia, los dogón y Sirio, las Pléyades. El mismo campo («sinfecha») sirve para cualquier capítulo.
+
+**Pendientes:** más astronomía andina y la del África subsahariana, los observatorios de Chile.
 
 # Fase IV
 ## Versión 4.0.xx: la vida, el cuerpo y la medicina

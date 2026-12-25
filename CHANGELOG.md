@@ -1,5 +1,12 @@
 # Registro de cambios
 
+## v4.0.30 · 2026-12-25 · Tradiciones sin fecha segura
+
+- Los capítulos pueden contar aparte, junto a la línea del tiempo, las tradiciones que importan aunque no tengan fecha segura: con dónde, cuándo (lo que se sabe), qué se supone y dónde está el debate.
+- «Las estrellas y el origen de los átomos» estrena el apartado con cuatro: la astronomía de los pueblos aborígenes de Australia (el Emú del cielo, los calendarios de estrellas, Eta Carinae en los relatos boorong), la navegación por las estrellas de Polinesia y Matariki, los dogón y Sirio (marcado como uno de los casos más discutidos) y las Pléyades como siete hermanas en muchas culturas.
+- Nuevo hito de las estrellas: los nakshatras y el Vedanga Jyotisha, con su fecha en debate.
+- Nuevo hito de la química: las cinco fases (wuxing) de China.
+
 ## v4.0.29 · 2026-12-25 · Diagrama de la vida de una estrella
 
 - La ficha «La vida de una estrella» incluye un diagrama: de la nube molecular a la protoestrella y los dos caminos según la masa, hasta la enana blanca, la estrella de neutrones o el agujero negro, con el equilibrio entre gravedad y presión.

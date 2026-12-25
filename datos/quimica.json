@@ -142,6 +142,18 @@
    "tx": "Demócrito de Abdera sostuvo que el universo está hecho de átomos, partículas que no se pueden dividir, moviéndose en el vacío. No se conserva ninguna obra suya: se le conoce por lo que citan otros, sobre todo Aristóteles, que lo veía como rival. La palabra «átomo» significa en griego «lo que no se corta»."
   },
   {
+   "id": "wuxi",
+   "t": "Las cinco fases",
+   "z": "chi",
+   "a": -305,
+   "b": -100,
+   "c": "d",
+   "fu": [
+    "q-wuxing"
+   ],
+   "tx": "El wuxing, las «cinco fases» o «cinco agentes», es un esquema de cinco términos que el pensamiento chino usó para explicar fenómenos muy diversos, de la medicina a la astronomía: fuego, agua, madera, metal y tierra, asociados a los cinco planetas visibles. No son sustancias fijas sino fases que se transforman unas en otras en ciclos. El filósofo Zou Yan, hacia 305 a 240 a. C., les atribuyó virtudes que marcaban el destino de las dinastías. El sistema, que se usaba ya antes, quedó formulado en los siglos II o I antes de nuestra era, bajo la dinastía Han."
+  },
+  {
    "id": "mari",
    "t": "María la Judía",
    "z": "gre",
@@ -630,6 +642,7 @@
     "empe",
     "demo",
     "kana",
+    "wuxi",
     "boyl",
     "oxig",
     "lavo",
@@ -1406,6 +1419,17 @@
     "desconocido": "artículo colaborativo, sin año"
    },
    "enlace": "https://en.wikipedia.org/wiki/Omar_M._Yaghi",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-24"
+  },
+  {
+   "id": "q-wuxing",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Wuxing (Chinese philosophy)",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Wuxing_(Chinese_philosophy)",
    "licencia": "CC BY-SA 4.0; se cita y se resume",
    "consulta": "2026-12-24"
   },
