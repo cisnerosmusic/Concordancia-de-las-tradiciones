@@ -12,6 +12,7 @@ Datos de terceros que dibuja el mapa general (`/mapa/`). No se editan a mano: ca
 | `radiocarbono.json` | Dataciones agregadas en celdas de 2 grados | PEOPLE 3000, p3k14c (Bird et al. 2022) | `importar_cartografia.py` |
 | `centros.json`, `rutas-comercio.json` | Centros del conocimiento y redes de comercio esquemáticas | Selección de la propuesta del autor, con fuente en cada elemento | `importar_cartografia.py` |
 | `dplace.json` | Atlas Etnográfico (1.291 sociedades), cazadores-recolectores de Binford (339), muestra intercultural estándar (186) y pueblos del oeste de Norteamérica (172) | D-PLACE (Kirby et al. 2016), repositorio dplace-data 2.2, CC BY 4.0 (las versiones CLDF posteriores son CC BY-NC 4.0 y no se usan) | `externo_descargas.py dplace` |
+| `noaa-desastres.json` | Terremotos significativos (desde 2150 a. C.), erupciones volcánicas significativas (desde 4360 a. C.) y tsunamis históricos (desde 2000 a. C.) | NOAA, NCEI/WDS, dominio público | `externo_descargas.py noaa` |
 | `chronas.json` | Unas 2.500 provincias con gobernante, cultura y religión cada 50 años, de 2000 a. C. a 2000 | Chronas (chronas.org), datos CC BY-SA 4.0 derivados de Wikipedia | `externo_descargas.py chronas` |
 | `acnur.json` | Refugiados y solicitantes de asilo por origen y destino, 1990–2024 | ACNUR, Refugee Data Finder, CC BY 4.0 | `externo_descargas.py acnur` |
 | `banco-mundial.json` | Población nacida en otro país y comercio en % del PIB | Banco Mundial, WDI, CC BY 4.0 | `externo_descargas.py bancomundial` |

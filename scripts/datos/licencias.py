@@ -166,6 +166,7 @@ ARCHIVOS['datos/externo/radiocarbono.json']=('cc-by','Dataciones por radiocarbon
 ARCHIVOS['datos/externo/centros.json']=('proyecto','Centros del conocimiento seleccionados en la propuesta de cartografía del autor, con su fuente en cada elemento.')
 ARCHIVOS['datos/externo/rutas-comercio.json']=('proyecto','Redes de comercio esquemáticas de la propuesta de cartografía del autor, con su fuente en cada elemento.')
 ARCHIVOS['datos/externo/dplace.json']=('cc-by','Sociedades de D-PLACE (Kirby et al. 2016), repositorio dplace-data 2.2, CC BY 4.0: Atlas Etnográfico, cazadores-recolectores de Binford, muestra intercultural estándar y pueblos del oeste de Norteamérica.')
+ARCHIVOS['datos/externo/noaa-desastres.json']=('dp','Terremotos significativos, erupciones volcánicas significativas y tsunamis históricos de la NOAA (NCEI/WDS), datos del Gobierno de los Estados Unidos: dominio público.')
 ARCHIVOS['datos/externo/chronas.json']=('cc-by-sa','Provincias y gobernante, cultura y religión de cada medio siglo según Chronas (chronas.org), CC BY-SA 4.0, derivado de Wikipedia: lo derivado se comparte con la misma licencia.')
 ARCHIVOS['datos/externo/acnur.json']=('cc-by','Refugiados y solicitantes de asilo por país de origen y de asilo, del Refugee Data Finder de ACNUR, CC BY 4.0.')
 ARCHIVOS['datos/externo/banco-mundial.json']=('cc-by','Indicadores del Banco Mundial (World Development Indicators): población nacida en otro país y comercio en % del PIB, CC BY 4.0.')

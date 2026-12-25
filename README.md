@@ -2,7 +2,7 @@
 
 *Un estudio histórico de las semejanzas, diferencias y conexiones entre las tradiciones humanas*
 
-**Versión 4.0.38 · borrador en verificación · 25 de diciembre de 2026**
+**Versión 4.0.39 · borrador en verificación · 25 de diciembre de 2026**
 
 Consulta en línea: **https://concordancia.ernestocisneros.art**
 
@@ -22,7 +22,7 @@ A partir de la versión 1.0 el atlas se amplía por fases (plan en [docs/hoja-de
 
 ## Qué hay en el sitio
 
-Cifras contadas en los archivos de datos de la versión 4.0.38 (25 de diciembre de 2026).
+Cifras contadas en los archivos de datos de la versión 4.0.39 (25 de diciembre de 2026).
 
 **El núcleo del atlas (versiones 0.1 a 0.9)**
 
@@ -108,6 +108,7 @@ El detalle de cada versión está en [CHANGELOG.md](CHANGELOG.md); la hoja de ru
 
 ### Versiones, de la más reciente a la más antigua
 
+- 4.0.39: El mapa suma los terremotos, las erupciones volcánicas y los tsunamis de la NOAA.
 - 4.0.38: El mapa suma Chronas, más conjuntos de D-PLACE y las lenguas en peligro y extintas de Glottolog.
 - 4.0.37: Mapa general «El mundo en el tiempo» (/mapa/), generado desde los datos del atlas y con capas externas.
 - 4.0.36: El buscador lee también el texto completo de la Biblioteca y dice dónde aparece lo que aún no está desarrollado.
@@ -377,4 +378,4 @@ El material de terceros conserva su licencia; no todo admite uso comercial. El d
 
 Las ilustraciones de cabecera (`img/secciones/`) las creó el autor con ChatGPT y son de dominio público.
 
-Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 4.0.38 (borrador), 2026. https://concordancia.ernestocisneros.art
+Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 4.0.39 (borrador), 2026. https://concordancia.ernestocisneros.art

@@ -108,6 +108,7 @@ Dominio público o CC0: sin restricciones.
 | `datos/moderno/coldat.json` | Díadas país-potencia del Colonial Dates Dataset (COLDAT) de Bastian Becker, versión 3 (Harvard Dataverse, doi:10.7910/DVN/T9SDEW), CC0 1.0. Generado por scripts/moderno/coldat.py. |
 | `datos/mapa-base.json` | Contornos de tierra derivados de Natural Earth (dominio público); tierras emergidas del tiempo profundo calculadas con el relieve ETOPO5 de la NOAA (dominio público), en la copia a 20 minutos de arco del proyecto matplotlib/basemap. Los contornos de los hielos glaciales y del Sahara verde son esquemas del proyecto (CC BY 4.0), según la bibliografía citada en scripts/mapa/clima.py. |
 | `datos/externo/paises-natural-earth.json` | Países de Natural Earth (Admin 0, 1:110m), dominio público, proyectados. |
+| `datos/externo/noaa-desastres.json` | Terremotos significativos, erupciones volcánicas significativas y tsunamis históricos de la NOAA (NCEI/WDS), datos del Gobierno de los Estados Unidos: dominio público. |
 | `img/cuerpo/` | Ilustraciones de los sistemas del cuerpo humano: las creó el autor con ChatGPT; son de dominio público. |
 | `img/caminos/` | Ilustraciones de los caminos para curiosos: las creó el autor con ChatGPT; son de dominio público. |
 | `img/fichas/` | Diagramas de las fichas explicativas: los preparó el autor; son de dominio público. Los datos que citan llevan su fuente en la propia imagen. |

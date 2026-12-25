@@ -1,5 +1,12 @@
 # Registro de cambios
 
+## v4.0.39 · 2026-12-25 · Terremotos, volcanes y tsunamis en el mapa
+
+- Tres capas nuevas en «La Tierra», con las bases de la NOAA (NCEI/WDS, dominio público): 6.637 terremotos significativos desde 2150 a. C., 903 erupciones volcánicas significativas desde 4360 a. C. y 2.676 tsunamis históricos desde 2000 a. C. (se descartan los que la NOAA da por erróneos). Cada ficha da la magnitud, el índice de explosividad o la altura del agua, las víctimas cuando constan, la causa del tsunami, el grado de certeza y el enlace a la ficha de la NOAA.
+- De lejos se ven los mayores (con miles de víctimas, magnitud 7,8 o más, explosividad 5 o más, olas de 20 metros o más); de cerca, todos. El tamaño del símbolo crece con la magnitud.
+- La capa «Catástrofes» pasa a llamarse «Catástrofes del atlas» y conserva las que cuenta el mapa del atlas.
+- La nota de método explica que los registros antiguos abundan donde había escritura y archivos: un vacío antiguo es falta de registro, no de terremotos.
+
 ## v4.0.38 · 2026-12-25 · El mapa suma Chronas, más D-PLACE y más Glottolog
 
 - Tres capas de Chronas (datos CC BY-SA 4.0, derivados de Wikipedia): gobernantes, culturas y religiones de unas 2.500 provincias, un corte cada 50 años de 2000 a. C. a 2000, con transición entre cortes. Culturas y religiones van con bordes difusos.

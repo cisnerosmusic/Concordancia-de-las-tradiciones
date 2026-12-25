@@ -77,7 +77,10 @@ CAPAS = [
     ['independencias', 'Independencias y fechas nacionales', '#e8c547', 'point', 'Guerras, poder y mundo moderno', 'Del World Factbook, en la capital.', 0, 0, None],
     ['estados', 'Estados desaparecidos', '#b4a098', 'point', 'Guerras, poder y mundo moderno', 'Capital de referencia de cada estado.', 0, 0, None],
     ['clima', 'Clima: hielos, Sahara verde y costas', '#7abde1', 'area', 'La Tierra', 'Contornos esquemáticos: los hielos crecen y se retiran, el Sahara reverdece y se seca de forma gradual, el mar sube y baja.', 0, 1, None],
-    ['catastrofes', 'Catástrofes', '#e07a5f', 'point', 'La Tierra', 'Erupciones, terremotos y otras catástrofes del mapa del atlas.', 0, 0, None],
+    ['catastrofes', 'Catástrofes del atlas', '#e07a5f', 'point', 'La Tierra', 'Erupciones, terremotos y otras catástrofes contadas en el mapa del atlas.', 0, 0, None],
+    ['terremotos', 'Terremotos · NOAA', '#e8a04f', 'point', 'La Tierra', 'Terremotos significativos de 2150 a. C. a hoy (NOAA): con víctimas, daños graves, magnitud 7,5 o más, o que causaron un tsunami. De lejos, solo los mayores; de cerca, todos. Los registros antiguos se concentran donde había escritura y archivos.', 0, 0, 'noaa'],
+    ['volcanes', 'Erupciones volcánicas · NOAA', '#e0603f', 'point', 'La Tierra', 'Erupciones significativas de 4360 a. C. a hoy (NOAA): con víctimas, daños o efectos lejanos. Tamaño según el índice de explosividad (VEI).', 0, 0, 'noaa'],
+    ['tsunamis', 'Tsunamis · NOAA', '#5fb0e0', 'point', 'La Tierra', 'Tsunamis históricos de 2000 a. C. a hoy (NOAA), con su causa y su grado de certeza.', 0, 0, 'noaa'],
 ]
 
 
@@ -291,8 +294,8 @@ def construir(VERSION, FECHA):
             g = grupos[l[4]] if isinstance(l[4], int) and l[4] < len(grupos) else ['', '']
             gl.append([l[0], l[1], l[2], l[3], g[1] or g[0], g[0], l[5], l[8]])
     out['mapa/d/glottolog.json'] = json.dumps({'aes': H['aes'], 'p': gl}, ensure_ascii=False, separators=(',', ':'))
-    for k in ('glottography', 'contacto', 'iecor', 'pleiades', 'radiocarbono', 'dplace', 'acnur', 'comercio', 'rutas-maritimas'):
-        out['mapa/d/%s.json' % ('maritimas' if k == 'rutas-maritimas' else k)] = json.dumps(_j('datos/externo/%s.json' % k), ensure_ascii=False, separators=(',', ':'))
+    for k in ('glottography', 'contacto', 'iecor', 'pleiades', 'radiocarbono', 'dplace', 'acnur', 'comercio', 'rutas-maritimas', 'noaa-desastres'):
+        out['mapa/d/%s.json' % {'rutas-maritimas': 'maritimas', 'noaa-desastres': 'noaa'}.get(k, k)] = json.dumps(_j('datos/externo/%s.json' % k), ensure_ascii=False, separators=(',', ':'))
     # Chronas: provincias proyectadas una vez; cada corte, con índices a las tablas de nombres
     import math
     def proj(lon, lat):

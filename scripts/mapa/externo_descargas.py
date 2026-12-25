@@ -1,13 +1,13 @@
 """Descarga y resume las fuentes externas nuevas del mapa (/mapa/) en datos/externo/.
 Cada bloque dice su fuente y su licencia; los resúmenes guardan solo lo que el mapa dibuja.
-Uso: python3 scripts/mapa/externo_descargas.py [dplace] [acnur] [bancomundial] [comercio] [maritimas] [chronas]
+Uso: python3 scripts/mapa/externo_descargas.py [dplace] [acnur] [bancomundial] [comercio] [maritimas] [chronas] [noaa]
 (sin argumentos, todo). Necesita red y el paquete pycountry.
 """
 import csv, io, json, math, os, sys, time, urllib.request
 import pycountry
 RAIZ = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..'))
 OUT = os.path.join(RAIZ, 'datos', 'externo')
-QUE = set(sys.argv[1:]) or {'dplace', 'acnur', 'bancomundial', 'comercio', 'maritimas', 'chronas'}
+QUE = set(sys.argv[1:]) or {'dplace', 'acnur', 'bancomundial', 'comercio', 'maritimas', 'chronas', 'noaa'}
 def get(url, tries=3):
     for i in range(tries):
         try:
@@ -178,6 +178,29 @@ if 'chronas' in QUE:
                        'religiones': {x: m('religion', x) for x in sorted(usados['religion']) if x and m('religion', x)},
                        'religiones_grupo': {k: [v[0], v[1], v[2]] for k, v in meta['religionGeneral'].items()}})
     print('chronas', len(prov), len(cortes))
+
+if 'noaa' in QUE:
+    # NOAA, National Centers for Environmental Information (NCEI/WDS): bases de terremotos significativos, erupciones volcánicas
+    # significativas y tsunamis históricos. Datos del Gobierno de los Estados Unidos: dominio público.
+    api = 'https://www.ngdc.noaa.gov/hazel/hazard-service/api/v1/'
+    def todo(t):
+        out, page = [], 1
+        while True:
+            d = json.loads(get(api + t + '?itemsPerPage=200&page=%d' % page))
+            out += d['items']
+            if page >= d.get('totalPages', 1): return out
+            page += 1; time.sleep(0.3)
+    def muertos(it): return it.get('deathsTotal') if it.get('deathsTotal') is not None else it.get('deaths')
+    def mes(it): return [it.get('month'), it.get('day')]
+    T = [[it['id'], it['year'], it['latitude'], it.get('longitude'), it.get('eqMagnitude'), muertos(it), it.get('locationName') or it.get('country') or '', it.get('tsunamiEventId'), it.get('intensity')] + mes(it)
+         for it in todo('earthquakes') if it.get('latitude') is not None and it.get('longitude') is not None and it.get('year') is not None]
+    V = [[it['id'], it['year'], it['latitude'], it.get('longitude'), it.get('vei'), muertos(it), (it.get('name') or '') + (', ' + it['location'] if it.get('location') else ''), it.get('morphology')] + mes(it)
+         for it in todo('volcanoes') if it.get('latitude') is not None and it.get('longitude') is not None and it.get('year') is not None]
+    S = [[it['id'], it['year'], it['latitude'], it.get('longitude'), it.get('maxWaterHeight'), muertos(it), it.get('locationName') or it.get('country') or '', it.get('causeCode'), it.get('eventValidity')] + mes(it)
+         for it in todo('tsunamis/events') if it.get('latitude') is not None and it.get('longitude') is not None and it.get('year') is not None]
+    w('noaa-desastres.json', {'fuente': 'NOAA, National Centers for Environmental Information (NCEI/WDS): Global Significant Earthquake Database (doi 10.7289/V5TD9V7K), Significant Volcanic Eruptions Database (doi 10.7289/V5JW8BSH) y Global Historical Tsunami Database (doi 10.7289/V5PN93H7). Dominio público. Descargado el %s.' % HOY,
+                              'terremotos': T, 'volcanes': V, 'tsunamis': S})
+    print('noaa', len(T), len(V), len(S))
 
 # Coordenadas de referencia por país (código ISO de tres letras): la capital según datos/moderno/paises.json (World Factbook).
 # Las usan los flujos de ACNUR y de UN Comtrade y la tabla del Banco Mundial; se añaden a esos archivos.
