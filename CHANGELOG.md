@@ -1,5 +1,10 @@
 # Registro de cambios
 
+## v4.0.45 · 2026-12-25 · Refugiados animados y migrantes que aparecen de forma gradual
+
+- En el mapa, la capa «Refugiados y asilo · ACNUR» está animada: puntos en movimiento van de cada país de origen (anillo) al de destino (punto lleno); su número y su tamaño crecen con las personas. Los corredores mayores llevan su cifra («Siria → Turquía · 3,3 millones») y la barra del tiempo dice de qué años de ACNUR salen los datos y si están interpolados.
+- La capa «Población nacida en otro país» aparece de forma gradual: al encenderla, los países se van coloreando de los porcentajes menores a los mayores; al mover el tiempo, el color cambia poco a poco entre los años con dato, y los datos empiezan a verse a partir de 1990, cuando empiezan las estimaciones. Su descripción decía «de 1960 a hoy» y se corrige: son estimaciones de la ONU cada cinco años de 1990 a 2024.
+
 ## v4.0.44 · 2026-12-25 · Los caminos de las poblaciones se ven en el mapa
 
 - En el mapa, la capa «Los caminos de las poblaciones» no mostraba nada en la vista del mundo: sus hitos estaban marcados como locales y solo aparecían al acercar. Son procesos de escala continental (la salida de África, la llegada a América, la expansión bantú, la trata atlántica), así que ahora se ven desde la vista general.
