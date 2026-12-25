@@ -5,7 +5,7 @@
 **Documento de planificación estratégica y metodológica. Aprobado en diciembre de 2026 (versión 0.9.38).**
 **Punto de partida: versión 0.9.37.**
 
-## Estado de las fases (versión 4.0.40, 25 de diciembre de 2026)
+## Estado de las fases (versión 4.0.41, 25 de diciembre de 2026)
 
 | Fase | Versiones | Estado |
 |---|---|---|
@@ -305,6 +305,8 @@ Nada de esta fase sustituye la atención médica profesional. Toda la fase queda
 - [x] Aparición gradual (procesos largos, rutas que crecen, cifras interpoladas), lo local solo de cerca, bordes difusos en religiones y lenguas, reparto por regiones de cada capa y aviso de los vacíos.
 - [x] 4.0.38: Chronas (gobernantes, culturas y religiones por provincia, CC BY-SA 4.0), D-PLACE en capas separadas con variables (versión 2.2, CC BY 4.0) y Glottolog con lenguas en peligro y extintas.
 - [x] 4.0.39: terremotos, erupciones volcánicas y tsunamis de la NOAA (dominio público) en tres capas.
+- [x] 4.0.41: cables submarinos de telecomunicaciones de OpenStreetMap (ODbL). Cobertura desigual: siete de cada diez tramos en aguas europeas.
+- [ ] Cables submarinos: completar si aparece una fuente abierta de todo el mundo (TeleGeography solo con licencia de pago; Wikidata tiene 206 cables pero solo 18 con coordenadas).
 - [ ] Inundaciones y sequías históricas: buscar una fuente abierta (EM-DAT exige registro y prohíbe redistribuir).
 - [ ] Situar uno a uno los hitos de los capítulos que hoy aparecen solo en su región (unos doscientos) o en su país.
 - [ ] Más fuentes para África, Asia oriental, América y Oceanía antiguas (yacimientos, ciudades históricas).

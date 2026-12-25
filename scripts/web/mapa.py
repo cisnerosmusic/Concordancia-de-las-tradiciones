@@ -69,6 +69,7 @@ CAPAS = [
 ] + [['t_' + t, n, c, 'point', 'Las historias', 'Hitos del capítulo; los que el texto no sitúa en un lugar concreto aparecen como región aproximada.', 0, 0, None] for t, n, c, _ in TEMAS] + [
     ['comercio_hist', 'Rutas de comercio históricas', '#ddc9a2', 'route', 'Comercio', 'Corredores esquemáticos.', 0, 0, None],
     ['maritimas', 'Rutas marítimas actuales', '#86b7d6', 'route', 'Comercio', 'Benden (2022), a partir del mapa de los océanos de la CIA (2012). Más grueso: más tráfico.', 0, 0, 'maritimas'],
+    ['cables', 'Cables submarinos de internet · OpenStreetMap', '#6fe0d0', 'route', 'Comercio', 'Cables submarinos de telecomunicaciones cartografiados en OpenStreetMap: unos 1.400 tramos, siete de cada diez en aguas europeas. Faltan muchos cables, sobre todo en Asia oriental, África y los grandes océanos: el vacío es de la cartografía abierta, no del fondo del mar (el trazado completo solo lo publica TeleGeography, con licencia de pago).', 0, 0, 'cables'],
     ['comercio', 'Comercio entre grandes economías', '#f2b84b', 'route', 'Comercio', 'Exportaciones de bienes mayores de 15.000 millones de dólares (UN Comtrade): 2000, 2010 y 2023, interpolados.', 0, 0, 'comercio'],
     ['apertura', 'Comercio en % del PIB', '#d6a95f', 'area', 'Comercio', 'Exportaciones más importaciones sobre el PIB de cada país (Banco Mundial), de 1960 a hoy.', 0, 0, 'bm'],
     ['poder', 'Poder y política · hitos', '#c78970', 'point', 'Guerras, poder y mundo moderno', 'Del mapa del atlas.', 0, 0, None],
@@ -294,8 +295,8 @@ def construir(VERSION, FECHA):
             g = grupos[l[4]] if isinstance(l[4], int) and l[4] < len(grupos) else ['', '']
             gl.append([l[0], l[1], l[2], l[3], g[1] or g[0], g[0], l[5], l[8]])
     out['mapa/d/glottolog.json'] = json.dumps({'aes': H['aes'], 'p': gl}, ensure_ascii=False, separators=(',', ':'))
-    for k in ('glottography', 'contacto', 'iecor', 'pleiades', 'radiocarbono', 'dplace', 'acnur', 'comercio', 'rutas-maritimas', 'noaa-desastres'):
-        out['mapa/d/%s.json' % {'rutas-maritimas': 'maritimas', 'noaa-desastres': 'noaa'}.get(k, k)] = json.dumps(_j('datos/externo/%s.json' % k), ensure_ascii=False, separators=(',', ':'))
+    for k in ('glottography', 'contacto', 'iecor', 'pleiades', 'radiocarbono', 'dplace', 'acnur', 'comercio', 'rutas-maritimas', 'noaa-desastres', 'cables-osm'):
+        out['mapa/d/%s.json' % {'rutas-maritimas': 'maritimas', 'noaa-desastres': 'noaa', 'cables-osm': 'cables'}.get(k, k)] = json.dumps(_j('datos/externo/%s.json' % k), ensure_ascii=False, separators=(',', ':'))
     # Chronas: provincias proyectadas una vez; cada corte, con índices a las tablas de nombres
     import math
     def proj(lon, lat):

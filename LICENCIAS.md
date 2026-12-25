@@ -79,8 +79,9 @@ Reúne material de varias clases: véase la nota.
 | `datos/mapa-capas.json` | Capa de religiones del mapa: áreas aproximadas del proyecto (CC BY 4.0) recortadas con la costa de Natural Earth (dominio público). |
 | `datos/lenguas/escrituras-mapa.json` | Áreas aproximadas de los sistemas de escritura para el mapa de lenguas: obra del proyecto (CC BY 4.0) recortada con la costa de Natural Earth (dominio público). Generado por scripts/mapa/datos.py. |
 | `datos/interlineal.json` | Lecturas palabra por palabra. Los versículos en ge’ez usan la transcripción de Jerabek (NO COMERCIAL); los avésticos, la de Peterson (CC BY 4.0); los lemas hebreos, Open Scriptures Hebrew Bible (CC BY 4.0). Glosas y análisis del proyecto. |
+| `datos/externo/cables-osm.json` | Cables submarinos de telecomunicaciones de OpenStreetMap (© colaboradores de OpenStreetMap), Open Database License (ODbL 1.0): uso libre citando a OpenStreetMap; una base derivada debe compartirse con la misma licencia. |
 | `datos/externo/comercio.json` | Exportaciones de bienes entre grandes economías según UN Comtrade (Naciones Unidas): datos oficiales de libre consulta que se reproducen resumidos y con cita, según las condiciones de uso de UN Comtrade. |
-| `mapa/` | Mapa «El mundo en el tiempo»: página y código del proyecto (CC BY 4.0) con los datos del atlas y las capas externas de datos/externo/, cada una con su licencia; los archivos mapa/d/chronas*.json son CC BY-SA 4.0 (Chronas). |
+| `mapa/` | Mapa «El mundo en el tiempo»: página y código del proyecto (CC BY 4.0) con los datos del atlas y las capas externas de datos/externo/, cada una con su licencia; los archivos mapa/d/chronas*.json son CC BY-SA 4.0 (Chronas) y mapa/d/cables.json, ODbL (OpenStreetMap). |
 
 ## Dominio público o CC0
 

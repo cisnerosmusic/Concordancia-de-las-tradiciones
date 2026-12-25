@@ -1,5 +1,10 @@
 # Registro de cambios
 
+## v4.0.41 · 2026-12-25 · Cables submarinos de internet en el mapa
+
+- Capa nueva «Cables submarinos de internet», en «Comercio», con los cables de telecomunicaciones de OpenStreetMap (© colaboradores de OpenStreetMap, ODbL): unos 1.400 tramos, visibles desde 1985 y con su nombre y su operador cuando constan.
+- La capa avisa de su límite: siete de cada diez tramos están en aguas europeas y faltan muchos cables, sobre todo en Asia oriental, África y los grandes océanos. El mapa de referencia del sector, el de TeleGeography, solo cede sus datos con licencia de pago, por eso no se usa.
+
 ## v4.0.40 · 2026-12-25 · Corrección: las independencias se ven en el mapa
 
 - En el mapa, la capa «Independencias y fechas nacionales» no dibujaba nada en la vista del mundo: sus puntos estaban marcados como locales y solo aparecían al acercar. Ahora son de alcance nacional y se ven desde la vista general; cada independencia aparece en su año y se queda.

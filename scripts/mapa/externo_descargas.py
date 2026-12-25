@@ -1,13 +1,13 @@
 """Descarga y resume las fuentes externas nuevas del mapa (/mapa/) en datos/externo/.
 Cada bloque dice su fuente y su licencia; los resúmenes guardan solo lo que el mapa dibuja.
-Uso: python3 scripts/mapa/externo_descargas.py [dplace] [acnur] [bancomundial] [comercio] [maritimas] [chronas] [noaa]
+Uso: python3 scripts/mapa/externo_descargas.py [dplace] [acnur] [bancomundial] [comercio] [maritimas] [chronas] [noaa] [cables]
 (sin argumentos, todo). Necesita red y el paquete pycountry.
 """
 import csv, io, json, math, os, sys, time, urllib.request
 import pycountry
 RAIZ = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..'))
 OUT = os.path.join(RAIZ, 'datos', 'externo')
-QUE = set(sys.argv[1:]) or {'dplace', 'acnur', 'bancomundial', 'comercio', 'maritimas', 'chronas', 'noaa'}
+QUE = set(sys.argv[1:]) or {'dplace', 'acnur', 'bancomundial', 'comercio', 'maritimas', 'chronas', 'noaa', 'cables'}
 def get(url, tries=3):
     for i in range(tries):
         try:
@@ -201,6 +201,43 @@ if 'noaa' in QUE:
     w('noaa-desastres.json', {'fuente': 'NOAA, National Centers for Environmental Information (NCEI/WDS): Global Significant Earthquake Database (doi 10.7289/V5TD9V7K), Significant Volcanic Eruptions Database (doi 10.7289/V5JW8BSH) y Global Historical Tsunami Database (doi 10.7289/V5PN93H7). Dominio público. Descargado el %s.' % HOY,
                               'terremotos': T, 'volcanes': V, 'tsunamis': S})
     print('noaa', len(T), len(V), len(S))
+
+if 'cables' in QUE:
+    # Cables submarinos de telecomunicaciones de OpenStreetMap (© colaboradores de OpenStreetMap, ODbL 1.0), vía Overpass.
+    # Se toman los cables marcados como de telecomunicaciones: seamark:cable_submarine:category (telephone, fibre_optic,
+    # fiber_optic, optical) o communication/telecom=line bajo el agua. La cartografía de OSM es desigual: está completa cerca
+    # de muchas costas (sale de las cartas náuticas) y a trozos en alta mar.
+    import urllib.parse
+    srv = 'https://maps.mail.ru/osm/tools/overpass/api/interpreter'
+    cat = 'telephone|fibre_optic|fiber_optic|optical|telecommunication|communication'
+    vistos, lineas = set(), []
+    def simp2(pts, eps=0.03):
+        if len(pts) < 3: return pts
+        a, b = pts[0], pts[-1]; dx, dy = b[0] - a[0], b[1] - a[1]; L = math.hypot(dx, dy) or 1e-9
+        i, dm = 0, 0
+        for k in range(1, len(pts) - 1):
+            d = abs(dy * pts[k][0] - dx * pts[k][1] + b[0] * a[1] - b[1] * a[0]) / L
+            if d > dm: i, dm = k, d
+        return simp2(pts[:i + 1], eps)[:-1] + simp2(pts[i:], eps) if dm > eps else [a, b]
+    for la in range(-90, 90, 30):
+        for lo in range(-180, 180, 30):
+            q = '[out:json][timeout:60];(way["seamark:cable_submarine:category"~"^(%s)$"](%d,%d,%d,%d);way["communication"="line"]["location"~"underwater|submarine"](%d,%d,%d,%d);way["telecom"="line"]["location"~"underwater|submarine"](%d,%d,%d,%d););out tags geom;' % ((cat,) + (la, lo, la + 30, lo + 30) * 3)
+            for intento in range(3):
+                try:
+                    d = json.loads(get(srv + '?data=' + urllib.parse.quote(q))); break
+                except Exception as e:
+                    d = None; time.sleep(5)
+            print('tesela', la, lo, len(d.get('elements', [])) if d else 'fallo', flush=True)
+            if not d: continue
+            for e in d.get('elements', []):
+                if e['id'] in vistos or not e.get('geometry'): continue
+                vistos.add(e['id'])
+                pts = simp2([[round(g['lon'], 3), round(g['lat'], 3)] for g in e['geometry']])
+                t = e.get('tags', {})
+                lineas.append([e['id'], t.get('name') or t.get('seamark:name') or '', t.get('operator') or '', pts])
+            time.sleep(1)
+    w('cables-osm.json', {'fuente': 'OpenStreetMap (© colaboradores de OpenStreetMap), ODbL 1.0: cables submarinos de telecomunicaciones, consultados con Overpass. Líneas simplificadas. Descargado el %s.' % HOY, 'p': lineas})
+    print('cables', len(lineas))
 
 # Coordenadas de referencia por país (código ISO de tres letras): la capital según datos/moderno/paises.json (World Factbook).
 # Las usan los flujos de ACNUR y de UN Comtrade y la tabla del Banco Mundial; se añaden a esos archivos.

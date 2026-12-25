@@ -949,6 +949,10 @@
    "clase": "dp",
    "nota": "Terremotos significativos, erupciones volcánicas significativas y tsunamis históricos de la NOAA (NCEI/WDS), datos del Gobierno de los Estados Unidos: dominio público."
   },
+  "datos/externo/cables-osm.json": {
+   "clase": "mixto",
+   "nota": "Cables submarinos de telecomunicaciones de OpenStreetMap (© colaboradores de OpenStreetMap), Open Database License (ODbL 1.0): uso libre citando a OpenStreetMap; una base derivada debe compartirse con la misma licencia."
+  },
   "datos/externo/chronas.json": {
    "clase": "cc-by-sa",
    "nota": "Provincias y gobernante, cultura y religión de cada medio siglo según Chronas (chronas.org), CC BY-SA 4.0, derivado de Wikipedia: lo derivado se comparte con la misma licencia."
@@ -971,7 +975,7 @@
   },
   "mapa/": {
    "clase": "mixto",
-   "nota": "Mapa «El mundo en el tiempo»: página y código del proyecto (CC BY 4.0) con los datos del atlas y las capas externas de datos/externo/, cada una con su licencia; los archivos mapa/d/chronas*.json son CC BY-SA 4.0 (Chronas)."
+   "nota": "Mapa «El mundo en el tiempo»: página y código del proyecto (CC BY 4.0) con los datos del atlas y las capas externas de datos/externo/, cada una con su licencia; los archivos mapa/d/chronas*.json son CC BY-SA 4.0 (Chronas) y mapa/d/cables.json, ODbL (OpenStreetMap)."
   },
   "img/cuerpo/": {
    "clase": "dp",
