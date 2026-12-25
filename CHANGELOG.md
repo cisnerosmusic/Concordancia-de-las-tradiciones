@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## v4.0.32 · 2026-12-25 · Cabecera de los caminos de las poblaciones
+
+- «Los caminos de las poblaciones» tiene su ilustración de cabecera: un mapa del mundo cruzado por una doble hélice de ADN.
+
 ## v4.0.31 · 2026-12-25 · Los caminos de las poblaciones
 
 - Nuevo tema transversal al final de La vida: «Los caminos de las poblaciones», un intento de mapear el mundo humano a través de su ADN según los estudios disponibles. 29 hitos de 8 zonas: de Homo sapiens en toda África, la salida de África, los neandertales y los denisovanos, a los agricultores de Anatolia, los pastores de la estepa, las expansiones austronesia y bantú, Madagascar, al-Ándalus, los romaníes, el imperio mongol, la trata atlántica, los chinos de Cuba, las mezclas de Cuba y las oleadas de Estados Unidos.
