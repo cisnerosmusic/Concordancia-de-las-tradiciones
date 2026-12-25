@@ -65,7 +65,7 @@ for k, o in IND['obras'].items():
 
 # caminos para curiosos: los enlaces los comprueba el generador; aquí, que cada camino tenga lo necesario y aparezca en la página interactiva
 CAM = jl('datos/caminos.json')
-IDX = open(os.path.join(RAIZ, 'index.html'), encoding='utf-8').read()
+IDX = open(os.path.join(RAIZ, 'atlas', 'index.html'), encoding='utf-8').read()
 import re, unicodedata
 def _slug(t): return re.sub(r'[^a-z0-9]+', '-', unicodedata.normalize('NFKD', t).encode('ascii', 'ignore').decode().lower()).strip('-')[:70].strip('-')
 for c in CAM['caminos']:

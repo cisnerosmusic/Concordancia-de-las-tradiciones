@@ -28,12 +28,12 @@ El plan de trabajo está en `docs/hoja-de-ruta.md`. Una versión se publica cuan
 
 - Nunca uses la raya larga (el guion largo de diálogo, U+2014). Usa paréntesis, comas, dos puntos u otra construcción.
 - Evita la construcción «, y»: resuélvela con punto y coma, dos puntos, otra sintaxis o paréntesis.
-- La versión debe quedar siempre visible (cabecera y pie de `index.html`, hoja de ruta, README).
+- La versión debe quedar siempre visible (cabecera y pie de `atlas/index.html`, pie de la portada, hoja de ruta, README).
 - Revisa erratas, ortografía y signos antes de publicar.
 
 ## Arquitectura
 
-- `index.html` es la página interactiva y contiene el catálogo; `datos/fichas/*.json` es la fuente de verdad de las fichas.
+- `atlas/index.html` es la sala del atlas: la página interactiva, escrita a mano, que contiene el catálogo (lleva `<base href="../">`, así que sus rutas relativas parten de la raíz). La portada `index.html` es un recibidor con seis puertas que genera `scripts/web/generar.py`; reenvía a `/atlas/` los enlaces antiguos con `#…`. `js/guia.js` pone en todas las páginas el botón «Índice» y la memoria de navegación (solo en el navegador del lector); `datos/fichas/*.json` es la fuente de verdad de las fichas.
 - `datos/` se regenera con `python3 scripts/datos/exportar.py`; las páginas de consulta, el mapa del sitio, `robots.txt`, `llms.txt`, `llms-full.txt` y `humans.txt`, con `python3 scripts/web/generar.py`. **No edites a mano** los archivos generados: el CI falla. La página interactiva `artes/index.html` (Fase II, con la música, el arte y la arquitectura, cuyas consultas son `musica/`, `arte/` y `arquitectura/`) también se genera: se edita su plantilla, `scripts/web/artes.html`; el gráfico de hitos sale de `index.html`. `docs/revision-continua.md` también es generado: lo escribe `python3 scripts/auditoria.py --md docs/revision-continua.md` (incluido en `--regenerar`) y señala huecos, redundancias, posibles contradicciones y enlaces rotos para que una persona los revise.
 - El mapa «El mundo en el tiempo» se genera con los scripts de `scripts/mapa/` (orden y requisitos en el README); `datos/mapa*.json` no se editan a mano. `scripts/pruebas/mapa.py` lo prueba en un navegador.
 - Las tipografías se generan con `python3 scripts/web/tipografias.py` (no uses Google Fonts ni otros servicios externos).

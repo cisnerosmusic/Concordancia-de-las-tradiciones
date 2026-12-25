@@ -681,6 +681,14 @@
    "clase": "proyecto",
    "nota": "Página, textos y código del proyecto. Las citas breves de terceros conservan su licencia."
   },
+  "atlas/index.html": {
+   "clase": "proyecto",
+   "nota": "La sala del atlas: página interactiva, textos y código del proyecto. Las citas breves de terceros conservan su licencia."
+  },
+  "js/guia.js": {
+   "clase": "proyecto",
+   "nota": "Guía de navegación del atlas (índice fijo y memoria de navegación en el navegador del lector). Código del proyecto."
+  },
   "pasajes.json": {
    "clase": "mixto",
    "nota": "Pasajes de la Biblioteca citados en las fichas. Cada pasaje indica su edición: los que vienen de tal (Talmud), cdd (Documento de Damasco) y zhu (Zhuangzi) son NO COMERCIALES; los de lxx, CC BY-SA; los de evtom y ave, CC BY; el resto, del proyecto o de dominio público."

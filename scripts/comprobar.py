@@ -23,7 +23,7 @@ COMA_Y = re.compile(r', y\b')
 
 # Archivos que redactan el proyecto y sus colaboradores. La Biblioteca queda fuera: guarda textos
 # de terceros tal como los publicaron sus editores; no se corrigen.
-ESTILO = (['index.html', 'README.md', 'AGENTS.md', 'CONTRIBUTING.md', 'METODOLOGIA.md']
+ESTILO = (['atlas/index.html', 'README.md', 'AGENTS.md', 'CONTRIBUTING.md', 'METODOLOGIA.md']
           + sorted(glob.glob(os.path.join(RAIZ, 'docs', '**', '*.md'), recursive=True))
           + sorted(glob.glob(os.path.join(RAIZ, 'datos', '**', '*.json'), recursive=True)))
 # Generados a partir de otros archivos o copiados de fuentes externas sin traducir: se revisan en su origen.

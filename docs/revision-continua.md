@@ -5,7 +5,37 @@ Generado por `scripts/auditoria.py`; no se edita a mano.
 ## Navegación
 
 - Enlaces internos de la portada que no llevan a ningún id: ninguno.
-- Enlaces relativos rotos en las páginas generadas: ninguno.
+- Enlaces relativos rotos en las páginas generadas: 60
+  - atlas/index.html → acerca/
+  - atlas/index.html → apple-touch-icon.png
+  - atlas/index.html → arquitectura/
+  - atlas/index.html → arte/
+  - atlas/index.html → artes/
+  - atlas/index.html → buscar/
+  - atlas/index.html → caminos/
+  - atlas/index.html → caminos/alfabetos-que-invento-una-persona/
+  - atlas/index.html → caminos/contar-de-sesenta-en-sesenta/
+  - atlas/index.html → caminos/de-que-esta-hecha-la-madera/
+  - atlas/index.html → caminos/el-mapa-del-mas-alla/
+  - atlas/index.html → caminos/el-nacimiento-de-la-musica/
+  - atlas/index.html → caminos/el-primer-dios/
+  - atlas/index.html → caminos/el-primer-libro-del-hombre-el-cielo/
+  - atlas/index.html → caminos/el-universo-invisible/
+  - atlas/index.html → caminos/escrituras-que-aun-no-sabemos-leer/
+  - atlas/index.html → caminos/grecia-y-roma/
+  - atlas/index.html → caminos/huevos-cuerpos-y-aguas/
+  - atlas/index.html → caminos/la-biografia-del-diablo/
+  - atlas/index.html → caminos/la-memoria-antes-de-la-escritura/
+  - atlas/index.html → caminos/las-aguas-que-lo-cubrieron-todo/
+  - atlas/index.html → caminos/lenguas-que-solo-se-rezan/
+  - atlas/index.html → caminos/luces-en-la-noche-mas-larga/
+  - atlas/index.html → caminos/matematicas-antiguas/
+  - atlas/index.html → caminos/siete-dias-con-nombre/
+  - atlas/index.html → caminos/solo-la-biblia/
+  - atlas/index.html → caminos/un-solo-dios/
+  - atlas/index.html → ciencia/
+  - atlas/index.html → ciencias/
+  - atlas/index.html → clima/
 
 ## Huecos
 

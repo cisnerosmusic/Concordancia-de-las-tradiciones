@@ -1,5 +1,13 @@
 # Registro de cambios
 
+## v4.0.34 · 2026-12-25 · Portada nueva, índice siempre a mano y memoria de navegación
+
+- Portada nueva: un recibidor con una introducción y seis formas de entrar (tengo una pregunta, quiero pasear, quiero estudiar un tema, el mundo en el tiempo, soy profesor, sorpréndeme), sin muros de botones. Si el lector ya había estado, ofrece «seguir donde lo dejaste».
+- La página interactiva de siempre pasa a ser «la sala del atlas», en /atlas/. Los enlaces antiguos con #… (de otras páginas, de buscadores o guardados) se reenvían solos a la sala.
+- Botón «Índice» en todas las páginas: todas las áreas y sus capítulos, el buscador, dónde estás, guardar este punto como marcador, copiar el enlace exacto, el recorrido de los últimos diez lugares y «seguir donde lo dejaste». Todo se guarda solo en el navegador del lector; la declaración de privacidad lo explica.
+- «Sorpréndeme»: un hito, una ficha o un cruce al azar.
+- Página nueva «Para profesores»: qué es el atlas, cómo leer la confianza de cada dato, ideas para clase, cómo citarlo y dónde están los datos abiertos.
+
 ## v4.0.33 · 2026-12-25 · Descripción del atlas al día
 
 - La descripción que muestran los buscadores y las redes (meta description, Open Graph, Twitter y datos estructurados) ya no es la de la versión 0.6: ahora dice que el atlas compara religiones y mitos, lenguas, artes, ciencias, medicina, dinero y matemáticas.

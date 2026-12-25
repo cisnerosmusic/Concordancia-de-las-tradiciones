@@ -23,7 +23,7 @@ sys.path.insert(0,AQUI)
 from licencias import CLASES,BIBLIOTECA,ARCHIVOS
 
 def volcar():
-    r=subprocess.run(['node',os.path.join(AQUI,'volcar.js'),os.path.join(RAIZ,'index.html')],capture_output=True,text=True,check=True)
+    r=subprocess.run(['node',os.path.join(AQUI,'volcar.js'),os.path.join(RAIZ,'atlas','index.html')],capture_output=True,text=True,check=True)
     return json.loads(r.stdout)
 
 def js(o): return json.dumps(o,ensure_ascii=False,indent=1)+'\n'

@@ -15,7 +15,7 @@ BASE = 'https://concordancia.ernestocisneros.art'
 SITIO = 'Atlas Comparado de las Culturas'
 AUTOR = 'Ernesto Cisneros Cino'
 MESES = {m: i + 1 for i, m in enumerate('enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre'.split())}
-GENERADAS = ['caminos', 'fichas', 'fuentes', 'pensamiento', 'textos', 'palabras', 'acerca', 'buscar', 'lenguas', 'musica', 'arte', 'arquitectura', 'artes', 'ciencia', 'ciencias', 'clima', 'quimica', 'estrellas', 'poblaciones', 'medicina', 'vida', 'tecnologia', 'computacion', 'programacion', 'ia']
+GENERADAS = ['profesores', 'caminos', 'fichas', 'fuentes', 'pensamiento', 'textos', 'palabras', 'acerca', 'buscar', 'lenguas', 'musica', 'arte', 'arquitectura', 'artes', 'ciencia', 'ciencias', 'clima', 'quimica', 'estrellas', 'poblaciones', 'medicina', 'vida', 'tecnologia', 'computacion', 'programacion', 'ia']
 
 def leer(p): return open(os.path.join(RAIZ, p), encoding='utf-8').read()
 def jl(p): return json.loads(leer(p))
@@ -60,7 +60,7 @@ def bib_html(t):  # la bibliografía solo admite cursivas
     return re.sub(r'&lt;(/?)i&gt;', r'<\1i>', E(t))
 
 # ---------- datos ----------
-idx = leer('index.html')
+idx = leer('atlas/index.html')
 m = re.search(r'Atlas Comparado de las Culturas · v(\d+\.\d+\.\d+) · borrador en verificación del (\d+) de (\w+) de (\d{4})', idx)
 VERSION = m.group(1); FECHA = '%s-%02d-%02d' % (m.group(4), MESES[m.group(3)], int(m.group(2)))
 LANES = dict(re.findall(r"\['(\w+)','([^']+)'\]", re.search(r'const LANES=\[(.*?)\];', idx).group(1)))
@@ -230,7 +230,7 @@ SALIDA = {}
 # ---------- conexiones entre secciones ----------
 # Un solo lugar donde se calcula qué se enlaza con qué: fuente ↔ obra de la Biblioteca, lengua de cada fuente y de cada obra,
 # lenguas del catálogo ↔ fichas, obras y fuentes. Las páginas de cada sección leen de aquí sus enlaces en los dos sentidos.
-_IDX = leer('index.html')
+_IDX = leer('atlas/index.html')
 LIBSRC = dict(re.findall(r"(\w+):'([^']+)'", re.search(r'const LIBSRC=\{(.*?)\}', _IDX).group(1)))
 LIB_OBRA = {l[0]: l[4] for l in IND['libros']}
 def _obra_de(v):
@@ -784,7 +784,7 @@ for c in MODD['capas']:
             mfu_corta(x['fuentes'])))
     _secs += '<section id="capa-%s"><h2>%s</h2><p>%s</p><ul class="lista">%s</ul></section>' % (c['id'], E(c['nombre']), E(c['descripcion']), li)
 # el cierre del capítulo se escribe una sola vez, en index.html; se copia aquí
-_ci = re.search(r'<div class="mdci" id="mdCierre">(.*?)</ol></div>', open(os.path.join(RAIZ, 'index.html'), encoding='utf-8').read(), re.S)
+_ci = re.search(r'<div class="mdci" id="mdCierre">(.*?)</ol></div>', open(os.path.join(RAIZ, 'atlas', 'index.html'), encoding='utf-8').read(), re.S)
 if not _ci: sys.exit('generar.py: falta el cierre del mundo moderno (id="mdCierre") en index.html')
 _cierre = ('<section id="cierre">' + _ci.group(1).replace('<h3>', '<h2>').replace('</h3>', '</h2>').replace('<h4>', '<h3>').replace('</h4>', '</h3>')
            .replace('href="#', 'href="../#') + '</ol></section>').replace('%', '%%')
@@ -905,7 +905,7 @@ tema_pagina(ARQ, 'arquitectura/', 'arquitectura', 'Historia de la arquitectura',
             _qdesc, 'Los tipos de arquitectura', 'Ocho grandes familias de edificios: vivienda, religiosa y funeraria, fortificación, infraestructuras, urbanismo, palacios y poder, industrial y de ingeniería, moderna y sostenible.', 'Tipos', 'Tipos', pag='artes/')
 # Página interactiva «Las artes» (Fase II): la plantilla scripts/web/artes.html más los estilos, la carga de datos y el gráfico de hitos de index.html.
 def _artes():
-    ix = open(os.path.join(RAIZ, 'index.html'), encoding='utf-8').read()
+    ix = open(os.path.join(RAIZ, 'atlas', 'index.html'), encoding='utf-8').read()
     css = ''.join('<style>%s</style>' % x for x in re.findall(r'<style>(.*?)</style>', ix, re.S))
     fv = re.search(r'<script>(/\* Los datos se piden con la versión.*?)</script>', ix, re.S).group(1)
     i = ix.index('function temaT('); j = ix.index("temaT('mt'", i)
@@ -1059,7 +1059,7 @@ SALIDA['estrellas/index.html'] = _esp[:_esi] + '<h2 id="fichas">Para entender</h
 
 # Página interactiva «Las ciencias» (Fase III): la plantilla scripts/web/ciencias.html más los estilos, la carga de datos y el gráfico de hitos de index.html.
 def _ciencias():
-    ix = open(os.path.join(RAIZ, 'index.html'), encoding='utf-8').read()
+    ix = open(os.path.join(RAIZ, 'atlas', 'index.html'), encoding='utf-8').read()
     css = ''.join('<style>%s</style>' % x for x in re.findall(r'<style>(.*?)</style>', ix, re.S))
     fv = re.search(r'<script>(/\* Los datos se piden con la versión.*?)</script>', ix, re.S).group(1)
     i = ix.index('function temaT('); j = ix.index("temaT('mt'", i)
@@ -1127,7 +1127,7 @@ def _etapas_html():
     o.append('</ol>')
     return '\n'.join(o)
 def _vida():
-    ix = open(os.path.join(RAIZ, 'index.html'), encoding='utf-8').read()
+    ix = open(os.path.join(RAIZ, 'atlas', 'index.html'), encoding='utf-8').read()
     css = ''.join('<style>%s</style>' % x for x in re.findall(r'<style>(.*?)</style>', ix, re.S))
     fv = re.search(r'<script>(/\* Los datos se piden con la versión.*?)</script>', ix, re.S).group(1)
     i = ix.index('function temaT('); j = ix.index("temaT('mt'", i)
@@ -1140,7 +1140,7 @@ def _vida():
     PAGINAS.append(('vida/', '0.8'))
 _vida()
 def _retrato(slug):
-    ix = open(os.path.join(RAIZ, 'index.html'), encoding='utf-8').read()
+    ix = open(os.path.join(RAIZ, 'atlas', 'index.html'), encoding='utf-8').read()
     css = ''.join('<style>%s</style>' % x for x in re.findall(r'<style>(.*?)</style>', ix, re.S))
     ver = re.search(r'<span class="ver">(.*?)</span>', ix).group(1)
     t = open(os.path.join(RAIZ, 'scripts', 'web', slug + '.html'), encoding='utf-8').read()
@@ -1309,6 +1309,7 @@ cuerpo = f'''<article><h1>Acerca del atlas</h1>
 <p>Este sitio no usa cookies, no tiene formularios ni cuentas y no recoge datos de quien lo lee. Las tipografías se sirven desde el propio sitio. Desde el 24 de diciembre de 2026 hay una sola excepción a la regla de no cargar nada de otros dominios: las estadísticas de visitas.</p>
 <p><strong>Estadísticas.</strong> Cada página carga un pequeño script de <a href="https://www.cloudflare.com/web-analytics/">Cloudflare Web Analytics</a> desde static.cloudflareinsights.com, que envía a Cloudflare datos de la visita: la página vista, el sitio desde el que se llega, el país, el tipo de dispositivo, el navegador, el sistema operativo y los tiempos de carga. El autor ve solo esas cifras sumadas. Según Cloudflare, el servicio no usa cookies ni almacenamiento en el navegador, no reconoce a una persona por su dirección IP, su navegador ni otros rasgos, y no recoge datos personales; el atlas no puede comprobarlo por dentro y remite a la <a href="https://developers.cloudflare.com/web-analytics/about/">documentación del servicio</a> y a la <a href="https://www.cloudflare.com/privacypolicy/">política de privacidad de Cloudflare</a>. Si se bloquea el script, el atlas funciona igual.</p>
 <p>La página interactiva guarda en el navegador tres preferencias de lectura de la Biblioteca (mostrar el hebreo, mostrar la Septuaginta y el modo del texto interlineal), solo cuando se cambian. Se quedan en el navegador de cada lector, no se envían a ninguna parte y se borran al borrar los datos del sitio.</p>
+<p>El botón «Índice», presente en todas las páginas, recuerda en el mismo navegador el último punto visitado, los marcadores que el lector guarde y los últimos diez lugares de su recorrido, para poder volver a ellos. Tampoco se envían a ninguna parte; se pueden borrar desde el propio índice o al borrar los datos del sitio.</p>
 <p>El alojamiento, GitHub Pages, registra las visitas por su cuenta (por ejemplo, las direcciones IP, por seguridad), según la <a href="https://docs.github.com/es/site-policy/privacy-policies/github-general-privacy-statement">declaración de privacidad de GitHub</a>. El sitio está dado de alta en Google Search Console, que informa al autor de cómo aparece el sitio en el buscador de Google (búsquedas y clics, en cifras agregadas que da Google); no añade nada a estas páginas. Cualquier otro cambio en lo que se mide se dirá aquí antes, con lo que mide y lo que no.</p>
 </article>'''
 desc = 'Qué es el Atlas Comparado de las Culturas, cómo se construye, quién lo escribe, cómo citarlo y con qué licencias se pueden reutilizar sus datos.'
@@ -1637,7 +1638,7 @@ SALIDA['biblioteca/index.html'] = (
 # ---------- sitemap ----------
 urls = [('', '1.0')] + PAGINAS
 # Imágenes de cada URL para el sitemap: las escenas de la portada (leídas de index.html) y la ilustración de cada camino.
-IMGS = {'': [BASE + '/img/secciones/' + k + '.webp' for k in re.findall(r'img/secciones/([a-z]+)\.webp" width', open(os.path.join(RAIZ, 'index.html'), encoding='utf-8').read())]}
+IMGS = {'': [BASE + '/img/secciones/' + k + '.webp' for k in re.findall(r'img/secciones/([a-z]+)\.webp" width', open(os.path.join(RAIZ, 'atlas', 'index.html'), encoding='utf-8').read())]}
 for c in CAMINOS:
     if c.get('img'): IMGS['caminos/' + SK[c['id']] + '/'] = [BASE + '/img/caminos/' + c['img']['f'] + '-1280.webp']
 def imgs_xml(r): return ''.join('<image:image><image:loc>%s</image:loc></image:image>' % u for u in IMGS.get(r, []))
@@ -1802,6 +1803,174 @@ SALIDA['llms-full.txt'] = '\n'.join(F_) + '\n'
 # ---------- estadísticas ----------
 # Cloudflare Web Analytics (sin cookies, según Cloudflare; ver «Acerca de → Privacidad»). Se añade a cada página
 # antes de </body>; para quitarlo de todo el sitio basta con dejar CF_BEACON vacío y regenerar.
+# ---------- recibidor: portada nueva, página para profesores, «Sorpréndeme» y guía de navegación ----------
+# La portada (/) recibe con seis puertas; la sala del atlas, la página interactiva de siempre, vive en /atlas/.
+# Los enlaces viejos con #… (de otras páginas, de buscadores o guardados por los lectores) se reenvían a /atlas/.
+_SORP = [{'t': d[1], 'c': d[2], 'x': (d[3][:230].rsplit(' ', 1)[0] + '…') if len(d[3]) > 240 else d[3], 'u': '/' + d[5].split('#:~:')[0]}
+         for d in BUS if d[0] in ('i', 'x', 'f') and d[5]]
+SALIDA['sorpresa.json'] = json.dumps({'v': VERSION, 'd': _SORP}, ensure_ascii=False, separators=(',', ':')) + '\n'
+_fl = '%d de %s de %s' % (int(FECHA[8:]), MESES[int(FECHA[5:7]) - 1], FECHA[:4])
+_PUERTAS = [
+    ('caminos', '/caminos/', 'Quiero pasear', 'Caminos cortos, paso a paso, para curiosos: de qué está hecha la madera, el primer dios, el mapa del más allá…'),
+    ('mapa', '/atlas/#mundo', 'El mundo en el tiempo', 'Un mapa que recorre 315.000 años de historia humana, de los primeros pobladores a hoy.'),
+    ('biblioteca', '/profesores/', 'Soy profesor', 'Cómo está hecho el atlas, qué es fiable, qué se discute y cómo usarlo en clase.'),
+]
+_AREAS = [('pensamiento', '/atlas/', 'Creencias, mitos y pensamiento', 'Fichas, fuentes, escuelas y la Biblioteca'),
+          ('lenguas', '/atlas/#lenguas', 'Lenguas', 'El mundo en lenguajes y su catálogo'),
+          ('arte', '/artes/', 'Las artes', 'Música, arte y arquitectura'),
+          ('ciencia', '/ciencias/', 'Las ciencias', 'Ciencias, tecnología, clima, química, estrellas'),
+          ('matematicas', '/atlas/#matematicas', 'Matemáticas y dinero', 'Dos historias en la sala del atlas'),
+          ('medicina', '/vida/', 'La vida', 'Medicina, cuerpo, salud y poblaciones')]
+def _puerta(img, href, t, x):
+    return ('<a class="pt" href="%s"><span class="ptim" style="background-image:url(/img/secciones/%s.webp)" aria-hidden="true"></span>'
+            '<span class="ptx"><b>%s</b><span>%s</span></span></a>') % (href, img, E(t), E(x))
+_ptarea = ''.join('<a class="ar" href="%s"><span class="arim" style="background-image:url(/img/secciones/%s.webp)" aria-hidden="true"></span><b>%s</b><span>%s</span></a>' % (h, i, E(t), E(x)) for i, h, t, x in _AREAS)
+_pdesc = 'Atlas interactivo en español que compara las culturas del mundo: religiones y mitos, lenguas, artes, ciencias, medicina, dinero y matemáticas, con sus fuentes.'
+SALIDA['index.html'] = f'''<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<script>/* Enlaces antiguos a la sala (/#mundo, /#caminos…): siguen funcionando, ahora en /atlas/. */
+function _sala(){{if(location.hash.length>1)location.replace('/atlas/'+location.search+location.hash)}}_sala();addEventListener('hashchange',_sala);</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atlas Comparado de las Culturas: religiones, lenguas, artes y ciencias</title>
+<meta name="description" content="{E(_pdesc)}">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="author" content="{E(AUTOR)}">
+<link rel="canonical" href="{BASE}/">
+<link rel="alternate" hreflang="es" href="{BASE}/">
+<link rel="alternate" type="text/markdown" title="Resumen para modelos de lenguaje" href="{BASE}/llms.txt">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#0B0F0D">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{SITIO}">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="Atlas Comparado de las Culturas: religiones, lenguas, artes y ciencias">
+<meta property="og:description" content="{E(_pdesc)}">
+<meta property="og:url" content="{BASE}/">
+<meta property="og:image" content="{BASE}/og-portada.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Atlas Comparado de las Culturas: la Tierra al amanecer vista desde el espacio, con una estrella de ocho puntas sobre el horizonte">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Atlas Comparado de las Culturas: religiones, lenguas, artes y ciencias">
+<meta name="twitter:description" content="{E(_pdesc)}">
+<meta name="twitter:image" content="{BASE}/og-portada.jpg">
+<link rel="preload" href="/fonts/spectral-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/fonts/tipografias.css">
+<script type="application/ld+json">{json.dumps({'@context': 'https://schema.org', '@graph': [WEB, PERSONA]}, ensure_ascii=False, separators=(',', ':'))}</script>
+<style>
+:root{{color-scheme:dark;--bg:#0B0F0D;--ink:#D9C7A3;--mute:#B4A68A;--lap:#B08D57;--card:#141C17;--line:#2C3A31}}
+*{{box-sizing:border-box}}body{{margin:0;background:var(--bg);color:var(--ink);font:18px/1.55 Spectral,Georgia,serif}}
+a{{color:inherit}}.salta{{position:absolute;left:-9999px}}.salta:focus{{left:12px;top:12px;background:var(--lap);color:var(--bg);padding:8px 12px;z-index:9}}
+.hero{{position:relative;min-height:min(78vh,640px);display:flex;align-items:flex-end;overflow:hidden}}
+.hero img{{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:70% 50%;opacity:.85}}
+.hero:after{{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--bg) 0%,rgba(11,15,13,.85) 38%,rgba(11,15,13,.15) 75%),linear-gradient(0deg,var(--bg) 0%,transparent 40%)}}
+.in{{position:relative;z-index:1;max-width:1100px;margin:0 auto;padding:0 22px;width:100%}}
+h1{{font:400 clamp(34px,6vw,60px)/1.05 Marcellus,Georgia,serif;margin:0 0 14px;color:#E8D9B0;max-width:12em}}
+.lead{{font-size:clamp(18px,2.2vw,21px);max-width:34em;margin:0 0 10px}}.pis{{color:var(--mute);max-width:34em;margin:0 0 34px}}
+.seg{{margin:0 0 26px;display:none}}.seg a{{display:inline-block;background:var(--card);border:1px solid var(--lap);border-radius:12px;padding:10px 16px;text-decoration:none}}.seg small{{display:block;color:var(--mute)}}
+.puertas{{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:16px;margin:10px 0 40px}}
+.pt,.pq,.ps{{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;text-decoration:none;min-height:190px;transition:border-color .2s,transform .2s}}
+.pt:hover,.pq:hover,.ps:hover,.pt:focus-visible{{border-color:var(--lap);transform:translateY(-2px)}}
+.ptim{{height:92px;background-size:cover;background-position:right center;opacity:.9}}
+.ptx{{padding:14px 18px 18px;display:flex;flex-direction:column;gap:4px}}.ptx b,.pq b,.ps b{{font:400 24px/1.15 Marcellus,Georgia,serif;color:#E8D9B0}}.ptx span,.pq span,.ps span{{color:var(--mute);font-size:16px}}
+.pq,.ps{{padding:18px;gap:6px;justify-content:center}}
+.pq form{{display:flex;gap:8px;margin-top:8px}}.pq input{{flex:1;min-width:0;font:17px Spectral,Georgia,serif;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:10px 12px}}
+.pq button,.ps button,.btn{{font:600 16px Spectral,Georgia,serif;background:var(--lap);color:var(--bg);border:0;border-radius:999px;padding:10px 18px;cursor:pointer;min-height:44px}}
+.ps button{{align-self:flex-start;margin-top:8px}}.ps p{{margin:8px 0 0;font-size:16px}}.ps p a{{color:#E8D9B0}}
+details.pe{{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:0;overflow:hidden;min-height:190px}}details.pe[open]{{grid-column:1/-1;border-color:var(--lap)}}details.pe:hover{{border-color:var(--lap)}}
+details.pe summary{{list-style:none;cursor:pointer;display:flex;flex-direction:column}}details.pe summary::-webkit-details-marker{{display:none}}
+details.pe .ptx:after{{content:"Ver las áreas ↓";color:var(--lap);font-weight:600;font-size:15px;margin-top:2px}}details.pe[open] .ptx:after{{content:"Ocultar ↑"}}
+.areas{{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px;padding:0 18px 18px}}
+.ar{{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:12px;overflow:hidden;text-decoration:none;background:var(--bg)}}.ar:hover{{border-color:var(--lap)}}
+.arim{{height:70px;background-size:cover;background-position:right center}}.ar b{{padding:8px 12px 0;font:400 19px Marcellus,Georgia,serif;color:#E8D9B0}}.ar span{{padding:0 12px 10px;color:var(--mute);font-size:15px}}
+.pie{{border-top:1px solid var(--line);padding:22px 0 90px;color:var(--mute);font-size:15px}}.pie a{{color:var(--ink)}}
+.sala{{margin:0 0 34px;color:var(--mute)}}.sala a{{color:#E8D9B0}}
+</style>
+</head>
+<body>
+<a class="salta" href="#puertas">Saltar a las formas de entrar</a>
+<header class="hero"><img src="/img/secciones/cabecera.webp" width="1440" height="480" alt="" decoding="async" fetchpriority="high">
+<div class="in" style="padding-bottom:28px">
+<h1>Atlas Comparado de las Culturas</h1>
+<p class="lead">Un viaje por lo que las culturas del mundo han creído, pensado, hablado, creado y descubierto: de los mitos y las religiones a las lenguas, las artes, las ciencias y la vida. Cada dato lleva su fuente, su fecha y su grado de certeza.</p>
+<p class="pis">Es grande, pero no hace falta verlo todo. Elige por dónde entrar.</p>
+</div></header>
+<main class="in" id="puertas">
+<p class="seg" id="seguir"></p>
+<div class="puertas">
+<div class="pq"><b>Tengo una pregunta</b><span>Escríbela y busca en todo el atlas.</span>
+<form action="/buscar/" method="get" role="search"><input name="q" type="search" placeholder="Por ejemplo: el diluvio" aria-label="Buscar en todo el atlas"><button type="submit">Buscar</button></form></div>
+{_puerta(*_PUERTAS[0])}
+{_puerta(*_PUERTAS[1])}
+<details class="pe"><summary><span class="ptim" style="background-image:url(/img/secciones/todas.webp)" aria-hidden="true"></span><span class="ptx"><b>Quiero estudiar un tema</b><span>Las grandes áreas del atlas, cada una con sus capítulos.</span></span></summary>
+<div class="areas">{_ptarea}</div></details>
+{_puerta(*_PUERTAS[2])}
+<div class="ps"><b>Sorpréndeme</b><span>Un hito, una ficha o un cruce al azar, de cualquier rincón del atlas.</span><button type="button" id="sorp">Sorpréndeme</button><p id="sorpR" aria-live="polite"></p></div>
+</div>
+<p class="sala">¿Ya conoces el atlas? <a href="/atlas/">Entra directo en la sala</a>, donde están todas las secciones. El botón «Índice», abajo a la derecha, te acompaña en todas las páginas.</p>
+</main>
+<footer class="pie"><div class="in">
+<p>{SITIO} · v{VERSION} · borrador en verificación · actualizado el <time datetime="{FECHA}">{_fl}</time></p>
+<p>© {FECHA[:4]} <a href="/acerca/">{AUTOR}</a> · <a href="/acerca/">Acerca del atlas</a> · <a href="/profesores/">Para profesores</a> · <a href="https://creativecommons.org/licenses/by/4.0/deed.es" rel="license">CC BY 4.0</a> (obra del proyecto)</p>
+</div></footer>
+<script>
+(function(){{
+ try{{var u=JSON.parse(localStorage.getItem('atlas:ultimo')||'null');
+  if(u&&u.u&&u.u!=='/'){{var s=document.getElementById('seguir'),a=document.createElement('a');a.href=u.u;a.innerHTML='<small>Seguir donde lo dejaste</small>';var b=document.createElement('b');b.textContent=u.t||'Último punto visitado';a.appendChild(b);
+   a.onclick=function(e){{e.preventDefault();try{{localStorage.setItem('atlas:volver',JSON.stringify({{u:u.u,y:u.y||0}}))}}catch(x){{}}location.href=u.u}};s.appendChild(a);s.style.display='block'}}}}catch(e){{}}
+ var D=null,b=document.getElementById('sorp'),r=document.getElementById('sorpR');
+ function uno(){{var x=D[Math.floor(Math.random()*D.length)];r.innerHTML='';var t=document.createElement('a');t.href=x.u;t.textContent=x.t;var c=document.createElement('span');c.textContent=' · '+x.c;var p=document.createElement('span');p.style.display='block';p.textContent=x.x;r.appendChild(t);r.appendChild(c);r.appendChild(p);b.textContent='Otra sorpresa'}}
+ b.addEventListener('click',function(){{if(D)return uno();b.disabled=true;fetch('/sorpresa.json?v={VERSION}').then(function(x){{return x.json()}}).then(function(j){{D=j.d;b.disabled=false;uno()}}).catch(function(){{b.disabled=false;r.textContent='No se pudo cargar la sorpresa. Prueba otra vez.'}})}});
+}})();
+</script>
+</body>
+</html>
+'''
+PAGINAS.append(('atlas/', '0.9'))
+
+_prof = f'''<h1>Para profesores</h1>
+<p class="resp">El atlas puede servir en clase como mapa comparado de las culturas del mundo: religiones y mitos, lenguas, artes, ciencias y la vida. Esta página explica cómo está hecho, qué grado de confianza merece cada parte y algunas maneras de usarlo.</p>
+<h2>Qué es y qué no es</h2>
+<p>Es un proyecto de investigación de {AUTOR}, en español, abierto y gratuito. Es un <b>borrador en verificación continua</b>: se publica por versiones y cada versión deja constancia de lo que cambia. Lo dirige y lo revisa el autor con el apoyo de agentes de inteligencia artificial, que buscan fuentes, redactan borradores y escriben el código; las decisiones de método y de contenido son del autor. No sustituye a un manual ni a la consulta de especialistas, y la parte de salud explica: nunca prescribe.</p>
+<h2>Cómo leer la confianza de cada dato</h2>
+<ul>
+<li><b>Cada dato lleva su fuente</b>, con enlace. Las fuentes se citan y se resumen; no se copian.</li>
+<li><b>Grado de certeza de los hitos:</b> «documentado», «fecha o alcance en debate» o «tradición sin confirmar». Lo que no tiene fecha segura se cuenta aparte, sin inventarle una.</li>
+<li><b>«Verificado»</b> significa contrastado con fuentes secundarias fiables y, cuando se indica, con una edición; «en parte», que falta ese cotejo. Que otro sistema de IA esté de acuerdo no cuenta como verificación.</li>
+<li><b>Un parecido no es una influencia.</b> Las relaciones entre culturas se marcan como transmisión documentada, paralelo sin contacto probado, debate o contexto común.</li>
+<li>Las <b>notas del proyecto</b> van como «(Nota del proyecto: …)» y separan los cálculos o las inferencias propias de lo que dicen las fuentes.</li>
+</ul>
+<h2>Ideas para usarlo en clase</h2>
+<ul>
+<li><b>Los <a href="../caminos/">caminos para curiosos</a></b> son lecturas guiadas de pocas etapas, con preguntas para pensar al final: sirven como actividad de una sesión.</li>
+<li><b>Las <a href="../fichas/">fichas temáticas</a></b> ponen lado a lado lo que dicen distintas fuentes sobre un mismo tema (el diluvio, la creación, el destino): buen material para comparar y debatir.</li>
+<li><b>Las líneas del tiempo</b> de <a href="../artes/">las artes</a>, <a href="../ciencias/">las ciencias</a> y <a href="../vida/">la vida</a> muestran lo que ocurría a la vez en distintas zonas del mundo. Los cruces entre disciplinas invitan a buscar conexiones.</li>
+<li><b>El <a href="../atlas/#mundo">mapa del mundo en el tiempo</a></b> permite situar cualquier tema en su época y su lugar.</li>
+<li><b>Las fichas «Para entender»</b> explican conceptos (qué es un elemento, cómo se fecha una mezcla genética, cómo se leen las probabilidades en salud) con cifras y fuentes.</li>
+<li>El botón <b>«Índice»</b> permite guardar marcadores y copiar el enlace exacto de cualquier punto para compartirlo con la clase.</li>
+</ul>
+<h2>Cómo citarlo</h2>
+<p>Cisneros Cino, Ernesto. <i>Atlas Comparado de las Culturas</i>, versión {VERSION} (borrador), {FECHA[:4]}. {BASE}/ . Cada página de consulta lleva al final su propia forma de cita, con su fecha de actualización.</p>
+<h2>Datos abiertos y licencias</h2>
+<p>Los datos están publicados en JSON y CSV en la carpeta <a href="../datos/">datos</a>, con sus esquemas. La obra del proyecto tiene licencia CC BY 4.0; los textos de terceros conservan la suya, detallada en LICENCIAS.md del repositorio. Hay también un resumen para modelos de lenguaje en <a href="../llms.txt">llms.txt</a>.</p>
+<h2>Correcciones y propuestas</h2>
+<p>Si encuentra un error o tiene una fuente mejor, puede proponerlo: el procedimiento está en <a href="../acerca/">Acerca del atlas</a>. Las propuestas se verifican antes de integrarse.</p>
+'''
+pagina('profesores/', 'Para profesores: cómo usar el atlas en clase', 'Cómo está hecho el Atlas Comparado de las Culturas, cómo leer la confianza de cada dato, ideas para usarlo en clase, cómo citarlo y dónde están sus datos abiertos.', _prof, crumbs=(('Para profesores', 'profesores/'),), prio='0.7')
+
+# la guía (índice fijo y memoria de navegación) en todas las páginas
+def con_guia(txt):
+    if '</body>' not in txt or '/js/guia.js' in txt: return txt
+    i = txt.rfind('</body>')
+    return txt[:i] + '<script src="/js/guia.js?v=%s" defer></script>\n' % VERSION + txt[i:]
+for _r in list(SALIDA):
+    if _r.endswith('.html'): SALIDA[_r] = con_guia(SALIDA[_r])
+
 CF_BEACON = '''<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "961d1e8ab376412c997d12e5f0a0f6d7"}'></script><!-- End Cloudflare Web Analytics -->'''
 def con_beacon(txt):
     if not CF_BEACON or '</body>' not in txt or 'noindex' in txt[:800] or 'cloudflareinsights' in txt: return txt

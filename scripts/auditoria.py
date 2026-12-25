@@ -20,7 +20,7 @@ def main():
     TEMAS = {'matematicas': J('datos', 'matematicas.json'), 'dinero': J('datos', 'dinero.json'), 'musica': J('datos', 'musica.json'), 'arte': J('datos', 'arte.json'), 'arquitectura': J('datos', 'arquitectura.json'), 'ciencia': J('datos', 'ciencia.json'), 'tecnologia': J('datos', 'tecnologia.json'), 'computacion': J('datos', 'computacion.json'), 'programacion': J('datos', 'programacion.json'), 'ia': J('datos', 'ia.json'), 'clima': J('datos', 'clima.json'), 'quimica': J('datos', 'quimica.json'), 'estrellas': J('datos', 'estrellas.json'), 'poblaciones': J('datos', 'poblaciones.json'), 'medicina': J('datos', 'medicina.json')}
 
     # 1. Navegación: anclas internas de la portada
-    idx = open(os.path.join(RAIZ, 'index.html'), encoding='utf-8').read()
+    idx = open(os.path.join(RAIZ, 'atlas', 'index.html'), encoding='utf-8').read()
     ids = set(re.findall(r'\sid="([^"]+)"', idx)) | set(re.findall(r"id:'([\w-]+)'", idx))
     try:
         F = J('datos', 'figuras.json'); ids |= set(F) if isinstance(F, dict) else {x.get('id') for x in F}

@@ -45,7 +45,7 @@ El campo `ver` de `datos/figuras.json` indica que la ficha entera ha pasado una 
 
 ## Fuentes (`datos/fuentes.json`)
 
-`id`, `n` (nombre), `l` (tradición; véase `LANES` en `index.html`), `a` y `b` (fechas de composición, en años), `lg` (lengua), `au` (autoría), `cx` (contexto), `tx` (texto y traducción de trabajo), `pre` (contiene material anterior).
+`id`, `n` (nombre), `l` (tradición; véase `LANES` en `atlas/index.html`), `a` y `b` (fechas de composición, en años), `lg` (lengua), `au` (autoría), `cx` (contexto), `tx` (texto y traducción de trabajo), `pre` (contiene material anterior).
 
 ## Historia del pensamiento (`datos/pensamiento.json`)
 
@@ -66,7 +66,7 @@ Recorridos guiados de 3 a 10 minutos, escritos a mano: `id`, `t` (título), `q` 
 ## Comprobaciones automáticas
 
 - `scripts/datos/integridad.py`: referencias rotas, códigos desconocidos, identificadores repetidos, fechas invertidas.
-- `scripts/datos/exportar.py --comprobar`: `datos/` y `LICENCIAS.md` coinciden con `index.html`.
+- `scripts/datos/exportar.py --comprobar`: `datos/` y `LICENCIAS.md` coinciden con `atlas/index.html`.
 - `scripts/web/generar.py --comprobar`: las páginas de consulta y los archivos para buscadores están al día.
 
 ## Auditorías

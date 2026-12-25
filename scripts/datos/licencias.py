@@ -104,6 +104,8 @@ for k in OTRAS: BIBLIOTECA.setdefault(k,('proyecto',_PD_TRAD))
 # archivos sueltos
 ARCHIVOS={
  'index.html':('proyecto','Página, textos y código del proyecto. Las citas breves de terceros conservan su licencia.'),
+ 'atlas/index.html':('proyecto','La sala del atlas: página interactiva, textos y código del proyecto. Las citas breves de terceros conservan su licencia.'),
+ 'js/guia.js':('proyecto','Guía de navegación del atlas (índice fijo y memoria de navegación en el navegador del lector). Código del proyecto.'),
  'pasajes.json':('mixto','Pasajes de la Biblioteca citados en las fichas. Cada pasaje indica su edición: los que vienen de tal (Talmud), cdd (Documento de Damasco) y zhu (Zhuangzi) son NO COMERCIALES; los de lxx, CC BY-SA; los de evtom y ave, CC BY; el resto, del proyecto o de dominio público.'),
  'datos/figuras.json':('proyecto','Fichas del atlas (todas juntas).'),
  'datos/fichas/':('proyecto','Cada ficha completa, la que carga la página al elegirla.'),

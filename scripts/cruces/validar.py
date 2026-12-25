@@ -20,7 +20,7 @@ def validar(D, raiz=RAIZ):
     M = J('datos', 'mapa.json'); mapa = {x[0]: x for x in M['E'] + M['R']}
     mod = {x['id']: x for x in J('datos', 'moderno', 'mundo.json')['elementos']}
     LEN = {x['id']: x for x in J('datos', 'lenguas', 'catalogo.json')['lenguas']}
-    idx = open(os.path.join(raiz, 'index.html'), encoding='utf-8').read()
+    idx = open(os.path.join(raiz, 'atlas', 'index.html'), encoding='utf-8').read()
     secs = set(re.findall(r'<section[^>]*\bid="([^"]+)"', idx))
     fu = {}
     for f in D.get('fuentes', []):

@@ -5,7 +5,7 @@
 **Documento de planificación estratégica y metodológica. Aprobado en diciembre de 2026 (versión 0.9.38).**
 **Punto de partida: versión 0.9.37.**
 
-## Estado de las fases (versión 4.0.33, 25 de diciembre de 2026)
+## Estado de las fases (versión 4.0.34, 25 de diciembre de 2026)
 
 | Fase | Versiones | Estado |
 |---|---|---|
@@ -294,6 +294,12 @@ Aprobado el 25 de diciembre de 2026, a propuesta del autor: un intento de mapear
 **Pendientes:** más poblaciones de Asia oriental, del sudeste asiático y de América del Sur; el Caribe antes de la conquista; los estudios de pueblos indígenas, con sus cuestiones de consentimiento y propiedad de los datos.
 
 Nada de esta fase sustituye la atención médica profesional. Toda la fase queda marcada como pendiente de revisión por profesionales cualificados hasta que la haya.
+
+---
+
+### Navegación (4.0.34, a propuesta del autor)
+
+El atlas creció rápido y un lector nuevo podía perderse. Tres piezas: una portada que recibe con seis puertas (tengo una pregunta, quiero pasear, quiero estudiar un tema, el mundo en el tiempo, soy profesor, sorpréndeme) sin abrumar; la sala del atlas, la página interactiva de siempre, en `/atlas/`, con reenvío de los enlaces antiguos; un botón «Índice» en todas las páginas, con las áreas, el buscador, la ubicación, marcadores, el recorrido y «seguir donde lo dejaste», guardados solo en el navegador del lector. Nueva página «Para profesores».
 
 ---
 

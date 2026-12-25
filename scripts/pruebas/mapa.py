@@ -25,7 +25,7 @@ with sync_playwright() as p:
     pg.on('pageerror', lambda e: errores.append(str(e)))
     n = lambda sel: pg.evaluate(f"document.querySelectorAll('{sel}').length")
 
-    pg.goto(BASE + '/#mundo?a=-1200'); pg.wait_for_timeout(4500)
+    pg.goto(BASE + '/atlas/#mundo?a=-1200'); pg.wait_for_timeout(4500)
     comprueba(n('#geo > g') > 3, 'el mapa se dibuja desde un enlace directo')
     comprueba('1200 a. C.' in pg.inner_text('#geoYr'), 'el enlace fija el año')
     total = n('.ge.on')
@@ -35,14 +35,14 @@ with sync_playwright() as p:
     comprueba(n('.ge.on') < total, 'el filtro por tipo oculta las guerras')
     pg.click('[data-tf=guerra]')
 
-    pg.goto(BASE + '/#mundo?a=-20000'); pg.wait_for_timeout(4000)
+    pg.goto(BASE + '/atlas/#mundo?a=-20000'); pg.wait_for_timeout(4000)
     comprueba(n('.g-cli.on') == 1 and 'Último máximo glacial' in pg.inner_text('#geoP'), 'clima: hielos y fase del máximo glacial')
     pg.click('#geoS'); pg.wait_for_timeout(600)
     comprueba('Silencios.' in pg.inner_text('#geoP'), 'silencios: aviso en el panel')
 
-    pg.goto(BASE + '/#mundo?a=800&cap=rel'); pg.wait_for_timeout(4500)
+    pg.goto(BASE + '/atlas/#mundo?a=800&cap=rel'); pg.wait_for_timeout(4500)
     comprueba(n('.gcp.on') > 3, 'capa de religiones en 800')
-    pg.goto(BASE + '/#mundo?a=1000&t=dil'); pg.wait_for_timeout(4000)
+    pg.goto(BASE + '/atlas/#mundo?a=1000&t=dil'); pg.wait_for_timeout(4000)
     comprueba('tema: el diluvio' in pg.inner_text('#geoP').lower(), 'tema del diluvio desde un enlace')
     pg.click('[data-tr=p]'); pg.wait_for_timeout(400)
     comprueba(0 < n('.ge.on') < 9, 'solo paralelos independientes')
@@ -52,7 +52,7 @@ with sync_playwright() as p:
     comprueba('Pacífico' in pg.inner_text('#geoNa'), 'historia narrada en marcha')
     pg.click('#geoNb'); pg.wait_for_timeout(300)
 
-    pg.goto(BASE + '/#mundo?a=1000'); pg.wait_for_timeout(4000)
+    pg.goto(BASE + '/atlas/#mundo?a=1000'); pg.wait_for_timeout(4000)
     pg.click('#geoC'); pg.evaluate("(()=>{const r=document.getElementById('geoR');r.value=1150;r.dispatchEvent(new Event('input'))})()"); pg.wait_for_timeout(600)
     comprueba('frente a' in pg.inner_text('#geoP').lower(), 'comparar dos fechas')
     pg.click('#geoC'); pg.click('#geoZt'); pg.wait_for_timeout(300)

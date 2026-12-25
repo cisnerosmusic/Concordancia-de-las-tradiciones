@@ -2,7 +2,7 @@
 
 *Un estudio histórico de las semejanzas, diferencias y conexiones entre las tradiciones humanas*
 
-**Versión 4.0.33 · borrador en verificación · 25 de diciembre de 2026**
+**Versión 4.0.34 · borrador en verificación · 25 de diciembre de 2026**
 
 Consulta en línea: **https://concordancia.ernestocisneros.art**
 
@@ -22,7 +22,7 @@ A partir de la versión 1.0 el atlas se amplía por fases (plan en [docs/hoja-de
 
 ## Qué hay en el sitio
 
-Cifras contadas en los archivos de datos de la versión 4.0.33 (25 de diciembre de 2026).
+Cifras contadas en los archivos de datos de la versión 4.0.34 (25 de diciembre de 2026).
 
 **El núcleo del atlas (versiones 0.1 a 0.9)**
 
@@ -108,6 +108,7 @@ El detalle de cada versión está en [CHANGELOG.md](CHANGELOG.md); la hoja de ru
 
 ### Versiones, de la más reciente a la más antigua
 
+- 4.0.34: Portada nueva con seis puertas, sala del atlas en /atlas/, índice fijo y memoria de navegación.
 - 4.0.33: Descripción del atlas para buscadores y redes al día.
 - 4.0.32: Cabecera de «Los caminos de las poblaciones».
 - 4.0.31: Nuevo tema transversal de La vida: «Los caminos de las poblaciones».
@@ -278,7 +279,7 @@ El detalle de cada versión está en [CHANGELOG.md](CHANGELOG.md); la hoja de ru
 
 ## Estructura del repositorio
 
-- `index.html`: la página interactiva. Contiene el texto de las secciones, el catálogo de fuentes, el índice de las fichas y el código del mapa. Lo demás se carga solo cuando hace falta, con la versión del sitio en la dirección para que el navegador no mezcle versiones.
+- `index.html`: la portada, un recibidor con seis puertas (se genera). `atlas/index.html`: la sala del atlas, la página interactiva. Contiene el texto de las secciones, el catálogo de fuentes, el índice de las fichas y el código del mapa. Lo demás se carga solo cuando hace falta, con la versión del sitio en la dirección para que el navegador no mezcle versiones.
 - `biblioteca/`: los textos completos, una carpeta por obra; el índice, las introducciones y las ediciones están en `biblioteca/rv/indice.json`.
 - `datos/`: los datos en formatos abiertos.
   - `fichas/`: cada ficha en su propio archivo. **Es la fuente de verdad de las fichas.**
@@ -372,4 +373,4 @@ El material de terceros conserva su licencia; no todo admite uso comercial. El d
 
 Las ilustraciones de cabecera (`img/secciones/`) las creó el autor con ChatGPT y son de dominio público.
 
-Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 4.0.33 (borrador), 2026. https://concordancia.ernestocisneros.art
+Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 4.0.34 (borrador), 2026. https://concordancia.ernestocisneros.art

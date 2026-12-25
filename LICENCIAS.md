@@ -188,6 +188,8 @@ CC BY 4.0 (obra del proyecto): uso libre, incluso comercial, citando la autoría
 | `biblioteca/yor/` | Traducción del proyecto (CC BY 4.0) desde el texto inglés de Samuel Johnson (1921), de dominio público. |
 | `biblioteca/zam/` | Traducción del proyecto (CC BY 4.0) desde un texto de dominio público. |
 | `index.html` | Página, textos y código del proyecto. Las citas breves de terceros conservan su licencia. |
+| `atlas/index.html` | La sala del atlas: página interactiva, textos y código del proyecto. Las citas breves de terceros conservan su licencia. |
+| `js/guia.js` | Guía de navegación del atlas (índice fijo y memoria de navegación en el navegador del lector). Código del proyecto. |
 | `datos/figuras.json` | Fichas del atlas (todas juntas). |
 | `datos/fichas/` | Cada ficha completa, la que carga la página al elegirla. |
 | `datos/interlineal-indice.json` | Índice ligero de datos/interlineal.json (solo referencias), para marcar los versículos al abrir la página. |

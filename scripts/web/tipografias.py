@@ -23,7 +23,7 @@ def rng(*pares): return [c for a, z in pares for c in range(a, z + 1)]
 LATIN = rng((0x20, 0x7E), (0xA0, 0x24F), (0x1E00, 0x1EFF), (0x2000, 0x206F), (0x20AC, 0x20AC), (0x2122, 0x2122), (0x2190, 0x2193), (0x2212, 0x2212))
 
 # texto real del sitio: lo que no aparece aquí no se incluye en los recortes de escrituras grandes
-ARCH = [os.path.join(RAIZ, 'index.html'), os.path.join(RAIZ, 'pasajes.json')] + sorted(glob.glob(os.path.join(RAIZ, 'datos', '**', '*.json'), recursive=True)) + sorted(glob.glob(os.path.join(RAIZ, 'biblioteca', '**', '*.json'), recursive=True))
+ARCH = [os.path.join(RAIZ, 'atlas', 'index.html'), os.path.join(RAIZ, 'index.html'), os.path.join(RAIZ, 'pasajes.json')] + sorted(glob.glob(os.path.join(RAIZ, 'datos', '**', '*.json'), recursive=True)) + sorted(glob.glob(os.path.join(RAIZ, 'biblioteca', '**', '*.json'), recursive=True))
 TXT = ''.join(open(f, encoding='utf-8').read() for f in ARCH)
 USADOS = set(map(ord, TXT))
 def usados(*pares): return sorted(c for c in USADOS if any(a <= c <= z for a, z in pares))

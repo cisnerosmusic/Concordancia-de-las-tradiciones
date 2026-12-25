@@ -48,12 +48,12 @@ def main():
     hoy = datetime.date.today()
     largo, corto = '%d de %s de %d' % (hoy.day, MESES[hoy.month - 1], hoy.year), '%d %s %d' % (hoy.day, CORTO[hoy.month - 1], hoy.year)
     e = re.escape(pv)
-    s = sub1('index.html', r'<span class="ver">v%s · borrador en verificación · \d+ %s \d{4}' % (e, MC), '<span class="ver">v%s · borrador en verificación · %s' % (v, corto))
-    s = sub1('index.html', r'libver">v%s' % e, 'libver">v%s' % v, s)
-    s = sub1('index.html', r'v%s · borrador en verificación del \d+ de %s de \d{4}' % (e, MES), 'v%s · borrador en verificación del %s' % (v, largo), s)
+    s = sub1('atlas/index.html', r'<span class="ver">v%s · borrador en verificación · \d+ %s \d{4}' % (e, MC), '<span class="ver">v%s · borrador en verificación · %s' % (v, corto))
+    s = sub1('atlas/index.html', r'libver">v%s' % e, 'libver">v%s' % v, s)
+    s = sub1('atlas/index.html', r'v%s · borrador en verificación del \d+ de %s de \d{4}' % (e, MES), 'v%s · borrador en verificación del %s' % (v, largo), s)
     serie = lambda x: '.'.join(x.split('.')[:2])
     if serie(v) == serie(pv):
-        s = sub1('index.html', r'Hecho, de la %s\.0 a la %s\.' % (re.escape(serie(pv)), e), 'Hecho, de la %s.0 a la %s.' % (serie(v), v), s)
+        s = sub1('atlas/index.html', r'Hecho, de la %s\.0 a la %s\.' % (re.escape(serie(pv)), e), 'Hecho, de la %s.0 a la %s.' % (serie(v), v), s)
     if c.get('li'):
         m = re.search(r'<li><strong>[^<]*</strong> \(%s\)' % e, s)
         if not m:  # la versión anterior no tuvo línea propia: se busca la última línea de la serie en curso
@@ -62,7 +62,7 @@ def main():
         if not m: sys.exit('No encuentro en la hoja de ruta la línea de la versión %s' % pv)
         j = s.index('</li>', m.start()) + 5
         s = s[:j] + '\n' + c['li'] + s[j:]
-    escribir('index.html', s)
+    escribir('atlas/index.html', s)
     r = sub1('README.md', r'\*\*Versión %s · borrador en verificación · \d+ de %s de \d{4}\*\*' % (e, MES), '**Versión %s · borrador en verificación · %s**' % (v, largo))
     r = sub1('README.md', r'versión %s \(borrador\)' % e, 'versión %s (borrador)' % v, r)
     r = sub1('README.md', r'\n- %s: ' % e, '\n- %s: %s\n- %s: ' % (v, c['readme'].replace('\\', r'\\'), pv), r)
