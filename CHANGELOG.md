@@ -1,5 +1,10 @@
 # Registro de cambios
 
+## v4.0.44 · 2026-12-25 · Los caminos de las poblaciones se ven en el mapa
+
+- En el mapa, la capa «Los caminos de las poblaciones» no mostraba nada en la vista del mundo: sus hitos estaban marcados como locales y solo aparecían al acercar. Son procesos de escala continental (la salida de África, la llegada a América, la expansión bantú, la trata atlántica), así que ahora se ven desde la vista general.
+- Como son procesos largos, cada hito se queda en el mapa mientras dura y un tiempo después, en lugar de apagarse a los pocos años.
+
 ## v4.0.43 · 2026-12-25 · Los cruces entre disciplinas aparecen en su orden temporal
 
 - En el mapa, la capa «Cruces entre disciplinas» tenía el mismo error que los temas: cada cruce unía su primer hito con todos los demás y se veía durante todo el intervalo, aunque uno de sus hitos aún no existiera. Ahora los hitos de cada cruce se unen en orden cronológico; cada tramo aparece cuando existe el más reciente de los dos y se apaga después.

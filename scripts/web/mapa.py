@@ -26,6 +26,7 @@ TEMAS = [  # capítulos e historias con hitos: (archivo, nombre de la capa, colo
     ('programacion', 'Los lenguajes de programación', '#a7b8ff', 'programacion'),
     ('ia', 'Historia de la inteligencia artificial', '#ffd27a', 'ia'),
 ]
+GLOBALES = {'poblaciones'}  # capítulos de escala continental: se ven también en la vista del mundo
 ETIPO = {  # tipo de los hitos del mapa del atlas -> capa
     'religion': 'religion', 'guerra': 'guerras', 'texto': 'textos', 'pueblo': 'pueblos', 'politica': 'poder',
     'ciudad': 'ciudades', 'yac': 'ciudades', 'tecnica': 'tecnica', 'industria': 'tecnica', 'catastrofe': 'catastrofes'}
@@ -200,7 +201,7 @@ def construir(VERSION, FECHA):
                 hs = sum(ord(ch) * (k + 1) for k, ch in enumerate(k))
                 rad = 2.2 if pr == 'r' else 0.9
                 p = [round(p[0] + ((hs % 97) / 48.5 - 1) * rad, 2), round(p[1] + (((hs // 97) % 89) / 44.5 - 1) * rad * .7, 2)]
-            items.append({'i': 't-%s-%s' % (t, h['id']), 'l': 't_' + t, 't': h['t'], 'a': h.get('a'), 'b': h.get('b'), 'x': p[0], 'y': p[1], 'c': h.get('c', 'i'), 'd': _corta(h.get('tx', '')), 'pr': pr, 'u': '/%s/#%s' % (ruta, h['id']), 'n': 3})
+            items.append({'i': 't-%s-%s' % (t, h['id']), 'l': 't_' + t, 't': h['t'], 'a': h.get('a'), 'b': h.get('b'), 'x': p[0], 'y': p[1], 'c': h.get('c', 'i'), 'd': _corta(h.get('tx', '')), 'pr': pr, 'u': '/%s/#%s' % (ruta, h['id']), 'n': 2 if t in GLOBALES else 3, 'stay': 1 if t in GLOBALES else None})
             tpos[(t, h['id'])] = (p[0], p[1], h.get('a'), h.get('b'))
     # Cruces entre disciplinas: los hitos de cada cruce se unen en orden cronológico; cada tramo aparece cuando existe el
     # hito más reciente de los dos y se apaga después. Solo la transmisión va con línea continua.

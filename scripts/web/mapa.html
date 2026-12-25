@@ -285,6 +285,7 @@ function pointsOf(k,list){const out=[];const local=zoom>=LOCALZOOM;for(const o o
  else if(k==='lenguas_extintas'){al=mode==='all'?1:(o.ext?(year>=1500?1:sm((year-1000)/500)):sm((year-1900)/60))}
  else if(k==='lenguas'||k==='lenguas_peligro'){al=mode==='all'?1:(o.ext?(year<=o.ext?sm((year-1500)/200):0):sm((year-1900)/60))}
  else if(o.win){al=mode==='all'?1:(o.a==null?(year>=1800&&year<=1950?Math.min(sm((year-1800)/30),sm((1950-year)/30)):0):(Math.abs(year-o.a)<=o.win?1-sm((Math.abs(year-o.a)-o.win*.6)/(o.win*.4)):0))}
+ else if(o.stay&&mode!=='all'&&o.a!=null){const W=windowFor(year),b=o.b??o.a,end=b+Math.max(W*3,(b-o.a)*.3);al=year<o.a-W?0:year<o.a?sm((year-o.a+W)/W):year<=end?1:year<end+W*2?1-sm((year-end)/(W*2)):0}
  else if(k==='hilos'&&mode!=='all'&&o.a!=null){const W=windowFor(year)*4;al=year<o.a-windowFor(year)?0:year<o.a?sm((year-o.a+windowFor(year))/windowFor(year)):year>o.a+W?1-sm((year-o.a-W)/W):1}
  else al=alphaAt(o);
  al*=opacity[k];if(al>.02)out.push([o,al])}return out}
