@@ -1,5 +1,10 @@
 # Registro de cambios
 
+## v4.0.27 · 2026-12-25 · Diagrama del espectrógrafo
+
+- La ficha «Lo que dice la luz de una estrella» incluye un diagrama: el recorrido de la luz en un espectrógrafo de prisma y un espectro de absorción con líneas del espectro solar (calcio, hidrógeno, hierro y sodio).
+- Las fichas explicativas de los capítulos admiten ahora una imagen; la carpeta img/fichas/ queda registrada en las licencias.
+
 ## v4.0.26 · 2026-12-24 · Las estrellas y el origen de los átomos
 
 - Nuevo capítulo de Las ciencias: «Las estrellas y el origen de los átomos», con 33 hitos de 9 zonas del mundo, 5 vínculos, 5 campos y 9 protagonistas. Va de las piedras de Nabta Playa, los decanos de Egipto y el MUL.APIN de Babilonia a los catálogos de Hiparco, Ptolomeo y al-Sufi, las estrellas invitadas de China, el helio del eclipse de Guntur, las astrónomas de Harvard, Saha y Chandrasekhar, la teoría de Hoyle, el artículo B²FH y el oro de una colisión de estrellas de neutrones.

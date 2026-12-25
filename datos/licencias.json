@@ -897,6 +897,10 @@
    "clase": "dp",
    "nota": "Ilustraciones de los caminos para curiosos: las creó el autor con ChatGPT; son de dominio público."
   },
+  "img/fichas/": {
+   "clase": "dp",
+   "nota": "Diagramas de las fichas explicativas: los preparó el autor; son de dominio público. Los datos que citan llevan su fuente en la propia imagen."
+  },
   "img/secciones/": {
    "clase": "dp",
    "nota": "Ilustraciones de cabecera de las secciones y capítulos: las creó el autor con ChatGPT; son de dominio público."

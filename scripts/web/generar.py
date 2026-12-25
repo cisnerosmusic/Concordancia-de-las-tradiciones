@@ -1005,6 +1005,7 @@ def _fichas_html(T, pref, ruta, nombre, rel='../'):
     o = ['<nav class="cuidx" aria-label="Fichas: %s">' % nombre + ' '.join('<a class="chip" href="#%s-%s">%s</a>' % (pref, x['id'], E(x['n'])) for x in T['fichas']) + '</nav>']
     for x in T['fichas']:
         o.append('<details class="cusis" id="%s-%s"><summary><h4>%s</h4><span>%s</span></summary><p>%s</p>' % (pref, x['id'], E(x['n']), E(x['facil']), E(x['tx'])))
+        if x.get('img'): o.append('<figure class="fifig" style="margin:14px 0"><img src="%simg/fichas/%s" width="%d" height="%d" alt="%s" loading="lazy" decoding="async" style="width:100%%;height:auto;border-radius:8px"></figure>' % (rel, x['img'], x.get('img_w', 1600), x.get('img_h', 900), E(x['img_alt'])))
         if x.get('cifras'): o.append('<dl class="cucif">' + ''.join('<dt>%s</dt><dd>%s</dd>' % (E(c[0]), E(c[1])) for c in x['cifras']) + '</dl>')
         if x.get('nubes'): o.append('<h5>Los diez tipos de nubes</h5>' + _nubes_html(x['nubes']))
         if x.get('fis'): o.append('<h5>La física</h5><p>%s</p>' % E(x['fis']))

@@ -1272,7 +1272,7 @@
    "id": "luz",
    "n": "Lo que dice la luz de una estrella",
    "facil": "Al descomponer la luz de una estrella aparecen líneas: son las huellas de los átomos que la forman.",
-   "tx": "Cuando la luz pasa por un prisma se abre en un arco de colores, el espectro. En el de una estrella aparecen líneas oscuras o brillantes en lugares muy concretos. Cada tipo de átomo o de molécula deja las suyas: comparándolas con las que se miden en el laboratorio se sabe de qué está hecha una estrella sin ir hasta ella. El aspecto del espectro depende también de la temperatura: por eso las estrellas se clasifican por tipos de espectro y, desde Saha, se sabe a qué temperatura corresponde cada uno.",
+   "tx": "Cuando la luz pasa por un prisma se abre en un arco de colores, el espectro. En el de una estrella aparecen líneas oscuras o brillantes en lugares muy concretos. Cada tipo de átomo o de molécula deja las suyas: comparándolas con las que se miden en el laboratorio se sabe de qué está hecha una estrella sin ir hasta ella. El aspecto del espectro depende también de la temperatura: por eso las estrellas se clasifican por tipos de espectro y, desde Saha, se sabe a qué temperatura corresponde cada uno. Un espectrógrafo hace esto con precisión: una rendija deja pasar un haz estrecho de luz, una lente lo vuelve paralelo, un prisma o una red lo abre en colores y una cámara lo registra.",
    "cifras": [
     [
      "Distancia media del Sol",
@@ -1292,6 +1292,8 @@
     ]
    ],
    "fis": "Un átomo solo absorbe o emite luz de ciertas energías, que dependen de cómo están ordenados sus electrones. La luz de cada energía tiene un color: por eso cada átomo deja líneas en lugares fijos del espectro.",
+   "img": "espectrografo-estelar.webp",
+   "img_alt": "Diagrama de un espectrógrafo de prisma. La luz de una estrella pasa por un objetivo, una rendija y un colimador; un prisma la abre en colores que una lente de cámara lleva a un detector. Debajo, un espectro de absorción de 380 a 720 nanómetros, del violeta al rojo, con líneas oscuras seleccionadas del espectro solar: calcio ionizado hacia 393 y 397 nm, las líneas del hidrógeno H delta, H gamma, H beta y H alfa (hacia 410, 434, 486 y 656 nm), hierro hacia 527 nm y sodio hacia 589 nm. Posiciones aproximadas; anchura e intensidad ilustrativas. Datos de NASA, Spectroscopy 101 y Space Math.",
    "hitos": [
     "frau",
     "kirc",
