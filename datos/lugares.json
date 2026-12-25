@@ -1,0 +1,2764 @@
+{
+ "nota": "Lugares para situar en el mapa (/mapa/) los hitos de los capítulos y de las historias. El generador busca estos nombres en el título y luego en el texto de cada hito: el primero que aparece da el punto. «fijos» fuerza el lugar de un hito concreto (clave «tema:id»), «paises» da el centro aproximado de un país o una región histórica cuando el texto solo nombra eso (el mapa lo marca como lugar aproximado), «zonas» da el centro aproximado de cada región cuando el texto no nombra ningún lugar conocido (el mapa lo marca como región aproximada) y «sin_lugar» lista los hitos que no se sitúan porque no son de un lugar. Coordenadas: [longitud, latitud], en grados decimales, del centro de la ciudad o del yacimiento; son aproximadas. Los lugares «fijos» iniciales vienen de la propuesta de cartografía del autor (25 de diciembre de 2026).",
+ "zonas": {
+  "afr": [
+   20,
+   5
+  ],
+  "ame": [
+   -75,
+   5
+  ],
+  "asc": [
+   68,
+   40
+  ],
+  "asi": [
+   112,
+   33
+  ],
+  "aso": [
+   115,
+   33
+  ],
+  "chi": [
+   112,
+   33
+  ],
+  "egi": [
+   31.2,
+   27
+  ],
+  "eur": [
+   10,
+   49
+  ],
+  "gre": [
+   22,
+   39
+  ],
+  "ind": [
+   78,
+   22
+  ],
+  "isl": [
+   48,
+   32
+  ],
+  "lat": [
+   -70,
+   -10
+  ],
+  "med": [
+   30,
+   38
+  ],
+  "mes": [
+   44,
+   33
+  ],
+  "nam": [
+   -98,
+   40
+  ],
+  "oce": [
+   150,
+   -10
+  ],
+  "ome": [
+   45,
+   30
+  ],
+  "oxp": [
+   37,
+   36
+  ],
+  "rus": [
+   40,
+   56
+  ],
+  "sas": [
+   78,
+   22
+  ],
+  "sea": [
+   105,
+   10
+  ]
+ },
+ "lugares": {
+  "Abu Dabi": [
+   54.37,
+   24.45
+  ],
+  "Acad": [
+   44.1,
+   33.1
+  ],
+  "Agra": [
+   78.04,
+   27.18
+  ],
+  "Ajanta": [
+   75.7,
+   20.55
+  ],
+  "Alejandría": [
+   29.92,
+   31.2
+  ],
+  "Ámsterdam": [
+   4.9,
+   52.37
+  ],
+  "Angkor": [
+   103.87,
+   13.41
+  ],
+  "Anticitera": [
+   23.3,
+   35.87
+  ],
+  "Argos": [
+   22.72,
+   37.63
+  ],
+  "Asuán": [
+   32.9,
+   24.09
+  ],
+  "Atenas": [
+   23.73,
+   37.98
+  ],
+  "Austin": [
+   -97.74,
+   30.27
+  ],
+  "Awdaghust": [
+   -10.4,
+   17.1
+  ],
+  "Aviñón": [
+   4.81,
+   43.95
+  ],
+  "Ashiya": [
+   135.3,
+   34.73
+  ],
+  "Bagdad": [
+   44.37,
+   33.31
+  ],
+  "Bakhshali": [
+   72.13,
+   34.27
+  ],
+  "Basilea": [
+   7.59,
+   47.56
+  ],
+  "Basora": [
+   47.78,
+   30.51
+  ],
+  "Bayreuth": [
+   11.58,
+   49.95
+  ],
+  "Bejucal": [
+   -82.39,
+   22.93
+  ],
+  "Belén": [
+   -48.5,
+   -1.46
+  ],
+  "Berlín": [
+   13.4,
+   52.52
+  ],
+  "Berna": [
+   7.45,
+   46.95
+  ],
+  "Bhillamala": [
+   72.27,
+   25.0
+  ],
+  "Bilbao": [
+   -2.93,
+   43.26
+  ],
+  "Bletchley Park": [
+   -0.74,
+   51.99
+  ],
+  "Blombos": [
+   21.22,
+   -34.42
+  ],
+  "Bombay": [
+   72.88,
+   19.08
+  ],
+  "Bonampak": [
+   -91.07,
+   16.7
+  ],
+  "Boscoreale": [
+   14.48,
+   40.77
+  ],
+  "Brno": [
+   16.61,
+   49.2
+  ],
+  "Bruselas": [
+   4.35,
+   50.85
+  ],
+  "Bryn Mawr": [
+   -75.32,
+   40.02
+  ],
+  "Buenos Aires": [
+   -58.38,
+   -34.6
+  ],
+  "Bugía": [
+   5.08,
+   36.75
+  ],
+  "Bulguksa": [
+   129.33,
+   35.79
+  ],
+  "Cahokia": [
+   -90.06,
+   38.66
+  ],
+  "Cairuán": [
+   10.1,
+   35.68
+  ],
+  "Calcuta": [
+   88.36,
+   22.57
+  ],
+  "Campinas": [
+   -47.06,
+   -22.91
+  ],
+  "Caral": [
+   -77.52,
+   -10.89
+  ],
+  "Chartres": [
+   1.49,
+   48.45
+  ],
+  "Chavín": [
+   -77.18,
+   -9.59
+  ],
+  "Chiapa de Corzo": [
+   -93.01,
+   16.71
+  ],
+  "Chicago": [
+   -87.63,
+   41.88
+  ],
+  "Chichén Itzá": [
+   -88.57,
+   20.68
+  ],
+  "Ciudad de México": [
+   -99.13,
+   19.43
+  ],
+  "Colonia": [
+   6.96,
+   50.94
+  ],
+  "Constantinopla": [
+   28.98,
+   41.01
+  ],
+  "Copenhague": [
+   12.57,
+   55.68
+  ],
+  "Córdoba": [
+   -4.78,
+   37.88
+  ],
+  "Cork": [
+   -8.47,
+   51.9
+  ],
+  "Cornell": [
+   -76.48,
+   42.45
+  ],
+  "Dakar": [
+   -17.45,
+   14.69
+  ],
+  "Dartmouth": [
+   -72.29,
+   43.7
+  ],
+  "Delft": [
+   4.36,
+   52.01
+  ],
+  "Dessau": [
+   12.23,
+   51.84
+  ],
+  "Detroit": [
+   -83.05,
+   42.33
+  ],
+  "Djenné": [
+   -4.56,
+   13.91
+  ],
+  "Dōjima": [
+   135.5,
+   34.69
+  ],
+  "Dresde": [
+   13.74,
+   51.05
+  ],
+  "Dublín": [
+   -6.26,
+   53.35
+  ],
+  "Dunhuang": [
+   94.66,
+   40.14
+  ],
+  "Edimburgo": [
+   -3.19,
+   55.95
+  ],
+  "Edirne": [
+   26.56,
+   41.68
+  ],
+  "Éfeso": [
+   27.34,
+   37.94
+  ],
+  "El Cairo": [
+   31.24,
+   30.04
+  ],
+  "El Fayum": [
+   30.84,
+   29.31
+  ],
+  "Estambul": [
+   28.98,
+   41.01
+  ],
+  "Estocolmo": [
+   18.07,
+   59.33
+  ],
+  "Filadelfia": [
+   -75.17,
+   39.95
+  ],
+  "Florencia": [
+   11.26,
+   43.77
+  ],
+  "Gandhara": [
+   71.9,
+   34.0
+  ],
+  "Gante": [
+   3.72,
+   51.05
+  ],
+  "Georgetown": [
+   -77.07,
+   38.91
+  ],
+  "Ginebra": [
+   6.14,
+   46.2
+  ],
+  "Gotinga": [
+   9.93,
+   51.54
+  ],
+  "Guiza": [
+   31.13,
+   29.98
+  ],
+  "Gwalior": [
+   78.18,
+   26.22
+  ],
+  "Hangzhou": [
+   120.16,
+   30.27
+  ],
+  "Harvard": [
+   -71.12,
+   42.37
+  ],
+  "Herculano": [
+   14.35,
+   40.81
+  ],
+  "Hieracómpolis": [
+   32.78,
+   25.1
+  ],
+  "Hiroshima": [
+   132.46,
+   34.39
+  ],
+  "Hohle Fels": [
+   9.75,
+   48.38
+  ],
+  "Hohlenstein-Stadel": [
+   10.17,
+   48.55
+  ],
+  "Hōryū-ji": [
+   135.73,
+   34.61
+  ],
+  "Iona": [
+   -6.41,
+   56.33
+  ],
+  "Isfahán": [
+   51.67,
+   32.65
+  ],
+  "Ishango": [
+   29.6,
+   -0.13
+  ],
+  "Iznik": [
+   29.72,
+   40.43
+  ],
+  "Jaipur": [
+   75.79,
+   26.91
+  ],
+  "Jerusalén": [
+   35.23,
+   31.78
+  ],
+  "Julfar": [
+   55.94,
+   25.86
+  ],
+  "Kampala": [
+   32.58,
+   0.35
+  ],
+  "Kells": [
+   -6.88,
+   53.73
+  ],
+  "Kiev": [
+   30.52,
+   50.45
+  ],
+  "Kingston": [
+   -76.79,
+   18.02
+  ],
+  "Kobe": [
+   135.2,
+   34.69
+  ],
+  "Königsberg": [
+   20.51,
+   54.71
+  ],
+  "Konya": [
+   32.49,
+   37.87
+  ],
+  "Kusumapura": [
+   85.14,
+   25.61
+  ],
+  "La Habana": [
+   -82.37,
+   23.13
+  ],
+  "La Meca": [
+   39.83,
+   21.42
+  ],
+  "Lalibela": [
+   39.04,
+   12.03
+  ],
+  "Leang Karampuang": [
+   119.69,
+   -4.98
+  ],
+  "Leipzig": [
+   12.37,
+   51.34
+  ],
+  "Lesbos": [
+   26.33,
+   39.21
+  ],
+  "Lima": [
+   -77.04,
+   -12.05
+  ],
+  "Lisboa": [
+   -9.14,
+   38.72
+  ],
+  "Londres": [
+   -0.13,
+   51.51
+  ],
+  "Los Ángeles": [
+   -118.24,
+   34.05
+  ],
+  "Luoyang": [
+   112.45,
+   34.62
+  ],
+  "Madrás": [
+   80.27,
+   13.08
+  ],
+  "Mánchester": [
+   -2.24,
+   53.48
+  ],
+  "Manila": [
+   120.98,
+   14.6
+  ],
+  "Maragha": [
+   46.24,
+   37.39
+  ],
+  "Maraghe": [
+   46.24,
+   37.39
+  ],
+  "Matanzas": [
+   -81.58,
+   23.04
+  ],
+  "Mathura": [
+   77.67,
+   27.49
+  ],
+  "Mauna Loa": [
+   -155.58,
+   19.54
+  ],
+  "Mileto": [
+   27.28,
+   37.53
+  ],
+  "Mojave": [
+   -118.15,
+   35.05
+  ],
+  "Monte Wilson": [
+   -118.06,
+   34.22
+  ],
+  "Montreal": [
+   -73.57,
+   45.5
+  ],
+  "Moscú": [
+   37.62,
+   55.76
+  ],
+  "Múnich": [
+   11.58,
+   48.14
+  ],
+  "Nabta Playa": [
+   30.73,
+   22.51
+  ],
+  "Nairobi": [
+   36.82,
+   -1.29
+  ],
+  "Nantucket": [
+   -70.1,
+   41.28
+  ],
+  "Nápoles": [
+   14.27,
+   40.85
+  ],
+  "Nara": [
+   135.8,
+   34.69
+  ],
+  "Nasca": [
+   -74.94,
+   -14.83
+  ],
+  "Naxos": [
+   25.38,
+   37.1
+  ],
+  "Nicea": [
+   29.72,
+   40.43
+  ],
+  "Nimega": [
+   5.85,
+   51.84
+  ],
+  "Nimes": [
+   4.36,
+   43.84
+  ],
+  "Ningbo": [
+   121.55,
+   29.87
+  ],
+  "Nueva Delhi": [
+   77.21,
+   28.61
+  ],
+  "Nueva York": [
+   -74.01,
+   40.71
+  ],
+  "Núremberg": [
+   11.08,
+   49.45
+  ],
+  "Odense": [
+   10.4,
+   55.4
+  ],
+  "Osaka": [
+   135.5,
+   34.69
+  ],
+  "Oxford": [
+   -1.26,
+   51.75
+  ],
+  "Padua": [
+   11.88,
+   45.41
+  ],
+  "Palo Alto": [
+   -122.14,
+   37.44
+  ],
+  "Papunya": [
+   131.92,
+   -23.21
+  ],
+  "Paracas": [
+   -76.25,
+   -13.85
+  ],
+  "París": [
+   2.35,
+   48.86
+  ],
+  "Pekín": [
+   116.4,
+   39.9
+  ],
+  "Pérgamo": [
+   27.18,
+   39.13
+  ],
+  "Petrogrado": [
+   30.32,
+   59.94
+  ],
+  "Phoenix": [
+   -112.07,
+   33.45
+  ],
+  "Pisa": [
+   10.4,
+   43.72
+  ],
+  "Pohnpei": [
+   158.33,
+   6.84
+  ],
+  "Poissy": [
+   2.04,
+   48.93
+  ],
+  "Pompeya": [
+   14.48,
+   40.75
+  ],
+  "Potosí": [
+   -65.75,
+   -19.58
+  ],
+  "Princeton": [
+   -74.66,
+   40.35
+  ],
+  "Rávena": [
+   12.2,
+   44.42
+  ],
+  "Rayy": [
+   51.43,
+   35.59
+  ],
+  "Río de Janeiro": [
+   -43.17,
+   -22.91
+  ],
+  "Roda": [
+   31.23,
+   30.01
+  ],
+  "Roma": [
+   12.5,
+   41.9
+  ],
+  "Ruan": [
+   1.1,
+   49.44
+  ],
+  "Saint-Denis": [
+   2.36,
+   48.94
+  ],
+  "Salerno": [
+   14.77,
+   40.68
+  ],
+  "Salisbury": [
+   -1.83,
+   51.18
+  ],
+  "Samarcanda": [
+   66.96,
+   39.65
+  ],
+  "Samos": [
+   26.85,
+   37.75
+  ],
+  "San Bartolo": [
+   -89.36,
+   17.33
+  ],
+  "San Francisco": [
+   -122.42,
+   37.77
+  ],
+  "San Lorenzo": [
+   -94.75,
+   17.75
+  ],
+  "San Petersburgo": [
+   30.32,
+   59.94
+  ],
+  "Sanchi": [
+   77.74,
+   23.48
+  ],
+  "Sangamagrama": [
+   76.21,
+   10.36
+  ],
+  "Santiago de Chile": [
+   -70.67,
+   -33.45
+  ],
+  "São Paulo": [
+   -46.63,
+   -23.55
+  ],
+  "Seattle": [
+   -122.33,
+   47.61
+  ],
+  "Seneca Falls": [
+   -76.8,
+   42.91
+  ],
+  "Seúl": [
+   126.98,
+   37.57
+  ],
+  "Siccar Point": [
+   -2.37,
+   55.93
+  ],
+  "Siena": [
+   11.33,
+   43.32
+  ],
+  "Siracusa": [
+   15.29,
+   37.08
+  ],
+  "Sídney": [
+   151.21,
+   -33.87
+  ],
+  "Singapur": [
+   103.82,
+   1.35
+  ],
+  "Stanford": [
+   -122.17,
+   37.43
+  ],
+  "Suabia": [
+   9.75,
+   48.38
+  ],
+  "Sulawesi": [
+   120.0,
+   -2.0
+  ],
+  "Sumbawa": [
+   118.0,
+   -8.25
+  ],
+  "Supe": [
+   -77.52,
+   -10.89
+  ],
+  "Tabriz": [
+   46.3,
+   38.08
+  ],
+  "Tahití": [
+   -149.43,
+   -17.65
+  ],
+  "Taipéi": [
+   121.56,
+   25.03
+  ],
+  "Tebas": [
+   32.64,
+   25.7
+  ],
+  "Tempe": [
+   -111.94,
+   33.43
+  ],
+  "Tiwanaku": [
+   -68.67,
+   -16.55
+  ],
+  "Tlatelolco": [
+   -99.14,
+   19.45
+  ],
+  "Tokio": [
+   139.69,
+   35.69
+  ],
+  "Tombuctú": [
+   -3.0,
+   16.77
+  ],
+  "Toronto": [
+   -79.38,
+   43.65
+  ],
+  "Tours": [
+   0.69,
+   47.39
+  ],
+  "Tralles": [
+   27.84,
+   37.86
+  ],
+  "Trieste": [
+   13.78,
+   45.65
+  ],
+  "Ur": [
+   46.1,
+   30.96
+  ],
+  "Uruk": [
+   45.64,
+   31.32
+  ],
+  "Venecia": [
+   12.34,
+   45.44
+  ],
+  "Viena": [
+   16.37,
+   48.21
+  ],
+  "Waseda": [
+   139.72,
+   35.71
+  ],
+  "Weimar": [
+   11.33,
+   50.98
+  ],
+  "Woodstock": [
+   -74.88,
+   41.7
+  ],
+  "Wuhan": [
+   114.31,
+   30.59
+  ],
+  "Yanzhou": [
+   116.83,
+   35.55
+  ],
+  "Yaxchilán": [
+   -90.97,
+   16.9
+  ],
+  "Yap": [
+   138.13,
+   9.53
+  ],
+  "Yibuti": [
+   43.15,
+   11.59
+  ],
+  "Babilonia": [
+   44.42,
+   32.54
+  ],
+  "Pascua": [
+   -109.35,
+   -27.12
+  ],
+  "Güines": [
+   -82.03,
+   22.84
+  ],
+  "Regla": [
+   -82.33,
+   23.13
+  ],
+  "Sagua": [
+   -80.08,
+   22.81
+  ],
+  "Cubanacán": [
+   -82.45,
+   23.09
+  ],
+  "Kasubi": [
+   32.55,
+   0.33
+  ],
+  "Pruitt-Igoe": [
+   -90.21,
+   38.64
+  ],
+  "Huántar": [
+   -77.18,
+   -9.59
+  ],
+  "Kalasasaya": [
+   -68.67,
+   -16.55
+  ],
+  "Dumbarton Oaks": [
+   -77.06,
+   38.91
+  ],
+  "Dôme": [
+   2.96,
+   45.77
+  ],
+  "Bristol": [
+   -2.59,
+   51.45
+  ],
+  "Peñasco Blanco": [
+   -107.97,
+   36.07
+  ],
+  "Guntur": [
+   80.44,
+   16.31
+  ],
+  "Sutherland": [
+   20.81,
+   -32.38
+  ],
+  "Gurna": [
+   32.61,
+   25.73
+  ],
+  "Ife": [
+   4.56,
+   7.47
+  ],
+  "Lagos": [
+   3.38,
+   6.52
+  ],
+  "Kerala": [
+   76.27,
+   10.0
+  ],
+  "Chiapas": [
+   -92.6,
+   16.7
+  ],
+  "Hawái": [
+   -155.5,
+   19.7
+  ],
+  "Benín": [
+   5.63,
+   6.34
+  ],
+  "Fukushima": [
+   141.03,
+   37.42
+  ],
+  "Richmond": [
+   -77.44,
+   37.54
+  ],
+  "Cambridge (Massachusetts)": [
+   -71.11,
+   42.37
+  ],
+  "Instituto Tecnológico de Massachusetts": [
+   -71.09,
+   42.36
+  ],
+  "MIT": [
+   -71.09,
+   42.36
+  ],
+  "Cambridge": [
+   0.12,
+   52.21
+  ],
+  "Bonn": [
+   7.1,
+   50.73
+  ],
+  "Heidelberg": [
+   8.69,
+   49.4
+  ],
+  "Upsala": [
+   17.64,
+   59.86
+  ],
+  "Leiden": [
+   4.49,
+   52.16
+  ],
+  "Bolonia": [
+   11.34,
+   44.49
+  ],
+  "Milán": [
+   9.19,
+   45.46
+  ],
+  "Turín": [
+   7.69,
+   45.07
+  ],
+  "Madrid": [
+   -3.7,
+   40.42
+  ],
+  "Barcelona": [
+   2.17,
+   41.39
+  ],
+  "Sevilla": [
+   -5.98,
+   37.39
+  ],
+  "Toledo": [
+   -4.03,
+   39.86
+  ],
+  "Salamanca": [
+   -5.66,
+   40.97
+  ],
+  "Granada": [
+   -3.6,
+   37.18
+  ],
+  "Marsella": [
+   5.37,
+   43.3
+  ],
+  "Lyon": [
+   4.84,
+   45.76
+  ],
+  "Estrasburgo": [
+   7.75,
+   48.57
+  ],
+  "Hamburgo": [
+   9.99,
+   53.55
+  ],
+  "Fráncfort": [
+   8.68,
+   50.11
+  ],
+  "Zúrich": [
+   8.54,
+   47.37
+  ],
+  "Praga": [
+   14.42,
+   50.09
+  ],
+  "Cracovia": [
+   19.94,
+   50.06
+  ],
+  "Varsovia": [
+   21.01,
+   52.23
+  ],
+  "Budapest": [
+   19.04,
+   47.5
+  ],
+  "Atenas (Georgia)": [
+   -83.38,
+   33.95
+  ],
+  "Washington": [
+   -77.04,
+   38.91
+  ],
+  "Boston": [
+   -71.06,
+   42.36
+  ],
+  "Baltimore": [
+   -76.61,
+   39.29
+  ],
+  "Pittsburgh": [
+   -79.99,
+   40.44
+  ],
+  "Houston": [
+   -95.37,
+   29.76
+  ],
+  "Silicon Valley": [
+   -122.03,
+   37.37
+  ],
+  "Seattle (Washington)": [
+   -122.33,
+   47.61
+  ],
+  "Mountain View": [
+   -122.08,
+   37.39
+  ],
+  "Menlo Park": [
+   -122.18,
+   37.45
+  ],
+  "Cupertino": [
+   -122.03,
+   37.32
+  ],
+  "Redmond": [
+   -122.12,
+   47.67
+  ],
+  "Armonk": [
+   -73.71,
+   41.13
+  ],
+  "Murray Hill": [
+   -74.4,
+   40.69
+  ],
+  "Los Álamos": [
+   -106.3,
+   35.88
+  ],
+  "Pasadena": [
+   -118.14,
+   34.15
+  ],
+  "Bangalore": [
+   77.59,
+   12.97
+  ],
+  "Bengaluru": [
+   77.59,
+   12.97
+  ],
+  "Hyderabad": [
+   78.49,
+   17.39
+  ],
+  "Shenzhen": [
+   114.06,
+   22.54
+  ],
+  "Shanghái": [
+   121.47,
+   31.23
+  ],
+  "Hong Kong": [
+   114.17,
+   22.32
+  ],
+  "Cantón": [
+   113.26,
+   23.13
+  ],
+  "Nankín": [
+   118.8,
+   32.06
+  ],
+  "Xi'an": [
+   108.94,
+   34.34
+  ],
+  "Chang'an": [
+   108.94,
+   34.34
+  ],
+  "Kioto": [
+   135.77,
+   35.01
+  ],
+  "Edo": [
+   139.69,
+   35.69
+  ],
+  "Kaifeng": [
+   114.31,
+   34.8
+  ],
+  "Hanói": [
+   105.85,
+   21.03
+  ],
+  "Bangkok": [
+   100.5,
+   13.76
+  ],
+  "Yakarta": [
+   106.85,
+   -6.21
+  ],
+  "Kuala Lumpur": [
+   101.69,
+   3.14
+  ],
+  "Dhaka": [
+   90.41,
+   23.81
+  ],
+  "Karachi": [
+   67.01,
+   24.86
+  ],
+  "Lahore": [
+   74.36,
+   31.55
+  ],
+  "Kabul": [
+   69.18,
+   34.52
+  ],
+  "Teherán": [
+   51.39,
+   35.69
+  ],
+  "Damasco": [
+   36.29,
+   33.51
+  ],
+  "Beirut": [
+   35.5,
+   33.89
+  ],
+  "Alepo": [
+   37.16,
+   36.2
+  ],
+  "Ammán": [
+   35.93,
+   31.95
+  ],
+  "Riad": [
+   46.72,
+   24.71
+  ],
+  "Dubái": [
+   55.27,
+   25.2
+  ],
+  "Mascate": [
+   58.41,
+   23.59
+  ],
+  "Adén": [
+   45.03,
+   12.79
+  ],
+  "Saná": [
+   44.19,
+   15.37
+  ],
+  "Jartum": [
+   32.53,
+   15.5
+  ],
+  "Addis Abeba": [
+   38.76,
+   9.02
+  ],
+  "Aksum": [
+   38.72,
+   14.13
+  ],
+  "Mogadiscio": [
+   45.34,
+   2.05
+  ],
+  "Zanzíbar": [
+   39.19,
+   -6.16
+  ],
+  "Kilwa": [
+   39.51,
+   -8.96
+  ],
+  "Gran Zimbabue": [
+   30.93,
+   -20.27
+  ],
+  "Johannesburgo": [
+   28.05,
+   -26.2
+  ],
+  "Ciudad del Cabo": [
+   18.42,
+   -33.92
+  ],
+  "Kinsasa": [
+   15.27,
+   -4.44
+  ],
+  "Luanda": [
+   13.23,
+   -8.84
+  ],
+  "Acra": [
+   -0.19,
+   5.6
+  ],
+  "Abiyán": [
+   -4.01,
+   5.36
+  ],
+  "Bamako": [
+   -8.0,
+   12.64
+  ],
+  "Fez": [
+   -5.0,
+   34.03
+  ],
+  "Marrakech": [
+   -7.99,
+   31.63
+  ],
+  "Túnez": [
+   10.18,
+   36.81
+  ],
+  "Cartago": [
+   10.32,
+   36.85
+  ],
+  "Trípoli": [
+   13.19,
+   32.89
+  ],
+  "Bogotá": [
+   -74.07,
+   4.71
+  ],
+  "Caracas": [
+   -66.9,
+   10.48
+  ],
+  "Quito": [
+   -78.47,
+   -0.18
+  ],
+  "Cuzco": [
+   -71.97,
+   -13.53
+  ],
+  "Montevideo": [
+   -56.16,
+   -34.9
+  ],
+  "Brasilia": [
+   -47.88,
+   -15.79
+  ],
+  "Salvador de Bahía": [
+   -38.5,
+   -12.97
+  ],
+  "Santo Domingo": [
+   -69.93,
+   18.49
+  ],
+  "Puerto Príncipe": [
+   -72.34,
+   18.54
+  ],
+  "San Juan (Puerto Rico)": [
+   -66.11,
+   18.47
+  ],
+  "Tenochtitlan": [
+   -99.13,
+   19.43
+  ],
+  "Teotihuacan": [
+   -98.84,
+   19.69
+  ],
+  "Monte Albán": [
+   -96.77,
+   17.04
+  ],
+  "Tikal": [
+   -89.62,
+   17.22
+  ],
+  "Copán": [
+   -89.14,
+   14.84
+  ],
+  "Palenque": [
+   -92.05,
+   17.48
+  ],
+  "Uxmal": [
+   -89.77,
+   20.36
+  ],
+  "Machu Picchu": [
+   -72.55,
+   -13.16
+  ],
+  "Chan Chan": [
+   -79.07,
+   -8.11
+  ],
+  "Mohenjo-daro": [
+   68.14,
+   27.33
+  ],
+  "Harappa": [
+   72.86,
+   30.63
+  ],
+  "Nalanda": [
+   85.44,
+   25.14
+  ],
+  "Ujjain": [
+   75.78,
+   23.18
+  ],
+  "Benarés": [
+   83.01,
+   25.32
+  ],
+  "Varanasi": [
+   83.01,
+   25.32
+  ],
+  "Pataliputra": [
+   85.14,
+   25.61
+  ],
+  "Taxila": [
+   72.84,
+   33.75
+  ],
+  "Nínive": [
+   43.15,
+   36.36
+  ],
+  "Asur": [
+   43.26,
+   35.46
+  ],
+  "Nippur": [
+   45.23,
+   32.13
+  ],
+  "Mari": [
+   40.89,
+   34.55
+  ],
+  "Ugarit": [
+   35.78,
+   35.6
+  ],
+  "Ebla": [
+   36.8,
+   35.8
+  ],
+  "Hattusa": [
+   34.61,
+   40.02
+  ],
+  "Çatalhöyük": [
+   32.83,
+   37.67
+  ],
+  "Göbekli Tepe": [
+   38.92,
+   37.22
+  ],
+  "Jericó": [
+   35.44,
+   31.87
+  ],
+  "Menfis": [
+   31.25,
+   29.85
+  ],
+  "Amarna": [
+   30.9,
+   27.65
+  ],
+  "Abidos": [
+   31.92,
+   26.18
+  ],
+  "Persépolis": [
+   52.89,
+   29.93
+  ],
+  "Susa": [
+   48.25,
+   32.19
+  ],
+  "Ctesifonte": [
+   44.58,
+   33.09
+  ],
+  "Merv": [
+   61.83,
+   37.66
+  ],
+  "Bujará": [
+   64.42,
+   39.77
+  ],
+  "Delfos": [
+   22.5,
+   38.48
+  ],
+  "Olimpia": [
+   21.63,
+   37.64
+  ],
+  "Esparta": [
+   22.43,
+   37.07
+  ],
+  "Corinto": [
+   22.88,
+   37.91
+  ],
+  "Cnosos": [
+   25.16,
+   35.3
+  ],
+  "Micenas": [
+   22.76,
+   37.73
+  ],
+  "Troya": [
+   26.24,
+   39.96
+  ],
+  "Rodas": [
+   28.23,
+   36.43
+  ],
+  "Cos": [
+   27.29,
+   36.89
+  ],
+  "Crotona": [
+   17.13,
+   39.08
+  ],
+  "Antioquía": [
+   36.16,
+   36.2
+  ],
+  "Tiro": [
+   35.2,
+   33.27
+  ],
+  "Biblos": [
+   35.65,
+   34.12
+  ],
+  "Sidón": [
+   35.37,
+   33.56
+  ],
+  "Gundishapur": [
+   48.52,
+   32.28
+  ],
+  "Stonehenge": [
+   -1.83,
+   51.18
+  ],
+  "Altamira": [
+   -4.12,
+   43.38
+  ],
+  "Lascaux": [
+   1.17,
+   45.05
+  ],
+  "Chauvet": [
+   4.42,
+   44.39
+  ],
+  "Newgrange": [
+   -6.48,
+   53.69
+  ],
+  "Uppsala": [
+   17.64,
+   59.86
+  ],
+  "Gotemburgo": [
+   11.97,
+   57.71
+  ],
+  "Oslo": [
+   10.75,
+   59.91
+  ],
+  "Helsinki": [
+   24.94,
+   60.17
+  ],
+  "Reikiavik": [
+   -21.94,
+   64.15
+  ],
+  "Nueva Orleans": [
+   -90.07,
+   29.95
+  ],
+  "Memphis": [
+   -90.05,
+   35.15
+  ],
+  "Nashville": [
+   -86.78,
+   36.16
+  ],
+  "Atlanta": [
+   -84.39,
+   33.75
+  ],
+  "Miami": [
+   -80.19,
+   25.76
+  ],
+  "Santiago de Cuba": [
+   -75.82,
+   20.02
+  ],
+  "Cienfuegos": [
+   -80.44,
+   22.15
+  ],
+  "Trinidad": [
+   -79.98,
+   21.8
+  ],
+  "Camagüey": [
+   -77.92,
+   21.38
+  ],
+  "Pinar del Río": [
+   -83.7,
+   22.42
+  ],
+  "Kinshasa": [
+   15.27,
+   -4.44
+  ],
+  "Lubumbashi": [
+   27.48,
+   -11.66
+  ],
+  "Kano": [
+   8.52,
+   12.0
+  ],
+  "Ibadán": [
+   3.9,
+   7.38
+  ],
+  "Bulawayo": [
+   28.58,
+   -20.15
+  ],
+  "Ulán Bator": [
+   106.92,
+   47.92
+  ],
+  "Karakórum": [
+   102.83,
+   47.2
+  ],
+  "Lhasa": [
+   91.13,
+   29.65
+  ],
+  "Kashgar": [
+   75.99,
+   39.47
+  ],
+  "Turfán": [
+   89.19,
+   42.95
+  ],
+  "Seúl (Hanyang)": [
+   126.98,
+   37.57
+  ],
+  "Gyeongju": [
+   129.22,
+   35.86
+  ],
+  "Kamakura": [
+   139.55,
+   35.32
+  ],
+  "Nagasaki": [
+   129.87,
+   32.75
+  ],
+  "Yokohama": [
+   139.64,
+   35.44
+  ]
+ },
+ "fijos": {
+  "clima:ande": [
+   -73,
+   -13
+  ],
+  "clima:arrh": [
+   18.07,
+   59.33
+  ],
+  "clima:aust": [
+   134,
+   -25
+  ],
+  "clima:foot": [
+   -74,
+   40.7
+  ],
+  "clima:fran": [
+   -65,
+   35
+  ],
+  "clima:hura": [
+   -90.5,
+   15
+  ],
+  "clima:mana": [
+   -74.65,
+   40.35
+  ],
+  "clima:mila": [
+   20.45,
+   44.8
+  ],
+  "clima:muve": [
+   12,
+   15
+  ],
+  "clima:nilo": [
+   31.23,
+   30.02
+  ],
+  "clima:riov": [
+   -60,
+   -5
+  ],
+  "clima:shen": [
+   110,
+   36
+  ],
+  "clima:tamb": [
+   118,
+   -8.25
+  ],
+  "clima:tynd": [
+   0,
+   51.5
+  ],
+  "clima:vine": [
+   -82.37,
+   23.1
+  ],
+  "clima:walk": [
+   88.36,
+   22.57
+  ],
+  "musica:abak": [
+   -82.37,
+   23.1
+  ],
+  "musica:adwa": [
+   44.36,
+   33.3
+  ],
+  "musica:aret": [
+   -83.05,
+   42.35
+  ],
+  "musica:bach": [
+   12.37,
+   51.34
+  ],
+  "musica:barb": [
+   50,
+   35
+  ],
+  "musica:bart": [
+   19.04,
+   47.5
+  ],
+  "musica:bata": [
+   -82.37,
+   23.1
+  ],
+  "musica:beet": [
+   16.37,
+   48.2
+  ],
+  "musica:bona": [
+   -91.1,
+   16.7
+  ],
+  "musica:boro": [
+   110.2,
+   -7.6
+  ],
+  "musica:bosa": [
+   -43.17,
+   -22.91
+  ],
+  "musica:cara": [
+   -77.52,
+   -10.89
+  ],
+  "musica:chan": [
+   -74,
+   40.71
+  ],
+  "musica:chop": [
+   2.35,
+   48.85
+  ],
+  "musica:clas": [
+   16.37,
+   48.2
+  ],
+  "musica:cong": [
+   -90.07,
+   29.95
+  ],
+  "musica:cris": [
+   11.25,
+   43.77
+  ],
+  "musica:debu": [
+   2.35,
+   48.85
+  ],
+  "musica:djan": [
+   2.35,
+   48.85
+  ],
+  "musica:dors": [
+   -87.63,
+   41.88
+  ],
+  "musica:egip": [
+   32.6,
+   25.7
+  ],
+  "musica:fail": [
+   -81.58,
+   23.05
+  ],
+  "musica:fara": [
+   44.36,
+   33.3
+  ],
+  "musica:fela": [
+   3.39,
+   6.45
+  ],
+  "musica:filo": [
+   17.1,
+   39.1
+  ],
+  "musica:fisk": [
+   -86.78,
+   36.16
+  ],
+  "musica:gabr": [
+   12.33,
+   45.44
+  ],
+  "musica:glin": [
+   30.3,
+   59.9
+  ],
+  "musica:gnaw": [
+   -7.6,
+   33.6
+  ],
+  "musica:guid": [
+   11.9,
+   43.46
+  ],
+  "musica:hiph": [
+   -73.9,
+   40.85
+  ],
+  "musica:hurr": [
+   35.8,
+   35.6
+  ],
+  "musica:jiah": [
+   113.7,
+   33.6
+  ],
+  "musica:jong": [
+   126.98,
+   37.57
+  ],
+  "musica:kpop": [
+   126.98,
+   37.57
+  ],
+  "musica:lisz": [
+   19.04,
+   47.5
+  ],
+  "musica:mbub": [
+   28.05,
+   -26.2
+  ],
+  "musica:mehr": [
+   29,
+   41
+  ],
+  "musica:ncan": [
+   -70.67,
+   -33.45
+  ],
+  "musica:ndam": [
+   2.35,
+   48.85
+  ],
+  "musica:odjb": [
+   -74,
+   40.71
+  ],
+  "musica:orfe": [
+   11.25,
+   43.77
+  ],
+  "musica:pahu": [
+   -149.5,
+   -17.6
+  ],
+  "musica:pale": [
+   12.5,
+   41.9
+  ],
+  "musica:pero": [
+   2.35,
+   48.85
+  ],
+  "musica:petr": [
+   12.33,
+   45.44
+  ],
+  "musica:pttu": [
+   -77.18,
+   -9.59
+  ],
+  "musica:radi": [
+   51.4,
+   35.7
+  ],
+  "musica:rcon": [
+   15.27,
+   -4.32
+  ],
+  "musica:regg": [
+   -76.79,
+   17.98
+  ],
+  "musica:rock": [
+   -90.05,
+   35.15
+  ],
+  "musica:rumb": [
+   -82.37,
+   23.1
+  ],
+  "musica:sals": [
+   -74,
+   40.71
+  ],
+  "musica:samb": [
+   -43.17,
+   -22.91
+  ],
+  "musica:sang": [
+   75,
+   19.9
+  ],
+  "musica:scha": [
+   2.35,
+   48.85
+  ],
+  "musica:schu": [
+   16.37,
+   48.2
+  ],
+  "musica:seik": [
+   27.8,
+   37.8
+  ],
+  "musica:shan": [
+   80,
+   24
+  ],
+  "musica:shas": [
+   64.43,
+   39.77
+  ],
+  "musica:shid": [
+   121.47,
+   31.23
+  ],
+  "musica:shos": [
+   135.8,
+   34.7
+  ],
+  "musica:sonc": [
+   -82.37,
+   23.1
+  ],
+  "musica:sosso": [
+   -9,
+   11
+  ],
+  "musica:stck": [
+   6.96,
+   50.94
+  ],
+  "musica:stev": [
+   4.5,
+   51.9
+  ],
+  "musica:suab": [
+   9.7,
+   48.4
+  ],
+  "musica:tago": [
+   88.36,
+   22.57
+  ],
+  "musica:tech": [
+   -83.05,
+   42.35
+  ],
+  "musica:umku": [
+   31.24,
+   30.04
+  ],
+  "musica:urli": [
+   46.1,
+   30.96
+  ],
+  "musica:verd": [
+   31.24,
+   30.04
+  ],
+  "musica:wagn": [
+   11.58,
+   49.94
+  ],
+  "musica:ymo": [
+   139.69,
+   35.69
+  ],
+  "musica:zeng": [
+   113.4,
+   31.7
+  ],
+  "musica:zhuz": [
+   113,
+   35
+  ],
+  "poblaciones:agri": [
+   33,
+   38
+  ],
+  "poblaciones:amer": [
+   -125,
+   45
+  ],
+  "poblaciones:anda": [
+   -4.5,
+   37.8
+  ],
+  "poblaciones:anin": [
+   72,
+   30
+  ],
+  "poblaciones:arab": [
+   39,
+   12
+  ],
+  "poblaciones:aust": [
+   132,
+   -14
+  ],
+  "poblaciones:bant": [
+   11,
+   5
+  ],
+  "poblaciones:chin": [
+   -82.37,
+   23.1
+  ],
+  "poblaciones:cuba": [
+   -80,
+   22
+  ],
+  "poblaciones:deni": [
+   145,
+   -6
+  ],
+  "poblaciones:eeuu": [
+   -77,
+   39
+  ],
+  "poblaciones:este": [
+   41,
+   49
+  ],
+  "poblaciones:iber": [
+   -3.7,
+   40
+  ],
+  "poblaciones:jomo": [
+   138,
+   36
+  ],
+  "poblaciones:lact": [
+   12,
+   51
+  ],
+  "poblaciones:mada": [
+   47,
+   -19
+  ],
+  "poblaciones:maya": [
+   -89,
+   20
+  ],
+  "poblaciones:mong": [
+   104,
+   47
+  ],
+  "poblaciones:nean": [
+   39,
+   35
+  ],
+  "poblaciones:orig": [
+   -8.87,
+   31.86
+  ],
+  "poblaciones:poli": [
+   -109,
+   -27
+  ],
+  "poblaciones:roma": [
+   75,
+   30
+  ],
+  "poblaciones:sali": [
+   42,
+   12
+  ],
+  "poblaciones:taiw": [
+   121,
+   24
+  ],
+  "poblaciones:tras": [
+   -60,
+   15
+  ],
+  "poblaciones:turq": [
+   34,
+   39
+  ],
+  "tecnologia:algo": [
+   67.6,
+   29.4
+  ],
+  "tecnologia:apol": [
+   -80.6,
+   28.6
+  ],
+  "tecnologia:aust": [
+   121,
+   24
+  ],
+  "tecnologia:auto": [
+   8.47,
+   49.49
+  ],
+  "tecnologia:avio": [
+   -75.67,
+   36.02
+  ],
+  "tecnologia:baqu": [
+   -73.9,
+   40.7
+  ],
+  "tecnologia:cont": [
+   -74.2,
+   40.7
+  ],
+  "tecnologia:duji": [
+   103.62,
+   31
+  ],
+  "tecnologia:elec": [
+   -74,
+   40.7
+  ],
+  "tecnologia:ford": [
+   -83.05,
+   42.35
+  ],
+  "tecnologia:gute": [
+   8.27,
+   50
+  ],
+  "tecnologia:habe": [
+   8.7,
+   49
+  ],
+  "tecnologia:hfun": [
+   114,
+   34
+  ],
+  "tecnologia:hpri": [
+   -79.3,
+   -7.9
+  ],
+  "tecnologia:ir8": [
+   121.25,
+   14.17
+  ],
+  "tecnologia:jacq": [
+   4.84,
+   45.76
+  ],
+  "tecnologia:jaza": [
+   40,
+   38
+  ],
+  "tecnologia:luna": [
+   110,
+   19
+  ],
+  "tecnologia:mari": [
+   45.3,
+   15.4
+  ],
+  "tecnologia:moli": [
+   61,
+   31
+  ],
+  "tecnologia:movi": [
+   -73.98,
+   40.76
+  ],
+  "tecnologia:mpsa": [
+   36.82,
+   -1.29
+  ],
+  "tecnologia:ngwe": [
+   31.08,
+   -26.2
+  ],
+  "tecnologia:obni": [
+   36.6,
+   55.1
+  ],
+  "tecnologia:petr": [
+   -79.67,
+   41.63
+  ],
+  "tecnologia:poto": [
+   -65.75,
+   -19.59
+  ],
+  "tecnologia:qana": [
+   54,
+   32
+  ],
+  "tecnologia:radi": [
+   -52.7,
+   47.6
+  ],
+  "tecnologia:sola": [
+   -74.6,
+   40.7
+  ],
+  "tecnologia:sput": [
+   63.3,
+   45.6
+  ],
+  "tecnologia:suso": [
+   114.3,
+   34.8
+  ],
+  "tecnologia:tele": [
+   -77,
+   39
+  ],
+  "tecnologia:telf": [
+   -71.06,
+   42.36
+  ],
+  "tecnologia:tipo": [
+   114,
+   30
+  ],
+  "tecnologia:tsio": [
+   36.26,
+   54.5
+  ],
+  "tecnologia:zhen": [
+   118.8,
+   32
+  ]
+ },
+ "sin_lugar": [],
+ "paises": {
+  "Estados Unidos": [
+   -98,
+   39
+  ],
+  "China": [
+   104,
+   34
+  ],
+  "Japón": [
+   138,
+   36
+  ],
+  "India": [
+   78,
+   22
+  ],
+  "Francia": [
+   2.5,
+   46.5
+  ],
+  "Inglaterra": [
+   -1.5,
+   52.5
+  ],
+  "Reino Unido": [
+   -2,
+   53
+  ],
+  "Escocia": [
+   -4,
+   56.5
+  ],
+  "Irlanda": [
+   -8,
+   53.2
+  ],
+  "Alemania": [
+   10.4,
+   51.1
+  ],
+  "Italia": [
+   12.5,
+   42.8
+  ],
+  "España": [
+   -3.7,
+   40.2
+  ],
+  "Portugal": [
+   -8.2,
+   39.6
+  ],
+  "Rusia": [
+   45,
+   57
+  ],
+  "Unión Soviética": [
+   45,
+   57
+  ],
+  "Corea": [
+   127.8,
+   36.4
+  ],
+  "Corea del Sur": [
+   127.8,
+   36.4
+  ],
+  "Egipto": [
+   31,
+   26.5
+  ],
+  "Grecia": [
+   22,
+   39
+  ],
+  "Turquía": [
+   35,
+   39
+  ],
+  "Irán": [
+   53,
+   32.5
+  ],
+  "Persia": [
+   53,
+   32.5
+  ],
+  "Irak": [
+   44,
+   33
+  ],
+  "Siria": [
+   38.5,
+   35
+  ],
+  "Israel": [
+   34.9,
+   31.5
+  ],
+  "México": [
+   -102,
+   23.6
+  ],
+  "Brasil": [
+   -51,
+   -10
+  ],
+  "Argentina": [
+   -64,
+   -34
+  ],
+  "Chile": [
+   -71,
+   -33
+  ],
+  "Perú": [
+   -75,
+   -9.5
+  ],
+  "Colombia": [
+   -73,
+   4.5
+  ],
+  "Cuba": [
+   -79.5,
+   21.8
+  ],
+  "Kenia": [
+   38,
+   0.2
+  ],
+  "Nigeria": [
+   8,
+   9.5
+  ],
+  "Sudáfrica": [
+   25,
+   -29
+  ],
+  "Etiopía": [
+   39.5,
+   9
+  ],
+  "Ghana": [
+   -1.2,
+   7.9
+  ],
+  "Senegal": [
+   -14.5,
+   14.5
+  ],
+  "Malí": [
+   -2,
+   17.5
+  ],
+  "Uganda": [
+   32.4,
+   1.4
+  ],
+  "Tanzania": [
+   35,
+   -6.4
+  ],
+  "Zimbabue": [
+   29.8,
+   -19
+  ],
+  "Marruecos": [
+   -6.5,
+   32
+  ],
+  "Argelia": [
+   3,
+   28
+  ],
+  "Australia": [
+   134,
+   -25
+  ],
+  "Nueva Zelanda": [
+   172.5,
+   -41.5
+  ],
+  "Indonesia": [
+   117,
+   -2.5
+  ],
+  "Filipinas": [
+   122,
+   12.5
+  ],
+  "Vietnam": [
+   106,
+   16
+  ],
+  "Tailandia": [
+   101,
+   15
+  ],
+  "Camboya": [
+   105,
+   12.5
+  ],
+  "Malasia": [
+   102,
+   4
+  ],
+  "Bangladés": [
+   90,
+   23.8
+  ],
+  "Pakistán": [
+   69,
+   30
+  ],
+  "Afganistán": [
+   66,
+   34
+  ],
+  "Mongolia": [
+   103,
+   47
+  ],
+  "Arabia Saudí": [
+   45,
+   24
+  ],
+  "Holanda": [
+   5.3,
+   52.2
+  ],
+  "Países Bajos": [
+   5.3,
+   52.2
+  ],
+  "Bélgica": [
+   4.5,
+   50.6
+  ],
+  "Suiza": [
+   8.2,
+   46.8
+  ],
+  "Austria": [
+   14.5,
+   47.6
+  ],
+  "Polonia": [
+   19.4,
+   52
+  ],
+  "Suecia": [
+   15,
+   62
+  ],
+  "Noruega": [
+   9,
+   61
+  ],
+  "Dinamarca": [
+   9.5,
+   56
+  ],
+  "Finlandia": [
+   26,
+   63
+  ],
+  "Ucrania": [
+   31,
+   49
+  ],
+  "Hungría": [
+   19.5,
+   47.2
+  ],
+  "Canadá": [
+   -100,
+   56
+  ],
+  "Taiwán": [
+   121,
+   23.7
+  ],
+  "Singapur": [
+   103.82,
+   1.35
+  ],
+  "Nueva Guinea": [
+   143,
+   -6
+  ],
+  "Madagascar": [
+   46.8,
+   -19
+  ],
+  "Hawái": [
+   -155.5,
+   19.7
+  ],
+  "Mesopotamia": [
+   44.5,
+   33
+  ],
+  "Bizancio": [
+   28.98,
+   41.01
+  ],
+  "Babilonia": [
+   44.42,
+   32.54
+  ],
+  "Andes": [
+   -70,
+   -14
+  ],
+  "Mesoamérica": [
+   -95,
+   17.5
+  ],
+  "Siberia": [
+   100,
+   62
+  ],
+  "Sahel": [
+   0,
+   14.5
+  ],
+  "Polinesia": [
+   -150,
+   -15
+  ]
+ }
+}

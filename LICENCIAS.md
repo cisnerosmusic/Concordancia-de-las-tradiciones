@@ -54,6 +54,16 @@ CC BY 4.0 de terceros: uso libre, incluso comercial, citando a sus autores.
 | `datos/lenguas/habladas/eurasia.json` | Lenguas habladas (eurasia) según Glottolog 5.4 (Hammarström, Forkel, Haspelmath y Bank; CLDF v5.4, CC BY 4.0): nombre, rama, punto de referencia, estado de peligro y años de documentación. Selección, agrupación por ramas y traducción de nombres, del proyecto. Generado por scripts/lenguas/habladas.py. |
 | `datos/lenguas/habladas/papunesia.json` | Lenguas habladas (papunesia) según Glottolog 5.4 (Hammarström, Forkel, Haspelmath y Bank; CLDF v5.4, CC BY 4.0): nombre, rama, punto de referencia, estado de peligro y años de documentación. Selección, agrupación por ramas y traducción de nombres, del proyecto. Generado por scripts/lenguas/habladas.py. |
 | `datos/lenguas/habladas/australia.json` | Lenguas habladas (australia) según Glottolog 5.4 (Hammarström, Forkel, Haspelmath y Bank; CLDF v5.4, CC BY 4.0): nombre, rama, punto de referencia, estado de peligro y años de documentación. Selección, agrupación por ramas y traducción de nombres, del proyecto. Generado por scripts/lenguas/habladas.py. |
+| `datos/externo/cliopatria/` | Fronteras históricas de Cliopatria alineado v1.2 (Bennett, Mutch et al. 2025; GIS Center, UC Merced Library 2026), CC BY 4.0, simplificadas para el mapa. |
+| `datos/externo/glottography.json` | Áreas de familias lingüísticas de Glottography (Ranacher et al. 2025), CC BY 4.0, derivadas de Asher y Moseley (2007) y de los mapas históricos citados. |
+| `datos/externo/contacto.json` | Áreas de las lenguas al contacto europeo (Asher y Moseley 2007, vía Glottography), CC BY 4.0. |
+| `datos/externo/iecor.json` | Muestras históricas de lenguas indoeuropeas de IE-CoR 1.2 (Anderson et al. 2025), CC BY 4.0. |
+| `datos/externo/pleiades.json` | Lugares antiguos de Pleiades (Ancient World Mapping Center e ISAW), CC BY 3.0: citar a Pleiades. |
+| `datos/externo/radiocarbono.json` | Dataciones por radiocarbono de PEOPLE 3000, base p3k14c (Bird et al. 2022), agregadas en celdas de 2 grados; citar a sus autores. |
+| `datos/externo/dplace.json` | Sociedades del Atlas Etnográfico en D-PLACE (Kirby et al. 2016), CC BY 4.0. |
+| `datos/externo/acnur.json` | Refugiados y solicitantes de asilo por país de origen y de asilo, del Refugee Data Finder de ACNUR, CC BY 4.0. |
+| `datos/externo/banco-mundial.json` | Indicadores del Banco Mundial (World Development Indicators): población nacida en otro país y comercio en % del PIB, CC BY 4.0. |
+| `datos/externo/rutas-maritimas.json` | Rutas marítimas mundiales de Benden (2022), Zenodo 10.5281/zenodo.6361763, CC BY 4.0 con exclusión de Statista. |
 | `datos/lenguas/arbol.json` | Árbol de clasificación de las lenguas habladas según Glottolog 5.4 (Hammarström, Forkel, Haspelmath y Bank; CLDF v5.4, CC BY 4.0): de cada familia a sus ramas y lenguas. Selección, grupos de lenguas aisladas, no clasificadas y no atestiguadas; traducción de nombres, del proyecto. Generado por scripts/lenguas/habladas.py. |
 
 ## Archivos mixtos
@@ -68,6 +78,8 @@ Reúne material de varias clases: véase la nota.
 | `datos/mapa-capas.json` | Capa de religiones del mapa: áreas aproximadas del proyecto (CC BY 4.0) recortadas con la costa de Natural Earth (dominio público). |
 | `datos/lenguas/escrituras-mapa.json` | Áreas aproximadas de los sistemas de escritura para el mapa de lenguas: obra del proyecto (CC BY 4.0) recortada con la costa de Natural Earth (dominio público). Generado por scripts/mapa/datos.py. |
 | `datos/interlineal.json` | Lecturas palabra por palabra. Los versículos en ge’ez usan la transcripción de Jerabek (NO COMERCIAL); los avésticos, la de Peterson (CC BY 4.0); los lemas hebreos, Open Scriptures Hebrew Bible (CC BY 4.0). Glosas y análisis del proyecto. |
+| `datos/externo/comercio.json` | Exportaciones de bienes entre grandes economías según UN Comtrade (Naciones Unidas): datos oficiales de libre consulta que se reproducen resumidos y con cita, según las condiciones de uso de UN Comtrade. |
+| `mapa/` | Mapa «El mundo en el tiempo»: página y código del proyecto (CC BY 4.0) con los datos del atlas y las capas externas de datos/externo/, cada una con su licencia. |
 
 ## Dominio público o CC0
 
@@ -94,6 +106,7 @@ Dominio público o CC0: sin restricciones.
 | `datos/moderno/independencias.json` | Independencias y fechas nacionales de los países desde 1760, del campo «Independence» del World Factbook de la CIA (dominio público; copia abierta factbook.json, CC0). Las frases en español las genera scripts/moderno/independencias.py. |
 | `datos/moderno/coldat.json` | Díadas país-potencia del Colonial Dates Dataset (COLDAT) de Bastian Becker, versión 3 (Harvard Dataverse, doi:10.7910/DVN/T9SDEW), CC0 1.0. Generado por scripts/moderno/coldat.py. |
 | `datos/mapa-base.json` | Contornos de tierra derivados de Natural Earth (dominio público); tierras emergidas del tiempo profundo calculadas con el relieve ETOPO5 de la NOAA (dominio público), en la copia a 20 minutos de arco del proyecto matplotlib/basemap. Los contornos de los hielos glaciales y del Sahara verde son esquemas del proyecto (CC BY 4.0), según la bibliografía citada en scripts/mapa/clima.py. |
+| `datos/externo/paises-natural-earth.json` | Países de Natural Earth (Admin 0, 1:110m), dominio público, proyectados. |
 | `img/cuerpo/` | Ilustraciones de los sistemas del cuerpo humano: las creó el autor con ChatGPT; son de dominio público. |
 | `img/caminos/` | Ilustraciones de los caminos para curiosos: las creó el autor con ChatGPT; son de dominio público. |
 | `img/fichas/` | Diagramas de las fichas explicativas: los preparó el autor; son de dominio público. Los datos que citan llevan su fuente en la propia imagen. |
@@ -225,3 +238,6 @@ CC BY 4.0 (obra del proyecto): uso libre, incluso comercial, citando la autoría
 | `datos/lenguas/vocabulario.json` | Vocabularios controlados de los datos de lenguas. |
 | `datos/licencias.json` | Este mismo inventario. |
 | `scripts/` | Código del proyecto. |
+| `datos/lugares.json` | Lugares para situar en el mapa los hitos de los capítulos: nombres y coordenadas aproximadas preparados por el proyecto. |
+| `datos/externo/centros.json` | Centros del conocimiento seleccionados en la propuesta de cartografía del autor, con su fuente en cada elemento. |
+| `datos/externo/rutas-comercio.json` | Redes de comercio esquemáticas de la propuesta de cartografía del autor, con su fuente en cada elemento. |

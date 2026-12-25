@@ -1,5 +1,14 @@
 # Registro de cambios
 
+## v4.0.37 · 2026-12-25 · El mapa general «El mundo en el tiempo»
+
+- Página nueva /mapa/, «El mundo en el tiempo», a partir de la propuesta de cartografía del autor. Abre en el presente con solo el mapa político; al encender capas y mover el tiempo aparecen las fronteras de 3400 a. C. a hoy, las lenguas, las religiones, las escrituras, las migraciones, el comercio, el clima y los hitos de todos los capítulos. Es solo para computadora, con cuatro tamaños de pantalla (de pequeña a muy grande).
+- El mapa se genera desde los datos del atlas en cada versión: los 349 hitos y las 89 rutas del mapa, los 304 territorios, los temas del mapa, los grandes recorridos, los quince capítulos con hitos, los cruces entre disciplinas y el mundo moderno. Lo que entra en el atlas entra en el mapa.
+- Capas externas nuevas para equilibrar el mapa y para el presente: las 1.291 sociedades del Atlas Etnográfico (D-PLACE), los refugiados por origen y destino de 1990 a 2024 (ACNUR), la población nacida en otro país y el comercio en % del PIB (Banco Mundial), el comercio entre grandes economías (UN Comtrade) y las rutas marítimas actuales. Se conservan las de la propuesta: Cliopatria, Glottography, Glottolog, IE-CoR, Pleiades y el radiocarbono.
+- El tiempo es gradual: los hielos, el Sahara verde, el mar y los imperios crecen y menguan poco a poco; las rutas se dibujan a medida que avanzan; entre dos cortes de fronteras el mapa funde uno con otro; las cifras se interpolan entre los años con dato.
+- Lo local aparece al acercar el mapa. Las religiones, las lenguas y las escrituras se dibujan con bordes difusos. Cada capa muestra su reparto por regiones y avisa de dónde faltan datos.
+- La puerta «El mundo en el tiempo» de la portada lleva ahora a este mapa.
+
 ## v4.0.36 · 2026-12-25 · El buscador lee también los textos de la Biblioteca
 
 - El buscador busca ahora en el texto completo de las obras de la Biblioteca (unos 55.000 versículos y pasajes de 194 libros, en sus traducciones). Primero salen las fichas, los capítulos, las historias y todo lo desarrollado en el atlas; debajo, «También está en los textos de la Biblioteca».

@@ -901,6 +901,70 @@
    "clase": "cc-by",
    "nota": "Lenguas habladas (australia) según Glottolog 5.4 (Hammarström, Forkel, Haspelmath y Bank; CLDF v5.4, CC BY 4.0): nombre, rama, punto de referencia, estado de peligro y años de documentación. Selección, agrupación por ramas y traducción de nombres, del proyecto. Generado por scripts/lenguas/habladas.py."
   },
+  "datos/lugares.json": {
+   "clase": "proyecto",
+   "nota": "Lugares para situar en el mapa los hitos de los capítulos: nombres y coordenadas aproximadas preparados por el proyecto."
+  },
+  "datos/externo/cliopatria/": {
+   "clase": "cc-by",
+   "nota": "Fronteras históricas de Cliopatria alineado v1.2 (Bennett, Mutch et al. 2025; GIS Center, UC Merced Library 2026), CC BY 4.0, simplificadas para el mapa."
+  },
+  "datos/externo/paises-natural-earth.json": {
+   "clase": "dp",
+   "nota": "Países de Natural Earth (Admin 0, 1:110m), dominio público, proyectados."
+  },
+  "datos/externo/glottography.json": {
+   "clase": "cc-by",
+   "nota": "Áreas de familias lingüísticas de Glottography (Ranacher et al. 2025), CC BY 4.0, derivadas de Asher y Moseley (2007) y de los mapas históricos citados."
+  },
+  "datos/externo/contacto.json": {
+   "clase": "cc-by",
+   "nota": "Áreas de las lenguas al contacto europeo (Asher y Moseley 2007, vía Glottography), CC BY 4.0."
+  },
+  "datos/externo/iecor.json": {
+   "clase": "cc-by",
+   "nota": "Muestras históricas de lenguas indoeuropeas de IE-CoR 1.2 (Anderson et al. 2025), CC BY 4.0."
+  },
+  "datos/externo/pleiades.json": {
+   "clase": "cc-by",
+   "nota": "Lugares antiguos de Pleiades (Ancient World Mapping Center e ISAW), CC BY 3.0: citar a Pleiades."
+  },
+  "datos/externo/radiocarbono.json": {
+   "clase": "cc-by",
+   "nota": "Dataciones por radiocarbono de PEOPLE 3000, base p3k14c (Bird et al. 2022), agregadas en celdas de 2 grados; citar a sus autores."
+  },
+  "datos/externo/centros.json": {
+   "clase": "proyecto",
+   "nota": "Centros del conocimiento seleccionados en la propuesta de cartografía del autor, con su fuente en cada elemento."
+  },
+  "datos/externo/rutas-comercio.json": {
+   "clase": "proyecto",
+   "nota": "Redes de comercio esquemáticas de la propuesta de cartografía del autor, con su fuente en cada elemento."
+  },
+  "datos/externo/dplace.json": {
+   "clase": "cc-by",
+   "nota": "Sociedades del Atlas Etnográfico en D-PLACE (Kirby et al. 2016), CC BY 4.0."
+  },
+  "datos/externo/acnur.json": {
+   "clase": "cc-by",
+   "nota": "Refugiados y solicitantes de asilo por país de origen y de asilo, del Refugee Data Finder de ACNUR, CC BY 4.0."
+  },
+  "datos/externo/banco-mundial.json": {
+   "clase": "cc-by",
+   "nota": "Indicadores del Banco Mundial (World Development Indicators): población nacida en otro país y comercio en % del PIB, CC BY 4.0."
+  },
+  "datos/externo/comercio.json": {
+   "clase": "mixto",
+   "nota": "Exportaciones de bienes entre grandes economías según UN Comtrade (Naciones Unidas): datos oficiales de libre consulta que se reproducen resumidos y con cita, según las condiciones de uso de UN Comtrade."
+  },
+  "datos/externo/rutas-maritimas.json": {
+   "clase": "cc-by",
+   "nota": "Rutas marítimas mundiales de Benden (2022), Zenodo 10.5281/zenodo.6361763, CC BY 4.0 con exclusión de Statista."
+  },
+  "mapa/": {
+   "clase": "mixto",
+   "nota": "Mapa «El mundo en el tiempo»: página y código del proyecto (CC BY 4.0) con los datos del atlas y las capas externas de datos/externo/, cada una con su licencia."
+  },
   "img/cuerpo/": {
    "clase": "dp",
    "nota": "Ilustraciones de los sistemas del cuerpo humano: las creó el autor con ChatGPT; son de dominio público."

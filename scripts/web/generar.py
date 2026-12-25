@@ -15,7 +15,7 @@ BASE = 'https://concordancia.ernestocisneros.art'
 SITIO = 'Atlas Comparado de las Culturas'
 AUTOR = 'Ernesto Cisneros Cino'
 MESES = {m: i + 1 for i, m in enumerate('enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre'.split())}
-GENERADAS = ['profesores', 'caminos', 'fichas', 'fuentes', 'pensamiento', 'textos', 'palabras', 'acerca', 'buscar', 'lenguas', 'musica', 'arte', 'arquitectura', 'artes', 'ciencia', 'ciencias', 'clima', 'quimica', 'estrellas', 'poblaciones', 'medicina', 'vida', 'tecnologia', 'computacion', 'programacion', 'ia']
+GENERADAS = ['mapa', 'profesores', 'caminos', 'fichas', 'fuentes', 'pensamiento', 'textos', 'palabras', 'acerca', 'buscar', 'lenguas', 'musica', 'arte', 'arquitectura', 'artes', 'ciencia', 'ciencias', 'clima', 'quimica', 'estrellas', 'poblaciones', 'medicina', 'vida', 'tecnologia', 'computacion', 'programacion', 'ia']
 
 def leer(p): return open(os.path.join(RAIZ, p), encoding='utf-8').read()
 def jl(p): return json.loads(leer(p))
@@ -1727,7 +1727,7 @@ SALIDA['sorpresa.json'] = json.dumps({'v': VERSION, 'd': _SORP}, ensure_ascii=Fa
 _fl = '%d de %s de %s' % (int(FECHA[8:]), MESES[int(FECHA[5:7]) - 1], FECHA[:4])
 _PUERTAS = [
     ('caminos', '/caminos/', 'Quiero pasear', 'Caminos cortos, paso a paso, para curiosos: de qué está hecha la madera, el primer dios, el mapa del más allá…'),
-    ('mapa', '/atlas/#mundo', 'El mundo en el tiempo', 'Un mapa que recorre 315.000 años de historia humana, de los primeros pobladores a hoy.'),
+    ('mapa', '/mapa/', 'El mundo en el tiempo', 'El mapa del mundo de hoy. Enciende capas y mueve el tiempo: 315.000 años de fronteras, lenguas, religiones, migraciones, comercio y clima. Para pantalla de computadora.'),
     ('biblioteca', '/profesores/', 'Soy profesor', 'Cómo está hecho el atlas, qué es fiable, qué se discute y cómo usarlo en clase.'),
 ]
 _AREAS = [('pensamiento', '/atlas/', 'Creencias, mitos y pensamiento', 'Fichas, fuentes, escuelas y la Biblioteca'),
@@ -1865,7 +1865,7 @@ _prof = f'''<h1>Para profesores</h1>
 <li><b>Los <a href="../caminos/">caminos para curiosos</a></b> son lecturas guiadas de pocas etapas, con preguntas para pensar al final: sirven como actividad de una sesión.</li>
 <li><b>Las <a href="../fichas/">fichas temáticas</a></b> ponen lado a lado lo que dicen distintas fuentes sobre un mismo tema (el diluvio, la creación, el destino): buen material para comparar y debatir.</li>
 <li><b>Las líneas del tiempo</b> de <a href="../artes/">las artes</a>, <a href="../ciencias/">las ciencias</a> y <a href="../vida/">la vida</a> muestran lo que ocurría a la vez en distintas zonas del mundo. Los cruces entre disciplinas invitan a buscar conexiones.</li>
-<li><b>El <a href="../atlas/#mundo">mapa del mundo en el tiempo</a></b> permite situar cualquier tema en su época y su lugar.</li>
+<li><b>El <a href="../mapa/">mapa del mundo en el tiempo</a></b> permite situar cualquier tema en su época y su lugar, con capas que se encienden y se apagan (para pantalla de computadora; en el teléfono, el <a href="../atlas/#mundo">mapa de la sala</a>).</li>
 <li><b>Las fichas «Para entender»</b> explican conceptos (qué es un elemento, cómo se fecha una mezcla genética, cómo se leen las probabilidades en salud) con cifras y fuentes.</li>
 <li>El botón <b>«Índice»</b> permite guardar marcadores y copiar el enlace exacto de cualquier punto para compartirlo con la clase.</li>
 </ul>
@@ -2045,6 +2045,12 @@ SALIDA['llms-full.txt'] = '\n'.join(F_) + '\n'
 # ---------- estadísticas ----------
 # Cloudflare Web Analytics (sin cookies, según Cloudflare; ver «Acerca de → Privacidad»). Se añade a cada página
 # antes de </body>; para quitarlo de todo el sitio basta con dejar CF_BEACON vacío y regenerar.
+# el mapa «El mundo en el tiempo» (/mapa/): datos del atlas y capas externas (scripts/web/mapa.py)
+sys.path.insert(0, os.path.join(RAIZ, 'scripts', 'web'))
+import mapa as _mapa
+_mo, _ms = _mapa.construir(VERSION, '%d de %s de %s' % (int(FECHA[8:]), MESES[int(FECHA[5:7]) - 1], FECHA[:4]))
+SALIDA.update(_mo)
+PAGINAS.append(('mapa/', '0.8'))
 # la guía (índice fijo y memoria de navegación) en todas las páginas
 def con_guia(txt):
     if '</body>' not in txt or '/js/guia.js' in txt: return txt

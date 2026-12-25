@@ -5,7 +5,7 @@
 **Documento de planificación estratégica y metodológica. Aprobado en diciembre de 2026 (versión 0.9.38).**
 **Punto de partida: versión 0.9.37.**
 
-## Estado de las fases (versión 4.0.36, 25 de diciembre de 2026)
+## Estado de las fases (versión 4.0.37, 25 de diciembre de 2026)
 
 | Fase | Versiones | Estado |
 |---|---|---|
@@ -296,6 +296,15 @@ Aprobado el 25 de diciembre de 2026, a propuesta del autor: un intento de mapear
 Nada de esta fase sustituye la atención médica profesional. Toda la fase queda marcada como pendiente de revisión por profesionales cualificados hasta que la haya.
 
 ---
+
+### El mapa general (4.0.37, a propuesta del autor)
+
+- [x] `/mapa/`, «El mundo en el tiempo»: abre en el presente con solo el mapa político; las demás capas se encienden y el tiempo se recorre con la barra o con «Reproducir». Solo para computadora, con cuatro tamaños de pantalla.
+- [x] Se genera desde `datos/` en cada versión: los 349 hitos y las 89 rutas del mapa del atlas, los territorios, los temas del mapa, los grandes recorridos, los quince capítulos con hitos, los cruces, el mundo moderno, las escrituras, las religiones y las lenguas.
+- [x] Capas externas en `datos/externo/`: las de la propuesta del autor (Cliopatria, Glottography, Pleiades, radiocarbono…) y nuevas para equilibrar y para el presente: D-PLACE, ACNUR, Banco Mundial, UN Comtrade y rutas marítimas.
+- [x] Aparición gradual (procesos largos, rutas que crecen, cifras interpoladas), lo local solo de cerca, bordes difusos en religiones y lenguas, reparto por regiones de cada capa y aviso de los vacíos.
+- [ ] Situar uno a uno los hitos de los capítulos que hoy aparecen solo en su región (unos doscientos) o en su país.
+- [ ] Más fuentes para África, Asia oriental, América y Oceanía antiguas (yacimientos, ciudades históricas).
 
 ### Navegación (4.0.34, a propuesta del autor)
 

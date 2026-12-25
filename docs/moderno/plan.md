@@ -1,6 +1,6 @@
 # El mundo moderno: plan del capítulo (serie 0.9)
 
-Versión 4.0.36 · 25 de diciembre de 2026
+Versión 4.0.37 · 25 de diciembre de 2026
 
 ## Por qué un capítulo propio
 
@@ -161,6 +161,7 @@ Desde la Revolución industrial los acontecimientos se multiplican (revoluciones
 | 141 | 4.0.34 | Navegación: portada, índice y memoria |
 | 142 | 4.0.35 | Ficha de María Magdalena |
 | 143 | 4.0.36 | Buscador: texto completo de la Biblioteca |
+| 144 | 4.0.37 | Mapa general «El mundo en el tiempo» |
 | más adelante | hecho | Los dos temas transversales del cierre, matemáticas y dinero (0.9.30 a 0.9.35) |
 
 ## Etapas de la línea del tiempo (0.9.1)

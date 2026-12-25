@@ -27,7 +27,7 @@ ESTILO = (['atlas/index.html', 'README.md', 'AGENTS.md', 'CONTRIBUTING.md', 'MET
           + sorted(glob.glob(os.path.join(RAIZ, 'docs', '**', '*.md'), recursive=True))
           + sorted(glob.glob(os.path.join(RAIZ, 'datos', '**', '*.json'), recursive=True)))
 # Generados a partir de otros archivos o copiados de fuentes externas sin traducir: se revisan en su origen.
-NO_ESTILO = ('datos/lenguas/habladas/', 'datos/moderno/fronteras/', 'datos/moderno/paises.json', 'datos/interlineal.json',
+NO_ESTILO = ('datos/externo/', 'datos/lenguas/habladas/', 'datos/moderno/fronteras/', 'datos/moderno/paises.json', 'datos/interlineal.json',
              'datos/figuras.json', 'datos/licencias.json', 'datos/moderno/patrimonio.json', 'datos/filas.csv')
 # Las citas literales entre comillas latinas se respetan tal como las publicó su editor: no se miran.
 CITA = re.compile(r'«[^«»]*»')

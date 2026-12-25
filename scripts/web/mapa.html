@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#111c17">
+<title>El mundo en el tiempo · mapa · Atlas Comparado de las Culturas</title>
+<meta name="description" content="Mapa del mundo en el tiempo del Atlas Comparado de las Culturas: hoy, un mapa político; al encender capas y mover el tiempo, las fronteras, las lenguas, las religiones, las migraciones, el comercio, el clima y los hitos de todos los capítulos, con sus fuentes.">
+<link rel="canonical" href="https://concordancia.ernestocisneros.art/mapa/">
+<style>
+:root{color-scheme:dark;--u:1;--bg:#101814;--panel:#151f1a;--line:#334338;--gold:#d2b477;--ink:#e8ddc4;--sub:#9faf9f;--muted:#809283}
+html{font-size:calc(var(--u)*14px)}*{box-sizing:border-box}html,body{width:100%;height:100%;margin:0;background:var(--bg);color:var(--ink);overflow:hidden;font-family:Georgia,'Times New Roman',serif}
+button,input,select{font:inherit}button,select,summary,input[type=range]{cursor:pointer}
+button{border:1px solid var(--line);color:var(--ink);background:#1d2b22;border-radius:.5rem;padding:.55rem .85rem;font:.85rem system-ui,sans-serif}button:hover{background:#2a3b2f;border-color:var(--gold)}
+button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible,canvas:focus-visible{outline:2px solid var(--gold);outline-offset:3px}button[aria-pressed=true]{background:#d3b87b;color:#18251b;border-color:#d3b87b}
+a{color:var(--gold);text-underline-offset:3px}input[type=checkbox],input[type=range]{accent-color:var(--gold)}
+input[type=search],input[type=number],select{color:var(--ink);background:#0e1914;border:1px solid #3c5141;border-radius:.5rem;padding:.55rem .7rem;font:.9rem system-ui,sans-serif;min-width:0}
+h1,h2,h3,p{margin:0}
+#app{height:100dvh;display:grid;grid-template-rows:auto minmax(0,1fr) auto}
+header{padding:.75rem 1.4rem;display:flex;gap:1rem;align-items:center;border-bottom:1px solid var(--line);background:linear-gradient(90deg,#17261c,#101814 72%)}
+.heading{min-width:0;flex:1}header h1{font-weight:normal;font-size:1.85rem;line-height:1.1}header .eyebrow{font:.72rem system-ui,sans-serif;text-transform:uppercase;letter-spacing:.16em;color:var(--gold);margin-bottom:.25rem}
+header .eyebrow a{color:var(--gold);text-decoration:none}header .eyebrow a:hover{text-decoration:underline}.version{font:.72rem system-ui;color:#adc1a5;margin-left:.4rem;letter-spacing:.04em;text-transform:none}
+header .actions{display:flex;gap:.5rem;align-items:center}.actions label{font:.78rem system-ui;color:var(--sub);display:flex;gap:.4rem;align-items:center}.actions select{padding:.4rem .5rem;font-size:.8rem}
+.workspace{display:grid;grid-template-columns:22rem minmax(0,1fr);min-height:0}
+.sidebar{background:var(--panel);border-right:1px solid var(--line);min-width:0;display:flex;flex-direction:column;min-height:0;position:relative}
+.sideTop{padding:1rem 1rem .7rem;border-bottom:1px solid var(--line)}.sideTop h2{font-size:1.3rem;font-weight:normal;display:flex;justify-content:space-between;align-items:center}
+.counter{background:#23382c;border:1px solid #3e5947;color:#cfdbca;border-radius:99px;font:.75rem system-ui;padding:.2rem .5rem}.searchbox{margin-top:.8rem}.searchbox input{width:100%}
+.microActions{display:flex;gap:.4rem;margin-top:.6rem}.microActions button{font-size:.75rem;flex:1;padding:.45rem .2rem}
+#layers{overflow:auto;flex:1;padding:.5rem .6rem 1rem;scrollbar-width:thin;scrollbar-color:#4b5b4d transparent}
+.category{font:.7rem system-ui;color:#98a997;text-transform:uppercase;letter-spacing:.13em;padding:.9rem .5rem .4rem;display:flex;justify-content:space-between;align-items:center}
+.category button{font-size:.65rem;padding:.15rem .4rem;letter-spacing:0;text-transform:none}
+.layer{padding:.45rem .5rem;border:1px solid transparent;border-radius:.5rem;margin-bottom:2px}.layer.active{background:#1d2d23;border-color:#384e3d}
+.layer-line{display:flex;align-items:center;gap:.5rem}.layer-line label{cursor:pointer;flex:1;display:flex;align-items:center;gap:.6rem;font-size:.98rem;line-height:1.2;min-width:0}.layer-line input{width:1.05rem;height:1.05rem;flex-shrink:0;margin:0}
+.sw{width:.8rem;height:.8rem;border-radius:50%;flex:none;box-shadow:0 0 6px #0005}.sw.area{border-radius:.2rem}.sw.route{height:.25rem;width:1.1rem;border-radius:2px}
+.layer-count{font:.7rem system-ui;color:#9baf9d;min-width:2rem;text-align:right;white-space:nowrap}
+.more{display:none;margin:.45rem 0 .1rem 1.65rem;font:.72rem/1.4 system-ui;color:#92a697}.active .more{display:block}.more .op{display:flex;gap:.5rem;align-items:center;margin-bottom:.3rem}.more .op input{flex:1;min-width:0;height:4px}
+.cov{display:flex;height:.4rem;border-radius:2px;overflow:hidden;margin:.35rem 0 .15rem;background:#0b1410}.cov i{display:block;height:100%}.covl{display:flex;flex-wrap:wrap;gap:.1rem .5rem;font-size:.65rem;color:#8ea08f}.covl b{font-weight:normal;color:#c7d3c2}
+.zoomhint{color:#e3c98d}
+.sideBottom{padding:.7rem 1rem;border-top:1px solid var(--line);font:.75rem/1.5 system-ui;color:#90a294}.sideBottom button{background:none;border:0;padding:0;color:var(--gold);text-decoration:underline;font-size:.75rem}
+.mapStage{position:relative;min-width:0;min-height:0;background:#0b1714;overflow:hidden}
+#map{width:100%;height:100%;display:block;touch-action:none;outline:0;cursor:grab}#map.dragging{cursor:grabbing}
+.mapTop{position:absolute;top:.9rem;left:1rem;display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;max-width:calc(100% - 6rem);pointer-events:none}
+.pill{font:.78rem system-ui;padding:.45rem .7rem;background:#11231bdc;border:1px solid #3d5844;border-radius:999px;color:#c7d1bd;backdrop-filter:blur(9px)}.pill.gold{color:#dfc995;border-color:#9f885166;background:#201f18e8}.mapTop button{pointer-events:auto;font-size:.78rem;padding:.4rem .7rem;border-radius:999px}
+.mapControls{position:absolute;right:1rem;top:.9rem;display:grid;gap:.45rem}.mapControls button{font:1.4rem/1 system-ui;width:2.7rem;height:2.7rem;padding:0;display:grid;place-items:center;background:#14241de8}.mapControls small{font:.7rem system-ui;text-align:center;background:#14241de8;padding:.25rem;border-radius:.3rem}
+.legend{position:absolute;bottom:1.1rem;left:1rem;max-width:min(34rem,60%);max-height:40%;overflow:auto;padding:.7rem .85rem;border:1px solid #3b5140;background:#13231ce6;border-radius:.6rem;backdrop-filter:blur(8px)}
+.legend h3{font:.7rem system-ui;text-transform:uppercase;letter-spacing:.12em;color:#b9c7b5;margin-bottom:.45rem;display:flex;justify-content:space-between;gap:1rem}.legend h3 button{font-size:.65rem;padding:.1rem .4rem;text-transform:none;letter-spacing:0}
+.legend.closed .legendBody{display:none}.legendItems{display:flex;flex-wrap:wrap;gap:.35rem .8rem}.legendItem{display:flex;align-items:center;gap:.35rem;font:.75rem system-ui;color:#d5dbcd}
+.ramp{display:block;height:.55rem;border-radius:2px;margin:.25rem 0 .1rem;min-width:12rem}.rampL{display:flex;justify-content:space-between;font:.65rem system-ui;color:#a9b8a6}
+.gap{font:.72rem/1.45 system-ui;color:#d8c48f;margin-top:.5rem}
+.attribution{position:absolute;bottom:.2rem;right:.6rem;font:.62rem system-ui;color:#778d7e;pointer-events:none;max-width:60%;text-align:right}
+.featureCard{position:absolute;right:1.1rem;bottom:1.6rem;width:min(26rem,calc(100% - 2rem));background:#17271ff5;border:1px solid #4a5e4c;border-radius:.8rem;box-shadow:0 14px 45px #0008;max-height:68%;overflow:auto;padding:1rem 1.1rem 1.1rem;display:none;z-index:3;scrollbar-width:thin}
+.featureCard.open{display:block}.featureCard .close{position:absolute;top:.5rem;right:.5rem;border:none;background:transparent;font-size:1.4rem;padding:.1rem .4rem;color:var(--sub)}
+.featureLayer{font:.7rem system-ui;letter-spacing:.1em;text-transform:uppercase;margin-bottom:.6rem;padding-right:1.5rem}.featureCard h2{font-weight:normal;font-size:1.6rem;line-height:1.12;padding-right:1rem;margin-bottom:.55rem}
+.meta{font:.78rem/1.45 system-ui;color:#c9bc97;margin-bottom:.8rem}.featureCard p{font:.98rem/1.55 Georgia,serif;color:#dedac8}.featureCard h3{font:.7rem system-ui;text-transform:uppercase;letter-spacing:.1em;color:#b1c2ae;margin:1rem 0 .4rem}
+.featureCard ul{margin:0;padding-left:1rem;font:.85rem/1.4 system-ui}.featureCard li{margin:.35rem 0}.notice{font:.72rem/1.45 system-ui;color:#abb8a6;margin-top:.7rem;overflow-wrap:anywhere}.open-atlas{display:inline-block;margin-top:.8rem;font:.85rem system-ui}
+#nearby button{display:block;margin:.3rem 0;text-align:left;font-size:.8rem;width:100%}
+#tooltip{display:none;position:absolute;z-index:5;pointer-events:none;font:.78rem/1.38 system-ui;max-width:20rem;color:#f0e3ca;background:#15241eeb;border:1px solid #59634a;padding:.5rem .65rem;border-radius:.5rem}
+.timeline{background:#17231b;border-top:1px solid var(--line);padding:.8rem 10rem .75rem 1.4rem;display:grid;gap:.5rem}
+.timelineTop{display:flex;align-items:center;gap:.65rem;flex-wrap:wrap}.timelineTop .label{font-size:1.15rem;color:var(--gold)}
+.timeMode{display:flex;gap:.35rem}.timeMode button{font-size:.78rem;padding:.4rem .65rem}#yearInput{width:8rem}#readYear{font-size:1.15rem;color:#f1ddac;min-width:8rem}
+.timeHint{font:.75rem/1.4 system-ui;color:#b2bdad;flex:1;min-width:16rem}.timeHint b{color:#dfc995;font-weight:normal}
+.timeSlider input{width:100%;height:.5rem;margin:.15rem 0}.timeLabels{display:flex;justify-content:space-between;gap:.4rem}.timeLabels button{background:none;border:0;color:#aebda9;padding:.1rem 0;font-size:.72rem}.timeLabels button:hover{color:var(--gold);text-decoration:underline}
+.results{position:absolute;top:6.2rem;left:.6rem;z-index:7;width:calc(100% - 1.2rem);max-height:65%;overflow:auto;display:none;background:#15241df7;border:1px solid #4a6250;border-radius:.6rem;padding:.45rem;box-shadow:0 12px 40px #0008}.results.open{display:block}
+.results button{display:block;text-align:left;width:100%;border:0;border-radius:.35rem;background:none;margin:2px 0;font-size:.88rem}.results button:hover{background:#263d2b}.results small{display:block;font-size:.7rem;color:#a3b5a0;margin-top:.2rem}.results p{padding:.6rem;font:.85rem system-ui;color:var(--sub)}
+dialog{background:#17271f;color:var(--ink);border:1px solid #59705b;border-radius:.8rem;padding:1.6rem;width:min(48rem,calc(100vw - 2rem));max-height:85dvh;overflow:auto}dialog::backdrop{background:#06100bc9}
+dialog h2{font-weight:normal;font-size:1.9rem;margin:0 0 .8rem}dialog h3{font-size:1.15rem;margin-top:1.2rem}dialog p,dialog li{font:.95rem/1.55 system-ui;color:#cbd4c6;margin:.5rem 0}dialog .close{float:right}
+#toast{position:fixed;z-index:20;bottom:1.2rem;left:50%;transform:translateX(-50%);padding:.7rem 1.1rem;border:1px solid #b69e63;border-radius:.5rem;background:#273729;color:#f6e8c1;font:.85rem system-ui;opacity:0;pointer-events:none;transition:opacity .2s}#toast.show{opacity:1}
+#movil{display:none;position:fixed;inset:0;z-index:50;background:#101814;color:var(--ink);padding:2rem;place-items:center;text-align:center;font:1rem/1.6 system-ui}
+#movil h1{font:normal 1.6rem Georgia,serif;margin-bottom:1rem;color:#f1ddac}#movil p{max-width:32rem;margin:0 auto 1rem}
+html.solo-pc #movil{display:grid}html.solo-pc #app{display:none}
+#carga{position:absolute;inset:0;display:grid;place-items:center;font:.9rem system-ui;color:var(--sub);pointer-events:none}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div id="movil" role="alert"><div><h1>Este mapa es para la pantalla de una computadora</h1><p>«El mundo en el tiempo» dibuja miles de datos a la vez y necesita una pantalla grande, un ratón o un panel táctil y una ventana de al menos 1000 píxeles de ancho.</p><p>En el teléfono puedes usar el <a href="/atlas/#mundo">mapa de la sala del atlas</a> o volver a la <a href="/">portada</a>.</p><p id="movilVentana" hidden>Si estás en una computadora, agranda la ventana del navegador.</p></div></div>
+<div id="app">
+<header><div class="heading"><div class="eyebrow"><a href="/">Atlas Comparado de las Culturas</a><span class="version">v{{VERSION}}</span> · <a href="/atlas/">ir a la sala del atlas</a></div><h1>El mundo en el tiempo</h1></div>
+<div class="actions"><label>Pantalla <select id="tam" aria-label="Tamaño de la pantalla"><option value="auto">automático</option><option value="p">pequeña</option><option value="m">mediana</option><option value="g">grande</option><option value="mg">muy grande</option></select></label><button id="help">Fuentes y método</button><button id="share">Copiar enlace a esta vista</button><button id="full">Pantalla completa</button></div></header>
+<main class="workspace">
+<aside class="sidebar" id="sidebar" aria-label="Capas del mapa">
+<div class="sideTop"><h2>Capas <span class="counter" id="counter">1</span></h2><div class="searchbox"><input type="search" id="search" placeholder="Buscar un lugar, un hito, una lengua…" aria-label="Buscar en el mapa" autocomplete="off"></div>
+<div class="microActions"><button id="noneLayers">Apagar todas</button><button id="reset">Volver al inicio</button></div></div>
+<div id="layers"></div>
+<div id="results" class="results" aria-label="Resultados de la búsqueda"></div>
+<div class="sideBottom"><strong>Donde no hay datos, faltan datos.</strong> Un vacío del mapa es un vacío de las fuentes o del atlas, no de la historia. <button id="methodLink">Fuentes y método</button></div>
+</aside>
+<section class="mapStage" id="stage" aria-label="Mapamundi">
+<canvas id="map" tabindex="0" aria-label="Mapa interactivo. Flechas para mover, más y menos para acercar, Inicio para volver a la vista del mundo."></canvas>
+<div id="carga">Cargando el mapa…</div>
+<div class="mapTop"><span class="pill gold" id="modeBadge">Hoy</span><span class="pill" id="mapCount"></span><button id="coverage" aria-pressed="false" title="Muestra dónde se concentran los datos encendidos y dónde faltan">Cobertura de los datos</button></div>
+<div class="mapControls"><button id="zoomIn" aria-label="Acercar">+</button><button id="zoomOut" aria-label="Alejar">−</button><button id="homeMap" aria-label="Vista del mundo">⌂</button><small id="scale">1×</small></div>
+<div id="tooltip" role="tooltip"></div>
+<div class="featureCard" id="feature" aria-live="polite"><button class="close" id="closeFeature" aria-label="Cerrar">×</button><div id="featureBody"></div></div>
+<div class="legend" id="legend" hidden><h3><span>En el mapa</span><button id="legendToggle" aria-expanded="true">plegar</button></h3><div class="legendBody"><div id="legendItems" class="legendItems"></div><div id="legendExtra"></div></div></div>
+<div class="attribution" id="attribution">Natural Earth · Atlas Comparado de las Culturas</div>
+</section>
+</main>
+<section class="timeline" aria-label="El tiempo">
+<div class="timelineTop"><span class="label">Tiempo</span><div class="timeMode"><button id="play" aria-pressed="false" title="Recorre el tiempo poco a poco">▶ Reproducir</button><button id="panorama" aria-pressed="false" title="Todas las épocas a la vez">Todas las épocas</button></div>
+<input type="number" min="-320000" max="2026" value="2026" id="yearInput" aria-label="Año (negativo: antes de nuestra era)"><span id="readYear">Hoy</span><span class="timeHint" id="timeHint"></span></div>
+<div class="timeSlider"><input id="range" type="range" min="0" max="1000" value="1000" aria-label="Recorrer el tiempo"></div>
+<div class="timeLabels"><button data-year="-300000">300.000 a. C.</button><button data-year="-60000">60.000 a. C.</button><button data-year="-20000">20.000 a. C.</button><button data-year="-8000">8000 a. C.</button><button data-year="-3000">3000 a. C.</button><button data-year="-1000">1000 a. C.</button><button data-year="1">1</button><button data-year="800">800</button><button data-year="1500">1500</button><button data-year="1800">1800</button><button data-year="1914">1914</button><button data-year="1945">1945</button><button data-year="1990">1990</button><button data-year="2026">Hoy</button></div>
+</section>
+</div>
+<dialog id="about"><button class="close" id="closeAbout">Cerrar ×</button><h2>Fuentes y método</h2>
+<p>Mapa «El mundo en el tiempo» del Atlas Comparado de las Culturas, versión {{VERSION}} ({{FECHA}}). Se genera en cada versión del atlas: lo que entra en el atlas (un hito, una ruta, un capítulo nuevo) entra también en el mapa.</p>
+<h3>Cómo se lee el tiempo</h3><p>Al abrir, el mapa muestra el mundo de hoy con sus fronteras. Al mover el tiempo, cada dato aparece y se apaga de forma gradual: los procesos largos (los hielos, el Sahara verde, el mar, un imperio) crecen y menguan poco a poco; las rutas se dibujan a medida que avanzan; las cifras (refugiados, comercio, migrantes) se interpolan entre los años con dato, nunca fuera de ellos. Entre dos cortes de fronteras, el mapa funde uno con otro: no es una frontera intermedia real, es una transición visual. «Todas las épocas» enseña a la vez datos de fechas distintas, que no fueron contemporáneos.</p>
+<h3>Lo local, de cerca</h3><p>Los hitos de los capítulos y los datos de un solo lugar aparecen al acercar el mapa; en la vista del mundo se ven las fronteras, las áreas, las rutas y los hitos principales del mapa del atlas, sin amontonarse.</p>
+<h3>Bordes difusos</h3><p>Las religiones, las lenguas y las escrituras se dibujan con degradado porque sus límites no son líneas: se mezclan, conviven y cambian. El degradado no mide la mezcla real.</p>
+<h3>Los vacíos</h3><p>El atlas y las fuentes externas no cubren el mundo por igual: Pleiades se centra en el Mediterráneo antiguo; el radiocarbono, en las regiones más excavadas; los capítulos del atlas, en lo que ya se ha escrito. El mapa muestra lo que hay y lo dice: cada capa enseña su reparto por continentes; el botón «Cobertura de los datos» oscurece lo que no tiene datos. Un vacío no es una ausencia de historia.</p>
+<h3>Fuentes externas</h3><ul>
+<li><a href="https://www.naturalearthdata.com/" target="_blank" rel="noopener">Natural Earth</a> (dominio público): costas, ríos, lagos y fronteras actuales.</li>
+<li><a href="https://github.com/ucmerced-giscenter/cliopatria" target="_blank" rel="noopener">Cliopatria alineado v1.2</a>, Bennett, Mutch et al. (2025), GIS Center de UC Merced (2026), CC BY 4.0: fronteras de 3400 a. C. a 1783 (42 cortes guardados; los límites son reconstrucciones). Opcional: consultar en línea los demás cortes en el servidor de la Universidad de California en Merced.</li>
+<li><a href="https://github.com/aourednik/historical-basemaps" target="_blank" rel="noopener">historical-basemaps</a>, André Ourednik, GPL-3.0: fronteras de 1783 a 2010.</li>
+<li><a href="https://glottolog.org" target="_blank" rel="noopener">Glottolog 5.4</a>, CC BY 4.0: un punto por lengua hablada. <a href="https://doi.org/10.1038/s41597-024-04319-4" target="_blank" rel="noopener">Glottography</a> (Ranacher et al. 2025), CC BY 4.0: áreas de familias, derivadas de Asher y Moseley (2007) y de mapas históricos. <a href="https://doi.org/10.1038/s41597-025-05445-3" target="_blank" rel="noopener">IE-CoR 1.2</a>, CC BY 4.0.</li>
+<li><a href="https://pleiades.stoa.org" target="_blank" rel="noopener">Pleiades</a>, CC BY 3.0: lugares del mundo antiguo.</li>
+<li><a href="https://www.p3k14c.org/" target="_blank" rel="noopener">PEOPLE 3000 · p3k14c</a> (Bird et al. 2022): dataciones por radiocarbono, agregadas.</li>
+<li><a href="https://d-place.org" target="_blank" rel="noopener">D-PLACE</a> (Kirby et al. 2016), CC BY 4.0: las 1.291 sociedades del Atlas Etnográfico, con fuerte presencia de África, Oceanía y América.</li>
+<li><a href="https://www.unhcr.org/refugee-statistics/" target="_blank" rel="noopener">ACNUR, Refugee Data Finder</a>, CC BY 4.0: refugiados y solicitantes de asilo por origen y destino, 1990–2024.</li>
+<li><a href="https://data.worldbank.org/" target="_blank" rel="noopener">Banco Mundial</a>, CC BY 4.0: población nacida en otro país (estimaciones de la ONU) y comercio en % del PIB.</li>
+<li><a href="https://comtradeplus.un.org/" target="_blank" rel="noopener">UN Comtrade</a> (Naciones Unidas): exportaciones de bienes entre grandes economías, 2000, 2010 y 2023, resumidas y citadas.</li>
+<li><a href="https://doi.org/10.5281/zenodo.6361763" target="_blank" rel="noopener">Benden (2022), Global Shipping Lanes</a>, CC BY 4.0: rutas marítimas actuales.</li>
+<li>World Factbook de la CIA (dominio público), traducido por el proyecto: religión mayoritaria, independencias, capitales.</li></ul>
+<p>Datos del atlas: CC BY 4.0. Cada ficha del mapa dice su procedencia y enlaza con su página del atlas. Los archivos están en el <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones/tree/main/datos/externo" target="_blank" rel="noopener">repositorio</a>, carpeta datos/externo.</p>
+<p>El mapa no guarda nada fuera de tu navegador: recuerda las capas y la vista en este equipo. Solo si activas la consulta en línea de Cliopatria, el navegador se conecta al servidor de esa fuente.</p>
+</dialog>
+<div id="toast" role="status"></div>
+<script>
+(function(){const pc=()=>innerWidth>=1000&&!(matchMedia('(pointer:coarse)').matches&&!matchMedia('(any-pointer:fine)').matches);const f=()=>{document.documentElement.classList.toggle('solo-pc',!pc());document.getElementById('movilVentana').hidden=!(matchMedia('(any-pointer:fine)').matches)};f();addEventListener('resize',f)})();
+(async()=>{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const V='{{VERSION}}',BASEURL='d/';
+const jget=(f)=>fetch(BASEURL+f+'.json?v='+V).then(r=>{if(!r.ok)throw Error(f);return r.json()});
+let A;try{A=await jget('atlas')}catch(e){$('carga').textContent='No se pudo cargar el mapa. Prueba a recargar la página.';return}
+const B=A.base;
+const CFG={};const ORDER=[];for(const c of A.capas){CFG[c[0]]={id:c[0],label:c[1],color:c[2],sym:c[3],cat:c[4],note:c[5],def:!!c[6],soft:!!c[7],file:c[8]};ORDER.push(c[0])}
+const FILES={glottography:['lenguas_areas'],contacto:['lenguas_contacto'],glottolog:['lenguas'],iecor:['lenguas_usos'],dplace:['sociedades'],acnur:['refugiados'],bm:['migrantes','apertura'],pleiades:['pleiades'],radiocarbono:['radiocarbono'],maritimas:['maritimas'],comercio:['comercio']};
+const NEEDNE=new Set(['migrantes','apertura','religiones_hoy']);
+const statusCodes={h:'Documentado en las fuentes',d:'Discutido o de alcance incierto',i:'Inferido o aproximado',t:'Tradición no confirmada',p:'Probable'};
+// ---- proyección Natural Earth I, la misma de los contornos del atlas
+function proj(lon,lat){const l=lon*Math.PI/180,p=lat*Math.PI/180,p2=p*p,p4=p2*p2;return[(l*(.8707-.131979*p2+p4*(-.013791+p4*(.003971*p2-.001529*p4)))+2.7355)*360,(1.3-p*(1.007226+p2*(.015085+p4*(-.044475+.028874*p2-.005916*p4))))*360]}
+// ---- estado
+const TAM={p:1,m:1.18,g:1.5,mg:2};
+let enabled=new Set(['politica']),opacity={},mode='time',year=2026,zoom=1,cx=B.w/2,cy=B.oy+B.h/2,selected=null,coverage=false,online=false,tam='auto',legendOpen=true;
+for(const k of ORDER)opacity[k]=CFG[k].sym==='area'?.75:.9;
+let w=1,h=1,dpr=1,fit=1,scale=1,uiScale=1,queued=false,hitPts=[],hitAreas=[],hitRoutes=[],rendered=new Map(),drag=null,playing=null;
+const canvas=$('map'),ctx=canvas.getContext('2d'),stage=$('stage'),soft=document.createElement('canvas'),sctx=soft.getContext('2d');
+const pathCache=new Map();function path(s){let p=pathCache.get(s);if(!p){if(pathCache.size>20000)pathCache.clear();p=new Path2D(s);pathCache.set(s,p)}return p}
+function save(){try{localStorage.setItem('atlas-mapa-v1',JSON.stringify({enabled:[...enabled],opacity,mode,year,zoom,cx,cy,coverage,online,tam,legendOpen}))}catch(_){}}
+function restore(){let x=null;try{x=location.hash.startsWith('#vista=')?JSON.parse(decodeURIComponent(location.hash.slice(7))):JSON.parse(localStorage.getItem('atlas-mapa-v1')||'null')}catch(_){}if(!x)return;
+ enabled=new Set((x.enabled||[]).filter(k=>CFG[k]));for(const k in x.opacity||{})if(CFG[k]&&isFinite(x.opacity[k]))opacity[k]=Math.max(0,Math.min(1,x.opacity[k]));mode=x.mode==='all'?'all':'time';year=Math.max(-320000,Math.min(2026,+x.year||2026));zoom=Math.max(1,Math.min(40,+x.zoom||1));if(isFinite(x.cx))cx=x.cx;if(isFinite(x.cy))cy=x.cy;coverage=!!x.coverage;online=!!x.online;tam=TAM[x.tam]?x.tam:'auto';legendOpen=x.legendOpen!==false}
+restore();
+// ---- fechas
+const fmt=n=>Math.abs(n).toLocaleString('es-ES');
+function date(n){return n==null?'sin fecha':n<0?fmt(n)+' a. C.':n===2026?'hoy':String(n)}
+function interval(o){if(o.ref)return o.ref;if(o.a==null)return 'Sin fecha';const b=o.b==null?o.a:o.b;return b===o.a?date(o.a):date(o.a)+' – '+date(b)}
+function windowFor(y){return y<-100000?40000:y<-30000?8000:y<-10000?2500:y<-4000?700:y<-1500?300:y<0?120:y<1000?80:y<1700?45:y<1900?20:8}
+const sm=t=>t<=0?0:t>=1?1:t*t*(3-2*t);
+// opacidad de un dato en el año: aparece y se apaga de forma gradual
+function alphaAt(o){if(mode==='all'||o.a==null)return 1;let a=o.a,b=o.b==null?a:o.b;if(b<a){const t=a;a=b;b=t}
+ if(o.ri!=null){const ri=Math.min(o.ri,(b-a)/2),ro=Math.min(o.ro??o.ri,(b-a)/2);if(year<a||year>b)return 0;return Math.min(sm((year-a)/ri),sm((b-year)/ro))}
+ const W=windowFor(year);
+ if(o.p){const r=Math.max(Math.min((b-a)*.12,W*1.5),W*.4);if(year<a-r||year>b+r)return 0;return year<a?sm((year-a+r)/r):year>b?sm((b+r-year)/r):1}
+ if(o.perm){return year<a-W?0:year<a?sm((year-a+W)/W):1}
+ const r=W;if(year<a-r||year>b+r)return 0;return year<a?sm((year-a+r)/r):year>b?sm((b+r-year)/r):1}
+// ---- regiones para el reparto por continentes
+const REG=[['África','#d1a54a'],['Europa','#7b8fd4'],['Asia occ. y central','#c4683e'],['Asia sur y oriental','#b2453c'],['América','#5aa36b'],['Oceanía','#4aa3b5']];
+function region(lon,lat){if(lon<-25)return 4;if(lon>110&&lat<-8||lon>130&&lat<0||lon<-150)return 5;if(lat<36&&lon<52&&lon>-20&&!(lat>29&&lon>32))return 0;if(lon<40&&lat>=36)return 1;if(lon<75)return 2;return 3}
+// ---- datos del atlas
+const ITEMS={};for(const k of ORDER)ITEMS[k]=[];
+for(const o of A.items){o.layer=o.l;if(o.r){o.kind='route';o.pts=o.r.map(p=>proj(p[0],p[1]))}else if(o.p){o.kind='area'}else{o.kind='point';o.P=proj(o.x,o.y)}(ITEMS[o.l]||(ITEMS[o.l]=[])).push(o)}
+const LOADED=new Set(),LOADING=new Map();
+const EXT={};
+async function ensure(k){const f=CFG[k].file||(NEEDNE.has(k)?null:null);const need=[];if(f)need.push(f);if(NEEDNE.has(k))need.push('pol-ne');if(k==='religiones_hoy')need.push('religiones-hoy');if(k==='lenguas_usos')need.push('iecor');
+ await Promise.all(need.map(n=>{if(LOADED.has(n))return;if(!LOADING.has(n))LOADING.set(n,jget(n).then(d=>{EXT[n]=d;LOADED.add(n);adopt(n,d)}).catch(()=>toast('No se pudo cargar una capa ('+n+').')));return LOADING.get(n)}));schedule()}
+function adopt(n,d){
+ if(n==='glottolog')ITEMS.lenguas=d.p.map(l=>({i:'gl-'+l[0],layer:'lenguas',kind:'point',t:l[1],x:l[2],y:l[3],P:proj(l[2],l[3]),fam:l[4]||l[5],a:l[7]?null:null,ext:l[7],aes:d.aes[l[6]]||'',c:'h',ref:'Glottolog 5.4 · referencia actual',dense:1,d:'Punto de referencia de la lengua en Glottolog. Familia: '+(l[4]||l[5]||'sin clasificar')+(l[5]&&l[4]?' · grupo: '+l[5]:'')+'. Estado: '+(d.aes[l[6]]||'sin dato')+(l[7]?'. Extinta hacia '+l[7]:'')+'. No es un área ni un número de hablantes.',s:[['Glottolog · '+l[1],'https://glottolog.org/resource/languoid/id/'+l[0]]],u:'/lenguas/',n:3}));
+ if(n==='iecor')ITEMS.lenguas_usos=ITEMS.lenguas_usos.filter(o=>!o.ie).concat(d.p.map(o=>({...o,layer:'lenguas_usos',kind:'point',P:proj(o.x,o.y),ie:1,t:o.title,d:o.desc,ref:o.langRef,s:[['IE-CoR 1.2 · Anderson et al. (2025), CC BY 4.0','https://doi.org/10.1038/s41597-025-05445-3']],n:3})));
+ if(n==='glottography')ITEMS.lenguas_areas=d.p.map(o=>{const a=o.a!=null?+o.a:null,b=o.b!=null?+o.b:null,cur=!o.histLang;return {i:o.id,layer:'lenguas_areas',kind:'area',p:o.path,t:o.title,g:o.group||o.title,a:cur?1950:a,b:cur?2200:b,ri:cur?25:null,ro:cur?1:null,c:o.c||'i',d:o.desc||('Área de la familia '+(o.group||o.title)+' en el atlas de Asher y Moseley (2007), vía Glottography. No es una frontera exclusiva.'),ref:cur?'Referencia mundial de 2007':(o.langRef||null),s:o.src||[['Glottography · Ranacher et al. (2025), CC BY 4.0','https://doi.org/10.5281/zenodo.15287258']],dash:o.histLang==='approx'||o.histLang==='calibration'}});
+ if(n==='contacto')ITEMS.lenguas_contacto=d.p.map(r=>({i:r[0],layer:'lenguas_contacto',kind:'area',p:r[3],t:r[1]||r[2],g:r[2]||r[1],a:null,b:null,c:'i',ref:'Referencia al contacto europeo · fechas regionales variables',d:'Lengua o familia '+(r[2]?'('+r[2]+') ':'')+'en el momento del contacto con los europeos, según Asher y Moseley (2007). La fecha cambia de una región a otra; esta capa no se mueve con el año.',s:[['Asher y Moseley (2007), vía Glottography, CC BY 4.0','https://doi.org/10.5281/zenodo.15287258']]}));
+ if(n==='dplace'){const SUB={'1':'recolección','2':'pesca','3':'caza','4':'pastoreo','5':'agricultura ocasional','6':'agricultura extensiva','7':'agricultura intensiva','8':'varias fuentes por igual'};ITEMS.sociedades=d.p.map(r=>({i:'dp-'+r[0],layer:'sociedades',kind:'point',t:r[1],x:r[2],y:r[3],P:proj(r[2],r[3]),a:r[4],b:r[4],ri:null,win:90,sub:r[6],c:'h',ref:r[4]?'Año focal de la descripción: '+r[4]:'Sin año focal',d:'Sociedad descrita en el Atlas Etnográfico de Murdock'+(r[4]?' hacia '+r[4]:'')+'. Modo de vida principal: '+(SUB[r[6]]||'sin dato')+'. La etnografía la describe en un momento: no es su origen ni su final.',s:[['D-PLACE · '+r[1],'https://d-place.org/society/'+r[0]],['Kirby et al. (2016), CC BY 4.0','https://doi.org/10.1371/journal.pone.0158391']],n:3,dot:1}))}
+ if(n==='pleiades')ITEMS.pleiades=d.p.map(p=>({i:'pl-'+p[0],layer:'pleiades',kind:'point',t:p[1],x:p[2],y:p[3],P:proj(p[2],p[3]),per:p[5],a:p[5][0]?.[0]??null,b:p[5].at(-1)?.[1]??null,c:p[4]==='rough'?'i':'h',d:(p[6]||'')+' (Descripción de Pleiades, en inglés.)',ref:p[5].length?p[5].slice(0,3).map(q=>date(q[0])+' – '+date(q[1])).join('; '):'Sin fechas',s:[['Pleiades · '+p[1],'https://pleiades.stoa.org/places/'+p[0]]],dense:1,n:3}));
+ if(n==='radiocarbono')EXT.rad=d;
+}
+// ---- política: cortes y transición
+let POL=null,POLD=new Map();
+async function polLoad(){if(!POL)POL=await jget('politica');return POL}
+function geoPath(g){if(!g)return '';const poly=g.type==='Polygon'?[g.coordinates]:g.type==='MultiPolygon'?g.coordinates:[];return poly.map(p=>p.map(r=>r.length<4?'':'M'+r.slice(0,-1).map(c=>proj(c[0],c[1]).map(n=>n.toFixed(1)).join(' ')).join('L')+'Z').join('')).join('')}
+function remoteCut(y){const q=new URLSearchParams({where:'Year='+y,outFields:'OBJECTID,Name,Type,Wikidata',outSR:'4326',maxAllowableOffset:'0.12',geometryPrecision:'3',f:'geojson'});return fetch(POL.servicio+'?'+q).then(r=>r.json()).then(d=>{if(!d.features||!d.features.length||d.exceededTransferLimit)throw Error('incompleto');return {y,p:d.features.map(o=>[o.properties.Name||'Entidad sin nombre',geoPath(o.geometry),o.properties.Wikidata,o.properties.Type]).filter(r=>r[1])}})}
+function polCortes(){if(!POL)return[];if(!online)return POL.cortes;if(!POL._on){const have=new Set(POL.cortes.map(c=>c.y));POL._on=POL.cortes.concat(POL.cliopatria_todos.filter(y=>y<1783&&!have.has(y)).map(y=>({y,f:'r-'+y,src:'Cliopatria v1.2 (CC BY 4.0), corte de '+y+', consultado en línea'}))).sort((a,b)=>a.y-b.y)}return POL._on}
+function polFile(f){if(POLD.has(f))return POLD.get(f);if(f.startsWith('r-')){const pr=remoteCut(+f.slice(2)).then(d=>{POLD.set(f,d);schedule();return d}).catch(()=>{POLD.set(f,{y:0,p:[],fail:1});toast('No se pudo consultar el corte en línea; se usa el más cercano guardado.');schedule()});POLD.set(f,pr);return pr}const pr=jget('pol-'+f).then(d=>{POLD.set(f,d);schedule();return d}).catch(()=>null);POLD.set(f,pr);return pr}
+function polCuts(){if(!POL)return[];if(mode==='all')return[[POL.cortes.find(c=>c.f==='ne'),1]];const cs=polCortes().filter(c=>!(POLD.get(c.f)||{}).fail);if(year<cs[0].y-100)return[];
+ let i=cs.findIndex(c=>c.y>year);if(i===-1)return[[cs[cs.length-1],1]];if(i===0)return[[cs[0],sm((year-cs[0].y+100)/100)]];
+ const a=cs[i-1],b=cs[i],span=b.y-a.y,fade=Math.min(span*.35,60),t=year>b.y-fade?(year-(b.y-fade))/fade:0;return t>0?[[a,1-sm(t)],[b,sm(t)]]:[[a,1]]}
+let clioOn=new Map();
+// ---- capas que cambian con los años
+function interp(series,y){if(!series||!series.length)return null;if(y<series[0][0]||y>series[series.length-1][0]+(y>=2024?6:0))return null;for(let i=0;i<series.length;i++){const [x,v]=series[i];if(x===y)return v;if(x>y){const [x0,v0]=series[i-1];return v0+(v-v0)*(y-x0)/(x-x0)}}return series[series.length-1][1]}
+function flowsAt(d,y){if(!d)return[];const ys=d.anios;if(mode==='all')y=ys[ys.length-1];if(y<ys[0]||y>ys[ys.length-1]+3)return[];let i=ys.findIndex(v=>v>=y);let y0,y1;if(i===-1||ys[i]===y){y0=y1=i===-1?ys[ys.length-1]:y}else{y0=ys[i-1]??ys[i];y1=ys[i]}
+ const m=new Map(),t=y1===y0?1:(y-y0)/(y1-y0);for(const [o,a,n] of d.f[y0]||[])m.set(o+'>'+a,[o,a,n*(1-t),0]);for(const [o,a,n] of d.f[y1]||[]){const k=o+'>'+a,v=m.get(k);if(v)v[2]+=n*t;else m.set(k,[o,a,n*t,0])}
+ return [...m.values()].filter(v=>v[2]>0&&d.c[v[0]]&&d.c[v[1]])}
+// ---- dibujo
+function toScreen(x,y){return[(x-cx)*scale+w/2,(y-cy)*scale+h/2]}function toWorld(x,y){return[(x-w/2)/scale+cx,(y-h/2)/scale+cy]}
+function pT(c=ctx){c.setTransform(dpr*scale,0,0,dpr*scale,(w/2-cx*scale)*dpr,(h/2-cy*scale)*dpr)}function sT(c=ctx){c.setTransform(dpr,0,0,dpr,0,0)}
+function hash(s){let n=0;for(const c of String(s))n=(n*31+c.charCodeAt(0))|0;return Math.abs(n)}
+function hexHue(hex){const [r,g,b]=[1,3,5].map(i=>parseInt(hex.slice(i,i+2),16)/255),mx=Math.max(r,g,b),mn=Math.min(r,g,b),d=mx-mn;if(!d)return 0;const hh=mx===r?(g-b)/d+(g<b?6:0):mx===g?(b-r)/d+2:(r-g)/d+4;return hh*60}
+function varied(k,key,spread=60,sat=48){const hs=hash(key),hu=(hexHue(CFG[k].color)+(hs%(spread*2))-spread+360)%360;return 'hsl('+hu+' '+sat+'% '+(50+(hs>>6)%20)+'%)'}
+const RELC={'Cristianismo':'#7d9ee0','Islam':'#58b27a','Hinduismo':'#e8955a','Budismo':'#e6c35c','Judaísmo':'#9fb7ff','Sintoísmo':'#e47f8f','Religiones populares':'#c59be0','Religiones tradicionales':'#c59be0','Sin religión':'#9aa3a0'};
+function rampColor(v,max,hue){const t=Math.max(0,Math.min(1,Math.log1p(v)/Math.log1p(max)));return 'hsl('+hue+' '+(35+45*t)+'% '+(26+40*t)+'%)'}
+const BLURK=new Set(['religiones_hoy','religiones_areas','lenguas_areas','lenguas_contacto','escrituras']);
+let drawnCounts={},covRegion={};
+function areaFill(c,o,col,al){c.globalAlpha=al;c.fillStyle=col;c.fill(path(o.p),'evenodd')}
+function drawAreaLayer(k,list){const softL=CFG[k].soft;const c=softL?sctx:ctx;if(softL){sT(sctx);sctx.clearRect(0,0,w,h);pT(sctx)}else pT(ctx);
+ let n=0;for(const o of list){const al=alphaAt(o)*opacity[k];if(al<=.01)continue;n++;let col=CFG[k].color;
+  if(k==='territorios'||k==='lenguas_areas'||k==='lenguas_contacto'||k==='religiones_areas'||k==='escrituras')col=varied(k,o.g||o.t,k.startsWith('lenguas')?120:70,k==='escrituras'?55:48);
+  if(o.g==='costa')col='#4f9e93';if(o.g==='hielo')col='#dff3ff';if(o.g==='sahara')col='#7fbf5a';
+  areaFill(c,o,col,al*(softL?.6:k==='clima'?.45:.2));
+  if(!softL){c.globalAlpha=al*.9;c.strokeStyle=col;c.lineWidth=(o===selected?2.4:1)/scale;c.setLineDash(o.c==='i'||o.c==='d'||o.dash?[4/scale,3/scale]:[]);c.stroke(path(o.p));c.setLineDash([])}
+  hitAreas.push(o);rendered.set(o.i,o)}
+ if(softL&&n){sT(ctx);ctx.save();ctx.filter='blur('+Math.round(Math.max(3,Math.min(22,5*Math.sqrt(zoom)*uiScale)))+'px)';ctx.globalAlpha=1;ctx.drawImage(soft,0,0,w,h);ctx.restore()}
+ return n}
+function drawChoro(k){const ne=EXT['pol-ne'];if(!ne)return 0;pT(ctx);let n=0;
+ if(k==='religiones_hoy'){const R=EXT['religiones-hoy'];if(!R)return 0;const al0=(mode==='all'?1:sm((year-1990)/15))*opacity[k];if(al0<=.01)return 0;sT(sctx);sctx.clearRect(0,0,w,h);pT(sctx);
+  for(const [nm,p,iso] of ne.p){const r=R.r[iso];if(!r)continue;const o={i:'rh-'+iso,layer:k,kind:'area',p,t:r[3]+' · '+r[0],c:'h',a:null,d:'Religión mayoritaria: '+r[0].toLowerCase()+(r[1]?' ('+String(r[1]).replace('.',',')+' %)':'')+'. Detalle del World Factbook: '+r[2],ref:'Datos recientes del World Factbook (estimaciones de distintos años)',s:[['Ficha del país en el atlas','/atlas/#moderno']]};
+   sctx.globalAlpha=al0*(.35+.5*Math.min(1,(r[1]||50)/100));sctx.fillStyle=RELC[r[0]]||'#aaa';sctx.fill(path(p),'evenodd');hitAreas.push(o);n++}
+  sT(ctx);ctx.save();ctx.filter='blur('+Math.round(Math.max(4,Math.min(24,6*Math.sqrt(zoom)*uiScale)))+'px)';ctx.drawImage(soft,0,0,w,h);ctx.restore();return n}
+ const bm=EXT.bm;if(!bm)return 0;const S=k==='migrantes'?bm.migrantes:bm.comercio,hue=k==='migrantes'?24:42,max=k==='migrantes'?60:200,y=mode==='all'?2024:year;
+ for(const [nm,p,iso] of ne.p){const v=interp(S[iso],y);if(v==null)continue;const o={i:k+'-'+iso,layer:k,kind:'area',p,t:nm,c:'h',a:null,ref:'Dato de '+Math.round(y)+(S[iso]?' (serie '+S[iso][0][0]+'–'+S[iso][S[iso].length-1][0]+')':''),d:(k==='migrantes'?'Población nacida en otro país: ':'Comercio de bienes y servicios: ')+v.toFixed(1).replace('.',',')+(k==='migrantes'?' % de la población':' % del PIB')+'. Entre dos años con dato, el valor se interpola.',s:[['Banco Mundial · '+(k==='migrantes'?'SM.POP.TOTL.ZS':'NE.TRD.GNFS.ZS')+', CC BY 4.0','https://data.worldbank.org/indicator/'+(k==='migrantes'?'SM.POP.TOTL.ZS':'NE.TRD.GNFS.ZS')]]};
+  ctx.globalAlpha=opacity[k]*.85;ctx.fillStyle=rampColor(v,max,hue);ctx.fill(path(p),'evenodd');ctx.globalAlpha=.5;ctx.strokeStyle='#0d1a14';ctx.lineWidth=.6/scale;ctx.stroke(path(p));hitAreas.push(o);n++}
+ return n}
+function drawPolitics(){pT(ctx);let n=0;const cuts=polCuts();let shown=[];
+ for(const [c,al] of cuts){if(!c||al<=.01)continue;const d=POLD.get(c.f);if(!d||d instanceof Promise){polFile(c.f);continue}shown.push(c);
+  const ne=c.f==='ne';for(const r of d.p){const o={i:'pol-'+c.f+'-'+r[0],layer:'politica',kind:'area',p:r[1],t:r[0],c:ne?'h':'i',a:null,ref:ne?'Fronteras de referencia actuales':'Corte de '+date(c.y),d:ne?'Frontera de referencia actual (Natural Earth). Algunas fronteras están en disputa: el mapa no toma partido.':'Entidad del corte de '+date(c.y)+'. Las fronteras son reconstrucciones aproximadas; el nombre es el de la fuente.',s:ne?[['Natural Earth','https://www.naturalearthdata.com/']]:c.f.startsWith('m')?[['historical-basemaps (A. Ourednik), GPL-3.0','https://github.com/aourednik/historical-basemaps']]:[['Cliopatria v1.2, CC BY 4.0','https://github.com/ucmerced-giscenter/cliopatria']].concat(r[2]&&/^Q\d+$/.test(r[2])?[['Wikidata','https://www.wikidata.org/wiki/'+r[2]]]:[])};
+   const col=ne?'#ccb680':varied('politica',r[0],48,46);ctx.globalAlpha=al*opacity.politica*(ne?.05:.32);ctx.fillStyle=col;ctx.fill(path(r[1]),'evenodd');ctx.globalAlpha=al*opacity.politica*(ne?.75:.85);ctx.strokeStyle=ne?'#cdb986':col;ctx.lineWidth=(ne?.7:.9)/scale;ctx.stroke(path(r[1]));hitAreas.push(o);n++}}
+ polInfo=shown.length?shown.map(c=>c.src).join(' → '):(year<-3500?'Antes de 3400 a. C. no hay fronteras en las fuentes':'');return n}
+let polInfo='';
+function splitRoute(points){const seg=[],cur=[];let last=null;for(const p of points){let x=p[0];while(x>180)x-=360;while(x<-180)x+=360;if(last&&Math.abs(x-last[0])>180){const sg=last[0]>0?1:-1,alt=x+sg*360,t=(sg*180-last[0])/(alt-last[0]),la=last[1]+(p[1]-last[1])*t;cur.push(proj(sg*180,la));seg.push(cur.splice(0));cur.push(proj(-sg*180,la))}cur.push(proj(x,p[1]));last=[x,p[1]]}if(cur.length>1)seg.push(cur);return seg}
+function partial(o){// fracción de la ruta recorrida en el año
+ if(mode==='all'||o.a==null||o.b==null||o.b<=o.a)return 1;if(year>=o.b)return 1;if(year<=o.a)return 0;
+ if(o.k){const k=o.k;for(let i=1;i<k.length;i++)if(year<k[i])return (i-1+(year-k[i-1])/Math.max(1,k[i]-k[i-1]))/(k.length-1);return 1}return (year-o.a)/(o.b-o.a)}
+function routeAlpha(o){if(mode==='all'||o.a==null)return 1;const W=windowFor(year)*2,b=o.b??o.a;if(year<o.a-(o.b==null?W/2:0))return 0;if(o.keep)return year>b+W?0:year>b?1-sm((year-b)/W):1;if(year>b+W)return 0;return year>b?1-sm((year-b)/W):1}
+function drawRoute(o,col,width,al,dash){let segs=o.segs||(o.segs=splitRoute(o.r));const f=partial(o);if(f<=0)return false;
+ ctx.save();ctx.globalAlpha=al;ctx.strokeStyle=col;ctx.lineWidth=width/scale;ctx.lineCap='round';ctx.lineJoin='round';ctx.setLineDash(dash?[5/scale,4/scale]:[]);
+ const total=segs.reduce((s,g)=>s+g.length-1,0);let budget=f*total;const hitSegs=[];
+ for(const g of segs){if(budget<=0)break;ctx.beginPath();ctx.moveTo(g[0][0],g[0][1]);let last=g[0];const used=[toScreen(...g[0])];
+  for(let i=1;i<g.length&&budget>0;i++){let p=g[i];if(budget<1){p=[last[0]+(p[0]-last[0])*budget,last[1]+(p[1]-last[1])*budget]}ctx.lineTo(p[0],p[1]);used.push(toScreen(...p));budget-=1;last=p}
+  ctx.stroke();hitSegs.push(used);
+  if(used.length>1){const a=used[used.length-2],b=used[used.length-1],an=Math.atan2(b[1]-a[1],b[0]-a[0]),r=6*uiScale;ctx.setLineDash([]);sT(ctx);ctx.fillStyle=col;ctx.beginPath();ctx.moveTo(b[0],b[1]);ctx.lineTo(b[0]-r*Math.cos(an-.5),b[1]-r*Math.sin(an-.5));ctx.lineTo(b[0]-r*Math.cos(an+.5),b[1]-r*Math.sin(an+.5));ctx.fill();pT(ctx);ctx.setLineDash(dash?[5/scale,4/scale]:[])}}
+ ctx.restore();hitRoutes.push({o,seg:hitSegs});rendered.set(o.i,o);return true}
+function arc(a,b,bend=.18){const dx=b[0]-a[0],dy=b[1]-a[1];return[(a[0]+b[0])/2-dy*bend,(a[1]+b[1])/2+dx*bend]}
+function drawArcFlow(o,pa,pb,col,width,al){ctx.save();pT(ctx);ctx.globalAlpha=al;ctx.strokeStyle=col;ctx.lineWidth=width/scale;ctx.lineCap='round';const m=arc(pa,pb);ctx.beginPath();ctx.moveTo(pa[0],pa[1]);ctx.quadraticCurveTo(m[0],m[1],pb[0],pb[1]);ctx.stroke();
+ const sa=toScreen(...pa),sb=toScreen(...pb),sm2=toScreen(...m),an=Math.atan2(sb[1]-sm2[1],sb[0]-sm2[0]),r=Math.max(5,width*1.6)*uiScale;sT(ctx);ctx.fillStyle=col;ctx.beginPath();ctx.moveTo(sb[0],sb[1]);ctx.lineTo(sb[0]-r*Math.cos(an-.45),sb[1]-r*Math.sin(an-.45));ctx.lineTo(sb[0]-r*Math.cos(an+.45),sb[1]-r*Math.sin(an+.45));ctx.fill();ctx.restore();
+ const pts=[];for(let t=0;t<=1;t+=.1){const x=(1-t)*(1-t)*sa[0]+2*(1-t)*t*sm2[0]+t*t*sb[0],y=(1-t)*(1-t)*sa[1]+2*(1-t)*t*sm2[1]+t*t*sb[1];pts.push([x,y])}hitRoutes.push({o,seg:[pts]});rendered.set(o.i,o)}
+function shape(c,k,x,y,r){c.beginPath();if(k==='centros'){c.rect(x-r,y-r,r*2,r*2)}else if(k==='pueblos'||k==='t_poblaciones'){c.moveTo(x,y-r*1.3);c.lineTo(x+r,y);c.lineTo(x,y+r*1.3);c.lineTo(x-r,y);c.closePath()}else if(k==='guerras'){c.moveTo(x,y-r*1.2);c.lineTo(x+r,y+r);c.lineTo(x-r,y+r);c.closePath()}else c.arc(x,y,r,0,Math.PI*2)}
+const SUBC={'1':'#e9d27a','2':'#6fb7d9','3':'#c98a5a','4':'#d7a46b','5':'#9ccf7a','6':'#7fb85f','7':'#4f9e4f','8':'#bdb59a'};
+const LOCALZOOM=2.2;
+function pointsOf(k,list){const out=[];const local=zoom>=LOCALZOOM;for(const o of list){if((o.n||2)>=3&&!local&&!o.dense&&!o.dot)continue;let al;
+ if(k==='pleiades'&&mode!=='all'){al=0;const W=windowFor(year);for(const q of o.per)if(q[0]-W<=year&&year<=q[1]+W){al=1;break}}
+ else if(k==='lenguas'){al=mode==='all'?1:(o.ext?(year<=o.ext?sm((year-1500)/200):0):sm((year-1900)/60))}
+ else if(o.win){al=mode==='all'?1:(o.a==null?0:(Math.abs(year-o.a)<=o.win?1-sm((Math.abs(year-o.a)-o.win*.6)/(o.win*.4)):0))}
+ else al=alphaAt(o);
+ al*=opacity[k];if(al>.02)out.push([o,al])}return out}
+let occupied=null;function cull(x,y,r){if(zoom>=8)return false;const cell=Math.max(8,14*uiScale/Math.sqrt(zoom)),key=Math.floor(x/cell)+','+Math.floor(y/cell);if(occupied.has(key))return true;occupied.add(key);return false}
+function drawPoints(k,list){const col0=CFG[k].color;let n=0;const pr=[];
+ for(const [o,al] of pointsOf(k,list)){const [x,y]=toScreen(o.P[0],o.P[1]);if(x<-10||y<-10||x>w+10||y>h+10){n++;continue}pr.push([o,al,x,y])}
+ if(k==='pleiades'||k==='lenguas'){const cell=(zoom<2?9:zoom<5?6:zoom<10?4:2)*uiScale,groups=new Map();for(const [o,al,x,y] of pr){const key=Math.floor(x/cell)+','+Math.floor(y/cell);let g=groups.get(key);if(!g)groups.set(key,g={x:0,y:0,n:0,first:[],al:0,o});g.x+=x;g.y+=y;g.n++;g.al=Math.max(g.al,al);if(g.first.length<12)g.first.push(o)}
+  for(const g of groups.values()){const x=g.x/g.n,y=g.y/g.n,r=(g.n===1?Math.max(1.4,zoom/4):Math.min(7,1.6+Math.log2(g.n)))*uiScale;ctx.globalAlpha=g.al*.85;ctx.fillStyle=k==='lenguas'?varied('lenguas',g.o.fam||'',120,56):col0;ctx.beginPath();ctx.arc(x,y,r,0,Math.PI*2);ctx.fill();hitPts.push({o:g.first[0],group:g.first,x,y,r:Math.max(6,r+2)});n+=g.n}return n}
+ pr.sort((a,b)=>(a[0].n||2)-(b[0].n||2));
+ for(const [o,al,x,y] of pr){n++;const big=o===selected,r=(big?7:o.dot?2.6:zoom>=4?5:4)*uiScale*(o.star?1:1);if(!big&&!o.dot&&k!=='sociedades'&&cull(x,y,r))continue;const col=o.sub?SUBC[o.sub]||col0:col0;
+  ctx.globalAlpha=al;if(o.pr==='r'||o.pr==='p'){const g=ctx.createRadialGradient(x,y,0,x,y,r*3.2);g.addColorStop(0,col);g.addColorStop(1,'transparent');ctx.fillStyle=g;ctx.beginPath();ctx.arc(x,y,r*3.2,0,Math.PI*2);ctx.fill();ctx.globalAlpha=al*.9;ctx.strokeStyle=col;ctx.lineWidth=1;ctx.setLineDash([2,2]);ctx.beginPath();ctx.arc(x,y,r,0,Math.PI*2);ctx.stroke();ctx.setLineDash([])}
+  else{ctx.fillStyle=col;ctx.strokeStyle='#0f2219';ctx.lineWidth=1.1*uiScale;shape(ctx,k,x,y,r);ctx.fill();if(!o.dot)ctx.stroke();if(o.c==='d'||o.c==='i'||o.c==='t'){ctx.globalAlpha=al*.6;ctx.strokeStyle=col;ctx.beginPath();ctx.arc(x,y,r+2.5*uiScale,0,Math.PI*2);ctx.stroke()}}
+  if(big){ctx.globalAlpha=1;ctx.strokeStyle='#fff1b5';ctx.lineWidth=1.4;ctx.beginPath();ctx.arc(x,y,r+5,0,Math.PI*2);ctx.stroke()}
+  hitPts.push({o,x,y,r:Math.max(7,r+3)});rendered.set(o.i,o)}
+ return n}
+function drawRadio(){const d=EXT.rad;if(!d)return 0;let band=mode==='all'?null:Math.floor((1950-year)/1000);if(band!=null&&(band<0||band>60))return 0;const m=new Map();for(const [x,y,b,n] of d.p){if(band!=null&&b!==band)continue;const k=x+','+y;m.set(k,(m.get(k)||0)+n)}
+ let c=0;for(const [k,n] of m){const [x,y]=k.split(',').map(Number),[sx,sy]=toScreen(...proj(x,y));if(sx<-10||sy<-10||sx>w+10||sy>h+10)continue;const r=Math.min(12,2+Math.log2(n+1)*.8)*uiScale;ctx.globalAlpha=opacity.radiocarbono*.75;ctx.fillStyle=CFG.radiocarbono.color;ctx.beginPath();ctx.arc(sx,sy,r,0,Math.PI*2);ctx.fill();
+  const o={i:'rad-'+k,layer:'radiocarbono',kind:'point',t:n.toLocaleString('es-ES')+' dataciones de radiocarbono',x,y,c:'h',a:null,ref:band==null?'Todas las edades':(band*1000).toLocaleString('es-ES')+'–'+((band+1)*1000).toLocaleString('es-ES')+' años antes de 1950 (BP, sin calibrar)',d:'Celda de 2 grados con '+n+' dataciones en la base p3k14c. Mide cuánto se ha excavado y fechado aquí, no cuánta gente vivía.',s:[['PEOPLE 3000 · p3k14c','https://www.p3k14c.org/'],['Bird et al. (2022)','https://doi.org/10.1038/s41597-022-01118-7']]};
+  hitPts.push({o,x:sx,y:sy,r:Math.max(6,r)});c++}return c}
+function drawFlows(k){const d=EXT[k==='refugiados'?'acnur':'comercio'];if(!d)return 0;const fl=flowsAt(d,year);if(!fl.length)return 0;const col=CFG[k].color,max=k==='refugiados'?3.5e6:500;let n=0;
+ fl.sort((a,b)=>a[2]-b[2]);const lim=k==='comercio'?(zoom<2?60:15):(zoom<2?100000:50000);for(const [o,a,v] of fl){if(v<lim)continue;const A1=d.c[o],B1=d.c[a];const pa=proj(A1[0],A1[1]),pb=proj(B1[0],B1[1]);const wd=(1+6*Math.sqrt(v/max))*uiScale;
+  const it={i:k+'-'+o+'-'+a,layer:k,kind:'route',t:A1[2]+' → '+B1[2],a:null,c:'h',ref:k==='refugiados'?'Interpolado entre los años con dato (1990–2024)':'Interpolado entre 2000, 2010 y 2023',d:k==='refugiados'?Math.round(v).toLocaleString('es-ES')+' refugiados y solicitantes de asilo de '+A1[2]+' en '+B1[2]+'. No incluye a los desplazados dentro de su propio país.':'Exportaciones de bienes de '+A1[2]+' a '+B1[2]+': unos '+v.toFixed(0)+' mil millones de dólares al año (corrientes).',s:k==='refugiados'?[['ACNUR · Refugee Data Finder, CC BY 4.0','https://www.unhcr.org/refugee-statistics/']]:[['UN Comtrade','https://comtradeplus.un.org/']]};
+  drawArcFlow(it,pa,pb,col,wd,opacity[k]*(k==='comercio'?.6:.8));n++}return n}
+function drawMaritimas(){const d=EXT.maritimas;if(!d)return 0;const al=(mode==='all'?1:sm((year-1950)/50))*opacity.maritimas;if(al<=.01)return 0;pT(ctx);ctx.save();ctx.strokeStyle=CFG.maritimas.color;ctx.lineCap='round';
+ for(const [t,pts] of d.p){const o=d._o||(d._o={});ctx.globalAlpha=al*(t==='Major'?.85:t==='Middle'?.6:.38);ctx.lineWidth=(t==='Major'?2.2:t==='Middle'?1.3:.7)*uiScale/scale;for(const g of splitRoute(pts)){ctx.beginPath();g.forEach((p,i)=>i?ctx.lineTo(p[0],p[1]):ctx.moveTo(p[0],p[1]));ctx.stroke()}}ctx.restore();return d.p.length}
+function drawCoverage(){const grid=new Map(),size=24*uiScale;for(const p of hitPts){const k=Math.floor(p.x/size)+','+Math.floor(p.y/size);grid.set(k,(grid.get(k)||0)+(p.group?p.group.length:1))}sT(ctx);ctx.save();
+ ctx.fillStyle='rgba(5,10,8,.55)';ctx.fillRect(0,0,w,h);ctx.globalCompositeOperation='lighter';for(const [k,n] of grid){const [x,y]=k.split(',').map(Number);ctx.fillStyle='rgba(255,214,120,'+Math.min(.5,.08+Math.log2(n+1)*.06)+')';ctx.fillRect(x*size,y*size,size-1,size-1)}ctx.restore()}
+function draw(){scale=fit*zoom;hitPts=[];hitAreas=[];hitRoutes=[];rendered.clear();occupied=new Set();drawnCounts={};sT(ctx);
+ const grad=ctx.createRadialGradient(w/2,h/2,0,w/2,h/2,Math.max(w,h)*.77);grad.addColorStop(0,'#17312a');grad.addColorStop(1,'#091510');ctx.fillStyle=grad;ctx.fillRect(0,0,w,h);
+ pT(ctx);ctx.setLineDash([]);ctx.lineWidth=.55/scale;ctx.strokeStyle='#375a4e66';ctx.globalAlpha=1;
+ for(let lon=-180;lon<=180;lon+=30){ctx.beginPath();for(let la=-80;la<=80;la+=4){const p=proj(lon,la);la===-80?ctx.moveTo(...p):ctx.lineTo(...p)}ctx.stroke()}
+ for(let lat=-60;lat<=60;lat+=30){ctx.beginPath();for(let lo=-180;lo<=180;lo+=4){const p=proj(lo,lat);lo===-180?ctx.moveTo(...p):ctx.lineTo(...p)}ctx.stroke()}
+ ctx.fillStyle='#243c2c';ctx.fill(path(B.land),'evenodd');ctx.strokeStyle='#749277';ctx.lineWidth=.75/scale;ctx.stroke(path(B.land));ctx.fillStyle='#102a25';ctx.fill(path(B.lake),'evenodd');if(zoom>=2){ctx.strokeStyle='#37635399';ctx.lineWidth=.5/scale;ctx.stroke(path(B.riv))}
+ const on=k=>enabled.has(k)&&opacity[k]>0;
+ // áreas
+ for(const k of ['clima','migrantes','apertura','religiones_hoy','religiones_areas','lenguas_contacto','lenguas_areas','escrituras','territorios']){if(!on(k))continue;drawnCounts[k]=CFG[k].file==='bm'||k==='religiones_hoy'?drawChoro(k):drawAreaLayer(k,ITEMS[k]||[])}
+ if(on('politica'))drawnCounts.politica=drawPolitics();
+ // líneas
+ if(on('maritimas'))drawnCounts.maritimas=drawMaritimas();
+ for(const k of ORDER){if(!on(k)||CFG[k].sym!=='route'||k==='maritimas')continue;if(k==='refugiados'||k==='comercio'){drawnCounts[k]=drawFlows(k);continue}
+  let n=0;for(const o of ITEMS[k]||[]){if(!o.pts)continue;if((o.n||1)>=3&&zoom<LOCALZOOM)continue;let al=routeAlpha(o);if(k==='hilos'||k==='cruces'){if(k==='cruces'&&mode!=='all'&&o.a!=null){al=year>=o.a-windowFor(year)&&year<=(o.b??o.a)+windowFor(year)*3?1:0}}al*=opacity[k];if(al<=.02)continue;
+   if(o.arc&&o.r.length>=2){for(let i=1;i<o.r.length;i++){const pa=proj(...o.r[0]),pb=proj(...o.r[i]);ctx.save();pT(ctx);ctx.globalAlpha=al*(k==='cruces'?.55:.7);ctx.strokeStyle=CFG[k].color;ctx.lineWidth=(k==='cruces'?1:1.3)*uiScale/scale;ctx.setLineDash(o.c==='t'||o.c==='d'?[5/scale,4/scale]:[]);const m=arc(pa,pb,.12);ctx.beginPath();ctx.moveTo(...pa);ctx.quadraticCurveTo(m[0],m[1],pb[0],pb[1]);ctx.stroke();ctx.restore();hitRoutes.push({o,seg:[[toScreen(...pa),toScreen(...m),toScreen(...pb)]]});rendered.set(o.i,o)}n++;continue}
+   if(drawRoute(o,CFG[k].color,(o===selected?2.6:k==='recorridos'?2:1.4)*uiScale,al*(o===selected?1:.8),o.c==='i'||o.c==='d'||o.c==='t'))n++}
+  drawnCounts[k]=n}
+ // nombres de continentes en la vista general
+ sT(ctx);if(zoom<2){ctx.globalAlpha=1;ctx.font='italic '+Math.round(12*uiScale)+'px Georgia';ctx.fillStyle='#9db39b70';ctx.textAlign='center';for(const [nm,lo,la] of [['AMÉRICA DEL NORTE',-106,53],['AMÉRICA DEL SUR',-62,-17],['EUROPA',17,55],['ÁFRICA',20,5],['ASIA',86,46],['OCEANÍA',142,-27],['OCÉANO PACÍFICO',-153,-5],['OCÉANO ATLÁNTICO',-39,2],['OCÉANO ÍNDICO',77,-28]]){const p=toScreen(...proj(lo,la));ctx.fillText(nm,p[0],p[1])}}
+ // puntos
+ for(const k of ORDER){if(!on(k)||CFG[k].sym!=='point')continue;if(k==='radiocarbono'){drawnCounts[k]=drawRadio();continue}drawnCounts[k]=drawPoints(k,ITEMS[k]||[])}
+ ctx.globalAlpha=1;if(coverage)drawCoverage();
+ if(selected&&selected.kind==='point'){const p=hitPts.find(q=>q.o===selected);if(p){ctx.font=Math.round(12*uiScale)+'px system-ui';const tw=ctx.measureText(selected.t).width;ctx.fillStyle='#0e1b15e6';ctx.fillRect(Math.min(w-tw-16,p.x+10),p.y-22*uiScale,tw+12,20*uiScale);ctx.fillStyle='#fff0c7';ctx.textAlign='left';ctx.fillText(selected.t,Math.min(w-tw-10,p.x+16),p.y-8*uiScale)}}
+ updateRows();updateHeader()}
+function schedule(){if(!queued){queued=true;requestAnimationFrame(()=>{queued=false;draw()})}}
+// ---- reparto por continentes de cada capa (lo que hay y lo que falta)
+function coverageOf(k){const c=[0,0,0,0,0,0];let tot=0;const L=ITEMS[k]||[];for(const o of L){let lon,lat;if(o.x!=null){lon=o.x;lat=o.y}else if(o.r){lon=o.r[0][0];lat=o.r[0][1]}else continue;if(mode!=='all'&&k!=='lenguas'&&k!=='lenguas_contacto'&&alphaAt(o)<=.02&&!o.win)continue;c[region(lon,lat)]++;tot++}return[c,tot]}
+let rowsBuilt=false;
+function buildRows(){const L=$('layers');L.innerHTML='';let cat=null;
+ for(const k of ORDER){const c=CFG[k];if(c.cat!==cat){cat=c.cat;const v=document.createElement('div');v.className='category';v.textContent=cat;L.append(v)}
+  const d=document.createElement('div');d.className='layer';d.id='row-'+k;
+  d.innerHTML='<div class="layer-line"><label title="'+esc(c.note)+'"><input type="checkbox" id="ck-'+k+'"><i class="sw '+c.sym+'" style="background:'+c.color+'"></i><span>'+esc(c.label)+'</span></label><span class="layer-count" id="count-'+k+'"></span></div><div class="more"><div>'+esc(c.note)+'</div><div class="op"><span>Opacidad</span><input type="range" min="0" max="100" id="op-'+k+'" aria-label="Opacidad de '+esc(c.label)+'"></div><div id="cov-'+k+'"></div>'+(k==='politica'?'<label style="display:flex;gap:.4rem;align-items:center;margin-top:.3rem"><input type="checkbox" id="online"> Consultar en línea más cortes de Cliopatria (servidor de UC Merced)</label>':'')+'</div>';
+  L.append(d);$('ck-'+k).addEventListener('change',e=>{if(e.target.checked){enabled.add(k);ensure(k)}else{enabled.delete(k);if(selected?.layer===k)closeFeature()}syncUI();save();schedule()});
+  $('op-'+k).addEventListener('input',e=>{opacity[k]=+e.target.value/100;save();schedule()})}
+ $('online').onchange=e=>{online=e.target.checked;save();schedule()};rowsBuilt=true}
+function updateRows(){for(const k of ORDER){const el=$('count-'+k);if(!el)continue;const n=drawnCounts[k];el.textContent=enabled.has(k)?(n==null?'…':n.toLocaleString('es-ES')):'';
+ const cv=$('cov-'+k);if(!cv||!enabled.has(k))continue;if(['politica','maritimas','radiocarbono','migrantes','apertura','religiones_hoy','refugiados','comercio','clima'].includes(k)){cv.innerHTML='';continue}
+ const [c,tot]=coverageOf(k);let hint='';const sl=k.startsWith('t_')?(A.sin_lugar[k.slice(2)]||[]).length:0;const loc=(ITEMS[k]||[]).some(o=>(o.n||2)>=3);if(loc&&zoom<LOCALZOOM&&!['lenguas','pleiades','sociedades'].includes(k))hint='<div class="zoomhint">Acerca el mapa para ver los hitos locales.</div>';
+ if(!tot){cv.innerHTML=hint+'<div class="gap">En esta época, esta capa no tiene datos en ningún lugar.</div>';continue}
+ const gaps=REG.filter((r,i)=>c[i]===0).map(r=>r[0]);
+ if(sl)hint+='<div class="gap">'+sl+(sl===1?' hito del capítulo no tiene':' hitos del capítulo no tienen')+' un lugar en el mapa (son de alcance mundial o sin sitio).</div>';cv.innerHTML=hint+'<div class="cov" title="Reparto por regiones de los datos de esta capa en esta época">'+c.map((n,i)=>n?'<i style="width:'+(100*n/tot)+'%;background:'+REG[i][1]+'"></i>':'').join('')+'</div><div class="covl">'+c.map((n,i)=>'<span>'+REG[i][0]+' <b>'+n+'</b></span>').join('')+'</div>'+(gaps.length?'<div class="gap">Sin datos aquí en esta época: '+gaps.join(', ')+'. Es un vacío de los datos, no de la historia.</div>':'')}}
+function climaNow(){if(mode==='all')return '';const k=(A.clima||[]).filter(p=>p[0]<=year&&year<=p[1]);return k.length?k.map(p=>'<b>'+esc(p[2])+'</b>: '+esc(p[3])).join(' '):''}
+function updateHeader(){const tot=Object.entries(drawnCounts).reduce((s,[k,n])=>s+(enabled.has(k)?n||0:0),0);$('mapCount').textContent=tot.toLocaleString('es-ES')+' datos en el mapa';$('scale').textContent=(Math.round(zoom*10)/10)+'×';
+ $('modeBadge').textContent=mode==='all'?'Todas las épocas':year===2026?'Hoy':date(year);
+ $('timeHint').innerHTML=(mode==='all'?'Datos de todas las fechas a la vez: no fueron contemporáneos. ':'')+(enabled.has('politica')&&polInfo?'Fronteras: '+esc(polInfo)+'. ':'')+climaNow();
+ $('attribution').textContent='Natural Earth · Atlas Comparado de las Culturas'+[...enabled].filter(k=>CFG[k].file).map(k=>' · '+CFG[k].label.split(' · ').pop()).join('')}
+function syncUI(){if(!rowsBuilt)buildRows();for(const k of ORDER){$('ck-'+k).checked=enabled.has(k);$('row-'+k).classList.toggle('active',enabled.has(k));$('op-'+k).value=Math.round(opacity[k]*100)}$('online').checked=online;$('counter').textContent=enabled.size;
+ $('panorama').setAttribute('aria-pressed',String(mode==='all'));$('range').value=toSlider(year);$('yearInput').value=year;$('readYear').textContent=mode==='all'?'Todas las épocas':year===2026?'Hoy (2026)':date(year);$('coverage').setAttribute('aria-pressed',String(coverage));
+ const act=ORDER.filter(k=>enabled.has(k));$('legend').hidden=!act.length;$('legend').classList.toggle('closed',!legendOpen);$('legendToggle').textContent=legendOpen?'plegar':'desplegar';$('legendToggle').setAttribute('aria-expanded',String(legendOpen));
+ $('legendItems').innerHTML=act.map(k=>'<span class="legendItem"><i class="sw '+CFG[k].sym+'" style="background:'+CFG[k].color+'"></i>'+esc(CFG[k].label)+'</span>').join('');
+ let ex='';if(enabled.has('religiones_hoy'))ex+='<div class="legendItems" style="margin-top:.4rem">'+Object.entries(RELC).filter(([n],i,a)=>a.findIndex(x=>x[1]===RELC[n])===i).map(([n,c])=>'<span class="legendItem"><i class="sw area" style="background:'+c+'"></i>'+esc(n)+'</span>').join('')+'</div>';
+ if(enabled.has('migrantes'))ex+='<div style="margin-top:.4rem;font:.72rem system-ui">Nacidos en otro país (% de la población)<i class="ramp" style="background:linear-gradient(90deg,'+[0,2,5,10,20,40,60].map(v=>rampColor(v,60,24)).join(',')+')"></i><span class="rampL"><span>0</span><span>5</span><span>20</span><span>60 %</span></span></div>';
+ if(enabled.has('apertura'))ex+='<div style="margin-top:.4rem;font:.72rem system-ui">Comercio (% del PIB)<i class="ramp" style="background:linear-gradient(90deg,'+[0,10,25,50,100,200].map(v=>rampColor(v,200,42)).join(',')+')"></i><span class="rampL"><span>0</span><span>25</span><span>100</span><span>200 %</span></span></div>';
+ if(enabled.has('sociedades'))ex+='<div class="legendItems" style="margin-top:.4rem">'+[['1','recolección'],['2','pesca'],['3','caza'],['4','pastoreo'],['6','agricultura extensiva'],['7','agricultura intensiva']].map(([c,n])=>'<span class="legendItem"><i class="sw" style="background:'+SUBC[c]+'"></i>'+n+'</span>').join('')+'</div>';
+ if(act.some(k=>CFG[k].soft))ex+='<div class="notice">Bordes difusos: religiones, lenguas y escrituras no tienen fronteras netas.</div>';
+ if(act.some(k=>k.startsWith('t_')))ex+='<div class="notice">Círculo difuso con borde punteado: el hito se sitúa solo en su región.</div>';
+ ex+='<div class="gap">Donde no hay datos, faltan datos (en el atlas o en la fuente).</div>';$('legendExtra').innerHTML=ex}
+// ---- tiempo
+const knots=[[-320000,0],[-60000,90],[-20000,180],[-8000,270],[-3000,360],[-1000,450],[1,535],[800,610],[1500,700],[1800,790],[1914,860],[1945,890],[1990,940],[2026,1000]];
+function toSlider(y){for(let i=1;i<knots.length;i++){const [a,x]=knots[i-1],[b,z]=knots[i];if(y<=b)return Math.round(x+(y-a)/(b-a)*(z-x))}return 1000}
+function toYear(v){for(let i=1;i<knots.length;i++){const [a,x]=knots[i-1],[b,z]=knots[i];if(v<=z){const n=a+(v-x)/(z-x)*(b-a),st=n<-10000?100:n<-1000?10:1;return Math.round(n/st)*st}}return 2026}
+function setTime(v){if(!isFinite(v))return;year=Math.trunc(Math.min(2026,Math.max(-320000,v)));mode='time';syncUI();save();schedule()}
+$('range').oninput=e=>setTime(toYear(+e.target.value));$('yearInput').onchange=e=>setTime(+e.target.value);document.querySelectorAll('[data-year]').forEach(b=>b.onclick=()=>setTime(+b.dataset.year));
+$('panorama').onclick=()=>{mode=mode==='all'?'time':'all';syncUI();save();schedule()};
+$('play').onclick=()=>{if(playing){clearInterval(playing);playing=null;$('play').setAttribute('aria-pressed','false');$('play').textContent='▶ Reproducir';return}if(year>=2026)setTime(-320000);mode='time';$('play').setAttribute('aria-pressed','true');$('play').textContent='❚❚ Pausa';playing=setInterval(()=>{const v=toSlider(year)+1;if(v>1000){$('play').click();return}let y=toYear(v);if(y<=year)y=year+1;setTime(y)},70)};
+$('coverage').onclick=()=>{coverage=!coverage;syncUI();save();schedule()};
+$('noneLayers').onclick=()=>{enabled.clear();closeFeature();syncUI();save();schedule()};
+$('reset').onclick=()=>{enabled=new Set(['politica']);for(const k of ORDER)opacity[k]=CFG[k].sym==='area'?.75:.9;mode='time';year=2026;coverage=false;closeFeature();zoom=1;cx=B.w/2;cy=B.oy+B.h/2;syncUI();save();schedule()};
+$('legendToggle').onclick=()=>{legendOpen=!legendOpen;syncUI();save()};
+// ---- vista
+function clamp(){const lx=B.w*.55,ly=B.h*.6;cx=Math.min(B.w/2+lx,Math.max(B.w/2-lx,cx));cy=Math.min(B.oy+B.h/2+ly,Math.max(B.oy+B.h/2-ly,cy))}
+function zoomAt(z,sx=w/2,sy=h/2){const [px,py]=toWorld(sx,sy);zoom=Math.min(40,Math.max(1,z));scale=fit*zoom;cx=px-(sx-w/2)/scale;cy=py-(sy-h/2)/scale;if(zoom===1){cx=B.w/2;cy=B.oy+B.h/2}clamp();save();schedule()}
+$('zoomIn').onclick=()=>zoomAt(zoom*1.5);$('zoomOut').onclick=()=>zoomAt(zoom/1.5);$('homeMap').onclick=()=>{zoom=1;cx=B.w/2;cy=B.oy+B.h/2;save();schedule()};
+function applyTam(){const auto=innerWidth<1500?'p':innerWidth<2200?'m':innerWidth<3200?'g':'mg';const t=tam==='auto'?auto:tam;uiScale=TAM[t];document.documentElement.style.setProperty('--u',uiScale);$('tam').value=tam;resize()}
+$('tam').onchange=e=>{tam=e.target.value;applyTam();save()};
+function resize(){const r=stage.getBoundingClientRect();w=Math.max(1,r.width);h=Math.max(1,r.height);dpr=Math.min(3,devicePixelRatio||1);canvas.width=Math.round(w*dpr);canvas.height=Math.round(h*dpr);soft.width=Math.round(w*dpr);soft.height=Math.round(h*dpr);fit=Math.max(.03,Math.min((w-40)/B.w,(h-60)/B.h));scale=fit*zoom;schedule()}
+new ResizeObserver(resize).observe(stage);addEventListener('resize',()=>{if(tam==='auto')applyTam()});
+// ---- fichas
+function closeFeature(){selected=null;$('feature').classList.remove('open');schedule()}$('closeFeature').onclick=closeFeature;
+const safe=u=>/^(https?:\/\/|\/)/i.test(u||'')?u:'#';
+function show(o,near=[]){selected=o;const c=CFG[o.layer];const src=(o.s||[]).map(s=>'<li><a href="'+esc(safe(s[1]))+'"'+(/^https?:/.test(s[1])?' target="_blank" rel="noopener"':'')+'>'+esc(s[0])+'</a></li>').join('');
+ const pasos=o.pasos?'<h3>Pasos</h3><ul>'+o.pasos.map((p,i)=>'<li><b>'+esc(date(o.k[i]))+'</b>: '+esc(p)+'</li>').join('')+'</ul>':'';
+ $('featureBody').innerHTML='<div class="featureLayer" style="color:'+c.color+'">'+esc(c.label)+'</div><h2>'+esc(o.t)+'</h2><div class="meta">'+esc(interval(o))+(o.c?' · '+esc(statusCodes[o.c]||''):'')+(o.pr==='r'?' · lugar aproximado: la región, no el sitio':o.pr==='p'?' · lugar aproximado: el país o la región que nombra el texto':'')+'</div><p>'+esc(o.d||'')+'</p>'+pasos+(src?'<h3>Fuentes y enlaces</h3><ul>'+src+'</ul>':'')+(o.u?'<a class="open-atlas" href="'+esc(safe(o.u))+'">Abrir en el atlas →</a>':'')+(o.kind==='route'&&!o.layer.match(/refugiados|comercio/)?'<div class="notice">Trazado esquemático, no un itinerario exacto.</div>':'')+(near.length>1?'<h3>También aquí</h3><div id="nearby">'+near.filter(n=>n!==o).slice(0,10).map((n,i)=>'<button data-n="'+i+'">'+esc(CFG[n.layer].label+' · '+n.t)+'</button>').join('')+'</div>':'');
+ $('feature').classList.add('open');const rest=near.filter(n=>n!==o);$('feature').querySelectorAll('[data-n]').forEach(b=>b.onclick=()=>show(rest[+b.dataset.n],near));schedule()}
+function distSeg(x,y,a,b){const dx=b[0]-a[0],dy=b[1]-a[1],s=dx*dx+dy*dy,t=s?Math.max(0,Math.min(1,((x-a[0])*dx+(y-a[1])*dy)/s)):0;return Math.hypot(x-a[0]-t*dx,y-a[1]-t*dy)}
+function hits(x,y){const pts=[...new Set(hitPts.filter(p=>Math.hypot(x-p.x,y-p.y)<=p.r).sort((a,b)=>Math.hypot(x-a.x,y-a.y)-Math.hypot(x-b.x,y-b.y)).flatMap(p=>p.group||[p.o]))];
+ const rs=[...new Set(hitRoutes.filter(r=>r.seg.some(sg=>sg.some((p,i)=>i&&distSeg(x,y,sg[i-1],p)<5*uiScale))).map(r=>r.o))];
+ const [mx,my]=toWorld(x,y),ar=[];ctx.save();ctx.setTransform(1,0,0,1,0,0);for(let i=hitAreas.length-1;i>=0&&ar.length<8;i--){if(ctx.isPointInPath(path(hitAreas[i].p),mx,my,'evenodd'))ar.push(hitAreas[i])}ctx.restore();return[...pts.slice(0,8),...rs.slice(0,5),...ar]}
+function xy(e){const r=canvas.getBoundingClientRect();return[e.clientX-r.left,e.clientY-r.top]}
+canvas.addEventListener('wheel',e=>{e.preventDefault();const [x,y]=xy(e);zoomAt(zoom*Math.exp(-e.deltaY*.0015),x,y);$('tooltip').style.display='none'},{passive:false});
+canvas.addEventListener('dblclick',e=>{const [x,y]=xy(e);zoomAt(zoom*1.7,x,y)});
+canvas.addEventListener('pointerdown',e=>{const p=xy(e);canvas.setPointerCapture(e.pointerId);drag={start:p,last:p,moved:false};canvas.classList.add('dragging');$('tooltip').style.display='none'});
+canvas.addEventListener('pointermove',e=>{const p=xy(e);if(drag){if(Math.hypot(p[0]-drag.start[0],p[1]-drag.start[1])>4)drag.moved=true;if(drag.moved){cx-=(p[0]-drag.last[0])/scale;cy-=(p[1]-drag.last[1])/scale;clamp();schedule()}drag.last=p;return}
+ const o=hits(...p)[0],tt=$('tooltip');if(o){tt.textContent=o.t+' · '+CFG[o.layer].label;tt.style.display='block';tt.style.left=Math.min(w-260,p[0]+14)+'px';tt.style.top=Math.min(h-50,p[1]+12)+'px'}else tt.style.display='none'});
+function end(e){const p=xy(e);if(drag&&!drag.moved&&e.type==='pointerup'){const arr=hits(...p);if(arr.length)show(arr[0],arr);else closeFeature()}drag=null;canvas.classList.remove('dragging');save()}
+canvas.addEventListener('pointerup',end);canvas.addEventListener('pointercancel',end);canvas.addEventListener('pointerleave',()=>$('tooltip').style.display='none');
+canvas.addEventListener('keydown',e=>{let ok=true;switch(e.key){case '+':case '=':zoomAt(zoom*1.5);break;case '-':zoomAt(zoom/1.5);break;case 'Home':zoom=1;cx=B.w/2;cy=B.oy+B.h/2;break;case 'ArrowLeft':cx-=60/scale;break;case 'ArrowRight':cx+=60/scale;break;case 'ArrowUp':cy-=60/scale;break;case 'ArrowDown':cy+=60/scale;break;case 'Escape':closeFeature();break;default:ok=false}if(ok){e.preventDefault();clamp();schedule();save()}});
+// ---- búsqueda
+const norm=s=>String(s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+let matches=[];function runSearch(){const q=norm($('search').value.trim()),res=$('results');if(q.length<2){res.classList.remove('open');return}const terms=q.split(/\s+/);const all=ORDER.flatMap(k=>ITEMS[k]||[]);
+ matches=all.filter(o=>{const s=o._s||(o._s=norm(o.t+' '+(o.fam||'')));return terms.every(t=>s.includes(t))}).sort((a,b)=>(norm(a.t).startsWith(q)?0:1)-(norm(b.t).startsWith(q)?0:1)||a.t.length-b.t.length).slice(0,30);
+ res.innerHTML=matches.length?matches.map((o,i)=>'<button data-r="'+i+'"><span>'+esc(o.t)+'</span><small>'+esc(CFG[o.layer].label)+' · '+esc(interval(o))+'</small></button>').join(''):'<p>No hay coincidencias en las capas cargadas. Las capas externas se buscan cuando están encendidas.</p>';res.classList.add('open');res.querySelectorAll('[data-r]').forEach(b=>b.onclick=()=>{focusOn(matches[+b.dataset.r]);res.classList.remove('open');$('search').value=''})}
+function focusOn(o){enabled.add(o.layer);ensure(o.layer);if(opacity[o.layer]===0)opacity[o.layer]=.9;if(o.a!=null&&mode==='time'&&alphaAt(o)<.3)year=Math.round(o.b!=null&&o.b!==o.a?(o.a+o.b)/2:o.a);
+ const P=o.P||(o.pts?o.pts[Math.floor(o.pts.length/2)]:null);if(P){cx=P[0];cy=P[1];zoom=Math.max(zoom,o.kind==='route'?2:3.2);clamp()}syncUI();show(o);save();schedule()}
+$('search').addEventListener('input',runSearch);$('search').addEventListener('keydown',e=>{if(e.key==='Escape'){$('results').classList.remove('open')}if(e.key==='Enter'&&matches.length){focusOn(matches[0]);$('results').classList.remove('open');$('search').value=''}});
+document.addEventListener('pointerdown',e=>{if(!$('results').contains(e.target)&&e.target!==$('search'))$('results').classList.remove('open')});
+// ---- otros
+let tt;function toast(m){$('toast').textContent=m;$('toast').classList.add('show');clearTimeout(tt);tt=setTimeout(()=>$('toast').classList.remove('show'),3800)}
+$('full').onclick=async()=>{try{document.fullscreenElement?await document.exitFullscreen():await document.documentElement.requestFullscreen()}catch(_){toast('El navegador no permite la pantalla completa aquí: usa F11.')}};
+document.addEventListener('fullscreenchange',()=>{$('full').textContent=document.fullscreenElement?'Salir de pantalla completa':'Pantalla completa';resize()});
+$('share').onclick=async()=>{const link=location.href.split('#')[0]+'#vista='+encodeURIComponent(JSON.stringify({enabled:[...enabled],mode,year,zoom:Math.round(zoom*100)/100,cx:Math.round(cx),cy:Math.round(cy)}));try{await navigator.clipboard.writeText(link);toast('Enlace a esta vista copiado.')}catch(_){prompt('Copia el enlace:',link)}};
+$('help').onclick=$('methodLink').onclick=()=>$('about').showModal();$('closeAbout').onclick=()=>$('about').close();
+await polLoad().catch(()=>null);polFile('ne');
+for(const k of enabled)ensure(k);
+buildRows();syncUI();applyTam();$('carga').remove();
+})();
+</script>
+</body>
+</html>
