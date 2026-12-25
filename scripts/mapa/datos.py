@@ -909,7 +909,7 @@ C = [
 # Relación: 'o' origen o testimonio más antiguo del grupo, 't' transmisión documentada desde otro miembro,
 # 'p' paralelo independiente, '' sin clasificar. Ninguna relación se afirma sin la cautela de la ficha correspondiente.
 T = [
- ['dil','mit','El diluvio','#noe','Los relatos mesopotámicos, Beroso, la Biblia y 1 Enoc forman una cadena de transmisión documentada; los de la India, China y América son paralelos sin contacto probado. El diluvio de Gilgamesh (tablilla XI) pertenece a la versión estándar, hacia 1200 a. C.; lo toma de Atrahasis: el punto marca los primeros poemas sumerios, que no lo traen.',[['atr','o'],['gil','t'],['ber','t'],['lxx','t'],['qum','t'],['sbr','p'],['hua','p'],['pop','p'],['hmp','p']]],
+ ['dil','mit','El diluvio','#noe','Los relatos mesopotámicos, Beroso, la Biblia y 1 Enoc forman una cadena de transmisión documentada; los de la India, China y América son paralelos sin contacto probado. El diluvio de Gilgamesh (tablilla XI) pertenece a la versión estándar, hacia 1200 a. C., que lo toma de Atrahasis; los primeros poemas sumerios sobre Gilgamesh no lo traen. Por eso, en este tema, Gilgamesh aparece hacia 1200 a. C.',[['atr','o'],['gil','t',-1200,'Epopeya de Gilgamesh, versión estándar'],['ber','t'],['lxx','t'],['qum','t'],['sbr','p'],['hua','p'],['pop','p'],['hmp','p']]],
  ['cre','mit','La creación del mundo','#creacion','Relatos de origen de muchas culturas. La relación entre el Enuma Elish y el Génesis se discute; los demás son paralelos sin contacto conocido.',[['enu','o'],['pir','p'],['rig','p'],['sbr','p'],['hua','p'],['pan','p'],['bun','p'],['kjk','p'],['pop','p'],['hmp','p']]],
  ['mon','mit','El combate contra el monstruo','#monstruo','El dios que vence al mar o a la serpiente: Marduk contra Tiamat, Baal contra Yam. Los ecos bíblicos del Leviatán derivan de la tradición cananea; la relación con Mesopotamia se discute.',[['enu','o'],['baa','p']]],
  ['sol','mit','El Sol','#sol','Monumentos y cultos orientados al Sol en culturas sin contacto entre sí: paralelos, no préstamos.',[['nwg','p'],['sth','p'],['tru','p'],['ato','p'],['twk','p'],['hopw','p'],['chco','p']]],
@@ -923,7 +923,7 @@ T = [
 ]
 _tid={x[0] for x in Z+E+R}
 for t in T:
-    for i,_ in t[5]: assert i in _tid, (t[0],i)
+    for m_ in t[5]: assert m_[0] in _tid, (t[0],m_[0])
 # Fases del clima: [desde, hasta, nombre, explicación]. Pueden solaparse.
 K = [
  [-128000,-113000,'Último interglacial','Más cálido que hoy; el mar está varios metros más alto y el Sahara y Arabia reverdecen.'],

@@ -1,5 +1,14 @@
 # Registro de cambios
 
+## v4.0.47 · 2026-12-25 · Revisión del mapa: nombres de la NOAA, cables, cruces, temas y accesibilidad
+
+- Terremotos, erupciones y tsunamis de la NOAA: los nombres de lugar salen en castellano (países, regiones, mares, islas, costas, rumbos) y con mayúsculas normales; los topónimos locales se dejan como los escribe la fuente, y la ficha lo dice. El tipo de volcán también va en castellano. Las fechas llevan el mes con letra («1 de septiembre de 2022»), sin la ambigüedad de «1/9/2022». Los datos originales no cambian.
+- Cables submarinos: los tramos sin nombre se titulan «Tramo de cable submarino sin nombre», los códigos cortos llevan delante «Cable submarino» y la ficha dice cuándo OpenStreetMap no trae nombre ni operador. Los cables ya no llevan el aviso «Trazado esquemático»; las líneas de cruces y temas dicen que unen dos lugares relacionados sin dibujar un camino.
+- Cruces entre disciplinas: cada tramo enlaza con su hito en su página (antes, a un ancla /ciencias/#cruces que no existía). En «Todas las épocas» se dibujan tenues, y la leyenda invita a elegir un año para leerlos.
+- Temas: en «El diluvio», Gilgamesh entra hacia 1200 a. C., con la versión estándar que toma el diluvio de Atrahasis; los primeros poemas sumerios no lo traen. Una transmisión anterior a su origen ya no se dibuja con línea. Cada punto da primero el texto de su propio hito y luego su papel en el tema; el papel que decía «del mismo tema» ahora dice «lugar del mismo tema, sin una transmisión establecida desde el origen». La leyenda trae la clave de los símbolos (origen, transmisión, paralelo).
+- Accesibilidad: con el movimiento reducido del sistema, los puntos de refugiados quedan quietos. La barra del tiempo y las fechas de debajo tienen al menos 24 píxeles de alto. A 1024 píxeles de ancho, el rótulo superior ya no se parte palabra a palabra.
+- Estilo: se corrige una frase con «, y» en las fichas de D-PLACE.
+
 ## v4.0.46 · 2026-12-25 · La capa de difusión recoge las técnicas y las lenguas
 
 - En el mapa, la capa «Difusión de técnicas y lenguas» solo tenía las dos rutas del maíz en Norteamérica. Ahora recibe los cinco temas de técnicas del atlas (agricultura, metalurgia, la rueda y el caballo, papel e imprenta, la industria), con sus orígenes, sus transmisiones y sus invenciones paralelas, que antes estaban en «Temas del mapa». Cada lugar aparece en su fecha y se queda; la línea de una transmisión solo va del origen documentado al destino, y un paralelo no se une a nada.

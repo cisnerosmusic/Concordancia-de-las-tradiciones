@@ -6,7 +6,7 @@ cuando algo entra en el atlas, entra en el mapa sin tocar nada aquí. Las capas 
 (véase datos/externo/LEEME.md) y se copian en mapa/d/ con el formato que dibuja la página, para cargarlas solo cuando se encienden.
 La página sale de la plantilla scripts/web/mapa.html.
 """
-import json, os, re
+import json, os, re, sys
 
 RAIZ = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..'))
 TEMAS = [  # capítulos e historias con hitos: (archivo, nombre de la capa, color, página)
@@ -114,6 +114,7 @@ def construir(VERSION, FECHA):
     edat = {}
     rini = {}
     etit = {}
+    edes = {}
     # Hitos del mapa del atlas
     for e in M['E']:
         i, a, b, t, ti, lon, lat, c, d = e[:9]
@@ -122,6 +123,7 @@ def construir(VERSION, FECHA):
         epos[i] = (lon, lat)
         edat[i] = a
         etit[i] = t
+        edes[i] = d
     # Rutas
     for r in M['R']:
         i, a, b, t, ti, c, pts, d = r[:8]
@@ -130,6 +132,7 @@ def construir(VERSION, FECHA):
         rpos[i] = (pts[-1][0], pts[-1][1])
         edat.setdefault(i, a)
         etit.setdefault(i, t)
+        edes.setdefault(i, d)
         rini[i] = (pts[0][0], pts[0][1])
     # Pueblos y reinos (contornos)
     for z in M['Z']:
@@ -145,19 +148,25 @@ def construir(VERSION, FECHA):
             items.append({'i': 'n-' + n[0], 'l': 'recorridos', 't': n[1], 'a': pasos[0][2], 'b': pasos[-1][2], 'r': [[p[0], p[1]] for p in pasos], 'k': [p[2] for p in pasos], 'pasos': [p[3] for p in pasos], 'c': 'i', 'd': 'Relato del mapa del atlas en %d pasos.' % len(pasos), 'u': '/atlas/#mundo', 'n': 1})
     # Temas del mapa: los lugares de cada tema aparecen en su fecha, marcados por su papel (origen, transmisión, paralelo).
     # Solo se traza línea del origen a cada transmisión, entre sus dos fechas: un paralelo no se une a nada (regla 2).
-    ROL = {'o': 'origen documentado', 't': 'transmisión desde el origen', 'p': 'paralelo sin contacto probado', '': 'del mismo tema'}
+    ROL = {'o': 'origen documentado', 't': 'transmisión desde el origen', 'p': 'paralelo sin contacto probado', '': 'lugar del mismo tema, sin una transmisión establecida desde el origen'}
     for t in M['T']:
         capa = 'difusion' if t[1] == 'tec' else 'hilos'  # las técnicas van a «Difusión de técnicas y lenguas»
-        els = [(pid, rol, epos.get(pid) or rpos.get(pid), edat.get(pid)) for pid, rol in t[5]]
+        # cada miembro es [hito, papel] o [hito, papel, año en este tema] (p. ej., Gilgamesh entra en el diluvio con la versión estándar)
+        fijo = {m[0]: (m[3] if len(m) > 3 else None) for m in t[5] if len(m) > 2}  # [hito, papel, año, nombre en este tema]
+        els = [(m[0], m[1], epos.get(m[0]) or rpos.get(m[0]), m[2] if len(m) > 2 else edat.get(m[0])) for m in t[5]]
         els = [x for x in els if x[2]]
         ori = next((x for x in els if x[1] == 'o'), None)
         for pid, rol, pp, pa in els:
-            items.append({'i': 'h-%s-%s' % (t[0], pid), 'l': capa, 't': '%s · %s' % (t[2], etit.get(pid, pid)), 'a': pa, 'b': pa, 'x': pp[0], 'y': pp[1], 'c': 'h' if rol in ('o', 't') else 't',
-                          'd': 'Papel en el tema: %s. %s' % (ROL.get(rol, ROL['']), _corta(t[4], 520)), 'u': '/atlas/' + t[3], 'n': 2, 'rol': rol, 'tema': t[0]})
+            if rol == 't' and ori and ori[3] is not None and pa is not None and pa < ori[3]:
+                rol = ''  # una transmisión no puede ser anterior a su origen: se muestra sin línea
+            propio = '' if pid in fijo else (edes.get(pid) or '').strip()  # con año propio del tema, el texto del hito no vale
+            nom = (fijo.get(pid) or etit.get(pid, pid)) + (' (hacia %s)' % (('%d a. C.' % -pa) if pa < 0 else pa) if pid in fijo else '')
+            items.append({'i': 'h-%s-%s' % (t[0], pid), 'l': capa, 't': '%s · %s' % (t[2], nom), 'a': pa, 'b': pa, 'x': pp[0], 'y': pp[1], 'c': 'h' if rol in ('o', 't') else 't',
+                          'd': '%sPapel en el tema «%s»: %s. %s' % ((propio + ' ') if propio else '', t[2], ROL.get(rol, ROL['']), _corta(t[4], 300)), 'u': '/atlas/' + t[3] if t[3] else '/atlas/#mundo', 'n': 2, 'rol': rol, 'tema': t[0]})
             if rol == 't' and ori and ori[3] is not None and pa is not None and pid != ori[0]:
                 a0, b0 = min(ori[3], pa), max(ori[3], pa)
-                items.append({'i': 'hl-%s-%s' % (t[0], pid), 'l': capa, 't': '%s · de %s a %s' % (t[2], etit.get(ori[0], ori[0]), etit.get(pid, pid)), 'a': a0, 'b': b0, 'r': [[ori[2][0], ori[2][1]], [pp[0], pp[1]]], 'c': 'h',
-                              'd': 'Transmisión documentada dentro del tema «%s». %s' % (t[2], _corta(t[4], 420)), 'u': '/atlas/' + t[3], 'n': 2, 'arc': 1, 'rol': 't', 'tema': t[0]})
+                items.append({'i': 'hl-%s-%s' % (t[0], pid), 'l': capa, 't': '%s · de %s a %s' % (t[2], etit.get(ori[0], ori[0]), fijo.get(pid) or etit.get(pid, pid)), 'a': a0, 'b': b0, 'r': [[ori[2][0], ori[2][1]], [pp[0], pp[1]]], 'c': 'h',
+                              'd': 'Transmisión documentada dentro del tema «%s»: de %s a %s. %s' % (t[2], etit.get(ori[0], ori[0]), fijo.get(pid) or etit.get(pid, pid), _corta(t[4], 300)), 'u': '/atlas/' + t[3] if t[3] else '/atlas/#mundo', 'n': 2, 'arc': 1, 'rol': 't', 'tema': t[0]})
     # Lenguas que se extienden con sus hablantes: la misma ruta de «Migraciones», también en «Difusión».
     # Si las dos capas están encendidas, se dibuja una sola vez (campo dup).
     LENGUAS_RUTA = ('ban', 'ban2', 'aus', 'numi', 'tupg', 'tupn', 'arw')
@@ -211,18 +220,19 @@ def construir(VERSION, FECHA):
             tpos[(t, h['id'])] = (p[0], p[1], h.get('a'), h.get('b'))
     # Cruces entre disciplinas: los hitos de cada cruce se unen en orden cronológico; cada tramo aparece cuando existe el
     # hito más reciente de los dos y se apaga después. Solo la transmisión va con línea continua.
+    RUTA = {t: ruta for t, n, c, ruta in TEMAS}
     TIPO = {'transmision': 'Transmisión', 'paralelo': 'Paralelo', 'debate': 'Debate', 'contexto': 'Contexto común'}
     for cr in _j('datos/cruces.json')['cruces']:
         hs = []
         for d in cr.get('de', []):
             p = tpos.get((d.get('k'), d.get('id')))
-            if p and p[2] is not None: hs.append((p[2], p[0], p[1], d.get('n') or d.get('id'), d.get('k')))
+            if p and p[2] is not None: hs.append((p[2], p[0], p[1], d.get('n') or d.get('id'), d.get('k'), d.get('id')))
         hs.sort()
         for j in range(1, len(hs)):
             p0, p1 = hs[j - 1], hs[j]
             if (p0[1], p0[2]) == (p1[1], p1[2]): continue
             items.append({'i': 'cr-%s-%d' % (cr['id'], j), 'l': 'cruces', 't': '%s · %s y %s' % (cr['t'], p0[3], p1[3]), 'a': p0[0], 'b': p1[0], 'r': [[p0[1], p0[2]], [p1[1], p1[2]]],
-                          'c': 'h' if cr.get('tipo') == 'transmision' else 'd', 'd': '%s. %s' % (TIPO.get(cr.get('tipo'), 'Cruce'), _corta(cr.get('tx', ''))), 'u': '/ciencias/#cruces', 'n': 2, 'arc': 1})
+                          'c': 'h' if cr.get('tipo') == 'transmision' else 'd', 'd': '%s. %s' % (TIPO.get(cr.get('tipo'), 'Cruce'), _corta(cr.get('tx', ''))), 'u': '/%s/#%s' % (RUTA.get(p1[4], p1[4]), p1[5]), 'n': 2, 'arc': 1})
     # Mundo moderno
     W = _j('datos/moderno/mundo.json')
     for e in W['elementos']:
@@ -323,8 +333,12 @@ def construir(VERSION, FECHA):
             g = grupos[l[4]] if isinstance(l[4], int) and l[4] < len(grupos) else ['', '']
             gl.append([l[0], l[1], l[2], l[3], g[1] or g[0], g[0], l[5], l[8]])
     out['mapa/d/glottolog.json'] = json.dumps({'aes': H['aes'], 'p': gl}, ensure_ascii=False, separators=(',', ':'))
+    sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'mapa'))
+    import noaa_es  # nombres de lugar de la NOAA en castellano (scripts/mapa/noaa_es.py)
     for k in ('glottography', 'contacto', 'iecor', 'pleiades', 'radiocarbono', 'dplace', 'acnur', 'comercio', 'rutas-maritimas', 'noaa-desastres', 'cables-osm'):
-        out['mapa/d/%s.json' % {'rutas-maritimas': 'maritimas', 'noaa-desastres': 'noaa', 'cables-osm': 'cables'}.get(k, k)] = json.dumps(_j('datos/externo/%s.json' % k), ensure_ascii=False, separators=(',', ':'))
+        dat = _j('datos/externo/%s.json' % k)
+        if k == 'noaa-desastres': dat = noaa_es.traducir(dat)
+        out['mapa/d/%s.json' % {'rutas-maritimas': 'maritimas', 'noaa-desastres': 'noaa', 'cables-osm': 'cables'}.get(k, k)] = json.dumps(dat, ensure_ascii=False, separators=(',', ':'))
     # Chronas: provincias proyectadas una vez; cada corte, con índices a las tablas de nombres
     import math
     def proj(lon, lat):
