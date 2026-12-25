@@ -2624,6 +2624,173 @@
   ]
  },
  {
+  "id": "magdalena",
+  "n": "María Magdalena",
+  "fam": "fig",
+  "ver": true,
+  "nm": [
+   [
+    "Μαρία ἡ Μαγδαληνή",
+    "María hē Magdalēnḗ",
+    "griego"
+   ],
+   [
+    "ⲙⲁⲣⲓϩⲁⲙ",
+    "Mariham",
+    "copto (Evangelio de María)"
+   ],
+   [
+    "Maria Magdalena",
+    "",
+    "latín"
+   ],
+   [
+    "مريم المجدلية",
+    "Maryam al-Majdaliyya",
+    "árabe de los cristianos"
+   ]
+  ],
+  "d": "Discípula de Jesús, natural de Magdala (en hebreo Migdal, ‘torre’), una ciudad de pescadores a orillas del lago de Galilea. Los cuatro evangelios la sitúan junto a la cruz y ante el sepulcro vacío; en Mateo, en Juan y en el final añadido de Marcos ve a Jesús resucitado antes que los apóstoles. Es casi lo único que el Nuevo Testamento dice de ella: Lucas añade que Jesús la había librado de siete demonios y que ayudaba al grupo con sus bienes. Nada en los evangelios dice que fuera prostituta. Esa imagen nace en el año 591, cuando el papa Gregorio Magno la identificó con la pecadora anónima de Lucas 7 y con María de Betania; la Iglesia latina la sostuvo durante siglos, mientras que las Iglesias orientales siempre las distinguieron. En los textos gnósticos de los siglos II y III aparece como la discípula que más entiende, con Pedro como rival. Que fuera esposa de Jesús no lo dice ninguna fuente antigua: es una lectura moderna de un pasaje roto del Evangelio de Felipe. El Corán no la menciona.",
+  "r": [
+   [
+    "evan",
+    "Lc 8:1–3",
+    "Jesús recorre ciudades y aldeas con los doce y con algunas mujeres curadas de malos espíritus: María, «que se llamaba Magdalena, de la cual habían salido siete demonios», Juana, Susana «y otras muchas que le servían de sus haciendas».",
+    "m",
+    "v",
+    "RV 1909",
+    "Es la única noticia sobre ella antes de la Pasión. Los siete demonios indican una enfermedad grave, no un pecado: los evangelios no relacionan nunca la posesión con la conducta sexual."
+   ],
+   [
+    "evan",
+    "Mc 15:40–41, 47; Mt 27:55–61; Jn 19:25",
+    "Mira la crucifixión «de lejos» con otras mujeres que habían seguido a Jesús desde Galilea; en Juan está junto a la cruz con la madre de Jesús. Después ve dónde lo sepultan.",
+    "m",
+    "v",
+    "RV 1909",
+    "Los cuatro evangelios la nombran aquí, casi siempre la primera de la lista. Según los relatos, los doce habían huido."
+   ],
+   [
+    "evan",
+    "Mc 16:1–8; Mt 28:1–10; Lc 24:1–11; Jn 20:1–18",
+    "Va al sepulcro al amanecer del primer día de la semana y lo encuentra vacío. En Juan, Jesús resucitado la llama por su nombre; ella responde «¡Rabboni!» y él la envía a anunciarlo a sus «hermanos». En Lucas, a los apóstoles las palabras de las mujeres «les parecían como locura».",
+    "m",
+    "v",
+    "RV 1909",
+    "Por este encargo la tradición latina la llamó «apóstol de los apóstoles» (la fórmula está en Tomás de Aquino). En Marcos, el texto más antiguo termina en 16:8 con las mujeres huyendo en silencio. La lista de apariciones de Pablo (1 Co 15:3–8), anterior a los evangelios, no nombra a ninguna mujer; se discute por qué."
+   ],
+   [
+    "evan",
+    "Mc 16:9–11",
+    "«Apareció primeramente á María Magdalena, de la cual había echado siete demonios». Ella se lo cuenta a los discípulos, que no la creen.",
+    "m",
+    "v",
+    "RV 1909",
+    "Es el final largo de Marcos, que falta en los códices más antiguos (Sinaítico y Vaticano). Se añadió en el siglo II resumiendo a Lucas y a Juan."
+   ],
+   [
+    "tthom",
+    "dichos 21 y 114",
+    "Una «María» pregunta a Jesús a qué se parecen sus discípulos. Al final del libro, Simón Pedro pide que María salga de entre ellos «porque las mujeres no son dignas de la vida»; Jesús responde que la hará varón para que llegue a ser un espíritu viviente.",
+    "h",
+    "v",
+    "Traducción del proyecto, en la Biblioteca",
+    "El texto no dice cuál María es; la mayoría de los especialistas piensa en la Magdalena por el conflicto con Pedro, que reaparece en el Evangelio de María. «Hacerse varón» es una imagen de la época para la perfección espiritual, no un cambio de sexo."
+   ],
+   [
+    "evmar",
+    "Papiro de Berlín 8502, pp. 9–10 y 17–18",
+    "Tras la partida del Salvador, los discípulos lloran y tienen miedo. María los consuela y, a petición de Pedro, les cuenta lo que el Salvador le reveló en una visión. Andrés y Pedro no la creen: ¿habría hablado en secreto con una mujer y no con ellos? Leví la defiende: el Salvador la conocía bien y la amaba más que a ellos.",
+    "h",
+    "p",
+    "Till 1955; King 2003",
+    "Es el único evangelio antiguo con nombre de mujer. La mayoría la identifica con la Magdalena; Shoemaker y Jones proponen a la madre de Jesús. El texto muestra un debate real del siglo II sobre la autoridad de las mujeres y de las revelaciones privadas."
+   ],
+   [
+    "evfel",
+    "Códice II de Nag Hammadi, 59:6–11; 63:30–64:9",
+    "Tres caminaban siempre con el Señor: su madre, su hermana y la Magdalena, «la que llaman su compañera». Más adelante: el Salvador amaba a María Magdalena más que a todos los discípulos y la besaba a menudo en [laguna]; los discípulos le preguntan por qué la ama más que a ellos.",
+    "m",
+    "p",
+    "Isenberg 1989; Ehrman 2006",
+    "La palabra «compañera» es koinōnós, un préstamo griego que significa ‘socia’ o ‘compañera de fe’; el texto usa otra palabra cuando habla de esposas. El lugar del beso está roto en el papiro: «en la boca» es una reconstrucción. En este texto valentiniano el beso es un rito de comunión espiritual."
+   ],
+   [
+    "pist",
+    "Pistis Sophia, libros I y II",
+    "Jesús resucitado enseña a sus discípulos durante años. Mariam hace la mayoría de las preguntas y él la alaba por su entendimiento; Pedro se queja de que ella no deja hablar a nadie. Ella responde que teme a Pedro porque la amenaza y odia a las mujeres.",
+    "m",
+    "p",
+    "Mead 1896",
+    "Tratado gnóstico tardío. Repite, ya convertido en escena fija, el enfrentamiento entre Pedro y María de los textos anteriores."
+   ],
+   [
+    "grmag",
+    "Homilía 33 sobre los Evangelios",
+    "Gregorio predica sobre la pecadora que unge los pies de Jesús (Lc 7:36–50) y afirma que es la misma María de Betania que nombra Juan y la María de la que Marcos dice que salieron siete demonios. Los siete demonios serían todos los vicios.",
+    "m",
+    "v",
+    "Patrologia Latina 76; Haskins 1993",
+    "Aquí nace la Magdalena penitente y prostituta del arte occidental, de Donatello a Tiziano. Hay tres mujeres distintas en los evangelios: la pecadora sin nombre (Lc 7), María de Betania (Jn 11–12) y la Magdalena. Las Iglesias orientales nunca las fundieron y las celebran en días distintos."
+   ],
+   [
+    "leyd",
+    "capítulo de santa María Magdalena",
+    "Tras la Ascensión, María, su hermano Lázaro, su hermana Marta y otros son echados al mar en una barca sin remos y llegan a Marsella, donde predica. Pasa sus últimos treinta años en una cueva del desierto, alimentada por ángeles.",
+    "m",
+    "p",
+    "Caxton 1483; Jansen 2000",
+    "Leyenda medieval sin base en fuentes antiguas. Dos santuarios se disputaron sus reliquias: Vézelay (Borgoña) desde el siglo XI y Saint-Maximin (Provenza) desde 1279. Las Iglesias orientales tienen otra tradición: habría muerto en Éfeso."
+   ],
+   [
+    "apap",
+    "Decreto Apostolorum apostola (2016)",
+    "El papa Francisco eleva la memoria de santa María Magdalena del 22 de julio al rango de fiesta, como la de los apóstoles, con un prefacio propio titulado «De apostolorum apostola». El decreto la llama «primera testigo y evangelista» de la resurrección.",
+    "m",
+    "v",
+    "vatican.va",
+    "Cierra en la Iglesia católica el camino abierto en 1969, cuando la reforma del calendario dejó de llamarla «penitente» y cambió el evangelio de su día: en lugar de la pecadora de Lucas 7, el encuentro en el jardín de Juan 20. El decreto reconoce que la confusión dominó la tradición latina sobre todo desde Gregorio Magno."
+   ]
+  ],
+  "lex": [
+   [
+    "Μαγδαληνή",
+    "Magdalēnḗ",
+    "Lc 8:2",
+    "‘La de Magdala’. No es un apellido: dice de dónde era, para distinguirla de las otras Marías. Magdala viene del hebreo y arameo migdal, ‘torre’."
+   ],
+   [
+    "ῥαββουνί",
+    "rabbouní",
+    "Jn 20:16",
+    "Arameo rabbūnī, ‘maestro mío’. Juan lo deja sin traducir y lo explica: «que quiere decir, Maestro»."
+   ],
+   [
+    "μή μου ἅπτου",
+    "mḗ mou háptou",
+    "Jn 20:17",
+    "En latín, Noli me tangere. El imperativo presente griego sugiere más bien ‘deja de tocarme’ o ‘no me retengas’, porque todavía no ha subido al Padre."
+   ],
+   [
+    "κοινωνός",
+    "koinōnós",
+    "Evangelio de Felipe 59:9",
+    "‘Socio, compañero’. Pablo lo usa para un colaborador en la misión (2 Co 8:23; Flm 17). En el Evangelio de Felipe es préstamo griego dentro del texto copto."
+   ]
+  ],
+  "bib": [
+   "Haskins, S. <i>Mary Magdalen: Myth and Metaphor</i>. Londres: HarperCollins, 1993.",
+   "Jansen, K. L. <i>The Making of the Magdalen: Preaching and Popular Devotion in the Later Middle Ages</i>. Princeton: Princeton University Press, 2000.",
+   "King, K. L. <i>The Gospel of Mary of Magdala: Jesus and the First Woman Apostle</i>. Santa Rosa: Polebridge, 2003.",
+   "Tuckett, C. <i>The Gospel of Mary</i>. Oxford: Oxford University Press, 2007.",
+   "Ehrman, B. D. <i>Peter, Paul, and Mary Magdalene: The Followers of Jesus in History and Legend</i>. Nueva York: Oxford University Press, 2006.",
+   "Congregación para el Culto Divino y la Disciplina de los Sacramentos. Decreto <i>Apostolorum apostola</i>, 3 de junio de 2016."
+  ],
+  "log": [
+   "Ficha nueva en la versión 4.0.35: una lectora la buscó y el atlas no tenía ninguna entrada sobre ella."
+  ]
+ },
+ {
   "id": "satan",
   "n": "Satán, Iblís y las figuras del mal",
   "fam": "fig",

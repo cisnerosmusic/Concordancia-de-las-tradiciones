@@ -1,6 +1,6 @@
 # Atlas Comparado de las Culturas: texto completo
 
-Versión 4.0.34 (2026-12-25). Autor: Ernesto Cisneros Cino. Licencia de la obra del proyecto: CC BY 4.0. Fuente: https://concordancia.ernestocisneros.art
+Versión 4.0.35 (2026-12-25). Autor: Ernesto Cisneros Cino. Licencia de la obra del proyecto: CC BY 4.0. Fuente: https://concordancia.ernestocisneros.art
 
 Este archivo reúne solo la obra del proyecto (fichas, fuentes, escuelas, preguntas y comparaciones): no reproduce los textos de terceros de uso no comercial. Las menciones del Talmud, el Documento de Damasco o el Zhuangzi que aparecen aquí son referencias y resúmenes del proyecto, no esos textos.
 
@@ -273,6 +273,24 @@ Judío de la diáspora, nacido en Tarso de Cilicia, fariseo y perseguidor de los
 - **Hechos de los Apóstoles** (Cristianismo, c. 80–110 d. C.), Hch 15:1–29: En Jerusalén, apóstoles y ancianos discuten si los gentiles deben circuncidarse. Pedro y Santiago deciden no imponerles la Ley, salvo que se abstengan de lo sacrificado a los ídolos, de la sangre, de lo ahogado y de la fornicación. [Misma figura; Verificado] Nota: Es la llamada asamblea o concilio de Jerusalén (hacia 48–50), modelo de los concilios posteriores (véase la sección Cristianismo). Gál 2 cuenta la reunión de otro modo y no menciona esas cuatro condiciones; la relación entre los dos relatos se discute.
 - **Hechos de los Apóstoles** (Cristianismo, c. 80–110 d. C.), Hch 17:22–31: En el Areópago de Atenas, Pablo parte de un altar dedicado «AL DIOS NO CONOCIDO» y cita a un poeta griego: «Porque linaje de éste somos también». Al oír hablar de la resurrección de los muertos, unos se burlan. [Misma figura; Verificado] Nota: La cita procede de Arato, Fenómenos 5. Es el primer intento de traducir el mensaje cristiano al lenguaje de la filosofía griega, camino que seguirán Justino y Orígenes.
 - **Agustín de Hipona** (Cristianismo, c. 411–430 d. C.), Confesiones 8.12: En un jardín de Milán, Agustín oye a un niño que canta «toma y lee», abre las cartas de Pablo, lee Rom 13:13–14 y decide convertirse (386). [Influencia probable; Verificado] Nota: La lectura agustiniana de Pablo (pecado original, gracia) dominó la teología latina y fue la base de Lutero y Calvino.
+
+## María Magdalena
+
+URL: https://concordancia.ernestocisneros.art/fichas/maria-magdalena/
+
+Discípula de Jesús, natural de Magdala (en hebreo Migdal, ‘torre’), una ciudad de pescadores a orillas del lago de Galilea. Los cuatro evangelios la sitúan junto a la cruz y ante el sepulcro vacío; en Mateo, en Juan y en el final añadido de Marcos ve a Jesús resucitado antes que los apóstoles. Es casi lo único que el Nuevo Testamento dice de ella: Lucas añade que Jesús la había librado de siete demonios y que ayudaba al grupo con sus bienes. Nada en los evangelios dice que fuera prostituta. Esa imagen nace en el año 591, cuando el papa Gregorio Magno la identificó con la pecadora anónima de Lucas 7 y con María de Betania; la Iglesia latina la sostuvo durante siglos, mientras que las Iglesias orientales siempre las distinguieron. En los textos gnósticos de los siglos II y III aparece como la discípula que más entiende, con Pedro como rival. Que fuera esposa de Jesús no lo dice ninguna fuente antigua: es una lectura moderna de un pasaje roto del Evangelio de Felipe. El Corán no la menciona.
+
+- **Evangelio de Tomás** (Cristianismo, c. 60–150 d. C.), dichos 21 y 114: Una «María» pregunta a Jesús a qué se parecen sus discípulos. Al final del libro, Simón Pedro pide que María salga de entre ellos «porque las mujeres no son dignas de la vida»; Jesús responde que la hará varón para que llegue a ser un espíritu viviente. [Hipótesis; Verificado] Nota: El texto no dice cuál María es; la mayoría de los especialistas piensa en la Magdalena por el conflicto con Pedro, que reaparece en el Evangelio de María. «Hacerse varón» es una imagen de la época para la perfección espiritual, no un cambio de sexo.
+- **Evangelios** (Cristianismo, c. 65–110 d. C.), Lc 8:1–3: Jesús recorre ciudades y aldeas con los doce y con algunas mujeres curadas de malos espíritus: María, «que se llamaba Magdalena, de la cual habían salido siete demonios», Juana, Susana «y otras muchas que le servían de sus haciendas». [Misma figura; Verificado] Nota: Es la única noticia sobre ella antes de la Pasión. Los siete demonios indican una enfermedad grave, no un pecado: los evangelios no relacionan nunca la posesión con la conducta sexual.
+- **Evangelios** (Cristianismo, c. 65–110 d. C.), Mc 15:40–41, 47; Mt 27:55–61; Jn 19:25: Mira la crucifixión «de lejos» con otras mujeres que habían seguido a Jesús desde Galilea; en Juan está junto a la cruz con la madre de Jesús. Después ve dónde lo sepultan. [Misma figura; Verificado] Nota: Los cuatro evangelios la nombran aquí, casi siempre la primera de la lista. Según los relatos, los doce habían huido.
+- **Evangelios** (Cristianismo, c. 65–110 d. C.), Mc 16:1–8; Mt 28:1–10; Lc 24:1–11; Jn 20:1–18: Va al sepulcro al amanecer del primer día de la semana y lo encuentra vacío. En Juan, Jesús resucitado la llama por su nombre; ella responde «¡Rabboni!» y él la envía a anunciarlo a sus «hermanos». En Lucas, a los apóstoles las palabras de las mujeres «les parecían como locura». [Misma figura; Verificado] Nota: Por este encargo la tradición latina la llamó «apóstol de los apóstoles» (la fórmula está en Tomás de Aquino). En Marcos, el texto más antiguo termina en 16:8 con las mujeres huyendo en silencio. La lista de apariciones de Pablo (1 Co 15:3–8), anterior a los evangelios, no nombra a ninguna mujer; se discute por qué.
+- **Evangelios** (Cristianismo, c. 65–110 d. C.), Mc 16:9–11: «Apareció primeramente á María Magdalena, de la cual había echado siete demonios». Ella se lo cuenta a los discípulos, que no la creen. [Misma figura; Verificado] Nota: Es el final largo de Marcos, que falta en los códices más antiguos (Sinaítico y Vaticano). Se añadió en el siglo II resumiendo a Lucas y a Juan.
+- **Evangelio de María** (Cristianismo, c. 120–200 d. C.), Papiro de Berlín 8502, pp. 9–10 y 17–18: Tras la partida del Salvador, los discípulos lloran y tienen miedo. María los consuela y, a petición de Pedro, les cuenta lo que el Salvador le reveló en una visión. Andrés y Pedro no la creen: ¿habría hablado en secreto con una mujer y no con ellos? Leví la defiende: el Salvador la conocía bien y la amaba más que a ellos. [Hipótesis; En parte] Nota: Es el único evangelio antiguo con nombre de mujer. La mayoría la identifica con la Magdalena; Shoemaker y Jones proponen a la madre de Jesús. El texto muestra un debate real del siglo II sobre la autoridad de las mujeres y de las revelaciones privadas.
+- **Evangelio de Felipe** (Cristianismo, c. 200–300 d. C.), Códice II de Nag Hammadi, 59:6–11; 63:30–64:9: Tres caminaban siempre con el Señor: su madre, su hermana y la Magdalena, «la que llaman su compañera». Más adelante: el Salvador amaba a María Magdalena más que a todos los discípulos y la besaba a menudo en [laguna]; los discípulos le preguntan por qué la ama más que a ellos. [Misma figura; En parte] Nota: La palabra «compañera» es koinōnós, un préstamo griego que significa ‘socia’ o ‘compañera de fe’; el texto usa otra palabra cuando habla de esposas. El lugar del beso está roto en el papiro: «en la boca» es una reconstrucción. En este texto valentiniano el beso es un rito de comunión espiritual.
+- **Pistis Sophia** (Cristianismo, c. 250–350 d. C.), Pistis Sophia, libros I y II: Jesús resucitado enseña a sus discípulos durante años. Mariam hace la mayoría de las preguntas y él la alaba por su entendimiento; Pedro se queja de que ella no deja hablar a nadie. Ella responde que teme a Pedro porque la amenaza y odia a las mujeres. [Misma figura; En parte] Nota: Tratado gnóstico tardío. Repite, ya convertido en escena fija, el enfrentamiento entre Pedro y María de los textos anteriores.
+- **Gregorio Magno, Homilías sobre los Evangelios** (Cristianismo, c. 590–592 d. C.), Homilía 33 sobre los Evangelios: Gregorio predica sobre la pecadora que unge los pies de Jesús (Lc 7:36–50) y afirma que es la misma María de Betania que nombra Juan y la María de la que Marcos dice que salieron siete demonios. Los siete demonios serían todos los vicios. [Misma figura; Verificado] Nota: Aquí nace la Magdalena penitente y prostituta del arte occidental, de Donatello a Tiziano. Hay tres mujeres distintas en los evangelios: la pecadora sin nombre (Lc 7), María de Betania (Jn 11–12) y la Magdalena. Las Iglesias orientales nunca las fundieron y las celebran en días distintos.
+- **Leyenda dorada** (Cristianismo, c. 1260–1266 d. C.), capítulo de santa María Magdalena: Tras la Ascensión, María, su hermano Lázaro, su hermana Marta y otros son echados al mar en una barca sin remos y llegan a Marsella, donde predica. Pasa sus últimos treinta años en una cueva del desierto, alimentada por ángeles. [Misma figura; En parte] Nota: Leyenda medieval sin base en fuentes antiguas. Dos santuarios se disputaron sus reliquias: Vézelay (Borgoña) desde el siglo XI y Saint-Maximin (Provenza) desde 1279. Las Iglesias orientales tienen otra tradición: habría muerto en Éfeso.
+- **Decreto Apostolorum apostola** (Cristianismo, c. 2016 d. C.), Decreto Apostolorum apostola (2016): El papa Francisco eleva la memoria de santa María Magdalena del 22 de julio al rango de fiesta, como la de los apóstoles, con un prefacio propio titulado «De apostolorum apostola». El decreto la llama «primera testigo y evangelista» de la resurrección. [Misma figura; Verificado] Nota: Cierra en la Iglesia católica el camino abierto en 1969, cuando la reforma del calendario dejó de llamarla «penitente» y cambió el evangelio de su día: en lugar de la pecadora de Lucas 7, el encuentro en el jardín de Juan 20. El decreto reconoce que la confusión dominó la tradición latina sobre todo desde Gregorio Magno.
 
 ## Satán, Iblís y las figuras del mal
 
@@ -4847,6 +4865,15 @@ Hechos de hoy que nacen en la Edad Media: nombres de países, parlamentos, escri
 - Contexto: En Claudio 25 dice que el emperador expulsó de Roma a los judíos, que provocaban disturbios «a instigación de Cresto». No es seguro que se refiera a Cristo.
 - Texto: Traducciones de dominio público.
 
+## Evangelio de María
+
+- Tradición: Cristianismo
+- Fecha: c. 120–200 d. C.
+- Lengua: Griego (fragmentos); copto
+- Autoría: Anónimo. Tres copias: el Papiro de Berlín 8502 (copto, siglo V, comprado en El Cairo en 1896) y dos fragmentos griegos del siglo III (Papiro Rylands 463 y Papiro de Oxirrinco 3525).
+- Contexto: Diálogo del Salvador resucitado con sus discípulos; después María los consuela y les cuenta una visión. Faltan las seis primeras páginas y otras cuatro en medio. Se discute cuál de las Marías es: la mayoría piensa en la Magdalena.
+- Texto: Pendiente: localizar traducción libre de derechos.
+
 ## Epicteto, Enquiridión
 
 - Tradición: Grecia y Roma
@@ -5018,6 +5045,15 @@ Hechos de hoy que nacen en la Edad Media: nombres de países, parlamentos, escri
 - Contexto: Breve tratado sobre la creación por medio de los números y de las letras; base de la cábala posterior.
 - Texto: Texto hebreo de dominio público; se parafrasea.
 
+## Evangelio de Felipe
+
+- Tradición: Cristianismo
+- Fecha: c. 200–300 d. C.
+- Lengua: Copto (de un original griego perdido)
+- Autoría: Anónimo, de ambiente valentiniano; el título se le añadió al final. Una sola copia, en el Códice II de Nag Hammadi (1945).
+- Contexto: Reflexiones sobre los sacramentos (bautismo, unción, cámara nupcial) y sobre los nombres. No cuenta la vida de Jesús. Dos pasajes sobre María Magdalena se volvieron famosos por la novela El código Da Vinci (2003).
+- Texto: Pendiente: localizar traducción libre de derechos.
+
 ## Xu Zheng, Sanwu liji
 
 - Tradición: China
@@ -5053,6 +5089,15 @@ Hechos de hoy que nacen en la Edad Media: nombres de países, parlamentos, escri
 - Autoría: Escribas de las ciudades mayas.
 - Contexto: Fechas de la Cuenta Larga en estelas y monumentos, con el signo del cero.
 - Texto: Se resume.
+
+## Pistis Sophia
+
+- Tradición: Cristianismo
+- Fecha: c. 250–350 d. C.
+- Lengua: Copto (de un original griego)
+- Autoría: Anónimo, gnóstico. Una sola copia, el Códice Askew, en Londres desde 1785.
+- Contexto: Largo diálogo de Jesús resucitado con sus discípulos sobre la caída y la salvación de Pistis Sophia, un ser celeste. María hace la mayoría de las preguntas.
+- Texto: Traducción inglesa de G. R. S. Mead (1896), dominio público; se resume.
 
 ## Culto del Sol invicto
 
@@ -5206,6 +5251,15 @@ Hechos de hoy que nacen en la Edad Media: nombres de países, parlamentos, escri
 - Autoría: Obra cristiana anónima, quizá escrita en Egipto; se conserva en la Iglesia de Etiopía.
 - Contexto: Historia del mundo de Adán a Cristo: la Cueva de los Tesoros, las apariciones de Satanás, la promesa de los cinco mil quinientos años, el cuerpo de Adán enterrado en el Gólgota por Sem y Melquisedec.
 - Texto: Selección en la Biblioteca, traducida por el proyecto desde la versión inglesa de S. C. Malan (1882), de dominio público.
+
+## Gregorio Magno, Homilías sobre los Evangelios
+
+- Tradición: Cristianismo
+- Fecha: c. 590–592 d. C.
+- Lengua: Latín
+- Autoría: El papa Gregorio I (hacia 540–604).
+- Contexto: Cuarenta homilías sobre los evangelios de la misa. La 33 identifica a la Magdalena con la pecadora de Lucas 7 y con María de Betania; esa lectura dominó la Iglesia latina hasta el siglo XX.
+- Texto: Texto latino de dominio público (Patrologia Latina 76); se resume.
 
 ## Targum Pseudo-Jonatán
 
@@ -5521,6 +5575,15 @@ Hechos de hoy que nacen en la Edad Media: nombres de países, parlamentos, escri
 - Autoría: Yalal al-Din Rumi (1207–1273), maestro sufí de Konya, que lo dictó a su discípulo Husam al-Din Chalabi.
 - Contexto: Poema místico en seis libros de pareados: historias, parábolas y comentarios del Corán sobre el anhelo del alma por Dios y el camino del amor.
 - Texto: Selección en la Biblioteca, traducida por el proyecto desde la versión inglesa de E. H. Whinfield (1887), dominio público.
+
+## Leyenda dorada
+
+- Tradición: Cristianismo
+- Fecha: c. 1260–1266 d. C.
+- Lengua: Latín
+- Autoría: Jacobo de la Vorágine, dominico y después arzobispo de Génova.
+- Contexto: Vidas de santos ordenadas según el año litúrgico. Fue uno de los libros más copiados de la Edad Media y fuente de buena parte de la iconografía cristiana.
+- Texto: Traducción inglesa de William Caxton (1483), dominio público; se resume.
 
 ## Orden mevleví
 
@@ -5899,4 +5962,13 @@ Hechos de hoy que nacen en la Edad Media: nombres de países, parlamentos, escri
 - Autoría: Comisión creada por ley tras el fin del apartheid, presidida por el arzobispo Desmond Tutu.
 - Contexto: Audiencias públicas de víctimas y verdugos; amnistía a cambio de confesión completa; informe final en 1998.
 - Texto: Se resume; el informe es un documento oficial.
+
+## Decreto Apostolorum apostola
+
+- Tradición: Cristianismo
+- Fecha: c. 2016 d. C.
+- Lengua: Latín
+- Autoría: Congregación para el Culto Divino y la Disciplina de los Sacramentos, por deseo del papa Francisco; firmado el 3 de junio de 2016 por el cardenal Robert Sarah.
+- Contexto: Eleva la memoria de santa María Magdalena (22 de julio) al rango de fiesta en el Calendario Romano General, con un prefacio propio.
+- Texto: Texto oficial en vatican.va.
 

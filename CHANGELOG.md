@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## v4.0.35 · 2026-12-25 · Ficha nueva: María Magdalena
+
+- Ficha nueva «María Magdalena» en la familia de las figuras: lo que dicen los cuatro evangelios (Lucas 8, la cruz, el sepulcro, el encuentro de Juan 20 y el final añadido de Marcos), los textos gnósticos (dichos 21 y 114 del Evangelio de Tomás, el Evangelio de María, el Evangelio de Felipe y la Pistis Sophia), la homilía de Gregorio Magno de 591 que la confundió con la pecadora de Lucas 7, la leyenda provenzal de la Leyenda dorada y el decreto de 2016 que la llama «apóstola de los apóstoles».
+- Seis fuentes nuevas: Evangelio de María, Evangelio de Felipe, Pistis Sophia, Homilías de Gregorio Magno, Leyenda dorada y el decreto Apostolorum apostola.
+- La ficha separa lo documentado de lo legendario: ningún texto antiguo dice que fuera prostituta ni esposa de Jesús. Las filas que aún no se han cotejado con una edición quedan marcadas «en parte».
+
 ## v4.0.34 · 2026-12-25 · Portada nueva, índice siempre a mano y memoria de navegación
 
 - Portada nueva: un recibidor con una introducción y seis formas de entrar (tengo una pregunta, quiero pasear, quiero estudiar un tema, el mundo en el tiempo, soy profesor, sorpréndeme), sin muros de botones. Si el lector ya había estado, ofrece «seguir donde lo dejaste».

@@ -2,7 +2,7 @@
 
 *Un estudio histórico de las semejanzas, diferencias y conexiones entre las tradiciones humanas*
 
-**Versión 4.0.34 · borrador en verificación · 25 de diciembre de 2026**
+**Versión 4.0.35 · borrador en verificación · 25 de diciembre de 2026**
 
 Consulta en línea: **https://concordancia.ernestocisneros.art**
 
@@ -22,12 +22,12 @@ A partir de la versión 1.0 el atlas se amplía por fases (plan en [docs/hoja-de
 
 ## Qué hay en el sitio
 
-Cifras contadas en los archivos de datos de la versión 4.0.34 (25 de diciembre de 2026).
+Cifras contadas en los archivos de datos de la versión 4.0.35 (25 de diciembre de 2026).
 
 **El núcleo del atlas (versiones 0.1 a 0.9)**
 
 - **El mundo en el tiempo**: un mapa del mundo desde los primeros Homo sapiens, hace unos 315.000 años, hasta 1850; desde ahí sigue «El mundo moderno». Tiene 304 pueblos, reinos y Estados, 349 acontecimientos y 89 rutas, cada uno con su grado de certeza (documentado, discutido, inferido o tradición). Incluye ocho historias narradas, once temas y técnicas vistos de una vez, una capa de religiones, paleoclima, costas antiguas, la capa de silencios, comparación de dos fechas, lupa temporal, enlaces directos a cada vista y descarga de la vista como imagen.
-- **Las capas del tiempo**: 59 fichas temáticas en seis familias (figuras, motivos míticos, ideas, prácticas, poder y orden, saber y memoria), con sus referencias, notas de lengua y estado de verificación.
+- **Las capas del tiempo**: 60 fichas temáticas en seis familias (figuras, motivos míticos, ideas, prácticas, poder y orden, saber y memoria), con sus referencias, notas de lengua y estado de verificación.
 - **Las fuentes y su contexto**: 245 fuentes con fecha, lengua, autoría y contexto.
 - **Historia del pensamiento**: 104 escuelas y tradiciones, 25 grandes preguntas con las respuestas de cada escuela y 8 coincidencias entre tradiciones.
 - **Historia del cristianismo**: 27 ramas, 54 acontecimientos (incluidos los de violencia y tolerancia) y 22 pensadores.
@@ -108,6 +108,7 @@ El detalle de cada versión está en [CHANGELOG.md](CHANGELOG.md); la hoja de ru
 
 ### Versiones, de la más reciente a la más antigua
 
+- 4.0.35: Ficha nueva «María Magdalena», con seis fuentes nuevas.
 - 4.0.34: Portada nueva con seis puertas, sala del atlas en /atlas/, índice fijo y memoria de navegación.
 - 4.0.33: Descripción del atlas para buscadores y redes al día.
 - 4.0.32: Cabecera de «Los caminos de las poblaciones».
@@ -373,4 +374,4 @@ El material de terceros conserva su licencia; no todo admite uso comercial. El d
 
 Las ilustraciones de cabecera (`img/secciones/`) las creó el autor con ChatGPT y son de dominio público.
 
-Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 4.0.34 (borrador), 2026. https://concordancia.ernestocisneros.art
+Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 4.0.35 (borrador), 2026. https://concordancia.ernestocisneros.art

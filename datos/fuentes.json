@@ -2354,6 +2354,72 @@
   "tx": "Traducciones de dominio público."
  },
  {
+  "id": "evmar",
+  "n": "Evangelio de María",
+  "l": "cri",
+  "a": 120,
+  "b": 200,
+  "lg": "Griego (fragmentos); copto",
+  "au": "Anónimo. Tres copias: el Papiro de Berlín 8502 (copto, siglo V, comprado en El Cairo en 1896) y dos fragmentos griegos del siglo III (Papiro Rylands 463 y Papiro de Oxirrinco 3525).",
+  "cx": "Diálogo del Salvador resucitado con sus discípulos; después María los consuela y les cuenta una visión. Faltan las seis primeras páginas y otras cuatro en medio. Se discute cuál de las Marías es: la mayoría piensa en la Magdalena.",
+  "tx": "Pendiente: localizar traducción libre de derechos."
+ },
+ {
+  "id": "evfel",
+  "n": "Evangelio de Felipe",
+  "l": "cri",
+  "a": 200,
+  "b": 300,
+  "lg": "Copto (de un original griego perdido)",
+  "au": "Anónimo, de ambiente valentiniano; el título se le añadió al final. Una sola copia, en el Códice II de Nag Hammadi (1945).",
+  "cx": "Reflexiones sobre los sacramentos (bautismo, unción, cámara nupcial) y sobre los nombres. No cuenta la vida de Jesús. Dos pasajes sobre María Magdalena se volvieron famosos por la novela El código Da Vinci (2003).",
+  "tx": "Pendiente: localizar traducción libre de derechos."
+ },
+ {
+  "id": "pist",
+  "n": "Pistis Sophia",
+  "l": "cri",
+  "a": 250,
+  "b": 350,
+  "lg": "Copto (de un original griego)",
+  "au": "Anónimo, gnóstico. Una sola copia, el Códice Askew, en Londres desde 1785.",
+  "cx": "Largo diálogo de Jesús resucitado con sus discípulos sobre la caída y la salvación de Pistis Sophia, un ser celeste. María hace la mayoría de las preguntas.",
+  "tx": "Traducción inglesa de G. R. S. Mead (1896), dominio público; se resume."
+ },
+ {
+  "id": "grmag",
+  "n": "Gregorio Magno, Homilías sobre los Evangelios",
+  "l": "cri",
+  "a": 590,
+  "b": 592,
+  "lg": "Latín",
+  "au": "El papa Gregorio I (hacia 540–604).",
+  "cx": "Cuarenta homilías sobre los evangelios de la misa. La 33 identifica a la Magdalena con la pecadora de Lucas 7 y con María de Betania; esa lectura dominó la Iglesia latina hasta el siglo XX.",
+  "tx": "Texto latino de dominio público (Patrologia Latina 76); se resume."
+ },
+ {
+  "id": "leyd",
+  "n": "Leyenda dorada",
+  "l": "cri",
+  "a": 1260,
+  "b": 1266,
+  "lg": "Latín",
+  "au": "Jacobo de la Vorágine, dominico y después arzobispo de Génova.",
+  "cx": "Vidas de santos ordenadas según el año litúrgico. Fue uno de los libros más copiados de la Edad Media y fuente de buena parte de la iconografía cristiana.",
+  "tx": "Traducción inglesa de William Caxton (1483), dominio público; se resume."
+ },
+ {
+  "id": "apap",
+  "n": "Decreto Apostolorum apostola",
+  "l": "cri",
+  "a": 2016,
+  "b": 2016,
+  "lg": "Latín",
+  "au": "Congregación para el Culto Divino y la Disciplina de los Sacramentos, por deseo del papa Francisco; firmado el 3 de junio de 2016 por el cardenal Robert Sarah.",
+  "cx": "Eleva la memoria de santa María Magdalena (22 de julio) al rango de fiesta en el Calendario Romano General, con un prefacio propio.",
+  "tx": "Texto oficial en vatican.va."
+ },
+ {
   "id": "tthom",
   "n": "Evangelio de Tomás",
   "l": "cri",
