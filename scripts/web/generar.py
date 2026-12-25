@@ -1538,6 +1538,53 @@ for slug_, n_, d_ in (('kariko', 'Katalin Karikó: la ciencia que no se rinde', 
     doc('v', n_, 'La vida · retrato', d_, ['retrato', 'ciencia viva'], 'vida/%s/' % slug_)
 # las lenguas habladas del mundo no van en este índice: el buscador las lee, solo si hace falta, de datos/lenguas/arbol.json y hablantes.json;
 # «g» son los glottocodes que ya tienen página propia en el capítulo, para no repetirlos
+# Índice de palabras de los textos de la Biblioteca (buscar/textos/). El buscador lo consulta después de fichas, capítulos e historias:
+# si algo no está desarrollado en el atlas, al menos dice en qué textos aparece. Solo traducciones (las capas en lengua original no entran).
+# Cada versículo se codifica como ((libro*200)+capítulo)*1500 + posición dentro del capítulo; el fragmento lo lee el navegador del archivo del texto.
+_NREX = re.compile('[\u0300-\u036f\u0591-\u05c7\u0610-\u061a\u064b-\u065f\u0670\u02be\u02bf\u02bc\u2019\u02b9]')
+def _norm(t): return _NREX.sub('', unicodedata.normalize('NFD', t)).lower()
+def _clave(w): return ''.join(c if c.isascii() and c.isalnum() else 'u%x' % ord(c) for c in w[:2])
+TX_LIB, TX_POST = [], {}
+_nv = 0
+for l in IND['libros']:
+    code, ob = l[0], l[4]
+    if ob in CAPA_NOMBRE: continue
+    split = len(l) > 5 and l[5] == 's'
+    caps = []
+    if split:
+        for ch in range(1, l[2] + 1):
+            pth = os.path.join(RAIZ, 'biblioteca', ob, '%s-%d.json' % (code, ch))
+            if os.path.exists(pth): caps.append((ch, [x[2] for x in json.load(open(pth, encoding='utf-8'))['v']]))
+    else:
+        pth = os.path.join(RAIZ, 'biblioteca', ob, code + '.json')
+        if not os.path.exists(pth): continue
+        c = json.load(open(pth, encoding='utf-8'))['c']
+        caps = [(int(k), [x[1] for x in vs]) for k, vs in c.items() if str(k).isdigit()]
+    b = len(TX_LIB)
+    obn = 'Biblia (Reina-Valera 1909)' if ob == 'rv' else nombre_obra(ob) if (ob in SO or ob in SCAPA) else l[1]
+    TX_LIB.append([code, l[1], obn, ob, 1 if split else 0, 1 if l[2] == 1 and not (len(l) > 6 and l[6]) else 0])
+    for ch, vs in caps:
+        for i, t in enumerate(vs):
+            if not isinstance(t, str) or not t: continue
+            vid = (b * 200 + ch) * 1500 + i; _nv += 1
+            for w in set(re.findall(r'[^\W_]+', _norm(t))):
+                if len(w) > 1: TX_POST.setdefault(w, []).append(vid)
+_VACIAS = set('al ante con como cual cuando de del desde e el ella ellas ellos en entre era es esa ese eso esta este esto fue ha han has hasta he la las le les lo los mas me mi mis no nos o os para pero por que se si sin sobre su sus te ti tu un una uno unos y ya yo the and of to in a is that it'.split())
+_COMUN = sorted(w for w, v in TX_POST.items() if w in _VACIAS or len(v) > _nv * 0.12)  # palabras vacías o demasiado frecuentes para buscarlas solas
+def _b36(n):
+    d = '0123456789abcdefghijklmnopqrstuvwxyz'; o = ''
+    while True:
+        n, r = divmod(n, 36); o = d[r] + o
+        if not n: return o
+_TXS = {}
+for w, v in TX_POST.items():
+    if w in _COMUN: continue
+    v.sort(); prev = 0; enc = []
+    for x in v: enc.append(_b36(x - prev)); prev = x
+    _TXS.setdefault(_clave(w), {})[w] = ','.join(enc)
+for k, d in _TXS.items():
+    SALIDA['buscar/textos/%s.json' % k] = json.dumps(d, ensure_ascii=False, separators=(',', ':'), sort_keys=True) + '\n'
+SALIDA['buscar/textos/libros.json'] = json.dumps({'v': VERSION, 'n': _nv, 'l': TX_LIB, 'c': _COMUN, 'k': sorted(_TXS)}, ensure_ascii=False, separators=(',', ':')) + '\n'
 SALIDA['buscador.json'] = json.dumps({'v': VERSION, 'd': BUS, 'g': sorted(GC_CAT)}, ensure_ascii=False, separators=(',', ':')) + '\n'
 
 BUSCAR_JS = r'''<script>
@@ -1595,7 +1642,42 @@ function buscar(){
     Object.keys(TIPOS).filter(t=>cuenta[t]).map(t=>'<button type="button" data-t="'+t+'"'+(filtro===t?' aria-pressed="true"':'')+'>'+TIPOS[t]+' <small>'+cuenta[t]+'</small></button>').join('');
   const vis=r.filter(x=>!filtro||x[1].t===filtro),lim=vis.slice(0,80);
   est.textContent=r.length?(vis.length+(vis.length===1?' resultado':' resultados')+(vis.length>80?'; se muestran los 80 primeros':'')+'.'):'Sin resultados. Prueba con menos palabras o con otra grafía.';
-  out.innerHTML=lim.map(([p,d])=>'<li class="t-'+d.t+'"><p class="kick">'+TIPOS[d.t]+' · '+esc(d.s)+'</p><h3><a href="'+'../'+d.u+'">'+resalta(d.n,toks)+'</a></h3><p>'+resalta(d.x,toks,240)+'</p></li>').join('')}
+  out.innerHTML=lim.map(([p,d])=>'<li class="t-'+d.t+'"><p class="kick">'+TIPOS[d.t]+' · '+esc(d.s)+'</p><h3><a href="'+'../'+d.u+'">'+resalta(d.n,toks)+'</a></h3><p>'+resalta(d.x,toks,240)+'</p></li>').join('');
+  if(filtro){txN++;tx.hidden=true}else textos(toks,r.length)}
+// ---- los textos de la Biblioteca: después de fichas, capítulos e historias; si algo no está desarrollado, al menos dice dónde aparece
+const tx=$('#tx');let TXL=null,TXC={},TXA={},txN=0,TXR=[],TXT=[],txObra='',txVer=0;
+const txLib=()=>TXL||(TXL=fetch('textos/libros.json').then(r=>r.json()));
+const txSh=k=>TXC[k]||(TXC[k]=fetch('textos/'+k+'.json').then(r=>r.ok?r.json():{}).catch(()=>({})));
+const txArch=u=>TXA[u]||(TXA[u]=fetch(u).then(r=>r.json()).catch(()=>null));
+const clave=w=>[...w].slice(0,2).map(c=>/^[a-z0-9]$/.test(c)?c:'u'+c.codePointAt(0).toString(16)).join('');
+const dec=s=>{let p=0;return s.split(',').map(x=>p+=parseInt(x,36))};
+const txId=id=>({b:Math.floor(id/300000),ch:Math.floor(id/1500)%200,i:id%1500});
+async function textos(toks,n){
+  const my=++txN;
+  let L;try{L=await txLib()}catch(_){return}if(my!==txN)return;
+  const com=new Set(L.c),ks=new Set(L.k);
+  const ws=[...new Set(toks.flatMap(t=>t.match(/[\p{L}\p{N}]+/gu)||[]))].filter(w=>w.length>1),us=ws.filter(w=>!com.has(w));
+  if(!us.length){tx.hidden=!ws.length||n>0;if(ws.length&&!n)tx.innerHTML='<p class="nota">Esa palabra es demasiado frecuente en los textos de la Biblioteca para buscarla sola. Añade otra palabra.</p>';return}
+  const sets=[];
+  for(const w of us){if(!ks.has(clave(w))){sets.push(new Map());continue}const sh=await txSh(clave(w));if(my!==txN)return;
+    const m=new Map();let nw=0;for(const x in sh){if(!x.startsWith(w))continue;if(++nw>400)break;const ex=x===w?2:1;for(const id of dec(sh[x]))if((m.get(id)||0)<ex)m.set(id,ex)}sets.push(m)}
+  sets.sort((a,b)=>a.size-b.size);
+  TXR=[...sets[0].keys()].filter(id=>sets.every(s=>s.has(id))).map(id=>[id,sets.reduce((a,s)=>a+s.get(id),0)]).sort((a,b)=>b[1]-a[1]||a[0]-b[0]);
+  TXT=toks;txObra='';txVer=25;txPinta(L,n,my)}
+async function txPinta(L,n,my){
+  if(!TXR.length){tx.hidden=true;return}
+  const por={};for(const [id] of TXR){const o=L.l[txId(id).b][2];por[o]=(por[o]||0)+1}
+  const vis=TXR.filter(([id])=>!txObra||L.l[txId(id).b][2]===txObra),lim=vis.slice(0,txVer);
+  const filas=await Promise.all(lim.map(async([id])=>{const {b,ch,i}=txId(id),l=L.l[b],u='../biblioteca/'+l[3]+'/'+l[0]+(l[4]?'-'+ch:'')+'.json',d=await txArch(u);
+    const x=d?(l[4]?d.v[i]:(d.c[ch]||[])[i]):null;if(!x)return '';const v=x[0],t=l[4]?x[2]:x[1],ref=l[1]+' '+(l[5]?v:ch+':'+v);
+    return '<li class="t-o"><p class="kick">'+esc(l[2]===l[1]?'Biblioteca':l[2])+'</p><h3><a href="../atlas/#lib-'+l[0]+'-'+ch+'-p'+(i+1)+'">'+esc(ref)+'</a></h3><p>'+resalta(String(t),TXT,240)+'</p></li>'}));
+  if(my!==txN)return;
+  const obras=Object.entries(por).sort((a,b)=>b[1]-a[1]);
+  tx.innerHTML='<h2>'+(n?'También está en los textos de la Biblioteca':'Todavía no hay una ficha sobre esto, pero está aquí')+'</h2><p class="nota">'+TXR.length+(TXR.length===1?' pasaje':' pasajes')+' en '+obras.length+(obras.length===1?' texto':' textos')+(n?'':'. El atlas aún no desarrolla este tema; estos son los lugares de la Biblioteca donde aparece')+'.</p>'+
+    (obras.length>1?'<div class="flt" role="group" aria-label="Filtrar por texto"><button type="button" data-o=""'+(txObra?'':' aria-pressed="true"')+'>Todos <small>'+TXR.length+'</small></button>'+obras.map(([o,c])=>'<button type="button" data-o="'+esc(o)+'"'+(txObra===o?' aria-pressed="true"':'')+'>'+esc(o)+' <small>'+c+'</small></button>').join('')+'</div>':'')+
+    '<ol class="res">'+filas.join('')+'</ol>'+(vis.length>txVer?'<p><button type="button" class="mas" data-mas>Ver más pasajes ('+(vis.length-txVer)+')</button></p>':'');
+  tx.hidden=false;if(!n)est.textContent='El atlas todavía no tiene una ficha ni un capítulo sobre esto. Pero aparece en los textos de la Biblioteca:'}
+tx.addEventListener('click',e=>{const b=e.target.closest('[data-o],[data-mas]');if(!b||!TXL)return;if(b.dataset.mas!==undefined)txVer+=25;else{txObra=b.dataset.o;txVer=25}TXL.then(L=>txPinta(L,out.children.length,txN))});
 flt.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;filtro=b.dataset.t;buscar()});
 inp.addEventListener('input',()=>{clearTimeout(tm);tm=setTimeout(buscar,120)});
 $('#fb').addEventListener('submit',e=>{e.preventDefault();buscar()});
@@ -1613,14 +1695,14 @@ BUSCAR_CSS = '''<style>
 #est{font-size:15px;color:var(--mute);margin:6px 0 10px}#flt{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 14px}
 #flt button{font:inherit;font-size:14.5px;background:transparent;color:var(--ink);border:1px solid var(--p2);border-radius:999px;padding:5px 12px;min-height:34px;cursor:pointer}
 #flt button[aria-pressed="true"]{background:var(--p2);border-color:var(--salvia)}#flt small{color:var(--mute)}
-#res{list-style:none;padding:0}#res li{border-top:1px solid var(--p2);padding:14px 0 10px;margin:0}#res h3{font-size:21px;margin:2px 0 4px}#res h3 a{text-decoration:none}
-#res p{margin:0;font-size:16px}#res li>p:last-child{color:var(--mute)}mark{background:color-mix(in srgb,#B08D57 38%,transparent);color:var(--ink);border-radius:3px;padding:0 1px}
+#res,#tx .res{list-style:none;padding:0}#res li,#tx li{border-top:1px solid var(--p2);padding:14px 0 10px;margin:0}#res h3,#tx h3{font-size:21px;margin:2px 0 4px}#res h3 a,#tx h3 a{text-decoration:none}
+#res p,#tx li p{margin:0;font-size:16px}#res li>p:last-child,#tx li>p:last-child{color:var(--mute)}#tx{margin-top:26px}#tx h2{font-size:24px;margin:0 0 4px}#tx .flt{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 6px}#tx .flt button,#tx .mas{font:inherit;font-size:14.5px;background:transparent;color:var(--ink);border:1px solid var(--p2);border-radius:999px;padding:5px 12px;min-height:34px;cursor:pointer}#tx .flt button[aria-pressed="true"]{background:var(--p2);border-color:var(--salvia)}#tx small{color:var(--mute)}mark{background:color-mix(in srgb,#B08D57 38%,transparent);color:var(--ink);border-radius:3px;padding:0 1px}
 </style>'''
 desc = 'Busca a la vez en las fichas, las fuentes, el pensamiento, la Biblioteca, las lenguas, las historias de cada disciplina, los cruces y La vida.'
 cuerpo = f'''{BUSCAR_CSS}<h1>Buscar en el atlas</h1>
-<p class="resp">Busca a la vez en las {len(FIG)} fichas y sus filas, las {len(FUENTES)} fuentes, las {len(ESC)} escuelas de pensamiento, la Biblioteca, las palabras, los temas transversales, los {sum(len(T_['hitos']) for T_, _, _ in HIST_B)} hitos de las historias (matemáticas, dinero, música, arte, arquitectura, ciencias, tecnología, computación, programación, inteligencia artificial y medicina) con sus campos y protagonistas, los cruces entre disciplinas, el cuerpo humano, «Entender la salud», los retratos y las lenguas: las {len(LCAT['lenguas'])} del capítulo «El mundo en lenguajes» y las {_tot} lenguas habladas del mundo. No distingue mayúsculas ni tildes.</p>
+<p class="resp">Busca a la vez en las {len(FIG)} fichas y sus filas, las {len(FUENTES)} fuentes, las {len(ESC)} escuelas de pensamiento, la Biblioteca, las palabras, los temas transversales, los {sum(len(T_['hitos']) for T_, _, _ in HIST_B)} hitos de las historias (matemáticas, dinero, música, arte, arquitectura, ciencias, tecnología, computación, programación, inteligencia artificial y medicina) con sus campos y protagonistas, los cruces entre disciplinas, el cuerpo humano, «Entender la salud», los retratos y las lenguas: las {len(LCAT['lenguas'])} del capítulo «El mundo en lenguajes» y las {_tot} lenguas habladas del mundo. Después busca en el texto completo de las obras de la Biblioteca: si algo no está desarrollado todavía, al menos dice dónde aparece. No distingue mayúsculas ni tildes.</p>
 <form id="fb" role="search" action="./" method="get"><label for="q" class="salta">Buscar</label><input id="q" name="q" type="search" autocomplete="off" spellcheck="false" placeholder="Diluvio, Ziusudra, karma, piano, vacuna…" autofocus><button type="submit">Buscar</button></form>
-<p id="est" role="status" aria-live="polite"></p><div id="flt" role="group" aria-label="Filtrar por tipo" hidden></div><ol id="res"></ol>
+<p id="est" role="status" aria-live="polite"></p><div id="flt" role="group" aria-label="Filtrar por tipo" hidden></div><ol id="res"></ol><section id="tx" hidden aria-live="polite"></section>
 <noscript><p class="nota">El buscador necesita JavaScript. Sin él puedes recorrer las <a href="../fichas/">fichas</a>, las <a href="../fuentes/">fuentes</a> o el <a href="../llms-full.txt">texto completo</a>.</p></noscript>
 {BUSCAR_JS}'''
 pagina('buscar/', 'Buscar en el atlas', desc, cuerpo, [{'@type': 'SearchResultsPage', 'name': 'Buscar en el atlas', 'url': BASE + '/buscar/', 'inLanguage': 'es', 'isPartOf': {'@id': BASE + '/#website'}}],
