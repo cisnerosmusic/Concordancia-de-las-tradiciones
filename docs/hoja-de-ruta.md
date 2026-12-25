@@ -5,7 +5,7 @@
 **Documento de planificación estratégica y metodológica. Aprobado en diciembre de 2026 (versión 0.9.38).**
 **Punto de partida: versión 0.9.37.**
 
-## Estado de las fases (versión 4.0.28, 25 de diciembre de 2026)
+## Estado de las fases (versión 4.0.29, 25 de diciembre de 2026)
 
 | Fase | Versiones | Estado |
 |---|---|---|

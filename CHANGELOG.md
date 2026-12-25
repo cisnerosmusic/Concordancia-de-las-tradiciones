@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## v4.0.29 · 2026-12-25 · Diagrama de la vida de una estrella
+
+- La ficha «La vida de una estrella» incluye un diagrama: de la nube molecular a la protoestrella y los dos caminos según la masa, hasta la enana blanca, la estrella de neutrones o el agujero negro, con el equilibrio entre gravedad y presión.
+
 ## v4.0.28 · 2026-12-25 · Cuadro del origen de los elementos
 
 - La ficha «¿De dónde viene cada elemento?» incluye un cuadro: seis rutas de formación de los núcleos (Big Bang, rayos cósmicos, interior de las estrellas, supernovas, captura lenta y captura rápida de neutrones) con ejemplos de sus elementos.

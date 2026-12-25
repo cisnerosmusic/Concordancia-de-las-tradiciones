@@ -1210,6 +1210,10 @@
     ]
    ],
    "fis": "Una estrella es un equilibrio entre dos fuerzas: la gravedad, que la aprieta hacia dentro, frente a la presión del gas caliente, que empuja hacia fuera. La fusión del núcleo mantiene el calor. Cuando el combustible se acaba, la gravedad gana: la estrella se encoge. En una enana blanca lo que resiste es la presión de los electrones apretados; por encima del límite de Chandrasekhar, ni eso basta.",
+   "img": "vida-de-una-estrella.webp",
+   "img_w": 1760,
+   "img_h": 1000,
+   "img_alt": "Diagrama «La vida de una estrella». Nacimiento común: una nube molecular de gas y polvo se contrae por la gravedad hasta formar una protoestrella. Según la masa, dos caminos. Masa baja e intermedia, como el Sol: secuencia principal (fusión de hidrógeno en helio en el núcleo), gigante roja y fase AGB (se expande y pierde masa), nebulosa planetaria (expulsa las capas externas) y enana blanca, un remanente compacto con un límite de unas 1,4 masas solares. Masa alta, a partir de unas 8 masas solares: secuencia principal de vida más corta, estrella evolucionada con fusión en capas sucesivas y colapso del núcleo, que puede producir una supernova y dejar una estrella de neutrones o un agujero negro; puede haber colapso directo sin supernova brillante. Abajo, el equilibrio hidrostático: la gravedad empuja hacia el centro, la presión hacia fuera; la fusión aporta la energía. Notas: tamaños y tiempos no están a escala; los límites son aproximados; las enanas rojas menos masivas pueden vivir billones de años. Fuentes: NASA Science.",
    "hitos": [
     "chan",
     "edd",
