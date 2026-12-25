@@ -1,5 +1,13 @@
 # Registro de cambios
 
+## v4.0.31 · 2026-12-25 · Los caminos de las poblaciones
+
+- Nuevo tema transversal al final de La vida: «Los caminos de las poblaciones», un intento de mapear el mundo humano a través de su ADN según los estudios disponibles. 29 hitos de 8 zonas: de Homo sapiens en toda África, la salida de África, los neandertales y los denisovanos, a los agricultores de Anatolia, los pastores de la estepa, las expansiones austronesia y bantú, Madagascar, al-Ándalus, los romaníes, el imperio mongol, la trata atlántica, los chinos de Cuba, las mezclas de Cuba y las oleadas de Estados Unidos.
+- Tres fichas: qué dice el ADN de nuestros orígenes y qué no, cómo se fecha una mezcla, y por qué genes, lenguas y creencias forman mapas distintos.
+- Ocho vínculos y debates; seis campos; once cruces con las lenguas (austronesias, bantúes, indoeuropeas, malgache, lucumí, taíno), el mapa del mundo y los orishas.
+- Los cruces admiten ahora un tipo nuevo de destino: las páginas de las lenguas.
+- Columna vertebral: el atlas genético de Hellenthal y otros (Science, 2014), citado y resumido como fuente de datos, junto a estudios regionales posteriores.
+
 ## v4.0.30 · 2026-12-25 · Tradiciones sin fecha segura
 
 - Los capítulos pueden contar aparte, junto a la línea del tiempo, las tradiciones que importan aunque no tengan fecha segura: con dónde, cuándo (lo que se sabe), qué se supone y dónde está el debate.

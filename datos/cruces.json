@@ -5030,6 +5030,337 @@
     "orlove2000"
    ],
    "tx": "En Egipto los decanos marcaban las horas de la noche y los días del año; en Babilonia el MUL.APIN anotaba cuándo salían las estrellas; en los Andes los campesinos miran las Pléyades para prever las lluvias. Usos parecidos del cielo, sin contacto entre ellos."
+  },
+  {
+   "id": "pbau",
+   "t": "Los navegantes austronesios y sus lenguas",
+   "tipo": "transmision",
+   "de": [
+    {
+     "k": "poblaciones",
+     "id": "taiw",
+     "n": "La expansión austronesia"
+    },
+    {
+     "k": "mapa",
+     "id": "aus",
+     "n": "Expansión austronesia",
+     "a": -3000
+    },
+    {
+     "k": "mapa",
+     "id": "pol1",
+     "n": "Hacia el este de Polinesia",
+     "a": 1000
+    },
+    {
+     "k": "lengua",
+     "id": "austronesia",
+     "n": "Lenguas austronesias"
+    }
+   ],
+   "fu": [
+    "p-austronesios"
+   ],
+   "tx": "La misma expansión se lee en tres mapas del atlas: el viaje por mar desde Taiwán, las rutas hacia el este de Polinesia y la familia de lenguas austronesias, que va de Madagascar a la isla de Pascua."
+  },
+  {
+   "id": "pbmg",
+   "t": "¿Cuándo llegaron los antepasados de los malgaches?",
+   "tipo": "debate",
+   "de": [
+    {
+     "k": "poblaciones",
+     "id": "mada",
+     "n": "Madagascar: Asia y África"
+    },
+    {
+     "k": "mapa",
+     "id": "mlg",
+     "n": "De Borneo a Madagascar",
+     "a": 400
+    },
+    {
+     "k": "lengua",
+     "id": "malgache",
+     "n": "Malgache"
+    }
+   ],
+   "fu": [
+    "pierron2017"
+   ],
+   "tx": "El mapa del atlas sitúa el viaje de Borneo a Madagascar entre los años 400 y 800, siguiendo a los lingüistas; la genética fecha la mezcla entre los siglos VIII y XIII. No se contradicen del todo: una fecha mide la llegada, la otra el momento en que las poblaciones se mezclaron. La lengua malgache es austronesia; la ascendencia, mitad asiática y mitad africana."
+  },
+  {
+   "id": "pbba",
+   "t": "La expansión bantú: genes y lenguas",
+   "tipo": "transmision",
+   "de": [
+    {
+     "k": "poblaciones",
+     "id": "bant",
+     "n": "La expansión bantú"
+    },
+    {
+     "k": "mapa",
+     "id": "ban",
+     "n": "Expansión bantú: rama oriental",
+     "a": -1500
+    },
+    {
+     "k": "mapa",
+     "id": "ban2",
+     "n": "Expansión bantú: rama occidental",
+     "a": -1000
+    },
+    {
+     "k": "lengua",
+     "id": "atlantico-congo",
+     "n": "Lenguas atlántico-congo"
+    }
+   ],
+   "fu": [
+    "p-bantu"
+   ],
+   "tx": "Las lenguas bantúes, una rama de las atlántico-congo, son tan parecidas entre sí que delatan un origen común reciente. La genética confirma que con ellas se movió gente: una gran migración desde el centro de África, con mezclas locales."
+  },
+  {
+   "id": "pbja",
+   "t": "Los yayoi: arroz, genes y lengua",
+   "tipo": "transmision",
+   "de": [
+    {
+     "k": "poblaciones",
+     "id": "jomo",
+     "n": "Japón: tres raíces"
+    },
+    {
+     "k": "mapa",
+     "id": "yyr",
+     "n": "Llegan los agricultores yayoi",
+     "a": -900
+    },
+    {
+     "k": "lengua",
+     "id": "japonicas",
+     "n": "Lenguas japónicas"
+    }
+   ],
+   "fu": [
+    "cooke2021"
+   ],
+   "tx": "Los agricultores yayoi llegaron del continente con el cultivo del arroz y dejaron su huella en el ADN de los japoneses actuales, junto a la de los jomon y a la de los inmigrantes del periodo Kofun."
+  },
+  {
+   "id": "pbie",
+   "t": "La estepa y las lenguas indoeuropeas",
+   "tipo": "debate",
+   "de": [
+    {
+     "k": "poblaciones",
+     "id": "este",
+     "n": "Los pastores de la estepa"
+    },
+    {
+     "k": "poblaciones",
+     "id": "anin",
+     "n": "La estepa llega al sur de Asia"
+    },
+    {
+     "k": "lengua",
+     "id": "indoeuropea",
+     "n": "Lenguas indoeuropeas"
+    },
+    {
+     "k": "lengua",
+     "id": "indoiranias",
+     "n": "Lenguas indoiranias"
+    }
+   ],
+   "fu": [
+    "narasimhan2019",
+    "p-estepa"
+   ],
+   "tx": "La ascendencia de la estepa llegó en la Edad del Bronce a Europa y al sur de Asia, las dos regiones donde hoy se hablan lenguas indoeuropeas. Muchos investigadores ven ahí la vía de expansión de esa familia de lenguas, incluidas las indoiranias. Es la hipótesis más aceptada, no un hecho cerrado."
+  },
+  {
+   "id": "pbro",
+   "t": "Una lengua de la India en Europa",
+   "tipo": "transmision",
+   "de": [
+    {
+     "k": "poblaciones",
+     "id": "roma",
+     "n": "El viaje de los romaníes"
+    },
+    {
+     "k": "lengua",
+     "id": "indoiranias",
+     "n": "Lenguas indoiranias"
+    }
+   ],
+   "fu": [
+    "p-romanies"
+   ],
+   "tx": "El romaní es una lengua indoaria, de la rama indoirania. Con ella los romaníes llevaron hasta Europa la memoria lingüística de su origen en el noroeste de la India, que la genética confirma."
+  },
+  {
+   "id": "pbtr",
+   "t": "De la trata a los cabildos y los orishas",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "poblaciones",
+     "id": "tras",
+     "n": "La trata atlántica"
+    },
+    {
+     "k": "mapa",
+     "id": "tra1",
+     "n": "Trata atlántica: golfo de Benín a Cuba",
+     "a": 1526
+    },
+    {
+     "k": "mapa",
+     "id": "cab",
+     "n": "Cabildos de nación en La Habana",
+     "a": 1800
+    },
+    {
+     "k": "lengua",
+     "id": "lucumi-yoruba",
+     "n": "Lucumí-yoruba"
+    },
+    {
+     "k": "sec",
+     "id": "orishas",
+     "n": "Los orishas"
+    }
+   ],
+   "fu": [
+    "micheletti2020"
+   ],
+   "tx": "La trata atlántica llevó a Cuba a gente del golfo de Benín y de otras regiones de África. Sus descendientes reorganizaron en los cabildos de nación de La Habana el culto de los orishas y conservaron el lucumí. La genética, la religión y la lengua cuentan aquí la misma historia desde tres lados."
+  },
+  {
+   "id": "pbta",
+   "t": "La huella de los taínos",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "poblaciones",
+     "id": "cuba",
+     "n": "Cuba, una isla de mezclas"
+    },
+    {
+     "k": "mapa",
+     "id": "pne",
+     "n": "Ramón Pané entre los taínos",
+     "a": 1494
+    },
+    {
+     "k": "lengua",
+     "id": "taino",
+     "n": "Taíno"
+    }
+   ],
+   "fu": [
+    "mendizabal2008"
+   ],
+   "tx": "Ramón Pané escribió sobre las creencias de los taínos a fines del siglo XV. Su lengua se extinguió y su pueblo casi desapareció con la conquista, pero su huella sigue en el ADN materno de muchos cubanos: un tercio de los linajes maternos es indígena."
+  },
+  {
+   "id": "pban",
+   "t": "Córdoba y la mezcla con el norte de África",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "poblaciones",
+     "id": "anda",
+     "n": "Al-Ándalus en los genes"
+    },
+    {
+     "k": "mapa",
+     "id": "isl",
+     "n": "Expansión del islam",
+     "a": 632
+    },
+    {
+     "k": "mapa",
+     "id": "avr",
+     "n": "Averroes en Córdoba",
+     "a": 1126
+    }
+   ],
+   "fu": [
+    "bycroft2019"
+   ],
+   "tx": "La expansión del islam llevó a la península ibérica pobladores del norte de África. En los siglos en que Córdoba fue un centro del saber, la mezcla con ellos dejó una ascendencia que hoy va del 0 al 11 % según la región."
+  },
+  {
+   "id": "pbmo",
+   "t": "El imperio mongol en la historia y en el ADN",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "poblaciones",
+     "id": "mong",
+     "n": "El imperio mongol en los genes"
+    },
+    {
+     "k": "mapa",
+     "id": "bgd",
+     "n": "Los mongoles saquean Bagdad",
+     "a": 1258
+    }
+   ],
+   "fu": [
+    "hellenthal2014"
+   ],
+   "tx": "El saqueo de Bagdad en 1258 es uno de los episodios más recordados de la expansión mongol. La genética encuentra otra huella del imperio: mezclas fechadas en esos mismos siglos en las poblaciones de su territorio."
+  },
+  {
+   "id": "pbge",
+   "t": "El genoma humano en dos historias",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "poblaciones",
+     "id": "geno",
+     "n": "El genoma humano"
+    },
+    {
+     "k": "medicina",
+     "id": "geno",
+     "n": "El genoma humano"
+    }
+   ],
+   "fu": [
+    "p-genoma"
+   ],
+   "tx": "Para la medicina, leer el genoma humano abrió el camino a entender enfermedades y tratamientos. Para la historia de las poblaciones, dio la referencia con la que comparar el ADN de personas vivas y de restos antiguos."
+  },
+  {
+   "id": "pbpo",
+   "t": "Los navegantes que llegaron a América",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "poblaciones",
+     "id": "poli",
+     "n": "Polinesia y América se encuentran"
+    },
+    {
+     "k": "mapa",
+     "id": "pol1",
+     "n": "Hacia el este de Polinesia",
+     "a": 1000
+    }
+   ],
+   "fu": [
+    "ioannidis2020"
+   ],
+   "tx": "En los mismos siglos en que los polinesios se extendían por el este del Pacífico, uno de sus grupos se encontró con pueblos indígenas de América. Su ADN lo recuerda."
   }
  ],
  "fuentes": [
@@ -8620,6 +8951,133 @@
    "enlace": "https://en.wikipedia.org/wiki/Dmitri_Mendeleev",
    "licencia": "CC BY-SA 4.0; se cita y se resume",
    "consulta": "2026-12-24"
+  },
+  {
+   "id": "p-austronesios",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Austronesian peoples",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Austronesian_peoples",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "pierron2017",
+   "autoria": "Pierron, Denis; Heiske, Margit; Razafindrazaka, Harilanto y otros",
+   "titulo": "Genomic landscape of human diversity across Madagascar. PNAS 114(32), E6498–E6506",
+   "anio": 2017,
+   "enlace": "https://hal.science/hal-02112696",
+   "licencia": "se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "p-bantu",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Bantu expansion",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Bantu_expansion",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "cooke2021",
+   "autoria": "Cooke, Niall P.; Mattiangeli, Valeria; Cassidy, Lara M. y otros",
+   "titulo": "Ancient genomics reveals tripartite origins of Japanese populations. Science Advances 7(38): eabh2419",
+   "anio": 2021,
+   "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8448447/",
+   "licencia": "se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "narasimhan2019",
+   "autoria": "Narasimhan, Vagheesh M.; Patterson, Nick y otros",
+   "titulo": "The formation of human populations in South and Central Asia. Science 365, eaat7487",
+   "anio": 2019,
+   "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/6822619",
+   "licencia": "se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "p-estepa",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Western Steppe Herders",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Western_Steppe_Herders",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "p-romanies",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Romani people",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Romani_people",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "micheletti2020",
+   "autoria": "Micheletti, Steven J.; Bryc, Kasia y otros",
+   "titulo": "Genetic Consequences of the Transatlantic Slave Trade in the Americas. American Journal of Human Genetics 107(2), 265–277",
+   "anio": 2020,
+   "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7413858/",
+   "licencia": "se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "mendizabal2008",
+   "autoria": "Mendizabal, Isabel; Sandoval, Karla; Berniell-Lee, Gemma y otros",
+   "titulo": "Genetic origin, admixture, and asymmetry in maternal and paternal human lineages in Cuba. BMC Evolutionary Biology 8: 213",
+   "anio": 2008,
+   "enlace": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2492877/",
+   "licencia": "se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "bycroft2019",
+   "autoria": "Bycroft, Clare; Fernandez-Rozadilla, Ceres; Ruiz-Ponte, Clara; Quintela, Inés; Carracedo, Ángel; Donnelly, Peter; Myers, Simon",
+   "titulo": "Patterns of genetic differentiation and the footprints of historical migrations in the Iberian Peninsula. Nature Communications 10: 551",
+   "anio": 2019,
+   "enlace": "https://doi.org/10.1038/s41467-018-08272-w",
+   "licencia": "se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "hellenthal2014",
+   "autoria": "Hellenthal, Garrett; Busby, George B. J.; Band, Gavin; Wilson, James F.; Capelli, Cristian; Falush, Daniel; Myers, Simon",
+   "titulo": "A genetic atlas of human admixture history. Science 343, 747–751",
+   "anio": 2014,
+   "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4209567/",
+   "licencia": "se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "ioannidis2020",
+   "autoria": "Ioannidis, Alexander G.; Blanco-Portillo, Javier y otros",
+   "titulo": "Native American gene flow into Polynesia predating Easter Island settlement. Nature 583, 572–577",
+   "anio": 2020,
+   "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8939867/",
+   "licencia": "se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "p-genoma",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Human Genome Project",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Human_Genome_Project",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
   }
  ]
 }

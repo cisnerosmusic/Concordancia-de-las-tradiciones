@@ -71,7 +71,7 @@ def estilo():
     return errores, avisos
 
 
-ESQUEMAS = [('docs/esquemas/tema-transversal.schema.json', ['datos/matematicas.json', 'datos/dinero.json', 'datos/musica.json', 'datos/arte.json', 'datos/arquitectura.json', 'datos/ciencia.json', 'datos/tecnologia.json', 'datos/computacion.json', 'datos/programacion.json', 'datos/ia.json', 'datos/clima.json', 'datos/quimica.json', 'datos/estrellas.json', 'datos/medicina.json']),
+ESQUEMAS = [('docs/esquemas/tema-transversal.schema.json', ['datos/matematicas.json', 'datos/dinero.json', 'datos/musica.json', 'datos/arte.json', 'datos/arquitectura.json', 'datos/ciencia.json', 'datos/tecnologia.json', 'datos/computacion.json', 'datos/programacion.json', 'datos/ia.json', 'datos/clima.json', 'datos/quimica.json', 'datos/estrellas.json', 'datos/poblaciones.json', 'datos/medicina.json']),
             ('docs/esquemas/ficha.schema.json', sorted(glob.glob(os.path.join(RAIZ, 'datos', 'fichas', '*.json')))),
             ('docs/esquemas/moderno.schema.json', ['datos/moderno/mundo.json']),
             ('docs/esquemas/lenguas.schema.json', ['datos/lenguas/catalogo.json'])]

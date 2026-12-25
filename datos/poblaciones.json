@@ -1,0 +1,1106 @@
+{
+ "nota": "Los caminos de las poblaciones, tema transversal de La vida: un intento de mapear el mundo humano a través de su ADN según los estudios disponibles. Hitos por zonas, con su fecha, su grado de certeza y sus fuentes; vínculos y debates; campos; protagonistas; y tres fichas sobre lo que dice el ADN, cómo se fechan las mezclas y por qué genes, lenguas y creencias forman mapas distintos. Habla de poblaciones y ascendencias, nunca de razas ni de jerarquías. Un parecido no es una influencia.",
+ "zonas": [
+  {
+   "id": "afr",
+   "n": "África",
+   "color": "#C9A227"
+  },
+  {
+   "id": "oxp",
+   "n": "Próximo Oriente y Anatolia",
+   "color": "#B5733F"
+  },
+  {
+   "id": "eur",
+   "n": "Europa",
+   "color": "#7B6BA8"
+  },
+  {
+   "id": "asc",
+   "n": "Asia central y del sur",
+   "color": "#C4683E"
+  },
+  {
+   "id": "aso",
+   "n": "Asia oriental",
+   "color": "#B2453C"
+  },
+  {
+   "id": "oce",
+   "n": "Oceanía y el Indo-Pacífico",
+   "color": "#3F8F7A"
+  },
+  {
+   "id": "ame",
+   "n": "América",
+   "color": "#6F9A4A"
+  },
+  {
+   "id": "glo",
+   "n": "Toda la especie",
+   "color": "#8C8C8C"
+  }
+ ],
+ "hitos": [
+  {
+   "id": "orig",
+   "t": "Homo sapiens en toda África",
+   "z": "afr",
+   "a": -315000,
+   "c": "d",
+   "fu": [
+    "p-irhoud",
+    "p-salida"
+   ],
+   "tx": "Los fósiles de Jebel Irhoud, en Marruecos, se fecharon en 2017 en unos 315.000 años: son los restos más antiguos que se conocen de Homo sapiens. Junto con otros hallazgos sugieren que nuestra especie no surgió en un solo rincón de África oriental hace 200.000 años sino que estaba ya repartida por todo el continente cien mil años antes. Una hipótesis propone que sus rasgos aparecieron en distintas regiones de África y se juntaron por el intercambio entre poblaciones."
+  },
+  {
+   "id": "sali",
+   "t": "La gran salida de África",
+   "z": "afr",
+   "a": -70000,
+   "b": -50000,
+   "c": "h",
+   "fu": [
+    "p-salida"
+   ],
+   "tx": "Casi toda la humanidad que vive fuera de África desciende sobre todo de una expansión desde África hace entre 70.000 y 50.000 años. Hubo salidas anteriores: una, segura, por el norte de África y Arabia hace entre 130.000 y 115.000 años; quizá otras mucho antes. Es el modelo más aceptado sobre el origen de nuestra especie. No excluye que los que salieron se mezclaran después con otros humanos."
+  },
+  {
+   "id": "aust",
+   "t": "La llegada a Australia",
+   "z": "oce",
+   "a": -65000,
+   "b": -50000,
+   "c": "d",
+   "fu": [
+    "p-australia"
+   ],
+   "tx": "Los antepasados de los pueblos aborígenes de Australia llegaron desde el sudeste de Asia por puentes de tierra y travesías cortas por mar hace entre 50.000 y 65.000 años, según la mayoría de las pruebas. El refugio de Madjedbebe, en Arnhem Land, sería el sitio más antiguo; los restos humanos más antiguos, en el lago Mungo, tienen unos 41.000 años. No se sabe cuántas oleadas hubo."
+  },
+  {
+   "id": "nean",
+   "t": "Mezcla con los neandertales",
+   "z": "glo",
+   "a": -50000,
+   "c": "d",
+   "fu": [
+    "p-arcaicos"
+   ],
+   "tx": "Tras salir de África, los Homo sapiens se cruzaron con los neandertales en el Paleolítico medio y comienzos del superior. Por eso todas las poblaciones actuales fuera de África llevan entre un 1 y un 4 % de ADN neandertal. Algunas de esas variantes fueron útiles para vivir en ambientes nuevos: genes del sistema inmunitario, de la piel o del pelo. Más tarde, migraciones de vuelta a África llevaron un poco de ese ADN al norte del continente y algo menos al sur del Sahara."
+  },
+  {
+   "id": "deni",
+   "t": "Los denisovanos en Oceanía",
+   "z": "oce",
+   "a": -50000,
+   "c": "d",
+   "fu": [
+    "p-arcaicos",
+    "p-denisova"
+   ],
+   "tx": "Los denisovanos, humanos arcaicos que vivieron en Asia hace entre unos 200.000 y 32.000 años, se identificaron en 2010 por el ADN de un hueso de un dedo hallado en la cueva de Denisova, en Siberia. Casi todo lo que se sabe de ellos viene del ADN. Su huella es mayor en Oceanía: allí las poblaciones actuales deben entre un 4 y un 6 % de su genoma a ellos. En Eurasia y América la proporción es menor."
+  },
+  {
+   "id": "amer",
+   "t": "La llegada a América",
+   "z": "ame",
+   "a": -20000,
+   "b": -14000,
+   "c": "d",
+   "fu": [
+    "p-america"
+   ],
+   "tx": "Los primeros pobladores de América llegaron desde Siberia por Beringia, el puente de tierra que unía Asia y Alaska cuando el nivel del mar estaba más bajo por la última glaciación. Desde allí se extendieron muy deprisa hacia el sur: ocupaban América del Norte y del Sur hace al menos 14.000 años, quizá antes de 20.000. El ADN une a los pueblos indígenas de América con los de Siberia; las rutas exactas y los lugares de origen siguen en discusión."
+  },
+  {
+   "id": "agri",
+   "t": "Los agricultores salen de Anatolia",
+   "z": "oxp",
+   "a": -7000,
+   "c": "h",
+   "fu": [
+    "p-agricultores"
+   ],
+   "tx": "La agricultura llegó a Europa sobre todo con gente, no solo como idea: el ADN antiguo lo ha mostrado. Desde unos 7000 años antes de nuestra era, agricultores de Anatolia entraron en Europa por el sureste y avanzaron poco a poco hacia el norte y el oeste; por la península ibérica llegaron al noroeste de África. En muchos lugares convivieron y comerciaron con los cazadores y recolectores que ya estaban allí, que les dejaron también una parte de su ascendencia."
+  },
+  {
+   "id": "bant",
+   "t": "La expansión bantú",
+   "z": "afr",
+   "a": -4000,
+   "b": 500,
+   "c": "h",
+   "fu": [
+    "p-bantu",
+    "hellenthal2014"
+   ],
+   "tx": "Entre hace unos 6.000 y 1.500 años, hablantes del protobantú salieron de una zona entre el noroeste de Camerún y el sur de Nigeria y se extendieron por el centro, el este y el sur de África. Absorbieron, desplazaron o quizá reemplazaron a cazadores y pastores que ya vivían allí. Las lenguas bantúes, muy parecidas entre sí, cubren hoy casi toda el África al sur del ecuador. La genética confirma una gran migración desde el centro de África, con mezclas locales; el atlas de 2014 encuentra su huella al llegar al sur del continente."
+  },
+  {
+   "id": "este",
+   "t": "Los pastores de la estepa",
+   "z": "eur",
+   "a": -3300,
+   "b": -2300,
+   "c": "h",
+   "fu": [
+    "p-estepa",
+    "narasimhan2019"
+   ],
+   "tx": "En la Edad del Bronce, pastores de las estepas del mar Negro y el Caspio, como los de la cultura Yamna, se extendieron hacia el oeste y hacia el sur. Su ascendencia, mezcla de cazadores del este de Europa y del Cáucaso, sustituyó en buena parte a la de la población anterior en zonas de Europa. Hoy se encuentra en proporciones importantes en Europa, Asia central, el sur de Asia y Asia occidental. Muchos investigadores la asocian con la expansión de las lenguas indoeuropeas."
+  },
+  {
+   "id": "taiw",
+   "t": "La expansión austronesia",
+   "z": "oce",
+   "a": -3000,
+   "b": 1250,
+   "c": "h",
+   "fu": [
+    "p-austronesios"
+   ],
+   "tx": "Desde Taiwán, entre 3000 y 1500 antes de nuestra era, empezó una de las grandes migraciones por mar de la historia. Los pueblos de lenguas austronesias llegaron a Filipinas hacia 2200 a. C. Usaban velas antes de 2000 a. C. Se extendieron por las islas del sudeste de Asia, Micronesia, la costa de Nueva Guinea y Polinesia, hasta Nueva Zelanda hacia 1250. Por el oeste llegaron a Madagascar; por el este, a la isla de Pascua y a Hawái. En el camino se mezclaron con poblaciones mucho más antiguas."
+  },
+  {
+   "id": "lact",
+   "t": "La leche y los genes",
+   "z": "eur",
+   "a": -2450,
+   "b": -2140,
+   "c": "h",
+   "fu": [
+    "p-lactasa"
+   ],
+   "tx": "La mayoría de los mamíferos, también la mayoría de las personas, dejan de digerir bien la leche al crecer. En algunas poblaciones humanas se extendió una variante que mantiene activa la enzima lactasa en la edad adulta: una adaptación a consumir leche de otros animales. En Europa, la variante más común aparece por primera vez en una persona que vivió en Europa central entre 2450 y 2140 antes de nuestra era. Es un ejemplo de cómo una costumbre, criar ganado y beber leche, cambia los genes. Hoy es muy frecuente en el norte de Europa. En el mundo, sin embargo, la mayoría de los adultos no la tiene."
+  },
+  {
+   "id": "iber",
+   "t": "Iberia: la estepa y los vascos",
+   "z": "eur",
+   "a": -2000,
+   "c": "h",
+   "fu": [
+    "olalde2019",
+    "p-vascos"
+   ],
+   "tx": "El estudio de 271 iberos antiguos mostró contactos esporádicos con el norte de África hacia 2500 a. C. Hacia 2000 a. C., gente con ascendencia de la estepa sustituyó el 40 % de la ascendencia de la península y casi el 100 % de sus cromosomas Y. Esa ascendencia llegó también a regiones donde no se hablaban lenguas indoeuropeas. Los vascos actuales se parecen a una población típica de la Edad del Hierro, sin las mezclas posteriores que afectaron al resto de la península. Conservaron una lengua anterior a las indoeuropeas aunque sus genes muestren la misma llegada de la estepa."
+  },
+  {
+   "id": "anin",
+   "t": "La estepa llega al sur de Asia",
+   "z": "asc",
+   "a": -2000,
+   "b": -1500,
+   "c": "d",
+   "fu": [
+    "narasimhan2019",
+    "p-indoarios"
+   ],
+   "tx": "Con ADN de 523 personas antiguas, un estudio de 2019 mostró que la ascendencia de la estepa entró en el norte del sur de Asia en la primera mitad del segundo milenio antes de nuestra era. Hoy aporta hasta un 30 % de la ascendencia de algunos grupos. La población principal de la cultura del Indo se mezcló con grupos del noroeste con esa ascendencia y formó los «antiguos norteindios»; con grupos del sureste formó los «antiguos surindios». Las mezclas de ambos dan forma a la variación genética actual de la India. La relación con la llegada de las lenguas indoarias se discute, también en el terreno político."
+  },
+  {
+   "id": "jomo",
+   "t": "Japón: tres raíces",
+   "z": "aso",
+   "a": -900,
+   "b": 700,
+   "c": "h",
+   "fu": [
+    "cooke2021",
+    "p-japon"
+   ],
+   "tx": "Durante mucho tiempo se pensó que los japoneses descendían de dos poblaciones: los cazadores, pescadores y recolectores jomon y los agricultores yayoi, llegados del continente. El ADN de doce japoneses antiguos, publicado en 2021, añadió una tercera: una llegada de ascendencia del este de Asia durante el periodo Kofun, entre los siglos III y VII, cuando se formó el Estado. Las tres siguen presentes en la población actual."
+  },
+  {
+   "id": "arab",
+   "t": "La trata árabe de esclavos",
+   "z": "oxp",
+   "a": 650,
+   "b": 1900,
+   "c": "h",
+   "fu": [
+    "hellenthal2014"
+   ],
+   "tx": "El atlas genético de 2014 encontró la huella de la trata árabe de esclavos (del año 650 a 1900) en poblaciones del Mediterráneo y del mar Arábigo: mezclas con poblaciones del África subsahariana. En las doce poblaciones mediterráneas analizadas el aporte subsahariano principal es de África occidental; en las cinco del mar Arábigo, de grupos de lengua bantú del este o del sur de África."
+  },
+  {
+   "id": "mada",
+   "t": "Madagascar: Asia y África",
+   "z": "afr",
+   "a": 700,
+   "b": 1300,
+   "c": "d",
+   "fu": [
+    "pierron2017"
+   ],
+   "tx": "Madagascar está a unos 400 kilómetros de África, pero su lengua y parte de su cultura vienen del sudeste de Asia. Un estudio de 2.704 personas de 257 aldeas mostró que todos los malgaches tienen a la vez ascendencia austronesia y bantú, con una pequeña aportación paterna europea. La mezcla fue reciente y sesgada por sexo. La hipótesis más sólida la sitúa entre los siglos VIII y XIII, pero la historia del poblamiento de la isla sigue discutiéndose."
+  },
+  {
+   "id": "anda",
+   "t": "Al-Ándalus en los genes",
+   "z": "eur",
+   "a": 860,
+   "b": 1120,
+   "c": "h",
+   "fu": [
+    "bycroft2019"
+   ],
+   "tx": "Con 1.413 personas de toda España, un estudio de 2019 encontró entre un 0 y un 11 % de ascendencia del noroeste de África según la región, fruto de una mezcla fechada entre 860 y 1120, en la primera mitad del dominio musulmán. Detectó también movimientos de población de norte a sur, ligados a la conquista cristiana. En Galicia la estructura genética cambia en distancias de menos de diez kilómetros."
+  },
+  {
+   "id": "roma",
+   "t": "El viaje de los romaníes",
+   "z": "asc",
+   "a": 1000,
+   "b": 1400,
+   "c": "h",
+   "fu": [
+    "p-romanies"
+   ],
+   "tx": "La lengua y la genética indican que los romaníes, o gitanos, proceden del noroeste del subcontinente indio. Su migración hacia el oeste, quizá en varias oleadas, empezó hacia el año 1000; pasaron por el imperio gaznaví y el bizantino y llegaron a Europa por los Balcanes en los siglos XIII y XIV. Su lengua, el romaní, es indoaria: una lengua de la India hablada en Europa. En 1971 el primer Congreso Mundial Romaní rechazó los nombres impuestos desde fuera, como «gitano», que muchos consideran despectivos."
+  },
+  {
+   "id": "turq",
+   "t": "Anatolia: una lengua nueva, genes antiguos",
+   "z": "oxp",
+   "a": 1071,
+   "c": "h",
+   "fu": [
+    "p-turquia",
+    "hellenthal2014"
+   ],
+   "tx": "Tras la batalla de Manzikert, en 1071, los turcos selyúcidas llegaron desde Asia central a Anatolia. Con el tiempo casi toda la península habló turco. Pero la genética de la población actual de Turquía se parece sobre todo a la de otras poblaciones de Asia occidental y del sur de Europa: pesan mucho los primeros agricultores de la región. La llegada de los pueblos turcos aportó una parte menor: según el atlas de 2014, una ascendencia emparentada con la mongola que baja hasta un 8 % en los turcos."
+  },
+  {
+   "id": "poli",
+   "t": "Polinesia y América se encuentran",
+   "z": "oce",
+   "a": 1200,
+   "c": "h",
+   "fu": [
+    "ioannidis2020"
+   ],
+   "tx": "Un estudio de 2020 con 807 personas de 17 islas de Polinesia y de 15 grupos indígenas de la costa del Pacífico de América encontró pruebas concluyentes de un contacto hacia el año 1200, en la misma época en que se poblaban las islas más lejanas. Todo apunta a un solo encuentro en el este de Polinesia, antes del poblamiento de la isla de Pascua, con un grupo emparentado con los indígenas actuales de Colombia. La batata, planta americana cultivada en esas islas, encaja con ese contacto."
+  },
+  {
+   "id": "mong",
+   "t": "El imperio mongol en los genes",
+   "z": "asc",
+   "a": 1206,
+   "b": 1368,
+   "c": "h",
+   "fu": [
+    "hellenthal2014"
+   ],
+   "tx": "El atlas genético de 2014 halló mezclas fechadas en la época del imperio mongol (1206 a 1368) en poblaciones de su territorio, como los hazara, los uigures o los propios mongoles. Una de las fuentes de la mezcla está muy emparentada con los mongoles y su peso disminuye hacia el oeste. Otras mezclas de la región son anteriores al imperio, entre los años 440 y 1080."
+  },
+  {
+   "id": "tras",
+   "t": "La trata atlántica",
+   "z": "ame",
+   "a": 1515,
+   "b": 1865,
+   "c": "h",
+   "fu": [
+    "micheletti2020"
+   ],
+   "tx": "Entre 1515 y 1865 más de 12,5 millones de personas fueron llevadas a la fuerza desde África a América. Un estudio de 2020 con 50.281 personas de los dos lados del Atlántico comparó la genética con los registros de los barcos. En general coinciden: las conexiones más fuertes son con Angola y la República Democrática del Congo. Pero hay diferencias que cuentan la crueldad del sistema: más ascendencia nigeriana de la esperada, menos de Senegambia, cuyos deportados acabaron en plantaciones de arroz con mucha malaria. El aporte de las mujeres africanas es mayor que el de los hombres, en grado distinto según la región."
+  },
+  {
+   "id": "maya",
+   "t": "Tres orígenes en una población maya",
+   "z": "ame",
+   "a": 1670,
+   "c": "h",
+   "fu": [
+    "hellenthal2014"
+   ],
+   "tx": "En una población maya actual, el atlas genético de 2014 detectó una mezcla de tres fuentes fechada hacia 1670, unas nueve generaciones atrás: una europea, parecida a la española; otra de África occidental, parecida a la yoruba; otra americana, parecida a la de los pima. Es el retrato genético del mundo colonial en una sola comunidad."
+  },
+  {
+   "id": "chin",
+   "t": "Los chinos de Cuba",
+   "z": "ame",
+   "a": 1847,
+   "b": 1874,
+   "c": "h",
+   "fu": [
+    "p-chinos-cuba"
+   ],
+   "tx": "Cuando el fin de la trata africana se veía venir, los dueños de plantaciones de Cuba buscaron trabajadores chinos con contratos de servidumbre. Entre 1847 y 1874 llegaron unos 141.000, sobre todo cantoneses y hakka; casi ninguno era mujer, apenas el 1 %. Su descendencia se mezcló con la población de la isla. La comunidad llegó a unas 60.000 personas en la década de 1950 y casi desapareció tras la revolución de 1959, con la emigración a Miami y a otros países de América Latina."
+  },
+  {
+   "id": "geno",
+   "t": "El genoma humano",
+   "z": "glo",
+   "a": 2003,
+   "c": "h",
+   "fu": [
+    "p-genoma"
+   ],
+   "tx": "El Proyecto Genoma Humano, empezado en 1990, se dio por terminado el 14 de abril de 2003 con cerca del 92 % del genoma leído. Fue el mayor proyecto biológico de colaboración de la historia. La primera secuencia completa, sin huecos, de los cromosomas no sexuales y el X se publicó en 2022; la del cromosoma Y, en 2023."
+  },
+  {
+   "id": "cuba",
+   "t": "Cuba, una isla de mezclas",
+   "z": "ame",
+   "a": 2014,
+   "c": "h",
+   "fu": [
+    "marcheco2014",
+    "fortes2018",
+    "mendizabal2008"
+   ],
+   "tx": "El estudio genético nacional de Cuba, con 1.019 personas de todas las provincias, encontró de media un 72 % de ascendencia europea, un 20 % africana y un 8 % indígena americana. En el oriente la ascendencia africana e indígena es mayor. Las fuentes más cercanas son la península ibérica, Sudamérica y Mesoamérica, junto con el África centro-occidental y central. La huella indígena sobrevivió sobre todo por línea materna: un tercio de los linajes maternos es indígena, pero no apareció ninguno en el cromosoma Y. Esa asimetría resume la conquista: hombres europeos, mujeres indígenas y africanas."
+  },
+  {
+   "id": "atls",
+   "t": "Un atlas mundial de las mezclas",
+   "z": "glo",
+   "a": 2014,
+   "c": "h",
+   "fu": [
+    "hellenthal2014"
+   ],
+   "tx": "En 2014 un equipo de Oxford, del University College de Londres y del Instituto Max Planck publicó en Science un atlas de la historia de las mezclas humanas hecho solo con datos genéticos: 1.490 personas de 95 poblaciones y más de cien episodios de mezcla en los últimos 4.000 años. Algunos coinciden con hechos conocidos, como el imperio mongol, la trata árabe de esclavos, la expansión bantú o el colonialismo europeo; otros no figuran en ningún registro escrito. Su conclusión: la mezcla es una fuerza casi universal en la formación de las poblaciones humanas."
+  },
+  {
+   "id": "eeuu",
+   "t": "Estados Unidos, un país de oleadas",
+   "z": "ame",
+   "a": 2017,
+   "c": "h",
+   "fu": [
+    "han2017"
+   ],
+   "tx": "Un estudio de 2017 analizó las conexiones genéticas entre unas 770.000 personas nacidas en Estados Unidos y las comparó con 20 millones de registros genealógicos. Aparecieron grupos que cuentan la historia del país: inmigrantes como los escandinavos o los francocanadienses, poblaciones con mezcla continental como los puertorriqueños, comunidades aisladas por la geografía o la cultura, como los amish o los apalaches. Se ve además una tendencia general: poco intercambio entre el norte y el sur."
+  },
+  {
+   "id": "paab",
+   "t": "Los genomas de humanos extinguidos",
+   "z": "glo",
+   "a": 2022,
+   "c": "h",
+   "fu": [
+    "p-paabo",
+    "p-arqueogenetica"
+   ],
+   "tx": "En 2022 el genetista sueco Svante Pääbo recibió el Nobel de Fisiología o Medicina por sus descubrimientos sobre los genomas de humanos extinguidos y la evolución humana. Es uno de los fundadores de la paleogenética, el estudio del pasado a partir del ADN conservado en restos antiguos, que ha cambiado lo que se sabe de las migraciones humanas."
+  }
+ ],
+ "vinculos": [
+  {
+   "id": "varc",
+   "t": "Dos humanos arcaicos en nuestro ADN",
+   "tipo": "paralelo",
+   "h": [
+    "nean",
+    "deni"
+   ],
+   "fu": [
+    "p-arcaicos"
+   ],
+   "tx": "Los Homo sapiens que salieron de África se cruzaron con neandertales en el oeste de Eurasia y con denisovanos en Asia. Son dos mezclas distintas que dejaron huellas distintas: los neandertales en todas las poblaciones fuera de África, los denisovanos sobre todo en Oceanía."
+  },
+  {
+   "id": "vest",
+   "t": "La misma estepa en dos subcontinentes",
+   "tipo": "transmision",
+   "h": [
+    "este",
+    "iber",
+    "anin"
+   ],
+   "fu": [
+    "narasimhan2019",
+    "olalde2019"
+   ],
+   "tx": "La ascendencia de los pastores de la estepa llegó a Europa y al sur de Asia en la Edad del Bronce. En la India tiene el mismo perfil que en Europa oriental: una misma población que se movió en dos direcciones."
+  },
+  {
+   "id": "vagr",
+   "t": "Ganaderos y leche",
+   "tipo": "transmision",
+   "h": [
+    "agri",
+    "lact"
+   ],
+   "fu": [
+    "p-agricultores",
+    "p-lactasa"
+   ],
+   "tx": "Los agricultores y ganaderos que llegaron a Europa desde Anatolia trajeron los animales de leche. Siglos después se extendió entre sus descendientes una variante que permite digerirla de adultos: la cultura cambió los genes."
+  },
+  {
+   "id": "vexp",
+   "t": "Dos grandes expansiones",
+   "tipo": "paralelo",
+   "h": [
+    "taiw",
+    "bant"
+   ],
+   "fu": [
+    "p-austronesios",
+    "p-bantu"
+   ],
+   "tx": "La expansión austronesia por mar y la bantú por tierra llevaron agricultores y lenguas emparentadas a medio mundo, cada una por su cuenta. Las dos se mezclaron con los pueblos que encontraron."
+  },
+  {
+   "id": "vmad",
+   "t": "El encuentro en Madagascar",
+   "tipo": "transmision",
+   "h": [
+    "taiw",
+    "bant",
+    "mada"
+   ],
+   "fu": [
+    "pierron2017",
+    "p-austronesios"
+   ],
+   "tx": "Las dos grandes expansiones terminan en el mismo lugar: en Madagascar se juntaron los navegantes austronesios y los agricultores bantúes. Todos los malgaches descienden de ambos."
+  },
+  {
+   "id": "vcol",
+   "t": "El mundo colonial",
+   "tipo": "transmision",
+   "h": [
+    "tras",
+    "maya",
+    "chin",
+    "cuba"
+   ],
+   "fu": [
+    "micheletti2020",
+    "hellenthal2014",
+    "marcheco2014"
+   ],
+   "tx": "La conquista europea, la trata atlántica y la servidumbre de los trabajadores chinos juntaron en América a gente de tres continentes. Las mezclas que siguieron se leen hoy en el ADN de Cuba, de los mayas o de cualquier país del continente."
+  },
+  {
+   "id": "vlen",
+   "t": "¿Viajan juntas la gente y la lengua?",
+   "tipo": "debate",
+   "h": [
+    "iber",
+    "anin",
+    "turq",
+    "roma"
+   ],
+   "fu": [
+    "olalde2019",
+    "p-turquia",
+    "p-indoarios",
+    "p-romanies"
+   ],
+   "tx": "A veces sí: los romaníes llevaron una lengua de la India hasta Europa. A veces no: los vascos recibieron genes de la estepa sin cambiar de lengua; Anatolia cambió de lengua con un aporte genético menor. El vínculo entre las lenguas indoeuropeas y la estepa es la hipótesis más aceptada, pero sigue discutiéndose."
+  },
+  {
+   "id": "vpol",
+   "t": "¿Quién cruzó el Pacífico?",
+   "tipo": "debate",
+   "h": [
+    "taiw",
+    "poli"
+   ],
+   "fu": [
+    "ioannidis2020"
+   ],
+   "tx": "La genética prueba un contacto entre polinesios y pueblos indígenas de América hacia el año 1200. No dice quién viajó: si los polinesios llegaron a América o si una embarcación americana llegó a Polinesia."
+  }
+ ],
+ "ramas": [
+  {
+   "id": "orig",
+   "n": "Orígenes y primeros poblamientos",
+   "de": null,
+   "facil": "De África al resto del mundo, con encuentros con otros humanos en el camino.",
+   "tx": "El origen africano de nuestra especie, la gran salida, las mezclas con neandertales y denisovanos, la llegada a Australia y a América.",
+   "h": [
+    "orig",
+    "sali",
+    "nean",
+    "deni",
+    "aust",
+    "amer"
+   ],
+   "fu": [
+    "p-salida",
+    "p-arcaicos"
+   ],
+   "sub": [
+    "origen africano",
+    "humanos arcaicos",
+    "primeros poblamientos"
+   ]
+  },
+  {
+   "id": "agri",
+   "n": "Agricultores y pastores",
+   "de": null,
+   "facil": "Con la agricultura y la ganadería, poblaciones enteras se movieron y se mezclaron.",
+   "tx": "Los agricultores de Anatolia, los pastores de la estepa, la expansión bantú, las tres raíces de Japón y la leche que cambió los genes.",
+   "h": [
+    "agri",
+    "lact",
+    "este",
+    "iber",
+    "anin",
+    "bant",
+    "jomo"
+   ],
+   "fu": [
+    "p-agricultores",
+    "p-estepa",
+    "p-bantu"
+   ],
+   "sub": [
+    "Neolítico",
+    "Edad del Bronce",
+    "coevolución de genes y cultura"
+   ]
+  },
+  {
+   "id": "mar",
+   "n": "Navegantes",
+   "de": null,
+   "facil": "Por mar también se poblaron mundos: del Pacífico a Madagascar.",
+   "tx": "La expansión austronesia, el encuentro de Polinesia con América y el poblamiento de Madagascar.",
+   "h": [
+    "taiw",
+    "poli",
+    "mada"
+   ],
+   "fu": [
+    "p-austronesios",
+    "ioannidis2020",
+    "pierron2017"
+   ],
+   "sub": [
+    "navegación oceánica",
+    "contactos transoceánicos"
+   ]
+  },
+  {
+   "id": "imp",
+   "n": "Imperios, comercio y esclavitud",
+   "de": null,
+   "facil": "Conquistas, rutas comerciales y la esclavitud movieron a millones de personas, muchas a la fuerza.",
+   "tx": "La trata árabe, al-Ándalus, los romaníes, Anatolia, el imperio mongol y la trata atlántica.",
+   "h": [
+    "arab",
+    "anda",
+    "roma",
+    "turq",
+    "mong",
+    "tras"
+   ],
+   "fu": [
+    "hellenthal2014",
+    "micheletti2020",
+    "bycroft2019"
+   ],
+   "sub": [
+    "imperios",
+    "diásporas",
+    "trata de esclavos"
+   ]
+  },
+  {
+   "id": "col",
+   "n": "El mundo colonial y las oleadas modernas",
+   "de": null,
+   "facil": "América reunió a gente de tres continentes; las migraciones siguen.",
+   "tx": "Los mayas del siglo XVII, los chinos de Cuba, las mezclas de Cuba y las oleadas de Estados Unidos.",
+   "h": [
+    "maya",
+    "chin",
+    "cuba",
+    "eeuu"
+   ],
+   "fu": [
+    "hellenthal2014",
+    "marcheco2014",
+    "han2017"
+   ],
+   "sub": [
+    "mestizaje",
+    "migraciones modernas"
+   ]
+  },
+  {
+   "id": "adn",
+   "n": "Cómo se lee la historia en el ADN",
+   "de": null,
+   "facil": "Leer genomas, de vivos y de muertos, permite fechar encuentros que nadie escribió.",
+   "tx": "El Proyecto Genoma Humano, el atlas de las mezclas de 2014 y la paleogenética de Svante Pääbo.",
+   "h": [
+    "geno",
+    "atls",
+    "paab"
+   ],
+   "fu": [
+    "p-genoma",
+    "hellenthal2014",
+    "p-arqueogenetica"
+   ],
+   "sub": [
+    "genómica",
+    "ADN antiguo",
+    "métodos de datación"
+   ]
+  }
+ ],
+ "personas": [
+  {
+   "id": "paabo",
+   "n": "Svante Pääbo",
+   "cuando": "nacido en 1955",
+   "z": "glo",
+   "tx": "Genetista sueco, uno de los fundadores de la paleogenética; Nobel en 2022.",
+   "h": [
+    "paab"
+   ],
+   "fu": [
+    "p-paabo"
+   ]
+  },
+  {
+   "id": "marcheco",
+   "n": "Beatriz Marcheco-Teruel",
+   "cuando": "en activo",
+   "z": "ame",
+   "tx": "Genetista cubana; dirigió el estudio nacional de la ascendencia de la población de Cuba.",
+   "h": [
+    "cuba"
+   ],
+   "fu": [
+    "marcheco2014"
+   ]
+  }
+ ],
+ "fuentes": [
+  {
+   "id": "hellenthal2014",
+   "autoria": "Hellenthal, Garrett; Busby, George B. J.; Band, Gavin; Wilson, James F.; Capelli, Cristian; Falush, Daniel; Myers, Simon",
+   "titulo": "A genetic atlas of human admixture history. Science 343, 747–751",
+   "anio": 2014,
+   "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4209567/",
+   "licencia": "se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "marcheco2014",
+   "autoria": "Marcheco-Teruel, Beatriz; Parra, Esteban J.; Fuentes-Smith, Evelyn; Salas, Antonio y otros",
+   "titulo": "Cuba: Exploring the History of Admixture and the Genetic Basis of Pigmentation Using Autosomal and Uniparental Markers. PLoS Genetics 10(7): e1004488",
+   "anio": 2014,
+   "enlace": "https://doi.org/10.1371/journal.pgen.1004488",
+   "licencia": "se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "fortes2018",
+   "autoria": "Fortes-Lima, César; Bybjerg-Grauholm, Jonas; Marín-Padrón, Lilia C.; Parra, Esteban J.; Marcheco-Teruel, Beatriz y otros",
+   "titulo": "Exploring Cuba’s population structure and demographic history using genome-wide data. Scientific Reports 8: 11422",
+   "anio": 2018,
+   "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6065444/",
+   "licencia": "se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "mendizabal2008",
+   "autoria": "Mendizabal, Isabel; Sandoval, Karla; Berniell-Lee, Gemma y otros",
+   "titulo": "Genetic origin, admixture, and asymmetry in maternal and paternal human lineages in Cuba. BMC Evolutionary Biology 8: 213",
+   "anio": 2008,
+   "enlace": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2492877/",
+   "licencia": "se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "bycroft2019",
+   "autoria": "Bycroft, Clare; Fernandez-Rozadilla, Ceres; Ruiz-Ponte, Clara; Quintela, Inés; Carracedo, Ángel; Donnelly, Peter; Myers, Simon",
+   "titulo": "Patterns of genetic differentiation and the footprints of historical migrations in the Iberian Peninsula. Nature Communications 10: 551",
+   "anio": 2019,
+   "enlace": "https://doi.org/10.1038/s41467-018-08272-w",
+   "licencia": "se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "olalde2019",
+   "autoria": "Olalde, Iñigo y otros",
+   "titulo": "The genomic history of the Iberian Peninsula over the past 8000 years. Science 363, 1230–1234",
+   "anio": 2019,
+   "enlace": "https://pubmed.ncbi.nlm.nih.gov/30872528/",
+   "licencia": "se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "han2017",
+   "autoria": "Han, Eunjung; Carbonetto, Peter y otros",
+   "titulo": "Clustering of 770,000 genomes reveals post-colonial population structure of North America. Nature Communications 8: 14238",
+   "anio": 2017,
+   "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5309710/",
+   "licencia": "se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "micheletti2020",
+   "autoria": "Micheletti, Steven J.; Bryc, Kasia y otros",
+   "titulo": "Genetic Consequences of the Transatlantic Slave Trade in the Americas. American Journal of Human Genetics 107(2), 265–277",
+   "anio": 2020,
+   "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7413858/",
+   "licencia": "se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "ioannidis2020",
+   "autoria": "Ioannidis, Alexander G.; Blanco-Portillo, Javier y otros",
+   "titulo": "Native American gene flow into Polynesia predating Easter Island settlement. Nature 583, 572–577",
+   "anio": 2020,
+   "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8939867/",
+   "licencia": "se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "pierron2017",
+   "autoria": "Pierron, Denis; Heiske, Margit; Razafindrazaka, Harilanto y otros",
+   "titulo": "Genomic landscape of human diversity across Madagascar. PNAS 114(32), E6498–E6506",
+   "anio": 2017,
+   "enlace": "https://hal.science/hal-02112696",
+   "licencia": "se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "narasimhan2019",
+   "autoria": "Narasimhan, Vagheesh M.; Patterson, Nick y otros",
+   "titulo": "The formation of human populations in South and Central Asia. Science 365, eaat7487",
+   "anio": 2019,
+   "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/6822619",
+   "licencia": "se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "cooke2021",
+   "autoria": "Cooke, Niall P.; Mattiangeli, Valeria; Cassidy, Lara M. y otros",
+   "titulo": "Ancient genomics reveals tripartite origins of Japanese populations. Science Advances 7(38): eabh2419",
+   "anio": 2021,
+   "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8448447/",
+   "licencia": "se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "p-salida",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Recent African origin of modern humans",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Recent_African_origin_of_modern_humans",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "p-irhoud",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Jebel Irhoud",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Jebel_Irhoud",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "p-arcaicos",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Interbreeding between archaic and modern humans",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Interbreeding_between_archaic_and_modern_humans",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "p-denisova",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Denisovan",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Denisovan",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "p-australia",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Prehistory of Australia",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Prehistory_of_Australia",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "p-america",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Peopling of the Americas",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Peopling_of_the_Americas",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "p-agricultores",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Early European Farmers",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Early_European_Farmers",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "p-estepa",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Western Steppe Herders",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Western_Steppe_Herders",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "p-indoarios",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Indo-Aryan migrations",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Indo-Aryan_migrations",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "p-austronesios",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Austronesian peoples",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Austronesian_peoples",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "p-bantu",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Bantu expansion",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Bantu_expansion",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "p-japon",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Genetic and anthropometric studies on Japanese people",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Genetic_and_anthropometric_studies_on_Japanese_people",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "p-romanies",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Romani people",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Romani_people",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "p-turquia",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Genetic studies on Turkish people",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Genetic_studies_on_Turkish_people",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "p-lactasa",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Lactase persistence",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Lactase_persistence",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "p-chinos-cuba",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Chinese Cubans",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Chinese_Cubans",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "p-genoma",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Human Genome Project",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Human_Genome_Project",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "p-paabo",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Svante Pääbo",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Svante_P%C3%A4%C3%A4bo",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "p-variacion",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Human genetic variation",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Human_genetic_variation",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "p-arqueogenetica",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Archaeogenetics",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Archaeogenetics",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "p-vascos",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Basques",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Basques",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  }
+ ],
+ "fichas": [
+  {
+   "id": "ance",
+   "n": "Qué dice el ADN de nuestros orígenes y qué no",
+   "facil": "El ADN cuenta de quiénes descendemos. No dice qué lengua hablamos, en qué creemos ni quiénes somos.",
+   "tx": "Los seres humanos somos una especie muy homogénea. La mayor parte de la variación genética está dentro de cada población; solo una parte pequeña, cerca del 15 %, distingue a unas regiones de otras. Cuando un estudio dice que alguien tiene un 70 % de ascendencia europea, da una estimación estadística: compara su ADN con el de poblaciones de referencia elegidas por los investigadores. Con otras referencias el número cambia. Las categorías como «europeo» o «africano» son etiquetas útiles para ordenar datos, no razas: no hay fronteras genéticas nítidas entre los pueblos.",
+   "cifras": [
+    [
+     "Longitud del genoma humano",
+     "unos 3.200 millones de pares de bases"
+    ],
+    [
+     "Diferencia típica entre una persona y el genoma de referencia",
+     "unos 20 millones de pares de bases"
+    ],
+    [
+     "Parte de la variación que distingue a unas regiones de otras",
+     "cerca del 15 %"
+    ],
+    [
+     "ADN neandertal fuera de África",
+     "del 1 al 4 %"
+    ]
+   ],
+   "fis": "Cada persona recibe la mitad de su ADN de su madre y la otra mitad de su padre, que a su vez lo recibieron de los suyos. Dos partes se heredan por una sola línea: el ADN de las mitocondrias, que viene solo de la madre, junto al cromosoma Y, que pasa solo del padre a los hijos varones. Comparar esas dos líneas permite ver, por ejemplo, que en una mezcla los hombres vinieron sobre todo de un lugar y las mujeres de otro.",
+   "hitos": [
+    "cuba",
+    "nean",
+    "atls"
+   ],
+   "cien": [],
+   "deb": "",
+   "fu": [
+    "p-variacion",
+    "p-arcaicos",
+    "mendizabal2008"
+   ]
+  },
+  {
+   "id": "fech",
+   "n": "Cómo se fecha una mezcla",
+   "facil": "Cuanto más antigua es una mezcla, más pequeños son los trozos de ADN que quedan de cada origen.",
+   "tx": "Cuando dos poblaciones se mezclan, sus descendientes heredan cromosomas hechos de tramos largos de una y de otra. En cada generación esos tramos se cortan y se barajan. Midiendo su longitud se calcula cuántas generaciones han pasado desde la mezcla. Así fechó el atlas de 2014 más de cien episodios: la mezcla de tres orígenes en una población maya resultó de hace unas nueve generaciones, hacia 1670. El ADN antiguo permite además mirar directamente a quienes vivieron antes y después de un cambio.",
+   "fis": "La recombinación es el reparto de trozos entre los dos cromosomas de cada par al formarse los óvulos y los espermatozoides. Ocurre en cada generación. Por eso los tramos heredados de un antepasado se acortan con el tiempo de forma bastante regular, como un reloj.",
+   "hitos": [
+    "atls",
+    "maya",
+    "anda",
+    "paab"
+   ],
+   "cien": [],
+   "deb": "Las fechas tienen márgenes de error y dependen de suponer cuántos años dura una generación. Cuando una población se mezcla durante mucho tiempo, o en varias oleadas, el cálculo se complica.",
+   "fu": [
+    "hellenthal2014",
+    "p-arqueogenetica"
+   ]
+  },
+  {
+   "id": "tres",
+   "n": "Genes, lenguas y creencias: tres mapas distintos",
+   "facil": "La gente, las lenguas y las religiones viajan juntas a veces. Otras veces cada una va por su lado.",
+   "tx": "Los vascos recibieron la misma ascendencia de la estepa que el resto de Iberia, pero conservaron una lengua anterior a las indoeuropeas. Anatolia pasó a hablar turco con un aporte genético menor de Asia central. Los malgaches hablan una lengua austronesia y descienden por igual de asiáticos y de africanos. Los romaníes llevaron una lengua de la India hasta Europa. Las creencias también viajan sin genes: los indoarios tomaron prácticas y creencias religiosas de la cultura de Bactria y Margiana con pocas señales de mezcla genética. Por eso el atlas compara los tres mapas sin confundirlos.",
+   "fis": "Los genes pasan solo de padres a hijos. Una lengua o una religión pueden pasar a cualquiera que las aprenda, en una sola generación. Por eso los mapas culturales cambian mucho más deprisa que los genéticos.",
+   "hitos": [
+    "iber",
+    "turq",
+    "mada",
+    "roma",
+    "anin"
+   ],
+   "cien": [],
+   "deb": "",
+   "fu": [
+    "olalde2019",
+    "p-turquia",
+    "pierron2017",
+    "p-romanies",
+    "p-indoarios"
+   ]
+  }
+ ]
+}

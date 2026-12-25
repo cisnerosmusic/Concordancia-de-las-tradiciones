@@ -10,7 +10,7 @@ Uso: python3 scripts/cruces/validar.py   (sale con código 1 si hay errores)
 import json, os, re, sys
 RAIZ = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 TIPOS = {'transmision', 'paralelo', 'debate', 'contexto'}
-TEMAS = ('matematicas', 'dinero', 'musica', 'arte', 'arquitectura', 'ciencia', 'tecnologia', 'computacion', 'programacion', 'ia', 'clima', 'quimica', 'estrellas', 'medicina')
+TEMAS = ('poblaciones', 'matematicas', 'dinero', 'musica', 'arte', 'arquitectura', 'ciencia', 'tecnologia', 'computacion', 'programacion', 'ia', 'clima', 'quimica', 'estrellas', 'medicina')
 RE_ID = re.compile(r'^[a-z0-9][a-z0-9-]*$')
 
 def validar(D, raiz=RAIZ):
@@ -19,6 +19,7 @@ def validar(D, raiz=RAIZ):
     hit = {t: {h['id']: h for h in J('datos', t + '.json')['hitos']} for t in TEMAS}
     M = J('datos', 'mapa.json'); mapa = {x[0]: x for x in M['E'] + M['R']}
     mod = {x['id']: x for x in J('datos', 'moderno', 'mundo.json')['elementos']}
+    LEN = {x['id']: x for x in J('datos', 'lenguas', 'catalogo.json')['lenguas']}
     idx = open(os.path.join(raiz, 'index.html'), encoding='utf-8').read()
     secs = set(re.findall(r'<section[^>]*\bid="([^"]+)"', idx))
     fu = {}
@@ -64,6 +65,10 @@ def validar(D, raiz=RAIZ):
             elif k == 'sec':
                 if xi not in secs: e('%s: no existe la sección #%s en index.html' % (i, xi))
                 if not n: e('%s: la sección %s necesita nombre' % (i, xi))
+            elif k == 'lengua':
+                l = LEN.get(xi)
+                if not l: e('%s: no existe la lengua %s en el catálogo' % (i, xi))
+                elif l['nombre'] != n: e('%s: el nombre de lengua/%s es «%s», no «%s»' % (i, xi, l['nombre'], n))
             else: e('%s: disciplina no válida %r' % (i, k))
         if len(ks) < 2: e('%s: un cruce necesita al menos dos disciplinas distintas (tiene %s)' % (i, sorted(ks)))
         if not c.get('fu'): e('%s: sin fuentes' % i)

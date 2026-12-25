@@ -5,7 +5,7 @@
 **Documento de planificación estratégica y metodológica. Aprobado en diciembre de 2026 (versión 0.9.38).**
 **Punto de partida: versión 0.9.37.**
 
-## Estado de las fases (versión 4.0.30, 25 de diciembre de 2026)
+## Estado de las fases (versión 4.0.31, 25 de diciembre de 2026)
 
 | Fase | Versiones | Estado |
 |---|---|---|
@@ -286,6 +286,12 @@ En lugar de recomendaciones, herramientas para entender:
 - Cómo evaluar críticamente una afirmación sanitaria.
 - Higiene, sueño, nutrición y actividad física como historia y como ciencia, sin pautas personales.
 - Primeros auxilios: solo qué existe, por qué importa y dónde aprenderlo con quien certifica (Cruz Roja, servicios de emergencia, organismos sanitarios), sin procedimientos paso a paso.
+
+### 4.4. Los caminos de las poblaciones (tema transversal)
+
+Aprobado el 25 de diciembre de 2026, a propuesta del autor: un intento de mapear el mundo humano a través de su ADN, según los estudios disponibles, como última parte de La vida. Es transversal: toca a cada paso las lenguas y las religiones, con cruces hacia sus páginas. El atlas genético de Hellenthal y otros (Science, 2014) sirve de columna vertebral para los últimos 4.000 años; se usa como fuente de datos (se citan y se resumen sus resultados, sin copiar figuras ni redistribuir sus archivos). Encima van estudios regionales y de ADN antiguo. Regla 8 reforzada: poblaciones y ascendencias, nunca razas ni jerarquías.
+
+**Pendientes:** más poblaciones de Asia oriental, del sudeste asiático y de América del Sur; el Caribe antes de la conquista; los estudios de pueblos indígenas, con sus cuestiones de consentimiento y propiedad de los datos.
 
 Nada de esta fase sustituye la atención médica profesional. Toda la fase queda marcada como pendiente de revisión por profesionales cualificados hasta que la haya.
 
