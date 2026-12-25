@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## v4.0.33 · 2026-12-25 · Descripción del atlas al día
+
+- La descripción que muestran los buscadores y las redes (meta description, Open Graph, Twitter y datos estructurados) ya no es la de la versión 0.6: ahora dice que el atlas compara religiones y mitos, lenguas, artes, ciencias, medicina, dinero y matemáticas.
+- El título de la portada pasa a «Atlas Comparado de las Culturas: religiones, lenguas, artes y ciencias».
+- Al día también la descripción de la aplicación instalable, la de llms.txt y la de los asistentes.
+
 ## v4.0.32 · 2026-12-25 · Cabecera de los caminos de las poblaciones
 
 - «Los caminos de las poblaciones» tiene su ilustración de cabecera: un mapa del mundo cruzado por una doble hélice de ADN.

@@ -1,7 +1,7 @@
 {
  "name": "Atlas Comparado de las Culturas",
  "short_name": "Atlas",
- "description": "Atlas de religiones, mitos y pensamiento comparados, en español.",
+ "description": "Atlas en español que compara las culturas del mundo: religiones y mitos, lenguas, artes, ciencias, medicina, dinero y matemáticas.",
  "lang": "es",
  "start_url": "/",
  "scope": "/",
