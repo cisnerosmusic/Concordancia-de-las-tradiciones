@@ -75,7 +75,7 @@ html.solo-pc #movil{display:grid}html.solo-pc #app{display:none}
 <body>
 <div id="movil" role="alert"><div><h1>Este mapa es para la pantalla de una computadora</h1><p>«El mundo en el tiempo» dibuja miles de datos a la vez y necesita una pantalla grande, un ratón o un panel táctil y una ventana de al menos 1000 píxeles de ancho.</p><p>En el teléfono puedes usar el <a href="/atlas/#mundo">mapa de la sala del atlas</a> o volver a la <a href="/">portada</a>.</p><p id="movilVentana" hidden>Si estás en una computadora, agranda la ventana del navegador.</p></div></div>
 <div id="app">
-<header><div class="heading"><div class="eyebrow"><a href="/">Atlas Comparado de las Culturas</a><span class="version">v4.0.42</span> · <a href="/atlas/">ir a la sala del atlas</a></div><h1>El mundo en el tiempo</h1></div>
+<header><div class="heading"><div class="eyebrow"><a href="/">Atlas Comparado de las Culturas</a><span class="version">v4.0.43</span> · <a href="/atlas/">ir a la sala del atlas</a></div><h1>El mundo en el tiempo</h1></div>
 <div class="actions"><label>Pantalla <select id="tam" aria-label="Tamaño de la pantalla"><option value="auto">automático</option><option value="p">pequeña</option><option value="m">mediana</option><option value="g">grande</option><option value="mg">muy grande</option></select></label><button id="help">Fuentes y método</button><button id="share">Copiar enlace a esta vista</button><button id="full">Pantalla completa</button></div></header>
 <main class="workspace">
 <aside class="sidebar" id="sidebar" aria-label="Capas del mapa">
@@ -104,7 +104,7 @@ html.solo-pc #movil{display:grid}html.solo-pc #app{display:none}
 </section>
 </div>
 <dialog id="about"><button class="close" id="closeAbout">Cerrar ×</button><h2>Fuentes y método</h2>
-<p>Mapa «El mundo en el tiempo» del Atlas Comparado de las Culturas, versión 4.0.42 (25 de diciembre de 2026). Se genera en cada versión del atlas: lo que entra en el atlas (un hito, una ruta, un capítulo nuevo) entra también en el mapa.</p>
+<p>Mapa «El mundo en el tiempo» del Atlas Comparado de las Culturas, versión 4.0.43 (25 de diciembre de 2026). Se genera en cada versión del atlas: lo que entra en el atlas (un hito, una ruta, un capítulo nuevo) entra también en el mapa.</p>
 <h3>Cómo se lee el tiempo</h3><p>Al abrir, el mapa muestra el mundo de hoy con sus fronteras. Al mover el tiempo, cada dato aparece y se apaga de forma gradual: los procesos largos (los hielos, el Sahara verde, el mar, un imperio) crecen y menguan poco a poco; las rutas se dibujan a medida que avanzan; las cifras (refugiados, comercio, migrantes) se interpolan entre los años con dato, nunca fuera de ellos. Entre dos cortes de fronteras, el mapa funde uno con otro: no es una frontera intermedia real, es una transición visual. «Todas las épocas» enseña a la vez datos de fechas distintas, que no fueron contemporáneos.</p>
 <h3>Lo local, de cerca</h3><p>Los hitos de los capítulos y los datos de un solo lugar aparecen al acercar el mapa; en la vista del mundo se ven las fronteras, las áreas, las rutas y los hitos principales del mapa del atlas, sin amontonarse.</p>
 <h3>Bordes difusos</h3><p>Las religiones, las lenguas y las escrituras se dibujan con degradado porque sus límites no son líneas: se mezclan, conviven y cambian. El degradado no mide la mezcla real.</p>
@@ -134,7 +134,7 @@ html.solo-pc #movil{display:grid}html.solo-pc #app{display:none}
 (async()=>{
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const V='4.0.42',BASEURL='d/';
+const V='4.0.43',BASEURL='d/';
 const jget=(f)=>fetch(BASEURL+f+'.json?v='+V).then(r=>{if(!r.ok)throw Error(f);return r.json()});
 let A;try{A=await jget('atlas')}catch(e){$('carga').textContent='No se pudo cargar el mapa. Prueba a recargar la página.';return}
 const B=A.base;
@@ -331,8 +331,8 @@ function draw(){scale=fit*zoom;hitPts=[];hitAreas=[];hitRoutes=[];rendered.clear
  // líneas
  if(on('maritimas'))drawnCounts.maritimas=drawMaritimas();if(on('cables'))drawnCounts.cables=drawCables();
  for(const k of ORDER){if(!on(k)||(CFG[k].sym!=='route'&&k!=='hilos')||k==='maritimas'||k==='cables')continue;if(k==='refugiados'||k==='comercio'){drawnCounts[k]=drawFlows(k);continue}
-  let n=0;for(const o of ITEMS[k]||[]){if(!o.pts)continue;if((o.n||1)>=3&&zoom<LOCALZOOM)continue;let al=routeAlpha(o);if(k==='hilos'&&mode!=='all'&&o.a!=null){const W=windowFor(year)*3,b=o.b??o.a;const sp=Math.max(1,Math.min(b-o.a,windowFor(b)*3));al=year<b-sp?0:year>b+W?0:year>b?1-sm((year-b)/W):1}if(k==='cruces'){if(k==='cruces'&&mode!=='all'&&o.a!=null){al=year>=o.a-windowFor(year)&&year<=(o.b??o.a)+windowFor(year)*3?1:0}}al*=opacity[k];if(al<=.02)continue;
-   if(o.arc&&o.r.length>=2){const fr=k==='hilos'&&mode!=='all'&&o.b!=null?(()=>{const sp=Math.max(1,Math.min(o.b-o.a,windowFor(o.b)*3)),a0=o.b-sp;return year<=a0?0:year>=o.b?1:(year-a0)/sp})():1;if(fr<=0)continue;for(let i=1;i<o.r.length;i++){const pa=proj(...o.r[0]),pb=proj(...o.r[i]);ctx.save();pT(ctx);ctx.globalAlpha=al*(k==='cruces'?.55:.7);ctx.strokeStyle=CFG[k].color;ctx.lineWidth=(k==='cruces'?1:1.3)*uiScale/scale;ctx.setLineDash(o.c==='t'||o.c==='d'?[5/scale,4/scale]:[]);const m=arc(pa,pb,.12);ctx.beginPath();ctx.moveTo(...pa);if(fr>=1)ctx.quadraticCurveTo(m[0],m[1],pb[0],pb[1]);else{for(let q=1;q<=24;q++){const t=fr*q/24,x=(1-t)*(1-t)*pa[0]+2*(1-t)*t*m[0]+t*t*pb[0],y=(1-t)*(1-t)*pa[1]+2*(1-t)*t*m[1]+t*t*pb[1];ctx.lineTo(x,y)}}ctx.stroke();ctx.restore();hitRoutes.push({o,seg:[[toScreen(...pa),toScreen(...m),toScreen(...pb)]]});rendered.set(o.i,o)}n++;continue}
+  let n=0;for(const o of ITEMS[k]||[]){if(!o.pts)continue;if((o.n||1)>=3&&zoom<LOCALZOOM)continue;let al=routeAlpha(o);if((k==='hilos'||k==='cruces')&&mode!=='all'&&o.a!=null){const W=windowFor(year)*3,b=o.b??o.a;const sp=Math.max(1,Math.min(b-o.a,windowFor(b)*3));al=year<b-sp?0:year>b+W?0:year>b?1-sm((year-b)/W):1}al*=opacity[k];if(al<=.02)continue;
+   if(o.arc&&o.r.length>=2){const fr=(k==='hilos'||k==='cruces')&&mode!=='all'&&o.b!=null?(()=>{const sp=Math.max(1,Math.min(o.b-o.a,windowFor(o.b)*3)),a0=o.b-sp;return year<=a0?0:year>=o.b?1:(year-a0)/sp})():1;if(fr<=0)continue;for(let i=1;i<o.r.length;i++){const pa=proj(...o.r[0]),pb=proj(...o.r[i]);ctx.save();pT(ctx);ctx.globalAlpha=al*(k==='cruces'?.55:.7);ctx.strokeStyle=CFG[k].color;ctx.lineWidth=(k==='cruces'?1:1.3)*uiScale/scale;ctx.setLineDash(o.c==='t'||o.c==='d'?[5/scale,4/scale]:[]);const m=arc(pa,pb,.12);ctx.beginPath();ctx.moveTo(...pa);if(fr>=1)ctx.quadraticCurveTo(m[0],m[1],pb[0],pb[1]);else{for(let q=1;q<=24;q++){const t=fr*q/24,x=(1-t)*(1-t)*pa[0]+2*(1-t)*t*m[0]+t*t*pb[0],y=(1-t)*(1-t)*pa[1]+2*(1-t)*t*m[1]+t*t*pb[1];ctx.lineTo(x,y)}}ctx.stroke();if(k==='cruces'){sT(ctx);ctx.setLineDash([]);ctx.fillStyle=CFG[k].color;for(const P of fr>=1?[pa,pb]:[pa]){const S=toScreen(...P);ctx.beginPath();ctx.arc(S[0],S[1],2.4*uiScale,0,Math.PI*2);ctx.fill()}}ctx.restore();hitRoutes.push({o,seg:[[toScreen(...pa),toScreen(...m),toScreen(...pb)]]});rendered.set(o.i,o)}n++;continue}
    if(drawRoute(o,CFG[k].color,(o===selected?2.6:k==='recorridos'?2:1.4)*uiScale,al*(o===selected?1:.8),o.c==='i'||o.c==='d'||o.c==='t'))n++}
   drawnCounts[k]=n}
  // nombres de continentes en la vista general
@@ -437,7 +437,7 @@ for(const k of enabled)ensure(k);
 buildRows();syncUI();applyTam();$('carga').remove();
 })();
 </script>
-<script src="/js/guia.js?v=4.0.42" defer></script>
+<script src="/js/guia.js?v=4.0.43" defer></script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "961d1e8ab376412c997d12e5f0a0f6d7"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>

@@ -65,7 +65,7 @@ CAPAS = [
     ['difusion', 'Difusión de técnicas y lenguas', '#68d5bc', 'route', 'Civilización y conocimiento', 'Rutas de difusión del atlas.', 0, 0, None],
     ['hilos', 'Temas del mapa', '#fff2a3', 'point', 'Civilización y conocimiento', 'El diluvio, la creación, el Sol, la agricultura, la metalurgia…: cada lugar del tema aparece en su fecha. Anillo doble: origen documentado; punto: transmisión, con una línea del origen que crece cuando la transmisión llega a su destino; anillo discontinuo: paralelo sin contacto probado, que no se une a nada.', 0, 0, None],
     ['centros', 'Centros del conocimiento', '#fff7c4', 'point', 'Civilización y conocimiento', 'Selección con su fuente.', 0, 0, None],
-    ['cruces', 'Cruces entre disciplinas', '#ffffff', 'route', 'Civilización y conocimiento', 'Líneas entre hitos de capítulos distintos que el atlas une en un cruce.', 0, 0, None],
+    ['cruces', 'Cruces entre disciplinas', '#ffffff', 'route', 'Civilización y conocimiento', 'Los hitos de capítulos distintos que el atlas une en un cruce, en orden cronológico: cada tramo aparece cuando existe el hito más reciente y se apaga después. Continua: transmisión; discontinua: paralelo, debate o contexto común, que no son influencia.', 0, 0, None],
 ] + [['t_' + t, n, c, 'point', 'Las historias', 'Hitos del capítulo; los que el texto no sitúa en un lugar concreto aparecen como región aproximada.', 0, 0, None] for t, n, c, _ in TEMAS] + [
     ['comercio_hist', 'Rutas de comercio históricas', '#ddc9a2', 'route', 'Comercio', 'Corredores esquemáticos.', 0, 0, None],
     ['maritimas', 'Rutas marítimas actuales', '#86b7d6', 'route', 'Comercio', 'Benden (2022), a partir del mapa de los océanos de la CIA (2012). Más grueso: más tráfico.', 0, 0, 'maritimas'],
@@ -202,13 +202,20 @@ def construir(VERSION, FECHA):
                 p = [round(p[0] + ((hs % 97) / 48.5 - 1) * rad, 2), round(p[1] + (((hs // 97) % 89) / 44.5 - 1) * rad * .7, 2)]
             items.append({'i': 't-%s-%s' % (t, h['id']), 'l': 't_' + t, 't': h['t'], 'a': h.get('a'), 'b': h.get('b'), 'x': p[0], 'y': p[1], 'c': h.get('c', 'i'), 'd': _corta(h.get('tx', '')), 'pr': pr, 'u': '/%s/#%s' % (ruta, h['id']), 'n': 3})
             tpos[(t, h['id'])] = (p[0], p[1], h.get('a'), h.get('b'))
-    # Cruces entre disciplinas: líneas entre los hitos situados de capítulos distintos
+    # Cruces entre disciplinas: los hitos de cada cruce se unen en orden cronológico; cada tramo aparece cuando existe el
+    # hito más reciente de los dos y se apaga después. Solo la transmisión va con línea continua.
+    TIPO = {'transmision': 'Transmisión', 'paralelo': 'Paralelo', 'debate': 'Debate', 'contexto': 'Contexto común'}
     for cr in _j('datos/cruces.json')['cruces']:
-        ps = [tpos.get((d.get('k'), d.get('id'))) for d in cr.get('de', [])]
-        ps = [p for p in ps if p]
-        if len(ps) > 1 and len({(p[0], p[1]) for p in ps}) > 1:
-            fe = [p[2] for p in ps if p[2] is not None]
-            items.append({'i': 'cr-' + cr['id'], 'l': 'cruces', 't': cr['t'], 'a': min(fe) if fe else None, 'b': max(fe) if fe else None, 'r': [[p[0], p[1]] for p in ps], 'c': 'h' if cr.get('tipo') == 'transmision' else 'd', 'd': '%s. %s' % ({'transmision': 'Transmisión', 'paralelo': 'Paralelo', 'debate': 'Debate', 'contexto': 'Contexto común'}.get(cr.get('tipo'), 'Cruce'), _corta(cr.get('tx', ''))), 'u': '/ciencias/#cruces', 'n': 2, 'arc': 1, 'star': 1})
+        hs = []
+        for d in cr.get('de', []):
+            p = tpos.get((d.get('k'), d.get('id')))
+            if p and p[2] is not None: hs.append((p[2], p[0], p[1], d.get('n') or d.get('id'), d.get('k')))
+        hs.sort()
+        for j in range(1, len(hs)):
+            p0, p1 = hs[j - 1], hs[j]
+            if (p0[1], p0[2]) == (p1[1], p1[2]): continue
+            items.append({'i': 'cr-%s-%d' % (cr['id'], j), 'l': 'cruces', 't': '%s · %s y %s' % (cr['t'], p0[3], p1[3]), 'a': p0[0], 'b': p1[0], 'r': [[p0[1], p0[2]], [p1[1], p1[2]]],
+                          'c': 'h' if cr.get('tipo') == 'transmision' else 'd', 'd': '%s. %s' % (TIPO.get(cr.get('tipo'), 'Cruce'), _corta(cr.get('tx', ''))), 'u': '/ciencias/#cruces', 'n': 2, 'arc': 1})
     # Mundo moderno
     W = _j('datos/moderno/mundo.json')
     for e in W['elementos']:

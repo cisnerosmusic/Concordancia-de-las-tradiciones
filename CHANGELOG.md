@@ -1,5 +1,10 @@
 # Registro de cambios
 
+## v4.0.43 · 2026-12-25 · Los cruces entre disciplinas aparecen en su orden temporal
+
+- En el mapa, la capa «Cruces entre disciplinas» tenía el mismo error que los temas: cada cruce unía su primer hito con todos los demás y se veía durante todo el intervalo, aunque uno de sus hitos aún no existiera. Ahora los hitos de cada cruce se unen en orden cronológico; cada tramo aparece cuando existe el más reciente de los dos y se apaga después.
+- Línea continua para la transmisión; discontinua para el paralelo, el debate y el contexto común, que no son influencia. Los extremos de cada tramo llevan un punto.
+
 ## v4.0.42 · 2026-12-25 · Los temas del mapa aparecen en su orden temporal
 
 - En el mapa, la capa «Temas del mapa» (el diluvio, la creación, el Sol, la agricultura, la metalurgia, los orishas…) ya no está a la vista todo el tiempo: cada lugar del tema aparece en su fecha y se apaga después, como el resto de los datos.
