@@ -37,6 +37,7 @@ CC BY-SA 4.0 de terceros: uso libre citando a sus autores; lo derivado debe comp
 | `biblioteca/non/` | Textos nórdicos de Wikisource en islandés (CC BY-SA 4.0): la Völuspá de Bugge (1867) normalizada y el Hávamál en ortografía moderna; los poemas son de dominio público. |
 | `biblioteca/upn/` | Sánscrito de Wikisource en sánscrito (CC BY-SA 4.0), numerado por vedicscriptures/upanishads; el texto antiguo es de dominio público. |
 | `datos/moderno/patrimonio.json` | Lista del Patrimonio Mundial de la UNESCO (conjunto de datos abiertos «World Heritage List», whc001), CC BY-SA 4.0: número, nombres oficiales en español e inglés, países, categoría, año de inscripción y peligro; cuatro erratas tipográficas corregidas y marcadas. Generado por scripts/moderno/patrimonio.py. |
+| `datos/externo/chronas.json` | Provincias y gobernante, cultura y religión de cada medio siglo según Chronas (chronas.org), CC BY-SA 4.0, derivado de Wikipedia: lo derivado se comparte con la misma licencia. |
 
 ## CC BY 4.0 de terceros (citar a sus autores)
 
@@ -60,7 +61,7 @@ CC BY 4.0 de terceros: uso libre, incluso comercial, citando a sus autores.
 | `datos/externo/iecor.json` | Muestras históricas de lenguas indoeuropeas de IE-CoR 1.2 (Anderson et al. 2025), CC BY 4.0. |
 | `datos/externo/pleiades.json` | Lugares antiguos de Pleiades (Ancient World Mapping Center e ISAW), CC BY 3.0: citar a Pleiades. |
 | `datos/externo/radiocarbono.json` | Dataciones por radiocarbono de PEOPLE 3000, base p3k14c (Bird et al. 2022), agregadas en celdas de 2 grados; citar a sus autores. |
-| `datos/externo/dplace.json` | Sociedades del Atlas Etnográfico en D-PLACE (Kirby et al. 2016), CC BY 4.0. |
+| `datos/externo/dplace.json` | Sociedades de D-PLACE (Kirby et al. 2016), repositorio dplace-data 2.2, CC BY 4.0: Atlas Etnográfico, cazadores-recolectores de Binford, muestra intercultural estándar y pueblos del oeste de Norteamérica. |
 | `datos/externo/acnur.json` | Refugiados y solicitantes de asilo por país de origen y de asilo, del Refugee Data Finder de ACNUR, CC BY 4.0. |
 | `datos/externo/banco-mundial.json` | Indicadores del Banco Mundial (World Development Indicators): población nacida en otro país y comercio en % del PIB, CC BY 4.0. |
 | `datos/externo/rutas-maritimas.json` | Rutas marítimas mundiales de Benden (2022), Zenodo 10.5281/zenodo.6361763, CC BY 4.0 con exclusión de Statista. |
@@ -79,7 +80,7 @@ Reúne material de varias clases: véase la nota.
 | `datos/lenguas/escrituras-mapa.json` | Áreas aproximadas de los sistemas de escritura para el mapa de lenguas: obra del proyecto (CC BY 4.0) recortada con la costa de Natural Earth (dominio público). Generado por scripts/mapa/datos.py. |
 | `datos/interlineal.json` | Lecturas palabra por palabra. Los versículos en ge’ez usan la transcripción de Jerabek (NO COMERCIAL); los avésticos, la de Peterson (CC BY 4.0); los lemas hebreos, Open Scriptures Hebrew Bible (CC BY 4.0). Glosas y análisis del proyecto. |
 | `datos/externo/comercio.json` | Exportaciones de bienes entre grandes economías según UN Comtrade (Naciones Unidas): datos oficiales de libre consulta que se reproducen resumidos y con cita, según las condiciones de uso de UN Comtrade. |
-| `mapa/` | Mapa «El mundo en el tiempo»: página y código del proyecto (CC BY 4.0) con los datos del atlas y las capas externas de datos/externo/, cada una con su licencia. |
+| `mapa/` | Mapa «El mundo en el tiempo»: página y código del proyecto (CC BY 4.0) con los datos del atlas y las capas externas de datos/externo/, cada una con su licencia; los archivos mapa/d/chronas*.json son CC BY-SA 4.0 (Chronas). |
 
 ## Dominio público o CC0
 

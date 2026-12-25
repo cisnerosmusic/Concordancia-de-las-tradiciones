@@ -41,10 +41,18 @@ CAPAS = [
     ['lenguas_areas', 'Familias de lenguas · áreas', '#60bb96', 'area', 'Geografía humana', 'Glottography: áreas de familias, no fronteras exclusivas. Con el tiempo cambian los cortes disponibles.', 0, 1, 'glottography'],
     ['lenguas_contacto', 'Lenguas al contacto europeo', '#7bba98', 'area', 'Geografía humana', 'Asher y Moseley (2007): referencia de fechas variables por región; no cambia con el año.', 0, 1, 'contacto'],
     ['lenguas', 'Lenguas habladas · Glottolog', '#6dc8a5', 'point', 'Geografía humana', 'Un punto de referencia por lengua (Glottolog 5.4); no un área ni un censo.', 0, 0, 'glottolog'],
+    ['lenguas_peligro', 'Lenguas en peligro · Glottolog', '#f2a65a', 'point', 'Geografía humana', 'Lenguas habladas hoy con su grado de peligro según Glottolog (escala AES): cuanto más rojo, más cerca de perderse.', 0, 0, 'glottolog'],
+    ['lenguas_extintas', 'Lenguas extintas · Glottolog', '#a99f94', 'point', 'Geografía humana', 'Lenguas que ya nadie habla, con el año de su extinción cuando Glottolog lo da: antes de ese año el punto es lleno; después, un anillo.', 0, 0, 'glottolog'],
     ['lenguas_usos', 'Lenguas en la historia', '#8fe0c0', 'point', 'Geografía humana', 'Usos históricos de las lenguas del catálogo del atlas y muestras de IE-CoR.', 0, 0, 'iecor'],
     ['escrituras', 'Sistemas de escritura', '#e4ba70', 'area', 'Geografía humana', 'Áreas aproximadas de uso de cada escritura.', 0, 1, None],
     ['pueblos', 'Pueblos y culturas · hitos', '#d9a77a', 'point', 'Geografía humana', 'Hitos del mapa del atlas.', 0, 0, None],
-    ['sociedades', 'Sociedades del Atlas Etnográfico', '#c7a26b', 'point', 'Geografía humana', 'D-PLACE: 1.291 sociedades descritas por la etnografía, cada una en su año focal (sobre todo entre 1850 y 1950). Color: modo de vida principal.', 0, 0, 'dplace'],
+    ['sociedades', 'Sociedades del Atlas Etnográfico', '#c7a26b', 'point', 'Geografía humana', 'D-PLACE: 1.291 sociedades descritas por la etnografía, cada una en su año focal (sobre todo entre 1850 y 1950). El color puede mostrar el modo de vida, el tipo de asentamiento, la organización política o la creencia en un dios supremo.', 0, 0, 'dplace'],
+    ['binford', 'Cazadores-recolectores de Binford', '#e9d27a', 'point', 'Geografía humana', 'D-PLACE: 339 pueblos cazadores-recolectores descritos por Lewis Binford (2001), cada uno en su año focal.', 0, 0, 'dplace'],
+    ['sccs', 'Muestra intercultural estándar', '#c3b2f0', 'point', 'Geografía humana', 'D-PLACE: las 186 sociedades que Murdock y White (1969) eligieron para comparar culturas sin repetir vecinas.', 0, 0, 'dplace'],
+    ['wnai', 'Pueblos del oeste de Norteamérica', '#9ad1b5', 'point', 'Geografía humana', 'D-PLACE: 172 pueblos indígenas del oeste de Norteamérica según Jorgensen (1980).', 0, 0, 'dplace'],
+    ['ch_gobernantes', 'Gobernantes por provincia · Chronas', '#d6b36a', 'area', 'Geografía humana', 'Chronas: quién gobernaba cada provincia, un corte cada 50 años de 2000 a. C. a 2000. Datos de la comunidad, derivados de Wikipedia: revísalos con las fuentes.', 0, 0, 'chronas'],
+    ['ch_culturas', 'Culturas por provincia · Chronas', '#8fc79a', 'area', 'Geografía humana', 'Chronas: la cultura de cada provincia en cada corte; bordes difusos porque las culturas se mezclan.', 0, 1, 'chronas'],
+    ['ch_religiones', 'Religiones por provincia · Chronas', '#b79be8', 'area', 'Geografía humana', 'Chronas: la religión principal de cada provincia en cada corte; bordes difusos. Es una simplificación: en casi todas partes convivían varias.', 0, 1, 'chronas'],
     ['migraciones', 'Migraciones y viajes', '#e4ae68', 'route', 'Geografía humana', 'Rutas del atlas: crecen a medida que avanza el tiempo.', 0, 0, None],
     ['recorridos', 'Grandes recorridos', '#f2c47c', 'route', 'Geografía humana', 'Los relatos del mapa del atlas (Homo sapiens, el Pacífico, América, el bantú, el budismo, el islam…), paso a paso.', 0, 0, None],
     ['refugiados', 'Refugiados y asilo · ACNUR', '#ff8f6b', 'route', 'Geografía humana', 'Corredores mayores de refugiados y solicitantes de asilo, de 1990 a 2024; el grosor es el número de personas. Entre dos años, el mapa interpola.', 0, 0, 'acnur'],
@@ -285,6 +293,24 @@ def construir(VERSION, FECHA):
     out['mapa/d/glottolog.json'] = json.dumps({'aes': H['aes'], 'p': gl}, ensure_ascii=False, separators=(',', ':'))
     for k in ('glottography', 'contacto', 'iecor', 'pleiades', 'radiocarbono', 'dplace', 'acnur', 'comercio', 'rutas-maritimas'):
         out['mapa/d/%s.json' % ('maritimas' if k == 'rutas-maritimas' else k)] = json.dumps(_j('datos/externo/%s.json' % k), ensure_ascii=False, separators=(',', ':'))
+    # Chronas: provincias proyectadas una vez; cada corte, con índices a las tablas de nombres
+    import math
+    def proj(lon, lat):
+        l = math.radians(lon); p = math.radians(lat); p2 = p * p; p4 = p2 * p2
+        x = l * (0.8707 - 0.131979 * p2 + p4 * (-0.013791 + p4 * (0.003971 * p2 - 0.001529 * p4)))
+        y = p * (1.007226 + p2 * (0.015085 + p4 * (-0.044475 + 0.028874 * p2 - 0.005916 * p4)))
+        return (x + 2.7355) * 360, (1.3 - y) * 360
+    CH = _j('datos/externo/chronas.json')
+    paths = []
+    for nombre, anillos in CH['provincias']:
+        paths.append([nombre, ''.join('M' + 'L'.join('%.1f %.1f' % proj(x, y) for x, y in r) + 'Z' for r in anillos)])
+    tab = {'g': sorted(CH['gobernantes']), 'c': sorted(CH['culturas']), 'r': sorted(CH['religiones'])}
+    pos = {k: {x: i for i, x in enumerate(v)} for k, v in tab.items()}
+    out['mapa/d/chronas.json'] = json.dumps({'fuente': CH['fuente'], 'p': paths, 'anios': sorted(int(y) for y in CH['cortes']),
+        'g': [[x] + CH['gobernantes'][x] for x in tab['g']], 'c': [[x] + CH['culturas'][x] for x in tab['c']], 'r': [[x] + CH['religiones'][x] for x in tab['r']],
+        'rg': CH['religiones_grupo']}, ensure_ascii=False, separators=(',', ':'))
+    for y, rows in CH['cortes'].items():
+        out['mapa/d/chronas-%s.json' % y] = json.dumps([[i, pos['g'].get(g, -1), pos['c'].get(c, -1), pos['r'].get(r, -1)] for i, g, c, r in rows], separators=(',', ':'))
     BM = _j('datos/externo/banco-mundial.json')
     out['mapa/d/bm.json'] = json.dumps(BM, ensure_ascii=False, separators=(',', ':'))
     # Página

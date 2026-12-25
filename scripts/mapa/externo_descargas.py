@@ -1,13 +1,13 @@
 """Descarga y resume las fuentes externas nuevas del mapa (/mapa/) en datos/externo/.
 Cada bloque dice su fuente y su licencia; los resúmenes guardan solo lo que el mapa dibuja.
-Uso: python3 scripts/mapa/externo_descargas.py [dplace] [acnur] [bancomundial] [comercio] [maritimas]
+Uso: python3 scripts/mapa/externo_descargas.py [dplace] [acnur] [bancomundial] [comercio] [maritimas] [chronas]
 (sin argumentos, todo). Necesita red y el paquete pycountry.
 """
 import csv, io, json, math, os, sys, time, urllib.request
 import pycountry
 RAIZ = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..'))
 OUT = os.path.join(RAIZ, 'datos', 'externo')
-QUE = set(sys.argv[1:]) or {'dplace', 'acnur', 'bancomundial', 'comercio', 'maritimas'}
+QUE = set(sys.argv[1:]) or {'dplace', 'acnur', 'bancomundial', 'comercio', 'maritimas', 'chronas'}
 def get(url, tries=3):
     for i in range(tries):
         try:
@@ -25,22 +25,34 @@ def iso2(a3):
 HOY = time.strftime('%Y-%m-%d')
 
 if 'dplace' in QUE:
-    # D-PLACE, Atlas Etnográfico de Murdock (1.291 sociedades con su año focal), CC BY 4.0.
-    base = 'https://raw.githubusercontent.com/D-PLACE/dplace-data/master/datasets/EA/'
-    soc = list(csv.DictReader(io.StringIO(get(base + 'societies.csv').decode('utf-8'))))
-    # variable EA042: subsistencia dominante (para colorear los puntos)
-    datos = list(csv.DictReader(io.StringIO(get(base + 'data.csv').decode('utf-8'))))
-    codes = {r['code']: r['description'] for r in csv.DictReader(io.StringIO(get(base + 'codes.csv').decode('utf-8'))) if r['var_id'] == 'EA042'}
-    sub = {r['soc_id']: r['code'] for r in datos if r['var_id'] == 'EA042'}
-    p = []
-    for r in soc:
-        try: lat, lon = float(r['Lat']), float(r['Long'])
-        except ValueError: continue
-        fy = int(r['main_focal_year']) if r['main_focal_year'].strip().lstrip('-').isdigit() else None
-        p.append([r['id'], r['pref_name_for_society'], round(lon, 3), round(lat, 3), fy, r['glottocode'], sub.get(r['id'])])
-    w('dplace.json', {'fuente': 'D-PLACE (Kirby et al. 2016, PLOS ONE 11: e0158391), Atlas Etnográfico de Murdock y otros (1967) con correcciones; CC BY 4.0. Descargado el %s de github.com/D-PLACE/dplace-data.' % HOY,
-                      'subsistencia': codes, 'p': p})
-    print('dplace', len(p))
+    # D-PLACE, repositorio dplace-data (versión 2.2), CC BY 4.0 (archivo LICENSE.txt del repositorio).
+    # Las versiones posteriores en formato CLDF son CC BY-NC 4.0: no se usan, para que la capa siga siendo de uso libre.
+    base = 'https://raw.githubusercontent.com/D-PLACE/dplace-data/master/datasets/'
+    def rows(ds, f): return list(csv.DictReader(io.StringIO(get(base + ds + '/' + f).decode('utf-8'))))
+    VARS = {'EA': ['EA042', 'EA030', 'EA033', 'EA034'], 'Binford': [], 'SCCS': [], 'WNAI': []}
+    out = {}
+    for ds in ('EA', 'Binford', 'SCCS', 'WNAI'):
+        soc = rows(ds, 'societies.csv')
+        vs = VARS[ds]
+        val, nombres, codigos = {}, {}, {}
+        if vs:
+            for r in rows(ds, 'data.csv'):
+                if r['var_id'] in vs: val.setdefault(r['soc_id'], {})[r['var_id']] = r['code']
+            for r in rows(ds, 'variables.csv'):
+                if r['id'] in vs: nombres[r['id']] = r.get('title') or r.get('name') or r['id']
+            for r in rows(ds, 'codes.csv'):
+                if r['var_id'] in vs: codigos.setdefault(r['var_id'], {})[r['code']] = r.get('description') or r.get('name')
+        p = []
+        for r in soc:
+            try: lat, lon = float(r['Lat']), float(r['Long'])
+            except ValueError: continue
+            fy = r.get('main_focal_year', '').strip()
+            fy = int(fy) if fy.lstrip('-').isdigit() else None
+            p.append([r['id'], r['pref_name_for_society'], round(lon, 3), round(lat, 3), fy, r.get('glottocode', '')] + [val.get(r['id'], {}).get(v) for v in vs])
+        out[ds] = {'variables': [[v, nombres.get(v, v), codigos.get(v, {})] for v in vs], 'p': p}
+        print('dplace', ds, len(p))
+    w('dplace.json', {'fuente': 'D-PLACE (Kirby et al. 2016, PLOS ONE 11: e0158391), repositorio dplace-data versión 2.2, CC BY 4.0: Atlas Etnográfico (Murdock et al. 1999), cazadores-recolectores de Binford (2001), muestra intercultural estándar (Murdock y White 1969) y pueblos del oeste de Norteamérica (Jorgensen 1980). Descargado el %s.' % HOY,
+                      'ea': out['EA'], 'binford': out['Binford'], 'sccs': out['SCCS'], 'wnai': out['WNAI']})
 
 if 'acnur' in QUE:
     # ACNUR, Refugee Data Finder (API pública): refugiados y solicitantes de asilo por país de origen y de asilo. CC BY 4.0.
@@ -118,6 +130,54 @@ if 'maritimas' in QUE:
             if len(s) > 1: p.append([t, s])
     w('rutas-maritimas.json', {'fuente': 'Benden, P. (2022), Global Shipping Lanes, Zenodo, doi 10.5281/zenodo.6361763, a partir del mapa de los océanos de la CIA (2012); CC BY 4.0 (con exclusión de Statista). Líneas simplificadas. Descargado el %s.' % HOY, 'p': p})
     print('maritimas', len(p))
+
+if 'chronas' in QUE:
+    # Chronas (chronas.org), API pública: provincias y, para cada año, gobernante, cultura y religión. Datos CC BY-SA 4.0
+    # (DATA-LICENSE.md del repositorio chronas-api), derivados en buena parte de Wikipedia. Se guarda un corte cada 50 años.
+    api = 'https://api.chronas.org/v1/'
+    def simp(pts, eps):
+        if len(pts) < 3: return pts
+        a, b = pts[0], pts[-1]; dx, dy = b[0] - a[0], b[1] - a[1]; L = math.hypot(dx, dy) or 1e-9
+        i, dm = 0, 0
+        for k in range(1, len(pts) - 1):
+            d = abs(dy * pts[k][0] - dx * pts[k][1] + b[0] * a[1] - b[1] * a[0]) / L
+            if d > dm: i, dm = k, d
+        return simp(pts[:i + 1], eps)[:-1] + simp(pts[i:], eps) if dm > eps else [a, b]
+    pv = json.loads(get(api + 'metadata?type=g&f=provinces'))['provinces']['features']
+    prov = []
+    for f in pv:
+        g = f['geometry']; polys = [g['coordinates']] if g['type'] == 'Polygon' else g['coordinates'] if g['type'] == 'MultiPolygon' else []
+        anillos = []
+        for poly in polys:
+            for ring in poly[:1]:
+                pts = [[round(x, 2), round(y, 2)] for x, y in ring]
+                if pts and pts[0] == pts[-1]: pts = pts[:-1]
+                if len(pts) < 3: continue
+                h = len(pts) // 2  # un anillo cerrado se simplifica en dos mitades
+                r = simp(pts[:h + 1], 0.06)[:-1] + simp(pts[h:] + [pts[0]], 0.06)[:-1]
+                if len(r) >= 3: anillos.append(r)
+        if anillos: prov.append([f['properties']['name'], anillos])
+    idx = {p[0]: i for i, p in enumerate(prov)}
+    meta = {k: json.loads(get(api + 'metadata?type=g&f=' + k))[k] for k in ('ruler', 'culture', 'religion', 'religionGeneral')}
+    cortes = {}
+    for y in range(-2000, 2001, 50):
+        d = json.loads(get(api + 'areas/%d' % y))
+        cortes[y] = [[idx[n], v[0] or '', v[1] or '', v[2] or ''] for n, v in d.items() if n in idx]
+        time.sleep(0.6)
+    usados = {k: set() for k in ('ruler', 'culture', 'religion')}
+    for rows in cortes.values():
+        for _, r, c, g in rows:
+            usados['ruler'].add(r); usados['culture'].add(c); usados['religion'].add(g)
+    def m(k, x):
+        v = meta[k].get(x)
+        return [v[0], v[1], v[2]] + ([v[3]] if k == 'religion' and len(v) > 3 else []) if v else None
+    w('chronas.json', {'fuente': 'Chronas (chronas.org, Joachim y Dietmar Aumann y colaboradores), API pública: provincias y gobernante, cultura y religión de cada año; datos CC BY-SA 4.0, derivados en buena parte de Wikipedia. Un corte cada 50 años de 2000 a. C. a 2000. Geometría simplificada. Descargado el %s.' % HOY,
+                       'provincias': prov, 'cortes': cortes,
+                       'gobernantes': {x: m('ruler', x) for x in sorted(usados['ruler']) if x and m('ruler', x)},
+                       'culturas': {x: m('culture', x) for x in sorted(usados['culture']) if x and m('culture', x)},
+                       'religiones': {x: m('religion', x) for x in sorted(usados['religion']) if x and m('religion', x)},
+                       'religiones_grupo': {k: [v[0], v[1], v[2]] for k, v in meta['religionGeneral'].items()}})
+    print('chronas', len(prov), len(cortes))
 
 # Coordenadas de referencia por país (código ISO de tres letras): la capital según datos/moderno/paises.json (World Factbook).
 # Las usan los flujos de ACNUR y de UN Comtrade y la tabla del Banco Mundial; se añaden a esos archivos.

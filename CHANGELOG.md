@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## v4.0.38 · 2026-12-25 · El mapa suma Chronas, más D-PLACE y más Glottolog
+
+- Tres capas de Chronas (datos CC BY-SA 4.0, derivados de Wikipedia): gobernantes, culturas y religiones de unas 2.500 provincias, un corte cada 50 años de 2000 a. C. a 2000, con transición entre cortes. Culturas y religiones van con bordes difusos.
+- D-PLACE en capas separadas: el Atlas Etnográfico (con un selector para colorear por modo de vida, tipo de asentamiento, organización política o creencia en un dios supremo), los 339 cazadores-recolectores de Binford, la muestra intercultural estándar (186 sociedades) y los 172 pueblos del oeste de Norteamérica. Se usa la versión 2.2 de D-PLACE, que es CC BY 4.0; las versiones posteriores son de uso no comercial y no se usan.
+- Glottolog en dos capas nuevas: lenguas en peligro, con su grado (amenazada, en retroceso, moribunda, casi extinta), y lenguas extintas, con el año de extinción cuando se conoce.
+
 ## v4.0.37 · 2026-12-25 · El mapa general «El mundo en el tiempo»
 
 - Página nueva /mapa/, «El mundo en el tiempo», a partir de la propuesta de cartografía del autor. Abre en el presente con solo el mapa político; al encender capas y mover el tiempo aparecen las fronteras de 3400 a. C. a hoy, las lenguas, las religiones, las escrituras, las migraciones, el comercio, el clima y los hitos de todos los capítulos. Es solo para computadora, con cuatro tamaños de pantalla (de pequeña a muy grande).

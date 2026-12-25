@@ -943,7 +943,11 @@
   },
   "datos/externo/dplace.json": {
    "clase": "cc-by",
-   "nota": "Sociedades del Atlas Etnográfico en D-PLACE (Kirby et al. 2016), CC BY 4.0."
+   "nota": "Sociedades de D-PLACE (Kirby et al. 2016), repositorio dplace-data 2.2, CC BY 4.0: Atlas Etnográfico, cazadores-recolectores de Binford, muestra intercultural estándar y pueblos del oeste de Norteamérica."
+  },
+  "datos/externo/chronas.json": {
+   "clase": "cc-by-sa",
+   "nota": "Provincias y gobernante, cultura y religión de cada medio siglo según Chronas (chronas.org), CC BY-SA 4.0, derivado de Wikipedia: lo derivado se comparte con la misma licencia."
   },
   "datos/externo/acnur.json": {
    "clase": "cc-by",
@@ -963,7 +967,7 @@
   },
   "mapa/": {
    "clase": "mixto",
-   "nota": "Mapa «El mundo en el tiempo»: página y código del proyecto (CC BY 4.0) con los datos del atlas y las capas externas de datos/externo/, cada una con su licencia."
+   "nota": "Mapa «El mundo en el tiempo»: página y código del proyecto (CC BY 4.0) con los datos del atlas y las capas externas de datos/externo/, cada una con su licencia; los archivos mapa/d/chronas*.json son CC BY-SA 4.0 (Chronas)."
   },
   "img/cuerpo/": {
    "clase": "dp",
