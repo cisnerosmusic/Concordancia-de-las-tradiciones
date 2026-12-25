@@ -1,5 +1,10 @@
 # Registro de cambios
 
+## v4.0.28 · 2026-12-25 · Cuadro del origen de los elementos
+
+- La ficha «¿De dónde viene cada elemento?» incluye un cuadro: seis rutas de formación de los núcleos (Big Bang, rayos cósmicos, interior de las estrellas, supernovas, captura lenta y captura rápida de neutrones) con ejemplos de sus elementos.
+- El texto de la ficha añade la espalación: el litio, el berilio y el boro también se forman cuando los rayos cósmicos rompen núcleos en el espacio.
+
 ## v4.0.27 · 2026-12-25 · Diagrama del espectrógrafo
 
 - La ficha «Lo que dice la luz de una estrella» incluye un diagrama: el recorrido de la luz en un espectrógrafo de prisma y un espectro de absorción con líneas del espectro solar (calcio, hidrógeno, hierro y sodio).

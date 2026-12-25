@@ -1229,7 +1229,7 @@
    "id": "orig",
    "n": "¿De dónde viene cada elemento?",
    "facil": "El hidrógeno y el helio vienen del Big Bang. El carbono, el oxígeno y el hierro, de las estrellas. El oro, sobre todo de choques de estrellas de neutrones.",
-   "tx": "En sus primeros veinte minutos el universo formó los núcleos más ligeros: hidrógeno, helio y algo de litio. Los elementos más pesados que el litio se crearon después en las estrellas, a lo largo de su nacimiento, su vida y su muerte. Dentro de ellas, tres núcleos de helio se funden en uno de carbono; reacciones parecidas dan el oxígeno y los demás elementos hasta el hierro. Los más pesados que el hierro se forman sobre todo cuando los núcleos capturan neutrones. Las estrellas devuelven esos átomos al espacio con sus vientos o al estallar. De ese material se formaron el Sol, la Tierra y todo lo que hay en ella.",
+   "tx": "En sus primeros veinte minutos el universo formó los núcleos más ligeros: hidrógeno, helio y algo de litio. Los elementos más pesados que el litio se crearon después en las estrellas, a lo largo de su nacimiento, su vida y su muerte. Dentro de ellas, tres núcleos de helio se funden en uno de carbono; reacciones parecidas dan el oxígeno y los demás elementos hasta el hierro. Los más pesados que el hierro se forman sobre todo cuando los núcleos capturan neutrones. El litio, el berilio y el boro se forman además en el espacio, cuando los rayos cósmicos rompen núcleos de carbono, nitrógeno y oxígeno. Las estrellas devuelven esos átomos al espacio con sus vientos o al estallar. De ese material se formaron el Sol, la Tierra y todo lo que hay en ella.",
    "cifras": [
     [
      "Helio en la masa de los elementos del universo",
@@ -1249,6 +1249,10 @@
     ]
    ],
    "fis": "Fundir núcleos ligeros libera energía hasta llegar al hierro, cuyo núcleo es de los más estables. Para hacer núcleos más pesados hay que poner energía: por eso no se forman en la fusión normal de las estrellas sino capturando neutrones, en condiciones extremas.",
+   "img": "origen-cosmico-de-los-elementos.webp",
+   "img_w": 1760,
+   "img_h": 1000,
+   "img_alt": "Cuadro «El origen cósmico de los elementos», con seis filas que unen un entorno, un proceso nuclear y ejemplos de elementos. Big Bang, nucleosíntesis primordial en los primeros minutos: hidrógeno, helio y litio. Rayos cósmicos en el medio interestelar, espalación o fragmentación de núcleos de carbono, nitrógeno y oxígeno: litio, berilio y boro. Interior de las estrellas, fusión nuclear (tres núcleos de helio 4 dan carbono 12; carbono y helio dan oxígeno 16): helio, carbono, nitrógeno, oxígeno y silicio. Supernovas, fusión explosiva y decaimiento (níquel 56 a cobalto 56 a hierro 56): silicio, calcio, hierro y níquel. Estrellas evolucionadas, gigantes AGB y estrellas masivas, captura lenta de neutrones o proceso s: estroncio, bario y plomo. Estrellas de neutrones, fusiones y posibles supernovas raras, captura rápida de neutrones o proceso r: platino, oro y uranio. Todo vuelve al gas y el polvo del medio interestelar, del que nacen nuevas estrellas y planetas. Notas: un elemento puede tener varios orígenes; el aporte relativo de las fuentes del proceso r sigue en estudio. Fuentes: NASA, DOE y ESA.",
    "hitos": [
     "abg",
     "hoyl",
