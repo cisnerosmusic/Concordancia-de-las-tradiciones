@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## v4.0.42 · 2026-12-25 · Los temas del mapa aparecen en su orden temporal
+
+- En el mapa, la capa «Temas del mapa» (el diluvio, la creación, el Sol, la agricultura, la metalurgia, los orishas…) ya no está a la vista todo el tiempo: cada lugar del tema aparece en su fecha y se apaga después, como el resto de los datos.
+- Cada lugar lleva su papel: anillo doble para el origen documentado, punto para la transmisión, anillo discontinuo para el paralelo.
+- Solo se traza línea del origen a cada transmisión, y crece cuando la transmisión llega a su destino. Los paralelos ya no se unen con líneas, porque una línea sugería un contacto que no está probado (regla 2).
+
 ## v4.0.41 · 2026-12-25 · Cables submarinos de internet en el mapa
 
 - Capa nueva «Cables submarinos de internet», en «Comercio», con los cables de telecomunicaciones de OpenStreetMap (© colaboradores de OpenStreetMap, ODbL): unos 1.400 tramos, visibles desde 1985 y con su nombre y su operador cuando constan.

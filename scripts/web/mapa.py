@@ -63,7 +63,7 @@ CAPAS = [
     ['textos', 'Textos y escrituras · hitos', '#f0d28c', 'point', 'Civilización y conocimiento', 'Del mapa del atlas.', 0, 0, None],
     ['tecnica', 'Técnica e industria · hitos', '#ed9e69', 'point', 'Civilización y conocimiento', 'Del mapa del atlas.', 0, 0, None],
     ['difusion', 'Difusión de técnicas y lenguas', '#68d5bc', 'route', 'Civilización y conocimiento', 'Rutas de difusión del atlas.', 0, 0, None],
-    ['hilos', 'Temas del mapa', '#fff2a3', 'route', 'Civilización y conocimiento', 'El diluvio, la creación, el Sol, la agricultura, la metalurgia…: líneas entre los lugares de un mismo tema (continua: transmisión; discontinua: paralelo).', 0, 0, None],
+    ['hilos', 'Temas del mapa', '#fff2a3', 'point', 'Civilización y conocimiento', 'El diluvio, la creación, el Sol, la agricultura, la metalurgia…: cada lugar del tema aparece en su fecha. Anillo doble: origen documentado; punto: transmisión, con una línea del origen que crece cuando la transmisión llega a su destino; anillo discontinuo: paralelo sin contacto probado, que no se une a nada.', 0, 0, None],
     ['centros', 'Centros del conocimiento', '#fff7c4', 'point', 'Civilización y conocimiento', 'Selección con su fuente.', 0, 0, None],
     ['cruces', 'Cruces entre disciplinas', '#ffffff', 'route', 'Civilización y conocimiento', 'Líneas entre hitos de capítulos distintos que el atlas une en un cruce.', 0, 0, None],
 ] + [['t_' + t, n, c, 'point', 'Las historias', 'Hitos del capítulo; los que el texto no sitúa en un lugar concreto aparecen como región aproximada.', 0, 0, None] for t, n, c, _ in TEMAS] + [
@@ -110,18 +110,26 @@ def construir(VERSION, FECHA):
     items = []
     epos = {}
     rpos = {}
+    edat = {}
+    rini = {}
+    etit = {}
     # Hitos del mapa del atlas
     for e in M['E']:
         i, a, b, t, ti, lon, lat, c, d = e[:9]
         lk = [[n, '/atlas/' + u if u.startswith('#') else u] for n, u in (e[9] if len(e) > 9 else [])]
         items.append({'i': 'e-' + i, 'l': ETIPO.get(ti, 'poder'), 't': t, 'a': a, 'b': b, 'x': lon, 'y': lat, 'c': c, 'd': d, 's': lk, 'u': '/atlas/#mundo', 'n': 2})
         epos[i] = (lon, lat)
+        edat[i] = a
+        etit[i] = t
     # Rutas
     for r in M['R']:
         i, a, b, t, ti, c, pts, d = r[:8]
         lk = [[n, '/atlas/' + u if u.startswith('#') else u] for n, u in (r[8] if len(r) > 8 else [])]
         items.append({'i': 'r-' + i, 'l': RTIPO.get(ti, 'migraciones'), 't': t, 'a': a, 'b': b, 'r': [[p[0], p[1]] for p in pts], 'c': c, 'd': d, 's': lk, 'u': '/atlas/#mundo', 'n': 1})
         rpos[i] = (pts[-1][0], pts[-1][1])
+        edat.setdefault(i, a)
+        etit.setdefault(i, t)
+        rini[i] = (pts[0][0], pts[0][1])
     # Pueblos y reinos (contornos)
     for z in M['Z']:
         i, t, a, b, lon, lat, path = z[:7]
@@ -134,14 +142,20 @@ def construir(VERSION, FECHA):
             if p: pasos.append([p[0], p[1], y, tx])
         if len(pasos) > 1:
             items.append({'i': 'n-' + n[0], 'l': 'recorridos', 't': n[1], 'a': pasos[0][2], 'b': pasos[-1][2], 'r': [[p[0], p[1]] for p in pasos], 'k': [p[2] for p in pasos], 'pasos': [p[3] for p in pasos], 'c': 'i', 'd': 'Relato del mapa del atlas en %d pasos.' % len(pasos), 'u': '/atlas/#mundo', 'n': 1})
-    # Temas del mapa: líneas entre los lugares de un mismo tema
+    # Temas del mapa: los lugares de cada tema aparecen en su fecha, marcados por su papel (origen, transmisión, paralelo).
+    # Solo se traza línea del origen a cada transmisión, entre sus dos fechas: un paralelo no se une a nada (regla 2).
+    ROL = {'o': 'origen documentado', 't': 'transmisión desde el origen', 'p': 'paralelo sin contacto probado', '': 'del mismo tema'}
     for t in M['T']:
-        pts = [(epos.get(p) or rpos.get(p), rol) for p, rol in t[5]]
-        pts = [(p, rol) for p, rol in pts if p]
-        if len(pts) > 1:
-            o = pts[0][0]
-            for p, rol in pts[1:]:
-                items.append({'i': 'h-%s-%d' % (t[0], len(items)), 'l': 'hilos', 't': t[2], 'a': None, 'b': None, 'r': [[o[0], o[1]], [p[0], p[1]]], 'c': 'h' if rol in ('o', 't') else 't', 'd': _corta(t[4], 600), 'u': '/atlas/' + t[3], 'n': 2, 'arc': 1})
+        els = [(pid, rol, epos.get(pid) or rpos.get(pid), edat.get(pid)) for pid, rol in t[5]]
+        els = [x for x in els if x[2]]
+        ori = next((x for x in els if x[1] == 'o'), None)
+        for pid, rol, pp, pa in els:
+            items.append({'i': 'h-%s-%s' % (t[0], pid), 'l': 'hilos', 't': '%s · %s' % (t[2], etit.get(pid, pid)), 'a': pa, 'b': pa, 'x': pp[0], 'y': pp[1], 'c': 'h' if rol in ('o', 't') else 't',
+                          'd': 'Papel en el tema: %s. %s' % (ROL.get(rol, ROL['']), _corta(t[4], 520)), 'u': '/atlas/' + t[3], 'n': 2, 'rol': rol, 'tema': t[0]})
+            if rol == 't' and ori and ori[3] is not None and pa is not None and pid != ori[0]:
+                a0, b0 = min(ori[3], pa), max(ori[3], pa)
+                items.append({'i': 'hl-%s-%s' % (t[0], pid), 'l': 'hilos', 't': '%s · de %s a %s' % (t[2], etit.get(ori[0], ori[0]), etit.get(pid, pid)), 'a': a0, 'b': b0, 'r': [[ori[2][0], ori[2][1]], [pp[0], pp[1]]], 'c': 'h',
+                              'd': 'Transmisión documentada dentro del tema «%s». %s' % (t[2], _corta(t[4], 420)), 'u': '/atlas/' + t[3], 'n': 2, 'arc': 1, 'rol': 't', 'tema': t[0]})
     # Religiones en la historia (áreas)
     for c in _j('datos/mapa-capas.json')['C']:
         items.append({'i': 'ra-' + c[0], 'l': 'religiones_areas', 't': c[2], 'a': c[3], 'b': c[4], 'c': c[5], 'd': c[6], 'p': c[7], 'x': c[8][0], 'y': c[8][1], 'g': c[0], 'n': 1, 'u': '/atlas/#mundo'})
