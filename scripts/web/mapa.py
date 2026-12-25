@@ -63,8 +63,8 @@ CAPAS = [
     ['radiocarbono', 'Dataciones por radiocarbono', '#bb906d', 'point', 'Civilización y conocimiento', 'PEOPLE 3000 (p3k14c): número de dataciones por celda de 2 grados en la época elegida; mide la investigación, no la población.', 0, 0, 'radiocarbono'],
     ['textos', 'Textos y escrituras · hitos', '#f0d28c', 'point', 'Civilización y conocimiento', 'Del mapa del atlas.', 0, 0, None],
     ['tecnica', 'Técnica e industria · hitos', '#ed9e69', 'point', 'Civilización y conocimiento', 'Del mapa del atlas.', 0, 0, None],
-    ['difusion', 'Difusión de técnicas y lenguas', '#68d5bc', 'route', 'Civilización y conocimiento', 'Rutas de difusión del atlas.', 0, 0, None],
-    ['hilos', 'Temas del mapa', '#fff2a3', 'point', 'Civilización y conocimiento', 'El diluvio, la creación, el Sol, la agricultura, la metalurgia…: cada lugar del tema aparece en su fecha. Anillo doble: origen documentado; punto: transmisión, con una línea del origen que crece cuando la transmisión llega a su destino; anillo discontinuo: paralelo sin contacto probado, que no se une a nada.', 0, 0, None],
+    ['difusion', 'Difusión de técnicas y lenguas', '#68d5bc', 'route', 'Civilización y conocimiento', 'Cómo viajan las técnicas y las lenguas. Técnicas (agricultura, metalurgia, la rueda y el caballo, papel e imprenta, la industria): cada lugar aparece en su fecha y se queda, porque la técnica no desaparece; anillo doble, origen documentado; punto, transmisión, con una línea del origen que crece hasta su fecha; anillo discontinuo, invención paralela sin contacto probado, que no se une a nada. Lenguas: las expansiones bantú, austronesia, tupí-guaraní, númica y de los alfareros emparentados con los arawak, que también están en «Migraciones»; si las dos capas están encendidas, se dibujan una sola vez.', 0, 0, None],
+    ['hilos', 'Temas del mapa', '#fff2a3', 'point', 'Civilización y conocimiento', 'El diluvio, la creación, el Sol, los orishas…: cada lugar del tema aparece en su fecha. Anillo doble: origen documentado; punto: transmisión, con una línea del origen que crece cuando la transmisión llega a su destino; anillo discontinuo: paralelo sin contacto probado, que no se une a nada.', 0, 0, None],
     ['centros', 'Centros del conocimiento', '#fff7c4', 'point', 'Civilización y conocimiento', 'Selección con su fuente.', 0, 0, None],
     ['cruces', 'Cruces entre disciplinas', '#ffffff', 'route', 'Civilización y conocimiento', 'Los hitos de capítulos distintos que el atlas une en un cruce, en orden cronológico: cada tramo aparece cuando existe el hito más reciente y se apaga después. Continua: transmisión; discontinua: paralelo, debate o contexto común, que no son influencia.', 0, 0, None],
 ] + [['t_' + t, n, c, 'point', 'Las historias', 'Hitos del capítulo; los que el texto no sitúa en un lugar concreto aparecen como región aproximada.', 0, 0, None] for t, n, c, _ in TEMAS] + [
@@ -147,16 +147,22 @@ def construir(VERSION, FECHA):
     # Solo se traza línea del origen a cada transmisión, entre sus dos fechas: un paralelo no se une a nada (regla 2).
     ROL = {'o': 'origen documentado', 't': 'transmisión desde el origen', 'p': 'paralelo sin contacto probado', '': 'del mismo tema'}
     for t in M['T']:
+        capa = 'difusion' if t[1] == 'tec' else 'hilos'  # las técnicas van a «Difusión de técnicas y lenguas»
         els = [(pid, rol, epos.get(pid) or rpos.get(pid), edat.get(pid)) for pid, rol in t[5]]
         els = [x for x in els if x[2]]
         ori = next((x for x in els if x[1] == 'o'), None)
         for pid, rol, pp, pa in els:
-            items.append({'i': 'h-%s-%s' % (t[0], pid), 'l': 'hilos', 't': '%s · %s' % (t[2], etit.get(pid, pid)), 'a': pa, 'b': pa, 'x': pp[0], 'y': pp[1], 'c': 'h' if rol in ('o', 't') else 't',
+            items.append({'i': 'h-%s-%s' % (t[0], pid), 'l': capa, 't': '%s · %s' % (t[2], etit.get(pid, pid)), 'a': pa, 'b': pa, 'x': pp[0], 'y': pp[1], 'c': 'h' if rol in ('o', 't') else 't',
                           'd': 'Papel en el tema: %s. %s' % (ROL.get(rol, ROL['']), _corta(t[4], 520)), 'u': '/atlas/' + t[3], 'n': 2, 'rol': rol, 'tema': t[0]})
             if rol == 't' and ori and ori[3] is not None and pa is not None and pid != ori[0]:
                 a0, b0 = min(ori[3], pa), max(ori[3], pa)
-                items.append({'i': 'hl-%s-%s' % (t[0], pid), 'l': 'hilos', 't': '%s · de %s a %s' % (t[2], etit.get(ori[0], ori[0]), etit.get(pid, pid)), 'a': a0, 'b': b0, 'r': [[ori[2][0], ori[2][1]], [pp[0], pp[1]]], 'c': 'h',
+                items.append({'i': 'hl-%s-%s' % (t[0], pid), 'l': capa, 't': '%s · de %s a %s' % (t[2], etit.get(ori[0], ori[0]), etit.get(pid, pid)), 'a': a0, 'b': b0, 'r': [[ori[2][0], ori[2][1]], [pp[0], pp[1]]], 'c': 'h',
                               'd': 'Transmisión documentada dentro del tema «%s». %s' % (t[2], _corta(t[4], 420)), 'u': '/atlas/' + t[3], 'n': 2, 'arc': 1, 'rol': 't', 'tema': t[0]})
+    # Lenguas que se extienden con sus hablantes: la misma ruta de «Migraciones», también en «Difusión».
+    # Si las dos capas están encendidas, se dibuja una sola vez (campo dup).
+    LENGUAS_RUTA = ('ban', 'ban2', 'aus', 'numi', 'tupg', 'tupn', 'arw')
+    for it in [x for x in items if x['i'] in ['r-' + k for k in LENGUAS_RUTA]]:
+        items.append(dict(it, i='dl-' + it['i'][2:], l='difusion', dup='migraciones'))
     # Religiones en la historia (áreas)
     for c in _j('datos/mapa-capas.json')['C']:
         items.append({'i': 'ra-' + c[0], 'l': 'religiones_areas', 't': c[2], 'a': c[3], 'b': c[4], 'c': c[5], 'd': c[6], 'p': c[7], 'x': c[8][0], 'y': c[8][1], 'g': c[0], 'n': 1, 'u': '/atlas/#mundo'})

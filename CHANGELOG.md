@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## v4.0.46 · 2026-12-25 · La capa de difusión recoge las técnicas y las lenguas
+
+- En el mapa, la capa «Difusión de técnicas y lenguas» solo tenía las dos rutas del maíz en Norteamérica. Ahora recibe los cinco temas de técnicas del atlas (agricultura, metalurgia, la rueda y el caballo, papel e imprenta, la industria), con sus orígenes, sus transmisiones y sus invenciones paralelas, que antes estaban en «Temas del mapa». Cada lugar aparece en su fecha y se queda; la línea de una transmisión solo va del origen documentado al destino, y un paralelo no se une a nada.
+- También muestra las expansiones de lenguas que el atlas ya traza: bantú (dos ramas), austronesia, tupí-guaraní (dos ramas), númica y la de los alfareros emparentados con los arawak. Siguen en «Migraciones»; si las dos capas están encendidas, se dibujan una sola vez.
+- «Temas del mapa» queda con los temas de mitos y creencias.
+
 ## v4.0.45 · 2026-12-25 · Refugiados animados y migrantes que aparecen de forma gradual
 
 - En el mapa, la capa «Refugiados y asilo · ACNUR» está animada: puntos en movimiento van de cada país de origen (anillo) al de destino (punto lleno); su número y su tamaño crecen con las personas. Los corredores mayores llevan su cifra («Siria → Turquía · 3,3 millones») y la barra del tiempo dice de qué años de ACNUR salen los datos y si están interpolados.
