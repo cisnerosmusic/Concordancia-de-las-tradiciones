@@ -206,7 +206,7 @@ def construir(VERSION, FECHA):
     for e in W['estados']:
         if e.get('lugar'): items.append({'i': 'st-' + e['id'], 'l': 'estados', 't': e['nombre'], 'a': _anio(e.get('desde')), 'b': _anio(e.get('hasta')), 'x': e['lugar'][0], 'y': e['lugar'][1], 'c': e.get('certeza', 'h'), 'd': _corta(e.get('nota', '')), 'u': '/atlas/#moderno', 'n': 2})
     for e in _j('datos/moderno/independencias.json')['elementos']:
-        if e.get('lugar'): items.append({'i': e['id'], 'l': 'independencias', 't': e['nombre'], 'a': _anio(e.get('desde')), 'b': None, 'x': e['lugar'][0], 'y': e['lugar'][1], 'c': e.get('certeza', 'h'), 'd': _corta(e.get('nota', '')), 'u': '/atlas/#moderno', 'n': 3, 'perm': 1})
+        if e.get('lugar'): items.append({'i': e['id'], 'l': 'independencias', 't': e['nombre'], 'a': _anio(e.get('desde')), 'b': None, 'x': e['lugar'][0], 'y': e['lugar'][1], 'c': e.get('certeza', 'h'), 'd': _corta(e.get('nota', '')), 'u': '/atlas/#moderno', 'n': 2, 'perm': 1})
     # Religiones hoy, por país: la mayoritaria según el World Factbook (traducido en paises-es)
     pes = _j('datos/moderno/paises-es.json')['paises']
     ne = _j('datos/externo/paises-natural-earth.json')['p']

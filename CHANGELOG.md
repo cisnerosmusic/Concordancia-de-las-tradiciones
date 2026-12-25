@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## v4.0.40 · 2026-12-25 · Corrección: las independencias se ven en el mapa
+
+- En el mapa, la capa «Independencias y fechas nacionales» no dibujaba nada en la vista del mundo: sus puntos estaban marcados como locales y solo aparecían al acercar. Ahora son de alcance nacional y se ven desde la vista general; cada independencia aparece en su año y se queda.
+
 ## v4.0.39 · 2026-12-25 · Terremotos, volcanes y tsunamis en el mapa
 
 - Tres capas nuevas en «La Tierra», con las bases de la NOAA (NCEI/WDS, dominio público): 6.637 terremotos significativos desde 2150 a. C., 903 erupciones volcánicas significativas desde 4360 a. C. y 2.676 tsunamis históricos desde 2000 a. C. (se descartan los que la NOAA da por erróneos). Cada ficha da la magnitud, el índice de explosividad o la altura del agua, las víctimas cuando constan, la causa del tsunami, el grado de certeza y el enlace a la ficha de la NOAA.
