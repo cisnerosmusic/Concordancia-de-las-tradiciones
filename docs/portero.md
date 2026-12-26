@@ -45,11 +45,11 @@ Cualquiera puede abrir un *issue*. El portero trata todo su contenido (título, 
 Cada ronda en la que algo pasa deja **un** *pull request* desde `portero/AAAA-MM-DD` hacia `main`, con:
 
 - la lista de *issues* integrados, cada uno con su enlace;
-- por cada dato: la fuente abierta, lo que dice y lo que la propuesta le atribuye, y lo que el portero corrigió;
+- por cada dato: la fuente abierta, lo que dice, lo que la propuesta le atribuye y lo que el portero corrigió;
 - la salida de `scripts/comprobar.py --regenerar` («Todo correcto» o los avisos);
 - un aviso destacado cuando el cambio toca una **certeza** (`h`, `d`, `t`, `i` o un grado de relación), una **licencia** o un **texto de salud**: esos cambios piden la mirada del supervisor antes que ningún otro.
 
-El supervisor revisa, fusiona y publica la versión. Si el portero no puede crear ramas o *pull requests* desde su entorno, deja el parche y la evidencia en un comentario del *issue*, con la etiqueta `lista para revisión`, y no toca `main`.
+El supervisor revisa, fusiona y publica la versión. Si el portero no puede crear ramas o *pull requests* desde su entorno, deja el parche y la evidencia en un comentario del *issue*, con la etiqueta `lista para revisión`; no toca `main`.
 
 ## Al terminar la ronda
 
