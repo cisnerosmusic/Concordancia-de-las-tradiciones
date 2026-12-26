@@ -13,8 +13,10 @@ Uso:
 Cada entrada se identifica por su «id». Sin --reemplazar, un id que ya existe es un error: así no se pisa
 nada por descuido. Las colecciones que el archivo no tiene también son un error. Después de fusionar,
 ejecuta «python3 scripts/comprobar.py --regenerar»: la fusión no valida el contenido.
+Se niega a escribir en la rama main: las propuestas se integran en una rama de trabajo y llegan a main
+solo por un pull request que revisa el supervisor (docs/portero.md). --en-main lo permite, solo para el supervisor.
 """
-import json, os, sys
+import json, os, subprocess, sys
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -53,6 +55,13 @@ def main(a):
         print('No se ha modificado nada.'); return 1
     if '--probar' in a:
         print('Prueba: no se ha modificado nada.'); return 0
+    # la integración se hace siempre en una rama de trabajo, nunca en main: el supervisor revisa el PR antes de publicar
+    try:
+        rama = subprocess.run(['git', 'rev-parse', '--abbrev-ref', 'HEAD'], cwd=RAIZ, capture_output=True, text=True).stdout.strip()
+    except OSError:
+        rama = ''
+    if rama in ('main', 'master') and '--en-main' not in a:
+        print('ERROR estás en la rama «%s». Crea una rama de trabajo (git switch -c portero/AAAA-MM-DD) y fusiona allí.' % rama); return 1
     with open(dest_p, 'w', encoding='utf-8') as f:
         json.dump(destino, f, ensure_ascii=False, indent=1); f.write('\n')
     print('Hecho. Ahora: python3 scripts/comprobar.py --regenerar')

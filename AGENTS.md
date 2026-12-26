@@ -31,7 +31,7 @@ La Fase V, «La curiosidad como puerta» (`/curiosidad/humor/`, datos en `datos/
 
 ## Hoja de ruta y decisiones
 
-El plan de trabajo está en `docs/hoja-de-ruta.md`. Una versión se publica cuando pasa todas las comprobaciones automáticas y queda anotada en `CHANGELOG.md`. Las decisiones de método, de alcance y de estructura son siempre del supervisor humano (Ernesto Cisneros Cino): proponlas, no las tomes. Las propuestas externas las verifica e integra el portero (Claude, por encargo del supervisor) con el procedimiento de [docs/portero.md](docs/portero.md). Para publicar una versión nueva: `python3 scripts/version.py VERSION.json` (instrucciones en el propio script).
+El plan de trabajo está en `docs/hoja-de-ruta.md`. Una versión se publica cuando pasa todas las comprobaciones automáticas y queda anotada en `CHANGELOG.md`. Las decisiones de método, de alcance y de estructura son siempre del supervisor humano (Ernesto Cisneros Cino): proponlas, no las tomes. Las propuestas externas las verifica el portero (Claude, por encargo del supervisor) con el procedimiento de [docs/portero.md](docs/portero.md): las integra en una rama de trabajo y deja un *pull request* con la evidencia; nunca fusiona ni publica en `main`, eso lo hace el supervisor. Para publicar una versión nueva: `python3 scripts/version.py VERSION.json` (instrucciones en el propio script).
 
 ## Reglas de estilo
 

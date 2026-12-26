@@ -1,5 +1,10 @@
 # Registro de cambios
 
+## v5.0.14 · 2026-12-26 · El portero ya no publica
+
+- Nuevo protocolo del portero (docs/portero.md, AGENTS.md y la ronda diaria): una propuesta que pasa se integra en una rama de trabajo (portero/AAAA-MM-DD) y queda como un pull request con la evidencia (fuentes abiertas, lo que dicen, lo corregido, la salida de las comprobaciones y un aviso destacado si toca una certeza, una licencia o un texto de salud). El portero nunca fusiona ni publica en main: lo hace el supervisor después de revisar. La etiqueta del issue pasa de «integrada» a «lista para revisión».
+- scripts/fusionar.py se niega a escribir en la rama main.
+
 ## v5.0.13 · 2026-12-26 · Entradas más directas
 
 - «Quiero estudiar un tema» ya no aterriza en lo alto de la sala: «Creencias, mitos y pensamiento» lleva a una página nueva de orientación (/creencias/) que propone por dónde empezar según lo que se busca; «Lenguas» lleva a su página; «Matemáticas» y «El dinero» se separan y llevan a sus páginas propias.
