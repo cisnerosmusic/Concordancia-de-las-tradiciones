@@ -1,5 +1,12 @@
 # Registro de cambios
 
+## v5.1.1 · 2026-12-26 · El pensamiento de los siglos XIX a XXI
+
+- Capítulo nuevo, por decisión del autor (única excepción al alcance congelado de la edición de referencia): el pensamiento de los siglos XIX a XXI, con su página propia (/pensamiento/contemporaneo/) y el mismo sistema que el resto de la historia del pensamiento.
+- Primer lote de 24 corrientes, diez de fuera de Europa: idealismo alemán, utilitarismo, positivismo, marxismo, anarquismo, existencialismo, pragmatismo, fenomenología, filosofía analítica, Escuela de Fráncfort, filosofía feminista, estructuralismo, posestructuralismo, filosofía de la ciencia del siglo XX, hermenéutica, negritud, filosofía africana contemporánea, Escuela de Kioto, neovedanta, modernismo islámico, nuevo confucianismo, satyagraha, latinoamericanismo y filosofía de la liberación. Cada una con fechas, figuras, obras fundadoras y concepto central, cotejados con fuentes secundarias; las fechas sin un hito claro se marcan como aproximadas.
+- 36 respuestas nuevas a las grandes preguntas (la realidad, el conocimiento, la libertad, la historia, el poder, el lenguaje, la justicia…).
+- El gráfico del pensamiento de la sala tiene un periodo nuevo, «Los siglos XIX a XXI», y más espacio para los dos últimos siglos. Acerca, la página de orientación, llms.txt, AGENTS.md y la hoja de ruta recogen la excepción.
+
 ## v5.1.0 · 2026-12-26 · Edición de referencia
 
 - El atlas pasa a ser una edición de referencia (decisión del autor tras cuatro auditorías externas): alcance congelado, sin capítulos nuevos; desde ahora se corrigen errores, enlaces y erratas, cada uno anotado con su versión 5.1.x.

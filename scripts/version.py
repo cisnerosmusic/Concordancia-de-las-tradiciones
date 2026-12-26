@@ -57,8 +57,8 @@ def main():
     s = sub1('atlas/index.html', r'libver">v%s' % e, 'libver">v%s' % v, s)
     s = sub1('atlas/index.html', r'v%s · %s del \d+ de %s de \d{4}' % (e, ALT, MES), 'v%s · %s del %s' % (v, ESTADO, largo), s)
     serie = lambda x: '.'.join(x.split('.')[:2])
-    if serie(v) == serie(pv):
-        s = sub1('atlas/index.html', r'Hecho, de la %s\.0 a la %s\.' % (re.escape(serie(pv)), e), 'Hecho, de la %s.0 a la %s.' % (serie(v), v), s)
+    if serie(v) == serie(pv) or re.search(r'Hecho, de la \d+\.\d+\.0 a la %s\.' % e, s):  # la línea «Hecho» que termina en la versión anterior
+        s = sub1('atlas/index.html', r'(Hecho, de la \d+\.\d+\.0 a la )%s\.' % e, r'\g<1>%s.' % v, s)
     if c.get('li'):
         m = re.search(r'<li><strong>[^<]*</strong> \(%s\)' % e, s)
         if not m:  # la versión anterior no tuvo línea propia: se busca la última línea de la serie en curso

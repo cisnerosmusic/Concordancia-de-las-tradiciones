@@ -1,6 +1,6 @@
 {
 "acerca/": [
-"eaf41ae2ad8e",
+"ad5f733cddf5",
 "2026-12-13",
 "2026-12-26"
 ],
@@ -20,7 +20,7 @@
 "2026-12-23"
 ],
 "buscar/": [
-"cdd975154b37",
+"6df129cb770d",
 "2026-12-13",
 "2026-12-26"
 ],
@@ -160,7 +160,7 @@
 "2026-12-23"
 ],
 "creencias/": [
-"a7e610c67346",
+"3c53bd5e1ae1",
 "2026-12-26",
 "2026-12-26"
 ],
@@ -340,7 +340,7 @@
 "2026-12-26"
 ],
 "fichas/la-no-violencia/": [
-"28f77df4840f",
+"f0ab898f38e7",
 "2026-12-13",
 "2026-12-26"
 ],
@@ -2490,7 +2490,7 @@
 "2026-12-13"
 ],
 "pensamiento/": [
-"7904e77fb2d9",
+"57774a7b576d",
 "2026-12-13",
 "2026-12-26"
 ],
@@ -2500,19 +2500,24 @@
 "2026-12-15"
 ],
 "pensamiento/ahmad-baba/": [
-"f076b8c92e52",
+"7493d5e44eb5",
 "2026-12-13",
-"2026-12-15"
+"2026-12-26"
 ],
 "pensamiento/ajivika/": [
 "a396a26d96ff",
 "2026-12-13",
 "2026-12-15"
 ],
+"pensamiento/anarquismo/": [
+"1fac9bb7b715",
+"2026-12-26",
+"2026-12-26"
+],
 "pensamiento/anton-wilhelm-amo/": [
-"9006e57db854",
+"bfc59ef398d0",
 "2026-12-13",
-"2026-12-15"
+"2026-12-26"
 ],
 "pensamiento/aristotelismo-liceo/": [
 "6c0013340d02",
@@ -2609,6 +2614,11 @@
 "2026-12-13",
 "2026-12-18"
 ],
+"pensamiento/contemporaneo/": [
+"33969a6e58d8",
+"2026-12-26",
+"2026-12-26"
+],
 "pensamiento/contractualismo/": [
 "86d56815478c",
 "2026-12-13",
@@ -2625,9 +2635,9 @@
 "2026-12-18"
 ],
 "pensamiento/enciclopedismo/": [
-"675b71368a79",
+"ba1844588afc",
 "2026-12-13",
-"2026-12-15"
+"2026-12-26"
 ],
 "pensamiento/epicureismo/": [
 "d6c3f8b2399b",
@@ -2635,9 +2645,9 @@
 "2026-12-18"
 ],
 "pensamiento/erudicion-de-tombuctu/": [
-"0f1165cf38f9",
+"5acb6454ba22",
 "2026-12-13",
-"2026-12-15"
+"2026-12-26"
 ],
 "pensamiento/escepticismo-pirronico/": [
 "1e54613e6c85",
@@ -2664,10 +2674,20 @@
 "2026-12-13",
 "2026-12-18"
 ],
+"pensamiento/escuela-de-francfort/": [
+"ac23398a121a",
+"2026-12-26",
+"2026-12-26"
+],
 "pensamiento/escuela-de-isfahan/": [
-"8934338c6bcc",
+"51024c59b00c",
 "2026-12-13",
-"2026-12-15"
+"2026-12-26"
+],
+"pensamiento/escuela-de-kioto/": [
+"0a64ff864d9a",
+"2026-12-26",
+"2026-12-26"
 ],
 "pensamiento/escuela-de-los-nombres/": [
 "1e4b0331da43",
@@ -2709,30 +2729,70 @@
 "2026-12-13",
 "2026-12-18"
 ],
+"pensamiento/estructuralismo/": [
+"5f4b081695cd",
+"2026-12-26",
+"2026-12-26"
+],
+"pensamiento/existencialismo/": [
+"437f28b70975",
+"2026-12-26",
+"2026-12-26"
+],
 "pensamiento/falsafa/": [
 "7b18d78f80af",
 "2026-12-13",
 "2026-12-15"
 ],
+"pensamiento/fenomenologia/": [
+"d355416f34ba",
+"2026-12-26",
+"2026-12-26"
+],
+"pensamiento/filosofia-africana-contemporanea/": [
+"bd4a942b4a98",
+"2026-12-26",
+"2026-12-26"
+],
+"pensamiento/filosofia-analitica/": [
+"3493a3f7e7c4",
+"2026-12-26",
+"2026-12-26"
+],
 "pensamiento/filosofia-budista-tibetana/": [
-"7cd3ff6ece1e",
+"bd9e07d7102d",
 "2026-12-13",
-"2026-12-15"
+"2026-12-26"
+],
+"pensamiento/filosofia-de-la-ciencia-del-siglo-xx/": [
+"99de88090cf1",
+"2026-12-26",
+"2026-12-26"
 ],
 "pensamiento/filosofia-de-la-gramatica-india/": [
 "deaa37491442",
 "2026-12-13",
 "2026-12-15"
 ],
+"pensamiento/filosofia-de-la-liberacion/": [
+"6d8f9411bd45",
+"2026-12-26",
+"2026-12-26"
+],
 "pensamiento/filosofia-etiope-racionalista/": [
-"3a36c7ee3a7d",
+"5ea6233a3019",
 "2026-12-13",
-"2026-12-15"
+"2026-12-26"
 ],
 "pensamiento/filosofia-experimental/": [
 "6ff88a968954",
 "2026-12-13",
 "2026-12-15"
+],
+"pensamiento/filosofia-feminista/": [
+"7417896ef255",
+"2026-12-26",
+"2026-12-26"
 ],
 "pensamiento/filosofia-judeohelenistica/": [
 "180796ea533e",
@@ -2750,19 +2810,24 @@
 "2026-12-18"
 ],
 "pensamiento/filosofia-sij/": [
-"7f125814c0f0",
+"a86961017949",
 "2026-12-13",
-"2026-12-15"
+"2026-12-26"
 ],
 "pensamiento/fisiocracia/": [
-"d367bf58d069",
+"3205279583ce",
 "2026-12-13",
-"2026-12-15"
+"2026-12-26"
 ],
 "pensamiento/gnosticismos/": [
 "38684605aa0a",
 "2026-12-13",
 "2026-12-15"
+],
+"pensamiento/hermeneutica-filosofica/": [
+"df833fe7d76f",
+"2026-12-26",
+"2026-12-26"
 ],
 "pensamiento/hermetismo/": [
 "5b23f7c1503a",
@@ -2775,9 +2840,14 @@
 "2026-12-15"
 ],
 "pensamiento/ibn-jaldun/": [
-"88ae0936a2a0",
+"d2e168de3abb",
 "2026-12-13",
-"2026-12-15"
+"2026-12-26"
+],
+"pensamiento/idealismo-aleman/": [
+"51b7ba314f27",
+"2026-12-26",
+"2026-12-26"
 ],
 "pensamiento/iluminacionismo/": [
 "bdd7d3dac810",
@@ -2785,9 +2855,9 @@
 "2026-12-15"
 ],
 "pensamiento/ilustracion-escocesa/": [
-"a5628105f340",
+"31016cb2e84f",
 "2026-12-13",
-"2026-12-15"
+"2026-12-26"
 ],
 "pensamiento/ilustracion/": [
 "d1ab213dd609",
@@ -2805,9 +2875,14 @@
 "2026-12-15"
 ],
 "pensamiento/kokugaku/": [
-"3bf9d3d6d507",
+"fd2c32626a5a",
 "2026-12-13",
-"2026-12-15"
+"2026-12-26"
+],
+"pensamiento/latinoamericanismo/": [
+"0547ddbcaecd",
+"2026-12-26",
+"2026-12-26"
 ],
 "pensamiento/legalismo/": [
 "fdde326fce28",
@@ -2824,6 +2899,11 @@
 "2026-12-13",
 "2026-12-15"
 ],
+"pensamiento/marxismo/": [
+"2327693b0407",
+"2026-12-26",
+"2026-12-26"
+],
 "pensamiento/materialismo-moderno/": [
 "0102a2436f52",
 "2026-12-13",
@@ -2839,6 +2919,11 @@
 "2026-12-13",
 "2026-12-15"
 ],
+"pensamiento/modernismo-islamico/": [
+"0f1c14ad7dd5",
+"2026-12-26",
+"2026-12-26"
+],
 "pensamiento/moismo/": [
 "25e01b23f9bc",
 "2026-12-13",
@@ -2850,29 +2935,44 @@
 "2026-12-15"
 ],
 "pensamiento/navya-nyaya/": [
-"2adcb3c2907f",
+"6f8ac81230a9",
 "2026-12-13",
-"2026-12-15"
+"2026-12-26"
+],
+"pensamiento/negritud/": [
+"dbb25f592a93",
+"2026-12-26",
+"2026-12-26"
 ],
 "pensamiento/neoconfucianismo-japones/": [
-"28aa020def7b",
+"10ab69265bbc",
 "2026-12-13",
-"2026-12-15"
+"2026-12-26"
 ],
 "pensamiento/neoconfucianismo/": [
-"77522e021e7e",
+"ca5fa3cf8dfa",
 "2026-12-13",
-"2026-12-15"
+"2026-12-26"
 ],
 "pensamiento/neoplatonismo/": [
 "6fbb4fde05a5",
 "2026-12-13",
 "2026-12-15"
 ],
+"pensamiento/neovedanta/": [
+"1c31f7930a54",
+"2026-12-26",
+"2026-12-26"
+],
 "pensamiento/nominalismo-medieval/": [
 "729c7fdd6c22",
 "2026-12-13",
 "2026-12-15"
+],
+"pensamiento/nuevo-confucianismo/": [
+"0843603727e9",
+"2026-12-26",
+"2026-12-26"
 ],
 "pensamiento/nyaya/": [
 "ed18f73e85b8",
@@ -2885,19 +2985,19 @@
 "2026-12-18"
 ],
 "pensamiento/pensamiento-akan/": [
-"3a08cbc7d32e",
+"c3c4448dd089",
 "2026-12-13",
-"2026-12-15"
+"2026-12-26"
 ],
 "pensamiento/pensamiento-andino/": [
-"de8294f9ff67",
+"c8373b87a579",
 "2026-12-13",
-"2026-12-15"
+"2026-12-26"
 ],
 "pensamiento/pensamiento-cosmologico-maya/": [
-"308aafb390be",
+"8c8f5fce2c27",
 "2026-12-13",
-"2026-12-18"
+"2026-12-26"
 ],
 "pensamiento/pensamiento-de-heraclito/": [
 "8ae3b9bcd5f9",
@@ -2920,14 +3020,14 @@
 "2026-12-13"
 ],
 "pensamiento/pensamiento-nahua/": [
-"e795b737c2de",
+"b8ac39e28bdf",
 "2026-12-13",
-"2026-12-18"
+"2026-12-26"
 ],
 "pensamiento/pensamiento-politico-haudenosaunee/": [
-"ca14a2c033ef",
+"d11791a3cca5",
 "2026-12-13",
-"2026-12-15"
+"2026-12-26"
 ],
 "pensamiento/pensamiento-socratico/": [
 "a5a6bf7789c3",
@@ -2940,9 +3040,9 @@
 "2026-12-15"
 ],
 "pensamiento/pensamiento-yoruba-e-ifa/": [
-"0476cc627710",
+"be265fb2b716",
 "2026-12-13",
-"2026-12-15"
+"2026-12-26"
 ],
 "pensamiento/pitagorismo/": [
 "f6e9b1e64fa7",
@@ -2964,15 +3064,30 @@
 "2026-12-13",
 "2026-12-15"
 ],
+"pensamiento/posestructuralismo/": [
+"7dadbbdbb316",
+"2026-12-26",
+"2026-12-26"
+],
+"pensamiento/positivismo/": [
+"37536bfa11e0",
+"2026-12-26",
+"2026-12-26"
+],
+"pensamiento/pragmatismo/": [
+"c78342165c0e",
+"2026-12-26",
+"2026-12-26"
+],
 "pensamiento/preguntas/": [
-"e5e77243d5ae",
+"1790bc3c8c97",
 "2026-12-13",
-"2026-12-18"
+"2026-12-26"
 ],
 "pensamiento/preguntas/como-debemos-vivir/": [
-"f0100a59d45f",
+"11e9103986d6",
 "2026-12-13",
-"2026-12-13"
+"2026-12-26"
 ],
 "pensamiento/preguntas/como-se-aprende/": [
 "8e51ae7e8036",
@@ -2980,9 +3095,9 @@
 "2026-12-18"
 ],
 "pensamiento/preguntas/de-que-esta-hecha-la-realidad/": [
-"0774a3273dce",
+"d91a517056ec",
 "2026-12-13",
-"2026-12-13"
+"2026-12-26"
 ],
 "pensamiento/preguntas/el-tiempo-avanza-en-linea-o-vuelve-en-ciclos/": [
 "74bffbfe9559",
@@ -2990,9 +3105,9 @@
 "2026-12-18"
 ],
 "pensamiento/preguntas/en-que-consiste-la-felicidad/": [
-"15af98d1c7f7",
+"3c9f0dd45386",
 "2026-12-18",
-"2026-12-18"
+"2026-12-26"
 ],
 "pensamiento/preguntas/es-el-cambio-la-naturaleza-fundamental-del-universo/": [
 "42767745202a",
@@ -3020,9 +3135,9 @@
 "2026-12-13"
 ],
 "pensamiento/preguntas/podemos-conocer-la-verdad/": [
-"fb049efee3ac",
+"7f09a18c14f5",
 "2026-12-13",
-"2026-12-13"
+"2026-12-26"
 ],
 "pensamiento/preguntas/por-que-sufrimos/": [
 "9cb78eb65c12",
@@ -3030,14 +3145,14 @@
 "2026-12-13"
 ],
 "pensamiento/preguntas/puede-el-lenguaje-representar-la-realidad/": [
-"ba6ef998b47d",
+"756d1a7e9058",
 "2026-12-13",
-"2026-12-13"
+"2026-12-26"
 ],
 "pensamiento/preguntas/puede-existir-una-moral-sin-religion/": [
-"099c6535c809",
+"3b27b672d60f",
 "2026-12-13",
-"2026-12-13"
+"2026-12-26"
 ],
 "pensamiento/preguntas/que-debemos-a-los-animales/": [
 "4046d94bb082",
@@ -3050,24 +3165,24 @@
 "2026-12-18"
 ],
 "pensamiento/preguntas/que-es-la-conciencia/": [
-"001d16f1103a",
+"b01e60d7c48e",
 "2026-12-13",
-"2026-12-13"
+"2026-12-26"
 ],
 "pensamiento/preguntas/que-es-la-justicia/": [
-"b27581658019",
+"89c5ae576100",
 "2026-12-18",
-"2026-12-18"
+"2026-12-26"
 ],
 "pensamiento/preguntas/que-es-la-naturaleza-y-que-lugar-ocupamos-en-ella/": [
-"6db414d793e0",
+"2318f3ef2151",
 "2026-12-18",
-"2026-12-18"
+"2026-12-26"
 ],
 "pensamiento/preguntas/que-hace-legitimo-al-poder/": [
-"e31e75cbf325",
+"c1fcc8149ed3",
 "2026-12-13",
-"2026-12-13"
+"2026-12-26"
 ],
 "pensamiento/preguntas/que-ocurre-despues-de-la-muerte/": [
 "d0dad8817acc",
@@ -3075,24 +3190,24 @@
 "2026-12-18"
 ],
 "pensamiento/preguntas/que-relacion-hay-entre-el-individuo-y-la-comunidad/": [
-"6630797a4214",
+"31192d35069c",
 "2026-12-13",
-"2026-12-13"
+"2026-12-26"
 ],
 "pensamiento/preguntas/se-puede-conocer-por-revelacion/": [
-"0b325c2ac6ca",
+"f2414c573f04",
 "2026-12-13",
-"2026-12-13"
+"2026-12-26"
 ],
 "pensamiento/preguntas/somos-verdaderamente-libres/": [
-"9ac4131580d1",
+"423a9ff00407",
 "2026-12-13",
-"2026-12-13"
+"2026-12-26"
 ],
 "pensamiento/preguntas/tiene-la-historia-una-finalidad/": [
-"af354e7dedea",
+"39cbc6de0407",
 "2026-12-13",
-"2026-12-13"
+"2026-12-26"
 ],
 "pensamiento/racionalismo-moderno/": [
 "9e0690e49466",
@@ -3108,6 +3223,11 @@
 "c4af1d01dd9f",
 "2026-12-13",
 "2026-12-15"
+],
+"pensamiento/satyagraha/": [
+"e5036dea049a",
+"2026-12-26",
+"2026-12-26"
 ],
 "pensamiento/sofistica/": [
 "f13ff1bf13a1",
@@ -3125,9 +3245,9 @@
 "2026-12-18"
 ],
 "pensamiento/tendai-y-shingon/": [
-"941d25e0094b",
+"d1b868f3b29d",
 "2026-12-13",
-"2026-12-15"
+"2026-12-26"
 ],
 "pensamiento/tomismo/": [
 "5a2e7e091ead",
@@ -3155,9 +3275,14 @@
 "2026-12-15"
 ],
 "pensamiento/ubuntu-africa-austral/": [
-"b325da5cdc14",
+"168510245d5d",
 "2026-12-13",
-"2026-12-18"
+"2026-12-26"
+],
+"pensamiento/utilitarismo/": [
+"42e9fc83b531",
+"2026-12-26",
+"2026-12-26"
 ],
 "pensamiento/vaisesika/": [
 "c07259062631",
@@ -3195,7 +3320,7 @@
 "2026-12-25"
 ],
 "profesores/": [
-"b477c550fde1",
+"db1575a86eee",
 "2026-12-25",
 "2026-12-26"
 ],

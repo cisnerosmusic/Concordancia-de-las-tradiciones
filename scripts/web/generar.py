@@ -74,7 +74,7 @@ PZ = jl('datos/pensamiento.json'); ESC = PZ['escuelas']; EI = {p['id']: p for p 
 PAL = jl('datos/palabras.json')
 IND = jl('biblioteca/rv/indice.json')
 ZN = {'eur': 'Europa y Mediterráneo', 'nea': 'Oriente Próximo y norte de África', 'ind': 'India', 'chn': 'China', 'jtb': 'Tíbet y Japón', 'afr': 'África subsahariana', 'ame': 'América', 'oce': 'Oceanía'}
-SN = {1: 'Los fundamentos (hasta 600 a. C.)', 2: 'La gran expansión (600–200 a. C.)', 3: 'La Antigüedad tardía (200 a. C.–600)', 4: 'Las tradiciones medievales (600–1450)', 5: 'África, América y Oceanía', 6: 'Del Renacimiento a la Ilustración (1450–1760)', 7: 'Otras corrientes'}
+SN = {1: 'Los fundamentos (hasta 600 a. C.)', 2: 'La gran expansión (600–200 a. C.)', 3: 'La Antigüedad tardía (200 a. C.–600)', 4: 'Las tradiciones medievales (600–1450)', 5: 'África, América y Oceanía', 6: 'Del Renacimiento a la Ilustración (1450–1760)', 7: 'Otras corrientes', 8: 'Los siglos XIX a XXI (1800–hoy)'}
 
 SF = {f['id']: slug(f['n']) for f in FIG}
 SS = {}
@@ -519,9 +519,26 @@ secs = ''
 for k, n in SN.items():
     ps = sorted([p for p in ESC if p['s'] == k], key=lambda p: p['a'])
     secs += '<h2>%s</h2><ul class="cols">%s</ul>' % (E(n), ''.join('<li><a href="%s/">%s</a> <small>%s · %s</small></li>' % (SE[p['id']], E(p['n']), E(ZN[p['z']]), E(lapso(p))) for p in ps))
-desc = 'Historia del pensamiento mundial: %d escuelas y tradiciones, de la sabiduría egipcia y mesopotámica a la Ilustración, con fechas revisadas, figuras, fuentes y concepto central.' % len(ESC)
-pagina('pensamiento/', 'Historia del pensamiento', recorta(desc), '<h1>Historia del pensamiento</h1><p class="resp">%s</p><p class="nota">Alcance de esta edición: llega hasta la Ilustración. El pensamiento de los siglos XIX a XXI no está incluido; el presente aparece en el mundo moderno, las ciencias y la tecnología.</p><p><a href="preguntas/">Las grandes preguntas</a> · <a href="comparaciones/">Comparaciones</a></p>%s' % (E(desc), secs),
+desc = 'Historia del pensamiento mundial: %d escuelas y tradiciones, de la sabiduría egipcia y mesopotámica a hoy, con fechas revisadas, figuras, fuentes y concepto central.' % len(ESC)
+pagina('pensamiento/', 'Historia del pensamiento', recorta(desc), '<h1>Historia del pensamiento</h1><p class="resp">%s</p><p class="nota">Nuevo: <a href="contemporaneo/">el pensamiento de los siglos XIX a XXI</a>, primer lote.</p><p><a href="preguntas/">Las grandes preguntas</a> · <a href="comparaciones/">Comparaciones</a></p>%s' % (E(desc), secs),
        [{'@type': 'CollectionPage', 'name': 'Historia del pensamiento', 'url': BASE + '/pensamiento/', 'inLanguage': 'es'}], [('Historia del pensamiento', 'pensamiento/')], '0.9', 'website', ('#pensamiento', 'Ver el gráfico interactivo'))
+
+# ---------- capítulo: el pensamiento de los siglos XIX a XXI (/pensamiento/contemporaneo/) ----------
+_EIX = {p['id']: p for p in ESC}
+_C8 = sorted([p for p in ESC if p['s'] == 8], key=lambda p: p['a'])
+_c8_fuera = sum(1 for p in _C8 if p['z'] != 'eur')
+_c8_li = ''.join('<li><a href="../%s/">%s</a> <small>%s · %s</small><br>%s</li>' % (SE[p['id']], E(p['n']), E(ZN[p['z']]), E(lapso(p)), E(p['cc'])) for p in _C8)
+_c8_q = sorted({q['id']: q for q in PZ['preguntas'] for r in q['r'] if _EIX[r[0]]['s'] == 8}.values(), key=lambda q: q['q'])
+_c8_body = ('<h1>El pensamiento de los siglos XIX a XXI</h1>'
+    '<p class="resp">Capítulo nuevo, abierto en la versión 5.1.1 por decisión del autor: %d corrientes del idealismo alemán a hoy, %d de ellas de fuera de Europa (África y su diáspora, América Latina y del Norte, la India, el mundo islámico, China y Japón). Siguen el mismo sistema que el resto de la historia del pensamiento: fechas, figuras, fuentes, concepto central y respuestas a las grandes preguntas.</p>'
+    '<p class="nota">Primer lote. Las fechas que no tienen un hito claro (el final de una corriente, el comienzo de una tradición) son aproximadas y la ficha de cada corriente lo dice. Un parecido entre corrientes no es una influencia.</p>'
+    '<h2>Las corrientes</h2><ul class="tarj">%s</ul>'
+    '<h2>Las grandes preguntas que responden</h2><ul class="cols">%s</ul>'
+    '<p><a href="../">Toda la historia del pensamiento</a> · <a href="../preguntas/">Las grandes preguntas</a></p>') % (
+    len(_C8), _c8_fuera, _c8_li, ''.join('<li><a href="../preguntas/%s/">%s</a></li>' % (SQ[q['id']], E(q['q'])) for q in _c8_q))
+pagina('pensamiento/contemporaneo/', 'El pensamiento de los siglos XIX a XXI', 'Capítulo del Atlas Comparado de las Culturas: %d corrientes de pensamiento desde 1800, del idealismo alemán, el marxismo y el pragmatismo a la negritud, la Escuela de Kioto, el nuevo confucianismo y la filosofía de la liberación.' % len(_C8),
+       _c8_body, [{'@type': 'CollectionPage', 'name': 'El pensamiento de los siglos XIX a XXI', 'url': BASE + '/pensamiento/contemporaneo/', 'inLanguage': 'es'}],
+       [('Historia del pensamiento', 'pensamiento/'), ('Los siglos XIX a XXI', 'pensamiento/contemporaneo/')], '0.8', 'website', ('#pensamiento', 'Ver el gráfico interactivo'))
 
 # ---------- textos (Biblioteca) ----------
 IL = IND['introL']
@@ -1511,7 +1528,7 @@ _REV_FICHAS = ', '.join('<a href="../fichas/%s/">%s</a>' % (SF[i], E(n)) for p, 
 cuerpo = f'''<article><h1>Acerca del atlas</h1>
 <p class="resp">El {SITIO} es un proyecto de investigación independiente de {AUTOR}, compositor, artista multidisciplinar e investigador cubano radicado en Miami. Compara figuras, mitos, ideas y prácticas en las fuentes escritas y orales de las culturas del mundo, con la fecha y la autoría de cada fuente y su grado de certeza.</p>
 <h2 id="edicion">Edición de referencia</h2>
-<p>Desde la versión 5.1.0 (26 de diciembre de 2026) el atlas es una edición de referencia: su alcance queda congelado. No se abren capítulos nuevos; se corrigen errores, enlaces y erratas, y cada corrección queda anotada con su versión en el <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones/blob/main/CHANGELOG.md">registro de cambios</a>. Para citar, indique la versión y la fecha de consulta.</p>
+<p>Desde la versión 5.1.0 (26 de diciembre de 2026) el atlas es una edición de referencia: su alcance queda congelado. No se abren capítulos nuevos, salvo el del pensamiento de los siglos XIX a XXI, que el autor decidió abrir ese mismo día; se corrigen errores, enlaces y erratas, y cada corrección queda anotada con su versión en el <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones/blob/main/CHANGELOG.md">registro de cambios</a>. Para citar, indique la versión y la fecha de consulta.</p>
 <p>El estado de la obra y el de cada dato son cosas distintas. La obra está cerrada en su alcance; cada dato dice el suyo: cada fila de las fichas, «Cotejado por el proyecto» o «En parte»; cada hito, su grado de certeza. Ninguna parte tiene todavía revisión especializada.</p>
 <p>Queda abierto a propósito: el cotejo de las filas «En parte», las revisiones especializadas cuando lleguen (véase <a href="#revisar">qué revisión necesitamos</a>) y las correcciones. Las ampliaciones anotadas en la hoja de ruta quedan para una edición posterior, si el autor la abre.</p>
 <h2>Abierto a la colaboración</h2>
@@ -1542,7 +1559,7 @@ cuerpo = f'''<article><h1>Acerca del atlas</h1>
 </ul>
 <h2 id="equilibrio">Equilibrio y opiniones del autor</h2>
 <p>El atlas procura que ninguna tradición quede fuera y que las opiniones del autor no pesen en los datos. El autor ha escrito libros y ensayos sobre estos temas; en el atlas aparecen solo como lectura adicional, junto a autores con otras miradas, y nunca como fuente. El equilibrio entre tradiciones es una aspiración, no una cuota: depende de las fuentes que existen y de las que pueden publicarse con licencia abierta. Por eso unas tradiciones tienen hoy más fichas y más filas que otras; donde la diferencia se debe a falta de fuentes, la página lo dice.</p>
-<p><strong>Alcance de esta edición.</strong> La historia del pensamiento llega hasta la Ilustración: el pensamiento de los siglos XIX a XXI no está incluido. El presente aparece en el mundo moderno, las ciencias, la tecnología y la inteligencia artificial.</p>
+<p><strong>Alcance de esta edición.</strong> La única excepción al alcance congelado es el capítulo del <a href="../pensamiento/contemporaneo/">pensamiento de los siglos XIX a XXI</a>, que el autor decidió abrir el 26 de diciembre de 2026.</p>
 <h2>Método</h2>
 <p>Cada afirmación se apoya en una fuente con referencia. Las relaciones entre tradiciones se clasifican en cuatro grados: misma figura, influencia probable, paralelo sin dependencia demostrada e hipótesis. En las fichas de motivos, ideas y prácticas se suman grados propios: mismo motivo, influencia documentada, desarrollo interno y respuesta polémica. Cuando no hay conexión documentada, no se inventa. Las fechas siguen el consenso académico aproximado; cuando se discuten, se dice. Cada fila lleva su estado de verificación: «Cotejado por el proyecto» significa contrastado por el proyecto con fuentes secundarias fiables y, cuando se indica, con una edición; «En parte», que falta ese cotejo. «Revisión especializada» queda reservada para la revisión de un especialista documentada con fecha y alcance. Ninguna ficha ha sido revisada todavía por especialistas; una coincidencia entre dos sistemas de IA no cuenta como verificación. El detalle está en la <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones/blob/main/METODOLOGIA.md">metodología</a>.</p>
 <p>Los textos de la Biblioteca proceden de ediciones de dominio público, de transcripciones con licencia libre o de transcripciones que solo admiten uso no comercial; cada obra indica su edición y su licencia; las traducciones propias están marcadas como tales.</p>
@@ -2175,7 +2192,7 @@ _cre = f'''<h1>Creencias, mitos y pensamiento</h1>
 <li><b>Comparar lo que dicen distintas tradiciones sobre un tema</b> (el diluvio, la creación, el más allá, una figura): las <a href="../fichas/">{len(FIG)} fichas temáticas</a>, con sus fuentes por fecha y el grado de cada relación.</li>
 <li><b>Conocer una fuente antigua y su contexto</b>: las <a href="../fuentes/">{len(FUENTES)} fuentes</a>, con fecha, lengua y autoría.</li>
 <li><b>Leer los textos</b>: la <a href="../textos/">Biblioteca</a>, con introducciones y, en varias obras, la lengua original en paralelo.</li>
-<li><b>Ver cómo pensaron las escuelas</b>: la <a href="../pensamiento/">historia del pensamiento</a> ({len(ESC)} escuelas, hasta la Ilustración), <a href="../pensamiento/preguntas/">las grandes preguntas</a> y <a href="../pensamiento/comparaciones/">las comparaciones</a>.</li>
+<li><b>Ver cómo pensaron las escuelas</b>: la <a href="../pensamiento/">historia del pensamiento</a> ({len(ESC)} escuelas, hasta hoy; <a href="../pensamiento/contemporaneo/">los siglos XIX a XXI</a>), <a href="../pensamiento/preguntas/">las grandes preguntas</a> y <a href="../pensamiento/comparaciones/">las comparaciones</a>.</li>
 <li><b>Palabras que se pierden al traducir</b>: <a href="../palabras/">las palabras</a>.</li>
 <li><b>Empezar por una pregunta, paso a paso</b>: {', '.join('<a href="../caminos/%s/">%s</a>' % (SK[c['id']], E(c['t'])) for c in _REL_CAM)}.</li>
 </ul>
@@ -2311,7 +2328,7 @@ L = [f'# {SITIO}', '', f'> Atlas en español que compara las culturas del mundo 
      '- ' + md_link('Hoja de ruta', 'docs/hoja-de-ruta.md') + ': fases de la 1.0 a la 5.0; las decisiones de método, alcance y estructura son del supervisor humano.', '',
      '## Secciones', '', '- ' + md_link('Caminos para curiosos', 'caminos/') + ': recorridos guiados de 3 a 10 minutos que parten de una pregunta.',
      '- ' + md_link('Fichas temáticas', 'fichas/') + ': figuras, motivos míticos, ideas, prácticas, poder y saber, fuente por fuente.',
-     '- ' + md_link('Historia del pensamiento', 'pensamiento/') + ': escuelas y tradiciones del mundo, de la sabiduría egipcia a la Ilustración.',
+     '- ' + md_link('Historia del pensamiento', 'pensamiento/') + ': escuelas y tradiciones del mundo, de la sabiduría egipcia a hoy (capítulo de los siglos XIX a XXI: ' + BASE + '/pensamiento/contemporaneo/).',
      '- ' + md_link('Las grandes preguntas', 'pensamiento/preguntas/') + ': cómo responde cada escuela a las grandes preguntas filosóficas.',
      '- ' + md_link('Comparaciones', 'pensamiento/comparaciones/') + ': coincidencias entre tradiciones lejanas, con sus cautelas.',
      '- ' + md_link('Fuentes', 'fuentes/') + ': cada texto con su fecha, lengua, autoría y contexto.',

@@ -1,6 +1,6 @@
 # Atlas Comparado de las Culturas: texto completo
 
-Versión 5.1.0 (2026-12-26). Autor: Ernesto Cisneros Cino. Licencia de la obra del proyecto: CC BY 4.0. Fuente: https://concordancia.ernestocisneros.art
+Versión 5.1.1 (2026-12-26). Autor: Ernesto Cisneros Cino. Licencia de la obra del proyecto: CC BY 4.0. Fuente: https://concordancia.ernestocisneros.art
 
 Este archivo reúne solo la obra del proyecto (fichas, fuentes, escuelas, preguntas y comparaciones): no reproduce los textos de terceros de uso no comercial. Las menciones del Talmud, el Documento de Damasco o el Zhuangzi que aparecen aquí son referencias y resúmenes del proyecto, no esos textos.
 
@@ -2275,6 +2275,145 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/fisiocracia/
 - Fuentes: Quesnay, Tableau économique
 - Concepto central: Solo la tierra produce riqueza neta; un orden natural de la economía que el gobierno debe respetar (laissez faire).
 
+## Idealismo alemán
+
+URL: https://concordancia.ernestocisneros.art/pensamiento/idealismo-aleman/
+
+- Zona: Europa y Mediterráneo
+- Fechas: De la Crítica de la razón pura de Kant (1781) a la muerte de Hegel (1831); entre medio, Fichte y Schelling. La Fenomenología del espíritu de Hegel es de 1807.
+- Figuras: Immanuel Kant, Johann Gottlieb Fichte, Friedrich Schelling, Georg Wilhelm Friedrich Hegel
+- Fuentes: Hegel, Fenomenología del espíritu (1807)
+- Concepto central: La realidad se entiende desde la actividad de la razón; en Hegel, la historia es el despliegue del espíritu hacia la conciencia de su libertad.
+
+## Utilitarismo
+
+URL: https://concordancia.ernestocisneros.art/pensamiento/utilitarismo/
+
+- Zona: Europa y Mediterráneo
+- Fechas: Bentham publicó su Introducción a los principios de la moral y la legislación en 1789; Mill, El utilitarismo, en artículos de 1861 y en libro en 1863.
+- Figuras: Jeremy Bentham, John Stuart Mill, Henry Sidgwick
+- Fuentes: Bentham, Introducción a los principios de la moral y la legislación (1789); Mill, El utilitarismo (1863)
+- Concepto central: La mejor acción es la que produce la mayor felicidad para el mayor número.
+- Cautela: Empieza en 1789, al final de la Ilustración; se incluye aquí porque su desarrollo es del siglo XIX.
+
+## Filosofía feminista
+
+URL: https://concordancia.ernestocisneros.art/pensamiento/filosofia-feminista/
+
+- Zona: Europa y Mediterráneo
+- Fechas: Mary Wollstonecraft publicó Vindicación de los derechos de la mujer en enero de 1792; Simone de Beauvoir, El segundo sexo, en 1949.
+- Figuras: Mary Wollstonecraft, Simone de Beauvoir; después, muchas corrientes
+- Fuentes: Wollstonecraft, Vindicación de los derechos de la mujer (1792); Beauvoir, El segundo sexo (1949)
+- Concepto central: La subordinación de las mujeres no es natural sino social: «no se nace mujer: se llega a serlo» (Beauvoir).
+- Cautela: Empieza antes de 1800 con Wollstonecraft; no es una escuela única sino una familia de corrientes.
+
+## Hermenéutica filosófica
+
+URL: https://concordancia.ernestocisneros.art/pensamiento/hermeneutica-filosofica/
+
+- Zona: Europa y Mediterráneo
+- Fechas: De Schleiermacher y Dilthey en el siglo XIX a Gadamer, que publicó Verdad y método en 1960.
+- Figuras: Friedrich Schleiermacher, Wilhelm Dilthey, Hans-Georg Gadamer, Paul Ricœur
+- Fuentes: Gadamer, Verdad y método (1960)
+- Concepto central: Comprender es interpretar desde una tradición: el sentido nace del diálogo entre el texto y quien lo lee.
+- Cautela: La fecha inicial es aproximada.
+
+## Neovedanta
+
+URL: https://concordancia.ernestocisneros.art/pensamiento/neovedanta/
+
+- Zona: India
+- Fechas: Los movimientos de reforma hindú empiezan con el Brahmo Samaj de Ram Mohan Roy en Calcuta; Vivekananda habló en el Parlamento de las Religiones de Chicago en 1893.
+- Figuras: Ram Mohan Roy, Vivekananda, Sri Aurobindo, Sarvepalli Radhakrishnan
+- Fuentes: Discursos de Vivekananda en Chicago (1893)
+- Concepto central: Una lectura moderna del Vedanta: una sola realidad divina, accesible por la experiencia, que se expresa en todas las religiones.
+- Cautela: El nombre «neovedanta» se usó también como crítica. La fecha inicial es aproximada.
+
+## Positivismo
+
+URL: https://concordancia.ernestocisneros.art/pensamiento/positivismo/
+
+- Zona: Europa y Mediterráneo
+- Fechas: Comte publicó su Curso de filosofía positiva entre 1830 y 1842; desde comienzos del siglo XX declinó bajo la crítica.
+- Figuras: Auguste Comte, Émile Littré, Herbert Spencer
+- Fuentes: Comte, Curso de filosofía positiva (1830–1842)
+- Concepto central: Solo la ciencia da conocimiento verdadero; la humanidad pasa por tres estados: teológico, metafísico y positivo.
+- Cautela: La fecha final es aproximada: el positivismo de Comte se apagó poco a poco; el positivismo lógico del siglo XX es otra corriente.
+
+## Modernismo islámico
+
+URL: https://concordancia.ernestocisneros.art/pensamiento/modernismo-islamico/
+
+- Zona: Oriente Próximo y norte de África
+- Fechas: Surgió como movimiento intelectual en el siglo XIX, en la época de las reformas otomanas; Iqbal publicó La reconstrucción del pensamiento religioso en el islam en 1930.
+- Figuras: Sayyid Ahmad Khan, Yamal al-Din al-Afgani, Muhammad Abduh, Muhammad Iqbal
+- Fuentes: Iqbal, La reconstrucción del pensamiento religioso en el islam (1930)
+- Concepto central: Repensar el islam con la razón y la ciencia modernas, sin abandonar la revelación.
+- Cautela: La fecha inicial es aproximada.
+
+## Anarquismo
+
+URL: https://concordancia.ernestocisneros.art/pensamiento/anarquismo/
+
+- Zona: Europa y Mediterráneo
+- Fechas: Proudhon publicó ¿Qué es la propiedad? en 1840; Kropotkin, El apoyo mutuo, en 1902.
+- Figuras: Pierre-Joseph Proudhon, Mijaíl Bakunin, Piotr Kropotkin
+- Fuentes: Proudhon, ¿Qué es la propiedad? (1840); Kropotkin, El apoyo mutuo (1902)
+- Concepto central: Ningún poder coercitivo es legítimo: la sociedad puede organizarse por libre asociación, sin Estado.
+
+## Existencialismo
+
+URL: https://concordancia.ernestocisneros.art/pensamiento/existencialismo/
+
+- Zona: Europa y Mediterráneo
+- Fechas: Se remonta a Kierkegaard, en el siglo XIX; el nombre lo acuñó Gabriel Marcel a mediados de los años cuarenta. Su auge fue en Francia en los años cuarenta y cincuenta; El ser y la nada de Sartre es de 1943.
+- Figuras: Søren Kierkegaard, Jean-Paul Sartre, Simone de Beauvoir, Albert Camus, Maurice Merleau-Ponty
+- Fuentes: Sartre, El ser y la nada (1943)
+- Concepto central: La existencia precede a la esencia: el ser humano no tiene una naturaleza dada y se hace con lo que elige.
+- Cautela: Las fechas extremas son aproximadas; Kierkegaard nunca usó la palabra. Camus rechazó la etiqueta.
+
+## Marxismo
+
+URL: https://concordancia.ernestocisneros.art/pensamiento/marxismo/
+
+- Zona: Europa y Mediterráneo
+- Fechas: El Manifiesto comunista de Marx y Engels es de 1848; el primer tomo de El capital, de 1867 (los otros dos, de 1885 y 1894).
+- Figuras: Karl Marx, Friedrich Engels; después, muchas escuelas
+- Fuentes: Marx y Engels, Manifiesto comunista (1848); Marx, El capital (1867)
+- Concepto central: La historia es la historia de la lucha de clases; las condiciones materiales de la vida explican las ideas y las instituciones.
+- Cautela: No confundir la teoría con los Estados que se declararon marxistas: el atlas describe la corriente de pensamiento.
+
+## Pragmatismo
+
+URL: https://concordancia.ernestocisneros.art/pensamiento/pragmatismo/
+
+- Zona: América
+- Fechas: Peirce formuló su máxima pragmática en 1878; James publicó Pragmatismo en 1907.
+- Figuras: Charles Sanders Peirce, William James, John Dewey
+- Fuentes: Peirce, «Cómo esclarecer nuestras ideas» (1878); James, Pragmatismo (1907)
+- Concepto central: El significado de una idea está en sus efectos prácticos; una idea es verdadera si funciona en la experiencia.
+
+## Filosofía analítica
+
+URL: https://concordancia.ernestocisneros.art/pensamiento/filosofia-analitica/
+
+- Zona: Europa y Mediterráneo
+- Fechas: Frege publicó su Conceptografía en 1879; Wittgenstein, el Tractatus, en 1921. Después, el Círculo de Viena.
+- Figuras: Gottlob Frege, G. E. Moore, Bertrand Russell, Ludwig Wittgenstein, Rudolf Carnap
+- Fuentes: Frege, Conceptografía (1879); Wittgenstein, Tractatus logico-philosophicus (1921)
+- Concepto central: Aclarar los problemas filosóficos con el análisis lógico del lenguaje; muchos nacen de malentendidos sobre cómo funciona.
+
+## Latinoamericanismo
+
+URL: https://concordancia.ernestocisneros.art/pensamiento/latinoamericanismo/
+
+- Zona: América
+- Fechas: Martí publicó «Nuestra América» en enero de 1891, en Nueva York y en México; Rodó, Ariel, en 1900.
+- Figuras: José Martí, José Enrique Rodó, José Vasconcelos
+- Fuentes: Martí, «Nuestra América» (1891); Rodó, Ariel (1900)
+- Concepto central: América Latina debe pensarse desde sí misma, con su propia historia y sus pueblos, sin copiar modelos ajenos.
+- Cautela: La fecha final es aproximada; la filosofía de la liberación retoma la pregunta.
+
 ## Pensamiento yoruba e Ifá
 
 URL: https://concordancia.ernestocisneros.art/pensamiento/pensamiento-yoruba-e-ifa/
@@ -2286,6 +2425,60 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/pensamiento-yoruba-e-i
 - Concepto central: Destino (orí) elegido antes de nacer; el conocimiento de Ifá orienta la responsabilidad personal.
 - Cautela: La barra marca solo la época de las primeras noticias escritas; la práctica es mucho más antigua.
 
+## Fenomenología
+
+URL: https://concordancia.ernestocisneros.art/pensamiento/fenomenologia/
+
+- Zona: Europa y Mediterráneo
+- Fechas: Husserl publicó las Investigaciones lógicas en 1900 y 1901; Heidegger, Ser y tiempo, en 1927.
+- Figuras: Edmund Husserl, Martin Heidegger, Edith Stein, Maurice Merleau-Ponty
+- Fuentes: Husserl, Investigaciones lógicas (1900–1901); Heidegger, Ser y tiempo (1927)
+- Concepto central: Volver a las cosas mismas: describir la experiencia tal como se da a la conciencia, que es siempre conciencia de algo.
+
+## Satyagraha
+
+URL: https://concordancia.ernestocisneros.art/pensamiento/satyagraha/
+
+- Zona: India
+- Fechas: La palabra nació en 1906 en un concurso del periódico Indian Opinion, en Sudáfrica; Gandhi escribió Hind Swaraj en 1909.
+- Figuras: Mohandas Gandhi; después, Martin Luther King
+- Fuentes: Gandhi, Hind Swaraj (1909)
+- Concepto central: La fuerza de la verdad: resistir la injusticia sin violencia, aceptando el sufrimiento antes que causarlo.
+- Cautela: Influyó en el movimiento por los derechos civiles de Estados Unidos. Véase la ficha de la no violencia.
+
+## Escuela de Kioto
+
+URL: https://concordancia.ernestocisneros.art/pensamiento/escuela-de-kioto/
+
+- Zona: Tíbet y Japón
+- Fechas: Nishida publicó Indagación del bien en 1911; el nombre de la escuela se usó por primera vez en 1932.
+- Figuras: Kitarō Nishida, Hajime Tanabe, Keiji Nishitani
+- Fuentes: Nishida, Indagación del bien (1911)
+- Concepto central: Repensar con la filosofía occidental la experiencia religiosa del budismo: una experiencia pura anterior a la separación entre sujeto y objeto; la nada como fundamento.
+- Cautela: Su relación con el nacionalismo japonés de la guerra se discute.
+
+## Estructuralismo
+
+URL: https://concordancia.ernestocisneros.art/pensamiento/estructuralismo/
+
+- Zona: Europa y Mediterráneo
+- Fechas: El Curso de lingüística general de Saussure se publicó en 1916; Lévi-Strauss reunió su Antropología estructural en 1958. Su auge fue en Francia en los años sesenta.
+- Figuras: Ferdinand de Saussure, Claude Lévi-Strauss, Roland Barthes, Jacques Lacan
+- Fuentes: Saussure, Curso de lingüística general (1916); Lévi-Strauss, Antropología estructural (1958)
+- Concepto central: Los fenómenos humanos se explican por las estructuras de relaciones que los ordenan, como la lengua ordena los signos.
+- Cautela: La fecha final es aproximada.
+
+## Nuevo confucianismo
+
+URL: https://concordancia.ernestocisneros.art/pensamiento/nuevo-confucianismo/
+
+- Zona: China
+- Fechas: La primera generación (1921–1949) respondió al movimiento del Cuatro de Mayo; en 1958 Tang Junyi, Mou Zongsan, Xu Fuguan y Zhang Junmai publicaron su manifiesto.
+- Figuras: Xiong Shili, Liang Shuming, Tang Junyi, Mou Zongsan, Xu Fuguan
+- Fuentes: Manifiesto por una revaluación de la cultura china (1958)
+- Concepto central: Renovar el confucianismo en diálogo con la filosofía occidental, frente a quienes lo rechazaban como contrario a la modernidad.
+- Cautela: No confundir con el neoconfucianismo de las dinastías Song y Ming.
+
 ## Pensamiento akan
 
 URL: https://concordancia.ernestocisneros.art/pensamiento/pensamiento-akan/
@@ -2295,6 +2488,69 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/pensamiento-akan/
 - Figuras: Sabios y portavoces (okyeame); proverbios
 - Fuentes: Proverbios y tambores parlantes; Gyekye, An Essay on African Philosophical Thought (1987)
 - Concepto central: La persona (onipa) como alma, espíritu y linaje; el individuo existe en la comunidad.
+
+## Escuela de Fráncfort
+
+URL: https://concordancia.ernestocisneros.art/pensamiento/escuela-de-francfort/
+
+- Zona: Europa y Mediterráneo
+- Fechas: El Instituto de Investigación Social se fundó en Fráncfort el 3 de febrero de 1923; Horkheimer definió la teoría crítica en 1937.
+- Figuras: Max Horkheimer, Theodor W. Adorno, Walter Benjamin, Herbert Marcuse, Jürgen Habermas
+- Fuentes: Horkheimer, «Teoría tradicional y teoría crítica» (1937); Horkheimer y Adorno, Dialéctica de la Ilustración
+- Concepto central: Una teoría crítica de la sociedad: el pensamiento debe desenmascarar las formas de dominación para cambiarlas.
+
+## Filosofía de la ciencia del siglo XX
+
+URL: https://concordancia.ernestocisneros.art/pensamiento/filosofia-de-la-ciencia-del-siglo-xx/
+
+- Zona: Europa y Mediterráneo
+- Fechas: Popper publicó La lógica de la investigación científica en 1934; Kuhn, La estructura de las revoluciones científicas, en 1962.
+- Figuras: Karl Popper, Thomas Kuhn, Imre Lakatos, Paul Feyerabend
+- Fuentes: Popper, La lógica de la investigación científica (1934); Kuhn, La estructura de las revoluciones científicas (1962)
+- Concepto central: Una teoría científica no se prueba nunca del todo: puede refutarse (Popper); la ciencia cambia por revoluciones (Kuhn).
+
+## Negritud
+
+URL: https://concordancia.ernestocisneros.art/pensamiento/negritud/
+
+- Zona: África subsahariana
+- Fechas: Aimé Césaire usó la palabra en su sentido actual en L’Étudiant noir (mayo y junio de 1935), en París; su Cuaderno de un retorno al país natal se publicó en 1939.
+- Figuras: Aimé Césaire, Léopold Sédar Senghor, Léon Damas
+- Fuentes: Césaire, Cuaderno de un retorno al país natal (1939); Senghor, «Lo que aporta el hombre negro» (1939)
+- Concepto central: Afirmar la cultura y la conciencia negras frente al colonialismo, en África y en su diáspora.
+- Cautela: Nació entre estudiantes africanos y caribeños en París; en los años sesenta otros escritores negros la criticaron como poco combativa. La fecha final es aproximada.
+
+## Filosofía africana contemporánea
+
+URL: https://concordancia.ernestocisneros.art/pensamiento/filosofia-africana-contemporanea/
+
+- Zona: África subsahariana
+- Fechas: Tempels publicó La filosofía bantú en 1945; Hountondji la criticó como «etnofilosofía» en 1976.
+- Figuras: Placide Tempels, Paulin Hountondji, Kwasi Wiredu, Henry Odera Oruka
+- Fuentes: Tempels, La filosofía bantú (1945); Hountondji, Sobre la «filosofía africana» (1976)
+- Concepto central: Un debate sobre qué es filosofía africana: la sabiduría colectiva de un pueblo o el pensamiento crítico de autores africanos.
+- Cautela: Tempels era un misionero belga: su libro abrió el debate y también fue su blanco. Véanse también ubuntu, el pensamiento akan e Ifá.
+
+## Posestructuralismo
+
+URL: https://concordancia.ernestocisneros.art/pensamiento/posestructuralismo/
+
+- Zona: Europa y Mediterráneo
+- Fechas: Surgió en Francia en los años sesenta como crítica del estructuralismo; en 1966 Derrida dio la conferencia «La estructura, el signo y el juego».
+- Figuras: Jacques Derrida, Michel Foucault, Gilles Deleuze, Roland Barthes
+- Fuentes: Derrida, «La estructura, el signo y el juego» (1966); Foucault, Las palabras y las cosas (1966)
+- Concepto central: El significado nunca queda fijo: los textos y los saberes dependen de juegos de lenguaje y de poder.
+- Cautela: Varios de los autores incluidos rechazaron la etiqueta.
+
+## Filosofía de la liberación
+
+URL: https://concordancia.ernestocisneros.art/pensamiento/filosofia-de-la-liberacion/
+
+- Zona: América
+- Fechas: Nació en Argentina a comienzos de los años setenta; con la dictadura militar sus autores se dispersaron por América Latina. Dussel publicó Filosofía de la liberación en 1977.
+- Figuras: Enrique Dussel, Rodolfo Kusch, Arturo Roig, Leopoldo Zea
+- Fuentes: Dussel, Filosofía de la liberación (1977)
+- Concepto central: Pensar desde la periferia del mundo y desde los excluidos, frente a una filosofía que se cree universal.
 
 ## Ubuntu (África austral)
 
@@ -2319,6 +2575,9 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/ubuntu-africa-austral/
 - Vaiśeṣika: De sustancias: átomos eternos de tierra, agua, fuego y aire, además del espacio, el tiempo, el alma y la mente.
 - Filosofía natural mecanicista: De materia en movimiento, que puede describirse con matemáticas.
 - Materialismo moderno: Solo de materia; el pensamiento es una función del cuerpo.
+- Idealismo alemán: Del espíritu: la realidad es el despliegue de la razón (Hegel).
+- Marxismo: De materia en movimiento; la conciencia nace de las condiciones materiales de la vida.
+- Neovedanta: De una sola realidad divina, el brahman, presente en todo.
 
 ## ¿Existe una realidad permanente?
 
@@ -2348,6 +2607,10 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/ubuntu-africa-austral/
 - Escepticismo renacentista: Montaigne: la razón humana es incierta; ¿qué sé yo?
 - Empirismo moderno: Solo dentro de los límites de la experiencia; Hume duda incluso de la causalidad.
 - Racionalismo moderno: Sí, por la razón, a partir de ideas claras y distintas.
+- Positivismo: Solo por la ciencia: lo que no se puede observar ni comprobar no es conocimiento.
+- Pragmatismo: La verdad de una idea se mide por sus efectos en la experiencia.
+- Filosofía de la ciencia del siglo XX: Nunca de forma definitiva: una teoría puede refutarse, pero no probarse del todo.
+- Posestructuralismo: No desde un punto de vista neutral: los saberes van unidos al poder.
 
 ## ¿Qué es la conciencia?
 
@@ -2358,6 +2621,8 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/ubuntu-africa-austral/
 - Racionalismo moderno: Descartes: una sustancia pensante distinta del cuerpo.
 - Materialismo moderno: Una función de la materia organizada (La Mettrie).
 - Anton Wilhelm Amo: La mente no siente: sentir es propio del cuerpo vivo; crítica del dualismo cartesiano.
+- Fenomenología: Es siempre conciencia de algo: hay que describir cómo se dan las cosas a ella.
+- Escuela de Kioto: Una experiencia pura, anterior a la separación entre sujeto y objeto (Nishida).
 
 ## ¿Existe un alma permanente?
 
@@ -2399,6 +2664,8 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/ubuntu-africa-austral/
 - Muʿtazila: Sí: el ser humano es autor de sus actos y responde por ellos.
 - Kalām: Los ashʿaríes: Dios crea los actos y el ser humano los «adquiere».
 - Racionalismo moderno: Spinoza: la libertad no es elegir sin causa sino comprender la necesidad.
+- Existencialismo: Sí: la existencia precede a la esencia; nos hacemos con lo que elegimos.
+- Marxismo: Solo cuando cambian las condiciones materiales que nos atan.
 
 ## ¿Por qué sufrimos?
 
@@ -2418,6 +2685,8 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/ubuntu-africa-austral/
 - Aristotelismo (Liceo): Ejerciendo las virtudes: la felicidad es actividad conforme a la virtud.
 - Epicureísmo: Con placeres sencillos y amistad, sin turbación.
 - Estoicismo: De acuerdo con la razón y la naturaleza; la virtud es el único bien.
+- Satyagraha: Con la verdad y sin violencia, también frente a la injusticia.
+- Existencialismo: Asumiendo la propia libertad, sin excusas.
 
 ## ¿Qué hace legítimo al poder?
 
@@ -2429,6 +2698,11 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/ubuntu-africa-austral/
 - Realismo político renacentista: Maquiavelo separa la conquista y la conservación del poder de su justificación moral.
 - Escuela de Salamanca: Suárez: el poder viene de Dios a través de la comunidad, que lo transfiere al gobernante.
 - Contractualismo: Un pacto entre personas libres e iguales.
+- Anarquismo: Ningún poder coercitivo lo es: el Estado debe sustituirse por la libre asociación.
+- Marxismo: El Estado es el instrumento de una clase dominante.
+- Satyagraha: Se puede desobedecer al poder injusto sin violencia, aceptando el castigo.
+- Filosofía de la liberación: Debe medirse desde los excluidos.
+- Escuela de Fráncfort: La teoría debe desenmascarar las formas de dominación.
 
 ## ¿Se puede conocer por revelación?
 
@@ -2440,6 +2714,8 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/ubuntu-africa-austral/
 - Sufismo filosófico: Por la experiencia directa del corazón, más allá del razonamiento.
 - Racionalismo moderno: Spinoza lee la Escritura como un texto histórico; la razón basta para conocer a Dios.
 - Filosofía etíope racionalista: Zera Yacob: hay que examinar las religiones reveladas con la razón; Dios se conoce por la luz de la razón.
+- Modernismo islámico: Sí: la razón y la ciencia no la contradicen; el islam debe repensarse con ellas.
+- Neovedanta: Sí, como experiencia directa de lo divino, más que como doctrina.
 
 ## ¿Qué relación hay entre el individuo y la comunidad?
 
@@ -2450,6 +2726,9 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/ubuntu-africa-austral/
 - Contractualismo: La sociedad política nace de un acuerdo entre individuos.
 - Pensamiento akan: La persona existe en la comunidad, pero tiene también un destino propio.
 - Ubuntu (África austral): Uno llega a ser persona por medio de los demás; la comunidad no anula al individuo: lo hace posible.
+- Negritud: La cultura negra compartida es la base de una identidad propia frente al colonialismo.
+- Latinoamericanismo: Nuestra América debe pensarse desde sus propios pueblos.
+- Nuevo confucianismo: La persona se realiza en los vínculos y la cultura que hereda.
 
 ## ¿Puede el lenguaje representar la realidad?
 
@@ -2459,6 +2738,10 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/ubuntu-africa-austral/
 - Filosofía de la gramática india: Bhartṛhari: lenguaje y conciencia son inseparables; la palabra es la realidad última.
 - Nominalismo medieval: Los universales son nombres o signos; solo existen individuos.
 - Navya-Nyāya: Un lenguaje técnico preciso puede analizar el significado sin ambigüedad.
+- Filosofía analítica: Sí, si se analiza su forma lógica; muchos problemas filosóficos nacen de malentenderlo.
+- Estructuralismo: El sentido nace de las diferencias dentro de un sistema de signos.
+- Posestructuralismo: No del todo: el significado nunca queda fijo.
+- Hermenéutica filosófica: Comprender es interpretar desde una tradición, en diálogo con el texto.
 
 ## ¿Tiene la historia una finalidad?
 
@@ -2467,6 +2750,9 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/ubuntu-africa-austral/
 - Patrística cristiana: Agustín: la historia va hacia la Ciudad de Dios.
 - Ibn Jaldún: Se mueve en ciclos: las dinastías nacen, florecen y caen.
 - Ilustración: Muchos ilustrados ven en ella un progreso de la razón (Turgot, Condorcet).
+- Idealismo alemán: Sí: es el progreso del espíritu hacia la conciencia de su libertad (Hegel).
+- Marxismo: Sí: es la historia de la lucha de clases, que debe llevar a una sociedad sin clases.
+- Positivismo: Sí: la humanidad pasa del estado teológico al metafísico y al positivo.
 
 ## ¿Puede existir una moral sin religión?
 
@@ -2476,6 +2762,8 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/ubuntu-africa-austral/
 - Deísmo: La moral natural es la verdadera religión.
 - Materialismo moderno: D’Holbach: una moral natural, fundada en el interés y la sociabilidad.
 - Ilustración: Bayle sostuvo que una sociedad de ateos podría ser virtuosa.
+- Utilitarismo: Sí: lo bueno es lo que produce la mayor felicidad para el mayor número.
+- Existencialismo: Sí: no hay valores dados; cada uno responde de lo que elige.
 
 ## ¿Qué ocurre después de la muerte?
 
@@ -2505,6 +2793,8 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/ubuntu-africa-austral/
 - Legalismo: Leyes públicas y claras, con premios y castigos iguales para todos, aplicadas sin excepción.
 - Contractualismo: Lo que acuerdan las personas al pactar para salir del estado de naturaleza.
 - Ubuntu (África austral): Reparar la relación rota y devolver al culpable a la comunidad; así se invocó en la Comisión de la Verdad sudafricana.
+- Filosofía feminista: No la hay mientras la mitad de la humanidad esté subordinada por razones sociales que se presentan como naturales.
+- Filosofía de la liberación: Empieza por reconocer al otro excluido.
 
 ## ¿En qué consiste la felicidad?
 
@@ -2515,6 +2805,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/ubuntu-africa-austral/
 - Cārvāka o Lokāyata: En disfrutar de esta vida, la única que hay.
 - Budismo temprano: En la extinción del deseo que causa el sufrimiento: el nirvana.
 - Taoísmo filosófico: En vivir de acuerdo con el Dao, sin forzar las cosas (wu wei).
+- Utilitarismo: En el placer y la ausencia de dolor, sumados para todos los afectados.
 
 ## ¿Qué es la naturaleza y qué lugar ocupamos en ella?
 
@@ -2524,6 +2815,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/ubuntu-africa-austral/
 - Taoísmo filosófico: El curso espontáneo de las cosas; el sabio lo sigue en lugar de imponerse.
 - Jainismo: Un mundo lleno de almas, también en plantas, agua y tierra; de ahí el deber de no dañar a ningún ser.
 - Filosofía natural mecanicista: Una máquina regida por leyes matemáticas que la ciencia puede conocer y dominar.
+- Escuela de Kioto: Sin separar al ser humano de lo que lo rodea: todo surge de la nada como fundamento.
 
 ## ¿Cómo se aprende?
 

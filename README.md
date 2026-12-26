@@ -2,7 +2,7 @@
 
 *Un estudio histórico de las semejanzas, diferencias y conexiones entre las tradiciones humanas*
 
-**Versión 5.1.0 · edición de referencia · 26 de diciembre de 2026**
+**Versión 5.1.1 · edición de referencia · 26 de diciembre de 2026**
 
 Consulta en línea: **https://concordancia.ernestocisneros.art**
 
@@ -22,14 +22,14 @@ A partir de la versión 1.0 el atlas se amplía por fases (plan en [docs/hoja-de
 
 ## Qué hay en el sitio
 
-Cifras contadas en los archivos de datos de la versión 5.1.0 (26 de diciembre de 2026).
+Cifras contadas en los archivos de datos de la versión 5.1.1 (26 de diciembre de 2026).
 
 **El núcleo del atlas (versiones 0.1 a 0.9)**
 
 - **El mundo en el tiempo**: un mapa del mundo desde los primeros Homo sapiens, hace unos 315.000 años, hasta 1850; desde ahí sigue «El mundo moderno». Tiene 304 pueblos, reinos y Estados, 349 acontecimientos y 89 rutas, cada uno con su grado de certeza (documentado, discutido, inferido o tradición). Incluye ocho historias narradas, once temas y técnicas vistos de una vez, una capa de religiones, paleoclima, costas antiguas, la capa de silencios, comparación de dos fechas, lupa temporal, enlaces directos a cada vista y descarga de la vista como imagen.
 - **Las capas del tiempo**: 60 fichas temáticas en seis familias (figuras, motivos míticos, ideas, prácticas, poder y orden, saber y memoria), con sus referencias, notas de lengua y estado de verificación.
 - **Las fuentes y su contexto**: 251 fuentes con fecha, lengua, autoría y contexto.
-- **Historia del pensamiento**: 104 escuelas y tradiciones, 25 grandes preguntas con las respuestas de cada escuela y 8 coincidencias entre tradiciones.
+- **Historia del pensamiento**: 128 escuelas y tradiciones (24 de los siglos XIX a XXI, capítulo abierto en la versión 5.1.1), 25 grandes preguntas con las respuestas de cada escuela y 8 coincidencias entre tradiciones.
 - **Historia del cristianismo**: 27 ramas, 54 acontecimientos (incluidos los de violencia y tolerancia) y 22 pensadores.
 - **Palabras que se pierden al traducir**: 14 palabras.
 - **El mundo en lenguajes**: las lenguas habladas y escritas, con su propio mapa en cuatro lecturas (escrituras y usos, lenguas habladas por familias, expansión y contacto, evidencia y silencios) y lupa temporal. Reúne 128 registros de lenguas, ramas y familias (incluidas seis lenguas de señas), 67 usos fechados con su fuente, 45 escrituras con su árbol de derivación, las vidas de las lenguas de lo sagrado, las 7828 lenguas habladas de Glottolog 5.4 con su árbol y los hablantes según Wikidata. Incluye una tabla comparativa de 87 lenguas. Cada lengua enlaza los pueblos y reinos del mapa general donde se habló.
@@ -118,6 +118,7 @@ El detalle de cada versión está en [CHANGELOG.md](CHANGELOG.md); la hoja de ru
 
 ### Versiones, de la más reciente a la más antigua
 
+- 5.1.1: El pensamiento de los siglos XIX a XXI: capítulo nuevo con 24 corrientes.
 - 5.1.0: Edición de referencia: alcance congelado; desde ahora, solo correcciones.
 - 5.0.18: Mapa (2 a 4): destinos, épocas y atribución.
 - 5.0.17: Mapa (1): los nombres de la NOAA en castellano.
@@ -421,4 +422,4 @@ El material de terceros conserva su licencia; no todo admite uso comercial. El d
 
 Las ilustraciones de cabecera (`img/secciones/`) las creó el autor con ChatGPT y son de dominio público.
 
-Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 5.1.0 (edición de referencia), 2026. https://concordancia.ernestocisneros.art
+Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 5.1.1 (edición de referencia), 2026. https://concordancia.ernestocisneros.art
