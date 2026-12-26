@@ -97,6 +97,9 @@ for m in _vmt.validar(jl('datos/quimica.json'), RAIZ): mal('química: %s' % m)
 for m in _vmt.validar(jl('datos/estrellas.json'), RAIZ): mal('estrellas: %s' % m)
 for m in _vmt.validar(jl('datos/poblaciones.json'), RAIZ): mal('poblaciones: %s' % m)
 for m in _vmt.validar(jl('datos/medicina.json'), RAIZ): mal('medicina: %s' % m)
+# La curiosidad como puerta (Fase V): estaciones, fichas con etiqueta, mecanismos y chistes
+_spcr = _iu.spec_from_file_location('validar_cr', os.path.join(RAIZ, 'scripts', 'curiosidad', 'validar.py')); _vcr = _iu.module_from_spec(_spcr); _spcr.loader.exec_module(_vcr)
+for m in _vcr.validar(jl('datos/curiosidad/humor.json'), RAIZ): mal('curiosidad: %s' % m)
 # El cuerpo humano (Fase IV): fichas de sistemas y etapas de la vida
 _spcu = _iu.spec_from_file_location('validar_cu', os.path.join(RAIZ, 'scripts', 'cuerpo', 'validar.py')); _vcu = _iu.module_from_spec(_spcu); _spcu.loader.exec_module(_vcu)
 for m in _vcu.validar(jl('datos/cuerpo.json'), RAIZ): mal('cuerpo: %s' % m)

@@ -242,6 +242,7 @@ CC BY 4.0 (obra del proyecto): uso libre, incluso comercial, citando la autoría
 | `datos/lenguas/vocabulario.json` | Vocabularios controlados de los datos de lenguas. |
 | `datos/licencias.json` | Este mismo inventario. |
 | `scripts/` | Código del proyecto. |
+| `datos/curiosidad/humor.json` | La curiosidad como puerta (Fase V): estaciones, fichas con su etiqueta (documentado, hipótesis o debate, sátira, ficción intencional), mecanismos del humor y chistes del taller. Las fuentes citadas conservan su licencia: se resumen, no se copian. |
 | `datos/lugares.json` | Lugares para situar en el mapa los hitos de los capítulos: nombres y coordenadas aproximadas preparados por el proyecto. |
 | `datos/externo/centros.json` | Centros del conocimiento seleccionados en la propuesta de cartografía del autor, con su fuente en cada elemento. |
 | `datos/externo/rutas-comercio.json` | Redes de comercio esquemáticas de la propuesta de cartografía del autor, con su fuente en cada elemento. |

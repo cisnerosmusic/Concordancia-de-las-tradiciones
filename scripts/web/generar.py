@@ -15,7 +15,7 @@ BASE = 'https://concordancia.ernestocisneros.art'
 SITIO = 'Atlas Comparado de las Culturas'
 AUTOR = 'Ernesto Cisneros Cino'
 MESES = {m: i + 1 for i, m in enumerate('enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre'.split())}
-GENERADAS = ['mapa', 'profesores', 'caminos', 'fichas', 'fuentes', 'pensamiento', 'textos', 'palabras', 'acerca', 'buscar', 'lenguas', 'musica', 'arte', 'arquitectura', 'literatura', 'artes', 'ciencia', 'ciencias', 'clima', 'quimica', 'estrellas', 'poblaciones', 'medicina', 'vida', 'tecnologia', 'computacion', 'programacion', 'ia']
+GENERADAS = ['mapa', 'profesores', 'caminos', 'fichas', 'fuentes', 'pensamiento', 'textos', 'palabras', 'acerca', 'buscar', 'lenguas', 'musica', 'arte', 'arquitectura', 'literatura', 'artes', 'ciencia', 'ciencias', 'clima', 'quimica', 'estrellas', 'poblaciones', 'medicina', 'vida', 'tecnologia', 'computacion', 'programacion', 'ia', 'curiosidad']
 
 def leer(p): return open(os.path.join(RAIZ, p), encoding='utf-8').read()
 def jl(p): return json.loads(leer(p))
@@ -1161,6 +1161,61 @@ def _vida():
     SALIDA['vida/index.html'] = t
     PAGINAS.append(('vida/', '0.8'))
 _vida()
+
+# ---------- Fase V: «La curiosidad como puerta» (/curiosidad/humor/), desde datos/curiosidad/humor.json ----------
+# Lo que lleva la etiqueta «fic» (ficción intencional, solo en el Instituto) nunca entra en el buscador, en llms.txt ni en la sorpresa.
+HUM = jl('datos/curiosidad/humor.json')
+HUM_ET = {'doc': 'Documentado', 'hip': 'Hipótesis o debate', 'sat': 'Sátira', 'fic': 'Ficción intencional'}
+HUM_NV = {1: 'Sin conocimientos previos', 2: 'Con algo de contexto', 3: 'Especializado'}
+_HUM_HIT = {}
+def _hum_hito(k, i):
+    if k not in _HUM_HIT: _HUM_HIT[k] = {h['id']: h['t'] for h in jl('datos/%s.json' % k)['hitos']}
+    return _HUM_HIT[k][i]
+def _hum_ficha(f, FU):
+    fu = ''.join('<li>%s (%s). <a href="%s" rel="noopener">%s</a>. %s</li>' % (E(FU[i]['autoria']), E(str(FU[i]['anio'])), E(FU[i]['enlace']), E(FU[i]['titulo']), E(FU[i]['licencia'])) for i in f.get('fu', []))
+    con = ', '.join('<a href="../../%s/#%s">%s</a>' % (k, i, E(_hum_hito(k, i))) for k, i in f.get('con', []))
+    return ('<article class="fi" id="f-%s" data-p="%s"><span class="et et-%s">%s</span> <span class="nv">%s</span><h3>%s</h3><p>%s</p>%s%s%s%s</article>' % (
+        f['id'], ' '.join(f['p']), f['et'], HUM_ET[f['et']], HUM_NV[f['nv']], E(f['t']), E(f['tx']),
+        ('<p class="prueba"><b>Para probar:</b> %s</p>' % E(f['prueba'])) if f.get('prueba') else '',
+        ('<p class="nodem"><b>Lo que no demuestra:</b> %s</p>' % E(f['no'])) if f.get('no') else '',
+        ('<p class="con">En el atlas: %s.</p>' % con) if con else '',
+        ('<details><summary>Fuentes</summary><ol>%s</ol></details>' % fu) if fu else ''))
+def _humor():
+    FU = {f['id']: f for f in HUM['fuentes']}
+    est = '<ul class="estaciones">' + ''.join(
+        '<li class="est %s"><span class="n" aria-hidden="true">%d</span><h3>%s</h3><p class="q">%s</p><p>%s</p>%s<span class="st">%s</span></li>' % (
+            'abierta' if e['estado'] == 'abierta' else 'proxima', e['n'],
+            ('<a href="#%s">%s</a>' % (e['id'], E(e['t']))) if e['estado'] == 'abierta' else E(e['t']), E(e['q']), E(e['sub']),
+            '<p class="ins">Incluirá el Instituto Superior de Complicación de lo Evidente: ficción declarada, en rojo.</p>' if e['id'] == 'lab' else '',
+            'Abierta' if e['estado'] == 'abierta' else 'En preparación') for e in HUM['estaciones']) + '</ul>'
+    sec = []
+    for e in HUM['estaciones']:
+        if e['estado'] != 'abierta': continue
+        fs = [f for f in HUM['fichas'] if f['e'] == e['id'] and f['et'] != 'fic']
+        extra = ''
+        if e['id'] == 'chiste':
+            extra = ('<h3 id="mecanismos" style="margin-top:28px">Diez mecanismos</h3><p class="intro">Pueden coexistir en un mismo chiste. No son una taxonomía cerrada: son herramientas para mirar.</p><ul class="mecs">%s</ul>'
+                     '<h3 id="niveles" style="margin-top:28px">Tres niveles de conocimiento previo</h3><p class="intro">No son niveles de calidad ni de inteligencia: la complejidad de un chiste no mide su gracia ni a quien lo escucha.</p>'
+                     '<ul class="niveles"><li><b>Humor cotidiano:</b> no exige referencias especializadas.</li><li><b>Humor cultural:</b> necesita cierto contexto histórico, artístico o social.</li><li><b>Humor especializado:</b> permite descubrir o poner en práctica conocimientos de una disciplina.</li></ul>'
+                     '<div class="taller" id="taller"><span class="et et-doc" style="color:var(--nar)">Taller</span><h3>Desmonta un chiste</h3><p>Primero el chiste; después, cómo está hecho. Nada se califica ni se guarda.</p>'
+                     '<div class="elige" id="tElige" role="group" aria-label="Elige un chiste"></div><p class="origen" id="tOrigen"></p>'
+                     '<div class="paso"><h4>1. ¿Dónde cambia lo que esperabas?</h4><p>Toca la parte del chiste donde se rompe la expectativa.</p><div class="partes" id="tPartes"></div><p class="res" id="tGiro" aria-live="polite" hidden></p></div>'
+                     '<div class="paso"><h4>2. ¿Qué mecanismos ves?</h4><div class="mchk" id="tMecs"></div><button type="button" class="btn" id="tVer">Comparar con nuestra lectura</button><p class="res" id="tLect" aria-live="polite" hidden></p></div>'
+                     '<div class="paso"><h4>3. Cambia el remate</h4><label for="tRemate">Escribe otro final. ¿Sigue habiendo giro? ¿Qué mecanismo usa ahora?</label><input class="remate" id="tRemate" type="text" autocomplete="off"><p class="vista" id="tVista" aria-live="polite"></p><button type="button" class="btn sec" id="tOtro">Otro chiste</button></div></div>'
+                     ) % ''.join('<li><b>%s</b>%s</li>' % (E(m['n']), E(m['tx'])) for m in HUM['mecanismos'])
+        sec.append('<section id="%s" class="in estacion" aria-labelledby="t-%s"><h2 id="t-%s"><span class="num">%d</span>%s</h2><p class="sub">%s</p><p class="preg">%s</p><p class="intro">%s</p><div class="fichas">%s</div><p class="vacio" hidden>Esta estación todavía no tiene nada para esta puerta. Prueba otra.</p>%s</section>' % (
+            e['id'], e['id'], e['id'], e['n'], E(e['t']), E(e['sub']), E(e['q']), E(e['tx']), ''.join(_hum_ficha(f, FU) for f in fs), extra))
+    datos = json.dumps({'mecanismos': HUM['mecanismos'], 'chistes': HUM['chistes']}, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
+    nf = len([f for f in HUM['fichas'] if f['et'] != 'fic'])
+    t = open(os.path.join(RAIZ, 'scripts', 'web', 'humor.html'), encoding='utf-8').read()
+    t = re.sub(r'<!-- Plantilla.*?-->\n', '', t, flags=re.S)
+    for k, v in (('{{ESTACIONES}}', est), ('{{SECCIONES}}', '\n'.join(sec)), ('{{DATOS}}', datos), ('{{VERPIE}}', 'v' + VERSION), ('{{BASE}}', BASE),
+                 ('{{DESC}}', E(recorta('La curiosidad como puerta, Fase V del atlas: el humor, el absurdo, el error y las paradojas en ocho estaciones, con tres puertas (reírme, entender, experimentar). %d fichas con su etiqueta (documentado, hipótesis o debate, sátira o ficción intencional) y sus fuentes, más el taller «Desmonta un chiste».' % nf)))):
+        t = t.replace(k, v)
+    SALIDA['curiosidad/humor/index.html'] = t
+    PAGINAS.append(('curiosidad/humor/', '0.8'))
+    SALIDA['curiosidad/index.html'] = '<!DOCTYPE html>\n<html lang="es">\n<head>\n<meta charset="utf-8">\n<meta name="robots" content="noindex">\n<title>La curiosidad como puerta · Atlas Comparado de las Culturas</title>\n<link rel="canonical" href="%s/curiosidad/humor/">\n<meta http-equiv="refresh" content="0; url=/curiosidad/humor/">\n</head>\n<body>\n<p><a href="/curiosidad/humor/">La curiosidad como puerta: el humor, el absurdo, el error y las paradojas</a></p>\n</body>\n</html>\n' % BASE
+_humor()
 def _retrato(slug):
     ix = open(os.path.join(RAIZ, 'atlas', 'index.html'), encoding='utf-8').read()
     css = ''.join('<style>%s</style>' % x for x in re.findall(r'<style>(.*?)</style>', ix, re.S))
@@ -1558,6 +1613,8 @@ for x in SAL['temas']:
 for slug_, n_, d_ in (('kariko', 'Katalin Karikó: la ciencia que no se rinde', 'La bioquímica húngara del ARN mensajero: de Kisújszállás al Nobel de 2023, pasando por los rechazos, Drew Weissman y las vacunas de 2020.'),
                       ('joshi', 'Anandibai Joshi, la médica que cruzó el mundo', 'De Kalyan a Filadelfia: casada a los nueve años, se tituló en medicina en 1886, una de las dos primeras médicas de la India.')):
     doc('v', n_, 'La vida · retrato', d_, ['retrato', 'ciencia viva'], 'vida/%s/' % slug_)
+for f_ in HUM['fichas']:  # Fase V: nunca la ficción intencional
+    if f_['et'] != 'fic': doc('u', f_['t'], 'La curiosidad · %s · %s' % ({e['id']: e['t'] for e in HUM['estaciones']}[f_['e']], HUM_ET[f_['et']].lower()), f_['tx'], [], 'curiosidad/humor/#f-' + f_['id'])
 # las lenguas habladas del mundo no van en este índice: el buscador las lee, solo si hace falta, de datos/lenguas/arbol.json y hablantes.json;
 # «g» son los glottocodes que ya tienen página propia en el capítulo, para no repetirlos
 # Índice de palabras de los textos de la Biblioteca (buscar/textos/). El buscador lo consulta después de fichas, capítulos e historias:
@@ -1611,7 +1668,7 @@ SALIDA['buscador.json'] = json.dumps({'v': VERSION, 'd': BUS, 'g': sorted(GC_CAT
 
 BUSCAR_JS = r'''<script>
 (()=>{
-const TIPOS={k:'Caminos',f:'Fichas',r:'En las fichas',s:'Fuentes',e:'Pensamiento',q:'Preguntas',c:'Comparaciones',o:'Biblioteca',w:'Palabras',l:'Lenguas',h:'Lenguas del mundo',t:'Temas',i:'Historias',p:'Protagonistas',b:'Campos y vínculos',x:'Cruces',v:'La vida'};
+const TIPOS={k:'Caminos',f:'Fichas',r:'En las fichas',s:'Fuentes',e:'Pensamiento',q:'Preguntas',c:'Comparaciones',o:'Biblioteca',w:'Palabras',l:'Lenguas',h:'Lenguas del mundo',t:'Temas',i:'Historias',p:'Protagonistas',b:'Campos y vínculos',x:'Cruces',v:'La vida',u:'Curiosidad'};
 const PESO={k:6,f:6,l:12,e:4,s:4,q:3,c:3,o:3,w:3,t:2,r:1,h:1,i:3,p:5,b:3,x:2,v:4};
 const $=s=>document.querySelector(s),inp=$('#q'),out=$('#res'),est=$('#est'),flt=$('#flt');
 // minúsculas, sin tildes ni puntos vocálicos; el resultado conserva la longitud del original para poder resaltar
@@ -1827,6 +1884,11 @@ details.pe .ptx:after{{content:"Ver las áreas ↓";color:var(--lap);font-weight
 .arim{{height:70px;background-size:cover;background-position:right center}}.ar b{{padding:8px 12px 0;font:400 19px Marcellus,Georgia,serif;color:#E8D9B0}}.ar span{{padding:0 12px 10px;color:var(--mute);font-size:15px}}
 .pie{{border-top:1px solid var(--line);padding:22px 0 90px;color:var(--mute);font-size:15px}}.pie a{{color:var(--ink)}}
 .sala{{margin:0 0 34px;color:var(--mute)}}.sala a{{color:#E8D9B0}}
+.curio{{position:relative;display:flex;min-height:240px;margin:0 0 34px;background:#000;border:1px solid #742B21;border-radius:18px;overflow:hidden;text-decoration:none;color:#F3E9DC;transition:border-color .2s}}.curio:hover,.curio:focus-visible{{border-color:#D9733A}}
+.cuim{{position:absolute;right:0;top:0;bottom:0;width:62%;background:url(/img/secciones/humor-p.webp) right center/cover no-repeat}}.cuim:after{{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#000 0%,rgba(0,0,0,.6) 45%,rgba(0,0,0,0) 100%)}}
+.cutx{{position:relative;z-index:1;display:flex;flex-direction:column;gap:6px;padding:22px 24px;max-width:min(560px,100%)}}.cutx small{{color:#D9733A;letter-spacing:.12em;text-transform:uppercase;font-size:13.5px}}.cutx b{{font:400 30px/1.1 Marcellus,Georgia,serif;color:#F6E2BC}}.cutx span{{color:#CDB9A6;font-size:16.5px}}
+.cutx em{{font-style:normal;font-size:15px;color:#F3E9DC;border-left:3px solid #D9733A;padding-left:10px;margin-top:4px}}.cutx em strong{{color:#D9733A}}
+@media (max-width:640px){{.cuim{{width:100%;opacity:.35}}}}
 </style>
 </head>
 <body>
@@ -1849,6 +1911,7 @@ details.pe .ptx:after{{content:"Ver las áreas ↓";color:var(--lap);font-weight
 {_puerta(*_PUERTAS[2])}
 <div class="ps"><b>Sorpréndeme</b><span>Un hito, una ficha o un cruce al azar, de cualquier rincón del atlas.</span><button type="button" id="sorp">Sorpréndeme</button><p id="sorpR" aria-live="polite"></p></div>
 </div>
+<a class="curio" href="/curiosidad/humor/"><span class="cuim" aria-hidden="true"></span><span class="cutx"><small>Una entrada aparte · Fase V</small><b>La curiosidad como puerta</b><span>El humor, el absurdo, el error y las paradojas: la entrada menos académica del atlas. Tres puertas (reírme, entender, experimentar) y ocho estaciones.</span><em><strong>Advertencia:</strong> aquí se juega. Cada contenido dice si es documentado, hipótesis, sátira o ficción; el único rincón que inventa a propósito está señalado en rojo.</em></span></a>
 <p class="sala">¿Ya conoces el atlas? <a href="/atlas/">Entra directo en la sala</a>, donde están todas las secciones. El botón «Índice», abajo a la derecha, te acompaña en todas las páginas.</p>
 </main>
 <footer class="pie"><div class="in">
@@ -2017,6 +2080,7 @@ L = [f'# {SITIO}', '', f'> Atlas en español que compara las culturas del mundo 
      '- ' + md_link('Historia de la inteligencia artificial', 'ia/') + ': %d hitos por zonas del mundo con fecha, certeza y fuentes, %d vínculos y debates y %d campos.' % (len(IAD['hitos']), len(IAD['vinculos']), len(IAD.get('ramas', []))),
      '- ' + md_link('La vida, el cuerpo y la medicina (Fase IV)', 'vida/') + ': página interactiva de la historia de la medicina, del cuerpo humano (ocho sistemas, con sus cifras, su evolución, su química y su física) y de las etapas de la vida, de la fecundación a la muerte; «Entender la salud» (evidencia, riesgos, salud pública, prevención, cultura de la salud y primeros auxilios); retratos de científicas.',
      '- ' + md_link('Historia de la medicina', 'medicina/') + ': %d hitos por zonas del mundo con fecha, certeza y fuentes, %d vínculos entre tradiciones y %d campos. Explica, no prescribe.' % (len(MED['hitos']), len(MED['vinculos']), len(MED.get('ramas', []))),
+     '- ' + md_link('La curiosidad como puerta (Fase V)', 'curiosidad/humor/') + ': el humor, el absurdo, el error y las paradojas en ocho estaciones (abiertas: %s), con tres puertas de entrada; %d fichas etiquetadas como documentado, hipótesis o debate, sátira o ficción intencional, con sus fuentes, y el taller «Desmonta un chiste». Es la única parte del atlas con reglas propias: solo su Instituto inventa a propósito, y lo inventado no se recoge aquí.' % (', '.join('«%s»' % e['t'] for e in HUM['estaciones'] if e['estado'] == 'abierta'), len([f for f in HUM['fichas'] if f['et'] != 'fic'])),
      '- ' + md_link('Cruces entre disciplinas', 'datos/cruces.json') + ': %d cruces que unen hitos de matemáticas, dinero, música, arte, arquitectura, ciencias, el mapa, el mundo moderno y otras secciones, cada uno con su tipo y sus fuentes.' % len(jl('datos/cruces.json')['cruces']),
      '- ' + md_link('Acerca', 'acerca/') + ': método, autor, cómo citar y licencias.', '', '## Fichas', '']
 for k, n in FAM:

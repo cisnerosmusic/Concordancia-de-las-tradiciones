@@ -156,6 +156,7 @@ ARCHIVOS={
 }
 for _r in ('norteamerica','mesoamerica','sudamerica','africa','eurasia','papunesia','australia'):
     ARCHIVOS['datos/lenguas/habladas/%s.json'%_r]=('cc-by','Lenguas habladas (%s) según Glottolog 5.4 (Hammarström, Forkel, Haspelmath y Bank; CLDF v5.4, CC BY 4.0): nombre, rama, punto de referencia, estado de peligro y años de documentación. Selección, agrupación por ramas y traducción de nombres, del proyecto. Generado por scripts/lenguas/habladas.py.'%_r)
+ARCHIVOS['datos/curiosidad/humor.json']=('proyecto','La curiosidad como puerta (Fase V): estaciones, fichas con su etiqueta (documentado, hipótesis o debate, sátira, ficción intencional), mecanismos del humor y chistes del taller. Las fuentes citadas conservan su licencia: se resumen, no se copian.')
 ARCHIVOS['datos/lugares.json']=('proyecto','Lugares para situar en el mapa los hitos de los capítulos: nombres y coordenadas aproximadas preparados por el proyecto.')
 ARCHIVOS['datos/externo/cliopatria/']=('cc-by','Fronteras históricas de Cliopatria alineado v1.2 (Bennett, Mutch et al. 2025; GIS Center, UC Merced Library 2026), CC BY 4.0, simplificadas para el mapa.')
 ARCHIVOS['datos/externo/paises-natural-earth.json']=('dp','Países de Natural Earth (Admin 0, 1:110m), dominio público, proyectados.')

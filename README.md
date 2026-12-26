@@ -2,7 +2,7 @@
 
 *Un estudio histórico de las semejanzas, diferencias y conexiones entre las tradiciones humanas*
 
-**Versión 4.0.52 · borrador en verificación · 25 de diciembre de 2026**
+**Versión 5.0.0 · borrador en verificación · 25 de diciembre de 2026**
 
 Consulta en línea: **https://concordancia.ernestocisneros.art**
 
@@ -22,7 +22,7 @@ A partir de la versión 1.0 el atlas se amplía por fases (plan en [docs/hoja-de
 
 ## Qué hay en el sitio
 
-Cifras contadas en los archivos de datos de la versión 4.0.52 (25 de diciembre de 2026).
+Cifras contadas en los archivos de datos de la versión 5.0.0 (25 de diciembre de 2026).
 
 **El núcleo del atlas (versiones 0.1 a 0.9)**
 
@@ -67,6 +67,10 @@ Cifras contadas en los archivos de datos de la versión 4.0.52 (25 de diciembre 
 - **Entender la salud**: dieciocho fichas en cinco bloques (cómo se sabe que algo funciona; riesgos, pruebas y probabilidades; salud pública y prevención; la cultura de la salud; primeros auxilios) y cuatro simulaciones (falsos positivos, riesgo relativo y absoluto, inmunidad de grupo y el azar en un ensayo pequeño) (`datos/salud.json`). Herramientas para entender, sin recomendaciones personales.
 - **Los caminos de las poblaciones** (tema transversal, 4.0.31): 29 hitos de 8 zonas, 8 vínculos y debates, 6 campos y 3 fichas (qué dice el ADN y qué no, cómo se fecha una mezcla, genes, lenguas y creencias como tres mapas distintos), con 11 cruces hacia las lenguas, el mapa y los orishas. Basado en el atlas genético de 2014 (Hellenthal y otros) y en estudios regionales posteriores. Habla de poblaciones y ascendencias, nunca de razas.
 
+**La curiosidad como puerta (Fase V)**, en la página `curiosidad/humor/`, con entrada propia en la portada
+
+- **El humor, el absurdo, el error y las paradojas**: ocho estaciones con tres puertas de entrada (reírme, entender, experimentar). Cada contenido lleva su etiqueta escrita: documentado, hipótesis o debate, sátira o ficción intencional (`datos/curiosidad/humor.json`, plan en [docs/fase-v.md](docs/fase-v.md)). Abiertas en la 5.0.0: «El animal que ríe» (la biología y la evolución de la risa) y «Anatomía de un chiste» (teorías, mecanismos y el taller «Desmonta un chiste»).
+
 **Lo que une todo**
 
 - **Cruces entre disciplinas**: 175 cruces, con 293 fuentes, entre las matemáticas, el dinero, la música, el arte, la arquitectura, las ciencias, la tecnología, la computación, la programación, la IA, el mapa, el mundo moderno y otras secciones (`datos/cruces.json`).
@@ -84,7 +88,7 @@ El detalle de cada versión está en [CHANGELOG.md](CHANGELOG.md); la hoja de ru
 | Fase II | 2.0.0 a 2.0.18 | Cerrada con un primer lote en cada capítulo; abierta a ampliaciones (en la 4.0.48 se suma la «Historia de la literatura») | Las artes: música, arte, arquitectura y literatura. |
 | Fase III | 3.0.0 a 3.0.23 | Cerrada con un primer lote en cada capítulo; abierta a ampliaciones (en la 4.0.20 se suma «El clima y la Tierra»; en la 4.0.25, la «Historia de la química y de los elementos»; en la 4.0.26, «Las estrellas y el origen de los átomos») | Las ciencias: ciencias, tecnología, computación, lenguajes de programación, inteligencia artificial y clima. |
 | Fase IV | 4.0.0 a 4.0.52 | Cerrada con un primer lote; abierta a ampliaciones y pendiente de revisión por profesionales | La vida: la historia de la medicina, el cuerpo humano, «Entender la salud» y «Los caminos de las poblaciones», que se explican y no se prescriben; también la navegación nueva y el mapa general. |
-| Fase V | 5.0 | Siguiente: la propuesta del autor se discute antes de empezar | La curiosidad como puerta: humor, leyes insólitas, el error, paradojas y un laboratorio. |
+| Fase V | 5.0.0 en adelante | En curso (plan en docs/fase-v.md) | La curiosidad como puerta: ocho estaciones sobre el humor, el absurdo, el error y las paradojas, en /curiosidad/humor/. |
 
 ### Pendiente
 
@@ -114,6 +118,7 @@ El detalle de cada versión está en [CHANGELOG.md](CHANGELOG.md); la hoja de ru
 
 ### Versiones, de la más reciente a la más antigua
 
+- 5.0.0: Fase V: la curiosidad como puerta, con las estaciones de la risa y del chiste.
 - 4.0.52: Revisión de cierre de la Fase IV.
 - 4.0.51: Literatura: poder y resistencia, el lector, la ficción como laboratorio del pensamiento y un laboratorio literario.
 - 4.0.50: Ensayo «La textura escondida», en la Historia de la literatura.
@@ -397,4 +402,4 @@ El material de terceros conserva su licencia; no todo admite uso comercial. El d
 
 Las ilustraciones de cabecera (`img/secciones/`) las creó el autor con ChatGPT y son de dominio público.
 
-Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 4.0.52 (borrador), 2026. https://concordancia.ernestocisneros.art
+Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 5.0.0 (borrador), 2026. https://concordancia.ernestocisneros.art

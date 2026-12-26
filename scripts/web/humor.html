@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Plantilla de la página «La curiosidad como puerta» (Fase V). La edita una persona; scripts/web/generar.py la copia a
+     curiosidad/humor/index.html y le añade las estaciones, las fichas y los datos del taller desde datos/curiosidad/humor.json. -->
+<title>La curiosidad como puerta: el humor, el absurdo, el error y las paradojas · Atlas Comparado de las Culturas</title>
+<meta name="description" content="{{DESC}}">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="author" content="Ernesto Cisneros Cino">
+<link rel="canonical" href="{{BASE}}/curiosidad/humor/">
+<link rel="alternate" hreflang="es" href="{{BASE}}/curiosidad/humor/">
+<link rel="alternate" hreflang="x-default" href="{{BASE}}/curiosidad/humor/">
+<link rel="alternate" type="text/markdown" title="Resumen para modelos de lenguaje" href="{{BASE}}/llms.txt">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta name="theme-color" content="#000000">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Atlas Comparado de las Culturas">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="La curiosidad como puerta: el humor, el absurdo, el error y las paradojas">
+<meta property="og:description" content="{{DESC}}">
+<meta property="og:url" content="{{BASE}}/curiosidad/humor/">
+<meta property="og:image" content="{{BASE}}/img/secciones/humor.webp">
+<meta property="og:image:width" content="1600">
+<meta property="og:image:height" content="900">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "La curiosidad como puerta: el humor, el absurdo, el error y las paradojas", "description": "Fase V del Atlas Comparado de las Culturas: ocho estaciones sobre la risa, el humor, las leyes insólitas, el error y las paradojas, con cada contenido etiquetado como documentado, hipótesis o debate, sátira o ficción intencional.", "url": "{{BASE}}/curiosidad/humor/", "inLanguage": "es", "isPartOf": {"@type": "WebSite", "name": "Atlas Comparado de las Culturas", "url": "{{BASE}}/"}, "author": {"@type": "Person", "name": "Ernesto Cisneros Cino"}}</script>
+<link rel="preload" href="../../fonts/spectral-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../fonts/marcellus-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../fonts/tipografias.css">
+<style>
+/* Paleta de la Fase V (aproximada en el plan; ajustada para el contraste): casi negro cálido, granate, naranja quemado y oro viejo.
+   El texto corrido va en crema; el granate solo como superficie. */
+:root{color-scheme:dark;--negro:#000;--bg:#21120F;--card:#2C1813;--line:#4A2A22;--ink:#F3E9DC;--mute:#CDB9A6;--oro:#E3B86C;--nar:#D9733A;--gra:#742B21;--rojo:#FF8A7A;--rojob:#E5484D;
+--doc:#9FD3A0;--hip:#E3B86C;--sat:#8EC5FF;--fic:#FF8A7A}
+*{box-sizing:border-box}
+html{background:var(--negro)}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.6 Spectral,Georgia,serif}
+a{color:var(--oro)}a:hover{color:#F2CE8C}
+:focus-visible{outline:3px solid var(--nar);outline-offset:3px}
+.salta{position:absolute;left:-9999px}.salta:focus{left:12px;top:12px;background:var(--oro);color:var(--bg);padding:8px 12px;z-index:9}
+.in{max-width:1120px;margin:0 auto;padding:0 22px}
+h1,h2,h3{font-family:Marcellus,Georgia,serif;font-weight:400;color:#F6E2BC}
+/* el umbral: lo primero que se ve es el negro */
+.umbral{position:relative;background:var(--negro);min-height:min(92vh,760px);display:flex;align-items:flex-end;overflow:hidden}
+.umbral img{position:absolute;right:0;top:0;height:100%;width:auto;max-width:none;object-fit:cover;opacity:0;animation:aparece 2.4s ease .3s forwards}
+.umbral:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#000 0%,rgba(0,0,0,.92) 34%,rgba(0,0,0,.25) 62%,rgba(0,0,0,0) 80%),linear-gradient(0deg,var(--bg) 0%,rgba(33,18,15,0) 26%)}
+@keyframes aparece{to{opacity:1}}
+.umbral .in{position:relative;z-index:1;width:100%;padding-bottom:42px}
+.migas{font-size:15px;color:var(--mute);margin:0 0 18px}.migas a{color:var(--mute)}
+.kick{font-size:15px;letter-spacing:.14em;text-transform:uppercase;color:var(--nar);margin:0 0 10px}
+.umbral h1{font-size:clamp(36px,6vw,66px);line-height:1.04;margin:0 0 14px;max-width:11.5em}
+.lema{font-style:italic;font-size:clamp(18px,2.2vw,22px);color:var(--mute);max-width:30em;margin:0 0 22px}
+.aviso{max-width:40em;border:1px solid var(--nar);border-left:6px solid var(--nar);background:rgba(33,18,15,.86);border-radius:12px;padding:14px 18px;font-size:16.5px;margin:0}
+.aviso b{color:var(--nar)}.aviso .rj{color:var(--rojo);font-weight:600}
+.ver{font-size:14px;color:var(--mute);margin:12px 0 0}
+section{padding:44px 0 6px}
+h2{font-size:clamp(28px,4vw,40px);margin:0 0 10px;line-height:1.15}
+.num{color:var(--nar);margin-right:.3em}
+.sub{color:var(--mute);margin:0 0 6px;font-size:17px}
+.preg{font-family:Marcellus,Georgia,serif;font-size:clamp(21px,2.6vw,27px);color:var(--oro);margin:14px 0 12px;max-width:30em}
+.intro{max-width:46em}
+/* puertas */
+.puertas{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin:16px 0 10px}
+.puerta{font:inherit;color:var(--ink);text-align:left;background:var(--card);border:2px solid var(--line);border-radius:16px;padding:16px 18px;cursor:pointer;min-height:96px;display:flex;flex-direction:column;gap:4px;transition:border-color .2s,transform .2s}
+.puerta b{font:400 24px/1.15 Marcellus,Georgia,serif;color:#F6E2BC}.puerta span{color:var(--mute);font-size:16px}
+.puerta:hover{border-color:var(--oro);transform:translateY(-2px)}
+.puerta[aria-pressed="true"]{border-color:var(--nar);background:var(--gra)}
+.puerta[aria-pressed="true"] span{color:var(--ink)}
+.todo{font:600 16px Spectral,Georgia,serif;background:none;border:1px solid var(--line);color:var(--mute);border-radius:999px;padding:8px 16px;cursor:pointer;min-height:44px}
+.todo[aria-pressed="true"]{border-color:var(--oro);color:var(--ink)}
+.etqs{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px;margin:18px 0 0;padding:0;list-style:none}
+.etqs li{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 14px;font-size:15.5px;color:var(--mute)}
+/* etiquetas: siempre con texto, nunca solo color */
+.et{display:inline-block;font:700 12.5px/1 Spectral,Georgia,serif;letter-spacing:.1em;text-transform:uppercase;border:1.5px solid currentColor;border-radius:6px;padding:5px 8px;margin:0 8px 6px 0}
+.et-doc{color:var(--doc)}.et-hip{color:var(--hip)}.et-sat{color:var(--sat)}.et-fic{color:var(--fic)}
+/* estaciones */
+.estaciones{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px;margin:16px 0 0;padding:0;list-style:none}
+.est{position:relative;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px 18px;display:flex;flex-direction:column;gap:6px}
+.est .n{font:400 40px/1 Marcellus,Georgia,serif;color:var(--nar)}
+.est h3{font-size:22px;margin:0;line-height:1.2}.est h3 a{color:#F6E2BC;text-decoration:none}.est h3 a:after{content:"";position:absolute;inset:0;border-radius:16px}
+.est h3 a:hover{text-decoration:underline}
+.est p{margin:0;font-size:16px;color:var(--mute)}.est .q{font-style:italic;color:var(--ink)}
+.est .st{align-self:flex-start;font-size:13px;letter-spacing:.08em;text-transform:uppercase;border-radius:999px;padding:3px 10px;border:1px solid var(--line);color:var(--mute)}
+.est.abierta{border-color:var(--gra)}.est.abierta .st{border-color:var(--nar);color:var(--nar)}
+.est.abierta:hover{border-color:var(--oro)}
+.est .ins{color:var(--rojo);font-size:15px}
+/* fichas */
+.fichas{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:16px;margin:20px 0 0}
+.fi{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px}
+.fi[hidden]{display:none}
+.fi h3{font-size:23px;margin:4px 0 8px;line-height:1.2}
+.fi p{margin:0 0 10px}
+.fi .nv{display:block;font-size:13.5px;color:var(--mute);margin:0 0 2px}
+.fi .nodem{border-left:3px solid var(--oro);padding-left:12px;font-size:16.5px;color:var(--mute)}
+.fi .prueba{border-left:3px solid var(--nar);padding-left:12px;font-size:16.5px}
+.fi .con{font-size:16px;color:var(--mute)}
+.fi details{font-size:15px;color:var(--mute);margin-top:6px}.fi summary{cursor:pointer;color:var(--oro);min-height:24px}
+.fi ol{margin:8px 0 0;padding-left:1.3em}.fi li{margin:4px 0}
+.vacio{color:var(--mute);font-style:italic;margin:16px 0 0}
+/* mecanismos y niveles */
+.mecs{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:10px;margin:14px 0 0;padding:0;list-style:none}
+.mecs li{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 14px;font-size:16px}.mecs b{color:var(--oro);display:block;font-weight:600}
+.niveles{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px;margin:14px 0 0;padding:0;list-style:none}
+.niveles li{border:1px solid var(--line);border-radius:12px;padding:10px 14px;font-size:16px;color:var(--mute)}.niveles b{color:var(--ink)}
+/* taller */
+.taller{margin:26px 0 0;background:var(--card);border:2px solid var(--gra);border-radius:18px;padding:20px 22px}
+.taller[hidden]{display:none}
+.taller h3{font-size:27px;margin:0 0 6px}
+.elige{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.elige button,.btn{font:600 16px Spectral,Georgia,serif;min-height:44px;border-radius:999px;padding:8px 16px;cursor:pointer}
+.elige button{background:none;color:var(--ink);border:1px solid var(--line)}.elige button[aria-pressed="true"]{border-color:var(--nar);background:var(--gra)}
+.btn{background:var(--nar);color:#1A0D0B;border:0}.btn.sec{background:none;color:var(--oro);border:1px solid var(--oro)}
+.origen{font-size:15px;color:var(--mute);margin:0 0 12px}
+.paso{border-top:1px solid var(--line);padding:14px 0 4px}.paso h4{font:400 20px Marcellus,Georgia,serif;color:#F6E2BC;margin:0 0 8px}
+.partes{display:flex;flex-wrap:wrap;gap:8px}
+.partes button{font:inherit;font-size:19px;text-align:left;color:var(--ink);background:var(--bg);border:1px dashed var(--line);border-radius:10px;padding:8px 12px;cursor:pointer;min-height:44px}
+.partes button:hover{border-color:var(--oro)}.partes button[aria-pressed="true"]{border-style:solid;border-color:var(--nar)}
+.partes button.giro{box-shadow:inset 0 -3px 0 var(--oro)}
+.mchk{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:6px 14px;margin:6px 0 12px}
+.mchk label{display:flex;gap:8px;align-items:center;min-height:32px;cursor:pointer}
+.mchk input{width:20px;height:20px;accent-color:var(--nar)}
+.mchk label.atlas span{color:var(--oro);font-weight:600}
+.res{margin:10px 0 4px;padding:10px 14px;border-left:3px solid var(--oro);background:rgba(0,0,0,.18);border-radius:0 10px 10px 0}
+.res[hidden]{display:none}
+.remate{display:block;width:100%;font:inherit;font-size:18px;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:6px 0 10px}
+.vista{font-size:20px;font-style:italic;margin:6px 0 8px}
+footer{margin:56px 0 0;border-top:1px solid var(--line);padding:22px 0 96px;color:var(--mute);font-size:15px}
+footer a{color:var(--ink)}
+@media (max-width:760px){.umbral{min-height:auto;display:block}.umbral img{position:relative;width:100%;height:auto}.umbral:after{background:linear-gradient(0deg,var(--negro) 0%,rgba(0,0,0,0) 40%)}.umbral .in{padding-top:6px}}
+@media (prefers-reduced-motion:reduce){.umbral img{animation:none;opacity:1}.puerta,.est{transition:none}.puerta:hover{transform:none}}
+</style>
+</head>
+<body>
+<a class="salta" href="#puertas">Saltar a las puertas</a>
+<header class="umbral">
+<img src="../../img/secciones/humor.webp" width="1600" height="900" alt="Un bufón pensativo, con la mano en la barbilla, vestido con un traje de retazos que llevan un crucigrama, un tablero de ajedrez, fórmulas matemáticas, una tabla periódica, cuadrados numéricos y una esfera armilar." decoding="async" fetchpriority="high">
+<div class="in">
+<p class="migas"><a href="../../">Atlas Comparado de las Culturas</a> › La curiosidad como puerta</p>
+<p class="kick">Fase V del atlas · La curiosidad como puerta</p>
+<h1>El humor, el absurdo, el error y las paradojas</h1>
+<p class="lema">Una exploración del humor, el absurdo, el error y las trampas de nuestra propia inteligencia.</p>
+<p class="aviso" role="note"><b>Advertencia.</b> Esta entrada es distinta del resto del atlas: aquí se juega. Cada contenido lleva una etiqueta escrita (documentado, hipótesis o debate, sátira o ficción intencional) y los hechos tienen sus fuentes. Hay un solo rincón donde el atlas inventa a propósito, el Instituto Superior de Complicación de lo Evidente, y está <span class="rj">señalado siempre en rojo</span>.</p>
+<p class="ver">{{VERPIE}} · borrador en verificación</p>
+</div>
+</header>
+<main>
+<section id="puertas" class="in" aria-labelledby="tpuertas">
+<h2 id="tpuertas">Elige tu puerta</h2>
+<p class="intro">Las tres llevan a los mismos saberes desde una disposición distinta. No hay orden obligatorio ni examen: puedes cambiar de puerta cuando quieras.</p>
+<div class="puertas" role="group" aria-label="Puertas de entrada">
+<button type="button" class="puerta" data-puerta="reir" aria-pressed="false"><b>Quiero reírme</b><span>Lo sorprendente, lo absurdo, lo que hace gracia.</span></button>
+<button type="button" class="puerta" data-puerta="entender" aria-pressed="false"><b>Quiero entender</b><span>Cómo funciona, qué se sabe y qué se discute.</span></button>
+<button type="button" class="puerta" data-puerta="experimentar" aria-pressed="false"><b>Quiero experimentar</b><span>Probar, tocar, desmontar y equivocarse.</span></button>
+</div>
+<button type="button" class="todo" data-puerta="" aria-pressed="true">Ver todo</button>
+<ul class="etqs" aria-label="Qué significa cada etiqueta">
+<li><span class="et et-doc">Documentado</span> Hechos comprobables, con sus fuentes a la vista.</li>
+<li><span class="et et-hip">Hipótesis o debate</span> Explicaciones, interpretaciones o problemas no resueltos.</li>
+<li><span class="et et-sat">Sátira</span> Obras o afirmaciones deliberadamente humorísticas.</li>
+<li><span class="et et-fic">Ficción intencional</span> Invenciones del atlas, sin pretensión de verdad. Solo en el Instituto.</li>
+</ul>
+</section>
+<section id="estaciones" class="in" aria-labelledby="testaciones">
+<h2 id="testaciones">Ocho estaciones</h2>
+<p class="intro">Aquí no hay líneas del tiempo: hay preguntas. Las estaciones se abren de una en una.</p>
+{{ESTACIONES}}
+</section>
+{{SECCIONES}}
+</main>
+<footer><div class="in">Atlas Comparado de las Culturas · La curiosidad como puerta (Fase V) · {{VERPIE}} · © 2026 Ernesto Cisneros Cino · <a href="https://creativecommons.org/licenses/by/4.0/deed.es" rel="license">CC BY 4.0</a> (obra del proyecto; las fuentes citadas conservan su licencia) · <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones">Repositorio</a> · <a href="../../">Volver al atlas</a></div></footer>
+<script type="application/json" id="humorDatos">{{DATOS}}</script>
+<script>
+(function(){
+'use strict';
+var $=function(i){return document.getElementById(i)};
+var D=JSON.parse($('humorDatos').textContent),MEC={};D.mecanismos.forEach(function(m){MEC[m.id]=m});
+/* ---------- las puertas: filtran las fichas y el taller sin recargar; la elección vive en la dirección (?puerta=) ---------- */
+var BOT=[].slice.call(document.querySelectorAll('[data-puerta]'));
+function puerta(p){
+ BOT.forEach(function(b){b.setAttribute('aria-pressed',String(b.getAttribute('data-puerta')===p))});
+ [].forEach.call(document.querySelectorAll('.fi'),function(f){f.hidden=!!p&&(' '+f.getAttribute('data-p')+' ').indexOf(' '+p+' ')<0});
+ var t=$('taller');if(t)t.hidden=!!p&&p!=='experimentar';
+ [].forEach.call(document.querySelectorAll('section.estacion'),function(s){
+  var vis=s.querySelectorAll('.fi:not([hidden])').length+(s.querySelector('.taller:not([hidden])')?1:0),v=s.querySelector('.vacio');
+  if(v)v.hidden=vis>0;});
+ try{var u=new URL(location.href);if(p)u.searchParams.set('puerta',p);else u.searchParams.delete('puerta');history.replaceState(null,'',u)}catch(e){}
+}
+BOT.forEach(function(b){b.addEventListener('click',function(){puerta(b.getAttribute('data-puerta'))})});
+try{var p0=new URL(location.href).searchParams.get('puerta');if(p0&&/^(reir|entender|experimentar)$/.test(p0))puerta(p0)}catch(e){}
+/* ---------- el taller «Desmonta un chiste»: nada se califica ni se guarda ---------- */
+if(!$('taller'))return;
+var cur=0,elegida=-1;
+function esc(t){return String(t).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+var el=$('tElige');
+D.chistes.forEach(function(c,i){var b=document.createElement('button');b.type='button';b.textContent='Chiste '+(i+1);b.setAttribute('aria-pressed','false');b.addEventListener('click',function(){carga(i)});el.appendChild(b)});
+var mc=$('tMecs');
+D.mecanismos.forEach(function(m){var l=document.createElement('label');l.title=m.tx;l.innerHTML='<input type="checkbox" value="'+m.id+'"><span>'+esc(m.n)+'</span>';mc.appendChild(l)});
+function carga(i){
+ cur=i;elegida=-1;var c=D.chistes[i];
+ [].forEach.call(el.children,function(b,j){b.setAttribute('aria-pressed',String(j===i))});
+ $('tOrigen').textContent=c.origen==='popular'?'Chiste popular, de autor desconocido: circulan muchas variantes.':'Escrito para el atlas. Puede parecerse a otros que circulan: el humor se repite.';
+ var pa=$('tPartes');pa.innerHTML='';
+ c.partes.forEach(function(t,j){var b=document.createElement('button');b.type='button';b.textContent=t;b.setAttribute('aria-pressed','false');b.addEventListener('click',function(){giro(j)});pa.appendChild(b)});
+ $('tGiro').hidden=true;$('tLect').hidden=true;
+ [].forEach.call(mc.querySelectorAll('label'),function(l){l.classList.remove('atlas');l.querySelector('input').checked=false});
+ $('tRemate').value=c.partes[c.partes.length-1];vista();
+}
+function giro(j){
+ elegida=j;var c=D.chistes[cur],bs=$('tPartes').children;
+ [].forEach.call(bs,function(b,k){b.setAttribute('aria-pressed',String(k===j));b.classList.toggle('giro',k===c.giro)});
+ var r=$('tGiro');r.hidden=false;
+ r.innerHTML='En nuestra lectura, el giro está en «'+esc(c.partes[c.giro])+'». '+(j===c.giro?'Coincidimos.':(j===0?'La primera parte suele preparar la expectativa: el giro viene después. Aun así, cada cual oye un chiste a su manera.':'Lo oíste en otro punto: los chistes admiten más de una lectura.'));
+}
+$('tVer').addEventListener('click',function(){
+ var c=D.chistes[cur],sel=[].slice.call(mc.querySelectorAll('input:checked')).map(function(x){return x.value});
+ [].forEach.call(mc.querySelectorAll('label'),function(l){l.classList.toggle('atlas',c.mec.indexOf(l.querySelector('input').value)>=0)});
+ var com=c.mec.filter(function(m){return sel.indexOf(m)>=0}).length;
+ var r=$('tLect');r.hidden=false;
+ r.innerHTML='<b>Nuestra lectura:</b> '+c.mec.map(function(m){return esc(MEC[m].n)}).join(', ')+' (en oro en la lista). '+esc(c.lectura)+(sel.length?' Coincides en '+com+' de '+c.mec.length+'; lo que marcaste de más también puede estar ahí: no hay una sola respuesta.':'');
+});
+function vista(){var c=D.chistes[cur];$('tVista').textContent=c.partes.slice(0,-1).concat([$('tRemate').value||'…']).join(' ')}
+$('tRemate').addEventListener('input',vista);
+$('tOtro').addEventListener('click',function(){carga((cur+1)%D.chistes.length);$('tPartes').firstChild.focus()});
+carga(0);
+})();
+</script>
+</body>
+</html>

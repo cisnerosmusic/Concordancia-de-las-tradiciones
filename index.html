@@ -62,6 +62,11 @@ details.pe .ptx:after{content:"Ver las áreas ↓";color:var(--lap);font-weight:
 .arim{height:70px;background-size:cover;background-position:right center}.ar b{padding:8px 12px 0;font:400 19px Marcellus,Georgia,serif;color:#E8D9B0}.ar span{padding:0 12px 10px;color:var(--mute);font-size:15px}
 .pie{border-top:1px solid var(--line);padding:22px 0 90px;color:var(--mute);font-size:15px}.pie a{color:var(--ink)}
 .sala{margin:0 0 34px;color:var(--mute)}.sala a{color:#E8D9B0}
+.curio{position:relative;display:flex;min-height:240px;margin:0 0 34px;background:#000;border:1px solid #742B21;border-radius:18px;overflow:hidden;text-decoration:none;color:#F3E9DC;transition:border-color .2s}.curio:hover,.curio:focus-visible{border-color:#D9733A}
+.cuim{position:absolute;right:0;top:0;bottom:0;width:62%;background:url(/img/secciones/humor-p.webp) right center/cover no-repeat}.cuim:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#000 0%,rgba(0,0,0,.6) 45%,rgba(0,0,0,0) 100%)}
+.cutx{position:relative;z-index:1;display:flex;flex-direction:column;gap:6px;padding:22px 24px;max-width:min(560px,100%)}.cutx small{color:#D9733A;letter-spacing:.12em;text-transform:uppercase;font-size:13.5px}.cutx b{font:400 30px/1.1 Marcellus,Georgia,serif;color:#F6E2BC}.cutx span{color:#CDB9A6;font-size:16.5px}
+.cutx em{font-style:normal;font-size:15px;color:#F3E9DC;border-left:3px solid #D9733A;padding-left:10px;margin-top:4px}.cutx em strong{color:#D9733A}
+@media (max-width:640px){.cuim{width:100%;opacity:.35}}
 </style>
 </head>
 <body>
@@ -84,10 +89,11 @@ details.pe .ptx:after{content:"Ver las áreas ↓";color:var(--lap);font-weight:
 <a class="pt" href="/profesores/"><span class="ptim" style="background-image:url(/img/secciones/biblioteca.webp)" aria-hidden="true"></span><span class="ptx"><b>Soy profesor</b><span>Cómo está hecho el atlas, qué es fiable, qué se discute y cómo usarlo en clase.</span></span></a>
 <div class="ps"><b>Sorpréndeme</b><span>Un hito, una ficha o un cruce al azar, de cualquier rincón del atlas.</span><button type="button" id="sorp">Sorpréndeme</button><p id="sorpR" aria-live="polite"></p></div>
 </div>
+<a class="curio" href="/curiosidad/humor/"><span class="cuim" aria-hidden="true"></span><span class="cutx"><small>Una entrada aparte · Fase V</small><b>La curiosidad como puerta</b><span>El humor, el absurdo, el error y las paradojas: la entrada menos académica del atlas. Tres puertas (reírme, entender, experimentar) y ocho estaciones.</span><em><strong>Advertencia:</strong> aquí se juega. Cada contenido dice si es documentado, hipótesis, sátira o ficción; el único rincón que inventa a propósito está señalado en rojo.</em></span></a>
 <p class="sala">¿Ya conoces el atlas? <a href="/atlas/">Entra directo en la sala</a>, donde están todas las secciones. El botón «Índice», abajo a la derecha, te acompaña en todas las páginas.</p>
 </main>
 <footer class="pie"><div class="in">
-<p>Atlas Comparado de las Culturas · v4.0.52 · borrador en verificación · actualizado el <time datetime="2026-12-25">25 de diciembre de 2026</time></p>
+<p>Atlas Comparado de las Culturas · v5.0.0 · borrador en verificación · actualizado el <time datetime="2026-12-25">25 de diciembre de 2026</time></p>
 <p>© 2026 <a href="/acerca/">Ernesto Cisneros Cino</a> · <a href="/acerca/">Acerca del atlas</a> · <a href="/profesores/">Para profesores</a> · <a href="https://creativecommons.org/licenses/by/4.0/deed.es" rel="license">CC BY 4.0</a> (obra del proyecto)</p>
 </div></footer>
 <script>
@@ -97,10 +103,10 @@ details.pe .ptx:after{content:"Ver las áreas ↓";color:var(--lap);font-weight:
    a.onclick=function(e){e.preventDefault();try{localStorage.setItem('atlas:volver',JSON.stringify({u:u.u,y:u.y||0}))}catch(x){}location.href=u.u};s.appendChild(a);s.style.display='block'}}catch(e){}
  var D=null,b=document.getElementById('sorp'),r=document.getElementById('sorpR');
  function uno(){var x=D[Math.floor(Math.random()*D.length)];r.innerHTML='';var t=document.createElement('a');t.href=x.u;t.textContent=x.t;var c=document.createElement('span');c.textContent=' · '+x.c;var p=document.createElement('span');p.style.display='block';p.textContent=x.x;r.appendChild(t);r.appendChild(c);r.appendChild(p);b.textContent='Otra sorpresa'}
- b.addEventListener('click',function(){if(D)return uno();b.disabled=true;fetch('/sorpresa.json?v=4.0.52').then(function(x){return x.json()}).then(function(j){D=j.d;b.disabled=false;uno()}).catch(function(){b.disabled=false;r.textContent='No se pudo cargar la sorpresa. Prueba otra vez.'})});
+ b.addEventListener('click',function(){if(D)return uno();b.disabled=true;fetch('/sorpresa.json?v=5.0.0').then(function(x){return x.json()}).then(function(j){D=j.d;b.disabled=false;uno()}).catch(function(){b.disabled=false;r.textContent='No se pudo cargar la sorpresa. Prueba otra vez.'})});
 })();
 </script>
-<script src="/js/guia.js?v=4.0.52" defer></script>
+<script src="/js/guia.js?v=5.0.0" defer></script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "961d1e8ab376412c997d12e5f0a0f6d7"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>

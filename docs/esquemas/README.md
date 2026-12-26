@@ -8,6 +8,7 @@ Para agentes y colaboradores que quieran proponer datos nuevos sin clonar el rep
 | [tema-transversal.schema.json](tema-transversal.schema.json) | `datos/matematicas.json`, `datos/dinero.json` | `scripts/matematicas/validar.py` |
 | [moderno.schema.json](moderno.schema.json) | `datos/moderno/mundo.json` | `scripts/moderno/validar.py` |
 | [lenguas.schema.json](lenguas.schema.json) | `datos/lenguas/catalogo.json` | `scripts/lenguas/validar.py` |
+| [curiosidad.schema.json](curiosidad.schema.json) | `datos/curiosidad/humor.json` (Fase V) | `scripts/curiosidad/validar.py` |
 
 El método del catálogo de lenguas (qué significa cada campo y por qué) está explicado en [docs/lenguas/esquema.md](../lenguas/esquema.md).
 

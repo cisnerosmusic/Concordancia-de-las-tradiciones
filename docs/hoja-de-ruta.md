@@ -5,7 +5,7 @@
 **Documento de planificación estratégica y metodológica. Aprobado en diciembre de 2026 (versión 0.9.38).**
 **Punto de partida: versión 0.9.37.**
 
-## Estado de las fases (versión 4.0.52, 25 de diciembre de 2026)
+## Estado de las fases (versión 5.0.0, 25 de diciembre de 2026)
 
 | Fase | Versiones | Estado |
 |---|---|---|
@@ -13,7 +13,7 @@
 | II. Las artes | 2.0.0 a 2.0.18 | Cerrada con un primer lote en música (103 hitos), arte (71) y arquitectura (57); abierta a ampliaciones. En la 4.0.48 se suma un cuarto capítulo, la «Historia de la literatura» (92 hitos, nueve campos, un ensayo y un laboratorio literario, de la 4.0.48 a la 4.0.51). |
 | III. Ciencia, tecnología y computación | 3.0.0 a 3.0.23 | Cerrada con un primer lote: ciencias (58 hitos), tecnología (49), computación (37), lenguajes de programación (38) e inteligencia artificial (126); abierta. En la 4.0.20 se suma un sexto capítulo, «El clima y la Tierra» (40 hitos y 8 fichas); en la 4.0.25, un séptimo, la «Historia de la química y de los elementos» (38 hitos y 3 fichas); en la 4.0.26, un octavo, «Las estrellas y el origen de los átomos» (33 hitos y 3 fichas); abierta a ampliaciones. Los pendientes de cada capítulo están en la hoja de ruta de la portada. |
 | IV. La vida, el cuerpo y la medicina | 4.0.0 a 4.0.52 | Cerrada con un primer lote (revisión de cierre en la 4.0.52): historia de la medicina (82 hitos), el cuerpo humano (8 sistemas y 8 etapas de la vida), «Entender la salud» (18 fichas) y el tema transversal «Los caminos de las poblaciones» (29 hitos); en la serie entraron también la navegación nueva (4.0.34) y el mapa general «El mundo en el tiempo» (4.0.37 a 4.0.47). Abierta a ampliaciones y pendiente de revisión por profesionales. |
-| V. La curiosidad | 5.0 | Siguiente. Antes de empezar, el autor presenta su propuesta y se discute. |
+| V. La curiosidad como puerta | 5.0.0 en adelante | En curso. Plan del autor aprobado el 25 de diciembre de 2026, en [fase-v.md](fase-v.md): ocho estaciones sobre el humor, el absurdo, el error y las paradojas, en `/curiosidad/humor/`. La 5.0.0 abre la entrada, las tres puertas y las estaciones 1 («El animal que ríe») y 2 («Anatomía de un chiste»). |
 
 Los cruces entre disciplinas (`datos/cruces.json`) suman 217. La tabla de la Fase I que sigue es la de la versión 1.0.11 y se conserva como registro; lo hecho después está en el registro de cambios.
 
@@ -348,45 +348,22 @@ Auditoría general antes de empezar la Fase V. Se corrigió:
 ---
 
 # Fase V
-## Versión 5.0.xx: la curiosidad como forma de exploración
+## Versión 5.0.xx: la curiosidad como puerta
 
-**Objetivo:** ampliar las puertas de entrada al Atlas mediante el humor, las paradojas, los errores, los acontecimientos insólitos y el juego. El humor no es una excepción al rigor.
+El plan completo, aprobado por el autor el 25 de diciembre de 2026, está en [docs/fase-v.md](fase-v.md); sustituye al esbozo que había aquí y suma lo que ese esbozo ya preveía. Las contradicciones se resolvieron a favor del plan del autor.
 
-### 5.1. Camino humorístico de la historia
+**Objetivo:** un lugar donde el visitante cambie su manera de relacionarse con el conocimiento: jugar, equivocarse, cuestionar y crear. Se abandona la cronología como eje y la experiencia se organiza en ocho estaciones comunicadas entre sí, con tres puertas de entrada (quiero reírme, quiero entender, quiero experimentar).
 
-Una primera colección de al menos veinte anécdotas históricas, científicas, artísticas o culturales que sean de verdad divertidas y lleven a conocimientos más profundos.
+1. El animal que ríe: la biología, la evolución y la función social de la risa.
+2. Anatomía de un chiste: teorías y mecanismos del humor, con un taller para desmontar chistes.
+3. El legislador también es humano: museo de las leyes insólitas, con su estado y su fuente oficial.
+4. Las leyes no oficiales del universo: Murphy, Parkinson, Peter y compañía, sin confundirlas con leyes científicas.
+5. La realidad supera a la ficción: errores, inventos extravagantes, descubrimientos accidentales y los Ig Nobel.
+6. El arte de no tomarse demasiado en serio: una antología de creadores y tradiciones humorísticas.
+7. Cuando la razón tropieza consigo misma: el jardín de las paradojas.
+8. El laboratorio de la curiosidad, con el Instituto Superior de Complicación de lo Evidente (ficción declarada) y el Cambolo Digital.
 
-**Candidatos iniciales (por investigar, no verificados):** Ramanujan y el número 1729; Diógenes y el pollo desplumado; el insecto hallado en el Harvard Mark II; la Guerra del Emú; los intentos de reformar el alfabeto; inventos insólitos; malentendidos lingüísticos documentados; experimentos con resultados inesperados; anécdotas de músicos, artistas y matemáticos.
-
-Cada anécdota incluirá:
-
-1. Narración accesible.
-2. La fuente más antigua localizable.
-3. Contexto histórico.
-4. Grado de certeza.
-5. El conocimiento relacionado.
-6. Conexiones con otros capítulos.
-7. Una actividad o pregunta, cuando proceda.
-
-No se convierten en humor tragedias, persecuciones, humillaciones ni abusos de poder.
-
-### 5.2. Prohibido por ley
-
-Un recorrido por disposiciones legales insólitas, obsoletas o aparentemente absurdas. Empieza por leyes estatales y municipales de Estados Unidos, ampliable a otros países y épocas: impuestos extravagantes, regulaciones sobre animales, normas de vestimenta, restricciones comerciales, legislación surgida de tecnologías desaparecidas, normas cuya finalidad se ha perdido y consecuencias inesperadas de normas bien intencionadas.
-
-Cada ficha identifica la jurisdicción, el texto legal, su fecha, su contexto, su vigencia y su eventual derogación. No se publica ninguna ley tomada solo de una recopilación humorística sin localizar documentación legislativa fiable. Una categoría aparte recoge las supuestas leyes absurdas que nunca existieron o cuya versión popular es incorrecta.
-
-### 5.3. El conocimiento a través del error
-
-Teorías científicas abandonadas, errores matemáticos históricos, inventos fallidos, predicciones tecnológicas equivocadas, errores cartográficos, malentendidos históricos, falsificaciones documentales, descubrimientos inesperados y correcciones que transformaron disciplinas. El objetivo no es ridiculizar a quien se equivocó, sino entender cómo se produce y se corrige el conocimiento. Encaja con la página de erratas que el Atlas ya mantiene.
-
-### 5.4. Paradojas y absurdos
-
-Paradojas matemáticas y lógicas, ilusiones perceptivas, problemas de probabilidad, experimentos mentales, ambigüedades lingüísticas, resultados contraintuitivos y situaciones aparentemente imposibles. Cada experiencia conduce a una explicación y a nuevas preguntas.
-
-### 5.5. Laboratorio de curiosidad
-
-Un espacio interdisciplinario con juegos, simulaciones, acertijos, experimentos virtuales, comparadores, generadores musicales, visualizadores matemáticos, ejercicios de programación, reconstrucciones históricas y exploraciones aleatorias del conocimiento. Se puede empezar por una pregunta, una imagen, un sonido, un problema o una anécdota.
+**Reglas propias de esta fase.** Cada contenido lleva una etiqueta escrita: DOCUMENTADO, HIPÓTESIS O DEBATE, SÁTIRA o FICCIÓN INTENCIONAL. La regla 1 (no inventar) tiene una sola excepción: el Instituto, con advertencia en rojo y fuera del buscador. La regla 11 (equilibrio) no se aplica a esta fase. La regla 8 (nada nocivo) y la de las licencias siguen valiendo enteras.
 
 ---
 

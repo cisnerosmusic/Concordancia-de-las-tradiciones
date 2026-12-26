@@ -1,6 +1,6 @@
 # El mundo moderno: plan del capítulo (serie 0.9)
 
-Versión 4.0.52 · 25 de diciembre de 2026
+Versión 5.0.0 · 25 de diciembre de 2026
 
 ## Por qué un capítulo propio
 
@@ -177,6 +177,7 @@ Desde la Revolución industrial los acontecimientos se multiplican (revoluciones
 | 157 | 4.0.50 | Ensayo «La textura escondida» (literatura, lenguas y programación) |
 | 158 | 4.0.51 | Literatura: tres campos nuevos y laboratorio literario |
 | 159 | 4.0.52 | Revisión de cierre de la Fase IV |
+| 160 | 5.0.0 | Fase V: la curiosidad como puerta |
 | más adelante | hecho | Los dos temas transversales del cierre, matemáticas y dinero (0.9.30 a 0.9.35) |
 
 ## Etapas de la línea del tiempo (0.9.1)

@@ -1,0 +1,102 @@
+#!/usr/bin/env python3
+"""Valida datos/curiosidad/humor.json (Fase V, «La curiosidad como puerta»).
+
+Uso:  python3 scripts/curiosidad/validar.py [datos/curiosidad/humor.json]
+
+Comprueba la forma de las estaciones, las fichas, los mecanismos y los chistes; que cada ficha lleve su
+etiqueta (doc, hip, sat o fic) y sus puertas; que lo documentado y lo hipotético tengan fuentes; que la
+ficción intencional solo viva en el Instituto de la estación 8 (única excepción a la regla 1, aprobada por
+el autor); que los hitos enlazados existan y las reglas de estilo (ni raya larga ni «, y»).
+No juzga el contenido: eso lo hace una persona.
+"""
+import json, os, re, sys
+
+RAIZ = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
+ETIQUETAS = {'doc': 'DOCUMENTADO', 'hip': 'HIPÓTESIS O DEBATE', 'sat': 'SÁTIRA', 'fic': 'FICCIÓN INTENCIONAL'}
+PUERTAS = {'reir': 'Quiero reírme', 'entender': 'Quiero entender', 'experimentar': 'Quiero experimentar'}
+NIVELES = {1: 'Humor cotidiano', 2: 'Humor cultural', 3: 'Humor especializado'}
+TEMAS = ('matematicas', 'dinero', 'musica', 'arte', 'arquitectura', 'literatura', 'ciencia', 'tecnologia', 'computacion',
+         'programacion', 'ia', 'clima', 'quimica', 'estrellas', 'poblaciones', 'medicina')
+
+
+def validar(D, raiz=RAIZ):
+    m = []
+    def jl(p): return json.load(open(os.path.join(raiz, p), encoding='utf-8'))
+    def texto(etq, t):
+        if not isinstance(t, str) or not t.strip(): m.append('%s: texto vacío' % etq); return
+        if '\u2014' in t: m.append('%s: usa raya larga' % etq)
+        if re.search(r',\s+y\s', t): m.append('%s: usa «, y» (regla de estilo del proyecto)' % etq)
+    texto('nota', D.get('nota'))
+    FU = {}
+    for f in D.get('fuentes', []):
+        for k in ('id', 'autoria', 'titulo', 'anio', 'enlace', 'licencia', 'consulta'):
+            if k not in f: m.append('fuente %s: falta «%s»' % (f.get('id'), k))
+        if f.get('id') in FU: m.append('fuente repetida «%s»' % f.get('id'))
+        if not str(f.get('enlace', '')).startswith('https://'): m.append('fuente %s: el enlace debe empezar por https://' % f.get('id'))
+        FU[f.get('id')] = f
+    ES = {}
+    for i, e in enumerate(D.get('estaciones', [])):
+        x = 'estación %s' % e.get('id')
+        if e.get('id') in ES: m.append('%s: id repetido' % x)
+        ES[e.get('id')] = e
+        if e.get('n') != i + 1: m.append('%s: el número debe ser %d' % (x, i + 1))
+        for k in ('t', 'sub', 'q', 'tx'): texto('%s «%s»' % (x, k), e.get(k))
+        if e.get('estado') not in ('abierta', 'proxima'): m.append('%s: estado «%s» desconocido (abierta o proxima)' % (x, e.get('estado')))
+    if len(ES) != 8: m.append('la fase tiene ocho estaciones; hay %d' % len(ES))
+    HITOS = {}
+    usadas, vistos = set(), set()
+    for f in D.get('fichas', []):
+        x = 'ficha %s' % f.get('id')
+        if f.get('id') in vistos: m.append('%s: id repetido' % x)
+        vistos.add(f.get('id'))
+        if f.get('e') not in ES: m.append('%s: la estación «%s» no existe' % (x, f.get('e')))
+        elif ES[f['e']]['estado'] != 'abierta': m.append('%s: su estación aún no está abierta' % x)
+        if f.get('et') not in ETIQUETAS: m.append('%s: falta la etiqueta (doc, hip, sat o fic)' % x)
+        if f.get('et') == 'fic' and not (f.get('e') == 'lab' and f.get('instituto') is True):
+            m.append('%s: la ficción intencional solo puede vivir en el Instituto (estación lab, «instituto»: true)' % x)
+        if f.get('instituto') and f.get('et') != 'fic': m.append('%s: lo que vive en el Instituto lleva la etiqueta fic' % x)
+        p = f.get('p')
+        if not p or not isinstance(p, list) or any(q not in PUERTAS for q in p): m.append('%s: puertas mal indicadas (reir, entender, experimentar)' % x)
+        if f.get('nv') not in NIVELES: m.append('%s: nivel %r desconocido (1, 2 o 3)' % (x, f.get('nv')))
+        for k in ('t', 'tx'): texto('%s «%s»' % (x, k), f.get(k))
+        for k in ('no', 'prueba'):
+            if k in f: texto('%s «%s»' % (x, k), f[k])
+        if f.get('et') in ('doc', 'hip') and not f.get('fu'): m.append('%s: lo documentado y lo hipotético llevan fuentes' % x)
+        for i in f.get('fu', []):
+            usadas.add(i)
+            if i not in FU: m.append('%s: la fuente «%s» no existe' % (x, i))
+        for c in f.get('con', []):
+            if not (isinstance(c, list) and len(c) == 2 and c[0] in TEMAS): m.append('%s: conexión mal formada %r' % (x, c)); continue
+            if c[0] not in HITOS: HITOS[c[0]] = {h['id'] for h in jl('datos/%s.json' % c[0])['hitos']}
+            if c[1] not in HITOS[c[0]]: m.append('%s: el hito «%s» de %s no existe' % (x, c[1], c[0]))
+    ME = set()
+    for k in D.get('mecanismos', []):
+        if k.get('id') in ME: m.append('mecanismo %s: id repetido' % k.get('id'))
+        ME.add(k.get('id'))
+        texto('mecanismo %s' % k.get('id'), k.get('n')); texto('mecanismo %s' % k.get('id'), k.get('tx'))
+    CH = set()
+    for c in D.get('chistes', []):
+        x = 'chiste %s' % c.get('id')
+        if c.get('id') in CH: m.append('%s: id repetido' % x)
+        CH.add(c.get('id'))
+        if c.get('origen') not in ('popular', 'atlas'): m.append('%s: origen «%s» desconocido (popular o atlas)' % (x, c.get('origen')))
+        pa = c.get('partes') or []
+        if len(pa) < 2: m.append('%s: hacen falta al menos dos partes' % x)
+        for t in pa: texto('%s parte' % x, t)
+        if not (isinstance(c.get('giro'), int) and 0 < c['giro'] < len(pa)): m.append('%s: «giro» debe señalar una parte posterior a la primera' % x)
+        if not c.get('mec'): m.append('%s: sin mecanismos' % x)
+        for k in c.get('mec', []):
+            if k not in ME: m.append('%s: el mecanismo «%s» no existe' % (x, k))
+        texto('%s «lectura»' % x, c.get('lectura'))
+    for i in FU:
+        if i not in usadas: m.append('fuente «%s» sin usar' % i)
+    return m
+
+
+if __name__ == '__main__':
+    p = sys.argv[1] if len(sys.argv) > 1 else os.path.join(RAIZ, 'datos', 'curiosidad', 'humor.json')
+    D = json.load(open(p, encoding='utf-8'))
+    M = validar(D)
+    for x in M: print('ERROR', p, x)
+    if M: sys.exit(1)
+    print('%s: datos válidos (%d estaciones, %d fichas, %d chistes, %d fuentes)' % (p, len(D['estaciones']), len(D['fichas']), len(D['chistes']), len(D['fuentes'])))

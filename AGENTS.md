@@ -20,6 +20,15 @@ El **Atlas Comparado de las Culturas** (https://concordancia.ernestocisneros.art
 10. **Busca los cruces entre disciplinas.** Son casi lo más importante del atlas. Cuando dos disciplinas (matemáticas, dinero, música, arte, arquitectura, religión, sociedad, el mapa) dan hitos en la misma época, el mismo lugar o la misma gente, busca qué los une y regístralo en `datos/cruces.json` sin esperar a que nadie lo pida: casi siempre hay conexión, más cuanto más cerca del presente. Cada cruce dice su tipo (`transmision`, `paralelo`, `debate` o `contexto`) y lleva fuentes; la regla 2 sigue valiendo: un contexto común no es una influencia.
 11. **Vigila el equilibrio, también frente al autor.** El autor lo pide expresamente para todo el proyecto. Avísale cuando una sección se incline hacia una tradición, una escuela, una época o una opinión, incluidas las suyas. Sus libros (HUELLA y La Necesidad de Creer) son su opinión: van solo como «Lecturas adicionales», siempre junto a autores con otras miradas, nunca como fuente. Una idea no es más cierta por estar mejor contada: lo que pesa son las pruebas. El equilibrio se busca donde existe y no corrige la realidad: cuando una concentración está documentada (como el peso de Estados Unidos en la IA), se mantiene, se dice y se explica con su fuente. No se trata de construir una narrativa, sino de hacer justicia frente al peso de lo mediático.
 
+## Excepciones de la Fase V (aprobadas por el autor)
+
+La Fase V, «La curiosidad como puerta» (`/curiosidad/humor/`, datos en `datos/curiosidad/humor.json`, plan en [docs/fase-v.md](docs/fase-v.md)), es la única parte del atlas con reglas propias:
+
+- **Regla 1:** se permite inventar solo dentro del Instituto Superior de Complicación de lo Evidente (estación 8), siempre con la etiqueta FICCIÓN INTENCIONAL (`fic`) y una advertencia en rojo. Lo inventado no entra en el buscador, en `llms.txt`, en la sorpresa de la portada ni en los cruces; ninguna ficha documentada lo cita. Fuera del Instituto, la regla 1 vale entera, también en esta fase.
+- **Regla 11:** no se aplica a la Fase V; su antología puede ser desequilibrada.
+- **Etiquetas obligatorias:** cada ficha dice si es DOCUMENTADO (`doc`), HIPÓTESIS O DEBATE (`hip`), SÁTIRA (`sat`) o FICCIÓN INTENCIONAL (`fic`). Lo documentado y lo hipotético llevan fuentes. `scripts/curiosidad/validar.py` lo comprueba.
+- Las demás reglas valen enteras, en particular la 8 (nada nocivo) y la 6 (licencias).
+
 ## Hoja de ruta y decisiones
 
 El plan de trabajo está en `docs/hoja-de-ruta.md`. Una versión se publica cuando pasa todas las comprobaciones automáticas y queda anotada en `CHANGELOG.md`. Las decisiones de método, de alcance y de estructura son siempre del supervisor humano (Ernesto Cisneros Cino): proponlas, no las tomes. Las propuestas externas las verifica e integra el portero (Claude, por encargo del supervisor) con el procedimiento de [docs/portero.md](docs/portero.md). Para publicar una versión nueva: `python3 scripts/version.py VERSION.json` (instrucciones en el propio script).

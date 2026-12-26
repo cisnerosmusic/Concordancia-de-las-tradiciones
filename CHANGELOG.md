@@ -1,5 +1,13 @@
 # Registro de cambios
 
+## v5.0.0 · 2026-12-25 · Fase V: la curiosidad como puerta
+
+- Empieza la Fase V con el plan del autor (docs/fase-v.md), que sustituye al esbozo de la hoja de ruta y suma lo que ese esbozo ya preveía.
+- Página nueva, «La curiosidad como puerta» (`/curiosidad/humor/`): se abre en negro con el bufón, lleva una advertencia y ofrece tres puertas (quiero reírme, quiero entender, quiero experimentar) y ocho estaciones. Abiertas: «El animal que ríe» (nueve fichas sobre la biología, la evolución y la función social de la risa) y «Anatomía de un chiste» (tres fichas, diez mecanismos, tres niveles y el taller «Desmonta un chiste», que no califica ni guarda nada).
+- Cada ficha lleva su etiqueta escrita: documentado, hipótesis o debate, sátira o ficción intencional. Datos en `datos/curiosidad/humor.json`, con su esquema y su validador (`scripts/curiosidad/validar.py`).
+- Excepciones aprobadas por el autor en AGENTS.md: solo el Instituto Superior de Complicación de lo Evidente podrá inventar, con advertencia en rojo y fuera del buscador; la regla 11 no se aplica a esta fase.
+- Entrada aparte en la portada, con sus colores y su advertencia; la sala del atlas, el índice, el buscador y llms.txt la recogen.
+
 ## v4.0.52 · 2026-12-25 · Revisión de cierre de la Fase IV
 
 - Auditoría general antes de la Fase V. El informe automático de revisión continua daba 60 enlaces rotos en la sala del atlas y dos posibles contradicciones: eran falsos avisos (no tenía en cuenta el `<base href>` de la sala ni que un hito pueda contar lo que hizo una persona). Ahora queda sin enlaces rotos ni contradicciones, y dice qué cruce une cada par de hitos parecidos entre capítulos.
