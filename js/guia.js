@@ -5,7 +5,7 @@
   'use strict';
   if (window.__guiaAtlas) return; window.__guiaAtlas = 1;
   var AREAS = [
-    ['Creencias y pensamiento', [['Caminos para curiosos', '/caminos/'], ['Fichas temáticas', '/fichas/'], ['Historia del pensamiento', '/pensamiento/'], ['Fuentes', '/fuentes/'], ['Biblioteca', '/atlas/#biblioteca'], ['Textos', '/textos/'], ['Palabras que se pierden', '/palabras/'], ['Los orishas', '/atlas/#orishas'], ['Cristianismo', '/atlas/#cristianismo']]],
+    ['Creencias y pensamiento', [['Caminos para curiosos', '/caminos/'], ['Fichas temáticas', '/fichas/'], ['Cruces entre disciplinas', '/cruces/'], ['Historia del pensamiento', '/pensamiento/'], ['Fuentes', '/fuentes/'], ['Biblioteca', '/atlas/#biblioteca'], ['Textos', '/textos/'], ['Palabras que se pierden', '/palabras/'], ['Los orishas', '/atlas/#orishas'], ['Cristianismo', '/atlas/#cristianismo']]],
     ['El mundo en el tiempo', [['Mapa del mundo en el tiempo', '/atlas/#mundo'], ['Capas del tiempo', '/atlas/#mapa'], ['El mundo moderno', '/moderno/']]],
     ['Lenguas', [['El mundo en lenguajes', '/atlas/#lenguas'], ['Catálogo de lenguas', '/lenguas/']]],
     ['Las artes', [['Historia de la música', '/artes/#musica'], ['Historia del arte', '/artes/#arte'], ['Historia de la arquitectura', '/artes/#arquitectura'], ['Historia de la literatura', '/artes/#literatura']]],

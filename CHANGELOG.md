@@ -1,5 +1,10 @@
 # Registro de cambios
 
+## v5.0.15 · 2026-12-26 · La sala de los cruces
+
+- Nueva página /cruces/: los 217 cruces entre disciplinas en una sala pública, con su tipo a la vista (transmisión, paralelo, debate o contexto), sus extremos enlazados con cada historia, su texto y sus fuentes. Se filtran por tipo y por disciplina. La introducción explica que solo la transmisión afirma un contacto y que el contexto ayuda a reconstruir un mundo compartido, pero no es una comparación.
+- Los bloques «Cruces con otras disciplinas» de las artes, las ciencias y la vida enlazan con la sala; también el índice flotante y llms.txt.
+
 ## v5.0.14 · 2026-12-26 · El portero ya no publica
 
 - Nuevo protocolo del portero (docs/portero.md, AGENTS.md y la ronda diaria): una propuesta que pasa se integra en una rama de trabajo (portero/AAAA-MM-DD) y queda como un pull request con la evidencia (fuentes abiertas, lo que dicen, lo corregido, la salida de las comprobaciones y un aviso destacado si toca una certeza, una licencia o un texto de salud). El portero nunca fusiona ni publica en main: lo hace el supervisor después de revisar. La etiqueta del issue pasa de «integrada» a «lista para revisión».

@@ -15,7 +15,7 @@ BASE = 'https://concordancia.ernestocisneros.art'
 SITIO = 'Atlas Comparado de las Culturas'
 AUTOR = 'Ernesto Cisneros Cino'
 MESES = {m: i + 1 for i, m in enumerate('enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre'.split())}
-GENERADAS = ['mapa', 'profesores', 'creencias', 'caminos', 'fichas', 'fuentes', 'pensamiento', 'textos', 'palabras', 'acerca', 'buscar', 'lenguas', 'musica', 'arte', 'arquitectura', 'literatura', 'artes', 'ciencia', 'ciencias', 'clima', 'quimica', 'estrellas', 'poblaciones', 'medicina', 'vida', 'tecnologia', 'computacion', 'programacion', 'ia', 'curiosidad']
+GENERADAS = ['mapa', 'profesores', 'creencias', 'cruces', 'caminos', 'fichas', 'fuentes', 'pensamiento', 'textos', 'palabras', 'acerca', 'buscar', 'lenguas', 'musica', 'arte', 'arquitectura', 'literatura', 'artes', 'ciencia', 'ciencias', 'clima', 'quimica', 'estrellas', 'poblaciones', 'medicina', 'vida', 'tecnologia', 'computacion', 'programacion', 'ia', 'curiosidad']
 
 def leer(p): return open(os.path.join(RAIZ, p), encoding='utf-8').read()
 def jl(p): return json.loads(leer(p))
@@ -1762,6 +1762,44 @@ for T_, k_, nt_ in HIST_B:
 for c in jl('datos/cruces.json')['cruces']:
     ee = [e for e in c['de'] if (e['k'], e['id']) in NOMB_T]
     doc('x', c['t'], 'Cruce entre disciplinas · ' + ' ↔ '.join(e['n'] for e in c['de']), c['tx'], [e['k'] for e in c['de']], '%s/#%s' % (ee[0]['k'], ee[0]['id']) if ee else '')
+# ---------- la sala pública de los cruces entre disciplinas (/cruces/) ----------
+_CRU = jl('datos/cruces.json'); _CFU = {f['id']: f for f in _CRU['fuentes']}
+_CK = {k_: nt_.replace('Historia de la ', '').replace('Historia de las ', '').replace('Historia de los ', '').replace('Historia del ', '') for _, k_, nt_ in HIST_B}
+_CK.update({'mapa': 'el mapa', 'moderno': 'mundo moderno', 'lengua': 'lenguas', 'sec': 'temas de la sala'})
+_CT = {'transmision': ('Transmisión', 'contacto documentado'), 'paralelo': ('Paralelo', 'semejanza sin contacto probado'), 'debate': ('Debate', 'se discute'), 'contexto': ('Contexto', 'misma época, lugar o sociedad')}
+def _cru_enl(e):
+    k, i = e['k'], e['id']
+    if (k, i) in NOMB_T: return '../%s/#%s' % (k, i)
+    if k == 'moderno': return '../moderno/#%s' % i
+    if k == 'lengua' and os.path.isdir(os.path.join(RAIZ, 'lenguas', i)): return '../lenguas/%s/' % i
+    if k == 'sec': return '../atlas/#%s' % i
+    if k == 'mapa': return '../mapa/'
+    return ''
+def _cru_html(c):
+    ds = sorted({e['k'] for e in c['de']})
+    ext = ''.join('<li><small>%s</small> %s</li>' % (E(_CK.get(e['k'], e['k'])), ('<a href="%s">%s</a>' % (_cru_enl(e), E(e['n']))) if _cru_enl(e) else E(e['n'])) for e in c['de'])
+    fu = '; '.join('<a href="%s" rel="noopener">%s</a>' % (E(_CFU[f]['enlace']), E(_CFU[f]['titulo'])) for f in c.get('fu', []) if f in _CFU)
+    return '<article class="cru" id="%s" data-t="%s" data-d="%s"><p class="kick"><span class="ct ct-%s">%s</span></p><h2>%s</h2><ul class="ext">%s</ul><p>%s</p>%s</article>' % (
+        E(c['id']), c['tipo'], ' '.join(ds), c['tipo'], E(_CT[c['tipo']][0]), E(c['t']), ext, E(c['tx']), '<p class="fu"><small>Fuentes: %s</small></p>' % fu if fu else '')
+_cn = {t: sum(1 for c in _CRU['cruces'] if c['tipo'] == t) for t in _CT}
+_cds = sorted({e['k'] for c in _CRU['cruces'] for e in c['de']}, key=lambda k: _CK.get(k, k))
+_cru_css = ('<style>.cfil{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:14px 0 22px}.cfil button,.cfil select{font:inherit;font-size:15px;background:transparent;color:var(--ink);border:1px solid var(--p2);border-radius:999px;padding:5px 12px;min-height:36px;cursor:pointer}'
+            '.cfil select{border-radius:10px}.cfil button[aria-pressed="true"]{background:var(--p2);border-color:var(--salvia)}.cru{border-top:1px solid var(--p2);padding:16px 0 8px}.cru h2{font-size:22px;margin:2px 0 6px}'
+            '.cru .ext{list-style:none;padding:0;margin:0 0 8px;display:flex;flex-wrap:wrap;gap:4px 16px}.cru .ext small{color:var(--mute);margin-right:4px}.ct{font-size:13px;letter-spacing:.06em;text-transform:uppercase}'
+            '.ct-transmision{color:#9FD3A0}.ct-paralelo{color:#8EC5FF}.ct-debate{color:#E3B86C}.ct-contexto{color:var(--mute)}.cru .fu{color:var(--mute)}</style>')
+_cru_js = ("<script>(()=>{const b=[...document.querySelectorAll('.cfil button')],s=document.getElementById('cD'),n=document.getElementById('cN'),xs=[...document.querySelectorAll('.cru')];let t='';"
+           "function f(){const d=s.value;let k=0;xs.forEach(x=>{const v=(!t||x.dataset.t===t)&&(!d||x.dataset.d.split(' ').includes(d));x.hidden=!v;if(v)k++});n.textContent=k+(k===1?' cruce':' cruces')}"
+           "b.forEach(x=>x.addEventListener('click',()=>{t=x.dataset.t;b.forEach(y=>y.setAttribute('aria-pressed',y===x?'true':'false'));f()}));s.addEventListener('change',f);f()})();</script>")
+_cru_body = _cru_css + ('<h1>Cruces entre disciplinas</h1>'
+    '<p class="resp">Dónde se tocan las historias del atlas: %d cruces entre la música, el arte, las matemáticas, las ciencias, la tecnología, el mapa y las demás disciplinas. Cada cruce dice de qué tipo es, y el tipo importa: solo la transmisión afirma un contacto.</p>'
+    '<ul><li><b>Transmisión</b> (%d): contacto documentado; se sabe quién tomó qué, por qué vía y cuándo.</li><li><b>Paralelo</b> (%d): semejanza sin contacto probado.</li><li><b>Debate</b> (%d): la relación se discute.</li>'
+    '<li><b>Contexto</b> (%d): misma época, lugar o sociedad. Ayuda a reconstruir un mundo compartido, pero no es una comparación ni prueba una influencia.</li></ul>'
+    '<div class="cfil" role="group" aria-label="Filtrar los cruces"><button type="button" data-t="" aria-pressed="true">Todos</button>%s<label class="salta" for="cD">Disciplina</label><select id="cD"><option value="">Todas las disciplinas</option>%s</select> <span id="cN" role="status" aria-live="polite"></span></div>%s') % (
+    len(_CRU['cruces']), _cn['transmision'], _cn['paralelo'], _cn['debate'], _cn['contexto'],
+    ''.join('<button type="button" data-t="%s" aria-pressed="false">%s <small>%d</small></button>' % (t, E(_CT[t][0]), _cn[t]) for t in _CT),
+    ''.join('<option value="%s">%s</option>' % (k, E(_CK.get(k, k))) for k in _cds), ''.join(_cru_html(c) for c in _CRU['cruces'])) + _cru_js
+pagina('cruces/', 'Cruces entre disciplinas', 'Los %d cruces entre las disciplinas del Atlas Comparado de las Culturas: transmisiones documentadas, paralelos, debates y contextos compartidos, con sus fuentes.' % len(_CRU['cruces']), _cru_body,
+       [{'@type': 'CollectionPage', 'name': 'Cruces entre disciplinas', 'url': BASE + '/cruces/', 'inLanguage': 'es'}], [('Cruces entre disciplinas', 'cruces/')], '0.8', 'website')
 for x in CUE['sistemas']:
     doc('v', x['n'], 'La vida · el cuerpo humano', ' '.join([x['facil'], x['tx'], x['evol'], x['quim'], x['hist']]), [c[0] for c in x.get('cifras', [])], 'vida/#cu-%s' % x['id'])
 for x in CUE['etapas']:
@@ -2286,6 +2324,7 @@ L = [f'# {SITIO}', '', f'> Atlas en español que compara las culturas del mundo 
      '- ' + md_link('La vida, el cuerpo y la medicina (Fase IV)', 'vida/') + ': página interactiva de la historia de la medicina, del cuerpo humano (ocho sistemas, con sus cifras, su evolución, su química y su física) y de las etapas de la vida, de la fecundación a la muerte; «Entender la salud» (evidencia, riesgos, salud pública, prevención, cultura de la salud y primeros auxilios); retratos de científicas.',
      '- ' + md_link('Historia de la medicina', 'medicina/') + ': %d hitos por zonas del mundo con fecha, certeza y fuentes, %d vínculos entre tradiciones y %d campos. Explica, no prescribe.' % (len(MED['hitos']), len(MED['vinculos']), len(MED.get('ramas', []))),
      '- ' + md_link('La curiosidad como puerta (Fase V)', 'curiosidad/humor/') + ': el humor, el absurdo, el error y las paradojas en ocho estaciones (abiertas: %s), con tres puertas de entrada; %d fichas etiquetadas como documentado, hipótesis o debate, sátira o ficción intencional, con sus fuentes, y el taller «Desmonta un chiste». Es la única parte del atlas con reglas propias: solo su Instituto inventa a propósito, y lo inventado no se recoge aquí.' % (', '.join('«%s»' % e['t'] for e in HUM['estaciones'] if e['estado'] == 'abierta'), len([f for f in HUM['fichas'] if f['et'] != 'fic'])),
+     '- ' + md_link('Cruces entre disciplinas (sala)', 'cruces/') + ': los cruces filtrables por tipo y disciplina.',
      '- ' + md_link('Cruces entre disciplinas', 'datos/cruces.json') + ': %d cruces que unen hitos de matemáticas, dinero, música, arte, arquitectura, ciencias, el mapa, el mundo moderno y otras secciones, cada uno con su tipo y sus fuentes.' % len(jl('datos/cruces.json')['cruces']),
      '- ' + md_link('Acerca', 'acerca/') + ': método, autor, cómo citar y licencias.', '', '## Fichas', '']
 for k, n in FAM:
