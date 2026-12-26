@@ -909,6 +909,10 @@
    "clase": "proyecto",
    "nota": "La curiosidad como puerta (Fase V): estaciones, fichas con su etiqueta (documentado, hipótesis o debate, sátira, ficción intencional), mecanismos del humor y chistes del taller. Las fuentes citadas conservan su licencia: se resumen, no se copian."
   },
+  "descargas/certificado-oficial-cambolo-digital.pdf": {
+   "clase": "proyecto",
+   "nota": "Certificado oficial del Cambolo Digital (Fase V): documento satírico del autor; la institución y los firmantes son ficticios."
+  },
   "datos/lugares.json": {
    "clase": "proyecto",
    "nota": "Lugares para situar en el mapa los hitos de los capítulos: nombres y coordenadas aproximadas preparados por el proyecto."

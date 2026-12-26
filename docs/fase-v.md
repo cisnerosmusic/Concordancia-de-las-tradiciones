@@ -441,6 +441,10 @@ Si se consigue eso, la Fase V no será un apéndice del Atlas. Podría convertir
 
 **Para la estación 8 (El laboratorio de la curiosidad).** Además de los experimentos de la tabla: acertijos, comparadores, generadores musicales, visualizadores matemáticos, ejercicios de programación, reconstrucciones históricas y exploraciones aleatorias del conocimiento. Se puede empezar por una pregunta, una imagen, un sonido, un problema o una anécdota.
 
+## Lecturas adicionales
+
+Desde la 5.0.6, la página termina con una selección de lecturas de humor que usa el saber como fuente (de Erasmo y Swift a Calvino, Lem, Monterroso y Munroe), en `datos/curiosidad/humor.json` («lecturas»). El certificado del Cambolo Digital, obra del autor, se descarga desde `descargas/`.
+
 ## Pendiente para estaciones posteriores
 
 - **Estación 5:** la colección «Inventos extravagantes» aún no tiene fichas; faltan también la penicilina y otros descubrimientos accidentales, así como las anécdotas restantes de la lista (los intentos de reformar el alfabeto, los malentendidos lingüísticos).

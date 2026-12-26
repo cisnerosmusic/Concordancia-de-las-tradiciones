@@ -2,7 +2,7 @@
 
 *Un estudio histórico de las semejanzas, diferencias y conexiones entre las tradiciones humanas*
 
-**Versión 5.0.5 · borrador en verificación · 25 de diciembre de 2026**
+**Versión 5.0.6 · borrador en verificación · 25 de diciembre de 2026**
 
 Consulta en línea: **https://concordancia.ernestocisneros.art**
 
@@ -22,7 +22,7 @@ A partir de la versión 1.0 el atlas se amplía por fases (plan en [docs/hoja-de
 
 ## Qué hay en el sitio
 
-Cifras contadas en los archivos de datos de la versión 5.0.5 (25 de diciembre de 2026).
+Cifras contadas en los archivos de datos de la versión 5.0.6 (25 de diciembre de 2026).
 
 **El núcleo del atlas (versiones 0.1 a 0.9)**
 
@@ -69,7 +69,7 @@ Cifras contadas en los archivos de datos de la versión 5.0.5 (25 de diciembre d
 
 **La curiosidad como puerta (Fase V)**, en la página `curiosidad/humor/`, con entrada propia en la portada
 
-- **El humor, el absurdo, el error y las paradojas**: ocho estaciones con tres puertas de entrada (reírme, entender, experimentar). Cada contenido lleva su etiqueta escrita: documentado, hipótesis o debate, sátira o ficción intencional (`datos/curiosidad/humor.json`, plan en [docs/fase-v.md](docs/fase-v.md)). Abiertas: «El animal que ríe» (la biología y la evolución de la risa), «Anatomía de un chiste» (teorías, mecanismos y el taller «Desmonta un chiste»), desde la 5.0.0; «El legislador también es humano» (nueve leyes insólitas y mitos, más una lista de 31 leyes de Estados Unidos, cada una con su texto original, su estado y su fuente oficial; con el juego «¿Ley real o disparate?») y «Las leyes no oficiales del universo» (Murphy, Parkinson, Peter, Hofstadter, Brooks, Goodhart, Dilbert y Cipolla, con el simulador de Murphy), desde la 5.0.2; «La realidad supera a la ficción» (diez fichas: errores, descubrimientos inesperados, premios Ig Nobel y anécdotas) y «El arte de no tomarse demasiado en serio» (once creadores y tradiciones, con lo que se aprende de cada uno), desde la 5.0.4; «Cuando la razón tropieza consigo misma» (diez paradojas que piden pensar antes de abrir la explicación, con simulaciones de Monty Hall y de los cumpleaños) y «El laboratorio de la curiosidad» (la ley absurda, el discurso pomposo, el desafío final, el Instituto Superior de Complicación de lo Evidente (en rojo) y el Cambolo Digital), desde la 5.0.5.
+- **El humor, el absurdo, el error y las paradojas**: ocho estaciones con tres puertas de entrada (reírme, entender, experimentar). Cada contenido lleva su etiqueta escrita: documentado, hipótesis o debate, sátira o ficción intencional (`datos/curiosidad/humor.json`, plan en [docs/fase-v.md](docs/fase-v.md)). Abiertas: «El animal que ríe» (la biología y la evolución de la risa), «Anatomía de un chiste» (teorías, mecanismos y el taller «Desmonta un chiste»), desde la 5.0.0; «El legislador también es humano» (nueve leyes insólitas y mitos, más una lista de 31 leyes de Estados Unidos, cada una con su texto original, su estado y su fuente oficial; con el juego «¿Ley real o disparate?») y «Las leyes no oficiales del universo» (Murphy, Parkinson, Peter, Hofstadter, Brooks, Goodhart, Dilbert y Cipolla, con el simulador de Murphy), desde la 5.0.2; «La realidad supera a la ficción» (diez fichas: errores, descubrimientos inesperados, premios Ig Nobel y anécdotas) y «El arte de no tomarse demasiado en serio» (once creadores y tradiciones, con lo que se aprende de cada uno), desde la 5.0.4; «Cuando la razón tropieza consigo misma» (diez paradojas que piden pensar antes de abrir la explicación, con simulaciones de Monty Hall y de los cumpleaños) y «El laboratorio de la curiosidad» (la ley absurda, el discurso pomposo, el desafío final, el Instituto Superior de Complicación de lo Evidente (en rojo) y el Cambolo Digital, con su certificado en PDF), desde la 5.0.5; con 23 lecturas adicionales de humor que usa el saber como fuente.
 
 **Lo que une todo**
 
@@ -118,6 +118,7 @@ El detalle de cada versión está en [CHANGELOG.md](CHANGELOG.md); la hoja de ru
 
 ### Versiones, de la más reciente a la más antigua
 
+- 5.0.6: El certificado del Cambolo y las lecturas de la Fase V.
 - 5.0.5: Fase V: las paradojas y el laboratorio de la curiosidad; las ocho estaciones abiertas.
 - 5.0.4: Fase V: la realidad supera a la ficción y el arte de no tomarse en serio.
 - 5.0.3: Treinta y una leyes de Estados Unidos y el juego a la vista.
@@ -407,4 +408,4 @@ El material de terceros conserva su licencia; no todo admite uso comercial. El d
 
 Las ilustraciones de cabecera (`img/secciones/`) las creó el autor con ChatGPT y son de dominio público.
 
-Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 5.0.5 (borrador), 2026. https://concordancia.ernestocisneros.art
+Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 5.0.6 (borrador), 2026. https://concordancia.ernestocisneros.art

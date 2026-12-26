@@ -140,6 +140,14 @@ def validar(D, raiz=RAIZ):
             if it.get('estado') not in ('vigente', 'modificada', 'derogada', 'resolucion', 'proyecto'): m.append('%s: estado «%s» desconocido' % (x, it.get('estado')))
             if not str(it.get('url', '')).startswith('https://'): m.append('%s: el enlace debe empezar por https://' % x)
         if len(vi) < 30: m.append('lista_eeuu: el autor pidió al menos 30 leyes; hay %d' % len(vi))
+    LC = D.get('lecturas')
+    if LC:
+        texto('lecturas «nota»', LC.get('nota'))
+        for it in LC.get('items', []):
+            x = 'lectura %s' % it.get('titulo')
+            for k in ('autor', 'titulo', 'por'): texto('%s «%s»' % (x, k), it.get(k))
+            if not isinstance(it.get('anio'), int): m.append('%s: año mal escrito' % x)
+            if not str(it.get('url', '')).startswith('https://'): m.append('%s: el enlace debe empezar por https://' % x)
     for i in FU:
         if i not in usadas: m.append('fuente «%s» sin usar' % i)
     return m

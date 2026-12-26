@@ -525,6 +525,55 @@
     }
    },
    "additionalProperties": false
+  },
+  "lecturas": {
+   "type": "object",
+   "required": [
+    "nota",
+    "items"
+   ],
+   "properties": {
+    "nota": {
+     "type": "string"
+    },
+    "items": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "autor",
+       "titulo",
+       "orig",
+       "anio",
+       "por",
+       "url"
+      ],
+      "properties": {
+       "autor": {
+        "type": "string"
+       },
+       "titulo": {
+        "type": "string"
+       },
+       "orig": {
+        "type": "string"
+       },
+       "anio": {
+        "type": "integer"
+       },
+       "por": {
+        "type": "string"
+       },
+       "url": {
+        "type": "string",
+        "pattern": "^https://"
+       }
+      },
+      "additionalProperties": false
+     }
+    }
+   },
+   "additionalProperties": false
   }
  }
 }

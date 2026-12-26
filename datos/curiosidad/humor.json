@@ -2546,5 +2546,194 @@
     "fn": "LII, 18 U.S.C. § 715"
    }
   ]
+ },
+ "lecturas": {
+  "nota": "Libros que hacen humor con el saber: la erudición, la ciencia, la lógica o la historia como materia prima de la risa. Son obras de sus autores, no fuentes de los datos de esta fase; se enlaza su ficha en una enciclopedia, no el texto.",
+  "items": [
+   {
+    "autor": "Erasmo de Róterdam",
+    "titulo": "Elogio de la locura",
+    "orig": "",
+    "anio": 1511,
+    "por": "La Locura en persona da una lección magistral, con todo el aparato erudito de su época, para burlarse de sabios, teólogos y poderosos.",
+    "url": "https://es.wikipedia.org/wiki/Elogio_de_la_locura"
+   },
+   {
+    "autor": "Jonathan Swift",
+    "titulo": "Los viajes de Gulliver",
+    "orig": "Gulliver's Travels",
+    "anio": 1726,
+    "por": "La sátira de las academias científicas de su tiempo, con sabios que intentan sacar rayos de sol de los pepinos.",
+    "url": "https://es.wikipedia.org/wiki/Los_viajes_de_Gulliver"
+   },
+   {
+    "autor": "Lewis Carroll",
+    "titulo": "Alicia en el país de las maravillas",
+    "orig": "Alice's Adventures in Wonderland",
+    "anio": 1865,
+    "por": "Un lógico y matemático juega con el lenguaje, los silogismos y el sinsentido.",
+    "url": "https://es.wikipedia.org/wiki/Alicia_en_el_pa%C3%ADs_de_las_maravillas"
+   },
+   {
+    "autor": "Gustave Flaubert",
+    "titulo": "Bouvard y Pécuchet",
+    "orig": "Bouvard et Pécuchet",
+    "anio": 1881,
+    "por": "Dos copistas recorren todas las ciencias de su siglo y fracasan en cada una: la novela inacabada de la erudición mal digerida.",
+    "url": "https://en.wikipedia.org/wiki/Bouvard_et_P%C3%A9cuchet"
+   },
+   {
+    "autor": "Edwin A. Abbott",
+    "titulo": "Planilandia",
+    "orig": "Flatland: A Romance of Many Dimensions",
+    "anio": 1884,
+    "por": "Una sátira social contada por un cuadrado que vive en dos dimensiones: geometría con sentido del humor.",
+    "url": "https://en.wikipedia.org/wiki/Flatland"
+   },
+   {
+    "autor": "Ambrose Bierce",
+    "titulo": "Diccionario del diablo",
+    "orig": "The Devil's Dictionary",
+    "anio": 1911,
+    "por": "Definiciones feroces: el diccionario, la herramienta del saber, convertido en arma satírica.",
+    "url": "https://es.wikipedia.org/wiki/Diccionario_del_diablo"
+   },
+   {
+    "autor": "Jorge Mañach",
+    "titulo": "Indagación del choteo",
+    "orig": "",
+    "anio": 1928,
+    "por": "Un ensayo serio sobre la burla cubana: el humor como objeto de estudio.",
+    "url": "https://es.wikipedia.org/wiki/Jorge_Ma%C3%B1ach"
+   },
+   {
+    "autor": "George Gamow",
+    "titulo": "Mr Tompkins in Wonderland",
+    "orig": "",
+    "anio": 1940,
+    "por": "Un empleado de banco sueña con mundos donde las constantes físicas cambian: la relatividad y la mecánica cuántica a escala de bicicleta.",
+    "url": "https://en.wikipedia.org/wiki/Mr_Tompkins"
+   },
+   {
+    "autor": "Will Cuppy",
+    "titulo": "Decadencia y caída de casi todo el mundo",
+    "orig": "The Decline and Fall of Practically Everybody",
+    "anio": 1950,
+    "por": "La historia universal desinflada con datos exactos y notas al pie.",
+    "url": "https://en.wikipedia.org/wiki/Will_Cuppy"
+   },
+   {
+    "autor": "C. Northcote Parkinson",
+    "titulo": "La ley de Parkinson",
+    "orig": "Parkinson's Law",
+    "anio": 1957,
+    "por": "La burocracia estudiada con la seriedad de un tratado y la mirada de un satírico.",
+    "url": "https://es.wikipedia.org/wiki/Ley_de_Parkinson"
+   },
+   {
+    "autor": "Umberto Eco",
+    "titulo": "Diario minimo",
+    "orig": "",
+    "anio": 1963,
+    "por": "Parodias de la crítica académica y de los métodos de análisis, escritas por un semiólogo.",
+    "url": "https://it.wikipedia.org/wiki/Diario_minimo"
+   },
+   {
+    "autor": "Italo Calvino",
+    "titulo": "Las cosmicómicas",
+    "orig": "Le cosmicomiche",
+    "anio": 1965,
+    "por": "Cuentos que parten de una afirmación científica (la expansión del universo, la formación de la Luna) y la vuelven aventura cómica.",
+    "url": "https://es.wikipedia.org/wiki/Las_cosmic%C3%B3micas"
+   },
+   {
+    "autor": "Stanisław Lem",
+    "titulo": "Ciberíada",
+    "orig": "Cyberiada",
+    "anio": 1965,
+    "por": "Dos ingenieros constructores de máquinas, con chistes de matemáticas, cibernética y lógica.",
+    "url": "https://es.wikipedia.org/wiki/Ciber%C3%ADada"
+   },
+   {
+    "autor": "Jorge Luis Borges y Adolfo Bioy Casares",
+    "titulo": "Crónicas de Bustos Domecq",
+    "orig": "",
+    "anio": 1967,
+    "por": "Crónicas de artistas inexistentes que se burlan de la jerga crítica y de las vanguardias.",
+    "url": "https://es.wikipedia.org/wiki/Cr%C3%B3nicas_de_Bustos_Domecq"
+   },
+   {
+    "autor": "Laurence J. Peter y Raymond Hull",
+    "titulo": "El principio de Peter",
+    "orig": "The Peter Principle",
+    "anio": 1969,
+    "por": "Una «jerarquiología» satírica que acabó leyéndose como estudio serio.",
+    "url": "https://es.wikipedia.org/wiki/Principio_de_Peter"
+   },
+   {
+    "autor": "Stanisław Lem",
+    "titulo": "Vacío perfecto",
+    "orig": "Doskonała próżnia",
+    "anio": 1971,
+    "por": "Reseñas eruditas de libros que no existen.",
+    "url": "https://es.wikipedia.org/wiki/Vac%C3%ADo_perfecto"
+   },
+   {
+    "autor": "Augusto Monterroso",
+    "titulo": "Lo demás es silencio",
+    "orig": "",
+    "anio": 1978,
+    "por": "La vida y obra de un intelectual imaginario, con testimonios, antología y notas que parodian la biografía académica.",
+    "url": "https://es.wikipedia.org/wiki/Augusto_Monterroso"
+   },
+   {
+    "autor": "Raymond Smullyan",
+    "titulo": "What Is the Name of This Book?",
+    "orig": "",
+    "anio": 1978,
+    "por": "Acertijos de lógica con caballeros, escuderos y mentirosos que llevan hasta Gödel.",
+    "url": "https://en.wikipedia.org/wiki/Raymond_Smullyan"
+   },
+   {
+    "autor": "Douglas R. Hofstadter",
+    "titulo": "Gödel, Escher, Bach",
+    "orig": "",
+    "anio": 1979,
+    "por": "Diálogos entre Aquiles y la tortuga que juegan con la lógica, la música y la autorreferencia.",
+    "url": "https://es.wikipedia.org/wiki/G%C3%B6del,_Escher,_Bach"
+   },
+   {
+    "autor": "Richard Feynman",
+    "titulo": "¿Está usted de broma, Sr. Feynman?",
+    "orig": "Surely You're Joking, Mr. Feynman!",
+    "anio": 1985,
+    "por": "Las anécdotas de un físico curioso, de las cajas fuertes de Los Álamos a los bongós.",
+    "url": "https://es.wikipedia.org/wiki/%C2%BFEst%C3%A1_usted_de_broma,_Sr._Feynman%3F"
+   },
+   {
+    "autor": "Terry Pratchett, Ian Stewart y Jack Cohen",
+    "titulo": "The Science of Discworld",
+    "orig": "",
+    "anio": 1999,
+    "por": "Una novela del Mundodisco intercalada con capítulos de ciencia de verdad.",
+    "url": "https://en.wikipedia.org/wiki/The_Science_of_Discworld"
+   },
+   {
+    "autor": "Bill Bryson",
+    "titulo": "Una breve historia de casi todo",
+    "orig": "A Short History of Nearly Everything",
+    "anio": 2003,
+    "por": "La historia de la ciencia contada con humor y con sus protagonistas más extravagantes.",
+    "url": "https://es.wikipedia.org/wiki/Una_breve_historia_de_casi_todo"
+   },
+   {
+    "autor": "Randall Munroe",
+    "titulo": "What If?",
+    "orig": "",
+    "anio": 2014,
+    "por": "Respuestas científicas serias a preguntas absurdas de los lectores de xkcd.",
+    "url": "https://en.wikipedia.org/wiki/What_If%3F_(book)"
+   }
+  ]
  }
 }

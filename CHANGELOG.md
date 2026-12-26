@@ -1,5 +1,10 @@
 # Registro de cambios
 
+## v5.0.6 · 2026-12-25 · El certificado del Cambolo y las lecturas de la Fase V
+
+- El Cambolo Digital suma el Certificado Oficial de Oficialidad del autor, en PDF: se puede descargar al probar tres experimentos (documento satírico; la institución y los firmantes son ficticios).
+- La Fase V termina con 23 lecturas adicionales de humor que usa el saber como fuente, de Erasmo, Swift, Carroll y Flaubert a Calvino, Lem, Borges y Bioy Casares, Monterroso, Hofstadter, Feynman, Bryson y Munroe. Cada una dice por qué está ahí y enlaza su ficha en una enciclopedia.
+
 ## v5.0.5 · 2026-12-25 · Fase V: las paradojas y el laboratorio de la curiosidad
 
 - Se abre la estación 7, «Cuando la razón tropieza consigo misma»: diez paradojas (el mentiroso, Aquiles y la tortuga, el hotel de Hilbert, el barco de Teseo, el abuelo, Monty Hall, los cumpleaños, Simpson, Russell y Fermi). Cada una plantea el problema, pide pensar antes de abrir la explicación y dice si está resuelta, discutida o abierta. Con las tres puertas de Monty Hall para jugar y simular, y la calculadora de cumpleaños.

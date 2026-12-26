@@ -141,6 +141,7 @@ h2{font-size:clamp(28px,4vw,40px);margin:0 0 10px;line-height:1.15}
 .aviso-rojo{border:2px solid var(--rojob);background:rgba(229,72,77,.12);color:var(--rojo);border-radius:12px;padding:12px 16px;font-size:16.5px}.aviso-rojo b{letter-spacing:.06em}
 .instituto .fi{border-color:var(--rojob)}
 .cambolo img{display:block;max-width:360px;width:100%;height:auto;border-radius:12px;margin:8px 0}.cambolo canvas{display:block;margin:12px 0;border-radius:10px}
+details.lectura summary{cursor:pointer}details.lectura summary h2{margin:0}
 .vista{font-size:20px;font-style:italic;margin:6px 0 8px}
 .formula{font-family:Marcellus,Georgia,serif;font-size:21px;line-height:1.3;color:var(--oro);margin:2px 0 8px}
 .tipo{font-size:15px;color:var(--mute)}
@@ -253,7 +254,7 @@ if($('mfil')){
 var USADOS={};
 function usa(id){if(!USADOS[id]){USADOS[id]=1;cbEstado()}}
 [].forEach.call(document.querySelectorAll('.exp'),function(x){if(x.id==='cambolo')return;['click','input','change'].forEach(function(ev){x.addEventListener(ev,function(){usa(x.id)})})});
-function cbEstado(){var n=Object.keys(USADOS).length,e=$('cbEst');if(!e)return;e.textContent=n>=3?'Has probado '+n+' experimentos. El Cambolo es tuyo.':'Has probado '+n+' de 3 experimentos. Sigue intentándolo (acertar no importa).';$('cbOk').disabled=n<3}
+function cbEstado(){var n=Object.keys(USADOS).length,e=$('cbEst');if(!e)return;e.textContent=n>=3?'Has probado '+n+' experimentos. El Cambolo es tuyo.':'Has probado '+n+' de 3 experimentos. Sigue intentándolo (acertar no importa).';$('cbOk').disabled=n<3;$('cbPdf').hidden=n<3}
 /* ---------- tres puertas ---------- */
 if($('monty')){
  var coche=0,pri=-1,abre=-1,G={q:[0,0],c:[0,0]};
