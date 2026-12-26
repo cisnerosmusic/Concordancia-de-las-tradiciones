@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## v5.0.13 · 2026-12-26 · Entradas más directas
+
+- «Quiero estudiar un tema» ya no aterriza en lo alto de la sala: «Creencias, mitos y pensamiento» lleva a una página nueva de orientación (/creencias/) que propone por dónde empezar según lo que se busca; «Lenguas» lleva a su página; «Matemáticas» y «El dinero» se separan y llevan a sus páginas propias.
+- Las puertas de la portada asoman en la primera pantalla: la cabecera es más baja (y en el teléfono se reduce a su texto). La rejilla de puertas ya no se desborda en pantallas de 320 píxeles.
+- Los mapas no van en el teléfono: la puerta del mapa no se muestra en teléfonos y tabletas táctiles, su tarjeta dice primero «Para pantalla de computadora» y el aviso del mapa ya no remite a otro mapa: da la dirección para abrirlo en una computadora.
+
 ## v5.0.12 · 2026-12-26 · Cotejo, correcciones y alcance
 
 - La etiqueta «Verificado» pasa a llamarse «Cotejado por el proyecto», en las fichas, la sala, Acerca, la página para docentes, llms.txt, AGENTS.md y METODOLOGIA.md: significa lo mismo de antes (cotejo con fuentes secundarias y, cuando se indica, con una edición). «Revisión especializada» queda reservada para una revisión documentada con fecha y alcance, que hasta hoy ninguna ficha tiene.

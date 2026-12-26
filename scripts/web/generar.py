@@ -15,7 +15,7 @@ BASE = 'https://concordancia.ernestocisneros.art'
 SITIO = 'Atlas Comparado de las Culturas'
 AUTOR = 'Ernesto Cisneros Cino'
 MESES = {m: i + 1 for i, m in enumerate('enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre'.split())}
-GENERADAS = ['mapa', 'profesores', 'caminos', 'fichas', 'fuentes', 'pensamiento', 'textos', 'palabras', 'acerca', 'buscar', 'lenguas', 'musica', 'arte', 'arquitectura', 'literatura', 'artes', 'ciencia', 'ciencias', 'clima', 'quimica', 'estrellas', 'poblaciones', 'medicina', 'vida', 'tecnologia', 'computacion', 'programacion', 'ia', 'curiosidad']
+GENERADAS = ['mapa', 'profesores', 'creencias', 'caminos', 'fichas', 'fuentes', 'pensamiento', 'textos', 'palabras', 'acerca', 'buscar', 'lenguas', 'musica', 'arte', 'arquitectura', 'literatura', 'artes', 'ciencia', 'ciencias', 'clima', 'quimica', 'estrellas', 'poblaciones', 'medicina', 'vida', 'tecnologia', 'computacion', 'programacion', 'ia', 'curiosidad']
 
 def leer(p): return open(os.path.join(RAIZ, p), encoding='utf-8').read()
 def jl(p): return json.loads(leer(p))
@@ -1983,14 +1983,15 @@ SALIDA['sorpresa.json'] = json.dumps({'v': VERSION, 'd': _SORP}, ensure_ascii=Fa
 _fl = '%d de %s de %s' % (int(FECHA[8:]), MESES[int(FECHA[5:7]) - 1], FECHA[:4])
 _PUERTAS = [
     ('caminos', '/caminos/', 'Quiero pasear', 'Caminos cortos, paso a paso, para curiosos: de qué está hecha la madera, el primer dios, el mapa del más allá…'),
-    ('mapa', '/mapa/', 'El mundo en el tiempo', 'El mapa del mundo de hoy. Enciende capas y mueve el tiempo: 315.000 años de fronteras, lenguas, religiones, migraciones, comercio y clima. Para pantalla de computadora.'),
+    ('mapa', '/mapa/', 'El mundo en el tiempo', 'Para pantalla de computadora. El mapa del mundo de hoy: enciende capas y mueve el tiempo, 315.000 años de fronteras, lenguas, religiones, migraciones, comercio y clima.'),
     ('biblioteca', '/profesores/', 'Soy docente', 'Cómo está hecho el atlas, qué es fiable, qué se discute y cómo usarlo en clase.'),
 ]
-_AREAS = [('pensamiento', '/atlas/', 'Creencias, mitos y pensamiento', 'Fichas, fuentes, escuelas y la Biblioteca'),
-          ('lenguas', '/atlas/#lenguas', 'Lenguas', 'El mundo en lenguajes y su catálogo'),
+_AREAS = [('pensamiento', '/creencias/', 'Creencias, mitos y pensamiento', 'Fichas, fuentes, escuelas y la Biblioteca'),
+          ('lenguas', '/lenguas/', 'Lenguas', 'El mundo en lenguajes y su catálogo'),
           ('arte', '/artes/', 'Las artes', 'Música, arte, arquitectura y literatura'),
           ('ciencia', '/ciencias/', 'Las ciencias', 'Ciencias, tecnología, clima, química, estrellas'),
-          ('matematicas', '/atlas/#matematicas', 'Matemáticas y dinero', 'Dos historias en la sala del atlas'),
+          ('matematicas', '/matematicas/', 'Matemáticas', 'Historia de las matemáticas, con herramientas para aprender'),
+          ('dinero', '/dinero/', 'El dinero', 'Del trueque y la moneda a hoy, con calculadoras'),
           ('medicina', '/vida/', 'La vida', 'Medicina, cuerpo, salud y poblaciones')]
 def _puerta(img, href, t, x):
     return ('<a class="pt" href="%s"><span class="ptim" style="background-image:url(/img/secciones/%s.webp)" aria-hidden="true"></span>'
@@ -2038,19 +2039,19 @@ function _sala(){{var h=location.hash.slice(1).split('?')[0];if(h&&['puertas','s
 :root{{color-scheme:dark;--bg:#0B0F0D;--ink:#D9C7A3;--mute:#B4A68A;--lap:#B08D57;--card:#141C17;--line:#2C3A31}}
 *{{box-sizing:border-box}}body{{margin:0;background:var(--bg);color:var(--ink);font:18px/1.55 Spectral,Georgia,serif}}
 a{{color:inherit}}.salta{{position:absolute;left:-9999px}}.salta:focus{{left:12px;top:12px;background:var(--lap);color:var(--bg);padding:8px 12px;z-index:9}}
-.hero{{position:relative;min-height:min(78vh,640px);display:flex;align-items:flex-end;overflow:hidden}}
+.hero{{position:relative;min-height:min(50vh,420px);display:flex;align-items:flex-end;overflow:hidden}}@media (max-width:700px){{.hero{{min-height:0;padding-top:28px}}}}
 .hero img{{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:70% 50%;opacity:.85}}
 .hero:after{{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--bg) 0%,rgba(11,15,13,.85) 38%,rgba(11,15,13,.15) 75%),linear-gradient(0deg,var(--bg) 0%,transparent 40%)}}
 .in{{position:relative;z-index:1;max-width:1100px;margin:0 auto;padding:0 22px;width:100%}}
 h1{{font:400 clamp(34px,6vw,60px)/1.05 Marcellus,Georgia,serif;margin:0 0 14px;color:#E8D9B0;max-width:12em}}
 .lead{{font-size:clamp(18px,2.2vw,21px);max-width:34em;margin:0 0 10px}}.pis{{color:var(--mute);max-width:34em;margin:0 0 34px}}
 .seg{{margin:0 0 26px;display:none}}.seg a{{display:inline-block;background:var(--card);border:1px solid var(--lap);border-radius:12px;padding:10px 16px;text-decoration:none}}.seg small{{display:block;color:var(--mute)}}
-.puertas{{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:16px;margin:10px 0 40px}}
+.puertas{{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(310px,100%),1fr));gap:16px;margin:10px 0 40px}}
 .pt,.pq,.ps{{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;text-decoration:none;min-height:190px;transition:border-color .2s,transform .2s}}
 .pt:hover,.pq:hover,.ps:hover,.pt:focus-visible{{border-color:var(--lap);transform:translateY(-2px)}}
 .ptim{{height:92px;background-size:cover;background-position:right center;opacity:.9}}
 .ptx{{padding:14px 18px 18px;display:flex;flex-direction:column;gap:4px}}.ptx b,.pq b,.ps b{{font:400 24px/1.15 Marcellus,Georgia,serif;color:#E8D9B0}}.ptx span,.pq span,.ps span{{color:var(--mute);font-size:16px}}
-.pq,.ps{{padding:18px;gap:6px;justify-content:center}}
+.pq,.ps{{padding:18px;gap:6px;justify-content:center}}@media (max-width:999px) and (pointer:coarse){{.pt[href="/mapa/"]{{display:none}}}}
 .pq form{{display:flex;gap:8px;margin-top:8px}}.pq input{{flex:1;min-width:0;font:17px Spectral,Georgia,serif;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:10px 12px}}
 .pq button,.ps button,.btn{{font:600 16px Spectral,Georgia,serif;background:var(--lap);color:var(--bg);border:0;border-radius:999px;padding:10px 18px;cursor:pointer;min-height:44px}}
 .ps button{{align-self:flex-start;margin-top:8px}}.ps p{{margin:8px 0 0;font-size:16px}}.ps p a{{color:#E8D9B0}}
@@ -2111,6 +2112,24 @@ details.pe .ptx:after{{content:"Ver las áreas ↓";color:var(--lap);font-weight
 '''
 PAGINAS.append(('atlas/', '0.9'))
 
+# página de orientación del área «Creencias, mitos y pensamiento» (destino de «Quiero estudiar»): por dónde empezar según la tarea
+_REL_CAM = [c for c in CAMINOS if c['id'] in ('primerdios', 'uno', 'diluvio', 'diablo', 'masalla', 'biblia', 'sagradas', 'huevo', 'semana', 'luz')]
+_cre = f'''<h1>Creencias, mitos y pensamiento</h1>
+<p class="resp">El núcleo del atlas: lo que las culturas han creído y pensado, comparado fuente por fuente. Es grande, pero no hace falta verlo todo: elige según lo que quieras hacer.</p>
+<h2>Según lo que buscas</h2>
+<ul>
+<li><b>Comparar lo que dicen distintas tradiciones sobre un tema</b> (el diluvio, la creación, el más allá, una figura): las <a href="../fichas/">{len(FIG)} fichas temáticas</a>, con sus fuentes por fecha y el grado de cada relación.</li>
+<li><b>Conocer una fuente antigua y su contexto</b>: las <a href="../fuentes/">{len(FUENTES)} fuentes</a>, con fecha, lengua y autoría.</li>
+<li><b>Leer los textos</b>: la <a href="../textos/">Biblioteca</a>, con introducciones y, en varias obras, la lengua original en paralelo.</li>
+<li><b>Ver cómo pensaron las escuelas</b>: la <a href="../pensamiento/">historia del pensamiento</a> ({len(ESC)} escuelas, hasta la Ilustración), <a href="../pensamiento/preguntas/">las grandes preguntas</a> y <a href="../pensamiento/comparaciones/">las comparaciones</a>.</li>
+<li><b>Palabras que se pierden al traducir</b>: <a href="../palabras/">las palabras</a>.</li>
+<li><b>Empezar por una pregunta, paso a paso</b>: {', '.join('<a href="../caminos/%s/">%s</a>' % (SK[c['id']], E(c['t'])) for c in _REL_CAM)}.</li>
+</ul>
+<h2>La sala interactiva</h2>
+<p>Las líneas del tiempo, los gráficos y los temas especiales (<a href="../atlas/#cristianismo">historia del cristianismo</a>, <a href="../atlas/#canon">el canon bíblico</a>, <a href="../atlas/#orishas">los orishas</a>, <a href="../atlas/#marias">las Marías</a>, <a href="../atlas/#hipotesis">las hipótesis</a>) están en la <a href="../atlas/">sala del atlas</a>, una página larga pensada para recorrer con calma en una pantalla grande.</p>
+<p class="nota">Cada dato lleva su fuente y su estado: «Cotejado por el proyecto» o «En parte». Ninguna ficha ha pasado todavía por una revisión especializada.</p>
+'''
+pagina('creencias/', 'Creencias, mitos y pensamiento: por dónde empezar', 'El núcleo del Atlas Comparado de las Culturas: fichas temáticas, fuentes, Biblioteca, historia del pensamiento y caminos, según lo que quieras hacer.', _cre, crumbs=(('Creencias, mitos y pensamiento', 'creencias/'),), prio='0.8')
 _prof = f'''<h1>Para docentes</h1>
 <p class="resp">El atlas puede servir en clase como mapa comparado de las culturas del mundo: religiones y mitos, lenguas, artes, ciencias y la vida. Esta página explica cómo está hecho, qué grado de confianza merece cada parte y algunas maneras de usarlo.</p>
 <h2>Qué es y qué no es</h2>
