@@ -1198,13 +1198,21 @@ def _hum_aut(f):
     if not A: return ''
     mn = {m['id']: m['n'] for m in HUM['mecanismos']}
     return '<p class="tipo"><b>%s</b> · %s</p>' % (E(A['quien']), E(A['cuando'])), '<p class="aprende"><b>¿Qué podemos aprender de su manera de hacer humor?</b> %s</p><p class="tipo">Mecanismos: %s.</p>' % (E(A['aprende']), ', '.join('<a href="#mecanismos">%s</a>' % E(mn[k]) for k in A['mec']))
+HUM_PT = {'logica': 'Paradoja lógica', 'contradiccion': 'Contradicción aparente', 'contraintuitivo': 'Resultado contraintuitivo', 'abierto': 'Problema abierto'}
+HUM_PE = {'resuelta': 'Resuelta', 'discutida': 'Discutida', 'abierta': 'Abierta, sin solución'}
+def _hum_par(f):
+    P = f.get('par')
+    if not P: return ''
+    return ('<p class="tipo">%s · <span class="estado es-%s">%s</span></p><p class="formula">%s</p>' % (HUM_PT[P['tipo']], P['estado'], HUM_PE[P['estado']], E(P['plant'])),
+            '<details class="revela"><summary>Piensa tu respuesta y ábrela</summary><p><b>La respuesta intuitiva:</b> %s</p><p><b>La explicación:</b> %s</p></details>' % (E(P['intuicion']), E(P['expl'])))
 def _hum_ficha(f, FU):
     fu = ''.join('<li>%s (%s). <a href="%s" rel="noopener">%s</a>. %s</li>' % (E(FU[i]['autoria']), E(str(FU[i]['anio'])), E(FU[i]['enlace']), E(FU[i]['titulo']), E(FU[i]['licencia'])) for i in f.get('fu', []))
     con = ', '.join('<a href="../../%s/#%s">%s</a>' % (k, i, E(_hum_hito(k, i))) for k, i in f.get('con', []))
+    p1, p2 = _hum_par(f) or ('', '')
     r1, r2 = _hum_real(f) or ('', '')
     a1, a2 = _hum_aut(f) or ('', '')
     return ('<article class="fi" id="f-%s" data-p="%s"%s><span class="et et-%s">%s</span> <span class="nv">%s</span><h3>%s</h3>%s<p>%s</p>%s%s%s%s%s</article>' % (
-        f['id'], ' '.join(f['p']), (' data-mec="%s"' % ' '.join(f['aut']['mec'])) if f.get('aut') else '', f['et'], HUM_ET[f['et']], HUM_NV[f['nv']], E(f['t']), _hum_pseudo(f) + r1 + a1, E(f['tx']), _hum_ley(f, FU) + r2 + a2,
+        f['id'], ' '.join(f['p']), (' data-mec="%s"' % ' '.join(f['aut']['mec'])) if f.get('aut') else '', f['et'], HUM_ET[f['et']], HUM_NV[f['nv']], E(f['t']), _hum_pseudo(f) + r1 + a1 + p1, E(f['tx']), _hum_ley(f, FU) + r2 + a2 + p2,
         ('<p class="prueba"><b>Para probar:</b> %s</p>' % E(f['prueba'])) if f.get('prueba') else '',
         ('<p class="nodem"><b>Lo que no demuestra:</b> %s</p>' % E(f['no'])) if f.get('no') else '',
         ('<p class="con">En el atlas: %s.</p>' % con) if con else '',
@@ -1249,6 +1257,40 @@ def _humor():
         if e['id'] == 'arte':
             extra = ('<div class="taller exp" id="mfil"><span class="et" style="color:var(--nar)">Explorar</span><h3>¿Quién usa cada mecanismo?</h3><p>Elige un mecanismo de la estación 2 y verás qué creadores lo usan. Pueden coexistir varios en una misma obra.</p>'
                      '<div class="elige" id="mfBot" role="group" aria-label="Mecanismos"></div><p class="res" id="mfOut" aria-live="polite" hidden></p></div>')
+        if e['id'] == 'paradojas':
+            extra = ('<div class="taller exp" id="monty"><span class="et" style="color:var(--nar)">Experimento</span><h3>Tres puertas</h3><p>Elige una puerta. Te abriré otra con una cabra y podrás quedarte o cambiar.</p>'
+                     '<div class="elige" id="mPu" role="group" aria-label="Puertas"><button type="button" data-d="0">Puerta 1</button><button type="button" data-d="1">Puerta 2</button><button type="button" data-d="2">Puerta 3</button></div>'
+                     '<p class="res" id="mMsg" aria-live="polite">Elige una puerta.</p><div class="elige" id="mDec" hidden><button type="button" data-k="0">Me quedo</button><button type="button" data-k="1">Cambio</button></div>'
+                     '<p class="res" id="mTot" aria-live="polite" hidden></p><button type="button" class="btn" id="mSim">Jugar 10.000 veces de cada manera</button><p class="res" id="mSimOut" aria-live="polite" hidden></p>'
+                     '<h3 style="margin-top:22px">¿Cuántos cumpleaños?</h3><p>Probabilidad de que al menos dos personas cumplan años el mismo día (sin contar el 29 de febrero; cálculo del atlas).</p>'
+                     '<div class="arm"><label for="cN">Personas</label><input id="cN" type="range" min="2" max="80" value="23"><output id="cNv"></output></div><p class="res" id="cOut" aria-live="polite"></p></div>')
+        if e['id'] == 'lab':
+            ins = [f for f in HUM['fichas'] if f.get('instituto')]
+            extra = ('<div class="labidx"><h3>Los experimentos del atlas</h3><ul class="mecs">'
+                     '<li><b><a href="#taller">Desmonta un chiste</a></b>Estación 2: encontrar el giro, los mecanismos y cambiar el remate.</li>'
+                     '<li><b><a href="#juego">¿Ley real o disparate?</a></b>Estación 3: verificar antes de creer.</li>'
+                     '<li><b><a href="#simu">El simulador de Murphy</a></b>Estación 4: probabilidad y riesgo; las conversaciones de Brooks.</li>'
+                     '<li><b><a href="#unid">El error del Orbiter</a></b>Estación 5: las unidades importan.</li>'
+                     '<li><b><a href="#mfil">¿Quién usa cada mecanismo?</a></b>Estación 6: los recursos de los creadores.</li>'
+                     '<li><b><a href="#monty">Tres puertas y cumpleaños</a></b>Estación 7: la intuición frente a la simulación.</li></ul></div>'
+                     '<div class="taller exp" id="leyabs"><span class="et et-sat">Sátira: la escribes tú</span><h3>Fabrica una ley absurda</h3><p>Combina las piezas. Fíjate en cómo suenan las leyes: sujeto, prohibición, circunstancia y excepción.</p>'
+                     '<div class="lsel"><label>Quién<select id="lQ"><option>Todo ciudadano</option><option>Ningún funcionario</option><option>Los propietarios de paraguas</option><option>Los menores de noventa años</option></select></label>'
+                     '<label>Qué<select id="lA"><option>silbar</option><option>llevar una cuchara en el bolsillo</option><option>mirar fijamente al mar</option><option>contar ovejas en voz alta</option></select></label>'
+                     '<label>Cuándo<select id="lC"><option>los martes</option><option>en presencia de una gallina</option><option>a menos de tres metros de un ascensor</option><option>durante la luna llena</option></select></label>'
+                     '<label>Excepción<select id="lE"><option>salvo autorización notarial</option><option>excepto en años bisiestos</option><option>a menos que lo haga cantando</option><option>sin excepción alguna</option></select></label></div>'
+                     '<blockquote class="orig" id="lOut" aria-live="polite"></blockquote><p class="tipo">Ley inventada por ti, sin ninguna validez. Para leyes reales que parecen inventadas, mira la <a href="#leyes">estación 3</a>.</p></div>'
+                     '<div class="taller exp" id="pomp"><span class="et et-sat">Sátira</span><h3>El generador de discursos pomposos</h3><p>Pulsa y escucha cómo suena una frase que no dice nada. El ejercicio es detectar la diferencia entre complejidad verbal y profundidad.</p>'
+                     '<p class="enun" id="pOut" aria-live="polite"></p><button type="button" class="btn" id="pGen">Otro discurso</button></div>'
+                     '<div class="taller exp" id="desafio"><span class="et" style="color:var(--nar)">El desafío final</span><h3>Escribe tu propio chiste</h3><p>Original, para el público que quieras. Marca qué mecanismos crees que usa. Nada se guarda ni se envía.</p>'
+                     '<label for="dTx">Tu chiste</label><textarea class="remate" id="dTx" rows="3"></textarea><div class="mchk" id="dMec"></div><button type="button" class="btn" id="dOk">Mirar mi chiste</button><p class="res" id="dOut" aria-live="polite" hidden></p></div>'
+                     '<section class="instituto" id="instituto" aria-labelledby="t-inst"><figure class="esban"><img src="../../img/secciones/humor/instituto.webp" width="1600" height="900" alt="Un templo clásico con columnas de libros y de bastones de caramelo, engranajes en el frontón y una puerta de arcos que se repiten." loading="lazy" decoding="async"></figure>'
+                     '<p class="aviso-rojo" role="note"><b>FICCIÓN INTENCIONAL · INSTITUCIÓN RIGUROSAMENTE FICTICIA.</b> Todo lo que hay en este recuadro lo inventó el atlas: no existe ni ha existido. Es la única parte del atlas donde se permite inventar, y no aparece en el buscador.</p>'
+                     '<h3 id="t-inst">Instituto Superior de Complicación de lo Evidente</h3><div class="fichas">%s</div></section>'
+                     '<div class="taller exp cambolo" id="cambolo"><span class="et" style="color:var(--oro)">Premio final</span><h3>El Cambolo Digital</h3><img src="../../img/secciones/humor/cambolo-p.webp" width="640" height="360" alt="Una piedra corriente sobre un pedestal dorado y un cojín de terciopelo, entre dos ramas de laurel." loading="lazy" decoding="async">'
+                     '<p>Una piedra digital para quien se haya atrevido a equivocarse, cuestionarse y volver a intentarlo. No premia acertar: premia probar. Edición de un millón de ejemplares únicos idénticos. Valor intelectual: discutible. Valor mineral: ninguno.</p>'
+                     '<p class="res" id="cbEst" aria-live="polite"></p><label for="cbNom">Nombre para el certificado (opcional, no se guarda)</label><input class="remate" id="cbNom" type="text" maxlength="40" autocomplete="off">'
+                     '<button type="button" class="btn" id="cbOk" disabled>Recibir mi Cambolo</button><p class="tipo">No es un NFT: no hay cartera, ni pago, ni cadena de bloques. Es una imagen que se genera en tu navegador.</p><canvas id="cbCv" width="1200" height="800" hidden></canvas><p id="cbLink"></p></div>'
+                     ) % ''.join(_hum_ficha(f, {}) for f in ins)
         if e['id'] == 'murphy':
             extra = ('<div class="taller exp" id="simu"><span class="et" style="color:var(--nar)">Experimento</span><h3>El simulador de Murphy</h3><p>Una máquina tiene muchas piezas y cada una falla muy de vez en cuando. ¿Qué probabilidad hay de que falle al menos una? (Cálculo del atlas: si las piezas fallan por separado, la probabilidad de que no falle ninguna es la de cada una multiplicada tantas veces como piezas hay.)</p>'
                      '<div class="arm"><label for="sN">Piezas</label><input id="sN" type="range" min="1" max="1000" value="100"><output id="sNv"></output>'
@@ -1257,12 +1299,12 @@ def _humor():
                      '<h3 style="margin-top:22px">Las conversaciones de Brooks</h3><p>Cada persona nueva en un equipo tiene que poder hablar con todas las demás. Con n personas hay n × (n − 1) ÷ 2 parejas posibles.</p>'
                      '<div class="arm"><label for="bN">Personas</label><input id="bN" type="range" min="2" max="50" value="5"><output id="bNv"></output></div><p class="res" id="bOut" aria-live="polite"></p></div>')
         sec.append('<section id="%s" class="in estacion" aria-labelledby="t-%s"><figure class="esban"><img src="../../img/secciones/humor/%s.webp" width="1600" height="900" alt="%s" loading="lazy" decoding="async"></figure><h2 id="t-%s"><span class="num">%d</span>%s</h2><p class="sub">%s</p><p class="preg">%s</p><p class="intro">%s</p>%s<div class="fichas">%s</div><p class="vacio" hidden>Esta estación todavía no tiene nada para esta puerta. Prueba otra.</p>%s</section>' % (
-            e['id'], e['id'], e['img'], E(e['alt']), e['id'], e['n'], E(e['t']), E(e['sub']), E(e['q']), E(e['tx']), extra if e['id'] in ('leyes', 'murphy', 'realidad', 'arte') else '', ''.join(_hum_ficha(f, FU) for f in fs), (_hum_lista() if e['id'] == 'leyes' else '') if e['id'] in ('leyes', 'murphy', 'realidad', 'arte') else extra))
+            e['id'], e['id'], e['img'], E(e['alt']), e['id'], e['n'], E(e['t']), E(e['sub']), E(e['q']), E(e['tx']), extra if e['id'] in ('leyes', 'murphy', 'realidad', 'arte', 'paradojas') else '', ''.join(_hum_ficha(f, FU) for f in fs), (_hum_lista() if e['id'] == 'leyes' else '') if e['id'] in ('leyes', 'murphy', 'realidad', 'arte', 'paradojas') else extra))
     datos = json.dumps({'mecanismos': HUM['mecanismos'], 'chistes': HUM['chistes'], 'juego': [{'h': '#f-' + f['id'], 'q': f['juego'], 'e': f['ley']['estado'], 't': 'la ficha «%s»' % f['t'], 'n': f['ley']['norma']} for f in HUM['fichas'] if f.get('juego') and f.get('ley')] + [{'h': '#l-' + it['id'], 'q': it['x'], 'e': it['estado'], 't': 'la lista de Estados Unidos', 'n': it['norma']} for it in HUM.get('lista_eeuu', {}).get('items', []) if it['estado'] in ('vigente', 'modificada', 'derogada') and it['id'] not in ('caran', 'us711')]}, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
     nf = len([f for f in HUM['fichas'] if f['et'] != 'fic'])
     t = open(os.path.join(RAIZ, 'scripts', 'web', 'humor.html'), encoding='utf-8').read()
     t = re.sub(r'<!-- Plantilla.*?-->\n', '', t, flags=re.S)
-    for k, v in (('{{ESTACIONES}}', est), ('{{SECCIONES}}', '\n'.join(sec)), ('{{DATOS}}', datos), ('{{VERPIE}}', 'v' + VERSION), ('{{BASE}}', BASE),
+    for k, v in (('{{ESTACIONES}}', est), ('{{SECCIONES}}', '\n'.join(sec)), ('{{DATOS}}', datos), ('{{VERPIE}}', 'v' + VERSION), ('{{BASE}}', BASE), ('{{FECHA}}', fecha_larga(FECHA)),
                  ('{{DESC}}', E(recorta('La curiosidad como puerta, Fase V del atlas: el humor, el absurdo, el error y las paradojas en ocho estaciones, con tres puertas (reírme, entender, experimentar). %d fichas con su etiqueta (documentado, hipótesis o debate, sátira o ficción intencional) y sus fuentes, más el taller «Desmonta un chiste».' % nf)))):
         t = t.replace(k, v)
     SALIDA['curiosidad/humor/index.html'] = t

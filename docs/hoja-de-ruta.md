@@ -5,7 +5,7 @@
 **Documento de planificación estratégica y metodológica. Aprobado en diciembre de 2026 (versión 0.9.38).**
 **Punto de partida: versión 0.9.37.**
 
-## Estado de las fases (versión 5.0.4, 25 de diciembre de 2026)
+## Estado de las fases (versión 5.0.5, 25 de diciembre de 2026)
 
 | Fase | Versiones | Estado |
 |---|---|---|
@@ -13,7 +13,7 @@
 | II. Las artes | 2.0.0 a 2.0.18 | Cerrada con un primer lote en música (103 hitos), arte (71) y arquitectura (57); abierta a ampliaciones. En la 4.0.48 se suma un cuarto capítulo, la «Historia de la literatura» (92 hitos, nueve campos, un ensayo y un laboratorio literario, de la 4.0.48 a la 4.0.51). |
 | III. Ciencia, tecnología y computación | 3.0.0 a 3.0.23 | Cerrada con un primer lote: ciencias (58 hitos), tecnología (49), computación (37), lenguajes de programación (38) e inteligencia artificial (126); abierta. En la 4.0.20 se suma un sexto capítulo, «El clima y la Tierra» (40 hitos y 8 fichas); en la 4.0.25, un séptimo, la «Historia de la química y de los elementos» (38 hitos y 3 fichas); en la 4.0.26, un octavo, «Las estrellas y el origen de los átomos» (33 hitos y 3 fichas); abierta a ampliaciones. Los pendientes de cada capítulo están en la hoja de ruta de la portada. |
 | IV. La vida, el cuerpo y la medicina | 4.0.0 a 4.0.52 | Cerrada con un primer lote (revisión de cierre en la 4.0.52): historia de la medicina (82 hitos), el cuerpo humano (8 sistemas y 8 etapas de la vida), «Entender la salud» (18 fichas) y el tema transversal «Los caminos de las poblaciones» (29 hitos); en la serie entraron también la navegación nueva (4.0.34) y el mapa general «El mundo en el tiempo» (4.0.37 a 4.0.47). Abierta a ampliaciones y pendiente de revisión por profesionales. |
-| V. La curiosidad como puerta | 5.0.0 en adelante | En curso. Plan del autor aprobado el 25 de diciembre de 2026, en [fase-v.md](fase-v.md): ocho estaciones sobre el humor, el absurdo, el error y las paradojas, en `/curiosidad/humor/`. La 5.0.0 abre la entrada, las tres puertas y las estaciones 1 («El animal que ríe») y 2 («Anatomía de un chiste»); la 5.0.1 pone las ilustraciones; la 5.0.2 abre la 3 (leyes insólitas) y la 4 (leyes no oficiales del universo); la 5.0.3 suma 31 leyes de Estados Unidos; la 5.0.4 abre la 5 (la realidad supera a la ficción) y la 6 (el arte de no tomarse demasiado en serio). |
+| V. La curiosidad como puerta | 5.0.0 en adelante | En curso. Plan del autor aprobado el 25 de diciembre de 2026, en [fase-v.md](fase-v.md): ocho estaciones sobre el humor, el absurdo, el error y las paradojas, en `/curiosidad/humor/`. La 5.0.0 abre la entrada, las tres puertas y las estaciones 1 («El animal que ríe») y 2 («Anatomía de un chiste»); la 5.0.1 pone las ilustraciones; la 5.0.2 abre la 3 (leyes insólitas) y la 4 (leyes no oficiales del universo); la 5.0.3 suma 31 leyes de Estados Unidos; la 5.0.4 abre la 5 (la realidad supera a la ficción) y la 6 (el arte de no tomarse demasiado en serio); la 5.0.5 abre la 7 (las paradojas) y la 8 (el laboratorio, con el Instituto y el Cambolo Digital): las ocho estaciones quedan abiertas. |
 
 Los cruces entre disciplinas (`datos/cruces.json`) suman 217. La tabla de la Fase I que sigue es la de la versión 1.0.11 y se conserva como registro; lo hecho después está en el registro de cambios.
 

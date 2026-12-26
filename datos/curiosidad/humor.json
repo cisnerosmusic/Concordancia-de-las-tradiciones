@@ -75,8 +75,8 @@
    "t": "Cuando la razón tropieza consigo misma",
    "sub": "El jardín de las paradojas",
    "q": "¿Puede una frase decir de sí misma que es falsa?",
-   "estado": "proxima",
-   "tx": "Paradojas lógicas, contradicciones aparentes, resultados contraintuitivos y problemas abiertos. La regla del jardín: intenta responder antes de conocer la explicación."
+   "estado": "abierta",
+   "tx": "Paradojas lógicas, contradicciones aparentes, resultados que van contra la intuición y problemas abiertos. La regla del jardín: intenta responder antes de abrir la explicación. Cada ficha dice qué tipo de problema es y si está resuelto, discutido o abierto. Dos de ellas tienen simulación para comprobarlo con tus propias manos."
   },
   {
    "id": "lab",
@@ -86,8 +86,8 @@
    "t": "El laboratorio de la curiosidad",
    "sub": "Jugar, equivocarse y volver a intentarlo",
    "q": "¿Te atreves a equivocarte a propósito?",
-   "estado": "proxima",
-   "tx": "Experimentos breves y repetibles para crear humor, fabricar leyes absurdas o poner a prueba la intuición. Aquí vivirá también el Instituto Superior de Complicación de lo Evidente, la única parte del atlas que inventa a propósito, señalada siempre en rojo. Al final espera el Cambolo Digital."
+   "estado": "abierta",
+   "tx": "Experimentos breves, repetibles y sin examen: fabricar una ley absurda, inflar un discurso hasta que no diga nada o escribir tu propio chiste. Aquí se reúnen también los experimentos de las otras estaciones. Al fondo, señalado en rojo, está el Instituto Superior de Complicación de lo Evidente: la única parte del atlas que inventa a propósito. Y al final espera el Cambolo Digital, que no premia acertar sino intentarlo."
   }
  ],
  "fichas": [
@@ -1240,6 +1240,271 @@
    "fu": [
     "wp_python"
    ]
+  },
+  {
+   "id": "mentiroso",
+   "e": "paradojas",
+   "t": "La paradoja del mentiroso",
+   "et": "hip",
+   "p": [
+    "reir",
+    "entender"
+   ],
+   "nv": 1,
+   "par": {
+    "tipo": "logica",
+    "estado": "discutida",
+    "plant": "Alguien dice: «Esta frase es falsa». ¿Dice la verdad o miente?",
+    "intuicion": "O es verdad o es mentira: tiene que ser una de las dos.",
+    "expl": "Si es verdadera, entonces es falsa, como dice. Si es falsa, entonces lo que dice es cierto. Una versión se atribuye a Eubúlides de Mileto, en el siglo IV a. C.: «Un hombre dice que miente. ¿Lo que dice es verdadero o falso?». La lógica y la filosofía del lenguaje han propuesto muchas salidas (niveles de lenguaje, valores de verdad intermedios), pero ninguna ha convencido a todos."
+   },
+   "tx": "La frase que se niega a sí misma: la puerta de entrada a la lógica y a los límites del lenguaje.",
+   "fu": [
+    "wp_liar"
+   ]
+  },
+  {
+   "id": "aquiles",
+   "e": "paradojas",
+   "t": "Aquiles y la tortuga",
+   "et": "hip",
+   "p": [
+    "entender"
+   ],
+   "nv": 2,
+   "par": {
+    "tipo": "contradiccion",
+    "estado": "resuelta",
+    "plant": "Aquiles corre diez veces más rápido que una tortuga, que sale con ventaja. Cuando él llega adonde estaba la tortuga, ella ya avanzó un poco; cuando llega ahí, ella avanzó otro poco. ¿La alcanza alguna vez?",
+    "intuicion": "Nunca: siempre le queda un trecho por recorrer.",
+    "expl": "Claro que la alcanza. Zenón de Elea (siglo V a. C.) ideó estas paradojas para defender a su maestro Parménides, que negaba el movimiento. La matemática moderna resuelve la parte numérica: infinitos tramos cada vez más cortos pueden sumar una distancia finita, que se recorre en un tiempo finito. Lo que sigue discutiéndose es la parte filosófica sobre el infinito y el continuo."
+   },
+   "tx": "Conocemos las paradojas de Zenón por Platón, Aristóteles y comentaristas posteriores.",
+   "fu": [
+    "wp_zeno"
+   ]
+  },
+  {
+   "id": "hilbert",
+   "e": "paradojas",
+   "t": "El hotel de Hilbert",
+   "et": "doc",
+   "p": [
+    "reir",
+    "entender"
+   ],
+   "nv": 2,
+   "par": {
+    "tipo": "contraintuitivo",
+    "estado": "resuelta",
+    "plant": "Un hotel con infinitas habitaciones está lleno. Llega un huésped más. ¿Hay sitio?",
+    "intuicion": "No: si está lleno, está lleno.",
+    "expl": "Sí. Se pide a cada huésped que pase de la habitación n a la n + 1: así la 1 queda libre. Incluso caben infinitos huéspedes nuevos: cada uno pasa de la n a la 2n y quedan libres todas las impares. David Hilbert lo planteó en una conferencia sobre el infinito de 1924-1925; George Gamow lo popularizó en un libro de 1947. No es una contradicción: es que el infinito no se comporta como los números grandes."
+   },
+   "tx": "Una historia para entender que algunos infinitos pueden «crecer» sin hacerse más grandes.",
+   "fu": [
+    "wp_hilbert"
+   ]
+  },
+  {
+   "id": "teseo",
+   "e": "paradojas",
+   "t": "El barco de Teseo",
+   "et": "hip",
+   "p": [
+    "entender"
+   ],
+   "nv": 1,
+   "par": {
+    "tipo": "logica",
+    "estado": "discutida",
+    "plant": "Los atenienses conservaban el barco de Teseo cambiando cada tabla podrida por una nueva. Cuando ya no queda ninguna tabla original, ¿sigue siendo el mismo barco?",
+    "intuicion": "Sí, porque se fue reparando poco a poco. O no, porque no queda nada del original.",
+    "expl": "Plutarco lo contó en su Vida de Teseo. En 1655, Thomas Hobbes lo complicó: ¿y si alguien guarda las tablas viejas y monta con ellas otro barco? ¿Cuál es el de Teseo? No hay una respuesta aceptada por todos: depende de qué entendamos por «ser el mismo», una pregunta que vale para objetos, ciudades y personas."
+   },
+   "tx": "La pregunta por la identidad a lo largo del tiempo, con un barco como excusa.",
+   "fu": [
+    "wp_theseus"
+   ]
+  },
+  {
+   "id": "abuelo",
+   "e": "paradojas",
+   "t": "La paradoja del abuelo",
+   "et": "hip",
+   "p": [
+    "reir",
+    "entender"
+   ],
+   "nv": 2,
+   "par": {
+    "tipo": "abierto",
+    "estado": "abierta",
+    "plant": "Alguien viaja al pasado e impide que sus abuelos se conozcan. Entonces no nace. Pero si no nace, no viaja. ¿Qué pasa?",
+    "intuicion": "Es imposible viajar al pasado. Y ya está.",
+    "expl": "Es un experimento mental sobre el tiempo y la causalidad. Algunos filósofos creen que viajar al pasado no sería contradictorio si el pasado no pudiera cambiarse, como propone el principio de autoconsistencia de Novikov: el viajero podría intentarlo, pero algo siempre lo impediría. Nadie sabe si viajar al pasado es físicamente posible."
+   },
+   "tx": "La ciencia ficción convirtió en pregunta seria lo que parecía un chiste.",
+   "fu": [
+    "wp_abuelo"
+   ]
+  },
+  {
+   "id": "montyhall",
+   "e": "paradojas",
+   "t": "El problema de Monty Hall",
+   "et": "doc",
+   "p": [
+    "reir",
+    "entender",
+    "experimentar"
+   ],
+   "nv": 1,
+   "par": {
+    "tipo": "contraintuitivo",
+    "estado": "resuelta",
+    "plant": "En un concurso hay tres puertas: detrás de una, un coche; detrás de las otras, cabras. Eliges una. El presentador, que sabe dónde está el coche, abre otra con una cabra y te ofrece cambiar. ¿Te conviene?",
+    "intuicion": "Da igual: quedan dos puertas, así que es cincuenta y cincuenta.",
+    "expl": "Conviene cambiar: ganas dos de cada tres veces. Tu primera elección acierta solo un tercio de las veces; el presentador nunca abre la del coche, así que la otra puerta concentra los dos tercios restantes. Steve Selvin lo planteó en 1975; se hizo famoso en 1990 en la columna de Marilyn vos Savant. Muchos no lo aceptaron ni con demostraciones: el gran matemático Paul Erdős solo se convenció al ver una simulación por computadora."
+   },
+   "tx": "Pruébalo abajo: la simulación juega miles de veces por ti.",
+   "fu": [
+    "wp_monty"
+   ]
+  },
+  {
+   "id": "cumpleanos",
+   "e": "paradojas",
+   "t": "La paradoja del cumpleaños",
+   "et": "doc",
+   "p": [
+    "entender",
+    "experimentar"
+   ],
+   "nv": 1,
+   "par": {
+    "tipo": "contraintuitivo",
+    "estado": "resuelta",
+    "plant": "¿Cuántas personas tiene que haber en una sala para que sea más probable que no que dos cumplan años el mismo día?",
+    "intuicion": "Unas 183, la mitad de los días del año.",
+    "expl": "Bastan 23. La clave es que no buscamos a alguien que cumpla el mismo día que tú, sino cualquier pareja: con 23 personas hay 253 parejas posibles. No es una contradicción: parece falso a primera vista, pero es cierto."
+   },
+   "tx": "Calcúlalo abajo con cualquier número de personas.",
+   "fu": [
+    "wp_cumple"
+   ]
+  },
+  {
+   "id": "simpson",
+   "e": "paradojas",
+   "t": "La paradoja de Simpson",
+   "et": "doc",
+   "p": [
+    "entender"
+   ],
+   "nv": 3,
+   "par": {
+    "tipo": "contraintuitivo",
+    "estado": "resuelta",
+    "plant": "En el otoño de 1973, la Universidad de California en Berkeley admitió al 44 % de los hombres que lo solicitaron y al 35 % de las mujeres. ¿Discriminaba a las mujeres?",
+    "intuicion": "Sí: los números lo dicen claramente.",
+    "expl": "Al mirar departamento por departamento, la diferencia desaparecía: las mujeres solicitaban más los departamentos más difíciles, con menos plazas. Una tendencia que aparece en el total puede invertirse o desaparecer al separar los datos por grupos. Por eso los datos no hablan solos: hay que preguntarse cómo se agruparon."
+   },
+   "tx": "Una advertencia para leer estadísticas, encuestas y estudios médicos.",
+   "fu": [
+    "wp_simpson"
+   ]
+  },
+  {
+   "id": "russell",
+   "e": "paradojas",
+   "t": "La paradoja de Russell",
+   "et": "doc",
+   "p": [
+    "entender"
+   ],
+   "nv": 3,
+   "par": {
+    "tipo": "logica",
+    "estado": "resuelta",
+    "plant": "Piensa en el conjunto de todos los conjuntos que no se contienen a sí mismos. ¿Se contiene a sí mismo?",
+    "intuicion": "Tiene que ser que sí o que no.",
+    "expl": "Si se contiene, no debería; si no se contiene, debería. Bertrand Russell la descubrió en 1901 y mostró que también afectaba al sistema de Gottlob Frege, que quería fundar las matemáticas en la lógica. En 1908 aparecieron dos salidas: la teoría de tipos del propio Russell y la teoría de conjuntos de Zermelo, que restringe qué colecciones pueden formar un conjunto. Hoy se considera resuelta dentro de esos sistemas."
+   },
+   "tx": "La versión popular es el barbero que afeita a todos los que no se afeitan solos: ¿quién afeita al barbero?",
+   "fu": [
+    "wp_russell"
+   ]
+  },
+  {
+   "id": "fermi",
+   "e": "paradojas",
+   "t": "La paradoja de Fermi",
+   "et": "hip",
+   "p": [
+    "reir",
+    "entender"
+   ],
+   "nv": 2,
+   "par": {
+    "tipo": "abierto",
+    "estado": "abierta",
+    "plant": "Hay miles de millones de estrellas en nuestra galaxia; muchas son mucho más antiguas que el Sol. Si la vida inteligente no es rarísima, ¿dónde está todo el mundo?",
+    "intuicion": "Seguro que hay alguien ahí fuera, solo que no lo hemos buscado bien.",
+    "expl": "Enrico Fermi lo preguntó durante un almuerzo en Los Álamos en 1950; su colega Emil Konopinski recordó la frase como «Pero ¿dónde está todo el mundo?». La primera vez que apareció impresa fue en un artículo de Carl Sagan de 1963. Hay muchas respuestas propuestas (la vida es rara, las civilizaciones duran poco, las distancias son enormes, no sabemos escuchar) y ninguna demostrada."
+   },
+   "tx": "Un problema abierto: aquí no hay solución que revelar, solo hipótesis.",
+   "fu": [
+    "wp_fermi"
+   ]
+  },
+  {
+   "id": "admision",
+   "e": "lab",
+   "t": "Ejercicio de admisión",
+   "et": "fic",
+   "instituto": true,
+   "p": [
+    "reir"
+   ],
+   "nv": 1,
+   "tx": "Explique en 250 palabras por qué esta silla es una silla. Se penalizará cualquier explicación comprensible. Los candidatos que respondan «porque sirve para sentarse» serán remitidos al Departamento de Respuestas Prematuras."
+  },
+  {
+   "id": "departamento",
+   "e": "lab",
+   "t": "Departamento de Investigación de Problemas Inexistentes",
+   "et": "fic",
+   "instituto": true,
+   "p": [
+    "reir"
+   ],
+   "nv": 1,
+   "tx": "Líneas de investigación en curso: estudio longitudinal sobre por qué las puertas tienen dos lados; impacto de los lunes en la duración de los martes; hacia una teoría general del calcetín desparejado. Ninguna de nuestras investigaciones ha sido necesaria."
+  },
+  {
+   "id": "filosofo",
+   "e": "lab",
+   "t": "Prudencio Sinfín de la Obviedad, filósofo inexistente",
+   "et": "fic",
+   "instituto": true,
+   "p": [
+    "reir"
+   ],
+   "nv": 1,
+   "tx": "Fundador de la escuela del Evidencialismo Tardío, sostuvo que «lo que es, es, salvo prueba en contrario». Su obra principal, el Tratado de lo que ya se sabía, consta de catorce tomos y una fe de erratas más larga que el tratado. Nunca existió: el Instituto lo inventó para que alguien ocupara el retrato vacío del vestíbulo."
+  },
+  {
+   "id": "titulo",
+   "e": "lab",
+   "t": "Doctorado en Ciencias de lo Evidente",
+   "et": "fic",
+   "instituto": true,
+   "p": [
+    "reir"
+   ],
+   "nv": 1,
+   "tx": "Mención en Redundancia Aplicada. Duración: indefinida. Requisito de egreso: demostrar, con aparato crítico, que el agua moja. El título no habilita para nada, pero lo hace con todo el rigor."
   }
  ],
  "mecanismos": [
@@ -1903,6 +2168,96 @@
    "titulo": "Don Quixote",
    "anio": "sin fecha",
    "enlace": "https://en.wikipedia.org/wiki/Don_Quixote",
+   "licencia": "CC BY-SA 4.0: se resume, no se copia.",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp_liar",
+   "autoria": "Wikipedia (en)",
+   "titulo": "Liar paradox",
+   "anio": "sin fecha",
+   "enlace": "https://en.wikipedia.org/wiki/Liar_paradox",
+   "licencia": "CC BY-SA 4.0: se resume, no se copia.",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp_zeno",
+   "autoria": "Wikipedia (en)",
+   "titulo": "Zeno's paradoxes",
+   "anio": "sin fecha",
+   "enlace": "https://en.wikipedia.org/wiki/Zeno%27s_paradoxes",
+   "licencia": "CC BY-SA 4.0: se resume, no se copia.",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp_hilbert",
+   "autoria": "Wikipedia (en)",
+   "titulo": "Hilbert's paradox of the Grand Hotel",
+   "anio": "sin fecha",
+   "enlace": "https://en.wikipedia.org/wiki/Hilbert%27s_paradox_of_the_Grand_Hotel",
+   "licencia": "CC BY-SA 4.0: se resume, no se copia.",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp_theseus",
+   "autoria": "Wikipedia (en)",
+   "titulo": "Ship of Theseus",
+   "anio": "sin fecha",
+   "enlace": "https://en.wikipedia.org/wiki/Ship_of_Theseus",
+   "licencia": "CC BY-SA 4.0: se resume, no se copia.",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp_abuelo",
+   "autoria": "Wikipedia (en)",
+   "titulo": "Temporal paradox (grandfather paradox)",
+   "anio": "sin fecha",
+   "enlace": "https://en.wikipedia.org/wiki/Grandfather_paradox",
+   "licencia": "CC BY-SA 4.0: se resume, no se copia.",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp_monty",
+   "autoria": "Wikipedia (en)",
+   "titulo": "Monty Hall problem",
+   "anio": "sin fecha",
+   "enlace": "https://en.wikipedia.org/wiki/Monty_Hall_problem",
+   "licencia": "CC BY-SA 4.0: se resume, no se copia.",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp_cumple",
+   "autoria": "Wikipedia (en)",
+   "titulo": "Birthday problem",
+   "anio": "sin fecha",
+   "enlace": "https://en.wikipedia.org/wiki/Birthday_problem",
+   "licencia": "CC BY-SA 4.0: se resume, no se copia.",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp_simpson",
+   "autoria": "Wikipedia (en)",
+   "titulo": "Simpson's paradox",
+   "anio": "sin fecha",
+   "enlace": "https://en.wikipedia.org/wiki/Simpson%27s_paradox",
+   "licencia": "CC BY-SA 4.0: se resume, no se copia.",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp_russell",
+   "autoria": "Wikipedia (en)",
+   "titulo": "Russell's paradox",
+   "anio": "sin fecha",
+   "enlace": "https://en.wikipedia.org/wiki/Russell%27s_paradox",
+   "licencia": "CC BY-SA 4.0: se resume, no se copia.",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp_fermi",
+   "autoria": "Wikipedia (en)",
+   "titulo": "Fermi paradox",
+   "anio": "sin fecha",
+   "enlace": "https://en.wikipedia.org/wiki/Fermi_paradox",
    "licencia": "CC BY-SA 4.0: se resume, no se copia.",
    "consulta": "2026-12-25"
   }

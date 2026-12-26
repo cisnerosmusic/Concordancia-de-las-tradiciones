@@ -132,6 +132,15 @@ h2{font-size:clamp(28px,4vw,40px);margin:0 0 10px;line-height:1.15}
 .lista{margin:12px 0 6px;padding-left:1.6em;max-width:60em}.lista li{margin:7px 0;font-size:16.5px}.lista li:target{background:rgba(217,115,58,.15);border-radius:6px}.lista .estado{font-size:12.5px;letter-spacing:.06em;text-transform:uppercase;margin-right:4px}.lista .es-resolucion,.lista .es-proyecto{color:var(--mute)}.lista .es-derogada{color:var(--sat)}
 .ley.real{display:block}.ley.real dt{margin-top:6px;font-weight:600}.ley.real dt:first-child{margin-top:0}
 .fi.apagada{opacity:.35}.aprende{border-left:3px solid var(--nar);padding-left:12px}
+.revela summary{cursor:pointer;color:var(--nar);font-weight:600;min-height:32px}.revela p{margin:8px 0}
+.es-resuelta{color:var(--doc)}.es-discutida{color:var(--oro)}.es-abierta{color:var(--sat)}
+.lsel{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin:10px 0}.lsel label{display:flex;flex-direction:column;gap:4px;font-size:15px;color:var(--mute)}
+.lsel select{font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:8px;min-height:44px}
+.labidx{margin:10px 0 0}
+.instituto{margin:34px 0 0;padding:18px 20px 22px;border:3px solid var(--rojob);border-radius:18px;background:rgba(116,43,33,.25)}
+.aviso-rojo{border:2px solid var(--rojob);background:rgba(229,72,77,.12);color:var(--rojo);border-radius:12px;padding:12px 16px;font-size:16.5px}.aviso-rojo b{letter-spacing:.06em}
+.instituto .fi{border-color:var(--rojob)}
+.cambolo img{display:block;max-width:360px;width:100%;height:auto;border-radius:12px;margin:8px 0}.cambolo canvas{display:block;margin:12px 0;border-radius:10px}
 .vista{font-size:20px;font-style:italic;margin:6px 0 8px}
 .formula{font-family:Marcellus,Georgia,serif;font-size:21px;line-height:1.3;color:var(--oro);margin:2px 0 8px}
 .tipo{font-size:15px;color:var(--mute)}
@@ -239,6 +248,61 @@ if($('mfil')){
    var fs=[].slice.call(document.querySelectorAll('#arte .fi[data-mec]'));var si=fs.filter(function(f){return (' '+f.getAttribute('data-mec')+' ').indexOf(' '+m.id+' ')>=0});
    fs.forEach(function(f){f.classList.toggle('apagada',si.indexOf(f)<0)});var r=$('mfOut');r.hidden=false;
    r.innerHTML='<b>'+esc(m.n)+':</b> '+esc(m.tx)+' '+(si.length?'Lo usan: '+si.map(function(f){return '<a href="#'+f.id+'">'+esc(f.querySelector('h3').textContent)+'</a>'}).join(', ')+'.':'Ningún creador de esta estación lo tiene marcado todavía.')});mb.appendChild(b)});
+}
+/* ---------- el Cambolo: cuenta qué experimentos se han tocado en esta visita (nada se guarda) ---------- */
+var USADOS={};
+function usa(id){if(!USADOS[id]){USADOS[id]=1;cbEstado()}}
+[].forEach.call(document.querySelectorAll('.exp'),function(x){if(x.id==='cambolo')return;['click','input','change'].forEach(function(ev){x.addEventListener(ev,function(){usa(x.id)})})});
+function cbEstado(){var n=Object.keys(USADOS).length,e=$('cbEst');if(!e)return;e.textContent=n>=3?'Has probado '+n+' experimentos. El Cambolo es tuyo.':'Has probado '+n+' de 3 experimentos. Sigue intentándolo (acertar no importa).';$('cbOk').disabled=n<3}
+/* ---------- tres puertas ---------- */
+if($('monty')){
+ var coche=0,pri=-1,abre=-1,G={q:[0,0],c:[0,0]};
+ var pb=[].slice.call(document.querySelectorAll('#mPu button'));
+ function nueva(){coche=Math.floor(Math.random()*3);pri=-1;abre=-1;pb.forEach(function(b){b.disabled=false;b.textContent='Puerta '+(+b.getAttribute('data-d')+1);b.setAttribute('aria-pressed','false')});$('mDec').hidden=true}
+ pb.forEach(function(b){b.addEventListener('click',function(){if(pri>=0)return;pri=+b.getAttribute('data-d');b.setAttribute('aria-pressed','true');
+  var op=[0,1,2].filter(function(d){return d!==pri&&d!==coche});abre=op[Math.floor(Math.random()*op.length)];pb[abre].textContent='Puerta '+(abre+1)+': cabra';pb[abre].disabled=true;
+  $('mMsg').textContent='Elegiste la puerta '+(pri+1)+'. Abro la '+(abre+1)+': hay una cabra. ¿Te quedas o cambias?';$('mDec').hidden=false})});
+ [].forEach.call(document.querySelectorAll('#mDec button'),function(b){b.addEventListener('click',function(){var cam=b.getAttribute('data-k')==='1',fin=cam?[0,1,2].filter(function(d){return d!==pri&&d!==abre})[0]:pri,gana=fin===coche,k=cam?'c':'q';
+  G[k][0]++;if(gana)G[k][1]++;pb[coche].textContent='Puerta '+(coche+1)+': coche';
+  $('mMsg').textContent=(gana?'¡Coche! ':'Cabra. ')+(cam?'Cambiaste':'Te quedaste')+' a la puerta '+(fin+1)+'. Elige otra puerta para jugar de nuevo.';
+  var t=$('mTot');t.hidden=false;t.textContent='Tus partidas. Quedándote: '+G.q[1]+' coches de '+G.q[0]+'. Cambiando: '+G.c[1]+' de '+G.c[0]+'.';$('mDec').hidden=true;setTimeout(nueva,1800)})});
+ $('mSim').addEventListener('click',function(){var q=0,c=0;for(var i=0;i<10000;i++){var co=Math.floor(Math.random()*3),pr=Math.floor(Math.random()*3);if(pr===co)q++;else c++}
+  var r=$('mSimOut');r.hidden=false;r.textContent='En 10.000 partidas, quedarse ganó '+q.toLocaleString('es')+' veces y cambiar ganó '+c.toLocaleString('es')+'. Cambiar gana unas dos de cada tres.'});
+ nueva();
+ function cu(){var n=+$('cN').value,p=1;for(var i=0;i<n;i++)p*=(365-i)/365;$('cNv').textContent=n;$('cOut').textContent='Con '+n+' personas, la probabilidad de que al menos dos compartan cumpleaños es del '+((1-p)*100).toLocaleString('es',{maximumFractionDigits:1})+' %.'}
+ $('cN').addEventListener('input',cu);cu();
+}
+/* ---------- fabrica una ley absurda ---------- */
+if($('leyabs')){
+ function la(){$('lOut').textContent='Artículo único. '+$('lQ').value+' tiene prohibido '+$('lA').value+' '+$('lC').value+', '+$('lE').value+'.'}
+ ['lQ','lA','lC','lE'].forEach(function(i){$(i).addEventListener('change',la)});la();
+}
+/* ---------- discursos pomposos ---------- */
+if($('pomp')){
+ var P1=['En el marco de','A la luz de','Desde la perspectiva de','En el contexto de'],P2=['la optimización transversal','una resignificación holística','la sinergia estratégica','un abordaje multidimensional'],P3=['de los paradigmas emergentes','de las dinámicas interseccionales','de los ecosistemas de valor','de las narrativas disruptivas'],P4=['resulta imprescindible','se impone','cabe propiciar','urge articular'],P5=['un proceso de reflexión proactiva','una hoja de ruta integral','la puesta en valor de las capacidades','un cambio de mirada sostenible'];
+ var pk=function(a){return a[Math.floor(Math.random()*a.length)]};
+ function pg(){$('pOut').textContent=pk(P1)+' '+pk(P2)+' '+pk(P3)+', '+pk(P4)+' '+pk(P5)+'.'}
+ $('pGen').addEventListener('click',pg);pg();
+}
+/* ---------- el desafío final ---------- */
+if($('desafio')){
+ var dm=$('dMec');D.mecanismos.forEach(function(m){var l=document.createElement('label');l.title=m.tx;l.innerHTML='<input type="checkbox" value="'+m.id+'"><span>'+esc(m.n)+'</span>';dm.appendChild(l)});
+ $('dOk').addEventListener('click',function(){var t=$('dTx').value.trim(),s=[].slice.call(dm.querySelectorAll('input:checked')).map(function(x){return MEC[x.value].n}),r=$('dOut');r.hidden=false;
+  r.textContent=!t?'Escribe primero tu chiste: el papel en blanco también tiene su gracia, pero poca.':(s.length?'Tu chiste usa: '+s.join(', ')+'. Pruébalo con otra persona: si se ríe, funciona; si no, cambia el remate.':'No marcaste ningún mecanismo. ¿Dónde está el giro? Vuelve a la estación 2 si quieres pistas.')});
+}
+/* ---------- el certificado ---------- */
+if($('cambolo')){
+ cbEstado();
+ $('cbOk').addEventListener('click',function(){var cv=$('cbCv'),x=cv.getContext('2d'),im=new Image();im.onload=function(){
+  x.fillStyle='#21120F';x.fillRect(0,0,1200,800);x.strokeStyle='#E3B86C';x.lineWidth=6;x.strokeRect(24,24,1152,752);x.lineWidth=1.5;x.strokeRect(40,40,1120,720);
+  x.drawImage(im,60,200,560,315);x.fillStyle='#E3B86C';x.textAlign='center';x.font='48px Marcellus, Georgia, serif';x.fillText('EL CAMBOLO DIGITAL',600,120);
+  x.textAlign='left';x.fillStyle='#F3E9DC';x.font='26px Spectral, Georgia, serif';var nom=($('cbNom').value||'').trim()||'una persona curiosa',y=240;
+  ['Otorgado a',nom,'por atreverse a equivocarse,','cuestionarse y volver a intentarlo.'].forEach(function(l,i){x.font=(i===1?'italic 34px':'26px')+' Spectral, Georgia, serif';x.fillText(l.slice(0,40),660,y);y+=i===1?54:40});
+  x.fillStyle='#CDB9A6';x.font='21px Spectral, Georgia, serif';y+=20;['Edición de un millón de ejemplares únicos idénticos.','Valor intelectual: discutible.','Valor mineral: ninguno.'].forEach(function(l){x.fillText(l,660,y);y+=32});
+  x.textAlign='center';x.fillStyle='#D9733A';x.font='19px Spectral, Georgia, serif';x.fillText('Atlas Comparado de las Culturas · La curiosidad como puerta · {{VERPIE}} · {{FECHA}}',600,700);
+  x.fillStyle='#CDB9A6';x.font='16px Spectral, Georgia, serif';x.fillText('No es un NFT ni tiene valor económico. Se generó en tu navegador y no se guardó en ningún sitio.',600,730);
+  var a=document.createElement('a');a.href=cv.toDataURL('image/png');a.download='cambolo-digital.png';a.textContent='Descargar mi Cambolo (PNG)';a.className='btn sec';a.style.display='inline-block';a.style.textDecoration='none';$('cbLink').innerHTML='';$('cbLink').appendChild(a);cv.hidden=false;cv.style.maxWidth='100%';cv.style.height='auto'};
+  im.src='../../img/secciones/humor/cambolo-p.webp'});
 }
 /* ---------- el taller «Desmonta un chiste»: nada se califica ni se guarda ---------- */
 if(!$('taller'))return;

@@ -89,6 +89,12 @@ def validar(D, raiz=RAIZ):
             if not Au.get('mec'): m.append('%s: di qué mecanismos usa' % x)
             for k in Au.get('mec', []):
                 if k not in {mm['id'] for mm in D.get('mecanismos', [])}: m.append('%s: el mecanismo «%s» no existe' % (x, k))
+        Pa = f.get('par')
+        if f.get('e') == 'paradojas' and not Pa: m.append('%s: las fichas de la estación 7 llevan el bloque «par»' % x)
+        if Pa:
+            if Pa.get('tipo') not in ('logica', 'contradiccion', 'contraintuitivo', 'abierto'): m.append('%s: tipo de paradoja «%s» desconocido' % (x, Pa.get('tipo')))
+            if Pa.get('estado') not in ('resuelta', 'discutida', 'abierta'): m.append('%s: estado «%s» desconocido' % (x, Pa.get('estado')))
+            for k in ('plant', 'intuicion', 'expl'): texto('%s par «%s»' % (x, k), Pa.get(k))
         P = f.get('pseudo')
         if f.get('e') == 'murphy' and not P: m.append('%s: las fichas de leyes no oficiales llevan el bloque «pseudo»' % x)
         if P:

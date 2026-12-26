@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## v5.0.5 · 2026-12-25 · Fase V: las paradojas y el laboratorio de la curiosidad
+
+- Se abre la estación 7, «Cuando la razón tropieza consigo misma»: diez paradojas (el mentiroso, Aquiles y la tortuga, el hotel de Hilbert, el barco de Teseo, el abuelo, Monty Hall, los cumpleaños, Simpson, Russell y Fermi). Cada una plantea el problema, pide pensar antes de abrir la explicación y dice si está resuelta, discutida o abierta. Con las tres puertas de Monty Hall para jugar y simular, y la calculadora de cumpleaños.
+- Se abre la estación 8, «El laboratorio de la curiosidad»: el índice de todos los experimentos del atlas, «Fabrica una ley absurda», el generador de discursos pomposos y el desafío final (escribir un chiste propio). Al fondo, con borde y advertencia en rojo, el Instituto Superior de Complicación de lo Evidente: cuatro piezas de ficción intencional, fuera del buscador. Al final, el Cambolo Digital: un certificado que se genera en el navegador después de probar tres experimentos, sin cartera, pago ni cadena de bloques.
+- Las ocho estaciones de la Fase V están abiertas.
+
 ## v5.0.4 · 2026-12-25 · Fase V: la realidad supera a la ficción y el arte de no tomarse en serio
 
 - Se abre la estación 5, «La realidad supera a la ficción»: diez fichas en cuatro colecciones (errores: la Mars Climate Orbiter, la polilla del Mark II, la guerra de los emús, el Vasa; descubrimientos inesperados: las palomas de Penzias y Wilson, la chocolatina de Percy Spencer, marcada como leyenda; Ig Nobel: la cáscara de plátano, la rana de Andre Geim, la gota de brea; anécdotas: el taxi 1729). Cada una dice por qué parece insólita, qué pruebas hay, qué disciplina ilumina y qué se aprende. Con el experimento «El error del Orbiter, en pequeño».

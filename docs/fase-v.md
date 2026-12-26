@@ -444,6 +444,7 @@ Si se consigue eso, la Fase V no será un apéndice del Atlas. Podría convertir
 ## Pendiente para estaciones posteriores
 
 - **Estación 5:** la colección «Inventos extravagantes» aún no tiene fichas; faltan también la penicilina y otros descubrimientos accidentales, así como las anécdotas restantes de la lista (los intentos de reformar el alfabeto, los malentendidos lingüísticos).
+- **Estación 8:** faltan «La reunión infinita» y «El ingeniero del humor» (adaptar un chiste a distintos públicos).
 - **Estación 6:** faltan Twain, Wilde, Groucho Marx, Chaplin, Keaton, Cantinflas, Gila, Chespirito y Fontanarrosa.
 
 - **La fonoteca de la estación 1.** Muchos archivos sonoros de fauna no permiten reutilizar sus grabaciones: se alojará solo audio con licencia abierta compatible; para el resto, espectrogramas propios y enlaces a la grabación en su sitio.

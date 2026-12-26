@@ -297,6 +297,43 @@
        }
       },
       "additionalProperties": false
+     },
+     "par": {
+      "type": "object",
+      "required": [
+       "tipo",
+       "estado",
+       "plant",
+       "intuicion",
+       "expl"
+      ],
+      "properties": {
+       "tipo": {
+        "enum": [
+         "logica",
+         "contradiccion",
+         "contraintuitivo",
+         "abierto"
+        ]
+       },
+       "estado": {
+        "enum": [
+         "resuelta",
+         "discutida",
+         "abierta"
+        ]
+       },
+       "plant": {
+        "type": "string"
+       },
+       "intuicion": {
+        "type": "string"
+       },
+       "expl": {
+        "type": "string"
+       }
+      },
+      "additionalProperties": false
      }
     },
     "additionalProperties": false
