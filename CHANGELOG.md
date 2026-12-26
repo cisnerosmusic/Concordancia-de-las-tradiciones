@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## v4.0.51 · 2026-12-25 · Literatura: poder y resistencia, el lector, el laboratorio del pensamiento y un laboratorio literario
+
+- La Historia de la literatura suma tres campos, a propuesta del autor. El poder y la resistencia: la quema de libros de Qin, el Índice de libros prohibidos, La cabaña del tío Tom, el juicio del Ulises, las quemas nazis, el realismo socialista, el samizdat, Doctor Zhivago, el caso Padilla y Ngũgĩ escribiendo en la cárcel. El lector: Ambrosio leyendo en silencio, el Vivarium de Casiodoro, los libros en octavo de Aldo Manuzio, los lectores de tabaquería de Cuba, Penguin y el Proyecto Gutenberg. La ficción como laboratorio del pensamiento: Hayy ibn Yaqzan, Utopía, Frankenstein, Verne, El sueño de Sultana, Kafka, Lu Xun, Nosotros de Zamiatin, Borges, Orwell, Carpentier y Sabato. Son 28 hitos más (92 en total), 5 vínculos y 7 protagonistas nuevos.
+- Laboratorio literario interactivo, como los de la música y la arquitectura: contar las sílabas de un verso (con sinalefas que se pueden romper), cinco narradores para la misma escena, fabricar una metáfora, frases con dos lecturas y cuatro órdenes para un mismo relato.
+- Se matiza una afirmación: escribir fija una versión, pero no siempre calla la voz; muchas historias escritas se siguen contando de boca en boca y cambian con cada narrador sin perder su raíz.
+
 ## v4.0.50 · 2026-12-25 · Ensayo «La textura escondida»
 
 - Nuevo ensayo en la Historia de la literatura, a partir de una observación del autor: «La textura escondida» (/literatura/la-textura-escondida/). Trata de lo que cada lengua obliga a decir (la evidencialidad del turco y del quechua, el aspecto del ruso, la cortesía del japonés, el ser y el estar del español, el orden libre del latín), de lo que una traducción convierte o pierde, y del estilo que también se esconde en los programas. No es una conclusión: expone la contratesis (la versión fuerte de la relatividad lingüística, la frase de Jakobson sobre lo que las lenguas deben y pueden decir, la textura que pone el lector, la traducción que salva y crea). Enlaza con los hitos de la literatura y de los lenguajes de programación, con las lenguas y con las palabras que se pierden al traducir; lo que no está en los hitos lleva sus fuentes al final.

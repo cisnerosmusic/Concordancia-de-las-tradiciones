@@ -5,7 +5,7 @@
 **Documento de planificación estratégica y metodológica. Aprobado en diciembre de 2026 (versión 0.9.38).**
 **Punto de partida: versión 0.9.37.**
 
-## Estado de las fases (versión 4.0.50, 25 de diciembre de 2026)
+## Estado de las fases (versión 4.0.51, 25 de diciembre de 2026)
 
 | Fase | Versiones | Estado |
 |---|---|---|
@@ -185,6 +185,8 @@ Los ejemplos sonoros serán originales, de dominio público o con licencias comp
 ### 2.4. Historia de la literatura (4.0.48, a propuesta del autor)
 
 Cuarto capítulo de las artes, en `datos/literatura.json`, con su sección en `/artes/#literatura` y su consulta en `/literatura/`. Seis campos: para qué se escribió primero (cuentas, leyes, adivinación, reyes y dioses), de la voz a la página (la literatura oral y sus leyes), autores y obras, cómo cada cultura ordenó sus géneros (Aristóteles, el Natyashastra, Liu Xie, el prefacio del Kokinshū, Ibn Qutayba), la traducción (de las listas bilingües de Ebla a la traducción neuronal) y la literatura universal (de Goethe a la concentración actual de las traducciones desde el inglés, con su fuente). Primer lote: 64 hitos, 10 vínculos y 4 cruces.
+
+**Ampliación (4.0.51, a propuesta del autor):** tres campos nuevos (el poder y la resistencia: censura, libros prohibidos, propaganda, literatura clandestina; el lector: de escuchar en grupo a leer en silencio, de las bibliotecas monásticas al libro de bolsillo y la biblioteca digital; la ficción como laboratorio del pensamiento), 28 hitos más y un laboratorio literario interactivo (métrica, narrador, metáfora, ambigüedad, orden de los hechos). Se matiza que escribir fija una versión pero no siempre calla la voz.
 
 **Pendiente:** más literatura de África (suajili, amhárico, la epopeya de los griots puesta por escrito en el siglo XX), de Oceanía y del Sudeste asiático; el teatro de cada tradición; las lenguas indígenas de América después de la conquista; la novela del siglo XX fuera de Europa; la literatura digital; una capa de flujos de traducción en el mapa general si se encuentra una fuente abierta con licencia compatible (la licencia y la actualización del Index Translationum están por comprobar).
 

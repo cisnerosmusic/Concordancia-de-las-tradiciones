@@ -1,5 +1,5 @@
 {
- "nota": "Historia de la literatura, cuarto capítulo de la Fase II del atlas: para qué se escribió primero, cómo la literatura oral pasó a la página, autores y obras de todas las zonas, cómo cada cultura ordenó sus géneros, la historia de la traducción y la literatura universal. Hitos por zonas del mundo, con su fecha, su grado de certeza y sus fuentes; vínculos entre ellos (transmisiones documentadas, paralelos y debates). Un parecido no es una influencia. Las obras no se copian: solo se citan fragmentos de obras de dominio público; las modernas se describen.",
+ "nota": "Historia de la literatura, cuarto capítulo de la Fase II del atlas: para qué se escribió primero, cómo la literatura oral pasó a la página, autores y obras de todas las zonas, cómo cada cultura ordenó sus géneros, la historia de la traducción, la literatura universal, el poder y la resistencia, el lector y la ficción como laboratorio del pensamiento. Hitos por zonas del mundo, con su fecha, su grado de certeza y sus fuentes; vínculos entre ellos (transmisiones documentadas, paralelos y debates). Un parecido no es una influencia. Las obras no se copian: solo se citan fragmentos de obras de dominio público; las modernas se describen.",
  "zonas": [
   {
    "id": "afr",
@@ -841,6 +841,322 @@
    "fu": [
     "wp-gnmt"
    ]
+  },
+  {
+   "id": "qinq",
+   "t": "La quema de libros de Qin",
+   "z": "chi",
+   "a": -213,
+   "c": "d",
+   "tx": "En 213 a. C., según la tradición, el emperador Qin Shi Huang prohibió tener libros en privado y mandó destruir los que elogiaban a los estados vencidos. Al año siguiente habría hecho enterrar vivos a 460 letrados. Pocas historias de los estados anteriores sobrevivieron. (Nota del proyecto: el relato aparece por primera vez más de un siglo después, en Sima Qian; los historiadores modernos dudan de algunos detalles.)",
+   "fu": [
+    "wp-quema-qin"
+   ],
+   "b": -212
+  },
+  {
+   "id": "inli",
+   "t": "El Índice de libros prohibidos",
+   "z": "eur",
+   "a": 1560,
+   "c": "h",
+   "tx": "Lista cambiante de libros que la Iglesia católica consideraba heréticos o contrarios a la moral: los católicos no podían imprimirlos ni leerlos. Los Estados católicos podían adoptarla y hacerla cumplir. Estuvo vigente de 1560 a 1966; el primer índice romano se imprimió en 1557.",
+   "fu": [
+    "wp-index-libros"
+   ],
+   "b": 1966
+  },
+  {
+   "id": "tomc",
+   "t": "La cabaña del tío Tom",
+   "z": "ame",
+   "a": 1852,
+   "c": "h",
+   "tx": "Harriet Beecher Stowe publicó en 1852 esta novela contra la esclavitud. Fue la novela más vendida del siglo XIX en Estados Unidos y cambió la mirada de muchos lectores sobre la esclavitud; se dice que ayudó a preparar el terreno de la guerra civil. Una novela como arma política.",
+   "fu": [
+    "wp-tom"
+   ]
+  },
+  {
+   "id": "ulys",
+   "t": "Ulises ante el juez",
+   "z": "ame",
+   "a": 1933,
+   "c": "h",
+   "tx": "En 1933 un juez de Nueva York decidió que el «Ulises» de James Joyce, de 1922, no era obsceno. La sentencia abrió la puerta a importar y publicar en Estados Unidos obras serias con lenguaje crudo o temas sexuales. La censura también existió en las democracias, donde se discutió en los tribunales.",
+   "fu": [
+    "wp-ulises"
+   ],
+   "b": 1934
+  },
+  {
+   "id": "quem",
+   "t": "Las quemas de libros nazis",
+   "z": "eur",
+   "a": 1933,
+   "c": "h",
+   "tx": "En la Alemania nazi, la Unión de Estudiantes Alemanes organizó quemas ceremoniales de libros considerados subversivos: obras de autores judíos, comunistas, socialistas, liberales o pacifistas, de Heine y Marx a Kafka.",
+   "fu": [
+    "wp-quema-nazi"
+   ]
+  },
+  {
+   "id": "real",
+   "t": "El realismo socialista",
+   "z": "eur",
+   "a": 1932,
+   "c": "h",
+   "tx": "Desde 1932 fue la doctrina cultural oficial de la Unión Soviética y, después de la Segunda Guerra Mundial, de otros países socialistas. Pedía representar la realidad «en su desarrollo revolucionario», con un realismo idealizado al servicio de la causa. La literatura como propaganda de Estado.",
+   "fu": [
+    "wp-realismo-socialista"
+   ]
+  },
+  {
+   "id": "samz",
+   "t": "El samizdat",
+   "z": "eur",
+   "a": 1950,
+   "c": "h",
+   "tx": "En la Unión Soviética posterior a Stalin y en el bloque del Este, los lectores copiaban a mano o a máquina los textos censurados, a menudo con papel carbón, para pasárselos de uno a otro. Las páginas borrosas y llenas de erratas eran la marca de lo prohibido. Duró de los años cincuenta a los ochenta.",
+   "fu": [
+    "wp-samizdat"
+   ],
+   "b": 1989
+  },
+  {
+   "id": "zhiv",
+   "t": "Doctor Zhivago sale de contrabando",
+   "z": "eur",
+   "a": 1957,
+   "c": "h",
+   "tx": "La novela de Borís Pasternak fue rechazada en la Unión Soviética por su mirada crítica sobre la Revolución de Octubre. El manuscrito salió de contrabando hacia Milán y se publicó en Italia en 1957: un libro ruso apareció primero en traducción.",
+   "fu": [
+    "wp-zhivago"
+   ]
+  },
+  {
+   "id": "padi",
+   "t": "El caso Padilla",
+   "z": "ame",
+   "a": 1971,
+   "c": "h",
+   "tx": "En 1968, un congreso de escritores en Cuba declaró que el escritor debía no solo apoyar la Revolución sino contribuir a ella. El 20 de marzo de 1971, el poeta Heberto Padilla fue detenido por su libro «Fuera del juego»; entre las acusaciones estaba su manera de concebir la historia como un círculo.",
+   "fu": [
+    "wp-padilla"
+   ]
+  },
+  {
+   "id": "ngug",
+   "t": "Ngũgĩ escribe en la cárcel",
+   "z": "afr",
+   "a": 1977,
+   "c": "h",
+   "tx": "En 1977, tras una novela y una obra de teatro con fuerte mensaje político, el keniano Ngũgĩ wa Thiong'o fue encarcelado sin juicio durante casi un año en la prisión de máxima seguridad de Kamiti. Allí escribió, en papel higiénico de la cárcel, la primera novela moderna en gikuyu, «El diablo en la cruz». Desde entonces dejó de escribir en inglés.",
+   "fu": [
+    "wp-ngugi"
+   ],
+   "b": 1978
+  },
+  {
+   "id": "ambr",
+   "t": "Ambrosio lee en silencio",
+   "z": "gre",
+   "a": 384,
+   "c": "d",
+   "tx": "En el siglo IV, san Agustín contó con asombro que Ambrosio, obispo de Milán, leía sin mover los labios: sus ojos recorrían la página y su voz callaba. (Nota del proyecto: si leer en silencio era tan raro como sugiere la anécdota se discute; antes de que volvieran los espacios entre palabras, a finales de la Edad Media, leer en voz alta era lo habitual.)",
+   "fu": [
+    "wp-lectura-silenciosa"
+   ]
+  },
+  {
+   "id": "viva",
+   "t": "Casiodoro y la biblioteca del Vivarium",
+   "z": "eur",
+   "a": 550,
+   "c": "d",
+   "tx": "Casiodoro, que había servido al rey ostrogodo Teodorico, fundó al retirarse el monasterio de Vivarium, en el sur de Italia; dedicó sus últimos años al estudio. Antes había colaborado con el papa Agapito en una biblioteca de textos griegos y latinos. Los monasterios guardaron y copiaron libros durante siglos. (Nota del proyecto: la fecha es aproximada, de mediados del siglo VI.)",
+   "fu": [
+    "wp-casiodoro"
+   ]
+  },
+  {
+   "id": "aldo",
+   "t": "Los libros de mano de Aldo Manuzio",
+   "z": "eur",
+   "a": 1494,
+   "c": "h",
+   "tx": "La imprenta que Aldo Manuzio abrió en Venecia en 1494 publicó los clásicos griegos y latinos. Fue la primera en imprimir libros en octavo, de un tamaño parecido al de un libro de bolsillo actual, e introdujo la letra cursiva. El libro empezó a caber en la mano.",
+   "fu": [
+    "wp-aldina"
+   ]
+  },
+  {
+   "id": "lect",
+   "t": "Los lectores de tabaquería",
+   "z": "ame",
+   "a": 1836,
+   "c": "d",
+   "tx": "En las tabaquerías de Cuba, una persona lee en voz alta periódicos y novelas mientras los torcedores trabajan. Sus primeros registros son de 1836. José Martí los consideró piezas de la lucha intelectual de los obreros; se cree que marcas como Montecristo o Romeo y Julieta tomaron el nombre de las obras que se leían. Desde los años sesenta hubo más lectoras; la Revolución usó el oficio para difundir sus ideas. La lectura colectiva en voz alta sigue viva.",
+   "fu": [
+    "wp-lector-tabaqueria"
+   ]
+  },
+  {
+   "id": "peng",
+   "t": "Penguin y el libro de bolsillo",
+   "z": "eur",
+   "a": 1935,
+   "c": "h",
+   "tx": "En 1935, Allen Lane y sus hermanos fundaron Penguin Books, que vendió libros de calidad en rústica, baratos, en tiendas como Woolworths por seis peniques. La buena literatura llegó al mercado de masas.",
+   "fu": [
+    "wp-penguin"
+   ]
+  },
+  {
+   "id": "gutp",
+   "t": "El Proyecto Gutenberg",
+   "z": "ame",
+   "a": 1971,
+   "c": "h",
+   "tx": "En 1971, Michael Hart fundó en Estados Unidos la biblioteca digital más antigua: libros de dominio público, gratis y en formatos abiertos. En marzo de 2026 tenía cerca de 78.000 títulos.",
+   "fu": [
+    "wp-gutenberg-proyecto"
+   ]
+  },
+  {
+   "id": "hayy",
+   "t": "Hayy ibn Yaqzan",
+   "z": "isl",
+   "a": 1160,
+   "c": "d",
+   "tx": "Ibn Tufayl escribió en al-Ándalus, en el siglo XII, esta novela filosófica y alegórica en árabe, donde discute las ideas de al-Ghazali, al-Farabi e Ibn Sina. En 1671 se tradujo al latín con el subtítulo «El filósofo autodidacta». La ficción como experimento del pensamiento.",
+   "fu": [
+    "wp-hayy"
+   ]
+  },
+  {
+   "id": "utop",
+   "t": "Utopía de Tomás Moro",
+   "z": "eur",
+   "a": 1516,
+   "c": "h",
+   "tx": "Tomás Moro publicó en latín en 1516 la descripción de una isla imaginaria, con sus costumbres religiosas, sociales y políticas: ficción y sátira a la vez. Su título dio nombre a un género y a una palabra.",
+   "fu": [
+    "wp-utopia"
+   ]
+  },
+  {
+   "id": "fran",
+   "t": "Frankenstein",
+   "z": "eur",
+   "a": 1818,
+   "c": "h",
+   "tx": "Mary Shelley empezó a escribirla con dieciocho años; se publicó en Londres el 1 de enero de 1818, sin su nombre. Un joven científico crea un ser vivo con partes de cuerpos: una novela gótica que muchos consideran el comienzo de la ciencia ficción. Su nombre apareció por primera vez en una traducción francesa de 1821.",
+   "fu": [
+    "wp-frankenstein"
+   ]
+  },
+  {
+   "id": "vern",
+   "t": "Los viajes de Verne",
+   "z": "eur",
+   "a": 1863,
+   "c": "h",
+   "tx": "Con el editor Hetzel, Julio Verne publicó desde 1863 sus «Viajes extraordinarios»: «Viaje al centro de la Tierra» (1864), «De la Tierra a la Luna» (1865), «Veinte mil leguas de viaje submarino» (1869). Desde 1979 es el segundo autor más traducido del mundo.",
+   "fu": [
+    "wp-verne"
+   ],
+   "b": 1876
+  },
+  {
+   "id": "sult",
+   "t": "El sueño de Sultana",
+   "z": "ind",
+   "a": 1905,
+   "c": "h",
+   "tx": "En 1905, la bengalí Begum Rokeya, escritora y reformadora musulmana, publicó en inglés esta utopía feminista de ciencia ficción, uno de los primeros textos de su género.",
+   "fu": [
+    "wp-sultana"
+   ]
+  },
+  {
+   "id": "kafk",
+   "t": "La metamorfosis",
+   "z": "eur",
+   "a": 1915,
+   "c": "h",
+   "tx": "En el relato de Franz Kafka, publicado en 1915, un viajante de comercio despierta convertido en un insecto enorme. La crítica le ha dado interpretaciones muy distintas.",
+   "fu": [
+    "wp-metamorfosis"
+   ]
+  },
+  {
+   "id": "luxu",
+   "t": "Diario de un loco de Lu Xun",
+   "z": "chi",
+   "a": 1918,
+   "c": "h",
+   "tx": "Publicado en 1918 en chino vernáculo, se considera el primer cuento moderno de China. Tomó la idea de Gógol: un loco que ve la realidad con más claridad que los cuerdos. Cambió la lengua de la literatura china.",
+   "fu": [
+    "wp-lu-xun"
+   ]
+  },
+  {
+   "id": "noso",
+   "t": "Nosotros, de Zamiatin",
+   "z": "eur",
+   "a": 1920,
+   "c": "h",
+   "tx": "Yevgueni Zamiatin escribió en 1920 y 1921 esta novela de un Estado totalitario. Se publicó primero en inglés, en 1924; en ruso, en 1952; en la Unión Soviética, solo en 1988. Orwell la leyó en traducción francesa antes de escribir 1984.",
+   "fu": [
+    "wp-nosotros"
+   ],
+   "b": 1921
+  },
+  {
+   "id": "borg",
+   "t": "Ficciones de Borges",
+   "z": "ame",
+   "a": 1941,
+   "c": "h",
+   "tx": "Jorge Luis Borges escribió y publicó entre 1941 y 1956 los cuentos de «Ficciones», como «Tlön, Uqbar, Orbis Tertius» o «Pierre Menard, autor del Quijote». Sus historias son laberintos que ensayan mundos posibles.",
+   "fu": [
+    "wp-ficciones"
+   ],
+   "b": 1956
+  },
+  {
+   "id": "orwe",
+   "t": "1984 de Orwell",
+   "z": "eur",
+   "a": 1949,
+   "c": "h",
+   "tx": "George Orwell publicó en 1949 una novela de vigilancia total y Estado totalitario. Palabras como «Gran Hermano», «doblepensar» o «neolengua» entraron en el habla común.",
+   "fu": [
+    "wp-1984"
+   ]
+  },
+  {
+   "id": "carp",
+   "t": "Lo real maravilloso de Carpentier",
+   "z": "ame",
+   "a": 1949,
+   "c": "h",
+   "tx": "En 1949 el cubano Alejo Carpentier publicó «El reino de este mundo», sobre Haití y su revolución. En el prólogo definió lo real maravilloso, uno de los puntos de partida del realismo mágico.",
+   "fu": [
+    "wp-reino"
+   ]
+  },
+  {
+   "id": "saba",
+   "t": "Sobre héroes y tumbas",
+   "z": "ame",
+   "a": 1961,
+   "c": "h",
+   "tx": "Segunda novela del argentino Ernesto Sabato, que era también físico. Su capítulo «Informe sobre ciegos» es uno de los textos más inquietantes de la literatura en español.",
+   "fu": [
+    "wp-heroes-tumbas"
+   ]
   }
  ],
  "vinculos": [
@@ -998,6 +1314,87 @@
     "wp-cuestion-homerica",
     "wp-parry"
    ]
+  },
+  {
+   "id": "dist",
+   "tipo": "transmision",
+   "t": "De Nosotros a 1984",
+   "h": [
+    "noso",
+    "orwe"
+   ],
+   "tx": "Orwell leyó la novela de Zamiatin en una traducción francesa, escribió una reseña y unos ocho meses después empezó 1984. Una novela prohibida en su país inspiró otra en otro idioma.",
+   "fu": [
+    "wp-nosotros"
+   ]
+  },
+  {
+   "id": "cens",
+   "tipo": "paralelo",
+   "t": "Quemar, prohibir, encarcelar",
+   "h": [
+    "qinq",
+    "inli",
+    "quem",
+    "real",
+    "padi",
+    "ngug"
+   ],
+   "tx": "Un emperador chino, la Iglesia católica, el nazismo, la doctrina soviética, el gobierno cubano y el keniano: regímenes muy distintos, sin relación entre ellos, repitieron el mismo gesto contra los libros y sus autores.",
+   "fu": [
+    "wp-quema-qin",
+    "wp-index-libros",
+    "wp-padilla",
+    "wp-ngugi"
+   ]
+  },
+  {
+   "id": "clan",
+   "tipo": "paralelo",
+   "t": "Salir por otra puerta",
+   "h": [
+    "samz",
+    "zhiv",
+    "noso"
+   ],
+   "tx": "Copias a máquina pasadas de mano en mano, un manuscrito que viaja de contrabando a Milán, una novela que se publica antes en inglés que en ruso: cuando la puerta de casa se cierra, el libro busca otra.",
+   "fu": [
+    "wp-samizdat",
+    "wp-zhivago",
+    "wp-nosotros"
+   ]
+  },
+  {
+   "id": "voza",
+   "tipo": "paralelo",
+   "t": "La voz que no se calló",
+   "h": [
+    "ambr",
+    "lect",
+    "sund"
+   ],
+   "tx": "La lectura silenciosa se volvió la norma, pero leer o contar en voz alta para otros nunca desapareció: los griots siguen narrando a Sundiata y en las tabaquerías de Cuba se lee para todos.",
+   "fu": [
+    "wp-lectura-silenciosa",
+    "wp-lector-tabaqueria",
+    "wp-sundiata"
+   ]
+  },
+  {
+   "id": "isla",
+   "tipo": "paralelo",
+   "t": "Islas que no existen",
+   "h": [
+    "utop",
+    "sult",
+    "hayy"
+   ],
+   "tx": "Moro, Rokeya e Ibn Tufayl usaron lugares imaginarios para pensar cómo debería ser el mundo o cómo llega la razón a la verdad. No hay relación entre ellos: es el mismo recurso de la ficción.",
+   "fu": [
+    "wp-utopia",
+    "wp-sultana",
+    "wp-hayy"
+   ]
   }
  ],
  "ramas": [
@@ -1031,7 +1428,7 @@
    "n": "De la voz a la página",
    "de": null,
    "facil": "Historias y poemas que se aprendían de memoria antes de escribirse.",
-   "tx": "Mucha literatura vivió siglos sin escritura y con sus propias leyes: fórmulas, repeticiones, ritmo, memoria. Cuando se escribe, se fija una versión y se pierden las demás.",
+   "tx": "Mucha literatura vivió siglos sin escritura y con sus propias leyes: fórmulas, repeticiones, ritmo, memoria. Escribir fija una versión, pero no siempre detiene la voz: la epopeya de Sundiata no tiene una versión única; muchas historias escritas siguen contándose de boca en boca: cambian con cada narrador sin perder su raíz.",
    "h": [
     "rigv",
     "shij",
@@ -1046,7 +1443,8 @@
    ],
    "fu": [
     "wp-formular",
-    "wp-griot"
+    "wp-griot",
+    "wp-sundiata"
    ],
    "sub": [
     "épica",
@@ -1181,6 +1579,93 @@
     "premios",
     "mercado editorial",
     "registro de traducciones"
+   ]
+  },
+  {
+   "id": "pode",
+   "n": "Poder y resistencia",
+   "de": null,
+   "facil": "Libros que se prohibieron, se quemaron o circularon a escondidas.",
+   "tx": "Los poderes de casi todas las épocas quisieron controlar lo que se escribía y se leía: listas de libros prohibidos, quemas, doctrinas oficiales, cárceles. La literatura respondió con copias clandestinas, contrabando y novelas que cambiaron la opinión pública.",
+   "h": [
+    "qinq",
+    "inli",
+    "tomc",
+    "ulys",
+    "quem",
+    "real",
+    "samz",
+    "zhiv",
+    "padi",
+    "ngug"
+   ],
+   "fu": [
+    "wp-index-libros",
+    "wp-samizdat"
+   ],
+   "sub": [
+    "censura",
+    "libros prohibidos",
+    "propaganda",
+    "literatura clandestina"
+   ]
+  },
+  {
+   "id": "lect",
+   "n": "El lector",
+   "de": null,
+   "facil": "Cómo ha cambiado la manera de leer.",
+   "tx": "De escuchar en grupo a leer en silencio; de las bibliotecas de los monasterios al libro en octavo, al libro de bolsillo y a la biblioteca digital. La lectura en voz alta no desapareció: en las tabaquerías de Cuba sigue viva.",
+   "h": [
+    "ambr",
+    "viva",
+    "aldo",
+    "lect",
+    "peng",
+    "gutp"
+   ],
+   "fu": [
+    "wp-lectura-silenciosa",
+    "wp-penguin"
+   ],
+   "sub": [
+    "lectura en voz alta",
+    "lectura silenciosa",
+    "bibliotecas",
+    "libro de bolsillo",
+    "libro digital"
+   ]
+  },
+  {
+   "id": "labo",
+   "n": "Laboratorio del pensamiento",
+   "de": null,
+   "facil": "Historias que ensayan mundos que no existen para pensar el nuestro.",
+   "tx": "La ficción como lugar donde probar realidades posibles: islas ideales, criaturas fabricadas, viajes imposibles, Estados totalitarios, metamorfosis, laberintos. Muchas de estas obras se adelantaron a debates que después fueron reales.",
+   "h": [
+    "hayy",
+    "utop",
+    "fran",
+    "vern",
+    "sult",
+    "kafk",
+    "luxu",
+    "noso",
+    "borg",
+    "orwe",
+    "carp",
+    "saba"
+   ],
+   "fu": [
+    "wp-utopia",
+    "wp-frankenstein"
+   ],
+   "sub": [
+    "utopía",
+    "distopía",
+    "ciencia ficción",
+    "lo fantástico",
+    "lo real maravilloso"
    ]
   }
  ],
@@ -1352,6 +1837,97 @@
    ],
    "fu": [
     "wp-achebe"
+   ]
+  },
+  {
+   "id": "shelley",
+   "n": "Mary Shelley",
+   "cuando": "1797 a 1851",
+   "z": "eur",
+   "tx": "Escritora inglesa, autora de «Frankenstein».",
+   "h": [
+    "fran"
+   ],
+   "fu": [
+    "wp-frankenstein"
+   ]
+  },
+  {
+   "id": "kafka",
+   "n": "Franz Kafka",
+   "cuando": "1883 a 1924",
+   "z": "eur",
+   "tx": "Escritor de Praga en lengua alemana, autor de «La metamorfosis».",
+   "h": [
+    "kafk"
+   ],
+   "fu": [
+    "wp-metamorfosis"
+   ]
+  },
+  {
+   "id": "borges",
+   "n": "Jorge Luis Borges",
+   "cuando": "1899 a 1986",
+   "z": "ame",
+   "tx": "Escritor argentino, autor de «Ficciones».",
+   "h": [
+    "borg"
+   ],
+   "fu": [
+    "wp-ficciones"
+   ]
+  },
+  {
+   "id": "orwell",
+   "n": "George Orwell",
+   "cuando": "1903 a 1950",
+   "z": "eur",
+   "tx": "Escritor inglés, autor de «1984».",
+   "h": [
+    "orwe"
+   ],
+   "fu": [
+    "wp-1984"
+   ]
+  },
+  {
+   "id": "carpentier",
+   "n": "Alejo Carpentier",
+   "cuando": "1904 a 1980",
+   "z": "ame",
+   "tx": "Escritor cubano, teórico de lo real maravilloso.",
+   "h": [
+    "carp"
+   ],
+   "fu": [
+    "wp-reino"
+   ]
+  },
+  {
+   "id": "ngugi",
+   "n": "Ngũgĩ wa Thiong'o",
+   "cuando": "1938 a 2025",
+   "z": "afr",
+   "tx": "Novelista keniano que pasó del inglés al gikuyu.",
+   "h": [
+    "ngug"
+   ],
+   "fu": [
+    "wp-ngugi"
+   ]
+  },
+  {
+   "id": "rokeya",
+   "n": "Begum Rokeya",
+   "cuando": "1880 a 1932",
+   "z": "ind",
+   "tx": "Escritora y reformadora bengalí, autora de «El sueño de Sultana».",
+   "h": [
+    "sult"
+   ],
+   "fu": [
+    "wp-sultana"
    ]
   }
  ],
@@ -2155,6 +2731,314 @@
    "anio": 2010,
    "enlace": "https://ddd.uab.cat/pub/1611/1611_a2015n9/1611_a2015n9a4/Heilbron.pdf",
    "licencia": "texto académico de acceso abierto; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp-quema-qin",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Burning of books and burying of scholars",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Burning_of_books_and_burying_of_scholars",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp-index-libros",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Index Librorum Prohibitorum",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Index_Librorum_Prohibitorum",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp-tom",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Uncle Tom's Cabin",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Uncle_Tom's_Cabin",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp-ulises",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "United States v. One Book Called Ulysses",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/United_States_v._One_Book_Called_Ulysses",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp-quema-nazi",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Nazi book burnings",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Nazi_book_burnings",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp-realismo-socialista",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Socialist realism",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Socialist_realism",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp-zhivago",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Doctor Zhivago (novel)",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Doctor_Zhivago_(novel)",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp-samizdat",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Samizdat",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Samizdat",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp-padilla",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Heberto Padilla",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Heberto_Padilla",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp-ngugi",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Ngũgĩ wa Thiong'o",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Ngũgĩ_wa_Thiong'o",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp-lectura-silenciosa",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Silent reading",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Silent_reading",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp-casiodoro",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Cassiodorus",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Cassiodorus",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp-aldina",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Aldine Press",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Aldine_Press",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp-lector-tabaqueria",
+   "autoria": "Wikipedia (español)",
+   "titulo": "Lector de tabaquería",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://es.wikipedia.org/wiki/Lector_de_tabaquería",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp-penguin",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Penguin Books",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Penguin_Books",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp-gutenberg-proyecto",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Project Gutenberg",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Project_Gutenberg",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp-hayy",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Hayy ibn Yaqdhan",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Hayy_ibn_Yaqdhan",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp-utopia",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Utopia (book)",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Utopia_(book)",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp-frankenstein",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Frankenstein",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Frankenstein",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp-verne",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Jules Verne",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Jules_Verne",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp-sultana",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Sultana's Dream",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Sultana's_Dream",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp-metamorfosis",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "The Metamorphosis",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/The_Metamorphosis",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp-lu-xun",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Diary of a Madman (Lu Xun short story)",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Diary_of_a_Madman_(Lu_Xun_short_story)",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp-nosotros",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "We (novel)",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/We_(novel)",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp-ficciones",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Ficciones",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Ficciones",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp-1984",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Nineteen Eighty-Four",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Nineteen_Eighty-Four",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp-reino",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "The Kingdom of This World",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/The_Kingdom_of_This_World",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp-heroes-tumbas",
+   "autoria": "Wikipedia (español)",
+   "titulo": "Sobre héroes y tumbas",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://es.wikipedia.org/wiki/Sobre_héroes_y_tumbas",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
    "consulta": "2026-12-25"
   }
  ]
