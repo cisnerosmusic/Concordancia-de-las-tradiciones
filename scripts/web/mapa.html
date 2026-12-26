@@ -74,6 +74,7 @@ header .actions{display:flex;gap:.5rem;align-items:center}.actions label{font:.7
 dialog{background:#17271f;color:var(--ink);border:1px solid #59705b;border-radius:.8rem;padding:1.6rem;width:min(48rem,calc(100vw - 2rem));max-height:85dvh;overflow:auto}dialog::backdrop{background:#06100bc9}
 dialog h2{font-weight:normal;font-size:1.9rem;margin:0 0 .8rem}dialog h3{font-size:1.15rem;margin-top:1.2rem}dialog p,dialog li{font:.95rem/1.55 system-ui;color:#cbd4c6;margin:.5rem 0}dialog .close{float:right}
 #toast{position:fixed;z-index:20;bottom:1.2rem;left:50%;transform:translateX(-50%);padding:.7rem 1.1rem;border:1px solid #b69e63;border-radius:.5rem;background:#273729;color:#f6e8c1;font:.85rem system-ui;opacity:0;pointer-events:none;transition:opacity .2s}#toast.show{opacity:1}
+.fueraEp{position:absolute;left:12px;top:3.6rem;z-index:5;max-width:460px;background:#0e1914e6;border:1px solid var(--line);border-radius:.5rem;padding:.45rem .7rem;font:.75rem/1.4 system-ui,sans-serif;color:var(--sub);pointer-events:none}
 #movil{display:none;position:fixed;inset:0;z-index:50;background:#101814;color:var(--ink);padding:2rem;place-items:center;text-align:center;font:1rem/1.6 system-ui}
 #movil h2{font:normal 1.6rem Georgia,serif;margin-bottom:1rem;color:#f1ddac}#movil p{max-width:32rem;margin:0 auto 1rem}
 html.solo-pc #movil{display:grid}html.solo-pc #app{display:none}
@@ -94,7 +95,7 @@ html.solo-pc #movil{display:grid}html.solo-pc #app{display:none}
 <div id="results" class="results" aria-label="Resultados de la búsqueda"></div>
 <div class="sideBottom"><strong>Donde no hay datos, faltan datos.</strong> Un vacío del mapa es un vacío de las fuentes o del atlas, no de la historia. <button id="methodLink">Fuentes y método</button></div>
 </aside>
-<section class="mapStage" id="stage" aria-label="Mapamundi">
+<section class="mapStage" id="stage" aria-label="Mapamundi"><div id="fueraEp" class="fueraEp" role="status" hidden></div>
 <canvas id="map" tabindex="0" aria-label="Mapa interactivo. Flechas para mover, más y menos para acercar, Inicio para volver a la vista del mundo."></canvas>
 <div id="carga">Cargando el mapa…</div>
 <div class="mapTop"><span class="pill gold" id="modeBadge">Hoy</span><span class="pill" id="mapCount"></span><button id="coverage" aria-pressed="false" title="Muestra dónde se concentran los datos encendidos y dónde faltan">Cobertura de los datos</button></div>
@@ -389,7 +390,7 @@ function climaNow(){if(mode==='all')return '';const k=(A.clima||[]).filter(p=>p[
 function updateHeader(){const tot=Object.entries(drawnCounts).reduce((s,[k,n])=>s+(enabled.has(k)?n||0:0),0);$('mapCount').textContent=tot.toLocaleString('es-ES')+' datos en el mapa';$('scale').textContent=(Math.round(zoom*10)/10)+'×';
  $('modeBadge').textContent=mode==='all'?'Todas las épocas':year===2026?'Hoy':date(year);
  $('timeHint').innerHTML=(mode==='all'?'Datos de todas las fechas a la vez: no fueron contemporáneos. ':'')+(enabled.has('politica')&&polInfo?'Fronteras: '+esc(polInfo)+'. ':'')+(enabled.has('refugiados')&&flowInfo.refugiados?'Refugiados y asilo: '+(flowInfo.refugiados[0]===flowInfo.refugiados[1]?'datos de ACNUR de '+flowInfo.refugiados[0]:'datos de ACNUR de '+flowInfo.refugiados[0]+' y '+flowInfo.refugiados[1]+', interpolados para '+Math.round(flowInfo.refugiados[2]))+' (origen: anillo; destino: punto lleno). ':enabled.has('refugiados')&&mode!=='all'?'Refugiados y asilo: ACNUR solo tiene datos de 1990 a 2024. ':'')+([...enabled].some(k=>k.startsWith('ch_'))&&chInfo?'Chronas: corte de '+esc(chInfo)+'. ':'')+climaNow();
- $('attribution').textContent='Natural Earth · Atlas Comparado de las Culturas'+[...new Set([...enabled].filter(k=>CFG[k].file).map(k=>' · '+CFG[k].label.split(' · ').pop()))].join('')}
+ $('attribution').textContent='Natural Earth · Atlas Comparado de las Culturas'+(enabled.has('politica')&&year<2011?' · Cliopatria (CC BY 4.0) · historical-basemaps (GPL-3.0)':'')+[...new Set([...enabled].filter(k=>CFG[k].file).map(k=>' · '+(ATRIB[CFG[k].file]||CFG[k].label.split(' · ').pop())))].join('')}
 function syncUI(){if(!rowsBuilt)buildRows();for(const k of ORDER){$('ck-'+k).checked=enabled.has(k);$('row-'+k).classList.toggle('active',enabled.has(k));$('op-'+k).value=Math.round(opacity[k]*100)}$('online').checked=online;$('counter').textContent=enabled.size;
  $('panorama').setAttribute('aria-pressed',String(mode==='all'));$('range').value=toSlider(year);$('yearInput').value=year;$('readYear').textContent=mode==='all'?'Todas las épocas':year===2026?'Hoy (2026)':date(year);$('coverage').setAttribute('aria-pressed',String(coverage));
  const act=ORDER.filter(k=>enabled.has(k));$('legend').hidden=!act.length;$('legend').classList.toggle('closed',!legendOpen);$('legendToggle').textContent=legendOpen?'plegar':'desplegar';$('legendToggle').setAttribute('aria-expanded',String(legendOpen));
@@ -407,6 +408,14 @@ function syncUI(){if(!rowsBuilt)buildRows();for(const k of ORDER){$('ck-'+k).che
 const knots=[[-320000,0],[-60000,90],[-20000,180],[-8000,270],[-3000,360],[-1000,450],[1,535],[800,610],[1500,700],[1800,790],[1914,860],[1945,890],[1990,940],[2026,1000]];
 function toSlider(y){for(let i=1;i<knots.length;i++){const [a,x]=knots[i-1],[b,z]=knots[i];if(y<=b)return Math.round(x+(y-a)/(b-a)*(z-x))}return 1000}
 function toYear(v){for(let i=1;i<knots.length;i++){const [a,x]=knots[i-1],[b,z]=knots[i];if(v<=z){const n=a+(v-x)/(z-x)*(b-a),st=n<-10000?100:n<-1000?10:1;return Math.round(n/st)*st}}return 2026}
+// capas con datos de una época concreta (de hoy, o hasta 2000 en Chronas): fuera de ella se atenúan y se avisa, para que la imagen no afirme lo que la nota niega
+// atribución visible de cada archivo externo: la fuente con su licencia, no el final de la etiqueta de la capa
+const ATRIB={glottography:'Glottography (CC BY 4.0)',contacto:'Asher y Moseley, Atlas of the World\'s Languages (2007)',glottolog:'Glottolog 5.4 (CC BY 4.0)',iecor:'IE-CoR (CC BY 4.0)',dplace:'D-PLACE (CC BY 4.0)',chronas:'Chronas (CC BY-SA 4.0)',acnur:'ACNUR (CC BY 4.0)',bm:'Banco Mundial (CC BY 4.0)',pleiades:'Pleiades (CC BY 3.0)',radiocarbono:'PEOPLE 3000 (p3k14c)',maritimas:'Benden (2022)',cables:'© colaboradores de OpenStreetMap (ODbL)',comercio:'UN Comtrade',noaa:'NOAA NCEI (dominio público)'};
+const VIG={lenguas:[1900,2026,'datos de hoy'],lenguas_peligro:[1950,2026,'datos de hoy'],religiones_hoy:[2000,2026,'datos de hoy'],maritimas:[2000,2026,'rutas de hoy'],cables:[1990,2026,'cables de hoy'],ch_gobernantes:[-2000,2000,'cortes de 2000 a. C. a 2000'],ch_culturas:[-2000,2000,'cortes de 2000 a. C. a 2000'],ch_religiones:[-2000,2000,'cortes de 2000 a. C. a 2000'],lenguas_contacto:[1450,1950,'referencia del contacto europeo']};
+const _draw0=draw;
+draw=function(){const fx=mode==='time'?Object.keys(VIG).filter(k=>enabled.has(k)&&opacity[k]>0&&(year<VIG[k][0]||year>VIG[k][1])):[];const sv={};fx.forEach(k=>{sv[k]=opacity[k];opacity[k]*=.2});
+ try{_draw0()}finally{fx.forEach(k=>{opacity[k]=sv[k]})}
+ const el=document.getElementById('fueraEp');if(el){el.hidden=!fx.length;if(fx.length)el.textContent='Atenuadas porque sus datos son de otra época: '+fx.map(k=>CFG[k].label+' ('+VIG[k][2]+')').join('; ')+'.'}};
 function setTime(v){if(!isFinite(v))return;year=Math.trunc(Math.min(2026,Math.max(-320000,v)));mode='time';syncUI();save();schedule()}
 $('range').oninput=e=>setTime(toYear(+e.target.value));$('yearInput').onchange=e=>setTime(+e.target.value);document.querySelectorAll('[data-year]').forEach(b=>b.onclick=()=>setTime(+b.dataset.year));
 $('panorama').onclick=()=>{mode=mode==='all'?'time':'all';syncUI();save();schedule()};

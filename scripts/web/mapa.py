@@ -35,7 +35,7 @@ RTIPO = {'mig': 'migraciones', 'viaje': 'migraciones', 'dep': 'migraciones', 'ca
 
 # Capas: id, nombre, color, símbolo, categoría, nota, por defecto, difusa (bordes imprecisos: se dibuja con degradado), archivo externo
 CAPAS = [
-    ['politica', 'Fronteras políticas', '#ccb680', 'area', 'Geografía humana', 'Hoy: Natural Earth. Desde 1783: fronteras de historical-basemaps. Antes: cortes de Cliopatria. Entre dos cortes, el mapa funde uno con otro.', 1, 0, None],
+    ['politica', 'Fronteras políticas', '#ccb680', 'area', 'Geografía humana', 'Hoy: Natural Earth, con las fronteras de su versión publicada (el atlas las fecha en 2011). Desde 1783: fronteras de historical-basemaps. Antes: cortes de Cliopatria. Entre dos cortes, el mapa funde uno con otro.', 1, 0, None],
     ['territorios', 'Pueblos y reinos del atlas', '#d8c58e', 'area', 'Geografía humana', 'Contornos aproximados de los pueblos y reinos del mapa del atlas.', 0, 0, None],
     ['religiones_hoy', 'Religiones hoy, por país', '#b79be8', 'area', 'Geografía humana', 'Religión mayoritaria de cada país según el World Factbook; el degradado recuerda que la religión no se detiene en la frontera. No muestra las minorías.', 0, 1, None],
     ['religiones_areas', 'Religiones en la historia · áreas', '#a893e6', 'area', 'Geografía humana', 'Áreas aproximadas del atlas; bordes difusos porque las creencias se mezclan.', 0, 1, None],
@@ -120,7 +120,7 @@ def construir(VERSION, FECHA):
     for e in M['E']:
         i, a, b, t, ti, lon, lat, c, d = e[:9]
         lk = [[n, '/atlas/' + u if u.startswith('#') else u] for n, u in (e[9] if len(e) > 9 else [])]
-        items.append({'i': 'e-' + i, 'l': ETIPO.get(ti, 'poder'), 't': t, 'a': a, 'b': b, 'x': lon, 'y': lat, 'c': c, 'd': d, 's': lk, 'u': '/atlas/#mundo', 'n': 2})
+        items.append({'i': 'e-' + i, 'l': ETIPO.get(ti, 'poder'), 't': t, 'a': a, 'b': b, 'x': lon, 'y': lat, 'c': c, 'd': d, 's': lk, 'u': '/atlas/#mundo?a=%d&s=%s' % (a, i), 'n': 2})
         epos[i] = (lon, lat)
         edat[i] = a
         etit[i] = t
@@ -129,7 +129,7 @@ def construir(VERSION, FECHA):
     for r in M['R']:
         i, a, b, t, ti, c, pts, d = r[:8]
         lk = [[n, '/atlas/' + u if u.startswith('#') else u] for n, u in (r[8] if len(r) > 8 else [])]
-        items.append({'i': 'r-' + i, 'l': RTIPO.get(ti, 'migraciones'), 't': t, 'a': a, 'b': b, 'r': [[p[0], p[1]] for p in pts], 'c': c, 'd': d, 's': lk, 'u': '/atlas/#mundo', 'n': 1})
+        items.append({'i': 'r-' + i, 'l': RTIPO.get(ti, 'migraciones'), 't': t, 'a': a, 'b': b, 'r': [[p[0], p[1]] for p in pts], 'c': c, 'd': d, 's': lk, 'u': '/atlas/#mundo?a=%d&s=%s' % (a, i), 'n': 1})
         rpos[i] = (pts[-1][0], pts[-1][1])
         edat.setdefault(i, a)
         etit.setdefault(i, t)
@@ -138,7 +138,7 @@ def construir(VERSION, FECHA):
     # Pueblos y reinos (contornos)
     for z in M['Z']:
         i, t, a, b, lon, lat, path = z[:7]
-        items.append({'i': 'z-' + i, 'l': 'territorios', 't': t, 'a': a, 'b': b, 'p': path, 'c': z[9], 'd': z[10], 'g': z[8], 'x': lon, 'y': lat, 'n': 1, 'u': '/atlas/#mundo'})
+        items.append({'i': 'z-' + i, 'l': 'territorios', 't': t, 'a': a, 'b': b, 'p': path, 'c': z[9], 'd': z[10], 'g': z[8], 'x': lon, 'y': lat, 'n': 1, 'u': '/atlas/#mundo?a=%d&s=%s' % (a, i)})
     # Grandes recorridos: cada paso apunta a un hito o a una ruta
     for n in M['N']:
         pasos = []

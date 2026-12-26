@@ -1,5 +1,12 @@
 # Registro de cambios
 
+## v5.0.18 · 2026-12-26 · Mapa (2 a 4): destinos, épocas y atribución
+
+- Destinos concretos: los 749 elementos del mapa general que venían de la sala (hitos, rutas, pueblos y reinos) ya no enlazan todos con «/atlas/#mundo»: abren la sala en su fecha y, cuando la sala lo tiene, con el elemento seleccionado. Quedan 62 sin destino propio (áreas de religiones, difusión y recorridos), que siguen yendo al mapa de la sala.
+- Capas fuera de su época: las lenguas de Glottolog, las lenguas en peligro, las religiones de hoy, las rutas marítimas y los cables (datos de hoy), Chronas (cortes de 2000 a. C. a 2000) y las lenguas al contacto europeo se atenúan cuando el año elegido queda fuera de su época, con un aviso que lo explica. Así la imagen deja de afirmar el presente sobre el pasado.
+- Atribución visible: el pie del mapa nombra a cada fuente con su licencia (Glottography, Glottolog, D-PLACE, Chronas, ACNUR, Banco Mundial, Pleiades, PEOPLE 3000, OpenStreetMap, NOAA…) en lugar del final de la etiqueta de la capa, que daba textos como «áreas»; con las fronteras históricas añade Cliopatria e historical-basemaps.
+- La nota de las fronteras dice que el corte de Natural Earth es el de su versión publicada (el atlas lo fecha en 2011), no «hoy» sin más.
+
 ## v5.0.17 · 2026-12-26 · Mapa (1): los nombres de la NOAA en castellano
 
 - Mapa general, capas de terremotos, tsunamis y volcanes: el traductor de los nombres de lugar de la NOAA (scripts/mapa/noaa_es.py) entiende más formas de la fuente. Los registros con palabras en inglés o con el orden roto bajan de unos 460 a 65 de 10.216, casi todos nombres propios compuestos (Duke of York, Bonin Islands). Ejemplos: «norte de Chile» (antes «Northern (Chile)»), «cerca de la costa este de Honshu (Japón)» (antes «cerca de este de Coast Honshu»), «Ciudad de México», «isla Sur (Nueva Zelanda)», «islas Carolinas (Micronesia)», «sur de Honshu», «Kermanshah, oeste de Irán». Los datos originales siguen intactos.
