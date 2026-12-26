@@ -16,6 +16,7 @@ ETIQUETAS = {'doc': 'DOCUMENTADO', 'hip': 'HIPÓTESIS O DEBATE', 'sat': 'SÁTIRA
 PUERTAS = {'reir': 'Quiero reírme', 'entender': 'Quiero entender', 'experimentar': 'Quiero experimentar'}
 ESTADOS = {'vigente': 'Vigente', 'modificada': 'Vigente con cambios', 'derogada': 'Derogada', 'historica': 'Histórica', 'no_verificada': 'No verificada', 'falsa': 'Falsa: nunca existió así'}
 TIPOS = {'satira': 'Sátira', 'observacion': 'Observación', 'hipotesis': 'Hipótesis', 'principio': 'Regla de experiencia'}
+HUM_PE = {'resuelta': 'Resuelta', 'discutida': 'Discutida', 'abierta': 'Abierta'}
 NIVELES = {1: 'Humor cotidiano', 2: 'Humor cultural', 3: 'Humor especializado'}
 TEMAS = ('matematicas', 'dinero', 'musica', 'arte', 'arquitectura', 'literatura', 'ciencia', 'tecnologia', 'computacion',
          'programacion', 'ia', 'clima', 'quimica', 'estrellas', 'poblaciones', 'medicina')
@@ -140,6 +141,32 @@ def validar(D, raiz=RAIZ):
             if it.get('estado') not in ('vigente', 'modificada', 'derogada', 'resolucion', 'proyecto'): m.append('%s: estado «%s» desconocido' % (x, it.get('estado')))
             if not str(it.get('url', '')).startswith('https://'): m.append('%s: el enlace debe empezar por https://' % x)
         if len(vi) < 30: m.append('lista_eeuu: el autor pidió al menos 30 leyes; hay %d' % len(vi))
+    LP = D.get('lista_paradojas')
+    if LP:
+        texto('lista_paradojas «nota»', LP.get('nota'))
+        ESCU = {e['id'] for e in jl('datos/pensamiento.json')['escuelas']}
+        vp = set()
+        for it in LP.get('items', []):
+            x = 'paradoja %s' % it.get('id')
+            if it.get('id') in vp: m.append('%s: id repetido' % x)
+            vp.add(it.get('id'))
+            for k in ('n', 'q', 'des', 'aut', 'fecha'): texto('%s «%s»' % (x, k), it.get(k))
+            if it.get('estado') not in HUM_PE: m.append('%s: estado «%s» desconocido' % (x, it.get('estado')))
+            if not (it.get('esc') or it.get('ctx') or it.get('sinesc')): m.append('%s: di su escuela, su contexto o que no surge de una escuela' % x)
+            if it.get('sinesc'): texto('%s «sinesc»' % x, it['sinesc'])
+            for k in it.get('esc', []) + it.get('ctx', []):
+                if k not in ESCU: m.append('%s: la escuela «%s» no existe en datos/pensamiento.json' % (x, k))
+            for c in it.get('con', []):
+                if not (isinstance(c, list) and len(c) == 2 and c[0] in TEMAS): m.append('%s: conexión mal formada %r' % (x, c)); continue
+                if c[0] not in HITOS: HITOS[c[0]] = {h['id'] for h in jl('datos/%s.json' % c[0])['hitos']}
+                if c[1] not in HITOS[c[0]]: m.append('%s: el hito «%s» de %s no existe' % (x, c[1], c[0]))
+            for e2 in it.get('enl', []):
+                texto('%s enlace' % x, e2[0])
+                if not os.path.exists(os.path.join(raiz, e2[1].split('#')[0], 'index.html')): m.append('%s: la página «%s» no existe' % (x, e2[1]))
+            if not it.get('fu'): m.append('%s: sin fuentes' % x)
+            for i in it.get('fu', []):
+                usadas.add(i)
+                if i not in FU: m.append('%s: la fuente «%s» no existe' % (x, i))
     LC = D.get('lecturas')
     if LC:
         texto('lecturas «nota»', LC.get('nota'))

@@ -1253,6 +1253,26 @@ def _hum_lista():
     return ('<h3 id="eeuu" style="margin-top:30px">%d leyes de Estados Unidos que parecen un chiste</h3><p class="intro">%s</p><ol class="lista">%s</ol><p class="tipo">Comprobadas el %s.</p>' % (
         len(L['items']), E(L['nota']), ''.join('<li id="l-%s"><span class="estado es-%s">%s</span> <b>%s.</b> %s <a href="%s" rel="noopener">%s</a></li>' % (
             it['id'], it['estado'], HUM_LE[it['estado']], E(it['jur']), E(it['x']), E(it['url']), E(it['norma'])) for it in L['items']), fecha_larga(L['comprobada'])))
+def _hum_paradojas(FU):
+    L = HUM.get('lista_paradojas')
+    if not L: return ''
+    EN = {x['id']: x for x in ESC}
+    def esc_(ks): return ', '.join('<a href="../../pensamiento/%s/">%s</a>' % (SE[k], E(EN[k]['n'])) for k in ks)
+    out = []
+    for it in L['items']:
+        orig = ('Escuela: %s.' % esc_(it['esc'])) if it.get('esc') else ''
+        if it.get('ctx'): orig += (' ' if orig else '') + 'Contexto en el atlas: %s.' % esc_(it['ctx'])
+        if it.get('sinesc'): orig += (' ' if orig else '') + E(it['sinesc'])
+        con = [('../../%s/#%s' % (k, i), _hum_hito(k, i)) for k, i in it.get('con', [])] + [('../../' + u, t) for t, u in it.get('enl', [])]
+        fu = ''.join('<li>%s (%s). <a href="%s" rel="noopener">%s</a>. %s</li>' % (E(FU[i]['autoria']), E(str(FU[i]['anio'])), E(FU[i]['enlace']), E(FU[i]['titulo']), E(FU[i]['licencia'])) for i in it['fu'])
+        out.append('<li id="p-%s"><b>%s</b> <span class="estado es-%s">%s</span><p class="formula">%s</p>'
+                   '<details class="revela"><summary>Piensa tu respuesta y abre el desarrollo</summary><p>%s</p></details>'
+                   '<p class="tipo"><b>Quién:</b> %s · <b>Cuándo:</b> %s</p><p class="tipo">%s</p>%s'
+                   '<details><summary>Fuentes</summary><ol>%s</ol></details></li>' % (
+            it['id'], E(it['n']), it['estado'], HUM_PE[it['estado']], E(it['q']), E(it['des']), E(it['aut']), E(it['fecha']), orig,
+            ('<p class="con">En el atlas: %s.</p>' % ', '.join('<a href="%s">%s</a>' % (u, E(t)) for u, t in con)) if con else '', fu))
+    return ('<h3 id="lista-paradojas" style="margin-top:30px">%d paradojas famosas</h3><p class="intro">%s</p><ol class="lista parlista">%s</ol>' % (
+        len(L['items']), E(L['nota']), ''.join(out)))
 def _hum_md_linea(t):
     t = E(t)
     t = re.sub(r'\*\*(.+?)\*\*', r'<b>\1</b>', t)
@@ -1369,7 +1389,7 @@ def _humor():
                      '<h3 style="margin-top:22px">Las conversaciones de Brooks</h3><p>Cada persona nueva en un equipo tiene que poder hablar con todas las demás. Con n personas hay n × (n − 1) ÷ 2 parejas posibles.</p>'
                      '<div class="arm"><label for="bN">Personas</label><input id="bN" type="range" min="2" max="50" value="5"><output id="bNv"></output></div><p class="res" id="bOut" aria-live="polite"></p></div>')
         sec.append('<section id="%s" class="in estacion" aria-labelledby="t-%s"><figure class="esban"><img src="../../img/secciones/humor/%s.webp" width="1600" height="900" alt="%s" loading="lazy" decoding="async"></figure><h2 id="t-%s"><span class="num">%d</span>%s</h2><p class="sub">%s</p><p class="preg">%s</p><p class="intro">%s</p><div class="fichas">%s</div><p class="vacio" hidden>Esta estación todavía no tiene nada para esta puerta. Prueba otra.</p>%s%s</section>' % (
-            e['id'], e['id'], e['img'], E(e['alt']), e['id'], e['n'], E(e['t']), E(e['sub']), E(e['q']), E(e['tx']), ''.join(_hum_ficha(f, FU) for f in fs), _hum_lista() if e['id'] == 'leyes' else '', extra))
+            e['id'], e['id'], e['img'], E(e['alt']), e['id'], e['n'], E(e['t']), E(e['sub']), E(e['q']), E(e['tx']), ''.join(_hum_ficha(f, FU) for f in fs), _hum_lista() if e['id'] == 'leyes' else _hum_paradojas(FU) if e['id'] == 'paradojas' else '', extra))
     LC = HUM.get('lecturas')
     if LC:
         sec.append('<section id="lecturas" class="in"><details class="lectura" open><summary><h2 style="display:inline">Lecturas adicionales</h2></summary><p class="intro">%s</p><ul class="lista">%s</ul></details></section>' % (

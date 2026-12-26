@@ -76,7 +76,7 @@
    "sub": "El jardín de las paradojas",
    "q": "¿Puede una frase decir de sí misma que es falsa?",
    "estado": "abierta",
-   "tx": "Paradojas lógicas, contradicciones aparentes, resultados que van contra la intuición y problemas abiertos. La regla del jardín: intenta responder antes de abrir la explicación. Cada ficha dice qué tipo de problema es y si está resuelto, discutido o abierto. Dos de ellas tienen simulación para comprobarlo con tus propias manos."
+   "tx": "Paradojas lógicas, contradicciones aparentes, resultados que van contra la intuición y problemas abiertos. La regla del jardín: intenta responder antes de abrir la explicación. Cada ficha dice qué tipo de problema es y si está resuelto, discutido o abierto. Después viene una lista de catorce paradojas famosas, con quién las propuso, cuándo y desde qué escuela de pensamiento. Dos paradojas tienen simulación, al final, para comprobarlo con tus propias manos."
   },
   {
    "id": "lab",
@@ -2260,6 +2260,141 @@
    "enlace": "https://en.wikipedia.org/wiki/Fermi_paradox",
    "licencia": "CC BY-SA 4.0: se resume, no se copia.",
    "consulta": "2026-12-25"
+  },
+  {
+   "id": "sep_sorites",
+   "autoria": "Dominic Hyde y Diana Raffman",
+   "titulo": "Sorites Paradox, Stanford Encyclopedia of Philosophy",
+   "anio": "revisión vigente",
+   "enlace": "https://plato.stanford.edu/entries/sorites-paradox/",
+   "licencia": "Artículo protegido: se resume, no se copia.",
+   "consulta": "2026-12-26"
+  },
+  {
+   "id": "wp_banach",
+   "autoria": "Wikipedia (en)",
+   "titulo": "Banach–Tarski paradox",
+   "anio": "sin fecha",
+   "enlace": "https://en.wikipedia.org/wiki/Banach%E2%80%93Tarski_paradox",
+   "licencia": "CC BY-SA 4.0: se resume, no se copia.",
+   "consulta": "2026-12-26"
+  },
+  {
+   "id": "wp_gabriel",
+   "autoria": "Wikipedia (en)",
+   "titulo": "Gabriel’s horn",
+   "anio": "sin fecha",
+   "enlace": "https://en.wikipedia.org/wiki/Gabriel%27s_horn",
+   "licencia": "CC BY-SA 4.0: se resume, no se copia.",
+   "consulta": "2026-12-26"
+  },
+  {
+   "id": "sep_stpete",
+   "autoria": "Martin Peterson",
+   "titulo": "The St. Petersburg Paradox, Stanford Encyclopedia of Philosophy",
+   "anio": "revisión vigente",
+   "enlace": "https://plato.stanford.edu/entries/paradox-stpetersburg/",
+   "licencia": "Artículo protegido: se resume, no se copia.",
+   "consulta": "2026-12-26"
+  },
+  {
+   "id": "casscells1978",
+   "autoria": "Ward Casscells, Arno Schoenberger y Thomas B. Graboys",
+   "titulo": "Interpretation by Physicians of Clinical Laboratory Results, New England Journal of Medicine 299(18): 999-1001",
+   "anio": 1978,
+   "enlace": "https://doi.org/10.1056/NEJM197811022991808",
+   "licencia": "Artículo protegido: se resume, no se copia.",
+   "consulta": "2026-12-26"
+  },
+  {
+   "id": "manrai2014",
+   "autoria": "Arjun K. Manrai y otros",
+   "titulo": "Medicine’s Uncomfortable Relationship With Math: Calculating Positive Predictive Value, JAMA Internal Medicine",
+   "anio": 2014,
+   "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4955674/",
+   "licencia": "Acceso abierto en PubMed Central: se resume, no se copia.",
+   "consulta": "2026-12-26"
+  },
+  {
+   "id": "wp_bertrand",
+   "autoria": "Wikipedia (en)",
+   "titulo": "Bertrand paradox (probability)",
+   "anio": "sin fecha",
+   "enlace": "https://en.wikipedia.org/wiki/Bertrand_paradox_(probability)",
+   "licencia": "CC BY-SA 4.0: se resume, no se copia.",
+   "consulta": "2026-12-26"
+  },
+  {
+   "id": "iep_hempel",
+   "autoria": "Internet Encyclopedia of Philosophy",
+   "titulo": "Carl Gustav Hempel (1905–1997)",
+   "anio": "sin fecha",
+   "enlace": "https://iep.utm.edu/hempel/",
+   "licencia": "Artículo protegido: se resume, no se copia.",
+   "consulta": "2026-12-26"
+  },
+  {
+   "id": "chow1998",
+   "autoria": "Timothy Y. Chow",
+   "titulo": "The Surprise Examination or Unexpected Hanging Paradox, American Mathematical Monthly 105: 41-51",
+   "anio": 1998,
+   "enlace": "https://arxiv.org/abs/math/9903160",
+   "licencia": "Preimpresión en arXiv: se resume, no se copia.",
+   "consulta": "2026-12-26"
+  },
+  {
+   "id": "wp_newcomb",
+   "autoria": "Wikipedia (en)",
+   "titulo": "Newcomb’s problem",
+   "anio": "sin fecha",
+   "enlace": "https://en.wikipedia.org/wiki/Newcomb%27s_problem",
+   "licencia": "CC BY-SA 4.0: se resume, no se copia.",
+   "consulta": "2026-12-26"
+  },
+  {
+   "id": "wp_condorcet",
+   "autoria": "Wikipedia (en)",
+   "titulo": "Condorcet paradox",
+   "anio": "sin fecha",
+   "enlace": "https://en.wikipedia.org/wiki/Condorcet_paradox",
+   "licencia": "CC BY-SA 4.0: se resume, no se copia.",
+   "consulta": "2026-12-26"
+  },
+  {
+   "id": "wp_tolerancia",
+   "autoria": "Wikipedia (en)",
+   "titulo": "Paradox of tolerance",
+   "anio": "sin fecha",
+   "enlace": "https://en.wikipedia.org/wiki/Paradox_of_tolerance",
+   "licencia": "CC BY-SA 4.0: se resume, no se copia.",
+   "consulta": "2026-12-26"
+  },
+  {
+   "id": "weinstein2012",
+   "autoria": "Galina Weinstein",
+   "titulo": "Einstein’s Clocks and Langevin’s Twins",
+   "anio": 2012,
+   "enlace": "https://arxiv.org/abs/1205.0922",
+   "licencia": "Preimpresión en arXiv: se resume, no se copia.",
+   "consulta": "2026-12-26"
+  },
+  {
+   "id": "wp_gato",
+   "autoria": "Wikipedia (en)",
+   "titulo": "Schrödinger’s cat",
+   "anio": "sin fecha",
+   "enlace": "https://en.wikipedia.org/wiki/Schr%C3%B6dinger%27s_cat",
+   "licencia": "CC BY-SA 4.0: se resume, no se copia.",
+   "consulta": "2026-12-26"
+  },
+  {
+   "id": "wp_olbers",
+   "autoria": "Wikipedia (en)",
+   "titulo": "Olbers’s paradox",
+   "anio": "sin fecha",
+   "enlace": "https://en.wikipedia.org/wiki/Olbers%27s_paradox",
+   "licencia": "CC BY-SA 4.0: se resume, no se copia.",
+   "consulta": "2026-12-26"
   }
  ],
  "lista_eeuu": {
@@ -2733,6 +2868,235 @@
     "anio": 2014,
     "por": "Respuestas científicas serias a preguntas absurdas de los lectores de xkcd.",
     "url": "https://en.wikipedia.org/wiki/What_If%3F_(book)"
+   }
+  ]
+ },
+ "lista_paradojas": {
+  "nota": "Catorce paradojas famosas, de la Grecia antigua a la física del siglo XX: cómo se plantean, quién las propuso, cuándo y desde qué escuela de pensamiento. Cuando la paradoja nace en una escuela que el atlas describe, el enlace lleva a ella; cuando nace en las matemáticas o la física, se dice así. «Contexto» señala la corriente de su época, no la escuela del autor.",
+  "items": [
+   {
+    "id": "sorites",
+    "n": "El montón (sorites)",
+    "q": "¿En qué momento deja de haber un montón si le quitas los granos de uno en uno?",
+    "des": "Un grano de arena no es un montón. Si algo no es un montón, añadirle un grano no lo convierte en montón. Repitiendo el paso, ningún número de granos haría un montón, lo cual es absurdo. La paradoja muestra que muchas palabras (montón, calvo, alto, joven) no tienen un límite preciso. Las respuestas modernas hablan de vaguedad, de grados de verdad o de un límite que existe pero no conocemos; ninguna convence a todos.",
+    "aut": "Eubúlides de Mileto",
+    "fecha": "Siglo IV a. C.",
+    "esc": [
+     "megar"
+    ],
+    "estado": "discutida",
+    "fu": [
+     "sep_sorites"
+    ]
+   },
+   {
+    "id": "banach",
+    "n": "Banach–Tarski",
+    "q": "¿Cómo se pueden reordenar las piezas matemáticas de una esfera para formar dos iguales a la original?",
+    "des": "Es un teorema, no un error: una esfera maciza puede partirse en un número finito de piezas que, movidas y giradas sin estirarlas, forman dos esferas idénticas a la primera. El truco está en que esas piezas son conjuntos de puntos tan dispersos que no tienen volumen definido; su existencia depende del axioma de elección. No sirve para duplicar oro: con objetos reales no se puede hacer.",
+    "aut": "Stefan Banach y Alfred Tarski, sobre trabajos anteriores de Vitali y Hausdorff",
+    "fecha": "1924",
+    "sinesc": "Matemáticas (teoría de conjuntos): Banach pertenecía a la escuela matemática de Lwów y Tarski a la escuela de lógica de Lwów-Varsovia, que el atlas no recoge como escuela de pensamiento.",
+    "estado": "resuelta",
+    "fu": [
+     "wp_banach"
+    ]
+   },
+   {
+    "id": "gabriel",
+    "n": "La trompeta de Gabriel",
+    "q": "¿Cómo puede una figura tener volumen finito y superficie infinita?",
+    "des": "Si se hace girar la curva y = 1/x desde x = 1 hasta el infinito, sale una trompeta infinitamente larga. Su volumen es finito (π unidades cúbicas), pero su superficie es infinita: podría llenarse de pintura, pero no pintarse por fuera. La contradicción es solo aparente: el área y el volumen se comportan de forma distinta cuando la figura se estrecha hacia el infinito. En su época escandalizó a los filósofos, como Thomas Hobbes.",
+    "aut": "Evangelista Torricelli, discípulo de Galileo",
+    "fecha": "1643 (publicada en su Opera geometrica, 1644)",
+    "ctx": [
+     "mecan"
+    ],
+    "estado": "resuelta",
+    "fu": [
+     "wp_gabriel"
+    ]
+   },
+   {
+    "id": "petersburgo",
+    "n": "San Petersburgo",
+    "q": "¿Cuánto pagarías por jugar una vez a un juego cuyo premio esperado es infinito?",
+    "des": "Se lanza una moneda hasta que sale cara. Si sale en la primera tirada ganas 2 monedas; en la segunda, 4; en la tercera, 8: el premio se dobla con cada tirada. La ganancia esperada es infinita, pero casi nadie pagaría más de unas pocas monedas por jugar. Daniel Bernoulli propuso que lo que cuenta no es el dinero sino su utilidad, que crece cada vez menos: de ahí nace la idea de utilidad esperada de la economía.",
+    "aut": "Nicolaus Bernoulli (carta a Montmort); Daniel Bernoulli la publica en San Petersburgo",
+    "fecha": "1713 y 1738",
+    "ctx": [
+     "ilus"
+    ],
+    "estado": "discutida",
+    "fu": [
+     "sep_stpete"
+    ]
+   },
+   {
+    "id": "falsopositivo",
+    "n": "El falso positivo",
+    "q": "¿Cómo puede una prueba muy precisa dar más positivos falsos que verdaderos cuando lo que busca es raro?",
+    "des": "Una enfermedad afecta a 1 de cada 1.000 personas y una prueba da un 5 % de falsos positivos. Si 1.000 personas se hacen la prueba, sale positiva la persona enferma y unas 50 sanas: un positivo significa solo un 2 % de probabilidad de estar enfermo. En 1978 se planteó esta pregunta a médicos y estudiantes de Harvard y la mayoría respondió 95 %. El error se llama olvido de la tasa base; el cálculo correcto es el teorema de Bayes.",
+    "aut": "Planteada como problema de la probabilidad desde Thomas Bayes (1763); la encuesta de Casscells, Schoenberger y Graboys la hizo famosa",
+    "fecha": "1978",
+    "sinesc": "Estadística y psicología del razonamiento: no surge de una escuela de pensamiento.",
+    "estado": "resuelta",
+    "fu": [
+     "casscells1978",
+     "manrai2014"
+    ]
+   },
+   {
+    "id": "bertrand",
+    "n": "Bertrand",
+    "q": "¿Por qué «trazar una cuerda al azar» da probabilidades distintas según cómo se haga el sorteo?",
+    "des": "Dentro de un círculo se traza una cuerda «al azar». ¿Qué probabilidad hay de que sea más larga que el lado del triángulo equilátero inscrito? Según cómo se elija la cuerda (dos puntos del borde, un punto del radio o un punto del interior) salen 1/3, 1/2 o 1/4. La lección es que «al azar» no significa nada hasta que se dice cómo se sortea.",
+    "aut": "Joseph Bertrand",
+    "fecha": "1889 (en su Calcul des probabilités)",
+    "sinesc": "Matemáticas (cálculo de probabilidades): no surge de una escuela de pensamiento.",
+    "estado": "resuelta",
+    "fu": [
+     "wp_bertrand"
+    ]
+   },
+   {
+    "id": "cuervos",
+    "n": "Los cuervos de Hempel",
+    "q": "¿Ver una manzana verde aporta evidencia de que todos los cuervos son negros?",
+    "des": "«Todos los cuervos son negros» equivale en lógica a «todo lo que no es negro no es un cuervo». Una manzana verde confirma la segunda frase y, por tanto, también la primera. La conclusión parece absurda. Hempel la aceptaba: la confirmación existe, pero es minúscula, porque las cosas no negras son muchísimas. El problema sigue abierto en la teoría de la confirmación.",
+    "aut": "Carl Gustav Hempel",
+    "fecha": "1945 («Studies in the Logic of Confirmation», en Mind)",
+    "esc": [
+     "analit",
+     "cienc"
+    ],
+    "estado": "discutida",
+    "fu": [
+     "iep_hempel"
+    ]
+   },
+   {
+    "id": "examen",
+    "n": "El examen sorpresa",
+    "q": "¿Cómo puede sorprenderte un examen que, según tu razonamiento, el profesor no podía ponerte por sorpresa?",
+    "des": "Un profesor anuncia un examen sorpresa para la semana próxima. Los alumnos razonan: no puede ser el viernes, porque el jueves por la tarde ya lo sabríamos; descartado el viernes, tampoco el jueves; con el mismo razonamiento llegan hasta el lunes. Concluyen que no habrá examen. El miércoles, el examen los sorprende. Dónde falla el razonamiento se discute todavía en la lógica y la teoría del conocimiento.",
+    "aut": "Publicada por D. J. O’Connor; se dice que nació de un simulacro de defensa civil anunciado en Suecia",
+    "fecha": "1948",
+    "esc": [
+     "analit"
+    ],
+    "estado": "discutida",
+    "fu": [
+     "chow1998"
+    ]
+   },
+   {
+    "id": "newcomb",
+    "n": "Newcomb",
+    "q": "¿Qué eliges cuando alguien ya tomó una decisión basándose en una predicción de lo que vas a elegir?",
+    "des": "Hay dos cajas: una transparente con 1.000 dólares y otra opaca. Un adivino que casi nunca falla ha puesto un millón en la opaca solo si predijo que te llevarías únicamente esa. Puedes llevarte las dos o solo la opaca. Un argumento dice: el dinero ya está o no está, llévate las dos. Otro dice: quien se lleva una sola casi siempre sale millonario. Los filósofos siguen divididos casi por la mitad.",
+    "aut": "William Newcomb, físico; Robert Nozick la publica",
+    "fecha": "Hacia 1960; publicada en 1969",
+    "esc": [
+     "analit"
+    ],
+    "estado": "discutida",
+    "fu": [
+     "wp_newcomb"
+    ]
+   },
+   {
+    "id": "condorcet",
+    "n": "Condorcet",
+    "q": "¿Cómo puede una mayoría preferir A a B, otra B a C y otra C a A?",
+    "des": "Tres votantes ordenan tres opciones: uno prefiere A, B, C; otro B, C, A; el tercero C, A, B. Dos de tres prefieren A a B, dos de tres B a C y dos de tres C a A. La preferencia de la mayoría da vueltas en círculo y no hay ganador claro. En el siglo XX, el teorema de Arrow mostró que ningún sistema de votación razonable evita del todo estos problemas.",
+    "aut": "Nicolas de Condorcet",
+    "fecha": "1785 (Ensayo sobre la aplicación del análisis a la probabilidad de las decisiones tomadas por mayoría)",
+    "esc": [
+     "ilus"
+    ],
+    "estado": "resuelta",
+    "fu": [
+     "wp_condorcet"
+    ]
+   },
+   {
+    "id": "tolerancia",
+    "n": "La tolerancia de Popper",
+    "q": "¿Puede una sociedad tolerante permitir que un movimiento suprima la tolerancia que lo protege?",
+    "des": "Si una sociedad tolera sin límites a quienes quieren acabar con la tolerancia, puede acabar destruida por ellos. Popper no proponía prohibir ideas: mientras se pueda responder con argumentos y con la opinión pública, la represión sería un error. Reservaba el derecho a no tolerar a quienes rechazan el debate y responden con la violencia. Dónde está esa línea es un debate político vivo.",
+    "aut": "Karl Popper",
+    "fecha": "1945 (en una nota de La sociedad abierta y sus enemigos)",
+    "esc": [
+     "cienc"
+    ],
+    "estado": "discutida",
+    "fu": [
+     "wp_tolerancia"
+    ]
+   },
+   {
+    "id": "gemelos",
+    "n": "Los gemelos",
+    "q": "¿Por qué un gemelo vuelve más joven tras un viaje espacial si cada uno veía al otro moverse?",
+    "des": "Según la relatividad, el tiempo pasa más despacio para quien se mueve muy rápido. Cada gemelo ve al otro alejarse: ¿por qué envejece menos el viajero y no el que se quedó? La situación no es simétrica: el viajero frena, da la vuelta y acelera, cambiando de sistema de referencia; el que se queda, no. Los relojes atómicos llevados en aviones han confirmado el efecto.",
+    "aut": "Paul Langevin, a partir de la paradoja de los relojes de Einstein (1905)",
+    "fecha": "1911",
+    "sinesc": "Física (teoría de la relatividad): no surge de una escuela de pensamiento.",
+    "con": [
+     [
+      "ciencia",
+      "eins"
+     ]
+    ],
+    "estado": "resuelta",
+    "fu": [
+     "weinstein2012"
+    ]
+   },
+   {
+    "id": "gato",
+    "n": "El gato de Schrödinger",
+    "q": "¿Qué ocurre cuando llevamos una superposición cuántica hasta un objeto cotidiano, como un gato?",
+    "des": "Un gato encerrado en una caja con un átomo radiactivo: si el átomo se desintegra, un mecanismo libera veneno. Según la mecánica cuántica, mientras nadie mira el átomo está en una superposición de desintegrado y no desintegrado, así que el gato estaría a la vez vivo y muerto. Schrödinger lo planteó para mostrar que algo fallaba al aplicar esa descripción a lo cotidiano. Cómo se pasa del mundo cuántico al nuestro sigue discutiéndose (decoherencia, varias interpretaciones).",
+    "aut": "Erwin Schrödinger, en diálogo con Albert Einstein",
+    "fecha": "1935",
+    "sinesc": "Física (mecánica cuántica): no surge de una escuela de pensamiento.",
+    "con": [
+     [
+      "ciencia",
+      "quan"
+     ]
+    ],
+    "estado": "discutida",
+    "fu": [
+     "wp_gato"
+    ]
+   },
+   {
+    "id": "olbers",
+    "n": "Olbers",
+    "q": "Si un universo eterno, estático e infinito estuviera poblado de estrellas, ¿por qué sería oscura la noche?",
+    "des": "En un universo así, cualquier línea de mirada acabaría en la superficie de una estrella y todo el cielo brillaría como el Sol. La noche es oscura porque el universo no es así: tiene una edad finita y la luz viaja a velocidad finita, de modo que solo nos llega la de las estrellas que están a cierta distancia; además, las estrellas no brillan para siempre y la expansión debilita la luz lejana. Kepler ya lo planteó en 1610; el poeta Edgar Allan Poe intuyó la respuesta en 1848 y Lord Kelvin la formuló en 1901.",
+    "aut": "Heinrich Wilhelm Olbers, después de Kepler, Halley y Chéseaux",
+    "fecha": "1823",
+    "sinesc": "Astronomía y cosmología: no surge de una escuela de pensamiento.",
+    "con": [
+     [
+      "ciencia",
+      "hubl"
+     ]
+    ],
+    "enl": [
+     [
+      "El capítulo de las estrellas",
+      "estrellas/"
+     ]
+    ],
+    "estado": "resuelta",
+    "fu": [
+     "wp_olbers"
+    ]
    }
   ]
  }

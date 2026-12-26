@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## v5.1.4 · 2026-12-26 · Catorce paradojas famosas
+
+- Estación 7 de «La curiosidad como puerta» («Cuando la razón tropieza consigo misma»): lista nueva de catorce paradojas famosas, del montón de Eubúlides a la paradoja de Olbers. Cada una lleva su pregunta, su desarrollo (plegado, para intentar responder antes), quién la propuso, cuándo, si está resuelta o discutida, sus fuentes y su escuela de pensamiento, con enlace a la escuela del atlas: escuela megárica, filosofía analítica, filosofía de la ciencia del siglo XX, Ilustración y, como contexto, la filosofía natural mecanicista. Las que nacen en las matemáticas o la física lo dicen así.
+- Los gemelos y el gato de Schrödinger enlazan con los hitos de Einstein y la mecánica cuántica en «Las ciencias»; Olbers, con la expansión del universo y con el capítulo de las estrellas.
+- El validador de la curiosidad comprueba la lista: escuelas e hitos existentes, fuentes y estilo.
+
 ## v5.1.3 · 2026-12-26 · Mapa: Colón, la conquista y la América antigua
 
 - Mapa «El mundo en el tiempo», por pedido del autor: capa nueva «Viajes de Colón y conquista de América». Los cuatro viajes de Colón (1492–1504), ida, recorridos y regreso, con la fecha de cada etapa; las primeras expediciones españolas (Ojeda, Pinzón, Bastidas, Ponce de León en Puerto Rico y en la Florida, Velázquez en Cuba, Balboa, Solís, Hernández de Córdoba, Grijalva, Cortés, Alvarado, Pizarro, Almagro, Valdivia, Orellana, Narváez y Cabeza de Vaca, De Soto, Coronado) y portuguesas (Cabral, Martim Afonso de Sousa). Las rutas crecen entre sus fechas; las de recorrido discutido se dibujan discontinuas.

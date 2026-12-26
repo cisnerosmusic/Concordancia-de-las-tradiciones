@@ -1,6 +1,6 @@
 # El mundo moderno: plan del capítulo (serie 0.9)
 
-Versión 5.1.3 · 26 de diciembre de 2026
+Versión 5.1.4 · 26 de diciembre de 2026
 
 ## Por qué un capítulo propio
 
@@ -200,6 +200,7 @@ Desde la Revolución industrial los acontecimientos se multiplican (revoluciones
 | 180 | 5.1.1 | El pensamiento de los siglos XIX a XXI |
 | 181 | 5.1.2 | 1 Enoc en griego: la capa de Síncelo completa |
 | 182 | 5.1.3 | Mapa: Colón, la conquista y la América antigua |
+| 183 | 5.1.4 | Catorce paradojas famosas |
 | más adelante | hecho | Los dos temas transversales del cierre, matemáticas y dinero (0.9.30 a 0.9.35) |
 
 ## Etapas de la línea del tiempo (0.9.1)
