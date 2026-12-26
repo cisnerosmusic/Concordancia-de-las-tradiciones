@@ -141,6 +141,7 @@ ARCHIVOS={
 'datos/computacion.json':('proyecto','Historia de la computación (Fase III): zonas, hitos con fecha, certeza y fuentes, vínculos, campos y protagonistas.'),
 'datos/tecnologia.json':('proyecto','Historia de la tecnología (Fase III): zonas, hitos con fecha, certeza y fuentes, vínculos entre tradiciones, campos de la técnica y protagonistas.'),
 'datos/ciencia.json':('proyecto','Historia de las ciencias (Fase III): zonas, hitos con fecha, certeza y fuentes, vínculos entre tradiciones, disciplinas y protagonistas.'),
+'datos/literatura.json':('proyecto','Historia de la literatura (Fase II): zonas, hitos con fecha, certeza y fuentes, vínculos (transmisiones, paralelos y debates), campos y protagonistas; incluye la historia de la traducción. Las obras no se copian: se describen y se enlazan sus fuentes.'),
 'datos/arquitectura.json':('proyecto','Historia de la arquitectura (Fase II): zonas, hitos con fecha, certeza y fuentes, vínculos entre tradiciones, tipos de arquitectura y protagonistas. Las imágenes de los edificios no se copian: se enlazan a sus fuentes.'),
 'datos/arte.json':('proyecto','Historia del arte (Fase II): zonas, hitos con fecha, certeza y fuentes, vínculos entre tradiciones, técnicas y protagonistas. Las imágenes de las obras no se copian: se enlazan a sus fuentes.'),
  'datos/matematicas.json':('proyecto','Tema transversal «Historia de las matemáticas»: zonas, hitos con fecha, certeza y fuentes, con vínculos entre ellos (transmisiones, paralelos y debates).'),

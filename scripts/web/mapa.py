@@ -14,6 +14,7 @@ TEMAS = [  # capítulos e historias con hitos: (archivo, nombre de la capa, colo
     ('musica', 'Historia de la música', '#e49acf', 'musica'),
     ('arte', 'Historia del arte', '#f08a7e', 'arte'),
     ('arquitectura', 'Historia de la arquitectura', '#d9b48a', 'arquitectura'),
+    ('literatura', 'Historia de la literatura', '#c9a0dc', 'literatura'),
     ('matematicas', 'Historia de las matemáticas', '#9fc5f8', 'matematicas'),
     ('dinero', 'Historia del dinero', '#e6c86e', 'dinero'),
     ('ciencia', 'Historia de las ciencias', '#8fd3c7', 'ciencia'),

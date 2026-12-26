@@ -5361,6 +5361,117 @@
     "ioannidis2020"
    ],
    "tx": "En los mismos siglos en que los polinesios se extendían por el este del Pacífico, uno de sus grupos se encontró con pueblos indígenas de América. Su ADN lo recuerda."
+  },
+  {
+   "id": "ltna",
+   "t": "El Natyashastra, entre el teatro y la música",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "literatura",
+     "id": "naty",
+     "n": "El Natyashastra"
+    },
+    {
+     "k": "musica",
+     "id": "natya",
+     "n": "El Natyashastra"
+    }
+   ],
+   "fu": [
+    "wp-natyashastra"
+   ],
+   "tx": "El mismo tratado sánscrito ordena el teatro, la música y la danza. En la historia de la literatura cuenta como una de las primeras teorías de los géneros; en la de la música, por sus notas y sus modos."
+  },
+  {
+   "id": "ltim",
+   "t": "La imprenta y los libros que la empujaron",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "literatura",
+     "id": "diam",
+     "n": "El libro impreso con fecha más antiguo"
+    },
+    {
+     "k": "tecnologia",
+     "id": "tipo",
+     "n": "Los tipos móviles de Bi Sheng y el Jikji"
+    },
+    {
+     "k": "tecnologia",
+     "id": "gute",
+     "n": "La imprenta de Gutenberg"
+    },
+    {
+     "k": "literatura",
+     "id": "lute",
+     "n": "La Biblia de Lutero"
+    }
+   ],
+   "fu": [
+    "wp-sutra-diamante",
+    "wp-lutero"
+   ],
+   "tx": "El libro impreso fechado más antiguo es una traducción budista al chino, de 868. Después llegaron los tipos móviles de Bi Sheng y la imprenta de Gutenberg; la Biblia de Lutero, impresa en 1522 y 1534, fue decisiva para la alfabetización en Alemania. (Nota del proyecto: que Gutenberg conociera la imprenta de Asia oriental no está probado.)"
+  },
+  {
+   "id": "ltbg",
+   "t": "Traducir y calcular en Bagdad",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "literatura",
+     "id": "bayt",
+     "n": "Bagdad traduce a los griegos"
+    },
+    {
+     "k": "matematicas",
+     "id": "juar",
+     "n": "Al-Juarismi y el álgebra"
+    }
+   ],
+   "fu": [
+    "wp-casa-sabiduria"
+   ],
+   "tx": "En la misma Bagdad abasí en que se traducían al árabe los libros griegos, al-Juarismi escribía su álgebra. La traducción alimentó la ciencia; la ciencia pidió más traducciones."
+  },
+  {
+   "id": "lttm",
+   "t": "De Georgetown a la traducción neuronal",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "ia",
+     "id": "weav",
+     "n": "Weaver: traducir como descifrar"
+    },
+    {
+     "k": "ia",
+     "id": "geor",
+     "n": "El experimento de Georgetown"
+    },
+    {
+     "k": "ia",
+     "id": "syst",
+     "n": "SYSTRAN en Europa"
+    },
+    {
+     "k": "literatura",
+     "id": "gnmt",
+     "n": "La traducción neuronal"
+    },
+    {
+     "k": "ia",
+     "id": "masa",
+     "n": "Masakhane, IA desde África"
+    }
+   ],
+   "fu": [
+    "wp-georgetown",
+    "wp-gnmt"
+   ],
+   "tx": "La traducción fue uno de los primeros problemas que se propusieron a las computadoras: el memorándum de Weaver en 1949, la demostración de Georgetown en 1954, SYSTRAN en los años setenta. Desde 2016 las redes neuronales cambiaron la calidad de la traducción automática; comunidades como Masakhane trabajan para que las lenguas de África no queden fuera."
   }
  ],
  "fuentes": [
@@ -9076,6 +9187,50 @@
     "desconocido": "artículo colaborativo, sin año"
    },
    "enlace": "https://en.wikipedia.org/wiki/Human_Genome_Project",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp-natyashastra",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Natya Shastra",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Natya_Shastra",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp-sutra-diamante",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Diamond Sutra",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Diamond_Sutra",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp-lutero",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Luther Bible",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Luther_Bible",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp-gnmt",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Google Neural Machine Translation",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Google_Neural_Machine_Translation",
    "licencia": "CC BY-SA 4.0; se cita y se resume",
    "consulta": "2026-12-25"
   }

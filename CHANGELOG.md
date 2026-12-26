@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## v4.0.48 · 2026-12-25 · Historia de la literatura
+
+- Nuevo capítulo de las artes, a propuesta del autor: «Historia de la literatura» (sección en /artes/#literatura, consulta en /literatura/, datos en datos/literatura.json). Tiene seis campos. Para qué se escribió primero: cuentas en Uruk, adivinación en China, reyes y dioses en Egipto y Mesoamérica. De la voz a la página: el Rigveda, Homero, Parry y Lord, Sundiata, el Kumulipo, el Kalevala. Autores y obras de todas las zonas, de Enheduanna a Achebe e Ihimaera. Cómo cada cultura ordenó sus géneros: Aristóteles, el Natyashastra, Liu Xie, el prefacio del Kokinshū, Ibn Qutayba. La historia de la traducción: de las listas bilingües de Ebla y la Septuaginta a Kumarajiva, Bagdad, Toledo, el viaje de Calila e Dimna, Galland, Garnett, Rabassa y la traducción neuronal. La literatura universal: de Goethe al Index Translationum y a la concentración actual, con más de la mitad de los libros traducidos que parten del inglés (Heilbron, 2010).
+- Primer lote: 64 hitos de 11 zonas, 10 vínculos (transmisiones, paralelos y el debate homérico), 13 protagonistas y 4 cruces nuevos con la música, la tecnología, las matemáticas y la inteligencia artificial. Los hitos entran solos en el mapa general como capa «Historia de la literatura».
+- Corrección: la sala de las artes pedía el mapa de la sala en una ruta equivocada (error 404) y no mostraba los enlaces al mapa en las fichas; ahora los carga.
+
 ## v4.0.47 · 2026-12-25 · Revisión del mapa: nombres de la NOAA, cables, cruces, temas y accesibilidad
 
 - Terremotos, erupciones y tsunamis de la NOAA: los nombres de lugar salen en castellano (países, regiones, mares, islas, costas, rumbos) y con mayúsculas normales; los topónimos locales se dejan como los escribe la fuente, y la ficha lo dice. El tipo de volcán también va en castellano. Las fechas llevan el mes con letra («1 de septiembre de 2022»), sin la ambigüedad de «1/9/2022». Los datos originales no cambian.

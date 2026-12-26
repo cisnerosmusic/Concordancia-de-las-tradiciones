@@ -1,6 +1,6 @@
 # El mundo moderno: plan del capítulo (serie 0.9)
 
-Versión 4.0.47 · 25 de diciembre de 2026
+Versión 4.0.48 · 25 de diciembre de 2026
 
 ## Por qué un capítulo propio
 
@@ -172,6 +172,7 @@ Desde la Revolución industrial los acontecimientos se multiplican (revoluciones
 | 152 | 4.0.45 | Mapa: animación de refugiados y aparición gradual de migrantes |
 | 153 | 4.0.46 | Mapa: capa de difusión con técnicas y lenguas |
 | 154 | 4.0.47 | Mapa: revisión de nombres, cables, cruces, temas y accesibilidad |
+| 155 | 4.0.48 | Historia de la literatura (capítulo 2.4) |
 | más adelante | hecho | Los dos temas transversales del cierre, matemáticas y dinero (0.9.30 a 0.9.35) |
 
 ## Etapas de la línea del tiempo (0.9.1)

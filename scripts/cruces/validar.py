@@ -10,7 +10,7 @@ Uso: python3 scripts/cruces/validar.py   (sale con código 1 si hay errores)
 import json, os, re, sys
 RAIZ = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 TIPOS = {'transmision', 'paralelo', 'debate', 'contexto'}
-TEMAS = ('poblaciones', 'matematicas', 'dinero', 'musica', 'arte', 'arquitectura', 'ciencia', 'tecnologia', 'computacion', 'programacion', 'ia', 'clima', 'quimica', 'estrellas', 'medicina')
+TEMAS = ('poblaciones', 'matematicas', 'dinero', 'musica', 'arte', 'arquitectura', 'literatura', 'ciencia', 'tecnologia', 'computacion', 'programacion', 'ia', 'clima', 'quimica', 'estrellas', 'medicina')
 RE_ID = re.compile(r'^[a-z0-9][a-z0-9-]*$')
 
 def validar(D, raiz=RAIZ):

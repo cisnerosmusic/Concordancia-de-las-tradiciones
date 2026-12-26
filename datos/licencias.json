@@ -829,6 +829,10 @@
    "clase": "proyecto",
    "nota": "Historia de las ciencias (Fase III): zonas, hitos con fecha, certeza y fuentes, vínculos entre tradiciones, disciplinas y protagonistas."
   },
+  "datos/literatura.json": {
+   "clase": "proyecto",
+   "nota": "Historia de la literatura (Fase II): zonas, hitos con fecha, certeza y fuentes, vínculos (transmisiones, paralelos y debates), campos y protagonistas; incluye la historia de la traducción. Las obras no se copian: se describen y se enlazan sus fuentes."
+  },
   "datos/arquitectura.json": {
    "clase": "proyecto",
    "nota": "Historia de la arquitectura (Fase II): zonas, hitos con fecha, certeza y fuentes, vínculos entre tradiciones, tipos de arquitectura y protagonistas. Las imágenes de los edificios no se copian: se enlazan a sus fuentes."

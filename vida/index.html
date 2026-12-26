@@ -375,7 +375,7 @@ document.readyState==='loading'?document.addEventListener('DOMContentLoaded',ini
 <body>
 <header class="arhd"><div class="in">
 <p class="armig"><a href="../">Atlas Comparado de las Culturas</a> <span aria-hidden="true">›</span> La vida, el cuerpo y la medicina</p>
-<span class="ver">v4.0.47 · borrador en verificación · 25 dic 2026</span>
+<span class="ver">v4.0.48 · borrador en verificación · 25 dic 2026</span>
 <h1>La vida, el cuerpo y la medicina</h1>
 <p class="lead">Fase IV del atlas: cómo las sociedades han entendido la vida, el cuerpo humano y la enfermedad, y cómo aprendieron a curar. Cada hito lleva su fecha, su grado de certeza y sus fuentes; un parecido entre dos tradiciones no prueba un contacto. Se distingue lo que una cultura practicó de lo que se ha demostrado que funciona: respetar una tradición no obliga a atribuirle una eficacia que nadie ha probado.</p>
 <p class="medav" role="note"><b>Esta página explica; no aconseja.</b> Los remedios de la historia se cuentan como historia, sin cantidades, preparaciones ni modos de uso. Nada de lo que aquí se dice sustituye la atención de un profesional sanitario: ante un problema de salud, acude a un servicio de salud. Toda la fase está pendiente de revisión por profesionales cualificados.</p>
@@ -708,14 +708,14 @@ document.readyState==='loading'?document.addEventListener('DOMContentLoaded',ini
 <p class="hint" style="max-width:80ch">Primer lote: 29 hitos de 8 zonas del mundo, basados sobre todo en el atlas genético de 2014 (Hellenthal y otros, en Science) y en estudios regionales posteriores. El atlas de 2014 se usa como fuente de datos: se citan y se resumen sus resultados, sin copiar sus figuras ni su mapa interactivo, que se puede consultar en su propia web. Faltan, entre otros, más poblaciones de Asia oriental, del sudeste asiático y de América del Sur, el poblamiento del Caribe antes de la conquista y los estudios genéticos de los pueblos indígenas, que plantean cuestiones de consentimiento y de propiedad de los datos.</p>
 </div></section>
 </main>
-<footer class="arpie"><div class="in">Atlas Comparado de las Culturas · La vida, el cuerpo y la medicina · v4.0.47 · © 2026 Ernesto Cisneros Cino · <a href="https://creativecommons.org/licenses/by/4.0/deed.es" rel="license">CC BY 4.0</a> · <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones">Repositorio</a> · <a href="../">Volver al atlas</a></div></footer>
+<footer class="arpie"><div class="in">Atlas Comparado de las Culturas · La vida, el cuerpo y la medicina · v4.0.48 · © 2026 Ernesto Cisneros Cino · <a href="https://creativecommons.org/licenses/by/4.0/deed.es" rel="license">CC BY 4.0</a> · <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones">Repositorio</a> · <a href="../">Volver al atlas</a></div></footer>
 <script>
 function temaT(P,SEC,FILE,RL){const $=i=>document.getElementById(i),w=$(P+'w'),svg=$(P),X0=$(P+'x'),VV=$(P+'v'),LS=$(P+'l'),Fi=$(P+'f'),NS='http://www.w3.org/2000/svg';
 const esc=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const CE={h:'documentado',d:'fecha o alcance en debate',t:'tradición sin confirmar',i:'reconstruido'},TV={transmision:'Transmisión documentada',paralelo:'Paralelo sin contacto probado',debate:'Se discute'};
 const ERAS=[['Todas',-1e9,1e9],['Antigüedad',-1e9,499],['Edad Media',500,1499],['Época moderna',1500,1899],['Siglos XX y XXI',1900,1e9]];
 let D=null,ZI={},HI={},FI={},RI={},sel='',vin='',ram='',era=0,MG={},MDN={},MTN={},CZ=[],CF={};
-const B=FILE.startsWith('../')?'../':'',KN={matematicas:'Matemáticas',dinero:'Dinero',musica:'Música',arte:'Arte',arquitectura:'Arquitectura',ciencia:'Ciencias',tecnologia:'Tecnología',computacion:'Computación',programacion:'Lenguajes de programación',ia:'Inteligencia artificial',clima:'El clima',quimica:'Química',estrellas:'Las estrellas',medicina:'Medicina',poblaciones:'Los caminos de las poblaciones',lengua:'Lenguas',mapa:'El mundo en el tiempo',moderno:'Mundo moderno',sec:'otras secciones del atlas'},TC={transmision:'Transmisión documentada',paralelo:'Paralelo sin contacto probado',debate:'Se discute',contexto:'Mismo contexto: misma época, lugar o sociedad'};
+const B=FILE.startsWith('../')?'../':'',KN={matematicas:'Matemáticas',dinero:'Dinero',musica:'Música',arte:'Arte',arquitectura:'Arquitectura',literatura:'Literatura',ciencia:'Ciencias',tecnologia:'Tecnología',computacion:'Computación',programacion:'Lenguajes de programación',ia:'Inteligencia artificial',clima:'El clima',quimica:'Química',estrellas:'Las estrellas',medicina:'Medicina',poblaciones:'Los caminos de las poblaciones',lengua:'Lenguas',mapa:'El mundo en el tiempo',moderno:'Mundo moderno',sec:'otras secciones del atlas'},TC={transmision:'Transmisión documentada',paralelo:'Paralelo sin contacto probado',debate:'Se discute',contexto:'Mismo contexto: misma época, lugar o sociedad'};
 const PGH=B?(location.pathname.includes('/vida/')?'vida':location.pathname.includes('/ciencias/')?'ciencias':'artes'):'',PGK=k=>['musica','arte','arquitectura'].includes(k)?'artes':['ciencia','tecnologia','computacion','programacion','ia','clima','quimica','estrellas'].includes(k)?'ciencias':['medicina','poblaciones'].includes(k)?'vida':'';
 const CU=x=>{const ix=B;if(x.k==='mapa')return `${ix}#mundo?a=${x.a}&amp;s=${x.id}`;if(x.k==='moderno')return `${ix}#moderno?a=${x.a}&amp;s=${x.id}`;if(x.k==='sec')return `${ix}#${x.id}`;if(x.k==='lengua')return `${B}lenguas/${x.id}/`;const p=PGK(x.k);return `${p===PGH?'':B+(p?p+'/':'')}#${x.k}?h=${x.id}`};
 const cz1=(c,me)=>`<div class="mtcz"><p class="pzk">${KN[SEC]} y ${[...new Set(c.de.filter(x=>x.k!==SEC).map(x=>KN[x.k]))].join(', ')} · ${TC[c.tipo]}</p><p><b>${esc(c.t)}.</b> ${esc(c.tx)}</p><p class="mtfu">Une: ${c.de.filter(x=>!(me&&x.k===SEC&&x.id===me)).map(x=>`<a href="${CU(x)}">${esc(x.n)}</a> <small>(${KN[x.k]})</small>`).join(' · ')}</p><p class="mtfu">Fuentes: ${c.fu.map(f=>{const s=CF[f];return s?(s.enlace?`<a href="${esc(s.enlace)}" rel="noopener">${esc(s.titulo)}</a>`:esc(s.titulo)):esc(f)}).join(' · ')}.</p></div>`;
@@ -767,7 +767,7 @@ async function init(){try{D=await fetchV(FILE).then(r=>r.json())}catch(e){X0.inn
  addEventListener('resize',()=>draw());addEventListener('hashchange',hash);draw();hash();
  const fl=()=>{LS.innerHTML=D.zonas.map(z=>{const it=D.hitos.filter(h=>h.z===z.id&&enE(h)).sort((p,q)=>p.a-q.a);return it.length?`<h3 class="pzs">${esc(z.n)}</h3><div class="pzg">${it.map(card).join('')}</div>`:''}).join('')};
  fetchV(B+'datos/cruces.json').then(r=>r.json()).then(K=>{K.fuentes.forEach(f=>CF[f.id]=f);CZ=K.cruces.filter(c=>c.de.some(x=>x.k===SEC&&HI[x.id]));const KB=$(P+'k');if(KB)KB.innerHTML=CZ.length?CZ.map(c=>cz1(c,'')).join(''):'<p class="hint">Todavía no hay cruces para esta disciplina.</p>';draw();fl()}).catch(()=>{});
- if(D.hitos.some(h=>h.mapa))fetchV('datos/mapa.json').then(r=>r.json()).then(M=>{M.Z.forEach(z=>MG[z[0]]=[z[1],z[2]]);M.E.concat(M.R).forEach(e=>MG[e[0]]=[e[3],e[1]]);draw();fl()}).catch(()=>{});
+ if(D.hitos.some(h=>h.mapa))fetchV(B+'datos/mapa.json').then(r=>r.json()).then(M=>{M.Z.forEach(z=>MG[z[0]]=[z[1],z[2]]);M.E.concat(M.R).forEach(e=>MG[e[0]]=[e[3],e[1]]);draw();fl()}).catch(()=>{});
  if(D.hitos.some(h=>h.mat))fetchV(B+'datos/matematicas.json').then(r=>r.json()).then(M=>{M.hitos.forEach(x=>MTN[x.id]=x.t);draw();fl()}).catch(()=>{});
  if(D.hitos.some(h=>h.moderno))fetchV(B+'datos/moderno/mundo.json').then(r=>r.json()).then(M=>{M.elementos.forEach(x=>MDN[x.id]=[x.nombre,x.desde.slice(0,4)]);draw();fl()}).catch(()=>{})}
 let ini=false;const go=()=>{if(ini)return;ini=true;init()};addEventListener('hashchange',()=>{if(location.hash.startsWith('#'+SEC+'?'))go()});
@@ -822,7 +822,7 @@ $('saAout').textContent='En '+c+' de 1.000 ensayos con '+k+' personas por grupo,
 })();
 </script>
 <script>(()=>{const B=[...document.querySelectorAll('.sban')];if(!B.length)return;if(!('IntersectionObserver' in window)){B.forEach(b=>b.classList.add('vis'));return}const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('vis');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px',threshold:.12});B.forEach(b=>io.observe(b))})();</script>
-<script src="/js/guia.js?v=4.0.47" defer></script>
+<script src="/js/guia.js?v=4.0.48" defer></script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "961d1e8ab376412c997d12e5f0a0f6d7"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>

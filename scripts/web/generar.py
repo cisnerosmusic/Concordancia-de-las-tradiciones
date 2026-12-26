@@ -15,7 +15,7 @@ BASE = 'https://concordancia.ernestocisneros.art'
 SITIO = 'Atlas Comparado de las Culturas'
 AUTOR = 'Ernesto Cisneros Cino'
 MESES = {m: i + 1 for i, m in enumerate('enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre'.split())}
-GENERADAS = ['mapa', 'profesores', 'caminos', 'fichas', 'fuentes', 'pensamiento', 'textos', 'palabras', 'acerca', 'buscar', 'lenguas', 'musica', 'arte', 'arquitectura', 'artes', 'ciencia', 'ciencias', 'clima', 'quimica', 'estrellas', 'poblaciones', 'medicina', 'vida', 'tecnologia', 'computacion', 'programacion', 'ia']
+GENERADAS = ['mapa', 'profesores', 'caminos', 'fichas', 'fuentes', 'pensamiento', 'textos', 'palabras', 'acerca', 'buscar', 'lenguas', 'musica', 'arte', 'arquitectura', 'literatura', 'artes', 'ciencia', 'ciencias', 'clima', 'quimica', 'estrellas', 'poblaciones', 'medicina', 'vida', 'tecnologia', 'computacion', 'programacion', 'ia']
 
 def leer(p): return open(os.path.join(RAIZ, p), encoding='utf-8').read()
 def jl(p): return json.loads(leer(p))
@@ -903,6 +903,11 @@ _qdesc = 'Historia de la arquitectura, tercer capítulo de la Fase II del atlas:
 tema_pagina(ARQ, 'arquitectura/', 'arquitectura', 'Historia de la arquitectura',
             'Qué construyeron las sociedades, con qué materiales y para qué: para vivir, para los dioses y los muertos, para defenderse, para mover el agua, para gobernar. Un parecido no es una influencia: cuando las fuentes no documentan un contacto, el vínculo se presenta como paralelo; cuando lo discuten, se dice. Los edificios se ven en las fuentes enlazadas. Es el tercer capítulo de <a href="../artes/">Las artes</a>, la Fase II del atlas.',
             _qdesc, 'Los tipos de arquitectura', 'Ocho grandes familias de edificios: vivienda, religiosa y funeraria, fortificación, infraestructuras, urbanismo, palacios y poder, industrial y de ingeniería, moderna y sostenible.', 'Tipos', 'Tipos', pag='artes/')
+LIT = jl('datos/literatura.json')
+_ldesc = 'Historia de la literatura, cuarto capítulo de la Fase II del atlas: %d hitos de %d zonas del mundo, de las tablillas contables de Uruk a la traducción neuronal, con fecha, grado de certeza y fuentes; %d vínculos entre tradiciones (incluido el largo viaje de las traducciones) y %d campos.' % (len(LIT['hitos']), len({h['z'] for h in LIT['hitos']}), len(LIT['vinculos']), len(LIT.get('ramas', [])))
+tema_pagina(LIT, 'literatura/', 'literatura', 'Historia de la literatura',
+            'Para qué se escribió primero, cómo la literatura oral pasó a la página, quién escribió qué en cada parte del mundo, cómo cada cultura ordenó sus géneros y cómo las obras viajaron de una lengua a otra hasta formar una literatura universal. Un parecido no es una influencia: cuando las fuentes no documentan un contacto, el vínculo se presenta como paralelo; cuando lo discuten, se dice. Las obras no se copian: se describen y se enlazan sus fuentes. Es el cuarto capítulo de <a href="../artes/">Las artes</a>, la Fase II del atlas.',
+            _ldesc, 'Los campos', 'Seis campos: para qué se escribió, de la voz a la página, autores y obras, cómo cada cultura ordenó sus géneros, la traducción y la literatura universal.', 'Tipos', 'Campos', pag='artes/')
 # Página interactiva «Las artes» (Fase II): la plantilla scripts/web/artes.html más los estilos, la carga de datos y el gráfico de hitos de index.html.
 def _artes():
     ix = open(os.path.join(RAIZ, 'atlas', 'index.html'), encoding='utf-8').read()
@@ -912,7 +917,7 @@ def _artes():
     ver = re.search(r'<span class="ver">(.*?)</span>', ix).group(1)
     t = open(os.path.join(RAIZ, 'scripts', 'web', 'artes.html'), encoding='utf-8').read()
     t = re.sub(r'<!-- Plantilla.*?-->\n', '', t, flags=re.S)
-    for k, v in (('{{CSS}}', css), ('{{FETCHV}}', fv), ('{{TEMAT}}', ix[i:j].rstrip()), ('{{VER}}', ver), ('{{VERPIE}}', 'v' + VERSION), ('{{BASE}}', BASE), ('{{NHM}}', str(len(MUS['hitos']))), ('{{NZM}}', str(len({h['z'] for h in MUS['hitos']}))), ('{{NHQ}}', str(len(ARQ['hitos']))), ('{{NZQ}}', str(len({h['z'] for h in ARQ['hitos']}))), ('{{NHA}}', str(len(ART['hitos']))), ('{{NZA}}', str(len({h['z'] for h in ART['hitos']}))), ('{{DESC}}', E(recorta('Las artes, Fase II del atlas: la historia de la música (%d hitos), del arte (%d hitos) y de la arquitectura (%d hitos) en todo el mundo, con fecha, grado de certeza y fuentes, vínculos entre tradiciones y ejemplos para oír y ver que genera el navegador.' % (len(MUS['hitos']), len(ART['hitos']), len(ARQ['hitos'])))))):
+    for k, v in (('{{CSS}}', css), ('{{FETCHV}}', fv), ('{{TEMAT}}', ix[i:j].rstrip()), ('{{VER}}', ver), ('{{VERPIE}}', 'v' + VERSION), ('{{BASE}}', BASE), ('{{NHM}}', str(len(MUS['hitos']))), ('{{NZM}}', str(len({h['z'] for h in MUS['hitos']}))), ('{{NHQ}}', str(len(ARQ['hitos']))), ('{{NHL}}', str(len(LIT['hitos']))), ('{{NZL}}', str(len({h['z'] for h in LIT['hitos']}))), ('{{NZQ}}', str(len({h['z'] for h in ARQ['hitos']}))), ('{{NHA}}', str(len(ART['hitos']))), ('{{NZA}}', str(len({h['z'] for h in ART['hitos']}))), ('{{DESC}}', E(recorta('Las artes, Fase II del atlas: la historia de la música (%d hitos), del arte (%d hitos), de la arquitectura (%d hitos) y de la literatura (%d hitos) en todo el mundo, con fecha, grado de certeza y fuentes, vínculos entre tradiciones y ejemplos para oír y ver que genera el navegador.' % (len(MUS['hitos']), len(ART['hitos']), len(ARQ['hitos']), len(LIT['hitos'])))))):
         t = t.replace(k, v)
     SALIDA['artes/index.html'] = t
     PAGINAS.append(('artes/', '0.8'))
@@ -1498,7 +1503,7 @@ for m in TEM['orishas_santos']:
     doc('t', m['orisha'], 'Los orishas cruzan el Atlántico · santos', '%s. Cuba: %s. Brasil: %s.' % (m['ambito'], m['cuba'], m['brasil']), [], '#orishas')
 # las historias de cada disciplina (hitos, campos, vínculos y protagonistas), los cruces y la Fase IV
 HIST_B = [(MAT, 'matematicas', 'Historia de las matemáticas'), (DIN, 'dinero', 'El dinero'), (MUS, 'musica', 'Historia de la música'), (ART, 'arte', 'Historia del arte'),
-          (ARQ, 'arquitectura', 'Historia de la arquitectura'), (CIE, 'ciencia', 'Historia de las ciencias'), (TEC, 'tecnologia', 'Historia de la tecnología'),
+          (ARQ, 'arquitectura', 'Historia de la arquitectura'), (LIT, 'literatura', 'Historia de la literatura'), (CIE, 'ciencia', 'Historia de las ciencias'), (TEC, 'tecnologia', 'Historia de la tecnología'),
           (COM, 'computacion', 'Historia de la computación'), (PRG, 'programacion', 'Historia de los lenguajes de programación'), (IAD, 'ia', 'Historia de la inteligencia artificial'), (CLI, 'clima', 'El clima y la Tierra'), (QUI, 'quimica', 'Historia de la química y de los elementos'), (EST, 'estrellas', 'Las estrellas y el origen de los átomos'),
           (MED, 'medicina', 'Historia de la medicina'), (POB, 'poblaciones', 'Los caminos de las poblaciones')]
 NOMB_T = {}
@@ -1732,7 +1737,7 @@ _PUERTAS = [
 ]
 _AREAS = [('pensamiento', '/atlas/', 'Creencias, mitos y pensamiento', 'Fichas, fuentes, escuelas y la Biblioteca'),
           ('lenguas', '/atlas/#lenguas', 'Lenguas', 'El mundo en lenguajes y su catálogo'),
-          ('arte', '/artes/', 'Las artes', 'Música, arte y arquitectura'),
+          ('arte', '/artes/', 'Las artes', 'Música, arte, arquitectura y literatura'),
           ('ciencia', '/ciencias/', 'Las ciencias', 'Ciencias, tecnología, clima, química, estrellas'),
           ('matematicas', '/atlas/#matematicas', 'Matemáticas y dinero', 'Dos historias en la sala del atlas'),
           ('medicina', '/vida/', 'La vida', 'Medicina, cuerpo, salud y poblaciones')]
@@ -1982,10 +1987,11 @@ L = [f'# {SITIO}', '', f'> Atlas en español que compara las culturas del mundo 
      '- ' + md_link('El mundo moderno', 'moderno/') + ': de la máquina de vapor a hoy, por capas (%s); %d hechos fechados con lugar, certeza y fuentes.' % (', '.join(c['nombre'] for c in MODD['capas']), len(MODI)),
      '- ' + md_link('Historia de las matemáticas', 'matematicas/') + ': tema transversal; %d hitos por zonas del mundo con fecha, certeza y fuentes, %d vínculos entre tradiciones (transmisiones, paralelos y debates) y %d ramas de las matemáticas con su historia.' % (len(MAT['hitos']), len(MAT['vinculos']), len(MAT.get('ramas', []))),
      '- ' + md_link('El dinero', 'dinero/') + ': tema transversal; %d hitos por zonas del mundo con fecha, certeza y fuentes, %d vínculos entre tradiciones y %d formas del dinero con su historia.' % (len(DIN['hitos']), len(DIN['vinculos']), len(DIN.get('ramas', []))),
-     '- ' + md_link('Las artes (Fase II)', 'artes/') + ': página interactiva de la historia de la música, del arte y de la arquitectura.',
+     '- ' + md_link('Las artes (Fase II)', 'artes/') + ': página interactiva de la historia de la música, del arte, de la arquitectura y de la literatura.',
      '- ' + md_link('Historia de la música', 'musica/') + ': %d hitos por zonas del mundo con fecha, certeza y fuentes, %d vínculos entre tradiciones y las %d familias de instrumentos (Hornbostel y Sachs).' % (len(MUS['hitos']), len(MUS['vinculos']), len(MUS.get('ramas', []))),
      '- ' + md_link('Historia del arte', 'arte/') + ': %d hitos por zonas del mundo con fecha, certeza y fuentes, %d vínculos entre tradiciones y %d técnicas.' % (len(ART['hitos']), len(ART['vinculos']), len(ART.get('ramas', []))),
      '- ' + md_link('Historia de la arquitectura', 'arquitectura/') + ': %d hitos por zonas del mundo con fecha, certeza y fuentes, %d vínculos entre tradiciones y %d tipos de arquitectura.' % (len(ARQ['hitos']), len(ARQ['vinculos']), len(ARQ.get('ramas', []))),
+     '- ' + md_link('Historia de la literatura', 'literatura/') + ': %d hitos por zonas del mundo con fecha, certeza y fuentes, %d vínculos entre tradiciones y %d campos, con la historia de la traducción.' % (len(LIT['hitos']), len(LIT['vinculos']), len(LIT.get('ramas', []))),
      '- ' + md_link('Las ciencias (Fase III)', 'ciencias/') + ': página interactiva de la historia de las ciencias.',
      '- ' + md_link('Historia de las ciencias', 'ciencia/') + ': %d hitos por zonas del mundo con fecha, certeza y fuentes, %d vínculos entre tradiciones y %d disciplinas.' % (len(CIE['hitos']), len(CIE['vinculos']), len(CIE.get('ramas', []))),
      '- ' + md_link('Historia de la tecnología', 'tecnologia/') + ': %d hitos por zonas del mundo con fecha, certeza y fuentes, %d vínculos entre tradiciones y %d campos de la técnica.' % (len(TEC['hitos']), len(TEC['vinculos']), len(TEC.get('ramas', []))),

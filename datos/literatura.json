@@ -1,0 +1,2161 @@
+{
+ "nota": "Historia de la literatura, cuarto capítulo de la Fase II del atlas: para qué se escribió primero, cómo la literatura oral pasó a la página, autores y obras de todas las zonas, cómo cada cultura ordenó sus géneros, la historia de la traducción y la literatura universal. Hitos por zonas del mundo, con su fecha, su grado de certeza y sus fuentes; vínculos entre ellos (transmisiones documentadas, paralelos y debates). Un parecido no es una influencia. Las obras no se copian: solo se citan fragmentos de obras de dominio público; las modernas se describen.",
+ "zonas": [
+  {
+   "id": "afr",
+   "n": "África",
+   "color": "#C9A227"
+  },
+  {
+   "id": "mes",
+   "n": "Mesopotamia y Levante",
+   "color": "#C8553D"
+  },
+  {
+   "id": "egi",
+   "n": "Egipto",
+   "color": "#D9A441"
+  },
+  {
+   "id": "gre",
+   "n": "Grecia y el Mediterráneo",
+   "color": "#5B7DB1"
+  },
+  {
+   "id": "isl",
+   "n": "Persia y el mundo islámico",
+   "color": "#7FA35B"
+  },
+  {
+   "id": "ind",
+   "n": "India",
+   "color": "#E07A5F"
+  },
+  {
+   "id": "chi",
+   "n": "China y Asia oriental",
+   "color": "#3FBFB0"
+  },
+  {
+   "id": "sea",
+   "n": "Sudeste asiático",
+   "color": "#6FB3D2"
+  },
+  {
+   "id": "eur",
+   "n": "Europa",
+   "color": "#8C7AE6"
+  },
+  {
+   "id": "ame",
+   "n": "América",
+   "color": "#B07AA1"
+  },
+  {
+   "id": "oce",
+   "n": "Oceanía",
+   "color": "#4FA3A5"
+  }
+ ],
+ "hitos": [
+  {
+   "id": "urk",
+   "t": "Las tablillas contables de Uruk",
+   "z": "mes",
+   "a": -3350,
+   "c": "h",
+   "tx": "En Uruk aparece hacia 3350 a 3200 a. C. el protocuneiforme, un sistema de signos sobre arcilla del que saldrá la escritura cuneiforme. Lo que se conserva son sobre todo cuentas: raciones, cabezas de ganado, sacos de cebada. Aquí la escritura empieza para administrar, no para contar historias. (Nota del proyecto: es lo más antiguo que se ha encontrado en Mesopotamia; otro hallazgo podría cambiar la cronología.)",
+   "fu": [
+    "wp-protocuneiforme"
+   ],
+   "b": -3200,
+   "mapa": [
+    "cun"
+   ]
+  },
+  {
+   "id": "hues",
+   "t": "Preguntas grabadas en huesos",
+   "z": "chi",
+   "a": -1250,
+   "c": "h",
+   "tx": "La forma más antigua del chino escrito está en huesos de buey y caparazones de tortuga de finales del segundo milenio a. C. Recogen sobre todo las adivinaciones de la casa real Shang: si lloverá, si saldrá bien una guerra, qué antepasado pide ofrendas. En China, lo primero que se conserva escrito habla con los antepasados.",
+   "fu": [
+    "wp-huesos"
+   ],
+   "b": -1050,
+   "mapa": [
+    "ora"
+   ]
+  },
+  {
+   "id": "pira",
+   "t": "Los Textos de las Pirámides",
+   "z": "egi",
+   "a": -2400,
+   "c": "h",
+   "tx": "Los textos religiosos más antiguos de Egipto se grabaron en los muros de las pirámides de Saqqara desde finales de la dinastía V. Son fórmulas para que el rey muerto suba al cielo y se una a los dioses.",
+   "fu": [
+    "wp-piramides"
+   ],
+   "b": -2150,
+   "mapa": [
+    "pir"
+   ]
+  },
+  {
+   "id": "sanb",
+   "t": "La escritura maya de San Bartolo",
+   "z": "ame",
+   "a": -300,
+   "c": "d",
+   "tx": "En San Bartolo, en el Petén de Guatemala, aparecieron murales preclásicos con algunos de los ejemplos más antiguos de escritura maya, del siglo III a. C. En Mesoamérica la escritura queda ligada a los reyes, al calendario y a los dioses. (Nota del proyecto: la lectura de esos primeros signos todavía se discute.)",
+   "fu": [
+    "wp-san-bartolo"
+   ]
+  },
+  {
+   "id": "urna",
+   "t": "Las primeras leyes escritas",
+   "z": "mes",
+   "a": -2100,
+   "c": "h",
+   "tx": "El código de Ur-Nammu, en sumerio, es el más antiguo que se conserva. Unos tres siglos después, hacia 1753 a. C., Hammurabi de Babilonia hizo grabar el suyo en acadio. Después de las cuentas, la escritura sirve para fijar la ley y la voz del rey.",
+   "fu": [
+    "wp-ur-nammu",
+    "wp-hammurabi"
+   ],
+   "b": -1753,
+   "mapa": [
+    "ham"
+   ]
+  },
+  {
+   "id": "kesh",
+   "t": "La literatura más antigua",
+   "z": "mes",
+   "a": -2600,
+   "c": "h",
+   "tx": "El himno del templo de Kesh y las Instrucciones de Shuruppak, consejos de un padre a su hijo, se copiaron en tablillas desde hacia 2600 a. C. Con ellos la escritura deja de ser solo cuentas y leyes: se usa para alabar a los dioses y para enseñar a vivir. Son la literatura conservada más antigua del mundo.",
+   "fu": [
+    "wp-kesh",
+    "wp-shuruppak"
+   ]
+  },
+  {
+   "id": "enhe",
+   "t": "Enheduanna, la primera autora con nombre",
+   "z": "mes",
+   "a": -2300,
+   "c": "d",
+   "tx": "Hija de Sargón de Acad, fue suma sacerdotisa del dios Luna en Ur. Se le atribuyen himnos al templo y a la diosa Inanna. Se la celebra como la autora con nombre más antigua de la historia. (Nota del proyecto: algunos especialistas dudan de que los escribiera ella misma; las copias conservadas son posteriores.)",
+   "fu": [
+    "wp-enheduanna"
+   ]
+  },
+  {
+   "id": "gilg",
+   "t": "De los poemas de Gilgamesh a la epopeya",
+   "z": "mes",
+   "a": -2100,
+   "c": "h",
+   "tx": "Primero hubo poemas sumerios sueltos sobre Gilgamesh, rey de Uruk. En el siglo XVIII a. C. se juntaron en la versión babilónica antigua. Entre los siglos XIII y X a. C., Sîn-lēqi-unninni compuso la versión estándar, la del diluvio. Las mejores copias salieron de la biblioteca de Asurbanipal en Nínive.",
+   "fu": [
+    "wp-gilgamesh"
+   ],
+   "b": -1000,
+   "mapa": [
+    "gil"
+   ]
+  },
+  {
+   "id": "sinu",
+   "t": "La historia de Sinuhé",
+   "z": "egi",
+   "a": -1950,
+   "c": "d",
+   "tx": "Un funcionario egipcio huye de su país al morir el rey Amenemhat I, vive entre extranjeros y vuelve a Egipto para morir allí. Se compuso probablemente a comienzos de la dinastía XII, poco después de esa muerte. Es una de las obras más conocidas de la literatura egipcia antigua.",
+   "fu": [
+    "wp-sinuhe"
+   ]
+  },
+  {
+   "id": "rigv",
+   "t": "El Rigveda, de memoria",
+   "z": "ind",
+   "a": -1500,
+   "c": "d",
+   "tx": "Los himnos del Rigveda, el texto más antiguo en sánscrito védico, se compusieron hacia 1500 a 1000 a. C. Los Vedas debían conservarse de memoria letra por letra; la épica, en cambio, cambiaba con cada narrador. Que un texto se mantenga fiel no depende siempre de la escritura.",
+   "fu": [
+    "wp-rigveda",
+    "wp-mahabharata"
+   ],
+   "b": -1000,
+   "mapa": [
+    "rig"
+   ]
+  },
+  {
+   "id": "shij",
+   "t": "El Shijing, canciones antes que libro",
+   "z": "chi",
+   "a": -1000,
+   "c": "d",
+   "tx": "Es la colección de poesía china más antigua: 305 piezas de los siglos XI al VII a. C., muchas de ellas canciones. La tradición dice que Confucio la ordenó. Durante más de dos mil años se aprendió de memoria en China y en los países vecinos.",
+   "fu": [
+    "wp-shijing"
+   ],
+   "b": -600
+  },
+  {
+   "id": "home",
+   "t": "Homero y la cuestión homérica",
+   "z": "gre",
+   "a": -750,
+   "c": "d",
+   "tx": "La Ilíada y la Odisea vienen de una larga tradición de cantores. Quién fue Homero, cómo se compusieron y cuándo se escribieron es una discusión antigua, la cuestión homérica, que sigue abierta.",
+   "fu": [
+    "wp-cuestion-homerica"
+   ],
+   "b": -650
+  },
+  {
+   "id": "parr",
+   "t": "Parry y Lord: cómo se compone de memoria",
+   "z": "eur",
+   "a": 1933,
+   "c": "h",
+   "tx": "Entre 1933 y 1935, Milman Parry y su ayudante Albert Lord grabaron en Yugoslavia a cantores de epopeyas que improvisaban versos con fórmulas aprendidas. Parry propuso que así se compuso la épica homérica. Lord lo desarrolló en «El cantor de cuentos» (1960). La teoría de la composición oral formular cambió el estudio de la épica en todo el mundo.",
+   "fu": [
+    "wp-parry",
+    "wp-lord",
+    "wp-formular"
+   ],
+   "b": 1960
+  },
+  {
+   "id": "sund",
+   "t": "La epopeya de Sundiata",
+   "z": "afr",
+   "a": 1235,
+   "c": "t",
+   "tx": "Cuenta la vida de Sundiata Keita, fundador del Imperio de Malí, que reinó de 1235 a 1255. Los griots, historiadores y músicos de oficio, la han narrado durante generaciones de memoria, de padres a hijos. La fecha es la del héroe: la versión que se escucha hoy es la de los griots.",
+   "fu": [
+    "wp-sundiata",
+    "wp-griot"
+   ]
+  },
+  {
+   "id": "maha",
+   "t": "El Mahabharata",
+   "z": "ind",
+   "a": -300,
+   "c": "d",
+   "tx": "Una de las dos grandes epopeyas sánscritas, con la guerra de Kurukshetra en el centro y discusiones sobre los fines de la vida. Empezó como un relato oral de los bardos que conducían los carros. El grueso se compiló probablemente entre el siglo III a. C. y el III d. C.",
+   "fu": [
+    "wp-mahabharata"
+   ],
+   "b": 300
+  },
+  {
+   "id": "kumu",
+   "t": "El Kumulipo",
+   "z": "oce",
+   "a": 1700,
+   "c": "t",
+   "tx": "Es el canto hawaiano de la creación, que une el origen del mundo con la genealogía de los jefes. Se compuso en honor de un jefe y se transmitió de memoria a su hija. Se registró por primera vez en el siglo XVIII.",
+   "fu": [
+    "wp-kumulipo"
+   ]
+  },
+  {
+   "id": "popv",
+   "t": "El Popol Vuh en dos columnas",
+   "z": "ame",
+   "a": 1701,
+   "c": "h",
+   "tx": "Es el libro de los mitos y la historia del pueblo kʼicheʼ de Guatemala. Los misioneros y los colonos habían destruido muchos documentos mayas. En 1701, el dominico Francisco Ximénez transcribió el texto y lo tradujo, con el kʼicheʼ y el castellano en columnas paralelas: es la copia que se conserva.",
+   "fu": [
+    "wp-popol-vuh"
+   ],
+   "mapa": [
+    "xim"
+   ]
+  },
+  {
+   "id": "kale",
+   "t": "El Kalevala",
+   "z": "eur",
+   "a": 1835,
+   "c": "h",
+   "tx": "Elias Lönnrot recogió cantos populares de Finlandia, de Carelia y de Ingria y los ordenó como una epopeya. La publicó en 1835 y la amplió en 1849. Con ella, una tradición oral se convirtió en libro nacional.",
+   "fu": [
+    "wp-kalevala"
+   ],
+   "b": 1849
+  },
+  {
+   "id": "safo",
+   "t": "Safo, la poesía que se cantaba",
+   "z": "gre",
+   "a": -630,
+   "c": "h",
+   "tx": "Poeta de la isla de Lesbos, escribió poesía lírica para cantarla con acompañamiento musical. En la Antigüedad la llamaron «la décima musa». Casi toda su obra se perdió; lo que queda son sobre todo fragmentos.",
+   "fu": [
+    "wp-safo"
+   ],
+   "b": -570
+  },
+  {
+   "id": "sang",
+   "t": "La literatura del Sangam",
+   "z": "ind",
+   "a": -300,
+   "c": "d",
+   "tx": "Es la literatura tamil clásica, la más antigua del sur de la India: la gramática Tolkappiyam y las antologías de las «Ocho colecciones» y los «Diez cantos». Una leyenda la vincula con tres academias de poetas en Madurai que habrían durado miles de años. (Nota del proyecto: sus fechas se discuten; el gráfico la sitúa de forma aproximada en torno al cambio de era.)",
+   "fu": [
+    "wp-sangam"
+   ],
+   "b": 300
+  },
+  {
+   "id": "kali",
+   "t": "Kalidasa",
+   "z": "ind",
+   "a": 400,
+   "c": "d",
+   "tx": "Poeta y dramaturgo en sánscrito clásico, considerado a menudo el mayor de la India antigua. De su vida se sabe poco: casi todo se deduce de sus obras, que no pueden fecharse con precisión. Se le sitúa en los siglos IV y V.",
+   "fu": [
+    "wp-kalidasa"
+   ]
+  },
+  {
+   "id": "mual",
+   "t": "Las Muʿallaqat",
+   "z": "isl",
+   "a": 500,
+   "c": "d",
+   "tx": "Son siete largos poemas árabes anteriores al islam, de una tradición oral de poetas del desierto. Su recopilación se atribuye a Hammad al-Rawiya en el siglo VIII, considerado el primero que reunió con método la poesía árabe.",
+   "fu": [
+    "wp-muallaqat",
+    "wp-hammad"
+   ],
+   "b": 600
+  },
+  {
+   "id": "genj",
+   "t": "La historia de Genji",
+   "z": "chi",
+   "a": 1008,
+   "c": "h",
+   "tx": "Murasaki Shikibu, dama de la corte de Heian, la escribió a comienzos del siglo XI. Es la primera novela escrita por una mujer que alcanzó fama mundial. En Japón tiene un lugar parecido al de Shakespeare en inglés.",
+   "fu": [
+    "wp-genji"
+   ]
+  },
+  {
+   "id": "shah",
+   "t": "El Shahnameh",
+   "z": "isl",
+   "a": 977,
+   "c": "h",
+   "tx": "Ferdousí escribió en persa entre 977 y 1010 la epopeya nacional del Gran Irán: unos cincuenta mil dísticos. Es una de las epopeyas más largas del mundo y la más larga de un solo autor.",
+   "fu": [
+    "wp-shahnameh"
+   ],
+   "b": 1010
+  },
+  {
+   "id": "mil1",
+   "t": "Las mil y una noches",
+   "z": "isl",
+   "a": 800,
+   "c": "d",
+   "tx": "Una colección de cuentos de Oriente Próximo, la India y Persia, ensartados por la historia de Sherezade. Creció durante siglos y en varias lenguas. No tiene un autor ni una versión única.",
+   "fu": [
+    "wp-mil-noches"
+   ],
+   "b": 1400
+  },
+  {
+   "id": "dant",
+   "t": "La Divina comedia",
+   "z": "eur",
+   "a": 1308,
+   "c": "h",
+   "tx": "Dante Alighieri escribió entre 1308 y 1321 un viaje por el infierno, el purgatorio y el paraíso. La escribió en toscano: su obra ayudó a que esa lengua se convirtiera en el italiano común.",
+   "fu": [
+    "wp-comedia"
+   ],
+   "b": 1321
+  },
+  {
+   "id": "naga",
+   "t": "El Nagarakretagama",
+   "z": "sea",
+   "a": 1365,
+   "c": "h",
+   "tx": "Un poeta budista con el seudónimo de Prapañca escribió en javanés antiguo este poema en honor de Hayam Wuruk, rey de Majapahit. La fecha la da el propio poema: 1365. El manuscrito se salvó en 1894, cuando las tropas holandesas tomaron el palacio de Lombok.",
+   "fu": [
+    "wp-nagarakretagama"
+   ]
+  },
+  {
+   "id": "kebr",
+   "t": "El Kebra Nagast",
+   "z": "afr",
+   "a": 1300,
+   "c": "d",
+   "tx": "Epopeya nacional de Etiopía en geʿez, del siglo XIV: cuenta que los reyes etíopes descienden de Salomón y la reina de Saba. Según su colofón, se tradujo del copto al árabe y del árabe al geʿez. (Nota del proyecto: muchos especialistas dudan de que existiera una versión copta.)",
+   "fu": [
+    "wp-kebra"
+   ]
+  },
+  {
+   "id": "neza",
+   "t": "Los cantos de Nezahualcóyotl",
+   "z": "ame",
+   "a": 1431,
+   "c": "t",
+   "tx": "Nezahualcóyotl gobernó Texcoco de 1431 a 1472 y es recordado como poeta. Los cantos en náhuatl se conservan en manuscritos del siglo XVI como los Cantares mexicanos, con 91 cantos. (Nota del proyecto: la autoría de los poemas que se le atribuyen se discute mucho.)",
+   "fu": [
+    "wp-nezahualcoyotl",
+    "wp-cantares"
+   ],
+   "b": 1472
+  },
+  {
+   "id": "tomb",
+   "t": "Los manuscritos de Tombuctú",
+   "z": "afr",
+   "a": 1300,
+   "c": "d",
+   "tx": "Durante siglos, las familias de Tombuctú guardaron en sus casas manuscritos de arte, medicina, filosofía y ciencia, además de copias del Corán. La mayoría están en árabe; otros, en lenguas africanas como el fula, el songhay o el bambara. Entre 2012 y 2013 se quemaron o robaron 4.203; unos 350.000 se pusieron a salvo.",
+   "fu": [
+    "wp-tombuctu"
+   ],
+   "b": 1900
+  },
+  {
+   "id": "quij",
+   "t": "El Quijote",
+   "z": "eur",
+   "a": 1605,
+   "c": "h",
+   "tx": "Miguel de Cervantes publicó la historia de Alonso Quijano en dos partes, en 1605 y 1615. Se considera la primera novela moderna. Es uno de los libros más traducidos del mundo.",
+   "fu": [
+    "wp-quijote"
+   ],
+   "b": 1615
+  },
+  {
+   "id": "garc",
+   "t": "Los Comentarios reales del Inca Garcilaso",
+   "z": "ame",
+   "a": 1609,
+   "c": "h",
+   "tx": "De la familia real del Cuzco por su madre y de padre español, el Inca Garcilaso fue el primer escritor mestizo de los Andes que publicó. Antes había traducido al castellano los «Diálogos de amor» de León Hebreo. En 1609 publicó en Lisboa su historia de los incas; en 1685 ya estaba en inglés.",
+   "fu": [
+    "wp-garcilaso"
+   ]
+  },
+  {
+   "id": "sorj",
+   "t": "Sor Juana Inés de la Cruz",
+   "z": "ame",
+   "a": 1648,
+   "c": "h",
+   "tx": "Poeta de la Nueva España (1648 a 1695), muy admirada en la corte del virrey. En 1669 entró en el convento de las jerónimas de México. Su obra, del Barroco, incluye el «Primero sueño» y la «Carta atenagórica».",
+   "fu": [
+    "wp-sor-juana"
+   ],
+   "b": 1695
+  },
+  {
+   "id": "pabe",
+   "t": "El sueño del pabellón rojo",
+   "z": "chi",
+   "a": 1791,
+   "c": "h",
+   "tx": "Novela de Cao Xueqin, una de las cuatro grandes novelas clásicas chinas. En vida del autor circularon copias manuscritas de ochenta capítulos. Casi treinta años después de su muerte, Gao E y Cheng Weiyuan la imprimieron en 1791 y 1792 con 120 capítulos.",
+   "fu": [
+    "wp-pabellon-rojo"
+   ],
+   "b": 1792
+  },
+  {
+   "id": "kieu",
+   "t": "El cuento de Kiều",
+   "z": "sea",
+   "a": 1810,
+   "c": "d",
+   "tx": "Nguyễn Du (1765 a 1820) contó en verso vietnamita la historia de Kiều, una joven que se sacrifica por su familia. Es la obra más conocida de la literatura de Vietnam.",
+   "fu": [
+    "wp-kieu"
+   ],
+   "b": 1820
+  },
+  {
+   "id": "acha",
+   "t": "Todo se desmorona",
+   "z": "afr",
+   "a": 1958,
+   "c": "h",
+   "tx": "El nigeriano Chinua Achebe publicó en 1958 la historia de Okonkwo, un jefe igbo frente al colonialismo. Escrita en inglés, se ha traducido a más de cincuenta lenguas.",
+   "fu": [
+    "wp-achebe"
+   ]
+  },
+  {
+   "id": "ihim",
+   "t": "Tangi, la primera novela maorí",
+   "z": "oce",
+   "a": 1973,
+   "c": "h",
+   "tx": "Witi Ihimaera fue el primer escritor maorí que publicó un libro de cuentos (1972) y una novela, «Tangi» (1973). Decidió ser escritor porque veía que la literatura ignoraba o deformaba a los maoríes.",
+   "fu": [
+    "wp-ihimaera"
+   ]
+  },
+  {
+   "id": "poet",
+   "t": "La Poética de Aristóteles",
+   "z": "gre",
+   "a": -335,
+   "c": "h",
+   "tx": "Hacia 335 a. C., Aristóteles escribió el tratado de teoría literaria más antiguo que se conserva en Grecia. Analiza la tragedia y la epopeya como imitación de acciones. Una traducción árabe, hecha del siríaco a partir de un manuscrito griego anterior a 700, fue la que influyó en la Edad Media.",
+   "fu": [
+    "wp-poetica"
+   ]
+  },
+  {
+   "id": "naty",
+   "t": "El Natyashastra",
+   "z": "ind",
+   "a": -200,
+   "c": "d",
+   "tx": "Este tratado sánscrito de las artes escénicas se atribuye al sabio Bharata. Su primera compilación completa se fecha entre 200 a. C. y 200 d. C.; otras estimaciones van de 500 a. C. a 500 d. C. Su meta es transportar al público y transformar su estado interior; de ahí sale la teoría del rasa, la emoción estética, que desarrollaron comentaristas como Abhinavagupta.",
+   "fu": [
+    "wp-natyashastra"
+   ],
+   "b": 200
+  },
+  {
+   "id": "wenx",
+   "t": "Liu Xie y el Wenxin diaolong",
+   "z": "chi",
+   "a": 501,
+   "c": "d",
+   "tx": "En el siglo V, Liu Xie escribió en cincuenta capítulos «El corazón de la literatura y el tallado de dragones», una teoría completa de la escritura y sus géneros. Para él, los afectos son el medio de la literatura y la lengua es su producto.",
+   "fu": [
+    "wp-wenxin"
+   ]
+  },
+  {
+   "id": "koki",
+   "t": "El prefacio del Kokinshū",
+   "z": "chi",
+   "a": 905,
+   "c": "h",
+   "tx": "Hacia 905 se compiló por orden imperial el Kokinshū, la primera gran antología de poesía waka japonesa. Ki no Tsurayuki escribió su prefacio en japonés: es el comienzo de la crítica literaria japonesa, distinta de la poética china que dominaba en la corte. La antología lleva también otro prefacio en chino.",
+   "fu": [
+    "wp-kokinshu",
+    "wp-tsurayuki"
+   ]
+  },
+  {
+   "id": "qutb",
+   "t": "Ibn Qutayba y la poética árabe",
+   "z": "isl",
+   "a": 870,
+   "c": "d",
+   "tx": "En el siglo IX, Ibn Qutayba (hacia 828 a 889) escribió «De la poesía y los poetas», donde ordena a los poetas árabes y discute qué hace bueno un poema. Fue juez en el califato abasí y uno de los grandes críticos de su tiempo.",
+   "fu": [
+    "wp-muallaqat"
+   ]
+  },
+  {
+   "id": "ebla",
+   "t": "Los diccionarios bilingües de Ebla",
+   "z": "mes",
+   "a": -2400,
+   "c": "h",
+   "tx": "En el archivo del palacio de Ebla, en Siria, aparecieron miles de tablillas. Muchas traen listas de palabras en dos lenguas, el sumerio y el eblaíta, una al lado de la otra. Son de los instrumentos de traducción más antiguos que se conocen.",
+   "fu": [
+    "wp-ebla"
+   ],
+   "b": -2250
+  },
+  {
+   "id": "sept",
+   "t": "La Septuaginta",
+   "z": "gre",
+   "a": -280,
+   "c": "h",
+   "tx": "En Alejandría, desde el siglo III a. C., los libros de la Biblia hebrea se tradujeron al griego para los judíos que ya no leían hebreo. Una leyenda dice que setenta y dos sabios tradujeron por separado y llegaron al mismo texto. Es la traducción más antigua que se conserva de la Biblia hebrea.",
+   "fu": [
+    "wp-septuaginta"
+   ],
+   "mapa": [
+    "lxx"
+   ]
+  },
+  {
+   "id": "panc",
+   "t": "El Panchatantra",
+   "z": "ind",
+   "a": 300,
+   "c": "d",
+   "tx": "Fábulas de animales en sánscrito, en verso y prosa, enlazadas por un relato marco, que mezclan lecciones de política y entretenimiento. Su autor es desconocido. Hoy hay unas doscientas versiones en más de cincuenta lenguas: es uno de los libros que más ha viajado.",
+   "fu": [
+    "wp-panchatantra",
+    "wp-kalila"
+   ],
+   "b": 600
+  },
+  {
+   "id": "kuma",
+   "t": "Kumarajiva traduce los sutras",
+   "z": "chi",
+   "a": 401,
+   "c": "h",
+   "tx": "Monje de Kucha (hoy en Xinjiang), Kumarajiva llegó a Changʼan hacia 401 y dirigió un equipo de traductores de textos budistas al chino. Sus versiones fueron decisivas para el chino literario budista. La suya del Sutra del Diamante es la que más se recita todavía.",
+   "fu": [
+    "wp-kumarajiva",
+    "wp-sutra-diamante"
+   ],
+   "b": 413,
+   "mapa": [
+    "bchi"
+   ]
+  },
+  {
+   "id": "borz",
+   "t": "Borzuya lleva las fábulas a Persia",
+   "z": "isl",
+   "a": 570,
+   "c": "h",
+   "tx": "Médico de la corte del rey sasánida Cosroes I, Borzuya tradujo hacia 570 del sánscrito al persa medio las fábulas del Panchatantra, con otros relatos indios añadidos. Su versión se perdió, pero antes pasó al árabe.",
+   "fu": [
+    "wp-borzuya",
+    "wp-kalila"
+   ]
+  },
+  {
+   "id": "xuan",
+   "t": "Xuanzang vuelve de la India",
+   "z": "chi",
+   "a": 645,
+   "c": "h",
+   "tx": "Entre 629 y 645, el monje Xuanzang viajó por tierra a la India en busca de textos originales. Llevó a China al menos 657 textos indios y tradujo una parte. Quería resolver las dudas que dejaban las traducciones anteriores.",
+   "fu": [
+    "wp-xuanzang"
+   ],
+   "b": 664
+  },
+  {
+   "id": "kalv",
+   "t": "Ibn al-Muqaffa y Kalila wa-Dimna",
+   "z": "isl",
+   "a": 750,
+   "c": "h",
+   "tx": "En el siglo VIII, Ibn al-Muqaffa tradujo al árabe la versión persa de Borzuya y le dio forma propia. Su Kalila wa-Dimna es la versión que más influyó: de ella salieron las traducciones al persa, al griego, al turco, al castellano, al ruso y al alemán.",
+   "fu": [
+    "wp-kalila",
+    "wp-calila"
+   ]
+  },
+  {
+   "id": "bayt",
+   "t": "Bagdad traduce a los griegos",
+   "z": "isl",
+   "a": 830,
+   "c": "h",
+   "tx": "En la Bagdad abasí, sobre todo bajo el califa al-Mamún (813 a 833), se tradujeron al árabe y al siríaco obras griegas y persas de filosofía, medicina y ciencia. Hunayn ibn Ishaq (808 a 873), cristiano nestoriano, fue llamado «el jeque de los traductores». (Nota del proyecto: cómo funcionaba la Casa de la Sabiduría y si era una academia organizada se discute.)",
+   "fu": [
+    "wp-casa-sabiduria",
+    "wp-hunayn"
+   ],
+   "b": 873
+  },
+  {
+   "id": "diam",
+   "t": "El libro impreso con fecha más antiguo",
+   "z": "chi",
+   "a": 868,
+   "c": "h",
+   "tx": "Un ejemplar impreso del Sutra del Diamante en chino lleva la fecha del 11 de mayo de 868. Apareció en 1900 entre los manuscritos de Dunhuang. Es el libro impreso fechado más antiguo que se conserva: una traducción.",
+   "fu": [
+    "wp-sutra-diamante"
+   ]
+  },
+  {
+   "id": "tole",
+   "t": "Los traductores de Toledo",
+   "z": "eur",
+   "a": 1130,
+   "c": "h",
+   "tx": "En Toledo, durante los siglos XII y XIII, equipos de sabios tradujeron del árabe al latín obras de filosofía y ciencia, muchas de ellas griegas pasadas antes al árabe. Con Alfonso X, en el siglo XIII, se empezó a traducir al castellano.",
+   "fu": [
+    "wp-toledo"
+   ],
+   "b": 1290,
+   "mapa": [
+    "tlt"
+   ]
+  },
+  {
+   "id": "cali",
+   "t": "Calila e Dimna en castellano",
+   "z": "eur",
+   "a": 1251,
+   "c": "d",
+   "tx": "Hacia 1251, por orden del infante Alfonso (luego Alfonso X), las fábulas se tradujeron del árabe al castellano. Se considera la primera obra extensa de ficción en prosa de la península ibérica. (Nota del proyecto: un manuscrito da 1261; la fecha de 1251 se deduce de que llama «infante» a Alfonso.)",
+   "fu": [
+    "wp-calila"
+   ]
+  },
+  {
+   "id": "lute",
+   "t": "La Biblia de Lutero",
+   "z": "eur",
+   "a": 1522,
+   "c": "h",
+   "tx": "Martín Lutero publicó su Nuevo Testamento en alemán en 1522 y la Biblia completa en 1534, con un equipo de ayudantes. Tradujo de los originales hebreo y griego, no solo del latín. Fue decisiva para la alfabetización en la Alemania moderna y para la formación del alemán.",
+   "fu": [
+    "wp-lutero"
+   ],
+   "b": 1545
+  },
+  {
+   "id": "gall",
+   "t": "Galland traduce Las mil y una noches",
+   "z": "eur",
+   "a": 1704,
+   "c": "h",
+   "tx": "Antoine Galland publicó entre 1704 y 1717 la primera traducción europea, al francés. En 1709 conoció a Hanna Diyab, un cristiano maronita de Alepo, que le contó de memoria catorce cuentos más. Borges llegó a decir que el romanticismo empezó cuando se leyó esa traducción.",
+   "fu": [
+    "wp-galland"
+   ],
+   "b": 1717
+  },
+  {
+   "id": "welt",
+   "t": "Goethe y la literatura universal",
+   "z": "eur",
+   "a": 1827,
+   "c": "h",
+   "tx": "En enero de 1827, Goethe le dijo a su secretario Eckermann que la época de las literaturas nacionales terminaba y llegaba la de la literatura universal, la Weltliteratur. La idea se difundió cuando Eckermann publicó sus conversaciones en 1835. Hoy se entiende por literatura universal la que circula fuera de su país, casi siempre traducida.",
+   "fu": [
+    "wp-literatura-mundial"
+   ]
+  },
+  {
+   "id": "guer",
+   "t": "Guerra y paz",
+   "z": "eur",
+   "a": 1869,
+   "c": "h",
+   "tx": "Lev Tolstói publicó la novela completa en 1869, después de reescribirla entera entre 1866 y 1869. Él mismo decía que no era una novela según las clases europeas.",
+   "fu": [
+    "wp-guerra-paz"
+   ]
+  },
+  {
+   "id": "futa",
+   "t": "Futabatei traduce a Turguénev",
+   "z": "chi",
+   "a": 1887,
+   "c": "h",
+   "tx": "Futabatei Shimei, que había estudiado ruso en Tokio, tradujo al japonés a Iván Turguénev y a otros realistas rusos. Su novela «Ukigumo» (1887) se considera la primera novela moderna de Japón.",
+   "fu": [
+    "wp-futabatei"
+   ]
+  },
+  {
+   "id": "garn",
+   "t": "Constance Garnett y los rusos en inglés",
+   "z": "eur",
+   "a": 1894,
+   "c": "h",
+   "tx": "La inglesa Constance Garnett tradujo 71 volúmenes de literatura rusa: casi toda la ficción de Dostoievski y mucho de Chéjov, Turguénev, Gógol y Tolstói, con «Guerra y paz» en 1904. Hemingway dijo que solo pudo leer esa novela en su traducción; Nabokov y Brodsky la criticaron. Muchas generaciones leyeron a los rusos con su voz.",
+   "fu": [
+    "wp-garnett"
+   ],
+   "b": 1934
+  },
+  {
+   "id": "tago",
+   "t": "Tagore se traduce a sí mismo",
+   "z": "ind",
+   "a": 1912,
+   "c": "h",
+   "tx": "Rabindranath Tagore llevó al inglés sus poemas en bengalí de «Gitanjali». En 1913 recibió el Premio Nobel de Literatura por esa obra. Un poeta que escribía en bengalí llegó al mundo a través de su propia traducción al inglés.",
+   "fu": [
+    "wp-tagore"
+   ],
+   "b": 1913
+  },
+  {
+   "id": "inde",
+   "t": "El Index Translationum",
+   "z": "eur",
+   "a": 1932,
+   "c": "h",
+   "tx": "En 1932 la Sociedad de Naciones empezó a registrar las traducciones de libros que se publicaban. En 1946 el registro pasó a la UNESCO, que lo informatizó en 1979. Es la base para medir quién traduce a quién.",
+   "fu": [
+    "wp-index-translationum"
+   ]
+  },
+  {
+   "id": "cien",
+   "t": "Cien años de soledad viaja al inglés",
+   "z": "ame",
+   "a": 1967,
+   "c": "h",
+   "tx": "Gabriel García Márquez publicó la novela en 1967. Por consejo de Cortázar, esperó tres años a que Gregory Rabassa pudiera traducirla al inglés. Rabassa llevó también al inglés a Cortázar y a Jorge Amado.",
+   "fu": [
+    "wp-cien-anios",
+    "wp-rabassa"
+   ],
+   "b": 1970
+  },
+  {
+   "id": "heil",
+   "t": "Una traducción de cada dos parte del inglés",
+   "z": "eur",
+   "a": 2010,
+   "c": "h",
+   "tx": "Según los datos del Index Translationum, cada año se traducen más de 80.000 libros desde unas doscientas lenguas. Entre el 55 y el 60 % salen de una sola, el inglés; el alemán y el francés rondan el 10 % cada uno. Lenguas con muchísimos hablantes, como el chino, el japonés o el árabe, aportan menos del 1 %. (Nota del proyecto: son cifras de 2010, del sociólogo Johan Heilbron; la concentración está documentada y se muestra tal cual.)",
+   "fu": [
+    "heilbron2010"
+   ]
+  },
+  {
+   "id": "gnmt",
+   "t": "La traducción neuronal",
+   "z": "ame",
+   "a": 2016,
+   "c": "h",
+   "tx": "En noviembre de 2016, Google puso en su traductor un sistema de redes neuronales que mejoró mucho la fluidez y la exactitud. La historia anterior de la traducción automática, de Weaver y Georgetown a SYSTRAN, está en la historia de la inteligencia artificial.",
+   "fu": [
+    "wp-gnmt"
+   ]
+  }
+ ],
+ "vinculos": [
+  {
+   "id": "fabu",
+   "tipo": "transmision",
+   "t": "Las fábulas que dieron la vuelta al mundo",
+   "h": [
+    "panc",
+    "borz",
+    "kalv",
+    "cali"
+   ],
+   "tx": "Del sánscrito al persa medio con Borzuya, del persa al árabe con Ibn al-Muqaffa, del árabe al castellano en tiempos de Alfonso X. Las versiones sánscrita y persa se perdieron: el libro sobrevivió gracias a sus traducciones.",
+   "fu": [
+    "wp-kalila",
+    "wp-borzuya",
+    "wp-calila"
+   ]
+  },
+  {
+   "id": "sutr",
+   "tipo": "transmision",
+   "t": "El Sutra del Diamante, de la India a la imprenta china",
+   "h": [
+    "kuma",
+    "diam"
+   ],
+   "tx": "El ejemplar impreso de 868 es una copia de un texto indio traducido al chino. La traducción de Kumarajiva es la que más se ha recitado.",
+   "fu": [
+    "wp-sutra-diamante",
+    "wp-kumarajiva"
+   ]
+  },
+  {
+   "id": "grie",
+   "tipo": "transmision",
+   "t": "Los griegos, por Bagdad y Toledo",
+   "h": [
+    "bayt",
+    "tole"
+   ],
+   "tx": "Obras griegas de filosofía y ciencia se tradujeron al árabe en Bagdad; siglos después, en Toledo, se tradujeron del árabe al latín y llegaron así a las universidades europeas.",
+   "fu": [
+    "wp-toledo",
+    "wp-hunayn"
+   ]
+  },
+  {
+   "id": "noch",
+   "tipo": "transmision",
+   "t": "Las mil y una noches llegan a Europa",
+   "h": [
+    "mil1",
+    "gall"
+   ],
+   "tx": "Galland tradujo al francés una colección árabe y le añadió cuentos que le narró Hanna Diyab. La traducción creó en Europa una imagen del Oriente que pesó durante siglos.",
+   "fu": [
+    "wp-galland",
+    "wp-mil-noches"
+   ]
+  },
+  {
+   "id": "rusa",
+   "tipo": "transmision",
+   "t": "Los rusos, en inglés y en japonés",
+   "h": [
+    "guer",
+    "garn",
+    "futa"
+   ],
+   "tx": "A finales del siglo XIX la novela rusa salió de su lengua casi a la vez hacia el inglés (con Constance Garnett) y hacia el japonés (con Futabatei Shimei). Garnett tradujo «Guerra y paz» en 1904.",
+   "fu": [
+    "wp-garnett",
+    "wp-futabatei"
+   ]
+  },
+  {
+   "id": "macn",
+   "tipo": "transmision",
+   "t": "Macondo en inglés",
+   "h": [
+    "cien",
+    "heil"
+   ],
+   "tx": "Una novela colombiana llega al público mundial a través de su traducción al inglés, la lengua desde la que más se traduce después.",
+   "fu": [
+    "wp-rabassa",
+    "heilbron2010"
+   ]
+  },
+  {
+   "id": "epor",
+   "tipo": "paralelo",
+   "t": "Epopeyas de memoria en todos los continentes",
+   "h": [
+    "home",
+    "rigv",
+    "maha",
+    "sund",
+    "kumu",
+    "kale"
+   ],
+   "tx": "Griegos, indios, mandingas, hawaianos y finlandeses guardaron de memoria largos poemas sobre los orígenes y los héroes, con técnicas parecidas. No hubo contacto entre ellos: la oralidad tiene sus propias leyes.",
+   "fu": [
+    "wp-formular",
+    "wp-griot"
+   ]
+  },
+  {
+   "id": "poes",
+   "tipo": "paralelo",
+   "t": "Teorías de la literatura sin contacto",
+   "h": [
+    "poet",
+    "naty",
+    "wenx",
+    "koki",
+    "qutb"
+   ],
+   "tx": "Aristóteles, Bharata, Liu Xie, Ki no Tsurayuki e Ibn Qutayba escribieron sobre qué es la literatura y cómo se ordena sin conocerse. Coinciden en preguntarse por el efecto en quien escucha o lee; difieren en casi todo lo demás.",
+   "fu": [
+    "wp-poetica",
+    "wp-natyashastra",
+    "wp-wenxin"
+   ]
+  },
+  {
+   "id": "prim",
+   "tipo": "paralelo",
+   "t": "Lo primero que se escribió",
+   "h": [
+    "urk",
+    "hues",
+    "pira",
+    "sanb"
+   ],
+   "tx": "Cuentas en Mesopotamia, adivinación en China, reyes y dioses en Egipto y Mesoamérica. La escritura nació varias veces y en cada lugar para otra cosa. (Nota del proyecto: se compara lo más antiguo que se conserva; no prueba que fuera lo primero que se escribió.)",
+   "fu": [
+    "wp-protocuneiforme",
+    "wp-huesos",
+    "wp-san-bartolo"
+   ]
+  },
+  {
+   "id": "homq",
+   "tipo": "debate",
+   "t": "Homero: ¿un poeta o una tradición?",
+   "h": [
+    "home",
+    "parr"
+   ],
+   "tx": "Desde la Antigüedad se discute quién fue Homero y cómo se compusieron sus poemas. Parry y Lord mostraron que los cantores orales componen con fórmulas, pero si la Ilíada se dictó, se escribió o creció durante siglos sigue en debate.",
+   "fu": [
+    "wp-cuestion-homerica",
+    "wp-parry"
+   ]
+  }
+ ],
+ "ramas": [
+  {
+   "id": "usos",
+   "n": "Para qué se escribió",
+   "de": null,
+   "facil": "Los primeros usos de la escritura.",
+   "tx": "En Mesopotamia la escritura empieza con las cuentas y sigue con las leyes; en China, con las preguntas a los antepasados; en Egipto y en Mesoamérica, con los reyes y los dioses. Lo que se conserva no prueba que sea lo primero que se escribió, pero mientras no aparezca otra cosa es lo que hay.",
+   "h": [
+    "urk",
+    "hues",
+    "pira",
+    "sanb",
+    "urna",
+    "kesh"
+   ],
+   "fu": [
+    "wp-protocuneiforme",
+    "wp-huesos"
+   ],
+   "sub": [
+    "cuentas",
+    "leyes",
+    "adivinación",
+    "reyes y dioses"
+   ]
+  },
+  {
+   "id": "oral",
+   "n": "De la voz a la página",
+   "de": null,
+   "facil": "Historias y poemas que se aprendían de memoria antes de escribirse.",
+   "tx": "Mucha literatura vivió siglos sin escritura y con sus propias leyes: fórmulas, repeticiones, ritmo, memoria. Cuando se escribe, se fija una versión y se pierden las demás.",
+   "h": [
+    "rigv",
+    "shij",
+    "home",
+    "parr",
+    "sund",
+    "maha",
+    "kumu",
+    "popv",
+    "kale",
+    "mual"
+   ],
+   "fu": [
+    "wp-formular",
+    "wp-griot"
+   ],
+   "sub": [
+    "épica",
+    "himnos",
+    "cantos",
+    "genealogías"
+   ]
+  },
+  {
+   "id": "obra",
+   "n": "Autores y obras",
+   "de": null,
+   "facil": "Quién escribió qué y cuándo aparece el autor con nombre.",
+   "tx": "Del anonimato a la firma: Enheduanna, Safo, Kalidasa, Murasaki, Ferdousí, Dante, Cervantes. Cada tradición dio sus géneros mayores: la epopeya, la lírica, el teatro, la novela.",
+   "h": [
+    "enhe",
+    "gilg",
+    "sinu",
+    "safo",
+    "sang",
+    "kali",
+    "genj",
+    "shah",
+    "mil1",
+    "dant",
+    "naga",
+    "kebr",
+    "neza",
+    "tomb",
+    "quij",
+    "garc",
+    "sorj",
+    "pabe",
+    "kieu",
+    "guer",
+    "acha",
+    "ihim"
+   ],
+   "fu": [
+    "wp-enheduanna",
+    "wp-genji"
+   ],
+   "sub": [
+    "poesía",
+    "epopeya",
+    "teatro",
+    "novela",
+    "cuento"
+   ]
+  },
+  {
+   "id": "gene",
+   "n": "Cómo cada cultura ordenó sus géneros",
+   "de": null,
+   "facil": "Los libros que explicaron qué es un buen poema o una buena obra.",
+   "tx": "Grecia, la India, China, Japón y el mundo árabe escribieron sus propias teorías de la literatura, sin conocerse entre sí. No hablan siempre de lo mismo: unas parten de la imitación, otras de la emoción del público, otras del corazón del que escribe.",
+   "h": [
+    "poet",
+    "naty",
+    "wenx",
+    "koki",
+    "qutb"
+   ],
+   "fu": [
+    "wp-poetica",
+    "wp-natyashastra",
+    "wp-wenxin"
+   ],
+   "sub": [
+    "poética",
+    "retórica",
+    "crítica"
+   ]
+  },
+  {
+   "id": "trad",
+   "n": "La traducción",
+   "de": null,
+   "facil": "Cómo un texto pasa de una lengua a otra.",
+   "tx": "De las listas bilingües de Ebla a las redes neuronales. Los textos sagrados fueron casi siempre los primeros en traducirse; después, la ciencia y las fábulas; más tarde, las novelas. Algunas traducciones cambiaron la lengua a la que llegaban.",
+   "h": [
+    "ebla",
+    "sept",
+    "panc",
+    "borz",
+    "kalv",
+    "cali",
+    "kuma",
+    "xuan",
+    "diam",
+    "bayt",
+    "tole",
+    "lute",
+    "gall",
+    "futa",
+    "garn",
+    "tago",
+    "cien",
+    "gnmt"
+   ],
+   "fu": [
+    "wp-septuaginta",
+    "wp-kalila"
+   ],
+   "sub": [
+    "textos sagrados",
+    "ciencia",
+    "fábulas",
+    "novela",
+    "traducción automática"
+   ]
+  },
+  {
+   "id": "mund",
+   "n": "La literatura universal",
+   "de": null,
+   "facil": "Los libros que se leen lejos de donde se escribieron.",
+   "tx": "Desde Goethe se llama literatura universal a la que circula fuera de su país, casi siempre traducida. Esa circulación no es pareja: hoy más de la mitad de los libros traducidos parten del inglés.",
+   "h": [
+    "welt",
+    "inde",
+    "heil",
+    "cien",
+    "acha",
+    "quij"
+   ],
+   "fu": [
+    "wp-literatura-mundial",
+    "heilbron2010"
+   ],
+   "sub": [
+    "premios",
+    "mercado editorial",
+    "registro de traducciones"
+   ]
+  }
+ ],
+ "personas": [
+  {
+   "id": "enheduanna",
+   "n": "Enheduanna",
+   "cuando": "siglo XXIII a. C.",
+   "z": "mes",
+   "tx": "Sacerdotisa de Ur, hija de Sargón; la autora con nombre más antigua que se conoce.",
+   "h": [
+    "enhe"
+   ],
+   "fu": [
+    "wp-enheduanna"
+   ]
+  },
+  {
+   "id": "safo",
+   "n": "Safo",
+   "cuando": "siglos VII y VI a. C.",
+   "z": "gre",
+   "tx": "Poeta lírica de Lesbos.",
+   "h": [
+    "safo"
+   ],
+   "fu": [
+    "wp-safo"
+   ]
+  },
+  {
+   "id": "kumarajiva",
+   "n": "Kumarajiva",
+   "cuando": "344 a 413",
+   "z": "chi",
+   "tx": "Monje de Kucha, gran traductor de sutras budistas al chino.",
+   "h": [
+    "kuma"
+   ],
+   "fu": [
+    "wp-kumarajiva"
+   ]
+  },
+  {
+   "id": "xuanzang",
+   "n": "Xuanzang",
+   "cuando": "602 a 664",
+   "z": "chi",
+   "tx": "Monje viajero que llevó textos de la India a China y los tradujo.",
+   "h": [
+    "xuan"
+   ],
+   "fu": [
+    "wp-xuanzang"
+   ]
+  },
+  {
+   "id": "hunayn",
+   "n": "Hunayn ibn Ishaq",
+   "cuando": "808 a 873",
+   "z": "isl",
+   "tx": "Traductor de obras griegas al árabe y al siríaco en Bagdad.",
+   "h": [
+    "bayt"
+   ],
+   "fu": [
+    "wp-hunayn"
+   ]
+  },
+  {
+   "id": "murasaki",
+   "n": "Murasaki Shikibu",
+   "cuando": "siglos X y XI",
+   "z": "chi",
+   "tx": "Dama de la corte de Heian, autora de «La historia de Genji».",
+   "h": [
+    "genj"
+   ],
+   "fu": [
+    "wp-genji"
+   ]
+  },
+  {
+   "id": "ferdousi",
+   "n": "Ferdousí",
+   "cuando": "siglos X y XI",
+   "z": "isl",
+   "tx": "Poeta persa del Shahnameh.",
+   "h": [
+    "shah"
+   ],
+   "fu": [
+    "wp-shahnameh"
+   ]
+  },
+  {
+   "id": "cervantes",
+   "n": "Miguel de Cervantes",
+   "cuando": "1547 a 1616",
+   "z": "eur",
+   "tx": "Autor del Quijote.",
+   "h": [
+    "quij"
+   ],
+   "fu": [
+    "wp-quijote"
+   ]
+  },
+  {
+   "id": "galland",
+   "n": "Antoine Galland",
+   "cuando": "1646 a 1715",
+   "z": "eur",
+   "tx": "Orientalista francés, primer traductor europeo de Las mil y una noches.",
+   "h": [
+    "gall"
+   ],
+   "fu": [
+    "wp-galland"
+   ]
+  },
+  {
+   "id": "garnett",
+   "n": "Constance Garnett",
+   "cuando": "1861 a 1946",
+   "z": "eur",
+   "tx": "Traductora inglesa de 71 volúmenes de literatura rusa.",
+   "h": [
+    "garn"
+   ],
+   "fu": [
+    "wp-garnett"
+   ]
+  },
+  {
+   "id": "tagore",
+   "n": "Rabindranath Tagore",
+   "cuando": "1861 a 1941",
+   "z": "ind",
+   "tx": "Poeta bengalí, Premio Nobel de Literatura en 1913.",
+   "h": [
+    "tago"
+   ],
+   "fu": [
+    "wp-tagore"
+   ]
+  },
+  {
+   "id": "rabassa",
+   "n": "Gregory Rabassa",
+   "cuando": "1922 a 2016",
+   "z": "ame",
+   "tx": "Traductor estadounidense de la novela latinoamericana al inglés.",
+   "h": [
+    "cien"
+   ],
+   "fu": [
+    "wp-rabassa"
+   ]
+  },
+  {
+   "id": "achebe",
+   "n": "Chinua Achebe",
+   "cuando": "1930 a 2013",
+   "z": "afr",
+   "tx": "Novelista nigeriano, autor de «Todo se desmorona».",
+   "h": [
+    "acha"
+   ],
+   "fu": [
+    "wp-achebe"
+   ]
+  }
+ ],
+ "fuentes": [
+  {
+   "id": "wp-protocuneiforme",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Proto-cuneiform",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Proto-cuneiform",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp-shuruppak",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Instructions of Shuruppak",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Instructions_of_Shuruppak",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp-kesh",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Kesh temple hymn",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Kesh_temple_hymn",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp-enheduanna",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Enheduanna",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Enheduanna",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp-ur-nammu",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Code of Ur-Nammu",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Code_of_Ur-Nammu",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp-hammurabi",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Code of Hammurabi",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Code_of_Hammurabi",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp-gilgamesh",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Epic of Gilgamesh",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Epic_of_Gilgamesh",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp-piramides",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Pyramid Texts",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Pyramid_Texts",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp-sinuhe",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Story of Sinuhe",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Story_of_Sinuhe",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp-huesos",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Oracle bone script",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Oracle_bone_script",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp-shijing",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Classic of Poetry",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Classic_of_Poetry",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp-san-bartolo",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "San Bartolo (Maya site)",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/San_Bartolo_(Maya_site)",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp-rigveda",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Rigveda",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Rigveda",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp-cuestion-homerica",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Homeric Question",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Homeric_Question",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp-parry",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Milman Parry",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Milman_Parry",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp-lord",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Albert Lord",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Albert_Lord",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp-formular",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Oral-formulaic composition",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Oral-formulaic_composition",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp-sundiata",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Epic of Sundiata",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Epic_of_Sundiata",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp-griot",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Griot",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Griot",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp-kalevala",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Kalevala",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Kalevala",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp-mahabharata",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Mahabharata",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Mahabharata",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp-kumulipo",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Kumulipo",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Kumulipo",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp-popol-vuh",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Popol Vuh",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Popol_Vuh",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp-safo",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Sappho",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Sappho",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp-kalidasa",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Kalidasa",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Kalidasa",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp-muallaqat",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Mu'allaqat",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Mu'allaqat",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp-hammad",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Hammad ar-Rawiya",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Hammad_ar-Rawiya",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp-genji",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "The Tale of Genji",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/The_Tale_of_Genji",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp-kokinshu",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Kokin Wakashū",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Kokin_Wakashū",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp-tsurayuki",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Ki no Tsurayuki",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Ki_no_Tsurayuki",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp-mil-noches",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "One Thousand and One Nights",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/One_Thousand_and_One_Nights",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp-shahnameh",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Shahnameh",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Shahnameh",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp-comedia",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Divine Comedy",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Divine_Comedy",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp-quijote",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Don Quixote",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Don_Quixote",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp-pabellon-rojo",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Dream of the Red Chamber",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Dream_of_the_Red_Chamber",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp-poetica",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Poetics (Aristotle)",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Poetics_(Aristotle)",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp-natyashastra",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Natya Shastra",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Natya_Shastra",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp-wenxin",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "The Literary Mind and the Carving of Dragons",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/The_Literary_Mind_and_the_Carving_of_Dragons",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp-ebla",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Ebla tablets",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Ebla_tablets",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp-septuaginta",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Septuagint",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Septuagint",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp-kumarajiva",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Kumārajīva",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Kumārajīva",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp-xuanzang",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Xuanzang",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Xuanzang",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp-sutra-diamante",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Diamond Sutra",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Diamond_Sutra",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp-casa-sabiduria",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "House of Wisdom",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/House_of_Wisdom",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp-hunayn",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Hunayn ibn Ishaq",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Hunayn_ibn_Ishaq",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp-toledo",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Toledo School of Translators",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Toledo_School_of_Translators",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp-panchatantra",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Panchatantra",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Panchatantra",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp-kalila",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Kalila and Dimna",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Kalila_and_Dimna",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp-borzuya",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Borzuya",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Borzuya",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp-calila",
+   "autoria": "Wikipedia (español)",
+   "titulo": "Calila y Dimna",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://es.wikipedia.org/wiki/Calila_y_Dimna",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp-lutero",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Luther Bible",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Luther_Bible",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp-galland",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Antoine Galland",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Antoine_Galland",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp-literatura-mundial",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "World literature",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/World_literature",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp-garnett",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Constance Garnett",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Constance_Garnett",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp-guerra-paz",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "War and Peace",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/War_and_Peace",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp-futabatei",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Futabatei Shimei",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Futabatei_Shimei",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp-cien-anios",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "One Hundred Years of Solitude",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/One_Hundred_Years_of_Solitude",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp-rabassa",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Gregory Rabassa",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Gregory_Rabassa",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp-index-translationum",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Index Translationum",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Index_Translationum",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp-gnmt",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Google Neural Machine Translation",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Google_Neural_Machine_Translation",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp-tagore",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Rabindranath Tagore",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Rabindranath_Tagore",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp-ihimaera",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Witi Ihimaera",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Witi_Ihimaera",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp-cantares",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Cantares Mexicanos",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Cantares_Mexicanos",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp-nezahualcoyotl",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Nezahualcoyotl (tlatoani)",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Nezahualcoyotl_(tlatoani)",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp-tombuctu",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Timbuktu manuscripts",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Timbuktu_manuscripts",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp-kebra",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Kebra Nagast",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Kebra_Nagast",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp-kieu",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "The Tale of Kieu",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/The_Tale_of_Kieu",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp-sangam",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Sangam literature",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Sangam_literature",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp-nagarakretagama",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Nagarakretagama",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Nagarakretagama",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp-achebe",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Things Fall Apart",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Things_Fall_Apart",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp-sor-juana",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Juana Inés de la Cruz",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Juana_Inés_de_la_Cruz",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp-garcilaso",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Comentarios Reales de los Incas",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Comentarios_Reales_de_los_Incas",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "heilbron2010",
+   "autoria": "Johan Heilbron",
+   "titulo": "Structure and Dynamics of the World System of Translation (ponencia en el simposio internacional de la UNESCO «Translation and Cultural Mediation», París, 22 y 23 de febrero de 2010)",
+   "anio": 2010,
+   "enlace": "https://ddd.uab.cat/pub/1611/1611_a2015n9/1611_a2015n9a4/Heilbron.pdf",
+   "licencia": "texto académico de acceso abierto; se cita y se resume",
+   "consulta": "2026-12-25"
+  }
+ ]
+}

@@ -5,7 +5,7 @@
 **Documento de planificación estratégica y metodológica. Aprobado en diciembre de 2026 (versión 0.9.38).**
 **Punto de partida: versión 0.9.37.**
 
-## Estado de las fases (versión 4.0.47, 25 de diciembre de 2026)
+## Estado de las fases (versión 4.0.48, 25 de diciembre de 2026)
 
 | Fase | Versiones | Estado |
 |---|---|---|
@@ -181,6 +181,12 @@ Una perspectiva mundial que no dependa solo de la tradición europea: orígenes 
 **Aprendizaje:** sonido y frecuencia, ritmo, intervalos, escalas, armonía, melodía, timbre, acústica, psicoacústica y síntesis sonora. Se relaciona la música con las matemáticas, la física, la antropología, la religión, la tecnología y la programación.
 
 Los ejemplos sonoros serán originales, de dominio público o con licencias compatibles.
+
+### 2.4. Historia de la literatura (4.0.48, a propuesta del autor)
+
+Cuarto capítulo de las artes, en `datos/literatura.json`, con su sección en `/artes/#literatura` y su consulta en `/literatura/`. Seis campos: para qué se escribió primero (cuentas, leyes, adivinación, reyes y dioses), de la voz a la página (la literatura oral y sus leyes), autores y obras, cómo cada cultura ordenó sus géneros (Aristóteles, el Natyashastra, Liu Xie, el prefacio del Kokinshū, Ibn Qutayba), la traducción (de las listas bilingües de Ebla a la traducción neuronal) y la literatura universal (de Goethe a la concentración actual de las traducciones desde el inglés, con su fuente). Primer lote: 64 hitos, 10 vínculos y 4 cruces.
+
+**Pendiente:** más literatura de África (suajili, amhárico, la epopeya de los griots puesta por escrito en el siglo XX), de Oceanía y del Sudeste asiático; el teatro de cada tradición; las lenguas indígenas de América después de la conquista; la novela del siglo XX fuera de Europa; la literatura digital; una capa de flujos de traducción en el mapa general si se encuentra una fuente abierta con licencia compatible (la licencia y la actualización del Index Translationum están por comprobar).
 
 ---
 
