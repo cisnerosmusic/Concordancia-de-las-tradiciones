@@ -1,5 +1,10 @@
 # Registro de cambios
 
+## v4.0.50 · 2026-12-25 · Ensayo «La textura escondida»
+
+- Nuevo ensayo en la Historia de la literatura, a partir de una observación del autor: «La textura escondida» (/literatura/la-textura-escondida/). Trata de lo que cada lengua obliga a decir (la evidencialidad del turco y del quechua, el aspecto del ruso, la cortesía del japonés, el ser y el estar del español, el orden libre del latín), de lo que una traducción convierte o pierde, y del estilo que también se esconde en los programas. No es una conclusión: expone la contratesis (la versión fuerte de la relatividad lingüística, la frase de Jakobson sobre lo que las lenguas deben y pueden decir, la textura que pone el lector, la traducción que salva y crea). Enlaza con los hitos de la literatura y de los lenguajes de programación, con las lenguas y con las palabras que se pierden al traducir; lo que no está en los hitos lleva sus fuentes al final.
+- La sección de la literatura en la sala de las artes lo enlaza.
+
 ## v4.0.49 · 2026-12-25 · Ilustración de cabecera de la Historia de la literatura
 
 - La sección «Historia de la literatura» de la sala de las artes lleva su ilustración de cabecera, aportada por el autor: un narrador ante su público, escribas, una imprenta y lectores, con una tablilla cuneiforme, un rollo, un manuscrito iluminado y libros. Se recortó al formato de las demás cabeceras (1440 por 480) y se guardó en WebP.

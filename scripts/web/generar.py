@@ -908,6 +908,23 @@ _ldesc = 'Historia de la literatura, cuarto capítulo de la Fase II del atlas: %
 tema_pagina(LIT, 'literatura/', 'literatura', 'Historia de la literatura',
             'Para qué se escribió primero, cómo la literatura oral pasó a la página, quién escribió qué en cada parte del mundo, cómo cada cultura ordenó sus géneros y cómo las obras viajaron de una lengua a otra hasta formar una literatura universal. Un parecido no es una influencia: cuando las fuentes no documentan un contacto, el vínculo se presenta como paralelo; cuando lo discuten, se dice. Las obras no se copian: se describen y se enlazan sus fuentes. Es el cuarto capítulo de <a href="../artes/">Las artes</a>, la Fase II del atlas.',
             _ldesc, 'Los campos', 'Seis campos: para qué se escribió, de la voz a la página, autores y obras, cómo cada cultura ordenó sus géneros, la traducción y la literatura universal.', 'Tipos', 'Campos', pag='artes/')
+# Ensayo de la Historia de la literatura: texto en scripts/web/textos/la-textura-escondida.txt (título, entradilla y párrafos;
+# los enlaces van como [texto](ruta): las rutas sin «http» parten de la raíz del sitio).
+def _ensayo(fich, ruta, migas):
+    L = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'textos', fich), encoding='utf-8').read().strip().split('\n')
+    tit, sub, par = L[0].strip(), L[1].strip(), [x.strip() for x in L[2:] if x.strip()]
+    rel = '../' * ruta.count('/')
+    def enl(t):
+        t = E(t)
+        return re.sub(r'\[([^\]]+)\]\(([^)\s]+)\)', lambda m: '<a href="%s">%s</a>' % (m.group(2) if m.group(2).startswith('http') else rel + m.group(2), m.group(1)), t)
+    for x in par:
+        for m in re.finditer(r'\]\(([^)\s]+)\)', x):
+            u = m.group(1)
+            if not u.startswith('http') and not os.path.exists(os.path.join(RAIZ, u.split('#')[0], 'index.html')) and u.split('#')[0].rstrip('/') not in GENERADAS and u.split('#')[0].rstrip('/').split('/')[0] not in GENERADAS:
+                sys.exit('ensayo %s: enlace roto %s' % (fich, u))
+    cuerpo = '<article class="ensayo"><h1>%s</h1>\n<p class="resp"><i>%s</i></p>\n%s\n<p><a href="%sartes/#literatura">Volver a la Historia de la literatura</a></p></article>' % (E(tit), E(sub), '\n'.join('<p>%s</p>' % enl(x) for x in par), rel)
+    pagina(ruta, tit, sub, cuerpo, [{'@type': 'Article', 'headline': tit, 'description': sub, 'url': BASE + '/' + ruta, 'inLanguage': 'es', 'author': {'@id': BASE + '/acerca/#autor'}, 'dateModified': FECHA}], migas, '0.6')
+_ensayo('la-textura-escondida.txt', 'literatura/la-textura-escondida/', [('Las artes', 'artes/'), ('Historia de la literatura', 'literatura/'), ('La textura escondida', 'literatura/la-textura-escondida/')])
 # Página interactiva «Las artes» (Fase II): la plantilla scripts/web/artes.html más los estilos, la carga de datos y el gráfico de hitos de index.html.
 def _artes():
     ix = open(os.path.join(RAIZ, 'atlas', 'index.html'), encoding='utf-8').read()
