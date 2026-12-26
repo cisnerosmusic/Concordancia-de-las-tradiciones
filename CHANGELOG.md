@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## v5.0.1 · 2026-12-25 · Las ilustraciones de la Fase V
+
+- Cada una de las ocho estaciones de «La curiosidad como puerta» lleva su ilustración, creada por el autor: en su tarjeta y, en las estaciones abiertas, como cabecera.
+- Quedan preparadas, para cuando se abra la estación 8, las del Instituto Superior de Complicación de lo Evidente (un templo) y del Cambolo Digital (una piedra en su pedestal).
+- El validador comprueba que cada estación tenga su imagen y su descripción.
+
 ## v5.0.0 · 2026-12-25 · Fase V: la curiosidad como puerta
 
 - Empieza la Fase V con el plan del autor (docs/fase-v.md), que sustituye al esbozo de la hoja de ruta y suma lo que ese esbozo ya preveía.

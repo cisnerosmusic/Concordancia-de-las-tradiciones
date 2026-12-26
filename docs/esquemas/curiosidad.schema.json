@@ -28,7 +28,9 @@
      "sub",
      "q",
      "estado",
-     "tx"
+     "tx",
+     "img",
+     "alt"
     ],
     "properties": {
      "id": {
@@ -59,6 +61,15 @@
       ]
      },
      "tx": {
+      "type": "string",
+      "minLength": 1
+     },
+     "img": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Nombre de la imagen en img/secciones/humor/ (sin .webp)"
+     },
+     "alt": {
       "type": "string",
       "minLength": 1
      }

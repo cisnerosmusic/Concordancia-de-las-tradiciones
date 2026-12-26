@@ -1183,8 +1183,8 @@ def _hum_ficha(f, FU):
 def _humor():
     FU = {f['id']: f for f in HUM['fuentes']}
     est = '<ul class="estaciones">' + ''.join(
-        '<li class="est %s"><span class="n" aria-hidden="true">%d</span><h3>%s</h3><p class="q">%s</p><p>%s</p>%s<span class="st">%s</span></li>' % (
-            'abierta' if e['estado'] == 'abierta' else 'proxima', e['n'],
+        '<li class="est %s"><img class="estim" src="../../img/secciones/humor/%s-p.webp" width="640" height="360" alt="" loading="lazy" decoding="async"><span class="n" aria-hidden="true">%d</span><h3>%s</h3><p class="q">%s</p><p>%s</p>%s<span class="st">%s</span></li>' % (
+            'abierta' if e['estado'] == 'abierta' else 'proxima', e['img'], e['n'],
             ('<a href="#%s">%s</a>' % (e['id'], E(e['t']))) if e['estado'] == 'abierta' else E(e['t']), E(e['q']), E(e['sub']),
             '<p class="ins">Incluirá el Instituto Superior de Complicación de lo Evidente: ficción declarada, en rojo.</p>' if e['id'] == 'lab' else '',
             'Abierta' if e['estado'] == 'abierta' else 'En preparación') for e in HUM['estaciones']) + '</ul>'
@@ -1203,8 +1203,8 @@ def _humor():
                      '<div class="paso"><h4>2. ¿Qué mecanismos ves?</h4><div class="mchk" id="tMecs"></div><button type="button" class="btn" id="tVer">Comparar con nuestra lectura</button><p class="res" id="tLect" aria-live="polite" hidden></p></div>'
                      '<div class="paso"><h4>3. Cambia el remate</h4><label for="tRemate">Escribe otro final. ¿Sigue habiendo giro? ¿Qué mecanismo usa ahora?</label><input class="remate" id="tRemate" type="text" autocomplete="off"><p class="vista" id="tVista" aria-live="polite"></p><button type="button" class="btn sec" id="tOtro">Otro chiste</button></div></div>'
                      ) % ''.join('<li><b>%s</b>%s</li>' % (E(m['n']), E(m['tx'])) for m in HUM['mecanismos'])
-        sec.append('<section id="%s" class="in estacion" aria-labelledby="t-%s"><h2 id="t-%s"><span class="num">%d</span>%s</h2><p class="sub">%s</p><p class="preg">%s</p><p class="intro">%s</p><div class="fichas">%s</div><p class="vacio" hidden>Esta estación todavía no tiene nada para esta puerta. Prueba otra.</p>%s</section>' % (
-            e['id'], e['id'], e['id'], e['n'], E(e['t']), E(e['sub']), E(e['q']), E(e['tx']), ''.join(_hum_ficha(f, FU) for f in fs), extra))
+        sec.append('<section id="%s" class="in estacion" aria-labelledby="t-%s"><figure class="esban"><img src="../../img/secciones/humor/%s.webp" width="1600" height="900" alt="%s" loading="lazy" decoding="async"></figure><h2 id="t-%s"><span class="num">%d</span>%s</h2><p class="sub">%s</p><p class="preg">%s</p><p class="intro">%s</p><div class="fichas">%s</div><p class="vacio" hidden>Esta estación todavía no tiene nada para esta puerta. Prueba otra.</p>%s</section>' % (
+            e['id'], e['id'], e['img'], E(e['alt']), e['id'], e['n'], E(e['t']), E(e['sub']), E(e['q']), E(e['tx']), ''.join(_hum_ficha(f, FU) for f in fs), extra))
     datos = json.dumps({'mecanismos': HUM['mecanismos'], 'chistes': HUM['chistes']}, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
     nf = len([f for f in HUM['fichas'] if f['et'] != 'fic'])
     t = open(os.path.join(RAIZ, 'scripts', 'web', 'humor.html'), encoding='utf-8').read()

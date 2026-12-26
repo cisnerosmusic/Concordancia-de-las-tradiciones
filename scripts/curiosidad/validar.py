@@ -40,7 +40,9 @@ def validar(D, raiz=RAIZ):
         if e.get('id') in ES: m.append('%s: id repetido' % x)
         ES[e.get('id')] = e
         if e.get('n') != i + 1: m.append('%s: el número debe ser %d' % (x, i + 1))
-        for k in ('t', 'sub', 'q', 'tx'): texto('%s «%s»' % (x, k), e.get(k))
+        for k in ('t', 'sub', 'q', 'tx', 'alt'): texto('%s «%s»' % (x, k), e.get(k))
+        for suf in ('', '-p'):
+            if not os.path.exists(os.path.join(raiz, 'img', 'secciones', 'humor', '%s%s.webp' % (e.get('img'), suf))): m.append('%s: falta la imagen img/secciones/humor/%s%s.webp' % (x, e.get('img'), suf))
         if e.get('estado') not in ('abierta', 'proxima'): m.append('%s: estado «%s» desconocido (abierta o proxima)' % (x, e.get('estado')))
     if len(ES) != 8: m.append('la fase tiene ocho estaciones; hay %d' % len(ES))
     HITOS = {}

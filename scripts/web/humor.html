@@ -61,6 +61,7 @@ section{padding:44px 0 6px}
 h2{font-size:clamp(28px,4vw,40px);margin:0 0 10px;line-height:1.15}
 .num{color:var(--nar);margin-right:.3em}
 .sub{color:var(--mute);margin:0 0 6px;font-size:17px}
+.esban{margin:0 0 22px;border-radius:18px;overflow:hidden;background:#000;border:1px solid var(--line)}.esban img{display:block;width:100%;height:clamp(220px,34vw,420px);object-fit:cover;object-position:center 22%}
 .preg{font-family:Marcellus,Georgia,serif;font-size:clamp(21px,2.6vw,27px);color:var(--oro);margin:14px 0 12px;max-width:30em}
 .intro{max-width:46em}
 /* puertas */
@@ -80,6 +81,7 @@ h2{font-size:clamp(28px,4vw,40px);margin:0 0 10px;line-height:1.15}
 /* estaciones */
 .estaciones{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px;margin:16px 0 0;padding:0;list-style:none}
 .est{position:relative;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px 18px;display:flex;flex-direction:column;gap:6px}
+.est{overflow:hidden}.estim{display:block;width:calc(100% + 36px);margin:-16px -18px 4px;height:auto;aspect-ratio:16/9;object-fit:cover;background:#000;border-bottom:1px solid var(--line)}.est.proxima .estim{opacity:.72}
 .est .n{font:400 40px/1 Marcellus,Georgia,serif;color:var(--nar)}
 .est h3{font-size:22px;margin:0;line-height:1.2}.est h3 a{color:#F6E2BC;text-decoration:none}.est h3 a:after{content:"";position:absolute;inset:0;border-radius:16px}
 .est h3 a:hover{text-decoration:underline}

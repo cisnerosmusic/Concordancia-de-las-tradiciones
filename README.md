@@ -2,7 +2,7 @@
 
 *Un estudio histórico de las semejanzas, diferencias y conexiones entre las tradiciones humanas*
 
-**Versión 5.0.0 · borrador en verificación · 25 de diciembre de 2026**
+**Versión 5.0.1 · borrador en verificación · 25 de diciembre de 2026**
 
 Consulta en línea: **https://concordancia.ernestocisneros.art**
 
@@ -22,7 +22,7 @@ A partir de la versión 1.0 el atlas se amplía por fases (plan en [docs/hoja-de
 
 ## Qué hay en el sitio
 
-Cifras contadas en los archivos de datos de la versión 5.0.0 (25 de diciembre de 2026).
+Cifras contadas en los archivos de datos de la versión 5.0.1 (25 de diciembre de 2026).
 
 **El núcleo del atlas (versiones 0.1 a 0.9)**
 
@@ -118,6 +118,7 @@ El detalle de cada versión está en [CHANGELOG.md](CHANGELOG.md); la hoja de ru
 
 ### Versiones, de la más reciente a la más antigua
 
+- 5.0.1: Las ilustraciones de la Fase V.
 - 5.0.0: Fase V: la curiosidad como puerta, con las estaciones de la risa y del chiste.
 - 4.0.52: Revisión de cierre de la Fase IV.
 - 4.0.51: Literatura: poder y resistencia, el lector, la ficción como laboratorio del pensamiento y un laboratorio literario.
@@ -402,4 +403,4 @@ El material de terceros conserva su licencia; no todo admite uso comercial. El d
 
 Las ilustraciones de cabecera (`img/secciones/`) las creó el autor con ChatGPT y son de dominio público.
 
-Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 5.0.0 (borrador), 2026. https://concordancia.ernestocisneros.art
+Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 5.0.1 (borrador), 2026. https://concordancia.ernestocisneros.art
