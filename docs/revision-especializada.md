@@ -19,7 +19,7 @@ No hace falta revisar el atlas entero. Una sola ficha, un solo capítulo o un so
 
 1. Escribe a <ernest@ernestocisneros.art> con la página, el problema y la fuente; o, si usas GitHub, abre un *issue* con la plantilla **«Revisión especializada»**: <https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones/issues/new/choose>.
 2. Indica qué revisaste, tu campo de especialidad y, para cada observación, la fuente que la respalda.
-3. Si prefieres no usar GitHub, pide a alguien que lo abra por ti con tu texto: lo que cuenta es la observación y su fuente.
+3. Si prefieres no usar GitHub, basta el correo: lo que cuenta es la observación y su fuente.
 
 ## Qué pasa con una revisión
 
