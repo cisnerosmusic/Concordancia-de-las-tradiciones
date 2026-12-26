@@ -54,6 +54,9 @@ Generado por `scripts/auditoria.py`; no se edita a mano.
 - poblaciones: hitos que no están en ninguna rama o forma: ninguno.
 - poblaciones: hitos sin vínculo (transmisión, paralelo o debate): 12 de 29.
 - poblaciones: zonas y épocas sin ningún hito (16): afr/Época moderna, afr/Siglos XX y XXI, oxp/Época moderna, oxp/Siglos XX y XXI, eur/Época moderna, eur/Siglos XX y XXI, asc/Época moderna, asc/Siglos XX y XXI, aso/Edad Media, aso/Época moderna, aso/Siglos XX y XXI, oce/Época moderna, oce/Siglos XX y XXI, ame/Edad Media, glo/Edad Media, glo/Época moderna
+- covid: hitos que no están en ninguna rama o forma: ninguno.
+- covid: hitos sin vínculo (transmisión, paralelo o debate): 11 de 30.
+- covid: zonas y épocas sin ningún hito (18): arn/Antigüedad, arn/Edad Media, arn/Época moderna, cor/Antigüedad, cor/Edad Media, cor/Época moderna, pan/Antigüedad, pan/Edad Media, pan/Época moderna, med/Antigüedad, med/Edad Media, med/Época moderna, vac/Antigüedad, vac/Edad Media, vac/Época moderna, soc/Antigüedad, soc/Edad Media, soc/Época moderna
 - medicina: hitos que no están en ninguna rama o forma: ninguno.
 - medicina: hitos sin vínculo (transmisión, paralelo o debate): 58 de 82.
 - medicina: zonas y épocas sin ningún hito (16): afr/Edad Media, mes/Edad Media, mes/Época moderna, mes/Siglos XX y XXI, gre/Edad Media, gre/Época moderna, gre/Siglos XX y XXI, isl/Antigüedad, isl/Época moderna, isl/Siglos XX y XXI, ind/Edad Media, chi/Edad Media, chi/Siglos XX y XXI, glo/Época moderna, oce/Edad Media, oce/Época moderna
@@ -85,6 +88,7 @@ Generado por `scripts/auditoria.py`; no se edita a mano.
 - quimica: fuentes repetidas con distinto id: ninguna.
 - estrellas: fuentes repetidas con distinto id: ninguna.
 - poblaciones: fuentes repetidas con distinto id: ninguna.
+- covid: fuentes repetidas con distinto id: ninguna.
 - medicina: fuentes repetidas con distinto id: ninguna.
 - Una misma fuente con id distinto en matemáticas y dinero: ninguna.
 

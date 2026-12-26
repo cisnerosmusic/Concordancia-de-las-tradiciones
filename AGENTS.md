@@ -4,7 +4,7 @@ Este archivo es para cualquier agente de IA (Claude, ChatGPT, Codex, Copilot, Cu
 
 ## Qué es el proyecto
 
-El **Atlas Comparado de las Culturas** (https://concordancia.ernestocisneros.art) es un proyecto de investigación de Ernesto Cisneros Cino: compara figuras, mitos, ideas y prácticas en las fuentes de las culturas del mundo, con la fecha, la autoría y el grado de certeza de cada una. Está en español. Desde la versión 5.1.0 es una edición de referencia con el alcance congelado (decisión del autor, 26 de diciembre de 2026): se corrige, no se amplía; no abras capítulos ni secciones nuevas sin que el autor lo pida. La única excepción decidida es el capítulo del pensamiento de los siglos XIX a XXI (`/pensamiento/contemporaneo/`, escuelas con `"s": 8` en `datos/pensamiento.json`). Sigue abierto a la colaboración de buena fe.
+El **Atlas Comparado de las Culturas** (https://concordancia.ernestocisneros.art) es un proyecto de investigación de Ernesto Cisneros Cino: compara figuras, mitos, ideas y prácticas en las fuentes de las culturas del mundo, con la fecha, la autoría y el grado de certeza de cada una. Está en español. Desde la versión 5.1.0 es una edición de referencia con el alcance congelado (decisión del autor, 26 de diciembre de 2026): se corrige, no se amplía; no abras capítulos ni secciones nuevas sin que el autor lo pida. Las excepciones decididas son el capítulo del pensamiento de los siglos XIX a XXI (`/pensamiento/contemporaneo/`, escuelas con `"s": 8` en `datos/pensamiento.json`) y el subcapítulo de La vida sobre la pandemia de covid-19 y el ARN mensajero (`/covid/`, `datos/covid.json`). Sigue abierto a la colaboración de buena fe.
 
 ## Reglas de contenido (no negociables)
 

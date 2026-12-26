@@ -5494,6 +5494,122 @@
     "wp-tagore"
    ],
    "tx": "La misma persona aparece en dos historias: en la de la música, por sus canciones y los himnos de la India y de Bangladés; en la de la literatura, por los poemas de Gitanjali que él mismo llevó al inglés y que le dieron el Nobel en 1913."
+  },
+  {
+   "id": "cvarn",
+   "t": "El ARN mensajero, de la medicina a la pandemia",
+   "tipo": "transmision",
+   "de": [
+    {
+     "k": "medicina",
+     "id": "arnm",
+     "n": "Las vacunas de ARN mensajero"
+    },
+    {
+     "k": "covid",
+     "id": "kar05",
+     "n": "Karikó y Weissman: el ARN que no despierta alarmas"
+    },
+    {
+     "k": "covid",
+     "id": "dise20",
+     "n": "Una vacuna diseñada en días"
+    }
+   ],
+   "fu": [
+    "cv-nobel2023"
+   ],
+   "tx": "La historia de la medicina del atlas resume en un hito las vacunas de ARN mensajero; el subcapítulo de la pandemia cuenta su camino completo, del hallazgo de Karikó y Weissman en 2005 a las vacunas diseñadas en enero de 2020."
+  },
+  {
+   "id": "cvvac",
+   "t": "De la viruela a la covid: dos siglos de vacunas",
+   "tipo": "transmision",
+   "de": [
+    {
+     "k": "medicina",
+     "id": "jenn",
+     "n": "Jenner y la primera vacuna"
+    },
+    {
+     "k": "medicina",
+     "id": "erra",
+     "n": "La viruela, erradicada"
+    },
+    {
+     "k": "covid",
+     "id": "kee20",
+     "n": "Margaret Keenan, la primera vacunada"
+    }
+   ],
+   "fu": [
+    "cv-who-viruela"
+   ],
+   "tx": "La idea de Jenner (enseñar al cuerpo a reconocer una enfermedad con algo inofensivo) sigue en el centro de las vacunas de ARN mensajero. La OMS recordó en mayo de 2020 la erradicación de la viruela como ejemplo de lo que la cooperación mundial puede lograr contra la covid."
+  },
+  {
+   "id": "cvcua",
+   "t": "La cuarentena, de Ragusa a 2020",
+   "tipo": "transmision",
+   "de": [
+    {
+     "k": "medicina",
+     "id": "quar",
+     "n": "Ragusa inventa la cuarentena"
+    },
+    {
+     "k": "covid",
+     "id": "esc20",
+     "n": "El mundo se encierra"
+    }
+   ],
+   "fu": [
+    "cv-wp-cuarentena"
+   ],
+   "tx": "El aislamiento de viajeros que Ragusa decretó contra la peste en 1377 dio nombre y forma a las cuarentenas modernas, que en 2020 se aplicaron a escala de países enteros."
+  },
+  {
+   "id": "cvadn",
+   "t": "Del ADN al mensajero",
+   "tipo": "transmision",
+   "de": [
+    {
+     "k": "ciencia",
+     "id": "adn",
+     "n": "La doble hélice del ADN"
+    },
+    {
+     "k": "covid",
+     "id": "arn61",
+     "n": "Se descubre el ARN mensajero"
+    }
+   ],
+   "fu": [
+    "cv-nobel2023b"
+   ],
+   "tx": "Tras la doble hélice de 1953 quedaba por saber cómo pasaba la información del ADN a las proteínas; el descubrimiento del ARN mensajero en 1961 completó ese camino."
+  },
+  {
+   "id": "cvmun",
+   "t": "La pandemia en el mundo contemporáneo",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "moderno",
+     "id": "covi",
+     "n": "La pandemia de COVID-19",
+     "a": 2020
+    },
+    {
+     "k": "covid",
+     "id": "ops20",
+     "n": "Emergencia internacional y pandemia"
+    }
+   ],
+   "fu": [
+    "cv-who-pandemia"
+   ],
+   "tx": "El mapa del mundo moderno del atlas marca la declaración de pandemia del 11 de marzo de 2020 en Ginebra; aquí se cuenta qué la precedió y qué vino después."
   }
  ],
  "fuentes": [
@@ -9277,6 +9393,53 @@
    "enlace": "https://en.wikipedia.org/wiki/Rabindra_Sangeet",
    "licencia": "CC BY-SA 4.0; se cita y se resume",
    "consulta": "2026-12-22"
+  },
+  {
+   "id": "cv-nobel2023",
+   "autoria": "Asamblea Nobel del Instituto Karolinska",
+   "titulo": "The Nobel Prize in Physiology or Medicine 2023: press release",
+   "anio": 2023,
+   "enlace": "https://www.nobelprize.org/prizes/medicine/2023/press-release/",
+   "licencia": "se cita y se resume",
+   "consulta": "2026-12-26"
+  },
+  {
+   "id": "cv-who-viruela",
+   "autoria": "Organización Mundial de la Salud",
+   "titulo": "Commemorating Smallpox Eradication: a legacy of hope, for COVID-19 and other diseases",
+   "anio": 2020,
+   "enlace": "https://www.who.int/news/item/08-05-2020-commemorating-smallpox-eradication-a-legacy-of-hope-for-covid-19-and-other-diseases",
+   "licencia": "se cita y se resume",
+   "consulta": "2026-12-26"
+  },
+  {
+   "id": "cv-wp-cuarentena",
+   "autoria": "Wikipedia (en)",
+   "titulo": "Quarantine",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Quarantine",
+   "licencia": "CC BY-SA 4.0: se resume",
+   "consulta": "2026-12-26"
+  },
+  {
+   "id": "cv-nobel2023b",
+   "autoria": "Comité Nobel de Fisiología o Medicina",
+   "titulo": "Scientific background: Discoveries concerning nucleoside base modifications that enabled the development of effective mRNA vaccines against COVID-19",
+   "anio": 2023,
+   "enlace": "https://www.nobelprize.org/uploads/2023/10/advanced-medicinprize2023-3.pdf",
+   "licencia": "se cita y se resume",
+   "consulta": "2026-12-26"
+  },
+  {
+   "id": "cv-who-pandemia",
+   "autoria": "Tedros Adhanom Ghebreyesus (Organización Mundial de la Salud)",
+   "titulo": "WHO Director-General’s opening remarks at the media briefing on COVID-19, 11 March 2020",
+   "anio": 2020,
+   "enlace": "https://www.who.int/news-room/speeches/item/who-director-general-s-opening-remarks-at-the-media-briefing-on-covid-19---11-march-2020",
+   "licencia": "se cita y se resume",
+   "consulta": "2026-12-26"
   }
  ]
 }

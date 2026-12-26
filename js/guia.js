@@ -10,7 +10,7 @@
     ['Lenguas', [['El mundo en lenguajes', '/atlas/#lenguas'], ['Catálogo de lenguas', '/lenguas/']]],
     ['Las artes', [['Historia de la música', '/artes/#musica'], ['Historia del arte', '/artes/#arte'], ['Historia de la arquitectura', '/artes/#arquitectura'], ['Historia de la literatura', '/artes/#literatura']]],
     ['Las ciencias', [['Matemáticas', '/atlas/#matematicas'], ['El dinero', '/atlas/#dinero'], ['Historia de las ciencias', '/ciencias/#ciencia'], ['Tecnología', '/ciencias/#tecnologia'], ['Computación', '/ciencias/#computacion'], ['Lenguajes de programación', '/ciencias/#programacion'], ['Inteligencia artificial', '/ciencias/#ia'], ['El clima y la Tierra', '/ciencias/#clima'], ['Química y elementos', '/ciencias/#quimica'], ['Las estrellas y el origen de los átomos', '/ciencias/#estrellas']]],
-    ['La vida', [['Historia de la medicina', '/vida/#medicina'], ['El cuerpo humano', '/vida/#cuerpo'], ['Las etapas de la vida', '/vida/#etapas'], ['Entender la salud', '/vida/#salud'], ['Los caminos de las poblaciones', '/vida/#poblaciones']]],
+    ['La vida', [['Historia de la medicina', '/vida/#medicina'], ['El cuerpo humano', '/vida/#cuerpo'], ['Las etapas de la vida', '/vida/#etapas'], ['Entender la salud', '/vida/#salud'], ['Los caminos de las poblaciones', '/vida/#poblaciones'], ['La pandemia y el ARN mensajero', '/vida/#covid']]],
     ['La curiosidad', [['El humor, el absurdo, el error y las paradojas', '/curiosidad/humor/']]],
     ['El proyecto', [['Inicio', '/'], ['La sala del atlas', '/atlas/'], ['Para docentes', '/profesores/'], ['Buscar', '/buscar/'], ['Acerca del atlas', '/acerca/'], ['Hoja de ruta', '/atlas/#hoja']]]
   ];

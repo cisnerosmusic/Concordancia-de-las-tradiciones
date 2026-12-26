@@ -1,0 +1,1217 @@
+{
+ "nota": "La pandemia de covid-19 y la historia del ARN mensajero, subcapítulo de La vida: hitos por líneas (el ARN mensajero, los coronavirus anteriores, la pandemia, el diagnóstico y los tratamientos, las vacunas, la sociedad y los debates), con fecha, grado de certeza y fuentes; vínculos y debates; campos; protagonistas; y tres fichas: cómo funciona una vacuna de ARN mensajero, cómo se cuentan los muertos y qué se sabe del origen del virus. Los temas discutidos se presentan con el estado del debate.",
+ "zonas": [
+  {
+   "id": "arn",
+   "n": "La historia del ARN mensajero",
+   "color": "#C9A227"
+  },
+  {
+   "id": "cor",
+   "n": "Los coronavirus antes de 2019",
+   "color": "#8FA38F"
+  },
+  {
+   "id": "pan",
+   "n": "La pandemia",
+   "color": "#D9733A"
+  },
+  {
+   "id": "med",
+   "n": "La ciencia frente al virus",
+   "color": "#6FA3C9"
+  },
+  {
+   "id": "vac",
+   "n": "Las vacunas",
+   "color": "#B08FD9"
+  },
+  {
+   "id": "soc",
+   "n": "Sociedad, desigualdad y debates",
+   "color": "#C98F8F"
+  }
+ ],
+ "hitos": [
+  {
+   "id": "arn61",
+   "t": "Se descubre el ARN mensajero",
+   "z": "arn",
+   "a": 1961,
+   "c": "h",
+   "tx": "En 1961 dos equipos publicaron a la vez en Nature la prueba de que existe una molécula de vida corta que copia la información de un gen y la lleva hasta los ribosomas, las máquinas de la célula que fabrican las proteínas. Ese mensajero cierra el camino que va del ADN a las proteínas. Sesenta años después, la misma molécula se convirtió en una vacuna.",
+   "fu": [
+    "dolgin2021",
+    "nobel2023b"
+   ]
+  },
+  {
+   "id": "arn78",
+   "t": "El ARN mensajero viaja dentro de burbujas de grasa",
+   "z": "arn",
+   "a": 1978,
+   "c": "h",
+   "tx": "A finales de los años setenta se consiguió encerrar ARN mensajero dentro de liposomas, pequeñas burbujas de lípidos, e introducirlo en células de mamífero, que lo leyeron y fabricaron la proteína. Era la primera prueba de que un mensaje fabricado fuera de la célula podía entregarse dentro de ella.",
+   "fu": [
+    "dolgin2021"
+   ]
+  },
+  {
+   "id": "arn90",
+   "t": "ARN inyectado en un músculo fabrica proteína",
+   "z": "arn",
+   "a": 1990,
+   "c": "h",
+   "tx": "En 1990 un equipo de la Universidad de Wisconsin y de la empresa Vical, con Philip Felgner, inyectó ARN mensajero desnudo en el músculo de ratones y comprobó que las células fabricaban la proteína que codificaba. Abrió la idea de usar el ARN como medicamento o como vacuna. El reparto del mérito entre los participantes se discute.",
+   "fu": [
+    "nobel2023b",
+    "dolgin2021"
+   ]
+  },
+  {
+   "id": "arn93",
+   "t": "Primera vacuna de ARN en ratones",
+   "z": "arn",
+   "a": 1993,
+   "c": "h",
+   "tx": "En 1993 un equipo francés, con Frédéric Martinon, encerró en liposomas un ARN mensajero con la receta de una proteína del virus de la gripe y lo inyectó en ratones: los animales desarrollaron células defensivas contra el virus. Era la primera vacuna de ARN mensajero en un animal, aunque faltaban décadas para que fuera práctica.",
+   "fu": [
+    "nobel2023b",
+    "dolgin2021"
+   ]
+  },
+  {
+   "id": "kar05",
+   "t": "Karikó y Weissman: el ARN que no despierta alarmas",
+   "z": "arn",
+   "a": 2005,
+   "c": "h",
+   "tx": "El ARN fabricado en el laboratorio provocaba una inflamación que lo hacía inútil como medicamento. La bioquímica húngara Katalin Karikó y el inmunólogo estadounidense Drew Weissman, en la Universidad de Pensilvania, descubrieron por qué: las células reconocen como extraño el ARN sin las pequeñas modificaciones químicas que lleva el propio. Al cambiar la uridina por pseudouridina, el ARN dejaba de despertar la alarma y producía mucha más proteína. Lo publicaron en 2005, quince años antes de la pandemia. Durante años casi nadie les prestó atención.",
+   "fu": [
+    "nobel2023",
+    "nobel2023b"
+   ]
+  },
+  {
+   "id": "spk17",
+   "t": "La espícula, fijada en su forma previa",
+   "z": "arn",
+   "a": 2017,
+   "c": "h",
+   "tx": "La proteína espícula de los coronavirus cambia de forma al entrar en la célula; las defensas que aprenden su forma posterior sirven de poco. Estudiando el virus del MERS, Barney Graham, Kizzmekia Corbett y Jason McLellan, entre otros, diseñaron en 2017 dos cambios mínimos (dos prolinas) que la dejan fija en su forma previa a la fusión. Ese diseño, llamado 2P, está en las vacunas de Moderna, Pfizer-BioNTech, Novavax y Johnson & Johnson.",
+   "fu": [
+    "pallesen2017",
+    "natgeo-espicula",
+    "utaustin2020"
+   ]
+  },
+  {
+   "id": "lnp18",
+   "t": "Primer fármaco de ARN en nanopartículas lipídicas",
+   "z": "arn",
+   "a": 2018,
+   "c": "h",
+   "tx": "En agosto de 2018 la agencia del medicamento de Estados Unidos aprobó el patisirán (Onpattro), el primer fármaco de una nueva clase basada en ARN pequeño de interferencia. Llega al hígado envuelto en nanopartículas lipídicas, la misma clase de envoltorio que dos años después protegió el ARN mensajero de las vacunas contra la covid.",
+   "fu": [
+    "onpattro2018"
+   ]
+  },
+  {
+   "id": "nob23",
+   "t": "El Nobel para Karikó y Weissman",
+   "z": "arn",
+   "a": 2023,
+   "c": "h",
+   "tx": "El 2 de octubre de 2023, el Instituto Karolinska concedió el Nobel de Fisiología o Medicina a Katalin Karikó y Drew Weissman por las modificaciones de nucleósidos que hicieron posibles las vacunas de ARN mensajero. Es apenas el segundo Nobel concedido por una vacuna: el primero fue para Max Theiler, en 1951, por la de la fiebre amarilla.",
+   "fu": [
+    "nobel2023"
+   ]
+  },
+  {
+   "id": "b814",
+   "t": "El primer coronavirus humano",
+   "z": "cor",
+   "a": 1965,
+   "c": "h",
+   "tx": "En la Unidad del Resfriado Común de Salisbury, en Inglaterra, David Tyrrell y Malcolm Bynoe aislaron en 1965 un virus de un niño resfriado, la muestra B814, que no se parecía a ninguno conocido: el primer coronavirus humano identificado. Los coronavirus causan todavía una parte de los resfriados comunes.",
+   "fu": [
+    "wp-tyrrell",
+    "natgeo-almeida"
+   ]
+  },
+  {
+   "id": "alme",
+   "t": "June Almeida ve la corona",
+   "z": "cor",
+   "a": 1966,
+   "c": "d",
+   "tx": "June Almeida, una escocesa hija de un conductor de autobús que no pudo ir a la universidad y aprendió microscopía electrónica como técnica de laboratorio, fotografió la muestra B814 y reconoció virus iguales que había visto en pollos y ratones. Con Tyrrell propuso en 1968 el nombre de coronavirus, por la corona de espículas que los rodea. Las fuentes fechan su primera imagen en 1964 o en 1966.",
+   "fu": [
+    "natgeo-almeida",
+    "wp-almeida",
+    "wp-tyrrell"
+   ]
+  },
+  {
+   "id": "sars03",
+   "t": "El SARS, un aviso",
+   "z": "cor",
+   "a": 2002,
+   "c": "h",
+   "tx": "En noviembre de 2002 apareció en Cantón (Guangdong, China) una neumonía nueva causada por un coronavirus llegado de los murciélagos a través de las civetas. El médico italiano Carlo Urbani, de la OMS, la describió como enfermedad nueva en Hanói en febrero de 2003 y murió contagiado un mes después. Hubo 8.098 casos y 774 muertes en unos treinta países antes de que se contuviera en julio de 2003.",
+   "fu": [
+    "sars-cnn"
+   ],
+   "b": 2003
+  },
+  {
+   "id": "mers12",
+   "t": "El MERS",
+   "z": "cor",
+   "a": 2012,
+   "c": "h",
+   "tx": "En 2012 el médico egipcio Ali Mohamed Zaki identificó en Yeda (Arabia Saudí) otro coronavirus nuevo en un paciente muerto de neumonía. El síndrome respiratorio de Oriente Medio pasa de los camellos a las personas y mata a cerca de un tercio de los diagnosticados, aunque se contagia poco entre humanos. Su estudio preparó a los laboratorios para el siguiente coronavirus.",
+   "fu": [
+    "wp-mers"
+   ]
+  },
+  {
+   "id": "sir27",
+   "t": "Las matemáticas de una epidemia",
+   "z": "med",
+   "a": 1927,
+   "c": "h",
+   "tx": "En 1927 el bioquímico William Kermack y el médico Anderson McKendrick, en Edimburgo, publicaron un modelo que reparte la población en susceptibles, infectados y recuperados y calcula cómo pasa la gente de un grupo a otro. De esas ecuaciones viene la idea de un umbral: una epidemia crece solo mientras cada infectado contagia, de media, a más de una persona. Los descendientes de aquel modelo guiaron en 2020 muchas decisiones sobre confinamientos y vacunas.",
+   "fu": [
+    "kermack1927"
+   ]
+  },
+  {
+   "id": "wuh19",
+   "t": "Neumonías desconocidas en Wuhan",
+   "z": "pan",
+   "a": 2019,
+   "c": "h",
+   "tx": "En diciembre de 2019 los hospitales de Wuhan (China) atendían casos de una neumonía de causa desconocida, muchos relacionados con el mercado de mariscos de Huanan. El 31 de diciembre la comisión de salud de la ciudad publicó el primer aviso y la noticia llegó a la OMS; el mercado se cerró el 1 de enero. Desde entonces se discute cuántos casos tempranos no tenían relación con el mercado.",
+   "fu": [
+    "wp-ene2020",
+    "zhang2020"
+   ]
+  },
+  {
+   "id": "gen20",
+   "t": "La secuencia del virus, compartida en internet",
+   "z": "pan",
+   "a": 2020,
+   "c": "h",
+   "tx": "Del SARS de 2003 se tardaron meses en conocer el genoma; del nuevo virus, días. El 10 y el 11 de enero de 2020 se publicaron las primeras secuencias completas: las del Centro chino de control de enfermedades en la base GISAID y la del equipo de Zhang Yongzhen, de la Universidad de Fudan, que Edward Holmes difundió en el foro abierto virological.org. Cuál llegó primero se ha discutido. Con esa secuencia, laboratorios de todo el mundo empezaron a diseñar pruebas y vacunas.",
+   "fu": [
+    "burki2023",
+    "zhang2020"
+   ]
+  },
+  {
+   "id": "ops20",
+   "t": "Emergencia internacional y pandemia",
+   "z": "pan",
+   "a": 2020,
+   "c": "h",
+   "tx": "El 30 de enero de 2020 la OMS declaró una emergencia de salud pública de importancia internacional, su máxima alerta. El 11 de febrero el virus recibió su nombre, SARS-CoV-2; la enfermedad, el suyo: covid-19. El 11 de marzo, con más de 118.000 casos en 114 países, el director general de la OMS anunció que podía caracterizarse como una pandemia.",
+   "fu": [
+    "iss2020",
+    "who-pandemia"
+   ],
+   "moderno": [
+    "covi"
+   ]
+  },
+  {
+   "id": "esc20",
+   "t": "El mundo se encierra",
+   "z": "pan",
+   "a": 2020,
+   "c": "h",
+   "tx": "En la primavera de 2020 la mayoría de los países cerraron escuelas, comercios y fronteras para frenar los contagios. En abril, el cierre de las escuelas afectaba a más del 91 % de los estudiantes del mundo, unos 1.600 millones de niños y jóvenes; millones de ellos no tenían ordenador ni conexión para estudiar desde casa. El balance entre lo que evitaron los confinamientos y lo que costaron sigue en estudio.",
+   "fu": [
+    "unicef-escuelas"
+   ]
+  },
+  {
+   "id": "omi21",
+   "t": "Las variantes: de Alfa a Ómicron",
+   "z": "pan",
+   "a": 2021,
+   "c": "h",
+   "tx": "El virus siguió cambiando. Tras las variantes Alfa, Beta, Gamma y Delta, los equipos de vigilancia genómica de Sudáfrica y Botsuana detectaron en noviembre de 2021 una muy distinta, que la OMS llamó Ómicron el 26 de noviembre. Se contagiaba mucho más que Delta y en cuatro semanas la había sustituido en casi todo el mundo. La rapidez con que estos países compartieron sus datos fue ejemplar; la respuesta de muchos gobiernos fue cerrarles las fronteras.",
+   "fu": [
+    "who-omicron",
+    "viana2022"
+   ]
+  },
+  {
+   "id": "exc22",
+   "t": "Casi 15 millones de muertes de más",
+   "z": "pan",
+   "a": 2022,
+   "c": "h",
+   "tx": "En mayo de 2022 la OMS estimó que en 2020 y 2021 murieron por la pandemia, directa o indirectamente, unos 14,9 millones de personas más de las esperables (entre 13,3 y 16,6 millones): casi tres veces los 5,4 millones de muertes por covid comunicadas por los gobiernos. El 81 % de ese exceso se concentró en los países de ingresos medios. Algunos gobiernos, como el de la India, rechazaron las estimaciones para su país.",
+   "fu": [
+    "who-exceso",
+    "bmj-exceso"
+   ]
+  },
+  {
+   "id": "fin23",
+   "t": "Fin de la emergencia internacional",
+   "z": "pan",
+   "a": 2023,
+   "c": "h",
+   "tx": "El 5 de mayo de 2023, tres años y tres meses después de declararla, la OMS dio por terminada la emergencia internacional: la inmunidad por vacunas e infecciones había reducido mucho las muertes. Se habían comunicado unos 765 millones de casos y casi 7 millones de muertes. La OMS insistió en que la covid seguía siendo una amenaza.",
+   "fu": [
+    "who-fin"
+   ]
+  },
+  {
+   "id": "pcr20",
+   "t": "Pruebas a los pocos días",
+   "z": "med",
+   "a": 2020,
+   "c": "h",
+   "tx": "Con la secuencia publicada en enero de 2020, laboratorios de Alemania y de otros países diseñaron en pocos días pruebas de PCR que buscan trozos del ARN del virus. Más tarde llegaron las pruebas rápidas de antígenos, que cualquiera podía hacerse en casa. Diagnosticar a millones de personas fue tan nuevo como vacunarlas.",
+   "fu": [
+    "zhang2020"
+   ]
+  },
+  {
+   "id": "dexa20",
+   "t": "La dexametasona, primer fármaco que salva vidas",
+   "z": "med",
+   "a": 2020,
+   "c": "h",
+   "tx": "El ensayo RECOVERY, organizado en Reino Unido en marzo de 2020 en cientos de hospitales, comparó a la vez varios tratamientos. El 16 de junio anunció que la dexametasona, un corticoide barato y antiguo, reducía las muertes en un tercio entre los pacientes con respirador y en una quinta parte entre los que necesitaban oxígeno. Descartó también fármacos muy promocionados, como la hidroxicloroquina. Wellcome estima que la dexametasona salvó alrededor de un millón de vidas.",
+   "fu": [
+    "ox-dexa",
+    "wellcome-recovery"
+   ]
+  },
+  {
+   "id": "aire20",
+   "t": "El virus viaja por el aire",
+   "z": "med",
+   "a": 2020,
+   "c": "d",
+   "tx": "Al principio la OMS sostuvo que el virus se contagiaba sobre todo por gotas grandes que caen enseguida al suelo. En julio de 2020, 239 científicos de 32 países, encabezados por Lidia Morawska y Donald Milton, publicaron una carta que pedía reconocer el contagio por aerosoles, gotitas que flotan y se acumulan en interiores mal ventilados. La OMS lo fue admitiendo poco a poco. El debate cambió la importancia que se da a la ventilación.",
+   "fu": [
+    "hsph-aerosol",
+    "aj-aerosol"
+   ]
+  },
+  {
+   "id": "dise20",
+   "t": "Una vacuna diseñada en días",
+   "z": "vac",
+   "a": 2020,
+   "c": "h",
+   "tx": "Con la secuencia de enero de 2020 y el diseño 2P de la espícula, los equipos de los Institutos Nacionales de Salud de Estados Unidos con Moderna, como los de BioNTech con Pfizer, escribieron en pocos días la receta de sus vacunas de ARN mensajero. Lo que había tardado décadas en prepararse se aplicó en meses: en noviembre de 2020 anunciaron una protección cercana al 95 % y en diciembre las primeras autorizaciones.",
+   "fu": [
+    "utaustin2020",
+    "nobel2023"
+   ]
+  },
+  {
+   "id": "kee20",
+   "t": "Margaret Keenan, la primera vacunada",
+   "z": "vac",
+   "a": 2020,
+   "c": "h",
+   "tx": "El 2 de diciembre de 2020 Reino Unido fue el primer país en autorizar la vacuna de Pfizer y BioNTech. El 8 de diciembre, a las seis y media de la mañana, Margaret Keenan, de 90 años, la recibió en el hospital universitario de Coventry: la primera persona del mundo vacunada fuera de los ensayos. La segunda fue un hombre de 81 años llamado William Shakespeare.",
+   "fu": [
+    "lepage2020"
+   ]
+  },
+  {
+   "id": "plat20",
+   "t": "Muchas vacunas, muchas técnicas",
+   "z": "vac",
+   "a": 2020,
+   "c": "h",
+   "tx": "Además de las de ARN mensajero, el mundo usó vacunas de casi todas las técnicas: de virus inactivado, como CoronaVac (Sinovac) y la de Sinopharm en China o Covaxin en la India; de adenovirus, como la de Oxford y AstraZeneca o Sputnik V en Rusia, registrada en agosto de 2020; de proteína, como la de Novavax. En Cuba se desarrollaron Abdala y Soberana 02, también de proteína. Decenas de vacunas recibieron autorización en al menos un país.",
+   "fu": [
+    "wp-vacunas",
+    "wp-soberana"
+   ]
+  },
+  {
+   "id": "sal21",
+   "t": "Las vacunas salvan millones de vidas",
+   "z": "vac",
+   "a": 2021,
+   "c": "d",
+   "tx": "Un modelo matemático publicado en The Lancet Infectious Diseases estimó que en su primer año, del 8 de diciembre de 2020 al 8 de diciembre de 2021, las vacunas evitaron 14,4 millones de muertes por covid en 185 países; 19,8 millones si se cuenta el exceso de mortalidad. Son estimaciones de un modelo, con sus márgenes de error. El mismo estudio calculó cuántas vidas más se habrían salvado con un reparto más justo.",
+   "fu": [
+    "watson2022"
+   ]
+  },
+  {
+   "id": "ineq21",
+   "t": "La desigualdad de las vacunas",
+   "z": "soc",
+   "a": 2021,
+   "c": "h",
+   "tx": "Para que los países pobres también tuvieran vacunas se creó en 2020 el mecanismo COVAX. Los países ricos compraron primero y en mayo de 2022 solo el 16 % de la población de los países de ingresos bajos había recibido una dosis, frente al 80 % en los de ingresos altos. Para entonces, COVAX había enviado más de 1.300 millones de dosis a 87 países.",
+   "fu": [
+    "covax2022",
+    "unicef-covax",
+    "watson2022"
+   ],
+   "b": 2022
+  },
+  {
+   "id": "li20",
+   "t": "Li Wenliang, el médico que avisó",
+   "z": "soc",
+   "a": 2020,
+   "c": "h",
+   "tx": "El 30 de diciembre de 2019 el oftalmólogo Li Wenliang, del hospital central de Wuhan, avisó a sus compañeros de un grupo de chat de que había casos parecidos al SARS. La policía lo obligó a firmar que había difundido rumores. Se contagió atendiendo pacientes y murió el 7 de febrero de 2020, a los 33 años. En marzo, una investigación oficial lo exoneró y la policía pidió disculpas a su familia.",
+   "fu": [
+    "wp-li"
+   ]
+  },
+  {
+   "id": "ori21",
+   "t": "¿De dónde salió el virus?",
+   "z": "soc",
+   "a": 2020,
+   "c": "d",
+   "tx": "Hay dos hipótesis principales: que el virus pasó de los animales a las personas, quizá en el mercado de Wuhan, como el SARS en 2002, o que escapó de un laboratorio de la ciudad que estudiaba coronavirus de murciélago. En junio de 2025 el grupo científico de la OMS que investiga el origen concluyó que el peso de las pruebas disponibles favorece el salto desde animales, pero que no pudo evaluar la hipótesis del laboratorio porque no recibió la información que pidió a China. El director general de la OMS dijo que ambas hipótesis siguen sobre la mesa; algunos gobiernos, como el de Estados Unidos, defienden la del laboratorio.",
+   "fu": [
+    "who-sago",
+    "who-sago-dg",
+    "rte-sago"
+   ],
+   "b": 2025
+  }
+ ],
+ "vinculos": [
+  {
+   "id": "v-espicula",
+   "t": "De SARS y MERS a la vacuna",
+   "tipo": "transmision",
+   "h": [
+    "sars03",
+    "mers12",
+    "spk17",
+    "dise20"
+   ],
+   "fu": [
+    "natgeo-espicula",
+    "utaustin2020"
+   ],
+   "tx": "Las vacunas de 2020 llegaron tan rápido porque se apoyaron en lo aprendido con los coronavirus anteriores: el diseño que fija la espícula se ideó estudiando el MERS y se probó con el SARS."
+  },
+  {
+   "id": "v-sesenta",
+   "t": "Sesenta años de ARN mensajero",
+   "tipo": "transmision",
+   "h": [
+    "arn61",
+    "arn78",
+    "arn90",
+    "arn93",
+    "kar05",
+    "lnp18",
+    "dise20",
+    "nob23"
+   ],
+   "fu": [
+    "dolgin2021",
+    "nobel2023b"
+   ],
+   "tx": "La vacuna que se diseñó en días se apoyaba en sesenta años de investigación básica, muchas veces poco financiada: el descubrimiento del mensajero, su envoltorio de lípidos, las primeras pruebas en animales y el ARN modificado."
+  },
+  {
+   "id": "v-secuencia",
+   "t": "De la secuencia a las pruebas y las vacunas",
+   "tipo": "transmision",
+   "h": [
+    "gen20",
+    "pcr20",
+    "dise20"
+   ],
+   "fu": [
+    "zhang2020",
+    "utaustin2020"
+   ],
+   "tx": "Una sola secuencia publicada en internet sirvió a la vez para diseñar las pruebas de diagnóstico y las vacunas."
+  },
+  {
+   "id": "v-genomas",
+   "t": "Meses en 2003, días en 2020",
+   "tipo": "paralelo",
+   "h": [
+    "sars03",
+    "gen20"
+   ],
+   "fu": [
+    "zhang2020"
+   ],
+   "tx": "Con el SARS se tardaron meses en conocer el genoma del virus; con el SARS-CoV-2 bastaron días, gracias a las nuevas técnicas de secuenciación."
+  },
+  {
+   "id": "v-muertes",
+   "t": "Cuántos murieron",
+   "tipo": "debate",
+   "h": [
+    "exc22",
+    "fin23"
+   ],
+   "fu": [
+    "who-exceso",
+    "bmj-exceso"
+   ],
+   "tx": "Las muertes comunicadas (unos 7 millones hasta 2023) y el exceso de mortalidad estimado (14,9 millones solo en 2020 y 2021) miden cosas distintas; algunos países discuten las estimaciones para su territorio."
+  },
+  {
+   "id": "v-origen",
+   "t": "El origen del virus",
+   "tipo": "debate",
+   "h": [
+    "wuh19",
+    "ori21"
+   ],
+   "fu": [
+    "who-sago",
+    "who-sago-dg"
+   ],
+   "tx": "El salto desde animales y el escape de un laboratorio siguen siendo las dos hipótesis; la información que permitiría decidir no está disponible."
+  },
+  {
+   "id": "v-aire",
+   "t": "Gotas o aerosoles",
+   "tipo": "debate",
+   "h": [
+    "ops20",
+    "aire20"
+   ],
+   "fu": [
+    "hsph-aerosol",
+    "aj-aerosol"
+   ],
+   "tx": "Durante meses se discutió cómo se contagiaba el virus; la respuesta cambió las recomendaciones sobre la ventilación de los interiores."
+  }
+ ],
+ "ramas": [
+  {
+   "id": "r-molecular",
+   "n": "Biología molecular del ARN",
+   "de": null,
+   "facil": "Cómo se descubrió el mensajero de la célula y cómo se aprendió a usarlo como medicamento.",
+   "tx": "Del descubrimiento del ARN mensajero a los envoltorios de lípidos, el ARN modificado y el diseño de proteínas a medida.",
+   "h": [
+    "arn61",
+    "arn78",
+    "arn90",
+    "arn93",
+    "kar05",
+    "spk17",
+    "lnp18",
+    "nob23"
+   ],
+   "fu": [
+    "dolgin2021",
+    "nobel2023b"
+   ],
+   "sub": [
+    "ARN mensajero",
+    "nanopartículas lipídicas",
+    "diseño de proteínas"
+   ]
+  },
+  {
+   "id": "r-virologia",
+   "n": "Virología de los coronavirus",
+   "de": null,
+   "facil": "De un virus del resfriado a tres coronavirus graves en veinte años.",
+   "tx": "El descubrimiento de los coronavirus humanos, el SARS, el MERS y el SARS-CoV-2, con su secuencia y sus variantes.",
+   "h": [
+    "b814",
+    "alme",
+    "sars03",
+    "mers12",
+    "gen20",
+    "omi21"
+   ],
+   "fu": [
+    "natgeo-almeida",
+    "zhang2020"
+   ],
+   "sub": [
+    "microscopía electrónica",
+    "genómica",
+    "vigilancia de variantes"
+   ]
+  },
+  {
+   "id": "r-salud",
+   "n": "Epidemiología y salud pública",
+   "de": null,
+   "facil": "Cómo se detecta, se cuenta y se frena una epidemia.",
+   "tx": "Las alertas, la declaración de pandemia, los confinamientos, el recuento de las muertes y el fin de la emergencia.",
+   "h": [
+    "sir27",
+    "wuh19",
+    "ops20",
+    "esc20",
+    "exc22",
+    "fin23",
+    "aire20"
+   ],
+   "fu": [
+    "who-pandemia",
+    "who-exceso"
+   ],
+   "sub": [
+    "vigilancia",
+    "medidas no farmacológicas",
+    "exceso de mortalidad"
+   ]
+  },
+  {
+   "id": "r-clinica",
+   "n": "Medicina clínica y ensayos",
+   "de": null,
+   "facil": "Cómo se aprendió qué funcionaba para tratar a los enfermos.",
+   "tx": "Las pruebas diagnósticas y los grandes ensayos que separaron los tratamientos útiles de los inútiles.",
+   "h": [
+    "pcr20",
+    "dexa20"
+   ],
+   "fu": [
+    "ox-dexa"
+   ],
+   "sub": [
+    "diagnóstico",
+    "ensayos de plataforma"
+   ]
+  },
+  {
+   "id": "r-vacunas",
+   "n": "Vacunología",
+   "de": null,
+   "facil": "Cómo se diseñaron, probaron y repartieron las vacunas.",
+   "tx": "Las vacunas de ARN mensajero y las demás técnicas, su efecto y su reparto desigual.",
+   "h": [
+    "dise20",
+    "kee20",
+    "plat20",
+    "sal21",
+    "ineq21"
+   ],
+   "fu": [
+    "watson2022",
+    "wp-vacunas"
+   ],
+   "sub": [
+    "plataformas de vacunas",
+    "modelos de impacto",
+    "equidad"
+   ]
+  },
+  {
+   "id": "r-sociedad",
+   "n": "Ética, verdad y sociedad",
+   "de": null,
+   "facil": "Lo que la pandemia mostró sobre la información, la libertad y la desigualdad.",
+   "tx": "Quién avisó y fue silenciado, cómo se repartieron los recursos y qué se sabe del origen del virus.",
+   "h": [
+    "li20",
+    "ineq21",
+    "ori21",
+    "esc20"
+   ],
+   "fu": [
+    "wp-li",
+    "who-sago"
+   ],
+   "sub": [
+    "libertad de información",
+    "equidad",
+    "investigación del origen"
+   ]
+  }
+ ],
+ "personas": [
+  {
+   "id": "kariko",
+   "n": "Katalin Karikó",
+   "cuando": "nacida en 1955",
+   "z": "arn",
+   "tx": "Bioquímica húngara; con Drew Weissman descubrió el ARN modificado que hizo posibles las vacunas. Nobel en 2023. Tiene un retrato propio en La vida.",
+   "h": [
+    "kar05",
+    "nob23"
+   ],
+   "fu": [
+    "nobel2023"
+   ]
+  },
+  {
+   "id": "weissman",
+   "n": "Drew Weissman",
+   "cuando": "nacido en 1959",
+   "z": "arn",
+   "tx": "Inmunólogo estadounidense, de la Universidad de Pensilvania; compañero de Karikó en el hallazgo de 2005. Nobel en 2023.",
+   "h": [
+    "kar05",
+    "nob23"
+   ],
+   "fu": [
+    "nobel2023"
+   ]
+  },
+  {
+   "id": "corbett",
+   "n": "Kizzmekia Corbett",
+   "cuando": "nacida en 1986",
+   "z": "arn",
+   "tx": "Inmunóloga estadounidense; en el laboratorio de Barney Graham trabajó en el diseño de la espícula estabilizada y en la vacuna de los Institutos Nacionales de Salud con Moderna.",
+   "h": [
+    "spk17",
+    "dise20"
+   ],
+   "fu": [
+    "natgeo-espicula",
+    "utaustin2020"
+   ]
+  },
+  {
+   "id": "almeida",
+   "n": "June Almeida",
+   "cuando": "1930–2007",
+   "z": "cor",
+   "tx": "Viróloga escocesa sin título universitario, pionera de la microscopía electrónica; fotografió el primer coronavirus humano y le dio nombre con Tyrrell.",
+   "h": [
+    "alme",
+    "b814"
+   ],
+   "fu": [
+    "natgeo-almeida",
+    "wp-almeida"
+   ]
+  },
+  {
+   "id": "urbani",
+   "n": "Carlo Urbani",
+   "cuando": "1956–2003",
+   "z": "cor",
+   "tx": "Médico italiano de la OMS; describió el SARS como enfermedad nueva en Hanói y murió contagiado.",
+   "h": [
+    "sars03"
+   ],
+   "fu": [
+    "sars-cnn"
+   ]
+  },
+  {
+   "id": "zaki",
+   "n": "Ali Mohamed Zaki",
+   "cuando": "en activo en 2012",
+   "z": "cor",
+   "tx": "Médico y virólogo egipcio; identificó el coronavirus del MERS en Arabia Saudí.",
+   "h": [
+    "mers12"
+   ],
+   "fu": [
+    "wp-mers"
+   ]
+  },
+  {
+   "id": "li",
+   "n": "Li Wenliang",
+   "cuando": "1986–2020",
+   "z": "soc",
+   "tx": "Oftalmólogo de Wuhan; avisó del brote, fue amonestado por la policía y murió de covid.",
+   "h": [
+    "li20",
+    "wuh19"
+   ],
+   "fu": [
+    "wp-li"
+   ]
+  },
+  {
+   "id": "zhang",
+   "n": "Zhang Yongzhen",
+   "cuando": "en activo",
+   "z": "pan",
+   "tx": "Virólogo de la Universidad de Fudan (Shanghái); su equipo publicó en abierto una de las primeras secuencias del virus.",
+   "h": [
+    "gen20"
+   ],
+   "fu": [
+    "burki2023",
+    "zhang2020"
+   ]
+  },
+  {
+   "id": "oliveira",
+   "n": "Tulio de Oliveira",
+   "cuando": "en activo",
+   "z": "pan",
+   "tx": "Bioinformático brasileño que trabaja en Sudáfrica; dirige redes de vigilancia genómica que detectaron las variantes Beta y Ómicron.",
+   "h": [
+    "omi21"
+   ],
+   "fu": [
+    "viana2022"
+   ]
+  },
+  {
+   "id": "morawska",
+   "n": "Lidia Morawska",
+   "cuando": "en activo",
+   "z": "med",
+   "tx": "Física de aerosoles polaca y australiana; encabezó la carta que pidió reconocer el contagio por el aire.",
+   "h": [
+    "aire20"
+   ],
+   "fu": [
+    "hsph-aerosol",
+    "aj-aerosol"
+   ]
+  }
+ ],
+ "fuentes": [
+  {
+   "id": "kermack1927",
+   "autoria": "William O. Kermack y Anderson G. McKendrick",
+   "titulo": "A contribution to the mathematical theory of epidemics. Proceedings of the Royal Society A 115, 700–721",
+   "anio": 1927,
+   "enlace": "https://doi.org/10.1098/rspa.1927.0118",
+   "licencia": "se cita y se resume",
+   "consulta": "2026-12-26"
+  },
+  {
+   "id": "dolgin2021",
+   "autoria": "Elie Dolgin",
+   "titulo": "The tangled history of mRNA vaccines. Nature 597, 318–324",
+   "anio": 2021,
+   "enlace": "https://www.nature.com/articles/d41586-021-02483-w",
+   "licencia": "se cita y se resume",
+   "consulta": "2026-12-26"
+  },
+  {
+   "id": "nobel2023",
+   "autoria": "Asamblea Nobel del Instituto Karolinska",
+   "titulo": "The Nobel Prize in Physiology or Medicine 2023: press release",
+   "anio": 2023,
+   "enlace": "https://www.nobelprize.org/prizes/medicine/2023/press-release/",
+   "licencia": "se cita y se resume",
+   "consulta": "2026-12-26"
+  },
+  {
+   "id": "nobel2023b",
+   "autoria": "Comité Nobel de Fisiología o Medicina",
+   "titulo": "Scientific background: Discoveries concerning nucleoside base modifications that enabled the development of effective mRNA vaccines against COVID-19",
+   "anio": 2023,
+   "enlace": "https://www.nobelprize.org/uploads/2023/10/advanced-medicinprize2023-3.pdf",
+   "licencia": "se cita y se resume",
+   "consulta": "2026-12-26"
+  },
+  {
+   "id": "onpattro2018",
+   "autoria": "Food and Drug Administration de Estados Unidos (en Drug Discovery Trends)",
+   "titulo": "FDA Approves Onpattro, First-Of-Its Kind Targeted RNA-Based Therapy",
+   "anio": 2018,
+   "enlace": "https://www.drugdiscoverytrends.com/fda-approves-onpattro-first-of-its-kind-targeted-rna-based-therapy/",
+   "licencia": "se cita y se resume",
+   "consulta": "2026-12-26"
+  },
+  {
+   "id": "pallesen2017",
+   "autoria": "Jesper Pallesen y otros",
+   "titulo": "Immunogenicity and structures of a rationally designed prefusion MERS-CoV spike antigen. PNAS 114(35)",
+   "anio": 2017,
+   "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5584442/",
+   "licencia": "se cita y se resume",
+   "consulta": "2026-12-26"
+  },
+  {
+   "id": "natgeo-espicula",
+   "autoria": "National Geographic",
+   "titulo": "They spent 12 years solving a puzzle. It yielded the first COVID-19 vaccines",
+   "anio": 2020,
+   "enlace": "https://www.nationalgeographic.com/science/article/these-scientists-spent-twelve-years-solving-puzzle-yielded-coronavirus-vaccines",
+   "licencia": "se cita y se resume",
+   "consulta": "2026-12-26"
+  },
+  {
+   "id": "utaustin2020",
+   "autoria": "Universidad de Texas en Austin",
+   "titulo": "Locking Down Shape-Shifting Spike Protein Aids Development of COVID-19 Vaccine",
+   "anio": 2020,
+   "enlace": "https://molecularbiosci.utexas.edu/news/research/locking-down-shape-shifting-spike-protein-aids-development-covid-19-vaccine",
+   "licencia": "se cita y se resume",
+   "consulta": "2026-12-26"
+  },
+  {
+   "id": "natgeo-almeida",
+   "autoria": "National Geographic",
+   "titulo": "She discovered coronaviruses decades ago, but got little recognition",
+   "anio": 2020,
+   "enlace": "https://www.nationalgeographic.com/history/article/june-almeida-discovered-coronaviruses-decades-ago-little-recognition",
+   "licencia": "se cita y se resume",
+   "consulta": "2026-12-26"
+  },
+  {
+   "id": "wp-almeida",
+   "autoria": "Wikipedia (en)",
+   "titulo": "June Almeida",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/June_Almeida",
+   "licencia": "CC BY-SA 4.0: se resume",
+   "consulta": "2026-12-26"
+  },
+  {
+   "id": "wp-tyrrell",
+   "autoria": "Wikipedia (en)",
+   "titulo": "David Tyrrell (physician)",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/David_Tyrrell_(physician)",
+   "licencia": "CC BY-SA 4.0: se resume",
+   "consulta": "2026-12-26"
+  },
+  {
+   "id": "sars-cnn",
+   "autoria": "CNN (en WRAL)",
+   "titulo": "SARS Fast Facts",
+   "anio": {
+    "desconocido": "página de consulta actualizada sin fecha de publicación"
+   },
+   "enlace": "https://www.wral.com/sars-fast-facts/17604559/",
+   "licencia": "se cita y se resume",
+   "consulta": "2026-12-26"
+  },
+  {
+   "id": "wp-mers",
+   "autoria": "Wikipedia (en)",
+   "titulo": "Middle East respiratory syndrome",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Middle_East_respiratory_syndrome",
+   "licencia": "CC BY-SA 4.0: se resume",
+   "consulta": "2026-12-26"
+  },
+  {
+   "id": "wp-ene2020",
+   "autoria": "Wikipedia (en)",
+   "titulo": "Timeline of the COVID-19 pandemic in January 2020",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Timeline_of_the_COVID-19_pandemic_in_January_2020",
+   "licencia": "CC BY-SA 4.0: se resume",
+   "consulta": "2026-12-26"
+  },
+  {
+   "id": "wp-li",
+   "autoria": "Wikipedia (en)",
+   "titulo": "Li Wenliang",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Li_Wenliang",
+   "licencia": "CC BY-SA 4.0: se resume",
+   "consulta": "2026-12-26"
+  },
+  {
+   "id": "burki2023",
+   "autoria": "Talha Burki",
+   "titulo": "First shared SARS-CoV-2 genome: GISAID vs virological.org. The Lancet Microbe 4(6), e395",
+   "anio": 2023,
+   "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10129129/",
+   "licencia": "se cita y se resume",
+   "consulta": "2026-12-26"
+  },
+  {
+   "id": "zhang2020",
+   "autoria": "Yong-Zhen Zhang y Edward C. Holmes",
+   "titulo": "A Genomic Perspective on the Origin and Emergence of SARS-CoV-2. Cell 181",
+   "anio": 2020,
+   "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7194821/",
+   "licencia": "se cita y se resume",
+   "consulta": "2026-12-26"
+  },
+  {
+   "id": "iss2020",
+   "autoria": "Istituto Superiore di Sanità (EpiCentro)",
+   "titulo": "International outbreak of novel SARS-CoV-2 coronavirus infection",
+   "anio": 2020,
+   "enlace": "https://www.epicentro.iss.it/en/coronavirus/sars-cov-2-international-outbreak",
+   "licencia": "se cita y se resume",
+   "consulta": "2026-12-26"
+  },
+  {
+   "id": "who-pandemia",
+   "autoria": "Tedros Adhanom Ghebreyesus (Organización Mundial de la Salud)",
+   "titulo": "WHO Director-General’s opening remarks at the media briefing on COVID-19, 11 March 2020",
+   "anio": 2020,
+   "enlace": "https://www.who.int/news-room/speeches/item/who-director-general-s-opening-remarks-at-the-media-briefing-on-covid-19---11-march-2020",
+   "licencia": "se cita y se resume",
+   "consulta": "2026-12-26"
+  },
+  {
+   "id": "unicef-escuelas",
+   "autoria": "UNICEF",
+   "titulo": "Keeping the world’s children learning through COVID-19",
+   "anio": 2020,
+   "enlace": "https://www.unicef.org/coronavirus/keeping-worlds-children-learning-through-covid-19",
+   "licencia": "se cita y se resume",
+   "consulta": "2026-12-26"
+  },
+  {
+   "id": "who-omicron",
+   "autoria": "Organización Mundial de la Salud",
+   "titulo": "One year since the emergence of COVID-19 virus variant Omicron",
+   "anio": 2022,
+   "enlace": "https://www.who.int/news-room/feature-stories/detail/one-year-since-the-emergence-of-omicron",
+   "licencia": "se cita y se resume",
+   "consulta": "2026-12-26"
+  },
+  {
+   "id": "viana2022",
+   "autoria": "Raquel Viana y otros",
+   "titulo": "Rapid epidemic expansion of the SARS-CoV-2 Omicron variant in southern Africa. Nature 603",
+   "anio": 2022,
+   "enlace": "https://doi.org/10.1038/s41586-022-04411-y",
+   "licencia": "se cita y se resume",
+   "consulta": "2026-12-26"
+  },
+  {
+   "id": "who-fin",
+   "autoria": "Tedros Adhanom Ghebreyesus (Organización Mundial de la Salud)",
+   "titulo": "WHO Director-General’s opening remarks at the media briefing, 5 May 2023",
+   "anio": 2023,
+   "enlace": "https://www.who.int/news-room/speeches/item/who-director-general-s-opening-remarks-at-the-media-briefing---5-may-2023",
+   "licencia": "se cita y se resume",
+   "consulta": "2026-12-26"
+  },
+  {
+   "id": "who-exceso",
+   "autoria": "Organización Mundial de la Salud",
+   "titulo": "14.9 million excess deaths associated with the COVID-19 pandemic in 2020 and 2021",
+   "anio": 2022,
+   "enlace": "https://www.who.int/news/item/05-05-2022-14.9-million-excess-deaths-were-associated-with-the-COVID-19-pandemic-in-2020-and-2021",
+   "licencia": "se cita y se resume",
+   "consulta": "2026-12-26"
+  },
+  {
+   "id": "bmj-exceso",
+   "autoria": "Luke Taylor",
+   "titulo": "Covid-19: True global death toll from pandemic is almost 15 million, says WHO. BMJ 377, o1144",
+   "anio": 2022,
+   "enlace": "https://www.bmj.com/content/377/bmj.o1144",
+   "licencia": "se cita y se resume",
+   "consulta": "2026-12-26"
+  },
+  {
+   "id": "ox-dexa",
+   "autoria": "Universidad de Oxford",
+   "titulo": "Low-cost dexamethasone reduces death by up to one third in hospitalised patients with severe respiratory complications of COVID-19",
+   "anio": 2020,
+   "enlace": "https://www.ox.ac.uk/news/2020-06-16-low-cost-dexamethasone-reduces-death-one-third-hospitalised-patients-severe",
+   "licencia": "se cita y se resume",
+   "consulta": "2026-12-26"
+  },
+  {
+   "id": "wellcome-recovery",
+   "autoria": "Wellcome",
+   "titulo": "RECOVERY: the game-changing Covid-19 treatment trial that saved lives",
+   "anio": {
+    "desconocido": "página de consulta actualizada sin fecha de publicación"
+   },
+   "enlace": "https://wellcome.org/insights/articles/recovery-game-changing-covid-19-treatment-trial-saved-lives",
+   "licencia": "se cita y se resume",
+   "consulta": "2026-12-26"
+  },
+  {
+   "id": "hsph-aerosol",
+   "autoria": "Harvard T.H. Chan School of Public Health",
+   "titulo": "Scientists warn about airborne coronavirus infection",
+   "anio": 2020,
+   "enlace": "https://www.hsph.harvard.edu/news/hsph-in-the-news/scientists-warn-about-airborne-coronavirus-infection/",
+   "licencia": "se cita y se resume",
+   "consulta": "2026-12-26"
+  },
+  {
+   "id": "aj-aerosol",
+   "autoria": "Al Jazeera",
+   "titulo": "239 scientists press WHO on ‘airborne’ coronavirus spread",
+   "anio": 2020,
+   "enlace": "https://www.aljazeera.com/news/2020/07/06/239-scientists-press-who-on-airborne-coronavirus-spread/",
+   "licencia": "se cita y se resume",
+   "consulta": "2026-12-26"
+  },
+  {
+   "id": "lepage2020",
+   "autoria": "Michael Le Page",
+   "titulo": "First shots given in the UK. New Scientist 248 (3312)",
+   "anio": 2020,
+   "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7836688/",
+   "licencia": "se cita y se resume",
+   "consulta": "2026-12-26"
+  },
+  {
+   "id": "wp-vacunas",
+   "autoria": "Wikipedia (en)",
+   "titulo": "List of COVID-19 vaccine authorizations",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/List_of_COVID-19_vaccine_authorizations",
+   "licencia": "CC BY-SA 4.0: se resume",
+   "consulta": "2026-12-26"
+  },
+  {
+   "id": "wp-soberana",
+   "autoria": "Wikipedia (en)",
+   "titulo": "Soberana 02",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Soberana_02",
+   "licencia": "CC BY-SA 4.0: se resume",
+   "consulta": "2026-12-26"
+  },
+  {
+   "id": "watson2022",
+   "autoria": "Oliver J. Watson y otros",
+   "titulo": "Global impact of the first year of COVID-19 vaccination: a mathematical modelling study. The Lancet Infectious Diseases 22(9)",
+   "anio": 2022,
+   "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9225255/",
+   "licencia": "se cita y se resume",
+   "consulta": "2026-12-26"
+  },
+  {
+   "id": "covax2022",
+   "autoria": "Organización Mundial de la Salud, Gavi, CEPI y UNICEF",
+   "titulo": "COVAX calls for urgent action to close vaccine equity gap",
+   "anio": 2022,
+   "enlace": "https://www.who.int/news/item/20-05-2022-covax-calls-for-urgent-action-to-close-vaccine-equity-gap",
+   "licencia": "se cita y se resume",
+   "consulta": "2026-12-26"
+  },
+  {
+   "id": "unicef-covax",
+   "autoria": "UNICEF",
+   "titulo": "COVAX calls for urgent action to close vaccine equity gap (resumen de prensa)",
+   "anio": 2022,
+   "enlace": "https://www.unicef.org/press-releases/covax-calls-urgent-action-close-vaccine-equity-gap",
+   "licencia": "se cita y se resume",
+   "consulta": "2026-12-26"
+  },
+  {
+   "id": "who-sago",
+   "autoria": "Organización Mundial de la Salud",
+   "titulo": "WHO Scientific advisory group issues report on origins of COVID-19",
+   "anio": 2025,
+   "enlace": "https://www.who.int/news/item/27-06-2025-who-scientific-advisory-group-issues-report-on-origins-of-covid-19",
+   "licencia": "se cita y se resume",
+   "consulta": "2026-12-26"
+  },
+  {
+   "id": "who-sago-dg",
+   "autoria": "Tedros Adhanom Ghebreyesus (Organización Mundial de la Salud)",
+   "titulo": "Opening remarks at the Member States briefing on the report of the Scientific Advisory Group for the Origins of Novel Pathogens, 27 June 2025",
+   "anio": 2025,
+   "enlace": "https://www.who.int/news-room/speeches/item/who-director-general-s-opening-remarks-at-the-member-state-briefing-on-the-report-of-the-scientific-advisory-group-for-the-origins-of-novel-pathogens---27-june-2025",
+   "licencia": "se cita y se resume",
+   "consulta": "2026-12-26"
+  },
+  {
+   "id": "rte-sago",
+   "autoria": "RTÉ",
+   "titulo": "WHO says all Covid-19 origin theories still open",
+   "anio": 2025,
+   "enlace": "https://www.rte.ie/news/world/2025/0627/1520717-who-covid-theories/",
+   "licencia": "se cita y se resume",
+   "consulta": "2026-12-26"
+  }
+ ],
+ "fichas": [
+  {
+   "id": "arnm",
+   "n": "Cómo funciona una vacuna de ARN mensajero",
+   "facil": "Es una receta, no un virus: las células la leen, fabrican una pieza inofensiva del virus y el cuerpo aprende a reconocerla.",
+   "tx": "Cada vacuna lleva millones de copias de un ARN mensajero con la receta de la espícula del virus, la proteína con la que entra en las células. Para que no se rompa ni despierte alarmas, el ARN lleva letras modificadas (la pseudouridina en lugar de la uridina) y viaja dentro de nanopartículas de lípidos. Las células del brazo lo leen con sus ribosomas, fabrican espículas durante unos días y las muestran. El sistema inmune aprende a reconocerlas y forma anticuerpos y células de memoria. El ARN mensajero no entra en el núcleo, donde está el ADN; se degrada en poco tiempo. Al no hacer falta cultivar el virus, la receta puede cambiarse en semanas cuando aparece una variante.",
+   "hitos": [
+    "arn61",
+    "kar05",
+    "spk17",
+    "lnp18",
+    "dise20"
+   ],
+   "cien": [
+    "adn"
+   ],
+   "deb": "La duración de la protección es limitada y baja con el tiempo y con las nuevas variantes; por eso se recomendaron dosis de refuerzo. Como todo medicamento tiene efectos adversos, en su gran mayoría leves; entre los graves, raros, se ha documentado la inflamación del corazón (miocarditis), sobre todo en varones jóvenes.",
+   "fu": [
+    "nobel2023",
+    "nobel2023b"
+   ]
+  },
+  {
+   "id": "muertes",
+   "n": "Cómo se cuentan los muertos de una pandemia",
+   "facil": "Contar solo los diagnósticos se queda corto: el exceso de mortalidad compara las muertes que hubo con las que cabía esperar.",
+   "tx": "Las muertes comunicadas dependen de que se haga la prueba y se certifique la causa: en muchos países faltaban pruebas y registros. El exceso de mortalidad compara las muertes de todas las causas con las de años anteriores y cuenta lo que sobra. Incluye a quienes murieron de covid sin diagnóstico y también a quienes murieron porque no pudieron recibir atención por otras enfermedades; resta las muertes que se evitaron, por ejemplo por accidentes de tráfico. Por eso la OMS calculó 14,9 millones para 2020 y 2021, casi el triple de lo comunicado.",
+   "cifras": [
+    [
+     "14,9 millones",
+     "exceso de mortalidad estimado por la OMS en 2020 y 2021"
+    ],
+    [
+     "5,4 millones",
+     "muertes por covid comunicadas en el mismo periodo"
+    ],
+    [
+     "81 %",
+     "parte del exceso en países de ingresos medios"
+    ]
+   ],
+   "hitos": [
+    "exc22",
+    "fin23"
+   ],
+   "cien": [],
+   "deb": "En los países sin buenos registros, la cifra sale de modelos estadísticos con márgenes de error grandes; algunos gobiernos rechazaron las estimaciones para su país.",
+   "fu": [
+    "who-exceso",
+    "bmj-exceso"
+   ]
+  },
+  {
+   "id": "origen",
+   "n": "El origen del virus: lo que se sabe y lo que no",
+   "facil": "Lo que sabemos apunta a un salto desde animales, pero falta información para descartar del todo un accidente de laboratorio.",
+   "tx": "Los parientes más cercanos del SARS-CoV-2 son coronavirus de murciélagos; el SARS de 2002 y el MERS pasaron de animales a personas. Muchos de los primeros casos se relacionaron con el mercado de Huanan, donde se vendían animales vivos. En Wuhan funcionaba además un instituto que estudiaba coronavirus de murciélago. La OMS creó un grupo científico independiente para el origen de nuevos patógenos; en 2025 concluyó que las pruebas disponibles favorecen el salto desde animales, pero que no pudo evaluar la hipótesis del laboratorio por falta de datos pedidos a China. Saberlo importa para prevenir la próxima pandemia.",
+   "hitos": [
+    "wuh19",
+    "ori21",
+    "sars03"
+   ],
+   "cien": [],
+   "deb": "Varios gobiernos y servicios de inteligencia han llegado a conclusiones distintas, a menudo con poca confianza en ellas; cuatro miembros del grupo de la OMS se retiraron del informe o pidieron quitar su nombre. El atlas no toma partido mientras la evidencia no decida.",
+   "fu": [
+    "who-sago",
+    "who-sago-dg",
+    "rte-sago"
+   ]
+  }
+ ]
+}

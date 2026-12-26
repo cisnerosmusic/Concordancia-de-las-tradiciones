@@ -1,5 +1,12 @@
 # Registro de cambios
 
+## v5.1.6 · 2026-12-26 · La pandemia de covid-19 y el ARN mensajero
+
+- La vida: nuevo subcapítulo «La pandemia de covid-19 y el ARN mensajero», con el mismo sistema que Los caminos de las poblaciones: 30 hitos en seis líneas (la historia del ARN mensajero desde 1961, los coronavirus anteriores, la pandemia, la ciencia frente al virus, las vacunas, la sociedad y los debates), 7 vínculos y debates, 6 campos, 10 protagonistas y 38 fuentes.
+- Tres fichas para entender: cómo funciona una vacuna de ARN mensajero, cómo se cuentan los muertos de una pandemia y qué se sabe del origen del virus.
+- Los temas discutidos (origen del virus, confinamientos, contagio por el aire, recuento de muertes, reparto de las vacunas) llevan el estado del debate; las vacunas cubanas Abdala y Soberana 02 aparecen como dato, sin valoración.
+- Página de consulta propia en /covid/ y cinco cruces nuevos con la medicina, las ciencias y el mundo moderno.
+
 ## v5.1.5 · 2026-12-26 · La tesis de Eulalia Mojarra
 
 - Instituto Superior de Complicación de lo Evidente: el Doctorado en Ciencias de lo Evidente ya tiene su historia, «La tesis de Eulalia Mojarra», la única egresada, que tarda años en demostrar que el agua moja y acaba descubriendo que depende. La ficción se apoya en ideas reales: la demostración de 1 + 1 = 2 en los Principia Mathematica de Whitehead y Russell, la mano de G. E. Moore, las certezas bisagra de Wittgenstein, el ángulo de contacto de Thomas Young (1805) y el efecto loto.

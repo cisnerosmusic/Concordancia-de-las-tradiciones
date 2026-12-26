@@ -2,7 +2,7 @@
 
 *Un estudio histórico de las semejanzas, diferencias y conexiones entre las tradiciones humanas*
 
-**Versión 5.1.5 · edición de referencia · 26 de diciembre de 2026**
+**Versión 5.1.6 · edición de referencia · 26 de diciembre de 2026**
 
 Consulta en línea: **https://concordancia.ernestocisneros.art**
 
@@ -22,7 +22,7 @@ A partir de la versión 1.0 el atlas se amplía por fases (plan en [docs/hoja-de
 
 ## Qué hay en el sitio
 
-Cifras contadas en los archivos de datos de la versión 5.1.5 (26 de diciembre de 2026).
+Cifras contadas en los archivos de datos de la versión 5.1.6 (26 de diciembre de 2026).
 
 **El núcleo del atlas (versiones 0.1 a 0.9)**
 
@@ -66,6 +66,7 @@ Cifras contadas en los archivos de datos de la versión 5.1.5 (26 de diciembre d
 - **El cuerpo humano**: ocho fichas (los sistemas nervioso, cardiovascular, respiratorio, digestivo, inmunitario y endocrino, la genética y el envejecimiento), cada una con sus cifras, su evolución, su química y su física, su historia y sus debates; tres simulaciones (Nernst, Poiseuille, Michaelis y Menten) y las etapas de la vida, de la fecundación a la muerte (`datos/cuerpo.json`). Explica, no prescribe.
 - **Entender la salud**: dieciocho fichas en cinco bloques (cómo se sabe que algo funciona; riesgos, pruebas y probabilidades; salud pública y prevención; la cultura de la salud; primeros auxilios) y cuatro simulaciones (falsos positivos, riesgo relativo y absoluto, inmunidad de grupo y el azar en un ensayo pequeño) (`datos/salud.json`). Herramientas para entender, sin recomendaciones personales.
 - **Los caminos de las poblaciones** (tema transversal, 4.0.31): 29 hitos de 8 zonas, 8 vínculos y debates, 6 campos y 3 fichas (qué dice el ADN y qué no, cómo se fecha una mezcla, genes, lenguas y creencias como tres mapas distintos), con 11 cruces hacia las lenguas, el mapa y los orishas. Basado en el atlas genético de 2014 (Hellenthal y otros) y en estudios regionales posteriores. Habla de poblaciones y ascendencias, nunca de razas.
+- **La pandemia de covid-19 y el ARN mensajero** (subcapítulo, 5.1.6): 30 hitos en 6 líneas, 7 vínculos y debates, 6 campos, 10 protagonistas y 3 fichas (cómo funciona una vacuna de ARN mensajero, cómo se cuentan los muertos, qué se sabe del origen del virus), con 5 cruces y página propia en `covid/`.
 
 **La curiosidad como puerta (Fase V)**, en la página `curiosidad/humor/`, con entrada propia en la portada
 
@@ -118,6 +119,7 @@ El detalle de cada versión está en [CHANGELOG.md](CHANGELOG.md); la hoja de ru
 
 ### Versiones, de la más reciente a la más antigua
 
+- 5.1.6: La pandemia de covid-19 y el ARN mensajero, nuevo subcapítulo de La vida.
 - 5.1.5: La tesis de Eulalia Mojarra, en el Instituto.
 - 5.1.4: Catorce paradojas famosas, con su autor, su fecha y su escuela.
 - 5.1.3: Mapa: Colón, la conquista y la América antigua.
@@ -426,4 +428,4 @@ El material de terceros conserva su licencia; no todo admite uso comercial. El d
 
 Las ilustraciones de cabecera (`img/secciones/`) las creó el autor con ChatGPT y son de dominio público.
 
-Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 5.1.5 (edición de referencia), 2026. https://concordancia.ernestocisneros.art
+Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 5.1.6 (edición de referencia), 2026. https://concordancia.ernestocisneros.art

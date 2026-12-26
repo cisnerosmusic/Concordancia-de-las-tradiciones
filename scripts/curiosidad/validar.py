@@ -19,7 +19,7 @@ TIPOS = {'satira': 'Sátira', 'observacion': 'Observación', 'hipotesis': 'Hipó
 HUM_PE = {'resuelta': 'Resuelta', 'discutida': 'Discutida', 'abierta': 'Abierta'}
 NIVELES = {1: 'Humor cotidiano', 2: 'Humor cultural', 3: 'Humor especializado'}
 TEMAS = ('matematicas', 'dinero', 'musica', 'arte', 'arquitectura', 'literatura', 'ciencia', 'tecnologia', 'computacion',
-         'programacion', 'ia', 'clima', 'quimica', 'estrellas', 'poblaciones', 'medicina')
+         'programacion', 'ia', 'clima', 'quimica', 'estrellas', 'poblaciones', 'medicina', 'covid')
 
 
 def validar(D, raiz=RAIZ):
