@@ -5,37 +5,7 @@ Generado por `scripts/auditoria.py`; no se edita a mano.
 ## Navegación
 
 - Enlaces internos de la portada que no llevan a ningún id: ninguno.
-- Enlaces relativos rotos en las páginas generadas: 60
-  - atlas/index.html → acerca/
-  - atlas/index.html → apple-touch-icon.png
-  - atlas/index.html → arquitectura/
-  - atlas/index.html → arte/
-  - atlas/index.html → artes/
-  - atlas/index.html → buscar/
-  - atlas/index.html → caminos/
-  - atlas/index.html → caminos/alfabetos-que-invento-una-persona/
-  - atlas/index.html → caminos/contar-de-sesenta-en-sesenta/
-  - atlas/index.html → caminos/de-que-esta-hecha-la-madera/
-  - atlas/index.html → caminos/el-mapa-del-mas-alla/
-  - atlas/index.html → caminos/el-nacimiento-de-la-musica/
-  - atlas/index.html → caminos/el-primer-dios/
-  - atlas/index.html → caminos/el-primer-libro-del-hombre-el-cielo/
-  - atlas/index.html → caminos/el-universo-invisible/
-  - atlas/index.html → caminos/escrituras-que-aun-no-sabemos-leer/
-  - atlas/index.html → caminos/grecia-y-roma/
-  - atlas/index.html → caminos/huevos-cuerpos-y-aguas/
-  - atlas/index.html → caminos/la-biografia-del-diablo/
-  - atlas/index.html → caminos/la-memoria-antes-de-la-escritura/
-  - atlas/index.html → caminos/las-aguas-que-lo-cubrieron-todo/
-  - atlas/index.html → caminos/lenguas-que-solo-se-rezan/
-  - atlas/index.html → caminos/luces-en-la-noche-mas-larga/
-  - atlas/index.html → caminos/matematicas-antiguas/
-  - atlas/index.html → caminos/siete-dias-con-nombre/
-  - atlas/index.html → caminos/solo-la-biblia/
-  - atlas/index.html → caminos/un-solo-dios/
-  - atlas/index.html → ciencia/
-  - atlas/index.html → ciencias/
-  - atlas/index.html → clima/
+- Enlaces relativos rotos en las páginas generadas: ninguno.
 
 ## Huecos
 
@@ -51,7 +21,7 @@ Generado por `scripts/auditoria.py`; no se edita a mano.
 - arte: hitos que no están en ninguna rama o forma: ninguno.
 - arte: hitos sin vínculo (transmisión, paralelo o debate): 35 de 71.
 - arte: zonas y épocas sin ningún hito (23): afr/Siglos XX y XXI, mes/Edad Media, mes/Época moderna, mes/Siglos XX y XXI, gre/Época moderna, gre/Siglos XX y XXI, egi/Edad Media, egi/Época moderna, egi/Siglos XX y XXI, isl/Antigüedad, isl/Siglos XX y XXI, ind/Edad Media, ind/Época moderna, ind/Siglos XX y XXI, sea/Edad Media, sea/Época moderna, sea/Siglos XX y XXI, ame/Época moderna, oce/Antigüedad, oce/Edad Media, oce/Época moderna, glo/Antigüedad, glo/Edad Media
-- arquitectura: hitos que no están en ninguna rama o forma: vitr, ying, bayr
+- arquitectura: hitos que no están en ninguna rama o forma: ninguno.
 - arquitectura: hitos sin vínculo (transmisión, paralelo o debate): 29 de 57.
 - arquitectura: zonas y épocas sin ningún hito (17): afr/Antigüedad, mes/Edad Media, mes/Época moderna, mes/Siglos XX y XXI, gre/Época moderna, gre/Siglos XX y XXI, egi/Edad Media, egi/Época moderna, isl/Siglos XX y XXI, ind/Edad Media, ind/Siglos XX y XXI, chi/Época moderna, sea/Antigüedad, sea/Época moderna, sea/Siglos XX y XXI, oce/Antigüedad, oce/Época moderna
 - literatura: hitos que no están en ninguna rama o forma: ninguno.
@@ -92,14 +62,14 @@ Generado por `scripts/auditoria.py`; no se edita a mano.
 ## Redundancias
 
 - Hitos que se parecen mucho (mismas palabras y fechas cercanas): 
-  - computacion:cid y programacion:leal (0.44)
-  - ciencia:tper y quimica:mend (0.36)
-  - musica:iasu y ia:suno (0.35)
-  - tecnologia:habe y quimica:habe (0.35)
-  - poblaciones:geno y medicina:geno (0.35)
-  - dinero:mpes y tecnologia:mpsa (0.31)
-  - musica:tago y literatura:tago (0.25)
-  - arte:izni y arquitectura:sule (0.22)
+  - computacion:cid y programacion:leal (0.44) · ya enlazados por el cruce «lea»
+  - ciencia:tper y quimica:mend (0.36) · ya enlazados por el cruce «qutp»
+  - musica:iasu y ia:suno (0.35) · ya enlazados por el cruce «alm»
+  - tecnologia:habe y quimica:habe (0.35) · ya enlazados por el cruce «quha»
+  - poblaciones:geno y medicina:geno (0.35) · ya enlazados por el cruce «pbge»
+  - dinero:mpes y tecnologia:mpsa (0.31) · ya enlazados por el cruce «mps»
+  - musica:tago y literatura:tago (0.25) · ya enlazados por el cruce «ltta»
+  - arte:izni y arquitectura:sule (0.22) · ya enlazados por el cruce «izs»
 - matematicas: fuentes repetidas con distinto id: ninguna.
 - dinero: fuentes repetidas con distinto id: ninguna.
 - musica: fuentes repetidas con distinto id: ninguna.
@@ -120,7 +90,6 @@ Generado por `scripts/auditoria.py`; no se edita a mano.
 
 ## Posibles contradicciones
 
-- arte, ficha tello (1880 a 1947): el hito parc está fechado en -200, fuera de su vida.
-- tecnologia, ficha watt (1736 a 1819): el hito vapo está fechado en 1712, fuera de su vida.
+- Ninguna detectada por las comprobaciones automáticas.
 
 (Nota: estas comprobaciones solo señalan candidatos; la decisión es de una persona.)

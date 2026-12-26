@@ -32,7 +32,10 @@ def main():
     faltan = []
     for f in glob.glob(os.path.join(RAIZ, '*', 'index.html')) + glob.glob(os.path.join(RAIZ, '*', '*', 'index.html')):
         base = os.path.dirname(f)
-        for u in re.findall(r'href="([^"]+)"', open(f, encoding='utf-8').read()):
+        txt = open(f, encoding='utf-8').read()
+        mb = re.search(r'<base href="([^"]+)"', txt)  # la sala del atlas lleva <base href="../">: sus rutas parten de la raíz
+        if mb: base = os.path.normpath(os.path.join(base, mb.group(1)))
+        for u in re.findall(r'href="([^"]+)"', txt):
             u = u.split('#')[0].split('?')[0]
             if not u or re.match(r'^[a-z]+:', u) or u.startswith('/') or "'" in u or '${' in u: continue  # plantillas de JavaScript, no enlaces
             t = os.path.normpath(os.path.join(base, html.unescape(u)))
@@ -74,7 +77,12 @@ def main():
             j = len(w1 & w2) / max(1, len(w1 | w2))
             if j >= .22 and abs(a['a'] - b['a']) <= 60: pares.append((j, '%s:%s' % (n1, a['id']), '%s:%s' % (n2, b['id'])))
     p('- Hitos que se parecen mucho (mismas palabras y fechas cercanas): %s' % ('ninguno.' if not pares else ''))
-    for j, x, y in sorted(pares, reverse=True)[:20]: p('  - %s y %s (%.2f)' % (x, y, j))
+    _cz = {}
+    for c in json.load(open(os.path.join(RAIZ, 'datos', 'cruces.json'), encoding='utf-8'))['cruces']:
+        ks = {'%s:%s' % (d.get('k'), d.get('id')) for d in c.get('de', [])}
+        for k1 in ks:
+            for k2 in ks: _cz[(k1, k2)] = c['id']
+    for j, x, y in sorted(pares, reverse=True)[:20]: p('  - %s y %s (%.2f)%s' % (x, y, j, ' · ya enlazados por el cruce «%s»' % _cz[(x, y)] if (x, y) in _cz else ''))
     for n, D in TEMAS.items():
         por_enlace = collections.defaultdict(list)
         for f in D['fuentes']:
@@ -113,8 +121,10 @@ def main():
             v = vida(q['cuando'])
             if not v: continue
             for i in q['h']:
-                a = H[i]['a']
-                if a < v[0] - 5 or a > v[1] + 60:
+                a = H[i]['a']; b = H[i].get('b', a)
+                ape = q['n'].split()[-1]
+                if ape in H[i].get('tx', '') or ape in H[i].get('t', ''): continue  # el hito cuenta lo que hizo esa persona (excavó, mejoró, tradujo…)
+                if b < v[0] - 5 or a > v[1] + 60:
                     hay = True; p('- %s, ficha %s (%s): el hito %s está fechado en %s, fuera de su vida.' % (n, q['id'], q['cuando'], i, a))
     if not hay: p('- Ninguna detectada por las comprobaciones automáticas.')
     p('\n(Nota: estas comprobaciones solo señalan candidatos; la decisión es de una persona.)')

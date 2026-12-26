@@ -2,7 +2,7 @@
 
 *Un estudio histórico de las semejanzas, diferencias y conexiones entre las tradiciones humanas*
 
-**Versión 4.0.51 · borrador en verificación · 25 de diciembre de 2026**
+**Versión 4.0.52 · borrador en verificación · 25 de diciembre de 2026**
 
 Consulta en línea: **https://concordancia.ernestocisneros.art**
 
@@ -22,7 +22,7 @@ A partir de la versión 1.0 el atlas se amplía por fases (plan en [docs/hoja-de
 
 ## Qué hay en el sitio
 
-Cifras contadas en los archivos de datos de la versión 4.0.51 (25 de diciembre de 2026).
+Cifras contadas en los archivos de datos de la versión 4.0.52 (25 de diciembre de 2026).
 
 **El núcleo del atlas (versiones 0.1 a 0.9)**
 
@@ -46,7 +46,8 @@ Cifras contadas en los archivos de datos de la versión 4.0.51 (25 de diciembre 
 
 - **Historia de la música**: 103 hitos de 13 zonas, 28 vínculos, familias de instrumentos, 61 protagonistas y ejemplos sonoros generados en el navegador, con un artículo especial sobre el pianoforte de Cristofori.
 - **Historia del arte**: 71 hitos de 12 zonas, 17 vínculos, 8 técnicas y 36 protagonistas.
-- **Historia de la arquitectura**: 57 hitos de 11 zonas, 11 vínculos, 8 tipos y 20 protagonistas.
+- **Historia de la arquitectura**: 57 hitos de 11 zonas, 11 vínculos, 10 tipos y 20 protagonistas.
+- **Historia de la literatura**: 92 hitos de 11 zonas, 15 vínculos, 9 campos y 20 protagonistas: para qué se escribió primero, de la voz a la página, autores y obras, cómo cada cultura ordenó sus géneros, la traducción, la literatura universal, el poder y la resistencia, el lector y la ficción como laboratorio del pensamiento; con el ensayo «La textura escondida» y un laboratorio literario (métrica, narrador, metáfora, ambigüedad, orden de los hechos).
 
 **Las ciencias (Fase III)**, en la página `ciencias/`
 
@@ -80,10 +81,10 @@ El detalle de cada versión está en [CHANGELOG.md](CHANGELOG.md); la hoja de ru
 |---|---|---|---|
 | Núcleo del atlas | 0.1 a 0.9.40 | Cerradas | Figuras, Biblioteca, originales, mapa, fichas, pensamiento, lenguas y mundo moderno. |
 | Fase I | 1.0.0 a 1.0.26 | Abierta: quedan los pendientes de abajo | Consolidación, matemáticas y dinero para aprender, apertura a agentes de IA, el portero. |
-| Fase II | 2.0.0 a 2.0.18 | Cerrada con un primer lote en cada capítulo; abierta a ampliaciones | Las artes: música, arte y arquitectura. |
+| Fase II | 2.0.0 a 2.0.18 | Cerrada con un primer lote en cada capítulo; abierta a ampliaciones (en la 4.0.48 se suma la «Historia de la literatura») | Las artes: música, arte, arquitectura y literatura. |
 | Fase III | 3.0.0 a 3.0.23 | Cerrada con un primer lote en cada capítulo; abierta a ampliaciones (en la 4.0.20 se suma «El clima y la Tierra»; en la 4.0.25, la «Historia de la química y de los elementos»; en la 4.0.26, «Las estrellas y el origen de los átomos») | Las ciencias: ciencias, tecnología, computación, lenguajes de programación, inteligencia artificial y clima. |
-| Fase IV | 4.0.0 en adelante | En curso: primer lote de sus tres capítulos | La vida: la historia de la medicina, el cuerpo humano y «Entender la salud», que se explican y no se prescriben. |
-| Fase V | 5.0 | Por empezar | La curiosidad como puerta: humor, leyes insólitas, el error, paradojas y un laboratorio. |
+| Fase IV | 4.0.0 a 4.0.52 | Cerrada con un primer lote; abierta a ampliaciones y pendiente de revisión por profesionales | La vida: la historia de la medicina, el cuerpo humano, «Entender la salud» y «Los caminos de las poblaciones», que se explican y no se prescriben; también la navegación nueva y el mapa general. |
+| Fase V | 5.0 | Siguiente: la propuesta del autor se discute antes de empezar | La curiosidad como puerta: humor, leyes insólitas, el error, paradojas y un laboratorio. |
 
 ### Pendiente
 
@@ -91,12 +92,12 @@ El detalle de cada versión está en [CHANGELOG.md](CHANGELOG.md); la hoja de ru
 
 - **Lenguas:** usos fechados para las lenguas que aún no tienen ninguno (34 de 81 según el informe de revisión continua), empezando por las que tienen textos en la Biblioteca.
 - **Las fronteras de 2026:** seguir el estado de las demostraciones de Riemann y de Navier-Stokes y verificar cualquier afirmación nueva antes de recogerla.
-- **Revisión continua:** atender lo que señale el informe automático, [docs/revision-continua.md](docs/revision-continua.md) (hitos sin vínculo, zonas y épocas vacías).
+- **Revisión continua:** atender lo que señale el informe automático, [docs/revision-continua.md](docs/revision-continua.md) (hitos sin vínculo, zonas y épocas vacías). La revisión de cierre de la Fase IV (4.0.52) dejó el informe sin enlaces rotos ni contradicciones; la lista completa de lo abierto está en la hoja de ruta.
 - **El portero:** las rondas diarias funcionan desde el 19 de diciembre de 2026; hasta el 22 no llegó ninguna propuesta, así que el criterio de «en espera» aún no se ha puesto a prueba ([docs/portero.md](docs/portero.md)).
 - **El texto griego de 1 Enoc** (Códice de Panópolis), transcrito desde Charles (1912): el texto de Guiza está completo (capítulos 1 a 32); la capa de Síncelo tiene del 6:1 al 8:3. Faltan del 8:4 al 10:14 (en dos copias), del 15:8 al 16:1 y el fragmento de la página 305 ([docs/enoc-griego.md](docs/enoc-griego.md)). Abierto a colaboradores.
 - **La revisión por especialistas:** convocatoria abierta en [docs/revision-especializada.md](docs/revision-especializada.md), con plantilla de *issue* propia; depende de que lleguen.
 
-**Fase II (versión 2.0).** Ningún vacío señalado queda sin su primer lote. Música, arte y arquitectura siguen abiertos a ampliaciones por épocas y regiones.
+**Fase II (versión 2.0).** Ningún vacío señalado queda sin su primer lote. Música, arte, arquitectura y literatura siguen abiertos a ampliaciones por épocas y regiones; en literatura faltan sobre todo África, Oceanía y el Sudeste asiático.
 
 **Fase III (versión 3.0)**
 
@@ -106,8 +107,14 @@ El detalle de cada versión está en [CHANGELOG.md](CHANGELOG.md); la hoja de ru
 - **Lenguajes de programación:** Go, TypeScript, Julia, los lenguajes de bloques después de Scratch y los lenguajes esotéricos.
 - **Inteligencia artificial:** la IA en África más allá de Masakhane, en el arte latinoamericano, en la agricultura de pequeña escala y en las lenguas indígenas de América; revisar los hechos recientes a medida que cambien.
 
+**Fase IV (versión 4.0)**, cerrada con un primer lote en la 4.0.52.
+
+- **La vida:** medicina del África subsahariana antes del siglo XIX y del sudeste de Asia; segundas fuentes para los hitos con una sola; poblaciones de Asia oriental, del sudeste asiático, de América del Sur y del Caribe antes de la conquista; la revisión de toda la fase por profesionales cualificados.
+- **El mapa general:** situar uno a uno los hitos que aparecen solo en su región o en su país; cables submarinos y desastres hidrológicos con fuentes abiertas; etiquetas de D-PLACE y Chronas en castellano.
+
 ### Versiones, de la más reciente a la más antigua
 
+- 4.0.52: Revisión de cierre de la Fase IV.
 - 4.0.51: Literatura: poder y resistencia, el lector, la ficción como laboratorio del pensamiento y un laboratorio literario.
 - 4.0.50: Ensayo «La textura escondida», en la Historia de la literatura.
 - 4.0.49: Ilustración de cabecera de la Historia de la literatura.
@@ -390,4 +397,4 @@ El material de terceros conserva su licencia; no todo admite uso comercial. El d
 
 Las ilustraciones de cabecera (`img/secciones/`) las creó el autor con ChatGPT y son de dominio público.
 
-Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 4.0.51 (borrador), 2026. https://concordancia.ernestocisneros.art
+Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 4.0.52 (borrador), 2026. https://concordancia.ernestocisneros.art

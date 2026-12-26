@@ -1164,6 +1164,46 @@
     "arquitectura con tierra",
     "diseño por computadora"
    ]
+  },
+  {
+   "id": "teo",
+   "n": "Tratados y normas",
+   "de": null,
+   "facil": "Los libros que explicaron cómo construir.",
+   "tx": "Además de levantar edificios, algunas culturas escribieron cómo hacerlo: Vitruvio para Augusto, el manual Yingzao fashi para la corte Song. Fijaron medidas, materiales y principios que se copiaron durante siglos.",
+   "h": [
+    "vitr",
+    "ying"
+   ],
+   "fu": [
+    "wp-vitruvio",
+    "wp-yingzao"
+   ],
+   "sub": [
+    "tratados",
+    "manuales de construcción",
+    "normas"
+   ]
+  },
+  {
+   "id": "esp",
+   "n": "Espectáculo",
+   "de": null,
+   "facil": "Edificios para ver y escuchar juntos.",
+   "tx": "Teatros, salas de ópera y auditorios: edificios pensados para que mucha gente vea y oiga lo mismo a la vez, del teatro de Wagner en Bayreuth a la Ópera de Sídney.",
+   "h": [
+    "bayr",
+    "sydn"
+   ],
+   "fu": [
+    "wp-bayreuth",
+    "wp-opera-sidney"
+   ],
+   "sub": [
+    "teatros",
+    "óperas",
+    "auditorios"
+   ]
   }
  ],
  "personas": [

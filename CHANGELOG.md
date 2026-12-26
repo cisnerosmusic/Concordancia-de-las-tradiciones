@@ -1,5 +1,12 @@
 # Registro de cambios
 
+## v4.0.52 · 2026-12-25 · Revisión de cierre de la Fase IV
+
+- Auditoría general antes de la Fase V. El informe automático de revisión continua daba 60 enlaces rotos en la sala del atlas y dos posibles contradicciones: eran falsos avisos (no tenía en cuenta el `<base href>` de la sala ni que un hito pueda contar lo que hizo una persona). Ahora queda sin enlaces rotos ni contradicciones, y dice qué cruce une cada par de hitos parecidos entre capítulos.
+- Nuevo cruce entre la música y la literatura: Tagore, poeta y compositor.
+- Arquitectura: dos tipos nuevos, «Tratados y normas» (Vitruvio, el Yingzao fashi) y «Espectáculo» (Bayreuth, la Ópera de Sídney).
+- La Fase IV queda cerrada con un primer lote y abierta a ampliaciones. La hoja de ruta, el README y la portada reúnen por áreas todo lo que sigue abierto y lo que debe decidir el autor.
+
 ## v4.0.51 · 2026-12-25 · Literatura: poder y resistencia, el lector, el laboratorio del pensamiento y un laboratorio literario
 
 - La Historia de la literatura suma tres campos, a propuesta del autor. El poder y la resistencia: la quema de libros de Qin, el Índice de libros prohibidos, La cabaña del tío Tom, el juicio del Ulises, las quemas nazis, el realismo socialista, el samizdat, Doctor Zhivago, el caso Padilla y Ngũgĩ escribiendo en la cárcel. El lector: Ambrosio leyendo en silencio, el Vivarium de Casiodoro, los libros en octavo de Aldo Manuzio, los lectores de tabaquería de Cuba, Penguin y el Proyecto Gutenberg. La ficción como laboratorio del pensamiento: Hayy ibn Yaqzan, Utopía, Frankenstein, Verne, El sueño de Sultana, Kafka, Lu Xun, Nosotros de Zamiatin, Borges, Orwell, Carpentier y Sabato. Son 28 hitos más (92 en total), 5 vínculos y 7 protagonistas nuevos.

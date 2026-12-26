@@ -5472,6 +5472,28 @@
     "wp-gnmt"
    ],
    "tx": "La traducción fue uno de los primeros problemas que se propusieron a las computadoras: el memorándum de Weaver en 1949, la demostración de Georgetown en 1954, SYSTRAN en los años setenta. Desde 2016 las redes neuronales cambiaron la calidad de la traducción automática; comunidades como Masakhane trabajan para que las lenguas de África no queden fuera."
+  },
+  {
+   "id": "ltta",
+   "t": "Tagore, poeta y compositor",
+   "tipo": "contexto",
+   "de": [
+    {
+     "k": "musica",
+     "id": "tago",
+     "n": "Tagore, poeta de dos himnos"
+    },
+    {
+     "k": "literatura",
+     "id": "tago",
+     "n": "Tagore se traduce a sí mismo"
+    }
+   ],
+   "fu": [
+    "wp-rabindra-sangeet",
+    "wp-tagore"
+   ],
+   "tx": "La misma persona aparece en dos historias: en la de la música, por sus canciones y los himnos de la India y de Bangladés; en la de la literatura, por los poemas de Gitanjali que él mismo llevó al inglés y que le dieron el Nobel en 1913."
   }
  ],
  "fuentes": [
@@ -9233,6 +9255,28 @@
    "enlace": "https://en.wikipedia.org/wiki/Google_Neural_Machine_Translation",
    "licencia": "CC BY-SA 4.0; se cita y se resume",
    "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp-tagore",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Rabindranath Tagore",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Rabindranath_Tagore",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp-rabindra-sangeet",
+   "autoria": "Wikipedia (inglés)",
+   "titulo": "Rabindra Sangeet",
+   "anio": {
+    "desconocido": "artículo colaborativo, sin año"
+   },
+   "enlace": "https://en.wikipedia.org/wiki/Rabindra_Sangeet",
+   "licencia": "CC BY-SA 4.0; se cita y se resume",
+   "consulta": "2026-12-22"
   }
  ]
 }
