@@ -77,6 +77,18 @@ def validar(D, raiz=RAIZ):
             if not re.fullmatch(r'\d{4}-\d{2}-\d{2}', str(L.get('comprobada', ''))): m.append('%s: fecha de comprobación mal escrita' % x)
             for k in ('jur', 'norma'): texto('%s ley «%s»' % (x, k), L.get(k))
             if f.get('juego'): texto('%s «juego»' % x, f['juego'])
+        Rr = f.get('real')
+        if f.get('e') == 'realidad' and not Rr: m.append('%s: las fichas de la estación 5 llevan el bloque «real»' % x)
+        if Rr:
+            if Rr.get('col') not in ('errores', 'inventos', 'descubrimientos', 'ig', 'anecdotas'): m.append('%s: colección «%s» desconocida' % (x, Rr.get('col')))
+            for k in ('insolito', 'evidencia', 'disciplina', 'aprende'): texto('%s real «%s»' % (x, k), Rr.get(k))
+        Au = f.get('aut')
+        if f.get('e') == 'arte' and not Au: m.append('%s: las fichas de la estación 6 llevan el bloque «aut»' % x)
+        if Au:
+            for k in ('quien', 'cuando', 'aprende'): texto('%s aut «%s»' % (x, k), Au.get(k))
+            if not Au.get('mec'): m.append('%s: di qué mecanismos usa' % x)
+            for k in Au.get('mec', []):
+                if k not in {mm['id'] for mm in D.get('mecanismos', [])}: m.append('%s: el mecanismo «%s» no existe' % (x, k))
         P = f.get('pseudo')
         if f.get('e') == 'murphy' and not P: m.append('%s: las fichas de leyes no oficiales llevan el bloque «pseudo»' % x)
         if P:

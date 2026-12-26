@@ -235,6 +235,68 @@
        }
       },
       "additionalProperties": false
+     },
+     "real": {
+      "type": "object",
+      "required": [
+       "col",
+       "insolito",
+       "evidencia",
+       "disciplina",
+       "aprende"
+      ],
+      "properties": {
+       "col": {
+        "enum": [
+         "errores",
+         "inventos",
+         "descubrimientos",
+         "ig",
+         "anecdotas"
+        ]
+       },
+       "insolito": {
+        "type": "string"
+       },
+       "evidencia": {
+        "type": "string"
+       },
+       "disciplina": {
+        "type": "string"
+       },
+       "aprende": {
+        "type": "string"
+       }
+      },
+      "additionalProperties": false
+     },
+     "aut": {
+      "type": "object",
+      "required": [
+       "quien",
+       "cuando",
+       "aprende",
+       "mec"
+      ],
+      "properties": {
+       "quien": {
+        "type": "string"
+       },
+       "cuando": {
+        "type": "string"
+       },
+       "aprende": {
+        "type": "string"
+       },
+       "mec": {
+        "type": "array",
+        "minItems": 1,
+        "items": {
+         "type": "string"
+        }
+       }
+      },
+      "additionalProperties": false
      }
     },
     "additionalProperties": false

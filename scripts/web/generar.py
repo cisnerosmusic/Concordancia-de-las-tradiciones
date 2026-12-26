@@ -1188,11 +1188,23 @@ def _hum_ley(f, FU):
     else:
         dl += '<p class="tipo">Fuente que lo desmiente: <a href="%s" rel="noopener">%s</a>.</p>' % (E(o['enlace']), E(o['titulo']))
     return dl
+HUM_COL = {'errores': 'Errores y lo que enseñaron', 'inventos': 'Inventos extravagantes', 'descubrimientos': 'Descubrimientos inesperados', 'ig': 'Investigaciones auténticas (Ig Nobel)', 'anecdotas': 'Anécdotas documentadas'}
+def _hum_real(f):
+    R = f.get('real')
+    if not R: return ''
+    return '<p class="tipo">Colección: %s</p>' % HUM_COL[R['col']], '<dl class="ley real"><dt>Por qué parece insólito</dt><dd>%s</dd><dt>Qué pruebas hay</dt><dd>%s</dd><dt>Qué se entiende</dt><dd>%s</dd><dt>Qué se aprende</dt><dd>%s</dd></dl>' % (E(R['insolito']), E(R['evidencia']), E(R['disciplina']), E(R['aprende']))
+def _hum_aut(f):
+    A = f.get('aut')
+    if not A: return ''
+    mn = {m['id']: m['n'] for m in HUM['mecanismos']}
+    return '<p class="tipo"><b>%s</b> · %s</p>' % (E(A['quien']), E(A['cuando'])), '<p class="aprende"><b>¿Qué podemos aprender de su manera de hacer humor?</b> %s</p><p class="tipo">Mecanismos: %s.</p>' % (E(A['aprende']), ', '.join('<a href="#mecanismos">%s</a>' % E(mn[k]) for k in A['mec']))
 def _hum_ficha(f, FU):
     fu = ''.join('<li>%s (%s). <a href="%s" rel="noopener">%s</a>. %s</li>' % (E(FU[i]['autoria']), E(str(FU[i]['anio'])), E(FU[i]['enlace']), E(FU[i]['titulo']), E(FU[i]['licencia'])) for i in f.get('fu', []))
     con = ', '.join('<a href="../../%s/#%s">%s</a>' % (k, i, E(_hum_hito(k, i))) for k, i in f.get('con', []))
-    return ('<article class="fi" id="f-%s" data-p="%s"><span class="et et-%s">%s</span> <span class="nv">%s</span><h3>%s</h3>%s<p>%s</p>%s%s%s%s%s</article>' % (
-        f['id'], ' '.join(f['p']), f['et'], HUM_ET[f['et']], HUM_NV[f['nv']], E(f['t']), _hum_pseudo(f), E(f['tx']), _hum_ley(f, FU),
+    r1, r2 = _hum_real(f) or ('', '')
+    a1, a2 = _hum_aut(f) or ('', '')
+    return ('<article class="fi" id="f-%s" data-p="%s"%s><span class="et et-%s">%s</span> <span class="nv">%s</span><h3>%s</h3>%s<p>%s</p>%s%s%s%s%s</article>' % (
+        f['id'], ' '.join(f['p']), (' data-mec="%s"' % ' '.join(f['aut']['mec'])) if f.get('aut') else '', f['et'], HUM_ET[f['et']], HUM_NV[f['nv']], E(f['t']), _hum_pseudo(f) + r1 + a1, E(f['tx']), _hum_ley(f, FU) + r2 + a2,
         ('<p class="prueba"><b>Para probar:</b> %s</p>' % E(f['prueba'])) if f.get('prueba') else '',
         ('<p class="nodem"><b>Lo que no demuestra:</b> %s</p>' % E(f['no'])) if f.get('no') else '',
         ('<p class="con">En el atlas: %s.</p>' % con) if con else '',
@@ -1231,6 +1243,12 @@ def _humor():
             extra = ('<div class="taller exp" id="juego"><span class="et" style="color:var(--nar)">Juego</span><h3>¿Ley real o disparate?</h3><p>Lee la supuesta ley y elige. Después verás la respuesta con su documento. No hay puntuación: lo que cuenta es comprobar.</p>'
                      '<p class="enun" id="jEnun" aria-live="polite"></p><div class="elige" role="group" aria-label="Tu respuesta"><button type="button" data-r="vigente">Es real y sigue vigente</button><button type="button" data-r="derogada">Existió, pero ya no rige</button><button type="button" data-r="mito">Es un mito: nunca existió</button></div>'
                      '<p class="res" id="jRes" aria-live="polite" hidden></p><button type="button" class="btn sec" id="jOtra">Otra ley</button></div>')
+        if e['id'] == 'realidad':
+            extra = ('<div class="taller exp" id="unid"><span class="et" style="color:var(--nar)">Experimento</span><h3>El error del Orbiter, en pequeño</h3><p>Un equipo da una fuerza en libras-fuerza; el otro la lee como si fueran newtons. Mueve el valor y mira cuánto se equivoca. (Cálculo del atlas: una libra-fuerza equivale a 4,448 newtons.)</p>'
+                     '<div class="arm"><label for="uV">Fuerza enviada</label><input id="uV" type="range" min="1" max="500" value="100"><output id="uVv"></output></div><p class="res" id="uOut" aria-live="polite"></p></div>')
+        if e['id'] == 'arte':
+            extra = ('<div class="taller exp" id="mfil"><span class="et" style="color:var(--nar)">Explorar</span><h3>¿Quién usa cada mecanismo?</h3><p>Elige un mecanismo de la estación 2 y verás qué creadores lo usan. Pueden coexistir varios en una misma obra.</p>'
+                     '<div class="elige" id="mfBot" role="group" aria-label="Mecanismos"></div><p class="res" id="mfOut" aria-live="polite" hidden></p></div>')
         if e['id'] == 'murphy':
             extra = ('<div class="taller exp" id="simu"><span class="et" style="color:var(--nar)">Experimento</span><h3>El simulador de Murphy</h3><p>Una máquina tiene muchas piezas y cada una falla muy de vez en cuando. ¿Qué probabilidad hay de que falle al menos una? (Cálculo del atlas: si las piezas fallan por separado, la probabilidad de que no falle ninguna es la de cada una multiplicada tantas veces como piezas hay.)</p>'
                      '<div class="arm"><label for="sN">Piezas</label><input id="sN" type="range" min="1" max="1000" value="100"><output id="sNv"></output>'
@@ -1239,7 +1257,7 @@ def _humor():
                      '<h3 style="margin-top:22px">Las conversaciones de Brooks</h3><p>Cada persona nueva en un equipo tiene que poder hablar con todas las demás. Con n personas hay n × (n − 1) ÷ 2 parejas posibles.</p>'
                      '<div class="arm"><label for="bN">Personas</label><input id="bN" type="range" min="2" max="50" value="5"><output id="bNv"></output></div><p class="res" id="bOut" aria-live="polite"></p></div>')
         sec.append('<section id="%s" class="in estacion" aria-labelledby="t-%s"><figure class="esban"><img src="../../img/secciones/humor/%s.webp" width="1600" height="900" alt="%s" loading="lazy" decoding="async"></figure><h2 id="t-%s"><span class="num">%d</span>%s</h2><p class="sub">%s</p><p class="preg">%s</p><p class="intro">%s</p>%s<div class="fichas">%s</div><p class="vacio" hidden>Esta estación todavía no tiene nada para esta puerta. Prueba otra.</p>%s</section>' % (
-            e['id'], e['id'], e['img'], E(e['alt']), e['id'], e['n'], E(e['t']), E(e['sub']), E(e['q']), E(e['tx']), extra if e['id'] in ('leyes', 'murphy') else '', ''.join(_hum_ficha(f, FU) for f in fs), (_hum_lista() if e['id'] == 'leyes' else '') if e['id'] in ('leyes', 'murphy') else extra))
+            e['id'], e['id'], e['img'], E(e['alt']), e['id'], e['n'], E(e['t']), E(e['sub']), E(e['q']), E(e['tx']), extra if e['id'] in ('leyes', 'murphy', 'realidad', 'arte') else '', ''.join(_hum_ficha(f, FU) for f in fs), (_hum_lista() if e['id'] == 'leyes' else '') if e['id'] in ('leyes', 'murphy', 'realidad', 'arte') else extra))
     datos = json.dumps({'mecanismos': HUM['mecanismos'], 'chistes': HUM['chistes'], 'juego': [{'h': '#f-' + f['id'], 'q': f['juego'], 'e': f['ley']['estado'], 't': 'la ficha «%s»' % f['t'], 'n': f['ley']['norma']} for f in HUM['fichas'] if f.get('juego') and f.get('ley')] + [{'h': '#l-' + it['id'], 'q': it['x'], 'e': it['estado'], 't': 'la lista de Estados Unidos', 'n': it['norma']} for it in HUM.get('lista_eeuu', {}).get('items', []) if it['estado'] in ('vigente', 'modificada', 'derogada') and it['id'] not in ('caran', 'us711')]}, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
     nf = len([f for f in HUM['fichas'] if f['et'] != 'fic'])
     t = open(os.path.join(RAIZ, 'scripts', 'web', 'humor.html'), encoding='utf-8').read()

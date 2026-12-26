@@ -443,6 +443,9 @@ Si se consigue eso, la Fase V no será un apéndice del Atlas. Podría convertir
 
 ## Pendiente para estaciones posteriores
 
+- **Estación 5:** la colección «Inventos extravagantes» aún no tiene fichas; faltan también la penicilina y otros descubrimientos accidentales, así como las anécdotas restantes de la lista (los intentos de reformar el alfabeto, los malentendidos lingüísticos).
+- **Estación 6:** faltan Twain, Wilde, Groucho Marx, Chaplin, Keaton, Cantinflas, Gila, Chespirito y Fontanarrosa.
+
 - **La fonoteca de la estación 1.** Muchos archivos sonoros de fauna no permiten reutilizar sus grabaciones: se alojará solo audio con licencia abierta compatible; para el resto, espectrogramas propios y enlaces a la grabación en su sitio.
 - **La antología de la estación 6.** Obras protegidas (viñetas, fotogramas, letras, grabaciones): análisis de mecanismos y enlaces autorizados, sin reproducirlas. El dominio público de cada película antigua se comprueba obra por obra.
 

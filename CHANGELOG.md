@@ -1,5 +1,10 @@
 # Registro de cambios
 
+## v5.0.4 · 2026-12-25 · Fase V: la realidad supera a la ficción y el arte de no tomarse en serio
+
+- Se abre la estación 5, «La realidad supera a la ficción»: diez fichas en cuatro colecciones (errores: la Mars Climate Orbiter, la polilla del Mark II, la guerra de los emús, el Vasa; descubrimientos inesperados: las palomas de Penzias y Wilson, la chocolatina de Percy Spencer, marcada como leyenda; Ig Nobel: la cáscara de plátano, la rana de Andre Geim, la gota de brea; anécdotas: el taxi 1729). Cada una dice por qué parece insólita, qué pruebas hay, qué disciplina ilumina y qué se aprende. Con el experimento «El error del Orbiter, en pequeño».
+- Se abre la estación 6, «El arte de no tomarse demasiado en serio»: once creadores y tradiciones (Nasreddin, Diógenes, Aristófanes, Cervantes, Swift, Will Cuppy, Les Luthiers, el choteo de Mañach, el rakugo, Mafalda y Monty Python), cada uno con lo que se aprende de su manera de hacer humor y sus mecanismos. Con el explorador «¿Quién usa cada mecanismo?». No se reproduce ninguna obra.
+
 ## v5.0.3 · 2026-12-25 · Treinta y una leyes de Estados Unidos y el juego a la vista
 
 - La estación 3 suma una lista de 31 leyes de Estados Unidos que parecen un chiste, sin explicación: cada una con su estado (vigente, derogada, resolución o proyecto que nunca fue ley) y el enlace al texto oficial o a la fuente que la documenta. Van desde la pronunciación oficial de Arkansas y la pregunta oficial de Nuevo México hasta las urnas militares, los paracaídas en los parques nacionales y los artículos del código penal federal que protegían a Smokey, a Woodsy Owl y el escudo de Suiza.

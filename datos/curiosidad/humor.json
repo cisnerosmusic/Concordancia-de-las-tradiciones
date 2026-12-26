@@ -53,8 +53,8 @@
    "t": "La realidad supera a la ficción",
    "sub": "Errores, decisiones insólitas y descubrimientos inesperados",
    "q": "¿Qué puede enseñarnos una cáscara de plátano?",
-   "estado": "proxima",
-   "tx": "Grandes errores y lo que enseñaron, inventos extravagantes, descubrimientos accidentales e investigaciones sorprendentemente auténticas, como las de los premios Ig Nobel. Cuando hubo consecuencias graves, la reflexión sustituye a la burla."
+   "estado": "abierta",
+   "tx": "Grandes errores y lo que enseñaron, descubrimientos que nadie buscaba, investigaciones sorprendentemente auténticas (las de los premios Ig Nobel, que primero hacen reír y después pensar) y anécdotas que parecen inventadas pero están documentadas. Cada ficha dice qué ocurrió, por qué parece insólito, qué pruebas hay y qué se aprende. Cuando hubo consecuencias graves, la reflexión sustituye a la burla."
   },
   {
    "id": "arte",
@@ -64,8 +64,8 @@
    "t": "El arte de no tomarse demasiado en serio",
    "sub": "Creadores y tradiciones del humor",
    "q": "¿Qué podemos aprender de su manera de hacer humor?",
-   "estado": "proxima",
-   "tx": "Una antología organizada por recursos y mecanismos, no por fechas: de Nasreddin Hodja a Les Luthiers, de Will Cuppy al choteo cubano. Se analizan sus recursos sin copiar sus obras."
+   "estado": "abierta",
+   "tx": "Una antología organizada por recursos, no por fechas: de Aristófanes y Diógenes a Les Luthiers y Monty Python, del choteo cubano al rakugo japonés. La pregunta de cada ficha es qué podemos aprender de su manera de hacer humor. Se analizan los recursos sin copiar las obras: para leerlas, verlas u oírlas, los enlaces llevan a fuentes autorizadas."
   },
   {
    "id": "paradojas",
@@ -725,6 +725,521 @@
    "fu": [
     "wp_cipolla"
    ]
+  },
+  {
+   "id": "orbiter",
+   "e": "realidad",
+   "t": "La sonda que se perdió por las unidades",
+   "et": "doc",
+   "p": [
+    "entender",
+    "experimentar"
+   ],
+   "nv": 1,
+   "real": {
+    "col": "errores",
+    "insolito": "Una misión de cientos de millones a otro planeta no falló por una avería, sino por una conversión que nadie hizo.",
+    "evidencia": "El informe de la NASA sobre la pérdida, resumido en la página oficial de la misión.",
+    "disciplina": "Metrología, ingeniería, comunicación entre equipos.",
+    "aprende": "Los errores grandes suelen nacer de suposiciones pequeñas que nadie comprueba. Por eso existen las unidades del Sistema Internacional y las revisiones cruzadas."
+   },
+   "tx": "La Mars Climate Orbiter debía estudiar Marte desde su órbita y servir de enlace para otras sondas. El programa de tierra trabajaba en unidades inglesas; el de a bordo, en unidades métricas. Nadie tradujo unas a otras, los cálculos de trayectoria salieron mal y la nave se acercó demasiado a Marte. El último contacto fue el 23 de septiembre de 1999, nueve meses después del lanzamiento. La investigación concluyó que se había quemado en la atmósfera del planeta.",
+   "fu": [
+    "nasa_mco"
+   ]
+  },
+  {
+   "id": "polilla",
+   "e": "realidad",
+   "t": "El primer «bicho» de verdad",
+   "et": "doc",
+   "p": [
+    "reir",
+    "entender"
+   ],
+   "nv": 1,
+   "real": {
+    "col": "errores",
+    "insolito": "La palabra de los programadores para sus errores tiene un insecto real pegado en un cuaderno.",
+    "evidencia": "El cuaderno de bitácora con la polilla, conservado por el Museo Nacional de Historia Estadounidense del Smithsonian.",
+    "disciplina": "Historia de la computación, lenguaje técnico.",
+    "aprende": "Las palabras tienen historia: «bug» ya se usaba antes, pero un hallazgo literal la fijó para siempre."
+   },
+   "tx": "En 1947, los ingenieros del Mark II de la Universidad de Harvard encontraron una polilla atascada en uno de los componentes. La pegaron con cinta en el cuaderno de trabajo y anotaron que era el primer caso real de «bug» encontrado. La palabra no nació ahí: Thomas Edison ya hablaba de «bugs» en los circuitos en la década de 1870. Grace Hopper, que trabajaba en el Mark II, ayudó a popularizar los términos «bug» y «debug», aunque el cuaderno probablemente no era suyo.",
+   "fu": [
+    "si_bug"
+   ]
+  },
+  {
+   "id": "emu",
+   "e": "realidad",
+   "t": "La guerra que ganaron los emús",
+   "et": "doc",
+   "p": [
+    "reir",
+    "entender"
+   ],
+   "nv": 1,
+   "real": {
+    "col": "errores",
+    "insolito": "Un ejército con ametralladoras contra unas aves... y las aves ganaron.",
+    "evidencia": "Documentos oficiales y prensa de la época, reunidos en la bibliografía del artículo de Wikipedia.",
+    "disciplina": "Ecología, gestión de la fauna, historia de Australia.",
+    "aprende": "Un problema ecológico rara vez se resuelve con fuerza bruta: hay que entender cómo se comporta el animal."
+   },
+   "tx": "En 1932, unos 20.000 emús invadieron los campos de trigo del distrito de Campion, en Australia Occidental, en plena crisis de los precios del grano. El Gobierno envió al ejército: el mayor Meredith, dos soldados, dos ametralladoras Lewis y 10.000 balas. Los emús se dividieron en grupos pequeños, atentos y muy rápidos; la operación resultó antieconómica. Del 2 de noviembre al 10 de diciembre se confirmaron 986 aves muertas, con un efecto mínimo sobre la población. La prensa se burló del ejército y la operación se abandonó.",
+   "no": "Detrás de la anécdota había agricultores arruinados y animales sacrificados: la gracia está en la desproporción del plan, no en el daño.",
+   "fu": [
+    "wp_emu"
+   ]
+  },
+  {
+   "id": "vasa",
+   "e": "realidad",
+   "t": "El buque que se hundió a los pocos minutos",
+   "et": "doc",
+   "p": [
+    "entender"
+   ],
+   "nv": 2,
+   "real": {
+    "col": "errores",
+    "insolito": "El barco más poderoso de su época se hundió en su viaje inaugural, delante de su ciudad.",
+    "evidencia": "El propio barco, rescatado en 1961 y hoy en un museo de Estocolmo, más los documentos de la investigación de la época.",
+    "disciplina": "Ingeniería naval, física de la estabilidad, gestión de proyectos.",
+    "aprende": "Cuando la prisa y la autoridad pesan más que las pruebas, la física no negocia."
+   },
+   "tx": "El Vasa, buque de guerra sueco, era uno de los navíos mejor armados del mundo, pero tenía demasiado peso en la parte alta del casco. Durante una prueba de estabilidad en 1628, treinta hombres corrieron de un lado a otro de la cubierta para hacerlo balancear; el vicealmirante la detuvo tras tres pasadas porque temía que volcara. Aun así se le ordenó zarpar: el rey, que estaba en campaña en Polonia, quería verlo pronto en servicio. Se hundió a los pocos minutos de encontrar un viento algo más fuerte que una brisa.",
+   "no": "Hubo muertos en el naufragio. La ficha está aquí por la lección, no por la risa.",
+   "fu": [
+    "wp_vasa"
+   ]
+  },
+  {
+   "id": "palomas",
+   "e": "realidad",
+   "t": "Las palomas y el eco del origen del universo",
+   "et": "doc",
+   "p": [
+    "reir",
+    "entender"
+   ],
+   "nv": 2,
+   "real": {
+    "col": "descubrimientos",
+    "insolito": "Para confirmar uno de los descubrimientos más grandes de la cosmología hubo que limpiar excrementos de paloma.",
+    "evidencia": "El artículo de Penzias y Wilson de 1965 y el Premio Nobel de Física de 1978.",
+    "disciplina": "Astronomía, física, método científico.",
+    "aprende": "Un ruido que no se va a pesar de todo puede ser el descubrimiento. Descartar las explicaciones aburridas es parte del método."
+   },
+   "tx": "Arno Penzias y Robert Wilson detectaron con una antena un ruido de fondo que no venía de la Tierra, ni del Sol, ni de nuestra galaxia. Revisaron el equipo, echaron a unas palomas que anidaban en la antena y limpiaron sus excrementos: el ruido seguía allí. Era la radiación de fondo de microondas, el eco del universo primitivo. Lo publicaron en 1965 y recibieron el Nobel de Física en 1978.",
+   "con": [
+    [
+     "ciencia",
+     "cmb"
+    ]
+   ],
+   "fu": [
+    "wp_cmb"
+   ]
+  },
+  {
+   "id": "microondas",
+   "e": "realidad",
+   "t": "La chocolatina derretida",
+   "et": "hip",
+   "p": [
+    "reir",
+    "entender"
+   ],
+   "nv": 1,
+   "real": {
+    "col": "descubrimientos",
+    "insolito": "El horno de casa habría nacido de una chocolatina olvidada en un bolsillo.",
+    "evidencia": "Es una historia transmitida por la tradición: Wikipedia la recoge «según la leyenda».",
+    "disciplina": "Física de las ondas, historia de la técnica.",
+    "aprende": "La observación casual solo sirve si alguien se pregunta por qué. Además, conviene distinguir la leyenda del documento."
+   },
+   "tx": "Percy Spencer trabajaba con magnetrones, las piezas que generan las microondas de los radares. Según la leyenda, un día notó que la chocolatina que llevaba en el bolsillo se había derretido mientras estaba junto a un radar encendido. No fue el primero en notar el efecto, pero sí el primero en investigarlo: probó con alimentos, empezando por las palomitas de maíz.",
+   "no": "La chocolatina es la versión que se cuenta; los detalles exactos no están documentados.",
+   "fu": [
+    "wp_spencer"
+   ]
+  },
+  {
+   "id": "platano",
+   "e": "realidad",
+   "t": "Cuánto resbala una cáscara de plátano",
+   "et": "doc",
+   "p": [
+    "reir",
+    "entender"
+   ],
+   "nv": 1,
+   "real": {
+    "col": "ig",
+    "insolito": "El chiste más viejo del cine mudo, convertido en medición de laboratorio.",
+    "evidencia": "El Premio Ig Nobel de Física de 2014 y la lista oficial de premiados.",
+    "disciplina": "Física de la fricción (tribología).",
+    "aprende": "Una pregunta que parece tonta puede llevar a un campo serio: la fricción importa en las articulaciones, los motores y los suelos."
+   },
+   "tx": "En 2014, Kiyoshi Mabuchi, Kensei Tanaka, Daichi Uchijima y Rina Sakai recibieron el Ig Nobel de Física por medir la fricción entre un zapato y una cáscara de plátano, así como entre la cáscara y el suelo, cuando alguien la pisa. Los premios Ig Nobel distinguen investigaciones que primero hacen reír y después hacen pensar.",
+   "fu": [
+    "wp_ig",
+    "ig_about"
+   ]
+  },
+  {
+   "id": "levita",
+   "e": "realidad",
+   "t": "La rana que levitó",
+   "et": "doc",
+   "p": [
+    "reir",
+    "entender"
+   ],
+   "nv": 2,
+   "real": {
+    "col": "ig",
+    "insolito": "El mismo científico recibió un premio parodia por hacer flotar una rana y, diez años después, el Nobel de verdad.",
+    "evidencia": "La biografía de Andre Geim y la lista de premiados de ambos premios.",
+    "disciplina": "Física del magnetismo (diamagnetismo).",
+    "aprende": "El juego y la seriedad no se excluyen: la curiosidad que hace flotar una rana es la misma que encuentra un material nuevo."
+   },
+   "tx": "Investigando cómo afecta el magnetismo al agua, Andre Geim descubrió la levitación diamagnética directa del agua; con ella hizo flotar una rana. Por eso él y Michael Berry recibieron el Ig Nobel en 2000. En 2010, Geim ganó el Nobel de Física por el grafeno. Es la única persona que ha recibido los dos premios.",
+   "fu": [
+    "wp_geim"
+   ]
+  },
+  {
+   "id": "brea",
+   "e": "realidad",
+   "t": "El experimento de la gota de brea",
+   "et": "doc",
+   "p": [
+    "reir",
+    "entender"
+   ],
+   "nv": 1,
+   "real": {
+    "col": "ig",
+    "insolito": "Un experimento que lleva casi cien años y en el que casi nadie ha visto caer una gota.",
+    "evidencia": "El experimento sigue en la Universidad de Queensland; su historia está documentada por la propia universidad y recogida en Wikipedia.",
+    "disciplina": "Física de los fluidos (viscosidad).",
+    "aprende": "Algunas cosas que parecen sólidas son líquidos muy lentos. La paciencia también es un instrumento científico."
+   },
+   "tx": "En 1927, Thomas Parnell, de la Universidad de Queensland (Australia), vertió brea caliente en un embudo para mostrar a sus estudiantes que algunas sustancias que parecen sólidas son líquidos muy viscosos. La primera gota cayó en 1938. La séptima cayó en 1988, mientras el experimento se exhibía en una exposición. Nadie la vio: el custodio había salido a buscar una bebida. En 2005, Parnell (a título póstumo) y John Mainstone recibieron el Ig Nobel de Física.",
+   "fu": [
+    "wp_pitch"
+   ]
+  },
+  {
+   "id": "taxi1729",
+   "e": "realidad",
+   "t": "El taxi número 1729",
+   "et": "doc",
+   "p": [
+    "reir",
+    "entender"
+   ],
+   "nv": 2,
+   "real": {
+    "col": "anecdotas",
+    "insolito": "Un matemático se queja de que el número de su taxi es aburrido; el otro le responde desde la cama del hospital con un teorema.",
+    "evidencia": "El propio Hardy contó la escena en un libro sobre Ramanujan.",
+    "disciplina": "Teoría de números.",
+    "aprende": "Lo «aburrido» depende de quién mira. Para quien conoce los números, ninguno es del todo corriente."
+   },
+   "tx": "G. H. Hardy fue a visitar a Srinivasa Ramanujan, enfermo en Putney. Le comentó que había llegado en el taxi número 1729, que le parecía un número bastante aburrido. Ramanujan le contestó que era muy interesante: el menor número que puede escribirse como suma de dos cubos de dos maneras distintas (1³ + 12³ y 9³ + 10³).",
+   "con": [
+    [
+     "matematicas",
+     "rama"
+    ]
+   ],
+   "fu": [
+    "wp_1729"
+   ]
+  },
+  {
+   "id": "nasreddin",
+   "e": "arte",
+   "t": "Nasreddin Hodja",
+   "et": "doc",
+   "p": [
+    "reir",
+    "entender"
+   ],
+   "nv": 1,
+   "aut": {
+    "quien": "Personaje de la tradición oral de Asia central, Turquía y Oriente Próximo",
+    "cuando": "Tradición viva; inscrita en el patrimonio de la UNESCO en 2022",
+    "aprende": "Que una respuesta inesperada puede desarmar a un poderoso. También, que lo absurdo enseña sin sermonear.",
+    "mec": [
+     "absurdo",
+     "incongruencia",
+     "ironia"
+    ]
+   },
+   "tx": "Las anécdotas de Nasreddin, a quien se presenta como un filósofo y un sabio, se cuentan desde hace siglos de boca en boca y por escrito. Han dado refranes y modismos. La UNESCO inscribió en 2022 la tradición de contarlas, presentada por Azerbaiyán, Kazajistán, Kirguistán, Tayikistán, Turquía, Turkmenistán y Uzbekistán. Las caracteriza el ingenio de las réplicas, el absurdo y la sorpresa: Nasreddin rompe las normas y siempre sale ganando con la palabra.",
+   "fu": [
+    "unesco_nasr"
+   ]
+  },
+  {
+   "id": "diogenes",
+   "e": "arte",
+   "t": "Diógenes y el pollo desplumado",
+   "et": "hip",
+   "p": [
+    "reir",
+    "entender"
+   ],
+   "nv": 1,
+   "aut": {
+    "quien": "Diógenes de Sinope, filósofo cínico",
+    "cuando": "Siglo IV a. C.",
+    "aprende": "Que una demostración visible puede refutar una definición mejor que un discurso.",
+    "mec": [
+     "literalidad",
+     "burla",
+     "absurdo"
+    ]
+   },
+   "tx": "Cuenta la tradición que, cuando Platón definió al ser humano como un «bípedo implume», Diógenes desplumó un gallo, lo llevó a la escuela de Platón y dijo: «He aquí el hombre de Platón». Platón, según el mismo relato, lo llamaba «un Sócrates enloquecido».",
+   "no": "La anécdota procede de biografías antiguas escritas siglos después: es tradición, no un hecho comprobado.",
+   "fu": [
+    "wp_diog"
+   ]
+  },
+  {
+   "id": "aristofanes",
+   "e": "arte",
+   "t": "Aristófanes se burla de Sócrates",
+   "et": "doc",
+   "p": [
+    "reir",
+    "entender"
+   ],
+   "nv": 2,
+   "aut": {
+    "quien": "Aristófanes, comediógrafo ateniense",
+    "cuando": "Las nubes, 423 a. C.",
+    "aprende": "Que la comedia puede discutir las ideas de su tiempo. Y que hasta un gran filósofo puede ser personaje.",
+    "mec": [
+     "parodia",
+     "burla",
+     "exageracion"
+    ]
+   },
+   "tx": "Las nubes se estrenó en las Grandes Dionisias de Atenas en 423 a. C. y quedó última de las tres comedias del concurso. Ridiculiza las modas intelectuales de la ciudad, con Sócrates bajando del cielo en un cesto. No era la única burla: otra comedia de ese mismo certamen también se reía de Sócrates. Aristófanes la revisó años después: esa versión es la que conocemos.",
+   "fu": [
+    "wp_nubes"
+   ]
+  },
+  {
+   "id": "cervantes",
+   "e": "arte",
+   "t": "Cervantes y la parodia que se volvió novela",
+   "et": "doc",
+   "p": [
+    "entender"
+   ],
+   "nv": 2,
+   "aut": {
+    "quien": "Miguel de Cervantes",
+    "cuando": "El Quijote, 1605 y 1615",
+    "aprende": "Que parodiar un género puede crear otro: la imitación burlona de los libros de caballerías dio una obra que suele considerarse la primera novela moderna.",
+    "mec": [
+     "parodia",
+     "ironia",
+     "incongruencia"
+    ]
+   },
+   "tx": "Don Quijote enloquece de tanto leer libros de caballerías y sale a vivirlos en una España que no se parece a ellos. La distancia entre lo que él ve (gigantes, castillos) y lo que hay (molinos, ventas) es el motor del humor. La Historia de la literatura del atlas cuenta la obra y su lugar.",
+   "con": [
+    [
+     "literatura",
+     "quij"
+    ]
+   ],
+   "fu": [
+    "wp_quijote"
+   ]
+  },
+  {
+   "id": "swift",
+   "e": "arte",
+   "t": "Una modesta proposición",
+   "et": "doc",
+   "p": [
+    "entender"
+   ],
+   "nv": 3,
+   "aut": {
+    "quien": "Jonathan Swift",
+    "cuando": "1729",
+    "aprende": "Que la ironía sin guiños obliga al lector a pensar: el horror de la propuesta señala el horror de la situación real.",
+    "mec": [
+     "ironia",
+     "exageracion",
+     "burla"
+    ]
+   },
+   "tx": "En 1729, Jonathan Swift publicó un ensayo en el que un narrador ficticio propone, con tono serio y cálculos económicos, que los pobres de Irlanda resuelvan su miseria vendiendo a sus hijos como comida para los ricos. La propuesta monstruosa es la sátira: Swift denunciaba la indiferencia ante la pobreza irlandesa. Desde entonces, «una modesta proposición» es en inglés sinónimo de sátira con cara de póquer.",
+   "no": "Es sátira feroz: el texto dice lo contrario de lo que defiende su autor.",
+   "fu": [
+    "wp_swift"
+   ]
+  },
+  {
+   "id": "cuppy",
+   "e": "arte",
+   "t": "Will Cuppy y la historia sin solemnidad",
+   "et": "doc",
+   "p": [
+    "reir",
+    "entender"
+   ],
+   "nv": 2,
+   "aut": {
+    "quien": "Will Cuppy, humorista estadounidense",
+    "cuando": "Murió en 1949; su libro de historia salió en 1950",
+    "aprende": "Que la erudición puede ser el mejor instrumento del humor: el dato exacto, la nota al pie y el tono serio desinflan a los personajes consagrados.",
+    "mec": [
+     "ironia",
+     "anticlimax",
+     "burla"
+    ]
+   },
+   "tx": "Cuppy, autor de libros satíricos sobre la naturaleza, murió dejando sin terminar su gran sátira de la historia, The Decline and Fall of Practically Everybody (en español, Decadencia y caída de casi todo el mundo). Su amigo Fred Feldkamp ordenó casi 15.000 fichas de notas que Cuppy había archivado con cuidado y publicó el libro en 1950. Sus capítulos tratan a faraones y emperadores con un detalle erudito que termina en anticlímax.",
+   "fu": [
+    "wp_cuppy"
+   ]
+  },
+  {
+   "id": "luthiers",
+   "e": "arte",
+   "t": "Les Luthiers",
+   "et": "doc",
+   "p": [
+    "reir",
+    "entender"
+   ],
+   "nv": 1,
+   "aut": {
+    "quien": "Conjunto argentino de humor musical",
+    "cuando": "1967 a 2023",
+    "aprende": "Que la parodia necesita oficio: para burlarse de la música culta hay que tocarla bien. Y que un objeto cotidiano puede ser un instrumento.",
+    "mec": [
+     "parodia",
+     "ambiguedad",
+     "absurdo"
+    ]
+   },
+   "tx": "Gerardo Masana fundó el grupo en Buenos Aires el 4 de septiembre de 1967, con miembros de un coro universitario. Durante 56 años hicieron de la música el centro de sus espectáculos, con instrumentos informales fabricados con materiales de la vida cotidiana: de ahí su nombre, luthier, el artesano que construye instrumentos de cuerda. Su compositor ficticio, Johann Sebastian Mastropiero, no existió nunca: conviene no confundirlo con los compositores reales.",
+   "fu": [
+    "wp_lesl",
+    "lesl_inst"
+   ]
+  },
+  {
+   "id": "choteo",
+   "e": "arte",
+   "t": "El choteo cubano",
+   "et": "doc",
+   "p": [
+    "entender"
+   ],
+   "nv": 2,
+   "aut": {
+    "quien": "Jorge Mañach, ensayista cubano",
+    "cuando": "Indagación del choteo, 1928",
+    "aprende": "Que el humor de un pueblo también puede estudiarse en serio, con sus virtudes (desinflar la solemnidad) y sus riesgos (no tomarse nada en serio).",
+    "mec": [
+     "burla",
+     "ironia",
+     "autocritica"
+    ]
+   },
+   "tx": "Jorge Mañach, editor de la Revista de Avance, publicó en 1928 Indagación del choteo, un examen del choteo como rasgo del carácter cubano: la burla que no respeta jerarquías. El ensayo forma parte de su obra sobre la cultura de la isla, junto a Estampas de San Cristóbal (1926) y la biografía Martí, el Apóstol (1933).",
+   "fu": [
+    "wp_manach"
+   ]
+  },
+  {
+   "id": "rakugo",
+   "e": "arte",
+   "t": "El rakugo japonés",
+   "et": "doc",
+   "p": [
+    "reir",
+    "entender"
+   ],
+   "nv": 2,
+   "aut": {
+    "quien": "Narradores japoneses (rakugoka)",
+    "cuando": "Tradición que se representa en los teatros yose",
+    "aprende": "Que se puede hacer reír con casi nada: una voz, un abanico, un paño y un giro de cabeza bastan para crear varios personajes.",
+    "mec": [
+     "incongruencia",
+     "exageracion",
+     "anticlimax"
+    ]
+   },
+   "tx": "El narrador de rakugo se sienta solo en un escenario elevado, de rodillas (en postura seiza) sin levantarse en toda la función. Con un abanico de papel y un pequeño paño como únicos objetos, cuenta una historia larga, cómica o a veces sentimental, siempre con diálogos entre dos o más personajes. Los distingue solo con cambios de tono y un leve giro de la cabeza.",
+   "fu": [
+    "wp_rakugo"
+   ]
+  },
+  {
+   "id": "mafalda",
+   "e": "arte",
+   "t": "Mafalda",
+   "et": "doc",
+   "p": [
+    "reir",
+    "entender"
+   ],
+   "nv": 1,
+   "aut": {
+    "quien": "Quino (Joaquín Salvador Lavado)",
+    "cuando": "1964 a 1973",
+    "aprende": "Que una niña puede decir lo que los adultos callan: la mirada infantil hace visible el absurdo del mundo adulto.",
+    "mec": [
+     "ironia",
+     "incongruencia",
+     "burla"
+    ]
+   },
+   "tx": "Quino publicó la tira de prensa argentina Mafalda desde el 29 de septiembre de 1964 hasta el 25 de junio de 1973. Su protagonista es una niña preocupada por la humanidad, a la que se ha descrito como espejo de la clase media argentina. Las tiras se reúnen en álbumes; aquí no se reproducen.",
+   "fu": [
+    "wp_mafalda"
+   ]
+  },
+  {
+   "id": "python",
+   "e": "arte",
+   "t": "Monty Python",
+   "et": "doc",
+   "p": [
+    "reir"
+   ],
+   "nv": 1,
+   "aut": {
+    "quien": "Monty Python, grupo británico",
+    "cuando": "Monty Python's Flying Circus, 1969 a 1974",
+    "aprende": "Que el absurdo puede tener reglas propias y que romper la forma (cortar un sketch a la mitad, cambiar de tema sin aviso) también es un chiste.",
+    "mec": [
+     "absurdo",
+     "parodia",
+     "anticlimax"
+    ]
+   },
+   "tx": "El primer episodio de Monty Python's Flying Circus se grabó en la BBC el 7 de septiembre de 1969 y se estrenó el 5 de octubre. Fueron 45 episodios en cuatro temporadas, hasta 1974, más dos para la televisión alemana. Con las animaciones de Terry Gilliam, el programa convirtió el sketch absurdo en una forma de arte.",
+   "fu": [
+    "wp_python"
+   ]
   }
  ],
  "mecanismos": [
@@ -1182,6 +1697,213 @@
    "anio": "sin fecha",
    "enlace": "https://legalresearch.blogs.bris.ac.uk/?p=1797",
    "licencia": "Artículo protegido: se resume, no se copia.",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "nasa_mco",
+   "autoria": "NASA Science",
+   "titulo": "Mars Climate Orbiter",
+   "anio": "sin fecha",
+   "enlace": "https://science.nasa.gov/mission/mars-climate-orbiter/",
+   "licencia": "Obra del Gobierno de Estados Unidos, de dominio público.",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "si_bug",
+   "autoria": "Smithsonian, National Museum of American History",
+   "titulo": "Log Book With Computer Bug",
+   "anio": "sin fecha",
+   "enlace": "https://americanhistory.si.edu/collections/object/nmah_334663",
+   "licencia": "Ficha de museo: se resume, no se copia.",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp_emu",
+   "autoria": "Wikipedia (en)",
+   "titulo": "Emu War",
+   "anio": "sin fecha",
+   "enlace": "https://en.wikipedia.org/wiki/Emu_War",
+   "licencia": "CC BY-SA 4.0: se resume, no se copia.",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp_vasa",
+   "autoria": "Wikipedia (en)",
+   "titulo": "Vasa (ship)",
+   "anio": "sin fecha",
+   "enlace": "https://en.wikipedia.org/wiki/Vasa_(ship)",
+   "licencia": "CC BY-SA 4.0: se resume, no se copia.",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp_cmb",
+   "autoria": "Wikipedia (en)",
+   "titulo": "Discovery of cosmic microwave background radiation",
+   "anio": "sin fecha",
+   "enlace": "https://en.wikipedia.org/wiki/Discovery_of_cosmic_microwave_background_radiation",
+   "licencia": "CC BY-SA 4.0: se resume, no se copia.",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp_spencer",
+   "autoria": "Wikipedia (en)",
+   "titulo": "Percy Spencer",
+   "anio": "sin fecha",
+   "enlace": "https://en.wikipedia.org/wiki/Percy_Spencer",
+   "licencia": "CC BY-SA 4.0: se resume, no se copia.",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "ig_about",
+   "autoria": "Improbable Research",
+   "titulo": "About the Ig Nobel Prizes",
+   "anio": "sin fecha",
+   "enlace": "https://improbable.com/ig/about-the-ig-nobel-prizes/",
+   "licencia": "Obra protegida: se resume, no se copia.",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp_ig",
+   "autoria": "Wikipedia (en)",
+   "titulo": "List of Ig Nobel Prize winners",
+   "anio": "sin fecha",
+   "enlace": "https://en.wikipedia.org/wiki/List_of_Ig_Nobel_Prize_winners",
+   "licencia": "CC BY-SA 4.0: se resume, no se copia.",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp_geim",
+   "autoria": "Wikipedia (en)",
+   "titulo": "Andre Geim",
+   "anio": "sin fecha",
+   "enlace": "https://en.wikipedia.org/wiki/Andre_Geim",
+   "licencia": "CC BY-SA 4.0: se resume, no se copia.",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp_pitch",
+   "autoria": "Wikipedia (en)",
+   "titulo": "Pitch drop experiment",
+   "anio": "sin fecha",
+   "enlace": "https://en.wikipedia.org/wiki/Pitch_drop_experiment",
+   "licencia": "CC BY-SA 4.0: se resume, no se copia.",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp_1729",
+   "autoria": "Wikipedia (en)",
+   "titulo": "1729 (number)",
+   "anio": "sin fecha",
+   "enlace": "https://en.wikipedia.org/wiki/1729_(number)",
+   "licencia": "CC BY-SA 4.0: se resume, no se copia.",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp_diog",
+   "autoria": "Wikipedia (en)",
+   "titulo": "Diogenes",
+   "anio": "sin fecha",
+   "enlace": "https://en.wikipedia.org/wiki/Diogenes",
+   "licencia": "CC BY-SA 4.0: se resume, no se copia.",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "unesco_nasr",
+   "autoria": "UNESCO, Patrimonio Cultural Inmaterial",
+   "titulo": "Telling tradition of Nasreddin Hodja / Molla Nesreddin / Molla Ependi / Apendi / Afendi Kozhanasyr Anecdotes",
+   "anio": 2022,
+   "enlace": "https://ich.unesco.org/en/RL/telling-tradition-of-nasreddin-hodja-molla-nasreddin-juha-01705",
+   "licencia": "Obra protegida: se resume, no se copia.",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp_lesl",
+   "autoria": "Wikipedia (es)",
+   "titulo": "Les Luthiers",
+   "anio": "sin fecha",
+   "enlace": "https://es.wikipedia.org/wiki/Les_Luthiers",
+   "licencia": "CC BY-SA 4.0: se resume, no se copia.",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "lesl_inst",
+   "autoria": "Les Luthiers (sitio oficial)",
+   "titulo": "Instrumentos informales",
+   "anio": "sin fecha",
+   "enlace": "https://www.lesluthiers.com.ar/instrumentos/todos.htm",
+   "licencia": "Obra protegida: se enlaza, no se copia.",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp_cuppy",
+   "autoria": "Wikipedia (en)",
+   "titulo": "Will Cuppy",
+   "anio": "sin fecha",
+   "enlace": "https://en.wikipedia.org/wiki/Will_Cuppy",
+   "licencia": "CC BY-SA 4.0: se resume, no se copia.",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp_nubes",
+   "autoria": "Wikipedia (en)",
+   "titulo": "The Clouds",
+   "anio": "sin fecha",
+   "enlace": "https://en.wikipedia.org/wiki/The_Clouds",
+   "licencia": "CC BY-SA 4.0: se resume, no se copia.",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp_swift",
+   "autoria": "Wikipedia (en)",
+   "titulo": "A Modest Proposal",
+   "anio": "sin fecha",
+   "enlace": "https://en.wikipedia.org/wiki/A_Modest_Proposal",
+   "licencia": "CC BY-SA 4.0: se resume, no se copia.",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp_manach",
+   "autoria": "Wikipedia (es)",
+   "titulo": "Jorge Mañach",
+   "anio": "sin fecha",
+   "enlace": "https://es.wikipedia.org/wiki/Jorge_Ma%C3%B1ach",
+   "licencia": "CC BY-SA 4.0: se resume, no se copia.",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp_rakugo",
+   "autoria": "Wikipedia (en)",
+   "titulo": "Rakugo",
+   "anio": "sin fecha",
+   "enlace": "https://en.wikipedia.org/wiki/Rakugo",
+   "licencia": "CC BY-SA 4.0: se resume, no se copia.",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp_mafalda",
+   "autoria": "Wikipedia (es)",
+   "titulo": "Mafalda",
+   "anio": "sin fecha",
+   "enlace": "https://es.wikipedia.org/wiki/Mafalda",
+   "licencia": "CC BY-SA 4.0: se resume, no se copia.",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp_python",
+   "autoria": "Wikipedia (en)",
+   "titulo": "Monty Python's Flying Circus",
+   "anio": "sin fecha",
+   "enlace": "https://en.wikipedia.org/wiki/Monty_Python%27s_Flying_Circus",
+   "licencia": "CC BY-SA 4.0: se resume, no se copia.",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp_quijote",
+   "autoria": "Wikipedia (en)",
+   "titulo": "Don Quixote",
+   "anio": "sin fecha",
+   "enlace": "https://en.wikipedia.org/wiki/Don_Quixote",
+   "licencia": "CC BY-SA 4.0: se resume, no se copia.",
    "consulta": "2026-12-25"
   }
  ],
