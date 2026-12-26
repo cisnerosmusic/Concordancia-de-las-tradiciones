@@ -1,5 +1,12 @@
 # Registro de cambios
 
+## v5.0.16 · 2026-12-26 · Grados para motivos e ideas; lo que cada ficha no afirma
+
+- Grados propios para las fichas que no son de figuras (motivos, ideas, prácticas, poder y saber): «mismo motivo», «influencia documentada», «desarrollo interno» y «respuesta polémica», además de los cuatro de siempre. «Misma figura» queda solo para las fichas de figuras, y la comprobación de integridad lo vigila.
+- Primera revisión con los grados nuevos: 25 filas de 13 fichas. Hermes, Loki, Eshú, Anansi y los demás embaucadores, y los gemelos mayas, pasan de «misma figura» a «mismo motivo»; Gandhi, que leyó la Gita, el Sermón del Monte y a Tolstói, pasa a «influencia documentada»; la reforma gregoriana del calendario, Mencio, los zurvanitas, Jubileos y el Apocalipsis, a «desarrollo interno»; Cicerón contra la adivinación, Confucio contra devolver bien por mal, Job, Trento, al-Ghazali, Pablo y el Corán sobre el nacimiento de Jesús, a «respuesta polémica». Cada ficha lo anota en su historial. Las demás filas conservan su grado hasta su revisión.
+- Cada ficha termina con «Lo que esta ficha no afirma»: frases deducidas de sus propios datos (que un paralelo no prueba contacto, que las hipótesis se discuten, cuántas filas faltan por cotejar) y, si la ficha las tiene, frases propias (campo «na»).
+- La leyenda de la sala, Acerca, llms.txt, METODOLOGIA.md y el esquema de las fichas explican los grados nuevos.
+
 ## v5.0.15 · 2026-12-26 · La sala de los cruces
 
 - Nueva página /cruces/: los 217 cruces entre disciplinas en una sala pública, con su tipo a la vista (transmisión, paralelo, debate o contexto), sus extremos enlazados con cada historia, su texto y sus fuentes. Se filtran por tipo y por disciplina. La introducción explica que solo la transmisión afirma un contacto y que el contexto ayuda a reconstruir un mundo compartido, pero no es una comparación.

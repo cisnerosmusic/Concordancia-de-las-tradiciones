@@ -150,7 +150,7 @@ td.ref{font-weight:600;width:18%;font-size:15px}
 .trad{display:block;font-size:13px;color:var(--mute)}
 .b{display:inline-block;font-size:13px;line-height:1.2;padding:4px 9px;border-radius:999px;white-space:nowrap}
 .b.m{background:var(--lap);color:var(--bg)}.b.i{background:var(--ver);color:#0B0F0D}
-.b.p{border:1.5px solid var(--lap);color:var(--lap)}.b.h{border:1.5px dashed var(--ver);color:var(--ver)}
+.b.p{border:1.5px solid var(--lap);color:var(--lap)}.b.h{border:1.5px dashed var(--ver);color:var(--ver)}.b.o{border:1.5px solid var(--lap);color:var(--ink)}.b.d{background:var(--ver);color:#0B0F0D;font-weight:600}.b.e{border:1.5px dotted var(--lap);color:var(--lap)}.b.r{border:1.5px solid var(--ver);color:var(--ver)}
 .hd p a{color:#B08D57;text-decoration:underline}
 .trd{display:inline-block;font:600 11.5px/1.4 Spectral,serif;color:var(--lap);border:1px solid var(--lap);border-radius:5px;padding:0 5px;margin-inline-start:4px;white-space:nowrap;cursor:help}.trd.prov{border-style:dashed;color:var(--mute);border-color:var(--mute)}
 .pref{all:unset;cursor:pointer;font-weight:600;color:var(--ink)}.pref .rd{display:block;font:500 12.5px/1.4 Spectral,serif;color:var(--lap);text-decoration:underline;margin-top:3px}.pref[aria-expanded=true] .rd{color:var(--ver)}.pref:focus-visible{outline:2px solid var(--lap);outline-offset:3px}
@@ -370,7 +370,7 @@ document.readyState==='loading'?document.addEventListener('DOMContentLoaded',ini
 <body>
 <header class="arhd"><div class="in">
 <p class="armig"><a href="../">Atlas Comparado de las Culturas</a> <span aria-hidden="true">›</span> Las ciencias</p>
-<span class="ver">v5.0.15 · borrador en verificación · 26 dic 2026</span>
+<span class="ver">v5.0.16 · borrador en verificación · 26 dic 2026</span>
 <h1>Las ciencias</h1>
 <p class="lead">Fase III del atlas: cómo los seres humanos aprendieron a observar, medir y explicar el mundo, en todas las culturas y con el mismo método que el resto del proyecto. Cada hito lleva su fecha, su grado de certeza y sus fuentes; un parecido entre dos tradiciones no prueba un contacto. Se distingue lo que está consolidado de lo que es hipótesis o se discute. Las simulaciones las hace tu navegador en el momento; ningún ejemplo pide materiales ni experimentos peligrosos.</p>
 <nav class="arnav" aria-label="Capítulos de la Fase III"><a href="#ciencia">Historia de las ciencias</a> <a href="#tecnologia">Historia de la tecnología</a> <a href="../ciencia/">Consulta: ciencias</a> <a href="#computacion">Historia de la computación</a> <a href="../tecnologia/">Consulta: tecnología</a> <a href="#programacion">Lenguajes de programación</a> <a href="../computacion/">Consulta: computación</a> <a href="#ia">Inteligencia artificial</a> <a href="#clima">El clima y la Tierra</a> <a href="#quimica">Química y elementos</a> <a href="#estrellas">Las estrellas</a> <a href="../programacion/">Consulta: lenguajes</a> <a href="../ia/">Consulta: IA</a> <a href="../clima/">Consulta: clima</a> <a href="../#hoja">Hoja de ruta</a></nav>
@@ -724,7 +724,7 @@ document.readyState==='loading'?document.addEventListener('DOMContentLoaded',ini
 <p class="hint" style="max-width:80ch">Primer lote: 34 hitos de 9 zonas del mundo. Las tradiciones sin fecha segura (Australia, Polinesia, los dogón, las Pléyades) se cuentan aparte, junto a la línea del tiempo. Faltan, entre otros, más astronomía andina y la del África subsahariana, los grandes observatorios de Chile y las estrellas de neutrones más allá del primer púlsar.</p>
 </div></section>
 </main>
-<footer class="arpie"><div class="in">Atlas Comparado de las Culturas · Las ciencias · v5.0.15 · © 2026 Ernesto Cisneros Cino · <a href="https://creativecommons.org/licenses/by/4.0/deed.es" rel="license">CC BY 4.0</a> · <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones">Repositorio</a> · <a href="../">Volver al atlas</a></div></footer>
+<footer class="arpie"><div class="in">Atlas Comparado de las Culturas · Las ciencias · v5.0.16 · © 2026 Ernesto Cisneros Cino · <a href="https://creativecommons.org/licenses/by/4.0/deed.es" rel="license">CC BY 4.0</a> · <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones">Repositorio</a> · <a href="../">Volver al atlas</a></div></footer>
 <script>
 function temaT(P,SEC,FILE,RL){const $=i=>document.getElementById(i),w=$(P+'w'),svg=$(P),X0=$(P+'x'),VV=$(P+'v'),LS=$(P+'l'),Fi=$(P+'f'),NS='http://www.w3.org/2000/svg';
 const esc=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -865,7 +865,7 @@ $('ciHd').oninput=hout;hout();
 })();
 </script>
 <script>(()=>{const B=[...document.querySelectorAll('.sban')];if(!B.length)return;if(!('IntersectionObserver' in window)){B.forEach(b=>b.classList.add('vis'));return}const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('vis');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px',threshold:.12});B.forEach(b=>io.observe(b))})();</script>
-<script src="/js/guia.js?v=5.0.15" defer></script>
+<script src="/js/guia.js?v=5.0.16" defer></script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "961d1e8ab376412c997d12e5f0a0f6d7"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>

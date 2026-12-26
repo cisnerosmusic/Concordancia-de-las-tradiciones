@@ -91,9 +91,13 @@
        "m",
        "i",
        "p",
-       "h"
+       "h",
+       "o",
+       "d",
+       "e",
+       "r"
       ],
-      "description": "relación: misma figura, influencia probable, paralelo, hipótesis"
+      "description": "relación: misma figura, influencia probable, paralelo, hipótesis; en motivos, ideas y prácticas también mismo motivo, influencia documentada, desarrollo interno y respuesta polémica"
      },
      {
       "enum": [
@@ -155,6 +159,13 @@
   "th": {
    "type": "string",
    "description": "Título de la tipología."
+  },
+  "na": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   },
+   "description": "Frases propias para «Lo que esta ficha no afirma» (opcional); se suman a las que el generador deduce de los grados y del cotejo."
   }
  },
  "additionalProperties": false

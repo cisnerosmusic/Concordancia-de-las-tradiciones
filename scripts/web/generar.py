@@ -65,7 +65,7 @@ m = re.search(r'Atlas Comparado de las Culturas · v(\d+\.\d+\.\d+) · borrador 
 VERSION = m.group(1); FECHA = '%s-%02d-%02d' % (m.group(4), MESES[m.group(3)], int(m.group(2)))
 LANES = dict(re.findall(r"\['(\w+)','([^']+)'\]", re.search(r'const LANES=\[(.*?)\];', idx).group(1)))
 FAM = [('fig', 'Figuras'), ('mit', 'Motivos míticos'), ('ide', 'Ideas'), ('pra', 'Prácticas'), ('pod', 'Poder y orden'), ('sab', 'Saber y memoria')]
-REL = {'m': 'Misma figura', 'i': 'Influencia probable', 'p': 'Paralelo', 'h': 'Hipótesis'}
+REL = {'m': 'Misma figura', 'i': 'Influencia probable', 'p': 'Paralelo', 'h': 'Hipótesis', 'o': 'Mismo motivo', 'd': 'Influencia documentada', 'e': 'Desarrollo interno', 'r': 'Respuesta polémica'}
 VER = {'v': 'Cotejado por el proyecto', 'p': 'En parte', 'n': 'Pendiente'}
 FIG = jl('datos/figuras.json')
 FICHAS = {f['id']: jl('datos/fichas/%s.json' % f['id']) for f in FIG}
@@ -402,6 +402,18 @@ for fid, f in FICHAS.items():
     lenh = '<h2>Lenguas</h2><p class="nota">Del capítulo «El mundo en lenguajes»: lenguas en las que se escribió, se tradujo o se recita lo que trata esta ficha.</p><ul class="cols">%s</ul>' % li_lenguas(lens, rel) if lens else ''
     cams = _CAMF.get(fid, [])
     camh = '<h2>Caminos que pasan por aquí</h2><ul class="cols">%s</ul>' % ''.join('<li><a href="%scaminos/%s/">%s</a> <small>%s</small></li>' % (rel, slug(c['t']), E(c['t']), E(c['q'])) for c in cams) if cams else ''
+    # «Lo que esta ficha no afirma»: se deduce de los propios datos (grados, cotejo, tipo de ficha); una ficha puede añadir frases propias en «na»
+    _np = sum(1 for r in filas if r[3] == 'p'); _nh = sum(1 for r in filas if r[3] == 'h'); _no = sum(1 for r in filas if r[3] == 'o'); _nvp = sum(1 for r in filas if (r[4] if len(r) > 4 else 'n') != 'v')
+    _na = []
+    if f['fam'] == 'fig': _na.append('No decide si la figura existió ni cuál de sus retratos es el verdadero: compara lo que dice cada fuente, con su fecha.')
+    _na.append('No dice cuál de estas tradiciones es verdadera ni cuál vale más: poner dos fuentes una junto a otra no es juzgarlas.')
+    _pl = lambda n, s, p: s if n == 1 else p % n
+    if _np: _na.append('No afirma que %s dependan unas de otras: el parecido no prueba contacto.' % _pl(_np, 'la fila marcada como «Paralelo» y las demás', 'las %d filas marcadas como «Paralelo»'))
+    if _no: _na.append('No afirma que %s de la misma figura ni que sus tradiciones se conocieran.' % _pl(_no, 'la fila marcada como «Mismo motivo» hable', 'las %d filas marcadas como «Mismo motivo» hablen'))
+    if _nh: _na.append('No da por %s: se discute%s.' % (_pl(_nh, 'demostrada la conexión marcada como «Hipótesis»', 'demostradas las %d conexiones marcadas como «Hipótesis»'), '' if _nh == 1 else 'n'))
+    if _nvp: _na.append('No da por %s: %s.' % (_pl(_nvp, 'cotejada la fila «En parte»', 'cotejadas las %d filas «En parte»'), 'está localizada, pero falta compararla con su edición' if _nvp == 1 else 'están localizadas, pero falta compararlas con su edición'))
+    _na += f.get('na', [])
+    nah = '<h2>Lo que esta ficha no afirma</h2><ul class="na">%s</ul>' % ''.join('<li>%s</li>' % E(x) for x in _na)
     fam = dict(FAM)[f['fam']]
     cuerpo = f'''<article>
 <p class="kick">{E(fam)}</p>
@@ -409,9 +421,9 @@ for fid, f in FICHAS.items():
 <p class="resp">{E(f['d'])}</p>
 {'<h2>Nombres en las lenguas de origen</h2><ul class="nm">' + nm + '</ul>' if nm else ''}
 <h2>{E(f['n'])} en las fuentes</h2>
-<p class="nota">{len(filas)} fuentes ordenadas por fecha. Relación: misma figura, influencia probable, paralelo o hipótesis. Verificación: «Cotejado por el proyecto» significa contrastado por el proyecto con fuentes secundarias fiables y, cuando se indica, con una edición; «En parte», que falta ese cotejo. «Revisión especializada» queda reservada para la revisión de un especialista documentada con fecha y alcance. Ninguna fila ha sido revisada todavía por especialistas.</p>
+<p class="nota">{len(filas)} fuentes ordenadas por fecha. Relación: {"misma figura, influencia probable, paralelo o hipótesis" if f.get("fam") == "fig" else "mismo motivo, influencia documentada o probable, desarrollo interno (dentro de una misma tradición), respuesta polémica, paralelo o hipótesis"}. Verificación: «Cotejado por el proyecto» significa contrastado por el proyecto con fuentes secundarias fiables y, cuando se indica, con una edición; «En parte», que falta ese cotejo. «Revisión especializada» queda reservada para la revisión de un especialista documentada con fecha y alcance. Ninguna fila ha sido revisada todavía por especialistas.</p>
 <div class="tabla"><table><thead><tr><th>Fuente</th><th>Referencia</th><th>Qué cuenta</th><th>Relación</th><th>Verificación</th></tr></thead><tbody>{tr}</tbody></table></div>
-{typ}{lex}{escs}{camh}{bibl}{lenh}{bib}
+{typ}{lex}{nah}{escs}{camh}{bibl}{lenh}{bib}
 </article>'''
     ld = [articulo(f['n'], desc, ruta, {'@type': 'Thing', 'name': f['n']}, {'keywords': ', '.join([f['n'], fam, 'religiones comparadas', 'mitología comparada'])})]
     pagina(ruta, f['n'] + ': fuentes y paralelos', desc, cuerpo, ld, [('Fichas', 'fichas/'), (f['n'], ruta)], '0.8', abrir=('#' + fid, 'Abrir en el atlas interactivo'))
@@ -1528,7 +1540,7 @@ cuerpo = f'''<article><h1>Acerca del atlas</h1>
 <p>El atlas procura que ninguna tradición quede fuera y que las opiniones del autor no pesen en los datos. El autor ha escrito libros y ensayos sobre estos temas; en el atlas aparecen solo como lectura adicional, junto a autores con otras miradas, y nunca como fuente. El equilibrio entre tradiciones es una aspiración, no una cuota: depende de las fuentes que existen y de las que pueden publicarse con licencia abierta. Por eso unas tradiciones tienen hoy más fichas y más filas que otras; donde la diferencia se debe a falta de fuentes, la página lo dice.</p>
 <p><strong>Alcance de esta edición.</strong> La historia del pensamiento llega hasta la Ilustración: el pensamiento de los siglos XIX a XXI no está incluido. El presente aparece en el mundo moderno, las ciencias, la tecnología y la inteligencia artificial.</p>
 <h2>Método</h2>
-<p>Cada afirmación se apoya en una fuente con referencia. Las relaciones entre tradiciones se clasifican en cuatro grados: misma figura, influencia probable, paralelo sin dependencia demostrada e hipótesis. Cuando no hay conexión documentada, no se inventa. Las fechas siguen el consenso académico aproximado; cuando se discuten, se dice. Cada fila lleva su estado de verificación: «Cotejado por el proyecto» significa contrastado por el proyecto con fuentes secundarias fiables y, cuando se indica, con una edición; «En parte», que falta ese cotejo. «Revisión especializada» queda reservada para la revisión de un especialista documentada con fecha y alcance. Ninguna ficha ha sido revisada todavía por especialistas; una coincidencia entre dos sistemas de IA no cuenta como verificación. El detalle está en la <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones/blob/main/METODOLOGIA.md">metodología</a>.</p>
+<p>Cada afirmación se apoya en una fuente con referencia. Las relaciones entre tradiciones se clasifican en cuatro grados: misma figura, influencia probable, paralelo sin dependencia demostrada e hipótesis. En las fichas de motivos, ideas y prácticas se suman grados propios: mismo motivo, influencia documentada, desarrollo interno y respuesta polémica. Cuando no hay conexión documentada, no se inventa. Las fechas siguen el consenso académico aproximado; cuando se discuten, se dice. Cada fila lleva su estado de verificación: «Cotejado por el proyecto» significa contrastado por el proyecto con fuentes secundarias fiables y, cuando se indica, con una edición; «En parte», que falta ese cotejo. «Revisión especializada» queda reservada para la revisión de un especialista documentada con fecha y alcance. Ninguna ficha ha sido revisada todavía por especialistas; una coincidencia entre dos sistemas de IA no cuenta como verificación. El detalle está en la <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones/blob/main/METODOLOGIA.md">metodología</a>.</p>
 <p>Los textos de la Biblioteca proceden de ediciones de dominio público, de transcripciones con licencia libre o de transcripciones que solo admiten uso no comercial; cada obra indica su edición y su licencia; las traducciones propias están marcadas como tales.</p>
 <h2>Qué contiene</h2>
 <ul><li><a href="../fichas/">{len(FIG)} fichas temáticas</a> con sus fuentes.</li><li><a href="../fuentes/">{len(FUENTES)} fuentes</a> con fecha, lengua, autoría y contexto.</li><li><a href="../pensamiento/">{len(ESC)} escuelas de pensamiento</a>, <a href="../pensamiento/preguntas/">{len(PZ['preguntas'])} grandes preguntas</a> y <a href="../pensamiento/comparaciones/">{len(PZ['coincidencias'])} comparaciones</a>.</li><li><a href="../textos/">{len(OBRAS)} obras en la Biblioteca</a>.</li><li>Un mapa del mundo en el tiempo, desde hace 315.000 años, en la <a href="../">página interactiva</a>.</li></ul>
@@ -2341,7 +2353,7 @@ SALIDA['llms.txt'] = '\n'.join(L) + '\n'
 
 F_ = [f'# {SITIO}: texto completo', '', f'Versión {VERSION} ({FECHA}). Autor: {AUTOR}. Licencia de la obra del proyecto: CC BY 4.0. Fuente: {BASE}', '',
       'Este archivo reúne solo la obra del proyecto (fichas, fuentes, escuelas, preguntas y comparaciones): no reproduce los textos de terceros de uso no comercial. Las menciones del Talmud, el Documento de Damasco o el Zhuangzi que aparecen aquí son referencias y resúmenes del proyecto, no esos textos.', '',
-      'Grados de relación: misma figura; influencia probable (amplio acuerdo académico); paralelo (semejanza sin dependencia demostrada); hipótesis (conexión debatida).', '', '# Fichas', '']
+      'Grados de relación: misma figura; influencia probable (amplio acuerdo académico); paralelo (semejanza sin dependencia demostrada); hipótesis (conexión debatida). En las fichas de motivos, ideas y prácticas, además: mismo motivo (sin afirmar que sea la misma figura); influencia documentada (el texto deja constancia del contacto); desarrollo interno (dentro de una misma tradición); respuesta polémica (responde contra otra posición).', '', '# Fichas', '']
 for f in FIG:
     x = FICHAS[f['id']]
     F_ += ['## %s' % x['n'], '', 'URL: %s/fichas/%s/' % (BASE, SF[f['id']]), '', x['d'], '']

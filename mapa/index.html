@@ -84,7 +84,7 @@ html.solo-pc #movil{display:grid}html.solo-pc #app{display:none}
 <body>
 <div id="movil" role="alert"><div><h2>Este mapa es para la pantalla de una computadora</h2><p>«El mundo en el tiempo» dibuja miles de datos a la vez y necesita una pantalla grande, un ratón o un panel táctil y una ventana de al menos 1000 píxeles de ancho.</p><p>Los mapas del atlas no se muestran en el teléfono. Para verlo, abre esta dirección en una computadora: <b>concordancia.ernestocisneros.art/mapa/</b></p><p><a href="/">Volver a la portada</a></p><p id="movilVentana" hidden>Si estás en una computadora, agranda la ventana del navegador.</p></div></div>
 <div id="app">
-<header><div class="heading"><div class="eyebrow"><a href="/">Atlas Comparado de las Culturas</a><span class="version">v5.0.15</span> · <a href="/atlas/">ir a la sala del atlas</a></div><h1>El mundo en el tiempo</h1></div>
+<header><div class="heading"><div class="eyebrow"><a href="/">Atlas Comparado de las Culturas</a><span class="version">v5.0.16</span> · <a href="/atlas/">ir a la sala del atlas</a></div><h1>El mundo en el tiempo</h1></div>
 <div class="actions"><label>Pantalla <select id="tam" aria-label="Tamaño de la pantalla"><option value="auto">automático</option><option value="p">pequeña</option><option value="m">mediana</option><option value="g">grande</option><option value="mg">muy grande</option></select></label><button id="help">Fuentes y método</button><button id="share">Copiar enlace a esta vista</button><button id="full">Pantalla completa</button></div></header>
 <main class="workspace">
 <aside class="sidebar" id="sidebar" aria-label="Capas del mapa">
@@ -113,7 +113,7 @@ html.solo-pc #movil{display:grid}html.solo-pc #app{display:none}
 </section>
 </div>
 <dialog id="about"><button class="close" id="closeAbout">Cerrar ×</button><h2>Fuentes y método</h2>
-<p>Mapa «El mundo en el tiempo» del Atlas Comparado de las Culturas, versión 5.0.15 (26 de diciembre de 2026). Se genera en cada versión del atlas: lo que entra en el atlas (un hito, una ruta, un capítulo nuevo) entra también en el mapa.</p>
+<p>Mapa «El mundo en el tiempo» del Atlas Comparado de las Culturas, versión 5.0.16 (26 de diciembre de 2026). Se genera en cada versión del atlas: lo que entra en el atlas (un hito, una ruta, un capítulo nuevo) entra también en el mapa.</p>
 <h3>Cómo se lee el tiempo</h3><p>Al abrir, el mapa muestra el mundo de hoy con sus fronteras. Al mover el tiempo, cada dato aparece y se apaga de forma gradual: los procesos largos (los hielos, el Sahara verde, el mar, un imperio) crecen y menguan poco a poco; las rutas se dibujan a medida que avanzan; las cifras (refugiados, comercio, migrantes) se interpolan entre los años con dato, nunca fuera de ellos. Entre dos cortes de fronteras, el mapa funde uno con otro: no es una frontera intermedia real, es una transición visual. «Todas las épocas» enseña a la vez datos de fechas distintas, que no fueron contemporáneos.</p>
 <h3>Lo local, de cerca</h3><p>Los hitos de los capítulos y los datos de un solo lugar aparecen al acercar el mapa; en la vista del mundo se ven las fronteras, las áreas, las rutas y los hitos principales del mapa del atlas, sin amontonarse.</p>
 <h3>Bordes difusos</h3><p>Las religiones, las lenguas y las escrituras se dibujan con degradado porque sus límites no son líneas: se mezclan, conviven y cambian. El degradado no mide la mezcla real.</p>
@@ -143,7 +143,7 @@ html.solo-pc #movil{display:grid}html.solo-pc #app{display:none}
 (async()=>{
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const V='5.0.15',BASEURL='d/';
+const V='5.0.16',BASEURL='d/';
 const jget=(f)=>fetch(BASEURL+f+'.json?v='+V).then(r=>{if(!r.ok)throw Error(f);return r.json()});
 // en una pantalla donde el mapa no se muestra, no se descargan sus datos hasta que la ventana lo permita
 if(document.documentElement.classList.contains('solo-pc'))await new Promise(r=>{const o=new MutationObserver(()=>{if(!document.documentElement.classList.contains('solo-pc')){o.disconnect();r()}});o.observe(document.documentElement,{attributes:true,attributeFilter:['class']})});
@@ -463,7 +463,7 @@ for(const k of enabled)ensure(k);
 buildRows();syncUI();applyTam();$('carga').remove();
 })();
 </script>
-<script src="/js/guia.js?v=5.0.15" defer></script>
+<script src="/js/guia.js?v=5.0.16" defer></script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "961d1e8ab376412c997d12e5f0a0f6d7"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>

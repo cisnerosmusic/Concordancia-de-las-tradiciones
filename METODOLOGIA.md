@@ -19,6 +19,19 @@ Este documento explica cómo se construye el atlas y qué significa cada campo d
 | `p` | Paralelo: motivo semejante sin dependencia demostrada |
 | `h` | Hipótesis: conexión debatida o tradicional |
 
+En las fichas que no son de figuras (motivos míticos, ideas, prácticas, poder y orden, saber y memoria), «misma figura» no tiene sentido y «paralelo» no basta. Desde la versión 5.0.16 se usan además:
+
+| Código | Significado |
+|---|---|
+| `o` | Mismo motivo: el motivo aparece en las dos tradiciones; no afirma que sean la misma figura ni que haya contacto |
+| `d` | Influencia documentada: el propio texto o su autor dejan constancia del contacto (lo leyó, lo cita, lo reforma) |
+| `e` | Desarrollo interno: la idea se desarrolla dentro de una misma tradición a partir de un texto anterior |
+| `r` | Respuesta polémica: el texto responde contra otra posición o tradición |
+
+«Misma figura» (`m`) solo se usa en las fichas de figuras; la comprobación de integridad lo vigila.
+
+Cada ficha termina con «Lo que esta ficha no afirma»: frases que el generador deduce de sus propios datos (cuántas filas son paralelos, hipótesis o filas sin cotejar) y, si la ficha las tiene, frases propias en el campo `na`.
+
 ## Estado de verificación (campo 5 de cada fila, `r[4]`)
 
 | Código | Etiqueta | Qué significa | Qué no significa |

@@ -3675,7 +3675,7 @@
     "apo",
     "Ap 12:9; 20:2",
     "El gran dragón, «la serpiente antigua, que se llama Diablo y Satanás», es arrojado del cielo por Miguel y atado mil años.",
-    "i",
+    "e",
     "v",
     "Reina-Valera 1909",
     "El monstruo del mar se ha convertido en el adversario personal de Dios; véase la ficha de Satán."
@@ -3757,7 +3757,8 @@
    "Beckman, G. «The Anatolian Myth of Illuyanka». <i>Journal of the Ancient Near Eastern Society</i> 14 (1982): 11–25."
   ],
   "log": [
-   "v0.5: ficha nueva (lote 1). Filas con texto en la Biblioteca cotejadas; las demás, con las ediciones citadas."
+   "v0.5: ficha nueva (lote 1). Filas con texto en la Biblioteca cotejadas; las demás, con las ediciones citadas.",
+   "v5.0.16: grados revisados con los grados propios de motivos e ideas (mismo motivo, influencia documentada, desarrollo interno, respuesta polémica)."
   ]
  },
  {
@@ -3799,7 +3800,7 @@
     "jub",
     "Jubileos 4:15",
     "En los días de Jared «descendieron a la tierra los ángeles del Señor llamados Vigilantes», enviados a enseñar a los hombres y a hacer justicia; solo después pecaron.",
-    "i",
+    "e",
     "v",
     "Charles 1913",
     "A diferencia de 1 Enoc, la bajada es en origen una misión buena que se corrompe."
@@ -3871,7 +3872,8 @@
    "Chamberlain, B. H. (trad.). <i>Ko-ji-ki, or Records of Ancient Matters</i>. Yokohama, 1882."
   ],
   "log": [
-   "v0.5: ficha nueva (lote 1)."
+   "v0.5: ficha nueva (lote 1).",
+   "v5.0.16: grados revisados con los grados propios de motivos e ideas (mismo motivo, influencia documentada, desarrollo interno, respuesta polémica)."
   ]
  },
  {
@@ -3922,7 +3924,7 @@
     "escr",
     "Job 1–2",
     "Satán obtiene permiso para probar a Job; pierde hijos, bienes y salud. Sus amigos sostienen que sufre por algún pecado; al final Dios le habla desde el torbellino sin explicarle la causa (Job 38–41).",
-    "p",
+    "r",
     "v",
     "Reina-Valera 1909",
     "El libro rechaza la explicación de que todo sufrimiento es castigo, sin poner otra en su lugar."
@@ -3994,7 +3996,8 @@
    "Hadot, P. <i>¿Qué es la filosofía antigua?</i> México: FCE, 1998."
   ],
   "log": [
-   "v0.5: ficha nueva (lote 1). Las filas de Epicuro, Epicteto y la Upanishad quedan en verificación parcial hasta cotejar las ediciones."
+   "v0.5: ficha nueva (lote 1). Las filas de Epicuro, Epicteto y la Upanishad quedan en verificación parcial hasta cotejar las ediciones.",
+   "v5.0.16: grados revisados con los grados propios de motivos e ideas (mismo motivo, influencia documentada, desarrollo interno, respuesta polémica)."
   ]
  },
  {
@@ -6952,7 +6955,7 @@
     "cicdiv",
     "Cicerón, Sobre la adivinación (44 a. C.)",
     "Quinto defiende la adivinación con los augurios y los oráculos; Marco, el propio Cicerón, la critica: no puede haber ciencia de lo que sucede por azar.",
-    "p",
+    "r",
     "p",
     "Paráfrasis del proyecto",
     "El primer examen crítico de la adivinación que se conserva."
@@ -6983,7 +6986,8 @@
    "Bascom, W. <i>Ifa Divination</i>. Bloomington: Indiana University Press, 1969."
   ],
   "log": [
-   "v0.5: ficha nueva (lote 4). Filas bíblicas, coránicas, de las Analectas y del Popol Vuh cotejadas con la Biblioteca; las demás, en verificación parcial."
+   "v0.5: ficha nueva (lote 4). Filas bíblicas, coránicas, de las Analectas y del Popol Vuh cotejadas con la Biblioteca; las demás, en verificación parcial.",
+   "v5.0.16: grados revisados con los grados propios de motivos e ideas (mismo motivo, influencia documentada, desarrollo interno, respuesta polémica)."
   ]
  },
  {
@@ -7006,7 +7010,7 @@
     "yor",
     "Tradición yoruba (Èṣù)",
     "Èṣù se pasea entre dos amigos con un gorro rojo por un lado y negro por el otro; cada uno jura que era de un color y acaban peleando, mientras Èṣù se ríe.",
-    "m",
+    "o",
     "p",
     "Paráfrasis del proyecto",
     "Versión muy difundida; no se ha verificado su primera fuente escrita. Èṣù es también el mensajero que lleva los sacrificios prescritos por Ifá."
@@ -7015,7 +7019,7 @@
     "hhom",
     "Himno homérico a Hermes",
     "El día en que nace, Hermes sale de la cuna, inventa la lira con una tortuga, roba las vacas de Apolo haciéndolas andar hacia atrás y jura ante Zeus que no sabe nada.",
-    "m",
+    "o",
     "p",
     "Paráfrasis del proyecto",
     "Apolo acaba encantado con la lira y los dos se reconcilian."
@@ -7033,7 +7037,7 @@
     "edda",
     "Gylfaginning 33; 50",
     "Loki, hermoso y astuto, unas veces ayuda a los dioses y otras los pone en peligro; hace que el ciego Höd mate a Balder con una rama de muérdago.",
-    "m",
+    "o",
     "v",
     "Traducción del proyecto desde Anderson 1880",
     "Aquí el embaucador se vuelve enemigo de los dioses y acaba encadenado."
@@ -7042,7 +7046,7 @@
     "sah",
     "Sahagún, libro 3, cap. V",
     "Titlacaoan «se volvió y convirtió en un indio forastero y se llamó Tobeyo»; desnudo en el mercado, enamora a la hija del señor de Tula.",
-    "m",
+    "o",
     "v",
     "Sahagún, ed. Bustamante 1829",
     "Titlacaoan es Tezcatlipoca. Sus burlas acaban con Tula."
@@ -7051,7 +7055,7 @@
     "sah",
     "Sahagún, libro 3, cap. IX",
     "El hechicero «hacia bailar un muchachuelo en la palma de sus manos»; los toltecas se aplastan unos a otros para verlo.",
-    "m",
+    "o",
     "v",
     "Sahagún, ed. Bustamante 1829",
     ""
@@ -7060,7 +7064,7 @@
     "popv",
     "Popol Vuh 5, 4",
     "En la casa oscura de Xibalbá los gemelos no queman el ocote, sino que ponen en su lugar plumas rojas de guacamaya.",
-    "m",
+    "o",
     "v",
     "Ximénez, ed. Scherzer 1857",
     "Los gemelos vencen a los señores de la muerte con engaños, no con fuerza."
@@ -7069,7 +7073,7 @@
     "huaro",
     "Manuscrito de Huarochirí, cap. 2",
     "Cuniraya Viracocha, vestido de pobre, deja preñada a Cavillaca con un fruto de lúcuma.",
-    "m",
+    "o",
     "p",
     "Paráfrasis del proyecto",
     "Véase la ficha de Viracocha."
@@ -7087,7 +7091,7 @@
     "boas",
     "Franz Boas, Tsimshian Mythology (1916)",
     "El Cuervo, hambriento y travieso, roba la luz del día que un jefe guardaba en una caja y la suelta sobre el mundo.",
-    "m",
+    "o",
     "p",
     "Paráfrasis del proyecto",
     "Uno de los ciclos del Cuervo de la costa del Pacífico norte de América."
@@ -7096,7 +7100,7 @@
     "rattray",
     "R. S. Rattray, Akan-Ashanti Folk-Tales (1930)",
     "Anansi, la araña, consigue del dios del cielo que todas las historias se llamen suyas trayéndole, con astucias, a la pitón, al leopardo, a los avispones y a un espíritu del bosque.",
-    "m",
+    "o",
     "p",
     "Paráfrasis del proyecto",
     "Anansi pasó con los esclavos al Caribe."
@@ -7118,7 +7122,8 @@
    "Niditch, S. <i>Underdogs and Tricksters</i>. San Francisco: Harper and Row, 1987."
   ],
   "log": [
-   "v0.5: ficha nueva (lote 4). Filas de Sahagún, del Popol Vuh, de Pané y de la Biblia cotejadas con la Biblioteca; las demás, en verificación parcial."
+   "v0.5: ficha nueva (lote 4). Filas de Sahagún, del Popol Vuh, de Pané y de la Biblia cotejadas con la Biblioteca; las demás, en verificación parcial.",
+   "v5.0.16: grados revisados con los grados propios de motivos e ideas (mismo motivo, influencia documentada, desarrollo interno, respuesta polémica)."
   ]
  },
  {
@@ -7147,7 +7152,7 @@
     "popv",
     "Popol Vuh 4, 2",
     "La cabeza de Hun-hun-ahpu, colgada en un árbol de Xibalbá, escupe en la mano de la doncella Xquic: «Te he dado… señal en mi saliva y mi baba».",
-    "m",
+    "o",
     "v",
     "Ximénez, ed. Scherzer 1857",
     "Así quedan concebidos los gemelos."
@@ -7156,7 +7161,7 @@
     "popv",
     "Popol Vuh 4, 6–7",
     "Nacen «Hun-ahpu y Xbalanque», sus hermanos mayores los maltratan y los gemelos los convierten en monos.",
-    "m",
+    "o",
     "v",
     "Ximénez, ed. Scherzer 1857",
     "Dos parejas de hermanos: los mayores, artistas envidiosos; los menores, cazadores astutos."
@@ -7165,7 +7170,7 @@
     "popv",
     "Popol Vuh 5, 15–17",
     "Tras vencer a los señores de Xibalbá, «uno de ellos fué puesto por sol, y el otro por luna».",
-    "m",
+    "o",
     "v",
     "Ximénez, ed. Scherzer 1857",
     "Los gemelos que vengan a su padre y se convierten en astros."
@@ -7210,7 +7215,7 @@
     "eznik",
     "Eznik de Kolb, Contra las sectas (siglo V)",
     "Según los zurvanitas, el dios Zurván deseó un hijo y concibió dos: Ohrmazd por su sacrificio, Ahrimán por su duda; prometió el reino al primero que naciera y Ahrimán se adelantó.",
-    "i",
+    "e",
     "p",
     "Paráfrasis del proyecto",
     "La doctrina zurvanita desarrolla la idea de los «gemelos» de Yasna 30:3."
@@ -7241,7 +7246,8 @@
    "Peek, P. M. (ed.). <i>Twins in African and Diaspora Cultures</i>. Bloomington: Indiana University Press, 2011."
   ],
   "log": [
-   "v0.5: ficha nueva (lote 4). Filas del Popol Vuh, de la Biblia, de las Gathas y de Pané cotejadas con la Biblioteca; las demás, en verificación parcial."
+   "v0.5: ficha nueva (lote 4). Filas del Popol Vuh, de la Biblia, de las Gathas y de Pané cotejadas con la Biblioteca; las demás, en verificación parcial.",
+   "v5.0.16: grados revisados con los grados propios de motivos e ideas (mismo motivo, influencia documentada, desarrollo interno, respuesta polémica)."
   ]
  },
  {
@@ -7709,7 +7715,7 @@
     "cor",
     "19:16–22",
     "«¿Cómo voy a tener un muchacho, si no me ha tocado ningún hombre…?»; el enviado le responde que Dios dice: «Eso es fácil para mí».",
-    "p",
+    "r",
     "v",
     "Traducción del proyecto desde el árabe",
     "El Corán afirma el nacimiento virginal de Jesús sin hacerlo hijo de Dios."
@@ -7812,7 +7818,8 @@
    "Lewis, B. <i>The Sargon Legend</i>. Cambridge (Mass.): ASOR, 1980."
   ],
   "log": [
-   "v0.5: ficha nueva (lote 5). Filas de la Biblioteca cotejadas; las demás, en verificación parcial."
+   "v0.5: ficha nueva (lote 5). Filas de la Biblioteca cotejadas; las demás, en verificación parcial.",
+   "v5.0.16: grados revisados con los grados propios de motivos e ideas (mismo motivo, influencia documentada, desarrollo interno, respuesta polémica)."
   ]
  },
  {
@@ -8378,7 +8385,7 @@
     "gandhi",
     "M. K. Gandhi, Hind Swaraj (1909)",
     "La fuerza del alma o de la verdad (satyagraha) se opone a la fuerza de las armas: sufrir uno mismo en lugar de hacer sufrir al adversario.",
-    "p",
+    "d",
     "p",
     "Paráfrasis del proyecto",
     "Gandhi leyó juntos la Gita, el Sermón del Monte y a Tolstói."
@@ -8390,7 +8397,8 @@
    "Dundas, P. <i>The Jains</i>. 2.ª ed. Londres: Routledge, 2002."
   ],
   "log": [
-   "v0.5: ficha nueva (lote 6). Filas de la Biblioteca cotejadas; las demás, en verificación parcial."
+   "v0.5: ficha nueva (lote 6). Filas de la Biblioteca cotejadas; las demás, en verificación parcial.",
+   "v5.0.16: grados revisados con los grados propios de motivos e ideas (mismo motivo, influencia documentada, desarrollo interno, respuesta polémica)."
   ]
  },
  {
@@ -8482,7 +8490,7 @@
     "ana",
     "Analectas 14:34",
     "«Responde al rencor con la rectitud; responde a la virtud con la virtud.»",
-    "p",
+    "r",
     "v",
     "Traducción del proyecto desde el chino",
     "Confucio rechaza devolver bien por mal: sería no dejar nada para responder al bien."
@@ -8512,7 +8520,8 @@
    "Tutu, D. <i>No hay futuro sin perdón</i>. Barcelona: Hipótesis, 2002."
   ],
   "log": [
-   "v0.5: ficha nueva (lote 6). Filas de la Biblioteca cotejadas; Misná Yomá y la Comisión sudafricana, en verificación parcial."
+   "v0.5: ficha nueva (lote 6). Filas de la Biblioteca cotejadas; Misná Yomá y la Comisión sudafricana, en verificación parcial.",
+   "v5.0.16: grados revisados con los grados propios de motivos e ideas (mismo motivo, influencia documentada, desarrollo interno, respuesta polémica)."
   ]
  },
  {
@@ -9485,7 +9494,7 @@
     "ghaz",
     "Al-Ghazali, libro de la audición (samāʿ)",
     "La audición de música y poesía es lícita para quien busca a Dios y despierta en el corazón lo que ya está en él.",
-    "p",
+    "r",
     "p",
     "Paráfrasis del proyecto",
     "Algunos juristas musulmanes prohibieron los instrumentos; el debate sigue."
@@ -9516,7 +9525,8 @@
    "Cook, S. <i>«Yue Ji»: Record of Music</i>. <i>Asian Music</i> 26 (1995)."
   ],
   "log": [
-   "v0.5: ficha nueva (lote 7). Filas de la Biblioteca cotejadas; las demás, en verificación parcial."
+   "v0.5: ficha nueva (lote 7). Filas de la Biblioteca cotejadas; las demás, en verificación parcial.",
+   "v5.0.16: grados revisados con los grados propios de motivos e ideas (mismo motivo, influencia documentada, desarrollo interno, respuesta polémica)."
   ]
  },
  {
@@ -9641,7 +9651,7 @@
     "mencio",
     "Mencio 5A5",
     "El Cielo no habla: da el trono por medio de los actos y de la aceptación del pueblo; citando un libro antiguo, «el Cielo ve como ve mi pueblo, el Cielo oye como oye mi pueblo».",
-    "p",
+    "e",
     "p",
     "Paráfrasis del proyecto",
     "El mandato del Cielo puede perderse: justifica la rebelión contra el tirano."
@@ -9671,7 +9681,8 @@
    "Loewe, M. <i>Divination, Mythology and Monarchy in Han China</i>. Cambridge: Cambridge University Press, 1994."
   ],
   "log": [
-   "v0.5: ficha nueva (lote 8). Filas de la Biblioteca cotejadas; las demás, en verificación parcial."
+   "v0.5: ficha nueva (lote 8). Filas de la Biblioteca cotejadas; las demás, en verificación parcial.",
+   "v5.0.16: grados revisados con los grados propios de motivos e ideas (mismo motivo, influencia documentada, desarrollo interno, respuesta polémica)."
   ]
  },
  {
@@ -10038,7 +10049,7 @@
     "trento",
     "Concilio de Trento, sesión 22 (1562); Concilio Vaticano II, Sacrosanctum Concilium 36 (1963)",
     "Trento rechazó que la misa se celebrara siempre en lengua vulgar; el Vaticano II permitió ampliar el uso de las lenguas vivas, manteniendo el latín.",
-    "p",
+    "r",
     "p",
     "Paráfrasis del proyecto",
     "La Reforma protestante había hecho de la Biblia en lengua del pueblo uno de sus principios."
@@ -10077,7 +10088,8 @@
    "Burke, P. <i>Lenguas y comunidades en la Europa moderna</i>. Madrid: Akal, 2006."
   ],
   "log": [
-   "v0.5: ficha nueva (lote 8). Filas de la Biblioteca cotejadas; las demás, en verificación parcial."
+   "v0.5: ficha nueva (lote 8). Filas de la Biblioteca cotejadas; las demás, en verificación parcial.",
+   "v5.0.16: grados revisados con los grados propios de motivos e ideas (mismo motivo, influencia documentada, desarrollo interno, respuesta polémica)."
   ]
  },
  {
@@ -10151,7 +10163,7 @@
     "pab",
     "Gál 4:10",
     "«Guardáis los días, y los meses, y los tiempos, y los años.»",
-    "p",
+    "r",
     "v",
     "Reina-Valera 1909",
     "Pablo critica a los gálatas por volver a la observancia del calendario."
@@ -10187,7 +10199,7 @@
     "gregorio",
     "Gregorio XIII, bula Inter gravissimas (1582)",
     "Para que la Pascua vuelva a caer en su lugar, se suprimen diez días: al jueves 4 de octubre de 1582 sigue el viernes 15; se cambia la regla de los años bisiestos.",
-    "p",
+    "e",
     "p",
     "Paráfrasis del proyecto",
     "Los países protestantes y ortodoxos tardaron siglos en adoptarlo; las iglesias ortodoxas siguen con el juliano para la Pascua."
@@ -10199,7 +10211,8 @@
    "Aveni, A. F. <i>Skywatchers</i>. Austin: University of Texas Press, 2001."
   ],
   "log": [
-   "v0.5: ficha nueva (lote 8). Filas de la Biblioteca cotejadas; las demás, en verificación parcial."
+   "v0.5: ficha nueva (lote 8). Filas de la Biblioteca cotejadas; las demás, en verificación parcial.",
+   "v5.0.16: grados revisados con los grados propios de motivos e ideas (mismo motivo, influencia documentada, desarrollo interno, respuesta polémica)."
   ]
  },
  {

@@ -37,7 +37,9 @@ for f in FIG:
     if not x.get('r'): mal('ficha %s: no tiene filas' % f['id'])
     for i, r in enumerate(x.get('r', [])):
         if r[0] not in SI: mal('ficha %s, fila %d: la fuente «%s» no existe' % (f['id'], i + 1, r[0]))
-        if r[3] not in 'miph' or len(r[3]) != 1: mal('ficha %s, fila %d: relación desconocida «%s»' % (f['id'], i + 1, r[3]))
+        if r[3] not in 'miphoder' or len(r[3]) != 1: mal('ficha %s, fila %d: relación desconocida «%s»' % (f['id'], i + 1, r[3]))
+        if r[3] == 'm' and f.get('fam') != 'fig': mal('ficha %s, fila %d: «misma figura» solo vale en las fichas de figuras; aquí, «mismo motivo» (o)' % (f['id'], i + 1))
+        if r[3] in 'oder' and f.get('fam') == 'fig': mal('ficha %s, fila %d: el grado «%s» es para motivos, ideas y prácticas' % (f['id'], i + 1, r[3]))
         if len(r) > 4 and r[4] not in ('v', 'p', 'n'): mal('ficha %s, fila %d: verificación desconocida «%s»' % (f['id'], i + 1, r[4]))
         if not r[1].strip() or not r[2].strip(): mal('ficha %s, fila %d: falta la referencia o el texto' % (f['id'], i + 1))
 
