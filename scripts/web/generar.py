@@ -1224,6 +1224,47 @@ def _hum_lista():
     return ('<h3 id="eeuu" style="margin-top:30px">%d leyes de Estados Unidos que parecen un chiste</h3><p class="intro">%s</p><ol class="lista">%s</ol><p class="tipo">Comprobadas el %s.</p>' % (
         len(L['items']), E(L['nota']), ''.join('<li id="l-%s"><span class="estado es-%s">%s</span> <b>%s.</b> %s <a href="%s" rel="noopener">%s</a></li>' % (
             it['id'], it['estado'], HUM_LE[it['estado']], E(it['jur']), E(it['x']), E(it['url']), E(it['norma'])) for it in L['items']), fecha_larga(L['comprobada'])))
+def _hum_md_linea(t):
+    t = E(t)
+    t = re.sub(r'\*\*(.+?)\*\*', r'<b>\1</b>', t)
+    return re.sub(r'\*(.+?)\*', r'<i>\1</i>', t)
+
+
+def _hum_instituto():
+    """Convierte datos/curiosidad/instituto.md (Markdown sencillo) en el texto del Instituto.
+    La sección «esta vez en serio» lleva su propio estilo: es la única que no es ficción."""
+    p = os.path.join(RAIZ, 'datos', 'curiosidad', 'instituto.md')
+    if not os.path.exists(p): return ''
+    out, lista, serio = [], None, False
+    def cierra():
+        nonlocal lista
+        if lista: out.append('</%s>' % lista); lista = None
+    for l in open(p, encoding='utf-8').read().split('\n'):
+        s = l.strip()
+        if not s: cierra(); continue
+        if s.startswith('# '): cierra(); continue
+        if s.startswith('## '):
+            cierra()
+            if serio: out.append('</div>')
+            serio = 'en serio' in s
+            out.append(('<div class="inst-serio"><span class="et" style="color:#9FD3A0">Esto no es ficción</span>' if serio else '') + '<h4>%s</h4>' % _hum_md_linea(s[3:]))
+            continue
+        if s.startswith('### '): cierra(); out.append('<h5>%s</h5>' % _hum_md_linea(s[4:])); continue
+        if s == '---':
+            cierra()
+            if serio: out.append('</div>'); serio = False
+            out.append('<hr>'); continue
+        mo = re.match(r'(\d+)\. (.*)', s)
+        if mo or s.startswith('- '):
+            tipo = 'ol' if mo else 'ul'
+            if lista != tipo: cierra(); out.append('<%s>' % tipo); lista = tipo
+            out.append('<li>%s</li>' % _hum_md_linea(mo.group(2) if mo else s[2:])); continue
+        cierra(); out.append('<p>%s</p>' % _hum_md_linea(s))
+    cierra()
+    if serio: out.append('</div>')
+    return '<div class="inst-texto">%s</div>' % ''.join(out)
+
+
 def _humor():
     FU = {f['id']: f for f in HUM['fuentes']}
     est = '<ul class="estaciones">' + ''.join(
@@ -1284,8 +1325,8 @@ def _humor():
                      '<div class="taller exp" id="desafio"><span class="et" style="color:var(--nar)">El desafío final</span><h3>Escribe tu propio chiste</h3><p>Original, para el público que quieras. Marca qué mecanismos crees que usa. Nada se guarda ni se envía.</p>'
                      '<label for="dTx">Tu chiste</label><textarea class="remate" id="dTx" rows="3"></textarea><div class="mchk" id="dMec"></div><button type="button" class="btn" id="dOk">Mirar mi chiste</button><p class="res" id="dOut" aria-live="polite" hidden></p></div>'
                      '<section class="instituto" id="instituto" aria-labelledby="t-inst"><figure class="esban"><img src="../../img/secciones/humor/instituto.webp" width="1600" height="900" alt="Un templo clásico con columnas de libros y de bastones de caramelo, engranajes en el frontón y una puerta de arcos que se repiten." loading="lazy" decoding="async"></figure>'
-                     '<p class="aviso-rojo" role="note"><b>FICCIÓN INTENCIONAL · INSTITUCIÓN RIGUROSAMENTE FICTICIA.</b> Todo lo que hay en este recuadro lo inventó el atlas: no existe ni ha existido. Es la única parte del atlas donde se permite inventar, y no aparece en el buscador.</p>'
-                     '<h3 id="t-inst">Instituto Superior de Complicación de lo Evidente</h3><div class="fichas">%s</div></section>'
+                     '<p class="aviso-rojo" role="note"><b>FICCIÓN INTENCIONAL · INSTITUCIÓN RIGUROSAMENTE FICTICIA.</b> Todo lo que hay en este recuadro lo inventó el atlas: no existe ni ha existido, salvo la última consideración, que va en serio. Es la única parte del atlas donde se permite inventar, y no aparece en el buscador.</p>'
+                     '<h3 id="t-inst">Instituto Superior de Complicación de lo Evidente</h3>' + _hum_instituto() + '<h4 style="margin-top:28px">Expedientes sueltos del archivo</h4><div class="fichas">%s</div></section>'
                      '<div class="taller exp cambolo" id="cambolo"><span class="et" style="color:var(--oro)">Premio final</span><h3>El Cambolo Digital</h3><img src="../../img/secciones/humor/cambolo-p.webp" width="640" height="360" alt="Una piedra corriente sobre un pedestal dorado y un cojín de terciopelo, entre dos ramas de laurel." loading="lazy" decoding="async">'
                      '<p>Una piedra digital para quien se haya atrevido a equivocarse, cuestionarse y volver a intentarlo. No premia acertar: premia probar. Edición de un millón de ejemplares únicos idénticos. Valor intelectual: discutible. Valor mineral: ninguno.</p>'
                      '<p class="res" id="cbEst" aria-live="polite"></p><label for="cbNom">Nombre para el certificado (opcional, no se guarda)</label><input class="remate" id="cbNom" type="text" maxlength="40" autocomplete="off">'

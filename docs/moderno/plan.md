@@ -1,6 +1,6 @@
 # El mundo moderno: plan del capítulo (serie 0.9)
 
-Versión 5.0.7 · 26 de diciembre de 2026
+Versión 5.0.8 · 26 de diciembre de 2026
 
 ## Por qué un capítulo propio
 
@@ -185,6 +185,7 @@ Desde la Revolución industrial los acontecimientos se multiplican (revoluciones
 | 165 | 5.0.5 | Fase V: las paradojas y el laboratorio de la curiosidad |
 | 166 | 5.0.6 | El certificado del Cambolo y las lecturas de la Fase V |
 | 167 | 5.0.7 | Los experimentos al final de cada estación |
+| 168 | 5.0.8 | El texto del Instituto |
 | más adelante | hecho | Los dos temas transversales del cierre, matemáticas y dinero (0.9.30 a 0.9.35) |
 
 ## Etapas de la línea del tiempo (0.9.1)

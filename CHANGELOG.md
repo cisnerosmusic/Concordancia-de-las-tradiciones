@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## v5.0.8 · 2026-12-26 · El texto del Instituto
+
+- El Instituto Superior de Complicación de lo Evidente tiene ahora su texto completo, escrito por el autor: origen y fundación, misión, diez principios, facultades y departamentos, método científico, examen de ingreso, publicaciones y el Cambolo Digital. Vive en `datos/curiosidad/instituto.md`, que el validador revisa.
+- Su última consideración, la única que va en serio, lleva un recuadro propio marcado «Esto no es ficción». El aviso rojo lo advierte.
+- Las cuatro fichas anteriores del Instituto quedan debajo, como «Expedientes sueltos del archivo». Como todo el Instituto, no aparecen en el buscador.
+
 ## v5.0.7 · 2026-12-26 · Los experimentos al final de cada estación
 
 - En cada estación de la Fase V, los juegos y experimentos van ahora al final, después de las fichas (en la estación 3, después de la lista de leyes de Estados Unidos). Antes, en las estaciones 3 a 7, iban al principio.

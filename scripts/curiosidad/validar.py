@@ -150,6 +150,12 @@ def validar(D, raiz=RAIZ):
             if not str(it.get('url', '')).startswith('https://'): m.append('%s: el enlace debe empezar por https://' % x)
     for i in FU:
         if i not in usadas: m.append('fuente «%s» sin usar' % i)
+    pi = os.path.join(raiz, 'datos', 'curiosidad', 'instituto.md')
+    if os.path.exists(pi):
+        ti = open(pi, encoding='utf-8').read()
+        if not ti.startswith('# '): m.append('instituto.md: debe empezar por el título («# …»)')
+        for n, l in enumerate(ti.split('\n'), 1):
+            if l.strip(): texto('instituto.md, línea %d' % n, l)
     return m
 
 

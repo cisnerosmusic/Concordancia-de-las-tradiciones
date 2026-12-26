@@ -905,6 +905,10 @@
    "clase": "cc-by",
    "nota": "Lenguas habladas (australia) según Glottolog 5.4 (Hammarström, Forkel, Haspelmath y Bank; CLDF v5.4, CC BY 4.0): nombre, rama, punto de referencia, estado de peligro y años de documentación. Selección, agrupación por ramas y traducción de nombres, del proyecto. Generado por scripts/lenguas/habladas.py."
   },
+  "datos/curiosidad/instituto.md": {
+   "clase": "proyecto",
+   "nota": "Texto del autor sobre el Instituto Superior de Complicación de lo Evidente (Fase V): ficción intencional, salvo su última consideración."
+  },
   "datos/curiosidad/humor.json": {
    "clase": "proyecto",
    "nota": "La curiosidad como puerta (Fase V): estaciones, fichas con su etiqueta (documentado, hipótesis o debate, sátira, ficción intencional), mecanismos del humor y chistes del taller. Las fuentes citadas conservan su licencia: se resumen, no se copian."

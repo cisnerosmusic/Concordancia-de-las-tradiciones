@@ -242,6 +242,7 @@ CC BY 4.0 (obra del proyecto): uso libre, incluso comercial, citando la autoría
 | `datos/lenguas/vocabulario.json` | Vocabularios controlados de los datos de lenguas. |
 | `datos/licencias.json` | Este mismo inventario. |
 | `scripts/` | Código del proyecto. |
+| `datos/curiosidad/instituto.md` | Texto del autor sobre el Instituto Superior de Complicación de lo Evidente (Fase V): ficción intencional, salvo su última consideración. |
 | `datos/curiosidad/humor.json` | La curiosidad como puerta (Fase V): estaciones, fichas con su etiqueta (documentado, hipótesis o debate, sátira, ficción intencional), mecanismos del humor y chistes del taller. Las fuentes citadas conservan su licencia: se resumen, no se copian. |
 | `descargas/certificado-oficial-cambolo-digital.pdf` | Certificado oficial del Cambolo Digital (Fase V): documento satírico del autor; la institución y los firmantes son ficticios. |
 | `datos/lugares.json` | Lugares para situar en el mapa los hitos de los capítulos: nombres y coordenadas aproximadas preparados por el proyecto. |
