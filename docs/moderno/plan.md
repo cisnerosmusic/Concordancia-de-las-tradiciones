@@ -1,6 +1,6 @@
 # El mundo moderno: plan del capítulo (serie 0.9)
 
-Versión 5.0.2 · 25 de diciembre de 2026
+Versión 5.0.3 · 25 de diciembre de 2026
 
 ## Por qué un capítulo propio
 
@@ -180,6 +180,7 @@ Desde la Revolución industrial los acontecimientos se multiplican (revoluciones
 | 160 | 5.0.0 | Fase V: la curiosidad como puerta |
 | 161 | 5.0.1 | Las ilustraciones de la Fase V |
 | 162 | 5.0.2 | Fase V: leyes insólitas y leyes no oficiales del universo |
+| 163 | 5.0.3 | Treinta y una leyes de Estados Unidos y el juego a la vista |
 | más adelante | hecho | Los dos temas transversales del cierre, matemáticas y dinero (0.9.30 a 0.9.35) |
 
 ## Etapas de la línea del tiempo (0.9.1)

@@ -1184,5 +1184,290 @@
    "licencia": "Artículo protegido: se resume, no se copia.",
    "consulta": "2026-12-25"
   }
- ]
+ ],
+ "lista_eeuu": {
+  "comprobada": "2026-12-25",
+  "nota": "Basta con la mención: cada línea enlaza el texto oficial o la fuente que lo documenta. Las resoluciones y los proyectos no son leyes y se marcan como tales.",
+  "items": [
+   {
+    "id": "ark",
+    "jur": "Arkansas",
+    "norma": "Código de Arkansas § 1-4-105",
+    "x": "El nombre del estado se escribe «Arkansas», pero la ley fija que se pronuncia «Arkansaw», sin la s final.",
+    "estado": "vigente",
+    "url": "https://law.justia.com/codes/arkansas/title-1/chapter-4/section-1-4-105/",
+    "fn": "Justia, Arkansas Code § 1-4-105"
+   },
+   {
+    "id": "kypoll",
+    "jur": "Kentucky",
+    "norma": "KRS 436.600",
+    "x": "En Kentucky está prohibido teñir pollitos, patitos o conejos, como también venderlos teñidos.",
+    "estado": "vigente",
+    "url": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=19037",
+    "fn": "Kentucky General Assembly, KRS 436.600"
+   },
+   {
+    "id": "kyrept",
+    "jur": "Kentucky",
+    "norma": "KRS 437.060",
+    "x": "En Kentucky, exhibir o manipular reptiles en un servicio religioso se castiga con multa.",
+    "estado": "vigente",
+    "url": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=19053",
+    "fn": "Kentucky General Assembly, KRS 437.060"
+   },
+   {
+    "id": "wimarg",
+    "jur": "Wisconsin",
+    "norma": "Wisconsin Statutes § 97.18(4)",
+    "x": "En Wisconsin, un restaurante no puede servir margarina coloreada en lugar de mantequilla, salvo que el cliente la pida.",
+    "estado": "vigente",
+    "url": "https://docs.legis.wisconsin.gov/document/statutes/97.18",
+    "fn": "Wisconsin Legislature, § 97.18"
+   },
+   {
+    "id": "njgas",
+    "jur": "Nueva Jersey",
+    "norma": "N.J.S.A. 34:3A-4 y siguientes",
+    "x": "En Nueva Jersey nadie puede echarse gasolina a sí mismo: solo puede hacerlo un empleado de la gasolinera.",
+    "estado": "vigente",
+    "url": "https://www.nj.gov/labor/safetyandhealth/resources-support/laws-regulations/gasact.shtml",
+    "fn": "State of New Jersey, Retail Gasoline Dispensing Safety Act"
+   },
+   {
+    "id": "orgas",
+    "jur": "Oregón",
+    "norma": "Prohibición de 1951; House Bill 2426 de 2023",
+    "x": "En Oregón estuvo prohibido echarse uno mismo la gasolina desde 1951; una ley de 2023 lo permitió en todo el estado.",
+    "estado": "derogada",
+    "url": "https://www.oregon.gov/osfm/education/pages/self-serve-gasoline.aspx",
+    "fn": "Oregon State Fire Marshal, Self-Serve Gasoline"
+   },
+   {
+    "id": "milang",
+    "jur": "Míchigan",
+    "norma": "MCL 750.337",
+    "x": "En Míchigan era delito decir palabras indecentes en presencia de mujeres o niños.",
+    "estado": "derogada",
+    "url": "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-750-337",
+    "fn": "Michigan Legislature, MCL 750.337"
+   },
+   {
+    "id": "flani",
+    "jur": "Florida",
+    "norma": "Florida Statutes § 828.1615",
+    "x": "En Florida está prohibido teñir un animal de menos de doce semanas, o un ave o un conejo de cualquier edad.",
+    "estado": "vigente",
+    "url": "https://www.flsenate.gov/Laws/Statutes/2025/0828.1615",
+    "fn": "The Florida Senate, § 828.1615"
+   },
+   {
+    "id": "nmq",
+    "jur": "Nuevo México",
+    "norma": "NMSA § 12-3-4",
+    "x": "Nuevo México tiene una pregunta oficial («¿Rojo o verde?», por el chile) y una respuesta oficial («Rojo y verde, o Navidad»).",
+    "estado": "vigente",
+    "url": "https://nmonesource.com/nmos/nmsa/en/4374/1/document.do",
+    "fn": "New Mexico Compilation Commission, NMSA cap. 12"
+   },
+   {
+    "id": "mdjus",
+    "jur": "Maryland",
+    "norma": "Ley de 1962, cap. 134",
+    "x": "El deporte oficial de Maryland es la justa a caballo.",
+    "estado": "vigente",
+    "url": "https://msa.maryland.gov/msa/mdmanual/01glance/html/symbols/sport.html",
+    "fn": "Maryland State Archives, State Sports"
+   },
+   {
+    "id": "wvroad",
+    "jur": "Virginia Occidental",
+    "norma": "Código de Virginia Occidental § 20-2-4",
+    "x": "En Virginia Occidental puedes quedarte con el animal salvaje que atropellaste (y comértelo) si avisas a las autoridades en doce horas.",
+    "estado": "vigente",
+    "url": "https://www.wowktv.com/news/west-virginia/why-you-can-bring-home-eat-roadkill-in-west-virginia/",
+    "fn": "WOWK 13 News, «Why you can bring home, eat roadkill in West Virginia»"
+   },
+   {
+    "id": "idcan",
+    "jur": "Idaho",
+    "norma": "Idaho Code § 18-5003",
+    "x": "Idaho tiene un artículo propio que define y castiga el canibalismo.",
+    "estado": "vigente",
+    "url": "https://legislature.idaho.gov/statutesrules/idstat/Title18/T18CH50/SECT18-5003/",
+    "fn": "Idaho Legislature, § 18-5003"
+   },
+   {
+    "id": "ncbingo",
+    "jur": "Carolina del Norte",
+    "norma": "G.S. 14-309.8",
+    "x": "En Carolina del Norte, una sesión de bingo benéfico no puede durar más de cinco horas; solo se permiten dos por semana.",
+    "estado": "vigente",
+    "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_14/GS_14-309.8.html",
+    "fn": "North Carolina General Assembly, G.S. 14-309.8"
+   },
+   {
+    "id": "utjello",
+    "jur": "Utah",
+    "norma": "Resolución del Senado SR 5 de 2001",
+    "x": "El Senado de Utah aprobó una resolución que reconoce la gelatina Jell-O como el tentempié favorito del estado.",
+    "estado": "resolucion",
+    "url": "https://le.utah.gov/~2001/bills/sbillint/SR0005.htm",
+    "fn": "Utah Legislature, SR 5 (2001)"
+   },
+   {
+    "id": "okmeal",
+    "jur": "Oklahoma",
+    "norma": "Resolución concurrente 1083 de 1988",
+    "x": "Oklahoma tiene una comida oficial del estado: filete empanado, galletas con salsa de salchicha y cerdo a la barbacoa, entre otros platos.",
+    "estado": "resolucion",
+    "url": "https://www.okhistory.org/publications/enc/entry?entry=ST023",
+    "fn": "Oklahoma Historical Society, State Meal"
+   },
+   {
+    "id": "akfeed",
+    "jur": "Alaska",
+    "norma": "5 AAC 92.230",
+    "x": "En Alaska está prohibido dar de comer a osos, alces, lobos o zorros, incluso dejarles comida por descuido.",
+    "estado": "vigente",
+    "url": "https://www.akleg.gov/basis/aac.asp?media=print&secStart=5.92.230&secEnd=5.92.230",
+    "fn": "Alaska Legislature, 5 AAC 92.230"
+   },
+   {
+    "id": "txhash",
+    "jur": "Texas",
+    "norma": "Símbolos oficiales del estado",
+    "x": "Entre los símbolos oficiales de Texas hay un sombrero (el de vaquero) y un hashtag de turismo.",
+    "estado": "vigente",
+    "url": "https://www.tsl.texas.gov/ref/abouttx/symbols.html",
+    "fn": "Texas State Library and Archives Commission, Texas State Symbols"
+   },
+   {
+    "id": "inpi",
+    "jur": "Indiana",
+    "norma": "House Bill 246 de 1897",
+    "x": "En 1897, la Cámara de Representantes de Indiana aprobó un proyecto que habría fijado por ley un valor equivocado de pi; el Senado lo aparcó.",
+    "estado": "proyecto",
+    "url": "https://mathworld.wolfram.com/IndianaPiBill.html",
+    "fn": "Wolfram MathWorld, Indiana Pi Bill"
+   },
+   {
+    "id": "mapie",
+    "jur": "Massachusetts",
+    "norma": "General Laws, cap. 2, § 41 y § 51",
+    "x": "Massachusetts tiene un postre oficial (la Boston cream pie) y una rosquilla oficial (la Boston cream donut).",
+    "estado": "vigente",
+    "url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleI/Chapter2/Section41",
+    "fn": "Massachusetts Legislature, cap. 2, § 41"
+   },
+   {
+    "id": "vtdry",
+    "jur": "Vermont",
+    "norma": "27 V.S.A. § 544 (reforma de 2009)",
+    "x": "En Vermont, una comunidad de vecinos no puede prohibir que se tienda la ropa al sol: es el «derecho a secar».",
+    "estado": "vigente",
+    "url": "https://www.reformer.com/local-news/new-vermont-law-bans-bans-on-hanging-clothes-out-to-dry/1839211",
+    "fn": "Brattleboro Reformer, «New Vermont law bans bans on hanging clothes out to dry»"
+   },
+   {
+    "id": "caran",
+    "jur": "California",
+    "norma": "Fish and Game Code § 6883",
+    "x": "En California, una rana que muere en un concurso de saltos no puede comerse.",
+    "estado": "vigente",
+    "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=FGC&sectionNum=6883",
+    "fn": "California Legislative Information, FGC § 6883"
+   },
+   {
+    "id": "albear",
+    "jur": "Alabama",
+    "norma": "Code of Alabama § 13A-12-5",
+    "x": "En Alabama había un artículo del código penal contra la «explotación ilegal de osos».",
+    "estado": "derogada",
+    "url": "https://alaleg.gov/code-of-alabama?section=13A-12-5",
+    "fn": "Alabama Legislature, § 13A-12-5"
+   },
+   {
+    "id": "us710",
+    "jur": "Estados Unidos (federal)",
+    "norma": "18 U.S.C. § 710",
+    "x": "Es delito federal fabricar o vender urnas funerarias con el diseño aprobado para los militares.",
+    "estado": "vigente",
+    "url": "https://www.law.cornell.edu/uscode/text/18/710",
+    "fn": "LII, 18 U.S.C. § 710"
+   },
+   {
+    "id": "us47",
+    "jur": "Estados Unidos (federal)",
+    "norma": "18 U.S.C. § 47",
+    "x": "Es delito federal cazar caballos o burros salvajes desde un avión o un vehículo. También lo es contaminar sus abrevaderos para atraparlos.",
+    "estado": "vigente",
+    "url": "https://www.law.cornell.edu/uscode/text/18/47",
+    "fn": "LII, 18 U.S.C. § 47"
+   },
+   {
+    "id": "us331",
+    "jur": "Estados Unidos (federal)",
+    "norma": "18 U.S.C. § 331",
+    "x": "Es delito federal limar o aligerar monedas con fraude.",
+    "estado": "vigente",
+    "url": "https://www.law.cornell.edu/uscode/text/18/331",
+    "fn": "LII, 18 U.S.C. § 331"
+   },
+   {
+    "id": "uspara",
+    "jur": "Estados Unidos (federal)",
+    "norma": "36 CFR § 2.17",
+    "x": "En los parques nacionales está prohibido dejar o recoger a alguien en paracaídas sin permiso, salvo emergencias.",
+    "estado": "vigente",
+    "url": "https://www.law.cornell.edu/cfr/text/36/2.17",
+    "fn": "LII, 36 CFR § 2.17"
+   },
+   {
+    "id": "us711",
+    "jur": "Estados Unidos (federal)",
+    "norma": "18 U.S.C. § 711",
+    "x": "Usar sin permiso el nombre o la figura del oso Smokey estaba castigado por el código penal federal.",
+    "estado": "derogada",
+    "url": "https://www.law.cornell.edu/uscode/text/18/711",
+    "fn": "LII, 18 U.S.C. § 711"
+   },
+   {
+    "id": "us711a",
+    "jur": "Estados Unidos (federal)",
+    "norma": "18 U.S.C. § 711a",
+    "x": "Woodsy Owl, el búho contra la basura, también tenía su artículo en el código penal federal.",
+    "estado": "derogada",
+    "url": "https://www.law.cornell.edu/uscode/text/18/711a",
+    "fn": "LII, 18 U.S.C. § 711a"
+   },
+   {
+    "id": "us707",
+    "jur": "Estados Unidos (federal)",
+    "norma": "18 U.S.C. § 707",
+    "x": "El código penal federal castigaba el uso fraudulento del emblema de los clubes juveniles 4-H.",
+    "estado": "derogada",
+    "url": "https://www.law.cornell.edu/uscode/text/18/707",
+    "fn": "LII, 18 U.S.C. § 707"
+   },
+   {
+    "id": "us708",
+    "jur": "Estados Unidos (federal)",
+    "norma": "18 U.S.C. § 708",
+    "x": "El código penal de Estados Unidos castigaba ciertos usos del escudo de la Confederación Suiza.",
+    "estado": "derogada",
+    "url": "https://www.law.cornell.edu/uscode/text/18/708",
+    "fn": "LII, 18 U.S.C. § 708"
+   },
+   {
+    "id": "us715",
+    "jur": "Estados Unidos (federal)",
+    "norma": "18 U.S.C. § 715",
+    "x": "El código penal federal castigaba el uso no autorizado de «The Golden Eagle Insignia».",
+    "estado": "derogada",
+    "url": "https://www.law.cornell.edu/uscode/text/18/715",
+    "fn": "LII, 18 U.S.C. § 715"
+   }
+  ]
+ }
 }

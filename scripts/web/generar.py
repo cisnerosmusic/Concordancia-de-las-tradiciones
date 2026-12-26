@@ -1197,6 +1197,13 @@ def _hum_ficha(f, FU):
         ('<p class="nodem"><b>Lo que no demuestra:</b> %s</p>' % E(f['no'])) if f.get('no') else '',
         ('<p class="con">En el atlas: %s.</p>' % con) if con else '',
         ('<details><summary>Fuentes</summary><ol>%s</ol></details>' % fu) if fu else ''))
+HUM_LE = {'vigente': 'Vigente', 'modificada': 'Vigente, con cambios', 'derogada': 'Derogada', 'resolucion': 'Resolución, no ley', 'proyecto': 'Nunca fue ley'}
+def _hum_lista():
+    L = HUM.get('lista_eeuu')
+    if not L: return ''
+    return ('<h3 id="eeuu" style="margin-top:30px">%d leyes de Estados Unidos que parecen un chiste</h3><p class="intro">%s</p><ol class="lista">%s</ol><p class="tipo">Comprobadas el %s.</p>' % (
+        len(L['items']), E(L['nota']), ''.join('<li id="l-%s"><span class="estado es-%s">%s</span> <b>%s.</b> %s <a href="%s" rel="noopener">%s</a></li>' % (
+            it['id'], it['estado'], HUM_LE[it['estado']], E(it['jur']), E(it['x']), E(it['url']), E(it['norma'])) for it in L['items']), fecha_larga(L['comprobada'])))
 def _humor():
     FU = {f['id']: f for f in HUM['fuentes']}
     est = '<ul class="estaciones">' + ''.join(
@@ -1231,9 +1238,9 @@ def _humor():
                      '<p class="res" id="sOut" aria-live="polite"></p><button type="button" class="btn" id="sRun">Probar 1.000 máquinas</button><p class="res" id="sRunOut" aria-live="polite" hidden></p>'
                      '<h3 style="margin-top:22px">Las conversaciones de Brooks</h3><p>Cada persona nueva en un equipo tiene que poder hablar con todas las demás. Con n personas hay n × (n − 1) ÷ 2 parejas posibles.</p>'
                      '<div class="arm"><label for="bN">Personas</label><input id="bN" type="range" min="2" max="50" value="5"><output id="bNv"></output></div><p class="res" id="bOut" aria-live="polite"></p></div>')
-        sec.append('<section id="%s" class="in estacion" aria-labelledby="t-%s"><figure class="esban"><img src="../../img/secciones/humor/%s.webp" width="1600" height="900" alt="%s" loading="lazy" decoding="async"></figure><h2 id="t-%s"><span class="num">%d</span>%s</h2><p class="sub">%s</p><p class="preg">%s</p><p class="intro">%s</p><div class="fichas">%s</div><p class="vacio" hidden>Esta estación todavía no tiene nada para esta puerta. Prueba otra.</p>%s</section>' % (
-            e['id'], e['id'], e['img'], E(e['alt']), e['id'], e['n'], E(e['t']), E(e['sub']), E(e['q']), E(e['tx']), ''.join(_hum_ficha(f, FU) for f in fs), extra))
-    datos = json.dumps({'mecanismos': HUM['mecanismos'], 'chistes': HUM['chistes'], 'juego': [{'id': f['id'], 'q': f['juego'], 'e': f['ley']['estado'], 't': f['t'], 'n': f['ley']['norma']} for f in HUM['fichas'] if f.get('juego') and f.get('ley')]}, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
+        sec.append('<section id="%s" class="in estacion" aria-labelledby="t-%s"><figure class="esban"><img src="../../img/secciones/humor/%s.webp" width="1600" height="900" alt="%s" loading="lazy" decoding="async"></figure><h2 id="t-%s"><span class="num">%d</span>%s</h2><p class="sub">%s</p><p class="preg">%s</p><p class="intro">%s</p>%s<div class="fichas">%s</div><p class="vacio" hidden>Esta estación todavía no tiene nada para esta puerta. Prueba otra.</p>%s</section>' % (
+            e['id'], e['id'], e['img'], E(e['alt']), e['id'], e['n'], E(e['t']), E(e['sub']), E(e['q']), E(e['tx']), extra if e['id'] in ('leyes', 'murphy') else '', ''.join(_hum_ficha(f, FU) for f in fs), (_hum_lista() if e['id'] == 'leyes' else '') if e['id'] in ('leyes', 'murphy') else extra))
+    datos = json.dumps({'mecanismos': HUM['mecanismos'], 'chistes': HUM['chistes'], 'juego': [{'h': '#f-' + f['id'], 'q': f['juego'], 'e': f['ley']['estado'], 't': 'la ficha «%s»' % f['t'], 'n': f['ley']['norma']} for f in HUM['fichas'] if f.get('juego') and f.get('ley')] + [{'h': '#l-' + it['id'], 'q': it['x'], 'e': it['estado'], 't': 'la lista de Estados Unidos', 'n': it['norma']} for it in HUM.get('lista_eeuu', {}).get('items', []) if it['estado'] in ('vigente', 'modificada', 'derogada') and it['id'] not in ('caran', 'us711')]}, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
     nf = len([f for f in HUM['fichas'] if f['et'] != 'fic'])
     t = open(os.path.join(RAIZ, 'scripts', 'web', 'humor.html'), encoding='utf-8').read()
     t = re.sub(r'<!-- Plantilla.*?-->\n', '', t, flags=re.S)

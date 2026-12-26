@@ -109,6 +109,19 @@ def validar(D, raiz=RAIZ):
         for k in c.get('mec', []):
             if k not in ME: m.append('%s: el mecanismo «%s» no existe' % (x, k))
         texto('%s «lectura»' % x, c.get('lectura'))
+    LE = D.get('lista_eeuu')
+    if LE:
+        if not re.fullmatch(r'\d{4}-\d{2}-\d{2}', str(LE.get('comprobada', ''))): m.append('lista_eeuu: fecha de comprobación mal escrita')
+        texto('lista_eeuu «nota»', LE.get('nota'))
+        vi = set()
+        for it in LE.get('items', []):
+            x = 'lista_eeuu %s' % it.get('id')
+            if it.get('id') in vi: m.append('%s: id repetido' % x)
+            vi.add(it.get('id'))
+            for k in ('jur', 'norma', 'x', 'fn'): texto('%s «%s»' % (x, k), it.get(k))
+            if it.get('estado') not in ('vigente', 'modificada', 'derogada', 'resolucion', 'proyecto'): m.append('%s: estado «%s» desconocido' % (x, it.get('estado')))
+            if not str(it.get('url', '')).startswith('https://'): m.append('%s: el enlace debe empezar por https://' % x)
+        if len(vi) < 30: m.append('lista_eeuu: el autor pidió al menos 30 leyes; hay %d' % len(vi))
     for i in FU:
         if i not in usadas: m.append('fuente «%s» sin usar' % i)
     return m

@@ -363,6 +363,69 @@
     },
     "additionalProperties": false
    }
+  },
+  "lista_eeuu": {
+   "type": "object",
+   "required": [
+    "comprobada",
+    "nota",
+    "items"
+   ],
+   "properties": {
+    "comprobada": {
+     "type": "string"
+    },
+    "nota": {
+     "type": "string"
+    },
+    "items": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "id",
+       "jur",
+       "norma",
+       "x",
+       "estado",
+       "url",
+       "fn"
+      ],
+      "properties": {
+       "id": {
+        "type": "string"
+       },
+       "jur": {
+        "type": "string"
+       },
+       "norma": {
+        "type": "string"
+       },
+       "x": {
+        "type": "string"
+       },
+       "estado": {
+        "enum": [
+         "vigente",
+         "modificada",
+         "derogada",
+         "resolucion",
+         "proyecto"
+        ]
+       },
+       "url": {
+        "type": "string",
+        "pattern": "^https://"
+       },
+       "fn": {
+        "type": "string"
+       }
+      },
+      "additionalProperties": false
+     }
+    }
+   },
+   "additionalProperties": false
   }
  }
 }

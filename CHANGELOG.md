@@ -1,5 +1,10 @@
 # Registro de cambios
 
+## v5.0.3 · 2026-12-25 · Treinta y una leyes de Estados Unidos y el juego a la vista
+
+- La estación 3 suma una lista de 31 leyes de Estados Unidos que parecen un chiste, sin explicación: cada una con su estado (vigente, derogada, resolución o proyecto que nunca fue ley) y el enlace al texto oficial o a la fuente que la documenta. Van desde la pronunciación oficial de Arkansas y la pregunta oficial de Nuevo México hasta las urnas militares, los paracaídas en los parques nacionales y los artículos del código penal federal que protegían a Smokey, a Woodsy Owl y el escudo de Suiza.
+- El juego «¿Ley real o disparate?» se pone al principio de su estación y suma las leyes de la lista; los experimentos se ven con cualquier puerta.
+
 ## v5.0.2 · 2026-12-25 · Fase V: leyes insólitas y leyes no oficiales del universo
 
 - Se abre la estación 3, «El legislador también es humano»: nueve fichas sobre leyes que parecen absurdas (el salmón sospechoso, las armaduras en el Parlamento, el borracho a cargo de una vaca, la tabla por la acera de Londres, la rana de California, el oso Smokey) y tres mitos que nunca fueron ley (morir en el Parlamento, las empanadillas de Navidad, el heno de los taxis). Cada una dice su jurisdicción, su norma, su texto original, su estado y la fecha en que se comprobó en la fuente oficial. Con el juego «¿Ley real o disparate?», sin puntuación; las opciones falsas son mitos documentados, no invenciones del atlas.
