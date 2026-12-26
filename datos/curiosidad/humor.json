@@ -1,112 +1,1188 @@
 {
  "nota": "Fase V del atlas, «La curiosidad como puerta»: el humor, el absurdo, el error y las paradojas. Lo edita una persona; lo comprueba scripts/curiosidad/validar.py. Cada ficha lleva su etiqueta: doc (DOCUMENTADO), hip (HIPÓTESIS O DEBATE), sat (SÁTIRA) o fic (FICCIÓN INTENCIONAL, solo en el Instituto de la estación 8). Plan en docs/fase-v.md.",
  "estaciones": [
-  {"id": "risa", "img": "risa", "alt": "Primer plano de una boca abierta en plena carcajada.", "n": 1, "t": "El animal que ríe", "sub": "La biología, la evolución y la función social de la risa", "q": "¿Por qué nos reímos si nadie ha contado un chiste?", "estado": "abierta",
-   "tx": "Reímos mucho antes de entender un chiste. Y casi nunca reímos por un chiste. La risa es una señal antigua que compartimos con otros animales que juegan; el humor, la capacidad de encontrar algo gracioso, llegó mucho después. Aquí se cuenta qué sabemos de la primera y qué no."},
-  {"id": "chiste", "img": "chiste", "alt": "Un orador en un atril hace reír a su público, todos vestidos a la manera del siglo XVII.", "n": 2, "t": "Anatomía de un chiste", "sub": "Desmontar el humor como quien desmonta un reloj", "q": "¿Se puede desmontar un chiste sin matarlo?", "estado": "abierta",
-   "tx": "La filosofía y la psicología han propuesto varias explicaciones de por qué algo nos hace gracia. Ninguna está demostrada como teoría universal: son marcos para estudiar. Los mecanismos se combinan en un mismo chiste; ninguno basta solo. Después de leerlos, prueba a desmontar uno."},
-  {"id": "leyes", "img": "leyes", "alt": "Un funcionario con un larguísimo pergamino junto a un elefante enjaezado, atado con una cuerda a una avioneta antigua.", "n": 3, "t": "El legislador también es humano", "sub": "Museo de las leyes insólitas", "q": "¿Ley real o disparate inventado?", "estado": "proxima",
-   "tx": "Leyes auténticas que parecen absurdas fuera de su contexto, con su jurisdicción, su texto, su estado (vigente, derogada, histórica) y su fuente oficial. Y las supuestas leyes absurdas que nunca existieron."},
-  {"id": "murphy", "img": "murphy", "alt": "Una máquina absurda de engranajes, poleas, una tetera, una bota, un reloj de arena y una vela, sobre pergaminos con diagramas.", "n": 4, "t": "Las leyes no oficiales del universo", "sub": "Murphy, Parkinson, Peter y compañía", "q": "¿Por qué todo tarda más de lo previsto, incluso cuando ya lo habíamos previsto?", "estado": "proxima",
-   "tx": "Aforismos, principios satíricos y reglas prácticas sobre las organizaciones, la ingeniería y nosotros mismos. No todas son del mismo tipo: unas son sátira, otras observaciones o hipótesis. Ninguna es una ley científica."},
-  {"id": "realidad", "img": "realidad", "alt": "Un sabio mide con un calibre una cáscara de plátano junto a un aparato de medición y un cuaderno con gráficas.", "n": 5, "t": "La realidad supera a la ficción", "sub": "Errores, decisiones insólitas y descubrimientos inesperados", "q": "¿Qué puede enseñarnos una cáscara de plátano?", "estado": "proxima",
-   "tx": "Grandes errores y lo que enseñaron, inventos extravagantes, descubrimientos accidentales e investigaciones sorprendentemente auténticas, como las de los premios Ig Nobel. Cuando hubo consecuencias graves, la reflexión sustituye a la burla."},
-  {"id": "arte", "img": "arte", "alt": "Un músico con traje de época toca una regadera como si fuera un instrumento, ante un atril con partitura y una máscara de teatro.", "n": 6, "t": "El arte de no tomarse demasiado en serio", "sub": "Creadores y tradiciones del humor", "q": "¿Qué podemos aprender de su manera de hacer humor?", "estado": "proxima",
-   "tx": "Una antología organizada por recursos y mecanismos, no por fechas: de Nasreddin Hodja a Les Luthiers, de Will Cuppy al choteo cubano. Se analizan sus recursos sin copiar sus obras."},
-  {"id": "paradojas", "img": "paradojas", "alt": "Un triángulo imposible dorado entre flechas que vuelven sobre sí mismas, con una cinta de Moebius y un círculo.", "n": 7, "t": "Cuando la razón tropieza consigo misma", "sub": "El jardín de las paradojas", "q": "¿Puede una frase decir de sí misma que es falsa?", "estado": "proxima",
-   "tx": "Paradojas lógicas, contradicciones aparentes, resultados contraintuitivos y problemas abiertos. La regla del jardín: intenta responder antes de conocer la explicación."},
-  {"id": "lab", "img": "lab", "alt": "Un bufón examina con lupa unos anillos entrelazados, en una mesa con un libro de geometría, matraces, dados, un tablero de ajedrez y una esfera armilar.", "n": 8, "t": "El laboratorio de la curiosidad", "sub": "Jugar, equivocarse y volver a intentarlo", "q": "¿Te atreves a equivocarte a propósito?", "estado": "proxima",
-   "tx": "Experimentos breves y repetibles para crear humor, fabricar leyes absurdas o poner a prueba la intuición. Aquí vivirá también el Instituto Superior de Complicación de lo Evidente, la única parte del atlas que inventa a propósito, señalada siempre en rojo. Al final espera el Cambolo Digital."}
+  {
+   "id": "risa",
+   "img": "risa",
+   "alt": "Primer plano de una boca abierta en plena carcajada.",
+   "n": 1,
+   "t": "El animal que ríe",
+   "sub": "La biología, la evolución y la función social de la risa",
+   "q": "¿Por qué nos reímos si nadie ha contado un chiste?",
+   "estado": "abierta",
+   "tx": "Reímos mucho antes de entender un chiste. Y casi nunca reímos por un chiste. La risa es una señal antigua que compartimos con otros animales que juegan; el humor, la capacidad de encontrar algo gracioso, llegó mucho después. Aquí se cuenta qué sabemos de la primera y qué no."
+  },
+  {
+   "id": "chiste",
+   "img": "chiste",
+   "alt": "Un orador en un atril hace reír a su público, todos vestidos a la manera del siglo XVII.",
+   "n": 2,
+   "t": "Anatomía de un chiste",
+   "sub": "Desmontar el humor como quien desmonta un reloj",
+   "q": "¿Se puede desmontar un chiste sin matarlo?",
+   "estado": "abierta",
+   "tx": "La filosofía y la psicología han propuesto varias explicaciones de por qué algo nos hace gracia. Ninguna está demostrada como teoría universal: son marcos para estudiar. Los mecanismos se combinan en un mismo chiste; ninguno basta solo. Después de leerlos, prueba a desmontar uno."
+  },
+  {
+   "id": "leyes",
+   "img": "leyes",
+   "alt": "Un funcionario con un larguísimo pergamino junto a un elefante enjaezado, atado con una cuerda a una avioneta antigua.",
+   "n": 3,
+   "t": "El legislador también es humano",
+   "sub": "Museo de las leyes insólitas",
+   "q": "¿Ley real o disparate inventado?",
+   "estado": "abierta",
+   "tx": "Leyes auténticas que parecen absurdas fuera de su contexto, cada una con su jurisdicción, su texto original, su estado y su fuente oficial; y las supuestas leyes absurdas que nunca existieron. Empieza por el Reino Unido y Estados Unidos, cuyas leyes se pueden consultar en bases oficiales abiertas. Una ley auténtica sacada de contexto puede sorprender más que su caricatura."
+  },
+  {
+   "id": "murphy",
+   "img": "murphy",
+   "alt": "Una máquina absurda de engranajes, poleas, una tetera, una bota, un reloj de arena y una vela, sobre pergaminos con diagramas.",
+   "n": 4,
+   "t": "Las leyes no oficiales del universo",
+   "sub": "Murphy, Parkinson, Peter y compañía",
+   "q": "¿Por qué todo tarda más de lo previsto, incluso cuando ya lo habíamos previsto?",
+   "estado": "abierta",
+   "tx": "Aforismos, principios satíricos y reglas prácticas sobre las organizaciones, la ingeniería y nosotros mismos. No todas son del mismo tipo: unas son sátira, otras observaciones y otras reglas de experiencia. Ninguna es una ley científica: cada ficha dice qué no demuestra."
+  },
+  {
+   "id": "realidad",
+   "img": "realidad",
+   "alt": "Un sabio mide con un calibre una cáscara de plátano junto a un aparato de medición y un cuaderno con gráficas.",
+   "n": 5,
+   "t": "La realidad supera a la ficción",
+   "sub": "Errores, decisiones insólitas y descubrimientos inesperados",
+   "q": "¿Qué puede enseñarnos una cáscara de plátano?",
+   "estado": "proxima",
+   "tx": "Grandes errores y lo que enseñaron, inventos extravagantes, descubrimientos accidentales e investigaciones sorprendentemente auténticas, como las de los premios Ig Nobel. Cuando hubo consecuencias graves, la reflexión sustituye a la burla."
+  },
+  {
+   "id": "arte",
+   "img": "arte",
+   "alt": "Un músico con traje de época toca una regadera como si fuera un instrumento, ante un atril con partitura y una máscara de teatro.",
+   "n": 6,
+   "t": "El arte de no tomarse demasiado en serio",
+   "sub": "Creadores y tradiciones del humor",
+   "q": "¿Qué podemos aprender de su manera de hacer humor?",
+   "estado": "proxima",
+   "tx": "Una antología organizada por recursos y mecanismos, no por fechas: de Nasreddin Hodja a Les Luthiers, de Will Cuppy al choteo cubano. Se analizan sus recursos sin copiar sus obras."
+  },
+  {
+   "id": "paradojas",
+   "img": "paradojas",
+   "alt": "Un triángulo imposible dorado entre flechas que vuelven sobre sí mismas, con una cinta de Moebius y un círculo.",
+   "n": 7,
+   "t": "Cuando la razón tropieza consigo misma",
+   "sub": "El jardín de las paradojas",
+   "q": "¿Puede una frase decir de sí misma que es falsa?",
+   "estado": "proxima",
+   "tx": "Paradojas lógicas, contradicciones aparentes, resultados contraintuitivos y problemas abiertos. La regla del jardín: intenta responder antes de conocer la explicación."
+  },
+  {
+   "id": "lab",
+   "img": "lab",
+   "alt": "Un bufón examina con lupa unos anillos entrelazados, en una mesa con un libro de geometría, matraces, dados, un tablero de ajedrez y una esfera armilar.",
+   "n": 8,
+   "t": "El laboratorio de la curiosidad",
+   "sub": "Jugar, equivocarse y volver a intentarlo",
+   "q": "¿Te atreves a equivocarte a propósito?",
+   "estado": "proxima",
+   "tx": "Experimentos breves y repetibles para crear humor, fabricar leyes absurdas o poner a prueba la intuición. Aquí vivirá también el Instituto Superior de Complicación de lo Evidente, la única parte del atlas que inventa a propósito, señalada siempre en rojo. Al final espera el Cambolo Digital."
+  }
  ],
  "fichas": [
-  {"id": "provine", "e": "risa", "t": "Casi nunca nos reímos de un chiste", "et": "doc", "p": ["reir", "entender"], "nv": 1,
+  {
+   "id": "provine",
+   "e": "risa",
+   "t": "Casi nunca nos reímos de un chiste",
+   "et": "doc",
+   "p": [
+    "reir",
+    "entender"
+   ],
+   "nv": 1,
    "tx": "Robert Provine y sus estudiantes escucharon conversaciones en lugares públicos y anotaron qué se había dicho justo antes de cada risa. Solo entre el 10 % y el 20 % de las risas seguía a algo parecido a un chiste. Las demás llegaban después de frases tan poco graciosas como «nos vemos luego». Además, quien hablaba se reía casi un 50 % más que quien escuchaba. Provine concluyó que la risa es sobre todo una señal social: lo que la provoca es otra persona, no un chiste. Según otros estudios, nos reímos unas treinta veces más acompañados que solos.",
    "no": "No dice que el humor no importe. Dice que la risa y el humor son cosas distintas que a menudo van juntas.",
-   "fu": ["provine2000", "scott2014"]},
-  {"id": "contagio", "e": "risa", "t": "La risa se contagia", "et": "doc", "p": ["reir", "entender"], "nv": 1,
+   "fu": [
+    "provine2000",
+    "scott2014"
+   ]
+  },
+  {
+   "id": "contagio",
+   "e": "risa",
+   "t": "La risa se contagia",
+   "et": "doc",
+   "p": [
+    "reir",
+    "entender"
+   ],
+   "nv": 1,
    "tx": "Basta oír reír a alguien para que den ganas de reír. En un experimento de 2006 que resumen Sophie Scott y sus colegas, escuchar risas activaba en el cerebro zonas que preparan los movimientos (la corteza premotora) más que escuchar sonidos negativos. Los autores sugieren que esa activación podría explicar el contagio: el cerebro se prepara para sumarse a la risa antes de que lo decidamos. Provine recuerda que las risas grabadas de la televisión, por artificiales que suenen, hacen reír más al público.",
-   "fu": ["scott2014", "provine2000"]},
-  {"id": "voluntaria", "e": "risa", "t": "Reír sin querer y reír a propósito", "et": "doc", "p": ["entender"], "nv": 2,
+   "fu": [
+    "scott2014",
+    "provine2000"
+   ]
+  },
+  {
+   "id": "voluntaria",
+   "e": "risa",
+   "t": "Reír sin querer y reír a propósito",
+   "et": "doc",
+   "p": [
+    "entender"
+   ],
+   "nv": 2,
    "tx": "No todas las risas son iguales. Está la que se escapa, la de las cosquillas o la de una sorpresa. Y está la que elegimos: la de cortesía, la que acompaña o la que finge. Según el resumen de Scott y sus colegas, cuando nos hacen cosquillas trabaja más el hipotálamo, una zona profunda del cerebro ligada a las emociones, que cuando reímos a propósito. Al escucharlas, la risa involuntaria activa sobre todo la corteza auditiva; la voluntaria, la corteza prefrontal ventromedial, en la parte delantera del cerebro. No todo el mundo distingue igual de bien una risa real de una fingida.",
-   "fu": ["scott2014"]},
-  {"id": "cosquillas", "e": "risa", "t": "Nadie puede hacerse cosquillas a sí mismo", "et": "doc", "p": ["reir", "entender", "experimentar"], "nv": 1,
+   "fu": [
+    "scott2014"
+   ]
+  },
+  {
+   "id": "cosquillas",
+   "e": "risa",
+   "t": "Nadie puede hacerse cosquillas a sí mismo",
+   "et": "doc",
+   "p": [
+    "reir",
+    "entender",
+    "experimentar"
+   ],
+   "nv": 1,
    "tx": "Pruébalo: tus propios dedos no te hacen cosquillas. Sarah-Jayne Blakemore, Daniel Wolpert y Chris Frith lo estudiaron con resonancia magnética en 1998. Cuando el roce lo producía la propia persona, las zonas del cerebro que procesan el tacto se activaban menos que cuando lo producía otra. La explicación que proponen: el cerebelo predice lo que vamos a sentir con cada movimiento; esa predicción apaga la sorpresa. En otros experimentos, con un robot que transmitía el movimiento de la persona, bastaba un pequeño retraso para que el cosquilleo volviera: cuanto mayor el retraso, más cosquillas.",
    "prueba": "Intenta hacerte cosquillas en la planta del pie. Después pide a alguien que lo haga. ¿Notas la diferencia?",
-   "fu": ["blakemore1998", "blakemoreSA"]},
-  {"id": "ratas", "e": "risa", "t": "Ratas que ríen en ultrasonido", "et": "hip", "p": ["reir", "entender"], "nv": 1,
+   "fu": [
+    "blakemore1998",
+    "blakemoreSA"
+   ]
+  },
+  {
+   "id": "ratas",
+   "e": "risa",
+   "t": "Ratas que ríen en ultrasonido",
+   "et": "hip",
+   "p": [
+    "reir",
+    "entender"
+   ],
+   "nv": 1,
    "tx": "Cuando juegan, las ratas jóvenes emiten unos chirridos de unos 50 kilohercios, demasiado agudos para el oído humano. Jaak Panksepp y Jeffrey Burgdorf descubrieron que podían provocarlos haciéndoles cosquillas con la mano, como en un juego entre rata y persona. En 2003 reunieron una docena de razones para su hipótesis de trabajo: esos chirridos reflejarían un estado placentero emparentado por la evolución con la risa de los niños que juegan.",
    "no": "No demuestra que las ratas tengan sentido del humor: nadie puede preguntarle a una rata qué siente. La risa de juego es mucho más antigua que el humor.",
-   "fu": ["panksepp2003"]},
-  {"id": "animo", "e": "risa", "t": "Las cosquillas dependen del humor", "et": "doc", "p": ["entender"], "nv": 2,
+   "fu": [
+    "panksepp2003"
+   ]
+  },
+  {
+   "id": "animo",
+   "e": "risa",
+   "t": "Las cosquillas dependen del humor",
+   "et": "doc",
+   "p": [
+    "entender"
+   ],
+   "nv": 2,
    "tx": "En 2016, Shimpei Ishiyama y Michael Brecht registraron neuronas de la corteza somatosensorial de ratas, la región que recibe el tacto, en la parte que corresponde al tronco. Se disparaban con las cosquillas en la barriga, menos en la espalda y casi nada en la cola. Al estimular esas neuronas, las ratas chirriaban sin que nadie las tocara. Las mismas neuronas respondían cuando la rata perseguía la mano en un juego. Si las ratas estaban nerviosas (sobre una plataforma elevada y con luz intensa), las cosquillas apenas las hacían chirriar. Como en las personas, las cosquillas funcionan solo cuando el ánimo acompaña.",
-   "fu": ["ishiyama2016", "osterath2016"]},
-  {"id": "simios", "e": "risa", "t": "El árbol genealógico de la risa", "et": "doc", "p": ["entender"], "nv": 2,
+   "fu": [
+    "ishiyama2016",
+    "osterath2016"
+   ]
+  },
+  {
+   "id": "simios",
+   "e": "risa",
+   "t": "El árbol genealógico de la risa",
+   "et": "doc",
+   "p": [
+    "entender"
+   ],
+   "nv": 2,
    "tx": "Darwin ya había anotado en 1872 que los chimpancés hacen ruidos parecidos a la risa cuando se les hacen cosquillas. En 2009, Marina Davila Ross y sus colegas grabaron las vocalizaciones de cosquillas de orangutanes, gorilas, chimpancés y bonobos jóvenes, junto con la risa de bebés humanos. Con esos sonidos dibujaron un árbol de parentesco acústico que coincidió con el que se conoce por la genética. Su conclusión es que la risa de las cosquillas tiene un origen común en los grandes simios y en nosotros: fue cambiando a lo largo de 10 a 16 millones de años. La humana se distingue por haberse exagerado después: se produce siempre al soltar el aire y con la voz más regular, mientras que un chimpancé puede reír también al tomarlo.",
-   "con": [["ciencia", "darw"]],
-   "fu": ["davila2009", "yong2009"]},
-  {"id": "especies", "e": "risa", "t": "Sesenta y cinco especies que juegan con la voz", "et": "doc", "p": ["reir", "entender"], "nv": 1,
+   "con": [
+    [
+     "ciencia",
+     "darw"
+    ]
+   ],
+   "fu": [
+    "davila2009",
+    "yong2009"
+   ]
+  },
+  {
+   "id": "especies",
+   "e": "risa",
+   "t": "Sesenta y cinco especies que juegan con la voz",
+   "et": "doc",
+   "p": [
+    "reir",
+    "entender"
+   ],
+   "nv": 1,
    "tx": "Sasha Winkler y Gregory Bryant revisaron los estudios sobre el juego de los animales y encontraron vocalizaciones de juego descritas en al menos 65 especies: muchos primates, vacas, perros, zorros, focas y mangostas, junto con tres especies de aves, entre ellas los periquitos y las urracas australianas. Según Winkler, sirven para dejar claro que el mordisco es de juego y no de verdad. Muchas incluyen sonidos de jadeo, lo que apoya la teoría de que la risa humana nació del jadeo del juego.",
    "no": "Que un animal tenga una señal de juego no significa que tenga humor como el nuestro.",
-   "fu": ["winkler2021", "ucla2021", "npr2021"]},
-  {"id": "hiena", "e": "risa", "t": "La risa de la hiena no es una risa", "et": "doc", "p": ["reir", "entender"], "nv": 1,
+   "fu": [
+    "winkler2021",
+    "ucla2021",
+    "npr2021"
+   ]
+  },
+  {
+   "id": "hiena",
+   "e": "risa",
+   "t": "La risa de la hiena no es una risa",
+   "et": "doc",
+   "p": [
+    "reir",
+    "entender"
+   ],
+   "nv": 1,
    "tx": "La hiena moteada tiene fama de reírse, pero su «risa» es otra cosa. Nicolas Mathevon y sus colegas grabaron a las hienas de una colonia de la Universidad de California en Berkeley mientras se las tentaba con comida a través de la valla. Concluyeron que la llamada se produce más por frustración que por juego; en libertad suele oírse cuando un animal subordinado compite por la comida delante de uno dominante. La llamada lleva información: el tono baja con la edad (de unos 650 hercios a los dos años a menos de 450 a los veinte) y permite reconocer a cada individuo mucho mejor que al azar.",
    "no": "Una semejanza de sonido no es una semejanza de mecanismo: que algo suene a risa no lo convierte en risa.",
-   "fu": ["mathevon2010"]},
-  {"id": "teorias", "e": "chiste", "t": "Tres teorías viejas y sus grietas", "et": "hip", "p": ["entender"], "nv": 2,
+   "fu": [
+    "mathevon2010"
+   ]
+  },
+  {
+   "id": "teorias",
+   "e": "chiste",
+   "t": "Tres teorías viejas y sus grietas",
+   "et": "hip",
+   "p": [
+    "entender"
+   ],
+   "nv": 2,
    "tx": "La filosofía lleva siglos preguntándose por qué algo es gracioso. La teoría de la superioridad dice que nos reímos de quien vemos por debajo: la sostuvieron Platón en el Filebo y Thomas Hobbes, que en 1651 llamó a la risa una «súbita gloria». La del alivio ve la risa como una válvula que suelta tensión acumulada: la defendieron Shaftesbury, Herbert Spencer y Sigmund Freud en su libro sobre el chiste de 1905. La de la incongruencia dice que el humor nace de algo que no encaja con lo que esperábamos: James Beattie fue el primero en usar esa palabra para el humor, en 1779; la siguieron Kant y Schopenhauer. Ninguna basta sola. Francis Hutcheson objetó en 1750 que también nos reímos de nosotros mismos; el modelo hidráulico del alivio está superado; una incongruencia también puede dar miedo o asco.",
-   "fu": ["sep_humor"]},
-  {"id": "benigna", "e": "chiste", "t": "Lo que está mal, pero no tanto", "et": "hip", "p": ["reir", "entender"], "nv": 2,
+   "fu": [
+    "sep_humor"
+   ]
+  },
+  {
+   "id": "benigna",
+   "e": "chiste",
+   "t": "Lo que está mal, pero no tanto",
+   "et": "hip",
+   "p": [
+    "reir",
+    "entender"
+   ],
+   "nv": 2,
    "tx": "En 2010, Peter McGraw y Caleb Warren propusieron la hipótesis de la violación benigna: algo nos hace gracia cuando lo vemos a la vez como una violación (de una norma, de lo esperado, de lo correcto) y como algo inofensivo. Las dos cosas tienen que darse al mismo tiempo. En sus cinco experimentos, las faltas morales que parecían inofensivas provocaban risa además de asco. En 2012 añadieron la distancia: una tragedia hace más gracia cuanto más lejana se siente, mientras que un percance pequeño la hace cuando está cerca.",
    "no": "Es una hipótesis que se sigue poniendo a prueba, no una ley del humor.",
-   "fu": ["mcgraw2010", "mcgraw2012"]},
-  {"id": "palabra", "e": "chiste", "t": "Por qué el humor se llama humor", "et": "doc", "p": ["reir", "entender"], "nv": 1,
+   "fu": [
+    "mcgraw2010",
+    "mcgraw2012"
+   ]
+  },
+  {
+   "id": "palabra",
+   "e": "chiste",
+   "t": "Por qué el humor se llama humor",
+   "et": "doc",
+   "p": [
+    "reir",
+    "entender"
+   ],
+   "nv": 1,
    "tx": "La palabra viene del latín umor, «líquido del cuerpo». En la medicina antigua, los humores eran cuatro fluidos (sangre, flema, bilis amarilla y bilis negra) cuyo equilibrio decidía la salud y el carácter. De ahí que «estar de buen humor» hablara primero del estado de ánimo: en inglés, ese sentido aparece en la década de 1520. El de «gracia, cualidad de lo que hace reír» llega más tarde: en inglés se documenta en la década de 1680. La teoría de los humores quedó superada; la palabra sobrevivió con otro oficio.",
-   "con": [["medicina", "hipo"]],
-   "fu": ["etym_humor"]}
+   "con": [
+    [
+     "medicina",
+     "hipo"
+    ]
+   ],
+   "fu": [
+    "etym_humor"
+   ]
+  },
+  {
+   "id": "salmon",
+   "e": "leyes",
+   "t": "Sospechar de un salmón",
+   "et": "doc",
+   "p": [
+    "reir",
+    "entender"
+   ],
+   "nv": 1,
+   "ley": {
+    "jur": "Inglaterra, Gales y Escocia",
+    "norma": "Salmon Act 1986, sección 32",
+    "fecha": "1986",
+    "texto": "Handling [fish] in suspicious circumstances.",
+    "estado": "modificada",
+    "comprobada": "2026-12-25",
+    "oficial": "leg_salmon"
+   },
+   "juego": "En el Reino Unido es delito manipular un salmón en circunstancias sospechosas.",
+   "tx": "Leída sola, la frase hace pensar en un pez con aire culpable. La sección castiga a quien recibe un pescado, o ayuda a guardarlo, trasladarlo o deshacerse de él, cuando cree, o debería sospechar razonablemente, que ese pescado se obtuvo cometiendo un delito. Lo que persigue es la pesca furtiva y su mercado. En 1986 hablaba solo del salmón; desde 2010 dice «fish» y cubre también truchas, anguilas, lampreas, eperlanos y peces de agua dulce.",
+   "fu": [
+    "leg_salmon",
+    "lawcom2013"
+   ]
+  },
+  {
+   "id": "armadura",
+   "e": "leyes",
+   "t": "Nada de armaduras en el Parlamento",
+   "et": "doc",
+   "p": [
+    "reir",
+    "entender"
+   ],
+   "nv": 1,
+   "ley": {
+    "jur": "Inglaterra (Parlamento de Inglaterra)",
+    "norma": "A Statute forbidding Bearing of Armour (7 Edw. 2)",
+    "fecha": "1313",
+    "texto": "The King forbids the coming armed to Parliament",
+    "estado": "vigente",
+    "comprobada": "2026-12-25",
+    "oficial": "leg_armour"
+   },
+   "juego": "En el Reino Unido está prohibido entrar con armadura en el Parlamento.",
+   "tx": "Un estatuto de 1313, del reinado de Eduardo II, prohíbe acudir armado al Parlamento. La Law Commission, el organismo que revisa las leyes viejas, confirmó en 2013 que sigue en vigor. Lo que hoy suena a disparate fue en su día una medida de seguridad: que nadie llegara armado a deliberar.",
+   "no": "Que siga en vigor no significa que alguien la aplique: nadie ha tenido que hacerlo en mucho tiempo.",
+   "fu": [
+    "leg_armour",
+    "lawcom2013"
+   ]
+  },
+  {
+   "id": "vaca",
+   "e": "leyes",
+   "t": "Borracho a cargo de una vaca",
+   "et": "doc",
+   "p": [
+    "reir",
+    "entender"
+   ],
+   "nv": 1,
+   "ley": {
+    "jur": "Inglaterra y Gales",
+    "norma": "Licensing Act 1872, sección 12",
+    "fecha": "1872",
+    "texto": "drunk while in charge on any highway or other public place of any carriage, horse, cattle, or steam engine",
+    "estado": "vigente",
+    "comprobada": "2026-12-25",
+    "oficial": "leg_licensing"
+   },
+   "juego": "En Inglaterra es delito estar borracho a cargo de una vaca en la vía pública.",
+   "tx": "La ley de 1872 castiga a quien está borracho mientras tiene a su cargo, en la vía pública, un carruaje, un caballo, ganado o una máquina de vapor. Pensada para los caminos de su época, con carros, animales y máquinas de vapor, hoy suena a chiste. La sección se ha retocado varias veces (multas, palabras derogadas), pero la Law Commission la daba por vigente en 2013.",
+   "fu": [
+    "leg_licensing",
+    "lawcom2013"
+   ]
+  },
+  {
+   "id": "tabla",
+   "e": "leyes",
+   "t": "Prohibido pasear una tabla por la acera",
+   "et": "doc",
+   "p": [
+    "reir",
+    "entender"
+   ],
+   "nv": 1,
+   "ley": {
+    "jur": "Londres (distrito de la Policía Metropolitana)",
+    "norma": "Metropolitan Police Act 1839, sección 54",
+    "fecha": "1839",
+    "texto": "roll or carry any cask, tub, hoop, or wheel, or any ladder, plank, pole, showboard, or placard, upon any footway",
+    "estado": "vigente",
+    "comprobada": "2026-12-25",
+    "oficial": "leg_metpol"
+   },
+   "juego": "En Londres es delito llevar una tabla de madera por la acera.",
+   "tx": "La sección 54 de la ley de la Policía Metropolitana de 1839 enumera molestias prohibidas en las calles de Londres. Entre ellas, rodar o cargar por la acera barriles, aros, ruedas, escaleras, tablas, pértigas o carteles. También volar cometas o jugar a cualquier juego que moleste a vecinos o transeúntes. Querían aceras despejadas en una ciudad abarrotada. La Law Commission confirmó en 2013 que el apartado de la tabla sigue vigente.",
+   "fu": [
+    "leg_metpol",
+    "lawcom2013"
+   ]
+  },
+  {
+   "id": "rana",
+   "e": "leyes",
+   "t": "El destino de la rana saltarina",
+   "et": "doc",
+   "p": [
+    "reir",
+    "entender"
+   ],
+   "nv": 1,
+   "ley": {
+    "jur": "California (Estados Unidos)",
+    "norma": "Fish and Game Code, sección 6883",
+    "fecha": "1957",
+    "texto": "Any person may possess any number of live frogs to use in frog-jumping contests, but if such a frog dies or is killed, it must be destroyed as soon as possible, and may not be eaten or otherwise used for any purpose.",
+    "estado": "vigente",
+    "comprobada": "2026-12-25",
+    "oficial": "ca_6883"
+   },
+   "juego": "En California, una rana que muere en un concurso de saltos no puede comerse.",
+   "tx": "El código de pesca y caza de California tiene un artículo entero dedicado a los concursos de saltos de ranas. Cualquiera puede tener las ranas vivas que quiera para competir, pero si una muere o la matan, hay que destruirla cuanto antes: no puede comerse ni usarse para nada. La regla protege los concursos (y a las ranas) de que se conviertan en otra cosa.",
+   "fu": [
+    "ca_6883"
+   ]
+  },
+  {
+   "id": "smokey",
+   "e": "leyes",
+   "t": "El oso que tenía su artículo en el código penal",
+   "et": "doc",
+   "p": [
+    "reir",
+    "entender"
+   ],
+   "nv": 2,
+   "ley": {
+    "jur": "Estados Unidos (federal)",
+    "norma": "18 U.S. Code § 711",
+    "fecha": "1952",
+    "texto": "penalized unauthorized use of the \"Smokey Bear\" character or name",
+    "estado": "derogada",
+    "comprobada": "2026-12-25",
+    "oficial": "usc_711"
+   },
+   "juego": "En Estados Unidos, usar sin permiso el nombre del oso Smokey estaba castigado por el código penal federal.",
+   "tx": "Smokey es el oso de las campañas contra los incendios forestales. En 1952 el Congreso añadió al código penal federal una sección que castigaba el uso no autorizado de su nombre o de su figura; más tarde se sumó otra para Woodsy Owl, el búho de las campañas contra la basura. Las dos secciones se derogaron en diciembre de 2020. (El texto original no se reproduce aquí: la frase citada es la nota oficial que resume lo que castigaba.)",
+   "fu": [
+    "usc_711"
+   ]
+  },
+  {
+   "id": "morir",
+   "e": "leyes",
+   "t": "¿Prohibido morir en el Parlamento?",
+   "et": "doc",
+   "p": [
+    "reir",
+    "entender"
+   ],
+   "nv": 1,
+   "ley": {
+    "jur": "Reino Unido",
+    "norma": "Ninguna: no se ha encontrado tal ley",
+    "fecha": "",
+    "texto": "",
+    "estado": "falsa",
+    "comprobada": "2026-12-25",
+    "oficial": "lawcom2013"
+   },
+   "juego": "En el Reino Unido es ilegal morir en el Parlamento.",
+   "tx": "En una encuesta de 2007 fue elegida la ley británica más ridícula. El problema es que no existe. La Law Commission no encontró ninguna norma que lo prohíba. El mito suele adornarse con la idea de que quien muere allí tendría derecho a un funeral de Estado, que tampoco es obligatorio.",
+   "fu": [
+    "lawcom2013",
+    "register2007"
+   ]
+  },
+  {
+   "id": "empanadas",
+   "e": "leyes",
+   "t": "Las empanadillas de Navidad",
+   "et": "doc",
+   "p": [
+    "reir",
+    "entender"
+   ],
+   "nv": 1,
+   "ley": {
+    "jur": "Inglaterra",
+    "norma": "Ninguna vigente",
+    "fecha": "",
+    "texto": "",
+    "estado": "falsa",
+    "comprobada": "2026-12-25",
+    "oficial": "lawcom2013"
+   },
+   "juego": "En Inglaterra es ilegal comer mince pies (empanadillas de frutas) el día de Navidad.",
+   "tx": "El mito tiene un grano de historia. En 1644, el día de Navidad coincidió con un día de ayuno obligatorio; en 1647 el Parlamento de la época puritana prohibió celebrar la Navidad. Pero ninguna ley prohibió nunca las empanadillas. Aquellas normas perdieron su efecto con la restauración de la monarquía. Hoy pueden comerse cualquier día del año.",
+   "fu": [
+    "lawcom2013",
+    "mccunn"
+   ]
+  },
+  {
+   "id": "heno",
+   "e": "leyes",
+   "t": "El heno de los taxis de Londres",
+   "et": "doc",
+   "p": [
+    "reir",
+    "entender"
+   ],
+   "nv": 1,
+   "ley": {
+    "jur": "Londres",
+    "norma": "London Hackney Carriage Act 1831 (disposición derogada)",
+    "fecha": "1831",
+    "texto": "",
+    "estado": "falsa",
+    "comprobada": "2026-12-25",
+    "oficial": "lawcom2013"
+   },
+   "juego": "Los taxis de Londres están obligados a llevar una bala de heno para el caballo.",
+   "tx": "Se repite que los taxistas londinenses deben llevar heno y avena. La Law Commission lo desmiente: la ley de 1831 solo regulaba cómo se alimentaba a los caballos de los coches de alquiler; esa disposición se derogó en 1976. La versión popular inventa una obligación que nunca existió tal como se cuenta.",
+   "fu": [
+    "lawcom2013"
+   ]
+  },
+  {
+   "id": "murphy",
+   "e": "murphy",
+   "t": "La ley de Murphy",
+   "et": "sat",
+   "p": [
+    "reir",
+    "entender",
+    "experimentar"
+   ],
+   "nv": 1,
+   "pseudo": {
+    "formula": "Si algo puede salir mal, saldrá mal.",
+    "tipo": "satira",
+    "origen": "Edwards (California), 1949; ideas parecidas desde 1877"
+   },
+   "tx": "Antes de tener nombre ya circulaba: en 1877 el ingeniero Alfred Holt dijo que en el mar todo lo que puede salir mal suele salir mal. En 1908, el mago Nevil Maskelyne lo aplicó a las ocasiones especiales. El nombre se asocia a 1949, a las pruebas en trineos cohete del proyecto MX981 que dirigía John Paul Stapp: unos sensores conectados al revés dieron cero. El capitán Edward A. Murphy hizo el comentario que acabaría llevando su apellido. La versión exacta se discute: el hijo de Murphy niega la de un testigo; las primeras citas documentadas son de 1951 a 1955. El libro de Arthur Bloch de 1977 la hizo famosa con sus corolarios.",
+   "no": "No es una ley de la naturaleza: nada sale mal por obligación. Stapp la explicaba como una regla de prudencia: el equipo pensaba siempre en lo que podía fallar. El simulador de abajo muestra por qué, con muchas piezas, algo suele fallar.",
+   "con": [
+    [
+     "matematicas",
+     "pasc"
+    ]
+   ],
+   "fu": [
+    "wp_murphy"
+   ]
+  },
+  {
+   "id": "parkinson",
+   "e": "murphy",
+   "t": "La ley de Parkinson",
+   "et": "sat",
+   "p": [
+    "reir",
+    "entender"
+   ],
+   "nv": 1,
+   "pseudo": {
+    "formula": "El trabajo se expande hasta llenar el tiempo disponible para terminarlo.",
+    "tipo": "satira",
+    "origen": "C. Northcote Parkinson, The Economist, noviembre de 1955"
+   },
+   "tx": "El historiador naval Cyril Northcote Parkinson la publicó como ensayo satírico en The Economist. Su ejemplo es una señora sin prisa que dedica un día entero a enviar una postal a su sobrina: buscar la postal, las gafas, la dirección y decidir si lleva paraguas. Explicaba el crecimiento de las oficinas con dos fuerzas: un funcionario quiere multiplicar subordinados, no rivales; los funcionarios, además, se dan trabajo unos a otros.",
+   "no": "Es una sátira de la burocracia, no el resultado de un estudio. Describe una tentación, no una ley.",
+   "fu": [
+    "parkinson1955"
+   ]
+  },
+  {
+   "id": "trivialidad",
+   "e": "murphy",
+   "t": "La ley de la trivialidad",
+   "et": "sat",
+   "p": [
+    "reir",
+    "entender"
+   ],
+   "nv": 1,
+   "pseudo": {
+    "formula": "El tiempo dedicado a un asunto es inversamente proporcional a lo que cuesta.",
+    "tipo": "satira",
+    "origen": "C. Northcote Parkinson, 1957"
+   },
+   "tx": "En su libro de 1957, Parkinson imaginó un comité que aprueba un reactor de 10 millones de libras en dos minutos y medio, discute 45 minutos un cobertizo para bicicletas de 350 libras y dedica una hora y cuarto a un gasto de 21 libras al año en café, para acabar aplazándolo. Todos entienden de cobertizos; casi nadie de reactores. En 1999, el programador danés Poul-Henning Kamp popularizó en el mundo del software la palabra «bikeshedding» para estas discusiones.",
+   "no": "Las cifras son inventadas por Parkinson para la sátira. Lo que se reconoce es el patrón, no la proporción exacta.",
+   "fu": [
+    "wp_trivial"
+   ]
+  },
+  {
+   "id": "peter",
+   "e": "murphy",
+   "t": "El principio de Peter",
+   "et": "sat",
+   "p": [
+    "reir",
+    "entender"
+   ],
+   "nv": 2,
+   "pseudo": {
+    "formula": "En una jerarquía, cada empleado tiende a ascender hasta su nivel de incompetencia.",
+    "tipo": "satira",
+    "origen": "Laurence J. Peter y Raymond Hull, 1969"
+   },
+   "tx": "Si a alguien lo ascienden por hacer bien su trabajo, seguirá subiendo hasta llegar a un puesto que ya no sabe hacer. Allí se quedará. El libro de Peter y Hull se escribió como sátira, pero se leyó como crítica seria de los ascensos. En 2019, un estudio de Alan Benson, Danielle Li y Kelly Shue sobre vendedores de 214 empresas estadounidenses encontró algo parecido: se ascendía a los mejores vendedores, que luego eran peores jefes.",
+   "no": "El estudio mira un solo oficio. No prueba que el principio valga en todas las jerarquías.",
+   "fu": [
+    "wp_peter"
+   ]
+  },
+  {
+   "id": "hofstadter",
+   "e": "murphy",
+   "t": "La ley de Hofstadter",
+   "et": "sat",
+   "p": [
+    "reir",
+    "entender"
+   ],
+   "nv": 2,
+   "pseudo": {
+    "formula": "Todo lleva más tiempo del previsto, incluso cuando se tiene en cuenta la ley de Hofstadter.",
+    "tipo": "observacion",
+    "origen": "Douglas Hofstadter, Gödel, Escher, Bach, 1979"
+   },
+   "tx": "Douglas Hofstadter la propuso en Gödel, Escher, Bach al hablar del ajedrez por computadora: las predicciones decían que una máquina sería campeona del mundo en diez años; la meta se alejaba una y otra vez. Deep Blue venció a Kaspárov en 1997. La gracia está en que la ley se incluye a sí misma: saberla no te libra de ella.",
+   "no": "Es una observación con humor, no una medida. Que algo tarde más no se deduce de la ley: la ley lo resume.",
+   "con": [
+    [
+     "ia",
+     "dblu"
+    ]
+   ],
+   "fu": [
+    "wp_hofstadter"
+   ]
+  },
+  {
+   "id": "brooks",
+   "e": "murphy",
+   "t": "La ley de Brooks",
+   "et": "hip",
+   "p": [
+    "entender",
+    "experimentar"
+   ],
+   "nv": 2,
+   "pseudo": {
+    "formula": "Añadir gente a un proyecto de software retrasado lo retrasa más.",
+    "tipo": "principio",
+    "origen": "Fred Brooks, The Mythical Man-Month, 1975"
+   },
+   "tx": "Fred Brooks la formuló a partir de su experiencia dirigiendo grandes proyectos. Las razones: los recién llegados necesitan tiempo para aprender, cada persona más multiplica las conversaciones necesarias y no todas las tareas se pueden repartir. El propio Brooks la llamó «una simplificación escandalosa» que, aun así, recoge una regla general.",
+   "no": "Vale sobre todo para proyectos ya retrasados. Añadir gente pronto, para tareas bien definidas o en equipos con buen diseño, puede funcionar.",
+   "fu": [
+    "wp_brooks"
+   ]
+  },
+  {
+   "id": "goodhart",
+   "e": "murphy",
+   "t": "La ley de Goodhart",
+   "et": "hip",
+   "p": [
+    "entender"
+   ],
+   "nv": 2,
+   "pseudo": {
+    "formula": "Cuando una medida se convierte en objetivo, deja de ser una buena medida.",
+    "tipo": "principio",
+    "origen": "Charles Goodhart, 1975; versión popular de 1996 y 1997"
+   },
+   "tx": "El economista Charles Goodhart la planteó en 1975 pensando en la política monetaria británica: una regularidad estadística tiende a romperse cuando se usa para controlar. La frase que se repite hoy no es suya: la escribió Keith Hoskin en 1996 y la difundió la antropóloga Marilyn Strathern en 1997. Vale para notas escolares, indicadores de hospitales o métricas de empresa: si se premia el número, la gente aprende a mover el número.",
+   "no": "No dice que medir sea inútil. Dice que una medida bajo presión cambia lo que mide.",
+   "fu": [
+    "wp_goodhart"
+   ]
+  },
+  {
+   "id": "dilbert",
+   "e": "murphy",
+   "t": "El principio de Dilbert",
+   "et": "sat",
+   "p": [
+    "reir"
+   ],
+   "nv": 1,
+   "pseudo": {
+    "formula": "Las empresas ascienden a sus empleados menos competentes a la dirección, donde hacen menos daño.",
+    "tipo": "satira",
+    "origen": "Scott Adams, The Wall Street Journal, 1995"
+   },
+   "tx": "Scott Adams, autor de la tira cómica Dilbert, lo publicó en un artículo del Wall Street Journal en mayo de 1995 y lo amplió en un libro en 1996. Le da la vuelta al principio de Peter: ya no se asciende hasta la incompetencia, sino por incompetencia, para apartar a alguien del trabajo de verdad.",
+   "no": "Es una sátira sobre las oficinas, no una descripción de cómo funcionan las empresas.",
+   "fu": [
+    "wp_dilbert"
+   ]
+  },
+  {
+   "id": "cipolla",
+   "e": "murphy",
+   "t": "Las leyes fundamentales de la estupidez humana",
+   "et": "sat",
+   "p": [
+    "reir",
+    "entender"
+   ],
+   "nv": 2,
+   "pseudo": {
+    "formula": "Un estúpido es quien causa daño a otros sin obtener beneficio, e incluso perdiendo.",
+    "tipo": "satira",
+    "origen": "Carlo M. Cipolla, ensayos de 1973 y 1976; libro de 1988"
+   },
+   "tx": "El historiador de la economía italiano Carlo Maria Cipolla escribió en inglés dos ensayos que circularon entre amigos. En 1988 los publicó en italiano en Allegro ma non troppo. Enuncia cinco leyes: siempre subestimamos cuántos estúpidos hay; la estupidez no depende de ningún otro rasgo; un estúpido daña a otros sin ganar nada; los demás subestiman el daño que causan; y el estúpido es el tipo de persona más peligroso.",
+   "no": "Es un ensayo satírico, no una clasificación científica de las personas. Sirve para pensar en el daño que no beneficia a nadie, no para etiquetar a nadie.",
+   "fu": [
+    "wp_cipolla"
+   ]
+  }
  ],
  "mecanismos": [
-  {"id": "incongruencia", "n": "Incongruencia", "tx": "Sucede algo diferente de lo esperado."},
-  {"id": "burla", "n": "Burla", "tx": "Se ponen en evidencia defectos, contradicciones o pretensiones."},
-  {"id": "exageracion", "n": "Exageración", "tx": "Se lleva una característica hasta lo absurdo."},
-  {"id": "ironia", "n": "Ironía", "tx": "Se expresa algo distinto de lo que aparentemente se dice."},
-  {"id": "ambiguedad", "n": "Ambigüedad", "tx": "Una expresión admite interpretaciones inesperadas."},
-  {"id": "literalidad", "n": "Literalidad", "tx": "Se interpreta al pie de la letra una expresión figurada."},
-  {"id": "parodia", "n": "Parodia", "tx": "Se imitan y deforman formas reconocibles."},
-  {"id": "anticlimax", "n": "Anticlímax", "tx": "Una gran expectativa termina en algo insignificante."},
-  {"id": "autocritica", "n": "Autocrítica", "tx": "La persona se convierte en objeto de su propio humor."},
-  {"id": "absurdo", "n": "Absurdo", "tx": "Se rompen a propósito las reglas de la lógica habitual."}
+  {
+   "id": "incongruencia",
+   "n": "Incongruencia",
+   "tx": "Sucede algo diferente de lo esperado."
+  },
+  {
+   "id": "burla",
+   "n": "Burla",
+   "tx": "Se ponen en evidencia defectos, contradicciones o pretensiones."
+  },
+  {
+   "id": "exageracion",
+   "n": "Exageración",
+   "tx": "Se lleva una característica hasta lo absurdo."
+  },
+  {
+   "id": "ironia",
+   "n": "Ironía",
+   "tx": "Se expresa algo distinto de lo que aparentemente se dice."
+  },
+  {
+   "id": "ambiguedad",
+   "n": "Ambigüedad",
+   "tx": "Una expresión admite interpretaciones inesperadas."
+  },
+  {
+   "id": "literalidad",
+   "n": "Literalidad",
+   "tx": "Se interpreta al pie de la letra una expresión figurada."
+  },
+  {
+   "id": "parodia",
+   "n": "Parodia",
+   "tx": "Se imitan y deforman formas reconocibles."
+  },
+  {
+   "id": "anticlimax",
+   "n": "Anticlímax",
+   "tx": "Una gran expectativa termina en algo insignificante."
+  },
+  {
+   "id": "autocritica",
+   "n": "Autocrítica",
+   "tx": "La persona se convierte en objeto de su propio humor."
+  },
+  {
+   "id": "absurdo",
+   "n": "Absurdo",
+   "tx": "Se rompen a propósito las reglas de la lógica habitual."
+  }
  ],
  "chistes": [
-  {"id": "procrastinar", "origen": "popular", "partes": ["Compré un libro para dejar de procrastinar.", "Mañana empiezo."], "giro": 1, "mec": ["incongruencia", "ironia", "autocritica"],
-   "lectura": "La primera frase anuncia un propósito. El remate lo incumple en el acto: el problema aparece justo cuando se anuncia la solución. Por eso funciona sin explicar nada. Por eso, también, quien lo cuenta se ríe de sí mismo."},
-  {"id": "reunion", "origen": "atlas", "partes": ["En la reunión para reducir el número de reuniones", "se acordó crear una comisión", "que se reunirá todos los lunes."], "giro": 2, "mec": ["ironia", "burla", "incongruencia"],
-   "lectura": "Esperamos que la reunión sirva para tener menos reuniones. El final produce más. Se burla de una costumbre reconocible de las organizaciones; la estación 4 tendrá una ley no oficial para esto."},
-  {"id": "mano", "origen": "atlas", "partes": ["Le pido a un amigo: «¿Me echas una mano con la mudanza?».", "Y me contesta: «Claro. ¿Te la mando por correo o pasas a recogerla?»."], "giro": 1, "mec": ["literalidad", "absurdo"],
-   "lectura": "«Echar una mano» es una expresión figurada: significa ayudar. El remate la toma al pie de la letra, como si la mano fuera un objeto que se envía. La imagen absurda aparece de golpe."},
-  {"id": "investigacion", "origen": "atlas", "partes": ["Tras diez años de investigación, cuatro congresos y una beca europea,", "el equipo llegó por fin a una conclusión:", "hace falta más investigación."], "giro": 2, "mec": ["anticlimax", "burla"],
-   "lectura": "Las dos primeras partes prometen un gran resultado; el remate devuelve al punto de partida. Es anticlímax puro, con una burla suave de la solemnidad académica. Y a veces, ojo, esa conclusión es la honesta."},
-  {"id": "piso", "origen": "atlas", "partes": ["Se alquila piso para estudiantes", "con calefacción."], "giro": 1, "mec": ["ambiguedad"],
-   "lectura": "«Con calefacción» puede ir con el piso o con los estudiantes. La gramática permite las dos lecturas: la absurda aparece sola. Es el tipo de ambigüedad que se encuentra en muchos anuncios reales."},
-  {"id": "telefono", "origen": "atlas", "partes": ["Mi teléfono es tan viejo", "que para actualizarlo hay que llamar a un historiador."], "giro": 1, "mec": ["exageracion", "absurdo"],
-   "lectura": "La estructura «tan… que…» anuncia una exageración. El remate la lleva hasta otra disciplina: el teléfono ya no es técnica, es historia."}
+  {
+   "id": "procrastinar",
+   "origen": "popular",
+   "partes": [
+    "Compré un libro para dejar de procrastinar.",
+    "Mañana empiezo."
+   ],
+   "giro": 1,
+   "mec": [
+    "incongruencia",
+    "ironia",
+    "autocritica"
+   ],
+   "lectura": "La primera frase anuncia un propósito. El remate lo incumple en el acto: el problema aparece justo cuando se anuncia la solución. Por eso funciona sin explicar nada. Por eso, también, quien lo cuenta se ríe de sí mismo."
+  },
+  {
+   "id": "reunion",
+   "origen": "atlas",
+   "partes": [
+    "En la reunión para reducir el número de reuniones",
+    "se acordó crear una comisión",
+    "que se reunirá todos los lunes."
+   ],
+   "giro": 2,
+   "mec": [
+    "ironia",
+    "burla",
+    "incongruencia"
+   ],
+   "lectura": "Esperamos que la reunión sirva para tener menos reuniones. El final produce más. Se burla de una costumbre reconocible de las organizaciones; la estación 4 tendrá una ley no oficial para esto."
+  },
+  {
+   "id": "mano",
+   "origen": "atlas",
+   "partes": [
+    "Le pido a un amigo: «¿Me echas una mano con la mudanza?».",
+    "Y me contesta: «Claro. ¿Te la mando por correo o pasas a recogerla?»."
+   ],
+   "giro": 1,
+   "mec": [
+    "literalidad",
+    "absurdo"
+   ],
+   "lectura": "«Echar una mano» es una expresión figurada: significa ayudar. El remate la toma al pie de la letra, como si la mano fuera un objeto que se envía. La imagen absurda aparece de golpe."
+  },
+  {
+   "id": "investigacion",
+   "origen": "atlas",
+   "partes": [
+    "Tras diez años de investigación, cuatro congresos y una beca europea,",
+    "el equipo llegó por fin a una conclusión:",
+    "hace falta más investigación."
+   ],
+   "giro": 2,
+   "mec": [
+    "anticlimax",
+    "burla"
+   ],
+   "lectura": "Las dos primeras partes prometen un gran resultado; el remate devuelve al punto de partida. Es anticlímax puro, con una burla suave de la solemnidad académica. Y a veces, ojo, esa conclusión es la honesta."
+  },
+  {
+   "id": "piso",
+   "origen": "atlas",
+   "partes": [
+    "Se alquila piso para estudiantes",
+    "con calefacción."
+   ],
+   "giro": 1,
+   "mec": [
+    "ambiguedad"
+   ],
+   "lectura": "«Con calefacción» puede ir con el piso o con los estudiantes. La gramática permite las dos lecturas: la absurda aparece sola. Es el tipo de ambigüedad que se encuentra en muchos anuncios reales."
+  },
+  {
+   "id": "telefono",
+   "origen": "atlas",
+   "partes": [
+    "Mi teléfono es tan viejo",
+    "que para actualizarlo hay que llamar a un historiador."
+   ],
+   "giro": 1,
+   "mec": [
+    "exageracion",
+    "absurdo"
+   ],
+   "lectura": "La estructura «tan… que…» anuncia una exageración. El remate la lleva hasta otra disciplina: el teléfono ya no es técnica, es historia."
+  }
  ],
  "fuentes": [
-  {"id": "provine2000", "autoria": "Robert R. Provine", "titulo": "The Science of Laughter", "anio": 2000, "enlace": "https://www.psychologytoday.com/us/articles/200011/the-science-of-laughter", "licencia": "Artículo protegido: se resume, no se copia.", "consulta": "2026-12-25"},
-  {"id": "scott2014", "autoria": "Sophie K. Scott, Nadine Lavan, Sinead Chen y Carolyn McGettigan", "titulo": "The social life of laughter, Trends in Cognitive Sciences 18(12): 618-620", "anio": 2014, "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4255480/", "licencia": "Acceso abierto en PubMed Central: se resume, no se copia.", "consulta": "2026-12-25"},
-  {"id": "blakemore1998", "autoria": "Sarah-Jayne Blakemore, Daniel M. Wolpert y Chris D. Frith", "titulo": "Central cancellation of self-produced tickle sensation, Nature Neuroscience 1(7): 635-640", "anio": 1998, "enlace": "https://doi.org/10.1038/2870", "licencia": "Artículo protegido: se resume, no se copia.", "consulta": "2026-12-25"},
-  {"id": "blakemoreSA", "autoria": "Sarah-Jayne Blakemore", "titulo": "Why can't a person tickle himself?, Scientific American", "anio": "sin fecha", "enlace": "https://www.scientificamerican.com/article/why-cant-a-person-tickle/", "licencia": "Artículo protegido: se resume, no se copia.", "consulta": "2026-12-25"},
-  {"id": "panksepp2003", "autoria": "Jaak Panksepp y Jeffrey Burgdorf", "titulo": "«Laughing» rats and the evolutionary antecedents of human joy?, Physiology & Behavior 79(3): 533-547", "anio": 2003, "enlace": "https://pubmed.ncbi.nlm.nih.gov/12954448/", "licencia": "Artículo protegido: se resume, no se copia.", "consulta": "2026-12-25"},
-  {"id": "ishiyama2016", "autoria": "Shimpei Ishiyama y Michael Brecht", "titulo": "Neural correlates of ticklishness in the rat somatosensory cortex, Science 354(6313): 757-760", "anio": 2016, "enlace": "https://doi.org/10.1126/science.aah5114", "licencia": "Artículo protegido: se resume, no se copia.", "consulta": "2026-12-25"},
-  {"id": "osterath2016", "autoria": "Brigitte Osterath", "titulo": "Playful rats reveal brain region that drives ticklishness, Nature (noticias)", "anio": 2016, "enlace": "https://www.nature.com/articles/nature.2016.20973", "licencia": "Artículo protegido: se resume, no se copia.", "consulta": "2026-12-25"},
-  {"id": "davila2009", "autoria": "Marina Davila Ross, Michael J. Owren y Elke Zimmermann", "titulo": "Reconstructing the evolution of laughter in great apes and humans, Current Biology 19: 1106-1111", "anio": 2009, "enlace": "https://doi.org/10.1016/j.cub.2009.05.028", "licencia": "Artículo protegido: se resume, no se copia.", "consulta": "2026-12-25"},
-  {"id": "yong2009", "autoria": "Ed Yong", "titulo": "Scientists tickle apes to reveal evolutionary origins of human laughter, National Geographic", "anio": 2009, "enlace": "https://www.nationalgeographic.com/science/article/scientists-tickle-apes-to-reveal-evolutionary-origins-of-human-laughter", "licencia": "Artículo protegido: se resume, no se copia.", "consulta": "2026-12-25"},
-  {"id": "winkler2021", "autoria": "Sasha L. Winkler y Gregory A. Bryant", "titulo": "Play vocalisations and human laughter: a comparative review, Bioacoustics 30(5): 499-526", "anio": 2021, "enlace": "https://scholars.duke.edu/publication/1677316", "licencia": "Artículo protegido: se resume, no se copia.", "consulta": "2026-12-25"},
-  {"id": "ucla2021", "autoria": "Jessica Wolf (UCLA)", "titulo": "Animals laugh too, University of California", "anio": 2021, "enlace": "https://universityofcalifornia.edu/news/animals-laugh-too", "licencia": "Nota de prensa: se resume, no se copia.", "consulta": "2026-12-25"},
-  {"id": "npr2021", "autoria": "NPR (entrevista de Michel Martin a Sasha Winkler)", "titulo": "Dozens of animals laugh too, study shows", "anio": 2021, "enlace": "https://www.npr.org/2021/05/22/999491591/dozens-of-animals-laugh-too-study-shows", "licencia": "Transcripción protegida: se resume, no se copia.", "consulta": "2026-12-25"},
-  {"id": "mathevon2010", "autoria": "Nicolas Mathevon, Aaron Koralek, Mary Weldele, Stephen E. Glickman y Frédéric E. Theunissen", "titulo": "What the hyena's laugh tells: sex, age, dominance and individual signature in the giggling call of Crocuta crocuta, BMC Ecology 10: 9", "anio": 2010, "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2859383/", "licencia": "CC BY 2.0.", "consulta": "2026-12-25"},
-  {"id": "sep_humor", "autoria": "John Morreall", "titulo": "Philosophy of Humor, Stanford Encyclopedia of Philosophy (revisión de 2024)", "anio": 2012, "enlace": "https://plato.stanford.edu/entries/humor/", "licencia": "Obra protegida: se resume, no se copia.", "consulta": "2026-12-25"},
-  {"id": "mcgraw2010", "autoria": "A. Peter McGraw y Caleb Warren", "titulo": "Benign violations: making immoral behavior funny, Psychological Science 21(8): 1141-1149", "anio": 2010, "enlace": "https://leeds-faculty.colorado.edu/mcgrawp/pdf/mcgraw.warren.2010.pdf", "licencia": "Artículo protegido: se resume, no se copia.", "consulta": "2026-12-25"},
-  {"id": "mcgraw2012", "autoria": "A. Peter McGraw, Caleb Warren, Lawrence E. Williams y Bridget Leonard", "titulo": "Too close for comfort, or too far to care? Finding humor in distant tragedies and close mishaps, Psychological Science", "anio": 2012, "enlace": "https://doi.org/10.1177/0956797612443831", "licencia": "Artículo protegido: se resume, no se copia.", "consulta": "2026-12-25"},
-  {"id": "etym_humor", "autoria": "Douglas Harper", "titulo": "humor, Online Etymology Dictionary", "anio": "sin fecha", "enlace": "https://www.etymonline.com/word/humor", "licencia": "Obra protegida: se resume, no se copia.", "consulta": "2026-12-25"}
+  {
+   "id": "provine2000",
+   "autoria": "Robert R. Provine",
+   "titulo": "The Science of Laughter",
+   "anio": 2000,
+   "enlace": "https://www.psychologytoday.com/us/articles/200011/the-science-of-laughter",
+   "licencia": "Artículo protegido: se resume, no se copia.",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "scott2014",
+   "autoria": "Sophie K. Scott, Nadine Lavan, Sinead Chen y Carolyn McGettigan",
+   "titulo": "The social life of laughter, Trends in Cognitive Sciences 18(12): 618-620",
+   "anio": 2014,
+   "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4255480/",
+   "licencia": "Acceso abierto en PubMed Central: se resume, no se copia.",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "blakemore1998",
+   "autoria": "Sarah-Jayne Blakemore, Daniel M. Wolpert y Chris D. Frith",
+   "titulo": "Central cancellation of self-produced tickle sensation, Nature Neuroscience 1(7): 635-640",
+   "anio": 1998,
+   "enlace": "https://doi.org/10.1038/2870",
+   "licencia": "Artículo protegido: se resume, no se copia.",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "blakemoreSA",
+   "autoria": "Sarah-Jayne Blakemore",
+   "titulo": "Why can't a person tickle himself?, Scientific American",
+   "anio": "sin fecha",
+   "enlace": "https://www.scientificamerican.com/article/why-cant-a-person-tickle/",
+   "licencia": "Artículo protegido: se resume, no se copia.",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "panksepp2003",
+   "autoria": "Jaak Panksepp y Jeffrey Burgdorf",
+   "titulo": "«Laughing» rats and the evolutionary antecedents of human joy?, Physiology & Behavior 79(3): 533-547",
+   "anio": 2003,
+   "enlace": "https://pubmed.ncbi.nlm.nih.gov/12954448/",
+   "licencia": "Artículo protegido: se resume, no se copia.",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "ishiyama2016",
+   "autoria": "Shimpei Ishiyama y Michael Brecht",
+   "titulo": "Neural correlates of ticklishness in the rat somatosensory cortex, Science 354(6313): 757-760",
+   "anio": 2016,
+   "enlace": "https://doi.org/10.1126/science.aah5114",
+   "licencia": "Artículo protegido: se resume, no se copia.",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "osterath2016",
+   "autoria": "Brigitte Osterath",
+   "titulo": "Playful rats reveal brain region that drives ticklishness, Nature (noticias)",
+   "anio": 2016,
+   "enlace": "https://www.nature.com/articles/nature.2016.20973",
+   "licencia": "Artículo protegido: se resume, no se copia.",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "davila2009",
+   "autoria": "Marina Davila Ross, Michael J. Owren y Elke Zimmermann",
+   "titulo": "Reconstructing the evolution of laughter in great apes and humans, Current Biology 19: 1106-1111",
+   "anio": 2009,
+   "enlace": "https://doi.org/10.1016/j.cub.2009.05.028",
+   "licencia": "Artículo protegido: se resume, no se copia.",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "yong2009",
+   "autoria": "Ed Yong",
+   "titulo": "Scientists tickle apes to reveal evolutionary origins of human laughter, National Geographic",
+   "anio": 2009,
+   "enlace": "https://www.nationalgeographic.com/science/article/scientists-tickle-apes-to-reveal-evolutionary-origins-of-human-laughter",
+   "licencia": "Artículo protegido: se resume, no se copia.",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "winkler2021",
+   "autoria": "Sasha L. Winkler y Gregory A. Bryant",
+   "titulo": "Play vocalisations and human laughter: a comparative review, Bioacoustics 30(5): 499-526",
+   "anio": 2021,
+   "enlace": "https://scholars.duke.edu/publication/1677316",
+   "licencia": "Artículo protegido: se resume, no se copia.",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "ucla2021",
+   "autoria": "Jessica Wolf (UCLA)",
+   "titulo": "Animals laugh too, University of California",
+   "anio": 2021,
+   "enlace": "https://universityofcalifornia.edu/news/animals-laugh-too",
+   "licencia": "Nota de prensa: se resume, no se copia.",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "npr2021",
+   "autoria": "NPR (entrevista de Michel Martin a Sasha Winkler)",
+   "titulo": "Dozens of animals laugh too, study shows",
+   "anio": 2021,
+   "enlace": "https://www.npr.org/2021/05/22/999491591/dozens-of-animals-laugh-too-study-shows",
+   "licencia": "Transcripción protegida: se resume, no se copia.",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "mathevon2010",
+   "autoria": "Nicolas Mathevon, Aaron Koralek, Mary Weldele, Stephen E. Glickman y Frédéric E. Theunissen",
+   "titulo": "What the hyena's laugh tells: sex, age, dominance and individual signature in the giggling call of Crocuta crocuta, BMC Ecology 10: 9",
+   "anio": 2010,
+   "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2859383/",
+   "licencia": "CC BY 2.0.",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "sep_humor",
+   "autoria": "John Morreall",
+   "titulo": "Philosophy of Humor, Stanford Encyclopedia of Philosophy (revisión de 2024)",
+   "anio": 2012,
+   "enlace": "https://plato.stanford.edu/entries/humor/",
+   "licencia": "Obra protegida: se resume, no se copia.",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "mcgraw2010",
+   "autoria": "A. Peter McGraw y Caleb Warren",
+   "titulo": "Benign violations: making immoral behavior funny, Psychological Science 21(8): 1141-1149",
+   "anio": 2010,
+   "enlace": "https://leeds-faculty.colorado.edu/mcgrawp/pdf/mcgraw.warren.2010.pdf",
+   "licencia": "Artículo protegido: se resume, no se copia.",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "mcgraw2012",
+   "autoria": "A. Peter McGraw, Caleb Warren, Lawrence E. Williams y Bridget Leonard",
+   "titulo": "Too close for comfort, or too far to care? Finding humor in distant tragedies and close mishaps, Psychological Science",
+   "anio": 2012,
+   "enlace": "https://doi.org/10.1177/0956797612443831",
+   "licencia": "Artículo protegido: se resume, no se copia.",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "etym_humor",
+   "autoria": "Douglas Harper",
+   "titulo": "humor, Online Etymology Dictionary",
+   "anio": "sin fecha",
+   "enlace": "https://www.etymonline.com/word/humor",
+   "licencia": "Obra protegida: se resume, no se copia.",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "leg_salmon",
+   "autoria": "The National Archives (legislation.gov.uk)",
+   "titulo": "Salmon Act 1986, sección 32",
+   "anio": 1986,
+   "enlace": "https://www.legislation.gov.uk/ukpga/1986/62/section/32",
+   "licencia": "Información del sector público bajo la Open Government Licence v3.0.",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "leg_armour",
+   "autoria": "The National Archives (legislation.gov.uk)",
+   "titulo": "A Statute forbidding Bearing of Armour (1313)",
+   "anio": 1313,
+   "enlace": "https://www.legislation.gov.uk/aep/Edw2/7/0/contents",
+   "licencia": "Información del sector público bajo la Open Government Licence v3.0.",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "leg_licensing",
+   "autoria": "The National Archives (legislation.gov.uk)",
+   "titulo": "Licensing Act 1872, sección 12",
+   "anio": 1872,
+   "enlace": "https://www.legislation.gov.uk/ukpga/Vict/35-36/94/section/12",
+   "licencia": "Información del sector público bajo la Open Government Licence v3.0.",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "leg_metpol",
+   "autoria": "The National Archives (legislation.gov.uk)",
+   "titulo": "Metropolitan Police Act 1839, sección 54",
+   "anio": 1839,
+   "enlace": "https://www.legislation.gov.uk/ukpga/Vict/2-3/47/section/54",
+   "licencia": "Información del sector público bajo la Open Government Licence v3.0.",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "ca_6883",
+   "autoria": "California Legislative Information",
+   "titulo": "Fish and Game Code, sección 6883",
+   "anio": 1957,
+   "enlace": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=FGC&sectionNum=6883",
+   "licencia": "Texto legal de dominio público.",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "usc_711",
+   "autoria": "Legal Information Institute, Cornell Law School",
+   "titulo": "18 U.S. Code § 711 (derogado)",
+   "anio": 2020,
+   "enlace": "https://www.law.cornell.edu/uscode/text/18/711",
+   "licencia": "Texto legal de dominio público.",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "lawcom2013",
+   "autoria": "Law Commission (Statute Law Repeals team)",
+   "titulo": "Legal Curiosities: Fact or Fable?",
+   "anio": 2013,
+   "enlace": "https://www.lawcom.gov.uk/app/uploads/2015/03/Legal_Oddities.pdf",
+   "licencia": "Publicación oficial: se resume, no se copia.",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "register2007",
+   "autoria": "The Register",
+   "titulo": "Absurdest laws (encuesta de 2007)",
+   "anio": 2007,
+   "enlace": "https://www.theregister.com/2007/11/07/absurdest_laws/",
+   "licencia": "Artículo protegido: se resume, no se copia.",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp_murphy",
+   "autoria": "Wikipedia (en)",
+   "titulo": "Murphy's law",
+   "anio": "sin fecha",
+   "enlace": "https://en.wikipedia.org/wiki/Murphy%27s_law",
+   "licencia": "CC BY-SA 4.0: se resume, no se copia.",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "parkinson1955",
+   "autoria": "C. Northcote Parkinson",
+   "titulo": "Parkinson's Law, The Economist (reproducido por Montclair State University)",
+   "anio": 1955,
+   "enlace": "https://msuweb.montclair.edu/~lebelp/ParkinsonsLaw.pdf",
+   "licencia": "Obra protegida: se resume, no se copia.",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp_trivial",
+   "autoria": "Wikipedia (en)",
+   "titulo": "Law of triviality",
+   "anio": "sin fecha",
+   "enlace": "https://en.wikipedia.org/wiki/Law_of_triviality",
+   "licencia": "CC BY-SA 4.0: se resume, no se copia.",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp_peter",
+   "autoria": "Wikipedia (en)",
+   "titulo": "Peter principle",
+   "anio": "sin fecha",
+   "enlace": "https://en.wikipedia.org/wiki/Peter_principle",
+   "licencia": "CC BY-SA 4.0: se resume, no se copia.",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp_hofstadter",
+   "autoria": "Wikipedia (en)",
+   "titulo": "Hofstadter's law",
+   "anio": "sin fecha",
+   "enlace": "https://en.wikipedia.org/wiki/Hofstadter%27s_law",
+   "licencia": "CC BY-SA 4.0: se resume, no se copia.",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp_brooks",
+   "autoria": "Wikipedia (en)",
+   "titulo": "Brooks's law",
+   "anio": "sin fecha",
+   "enlace": "https://en.wikipedia.org/wiki/Brooks%27s_law",
+   "licencia": "CC BY-SA 4.0: se resume, no se copia.",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp_goodhart",
+   "autoria": "Wikipedia (en)",
+   "titulo": "Goodhart's law",
+   "anio": "sin fecha",
+   "enlace": "https://en.wikipedia.org/wiki/Goodhart%27s_law",
+   "licencia": "CC BY-SA 4.0: se resume, no se copia.",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp_dilbert",
+   "autoria": "Wikipedia (en)",
+   "titulo": "Dilbert principle",
+   "anio": "sin fecha",
+   "enlace": "https://en.wikipedia.org/wiki/Dilbert_principle",
+   "licencia": "CC BY-SA 4.0: se resume, no se copia.",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "wp_cipolla",
+   "autoria": "Wikipedia (en)",
+   "titulo": "The Basic Laws of Human Stupidity",
+   "anio": "sin fecha",
+   "enlace": "https://en.wikipedia.org/wiki/The_Basic_Laws_of_Human_Stupidity",
+   "licencia": "CC BY-SA 4.0: se resume, no se copia.",
+   "consulta": "2026-12-25"
+  },
+  {
+   "id": "mccunn",
+   "autoria": "Joanna McCunn (Universidad de Bristol)",
+   "titulo": "Mince pies, Parliament and peculiar old laws: the enduring popularity of legal myths",
+   "anio": "sin fecha",
+   "enlace": "https://legalresearch.blogs.bris.ac.uk/?p=1797",
+   "licencia": "Artículo protegido: se resume, no se copia.",
+   "consulta": "2026-12-25"
+  }
  ]
 }

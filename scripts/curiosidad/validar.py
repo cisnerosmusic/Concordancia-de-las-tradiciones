@@ -14,6 +14,8 @@ import json, os, re, sys
 RAIZ = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
 ETIQUETAS = {'doc': 'DOCUMENTADO', 'hip': 'HIPÓTESIS O DEBATE', 'sat': 'SÁTIRA', 'fic': 'FICCIÓN INTENCIONAL'}
 PUERTAS = {'reir': 'Quiero reírme', 'entender': 'Quiero entender', 'experimentar': 'Quiero experimentar'}
+ESTADOS = {'vigente': 'Vigente', 'modificada': 'Vigente con cambios', 'derogada': 'Derogada', 'historica': 'Histórica', 'no_verificada': 'No verificada', 'falsa': 'Falsa: nunca existió así'}
+TIPOS = {'satira': 'Sátira', 'observacion': 'Observación', 'hipotesis': 'Hipótesis', 'principio': 'Regla de experiencia'}
 NIVELES = {1: 'Humor cotidiano', 2: 'Humor cultural', 3: 'Humor especializado'}
 TEMAS = ('matematicas', 'dinero', 'musica', 'arte', 'arquitectura', 'literatura', 'ciencia', 'tecnologia', 'computacion',
          'programacion', 'ia', 'clima', 'quimica', 'estrellas', 'poblaciones', 'medicina')
@@ -63,7 +65,24 @@ def validar(D, raiz=RAIZ):
         for k in ('t', 'tx'): texto('%s «%s»' % (x, k), f.get(k))
         for k in ('no', 'prueba'):
             if k in f: texto('%s «%s»' % (x, k), f[k])
-        if f.get('et') in ('doc', 'hip') and not f.get('fu'): m.append('%s: lo documentado y lo hipotético llevan fuentes' % x)
+        if f.get('et') in ('doc', 'hip', 'sat') and not f.get('fu'): m.append('%s: lo documentado, lo hipotético y la sátira llevan fuentes' % x)
+        L = f.get('ley')
+        if f.get('e') == 'leyes' and not L: m.append('%s: las fichas de leyes llevan el bloque «ley»' % x)
+        if L:
+            for k in ('jur', 'norma', 'estado', 'comprobada', 'oficial'):
+                if not L.get(k): m.append('%s: a «ley» le falta «%s»' % (x, k))
+            if L.get('estado') not in ESTADOS: m.append('%s: estado de la ley «%s» desconocido' % (x, L.get('estado')))
+            if L.get('estado') not in ('falsa', 'no_verificada') and not L.get('texto'): m.append('%s: una ley real lleva su texto original' % x)
+            if L.get('oficial') not in f.get('fu', []): m.append('%s: la fuente oficial de la ley debe estar entre las fuentes de la ficha' % x)
+            if not re.fullmatch(r'\d{4}-\d{2}-\d{2}', str(L.get('comprobada', ''))): m.append('%s: fecha de comprobación mal escrita' % x)
+            for k in ('jur', 'norma'): texto('%s ley «%s»' % (x, k), L.get(k))
+            if f.get('juego'): texto('%s «juego»' % x, f['juego'])
+        P = f.get('pseudo')
+        if f.get('e') == 'murphy' and not P: m.append('%s: las fichas de leyes no oficiales llevan el bloque «pseudo»' % x)
+        if P:
+            for k in ('formula', 'origen'): texto('%s pseudo «%s»' % (x, k), P.get(k))
+            if P.get('tipo') not in TIPOS: m.append('%s: tipo «%s» desconocido' % (x, P.get('tipo')))
+            if not f.get('no'): m.append('%s: las leyes no oficiales dicen qué no demuestran' % x)
         for i in f.get('fu', []):
             usadas.add(i)
             if i not in FU: m.append('%s: la fuente «%s» no existe' % (x, i))

@@ -1171,11 +1171,28 @@ _HUM_HIT = {}
 def _hum_hito(k, i):
     if k not in _HUM_HIT: _HUM_HIT[k] = {h['id']: h['t'] for h in jl('datos/%s.json' % k)['hitos']}
     return _HUM_HIT[k][i]
+HUM_ES = {'vigente': 'Vigente', 'modificada': 'Vigente, con cambios', 'derogada': 'Derogada', 'historica': 'Histórica', 'no_verificada': 'No verificada', 'falsa': 'Falsa: nunca existió así'}
+HUM_TI = {'satira': 'Sátira', 'observacion': 'Observación', 'hipotesis': 'Hipótesis', 'principio': 'Regla de experiencia'}
+def _hum_pseudo(f):
+    P = f.get('pseudo')
+    if not P: return ''
+    return '<p class="formula">«%s»</p><p class="tipo"><b>Qué tipo de «ley» es:</b> %s. <b>Origen:</b> %s.</p>' % (E(P['formula']), HUM_TI[P['tipo']], E(P['origen']))
+def _hum_ley(f, FU):
+    L = f.get('ley')
+    if not L: return ''
+    o = FU[L['oficial']]
+    dl = '<dl class="ley"><dt>Jurisdicción</dt><dd>%s</dd><dt>Norma</dt><dd>%s</dd>%s<dt>Estado</dt><dd><span class="estado es-%s">%s</span></dd><dt>Comprobada</dt><dd>%s</dd></dl>' % (
+        E(L['jur']), E(L['norma']), ('<dt>Fecha</dt><dd>%s</dd>' % E(L['fecha'])) if L.get('fecha') else '', L['estado'], HUM_ES[L['estado']], fecha_larga(L['comprobada']))
+    if L.get('texto'):
+        dl += '<blockquote class="orig" lang="en">%s</blockquote><p class="tipo">Texto original en inglés. Fuente: <a href="%s" rel="noopener">%s</a>.</p>' % (E(L['texto']), E(o['enlace']), E(o['titulo']))
+    else:
+        dl += '<p class="tipo">Fuente que lo desmiente: <a href="%s" rel="noopener">%s</a>.</p>' % (E(o['enlace']), E(o['titulo']))
+    return dl
 def _hum_ficha(f, FU):
     fu = ''.join('<li>%s (%s). <a href="%s" rel="noopener">%s</a>. %s</li>' % (E(FU[i]['autoria']), E(str(FU[i]['anio'])), E(FU[i]['enlace']), E(FU[i]['titulo']), E(FU[i]['licencia'])) for i in f.get('fu', []))
     con = ', '.join('<a href="../../%s/#%s">%s</a>' % (k, i, E(_hum_hito(k, i))) for k, i in f.get('con', []))
-    return ('<article class="fi" id="f-%s" data-p="%s"><span class="et et-%s">%s</span> <span class="nv">%s</span><h3>%s</h3><p>%s</p>%s%s%s%s</article>' % (
-        f['id'], ' '.join(f['p']), f['et'], HUM_ET[f['et']], HUM_NV[f['nv']], E(f['t']), E(f['tx']),
+    return ('<article class="fi" id="f-%s" data-p="%s"><span class="et et-%s">%s</span> <span class="nv">%s</span><h3>%s</h3>%s<p>%s</p>%s%s%s%s%s</article>' % (
+        f['id'], ' '.join(f['p']), f['et'], HUM_ET[f['et']], HUM_NV[f['nv']], E(f['t']), _hum_pseudo(f), E(f['tx']), _hum_ley(f, FU),
         ('<p class="prueba"><b>Para probar:</b> %s</p>' % E(f['prueba'])) if f.get('prueba') else '',
         ('<p class="nodem"><b>Lo que no demuestra:</b> %s</p>' % E(f['no'])) if f.get('no') else '',
         ('<p class="con">En el atlas: %s.</p>' % con) if con else '',
@@ -1197,15 +1214,26 @@ def _humor():
             extra = ('<h3 id="mecanismos" style="margin-top:28px">Diez mecanismos</h3><p class="intro">Pueden coexistir en un mismo chiste. No son una taxonomía cerrada: son herramientas para mirar.</p><ul class="mecs">%s</ul>'
                      '<h3 id="niveles" style="margin-top:28px">Tres niveles de conocimiento previo</h3><p class="intro">No son niveles de calidad ni de inteligencia: la complejidad de un chiste no mide su gracia ni a quien lo escucha.</p>'
                      '<ul class="niveles"><li><b>Humor cotidiano:</b> no exige referencias especializadas.</li><li><b>Humor cultural:</b> necesita cierto contexto histórico, artístico o social.</li><li><b>Humor especializado:</b> permite descubrir o poner en práctica conocimientos de una disciplina.</li></ul>'
-                     '<div class="taller" id="taller"><span class="et et-doc" style="color:var(--nar)">Taller</span><h3>Desmonta un chiste</h3><p>Primero el chiste; después, cómo está hecho. Nada se califica ni se guarda.</p>'
+                     '<div class="taller exp" id="taller"><span class="et et-doc" style="color:var(--nar)">Taller</span><h3>Desmonta un chiste</h3><p>Primero el chiste; después, cómo está hecho. Nada se califica ni se guarda.</p>'
                      '<div class="elige" id="tElige" role="group" aria-label="Elige un chiste"></div><p class="origen" id="tOrigen"></p>'
                      '<div class="paso"><h4>1. ¿Dónde cambia lo que esperabas?</h4><p>Toca la parte del chiste donde se rompe la expectativa.</p><div class="partes" id="tPartes"></div><p class="res" id="tGiro" aria-live="polite" hidden></p></div>'
                      '<div class="paso"><h4>2. ¿Qué mecanismos ves?</h4><div class="mchk" id="tMecs"></div><button type="button" class="btn" id="tVer">Comparar con nuestra lectura</button><p class="res" id="tLect" aria-live="polite" hidden></p></div>'
                      '<div class="paso"><h4>3. Cambia el remate</h4><label for="tRemate">Escribe otro final. ¿Sigue habiendo giro? ¿Qué mecanismo usa ahora?</label><input class="remate" id="tRemate" type="text" autocomplete="off"><p class="vista" id="tVista" aria-live="polite"></p><button type="button" class="btn sec" id="tOtro">Otro chiste</button></div></div>'
                      ) % ''.join('<li><b>%s</b>%s</li>' % (E(m['n']), E(m['tx'])) for m in HUM['mecanismos'])
+        if e['id'] == 'leyes':
+            extra = ('<div class="taller exp" id="juego"><span class="et" style="color:var(--nar)">Juego</span><h3>¿Ley real o disparate?</h3><p>Lee la supuesta ley y elige. Después verás la respuesta con su documento. No hay puntuación: lo que cuenta es comprobar.</p>'
+                     '<p class="enun" id="jEnun" aria-live="polite"></p><div class="elige" role="group" aria-label="Tu respuesta"><button type="button" data-r="vigente">Es real y sigue vigente</button><button type="button" data-r="derogada">Existió, pero ya no rige</button><button type="button" data-r="mito">Es un mito: nunca existió</button></div>'
+                     '<p class="res" id="jRes" aria-live="polite" hidden></p><button type="button" class="btn sec" id="jOtra">Otra ley</button></div>')
+        if e['id'] == 'murphy':
+            extra = ('<div class="taller exp" id="simu"><span class="et" style="color:var(--nar)">Experimento</span><h3>El simulador de Murphy</h3><p>Una máquina tiene muchas piezas y cada una falla muy de vez en cuando. ¿Qué probabilidad hay de que falle al menos una? (Cálculo del atlas: si las piezas fallan por separado, la probabilidad de que no falle ninguna es la de cada una multiplicada tantas veces como piezas hay.)</p>'
+                     '<div class="arm"><label for="sN">Piezas</label><input id="sN" type="range" min="1" max="1000" value="100"><output id="sNv"></output>'
+                     '<label for="sP">Fallo de cada pieza</label><input id="sP" type="range" min="1" max="100" value="10"><output id="sPv"></output></div>'
+                     '<p class="res" id="sOut" aria-live="polite"></p><button type="button" class="btn" id="sRun">Probar 1.000 máquinas</button><p class="res" id="sRunOut" aria-live="polite" hidden></p>'
+                     '<h3 style="margin-top:22px">Las conversaciones de Brooks</h3><p>Cada persona nueva en un equipo tiene que poder hablar con todas las demás. Con n personas hay n × (n − 1) ÷ 2 parejas posibles.</p>'
+                     '<div class="arm"><label for="bN">Personas</label><input id="bN" type="range" min="2" max="50" value="5"><output id="bNv"></output></div><p class="res" id="bOut" aria-live="polite"></p></div>')
         sec.append('<section id="%s" class="in estacion" aria-labelledby="t-%s"><figure class="esban"><img src="../../img/secciones/humor/%s.webp" width="1600" height="900" alt="%s" loading="lazy" decoding="async"></figure><h2 id="t-%s"><span class="num">%d</span>%s</h2><p class="sub">%s</p><p class="preg">%s</p><p class="intro">%s</p><div class="fichas">%s</div><p class="vacio" hidden>Esta estación todavía no tiene nada para esta puerta. Prueba otra.</p>%s</section>' % (
             e['id'], e['id'], e['img'], E(e['alt']), e['id'], e['n'], E(e['t']), E(e['sub']), E(e['q']), E(e['tx']), ''.join(_hum_ficha(f, FU) for f in fs), extra))
-    datos = json.dumps({'mecanismos': HUM['mecanismos'], 'chistes': HUM['chistes']}, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
+    datos = json.dumps({'mecanismos': HUM['mecanismos'], 'chistes': HUM['chistes'], 'juego': [{'id': f['id'], 'q': f['juego'], 'e': f['ley']['estado'], 't': f['t'], 'n': f['ley']['norma']} for f in HUM['fichas'] if f.get('juego') and f.get('ley')]}, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
     nf = len([f for f in HUM['fichas'] if f['et'] != 'fic'])
     t = open(os.path.join(RAIZ, 'scripts', 'web', 'humor.html'), encoding='utf-8').read()
     t = re.sub(r'<!-- Plantilla.*?-->\n', '', t, flags=re.S)

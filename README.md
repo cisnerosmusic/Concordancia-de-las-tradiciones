@@ -2,7 +2,7 @@
 
 *Un estudio histórico de las semejanzas, diferencias y conexiones entre las tradiciones humanas*
 
-**Versión 5.0.1 · borrador en verificación · 25 de diciembre de 2026**
+**Versión 5.0.2 · borrador en verificación · 25 de diciembre de 2026**
 
 Consulta en línea: **https://concordancia.ernestocisneros.art**
 
@@ -22,7 +22,7 @@ A partir de la versión 1.0 el atlas se amplía por fases (plan en [docs/hoja-de
 
 ## Qué hay en el sitio
 
-Cifras contadas en los archivos de datos de la versión 5.0.1 (25 de diciembre de 2026).
+Cifras contadas en los archivos de datos de la versión 5.0.2 (25 de diciembre de 2026).
 
 **El núcleo del atlas (versiones 0.1 a 0.9)**
 
@@ -69,7 +69,7 @@ Cifras contadas en los archivos de datos de la versión 5.0.1 (25 de diciembre d
 
 **La curiosidad como puerta (Fase V)**, en la página `curiosidad/humor/`, con entrada propia en la portada
 
-- **El humor, el absurdo, el error y las paradojas**: ocho estaciones con tres puertas de entrada (reírme, entender, experimentar). Cada contenido lleva su etiqueta escrita: documentado, hipótesis o debate, sátira o ficción intencional (`datos/curiosidad/humor.json`, plan en [docs/fase-v.md](docs/fase-v.md)). Abiertas en la 5.0.0: «El animal que ríe» (la biología y la evolución de la risa) y «Anatomía de un chiste» (teorías, mecanismos y el taller «Desmonta un chiste»).
+- **El humor, el absurdo, el error y las paradojas**: ocho estaciones con tres puertas de entrada (reírme, entender, experimentar). Cada contenido lleva su etiqueta escrita: documentado, hipótesis o debate, sátira o ficción intencional (`datos/curiosidad/humor.json`, plan en [docs/fase-v.md](docs/fase-v.md)). Abiertas: «El animal que ríe» (la biología y la evolución de la risa), «Anatomía de un chiste» (teorías, mecanismos y el taller «Desmonta un chiste»), desde la 5.0.0; «El legislador también es humano» (nueve leyes insólitas y mitos, cada una con su texto original, su estado y su fuente oficial; con el juego «¿Ley real o disparate?») y «Las leyes no oficiales del universo» (Murphy, Parkinson, Peter, Hofstadter, Brooks, Goodhart, Dilbert y Cipolla, con el simulador de Murphy), desde la 5.0.2.
 
 **Lo que une todo**
 
@@ -118,6 +118,7 @@ El detalle de cada versión está en [CHANGELOG.md](CHANGELOG.md); la hoja de ru
 
 ### Versiones, de la más reciente a la más antigua
 
+- 5.0.2: Fase V: leyes insólitas y leyes no oficiales del universo.
 - 5.0.1: Las ilustraciones de la Fase V.
 - 5.0.0: Fase V: la curiosidad como puerta, con las estaciones de la risa y del chiste.
 - 4.0.52: Revisión de cierre de la Fase IV.
@@ -403,4 +404,4 @@ El material de terceros conserva su licencia; no todo admite uso comercial. El d
 
 Las ilustraciones de cabecera (`img/secciones/`) las creó el autor con ChatGPT y son de dominio público.
 
-Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 5.0.1 (borrador), 2026. https://concordancia.ernestocisneros.art
+Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 5.0.2 (borrador), 2026. https://concordancia.ernestocisneros.art

@@ -161,6 +161,80 @@
       "items": {
        "type": "string"
       }
+     },
+     "juego": {
+      "type": "string",
+      "minLength": 1
+     },
+     "ley": {
+      "type": "object",
+      "required": [
+       "jur",
+       "norma",
+       "fecha",
+       "texto",
+       "estado",
+       "comprobada",
+       "oficial"
+      ],
+      "properties": {
+       "jur": {
+        "type": "string"
+       },
+       "norma": {
+        "type": "string"
+       },
+       "fecha": {
+        "type": "string"
+       },
+       "texto": {
+        "type": "string",
+        "description": "Texto original de la disposición (vacío si es un mito)"
+       },
+       "estado": {
+        "enum": [
+         "vigente",
+         "modificada",
+         "derogada",
+         "historica",
+         "no_verificada",
+         "falsa"
+        ]
+       },
+       "comprobada": {
+        "type": "string",
+        "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+       },
+       "oficial": {
+        "type": "string"
+       }
+      },
+      "additionalProperties": false
+     },
+     "pseudo": {
+      "type": "object",
+      "required": [
+       "formula",
+       "tipo",
+       "origen"
+      ],
+      "properties": {
+       "formula": {
+        "type": "string"
+       },
+       "tipo": {
+        "enum": [
+         "satira",
+         "observacion",
+         "hipotesis",
+         "principio"
+        ]
+       },
+       "origen": {
+        "type": "string"
+       }
+      },
+      "additionalProperties": false
      }
     },
     "additionalProperties": false

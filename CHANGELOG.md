@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## v5.0.2 · 2026-12-25 · Fase V: leyes insólitas y leyes no oficiales del universo
+
+- Se abre la estación 3, «El legislador también es humano»: nueve fichas sobre leyes que parecen absurdas (el salmón sospechoso, las armaduras en el Parlamento, el borracho a cargo de una vaca, la tabla por la acera de Londres, la rana de California, el oso Smokey) y tres mitos que nunca fueron ley (morir en el Parlamento, las empanadillas de Navidad, el heno de los taxis). Cada una dice su jurisdicción, su norma, su texto original, su estado y la fecha en que se comprobó en la fuente oficial. Con el juego «¿Ley real o disparate?», sin puntuación; las opciones falsas son mitos documentados, no invenciones del atlas.
+- Se abre la estación 4, «Las leyes no oficiales del universo»: Murphy, Parkinson, la trivialidad, Peter, Hofstadter, Brooks, Goodhart, Dilbert y Cipolla, cada una con su origen documentado, el tipo de «ley» que es y lo que no demuestra. Con el simulador de Murphy y las conversaciones de Brooks.
+- El validador exige en las leyes la fuente oficial, el texto original de las reales y la fecha de comprobación; en las leyes no oficiales, su tipo y lo que no demuestran. La sátira también lleva fuentes.
+
 ## v5.0.1 · 2026-12-25 · Las ilustraciones de la Fase V
 
 - Cada una de las ocho estaciones de «La curiosidad como puerta» lleva su ilustración, creada por el autor: en su tarjeta y, en las estaciones abiertas, como cabecera.
