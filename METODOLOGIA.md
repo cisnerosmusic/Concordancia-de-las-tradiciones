@@ -23,7 +23,7 @@ Este documento explica cómo se construye el atlas y qué significa cada campo d
 
 | Código | Etiqueta | Qué significa | Qué no significa |
 |---|---|---|---|
-| `v` | Verificado | La referencia se contrastó con fuentes secundarias fiables y, cuando se indica, con una edición del texto | No significa revisado por especialistas ni definitivo |
+| `v` | Cotejado por el proyecto | El proyecto contrastó la referencia con fuentes secundarias fiables y, cuando se indica, con una edición del texto | No significa revisado por especialistas ni definitivo |
 | `p` | En parte | La referencia es plausible y está localizada, pero falta el cotejo con la edición | No significa dudoso |
 | `n` | Pendiente | Registrado, sin verificar | |
 

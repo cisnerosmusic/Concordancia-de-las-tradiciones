@@ -125,13 +125,13 @@ document.readyState==='loading'?document.addEventListener('DOMContentLoaded',ini
 .nav{display:flex;gap:18px;flex-wrap:wrap;margin-top:18px;font-size:15px}.nav a{color:#D9C7A3;text-underline-offset:4px}
 </style>
 <header class="band hd conban"><div class="sban" aria-hidden="true" style="--k:0"><img src="img/secciones/cabecera.webp" width="1440" height="480" alt="La Tierra vista desde el espacio al amanecer; sobre el horizonte brilla una estrella de ocho puntas en el centro de una rosa de los vientos de líneas doradas. Cabecera del Atlas Comparado de las Culturas." decoding="async"></div><div class="in">
-<span class="ver">v5.0.11 · borrador en verificación · 26 dic 2026</span>
+<span class="ver">v5.0.12 · borrador en verificación · 26 dic 2026</span>
 <h1>Atlas Comparado de las Culturas</h1>
 <p class="sub" style="font-size:20px;font-style:italic;line-height:1.35;max-width:52ch;margin:2px 0 16px;opacity:.92">Un estudio histórico de las semejanzas, diferencias y conexiones entre las tradiciones humanas</p>
 <p class="sub lema" style="font-size:18px;font-style:italic;line-height:1.4;max-width:52ch;margin:0 0 16px;opacity:.85">La humanidad no es una respuesta única, sino una extraordinaria diversidad de respuestas ante una realidad compartida.</p>
 <p>Figuras, relatos y palabras que viajan de Mesopotamia, Egipto, Canaán e Irán (Imperio persa) a la Biblia hebrea, el Libro de Enoc, los evangelios y el Corán. Junto a ese núcleo, paralelos de otras culturas (Grecia, la India, China, el mundo nórdico, África y América) que se comparan sin suponer contacto. Cada conexión indica dónde está, quién la escribió, en qué contexto y con qué grado de certeza.</p>
 <details class="estado"><summary><b>Estado del trabajo:</b> borrador en verificación, abierto a la colaboración.<span>Leer más</span></summary>
-<p>Las referencias, fechas y atribuciones están redactadas a partir del consenso académico general y se cotejan una a una con las ediciones y la bibliografía especializada. Cada fila indica su propio estado: «Verificado» significa contrastado con fuentes secundarias fiables y, cuando se indica, con una edición; «En parte», que falta ese cotejo. Ninguna ficha ha sido revisada todavía por especialistas. Las citas marcadas como «trad. del proyecto» son traducciones propias, no de una edición española publicada.</p>
+<p>Las referencias, fechas y atribuciones están redactadas a partir del consenso académico general y se cotejan una a una con las ediciones y la bibliografía especializada. Cada fila indica su propio estado: «Cotejado por el proyecto» significa contrastado por el proyecto con fuentes secundarias fiables y, cuando se indica, con una edición; «En parte», que falta ese cotejo. «Revisión especializada» queda reservada para la revisión de un especialista documentada con fecha y alcance. Ninguna ficha ha sido revisada todavía por especialistas. Las citas marcadas como «trad. del proyecto» son traducciones propias, no de una edición española publicada.</p>
 <p>Es un proyecto de investigación abierto: quien quiera aportar de buena fe ideas, fuentes, correcciones o información es bienvenido (véase <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones/blob/main/CONTRIBUTING.md">cómo colaborar</a>).</p>
 <p><strong>Cómo se hace.</strong> El atlas lo dirige y lo revisa Ernesto Cisneros Cino con el apoyo de agentes de inteligencia artificial, que buscan fuentes, redactan borradores, escriben el código y pasan las comprobaciones automáticas. Las decisiones de método, alcance y estructura son del autor. El acuerdo entre sistemas de IA no cuenta como verificación: cada dato remite a una fuente que cualquiera puede consultar. Las ilustraciones de cabecera las creó el autor con ChatGPT; son de dominio público y pueden usarse sin pedir permiso.</p>
 <p>© 2026 Ernesto Cisneros Cino. La obra del proyecto se publica con licencia <a href="https://creativecommons.org/licenses/by/4.0/deed.es" rel="license">Creative Commons Atribución 4.0 Internacional (CC BY 4.0)</a>: puede copiarse, adaptarse y redistribuirse citando la autoría. Los textos de terceros conservan su propia licencia; algunos solo admiten uso no comercial (<a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones/blob/main/LICENCIAS.md">licencias</a>). Datos y código en <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones">GitHub</a>.</p></details>
@@ -524,7 +524,7 @@ footer .consulta{padding-top:14px;padding-bottom:4px;line-height:2}
 
 
 <div id="libR" class="libr" hidden role="dialog" aria-modal="true" aria-label="Sala de lectura">
-<header class="librh"><button type="button" class="librx" id="libX">← Biblioteca</button><nav class="crumb" id="libCrumb" aria-label="Ubicación"></nav><div class="librc" id="libNav"><button type="button" data-go="-1" aria-label="Capítulo anterior">‹</button><select id="libS" aria-label="Capítulo"></select><button type="button" data-go="1" aria-label="Capítulo siguiente">›</button></div><span class="libver">v5.0.11</span></header>
+<header class="librh"><button type="button" class="librx" id="libX">← Biblioteca</button><nav class="crumb" id="libCrumb" aria-label="Ubicación"></nav><div class="librc" id="libNav"><button type="button" data-go="-1" aria-label="Capítulo anterior">‹</button><select id="libS" aria-label="Capítulo"></select><button type="button" data-go="1" aria-label="Capítulo siguiente">›</button></div><span class="libver">v5.0.12</span></header>
 <div class="librb"><div id="libT" class="libbox" aria-live="polite"></div></div>
 </div>
 
@@ -1168,7 +1168,7 @@ footer{font-size:14px;color:var(--mute);padding:24px max(5vw,16px);border-top:1p
 <li><strong>Inteligencia artificial:</strong> la IA en África más allá de Masakhane, en el arte latinoamericano, en la agricultura de pequeña escala y en las lenguas indígenas de América; revisar los hechos recientes a medida que cambien.</li>
 </ul></div></div>
 <div class="ph now"><b>v5.0 · Fase V</b><div><p style="margin:0">Versión 5.0 (desde la 5.0.0, el 25 de diciembre de 2026). Fase V de la hoja de ruta: la curiosidad como puerta, en la página <a href="curiosidad/humor/">La curiosidad como puerta</a>, con entrada aparte en la portada. Ocho estaciones sobre el humor, el absurdo, el error y las paradojas, con tres puertas de entrada y fichas etiquetadas (documentado, hipótesis o debate, sátira, ficción intencional). Plan del autor en docs/fase-v.md.</p>
-<details style="margin:.6em 0 0"><summary><strong>Hecho, de la 5.0.0 a la 5.0.11.</strong></summary>
+<details style="margin:.6em 0 0"><summary><strong>Hecho, de la 5.0.0 a la 5.0.12.</strong></summary>
 <ul style="margin:.3em 0 0">
 <li><strong>Fase V: la casa de la curiosidad</strong> (5.0.0): entrada aparte con advertencia, el bufón en negro, tres puertas, ocho estaciones y las dos primeras abiertas (la risa y la anatomía del chiste), con 12 fichas etiquetadas y el taller «Desmonta un chiste».</li>
 <li><strong>Las ilustraciones de la Fase V</strong> (5.0.1): cada estación lleva la suya, creada por el autor; las del Instituto y del Cambolo esperan a la estación 8.</li>
@@ -1182,6 +1182,7 @@ footer{font-size:14px;color:var(--mute);padding:24px max(5vw,16px);border-top:1p
 <li><strong>El nombre del Instituto, más grande</strong> (5.0.9): el título del Instituto, al doble de tamaño.</li>
 <li><strong>Tres caminos nuevos</strong> (5.0.10): «Libros prohibidos», «La música de las esferas» y «Cómo y por qué envejecemos».</li>
 <li><strong>Arreglos de las auditorías externas</strong> (5.0.11): el buscador acepta preguntas, el mapa no descarga datos en el teléfono y entra en el mapa del sitio, enlaces y cifras corregidos.</li>
+<li><strong>Cotejo, correcciones y alcance</strong> (5.0.12): «Cotejado por el proyecto» en lugar de «Verificado», correo para correcciones, qué revisión necesitamos, equilibrio y alcance declarados.</li>
 </ul></details>
 <p style="margin:.6em 0 0"><strong>Pendiente.</strong></p>
 <ul style="margin:.3em 0 0">
@@ -1249,7 +1250,7 @@ footer{font-size:14px;color:var(--mute);padding:24px max(5vw,16px);border-top:1p
 
 </main>
 
-<footer class="conban pie"><div class="sban" aria-hidden="true" style="--k:16"><img src="img/secciones/pie.webp" width="1440" height="480" alt="La curva de la Tierra al amanecer vista desde el espacio, bajo un cielo estrellado con la Vía Láctea." loading="lazy" decoding="async"></div><nav class="consulta in" aria-label="Páginas de consulta (pie)"><b>Páginas de consulta:</b> <a href="caminos/">Caminos para curiosos</a> · <a href="fichas/">Fichas temáticas</a> · <a href="pensamiento/">Historia del pensamiento</a> · <a href="pensamiento/preguntas/">Las grandes preguntas</a> · <a href="pensamiento/comparaciones/">Comparaciones</a> · <a href="fuentes/">Fuentes</a> · <a href="textos/">Textos</a> · <a href="palabras/">Palabras</a> · <a href="lenguas/">El mundo en lenguajes</a> · <a href="artes/">Las artes</a> · <a href="musica/">Historia de la música</a> · <a href="arte/">Historia del arte</a> · <a href="arquitectura/">Historia de la arquitectura</a> · <a href="acerca/">Acerca del atlas</a> · <a href="buscar/">Buscar</a></nav><div class="in">Atlas Comparado de las Culturas · v5.0.11 · borrador en verificación del 26 de diciembre de 2026 · Fechas y atribuciones según el consenso académico aproximado; donde hay debate se indica. <a href="acerca/#aviso">Aviso</a> · © 2026 Ernesto Cisneros Cino · <a href="https://creativecommons.org/licenses/by/4.0/deed.es" rel="license">CC BY 4.0</a> (obra del proyecto; algunos textos de terceros solo admiten uso no comercial: <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones/blob/main/LICENCIAS.md">licencias</a>) · <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones">Repositorio</a></div></footer>
+<footer class="conban pie"><div class="sban" aria-hidden="true" style="--k:16"><img src="img/secciones/pie.webp" width="1440" height="480" alt="La curva de la Tierra al amanecer vista desde el espacio, bajo un cielo estrellado con la Vía Láctea." loading="lazy" decoding="async"></div><nav class="consulta in" aria-label="Páginas de consulta (pie)"><b>Páginas de consulta:</b> <a href="caminos/">Caminos para curiosos</a> · <a href="fichas/">Fichas temáticas</a> · <a href="pensamiento/">Historia del pensamiento</a> · <a href="pensamiento/preguntas/">Las grandes preguntas</a> · <a href="pensamiento/comparaciones/">Comparaciones</a> · <a href="fuentes/">Fuentes</a> · <a href="textos/">Textos</a> · <a href="palabras/">Palabras</a> · <a href="lenguas/">El mundo en lenguajes</a> · <a href="artes/">Las artes</a> · <a href="musica/">Historia de la música</a> · <a href="arte/">Historia del arte</a> · <a href="arquitectura/">Historia de la arquitectura</a> · <a href="acerca/">Acerca del atlas</a> · <a href="buscar/">Buscar</a></nav><div class="in">Atlas Comparado de las Culturas · v5.0.12 · borrador en verificación del 26 de diciembre de 2026 · Fechas y atribuciones según el consenso académico aproximado; donde hay debate se indica. <a href="acerca/#aviso">Aviso</a> · © 2026 Ernesto Cisneros Cino · <a href="https://creativecommons.org/licenses/by/4.0/deed.es" rel="license">CC BY 4.0</a> (obra del proyecto; algunos textos de terceros solo admiten uso no comercial: <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones/blob/main/LICENCIAS.md">licencias</a>) · <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones">Repositorio</a></div></footer>
 
 <script>
 {
@@ -1451,7 +1452,7 @@ const L=[
 const MX=[
 ['Tobías','n','c','c','c','l','l','n'],['Judit','n','c','c','c','l','l','n'],['1 Macabeos','n','c','c','c','l','l','n'],['2 Macabeos','n','c','c','c','l','l','n'],['Sabiduría','n','c','c','c','l','l','n'],['Eclesiástico (Ben Sirá)','n','c','c','c','l','l','n'],['Baruc y Carta de Jeremías','n','c','c','c','l','l','n'],['Adiciones a Ester','n','c','c','c','l','l','n'],['Adiciones a Daniel','n','c','c','c','l','l','n'],['Oración de Manasés','n','a','c','c','l','l','n'],['1 Esdras (3 Esdras en la Vulgata)','n','a','c','c','l','n','n'],['2 Esdras (4 Esdras en la Vulgata)','n','a','n','c','l','n','n'],['3 Macabeos','n','n','c','c','n','n','n'],['Salmo 151','n','n','c','c','n','n','n'],['4 Macabeos','n','n','a','n','n','n','n']];
 const KL={c:'canon',l:'se lee',a:'apéndice',n:'no'};
-const VS={v:'Verificado',p:'En parte',n:'Pendiente'};
+const VS={v:'Cotejado por el proyecto',p:'En parte',n:'Pendiente'};
 const C={m:'Misma figura',i:'Influencia probable',p:'Paralelo',h:'Hipótesis'};
 const SI=Object.fromEntries(S.map(s=>[s.id,s]));
 const LN=Object.fromEntries(LANES);
@@ -2367,7 +2368,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 
 <script>/* La sala vive en /atlas/ con <base href="../">: los enlaces internos que solo llevan #… se quedan en esta página. */
 document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(!a||e.defaultPrevented||e.button||e.metaKey||e.ctrlKey||e.shiftKey)return;var h=a.getAttribute('href');e.preventDefault();if(location.hash===h){var t=document.getElementById(h.slice(1).split('?')[0]);if(t)t.scrollIntoView();}else location.hash=h;});</script>
-<script src="/js/guia.js?v=5.0.11" defer></script>
+<script src="/js/guia.js?v=5.0.12" defer></script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "961d1e8ab376412c997d12e5f0a0f6d7"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>

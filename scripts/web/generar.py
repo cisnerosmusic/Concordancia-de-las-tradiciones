@@ -66,7 +66,7 @@ VERSION = m.group(1); FECHA = '%s-%02d-%02d' % (m.group(4), MESES[m.group(3)], i
 LANES = dict(re.findall(r"\['(\w+)','([^']+)'\]", re.search(r'const LANES=\[(.*?)\];', idx).group(1)))
 FAM = [('fig', 'Figuras'), ('mit', 'Motivos míticos'), ('ide', 'Ideas'), ('pra', 'Prácticas'), ('pod', 'Poder y orden'), ('sab', 'Saber y memoria')]
 REL = {'m': 'Misma figura', 'i': 'Influencia probable', 'p': 'Paralelo', 'h': 'Hipótesis'}
-VER = {'v': 'Verificado', 'p': 'En parte', 'n': 'Pendiente'}
+VER = {'v': 'Cotejado por el proyecto', 'p': 'En parte', 'n': 'Pendiente'}
 FIG = jl('datos/figuras.json')
 FICHAS = {f['id']: jl('datos/fichas/%s.json' % f['id']) for f in FIG}
 FUENTES = jl('datos/fuentes.json'); SI = {s['id']: s for s in FUENTES}
@@ -409,7 +409,7 @@ for fid, f in FICHAS.items():
 <p class="resp">{E(f['d'])}</p>
 {'<h2>Nombres en las lenguas de origen</h2><ul class="nm">' + nm + '</ul>' if nm else ''}
 <h2>{E(f['n'])} en las fuentes</h2>
-<p class="nota">{len(filas)} fuentes ordenadas por fecha. Relación: misma figura, influencia probable, paralelo o hipótesis. Verificación: «Verificado» significa contrastado con fuentes secundarias fiables y, cuando se indica, con una edición; «En parte», que falta ese cotejo. Ninguna fila ha sido revisada todavía por especialistas.</p>
+<p class="nota">{len(filas)} fuentes ordenadas por fecha. Relación: misma figura, influencia probable, paralelo o hipótesis. Verificación: «Cotejado por el proyecto» significa contrastado por el proyecto con fuentes secundarias fiables y, cuando se indica, con una edición; «En parte», que falta ese cotejo. «Revisión especializada» queda reservada para la revisión de un especialista documentada con fecha y alcance. Ninguna fila ha sido revisada todavía por especialistas.</p>
 <div class="tabla"><table><thead><tr><th>Fuente</th><th>Referencia</th><th>Qué cuenta</th><th>Relación</th><th>Verificación</th></tr></thead><tbody>{tr}</tbody></table></div>
 {typ}{lex}{escs}{camh}{bibl}{lenh}{bib}
 </article>'''
@@ -508,7 +508,7 @@ for k, n in SN.items():
     ps = sorted([p for p in ESC if p['s'] == k], key=lambda p: p['a'])
     secs += '<h2>%s</h2><ul class="cols">%s</ul>' % (E(n), ''.join('<li><a href="%s/">%s</a> <small>%s · %s</small></li>' % (SE[p['id']], E(p['n']), E(ZN[p['z']]), E(lapso(p))) for p in ps))
 desc = 'Historia del pensamiento mundial: %d escuelas y tradiciones, de la sabiduría egipcia y mesopotámica a la Ilustración, con fechas revisadas, figuras, fuentes y concepto central.' % len(ESC)
-pagina('pensamiento/', 'Historia del pensamiento', recorta(desc), '<h1>Historia del pensamiento</h1><p class="resp">%s</p><p><a href="preguntas/">Las grandes preguntas</a> · <a href="comparaciones/">Comparaciones</a></p>%s' % (E(desc), secs),
+pagina('pensamiento/', 'Historia del pensamiento', recorta(desc), '<h1>Historia del pensamiento</h1><p class="resp">%s</p><p class="nota">Alcance de esta edición: llega hasta la Ilustración. El pensamiento de los siglos XIX a XXI no está incluido; el presente aparece en el mundo moderno, las ciencias y la tecnología.</p><p><a href="preguntas/">Las grandes preguntas</a> · <a href="comparaciones/">Comparaciones</a></p>%s' % (E(desc), secs),
        [{'@type': 'CollectionPage', 'name': 'Historia del pensamiento', 'url': BASE + '/pensamiento/', 'inLanguage': 'es'}], [('Historia del pensamiento', 'pensamiento/')], '0.9', 'website', ('#pensamiento', 'Ver el gráfico interactivo'))
 
 # ---------- textos (Biblioteca) ----------
@@ -1491,10 +1491,15 @@ pagina('moderno/paises/avisos/', 'Erratas y hechos que la fuente no recoge', _ad
         '<p>Las notas recogen hechos hasta la fecha de esta versión (%s). Para señalar otra errata o un hecho que falte, véase <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones/blob/main/CONTRIBUTING.md">cómo colaborar</a>. El aviso general del atlas está en <a href="../../../acerca/#aviso">Acerca del atlas</a>.</p>%s</article>') % (E(_adesc), E(fecha_es(FECHA)), _avs),
        [articulo('Erratas y hechos que la fuente no recoge', _adesc, 'moderno/paises/avisos/')], [('El mundo moderno', 'moderno/'), ('Los países', 'moderno/paises/'), ('Erratas y hechos no recogidos', 'moderno/paises/avisos/')], '0.4')
 # ---------- acerca ----------
+_rv = []
+for _f in FIG:
+    _d = FICHAS[_f['id']]; _rv.append((sum(1 for _x in _d['r'] if _x[4] == 'p'), _f['id'], _d['n']))
+_rv.sort(key=lambda x: -x[0])
+_REV_FICHAS = ', '.join('<a href="../fichas/%s/">%s</a>' % (SF[i], E(n)) for p, i, n in _rv[:8] if p)
 cuerpo = f'''<article><h1>Acerca del atlas</h1>
 <p class="resp">El {SITIO} es un proyecto de investigación independiente de {AUTOR}, compositor, artista multidisciplinar e investigador cubano radicado en Miami. Compara figuras, mitos, ideas y prácticas en las fuentes escritas y orales de las culturas del mundo, con la fecha y la autoría de cada fuente y su grado de certeza.</p>
 <h2>Proyecto en construcción, abierto a la colaboración</h2>
-<p>El atlas es una investigación en curso: un borrador que se verifica fila a fila y se publica por versiones. Está abierto a quien quiera entrar de buena fe y aportar ideas, fuentes, correcciones o información. La forma de hacerlo (abrir un <i>issue</i> en el repositorio con la ficha, la fila, el problema y la fuente que lo respalda) está en <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones/blob/main/CONTRIBUTING.md">cómo colaborar</a>. Cada cierto tiempo el sitio y el repositorio se someten a auditorías externas, también de sistemas de IA, para buscar mejoras desde varias perspectivas; sus conclusiones se contrastan antes de aplicarse.</p>
+<p>El atlas es una investigación en curso: un borrador que se verifica fila a fila y se publica por versiones. Está abierto a quien quiera entrar de buena fe y aportar ideas, fuentes, correcciones o información. Basta con escribir a <a href="mailto:ernest@ernestocisneros.art">ernest@ernestocisneros.art</a> con la página, el problema y la fuente que lo respalda; quien use GitHub puede abrir un <i>issue</i> en el repositorio (véase <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones/blob/main/CONTRIBUTING.md">cómo colaborar</a>). Lo que más falta está en <a href="#revisar">qué revisión necesitamos</a>. Cada cierto tiempo el sitio y el repositorio se someten a auditorías externas, también de sistemas de IA, para buscar mejoras desde varias perspectivas; sus conclusiones se contrastan antes de aplicarse.</p>
 <h2 id="como">Cómo se hace</h2>
 <p>El atlas lo dirige y lo revisa Ernesto Cisneros Cino con el apoyo de agentes de inteligencia artificial, que buscan fuentes, redactan borradores, escriben el código y pasan las comprobaciones automáticas. Las decisiones de método, alcance y estructura son del autor. El acuerdo entre sistemas de IA no cuenta como verificación: cada dato remite a una fuente que cualquiera puede consultar. Las ilustraciones de cabecera las creó el autor con ChatGPT; son de dominio público y pueden usarse sin pedir permiso.</p>
 <h2 id="aviso">Aviso</h2>
@@ -1509,8 +1514,21 @@ cuerpo = f'''<article><h1>Acerca del atlas</h1>
 <li><strong>Uso de inteligencia artificial.</strong> Parte de la recopilación, la redacción y las traducciones se ha hecho con ayuda de sistemas de IA, dirigidos por el autor. Por eso el método exige fuente para cada afirmación y no cuenta como verificación que dos sistemas coincidan.</li>
 <li><strong>Sin garantía.</strong> El contenido se ofrece tal cual, con fines de estudio y divulgación. Las correcciones son bienvenidas: véase <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones/blob/main/CONTRIBUTING.md">cómo colaborar</a>.</li>
 </ul>
+<h2 id="revisar">Qué revisión necesitamos</h2>
+<p>Ninguna parte del atlas ha pasado todavía por una revisión especializada. Si es especialista en alguno de estos campos y quiere revisar una página, escriba a <a href="mailto:ernest@ernestocisneros.art">ernest@ernestocisneros.art</a>. Cada revisión aceptada figurará en la página revisada con el nombre de quien la hizo (si lo autoriza), la fecha y su alcance: solo entonces se usará la etiqueta «Revisión especializada».</p>
+<ul>
+<li><strong>Medicina, salud y el cuerpo humano</strong> (<a href="../vida/">La vida</a>): profesionales de la medicina, la enfermería y la salud pública.</li>
+<li><strong>Los caminos de las poblaciones</strong>: genética de poblaciones, en particular dónde se cruzan ascendencia genética, lengua, cultura e identidad.</li>
+<li><strong>Las fichas con más filas sin cotejar</strong>: {_REV_FICHAS}. Especialistas en estudios bíblicos, islámicos, indios, chinos, africanos y americanos.</li>
+<li><strong>Las lenguas</strong> (<a href="../lenguas/">El mundo en lenguajes</a>): lingüistas, sobre todo para los primeros usos fechados que faltan.</li>
+<li><strong>Las traducciones de la Biblioteca</strong> (<a href="../textos/">Textos</a>): filólogos de las lenguas originales.</li>
+<li><strong>El mapa</strong> (<a href="../mapa/">El mundo en el tiempo</a>): historiadores y cartógrafos, para las fronteras y las capas.</li>
+</ul>
+<h2 id="equilibrio">Equilibrio y opiniones del autor</h2>
+<p>El atlas procura que ninguna tradición quede fuera y que las opiniones del autor no pesen en los datos. El autor ha escrito libros y ensayos sobre estos temas; en el atlas aparecen solo como lectura adicional, junto a autores con otras miradas, y nunca como fuente. El equilibrio entre tradiciones es una aspiración, no una cuota: depende de las fuentes que existen y de las que pueden publicarse con licencia abierta. Por eso unas tradiciones tienen hoy más fichas y más filas que otras; donde la diferencia se debe a falta de fuentes, la página lo dice.</p>
+<p><strong>Alcance de esta edición.</strong> La historia del pensamiento llega hasta la Ilustración: el pensamiento de los siglos XIX a XXI no está incluido. El presente aparece en el mundo moderno, las ciencias, la tecnología y la inteligencia artificial.</p>
 <h2>Método</h2>
-<p>Cada afirmación se apoya en una fuente con referencia. Las relaciones entre tradiciones se clasifican en cuatro grados: misma figura, influencia probable, paralelo sin dependencia demostrada e hipótesis. Cuando no hay conexión documentada, no se inventa. Las fechas siguen el consenso académico aproximado; cuando se discuten, se dice. Cada fila lleva su estado de verificación: «Verificado» significa contrastado con fuentes secundarias fiables y, cuando se indica, con una edición; «En parte», que falta ese cotejo. Ninguna ficha ha sido revisada todavía por especialistas; una coincidencia entre dos sistemas de IA no cuenta como verificación. El detalle está en la <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones/blob/main/METODOLOGIA.md">metodología</a>.</p>
+<p>Cada afirmación se apoya en una fuente con referencia. Las relaciones entre tradiciones se clasifican en cuatro grados: misma figura, influencia probable, paralelo sin dependencia demostrada e hipótesis. Cuando no hay conexión documentada, no se inventa. Las fechas siguen el consenso académico aproximado; cuando se discuten, se dice. Cada fila lleva su estado de verificación: «Cotejado por el proyecto» significa contrastado por el proyecto con fuentes secundarias fiables y, cuando se indica, con una edición; «En parte», que falta ese cotejo. «Revisión especializada» queda reservada para la revisión de un especialista documentada con fecha y alcance. Ninguna ficha ha sido revisada todavía por especialistas; una coincidencia entre dos sistemas de IA no cuenta como verificación. El detalle está en la <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones/blob/main/METODOLOGIA.md">metodología</a>.</p>
 <p>Los textos de la Biblioteca proceden de ediciones de dominio público, de transcripciones con licencia libre o de transcripciones que solo admiten uso no comercial; cada obra indica su edición y su licencia; las traducciones propias están marcadas como tales.</p>
 <h2>Qué contiene</h2>
 <ul><li><a href="../fichas/">{len(FIG)} fichas temáticas</a> con sus fuentes.</li><li><a href="../fuentes/">{len(FUENTES)} fuentes</a> con fecha, lengua, autoría y contexto.</li><li><a href="../pensamiento/">{len(ESC)} escuelas de pensamiento</a>, <a href="../pensamiento/preguntas/">{len(PZ['preguntas'])} grandes preguntas</a> y <a href="../pensamiento/comparaciones/">{len(PZ['coincidencias'])} comparaciones</a>.</li><li><a href="../textos/">{len(OBRAS)} obras en la Biblioteca</a>.</li><li>Un mapa del mundo en el tiempo, desde hace 315.000 años, en la <a href="../">página interactiva</a>.</li></ul>
@@ -1521,7 +1539,7 @@ cuerpo = f'''<article><h1>Acerca del atlas</h1>
 <p>Cisneros Cino, Ernesto. <i>{SITIO}</i>, versión {VERSION} (borrador), {FECHA[:4]}. {BASE}</p>
 <p>Cada página de consulta lleva al final su propia forma de cita, con su fecha de actualización. Los metadatos de cita del repositorio están en <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones/blob/main/CITATION.cff">CITATION.cff</a>.</p>
 <h2>Datos abiertos y licencias</h2>
-<p>Los datos están en el <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones">repositorio público</a> en formatos abiertos (JSON y CSV). La obra del proyecto es CC BY 4.0. El material de terceros conserva su licencia: cinco carpetas de la Biblioteca (el Talmud en español y en arameo, el Documento de Damasco, el ge’ez de 1 Enoc y el Zhuangzi) y los pasajes que proceden de ellas solo admiten uso no comercial (véase <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones/blob/main/LICENCIAS.md">LICENCIAS.md</a>). Los buscadores y los asistentes de IA son bienvenidos: véanse <a href="../llms.txt">llms.txt</a> y <a href="../robots.txt">robots.txt</a>.</p>
+<p>Los datos están en el <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones">repositorio público</a> en formatos abiertos (JSON y CSV). La obra del proyecto es CC BY 4.0. El material de terceros conserva su licencia: seis carpetas de la Biblioteca (el Talmud en español y en arameo, el Documento de Damasco, el ge’ez de 1 Enoc, el Zhuangzi y el texto chino del Yijing) y los pasajes que proceden de ellas solo admiten uso no comercial (véase <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones/blob/main/LICENCIAS.md">LICENCIAS.md</a>). Los buscadores y los asistentes de IA son bienvenidos: véanse <a href="../llms.txt">llms.txt</a> y <a href="../robots.txt">robots.txt</a>.</p>
 <h2 id="privacidad">Privacidad</h2>
 <p>Este sitio no usa cookies, no tiene formularios ni cuentas y no recoge datos de quien lo lee. Las tipografías se sirven desde el propio sitio. Desde el 24 de diciembre de 2026 hay una sola excepción a la regla de no cargar nada de otros dominios: las estadísticas de visitas.</p>
 <p><strong>Estadísticas.</strong> Cada página carga un pequeño script de <a href="https://www.cloudflare.com/web-analytics/">Cloudflare Web Analytics</a> desde static.cloudflareinsights.com, que envía a Cloudflare datos de la visita: la página vista, el sitio desde el que se llega, el país, el tipo de dispositivo, el navegador, el sistema operativo y los tiempos de carga. El autor ve solo esas cifras sumadas. Según Cloudflare, el servicio no usa cookies ni almacenamiento en el navegador, no reconoce a una persona por su dirección IP, su navegador ni otros rasgos, y no recoge datos personales; el atlas no puede comprobarlo por dentro y remite a la <a href="https://developers.cloudflare.com/web-analytics/about/">documentación del servicio</a> y a la <a href="https://www.cloudflare.com/privacypolicy/">política de privacidad de Cloudflare</a>. Si se bloquea el script, el atlas funciona igual.</p>
@@ -1966,7 +1984,7 @@ _fl = '%d de %s de %s' % (int(FECHA[8:]), MESES[int(FECHA[5:7]) - 1], FECHA[:4])
 _PUERTAS = [
     ('caminos', '/caminos/', 'Quiero pasear', 'Caminos cortos, paso a paso, para curiosos: de qué está hecha la madera, el primer dios, el mapa del más allá…'),
     ('mapa', '/mapa/', 'El mundo en el tiempo', 'El mapa del mundo de hoy. Enciende capas y mueve el tiempo: 315.000 años de fronteras, lenguas, religiones, migraciones, comercio y clima. Para pantalla de computadora.'),
-    ('biblioteca', '/profesores/', 'Soy profesor', 'Cómo está hecho el atlas, qué es fiable, qué se discute y cómo usarlo en clase.'),
+    ('biblioteca', '/profesores/', 'Soy docente', 'Cómo está hecho el atlas, qué es fiable, qué se discute y cómo usarlo en clase.'),
 ]
 _AREAS = [('pensamiento', '/atlas/', 'Creencias, mitos y pensamiento', 'Fichas, fuentes, escuelas y la Biblioteca'),
           ('lenguas', '/atlas/#lenguas', 'Lenguas', 'El mundo en lenguajes y su catálogo'),
@@ -2093,15 +2111,15 @@ details.pe .ptx:after{{content:"Ver las áreas ↓";color:var(--lap);font-weight
 '''
 PAGINAS.append(('atlas/', '0.9'))
 
-_prof = f'''<h1>Para profesores</h1>
+_prof = f'''<h1>Para docentes</h1>
 <p class="resp">El atlas puede servir en clase como mapa comparado de las culturas del mundo: religiones y mitos, lenguas, artes, ciencias y la vida. Esta página explica cómo está hecho, qué grado de confianza merece cada parte y algunas maneras de usarlo.</p>
 <h2>Qué es y qué no es</h2>
-<p>Es un proyecto de investigación de {AUTOR}, en español, abierto y gratuito. Es un <b>borrador en verificación continua</b>: se publica por versiones y cada versión deja constancia de lo que cambia. Lo dirige y lo revisa el autor con el apoyo de agentes de inteligencia artificial, que buscan fuentes, redactan borradores y escriben el código; las decisiones de método y de contenido son del autor. No sustituye a un manual ni a la consulta de especialistas, y la parte de salud explica: nunca prescribe.</p>
+<p>Es un proyecto de investigación de {AUTOR}, en español, abierto y gratuito. Es un <b>borrador en verificación continua</b>: se publica por versiones y cada versión deja constancia de lo que cambia. <b>Ninguna ficha ha pasado todavía por una revisión académica externa</b>; cada dato remite a su fuente para que pueda comprobarse. Lo dirige y lo revisa el autor con el apoyo de agentes de inteligencia artificial, que buscan fuentes, redactan borradores y escriben el código; las decisiones de método y de contenido son del autor. No sustituye a un manual ni a la consulta de especialistas, y la parte de salud explica: nunca prescribe.</p>
 <h2>Cómo leer la confianza de cada dato</h2>
 <ul>
 <li><b>Cada dato lleva su fuente</b>, con enlace. Las fuentes se citan y se resumen; no se copian.</li>
 <li><b>Grado de certeza de los hitos:</b> «documentado», «fecha o alcance en debate» o «tradición sin confirmar». Lo que no tiene fecha segura se cuenta aparte, sin inventarle una.</li>
-<li><b>«Verificado»</b> significa contrastado con fuentes secundarias fiables y, cuando se indica, con una edición; «en parte», que falta ese cotejo. Que otro sistema de IA esté de acuerdo no cuenta como verificación.</li>
+<li><b>«Cotejado por el proyecto»</b> significa contrastado por el proyecto con fuentes secundarias fiables y, cuando se indica, con una edición; «en parte», que falta ese cotejo. No significa revisión de un especialista: esa se señalará como «Revisión especializada», con fecha y alcance, y hasta hoy ninguna ficha la tiene. Que otro sistema de IA esté de acuerdo no cuenta como cotejo.</li>
 <li><b>Un parecido no es una influencia.</b> Las relaciones entre culturas se marcan como transmisión documentada, paralelo sin contacto probado, debate o contexto común.</li>
 <li>Las <b>notas del proyecto</b> van como «(Nota del proyecto: …)» y separan los cálculos o las inferencias propias de lo que dicen las fuentes.</li>
 </ul>
@@ -2110,7 +2128,7 @@ _prof = f'''<h1>Para profesores</h1>
 <li><b>Los <a href="../caminos/">caminos para curiosos</a></b> son lecturas guiadas de pocas etapas, con preguntas para pensar al final: sirven como actividad de una sesión.</li>
 <li><b>Las <a href="../fichas/">fichas temáticas</a></b> ponen lado a lado lo que dicen distintas fuentes sobre un mismo tema (el diluvio, la creación, el destino): buen material para comparar y debatir.</li>
 <li><b>Las líneas del tiempo</b> de <a href="../artes/">las artes</a>, <a href="../ciencias/">las ciencias</a> y <a href="../vida/">la vida</a> muestran lo que ocurría a la vez en distintas zonas del mundo. Los cruces entre disciplinas invitan a buscar conexiones.</li>
-<li><b>El <a href="../mapa/">mapa del mundo en el tiempo</a></b> permite situar cualquier tema en su época y su lugar, con capas que se encienden y se apagan (para pantalla de computadora; en el teléfono, el <a href="../atlas/#mundo">mapa de la sala</a>).</li>
+<li><b>El <a href="../mapa/">mapa del mundo en el tiempo</a></b> permite situar cualquier tema en su época y su lugar, con capas que se encienden y se apagan (para pantalla de computadora).</li>
 <li><b>Las fichas «Para entender»</b> explican conceptos (qué es un elemento, cómo se fecha una mezcla genética, cómo se leen las probabilidades en salud) con cifras y fuentes.</li>
 <li>El botón <b>«Índice»</b> permite guardar marcadores y copiar el enlace exacto de cualquier punto para compartirlo con la clase.</li>
 </ul>
@@ -2119,9 +2137,9 @@ _prof = f'''<h1>Para profesores</h1>
 <h2>Datos abiertos y licencias</h2>
 <p>Los datos están publicados en JSON y CSV en la carpeta <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones/tree/main/datos">datos del repositorio</a>, con sus esquemas. La obra del proyecto tiene licencia CC BY 4.0; los textos de terceros conservan la suya, detallada en LICENCIAS.md del repositorio. Hay también un resumen para modelos de lenguaje en <a href="../llms.txt">llms.txt</a>.</p>
 <h2>Correcciones y propuestas</h2>
-<p>Si encuentra un error o tiene una fuente mejor, puede proponerlo: el procedimiento está en <a href="../acerca/">Acerca del atlas</a>. Las propuestas se verifican antes de integrarse.</p>
+<p>Si encuentra un error o tiene una fuente mejor, escriba a <a href="mailto:ernest@ernestocisneros.art">ernest@ernestocisneros.art</a> con la página, el problema y la fuente. Las propuestas se cotejan antes de integrarse; lo que más revisión necesita está en <a href="../acerca/#revisar">Acerca del atlas</a>.</p>
 '''
-pagina('profesores/', 'Para profesores: cómo usar el atlas en clase', 'Cómo está hecho el Atlas Comparado de las Culturas, cómo leer la confianza de cada dato, ideas para usarlo en clase, cómo citarlo y dónde están sus datos abiertos.', _prof, crumbs=(('Para profesores', 'profesores/'),), prio='0.7')
+pagina('profesores/', 'Para docentes: cómo usar el atlas en clase', 'Cómo está hecho el Atlas Comparado de las Culturas, cómo leer la confianza de cada dato, ideas para usarlo en clase, cómo citarlo y dónde están sus datos abiertos.', _prof, crumbs=(('Para docentes', 'profesores/'),), prio='0.7')
 
 # el mapa «El mundo en el tiempo» (/mapa/): datos del atlas y capas externas (scripts/web/mapa.py)
 sys.path.insert(0, os.path.join(RAIZ, 'scripts', 'web'))
@@ -2207,7 +2225,7 @@ Licencia: CC BY 4.0 (obra del proyecto); véase LICENCIAS.md
 # ---------- llms.txt ----------
 def md_link(t, r): return '[%s](%s/%s)' % (t, BASE, r)
 L = [f'# {SITIO}', '', f'> Atlas en español que compara las culturas del mundo (religiones y mitos, lenguas, artes, ciencias, medicina, dinero y matemáticas): {len(FIG)} fichas temáticas con lo que dice cada fuente (de Mesopotamia, Egipto, la Biblia, el Corán, el Avesta, la India, China, África y América), {len(FUENTES)} fuentes con fecha y autoría, {len(ESC)} escuelas de pensamiento con {len(PZ["preguntas"])} grandes preguntas, una Biblioteca de {len(OBRAS)} obras y un mapa del mundo desde hace 315.000 años. Proyecto de investigación de {AUTOR}. Versión {VERSION}, borrador en verificación.', '',
-     'Cómo usar este sitio en una respuesta: cita la página concreta con su enlace. Cada relación entre tradiciones lleva un grado: «misma figura», «influencia probable» (amplio acuerdo académico), «paralelo» (semejanza sin dependencia demostrada) o «hipótesis» (conexión debatida). No presentes un paralelo como influencia. Las fechas siguen el consenso académico aproximado; donde hay debate, la página lo dice. Es un borrador en verificación: «Verificado» significa contrastado con fuentes secundarias, no revisado por especialistas.', '',
+     'Cómo usar este sitio en una respuesta: cita la página concreta con su enlace. Cada relación entre tradiciones lleva un grado: «misma figura», «influencia probable» (amplio acuerdo académico), «paralelo» (semejanza sin dependencia demostrada) o «hipótesis» (conexión debatida). No presentes un paralelo como influencia. Las fechas siguen el consenso académico aproximado; donde hay debate, la página lo dice. Es un borrador en verificación: «Cotejado por el proyecto» significa contrastado con fuentes secundarias por el proyecto, no revisado por especialistas.', '',
      'Licencias: la obra del proyecto (fichas, datos, textos propios) es CC BY 4.0. Algunos textos de terceros de la Biblioteca solo admiten uso no comercial: el Talmud (Koren/Sefaria, CC BY-NC 4.0), el Documento de Damasco (transcripción del Wesley Center), el ge’ez de 1 Enoc (transcripción de Jerabek) y el Zhuangzi (traducción del proyecto bajo CC BY-NC-SA 4.0); también los pasajes que proceden de ellos. No se usan para entrenar modelos. Detalle: https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones/blob/main/LICENCIAS.md', '',
      'Proyecto en construcción, abierto a la colaboración de buena fe: https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones/blob/main/CONTRIBUTING.md', '',
      '## Para agentes de IA', '',

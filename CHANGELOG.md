@@ -1,5 +1,13 @@
 # Registro de cambios
 
+## v5.0.12 · 2026-12-26 · Cotejo, correcciones y alcance
+
+- La etiqueta «Verificado» pasa a llamarse «Cotejado por el proyecto», en las fichas, la sala, Acerca, la página para docentes, llms.txt, AGENTS.md y METODOLOGIA.md: significa lo mismo de antes (cotejo con fuentes secundarias y, cuando se indica, con una edición). «Revisión especializada» queda reservada para una revisión documentada con fecha y alcance, que hasta hoy ninguna ficha tiene.
+- Correcciones sin GitHub: Acerca y la página para docentes dan el correo ernest@ernestocisneros.art. Acerca suma «Qué revisión necesitamos», con las disciplinas y las fichas con más filas sin cotejar, y se compromete a mostrar en cada página quién la revisó, cuándo y con qué alcance.
+- Acerca suma «Equilibrio y opiniones del autor»: los libros del autor solo como lectura adicional, nunca como fuente; el equilibrio entre tradiciones es una aspiración, no una cuota, porque depende de las fuentes disponibles. AGENTS.md recoge esa decisión en la regla 9.
+- Alcance declarado: la historia del pensamiento llega hasta la Ilustración (en Acerca y en la página del pensamiento).
+- «Para profesores» pasa a «Para docentes» (también la puerta «Soy docente») y dice sin rodeos que ninguna ficha ha pasado revisión académica externa. Acerca corrige las carpetas de uso no comercial: son seis, con el chino del Yijing.
+
 ## v5.0.11 · 2026-12-26 · Arreglos de las auditorías externas
 
 - El buscador acepta preguntas escritas como preguntas: deja de exigir las palabras de enlace («qué», «por», «el»…) y, si ninguna entrada reúne todas las palabras, muestra las que reúnen la mayoría. Cuando no hay resultados, ofrece los caminos y la vía para proponer lo que falta.
