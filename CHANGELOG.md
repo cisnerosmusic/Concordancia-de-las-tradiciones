@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## v4.0.49 · 2026-12-25 · Ilustración de cabecera de la Historia de la literatura
+
+- La sección «Historia de la literatura» de la sala de las artes lleva su ilustración de cabecera, aportada por el autor: un narrador ante su público, escribas, una imprenta y lectores, con una tablilla cuneiforme, un rollo, un manuscrito iluminado y libros. Se recortó al formato de las demás cabeceras (1440 por 480) y se guardó en WebP.
+
 ## v4.0.48 · 2026-12-25 · Historia de la literatura
 
 - Nuevo capítulo de las artes, a propuesta del autor: «Historia de la literatura» (sección en /artes/#literatura, consulta en /literatura/, datos en datos/literatura.json). Tiene seis campos. Para qué se escribió primero: cuentas en Uruk, adivinación en China, reyes y dioses en Egipto y Mesoamérica. De la voz a la página: el Rigveda, Homero, Parry y Lord, Sundiata, el Kumulipo, el Kalevala. Autores y obras de todas las zonas, de Enheduanna a Achebe e Ihimaera. Cómo cada cultura ordenó sus géneros: Aristóteles, el Natyashastra, Liu Xie, el prefacio del Kokinshū, Ibn Qutayba. La historia de la traducción: de las listas bilingües de Ebla y la Septuaginta a Kumarajiva, Bagdad, Toledo, el viaje de Calila e Dimna, Galland, Garnett, Rabassa y la traducción neuronal. La literatura universal: de Goethe al Index Translationum y a la concentración actual, con más de la mitad de los libros traducidos que parten del inglés (Heilbron, 2010).
