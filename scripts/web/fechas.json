@@ -1,6 +1,6 @@
 {
 "acerca/": [
-"225fdc5a569c",
+"3c0804a30d8b",
 "2026-12-13",
 "2026-12-26"
 ],
@@ -25,14 +25,19 @@
 "2026-12-25"
 ],
 "caminos/": [
-"17d692e94193",
+"6e6f01c18110",
 "2026-12-13",
-"2026-12-24"
+"2026-12-26"
 ],
 "caminos/alfabetos-que-invento-una-persona/": [
 "754f2efeba80",
 "2026-12-18",
 "2026-12-18"
+],
+"caminos/como-y-por-que-envejecemos/": [
+"0487fe5cd1ab",
+"2026-12-26",
+"2026-12-26"
 ],
 "caminos/contar-de-sesenta-en-sesenta/": [
 "1bdd20b58bdb",
@@ -94,6 +99,11 @@
 "2026-12-13",
 "2026-12-15"
 ],
+"caminos/la-musica-de-las-esferas/": [
+"4e34a5a0eccf",
+"2026-12-26",
+"2026-12-26"
+],
 "caminos/las-aguas-que-lo-cubrieron-todo/": [
 "5e93c822d52a",
 "2026-12-13",
@@ -103,6 +113,11 @@
 "ca8800aaad89",
 "2026-12-17",
 "2026-12-18"
+],
+"caminos/libros-prohibidos/": [
+"d5f7b2c4a2ff",
+"2026-12-26",
+"2026-12-26"
 ],
 "caminos/luces-en-la-noche-mas-larga/": [
 "02152fbdfe19",
@@ -3170,7 +3185,7 @@
 "2026-12-25"
 ],
 "profesores/": [
-"6b18919bf5c8",
+"02f68679aa5c",
 "2026-12-25",
 "2026-12-26"
 ],

@@ -1,5 +1,10 @@
 # Registro de cambios
 
+## v5.0.10 · 2026-12-26 · Tres caminos nuevos para curiosos
+
+- Tres caminos nuevos que cruzan varios capítulos del atlas: «Libros prohibidos» (literatura, imprenta, ciencia y pensamiento: de la quema de Qin al samizdat y Tombuctú), «La música de las esferas» (música, matemáticas y astronomía: de Filolao y Boecio a Kepler, la coma pitagórica, el temperamento igual y el la de 440) y «Cómo y por qué envejecemos» (literatura, alquimia, el cuerpo, la medicina y la evolución: de Gilgamesh a Hayflick, las doce marcas, Medawar y el tiburón de Groenlandia).
+- Los caminos pueden enlazar ahora con los hitos de las páginas temáticas (literatura, música, medicina, matemáticas, tecnología y otras) y con el cuerpo humano de La vida, con un tipo de enlace nuevo, «tema», que el generador comprueba.
+
 ## v5.0.9 · 2026-12-26 · El nombre del Instituto, más grande
 
 - El nombre del Instituto Superior de Complicación de lo Evidente, encima de su texto, se ve al doble de tamaño (un poco menos en pantallas estrechas, para que quepa).

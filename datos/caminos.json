@@ -1,5 +1,5 @@
 {
- "nota": "Caminos para curiosos: recorridos guiados por el atlas. Fuente de verdad de los caminos (se edita a mano). Enlaces: [tipo, referencia, etiqueta]; tipos: ficha, fuente, escuela, pregunta, comparacion, texto (carpeta de la Biblioteca), lib (libro-capítulo del lector), ciencia (páginas de ciencias: id de hito de ciencia, clima-<hito>, ficha-<ficha del clima>, lectura-<ficha>), sec (sección de la página interactiva), camino, lengua (página de una lengua del capítulo «El mundo en lenguajes»), mapa (vista del mapa: parámetros de #mundo?, como a=-1640&t=dil), ext (dirección externa).",
+ "nota": "Caminos para curiosos: recorridos guiados por el atlas. Fuente de verdad de los caminos (se edita a mano). Enlaces: [tipo, referencia, etiqueta]; tipos: ficha, fuente, escuela, pregunta, comparacion, texto (carpeta de la Biblioteca), lib (libro-capítulo del lector), ciencia (páginas de ciencias: id de hito de ciencia, clima-<hito>, ficha-<ficha del clima>, lectura-<ficha>), sec (sección de la página interactiva), camino, tema (hito de una página temática, «página/id», o parte del cuerpo humano de La vida, «vida/cu-<id>»), lengua (página de una lengua del capítulo «El mundo en lenguajes»), mapa (vista del mapa: parámetros de #mundo?, como a=-1640&t=dil), ext (dirección externa).",
  "caminos": [
   {
    "id": "biblia",
@@ -3662,6 +3662,509 @@
     "Van Helmont, J. B. <i>Ortus medicinae</i>. Ámsterdam, 1648 (obra póstuma).",
     "Wikipedia. «Photosynthesis», «Wood», «Cellulose», «RuBisCO», «Stellar nucleosynthesis», «Big Bang nucleosynthesis», «Triple-alpha process». Consultadas en diciembre de 2026.",
     "Burbidge, E. M.; Burbidge, G. R.; Fowler, W. A.; Hoyle, F. «Synthesis of the Elements in Stars». <i>Reviews of Modern Physics</i> 29 (1957), pp. 547–650."
+   ]
+  },
+  {
+   "id": "prohibidos",
+   "t": "Libros prohibidos",
+   "q": "¿Por qué tantos poderes, en épocas y lugares tan distintos, le han tenido miedo a un libro?",
+   "intro": "Un libro no tiene ejércitos ni dinero. Aun así, emperadores, iglesias, jueces y partidos lo han quemado, lo han puesto en listas o lo han perseguido. Este camino va de una hoguera en la China del siglo III a. C. a las copias clandestinas del siglo XX. Pasa por la imprenta, por el cielo de Galileo y por un tribunal de Nueva York.",
+   "etapas": [
+    {
+     "t": "Una hoguera en China",
+     "p": [
+      "Según la tradición, en el año 213 a. C. el emperador Qin Shi Huang, el primero que unificó China, prohibió tener libros en casa y mandó destruir los que elogiaban a los estados vencidos. Al año siguiente habría hecho enterrar vivos a 460 letrados. Pocas historias de los estados anteriores sobrevivieron.",
+      "El relato aparece por primera vez más de un siglo después, en el historiador Sima Qian. Por eso los historiadores modernos dudan de algunos detalles. Lo que queda claro es la idea: quien quiere empezar la historia desde cero empieza por los libros que cuentan la anterior."
+     ],
+     "cautela": "La quema de 213 a. C. es real según la tradición china, pero sus cifras y detalles vienen de una fuente posterior.",
+     "ver": [
+      [
+       "tema",
+       "literatura/qinq",
+       "La quema de libros de Qin"
+      ]
+     ]
+    },
+    {
+     "t": "La imprenta multiplica los libros",
+     "p": [
+      "Hacia 1040, el artesano chino Bi Sheng inventó los tipos móviles de arcilla; en Corea se imprimió en 1377 el Jikji, el libro más antiguo conservado hecho con tipos metálicos móviles. Hacia 1455, en Maguncia, Johannes Gutenberg terminó su Biblia de 42 líneas. En cincuenta años se imprimieron en Europa millones de libros.",
+      "En 1494 Aldo Manuzio abrió en Venecia una imprenta que publicó libros pequeños, del tamaño de un libro de bolsillo. (Nota del proyecto: es una lectura del atlas, no un dato. Cuando un texto podía copiarse mil veces en pocos días, quemar el manuscrito ya no bastaba para hacerlo desaparecer. Las listas de libros prohibidos que siguieron intentaban controlar algo que ya circulaba por todas partes.)"
+     ],
+     "ver": [
+      [
+       "tema",
+       "tecnologia/tipo",
+       "Los tipos móviles de Bi Sheng y el Jikji"
+      ],
+      [
+       "tema",
+       "tecnologia/gute",
+       "La imprenta de Gutenberg"
+      ],
+      [
+       "tema",
+       "literatura/aldo",
+       "Los libros de mano de Aldo Manuzio"
+      ]
+     ]
+    },
+    {
+     "t": "Una lista que duró cuatro siglos",
+     "p": [
+      "La Iglesia católica imprimió su primer índice romano de libros prohibidos en 1557. El Índice estuvo vigente de 1560 a 1966: los católicos no podían imprimir ni leer los libros que contenía. Los Estados católicos podían adoptarlo como ley. Su última edición, de 1948, tenía unos 4.000 títulos. El papa Pablo VI lo abolió el 14 de junio de 1966.",
+      "Por sus páginas pasaron Erasmo, Descartes (desde 1663), Spinoza, Pascal, Locke, Hume, Kant, Victor Hugo, Sartre y Simone de Beauvoir. La lista revela también lo que no estaba: incluyó el libro del ideólogo nazi Alfred Rosenberg, pero no el Mein Kampf de Hitler."
+     ],
+     "ver": [
+      [
+       "tema",
+       "literatura/inli",
+       "El Índice de libros prohibidos"
+      ],
+      [
+       "camino",
+       "biblia",
+       "Solo la Biblia"
+      ]
+     ]
+    },
+    {
+     "t": "El cielo también se censura",
+     "p": [
+      "En 1616 la Iglesia suspendió el libro de Copérnico, que ponía el Sol en el centro, «hasta que se corrigiera». La Congregación del Índice prohibió todos los libros que defendían ese sistema. En 1632 Galileo publicó su Diálogo sobre los dos máximos sistemas del mundo; la Inquisición lo juzgó y lo condenó en 1633.",
+      "Las obras de Copérnico y de Galileo salieron del Índice en la edición de 1835, más de dos siglos después. Para entonces, la Tierra llevaba mucho tiempo girando alrededor del Sol en todos los manuales de astronomía."
+     ],
+     "ver": [
+      [
+       "ciencia",
+       "cope",
+       "Copérnico pone el Sol en el centro"
+      ],
+      [
+       "ciencia",
+       "gali",
+       "Galileo mira el cielo con un telescopio"
+      ],
+      [
+       "camino",
+       "cielo",
+       "El primer libro del hombre: el cielo"
+      ]
+     ]
+    },
+    {
+     "t": "Un juez lee el Ulises",
+     "p": [
+      "La censura no fue solo cosa de reyes e iglesias. En 1933 un juez de Nueva York tuvo que decidir si el Ulises de James Joyce, publicado en 1922, era una obra obscena. Decidió que no lo era.",
+      "La sentencia abrió la puerta a importar y publicar en Estados Unidos obras serias con lenguaje crudo o temas sexuales. En las democracias, la censura existió, pero se discutió ante los tribunales. A veces el libro ganaba."
+     ],
+     "ver": [
+      [
+       "tema",
+       "literatura/ulys",
+       "Ulises ante el juez"
+      ]
+     ]
+    },
+    {
+     "t": "El mismo año, las hogueras",
+     "p": [
+      "Ese mismo 1933, en Alemania, la Unión de Estudiantes Alemanes organizó quemas ceremoniales de libros considerados subversivos. Ardieron obras de autores judíos, comunistas, socialistas, liberales o pacifistas, de Heine y Marx a Kafka.",
+      "Mientras un tribunal estadounidense absolvía a un libro, una dictadura convertía la quema en espectáculo público. (Nota del proyecto: la coincidencia de fechas es del atlas; muestra dos maneras opuestas de tratar un libro incómodo en el mismo año.)"
+     ],
+     "ver": [
+      [
+       "tema",
+       "literatura/quem",
+       "Las quemas de libros nazis"
+      ]
+     ]
+    },
+    {
+     "t": "Copiar para resistir",
+     "p": [
+      "En la Unión Soviética posterior a Stalin y en el bloque del Este, los lectores copiaban a mano o a máquina los textos censurados, a menudo con papel carbón, para pasárselos de uno a otro. Se llamó samizdat. Las páginas borrosas y llenas de erratas eran la marca de lo prohibido.",
+      "Proteger los libros también es una forma de resistencia. En Tombuctú, las familias guardaron durante siglos manuscritos de medicina, filosofía y ciencia. Entre 2012 y 2013 se quemaron o robaron 4.203; unos 350.000 se pusieron a salvo."
+     ],
+     "ver": [
+      [
+       "tema",
+       "literatura/samz",
+       "El samizdat"
+      ],
+      [
+       "tema",
+       "literatura/tomb",
+       "Los manuscritos de Tombuctú"
+      ]
+     ]
+    }
+   ],
+   "preguntas": [
+    "Si un libro prohibido se vuelve más famoso por estar prohibido, ¿por qué crees que se sigue prohibiendo?",
+    "¿Hay diferencia entre prohibir un libro, quitarlo de una biblioteca escolar y dejar de venderlo? ¿Dónde pondrías la línea?",
+    "Hoy la mayoría de los textos se copian en un instante. ¿Qué formas toma la censura cuando ya no se pueden quemar todas las copias?"
+   ],
+   "sigue": [
+    [
+     "tema",
+     "literatura/gutp",
+     "El Proyecto Gutenberg"
+    ],
+    [
+     "camino",
+     "ilegibles",
+     "Escrituras que aún no sabemos leer"
+    ],
+    [
+     "camino",
+     "memoria",
+     "La memoria antes de la escritura"
+    ]
+   ],
+   "bib": [
+    "Wikipedia. «Burning of books and burying of scholars», «Index Librorum Prohibitorum», «Galileo affair», «Samizdat», «Nazi book burnings», «Timbuktu manuscripts». Consultadas en diciembre de 2026.",
+    "Sima Qian. <i>Memorias históricas</i> (Shiji), hacia el 90 a. C.",
+    "Estados Unidos contra un libro llamado «Ulises», tribunal de distrito de Nueva York, 1933."
+   ]
+  },
+  {
+   "id": "esferas",
+   "t": "La música de las esferas",
+   "q": "¿Puede sonar el cielo? ¿Por qué, durante dos mil años, tantos sabios creyeron que los planetas hacían música?",
+   "intro": "Todo empieza con una cuerda: si se acorta a la mitad, suena una octava más aguda. De esa observación salió una idea enorme, que el universo entero está hecho de las mismas proporciones que la música. Este camino va de los pitagóricos a Kepler, de una cuenta que no cierra al la de 440 hercios. Termina en una nave que viaja fuera del sistema solar.",
+   "etapas": [
+    {
+     "t": "Números que suenan",
+     "p": [
+      "Filolao de Crotona, el primer pitagórico del que se conservan fragmentos auténticos, vivió entre los siglos V y IV a. C. Describió la armonía del mundo con una escala: la octava, la quinta y la cuarta corresponden a las razones 2 : 1, 3 : 2 y 4 : 3.",
+      "Dos mil años después, en 1636, Marin Mersenne lo puso en una ley física: la frecuencia de una cuerda es inversamente proporcional a su longitud. La mitad de la cuerda vibra el doble de rápido; por eso suena una octava más arriba."
+     ],
+     "cautela": "La leyenda de que Pitágoras descubrió las razones oyendo los martillos de un herrero la cuenta Nicómaco en el siglo II; es falsa en lo que dice de los martillos.",
+     "ver": [
+      [
+       "tema",
+       "musica/filo",
+       "Filolao y las razones de los intervalos"
+      ],
+      [
+       "tema",
+       "matematicas/pita",
+       "Pitágoras y su teorema"
+      ]
+     ]
+    },
+    {
+     "t": "Un cielo que canta",
+     "p": [
+      "Los pitagóricos pensaban que el Sol, la Luna y los planetas emiten cada uno su propio sonido según su movimiento. Ese sonido, decían, no puede oírlo el oído humano. Platón llamó a la astronomía y a la música «ciencias hermanas»: una para los ojos, otra para los oídos. Las dos necesitan conocer las proporciones de los números.",
+      "Al final de la República, Platón cuenta el mito de Er, un soldado que vuelve de la muerte y describe ocho círculos que giran: el de las estrellas, los de los cinco planetas que se ven a simple vista, el del Sol y el de la Luna."
+     ],
+     "ver": [
+      [
+       "camino",
+       "masalla",
+       "El mapa del más allá"
+      ],
+      [
+       "ciencia",
+       "estrellas-almg",
+       "El Almagesto de Ptolomeo"
+      ]
+     ]
+    },
+    {
+     "t": "Boecio y las tres músicas",
+     "p": [
+      "Boecio, un romano que vivió entre el 480 y el 524, escribió un manual de música que leyeron los estudiantes medievales. En él dividió la música en tres: la música del mundo (musica mundana), la del cuerpo y el alma (musica humana) y la de los instrumentos (musica instrumentalis).",
+      "La primera no se oía: había que entenderla. La música formaba parte del cuadrivio, las cuatro ciencias del número junto con la aritmética, la geometría y la astronomía. Estudiar música era estudiar el orden del universo."
+     ],
+     "ver": [
+      [
+       "tema",
+       "musica/guid",
+       "Guido de Arezzo: las líneas y el ut re mi"
+      ]
+     ]
+    },
+    {
+     "t": "Kepler busca una armonía y encuentra una ley",
+     "p": [
+      "En 1619 Johannes Kepler publicó La armonía del mundo. Midió las velocidades de cada planeta en su órbita y las convirtió en intervalos musicales. Formó un coro: Saturno y Júpiter eran los bajos, Marte el tenor, Venus y la Tierra las contraltos, Mercurio la soprano. Venus, con una órbita casi circular, apenas cantaba una nota.",
+      "La Tierra cantaba mi, fa, mi; Kepler bromeó en latín con las sílabas de «miseria» y «fames», el hambre. Y en la última parte del libro, entre la astrología y la música, presentó su tercera ley: el cubo del tamaño de cada órbita es proporcional al cuadrado del tiempo que tarda en recorrerla."
+     ],
+     "cautela": "Kepler no creía que esa música fuera audible: pensaba que la oía el alma.",
+     "ver": [
+      [
+       "ciencia",
+       "kepl",
+       "Kepler y las órbitas elípticas"
+      ],
+      [
+       "camino",
+       "cielo",
+       "El primer libro del hombre: el cielo"
+      ]
+     ]
+    },
+    {
+     "t": "La cuenta que no cierra",
+     "p": [
+      "Si se suben doce quintas perfectas, se debería llegar a la misma nota que subiendo siete octavas. No es así. Doce quintas multiplican la frecuencia por (3/2) elevado a 12; siete octavas, por 2 elevado a 7. La diferencia es la coma pitagórica: 531.441 / 524.288, más o menos 1,0136.",
+      "Es casi un cuarto de semitono. Parece poco, pero un instrumento afinado con quintas perfectas suena bien en unas tonalidades y desafinado en otras. El cielo de números perfectos de los pitagóricos tenía una grieta."
+     ],
+     "ver": [
+      [
+       "camino",
+       "numeros",
+       "Contar de sesenta en sesenta"
+      ],
+      [
+       "camino",
+       "matematicas",
+       "Matemáticas antiguas"
+      ]
+     ]
+    },
+    {
+     "t": "Doce pasos iguales",
+     "p": [
+      "La solución fue repartir la grieta. En 1584 el príncipe chino Zhu Zaiyu publicó un cálculo preciso para dividir la octava en doce semitonos iguales: cada uno multiplica la frecuencia por la raíz duodécima de 2. Poco después, el flamenco Simon Stevin llegó a lo mismo por su cuenta.",
+      "En 1722 Bach reunió preludios y fugas en las veinticuatro tonalidades: El clave bien temperado. Si ese «bien temperado» es el temperamento igual se discute; muchos estudiosos piensan en un temperamento desigual que permitía tocar en todas."
+     ],
+     "ver": [
+      [
+       "tema",
+       "musica/zhuz",
+       "Zhu Zaiyu calcula el temperamento igual"
+      ],
+      [
+       "tema",
+       "musica/stev",
+       "Simon Stevin y el mismo temperamento"
+      ],
+      [
+       "tema",
+       "musica/bach",
+       "El clave bien temperado"
+      ]
+     ]
+    },
+    {
+     "t": "Del cielo a la norma",
+     "p": [
+      "La altura de referencia cambió mucho con los siglos. Francia fijó el la en 435 hercios en 1859. En 1939, delegados de varios países reunidos en Londres adoptaron 440; desde 1975 es la norma ISO 16. La armonía del mundo se volvió una convención internacional.",
+      "La vieja idea no desapareció. En 1977 la compositora Laurie Spiegel convirtió en sonido los datos de Kepler en «Kepler's Harmony of the Worlds». Carl Sagan eligió un fragmento para el disco de oro de las naves Voyager, que hoy viajan fuera del sistema solar."
+     ],
+     "ver": [
+      [
+       "tema",
+       "musica/a440",
+       "El la de 440 hercios"
+      ],
+      [
+       "camino",
+       "musica",
+       "El nacimiento de la música"
+      ]
+     ]
+    }
+   ],
+   "preguntas": [
+    "Kepler buscaba música y encontró una ley física. ¿Una idea equivocada puede llevar a un descubrimiento verdadero?",
+    "Si el temperamento igual desafina un poco todas las notas para que ninguna desafine mucho, ¿es una solución matemática o un acuerdo humano?",
+    "¿Por qué crees que tantas culturas han relacionado el cielo con la música?"
+   ],
+   "sigue": [
+    [
+     "tema",
+     "musica/debu",
+     "Debussy y el gamelán"
+    ],
+    [
+     "ciencia",
+     "prin",
+     "Los Principia de Newton"
+    ],
+    [
+     "camino",
+     "invisible",
+     "El universo invisible"
+    ]
+   ],
+   "bib": [
+    "Wikipedia. «Musica universalis», «Harmonice Mundi», «Boethius», «Pythagorean comma», «Mersenne's laws», «Myth of Er». Consultadas en diciembre de 2026.",
+    "Kepler, J. <i>Harmonices mundi libri V</i>. Linz, 1619.",
+    "Mersenne, M. <i>Harmonie universelle</i>. París, 1636.",
+    "Boecio. <i>De institutione musica</i>, principios del siglo VI."
+   ]
+  },
+  {
+   "id": "envejecer",
+   "t": "Cómo y por qué envejecemos",
+   "q": "Si el cuerpo sabe repararse, ¿por qué envejece? ¿Y por qué no todos los seres vivos envejecen al mismo ritmo?",
+   "intro": "Es una de las preguntas más antiguas: la primera gran epopeya de la humanidad trata de un rey que no quiere morir. La ciencia empezó a responderla hace menos de un siglo. Este camino va de Gilgamesh a las células que dejan de dividirse. Pasa por la teoría de la evolución y termina en un tiburón que puede vivir siglos.",
+   "etapas": [
+    {
+     "t": "La planta que robó la serpiente",
+     "p": [
+      "En la Epopeya de Gilgamesh, el rey de Uruk ve morir a su amigo Enkidu y teme su propia muerte. Viaja hasta Utnapishtim, el hombre que sobrevivió al diluvio y recibió de los dioses la inmortalidad, para conocer su secreto.",
+      "Utnapishtim no puede dárselo, pero le habla de una planta, en el fondo del mar, que devuelve la juventud. Gilgamesh la consigue. Cuando se detiene a bañarse, una serpiente la roba y muda la piel al irse. El rey llora y vuelve a Uruk con las manos vacías."
+     ],
+     "ver": [
+      [
+       "tema",
+       "literatura/gilg",
+       "De los poemas de Gilgamesh a la epopeya"
+      ],
+      [
+       "camino",
+       "diluvio",
+       "Las aguas que lo cubrieron todo"
+      ]
+     ]
+    },
+    {
+     "t": "Elixires que mataban",
+     "p": [
+      "La alquimia china buscó sobre todo el elixir de la inmortalidad. Varios emperadores murieron envenenados por píldoras con mercurio o arsénico.",
+      "La misma búsqueda dejó un hallazgo inesperado: un texto taoísta de mediados del siglo IX advierte que ciertas mezclas arden con violencia. Es el primer testimonio de la pólvora."
+     ],
+     "ver": [
+      [
+       "ciencia",
+       "wdan",
+       "La alquimia china y la pólvora"
+      ]
+     ]
+    },
+    {
+     "t": "¿Cuánto vivimos?",
+     "p": [
+      "En 2019 la esperanza de vida al nacer en el mundo era de 73,3 años. La vida humana más larga verificada es la de Jeanne Calment: 122 años y 164 días.",
+      "Una esperanza de vida de 24 años en la Edad del Bronce no significa que la gente muriera a los 24: la bajaban sobre todo las muertes de bebés y de jóvenes. Quien superaba la infancia podía vivir mucho más. Lo que más ha cambiado no es el límite, sino cuántos llegan cerca de él."
+     ],
+     "cautela": "La última frase es una lectura del atlas a partir de estas cifras.",
+     "ver": [
+      [
+       "tema",
+       "vida/cu-veje",
+       "La vejez"
+      ],
+      [
+       "tema",
+       "medicina/jenn",
+       "Jenner y la primera vacuna"
+      ],
+      [
+       "tema",
+       "medicina/peni",
+       "La penicilina"
+      ]
+     ]
+    },
+    {
+     "t": "Un reloj dentro de la célula",
+     "p": [
+      "Hasta 1961 se creía que las células humanas podían dividirse sin fin en un laboratorio. Ese año Leonard Hayflick descubrió que las células normales se dividen unas cincuenta veces y se detienen.",
+      "Parte de la explicación está en los telómeros, secuencias repetidas que protegen los extremos de los cromosomas y se acortan con cada división. En 1984 Carol Greider y Elizabeth Blackburn descubrieron la telomerasa, la enzima que los alarga; con Jack Szostak recibieron el Nobel de Medicina en 2009."
+     ],
+     "ver": [
+      [
+       "tema",
+       "vida/cu-enve",
+       "El envejecimiento"
+      ],
+      [
+       "tema",
+       "vida/cu-gene",
+       "La genética"
+      ]
+     ]
+    },
+    {
+     "t": "Doce marcas",
+     "p": [
+      "En 2013 un equipo encabezado por Carlos López-Otín propuso nueve «marcas del envejecimiento», cambios presentes en todos los organismos que envejecen: entre ellas, la inestabilidad del genoma, el acortamiento de los telómeros y el agotamiento de las células madre.",
+      "En 2023 los mismos autores las ampliaron a doce, al añadir la pérdida de la autofagia (la limpieza interna de la célula), la inflamación crónica y la disbiosis, el desequilibrio de los microbios que viven en nosotros."
+     ],
+     "cautela": "Los propios autores advierten que las marcas son una simplificación que hay que revisar a medida que llegan pruebas.",
+     "ver": [
+      [
+       "tema",
+       "vida/cu-enve",
+       "El envejecimiento"
+      ],
+      [
+       "tema",
+       "vida/cu-dige",
+       "El sistema digestivo"
+      ]
+     ]
+    },
+    {
+     "t": "¿Por qué la evolución lo permite?",
+     "p": [
+      "Si la selección natural favorece a los más aptos, ¿por qué no eliminó el envejecimiento? En 1952 Peter Medawar formuló la primera teoría moderna: en la naturaleza casi ningún animal llega a viejo, así que la selección apenas actúa sobre lo que pasa al final de la vida.",
+      "En 1957 George Williams añadió que un mismo gen puede ayudar en la juventud y dañar en la vejez. En 1977 Thomas Kirkwood propuso que el cuerpo reparte sus recursos entre reproducirse y repararse: no puede hacer las dos cosas a la vez sin límite."
+     ],
+     "ver": [
+      [
+       "ciencia",
+       "darw",
+       "Darwin, Wallace y la selección natural"
+      ],
+      [
+       "tema",
+       "vida/cu-enve",
+       "El envejecimiento"
+      ]
+     ]
+    },
+    {
+     "t": "Los que casi no envejecen",
+     "p": [
+      "El tiburón de Groenlandia es el vertebrado más longevo que se conoce. Su edad se calculó con radiocarbono en el cristalino de los ojos: el ejemplar más viejo estudiado tendría 392 años, con un margen de 120. Alcanza la madurez sexual hacia los 150.",
+      "La pequeña medusa Turritopsis dohrnii puede volver a su fase juvenil de pólipo después de haber madurado; en teoría podría repetirlo sin fin, aunque en la naturaleza casi todas mueren antes por depredadores o enfermedades. El biogerontólogo Caleb Finch llamó «senescencia despreciable» a la de los organismos que no muestran signos medibles de envejecimiento, como algunas tortugas."
+     ],
+     "cautela": "Estudios recientes han encontrado signos de envejecimiento en tortugas silvestres: el caso sigue abierto.",
+     "ver": [
+      [
+       "camino",
+       "madera",
+       "¿De qué está hecha la madera?"
+      ]
+     ]
+    }
+   ],
+   "preguntas": [
+    "Gilgamesh pierde la planta de la juventud y vuelve a admirar las murallas de su ciudad. ¿Qué crees que quiere decir ese final?",
+    "Si un gen te ayuda a los veinte años y te perjudica a los setenta, ¿es un buen gen o un mal gen?",
+    "Vivir más y vivir mejor, ¿son la misma meta?"
+   ],
+   "sigue": [
+    [
+     "tema",
+     "vida/cu-muer",
+     "La muerte"
+    ],
+    [
+     "camino",
+     "masalla",
+     "El mapa del más allá"
+    ],
+    [
+     "tema",
+     "medicina/geno",
+     "El genoma humano"
+    ]
+   ],
+   "bib": [
+    "Wikipedia. «Epic of Gilgamesh», «Evolution of ageing», «Telomerase», «Greenland shark», «Turritopsis dohrnii», «Negligible senescence». Consultadas en diciembre de 2026.",
+    "López-Otín, C. et al. «The Hallmarks of Aging». <i>Cell</i> 153 (2013); «Hallmarks of aging: An expanding universe». <i>Cell</i> 186 (2023).",
+    "Medawar, P. B. <i>An Unsolved Problem of Biology</i>. Londres, 1952.",
+    "Kirkwood, T. B. L. «Evolution of ageing». <i>Nature</i> 270 (1977), pp. 301–304.",
+    "Nielsen, J. et al. «Eye lens radiocarbon reveals centuries of longevity in the Greenland shark». <i>Science</i> 353 (2016)."
    ]
   }
  ],

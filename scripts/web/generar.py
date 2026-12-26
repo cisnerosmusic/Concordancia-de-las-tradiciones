@@ -1568,6 +1568,12 @@ def enlace(tipo, ref, rel):
             if ref not in _CIENREF: raise KeyError(ref)
             return rel + _CIENREF[ref]
         if tipo == 'sec': return rel + '#' + ref
+        if tipo == 'tema':
+            pg, _, hid = ref.partition('/')
+            if pg == 'vida':
+                if hid not in _VIDAREF: raise KeyError(ref)
+            elif hid not in _TEMAHITOS.get(pg, ()): raise KeyError(ref)
+            return rel + pg + '/#' + hid
         if tipo == 'mapa':
             from urllib.parse import parse_qs
             q = parse_qs(ref)
@@ -1590,6 +1596,11 @@ _CIENREF.update({'ficha-' + x['id']: 'clima/#cl-' + x['id'] for x in jl('datos/c
 _CIENREF.update({'estrellas-' + h['id']: 'estrellas/#' + h['id'] for h in jl('datos/estrellas.json')['hitos']})
 _CIENREF.update({'quimica-' + h['id']: 'quimica/#' + h['id'] for h in jl('datos/quimica.json')['hitos']})
 _CIENREF.update({'lectura-' + x['id']: 'clima/#cl-%s-lectura' % x['id'] for x in jl('datos/clima.json').get('fichas', []) if x.get('lectura')})
+# enlaces «tema»: hitos de las páginas temáticas (página/id) y el cuerpo humano de La vida (vida/cu-<id>)
+TEMA_ET = {'literatura': 'Literatura', 'musica': 'Música', 'medicina': 'Medicina', 'matematicas': 'Matemáticas', 'tecnologia': 'Tecnología', 'arte': 'Arte',
+           'arquitectura': 'Arquitectura', 'dinero': 'Dinero', 'computacion': 'Computación', 'programacion': 'Programación', 'ia': 'Inteligencia artificial', 'vida': 'El cuerpo'}
+_TEMAHITOS = {p: {h['id'] for h in jl('datos/%s.json' % p)['hitos']} for p in TEMA_ET if p != 'vida'}
+_CU = jl('datos/cuerpo.json'); _VIDAREF = {'cu-' + x['id'] for x in _CU['sistemas'] + _CU['etapas']}
 TIPO_VER = {'ciencia': 'Ciencias', 'mapa': 'En el mapa', 'ficha': 'Ficha', 'fuente': 'Fuente', 'escuela': 'Pensamiento', 'pregunta': 'Gran pregunta', 'comparacion': 'Comparación', 'texto': 'Biblioteca', 'lib': 'Leer', 'sec': 'Atlas interactivo', 'camino': 'Otro camino', 'lengua': 'Lengua', 'ext': 'Fuera del atlas'}
 CAMINO_JS = r"""<script>
 (()=>{const es=[...document.querySelectorAll('.etapa,#destino')],bar=document.getElementById('cprog');if(!bar||!('IntersectionObserver' in window))return;
@@ -1602,7 +1613,7 @@ es.forEach(e=>io.observe(e))})();
 def navega(ant, sig, rel):  # siempre: volver al punto anterior, seguir y salir al atlas
     return '<nav class="sig" aria-label="Navegación del camino"><a class="ant" href="%s">← %s</a>%s<a class="sal" href="%s">Salir al Atlas</a></nav>' % (
         ant[0], E(ant[1]), '<a class="sgt" href="%s">%s →</a>' % (sig[0], E(sig[1])) if sig else '', rel)
-def ver_lista(lst, rel): return '<ul class="ver">%s</ul>' % ''.join('<li><small>%s</small> <a href="%s">%s</a></li>' % (E(TIPO_VER[t]), E(enlace(t, r, rel)), E(et)) for t, r, et in lst) if lst else ''
+def ver_lista(lst, rel): return '<ul class="ver">%s</ul>' % ''.join('<li><small>%s</small> <a href="%s">%s</a></li>' % (E(TEMA_ET[r.split('/')[0]] if t == 'tema' else TIPO_VER[t]), E(enlace(t, r, rel)), E(et)) for t, r, et in lst) if lst else ''
 for c in CAMINOS:
     ruta = 'caminos/%s/' % SK[c['id']]; rel = '../../'
     n = len(c['etapas']); mins = minutos(c)
