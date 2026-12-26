@@ -31,8 +31,11 @@ La copia digital de Charles (1912) se consiguió el 18 de diciembre de 2026. La 
 | Lote | Capítulos | Páginas | Versión |
 | --- | --- | --- | --- |
 | S1 | 6:1 a 8:3 (copia única) | 277 a 281 | 2.0.3 |
+| S2 | 8:4 a 9:4 en las dos copias (Gs1 en la clave `c`, Gs2 en `c2`); 9:5 a 10:14, en la columna única que continúa la segunda copia | 281 a 287 | 5.1.2 |
+| S3 | 15:8 a 16:1 (el 15:10 no está en Síncelo) | 292 a 294 | 5.1.2 |
+| S4 | Fragmento adicional, sin numeración (clave `adicional`; se muestra al final del capítulo 6) | 305 | 5.1.2 |
 
-Faltan: del 8:4 al 10:14 en las dos copias que imprime Charles (Gs1 y Gs2), del 15:8 al 16:1 y el fragmento añadido de la página 305.
+Con la versión 5.1.2 la capa de Síncelo queda completa. Las notas de Charles no se transcriben; la única excepción es la continuación de la primera copia tras el 9:4, que Charles imprime en una nota y que el proyecto copia en la nota de ese versículo porque es texto de Síncelo. En la página 283 Charles imprime «ἀνθπώπων», errata por «ἀνθρώπων»: se reproduce con una nota.
 
 Criterios: se reproduce el texto de Charles con sus acentos y sus signos críticos (⌈ ⌉, †, *, [ ], ( )); no se transcriben sus notas a pie de página, pero cada versículo lleva su página; los subrayados de un lector anterior que se ven en la copia no se reproducen; donde el escaneo corta el margen, una nota del proyecto lo dice. Desde el capítulo 6, Charles imprime en dos columnas el texto de Guiza y el de Sincelo; el plan es transcribir primero el de Guiza.
 

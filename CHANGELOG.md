@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## v5.1.2 · 2026-12-26 · 1 Enoc en griego: la capa de Síncelo completa
+
+- 1 Enoc en griego, capa de Síncelo: se transcriben desde Charles (1912) los pasajes que faltaban. Del 8:4 al 9:4, las dos copias que imprime Charles (la segunda se lee en su propia línea, marcada «2.ª copia»); del 9:5 al 10:14, la columna única que continúa la segunda copia; del 15:8 al 16:1 (el 15:10 no está en Síncelo); y el fragmento adicional de la página 305, sin numeración, que se muestra al final del capítulo 6. Páginas 281 a 287, 292 a 294 y 305.
+- La continuación de la primera copia tras el 9:4, que Charles imprime en una nota, se copia en la nota de ese versículo porque es texto de Síncelo. La errata «ἀνθπώπων» de la página 283 se reproduce con una nota.
+- La introducción de la capa, el plan del Enoc griego, el README y la hoja de ruta dan la capa por completa.
+
 ## v5.1.1 · 2026-12-26 · El pensamiento de los siglos XIX a XXI
 
 - Capítulo nuevo, por decisión del autor (única excepción al alcance congelado de la edición de referencia): el pensamiento de los siglos XIX a XXI, con su página propia (/pensamiento/contemporaneo/) y el mismo sistema que el resto de la historia del pensamiento.

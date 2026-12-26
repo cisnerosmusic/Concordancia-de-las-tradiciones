@@ -3,7 +3,7 @@
  "criterios": [
   "Se siguen los mismos criterios que en la capa del Códice de Panópolis: signos críticos de Charles (⌈ ⌉, †, *, [ ], ( )), sin sus notas a pie de página, con la página de cada versículo.",
   "Se usa la numeración de versículos que Charles imprime en la columna de Síncelo, que no siempre coincide con la del etíope: Síncelo ordena el texto a su manera (por ejemplo, pone el 7:4-5 dentro del 8:3, como indica Charles entre corchetes).",
-  "Desde el 8:4 Charles imprime dos copias de Síncelo (Gs1 y Gs2); la segunda irá en una capa aparte."
+  "Desde el 8:4 hasta el 9:4 Charles imprime dos copias de Síncelo (Gs1 y Gs2): la primera va en la clave «c» y la segunda en la clave «c2». Desde el 9:5 Charles imprime una sola columna, que continúa la segunda copia; va en «c». El fragmento adicional de la página 305, sin numeración, va en la clave «adicional»."
  ],
  "c": {
   "6": [
@@ -82,7 +82,243 @@
     "⌈ἔτι δὲ καὶ ὁ πρώταρχος αὐτῶν⌉ Σεμιαζᾶς ἐδίδαξεν †εἶναι ὀργὰς ⌈κατὰ τοῦ νοός,⌉ καὶ ῥίζας βοτανῶν ⌈τῆς γῆς⌉. ⌈ὁ δὲ ἑνδέκατος⌉ Φαρμαρὸς ἐδίδαξε ⌈φαρμακείας, ἐπαοιδάς, σοφίας, καὶ⌉ ἐπαοιδῶν λυτήρια· ὁ ἔνατος ⌈ἐδίδαξεν⌉ ἀστροσκοπίαν· ὁ δὲ τέταρτος ⌈ἐδίδαξεν⌉ ἀστρολογίαν· ὁ δὲ ὄγδοος ἐδίδαξεν ἀεροσκοπίαν· ⌈ὁ δὲ τρίτος ἐδίδαξε τὰ σημεῖα τῆς γῆς· ὁ δὲ ἕβδομος ἐδίδαξε τὰ σημεῖα τοῦ ἡλίου⌉· ὁ δὲ εἰκοστὸς ἐδίδαξε τὰ σημεῖα τῆς σελήνης. ⌈πάντες οὗτοι ἤρξαντο ἀνακαλύπτειν τὰ μυστήρια ταῖς γυναιξὶν αὐτῶν καὶ τοῖς τέκνοις αὐτῶν. μετὰ δὲ ταῦτα⌉ [VII. 4–5] ἤρξαντο οἱ γίγαντες κατεσθίειν ⌈τὰς σάρκας⌉ τῶν ἀνθρώπων.",
     "280",
     "(Nota del proyecto: sigue en la página 281. Tras «εἶναι ὀργὰς» no se ve la segunda cruz †, quizá por el corte del margen derecho de la página 280; se reproduce lo que se ve. En esa página también se completan por el sentido algunas últimas letras de línea.)"
+   ],
+   [
+    4,
+    "καὶ ἤρξαντο οἱ ἄνθρωποι ἐλαττοῦσθαι ⌈ἐπὶ τῆς γῆς. οἱ δὲ λοιποὶ⌉ ἐβόησαν εἰς τὸν οὐρανὸν ⌈περὶ τῆς κακώσεως αὐτῶν, λέγοντες εἰσενεχθῆναι τὸ μνημόσυνον αὐτῶν ἐνώπιον Κυρίου⌉.",
+    "281",
+    "(Nota del proyecto: desde aquí Charles imprime dos copias de Síncelo; esta es la primera (Gs1). La segunda (Gs2) se lee en la línea siguiente.)"
+   ]
+  ],
+  "9": [
+   [
+    1,
+    "Καὶ ⌈ἀκούσαντες οἱ τέσσαρες μεγάλοι ἀρχάγγελοι⌉, Μιχαὴλ καὶ Οὐριὴλ καὶ Ῥαφαὴλ καὶ Γαβριὴλ παρέκυψαν ⌈ἐπὶ τὴν γῆν⌉ ἐκ ⌈τῶν ἁγίων⌉ τοῦ οὐρανοῦ· καὶ θεασάμενοι αἷμα πολὺ ἐκκεχυμένον ἐπὶ τῆς γῆς ⌈καὶ πᾶσαν ⌈ἀσέβειαν καὶ⌉ ἀνομίαν ⌈γενομένην ἐπ’ αὐτῆς,⌉",
+    "281",
+    "(Nota del proyecto: los signos ⌈ se reproducen como se ven en la página; uno de ellos no tiene cierre visible.)"
+   ],
+   [
+    2,
+    "⌈εἰσελθόντες⌉ εἶπον πρὸς ἀλλήλους ⌈ὅτι",
+    "282",
+    ""
+   ],
+   [
+    3,
+    "Τὰ πνεύματα καὶ⌉ αἱ ψυχαὶ τῶν ἀνθρώπων ⌈στενάζουσιν⌉ ἐντυγχάνοντα καὶ λέγοντα ὅτι Εἰσαγάγετε τὴν κρίσιν ἡμῶν πρὸς τὸν ὕψιστον, ⌈καὶ τὴν ἀπώλειαν ἡμῶν ἐνώπιον τῆς δόξης τῆς μεγαλωσύνης, ἐνώπιον τοῦ κυρίου τῶν κυρίων πάντων τῇ μεγαλωσύνῃ⌉.",
+    "282",
+    ""
+   ],
+   [
+    4,
+    "Καὶ εἶπον τῷ κυρίῳ ⌈τῶν αἰώνων⌉ Σὺ εἶ ὁ θεὸς τῶν θεῶν καὶ κύριος τῶν κυρίων καὶ ὁ βασιλεὺς τῶν βασιλευόντων ⌈καὶ θεὸς τῶν αἰώνων⌉, καὶ ὁ θρόνος τῆς δόξης σου εἰς πάσας τὰς γενεὰς τῶν αἰώνων, καὶ τὸ ὄνομά σου ἅγιον καὶ εὐλογημένον εἰς πάντας τοὺς αἰῶνας.",
+    "282",
+    "(Nota del proyecto: aquí termina la primera copia. En una nota, Charles imprime cómo sigue: «καὶ τὰ ἑξῆς. τότε ὁ ὕψιστος ἐκέλευσε τοῖς ἁγίοις ἀρχαγγέλοις, καὶ ἔθηκαν τοὺς ἐξάρχους αὐτῶν καὶ ἔβαλον αὐτοὺς εἰς τὴν ἄβυσσον ἕως τῆς κρίσεως, καὶ τὰ ἑξῆς», que resume 10:4 y 10:12. Desde 9:5 Charles imprime una sola columna, que continúa la segunda copia (Síncelo I, 42 y siguientes; desde aquí, I, 43).)"
+   ],
+   [
+    5,
+    "Σὺ γὰρ εἶ ὁ ποιήσας τὰ πάντα καὶ πάντων τὴν ἐξουσίαν ἔχων, καὶ πάντα ἐνώπιόν σου φανερὰ καὶ ἀκάλυπτα· καὶ πάντα ὁρᾷς, καὶ οὐκ ἔστιν ὃ κρυβῆναί σε δύναται.",
+    "283",
+    ""
+   ],
+   [
+    6,
+    "ὁρᾷς ὅσα ἐποίησεν Ἀζαὴλ ⌈καὶ ὅσα εἰσήνεγκεν⌉, ὅσα ἐδίδαξεν, ἀδικίας ⌈καὶ ἁμαρτίας⌉ ἐπὶ τῆς γῆς καὶ ⌈πάντα δόλον ἐπὶ τῆς ξηρᾶς. ἐδίδαξε γὰρ⌉ *τὰ μυστήρια καὶ ἀπεκάλυψε τῷ αἰῶνι τὰ ἐν οὐρανῷ. *ἐπιτηδεύουσι δὲ ⌈τὰ ἐπιτηδεύματα αὐτοῦ,⌉ εἰδέναι ⌈τὰ μυστήρια,⌉ οἱ υἱοὶ τῶν ἀνθρώπων.",
+    "283",
+    ""
+   ],
+   [
+    7,
+    "*τῷ Σεμιαζᾷ τὴν ἐξουσίαν ἔδωκας †ἔχειν τῶν σὺν αὐτῷ ἅμα ὄντων.",
+    "283",
+    "(Nota del proyecto: Charles pone una sola cruz †, delante de «ἔχειν».)"
+   ],
+   [
+    8,
+    "καὶ ἐπορεύθησαν πρὸς τὰς θυγατέρας τῶν ἀνθρώπων τῆς γῆς καὶ συνεκοιμήθησαν μετ’ αὐτῶν καὶ ἐν ταῖς θηλείαις ἐμιάνθησαν, καὶ ἐδήλωσαν αὐταῖς πάσας τὰς ἁμαρτίας, ⌈καὶ ἐδίδαξαν αὐτὰς μίσητρα ποιεῖν⌉.",
+    "283",
+    ""
+   ],
+   [
+    9,
+    "καὶ ⌈νῦν ἰδοὺ αἱ θυγατέρες τῶν ἀνθπώπων⌉ ἔτεκον ⌈ἐξ αὐτῶν υἱοὺς⌉ γίγαντας· ⌈κίβδηλα ἐπὶ τῆς γῆς τῶν ἀνθρώπων ἐκκέχυται,⌉ καὶ ὅλη ἡ γῆ ἐπλήσθη ἀδικίας.",
+    "283",
+    "(Nota del proyecto: «ἀνθπώπων» es una errata de la edición de Charles por «ἀνθρώπων»; se reproduce como está impresa. Sigue en la página 284.)"
+   ],
+   [
+    10,
+    "καὶ νῦν ἰδοὺ ⌈τὰ πνεύματα⌉ τῶν ψυχῶν τῶν ἀποθανόντων ἀνθρώπων ἐντυγχάνουσι, καὶ μέχρι τῶν πυλῶν τοῦ οὐρανοῦ ἀνέβη ὁ στεναγμὸς αὐτῶν καὶ οὐ δύναται ἐξελθεῖν ἀπὸ προσώπου τῶν ἐπὶ τῆς γῆς γινομένων ἀδικημάτων.",
+    "284",
+    "(Nota del proyecto: en la página 284 el escaneo corta el margen derecho, donde está esta columna; algunas últimas letras de línea se completan por el sentido.)"
+   ],
+   [
+    11,
+    "καὶ σὺ αὐτὰ οἶδας πρὸ τοῦ αὐτὰ γενέσθαι καὶ ὁρᾷς αὐτοὺς καὶ ἐᾷς αὐτούς, καὶ οὐδὲν λέγεις, τί δεῖ ποιῆσαι αὐτοὺς περὶ τούτου.",
+    "284",
+    "(Nota del proyecto: en la página 284 el escaneo corta el margen derecho, donde está esta columna; algunas últimas letras de línea se completan por el sentido.)"
+   ]
+  ],
+  "10": [
+   [
+    1,
+    "Τότε ὁ Ὕψιστος εἶπε καὶ ὁ ἅγιος ὁ μέγας ἐλάλησε, καὶ ἔπεμψε τὸν Οὐριὴλ πρὸς τὸν υἱὸν Λάμεχ λέγων",
+    "284",
+    "(Nota del proyecto: en la página 284 el escaneo corta el margen derecho, donde está esta columna; algunas últimas letras de línea se completan por el sentido.)"
+   ],
+   [
+    2,
+    "⌈Πορεύου πρὸς τὸν Νῶε καὶ⌉ εἰπὸν αὐτῷ τῷ ἐμῷ ὀνόματι Κρύψον σεαυτόν, καὶ δήλωσον αὐτῷ τέλος ἐπερχόμενον, ὅτι ἡ γῆ ἀπόλλυται πᾶσα· καὶ ⌈εἰπὸν αὐτῷ ὅτι⌉ κατακλυσμὸς μέλλει γίνεσθαι πάσης τῆς γῆς, ἀπολέσαι πάντα ⌈ἀπὸ προσώπου τῆς γῆς.⌉",
+    "284",
+    "(Nota del proyecto: en la página 284 el escaneo corta el margen derecho, donde está esta columna; algunas últimas letras de línea se completan por el sentido.)"
+   ],
+   [
+    3,
+    "δίδαξον ⌈τὸν δίκαιον⌉ τί ⌈ποιήσει, τὸν υἱὸν Λάμεχ, καὶ τὴν ψυχὴν αὐτοῦ εἰς ζωὴν συντηρήσει, καὶ⌉ ἐκφεύξεται ⌈δι’ αἰῶνος⌉, καὶ ἐξ αὐτοῦ ⌈φυτευθήσεται⌉ φύτευμα ⌈καὶ⌉ σταθήσεται πάσας τὰς γενεὰς τοῦ αἰῶνος.",
+    "284",
+    "(Nota del proyecto: en la página 284 el escaneo corta el margen derecho, donde está esta columna; algunas últimas letras de línea se completan por el sentido.)"
+   ],
+   [
+    4,
+    "Καὶ τῷ Ῥαφαὴλ εἶπε ⌈Πορεύου, Ῥαφαήλ, καὶ⌉ δῆσον τὸν Ἀζαὴλ χερσὶ καὶ ποσὶ [συμπόδισον αὐτόν], καὶ ἔμβαλε αὐτὸν εἰς τὸ σκότος, καὶ ἄνοιξον τὴν ἔρημον τὴν οὖσαν ἐν τῇ [ἐρήμῳ] Δουδαήλ, καὶ ἐκεῖ ⌈πορευθεὶς⌉ βάλε αὐτόν·",
+    "285",
+    ""
+   ],
+   [
+    5,
+    "καὶ ὑπόθες αὐτῷ λίθους ὀξεῖς καὶ ⌈λίθους⌉ τραχεῖς καὶ ἐπικάλυψον αὐτῷ σκότος, καὶ οἰκησάτω ἐκεῖ εἰς τὸν αἰῶνα· καὶ τὴν ὄψιν αὐτοῦ πώμασον καὶ φῶς μὴ θεωρείτω·",
+    "285",
+    ""
+   ],
+   [
+    6,
+    "καὶ ἐν τῇ ἡμέρᾳ τῆς κρίσεως ἀπαχθήσεται εἰς τὸν ἐμπυρισμὸν ⌈τοῦ πυρός⌉.",
+    "285",
+    ""
+   ],
+   [
+    7,
+    "καὶ ἴασαι τὴν γῆν ἣν ἠφάνισαν οἱ ἐγρήγοροι, καὶ τὴν ἴασιν τῆς πληγῆς δήλωσον, ἵνα *ἰάσωνται τὴν πληγὴν καὶ μὴ ἀπόλωνται πάντες οἱ υἱοὶ τῶν ἀνθρώπων ἐν τῷ μυστηρίῳ ὃ εἶπον οἱ ἐγρήγοροι καὶ ἐδίδαξαν τοὺς υἱοὺς αὐτῶν,",
+    "285",
+    ""
+   ],
+   [
+    8,
+    "καὶ ἠρημώθη πᾶσα ἡ γῆ ἐν τοῖς ἔργοις τῆς διδασκαλίας Ἀζαήλ· καὶ ἐπ’ αὐτῇ γράψον πάσας τὰς ἁμαρτίας.",
+    "285",
+    ""
+   ],
+   [
+    9,
+    "Καὶ τῷ Γαβριὴλ εἶπε· Πορεύου, ⌈Γαβριήλ⌉, ἐπὶ τοὺς γίγαντας, ἐπὶ τοὺς κιβδήλους, ἐπὶ τοὺς υἱοὺς τῆς πορνείας, καὶ ἀπόλεσον τοὺς υἱοὺς τῶν ἐγρηγόρων ἀπὸ τῶν υἱῶν τῶν ἀνθρώπων· πέμψον αὐτοὺς *εἰς ἀλλήλους, ἐξ αὐτῶν εἰς αὐτούς, ἐν πολέμῳ καὶ ἐν ἀπωλείᾳ. καὶ μακρότης ἡμερῶν οὐκ ἔσται αὐτοῖς,",
+    "285",
+    "(Nota del proyecto: sigue en la página 286. En la página 286 el escaneo corta el margen derecho, donde está esta columna; algunas últimas letras de línea se completan por el sentido.)"
+   ],
+   [
+    10,
+    "καὶ πᾶσα ἐρώτησις οὐκ ἔστι τοῖς πατράσιν αὐτῶν, ὅτι ἐλπίζουσι ζῆσαι ζωὴν αἰώνιον, καὶ ὅτι ζήσεται ἕκαστος αὐτῶν ἔτη πεντακόσια.",
+    "286",
+    "(Nota del proyecto: en la página 286 el escaneo corta el margen derecho, donde está esta columna; algunas últimas letras de línea se completan por el sentido.)"
+   ],
+   [
+    11,
+    "Καὶ τῷ Μιχαὴλ εἶπε· Πορεύου, ⌈Μιχαήλ⌉, δῆσον Σεμιαζᾶν καὶ τοὺς ἄλλους σὺν αὐτῷ τοὺς συμμιγέντας ταῖς θυγατράσι τῶν ἀνθρώπων τοῦ μιανθῆναι ἐν αὐταῖς ἐν τῇ ἀκαθαρσίᾳ αὐτῶν.",
+    "286",
+    "(Nota del proyecto: en la página 286 el escaneo corta el margen derecho, donde está esta columna; algunas últimas letras de línea se completan por el sentido.)"
+   ],
+   [
+    12,
+    "καὶ ὅταν κατασφαγῶσιν οἱ υἱοὶ αὐτῶν καὶ ἴδωσι τὴν ἀπώλειαν τῶν ἀγαπητῶν αὐτῶν, δῆσον αὐτοὺς ἐπὶ ἑβδομήκοντα γενεὰς εἰς τὰς νάπας τῆς γῆς μέχρι ἡμέρας κρίσεως αὐτῶν, μέχρι ἡμέρας τελειώσεως [τελεσμοῦ], ἕως συντελεσθῇ κρίμα τοῦ αἰῶνος τῶν αἰώνων.",
+    "286",
+    "(Nota del proyecto: en la página 286 el escaneo corta el margen derecho, donde está esta columna; algunas últimas letras de línea se completan por el sentido.)"
+   ],
+   [
+    13,
+    "τότε ἀπενεχθήσονται εἰς τὸ χάος τοῦ πυρὸς καὶ εἰς τὴν βάσανον καὶ εἰς τὸ δεσμωτήριον τῆς συγκλείσεως τοῦ αἰῶνος.",
+    "286",
+    "(Nota del proyecto: en la página 286 el escaneo corta el margen derecho, donde está esta columna; algunas últimas letras de línea se completan por el sentido.)"
+   ],
+   [
+    14,
+    "καὶ ὃς ἂν κατακριθῇ καὶ ἀφανισθῇ, ἀπὸ τοῦ νῦν μετ’ αὐτῶν δεθήσεται μέχρι τελειώσεως γενεᾶς αὐτῶν.",
+    "286",
+    "(Nota del proyecto: sigue en la página 287, donde termina este pasaje de Síncelo. En la página 286 el escaneo corta el margen derecho, donde está esta columna; algunas últimas letras de línea se completan por el sentido.)"
+   ]
+  ],
+  "15": [
+   [
+    8,
+    "Καὶ νῦν οἱ γίγαντες οἱ γεννηθέντες ἀπὸ πνευμάτων καὶ σαρκὸς πνεύματα πονηρὰ ἐπὶ τῆς γῆς καλέσουσιν αὐτούς, ὅτι ἡ κατοίκησις αὐτῶν ἔσται ἐπὶ τῆς γῆς.",
+    "292",
+    "(Nota del proyecto: en la página 292 el escaneo corta el margen derecho, donde está esta columna; algunas últimas letras de línea se completan por el sentido.)"
+   ],
+   [
+    9,
+    "πνεύματα πονηρὰ ⌈ἔσονται, τὰ πνεύματα⌉ ἐξεληλυθότα ἀπὸ τοῦ σώματος ⌈τῆς σαρκὸς⌉ αὐτῶν, διότι ἀπὸ τῶν ἀνθρώπων ἐγένοντο, καὶ ἐκ τῶν ἁγίων ἐγρηγόρων ἡ ἀρχὴ *τῆς κτίσεως αὐτῶν καὶ ἀρχὴ θεμελίου· πνεύματα πονηρὰ ἐπὶ τῆς γῆς ἔσονται.",
+    "292",
+    "(Nota del proyecto: sigue en la página 293. El versículo 10 no está en Síncelo. En la página 292 el escaneo corta el margen derecho, donde está esta columna; algunas últimas letras de línea se completan por el sentido.)"
+   ],
+   [
+    11,
+    "τὰ πνεύματα τῶν γιγάντων νεμόμενα, ἀδικοῦντα, ἀφανίζοντα, ἐμπίπτοντα καὶ συμπαλαίοντα καὶ ῥιπτοῦντα ἐπὶ τῆς γῆς καὶ δρόμους ποιοῦντα, καὶ μηδὲν ἐσθίοντα, ⌈ἀλλ’ ἀσιτοῦντα *καὶ φάσματα ποιοῦντα⌉ καὶ διψῶντα καὶ προσκόπτοντα.",
+    "293",
+    ""
+   ],
+   [
+    12,
+    "καὶ ἐξαναστήσονται τὰ πνεύματα ἐπὶ τοὺς υἱοὺς τῶν ἀνθρώπων καὶ *τῶν γυναικῶν, ὅτι ἐξ αὐτῶν ἐξεληλύθασι,",
+    "293",
+    ""
+   ]
+  ],
+  "16": [
+   [
+    1,
+    "καὶ ἀπὸ ἡμέρας ⌈καιροῦ⌉ σφαγῆς καὶ ἀπωλείας καὶ θανάτου τῶν γιγάντων [Ναφηλείμ, οἱ ἰσχυροὶ τῆς γῆς, οἱ μεγάλοι ὀνομαστοί,] τὰ πνεύματα τὰ ἐκπορευόμενα ἀπὸ τῆς ψυχῆς αὐτῶν, ⌈ὡς ἐκ⌉ τῆς σαρκὸς ἔσονται ἀφανίζοντα χωρὶς κρίσεως· οὕτως ἀφανίσουσι μέχρις ἡμέρας τῆς τελειώσεως, ἕως τῆς κρίσεως τῆς μεγάλης, ἐν ᾗ ὁ αἰὼν *ὁ μέγας τελεσθήσεται· ἐφάπαξ ὁμοῦ τελεσθήσεται.",
+    "293",
+    "(Nota del proyecto: sigue en la página 294, donde termina este pasaje de Síncelo.)"
    ]
   ]
+ },
+ "c2": {
+  "8": [
+   [
+    4,
+    "⌈Τότε⌉ ἐβόησαν οἱ ἄνθρωποι εἰς τὸν οὐρανὸν ⌈λέγοντες Εἰσαγάγετε τὴν κρίσιν ἡμῶν πρὸς τὸν ὕψιστον, καὶ τὴν ἀπώλειαν ἡμῶν ἐνώπιον τῆς δόξης τῆς μεγάλης, ἐνώπιον τοῦ κυρίου τῶν κυρίων πάντων τῇ μεγαλωσύνῃ⌉.",
+    "281",
+    "(Nota del proyecto: segunda copia de Síncelo (Gs2), que Charles sitúa en Síncelo I, 42 y siguientes.)"
+   ]
+  ],
+  "9": [
+   [
+    1,
+    "Καὶ ⌈ἀκούσαντες οἱ τέσσαρες μεγάλοι ἀρχάγγελοι⌉, Μιχαὴλ καὶ Οὐριὴλ καὶ Ῥαφαὴλ καὶ Γαβριὴλ παρέκυψαν ⌈ἐπὶ τὴν γῆν⌉ ἐκ ⌈τῶν ἁγίων⌉ τοῦ οὐρανοῦ· καὶ θεασάμενοι αἷμα πολὺ ἐκκεχυμένον ἐπὶ τῆς γῆς καὶ πᾶσαν ἀνομίαν καὶ ⌈ἀσέβειαν γινομένην ἐπ’ αὐτῆς,⌉",
+    "281",
+    ""
+   ],
+   [
+    2,
+    "⌈εἰσελθόντες⌉ εἶπον πρὸς ἀλλήλους ⌈ὅτι",
+    "282",
+    "(Nota del proyecto: en la página 282 el escaneo corta el margen derecho, donde está esta columna; algunas últimas letras de línea se completan por el sentido.)"
+   ],
+   [
+    3,
+    "Τὰ πνεύματα καὶ⌉ αἱ ψυχαὶ τῶν ἀνθρώπων ἐντυγχάνουσι ⌈στενάζοντα καὶ⌉ λέγοντα Εἰσαγάγετε τὴν ⌈δέησιν⌉ ἡμῶν πρὸς τὸν ὕψιστον.",
+    "282",
+    "(Nota del proyecto: en la página 282 el escaneo corta el margen derecho, donde está esta columna; algunas últimas letras de línea se completan por el sentido.)"
+   ],
+   [
+    4,
+    "Καὶ ⌈προσελθόντες οἱ τέσσαρες ἀρχάγγελοι⌉ εἶπον τῷ κυρίῳ Σὺ εἶ θεὸς τῶν θεῶν καὶ κύριος τῶν κυρίων καὶ βασιλεὺς τῶν βασιλευόντων ⌈καὶ θεὸς τῶν ἀνθρώπων⌉, καὶ ὁ θρόνος τῆς δόξης σου εἰς πάσας τὰς γενεὰς τῶν αἰώνων, καὶ τὸ ὄνομά σου ἅγιον καὶ εὐλογημένον εἰς πάντας τοὺς αἰῶνας.",
+    "282",
+    "(Nota del proyecto: desde 9:5 la segunda copia continúa en la línea de Síncelo de arriba, que Charles imprime ya en una sola columna. En la página 282 el escaneo corta el margen derecho, donde está esta columna; algunas últimas letras de línea se completan por el sentido.)"
+   ]
+  ]
+ },
+ "adicional": {
+  "p": "305",
+  "ref": "Síncelo, Cronografía, ed. Dindorf (1829), vol. I, p. 47",
+  "t": "Καὶ αὖθις· παρὰ δὲ τοῦ ὄρους ἐν ᾧ ὤμοσαν καὶ ἀνεθεμάτισαν πρὸς τὸν πλησίον αὐτῶν, ὅτι εἰς τὸν αἰῶνα οὐ μὴ ἀποστῇ ἀπ’ αὐτοῦ ψῦχος καὶ χιὼν καὶ πάχνη καὶ δρόσος οὐ μὴ καταβῇ εἰς αὐτό, εἰ μὴ εἰς κατάραν καταβήσεται ἐπ’ αὐτό, μέχρις ἡμέρας κρίσεως τῆς μεγάλης. ἐν τῷ καιρῷ ἐκείνῳ κατακαυθήσεται καὶ ταπεινωθήσεται καὶ ἔσται κατακαιόμενον καὶ τηκόμενον ὡς κηρὸς ἀπὸ πυρός, οὕτως κατακαήσεται περὶ πάντων τῶν ἔργων αὐτοῦ. καὶ νῦν ἐγὼ λέγω ὑμῖν υἱοῖς ἀνθρώπων, ὀργὴ μεγάλη καθ’ ὑμῶν, κατὰ τῶν υἱῶν ὑμῶν, καὶ οὐ παύσεται ἡ ὀργὴ αὕτη ἀφ’ ὑμῶν, μέχρι καιροῦ σφαγῆς τῶν υἱῶν ὑμῶν. καὶ ἀπολοῦνται οἱ ἀγαπητοὶ ὑμῶν καὶ ἀποθανοῦνται οἱ ἔντιμοι ὑμῶν ἀπὸ πάσης τῆς γῆς, ὅτι πᾶσαι αἱ ἡμέραι τῆς ζωῆς αὐτῶν ἀπὸ τοῦ νῦν οὐ μὴ ἔσονται πλείω τῶν ἑκατὸν εἴκοσιν ἐτῶν. καὶ μὴ δόξητε ἔτι ζῆσαι ἐπὶ πλείονα ἔτη· οὐ γὰρ ἐστὶν ἐπ’ αὐτοῖς πᾶσα ὁδὸς ἐκφεύξεως ἀπὸ τοῦ νῦν διὰ τὴν ὀργὴν ἣν ὠργίσθη ὑμῖν ὁ βασιλεὺς πάντων τῶν αἰώνων· μὴ νομίσητε ὅτι ἐκφεύξεσθε ταῦτα. Καὶ ταῦτα μὲν ἐκ τοῦ πρώτου βιβλίου Ἐνὼχ περὶ τῶν ἐγρηγόρων.",
+  "n": "(Nota del proyecto: Charles lo imprime aparte, sin número de capítulo ni de versículo, como «fragmento adicional conservado en la Cronografía de Síncelo»; no tiene equivalente en el etíope. Habla del monte en que los Vigilantes se juramentaron (compárese 6:6), por eso se muestra al final del capítulo 6. En esta página el escaneo corta el margen izquierdo; algunas primeras letras de línea se completan por el sentido.)"
  }
 }

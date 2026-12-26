@@ -5,11 +5,11 @@
 **Documento de planificación estratégica y metodológica. Aprobado en diciembre de 2026 (versión 0.9.38).**
 **Punto de partida: versión 0.9.37.**
 
-## Estado de las fases (versión 5.1.1, 26 de diciembre de 2026)
+## Estado de las fases (versión 5.1.2, 26 de diciembre de 2026)
 
 | Fase | Versiones | Estado |
 |---|---|---|
-| I. Consolidación de los fundamentos | 1.0.0 a 1.0.26 | Abierta en paralelo a las siguientes. Pendientes: usos fechados de 34 lenguas, el seguimiento de las fronteras de 2026, la prueba del criterio «en espera» del portero, la capa de Síncelo del Enoc griego y la revisión por especialistas. |
+| I. Consolidación de los fundamentos | 1.0.0 a 1.0.26 | Abierta en paralelo a las siguientes. Pendientes: usos fechados de 34 lenguas, el seguimiento de las fronteras de 2026, la prueba del criterio «en espera» del portero y la revisión por especialistas (la capa de Síncelo del Enoc griego se completó en la 5.1.2). |
 | II. Las artes | 2.0.0 a 2.0.18 | Cerrada con un primer lote en música (103 hitos), arte (71) y arquitectura (57); abierta a ampliaciones. En la 4.0.48 se suma un cuarto capítulo, la «Historia de la literatura» (92 hitos, nueve campos, un ensayo y un laboratorio literario, de la 4.0.48 a la 4.0.51). |
 | III. Ciencia, tecnología y computación | 3.0.0 a 3.0.23 | Cerrada con un primer lote: ciencias (58 hitos), tecnología (49), computación (37), lenguajes de programación (38) e inteligencia artificial (126); abierta. En la 4.0.20 se suma un sexto capítulo, «El clima y la Tierra» (40 hitos y 8 fichas); en la 4.0.25, un séptimo, la «Historia de la química y de los elementos» (38 hitos y 3 fichas); en la 4.0.26, un octavo, «Las estrellas y el origen de los átomos» (33 hitos y 3 fichas); abierta a ampliaciones. Los pendientes de cada capítulo están en la hoja de ruta de la portada. |
 | IV. La vida, el cuerpo y la medicina | 4.0.0 a 4.0.52 | Cerrada con un primer lote (revisión de cierre en la 4.0.52): historia de la medicina (82 hitos), el cuerpo humano (8 sistemas y 8 etapas de la vida), «Entender la salud» (18 fichas) y el tema transversal «Los caminos de las poblaciones» (29 hitos); en la serie entraron también la navegación nueva (4.0.34) y el mapa general «El mundo en el tiempo» (4.0.37 a 4.0.47). Abierta a ampliaciones y pendiente de revisión por profesionales. |
@@ -346,7 +346,7 @@ Auditoría general antes de empezar la Fase V. Se corrigió:
 
 **Lo que queda abierto, por áreas.** Nada de esto bloquea la Fase V; se atiende en paralelo.
 
-- **Fase I.** Usos fechados de 34 lenguas; seguir las fronteras de 2026 (Riemann, Navier-Stokes); poner a prueba el criterio «en espera» del portero cuando llegue una propuesta externa (hasta hoy solo hay propuestas del autor); la capa de Síncelo del Enoc griego (faltan del 8:4 al 10:14, del 15:8 al 16:1 y la página 305 de Charles); la revisión por especialistas, que depende de que lleguen.
+- **Fase I.** Usos fechados de 34 lenguas; seguir las fronteras de 2026 (Riemann, Navier-Stokes); poner a prueba el criterio «en espera» del portero cuando llegue una propuesta externa (hasta hoy solo hay propuestas del autor); la revisión por especialistas, que depende de que lleguen.
 - **Las artes.** Más músicas y artes de Mesopotamia, Egipto y Grecia después de la Antigüedad, del Sudeste asiático y de Oceanía; en literatura, África, Oceanía y el Sudeste asiático (Europa tiene 27 de los 92 hitos), el teatro de cada tradición, las lenguas indígenas de América después de la conquista.
 - **Las ciencias.** Los pendientes de cada capítulo (sección de la Fase III).
 - **La vida.** Medicina del África subsahariana antes del siglo XIX y del sudeste de Asia; segundas fuentes para los hitos con una sola; poblaciones de Asia oriental, del sudeste asiático, de América del Sur y del Caribe antes de la conquista; la revisión de toda la fase por profesionales cualificados.

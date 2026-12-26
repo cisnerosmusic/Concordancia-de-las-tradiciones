@@ -2,7 +2,7 @@
 
 *Un estudio histórico de las semejanzas, diferencias y conexiones entre las tradiciones humanas*
 
-**Versión 5.1.1 · edición de referencia · 26 de diciembre de 2026**
+**Versión 5.1.2 · edición de referencia · 26 de diciembre de 2026**
 
 Consulta en línea: **https://concordancia.ernestocisneros.art**
 
@@ -22,7 +22,7 @@ A partir de la versión 1.0 el atlas se amplía por fases (plan en [docs/hoja-de
 
 ## Qué hay en el sitio
 
-Cifras contadas en los archivos de datos de la versión 5.1.1 (26 de diciembre de 2026).
+Cifras contadas en los archivos de datos de la versión 5.1.2 (26 de diciembre de 2026).
 
 **El núcleo del atlas (versiones 0.1 a 0.9)**
 
@@ -98,7 +98,7 @@ El detalle de cada versión está en [CHANGELOG.md](CHANGELOG.md); la hoja de ru
 - **Las fronteras de 2026:** seguir el estado de las demostraciones de Riemann y de Navier-Stokes y verificar cualquier afirmación nueva antes de recogerla.
 - **Revisión continua:** atender lo que señale el informe automático, [docs/revision-continua.md](docs/revision-continua.md) (hitos sin vínculo, zonas y épocas vacías). La revisión de cierre de la Fase IV (4.0.52) dejó el informe sin enlaces rotos ni contradicciones; la lista completa de lo abierto está en la hoja de ruta.
 - **El portero:** las rondas diarias funcionan desde el 19 de diciembre de 2026; hasta el 22 no llegó ninguna propuesta, así que el criterio de «en espera» aún no se ha puesto a prueba ([docs/portero.md](docs/portero.md)).
-- **El texto griego de 1 Enoc** (Códice de Panópolis), transcrito desde Charles (1912): el texto de Guiza está completo (capítulos 1 a 32); la capa de Síncelo tiene del 6:1 al 8:3. Faltan del 8:4 al 10:14 (en dos copias), del 15:8 al 16:1 y el fragmento de la página 305 ([docs/enoc-griego.md](docs/enoc-griego.md)). Abierto a colaboradores.
+- **El texto griego de 1 Enoc** (Códice de Panópolis), transcrito desde Charles (1912): el texto de Guiza está completo (capítulos 1 a 32); la capa de Síncelo está completa (del 6:1 al 10:14, del 15:8 al 16:1 y el fragmento adicional; 5.1.2). Plan y criterios en [docs/enoc-griego.md](docs/enoc-griego.md); abierto a colaboradores para el cotejo.
 - **La revisión por especialistas:** convocatoria abierta en [docs/revision-especializada.md](docs/revision-especializada.md), con plantilla de *issue* propia; depende de que lleguen.
 
 **Fase II (versión 2.0).** Ningún vacío señalado queda sin su primer lote. Música, arte, arquitectura y literatura siguen abiertos a ampliaciones por épocas y regiones; en literatura faltan sobre todo África, Oceanía y el Sudeste asiático.
@@ -118,6 +118,7 @@ El detalle de cada versión está en [CHANGELOG.md](CHANGELOG.md); la hoja de ru
 
 ### Versiones, de la más reciente a la más antigua
 
+- 5.1.2: 1 Enoc en griego: la capa de Síncelo completa.
 - 5.1.1: El pensamiento de los siglos XIX a XXI: capítulo nuevo con 24 corrientes.
 - 5.1.0: Edición de referencia: alcance congelado; desde ahora, solo correcciones.
 - 5.0.18: Mapa (2 a 4): destinos, épocas y atribución.
@@ -422,4 +423,4 @@ El material de terceros conserva su licencia; no todo admite uso comercial. El d
 
 Las ilustraciones de cabecera (`img/secciones/`) las creó el autor con ChatGPT y son de dominio público.
 
-Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 5.1.1 (edición de referencia), 2026. https://concordancia.ernestocisneros.art
+Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 5.1.2 (edición de referencia), 2026. https://concordancia.ernestocisneros.art
