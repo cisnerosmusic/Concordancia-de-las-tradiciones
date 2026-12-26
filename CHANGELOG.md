@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## v5.0.7 · 2026-12-26 · Los experimentos al final de cada estación
+
+- En cada estación de la Fase V, los juegos y experimentos van ahora al final, después de las fichas (en la estación 3, después de la lista de leyes de Estados Unidos). Antes, en las estaciones 3 a 7, iban al principio.
+
 ## v5.0.6 · 2026-12-25 · El certificado del Cambolo y las lecturas de la Fase V
 
 - El Cambolo Digital suma el Certificado Oficial de Oficialidad del autor, en PDF: se puede descargar al probar tres experimentos (documento satírico; la institución y los firmantes son ficticios).
