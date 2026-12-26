@@ -1,6 +1,6 @@
 # El mundo moderno: plan del capítulo (serie 0.9)
 
-Versión 5.1.6 · 26 de diciembre de 2026
+Versión 5.1.7 · 26 de diciembre de 2026
 
 ## Por qué un capítulo propio
 
@@ -203,6 +203,7 @@ Desde la Revolución industrial los acontecimientos se multiplican (revoluciones
 | 183 | 5.1.4 | Catorce paradojas famosas |
 | 184 | 5.1.5 | La tesis de Eulalia Mojarra |
 | 185 | 5.1.6 | La pandemia de covid-19 y el ARN mensajero |
+| 186 | 5.1.7 | Un reconocimiento a la ciencia frente a la pandemia |
 | más adelante | hecho | Los dos temas transversales del cierre, matemáticas y dinero (0.9.30 a 0.9.35) |
 
 ## Etapas de la línea del tiempo (0.9.1)

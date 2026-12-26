@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## v5.1.7 · 2026-12-26 · Un reconocimiento a la ciencia frente a la pandemia
+
+- La pandemia de covid-19 y el ARN mensajero: nuevo apartado «Un reconocimiento», en La vida y en la página de consulta, a los científicos de todo el mundo que respondieron a la pandemia con conocimiento compartido, y al personal sanitario que atendió a los enfermos.
+
 ## v5.1.6 · 2026-12-26 · La pandemia de covid-19 y el ARN mensajero
 
 - La vida: nuevo subcapítulo «La pandemia de covid-19 y el ARN mensajero», con el mismo sistema que Los caminos de las poblaciones: 30 hitos en seis líneas (la historia del ARN mensajero desde 1961, los coronavirus anteriores, la pandemia, la ciencia frente al virus, las vacunas, la sociedad y los debates), 7 vínculos y debates, 6 campos, 10 protagonistas y 38 fuentes.
