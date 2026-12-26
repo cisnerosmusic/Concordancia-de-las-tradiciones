@@ -1,5 +1,12 @@
 # Registro de cambios
 
+## v5.1.3 · 2026-12-26 · Mapa: Colón, la conquista y la América antigua
+
+- Mapa «El mundo en el tiempo», por pedido del autor: capa nueva «Viajes de Colón y conquista de América». Los cuatro viajes de Colón (1492–1504), ida, recorridos y regreso, con la fecha de cada etapa; las primeras expediciones españolas (Ojeda, Pinzón, Bastidas, Ponce de León en Puerto Rico y en la Florida, Velázquez en Cuba, Balboa, Solís, Hernández de Córdoba, Grijalva, Cortés, Alvarado, Pizarro, Almagro, Valdivia, Orellana, Narváez y Cabeza de Vaca, De Soto, Coronado) y portuguesas (Cabral, Martim Afonso de Sousa). Las rutas crecen entre sus fechas; las de recorrido discutido se dibujan discontinuas.
+- Crecimiento por etapas en «Pueblos y reinos del atlas»: olmecas (San Lorenzo, La Venta y el área de intercambio olmeca), zapotecas (Monte Albán I, II y III y los señoríos del Posclásico), mayas (preclásico medio y tardío, clásico temprano, tardío y terminal, posclásico) e incas (el curacazgo del Cuzco, Pachacútec, las campañas de Túpac Yupanqui, Túpac Yupanqui y Huayna Cápac, con la cronología de Rowe y la nota de que hoy se discute). Cada ficha recuerda que olmecas y mayas no formaron imperios.
+- Los pueblos del Caribe antes de 1492, también por etapas: los primeros pobladores de las Antillas Mayores y de las Menores, los saladoides, los ostionoides y, al contacto, taínos clásicos, occidentales y orientales, lucayos, kalinagos, guanahatabeyes, macorís y ciguayos. Dos historias narradas nuevas: «Las Antillas antes de Colón» y «Colón y la conquista de América».
+- Corrección: las rutas de campañas militares no se dibujaban en el mapa (estaban en una capa de puntos); ahora tienen su capa, «Campañas militares».
+
 ## v5.1.2 · 2026-12-26 · 1 Enoc en griego: la capa de Síncelo completa
 
 - 1 Enoc en griego, capa de Síncelo: se transcriben desde Charles (1912) los pasajes que faltaban. Del 8:4 al 9:4, las dos copias que imprime Charles (la segunda se lee en su propia línea, marcada «2.ª copia»); del 9:5 al 10:14, la columna única que continúa la segunda copia; del 15:8 al 16:1 (el 15:10 no está en Síncelo); y el fragmento adicional de la página 305, sin numeración, que se muestra al final del capítulo 6. Páginas 281 a 287, 292 a 294 y 305.

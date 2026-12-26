@@ -31,7 +31,7 @@ GLOBALES = {'poblaciones'}  # capítulos de escala continental: se ven también 
 ETIPO = {  # tipo de los hitos del mapa del atlas -> capa
     'religion': 'religion', 'guerra': 'guerras', 'texto': 'textos', 'pueblo': 'pueblos', 'politica': 'poder',
     'ciudad': 'ciudades', 'yac': 'ciudades', 'tecnica': 'tecnica', 'industria': 'tecnica', 'catastrofe': 'catastrofes'}
-RTIPO = {'mig': 'migraciones', 'viaje': 'migraciones', 'dep': 'migraciones', 'camp': 'guerras', 'dif': 'difusion'}
+RTIPO = {'mig': 'migraciones', 'viaje': 'migraciones', 'dep': 'migraciones', 'camp': 'campanas', 'dif': 'difusion'}
 
 # Capas: id, nombre, color, símbolo, categoría, nota, por defecto, difusa (bordes imprecisos: se dibuja con degradado), archivo externo
 CAPAS = [
@@ -56,6 +56,7 @@ CAPAS = [
     ['ch_culturas', 'Culturas por provincia · Chronas', '#8fc79a', 'area', 'Geografía humana', 'Chronas: la cultura de cada provincia en cada corte; bordes difusos porque las culturas se mezclan.', 0, 1, 'chronas'],
     ['ch_religiones', 'Religiones por provincia · Chronas', '#b79be8', 'area', 'Geografía humana', 'Chronas: la religión principal de cada provincia en cada corte; bordes difusos. Es una simplificación: en casi todas partes convivían varias.', 0, 1, 'chronas'],
     ['migraciones', 'Migraciones y viajes', '#e4ae68', 'route', 'Geografía humana', 'Rutas del atlas: crecen a medida que avanza el tiempo.', 0, 0, None],
+    ['exploraciones', 'Viajes de Colón y conquista de América', '#ff9d5c', 'route', 'Geografía humana', 'Los cuatro viajes de Colón (1492–1504) y las primeras expediciones españolas y portuguesas por América, hasta 1543: cada ruta crece entre sus fechas; las etapas llevan su fecha en la ficha. Discontinua: recorrido aproximado o discutido.', 0, 0, None],
     ['recorridos', 'Grandes recorridos', '#f2c47c', 'route', 'Geografía humana', 'Los relatos del mapa del atlas (Homo sapiens, el Pacífico, América, el bantú, el budismo, el islam…), paso a paso.', 0, 0, None],
     ['refugiados', 'Refugiados y asilo · ACNUR', '#ff8f6b', 'route', 'Geografía humana', 'Corredores mayores de refugiados y solicitantes de asilo, de 1990 a 2024, animados del país de origen (anillo) al de destino (punto lleno). El grosor y el número de puntos en movimiento crecen con las personas; los mayores llevan su cifra. Entre dos años con dato, el mapa interpola.', 0, 0, 'acnur'],
     ['migrantes', 'Población nacida en otro país', '#e89f6a', 'area', 'Geografía humana', 'Porcentaje de la población de cada país nacida en el extranjero (estimaciones de la ONU, vía Banco Mundial), cada cinco años de 1990 a 2024; entre dos años el color cambia de forma gradual. Antes de 1990 no hay datos.', 0, 0, 'bm'],
@@ -76,6 +77,7 @@ CAPAS = [
     ['apertura', 'Comercio en % del PIB', '#d6a95f', 'area', 'Comercio', 'Exportaciones más importaciones sobre el PIB de cada país (Banco Mundial), de 1960 a hoy.', 0, 0, 'bm'],
     ['poder', 'Poder y política · hitos', '#c78970', 'point', 'Guerras, poder y mundo moderno', 'Del mapa del atlas.', 0, 0, None],
     ['guerras', 'Guerras y campañas', '#b997ae', 'point', 'Guerras, poder y mundo moderno', 'Batallas y campañas del atlas.', 0, 0, None],
+    ['campanas', 'Campañas militares', '#c98fb0', 'route', 'Guerras, poder y mundo moderno', 'Rutas de las campañas del atlas: crecen a medida que avanza el tiempo.', 0, 0, None],
     ['moderno', 'El mundo moderno', '#83adc5', 'point', 'Guerras, poder y mundo moderno', 'Hechos del capítulo «El mundo moderno», de la Revolución industrial a hoy.', 0, 0, None],
     ['independencias', 'Independencias y fechas nacionales', '#e8c547', 'point', 'Guerras, poder y mundo moderno', 'Del World Factbook, en la capital.', 0, 0, None],
     ['estados', 'Estados desaparecidos', '#b4a098', 'point', 'Guerras, poder y mundo moderno', 'Capital de referencia de cada estado.', 0, 0, None],
@@ -126,10 +128,12 @@ def construir(VERSION, FECHA):
         etit[i] = t
         edes[i] = d
     # Rutas
+    EXPL = set(M.get('EX', []))
     for r in M['R']:
         i, a, b, t, ti, c, pts, d = r[:8]
         lk = [[n, '/atlas/' + u if u.startswith('#') else u] for n, u in (r[8] if len(r) > 8 else [])]
-        items.append({'i': 'r-' + i, 'l': RTIPO.get(ti, 'migraciones'), 't': t, 'a': a, 'b': b, 'r': [[p[0], p[1]] for p in pts], 'c': c, 'd': d, 's': lk, 'u': '/atlas/#mundo?a=%d&s=%s' % (a, i), 'n': 1})
+        if i in EXPL and any(len(p) > 2 and p[2] for p in pts): d = (d + ' ' if d else '') + 'Etapas: ' + ' → '.join(p[2] for p in pts if len(p) > 2 and p[2]) + '.'
+        items.append({'i': 'r-' + i, 'l': 'exploraciones' if i in EXPL else RTIPO.get(ti, 'migraciones'), 't': t, 'a': a, 'b': b, 'r': [[p[0], p[1]] for p in pts], 'c': c, 'd': d, 's': lk, 'u': '/atlas/#mundo?a=%d&s=%s' % (a, i), 'n': 1})
         rpos[i] = (pts[-1][0], pts[-1][1])
         edat.setdefault(i, a)
         etit.setdefault(i, t)
