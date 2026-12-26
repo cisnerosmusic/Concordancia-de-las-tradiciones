@@ -50,6 +50,16 @@ PAISES = {
     'MINDANAO': 'Mindanao', 'ALEUTIAN': 'Aleutianas', 'KURIL': 'Kuriles', 'RYUKYU': 'Ryukyu', 'TROAD': 'Tróade', 'SPORADES': 'Espóradas', 'DODECANESE': 'Dodecaneso', 'CYCLADES': 'Cícladas', 'SANTORINI': 'Santorini', 'THERA': 'Tera',
     'PELOPONNESE': 'Peloponeso', 'BOSPORUS': 'Bósforo', 'DARDANELLES': 'Dardanelos', 'TRINIDAD; GRENADA': 'Trinidad y Granada',
 }
+ESPECIALES = {  # nombres compuestos con forma propia en castellano
+    'MEXICO CITY': 'Ciudad de México', 'NORTH ISLAND': 'isla Norte', 'SOUTH ISLAND': 'isla Sur', 'N ISLAND': 'isla Norte', 'S ISLAND': 'isla Sur',
+    'CAPE PROVINCE': 'provincia del Cabo', 'ENGLISH CHANNEL': 'canal de la Mancha', 'NILE DELTA': 'delta del Nilo', 'INDUS DELTA': 'delta del Indo',
+    'DELTA OF THE INDUS': 'delta del Indo', 'CHANNEL ISLANDS': 'islas del Canal', 'RANN OF KUTCH': 'Rann de Kutch', 'COAST': 'costa', 'COASTS': 'costas',
+    'ISLAND': 'isla', 'ISLANDS': 'islas', 'OFF COAST': 'frente a la costa', 'NEW SOUTH WALES': 'Nueva Gales del Sur', 'PERSIAN GULF COAST': 'costa del golfo Pérsico',
+    'PORT-OF-SPAIN': 'Puerto España', 'CAROLINE ISLANDS': 'islas Carolinas', 'CAROLINE IS': 'islas Carolinas', 'S HIGHLANDS': 'Tierras Altas del Sur', 'SOUTHERN HIGHLANDS': 'Tierras Altas del Sur', 'E HIGHLANDS': 'Tierras Altas Orientales',
+    'EASTERN HIGHLANDS': 'Tierras Altas Orientales', 'W HIGHLANDS': 'Tierras Altas Occidentales', 'WESTERN HIGHLANDS': 'Tierras Altas Occidentales',
+    'N-CENTRAL': 'centro norte', 'CENTRAL-SOUTH': 'centro sur', 'LOWER EGYPT': 'Bajo Egipto', 'LOWER AUSTRIA': 'Baja Austria', 'UPPER SINDH': 'Alto Sind',
+    'FAR EASTERN RUSSIA': 'Extremo Oriente ruso', 'GUATEMALA CITY': 'Ciudad de Guatemala', 'PANAMA CITY': 'Ciudad de Panamá', 'QUEZON CITY': 'Quezon City',
+}
 ESTADOS = {  # Estados Unidos y Canadá: nombre y, entre paréntesis, el país
     'ALABAMA': 'Alabama', 'ALASKA': 'Alaska', 'AK': 'Alaska', 'ARKANSAS': 'Arkansas', 'CALIFORNIA': 'California', 'CA': 'California',
     'COLORADO': 'Colorado', 'CONNECTICUT': 'Connecticut', 'HAWAII': 'Hawái', 'HI': 'Hawái', 'IDAHO': 'Idaho', 'ILLINOIS': 'Illinois',
@@ -82,13 +92,14 @@ DETRAS = [('ISLANDS', 'islas %s'), ('IS', 'islas %s'), ('ISLAND', 'isla %s'), ('
           ('VALLEY', 'valle de %s'), ('REGION', 'región de %s'), ('PROVINCE', 'provincia de %s'), ('BORDER', 'frontera de %s'),
           ('MOUNTAINS', 'montes %s'), ('ARCHIPELAGO', 'archipiélago de %s'), ('HARBOR', 'puerto de %s'), ('HARBOUR', 'puerto de %s'),
           ('PACIFIC', '%s (Pacífico)'), ('OCEAN', 'océano %s'), ('STRAITS', 'estrecho de %s'), ('PROVINCES', 'provincias de %s'),
-          ('VOLCANO', 'volcán %s'), ('COUNTY', 'condado de %s'), ('PREFECTURE', 'prefectura de %s')]
+          ('VOLCANO', 'volcán %s'), ('COUNTY', 'condado de %s'), ('PREFECTURE', 'prefectura de %s'), ('DISTRICT', 'distrito de %s'),
+          ('DELTA', 'delta del %s'), ('CHANNEL', 'canal de %s'), ('HIGHLANDS', 'tierras altas de %s'), ('POINT', 'punta %s'), ('AREA', 'zona de %s'), ('CITY', 'ciudad de %s')]
 ARTICULO = {'isla': 'la', 'islas': 'las', 'mar': 'el', 'costa': 'la', 'costas': 'las', 'golfo': 'el', 'bahía': 'la', 'península': 'la',
             'río': 'el', 'lago': 'el', 'estrecho': 'el', 'océano': 'el', 'región': 'la', 'provincia': 'la', 'provincias': 'las',
             'fosa': 'la', 'dorsal': 'la', 'valle': 'el', 'frontera': 'la', 'montes': 'los', 'archipiélago': 'el', 'volcán': 'el',
-            'condado': 'el', 'prefectura': 'la', 'puerto': 'el'}
-DELANTE = [('COASTS OF ', 'costas de %s'), ('COAST OF ', 'costa de %s'), ('GULF OF ', 'golfo de %s'), ('BAY OF ', 'bahía de %s'), ('STRAIT OF ', 'estrecho de %s'), ('SEA OF ', 'mar de %s'),
-           ('ISLAND OF ', 'isla de %s'), ('LAKE ', 'lago %s'), ('MOUNT ', 'monte %s'), ('OFF ', 'frente a %s'), ('NEAR ', 'cerca de %s')]
+            'condado': 'el', 'prefectura': 'la', 'puerto': 'el', 'distrito': 'el', 'delta': 'el', 'canal': 'el', 'tierras': 'las', 'punta': 'la', 'zona': 'la', 'ciudad': 'la', 'cabo': 'el', 'centro': 'el', 'norte': 'el', 'sur': 'el', 'este': 'el', 'oeste': 'el', 'noreste': 'el', 'noroeste': 'el', 'sureste': 'el', 'suroeste': 'el'}
+DELANTE = [('THE ', '%s'), ('COASTS OF ', 'costas de %s'), ('DELTA OF THE ', 'delta del %s'), ('PENINSULA OF ', 'península de %s'), ('ISLANDS OF ', 'islas de %s'), ('CAPE ', 'cabo %s'), ('COAST OF ', 'costa de %s'), ('GULF OF ', 'golfo de %s'), ('BAY OF ', 'bahía de %s'), ('STRAIT OF ', 'estrecho de %s'), ('SEA OF ', 'mar de %s'),
+           ('ISLAND OF ', 'isla de %s'), ('LAKE ', 'lago %s'), ('MOUNT ', 'monte %s'), ('OFF ', 'frente a %s'), ('NEAR ', 'cerca de %s'), ('COAST ', 'costa de %s')]
 MENORES = {'of', 'de', 'del', 'la', 'el', 'and', 'y', 'da', 'do', 'di', 'du', 'des', 'le', 'van', 'von', 'al', 'en'}
 
 
@@ -107,7 +118,7 @@ def _cap(s):
 def _nucleo(s):
     s = s.strip().strip('.')
     u = s.upper()
-    for d in (PAISES, ESTADOS, MARES):
+    for d in (ESPECIALES, PAISES, ESTADOS, MARES):
         if u in d: return d[u]
     return None
 
@@ -140,11 +151,20 @@ def frase(s):
     u = s.upper().replace(' AND ', ' Y ')
     n = _nucleo(u)
     if n: return n
-    m = re.match(r'^(N|S|E|W|NE|NW|SE|SW|C)\.?\s+(.+)$', u) or re.match(r'^(%s)\s+(.+)$' % '|'.join(k for k in RUMBO if len(k) > 2), u)
+    if u.rstrip('.') in RUMBO and len(u.rstrip('.')) > 2: return RUMBO[u.rstrip('.')]
+    m = re.match(r'^(N|S|E|W|NE|NW|SE|SW|SSE|SSW|NNE|NNW)\.?\s+OF\.?$', u)
+    if m: return RUMBO.get(m.group(1), RUMBO.get(m.group(1)[-2:], ''))
+    # «OFF E COAST OF HONSHU» → «frente a la costa este de Honshu»
+    m = re.match(r'^(OFF |NEAR )?(N|S|E|W|NE|NW|SE|SW|NORTH|SOUTH|EAST|WEST|NORTHERN|SOUTHERN|EASTERN|WESTERN)\.?\s+(COASTS?)\s+(?:OF\s+)?(.+)$', u)
+    if m:
+        pre = {'OFF ': 'frente a la ', 'NEAR ': 'cerca de la '}.get(m.group(1) or '', '')
+        return '%s%s %s de %s' % (pre, 'costas' if m.group(3) == 'COASTS' else 'costa', RUMBO[m.group(2)], frase(m.group(4)))
+    m = re.match(r'^(N|S|E|W|NE|NW|SE|SW|C)\.?\s+(?:OF\s+)?(.+)$', u) or re.match(r'^(%s)\s+(?:OF\s+)?(.+)$' % '|'.join(k for k in RUMBO if len(k) > 2), u)
     if m and m.group(1) in RUMBO:
         return '%s %s' % (RUMBO[m.group(1)], de(frase(m.group(2))))
     for pre, fmt in DELANTE:
         if u.startswith(pre): return fmt % frase(u[len(pre):])
+    u = u.rstrip('.')
     for suf, fmt in DETRAS:
         if u.endswith(' ' + suf):
             base = u[:-len(suf) - 1]
@@ -153,7 +173,7 @@ def frase(s):
                 for k, v in PAISES.items():
                     if base.startswith(k[:-1]) and len(k) > 3: return fmt % v
             if ' Y ' in base: return fmt % ' y '.join(frase(x) for x in base.split(' Y '))
-            return fmt % (_nucleo(base) or _cap(base))
+            return fmt % (_nucleo(base) or frase(base))
     if '-' in u and not _nucleo(u):
         partes = [p for p in u.split('-') if p]
         if len(partes) > 1 and all(_nucleo(p) for p in partes): return ' y '.join(_nucleo(p) for p in partes)
@@ -163,14 +183,27 @@ def frase(s):
 def lugar(s):
     """Nombre completo de un terremoto o tsunami de la NOAA → castellano."""
     if not s: return 'lugar sin nombre en la NOAA'
-    s = re.sub(r'\s+', ' ', s).strip()
+    s = re.sub(r'\s+', ' ', s).strip().replace('MICRONESIA, FED. STATES OF', 'MICRONESIA, FED. STATES OF'.replace(', ', ' ')).replace('MICRONESIA FED. STATES OF', 'MICRONESIA')
     if ':' in s:
         pais, resto = s.split(':', 1)
         paises = [frase(p) for p in re.split(r';|,', pais) if p.strip()]
         sitios = [frase(p) for p in re.split(r',|:|;|\bAND\b', resto) if p.strip()]
         sitios = [x for x in sitios if x not in paises]
         if len(sitios) > 1 and sitios[-1].startswith('provincias de '): sitios[-1] = sitios[-1][14:]
-        txt = ', '.join(sitios)
+        # un rumbo suelto («CHILE: NORTHERN») se une al país: «norte de Chile»
+        RV = set(RUMBO.values())
+        # un rumbo detrás de un sitio («HONSHU: S OF») se une a ese sitio: «sur de Honshu»
+        junt = []
+        for x in sitios:
+            if x in RV and junt and junt[-1] not in RV: junt[-1] = '%s %s' % (x, de(junt[-1]))
+            else: junt.append(x)
+        sitios = junt
+        rumbos = [x for x in sitios if x in RV]
+        sitios = [x for x in sitios if x not in rumbos]
+        if rumbos and len(paises) == 1:
+            dond = '%s de %s' % (rumbos[0], paises[0])
+            return ', '.join(sitios + [dond])
+        txt = ', '.join(sitios + rumbos)
         return ('%s (%s)' % (txt, ', '.join(paises))) if txt else ', '.join(paises)
     return ', '.join(frase(p) for p in re.split(r';|,', s) if p.strip())
 

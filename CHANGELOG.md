@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## v5.0.17 · 2026-12-26 · Mapa (1): los nombres de la NOAA en castellano
+
+- Mapa general, capas de terremotos, tsunamis y volcanes: el traductor de los nombres de lugar de la NOAA (scripts/mapa/noaa_es.py) entiende más formas de la fuente. Los registros con palabras en inglés o con el orden roto bajan de unos 460 a 65 de 10.216, casi todos nombres propios compuestos (Duke of York, Bonin Islands). Ejemplos: «norte de Chile» (antes «Northern (Chile)»), «cerca de la costa este de Honshu (Japón)» (antes «cerca de este de Coast Honshu»), «Ciudad de México», «isla Sur (Nueva Zelanda)», «islas Carolinas (Micronesia)», «sur de Honshu», «Kermanshah, oeste de Irán». Los datos originales siguen intactos.
+
 ## v5.0.16 · 2026-12-26 · Grados para motivos e ideas; lo que cada ficha no afirma
 
 - Grados propios para las fichas que no son de figuras (motivos, ideas, prácticas, poder y saber): «mismo motivo», «influencia documentada», «desarrollo interno» y «respuesta polémica», además de los cuatro de siempre. «Misma figura» queda solo para las fichas de figuras, y la comprobación de integridad lo vigila.
