@@ -554,7 +554,7 @@ for k, o in CAPAS.items():
     pagina(ruta, nombre + ': texto en lengua original', desc, cuerpo, ld, [('Textos', 'textos/'), (nombre, ruta)], '0.5', abrir=('#lib-w-' + tr0 if tr0 else '#biblioteca', 'Abrir en la Biblioteca interactiva'))
 tl = ''.join('<li><a href="%s/">%s</a><p>%s</p></li>' % (SO[k], E(obra_nombre(k)), E(recorta(o['intro'][0], 150))) for k, o in OBRAS.items())
 tl2 = ''.join('<li><a href="%s/">%s</a><p>%s</p></li>' % (SCAPA[k], E(nombre_obra(k)), E(recorta(o['intro'][0], 150))) for k, o in CAPAS.items())
-desc = 'La Biblioteca del atlas: %d obras de Mesopotamia, Egipto, Irán, la India, China, Japón, Grecia, el mundo bíblico y América, con introducción y edición de dominio público.' % len(OBRAS)
+desc = 'La Biblioteca del atlas: %d obras de Mesopotamia, Egipto, Irán, la India, China, Japón, Grecia, el mundo bíblico y América, con introducción y edición de dominio público o de licencia abierta (algunas, solo de uso no comercial).' % len(OBRAS)
 pagina('textos/', 'Textos de la Biblioteca', recorta(desc), '<h1>Textos de la Biblioteca</h1><p class="resp">%s</p><ul class="tarj">%s</ul><h2>Textos en lengua original</h2><p class="nota">Se leen junto a su traducción en la Biblioteca interactiva.</p><ul class="tarj">%s</ul>' % (E(desc), tl, tl2),
        [{'@type': 'CollectionPage', 'name': 'Textos de la Biblioteca', 'url': BASE + '/textos/', 'inLanguage': 'es'}], [('Textos', 'textos/')], '0.8', 'website', ('#biblioteca', 'Abrir la Biblioteca interactiva'))
 
@@ -788,7 +788,7 @@ _ci = re.search(r'<div class="mdci" id="mdCierre">(.*?)</ol></div>', open(os.pat
 if not _ci: sys.exit('generar.py: falta el cierre del mundo moderno (id="mdCierre") en index.html')
 _cierre = ('<section id="cierre">' + _ci.group(1).replace('<h3>', '<h2>').replace('</h3>', '</h2>').replace('<h4>', '<h3>').replace('</h4>', '</h3>')
            .replace('href="#', 'href="../#') + '</ol></section>').replace('%', '%%')
-desc = 'El mundo moderno, de la máquina de vapor a hoy: un mapa por capas con %d hechos fechados, cada uno con su lugar, su grado de certeza y sus fuentes.' % len(MODI)
+desc = 'El mundo moderno, de la máquina de vapor a hoy: un mapa por capas con %d registros (hechos, períodos e independencias), cada uno con su lugar, su grado de certeza y sus fuentes.' % len(MODI)
 cuerpo = ('<article><p class="kick">Capítulo nuevo · en construcción</p><h1>El mundo moderno</h1><p class="resp">%s</p>'
           '<p><strong>Hasta ahora hemos hablado del surgimiento de las cosas. A partir de ahora vienen las consecuencias.</strong> El atlas mira a cómo nació lo que somos; este capítulo, su epílogo, al mundo que resulta de ello.</p>'
           '<p>Desde la Revolución industrial los acontecimientos se multiplican y la documentación también: por eso esta etapa tiene su propio mapa, separado de «El mundo en el tiempo», que llega a 1850. Los dos se solapan entre 1760 y 1850. El mapa nuevo se organiza por capas que se pueden encender y apagar; esta página las reúne todas, en orden cronológico.</p>'
@@ -1541,7 +1541,7 @@ pagina('', 'Página no encontrada · ' + SITIO, 'La página no existe. Desde aqu
        '<h1>Página no encontrada</h1><p class="resp">Esta dirección no existe o ha cambiado. Prueba con las <a href="/fichas/">fichas</a>, la <a href="/pensamiento/">historia del pensamiento</a>, las <a href="/fuentes/">fuentes</a>, los <a href="/textos/">textos</a> o la <a href="/">página interactiva</a>.</p>')
 SALIDA['404.html'] = SALIDA['404.html'].replace('href="fonts/', 'href="/fonts/').replace('href="apple-touch-icon.png"', 'href="/apple-touch-icon.png"').replace('href="manifest.webmanifest"', 'href="/manifest.webmanifest"').replace('href="web.css"', 'href="/web.css"').replace('href="favicon.svg"', 'href="/favicon.svg"').replace('href="favicon.ico"', 'href="/favicon.ico"').replace('<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">', '<meta name="robots" content="noindex">')
 SALIDA['404.html'] = re.sub(r'<link rel="canonical"[^>]*>\n<link rel="alternate" hreflang="es"[^>]*>\n<link rel="alternate" hreflang="x-default"[^>]*>\n', '', SALIDA['404.html'])
-SALIDA['404.html'] = re.sub(r'href="(caminos|fichas|pensamiento|fuentes|textos|palabras|acerca|buscar)/"', r'href="/\1/"', SALIDA['404.html']).replace('class="marca" href=""', 'class="marca" href="/"').replace('<a href="">Inicio</a>', '<a href="/">Inicio</a>').replace('href="llms.txt"', 'href="/llms.txt"')
+SALIDA['404.html'] = re.sub(r'href="([a-z][a-z0-9-]*/(?:#[a-z0-9-]+)?)"', r'href="/\1"', SALIDA['404.html']).replace('class="marca" href=""', 'class="marca" href="/"').replace('<a href="">Inicio</a>', '<a href="/">Inicio</a>').replace('href="llms.txt"', 'href="/llms.txt"')
 
 # ---------- caminos para curiosos ----------
 # Recorridos guiados: una pregunta de partida, etapas narrativas con enlaces al resto del atlas y un destino con preguntas abiertas.
@@ -1836,6 +1836,7 @@ function resalta(s,toks,corte){
   for(const t of toks){let i=n.indexOf(t);while(i>=0){for(let j=i;j<i+t.length;j++)marca[m[j]]=1;i=n.indexOf(t,i+t.length)}}
   let h='',on=0;for(let i=ini;i<fin;i++){if(marca[i]&&!on){h+='<mark>';on=1}if(!marca[i]&&on){h+='</mark>';on=0}h+=esc(s[i])}
   if(on)h+='</mark>';return (ini>0?'… ':'')+h+(fin<s.length?' …':'')}
+const VACIAS=new Set('que cual cuales quien quienes como donde cuando cuanto cuanta cuantos cuantas por porque para el la los las lo un una unos unas de del al a en y o u e ni es son fue fueron era eran ser estar esta este esto estos estas ese esa eso se le les su sus mi mis tu tus con sin sobre entre hay hubo tiene tienen tenia muy mas ya no si pero tambien tan me te nos qué'.split(' '));
 function puntua(d,toks){
   let p=0;
   for(const t of toks){
@@ -1860,18 +1861,25 @@ function mundo(){if(MUNDO)return;MUNDO=[];
       MUNDO.push({t:'h',n,s,x:t,u:'lenguas/habladas/'+A.R[x[3]][0]+'/#'+x[0],N:norm(n),S:norm(s),X:'',K:norm(x[1]+' '+x[0])})});
     D=D.concat(MUNDO);if(inp.value.trim())buscar()}).catch(()=>{})}
 function buscar(){
-  const q=inp.value.trim(),toks=norm(q).split(/[\s,;()«»"]+/).filter(t=>t.length>0);
+  const q=inp.value.trim(),todos=norm(q).split(/[\s,;()«»"¿?¡!]+/).filter(t=>t.length>0);
+  // una pregunta escrita como pregunta: las palabras de enlace no deben exigirse («¿por qué el oro se forma en las estrellas?» busca «oro forma estrellas»)
+  const llenas=todos.filter(t=>!VACIAS.has(t)),toks=todos.length>1&&llenas.length?llenas:todos;
   const u=new URL(location);if(q)u.searchParams.set('q',q);else u.searchParams.delete('q');history.replaceState(null,'',u);
   if(!toks.length){out.innerHTML='';est.textContent='Escribe un nombre, una palabra o una referencia (por ejemplo «diluvio», «Ziusudra», «Gn 6:14», «karma» o «quechua»).';flt.hidden=true;return}
   mundo();
   const r=[],cuenta={};
   for(const d of D){const p=puntua(d,toks);if(p){r.push([p,d]);cuenta[d.t]=(cuenta[d.t]||0)+1}}
+  // si ninguna entrada reúne todas las palabras, se muestran las que reúnen la mayoría, ordenadas por cuántas reúnen
+  let parcial=false;
+  if(!r.length&&toks.length>1){const min=Math.ceil(toks.length/2);
+    for(const d of D){let p=0,k=0;for(const t of toks){const v=puntua(d,[t]);if(v){p+=v;k++}}if(k>=min){r.push([p*k/toks.length,d]);cuenta[d.t]=(cuenta[d.t]||0)+1}}
+    parcial=r.length>0}
   r.sort((a,b)=>b[0]-a[0]);
   flt.hidden=!r.length;
   flt.innerHTML='<button type="button" data-t=""'+(filtro?'':' aria-pressed="true"')+'>Todo <small>'+r.length+'</small></button>'+
     Object.keys(TIPOS).filter(t=>cuenta[t]).map(t=>'<button type="button" data-t="'+t+'"'+(filtro===t?' aria-pressed="true"':'')+'>'+TIPOS[t]+' <small>'+cuenta[t]+'</small></button>').join('');
   const vis=r.filter(x=>!filtro||x[1].t===filtro),lim=vis.slice(0,80);
-  est.textContent=r.length?(vis.length+(vis.length===1?' resultado':' resultados')+(vis.length>80?'; se muestran los 80 primeros':'')+'.'):'Sin resultados. Prueba con menos palabras o con otra grafía.';
+  est.innerHTML=r.length?(esc((parcial?'Ninguna entrada reúne todas las palabras; estas reúnen la mayoría. ':'')+vis.length+(vis.length===1?' resultado':' resultados')+(vis.length>80?'; se muestran los 80 primeros':'')+'.')+(toks.length<todos.length?' <small>Se buscó: «'+esc(toks.join(' '))+'».</small>':'')):'Sin resultados. Prueba con menos palabras o con otra grafía. También puedes empezar por un <a href="../caminos/">camino para curiosos</a>, o <a href="../acerca/">proponer</a> lo que falta.';
   out.innerHTML=lim.map(([p,d])=>'<li class="t-'+d.t+'"><p class="kick">'+TIPOS[d.t]+' · '+esc(d.s)+'</p><h3><a href="'+'../'+d.u+'">'+resalta(d.n,toks)+'</a></h3><p>'+resalta(d.x,toks,240)+'</p></li>').join('');
   if(filtro){txN++;tx.hidden=true}else textos(toks,r.length)}
 // ---- los textos de la Biblioteca: después de fichas, capítulos e historias; si algo no está desarrollado, al menos dice dónde aparece
@@ -1976,7 +1984,7 @@ SALIDA['index.html'] = f'''<!DOCTYPE html>
 <head>
 <meta charset="utf-8">
 <script>/* Enlaces antiguos a la sala (/#mundo, /#caminos…): siguen funcionando, ahora en /atlas/. */
-function _sala(){{if(location.hash.length>1)location.replace('/atlas/'+location.search+location.hash)}}_sala();addEventListener('hashchange',_sala);</script>
+function _sala(){{var h=location.hash.slice(1).split('?')[0];if(h&&['puertas','seguir','sorp','sorpR','contenido'].indexOf(h)<0)location.replace('/atlas/'+location.search+location.hash)}}_sala();addEventListener('hashchange',_sala);</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Atlas Comparado de las Culturas: religiones, lenguas, artes y ciencias</title>
 <meta name="description" content="{E(_pdesc)}">
@@ -1984,6 +1992,7 @@ function _sala(){{if(location.hash.length>1)location.replace('/atlas/'+location.
 <meta name="author" content="{E(AUTOR)}">
 <link rel="canonical" href="{BASE}/">
 <link rel="alternate" hreflang="es" href="{BASE}/">
+<link rel="alternate" hreflang="x-default" href="{BASE}/">
 <link rel="alternate" type="text/markdown" title="Resumen para modelos de lenguaje" href="{BASE}/llms.txt">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -2108,12 +2117,18 @@ _prof = f'''<h1>Para profesores</h1>
 <h2>Cómo citarlo</h2>
 <p>Cisneros Cino, Ernesto. <i>Atlas Comparado de las Culturas</i>, versión {VERSION} (borrador), {FECHA[:4]}. {BASE}/ . Cada página de consulta lleva al final su propia forma de cita, con su fecha de actualización.</p>
 <h2>Datos abiertos y licencias</h2>
-<p>Los datos están publicados en JSON y CSV en la carpeta <a href="../datos/">datos</a>, con sus esquemas. La obra del proyecto tiene licencia CC BY 4.0; los textos de terceros conservan la suya, detallada en LICENCIAS.md del repositorio. Hay también un resumen para modelos de lenguaje en <a href="../llms.txt">llms.txt</a>.</p>
+<p>Los datos están publicados en JSON y CSV en la carpeta <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones/tree/main/datos">datos del repositorio</a>, con sus esquemas. La obra del proyecto tiene licencia CC BY 4.0; los textos de terceros conservan la suya, detallada en LICENCIAS.md del repositorio. Hay también un resumen para modelos de lenguaje en <a href="../llms.txt">llms.txt</a>.</p>
 <h2>Correcciones y propuestas</h2>
 <p>Si encuentra un error o tiene una fuente mejor, puede proponerlo: el procedimiento está en <a href="../acerca/">Acerca del atlas</a>. Las propuestas se verifican antes de integrarse.</p>
 '''
 pagina('profesores/', 'Para profesores: cómo usar el atlas en clase', 'Cómo está hecho el Atlas Comparado de las Culturas, cómo leer la confianza de cada dato, ideas para usarlo en clase, cómo citarlo y dónde están sus datos abiertos.', _prof, crumbs=(('Para profesores', 'profesores/'),), prio='0.7')
 
+# el mapa «El mundo en el tiempo» (/mapa/): datos del atlas y capas externas (scripts/web/mapa.py)
+sys.path.insert(0, os.path.join(RAIZ, 'scripts', 'web'))
+import mapa as _mapa
+_mo, _ms = _mapa.construir(VERSION, '%d de %s de %s' % (int(FECHA[8:]), MESES[int(FECHA[5:7]) - 1], FECHA[:4]))
+SALIDA.update(_mo)
+PAGINAS.append(('mapa/', '0.8'))
 urls = [('', '1.0')] + PAGINAS
 # Imágenes de cada URL para el sitemap: las escenas de la portada (leídas de index.html) y la ilustración de cada camino.
 IMGS = {'': [BASE + '/img/secciones/' + k + '.webp' for k in re.findall(r'img/secciones/([a-z]+)\.webp" width', open(os.path.join(RAIZ, 'atlas', 'index.html'), encoding='utf-8').read())]}
@@ -2131,7 +2146,8 @@ BOTS = ['Googlebot', 'Bingbot', 'DuckDuckBot', 'YandexBot', 'Applebot', 'Applebo
         'DuckAssistBot', 'MistralAI-User', 'cohere-ai', 'cohere-training-data-crawler', 'Bytespider', 'YouBot', 'PhindBot', 'Diffbot']
 # los rastreadores que recogen texto para entrenar modelos no entran en las carpetas de uso no comercial
 ENTRENAMIENTO = ['GPTBot', 'ClaudeBot', 'anthropic-ai', 'CCBot', 'Google-Extended', 'Applebot-Extended', 'Bytespider', 'cohere-training-data-crawler', 'meta-externalagent', 'Diffbot']
-NO_COMERCIAL = ['/biblioteca/tal/', '/biblioteca/tlm/', '/biblioteca/cdd/', '/biblioteca/gez/', '/biblioteca/zhu/', '/pasajes/', '/pasajes.json', '/datos/interlineal.json']
+# las carpetas salen de datos/licencias.json (clase «nc»); los pasajes y el índice de texto completo del buscador las mezclan con el resto
+NO_COMERCIAL = ['/biblioteca/%s/' % k for k, v in sorted(jl('datos/licencias.json')['biblioteca'].items()) if v.get('clase') == 'nc'] + ['/pasajes/', '/pasajes.json', '/datos/interlineal.json', '/buscar/textos/']
 SALIDA['robots.txt'] = f'''# {SITIO}
 # {BASE}
 #
@@ -2142,7 +2158,7 @@ SALIDA['robots.txt'] = f'''# {SITIO}
 # Algunos textos de terceros de la Biblioteca solo admiten uso no comercial:
 # https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones/blob/main/LICENCIAS.md
 # Por eso los rastreadores que recogen datos para entrenar modelos no entran en esas carpetas
-# ni en los archivos de pasajes, que las mezclan con el resto. Los buscadores y los asistentes
+# ni en los archivos de pasajes ni en el índice de texto del buscador, que las mezclan con el resto. Los buscadores y los asistentes
 # que responden a una consulta pueden leerlo todo.
 #
 # Resumen para modelos de lenguaje: {BASE}/llms.txt
@@ -2205,7 +2221,7 @@ L = [f'# {SITIO}', '', f'> Atlas en español que compara las culturas del mundo 
      '## Secciones', '', '- ' + md_link('Caminos para curiosos', 'caminos/') + ': recorridos guiados de 3 a 10 minutos que parten de una pregunta.',
      '- ' + md_link('Fichas temáticas', 'fichas/') + ': figuras, motivos míticos, ideas, prácticas, poder y saber, fuente por fuente.',
      '- ' + md_link('Historia del pensamiento', 'pensamiento/') + ': escuelas y tradiciones del mundo, de la sabiduría egipcia a la Ilustración.',
-     '- ' + md_link('Las grandes preguntas', 'pensamiento/preguntas/') + ': cómo responde cada escuela a diecisiete preguntas filosóficas.',
+     '- ' + md_link('Las grandes preguntas', 'pensamiento/preguntas/') + ': cómo responde cada escuela a las grandes preguntas filosóficas.',
      '- ' + md_link('Comparaciones', 'pensamiento/comparaciones/') + ': coincidencias entre tradiciones lejanas, con sus cautelas.',
      '- ' + md_link('Fuentes', 'fuentes/') + ': cada texto con su fecha, lengua, autoría y contexto.',
      '- ' + md_link('Textos de la Biblioteca', 'textos/') + ': obras con introducción y edición libre de derechos.',
@@ -2215,7 +2231,8 @@ L = [f'# {SITIO}', '', f'> Atlas en español que compara las culturas del mundo 
      '- ' + md_link('Tabla comparativa de las lenguas', 'lenguas/tabla/') + ': familia, escritura, primera fecha, estado, uso religioso, hablantes y presencia en el atlas de %d lenguas.' % len(TABLA),
      '- ' + md_link('Lenguas habladas del mundo', 'lenguas/habladas/') + ': %d lenguas según Glottolog 5.4, región por región, con hablantes según Wikidata.' % _tot,
      '- ' + md_link('Los países del mundo moderno', 'moderno/paises/') + ': %d países con capital, idiomas, religiones, símbolos, colores, himno, patrimonio mundial, población, bandera, síntesis histórica e independencia (World Factbook de la CIA).' % len(PAD['paises']),
-     '- ' + md_link('El mundo moderno', 'moderno/') + ': de la máquina de vapor a hoy, por capas (%s); %d hechos fechados con lugar, certeza y fuentes.' % (', '.join(c['nombre'] for c in MODD['capas']), len(MODI)),
+     '- ' + md_link('El mundo en el tiempo (mapa)', 'mapa/') + ': mapa interactivo para computadora, con fronteras, lenguas, religiones, migraciones, comercio y clima desde hace unos 315.000 años; cada capa declara su fuente y su licencia.',
+     '- ' + md_link('El mundo moderno', 'moderno/') + ': de la máquina de vapor a hoy, por capas (%s); %d registros (hechos, períodos e independencias) con lugar, certeza y fuentes.' % (', '.join(c['nombre'] for c in MODD['capas']), len(MODI)),
      '- ' + md_link('Historia de las matemáticas', 'matematicas/') + ': tema transversal; %d hitos por zonas del mundo con fecha, certeza y fuentes, %d vínculos entre tradiciones (transmisiones, paralelos y debates) y %d ramas de las matemáticas con su historia.' % (len(MAT['hitos']), len(MAT['vinculos']), len(MAT.get('ramas', []))),
      '- ' + md_link('El dinero', 'dinero/') + ': tema transversal; %d hitos por zonas del mundo con fecha, certeza y fuentes, %d vínculos entre tradiciones y %d formas del dinero con su historia.' % (len(DIN['hitos']), len(DIN['vinculos']), len(DIN.get('ramas', []))),
      '- ' + md_link('Las artes (Fase II)', 'artes/') + ': página interactiva de la historia de la música, del arte, de la arquitectura y de la literatura.',
@@ -2283,12 +2300,6 @@ SALIDA['llms-full.txt'] = '\n'.join(F_) + '\n'
 # ---------- estadísticas ----------
 # Cloudflare Web Analytics (sin cookies, según Cloudflare; ver «Acerca de → Privacidad»). Se añade a cada página
 # antes de </body>; para quitarlo de todo el sitio basta con dejar CF_BEACON vacío y regenerar.
-# el mapa «El mundo en el tiempo» (/mapa/): datos del atlas y capas externas (scripts/web/mapa.py)
-sys.path.insert(0, os.path.join(RAIZ, 'scripts', 'web'))
-import mapa as _mapa
-_mo, _ms = _mapa.construir(VERSION, '%d de %s de %s' % (int(FECHA[8:]), MESES[int(FECHA[5:7]) - 1], FECHA[:4]))
-SALIDA.update(_mo)
-PAGINAS.append(('mapa/', '0.8'))
 # la guía (índice fijo y memoria de navegación) en todas las páginas
 def con_guia(txt):
     if '</body>' not in txt or '/js/guia.js' in txt: return txt
@@ -2299,7 +2310,7 @@ for _r in list(SALIDA):
 
 CF_BEACON = '''<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "961d1e8ab376412c997d12e5f0a0f6d7"}'></script><!-- End Cloudflare Web Analytics -->'''
 def con_beacon(txt):
-    if not CF_BEACON or '</body>' not in txt or 'noindex' in txt[:800] or 'cloudflareinsights' in txt: return txt
+    if not CF_BEACON or '</body>' not in txt or 'noindex' in txt[:800] or 'beacon.min.js' in txt: return txt
     i = txt.rfind('</body>')
     return txt[:i] + CF_BEACON + '\n' + txt[i:]
 for _r in list(SALIDA):

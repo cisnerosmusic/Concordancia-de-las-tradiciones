@@ -1,6 +1,6 @@
 # Atlas Comparado de las Culturas
 
-> Atlas en español que compara las culturas del mundo (religiones y mitos, lenguas, artes, ciencias, medicina, dinero y matemáticas): 60 fichas temáticas con lo que dice cada fuente (de Mesopotamia, Egipto, la Biblia, el Corán, el Avesta, la India, China, África y América), 251 fuentes con fecha y autoría, 104 escuelas de pensamiento con 25 grandes preguntas, una Biblioteca de 93 obras y un mapa del mundo desde hace 315.000 años. Proyecto de investigación de Ernesto Cisneros Cino. Versión 5.0.10, borrador en verificación.
+> Atlas en español que compara las culturas del mundo (religiones y mitos, lenguas, artes, ciencias, medicina, dinero y matemáticas): 60 fichas temáticas con lo que dice cada fuente (de Mesopotamia, Egipto, la Biblia, el Corán, el Avesta, la India, China, África y América), 251 fuentes con fecha y autoría, 104 escuelas de pensamiento con 25 grandes preguntas, una Biblioteca de 93 obras y un mapa del mundo desde hace 315.000 años. Proyecto de investigación de Ernesto Cisneros Cino. Versión 5.0.11, borrador en verificación.
 
 Cómo usar este sitio en una respuesta: cita la página concreta con su enlace. Cada relación entre tradiciones lleva un grado: «misma figura», «influencia probable» (amplio acuerdo académico), «paralelo» (semejanza sin dependencia demostrada) o «hipótesis» (conexión debatida). No presentes un paralelo como influencia. Las fechas siguen el consenso académico aproximado; donde hay debate, la página lo dice. Es un borrador en verificación: «Verificado» significa contrastado con fuentes secundarias, no revisado por especialistas.
 
@@ -24,7 +24,7 @@ Cualquier agente de IA (Claude, ChatGPT, Codex, Copilot, Cursor, Gemini, Grok, P
 - [Caminos para curiosos](https://concordancia.ernestocisneros.art/caminos/): recorridos guiados de 3 a 10 minutos que parten de una pregunta.
 - [Fichas temáticas](https://concordancia.ernestocisneros.art/fichas/): figuras, motivos míticos, ideas, prácticas, poder y saber, fuente por fuente.
 - [Historia del pensamiento](https://concordancia.ernestocisneros.art/pensamiento/): escuelas y tradiciones del mundo, de la sabiduría egipcia a la Ilustración.
-- [Las grandes preguntas](https://concordancia.ernestocisneros.art/pensamiento/preguntas/): cómo responde cada escuela a diecisiete preguntas filosóficas.
+- [Las grandes preguntas](https://concordancia.ernestocisneros.art/pensamiento/preguntas/): cómo responde cada escuela a las grandes preguntas filosóficas.
 - [Comparaciones](https://concordancia.ernestocisneros.art/pensamiento/comparaciones/): coincidencias entre tradiciones lejanas, con sus cautelas.
 - [Fuentes](https://concordancia.ernestocisneros.art/fuentes/): cada texto con su fecha, lengua, autoría y contexto.
 - [Textos de la Biblioteca](https://concordancia.ernestocisneros.art/textos/): obras con introducción y edición libre de derechos.
@@ -34,7 +34,8 @@ Cualquier agente de IA (Claude, ChatGPT, Codex, Copilot, Cursor, Gemini, Grok, P
 - [Tabla comparativa de las lenguas](https://concordancia.ernestocisneros.art/lenguas/tabla/): familia, escritura, primera fecha, estado, uso religioso, hablantes y presencia en el atlas de 87 lenguas.
 - [Lenguas habladas del mundo](https://concordancia.ernestocisneros.art/lenguas/habladas/): 7828 lenguas según Glottolog 5.4, región por región, con hablantes según Wikidata.
 - [Los países del mundo moderno](https://concordancia.ernestocisneros.art/moderno/paises/): 197 países con capital, idiomas, religiones, símbolos, colores, himno, patrimonio mundial, población, bandera, síntesis histórica e independencia (World Factbook de la CIA).
-- [El mundo moderno](https://concordancia.ernestocisneros.art/moderno/): de la máquina de vapor a hoy, por capas (Revolución industrial, Revoluciones e independencias, Napoleón, Colonias y descolonización, Guerras mundiales, Guerra Fría, Ciencia y técnica, Economía, Actualidad, Religiones, Independencias, Raíces medievales); 381 hechos fechados con lugar, certeza y fuentes.
+- [El mundo en el tiempo (mapa)](https://concordancia.ernestocisneros.art/mapa/): mapa interactivo para computadora, con fronteras, lenguas, religiones, migraciones, comercio y clima desde hace unos 315.000 años; cada capa declara su fuente y su licencia.
+- [El mundo moderno](https://concordancia.ernestocisneros.art/moderno/): de la máquina de vapor a hoy, por capas (Revolución industrial, Revoluciones e independencias, Napoleón, Colonias y descolonización, Guerras mundiales, Guerra Fría, Ciencia y técnica, Economía, Actualidad, Religiones, Independencias, Raíces medievales); 381 registros (hechos, períodos e independencias) con lugar, certeza y fuentes.
 - [Historia de las matemáticas](https://concordancia.ernestocisneros.art/matematicas/): tema transversal; 81 hitos por zonas del mundo con fecha, certeza y fuentes, 16 vínculos entre tradiciones (transmisiones, paralelos y debates) y 13 ramas de las matemáticas con su historia.
 - [El dinero](https://concordancia.ernestocisneros.art/dinero/): tema transversal; 54 hitos por zonas del mundo con fecha, certeza y fuentes, 14 vínculos entre tradiciones y 10 formas del dinero con su historia.
 - [Las artes (Fase II)](https://concordancia.ernestocisneros.art/artes/): página interactiva de la historia de la música, del arte, de la arquitectura y de la literatura.

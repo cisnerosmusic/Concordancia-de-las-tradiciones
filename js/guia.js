@@ -76,6 +76,7 @@
     '#guiaP details{border-top:1px solid #22302A;padding:4px 0}#guiaP summary{cursor:pointer;padding:5px 0;font-weight:600}#guiaP details ul{padding:0 0 6px 12px}' +
     '#guiaP .gs{background:#1A241F;border:1px solid #33453A;border-radius:10px;padding:10px 12px;margin:10px 0}#guiaP .gs a{font-weight:600}' +
     '#guiaP .gok{color:#9FB39A;font-size:13px;min-height:1.2em}' +
+    '@media (max-width:700px){#guiaB{right:10px;bottom:10px;padding:8px 14px;font-size:14px;opacity:.94}body{padding-bottom:64px}}' +
     '@media print{#guiaB,#guiaP,#guiaV{display:none!important}}';
   function hora(ts) { try { return new Date(ts).toLocaleString('es', {day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit'}); } catch (e) { return ''; } }
   function lista(arr, clave) {

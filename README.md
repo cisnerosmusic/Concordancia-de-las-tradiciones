@@ -2,7 +2,7 @@
 
 *Un estudio histórico de las semejanzas, diferencias y conexiones entre las tradiciones humanas*
 
-**Versión 5.0.10 · borrador en verificación · 26 de diciembre de 2026**
+**Versión 5.0.11 · borrador en verificación · 26 de diciembre de 2026**
 
 Consulta en línea: **https://concordancia.ernestocisneros.art**
 
@@ -22,20 +22,20 @@ A partir de la versión 1.0 el atlas se amplía por fases (plan en [docs/hoja-de
 
 ## Qué hay en el sitio
 
-Cifras contadas en los archivos de datos de la versión 5.0.10 (26 de diciembre de 2026).
+Cifras contadas en los archivos de datos de la versión 5.0.11 (26 de diciembre de 2026).
 
 **El núcleo del atlas (versiones 0.1 a 0.9)**
 
 - **El mundo en el tiempo**: un mapa del mundo desde los primeros Homo sapiens, hace unos 315.000 años, hasta 1850; desde ahí sigue «El mundo moderno». Tiene 304 pueblos, reinos y Estados, 349 acontecimientos y 89 rutas, cada uno con su grado de certeza (documentado, discutido, inferido o tradición). Incluye ocho historias narradas, once temas y técnicas vistos de una vez, una capa de religiones, paleoclima, costas antiguas, la capa de silencios, comparación de dos fechas, lupa temporal, enlaces directos a cada vista y descarga de la vista como imagen.
 - **Las capas del tiempo**: 60 fichas temáticas en seis familias (figuras, motivos míticos, ideas, prácticas, poder y orden, saber y memoria), con sus referencias, notas de lengua y estado de verificación.
-- **Las fuentes y su contexto**: 245 fuentes con fecha, lengua, autoría y contexto.
+- **Las fuentes y su contexto**: 251 fuentes con fecha, lengua, autoría y contexto.
 - **Historia del pensamiento**: 104 escuelas y tradiciones, 25 grandes preguntas con las respuestas de cada escuela y 8 coincidencias entre tradiciones.
 - **Historia del cristianismo**: 27 ramas, 54 acontecimientos (incluidos los de violencia y tolerancia) y 22 pensadores.
 - **Palabras que se pierden al traducir**: 14 palabras.
 - **El mundo en lenguajes**: las lenguas habladas y escritas, con su propio mapa en cuatro lecturas (escrituras y usos, lenguas habladas por familias, expansión y contacto, evidencia y silencios) y lupa temporal. Reúne 128 registros de lenguas, ramas y familias (incluidas seis lenguas de señas), 67 usos fechados con su fuente, 45 escrituras con su árbol de derivación, las vidas de las lenguas de lo sagrado, las 7828 lenguas habladas de Glottolog 5.4 con su árbol y los hablantes según Wikidata. Incluye una tabla comparativa de 87 lenguas. Cada lengua enlaza los pueblos y reinos del mapa general donde se habló.
 - **El mundo moderno**: de la máquina de vapor a hoy, con su propio mapa por capas (12: Revolución industrial; revoluciones e independencias; Napoleón; colonias y descolonización; guerras mundiales; Guerra Fría; ciencia y técnica; economía; actualidad; religiones; independencias; raíces medievales), un mapa político de fondo y una página de consulta. Son 197 elementos (142 hechos, 47 periodos, 6 zonas y 2 rutas) con 369 fuentes, las 184 independencias desde 1760 y una tabla de 197 países con 31 Estados desaparecidos. Se solapa con «El mundo en el tiempo» entre 1760 y 1850.
 - **La Biblioteca**: 93 obras en español, la mayoría traducidas por el proyecto desde ediciones de dominio público, muchas con su lengua original en paralelo (hebreo, arameo, griego, árabe, avéstico, ge’ez, copto, sánscrito, pali, chino clásico, nórdico antiguo y otras). Cada obra lleva una introducción de contexto. (Nota del proyecto: el índice `biblioteca/rv/indice.json` tiene 108 entradas porque, junto a las 93 obras, guarda 15 capas en lengua original que acompañan a otras obras, como el hebreo del Códice de Leningrado, el griego de la Septuaginta o los dos testigos griegos de 1 Enoc.) 1 Enoc tiene además su texto griego del Códice de Panópolis (capítulos 1 a 32) y parte de la capa de Síncelo.
-- **Caminos para curiosos**: 19 recorridos guiados que parten de una pregunta.
+- **Caminos para curiosos**: 23 recorridos guiados que parten de una pregunta.
 
 **Temas transversales (Fase I)**
 
@@ -56,7 +56,7 @@ Cifras contadas en los archivos de datos de la versión 5.0.10 (26 de diciembre 
 - **Historia de la computación**: 37 hitos de 6 zonas, 9 vínculos, 7 campos y 14 protagonistas, con un byte para contar en binario.
 - **Historia de los lenguajes de programación**: 38 hitos de 7 zonas, 9 vínculos, 5 campos y 19 protagonistas, con una tortuga al estilo de Logo para escribir el primer programa.
 - **Historia de la inteligencia artificial**: 126 hitos de 9 zonas, 25 vínculos y debates, 17 campos y 21 protagonistas: de Turing a los modelos de frontera, con los chips, la energía y la geopolítica, la voz, los coches autónomos, la imagen y la música, la medicina, la ciencia, la seguridad, la robótica, la traducción, la guerra (sin ninguna instrucción), la vigilancia, la educación, el clima, la agricultura, América Latina y la IA en las profesiones (derecho, periodismo, finanzas, programación, salud mental), con el caso COMPAS y los chatbots acompañantes en detalle. Ocho tarjetas para entender y tres ejemplos para tocar (una neurona, un tokenizador de juguete y el peso de los pesos).
-- **El clima y la Tierra**: 40 hitos de 9 zonas, 7 vínculos, 6 campos, 9 protagonistas y 8 fichas que explican la presión y el viento, las nubes y la lluvia, los huracanes, los océanos, los bosques, las mareas y el clima como sistema: de los nilómetros de Egipto y las Pléyades de los Andes al observatorio de Belén y los satélites (`datos/clima.json`). Explica, no prescribe.
+- **El clima y la Tierra**: 41 hitos de 9 zonas, 7 vínculos, 6 campos, 10 protagonistas y 8 fichas que explican la presión y el viento, las nubes y la lluvia, los huracanes, los océanos, los bosques, las mareas y el clima como sistema: de los nilómetros de Egipto y las Pléyades de los Andes al observatorio de Belén y los satélites (`datos/clima.json`). Explica, no prescribe.
 - **Historia de la química y de los elementos**: 39 hitos de 9 zonas, 5 vínculos y debates, 5 campos, 11 protagonistas y 3 fichas (qué es un elemento, cómo se lee la tabla periódica, qué pasa cuando algo arde): del oro de los Andes y el hierro de África a la tabla completa hasta el elemento 118.
 - **Las estrellas y el origen de los átomos**: 34 hitos de 9 zonas, 5 vínculos y debates, 5 campos, 9 protagonistas, 3 fichas (la vida de una estrella, de dónde viene cada elemento, lo que dice la luz) y 4 tradiciones sin fecha segura contadas aparte (los pueblos aborígenes de Australia, la navegación polinesia, los dogón y Sirio, las Pléyades): de los decanos de Egipto y la supernova de 1054 a la nucleosíntesis y el oro de una colisión de estrellas de neutrones.
 
@@ -118,6 +118,7 @@ El detalle de cada versión está en [CHANGELOG.md](CHANGELOG.md); la hoja de ru
 
 ### Versiones, de la más reciente a la más antigua
 
+- 5.0.11: Arreglos de las auditorías externas.
 - 5.0.10: Tres caminos nuevos para curiosos.
 - 5.0.9: El nombre del Instituto, más grande.
 - 5.0.8: El texto del Instituto.
@@ -412,4 +413,4 @@ El material de terceros conserva su licencia; no todo admite uso comercial. El d
 
 Las ilustraciones de cabecera (`img/secciones/`) las creó el autor con ChatGPT y son de dominio público.
 
-Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 5.0.10 (borrador), 2026. https://concordancia.ernestocisneros.art
+Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 5.0.11 (borrador), 2026. https://concordancia.ernestocisneros.art

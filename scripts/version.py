@@ -62,6 +62,7 @@ def main():
         if not m: sys.exit('No encuentro en la hoja de ruta la línea de la versión %s' % pv)
         j = s.index('</li>', m.start()) + 5
         s = s[:j] + '\n' + c['li'] + s[j:]
+    s = re.sub(r'/js/guia\.js(\?v=[0-9.]+)?"', '/js/guia.js?v=%s"' % v, s)  # que la sala no use una guía vieja en caché
     escribir('atlas/index.html', s)
     r = sub1('README.md', r'\*\*Versión %s · borrador en verificación · \d+ de %s de \d{4}\*\*' % (e, MES), '**Versión %s · borrador en verificación · %s**' % (v, largo))
     r = sub1('README.md', r'versión %s \(borrador\)' % e, 'versión %s (borrador)' % v, r)

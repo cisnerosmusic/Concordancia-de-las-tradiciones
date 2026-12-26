@@ -8,7 +8,7 @@
 # Algunos textos de terceros de la Biblioteca solo admiten uso no comercial:
 # https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones/blob/main/LICENCIAS.md
 # Por eso los rastreadores que recogen datos para entrenar modelos no entran en esas carpetas
-# ni en los archivos de pasajes, que las mezclan con el resto. Los buscadores y los asistentes
+# ni en los archivos de pasajes ni en el índice de texto del buscador, que las mezclan con el resto. Los buscadores y los asistentes
 # que responden a una consulta pueden leerlo todo.
 #
 # Resumen para modelos de lenguaje: https://concordancia.ernestocisneros.art/llms.txt
@@ -49,14 +49,16 @@ User-agent: Bytespider
 User-agent: cohere-training-data-crawler
 User-agent: meta-externalagent
 User-agent: Diffbot
-Disallow: /biblioteca/tal/
-Disallow: /biblioteca/tlm/
 Disallow: /biblioteca/cdd/
 Disallow: /biblioteca/gez/
+Disallow: /biblioteca/tal/
+Disallow: /biblioteca/tlm/
+Disallow: /biblioteca/yij/
 Disallow: /biblioteca/zhu/
 Disallow: /pasajes/
 Disallow: /pasajes.json
 Disallow: /datos/interlineal.json
+Disallow: /buscar/textos/
 Allow: /
 
 Sitemap: https://concordancia.ernestocisneros.art/sitemap.xml

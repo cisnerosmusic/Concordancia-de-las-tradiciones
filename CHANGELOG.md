@@ -1,5 +1,18 @@
 # Registro de cambios
 
+## v5.0.11 · 2026-12-26 · Arreglos de las auditorías externas
+
+- El buscador acepta preguntas escritas como preguntas: deja de exigir las palabras de enlace («qué», «por», «el»…) y, si ninguna entrada reúne todas las palabras, muestra las que reúnen la mayoría. Cuando no hay resultados, ofrece los caminos y la vía para proponer lo que falta.
+- El salto de teclado de la portada («Saltar a las formas de entrar») ya no envía a la sala: solo se redirigen los enlaces antiguos que no son de la portada.
+- El mapa general: no descarga sus datos en una pantalla donde no se muestra; entra en el mapa del sitio y en llms.txt; tiene descripción corta, Open Graph, datos estructurados y un solo título principal.
+- robots.txt sale de las licencias: suma la carpeta del Yijing y el índice de texto del buscador, que mezcla obras de uso no comercial.
+- En la sala, 22 fuentes con obra en la Biblioteca muestran el rombo y enlazan con su texto (antes solo lo hacían en sus páginas de consulta).
+- Enlaces: la página 404 usa rutas desde la raíz; «Para profesores» enlaza con la carpeta de datos del repositorio (antes, a una carpeta sin página); la sala declara su propia dirección en hreflang y carga la guía con versión.
+- Cifras: el README vuelve a coincidir con los datos (251 fuentes, 23 caminos, 41 hitos y 10 protagonistas del clima) y la comprobación de integridad lo vigila desde ahora; «El mundo moderno» habla de 381 registros, no de hechos; la Biblioteca ya no dice que todas sus ediciones son de dominio público; llms.txt deja de hablar de diecisiete preguntas.
+- Acerca carga el mismo script de estadísticas que declara.
+- Fase V: el lienzo oculto del certificado ya no ocupa espacio ni desborda la página.
+- En el teléfono, el botón «Índice» es más pequeño y la página deja sitio al final para que no tape el texto.
+
 ## v5.0.10 · 2026-12-26 · Tres caminos nuevos para curiosos
 
 - Tres caminos nuevos que cruzan varios capítulos del atlas: «Libros prohibidos» (literatura, imprenta, ciencia y pensamiento: de la quema de Qin al samizdat y Tombuctú), «La música de las esferas» (música, matemáticas y astronomía: de Filolao y Boecio a Kepler, la coma pitagórica, el temperamento igual y el la de 440) y «Cómo y por qué envejecemos» (literatura, alquimia, el cuerpo, la medicina y la evolución: de Gilgamesh a Hayflick, las doce marcas, Medawar y el tiburón de Groenlandia).

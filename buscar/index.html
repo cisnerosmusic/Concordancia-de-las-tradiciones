@@ -73,6 +73,7 @@ function resalta(s,toks,corte){
   for(const t of toks){let i=n.indexOf(t);while(i>=0){for(let j=i;j<i+t.length;j++)marca[m[j]]=1;i=n.indexOf(t,i+t.length)}}
   let h='',on=0;for(let i=ini;i<fin;i++){if(marca[i]&&!on){h+='<mark>';on=1}if(!marca[i]&&on){h+='</mark>';on=0}h+=esc(s[i])}
   if(on)h+='</mark>';return (ini>0?'… ':'')+h+(fin<s.length?' …':'')}
+const VACIAS=new Set('que cual cuales quien quienes como donde cuando cuanto cuanta cuantos cuantas por porque para el la los las lo un una unos unas de del al a en y o u e ni es son fue fueron era eran ser estar esta este esto estos estas ese esa eso se le les su sus mi mis tu tus con sin sobre entre hay hubo tiene tienen tenia muy mas ya no si pero tambien tan me te nos qué'.split(' '));
 function puntua(d,toks){
   let p=0;
   for(const t of toks){
@@ -97,18 +98,25 @@ function mundo(){if(MUNDO)return;MUNDO=[];
       MUNDO.push({t:'h',n,s,x:t,u:'lenguas/habladas/'+A.R[x[3]][0]+'/#'+x[0],N:norm(n),S:norm(s),X:'',K:norm(x[1]+' '+x[0])})});
     D=D.concat(MUNDO);if(inp.value.trim())buscar()}).catch(()=>{})}
 function buscar(){
-  const q=inp.value.trim(),toks=norm(q).split(/[\s,;()«»"]+/).filter(t=>t.length>0);
+  const q=inp.value.trim(),todos=norm(q).split(/[\s,;()«»"¿?¡!]+/).filter(t=>t.length>0);
+  // una pregunta escrita como pregunta: las palabras de enlace no deben exigirse («¿por qué el oro se forma en las estrellas?» busca «oro forma estrellas»)
+  const llenas=todos.filter(t=>!VACIAS.has(t)),toks=todos.length>1&&llenas.length?llenas:todos;
   const u=new URL(location);if(q)u.searchParams.set('q',q);else u.searchParams.delete('q');history.replaceState(null,'',u);
   if(!toks.length){out.innerHTML='';est.textContent='Escribe un nombre, una palabra o una referencia (por ejemplo «diluvio», «Ziusudra», «Gn 6:14», «karma» o «quechua»).';flt.hidden=true;return}
   mundo();
   const r=[],cuenta={};
   for(const d of D){const p=puntua(d,toks);if(p){r.push([p,d]);cuenta[d.t]=(cuenta[d.t]||0)+1}}
+  // si ninguna entrada reúne todas las palabras, se muestran las que reúnen la mayoría, ordenadas por cuántas reúnen
+  let parcial=false;
+  if(!r.length&&toks.length>1){const min=Math.ceil(toks.length/2);
+    for(const d of D){let p=0,k=0;for(const t of toks){const v=puntua(d,[t]);if(v){p+=v;k++}}if(k>=min){r.push([p*k/toks.length,d]);cuenta[d.t]=(cuenta[d.t]||0)+1}}
+    parcial=r.length>0}
   r.sort((a,b)=>b[0]-a[0]);
   flt.hidden=!r.length;
   flt.innerHTML='<button type="button" data-t=""'+(filtro?'':' aria-pressed="true"')+'>Todo <small>'+r.length+'</small></button>'+
     Object.keys(TIPOS).filter(t=>cuenta[t]).map(t=>'<button type="button" data-t="'+t+'"'+(filtro===t?' aria-pressed="true"':'')+'>'+TIPOS[t]+' <small>'+cuenta[t]+'</small></button>').join('');
   const vis=r.filter(x=>!filtro||x[1].t===filtro),lim=vis.slice(0,80);
-  est.textContent=r.length?(vis.length+(vis.length===1?' resultado':' resultados')+(vis.length>80?'; se muestran los 80 primeros':'')+'.'):'Sin resultados. Prueba con menos palabras o con otra grafía.';
+  est.innerHTML=r.length?(esc((parcial?'Ninguna entrada reúne todas las palabras; estas reúnen la mayoría. ':'')+vis.length+(vis.length===1?' resultado':' resultados')+(vis.length>80?'; se muestran los 80 primeros':'')+'.')+(toks.length<todos.length?' <small>Se buscó: «'+esc(toks.join(' '))+'».</small>':'')):'Sin resultados. Prueba con menos palabras o con otra grafía. También puedes empezar por un <a href="../caminos/">camino para curiosos</a>, o <a href="../acerca/">proponer</a> lo que falta.';
   out.innerHTML=lim.map(([p,d])=>'<li class="t-'+d.t+'"><p class="kick">'+TIPOS[d.t]+' · '+esc(d.s)+'</p><h3><a href="'+'../'+d.u+'">'+resalta(d.n,toks)+'</a></h3><p>'+resalta(d.x,toks,240)+'</p></li>').join('');
   if(filtro){txN++;tx.hidden=true}else textos(toks,r.length)}
 // ---- los textos de la Biblioteca: después de fichas, capítulos e historias; si algo no está desarrollado, al menos dice dónde aparece
@@ -158,9 +166,9 @@ document.addEventListener('keydown',e=>{if(e.key==='/'&&document.activeElement!=
 </script>
 
 </main>
-<footer class="pie"><div class="in"><p>Atlas Comparado de las Culturas · v5.0.10 · borrador en verificación · actualizado el <time datetime="2026-12-26">26 de diciembre de 2026</time>.</p>
+<footer class="pie"><div class="in"><p>Atlas Comparado de las Culturas · v5.0.11 · borrador en verificación · actualizado el <time datetime="2026-12-26">26 de diciembre de 2026</time>.</p>
 <p>© 2026 <a href="../acerca/">Ernesto Cisneros Cino</a> · <a href="../acerca/#aviso">Aviso</a> · <a href="https://creativecommons.org/licenses/by/4.0/deed.es" rel="license">CC BY 4.0</a> (obra del proyecto; algunos textos de terceros solo admiten uso no comercial: <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones/blob/main/LICENCIAS.md">licencias</a>) · <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones">Repositorio</a> · <a href="../llms.txt">llms.txt</a></p></div></footer>
-<script src="/js/guia.js?v=5.0.10" defer></script>
+<script src="/js/guia.js?v=5.0.11" defer></script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "961d1e8ab376412c997d12e5f0a0f6d7"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>

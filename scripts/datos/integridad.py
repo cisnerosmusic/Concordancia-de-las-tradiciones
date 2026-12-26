@@ -74,6 +74,24 @@ for c in CAM['caminos']:
     if not 3 <= len(c.get('etapas', [])) <= 8: mal('camino %s: debe tener entre 3 y 8 etapas' % c.get('id'))
     if 'caminos/%s/' % _slug(c['t']) not in IDX: mal('camino %s: no aparece en index.html (sección «Caminos para curiosos»)' % c['id'])
 
+# Las cifras del README deben coincidir con los datos (una cifra vieja tiñe el método de descuido)
+_RM = open(os.path.join(RAIZ, 'README.md'), encoding='utf-8').read()
+_FU = jl('datos/fuentes.json'); _FU = _FU if isinstance(_FU, list) else _FU['fuentes']
+def _cifra_readme(etq, patron, real):
+    mm = re.search(patron, _RM)
+    if not mm: mal('README: no encuentro la cifra de «%s»' % etq)
+    elif int(mm.group(1)) != real: mal('README: «%s» dice %s y los datos tienen %d' % (etq, mm.group(1), real))
+_cifra_readme('fuentes', r'\*\*Las fuentes y su contexto\*\*: (\d+) fuentes', len(_FU))
+_cifra_readme('caminos', r'\*\*Caminos para curiosos\*\*: (\d+) recorridos', len(CAM['caminos']))
+for _etq, _arch in (('Historia de las matemáticas', 'matematicas'), ('El dinero', 'dinero'), ('Historia de la música', 'musica'), ('Historia del arte', 'arte'),
+                    ('Historia de la arquitectura', 'arquitectura'), ('Historia de la literatura', 'literatura'), ('Historia de las ciencias', 'ciencia'),
+                    ('Historia de la tecnología', 'tecnologia'), ('Historia de la computación', 'computacion'), ('Historia de los lenguajes de programación', 'programacion'),
+                    ('Historia de la inteligencia artificial', 'ia'), ('El clima y la Tierra', 'clima'), ('Historia de la química y de los elementos', 'quimica'),
+                    ('Las estrellas y el origen de los átomos', 'estrellas'), ('Historia de la medicina', 'medicina')):
+    _D = jl('datos/%s.json' % _arch)
+    _cifra_readme(_etq + ', hitos', r'\*\*%s\*\*: (\d+) hitos' % re.escape(_etq), len(_D['hitos']))
+    if _D.get('personas'): _cifra_readme(_etq + ', protagonistas', r'\*\*%s\*\*: [^\n]*?(\d+) protagonistas' % re.escape(_etq), len(_D['personas']))
+
 # Datos del mundo moderno (serie 0.9)
 import importlib.util as _iu
 _sp = _iu.spec_from_file_location('validar_moderno', os.path.join(RAIZ, 'scripts', 'moderno', 'validar.py')); _vm = _iu.module_from_spec(_sp); _sp.loader.exec_module(_vm)
