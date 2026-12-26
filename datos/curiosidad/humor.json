@@ -1504,7 +1504,34 @@
     "reir"
    ],
    "nv": 1,
-   "tx": "Mención en Redundancia Aplicada. Duración: indefinida. Requisito de egreso: demostrar, con aparato crítico, que el agua moja. El título no habilita para nada, pero lo hace con todo el rigor."
+   "tx": "Mención en Redundancia Aplicada. Duración: indefinida. Requisito de egreso: demostrar, con aparato crítico, que el agua moja. El título no habilita para nada, pero lo hace con todo el rigor.",
+   "hist_t": "La tesis de Eulalia Mojarra",
+   "hist": [
+    "En toda la historia del Instituto, el Doctorado en Ciencias de lo Evidente solo ha tenido una egresada: Eulalia Mojarra del Charco, que se matriculó un lunes lluvioso con la ilusión de terminar antes del almuerzo. El requisito de egreso le pareció sencillo: demostrar que el agua moja. Su director de tesis, el retrato de Prudencio Sinfín de la Obviedad, no puso objeciones, porque los retratos casi nunca las ponen.",
+    "Siguiendo el reglamento, Eulalia empezó por el principio. Antes de demostrar que el agua moja había que definir «agua», «mojar» y, por prudencia, «que». Encontró un precedente ilustre: Alfred North Whitehead y Bertrand Russell, que en los Principia Mathematica (1910–1913) quisieron deducir toda la matemática de la lógica, no llegan a la proposición de la que se sigue que 1 + 1 = 2 hasta pasada la página 370 del primer tomo. La demostración completa aparece en el segundo, con un comentario seco: la proposición «es útil a veces». El tribunal lo celebró como prueba de que lo evidente, bien tratado, puede durar siglos.",
+    "Al séptimo año, la tesis llevaba nueve tomos de definiciones y el agua aún no había aparecido. Entonces intervino el Departamento de Investigación de Problemas Inexistentes: ¿cómo demostrar que el agua moja sin demostrar antes que el agua existe? Eulalia respondió como el filósofo G. E. Moore, que en 1939 probó ante la Academia Británica la existencia del mundo exterior levantando una mano («aquí hay una mano») y después la otra. Ella levantó un vaso: «Aquí hay agua». Levantó otro: «Y aquí hay más». El tribunal le restó dos puntos por claridad excesiva.",
+    "Desconcertada, leyó Sobre la certeza, las notas que Ludwig Wittgenstein escribió al final de su vida en respuesta a Moore. Allí encontró una idea inquietante: algunas certezas no son conclusiones sino las bisagras sobre las que giran todas nuestras dudas; quien pretende dudar de todo ya no sabe qué significa dudar. Eulalia sospechó que el doctorado le pedía demostrar una bisagra. Lo dijo en el claustro. Nadie la entendió, lo que se consideró un gran avance.",
+    "Faltaba lo que el Instituto prohíbe con más energía: mirar. Una tarde, Eulalia bajó al estanque del jardín (que existe para ser contemplado, no tocado) y dejó caer una gota sobre una hoja de loto. La gota no mojó nada. Se quedó redonda como una perla, rodó por la hoja y se llevó el polvo consigo. Lo intentó con otra hoja, con una pluma de pato, con el sombrero impermeable del bedel. Nada. El agua moja algunas cosas. Otras, no.",
+    "La tesis definitiva, de una sola página, se titulaba Depende. Explicaba que ya en 1805 el médico y físico Thomas Young había descrito el ángulo que forma una gota con la superficie sobre la que descansa: si el ángulo es pequeño, la gota se extiende y moja; si es grande, se encoge y apenas toca. En la hoja de loto, cubierta de relieves diminutos recubiertos de cera, ese ángulo pasa de 150 grados. Hepictelius Gonococo, el fundador, con su tesis de 1.846 páginas y una sola palabra de conclusión, había tenido razón durante siglos sin que nadie lo notara, él incluido.",
+    "El claustro deliberó durante once años. Le concedió el doctorado por haber complicado lo evidente hasta un punto sin precedentes; en la misma sesión la expulsó, porque su tesis contenía un descubrimiento, falta gravísima en una institución que no los admite. El título se imprimió en papel hidrófugo, para protegerlo de la humedad. Nadie pudo firmarlo: la tinta formaba gotitas redondas que se iban rodando. Por eso el diploma, como dice el reglamento, no habilita para nada, pero lo hace con todo el rigor."
+   ],
+   "ver": [
+    "Eulalia, su tribunal, el estanque y el diploma son invención del Instituto. Lo demás es real.",
+    "Los Principia Mathematica de Whitehead y Russell (1910–1913) intentaron deducir la matemática de la lógica. La proposición de la que se sigue 1 + 1 = 2 está en el capítulo 54 del primer tomo; la demostración se completa en el segundo tomo (proposición 110.643), con la observación de que «es útil a veces». Russell recordaba ese comentario como uno de los pocos chistes del libro.",
+    "G. E. Moore defendió el sentido común contra el escepticismo en su conferencia «Prueba de un mundo exterior» (1939), levantando una mano y luego la otra.",
+    "Wittgenstein respondió a Moore en las notas publicadas en 1969 como Sobre la certeza: algunas certezas funcionan como bisagras que no se demuestran, porque sostienen todo lo demás.",
+    "Thomas Young describió en 1805 el ángulo de contacto: que una gota moje o no depende del equilibrio entre tres tensiones (la del sólido con el aire, la del sólido con el líquido y la del líquido con el aire).",
+    "La hoja de loto es superhidrófoba gracias a su relieve microscópico cubierto de cristales de cera: sobre ella las gotas forman ángulos de contacto de más de 150 grados, ruedan y arrastran la suciedad. Barthlott y Neinhuis lo explicaron en 1997; desde entonces se llama efecto loto.",
+    "Lo que enseña la historia: lo evidente a veces necesita cimientos larguísimos (Russell), a veces es el punto de partida que no se demuestra (Wittgenstein) y a veces es falso en un caso concreto (el loto). Por eso mirar forma parte del método."
+   ],
+   "fu": [
+    "sep_pm",
+    "blackwell2011",
+    "wp_mano",
+    "wp_certeza",
+    "wp_angulo",
+    "ensikat2011"
+   ]
   }
  ],
  "mecanismos": [
@@ -2394,6 +2421,60 @@
    "anio": "sin fecha",
    "enlace": "https://en.wikipedia.org/wiki/Olbers%27s_paradox",
    "licencia": "CC BY-SA 4.0: se resume, no se copia.",
+   "consulta": "2026-12-26"
+  },
+  {
+   "id": "sep_pm",
+   "autoria": "Andrew David Irvine",
+   "titulo": "Principia Mathematica, Stanford Encyclopedia of Philosophy",
+   "anio": "revisión de 2026",
+   "enlace": "https://plato.stanford.edu/entries/principia-mathematica/",
+   "licencia": "Artículo protegido: se resume, no se copia.",
+   "consulta": "2026-12-26"
+  },
+  {
+   "id": "blackwell2011",
+   "autoria": "Kenneth Blackwell",
+   "titulo": "The Wit and Humour of Principia Mathematica, Russell: the Journal of Bertrand Russell Studies 31: 151-160",
+   "anio": 2011,
+   "enlace": "https://mulpress.mcmaster.ca/russelljournal/article/viewFile/2198/2223",
+   "licencia": "Artículo protegido: se resume, no se copia.",
+   "consulta": "2026-12-26"
+  },
+  {
+   "id": "wp_mano",
+   "autoria": "Wikipedia (en)",
+   "titulo": "Here is one hand",
+   "anio": "sin fecha",
+   "enlace": "https://en.wikipedia.org/wiki/Here_is_one_hand",
+   "licencia": "CC BY-SA 4.0: se resume, no se copia.",
+   "consulta": "2026-12-26"
+  },
+  {
+   "id": "wp_certeza",
+   "autoria": "Wikipedia (en)",
+   "titulo": "On Certainty",
+   "anio": "sin fecha",
+   "enlace": "https://en.wikipedia.org/wiki/On_Certainty",
+   "licencia": "CC BY-SA 4.0: se resume, no se copia.",
+   "consulta": "2026-12-26"
+  },
+  {
+   "id": "wp_angulo",
+   "autoria": "Wikipedia (en)",
+   "titulo": "Contact angle",
+   "anio": "sin fecha",
+   "enlace": "https://en.wikipedia.org/wiki/Contact_angle",
+   "licencia": "CC BY-SA 4.0: se resume, no se copia.",
+   "consulta": "2026-12-26"
+  },
+  {
+   "id": "ensikat2011",
+   "autoria": "Hans J. Ensikat, Petra Ditsche-Kuru, Christoph Neinhuis y Wilhelm Barthlott",
+   "titulo": "Superhydrophobicity in perfection: the outstanding properties of the lotus leaf, Beilstein Journal of Nanotechnology 2: 152-161",
+   "anio": 2011,
+   "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3148040/",
+   "licencia": "CC BY 2.0: se resume, no se copia.",
    "consulta": "2026-12-26"
   }
  ],

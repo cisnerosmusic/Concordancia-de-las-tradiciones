@@ -334,6 +334,24 @@
        }
       },
       "additionalProperties": false
+     },
+     "hist_t": {
+      "type": "string",
+      "description": "Título de la historia que acompaña a la ficha."
+     },
+     "hist": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      },
+      "description": "Párrafos de una historia (en el Instituto, ficción intencional)."
+     },
+     "ver": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      },
+      "description": "Lo que es verdad en la historia: separa lo real de lo inventado."
      }
     },
     "additionalProperties": false

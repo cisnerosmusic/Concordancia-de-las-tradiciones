@@ -102,6 +102,10 @@ def validar(D, raiz=RAIZ):
             for k in ('formula', 'origen'): texto('%s pseudo «%s»' % (x, k), P.get(k))
             if P.get('tipo') not in TIPOS: m.append('%s: tipo «%s» desconocido' % (x, P.get('tipo')))
             if not f.get('no'): m.append('%s: las leyes no oficiales dicen qué no demuestran' % x)
+        if f.get('hist'):
+            texto('%s «hist_t»' % x, f.get('hist_t'))
+            for k, tt in enumerate(f['hist'] + f.get('ver', [])): texto('%s historia %d' % (x, k + 1), tt)
+            if f.get('et') == 'fic' and not f.get('ver'): m.append('%s: una historia de ficción con sustancia dice qué es verdad en ella («ver»)' % x)
         for i in f.get('fu', []):
             usadas.add(i)
             if i not in FU: m.append('%s: la fuente «%s» no existe' % (x, i))

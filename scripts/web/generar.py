@@ -1242,7 +1242,9 @@ def _hum_ficha(f, FU):
     a1, a2 = _hum_aut(f) or ('', '')
     return ('<article class="fi" id="f-%s" data-p="%s"%s><span class="et et-%s">%s</span> <span class="nv">%s</span><h3>%s</h3>%s<p>%s</p>%s%s%s%s%s</article>' % (
         f['id'], ' '.join(f['p']), (' data-mec="%s"' % ' '.join(f['aut']['mec'])) if f.get('aut') else '', f['et'], HUM_ET[f['et']], HUM_NV[f['nv']], E(f['t']), _hum_pseudo(f) + r1 + a1 + p1, E(f['tx']), _hum_ley(f, FU) + r2 + a2 + p2,
-        ('<p class="prueba"><b>Para probar:</b> %s</p>' % E(f['prueba'])) if f.get('prueba') else '',
+        (('<details class="revela hist"><summary>Leer la historia: %s</summary>%s' % (E(f['hist_t']), ''.join('<p>%s</p>' % E(x) for x in f['hist']))
+          + (('<div class="verdad"><p><b>Lo que es verdad en esta historia</b></p><ul>%s</ul></div>' % ''.join('<li>%s</li>' % E(x) for x in f['ver'])) if f.get('ver') else '') + '</details>') if f.get('hist') else '')
+        + (('<p class="prueba"><b>Para probar:</b> %s</p>' % E(f['prueba'])) if f.get('prueba') else ''),
         ('<p class="nodem"><b>Lo que no demuestra:</b> %s</p>' % E(f['no'])) if f.get('no') else '',
         ('<p class="con">En el atlas: %s.</p>' % con) if con else '',
         ('<details><summary>Fuentes</summary><ol>%s</ol></details>' % fu) if fu else ''))
@@ -1380,7 +1382,7 @@ def _humor():
                      '<p>Una piedra digital para quien se haya atrevido a equivocarse, cuestionarse y volver a intentarlo. No premia acertar: premia probar. Edición de un millón de ejemplares únicos idénticos. Valor intelectual: discutible. Valor mineral: ninguno.</p>'
                      '<p class="res" id="cbEst" aria-live="polite"></p><label for="cbNom">Nombre para el certificado (opcional, no se guarda)</label><input class="remate" id="cbNom" type="text" maxlength="40" autocomplete="off">'
                      '<button type="button" class="btn" id="cbOk" disabled>Recibir mi Cambolo</button><p id="cbPdf" hidden><a class="btn sec" style="display:inline-block;text-decoration:none;margin-top:8px" href="../../descargas/certificado-oficial-cambolo-digital.pdf" download>Descargar el Certificado Oficial de Oficialidad (PDF)</a> <span class="tipo">Documento satírico del Instituto: la institución y los firmantes son ficticios.</span></p><p class="tipo">No es un NFT: no hay cartera, ni pago, ni cadena de bloques. Es una imagen que se genera en tu navegador.</p><canvas id="cbCv" width="1200" height="800" hidden></canvas><p id="cbLink"></p></div>'
-                     ) % ''.join(_hum_ficha(f, {}) for f in ins)
+                     ) % ''.join(_hum_ficha(f, {x["id"]: x for x in HUM["fuentes"]}) for f in ins)
         if e['id'] == 'murphy':
             extra = ('<div class="taller exp" id="simu"><span class="et" style="color:var(--nar)">Experimento</span><h3>El simulador de Murphy</h3><p>Una máquina tiene muchas piezas y cada una falla muy de vez en cuando. ¿Qué probabilidad hay de que falle al menos una? (Cálculo del atlas: si las piezas fallan por separado, la probabilidad de que no falle ninguna es la de cada una multiplicada tantas veces como piezas hay.)</p>'
                      '<div class="arm"><label for="sN">Piezas</label><input id="sN" type="range" min="1" max="1000" value="100"><output id="sNv"></output>'

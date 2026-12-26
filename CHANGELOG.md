@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## v5.1.5 · 2026-12-26 · La tesis de Eulalia Mojarra
+
+- Instituto Superior de Complicación de lo Evidente: el Doctorado en Ciencias de lo Evidente ya tiene su historia, «La tesis de Eulalia Mojarra», la única egresada, que tarda años en demostrar que el agua moja y acaba descubriendo que depende. La ficción se apoya en ideas reales: la demostración de 1 + 1 = 2 en los Principia Mathematica de Whitehead y Russell, la mano de G. E. Moore, las certezas bisagra de Wittgenstein, el ángulo de contacto de Thomas Young (1805) y el efecto loto.
+- Al final, un recuadro separa lo que es verdad de lo inventado, con sus fuentes.
+- El validador de la curiosidad exige ese recuadro a toda historia de ficción con sustancia.
+
 ## v5.1.4 · 2026-12-26 · Catorce paradojas famosas
 
 - Estación 7 de «La curiosidad como puerta» («Cuando la razón tropieza consigo misma»): lista nueva de catorce paradojas famosas, del montón de Eubúlides a la paradoja de Olbers. Cada una lleva su pregunta, su desarrollo (plegado, para intentar responder antes), quién la propuso, cuándo, si está resuelta o discutida, sus fuentes y su escuela de pensamiento, con enlace a la escuela del atlas: escuela megárica, filosofía analítica, filosofía de la ciencia del siglo XX, Ilustración y, como contexto, la filosofía natural mecanicista. Las que nacen en las matemáticas o la física lo dicen así.
