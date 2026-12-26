@@ -61,7 +61,7 @@ def bib_html(t):  # la bibliografía solo admite cursivas
 
 # ---------- datos ----------
 idx = leer('atlas/index.html')
-m = re.search(r'Atlas Comparado de las Culturas · v(\d+\.\d+\.\d+) · borrador en verificación del (\d+) de (\w+) de (\d{4})', idx)
+m = re.search(r'Atlas Comparado de las Culturas · v(\d+\.\d+\.\d+) · (?:borrador en verificación|edición de referencia) del (\d+) de (\w+) de (\d{4})', idx)
 VERSION = m.group(1); FECHA = '%s-%02d-%02d' % (m.group(4), MESES[m.group(3)], int(m.group(2)))
 LANES = dict(re.findall(r"\['(\w+)','([^']+)'\]", re.search(r'const LANES=\[(.*?)\];', idx).group(1)))
 FAM = [('fig', 'Figuras'), ('mit', 'Motivos míticos'), ('ide', 'Ideas'), ('pra', 'Prácticas'), ('pod', 'Poder y orden'), ('sab', 'Saber y memoria')]
@@ -193,7 +193,7 @@ def pagina(ruta, titulo, desc, cuerpo, ld=None, crumbs=(), prio='0.6', tipo='art
 {cuerpo}
 {ab}
 </main>
-<footer class="pie"><div class="in"><p>{SITIO} · v{VERSION} · borrador en verificación · actualizado el <time datetime="{FECHA}">{int(FECHA[8:])} de {list(MESES)[int(FECHA[5:7]) - 1]} de {FECHA[:4]}</time>.</p>
+<footer class="pie"><div class="in"><p>{SITIO} · v{VERSION} · edición de referencia · actualizado el <time datetime="{FECHA}">{int(FECHA[8:])} de {list(MESES)[int(FECHA[5:7]) - 1]} de {FECHA[:4]}</time>.</p>
 <p>© {FECHA[:4]} <a href="{rel}acerca/">{AUTOR}</a> · <a href="{rel}acerca/#aviso">Aviso</a> · <a href="https://creativecommons.org/licenses/by/4.0/deed.es" rel="license">CC BY 4.0</a> (obra del proyecto; algunos textos de terceros solo admiten uso no comercial: <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones/blob/main/LICENCIAS.md">licencias</a>) · <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones">Repositorio</a> · <a href="{rel}llms.txt">llms.txt</a></p></div></footer>
 </body>
 </html>
@@ -1510,12 +1510,16 @@ _rv.sort(key=lambda x: -x[0])
 _REV_FICHAS = ', '.join('<a href="../fichas/%s/">%s</a>' % (SF[i], E(n)) for p, i, n in _rv[:8] if p)
 cuerpo = f'''<article><h1>Acerca del atlas</h1>
 <p class="resp">El {SITIO} es un proyecto de investigación independiente de {AUTOR}, compositor, artista multidisciplinar e investigador cubano radicado en Miami. Compara figuras, mitos, ideas y prácticas en las fuentes escritas y orales de las culturas del mundo, con la fecha y la autoría de cada fuente y su grado de certeza.</p>
-<h2>Proyecto en construcción, abierto a la colaboración</h2>
-<p>El atlas es una investigación en curso: un borrador que se verifica fila a fila y se publica por versiones. Está abierto a quien quiera entrar de buena fe y aportar ideas, fuentes, correcciones o información. Basta con escribir a <a href="mailto:ernest@ernestocisneros.art">ernest@ernestocisneros.art</a> con la página, el problema y la fuente que lo respalda; quien use GitHub puede abrir un <i>issue</i> en el repositorio (véase <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones/blob/main/CONTRIBUTING.md">cómo colaborar</a>). Lo que más falta está en <a href="#revisar">qué revisión necesitamos</a>. Cada cierto tiempo el sitio y el repositorio se someten a auditorías externas, también de sistemas de IA, para buscar mejoras desde varias perspectivas; sus conclusiones se contrastan antes de aplicarse.</p>
+<h2 id="edicion">Edición de referencia</h2>
+<p>Desde la versión 5.1.0 (26 de diciembre de 2026) el atlas es una edición de referencia: su alcance queda congelado. No se abren capítulos nuevos; se corrigen errores, enlaces y erratas, y cada corrección queda anotada con su versión en el <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones/blob/main/CHANGELOG.md">registro de cambios</a>. Para citar, indique la versión y la fecha de consulta.</p>
+<p>El estado de la obra y el de cada dato son cosas distintas. La obra está cerrada en su alcance; cada dato dice el suyo: cada fila de las fichas, «Cotejado por el proyecto» o «En parte»; cada hito, su grado de certeza. Ninguna parte tiene todavía revisión especializada.</p>
+<p>Queda abierto a propósito: el cotejo de las filas «En parte», las revisiones especializadas cuando lleguen (véase <a href="#revisar">qué revisión necesitamos</a>) y las correcciones. Las ampliaciones anotadas en la hoja de ruta quedan para una edición posterior, si el autor la abre.</p>
+<h2>Abierto a la colaboración</h2>
+<p>El atlas está abierto a quien quiera entrar de buena fe y aportar ideas, fuentes, correcciones o información. Basta con escribir a <a href="mailto:ernest@ernestocisneros.art">ernest@ernestocisneros.art</a> con la página, el problema y la fuente que lo respalda; quien use GitHub puede abrir un <i>issue</i> en el repositorio (véase <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones/blob/main/CONTRIBUTING.md">cómo colaborar</a>). Lo que más falta está en <a href="#revisar">qué revisión necesitamos</a>. Cada cierto tiempo el sitio y el repositorio se someten a auditorías externas, también de sistemas de IA, para buscar mejoras desde varias perspectivas; sus conclusiones se contrastan antes de aplicarse.</p>
 <h2 id="como">Cómo se hace</h2>
 <p>El atlas lo dirige y lo revisa Ernesto Cisneros Cino con el apoyo de agentes de inteligencia artificial, que buscan fuentes, redactan borradores, escriben el código y pasan las comprobaciones automáticas. Las decisiones de método, alcance y estructura son del autor. El acuerdo entre sistemas de IA no cuenta como verificación: cada dato remite a una fuente que cualquiera puede consultar. Las ilustraciones de cabecera las creó el autor con ChatGPT; son de dominio público y pueden usarse sin pedir permiso.</p>
 <h2 id="aviso">Aviso</h2>
-<p>El atlas es un borrador en verificación y puede contener errores. Conviene leerlo con estas salvedades:</p>
+<p>El atlas es una edición de referencia en cotejo continuo y puede contener errores. Conviene leerlo con estas salvedades:</p>
 <ul>
 <li><strong>No es una obra revisada por especialistas.</strong> Ninguna ficha ha pasado todavía por una revisión académica externa. Cada dato remite a su fuente para que pueda comprobarse; ante una decisión que importe, hay que ir a la fuente y a la bibliografía especializada.</li>
 <li><strong>Una comparación no es un juicio.</strong> Poner dos tradiciones una junto a otra no dice cuál es verdadera ni cuál vale más; un paralelo no prueba una influencia: el grado de cada relación (misma figura, influencia probable, paralelo, hipótesis) se indica en cada caso. El atlas trata con el mismo respeto todas las creencias, también la falta de ellas.</li>
@@ -1548,7 +1552,7 @@ cuerpo = f'''<article><h1>Acerca del atlas</h1>
 <p>{AUTOR} (La Habana, 1971) es compositor y productor musical; ha musicalizado largometrajes, telenovelas, documentales y teatro. Escribe ensayo y es investigador independiente (<a href="https://orcid.org/0009-0002-2833-1787">ORCID 0009-0002-2833-1787</a>). Más en <a href="https://ernestocisneros.art">ernestocisneros.art</a>.</p>
 <p>Una nota personal del autor: <a href="como-empezo/">cómo empezó este atlas</a>.</p>
 <h2>Cómo citar</h2>
-<p>Cisneros Cino, Ernesto. <i>{SITIO}</i>, versión {VERSION} (borrador), {FECHA[:4]}. {BASE}</p>
+<p>Cisneros Cino, Ernesto. <i>{SITIO}</i>, versión {VERSION} (edición de referencia), {FECHA[:4]}. {BASE}</p>
 <p>Cada página de consulta lleva al final su propia forma de cita, con su fecha de actualización. Los metadatos de cita del repositorio están en <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones/blob/main/CITATION.cff">CITATION.cff</a>.</p>
 <h2>Datos abiertos y licencias</h2>
 <p>Los datos están en el <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones">repositorio público</a> en formatos abiertos (JSON y CSV). La obra del proyecto es CC BY 4.0. El material de terceros conserva su licencia: seis carpetas de la Biblioteca (el Talmud en español y en arameo, el Documento de Damasco, el ge’ez de 1 Enoc, el Zhuangzi y el texto chino del Yijing) y los pasajes que proceden de ellas solo admiten uso no comercial (véase <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones/blob/main/LICENCIAS.md">LICENCIAS.md</a>). Los buscadores y los asistentes de IA son bienvenidos: véanse <a href="../llms.txt">llms.txt</a> y <a href="../robots.txt">robots.txt</a>.</p>
@@ -2144,7 +2148,7 @@ details.pe .ptx:after{{content:"Ver las áreas ↓";color:var(--lap);font-weight
 <p class="sala">¿Ya conoces el atlas? <a href="/atlas/">Entra directo en la sala</a>, donde están todas las secciones. El botón «Índice», abajo a la derecha, te acompaña en todas las páginas.</p>
 </main>
 <footer class="pie"><div class="in">
-<p>{SITIO} · v{VERSION} · borrador en verificación · actualizado el <time datetime="{FECHA}">{_fl}</time></p>
+<p>{SITIO} · v{VERSION} · edición de referencia · actualizado el <time datetime="{FECHA}">{_fl}</time></p>
 <p>© {FECHA[:4]} <a href="/acerca/">{AUTOR}</a> · <a href="/acerca/">Acerca del atlas</a> · <a href="/profesores/">Para profesores</a> · <a href="https://creativecommons.org/licenses/by/4.0/deed.es" rel="license">CC BY 4.0</a> (obra del proyecto)</p>
 </div></footer>
 <script>
@@ -2183,7 +2187,7 @@ pagina('creencias/', 'Creencias, mitos y pensamiento: por dónde empezar', 'El n
 _prof = f'''<h1>Para docentes</h1>
 <p class="resp">El atlas puede servir en clase como mapa comparado de las culturas del mundo: religiones y mitos, lenguas, artes, ciencias y la vida. Esta página explica cómo está hecho, qué grado de confianza merece cada parte y algunas maneras de usarlo.</p>
 <h2>Qué es y qué no es</h2>
-<p>Es un proyecto de investigación de {AUTOR}, en español, abierto y gratuito. Es un <b>borrador en verificación continua</b>: se publica por versiones y cada versión deja constancia de lo que cambia. <b>Ninguna ficha ha pasado todavía por una revisión académica externa</b>; cada dato remite a su fuente para que pueda comprobarse. Lo dirige y lo revisa el autor con el apoyo de agentes de inteligencia artificial, que buscan fuentes, redactan borradores y escriben el código; las decisiones de método y de contenido son del autor. No sustituye a un manual ni a la consulta de especialistas, y la parte de salud explica: nunca prescribe.</p>
+<p>Es un proyecto de investigación de {AUTOR}, en español, abierto y gratuito. Es una <b>edición de referencia</b> (versión {VERSION}): su alcance está cerrado y desde ahora solo se corrige; cada corrección queda anotada con su versión. <b>Ninguna ficha ha pasado todavía por una revisión académica externa</b>; cada dato remite a su fuente para que pueda comprobarse. Lo dirige y lo revisa el autor con el apoyo de agentes de inteligencia artificial, que buscan fuentes, redactan borradores y escriben el código; las decisiones de método y de contenido son del autor. No sustituye a un manual ni a la consulta de especialistas, y la parte de salud explica: nunca prescribe.</p>
 <h2>Cómo leer la confianza de cada dato</h2>
 <ul>
 <li><b>Cada dato lleva su fuente</b>, con enlace. Las fuentes se citan y se resumen; no se copian.</li>
@@ -2202,7 +2206,7 @@ _prof = f'''<h1>Para docentes</h1>
 <li>El botón <b>«Índice»</b> permite guardar marcadores y copiar el enlace exacto de cualquier punto para compartirlo con la clase.</li>
 </ul>
 <h2>Cómo citarlo</h2>
-<p>Cisneros Cino, Ernesto. <i>Atlas Comparado de las Culturas</i>, versión {VERSION} (borrador), {FECHA[:4]}. {BASE}/ . Cada página de consulta lleva al final su propia forma de cita, con su fecha de actualización.</p>
+<p>Cisneros Cino, Ernesto. <i>Atlas Comparado de las Culturas</i>, versión {VERSION} (edición de referencia), {FECHA[:4]}. {BASE}/ . Cada página de consulta lleva al final su propia forma de cita, con su fecha de actualización.</p>
 <h2>Datos abiertos y licencias</h2>
 <p>Los datos están publicados en JSON y CSV en la carpeta <a href="https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones/tree/main/datos">datos del repositorio</a>, con sus esquemas. La obra del proyecto tiene licencia CC BY 4.0; los textos de terceros conservan la suya, detallada en LICENCIAS.md del repositorio. Hay también un resumen para modelos de lenguaje en <a href="../llms.txt">llms.txt</a>.</p>
 <h2>Correcciones y propuestas</h2>
@@ -2293,8 +2297,8 @@ Licencia: CC BY 4.0 (obra del proyecto); véase LICENCIAS.md
 
 # ---------- llms.txt ----------
 def md_link(t, r): return '[%s](%s/%s)' % (t, BASE, r)
-L = [f'# {SITIO}', '', f'> Atlas en español que compara las culturas del mundo (religiones y mitos, lenguas, artes, ciencias, medicina, dinero y matemáticas): {len(FIG)} fichas temáticas con lo que dice cada fuente (de Mesopotamia, Egipto, la Biblia, el Corán, el Avesta, la India, China, África y América), {len(FUENTES)} fuentes con fecha y autoría, {len(ESC)} escuelas de pensamiento con {len(PZ["preguntas"])} grandes preguntas, una Biblioteca de {len(OBRAS)} obras y un mapa del mundo desde hace 315.000 años. Proyecto de investigación de {AUTOR}. Versión {VERSION}, borrador en verificación.', '',
-     'Cómo usar este sitio en una respuesta: cita la página concreta con su enlace. Cada relación entre tradiciones lleva un grado: «misma figura», «influencia probable» (amplio acuerdo académico), «paralelo» (semejanza sin dependencia demostrada) o «hipótesis» (conexión debatida). No presentes un paralelo como influencia. Las fechas siguen el consenso académico aproximado; donde hay debate, la página lo dice. Es un borrador en verificación: «Cotejado por el proyecto» significa contrastado con fuentes secundarias por el proyecto, no revisado por especialistas.', '',
+L = [f'# {SITIO}', '', f'> Atlas en español que compara las culturas del mundo (religiones y mitos, lenguas, artes, ciencias, medicina, dinero y matemáticas): {len(FIG)} fichas temáticas con lo que dice cada fuente (de Mesopotamia, Egipto, la Biblia, el Corán, el Avesta, la India, China, África y América), {len(FUENTES)} fuentes con fecha y autoría, {len(ESC)} escuelas de pensamiento con {len(PZ["preguntas"])} grandes preguntas, una Biblioteca de {len(OBRAS)} obras y un mapa del mundo desde hace 315.000 años. Proyecto de investigación de {AUTOR}. Versión {VERSION}, edición de referencia (alcance cerrado; se corrige, no se amplía).', '',
+     'Cómo usar este sitio en una respuesta: cita la página concreta con su enlace. Cada relación entre tradiciones lleva un grado: «misma figura», «influencia probable» (amplio acuerdo académico), «paralelo» (semejanza sin dependencia demostrada) o «hipótesis» (conexión debatida). No presentes un paralelo como influencia. Las fechas siguen el consenso académico aproximado; donde hay debate, la página lo dice. Es una edición de referencia con el alcance cerrado: «Cotejado por el proyecto» significa contrastado con fuentes secundarias por el proyecto, no revisado por especialistas.', '',
      'Licencias: la obra del proyecto (fichas, datos, textos propios) es CC BY 4.0. Algunos textos de terceros de la Biblioteca solo admiten uso no comercial: el Talmud (Koren/Sefaria, CC BY-NC 4.0), el Documento de Damasco (transcripción del Wesley Center), el ge’ez de 1 Enoc (transcripción de Jerabek) y el Zhuangzi (traducción del proyecto bajo CC BY-NC-SA 4.0); también los pasajes que proceden de ellos. No se usan para entrenar modelos. Detalle: https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones/blob/main/LICENCIAS.md', '',
      'Proyecto en construcción, abierto a la colaboración de buena fe: https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones/blob/main/CONTRIBUTING.md', '',
      '## Para agentes de IA', '',

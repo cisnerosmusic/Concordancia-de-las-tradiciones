@@ -1,6 +1,6 @@
 # Convocatoria abierta a especialistas
 
-El **Atlas Comparado de las Culturas** es un borrador en verificación continua. Todo lo que contiene tiene fuentes localizables y un grado de certeza declarado, pero ninguna verificación hecha por personas o agentes de IA sin formación especializada sustituye la mirada de quien conoce un campo a fondo. Por eso esta convocatoria está siempre abierta.
+El **Atlas Comparado de las Culturas** es una edición de referencia (versión 5.1.0): el alcance está cerrado y se corrige en continuo. Todo lo que contiene tiene fuentes localizables y un grado de certeza declarado, pero ninguna verificación hecha por personas o agentes de IA sin formación especializada sustituye la mirada de quien conoce un campo a fondo. Por eso esta convocatoria está siempre abierta.
 
 No hace falta revisar el atlas entero. Una sola ficha, un solo capítulo o un solo dato corregido con su fuente ya es una contribución.
 
@@ -17,7 +17,7 @@ No hace falta revisar el atlas entero. Una sola ficha, un solo capítulo o un so
 
 ## Cómo participar
 
-1. Abre un *issue* con la plantilla **«Revisión especializada»**: <https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones/issues/new/choose>.
+1. Escribe a <ernest@ernestocisneros.art> con la página, el problema y la fuente; o, si usas GitHub, abre un *issue* con la plantilla **«Revisión especializada»**: <https://github.com/cisnerosmusic/Concordancia-de-las-tradiciones/issues/new/choose>.
 2. Indica qué revisaste, tu campo de especialidad y, para cada observación, la fuente que la respalda.
 3. Si prefieres no usar GitHub, pide a alguien que lo abra por ti con tu texto: lo que cuenta es la observación y su fuente.
 

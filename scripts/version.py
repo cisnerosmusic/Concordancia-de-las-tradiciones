@@ -28,6 +28,11 @@ MES = '(?:%s)' % '|'.join(MESES)
 MC = '(?:%s)' % '|'.join(CORTO)
 
 
+# estado de la obra que figura junto a la versión (desde la 5.1.0, «edición de referencia»; antes, «borrador en verificación»)
+ESTADO = 'edición de referencia'
+ALT = '(?:borrador en verificación|edición de referencia)'
+
+
 def leer(p): return open(os.path.join(RAIZ, p), encoding='utf-8').read()
 def escribir(p, s): open(os.path.join(RAIZ, p), 'w', encoding='utf-8').write(s)
 
@@ -43,14 +48,14 @@ def main():
     if len(sys.argv) != 2: print(__doc__); return 2
     c = json.load(open(sys.argv[1], encoding='utf-8'))
     v = c['v']
-    pv = re.search(r'\*\*Versión (\d+\.\d+\.\d+) · borrador', leer('README.md')).group(1)
+    pv = re.search(r'\*\*Versión (\d+\.\d+\.\d+) · (?:borrador|edición de referencia)', leer('README.md')).group(1)
     if v == pv: sys.exit('La versión %s ya es la actual' % v)
     hoy = datetime.date.today()
     largo, corto = '%d de %s de %d' % (hoy.day, MESES[hoy.month - 1], hoy.year), '%d %s %d' % (hoy.day, CORTO[hoy.month - 1], hoy.year)
     e = re.escape(pv)
-    s = sub1('atlas/index.html', r'<span class="ver">v%s · borrador en verificación · \d+ %s \d{4}' % (e, MC), '<span class="ver">v%s · borrador en verificación · %s' % (v, corto))
+    s = sub1('atlas/index.html', r'<span class="ver">v%s · %s · \d+ %s \d{4}' % (e, ALT, MC), '<span class="ver">v%s · %s · %s' % (v, ESTADO, corto))
     s = sub1('atlas/index.html', r'libver">v%s' % e, 'libver">v%s' % v, s)
-    s = sub1('atlas/index.html', r'v%s · borrador en verificación del \d+ de %s de \d{4}' % (e, MES), 'v%s · borrador en verificación del %s' % (v, largo), s)
+    s = sub1('atlas/index.html', r'v%s · %s del \d+ de %s de \d{4}' % (e, ALT, MES), 'v%s · %s del %s' % (v, ESTADO, largo), s)
     serie = lambda x: '.'.join(x.split('.')[:2])
     if serie(v) == serie(pv):
         s = sub1('atlas/index.html', r'Hecho, de la %s\.0 a la %s\.' % (re.escape(serie(pv)), e), 'Hecho, de la %s.0 a la %s.' % (serie(v), v), s)
@@ -64,8 +69,8 @@ def main():
         s = s[:j] + '\n' + c['li'] + s[j:]
     s = re.sub(r'/js/guia\.js(\?v=[0-9.]+)?"', '/js/guia.js?v=%s"' % v, s)  # que la sala no use una guía vieja en caché
     escribir('atlas/index.html', s)
-    r = sub1('README.md', r'\*\*Versión %s · borrador en verificación · \d+ de %s de \d{4}\*\*' % (e, MES), '**Versión %s · borrador en verificación · %s**' % (v, largo))
-    r = sub1('README.md', r'versión %s \(borrador\)' % e, 'versión %s (borrador)' % v, r)
+    r = sub1('README.md', r'\*\*Versión %s · %s · \d+ de %s de \d{4}\*\*' % (e, ALT, MES), '**Versión %s · %s · %s**' % (v, ESTADO, largo))
+    r = sub1('README.md', r'versión %s \((?:borrador|edición de referencia)\)' % e, 'versión %s (%s)' % (v, ESTADO), r)
     r = sub1('README.md', r'\n- %s: ' % e, '\n- %s: %s\n- %s: ' % (v, c['readme'].replace('\\', r'\\'), pv), r)
     escribir('README.md', r)
     p = sub1('docs/moderno/plan.md', r'Versión %s · \d+ de %s de \d{4}' % (e, MES), 'Versión %s · %s' % (v, largo))

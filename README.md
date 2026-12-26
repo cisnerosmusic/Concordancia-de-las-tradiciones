@@ -2,13 +2,13 @@
 
 *Un estudio histórico de las semejanzas, diferencias y conexiones entre las tradiciones humanas*
 
-**Versión 5.0.18 · borrador en verificación · 26 de diciembre de 2026**
+**Versión 5.1.0 · edición de referencia · 26 de diciembre de 2026**
 
 Consulta en línea: **https://concordancia.ernestocisneros.art**
 
 > **Licencias.** La obra del proyecto es CC BY 4.0, pero el repositorio incluye textos de terceros con otras licencias. Algunos son **solo para uso no comercial** (`biblioteca/cdd/`, `gez/`, `tal/`, `tlm/`, `yij/`, `zhu/` y partes de `pasajes.json` y `datos/interlineal.json`); otros son CC BY-SA 4.0 (`biblioteca/kum/`, `lat/`, `lxx/`, `non/`, `upn/`). Consulta [LICENCIAS.md](LICENCIAS.md) antes de reutilizar nada.
 
-**Proyecto en construcción y abierto.** Es una investigación en borrador, en verificación continua. Quien quiera colaborar de buena fe (ideas, fuentes, correcciones, información) es bienvenido: lee [CONTRIBUTING.md](CONTRIBUTING.md). Los agentes de IA que trabajen en el repositorio deben seguir [AGENTS.md](AGENTS.md). El método y el significado de cada campo están en [METODOLOGIA.md](METODOLOGIA.md); la historia de cada versión, en [CHANGELOG.md](CHANGELOG.md).
+**Edición de referencia, abierta a correcciones.** Desde la versión 5.1.0 el alcance está cerrado: no se abren capítulos nuevos; se corrigen errores, enlaces y erratas, cada uno anotado con su versión. Cada dato conserva su propio estado (cotejado por el proyecto o en parte); ninguna parte tiene todavía revisión especializada. Quien quiera colaborar de buena fe (ideas, fuentes, correcciones, información) es bienvenido: lee [CONTRIBUTING.md](CONTRIBUTING.md). Los agentes de IA que trabajen en el repositorio deben seguir [AGENTS.md](AGENTS.md). El método y el significado de cada campo están en [METODOLOGIA.md](METODOLOGIA.md); la historia de cada versión, en [CHANGELOG.md](CHANGELOG.md).
 
 **Cómo se hace.** El atlas lo dirige y lo revisa Ernesto Cisneros Cino con el apoyo de agentes de inteligencia artificial, que buscan fuentes, redactan borradores, escriben el código y pasan las comprobaciones automáticas. Las decisiones de método, alcance y estructura son del autor. El acuerdo entre sistemas de IA no cuenta como verificación: cada dato remite a una fuente que cualquiera puede consultar. Las ilustraciones de cabecera las creó el autor con ChatGPT; son de dominio público y pueden usarse sin pedir permiso.
 
@@ -22,7 +22,7 @@ A partir de la versión 1.0 el atlas se amplía por fases (plan en [docs/hoja-de
 
 ## Qué hay en el sitio
 
-Cifras contadas en los archivos de datos de la versión 5.0.18 (26 de diciembre de 2026).
+Cifras contadas en los archivos de datos de la versión 5.1.0 (26 de diciembre de 2026).
 
 **El núcleo del atlas (versiones 0.1 a 0.9)**
 
@@ -118,6 +118,7 @@ El detalle de cada versión está en [CHANGELOG.md](CHANGELOG.md); la hoja de ru
 
 ### Versiones, de la más reciente a la más antigua
 
+- 5.1.0: Edición de referencia: alcance congelado; desde ahora, solo correcciones.
 - 5.0.18: Mapa (2 a 4): destinos, épocas y atribución.
 - 5.0.17: Mapa (1): los nombres de la NOAA en castellano.
 - 5.0.16: Grados para motivos e ideas; lo que cada ficha no afirma.
@@ -420,4 +421,4 @@ El material de terceros conserva su licencia; no todo admite uso comercial. El d
 
 Las ilustraciones de cabecera (`img/secciones/`) las creó el autor con ChatGPT y son de dominio público.
 
-Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 5.0.18 (borrador), 2026. https://concordancia.ernestocisneros.art
+Cita sugerida: Cisneros Cino, Ernesto. *Atlas Comparado de las Culturas*, versión 5.1.0 (edición de referencia), 2026. https://concordancia.ernestocisneros.art

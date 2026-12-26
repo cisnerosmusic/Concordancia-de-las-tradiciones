@@ -5,7 +5,7 @@
 **Documento de planificación estratégica y metodológica. Aprobado en diciembre de 2026 (versión 0.9.38).**
 **Punto de partida: versión 0.9.37.**
 
-## Estado de las fases (versión 5.0.18, 26 de diciembre de 2026)
+## Estado de las fases (versión 5.1.0, 26 de diciembre de 2026)
 
 | Fase | Versiones | Estado |
 |---|---|---|
@@ -16,6 +16,16 @@
 | V. La curiosidad como puerta | 5.0.0 en adelante | En curso. Plan del autor aprobado el 25 de diciembre de 2026, en [fase-v.md](fase-v.md): ocho estaciones sobre el humor, el absurdo, el error y las paradojas, en `/curiosidad/humor/`. La 5.0.0 abre la entrada, las tres puertas y las estaciones 1 («El animal que ríe») y 2 («Anatomía de un chiste»); la 5.0.1 pone las ilustraciones; la 5.0.2 abre la 3 (leyes insólitas) y la 4 (leyes no oficiales del universo); la 5.0.3 suma 31 leyes de Estados Unidos; la 5.0.4 abre la 5 (la realidad supera a la ficción) y la 6 (el arte de no tomarse demasiado en serio); la 5.0.5 abre la 7 (las paradojas) y la 8 (el laboratorio, con el Instituto y el Cambolo Digital): las ocho estaciones quedan abiertas. |
 
 Los cruces entre disciplinas (`datos/cruces.json`) suman 217. La tabla de la Fase I que sigue es la de la versión 1.0.11 y se conserva como registro; lo hecho después está en el registro de cambios.
+
+## Edición de referencia (versión 5.1.0)
+
+Decisión del autor (26 de diciembre de 2026), tras cuatro auditorías externas: el ciclo de expansión se cierra y el atlas pasa a ser una **edición de referencia**.
+
+- **Alcance congelado.** No se abren capítulos ni secciones nuevas. Las fases quedan como están; lo que cada una anota como pendiente pasa a una edición posterior, si el autor la abre.
+- **Mantenimiento.** Se corrigen errores, enlaces y erratas; cada corrección es una versión 5.1.x anotada en `CHANGELOG.md`.
+- **Estado de la obra y estado de cada dato.** La obra está cerrada en su alcance; cada dato conserva el suyo: «Cotejado por el proyecto» o «En parte» en las fichas, el grado de certeza en los hitos. Ninguna parte tiene todavía revisión especializada; cuando llegue, se señalará con nombre (si se autoriza), fecha y alcance.
+- **Abierto a propósito.** El cotejo de las filas «En parte», las revisiones especializadas (lista en Acerca, «Qué revisión necesitamos») y las correcciones que lleguen por correo o por GitHub. El equilibrio entre tradiciones es una aspiración, no una cuota.
+- **Para citar:** la versión y la fecha de consulta.
 
 ## 1. Definición del proyecto
 

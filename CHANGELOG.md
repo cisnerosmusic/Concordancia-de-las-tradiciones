@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## v5.1.0 · 2026-12-26 · Edición de referencia
+
+- El atlas pasa a ser una edición de referencia (decisión del autor tras cuatro auditorías externas): alcance congelado, sin capítulos nuevos; desde ahora se corrigen errores, enlaces y erratas, cada uno anotado con su versión 5.1.x.
+- El rótulo «borrador en verificación» deja paso a «edición de referencia» en la cabecera y el pie de todas las páginas, en la forma de cita, en README, llms.txt y AGENTS.md. El estado de cada dato se mantiene aparte: cada fila, «Cotejado por el proyecto» o «En parte»; cada hito, su grado de certeza. Ninguna parte tiene todavía revisión especializada.
+- Acerca suma «Edición de referencia»: qué se congela, qué queda abierto a propósito (el cotejo de las filas «En parte», las revisiones especializadas y las correcciones) y cómo citar (versión y fecha de consulta). La hoja de ruta lo recoge al principio.
+
 ## v5.0.18 · 2026-12-26 · Mapa (2 a 4): destinos, épocas y atribución
 
 - Destinos concretos: los 749 elementos del mapa general que venían de la sala (hitos, rutas, pueblos y reinos) ya no enlazan todos con «/atlas/#mundo»: abren la sala en su fecha y, cuando la sala lo tiene, con el elemento seleccionado. Quedan 62 sin destino propio (áreas de religiones, difusión y recorridos), que siguen yendo al mapa de la sala.
