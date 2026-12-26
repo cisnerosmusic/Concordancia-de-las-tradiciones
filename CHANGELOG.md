@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## v5.0.9 · 2026-12-26 · El nombre del Instituto, más grande
+
+- El nombre del Instituto Superior de Complicación de lo Evidente, encima de su texto, se ve al doble de tamaño (un poco menos en pantallas estrechas, para que quepa).
+
 ## v5.0.8 · 2026-12-26 · El texto del Instituto
 
 - El Instituto Superior de Complicación de lo Evidente tiene ahora su texto completo, escrito por el autor: origen y fundación, misión, diez principios, facultades y departamentos, método científico, examen de ingreso, publicaciones y el Cambolo Digital. Vive en `datos/curiosidad/instituto.md`, que el validador revisa.
