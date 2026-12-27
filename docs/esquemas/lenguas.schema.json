@@ -1,6 +1,6 @@
 {
  "$schema": "https://json-schema.org/draft/2020-12/schema",
- "$id": "https://concordancia.ernestocisneros.art/docs/esquemas/lenguas.schema.json",
+ "$id": "https://lapuertadelatlas.com/docs/esquemas/lenguas.schema.json",
  "title": "Catálogo de lenguas (datos/lenguas/catalogo.json)",
  "description": "Forma de los datos. La comprobación completa (referencias entre registros, fuentes, ciclos genealógicos, orden de los estados, códigos externos) la hace scripts/lenguas/validar.py; el método está en docs/lenguas/esquema.md. Los vocabularios cerrados salen de datos/lenguas/vocabulario.json.",
  "type": "object",

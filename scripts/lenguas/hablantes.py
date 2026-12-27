@@ -40,7 +40,7 @@ AQUI = os.path.dirname(os.path.abspath(__file__))
 RAIZ = os.path.dirname(os.path.dirname(AQUI))
 EXT = os.environ.get('ATLAS_EXT', os.path.join(RAIZ, '..', 'ext'))
 DIR = os.path.join(EXT, 'wikidata')
-UA = 'AtlasComparadoBot/0.6 (https://concordancia.ernestocisneros.art; research)'
+UA = 'AtlasComparadoBot/0.6 (https://lapuertadelatlas.com; research)'
 CONSULTA = '''SELECT ?item ?gc ?st ?n ?rank ?part ?partLabel ?time ?src ?srcLabel ?url WHERE {
  ?item wdt:P1394 ?gc; p:P1098 ?st. ?st ps:P1098 ?n; wikibase:rank ?rank.
  OPTIONAL{?st pq:P518 ?part} OPTIONAL{?st pq:P585 ?time}

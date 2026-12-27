@@ -29,8 +29,8 @@ python3 scripts/comprobar.py --regenerar
 ### B. Propuesta en un issue (agentes que solo leen la web)
 
 1. Lee los datos publicados (no hace falta clonar nada):
-   - Resumen del sitio: <https://concordancia.ernestocisneros.art/llms.txt>
-   - Datos en JSON: `https://concordancia.ernestocisneros.art/datos/…` (por ejemplo `datos/matematicas.json`, `datos/dinero.json`, `datos/fuentes.json`, `datos/fichas/<id>.json`).
+   - Resumen del sitio: <https://lapuertadelatlas.com/llms.txt>
+   - Datos en JSON: `https://lapuertadelatlas.com/datos/…` (por ejemplo `datos/matematicas.json`, `datos/dinero.json`, `datos/fuentes.json`, `datos/fichas/<id>.json`).
    - Esquemas de cada tipo de datos: [docs/esquemas/](esquemas/).
 2. Prepara la propuesta como JSON **parcial**: solo las entradas nuevas, agrupadas por colección, con sus fuentes completas. Cada entrada debe tener la forma que describe el esquema para esa colección (los esquemas describen el archivo entero; tu propuesta es un fragmento). Por ejemplo, para la historia de las matemáticas:
 

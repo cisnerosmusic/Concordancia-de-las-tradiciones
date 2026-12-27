@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## v5.1.8 · 2026-12-27 · El Atlas se muda a lapuertadelatlas.com
+
+- El Atlas pasa a su dominio propio, lapuertadelatlas.com, donde vivirá junto a La Puerta, su crónica semanal. Todas las direcciones conservan su ruta: lo que era concordancia.ernestocisneros.art/vida/ es ahora lapuertadelatlas.com/vida/.
+- La dirección anterior redirige de forma permanente a la nueva, página por página.
+- Actualizados la dirección canónica de cada página, el mapa del sitio, robots.txt, llms.txt, la cita sugerida, CITATION.cff, los esquemas de datos y la documentación para agentes.
+
 ## v5.1.7 · 2026-12-26 · Un reconocimiento a la ciencia frente a la pandemia
 
 - La pandemia de covid-19 y el ARN mensajero: nuevo apartado «Un reconocimiento», en La vida y en la página de consulta, a los científicos de todo el mundo que respondieron a la pandemia con conocimiento compartido, y al personal sanitario que atendió a los enfermos.

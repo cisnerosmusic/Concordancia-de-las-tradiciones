@@ -1,6 +1,6 @@
 {
  "$schema": "https://json-schema.org/draft/2020-12/schema",
- "$id": "https://concordancia.ernestocisneros.art/docs/esquemas/curiosidad.schema.json",
+ "$id": "https://lapuertadelatlas.com/docs/esquemas/curiosidad.schema.json",
  "title": "La curiosidad como puerta (Fase V)",
  "description": "Forma de datos/curiosidad/humor.json. El validador scripts/curiosidad/validar.py comprueba además que cada fuente exista y se use, que la ficción intencional solo viva en el Instituto y las reglas de estilo.",
  "type": "object",

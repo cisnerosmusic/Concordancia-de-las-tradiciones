@@ -11,7 +11,7 @@ Todo sale de datos/ y de biblioteca/rv/indice.json: no se edita a mano.
 import json, os, re, sys, html, unicodedata, glob, shutil
 
 RAIZ = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
-BASE = 'https://concordancia.ernestocisneros.art'
+BASE = 'https://lapuertadelatlas.com'
 SITIO = 'Atlas Comparado de las Culturas'
 AUTOR = 'Ernesto Cisneros Cino'
 MESES = {m: i + 1 for i, m in enumerate('enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre'.split())}

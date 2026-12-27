@@ -1,6 +1,6 @@
 # Atlas Comparado de las Culturas: texto completo
 
-Versión 5.1.7 (2026-12-26). Autor: Ernesto Cisneros Cino. Licencia de la obra del proyecto: CC BY 4.0. Fuente: https://concordancia.ernestocisneros.art
+Versión 5.1.8 (2026-12-27). Autor: Ernesto Cisneros Cino. Licencia de la obra del proyecto: CC BY 4.0. Fuente: https://lapuertadelatlas.com
 
 Este archivo reúne solo la obra del proyecto (fichas, fuentes, escuelas, preguntas y comparaciones): no reproduce los textos de terceros de uso no comercial. Las menciones del Talmud, el Documento de Damasco o el Zhuangzi que aparecen aquí son referencias y resúmenes del proyecto, no esos textos.
 
@@ -10,7 +10,7 @@ Grados de relación: misma figura; influencia probable (amplio acuerdo académic
 
 ## Adán y Eva
 
-URL: https://concordancia.ernestocisneros.art/fichas/adan-y-eva/
+URL: https://lapuertadelatlas.com/fichas/adan-y-eva/
 
 Ningún texto antiguo tiene una «pareja original caída» idéntica a la del Génesis, pero sus piezas aparecen dispersas: el humano hecho de barro y de algo divino, el jardín de los dioses, la inmortalidad perdida, la serpiente, la primera mujer ligada a la entrada del mal. El Génesis las reúne; el cristianismo occidental añadió después la culpa heredada, que el judaísmo y el islam no comparten.
 
@@ -41,7 +41,7 @@ Ningún texto antiguo tiene una «pareja original caída» idéntica a la del G�
 
 ## Caín y Abel
 
-URL: https://concordancia.ernestocisneros.art/fichas/cain-y-abel/
+URL: https://lapuertadelatlas.com/fichas/cain-y-abel/
 
 El primer homicidio deja tres silencios en el texto hebreo: por qué Dios prefiere la ofrenda de Abel, qué le dijo Caín a su hermano en el campo, qué se hizo con el cuerpo. Cada tradición posterior llenó esos silencios a su manera. El Corán retoma una de esas respuestas rabínicas.
 
@@ -61,7 +61,7 @@ El primer homicidio deja tres silencios en el texto hebreo: por qué Dios prefie
 
 ## Enoc
 
-URL: https://concordancia.ernestocisneros.art/fichas/enoc/
+URL: https://lapuertadelatlas.com/fichas/enoc/
 
 Cuatro versículos del Génesis que no dicen que muriera bastaron para crear la figura más prolífica de la literatura antigua: el escriba que sube al cielo, el primero que escribe, el que conoce el calendario y el fin del mundo. De ese silencio salen un ángel judío (Metatrón), un profeta coránico (Idrīs), un sabio hermético y una ciudad celeste de los Santos de los Últimos Días.
 
@@ -87,7 +87,7 @@ Cuatro versículos del Génesis que no dicen que muriera bastaron para crear la 
 
 ## Noé y el diluvio
 
-URL: https://concordancia.ernestocisneros.art/fichas/noe-y-el-diluvio/
+URL: https://lapuertadelatlas.com/fichas/noe-y-el-diluvio/
 
 El relato con más versiones del mundo antiguo: al menos cuatro mesopotámicas anteriores a la Biblia, además de las de la India y Grecia. Las mesopotámicas tienen una vía de transmisión documentada hacia el Levante; las de la India y Grecia son paralelos sin dependencia demostrada. Permite ver cómo una historia babilónica se vuelve lección moral en Israel y llamado profético en el Corán.
 
@@ -117,7 +117,7 @@ El relato con más versiones del mundo antiguo: al menos cuatro mesopotámicas a
 
 ## Abraham
 
-URL: https://concordancia.ernestocisneros.art/fichas/abraham/
+URL: https://lapuertadelatlas.com/fichas/abraham/
 
 Padre común de las religiones llamadas abrahámicas. Ninguna inscripción ni fuente externa lo menciona; desde Thompson (1974) y Van Seters (1975) la mayoría de los especialistas ve en sus relatos tradiciones fijadas en el primer milenio a. C., no memoria de un individuo del segundo. Las tradiciones posteriores lo convierten en el primer monoteísta que rompe los ídolos de su padre: esa escena no está en la Biblia, pero la comparten Jubileos, el Apocalipsis de Abraham, el midrás y el Corán.
 
@@ -146,7 +146,7 @@ Padre común de las religiones llamadas abrahámicas. Ninguna inscripción ni fu
 
 ## José
 
-URL: https://concordancia.ernestocisneros.art/fichas/jose/
+URL: https://lapuertadelatlas.com/fichas/jose/
 
 La sura 12 es la única del Corán que cuenta una historia completa de principio a fin; el propio Corán la llama «el más bello de los relatos» (12:3). En la Biblia, la historia de José es distinta de los relatos de los patriarcas: es una novela de corte, con un sabio extranjero que asciende en el palacio. No hay mención de José fuera de la Biblia. Su fecha se discute: Redford (1970) la sitúa tarde por los nombres egipcios; Römer propone la época persa; otros autores defienden un trasfondo del Reino Nuevo.
 
@@ -174,7 +174,7 @@ La sura 12 es la única del Corán que cuenta una historia completa de principio
 
 ## Moisés
 
-URL: https://concordancia.ernestocisneros.art/fichas/moises/
+URL: https://lapuertadelatlas.com/fichas/moises/
 
 Figura central de la Torá y el individuo más nombrado del Corán (unas 136 veces). Fuera de la Biblia no hay mención de Moisés ni de una salida de Israel de Egipto. La estela de Merneptah (c. 1208 a. C.) es la primera fuente externa que nombra a «Israel», pero ya como un pueblo en Canaán. La mayoría de los arqueólogos ha abandonado la búsqueda de un éxodo histórico; algunos defienden un núcleo de memoria de grupos pequeños. Ya en la Antigüedad egipcios, judíos y griegos discutían quién había sido Moisés: para Manetón, un sacerdote egipcio rebelde; para Artapano, el maestro de Orfeo.
 
@@ -204,7 +204,7 @@ Figura central de la Torá y el individuo más nombrado del Corán (unas 136 vec
 
 ## María
 
-URL: https://concordancia.ernestocisneros.art/fichas/maria/
+URL: https://lapuertadelatlas.com/fichas/maria/
 
 Madre de Jesús. Los evangelios hablan poco de ella; la tradición posterior llenó los vacíos: su infancia, sus padres, su muerte. Es la única mujer nombrada en el Corán, unas 34 veces, con una sura propia (19). En el catolicismo y la ortodoxia es objeto de una veneración que el protestantismo rechaza en gran parte. Su presencia en la piedad de cada pueblo, a través de las apariciones y las imágenes, tiene una sección propia: «Las Marías de cada lugar».
 
@@ -223,7 +223,7 @@ Madre de Jesús. Los evangelios hablan poco de ella; la tradición posterior lle
 
 ## Jesús
 
-URL: https://concordancia.ernestocisneros.art/fichas/jesus/
+URL: https://lapuertadelatlas.com/fichas/jesus/
 
 Conviene distinguir tres figuras. El Jesús histórico: un judío de Galilea del siglo I, cuya existencia acepta casi toda la investigación. Solo dos hechos de su vida tienen un asentimiento casi universal: que lo bautizó Juan y que Poncio Pilato lo hizo crucificar, hacia el año 30 o 33. El Cristo de la fe: Hijo de Dios, muerto y resucitado, definido por los concilios. El ʿĪsā del Corán: Mesías, profeta y «palabra de Dios», nacido de virgen, que no es hijo de Dios y no murió en la cruz según la lectura mayoritaria. Los milagros y la resurrección quedan fuera del alcance del método histórico: son materia de fe.
 
@@ -260,7 +260,7 @@ Conviene distinguir tres figuras. El Jesús histórico: un judío de Galilea del
 
 ## Pablo de Tarso
 
-URL: https://concordancia.ernestocisneros.art/fichas/pablo-de-tarso/
+URL: https://lapuertadelatlas.com/fichas/pablo-de-tarso/
 
 Judío de la diáspora, nacido en Tarso de Cilicia, fariseo y perseguidor de los primeros seguidores de Jesús. Nunca lo conoció en vida: dice haberlo visto resucitado y se llama a sí mismo el más pequeño de los apóstoles. Sus cartas, escritas hacia 50–60, son los textos cristianos más antiguos que se conservan, anteriores a los evangelios. Llevó el mensaje a los no judíos sin exigirles la circuncisión; su lectura de la muerte de Jesús (salvación por la fe, Adán y Cristo, la Iglesia como cuerpo) se convirtió en el eje de la teología cristiana, de Agustín a Lutero. Siete cartas son de autoría no discutida: Romanos, 1 y 2 Corintios, Gálatas, Filipenses, 1 Tesalonicenses y Filemón; las demás se discuten. Según la tradición, recogida ya en la Primera carta de Clemente (hacia 96), murió mártir en Roma. El Corán no lo menciona.
 
@@ -276,7 +276,7 @@ Judío de la diáspora, nacido en Tarso de Cilicia, fariseo y perseguidor de los
 
 ## María Magdalena
 
-URL: https://concordancia.ernestocisneros.art/fichas/maria-magdalena/
+URL: https://lapuertadelatlas.com/fichas/maria-magdalena/
 
 Discípula de Jesús, natural de Magdala (en hebreo Migdal, ‘torre’), una ciudad de pescadores a orillas del lago de Galilea. Los cuatro evangelios la sitúan junto a la cruz y ante el sepulcro vacío; en Mateo, en Juan y en el final añadido de Marcos ve a Jesús resucitado antes que los apóstoles. Es casi lo único que el Nuevo Testamento dice de ella: Lucas añade que Jesús la había librado de siete demonios y que ayudaba al grupo con sus bienes. Nada en los evangelios dice que fuera prostituta. Esa imagen nace en el año 591, cuando el papa Gregorio Magno la identificó con la pecadora anónima de Lucas 7 y con María de Betania; la Iglesia latina la sostuvo durante siglos, mientras que las Iglesias orientales siempre las distinguieron. En los textos gnósticos de los siglos II y III aparece como la discípula que más entiende, con Pedro como rival. Que fuera esposa de Jesús no lo dice ninguna fuente antigua: es una lectura moderna de un pasaje roto del Evangelio de Felipe. El Corán no la menciona.
 
@@ -294,7 +294,7 @@ Discípula de Jesús, natural de Magdala (en hebreo Migdal, ‘torre’), una ci
 
 ## Satán, Iblís y las figuras del mal
 
-URL: https://concordancia.ernestocisneros.art/fichas/satan-iblis-y-las-figuras-del-mal/
+URL: https://lapuertadelatlas.com/fichas/satan-iblis-y-las-figuras-del-mal/
 
 No todas las tradiciones tienen un Satán. Comparten, en cambio, unos pocos modos de pensar el mal: el caos anterior al orden, el fiscal al servicio de Dios, el principio opuesto, el rebelde caído, la fuerza interior. La figura cristiana e islámica del diablo reúne varios de esos modos que en otras partes aparecen separados.
 
@@ -338,7 +338,7 @@ No todas las tradiciones tienen un Satán. Comparten, en cambio, unos pocos modo
 
 ## Gilgamesh
 
-URL: https://concordancia.ernestocisneros.art/fichas/gilgamesh/
+URL: https://lapuertadelatlas.com/fichas/gilgamesh/
 
 Rey de Uruk que la Lista real sumeria sitúa después del diluvio. Si existió, reinaría hacia 2700 a. C.; no hay inscripción suya contemporánea, de modo que su historicidad es probable pero no está demostrada. Su leyenda pasa por tres etapas: poemas sumerios sueltos (hacia 2100–1800 a. C.), una epopeya babilonia antigua y la versión estándar de once tablillas, atribuida al escriba Sîn-lēqi-unninni, con una duodécima añadida. Se copió en Ugarit, en Hattusa (traducida al hitita y al hurrita) y en Meguido, en Canaán. Es la gran meditación antigua sobre la muerte: el héroe busca la inmortalidad y vuelve a casa sin ella. Su relato del diluvio es el paralelo más cercano al de Noé.
 
@@ -357,7 +357,7 @@ Rey de Uruk que la Lista real sumeria sitúa después del diluvio. Si existió, 
 
 ## Zaratustra
 
-URL: https://concordancia.ernestocisneros.art/fichas/zaratustra/
+URL: https://lapuertadelatlas.com/fichas/zaratustra/
 
 Profeta del zoroastrismo, al que la tradición atribuye los Gathas, diecisiete himnos en avéstico antiguo. Su historicidad se discute: la mayoría de los especialistas cree que hubo un autor real de los Gathas, cuya lengua es muy cercana a la del Rigveda, pero algunos (como Jean Kellens) piensan que «Zaratustra» es una figura del culto más que una persona. Su fecha también: entre 1500 y 1000 a. C. según el estudio de la lengua, o hacia el siglo VI a. C. según la tradición persa tardía («258 años antes de Alejandro»). Los griegos lo situaron miles de años antes de Troya y lo convirtieron en maestro de magia. Fuera de los Gathas, todo lo que se cuenta de su vida es tradición posterior.
 
@@ -379,7 +379,7 @@ Profeta del zoroastrismo, al que la tradición atribuye los Gathas, diecisiete h
 
 ## El combate contra el monstruo
 
-URL: https://concordancia.ernestocisneros.art/fichas/el-combate-contra-el-monstruo/
+URL: https://lapuertadelatlas.com/fichas/el-combate-contra-el-monstruo/
 
 Un dios o un héroe vence a una serpiente, un dragón o un ser de las aguas; con esa victoria se funda o se defiende el orden del mundo. El motivo aparece en casi todas las culturas de este atlas; los estudiosos lo llaman Chaoskampf («combate contra el caos»). Dentro del Oriente Próximo hay una vía de transmisión documentada (de Ugarit a la Biblia hebrea y de esta al Apocalipsis); entre Mesopotamia, la India, Grecia, Escandinavia y Japón, en cambio, lo que hay son paralelos: algunos especialistas los atribuyen a una herencia indoeuropea común (Indra, Zeus, Thor), otros a un tema humano universal. La ficha no decide entre ambas explicaciones.
 
@@ -398,7 +398,7 @@ Un dios o un héroe vence a una serpiente, un dragón o un ser de las aguas; con
 
 ## Los seres que descienden del cielo
 
-URL: https://concordancia.ernestocisneros.art/fichas/los-seres-que-descienden-del-cielo/
+URL: https://lapuertadelatlas.com/fichas/los-seres-que-descienden-del-cielo/
 
 Seres del cielo que bajan a la tierra: para reinar, para enseñar, para unirse a los humanos o para salvar. En unos relatos la bajada funda una dinastía (Kish, Japón, Tonga); en otros es una caída culpable (los Vigilantes); en otros, una encarnación periódica de lo divino (los avatares). Esta ficha recoge los que bajan; la sección «Los que vinieron a enseñar» recoge, más en concreto, a los que traen el saber.
 
@@ -414,7 +414,7 @@ Seres del cielo que bajan a la tierra: para reinar, para enseñar, para unirse a
 
 ## El origen del sufrimiento
 
-URL: https://concordancia.ernestocisneros.art/fichas/el-origen-del-sufrimiento/
+URL: https://lapuertadelatlas.com/fichas/el-origen-del-sufrimiento/
 
 ¿Por qué sufren los seres humanos? Las respuestas se agrupan en unas pocas familias: una falta al principio (Génesis, Pandora); un orden fijado por los dioses que reserva la muerte a los hombres (Gilgamesh); un adversario que daña la creación buena (el zoroastrismo); una prueba (Job, el Corán); el deseo y la ignorancia (el budismo); las propias acciones, que vuelven sobre uno (el karma); o el miedo y las opiniones, que se curan pensando (Epicuro, los estoicos). La ficha las pone una junto a otra sin decidir entre ellas.
 
@@ -431,7 +431,7 @@ URL: https://concordancia.ernestocisneros.art/fichas/el-origen-del-sufrimiento/
 
 ## Los grandes legisladores
 
-URL: https://concordancia.ernestocisneros.art/fichas/los-grandes-legisladores/
+URL: https://lapuertadelatlas.com/fichas/los-grandes-legisladores/
 
 Reyes, profetas y sabios a los que se atribuye la ley de un pueblo. La pregunta común es de dónde viene la autoridad de la ley: de un dios que se la entrega al legislador (Hammurabi, Moisés, Manu), de un oráculo o una ninfa (Licurgo, Numa) o del propio legislador y de la ciudad (Solón). Algunas de estas figuras son históricas (Ur-Namma, Hammurabi, Solón); otras son legendarias o de historicidad discutida (Moisés, Manu, Licurgo, Numa): así se indica.
 
@@ -447,7 +447,7 @@ Reyes, profetas y sabios a los que se atribuye la ley de un pueblo. La pregunta 
 
 ## Ciro el Grande
 
-URL: https://concordancia.ernestocisneros.art/fichas/ciro-el-grande/
+URL: https://lapuertadelatlas.com/fichas/ciro-el-grande/
 
 Ciro II, fundador del Imperio persa aqueménida (reinó c. 559–530 a. C.). En 539 a. C. tomó Babilonia y puso fin al exilio de los judíos deportados por Nabucodonosor. Es el puente directo entre Irán (Imperio persa) y la Biblia: el único no israelita al que la Biblia llama «ungido», māšîaḥ. Tres miradas sobre él: los babilonios lo presentan como elegido de Marduk; los judíos, como instrumento de Yahvé; los griegos, como rey ejemplar o como conquistador castigado. En el siglo XX volvió a ser símbolo político: Truman dijo «Yo soy Ciro» por el reconocimiento de Israel; el sha de Irán celebró en 1971 los 2500 años de la monarquía en su nombre.
 
@@ -465,7 +465,7 @@ Ciro II, fundador del Imperio persa aqueménida (reinó c. 559–530 a. C.). En 
 
 ## Resurrección y juicio final
 
-URL: https://concordancia.ernestocisneros.art/fichas/resurreccion-y-juicio-final/
+URL: https://lapuertadelatlas.com/fichas/resurreccion-y-juicio-final/
 
 Hay que distinguir dos ideas que a menudo se confunden. El juicio del alma al morir es antiguo: Egipto lo representa desde el siglo XV a. C. La resurrección de los cuerpos al final de los tiempos, seguida de un juicio universal, es más tardía. En la Biblia hebrea antigua no existe: todos bajan al sheol, un lugar de sombras como el de Mesopotamia. Aparece con claridad en Daniel 12 (c. 165 a. C.). Si esa idea llegó de Irán (Imperio persa) es una de las preguntas más debatidas del proyecto: unos lo defienden (Boyce, Hultgård, Hintze) y otros lo niegan (Bremmer). Todos admiten que los textos zoroastrianos detallados son tardíos.
 
@@ -496,7 +496,7 @@ Hay que distinguir dos ideas que a menudo se confunden. El juicio del alma al mo
 
 ## La creación
 
-URL: https://concordancia.ernestocisneros.art/fichas/la-creacion/
+URL: https://lapuertadelatlas.com/fichas/la-creacion/
 
 No hay una creación sino muchas. Cada pueblo tuvo la suya, a veces cada ciudad: en Egipto, Heliópolis, Menfis y Hermópolis contaban versiones distintas. La propia Biblia tiene dos relatos seguidos (Génesis 1 y Génesis 2) y otros poemas donde Dios vence al mar. Casi todos los relatos antiguos parten de algo que ya existe (aguas, oscuridad, un vacío) y lo ordenan. La creación «de la nada» es una idea tardía: aparece con claridad en el cristianismo del siglo II. Esta ficha reúne los relatos por cultura y los agrupa por su manera de imaginar el origen.
 
@@ -537,7 +537,7 @@ No hay una creación sino muchas. Cada pueblo tuvo la suya, a veces cada ciudad:
 
 ## Siddhartha Gautama, el Buda
 
-URL: https://concordancia.ernestocisneros.art/fichas/siddhartha-gautama-el-buda/
+URL: https://lapuertadelatlas.com/fichas/siddhartha-gautama-el-buda/
 
 Siddhartha Gautama, llamado el Buda («el despierto») o Śākyamuni («el sabio de los Sakya»), fundador del budismo. Casi todos los estudiosos lo consideran una persona histórica, aunque sus fechas se discuten: la cronología tradicional de Sri Lanka lo sitúa en 624–544 a. C.; la que se difundió en Occidente en el siglo XX, en 563–483; muchos especialistas actuales, hacia 480–400 a. C. Según el canon, nació en Lumbini (hoy Nepal) en el clan de los Sakya, enseñó en la llanura del Ganges y murió en Kusinara a los ochenta años. El relato completo de su vida (el príncipe protegido que ve a un viejo, un enfermo y un muerto, la gran renuncia, las ascesis, el despertar bajo el árbol) se formó en textos posteriores al canon antiguo.
 
@@ -555,7 +555,7 @@ Siddhartha Gautama, llamado el Buda («el despierto») o Śākyamuni («el sabio
 
 ## Confucio
 
-URL: https://concordancia.ernestocisneros.art/fichas/confucio/
+URL: https://lapuertadelatlas.com/fichas/confucio/
 
 Kong Qiu, llamado Kongzi («maestro Kong»), latinizado Confucius por los jesuitas. Es una figura histórica: nació en Zou, en el estado de Lu (hoy Shandong), en 551 a. C. (552 según otra fuente antigua) y murió en 479. Fue un letrado de familia modesta que buscó en vano un señor que aplicara sus ideas de gobierno por la virtud y los ritos. Fue uno de los primeros maestros privados de los que hay noticia en China. Lo que se sabe de él viene sobre todo de las Analectas, reunidas por sus discípulos, así como de la biografía de Sima Qian, escrita unos cuatro siglos después. La tradición le atribuye la edición de los clásicos (los Cantos, los Documentos, los Anales de Primavera y Otoño), algo que hoy se discute.
 
@@ -573,7 +573,7 @@ Kong Qiu, llamado Kongzi («maestro Kong»), latinizado Confucius por los jesuit
 
 ## Lao-Tsé
 
-URL: https://concordancia.ernestocisneros.art/fichas/lao-tse/
+URL: https://lapuertadelatlas.com/fichas/lao-tse/
 
 Laozi («el viejo maestro»), al que la tradición atribuye el Tao Te Ching. Su historicidad es muy dudosa. La única biografía antigua, la de Sima Qian (hacia el 100 a. C.), lo identifica con Li Er, archivista de la corte de Zhou al que habría visitado Confucio, pero duda entre él y otros dos personajes y no sabe cómo murió. El libro que se le atribuye parece una compilación de los siglos IV y III a. C.; sus copias más antiguas (Guodian, hacia el 300 a. C.) no nombran a ningún autor. Desde el siglo II d. C., el taoísmo religioso lo diviniza como Taishang Laojun, el Señor Supremo Lao.
 
@@ -588,7 +588,7 @@ Laozi («el viejo maestro»), al que la tradición atribuye el Tao Te Ching. Su 
 
 ## Krishna
 
-URL: https://concordancia.ernestocisneros.art/fichas/krishna/
+URL: https://lapuertadelatlas.com/fichas/krishna/
 
 Krishna («el oscuro») es en el hinduismo una encarnación (avatar) del dios Vishnu o, para muchas escuelas, el Dios supremo mismo. Su existencia como persona histórica no está demostrada. En él se fundieron varias figuras: Vasudeva, venerado ya en el siglo II a. C.; el príncipe de los Yadavas, consejero de los Pandavas en el Mahabharata; el niño pastor de Vrindavan, amado por las pastoras (gopis), cuyas historias se desarrollan en los Puranas. Algunos estudiosos lo relacionan con un «Kṛṣṇa, hijo de Devakī» de la Chandogya Upanishad, identificación que se discute.
 
@@ -605,7 +605,7 @@ Krishna («el oscuro») es en el hinduismo una encarnación (avatar) del dios Vi
 
 ## La meditación y la contemplación
 
-URL: https://concordancia.ernestocisneros.art/fichas/la-meditacion-y-la-contemplacion/
+URL: https://lapuertadelatlas.com/fichas/la-meditacion-y-la-contemplacion/
 
 Técnicas para aquietar o concentrar la mente (la postura, la respiración, la atención, la repetición de un nombre o de una fórmula) y la contemplación silenciosa de lo divino o de la verdad. Aparecen en casi todas las tradiciones con fines distintos: la liberación del ciclo de los renacimientos en la India, la unión con el Tao en China, la oración del corazón y la unión con Dios en el cristianismo, el islam y el judaísmo. La ficha reúne los textos más antiguos de cada una; ponerlos juntos no quiere decir que persigan lo mismo.
 
@@ -625,7 +625,7 @@ Técnicas para aquietar o concentrar la mente (la postura, la respiración, la a
 
 ## La duda como camino hacia el conocimiento
 
-URL: https://concordancia.ernestocisneros.art/fichas/la-duda-como-camino-hacia-el-conocimiento/
+URL: https://lapuertadelatlas.com/fichas/la-duda-como-camino-hacia-el-conocimiento/
 
 ¿Se llega a la verdad aceptando una autoridad o examinándola? Algunas tradiciones hacen de la duda un obstáculo que hay que vencer (la Bhagavad Gita: «el que duda perece»); otras, un método (el Kālāma Sutta, los escépticos griegos) o una forma de sabiduría (el Zhuangzi). La ficha reúne textos que preguntan cómo saber, no textos que niegan una religión.
 
@@ -644,7 +644,7 @@ URL: https://concordancia.ernestocisneros.art/fichas/la-duda-como-camino-hacia-e
 
 ## Mahoma
 
-URL: https://concordancia.ernestocisneros.art/fichas/mahoma/
+URL: https://lapuertadelatlas.com/fichas/mahoma/
 
 Muḥammad ibn ʿAbd Allāh, el profeta del islam. Su existencia está bien atestiguada: fuentes cristianas escritas pocos años después de su muerte hablan de un profeta de los árabes y una crónica siríaca de hacia el 640 lo nombra. Pero casi todo lo que se cuenta de su vida viene de la biografía tradicional (la sīra) de Ibn Ishaq, muerto en 767, conservada en la recensión de Ibn Hisham (muerto hacia 833): más de un siglo después de los hechos y escrita en un ambiente de polémicas. Por eso los historiadores se dividen. Los más escépticos (John Wansbrough, Patricia Crone y Michael Cook) dudaron de casi todo el relato tradicional; la mayoría (como Fred Donner o Harald Motzki) acepta un núcleo: nacimiento en La Meca hacia 570, predicación desde hacia 610, emigración (hégira) a Yatrib, Medina, en 622, conquista de La Meca en 630 y muerte en 632. El Corán, la fuente más antigua, lo nombra solo cuatro veces y casi no cuenta su vida. Esta ficha da prioridad a esa lectura crítica; la tradicional se indica como tal.
 
@@ -662,7 +662,7 @@ Muḥammad ibn ʿAbd Allāh, el profeta del islam. Su existencia está bien ates
 
 ## El ayuno ritual
 
-URL: https://concordancia.ernestocisneros.art/fichas/el-ayuno-ritual/
+URL: https://lapuertadelatlas.com/fichas/el-ayuno-ritual/
 
 Dejar de comer (y a veces de beber o de tener relaciones) durante un tiempo fijado, como penitencia, luto, purificación, preparación para una revelación o disciplina de sí. Casi todas las tradiciones lo practican; varias lo critican cuando se vuelve exhibición o se cree que salva por sí mismo.
 
@@ -680,7 +680,7 @@ Dejar de comer (y a veces de beber o de tener relaciones) durante un tiempo fija
 
 ## La peregrinación
 
-URL: https://concordancia.ernestocisneros.art/fichas/la-peregrinacion/
+URL: https://lapuertadelatlas.com/fichas/la-peregrinacion/
 
 El viaje a un lugar santo (un templo, una tumba, un río, el escenario de una revelación) como acto religioso. Une la idea de que lo sagrado está más presente en ciertos lugares con la del camino como prueba y purificación.
 
@@ -697,7 +697,7 @@ El viaje a un lugar santo (un templo, una tumba, un río, el escenario de una re
 
 ## La imagen sagrada y su prohibición
 
-URL: https://concordancia.ernestocisneros.art/fichas/la-imagen-sagrada-y-su-prohibicion/
+URL: https://lapuertadelatlas.com/fichas/la-imagen-sagrada-y-su-prohibicion/
 
 ¿Puede representarse lo divino? Unas tradiciones veneran imágenes que hacen presente al dios (Egipto, la India, el cristianismo de los iconos); otras las prohíben o desconfían de ellas (Israel, el islam, el budismo antiguo en su arte, ciertas corrientes protestantes). La frontera pasa a menudo por dentro de una misma religión.
 
@@ -716,7 +716,7 @@ URL: https://concordancia.ernestocisneros.art/fichas/la-imagen-sagrada-y-su-proh
 
 ## Quetzalcóatl
 
-URL: https://concordancia.ernestocisneros.art/fichas/quetzalcoatl/
+URL: https://lapuertadelatlas.com/fichas/quetzalcoatl/
 
 «Serpiente emplumada»: uno de los dioses mayores de Mesoamérica. Hay dos figuras que las fuentes mezclan. Una es el dios: creador en las leyendas nahuas de los soles, señor del viento (Ehécatl), patrono de los sacerdotes y de las artes; la serpiente con plumas ya aparece en Teotihuacan hacia el año 200, aunque no se sabe qué nombre le daban allí. La otra es Ce Ácatl Topiltzin Quetzalcóatl, rey sacerdote de Tula, al que un rival engaña y que se va hacia el oriente. Que ese rey existiera es dudoso: las fuentes son todas posteriores a la conquista y mezclan mito, historia de Tula y propaganda de los linajes. También se discute la creencia, muy difundida, de que los mexicas tomaron a Cortés por Quetzalcóatl que volvía.
 
@@ -733,7 +733,7 @@ URL: https://concordancia.ernestocisneros.art/fichas/quetzalcoatl/
 
 ## Viracocha
 
-URL: https://concordancia.ernestocisneros.art/fichas/viracocha/
+URL: https://lapuertadelatlas.com/fichas/viracocha/
 
 El creador de las tradiciones andinas recogidas por los españoles: sale del lago Titicaca, hace el sol, la luna y las estrellas, labra en Tiahuanaco los modelos de los pueblos y los hace salir de la tierra; después recorre los Andes y se va por el mar. Todo lo que se sabe de él viene de crónicas posteriores a la conquista. Los historiadores discuten si era un dios antiguo y general o una elaboración de la teología inca del siglo XV, que los cronistas cristianos convirtieron en un creador único parecido al Dios bíblico. Tampoco se sabe con seguridad qué significa el nombre.
 
@@ -750,7 +750,7 @@ El creador de las tradiciones andinas recogidas por los españoles: sale del lag
 
 ## Orunmilá
 
-URL: https://concordancia.ernestocisneros.art/fichas/orunmila/
+URL: https://lapuertadelatlas.com/fichas/orunmila/
 
 El orisha de la sabiduría y de la adivinación entre los yorubas de Nigeria y Benín. Se le llama «testigo del destino» porque estuvo presente cuando cada persona eligió su destino antes de nacer. Habla a través del sistema de Ifá: el babalawo, su sacerdote, obtiene uno de los 256 signos (odù) con nueces de palma o con una cadena adivinatoria y recita los versos que le corresponden. En Cuba, la Regla de Ifá lo venera como Orula. Algunas tradiciones lo presentan como un sabio que vivió en Ile-Ife; no hay pruebas históricas de ello. Las fuentes escritas son de fines del siglo XIX en adelante.
 
@@ -762,7 +762,7 @@ El orisha de la sabiduría y de la adivinación entre los yorubas de Nigeria y B
 
 ## La adivinación
 
-URL: https://concordancia.ernestocisneros.art/fichas/la-adivinacion/
+URL: https://lapuertadelatlas.com/fichas/la-adivinacion/
 
 Preguntar a lo divino, o a lo oculto, qué va a pasar o qué conviene hacer: echando suertes, leyendo las entrañas de un animal, el vuelo de las aves, grietas en el hueso o figuras en el suelo, consultando a los muertos o a un oráculo. Casi todas las culturas antiguas la practicaron; algunas la aceptan solo por medios autorizados (Urim y Tumim, la suerte en manos de Dios) y prohíben los demás.
 
@@ -782,7 +782,7 @@ Preguntar a lo divino, o a lo oculto, qué va a pasar o qué conviene hacer: ech
 
 ## El embaucador y transgresor
 
-URL: https://concordancia.ernestocisneros.art/fichas/el-embaucador-y-transgresor/
+URL: https://lapuertadelatlas.com/fichas/el-embaucador-y-transgresor/
 
 El personaje que engaña, roba, cambia de forma, rompe las reglas y se burla de los dioses y de los hombres. A veces trae bienes (el fuego, la luz, la lira) y a veces solo caos; a menudo es las dos cosas. Los estudiosos lo llaman con la palabra inglesa trickster. Se discute si es un tipo universal o una etiqueta que junta figuras muy distintas.
 
@@ -801,7 +801,7 @@ El personaje que engaña, roba, cambia de forma, rompe las reglas y se burla de 
 
 ## Los gemelos míticos
 
-URL: https://concordancia.ernestocisneros.art/fichas/los-gemelos-miticos/
+URL: https://lapuertadelatlas.com/fichas/los-gemelos-miticos/
 
 Hermanos nacidos a la vez que fundan pueblos, vencen monstruos, se enfrentan entre sí o representan dos fuerzas opuestas. En muchas culturas el nacimiento de gemelos se vivió como algo extraordinario, sagrado o peligroso.
 
@@ -818,7 +818,7 @@ Hermanos nacidos a la vez que fundan pueblos, vencen monstruos, se enfrentan ent
 
 ## El Sol como divinidad
 
-URL: https://concordancia.ernestocisneros.art/fichas/el-sol-como-divinidad/
+URL: https://lapuertadelatlas.com/fichas/el-sol-como-divinidad/
 
 El Sol fue dios en Egipto (Ra, Atón), en Mesopotamia (Utu, Shamash), en la India (Sūrya), entre los incas (Inti), en Japón (Amaterasu, diosa) y en Mesoamérica, donde los astros nacen de un sacrificio. Da la luz, el calor y el ritmo de los días; lo ve todo, por eso suele ser también juez. La Biblia y el Corán lo tratan como una criatura más y prohíben adorarlo.
 
@@ -840,7 +840,7 @@ El Sol fue dios en Egipto (Ra, Atón), en Mesopotamia (Utu, Shamash), en la Indi
 
 ## La Luna y sus divinidades
 
-URL: https://concordancia.ernestocisneros.art/fichas/la-luna-y-sus-divinidades/
+URL: https://lapuertadelatlas.com/fichas/la-luna-y-sus-divinidades/
 
 La Luna mide el tiempo: los meses, las fiestas, los calendarios. Fue dios varón en Mesopotamia (Nanna, Sin) y entre muchos pueblos germánicos, diosa en Grecia (Selene, luego Ártemis), en Roma y en Mesoamérica. Crece, mengua y renace, por eso se asoció con la muerte y la vuelta a la vida, con la fertilidad y con las aguas.
 
@@ -858,7 +858,7 @@ La Luna mide el tiempo: los meses, las fiestas, los calendarios. Fue dios varón
 
 ## La Tierra como madre
 
-URL: https://concordancia.ernestocisneros.art/fichas/la-tierra-como-madre/
+URL: https://lapuertadelatlas.com/fichas/la-tierra-como-madre/
 
 La tierra da el alimento y recibe a los muertos: muchas culturas la llamaron madre. Unas la hicieron diosa (Gea en Grecia, Pṛthivī en la India, Pachamama en los Andes, Asase Yaa entre los akan); otras, como la Biblia y el Corán, la ven como materia de la que Dios forma al hombre y a la que este vuelve. La idea de una «Madre Tierra» universal es en parte moderna: se discute cuánto debe a las fuentes antiguas.
 
@@ -875,7 +875,7 @@ La tierra da el alimento y recibe a los muertos: muchas culturas la llamaron mad
 
 ## El nacimiento extraordinario
 
-URL: https://concordancia.ernestocisneros.art/fichas/el-nacimiento-extraordinario/
+URL: https://lapuertadelatlas.com/fichas/el-nacimiento-extraordinario/
 
 El héroe, el profeta o el dios nace de un modo fuera de lo común: de una virgen, de una madre estéril o muy anciana, de un dios que se une a una mortal, de una semilla guardada, de un objeto caído del cielo; o bien lo abandonan al nacer y lo salva el agua. Desde el siglo XIX se han hecho listas de este «patrón del héroe» (Otto Rank, Lord Raglan); se discute si revelan un origen común o solo una manera universal de decir que alguien es especial.
 
@@ -895,7 +895,7 @@ El héroe, el profeta o el dios nace de un modo fuera de lo común: de una virge
 
 ## Los animales como maestros y mensajeros
 
-URL: https://concordancia.ernestocisneros.art/fichas/los-animales-como-maestros-y-mensajeros/
+URL: https://lapuertadelatlas.com/fichas/los-animales-como-maestros-y-mensajeros/
 
 Los animales llevan mensajes de los dioses, guían, alimentan o enseñan a los hombres; a veces hablan. En unas tradiciones son modelos de sabiduría práctica (la hormiga), en otras señales del cielo (la paloma, el cuervo), en otras maestros de vida (las fábulas de la India, los cuentos de animales de África y América). El budismo y el jainismo ven en ellos seres en el ciclo de las vidas, como el ser humano.
 
@@ -917,7 +917,7 @@ Los animales llevan mensajes de los dioses, guían, alimentan o enseñan a los h
 
 ## El destino y el libre albedrío
 
-URL: https://concordancia.ernestocisneros.art/fichas/el-destino-y-el-libre-albedrio/
+URL: https://lapuertadelatlas.com/fichas/el-destino-y-el-libre-albedrio/
 
 ¿Está todo decidido de antemano (por los dioses, por Dios, por el orden del mundo, por los actos de vidas anteriores) o puede el ser humano elegir? Casi ninguna tradición se queda en un solo extremo: la mayoría sostiene a la vez que hay un orden superior y que el hombre responde de sus actos; discuten cómo encajar las dos cosas.
 
@@ -936,7 +936,7 @@ URL: https://concordancia.ernestocisneros.art/fichas/el-destino-y-el-libre-albed
 
 ## La justicia y el equilibrio moral
 
-URL: https://concordancia.ernestocisneros.art/fichas/la-justicia-y-el-equilibrio-moral/
+URL: https://lapuertadelatlas.com/fichas/la-justicia-y-el-equilibrio-moral/
 
 La idea de que el mundo tiene un orden moral que hay que mantener o restablecer: el rey o el juez que protege al débil, la balanza que no debe torcerse, la retribución de los actos en esta vida o en otra. Egipto la llamó maat, el Irán zoroastriano aša, la India ṛta y luego dharma y karma, la Biblia ṣedeq y mišpāṭ.
 
@@ -955,7 +955,7 @@ La idea de que el mundo tiene un orden moral que hay que mantener o restablecer:
 
 ## La no violencia
 
-URL: https://concordancia.ernestocisneros.art/fichas/la-no-violencia/
+URL: https://lapuertadelatlas.com/fichas/la-no-violencia/
 
 No dañar a ningún ser vivo, o al menos no responder a la violencia con violencia. En la India es un principio central (ahiṃsā) del jainismo, del budismo y de buena parte del hinduismo; en el cristianismo nace del Sermón del Monte. Ninguna gran tradición fue del todo pacifista en la práctica: todas desarrollaron también ideas de guerra justa.
 
@@ -973,7 +973,7 @@ No dañar a ningún ser vivo, o al menos no responder a la violencia con violenc
 
 ## El perdón y la reconciliación
 
-URL: https://concordancia.ernestocisneros.art/fichas/el-perdon-y-la-reconciliacion/
+URL: https://lapuertadelatlas.com/fichas/el-perdon-y-la-reconciliacion/
 
 Renunciar a la venganza o a la deuda del ofensor para rehacer la relación rota. Unas tradiciones lo piden como imitación de Dios, que perdona; otras como medio para liberar al propio corazón del odio; otras como camino para que una comunidad vuelva a vivir junta. Casi todas distinguen entre perdonar y olvidar la justicia.
 
@@ -990,7 +990,7 @@ Renunciar a la venganza o a la deuda del ofensor para rehacer la relación rota.
 
 ## El individuo y la comunidad
 
-URL: https://concordancia.ernestocisneros.art/fichas/el-individuo-y-la-comunidad/
+URL: https://lapuertadelatlas.com/fichas/el-individuo-y-la-comunidad/
 
 ¿Se salva, se realiza o se perfecciona uno solo, o con los demás? Unas tradiciones ponen el acento en la persona (la iluminación propia, el alma ante Dios), otras en el pueblo, la familia, la comunidad de creyentes o el clan; casi todas buscan un equilibrio. La filosofía africana del ubuntu («una persona es persona a través de otras personas») se ha vuelto un nombre común para el polo comunitario.
 
@@ -1008,7 +1008,7 @@ URL: https://concordancia.ernestocisneros.art/fichas/el-individuo-y-la-comunidad
 
 ## La virtud y la vida buena
 
-URL: https://concordancia.ernestocisneros.art/fichas/la-virtud-y-la-vida-buena/
+URL: https://lapuertadelatlas.com/fichas/la-virtud-y-la-vida-buena/
 
 ¿Qué es vivir bien? Las respuestas van desde la felicidad entendida como serenidad (Epicuro) o como actividad según la virtud (Aristóteles) hasta el cumplimiento de la ley divina, el camino del noble confuciano, la extinción del deseo budista o el fluir del Tao. Todas proponen listas de virtudes; se parecen más de lo que difieren.
 
@@ -1025,7 +1025,7 @@ URL: https://concordancia.ernestocisneros.art/fichas/la-virtud-y-la-vida-buena/
 
 ## La realidad sin un dios creador y el pensamiento sin revelación
 
-URL: https://concordancia.ernestocisneros.art/fichas/la-realidad-sin-un-dios-creador-y-el-pensamiento-sin-revelacion/
+URL: https://lapuertadelatlas.com/fichas/la-realidad-sin-un-dios-creador-y-el-pensamiento-sin-revelacion/
 
 Tradiciones que explican el mundo sin un creador personal o que fundan la vida moral en la razón, la experiencia o la naturaleza, no en una palabra revelada. Unas niegan a los dioses (los materialistas indios, algunos griegos); otras los admiten pero los dejan fuera del gobierno del mundo (Epicuro, el budismo, el jainismo); otras no se pronuncian (Confucio). Todas forman parte de la historia religiosa de la humanidad.
 
@@ -1044,7 +1044,7 @@ Tradiciones que explican el mundo sin un creador personal o que fundan la vida m
 
 ## Los ritos de iniciación
 
-URL: https://concordancia.ernestocisneros.art/fichas/los-ritos-de-iniciacion/
+URL: https://lapuertadelatlas.com/fichas/los-ritos-de-iniciacion/
 
 Ritos que hacen pasar a alguien de una condición a otra: de niño a adulto, de profano a miembro de una comunidad o de unos misterios. Arnold van Gennep (1909) describió en ellos tres fases: separación, margen (una muerte simbólica, una prueba, un tiempo fuera del mundo) e incorporación. El agua, la sangre, el corte, el vestido nuevo y el nombre nuevo se repiten en tradiciones muy distantes.
 
@@ -1063,7 +1063,7 @@ Ritos que hacen pasar a alguien de una condición a otra: de niño a adulto, de 
 
 ## El sacrificio y la ofrenda
 
-URL: https://concordancia.ernestocisneros.art/fichas/el-sacrificio-y-la-ofrenda/
+URL: https://lapuertadelatlas.com/fichas/el-sacrificio-y-la-ofrenda/
 
 Dar algo a lo divino: frutos, animales, a veces seres humanos, incienso, oraciones. El sacrificio alimenta a los dioses, sella pactos, expía faltas o reparte la carne en un banquete común. Casi todas las tradiciones lo practicaron y casi todas acabaron interiorizándolo: el corazón contrito, el conocimiento, la disposición interior.
 
@@ -1084,7 +1084,7 @@ Dar algo a lo divino: frutos, animales, a veces seres humanos, incienso, oracion
 
 ## El trance y los estados alterados de conciencia
 
-URL: https://concordancia.ernestocisneros.art/fichas/el-trance-y-los-estados-alterados-de-conciencia/
+URL: https://lapuertadelatlas.com/fichas/el-trance-y-los-estados-alterados-de-conciencia/
 
 Estados en que la persona parece fuera de sí: poseída por un dios o un espíritu, arrebatada al cielo, en éxtasis o en un silencio interior absoluto. Se buscan con música y danza, ayuno, plantas o bebidas sagradas, respiración o meditación. Unas tradiciones los cultivan (chamanes, ménades, sufíes); otras los vigilan o desconfían de ellos.
 
@@ -1102,7 +1102,7 @@ Estados en que la persona parece fuera de sí: poseída por un dios o un espíri
 
 ## La música y la danza como comunicación espiritual
 
-URL: https://concordancia.ernestocisneros.art/fichas/la-musica-y-la-danza-como-comunicacion-espiritual/
+URL: https://lapuertadelatlas.com/fichas/la-musica-y-la-danza-como-comunicacion-espiritual/
 
 Cantar, tocar y danzar para hablar con lo divino, para alabarlo, para atraerlo o para que posea a los que danzan. La música ordena el alma según Platón y Confucio; abre la puerta del trance en el culto de Dioniso, entre los sufíes o en los cultos afroamericanos; es el lenguaje del cielo en la liturgia cristiana. Algunas corrientes religiosas la han limitado o prohibido.
 
@@ -1122,7 +1122,7 @@ Cantar, tocar y danzar para hablar con lo divino, para alabarlo, para atraerlo o
 
 ## El origen divino del poder político
 
-URL: https://concordancia.ernestocisneros.art/fichas/el-origen-divino-del-poder-politico/
+URL: https://lapuertadelatlas.com/fichas/el-origen-divino-del-poder-politico/
 
 Durante milenios casi todos los reyes dijeron gobernar por voluntad de los dioses o de Dios: elegidos, adoptados como hijos o descendientes de ellos. La misma idea sirvió para legitimar al poder y para limitarlo: el rey que no cumple la justicia pierde el favor divino. Algunas tradiciones desconfiaron desde el principio de la realeza.
 
@@ -1142,7 +1142,7 @@ Durante milenios casi todos los reyes dijeron gobernar por voluntad de los diose
 
 ## Los pactos fundacionales y la paz
 
-URL: https://concordancia.ernestocisneros.art/fichas/los-pactos-fundacionales-y-la-paz/
+URL: https://lapuertadelatlas.com/fichas/los-pactos-fundacionales-y-la-paz/
 
 La relación con lo divino, o entre pueblos, pensada como un pacto: dos partes que se obligan, con juramentos, señales, sangre o un banquete. La Biblia toma el modelo de los tratados de vasallaje del antiguo Oriente; muchas sociedades fundaron su paz en un acuerdo sagrado.
 
@@ -1160,7 +1160,7 @@ La relación con lo divino, o entre pueblos, pensada como un pacto: dos partes q
 
 ## La tradición oral como biblioteca
 
-URL: https://concordancia.ernestocisneros.art/fichas/la-tradicion-oral-como-biblioteca/
+URL: https://lapuertadelatlas.com/fichas/la-tradicion-oral-como-biblioteca/
 
 Antes de la escritura (y durante mucho tiempo después) los textos sagrados vivieron en la memoria: aprendidos de maestro a discípulo, recitados con técnicas que impedían cambiar una sílaba (los Vedas) o recreados en cada actuación (las epopeyas, los cantos de los griots). Muchos libros sagrados se escribieron tarde y conservan las huellas de la recitación.
 
@@ -1179,7 +1179,7 @@ Antes de la escritura (y durante mucho tiempo después) los textos sagrados vivi
 
 ## La lengua sagrada
 
-URL: https://concordancia.ernestocisneros.art/fichas/la-lengua-sagrada/
+URL: https://lapuertadelatlas.com/fichas/la-lengua-sagrada/
 
 Lenguas que se conservan para el culto aunque ya nadie las hable en casa (el sánscrito, el latín, el ge’ez, el avéstico, el hebreo bíblico durante siglos), o que se tienen por la lengua de la revelación misma (el árabe del Corán). Frente a ellas, tradiciones que insisten en traducir y predicar en la lengua de cada pueblo.
 
@@ -1196,7 +1196,7 @@ Lenguas que se conservan para el culto aunque ya nadie las hable en casa (el sá
 
 ## Los calendarios y la medición del tiempo
 
-URL: https://concordancia.ernestocisneros.art/fichas/los-calendarios-y-la-medicion-del-tiempo/
+URL: https://lapuertadelatlas.com/fichas/los-calendarios-y-la-medicion-del-tiempo/
 
 Fijar los días de fiesta, los años, las estaciones: tarea sagrada en casi todas las culturas, a cargo de sacerdotes y astrónomos. El problema de fondo es el mismo en todas partes: el año del sol (unos 365 días y cuarto) no encaja con doce meses de luna (354 días). Cada tradición lo resolvió a su manera y discutió con las demás.
 
@@ -1213,7 +1213,7 @@ Fijar los días de fiesta, los años, las estaciones: tarea sagrada en casi toda
 
 ## Los números y la geometría sagrada
 
-URL: https://concordancia.ernestocisneros.art/fichas/los-numeros-y-la-geometria-sagrada/
+URL: https://lapuertadelatlas.com/fichas/los-numeros-y-la-geometria-sagrada/
 
 Números que ordenan el mundo y el culto: el siete de la creación, el doce de las tribus y los apóstoles, el cuatro de los puntos cardinales, los números de los altares védicos y de los templos. Desde Pitágoras, algunos vieron en el número la esencia misma de las cosas; la mística judía, el islam y el hinduismo desarrollaron una geometría y una aritmética sagradas.
 
@@ -1230,7 +1230,7 @@ Números que ordenan el mundo y el culto: el siete de la creación, el doce de l
 
 ## Las religiones y tradiciones desaparecidas
 
-URL: https://concordancia.ernestocisneros.art/fichas/las-religiones-y-tradiciones-desaparecidas/
+URL: https://lapuertadelatlas.com/fichas/las-religiones-y-tradiciones-desaparecidas/
 
 Religiones que fueron las de imperios enteros y dejaron de practicarse: la de Egipto, la de Mesopotamia, la grecorromana, la nórdica, el maniqueísmo, las de los mexicas y los incas. Desaparecieron por la conversión de sus reyes, por leyes que las prohibieron, por la conquista o por la extinción de quienes sabían leer sus textos. De muchas solo queda lo que contaron sus adversarios; algunas sobreviven mezcladas con las religiones que las reemplazaron o han sido reconstruidas en tiempos modernos.
 
@@ -1248,7 +1248,7 @@ Religiones que fueron las de imperios enteros y dejaron de practicarse: la de Eg
 
 ## Tradición sapiencial mesopotámica
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/tradicion-sapiencial-mesopotamica/
+URL: https://lapuertadelatlas.com/pensamiento/tradicion-sapiencial-mesopotamica/
 
 - Zona: Oriente Próximo y norte de África
 - Fechas: La copia más antigua de las Instrucciones de Shuruppak procede de Abu Salabikh (Dinástico Arcaico IIIa, hacia 2600–2500 a. C.); la tradición sigue en época paleobabilónica y en acadio.
@@ -1258,7 +1258,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/tradicion-sapiencial-m
 
 ## Tradición sapiencial egipcia
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/tradicion-sapiencial-egipcia/
+URL: https://lapuertadelatlas.com/pensamiento/tradicion-sapiencial-egipcia/
 
 - Zona: Oriente Próximo y norte de África
 - Fechas: Las Enseñanzas se atribuyen a sabios del Imperio Antiguo (Ptahhotep, visir hacia 2375 a. C.), pero se compusieron en el Imperio Medio (dinastía XII, hacia 1990–1800 a. C.) y se copiaron hasta el Imperio Nuevo.
@@ -1269,7 +1269,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/tradicion-sapiencial-e
 
 ## Pensamiento védico
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/pensamiento-vedico/
+URL: https://lapuertadelatlas.com/pensamiento/pensamiento-vedico/
 
 - Zona: India
 - Fechas: Los himnos del Rigveda se compusieron hacia 1500–1000 a. C. y se transmitieron de memoria; los Brāhmaṇas siguen hasta hacia 800 a. C.
@@ -1279,7 +1279,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/pensamiento-vedico/
 
 ## Zoroastrismo
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/zoroastrismo/
+URL: https://lapuertadelatlas.com/pensamiento/zoroastrismo/
 
 - Zona: Oriente Próximo y norte de África
 - Fechas: La fecha de Zaratustra se discute: entre 1500 y 500 a. C.; la lengua de las Gathas apunta a fines del II milenio o comienzos del I. El canon avéstico se puso por escrito en época sasánida (s. V–VI d. C.).
@@ -1290,7 +1290,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/zoroastrismo/
 
 ## Pensamiento de las Upanishads
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/pensamiento-de-las-upanishads/
+URL: https://lapuertadelatlas.com/pensamiento/pensamiento-de-las-upanishads/
 
 - Zona: India
 - Fechas: Las Upanishads más antiguas (Bṛhadāraṇyaka, Chāndogya) se fechan hacia 800–500 a. C.; las siguientes, hasta los últimos siglos a. C.
@@ -1300,7 +1300,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/pensamiento-de-las-upa
 
 ## Tradición sapiencial hebrea
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/tradicion-sapiencial-hebrea/
+URL: https://lapuertadelatlas.com/pensamiento/tradicion-sapiencial-hebrea/
 
 - Zona: Oriente Próximo y norte de África
 - Fechas: Proverbios reúne colecciones de la monarquía y de después del exilio; Job se fecha hacia los s. VI–IV a. C.; Eclesiastés hacia los s. III a. C.; Ben Sira hacia 180 a. C.
@@ -1310,7 +1310,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/tradicion-sapiencial-h
 
 ## Escuela de Mileto
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/escuela-de-mileto/
+URL: https://lapuertadelatlas.com/pensamiento/escuela-de-mileto/
 
 - Zona: Europa y Mediterráneo
 - Fechas: Tales predijo, según Heródoto, un eclipse (585 a. C.); Anaximandro (hacia 610–546 a. C.); Anaxímenes (hacia 586–526 a. C.).
@@ -1320,7 +1320,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/escuela-de-mileto/
 
 ## Cārvāka o Lokāyata
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/carvaka-o-lokayata/
+URL: https://lapuertadelatlas.com/pensamiento/carvaka-o-lokayata/
 
 - Zona: India
 - Fechas: Corriente materialista citada desde el I milenio a. C.; sus textos propios se perdieron; Jayarāśi (s. VIII) escribió un tratado escéptico afín; Mādhava la resume en el s. XIV.
@@ -1331,7 +1331,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/carvaka-o-lokayata/
 
 ## Pitagorismo
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/pitagorismo/
+URL: https://lapuertadelatlas.com/pensamiento/pitagorismo/
 
 - Zona: Europa y Mediterráneo
 - Fechas: Pitágoras (hacia 570–495 a. C.) fundó su comunidad en Crotona hacia 530 a. C.; Filolao (hacia 470–385 a. C.); Arquitas de Tarento (s. IV a. C.).
@@ -1342,7 +1342,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/pitagorismo/
 
 ## Pensamiento de Heráclito
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/pensamiento-de-heraclito/
+URL: https://lapuertadelatlas.com/pensamiento/pensamiento-de-heraclito/
 
 - Zona: Europa y Mediterráneo
 - Fechas: Heráclito de Éfeso, en su madurez hacia 500 a. C.
@@ -1352,7 +1352,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/pensamiento-de-heracli
 
 ## Escuela eleática
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/escuela-eleatica/
+URL: https://lapuertadelatlas.com/pensamiento/escuela-eleatica/
 
 - Zona: Europa y Mediterráneo
 - Fechas: Parménides (nacido hacia 515 a. C.), Zenón (hacia 490–430 a. C.), Meliso (s. V a. C.).
@@ -1362,7 +1362,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/escuela-eleatica/
 
 ## Jainismo
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/jainismo/
+URL: https://lapuertadelatlas.com/pensamiento/jainismo/
 
 - Zona: India
 - Fechas: Mahāvīra, contemporáneo del Buda (s. VI–V a. C.); la tradición lo hace el vigesimocuarto tīrthaṅkara. El Tattvārtha Sūtra se compuso hacia los s. II–V d. C.
@@ -1372,7 +1372,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/jainismo/
 
 ## Ājīvika
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/ajivika/
+URL: https://lapuertadelatlas.com/pensamiento/ajivika/
 
 - Zona: India
 - Fechas: Makkhali Gosāla, contemporáneo del Buda y de Mahāvīra (s. V a. C.); Ashoka les dedicó cuevas en Barabar (s. III a. C.); hay inscripciones en el sur de la India hasta hacia el s. XIV.
@@ -1383,7 +1383,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/ajivika/
 
 ## Confucianismo
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/confucianismo/
+URL: https://lapuertadelatlas.com/pensamiento/confucianismo/
 
 - Zona: China
 - Fechas: Confucio (551–479 a. C.); Mencio (hacia 372–289 a. C.); Xunzi (hacia 310–235 a. C.); doctrina oficial del Estado desde los Han (s. II a. C.).
@@ -1393,7 +1393,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/confucianismo/
 
 ## Pluralismo presocrático
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/pluralismo-presocratico/
+URL: https://lapuertadelatlas.com/pensamiento/pluralismo-presocratico/
 
 - Zona: Europa y Mediterráneo
 - Fechas: Empédocles (hacia 494–434 a. C.); Anaxágoras (hacia 500–428 a. C.), activo en Atenas.
@@ -1403,7 +1403,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/pluralismo-presocratic
 
 ## Sofística
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/sofistica/
+URL: https://lapuertadelatlas.com/pensamiento/sofistica/
 
 - Zona: Europa y Mediterráneo
 - Fechas: Protágoras (hacia 490–420 a. C.); Gorgias (hacia 483–375 a. C.); Pródico, Hipias.
@@ -1413,7 +1413,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/sofistica/
 
 ## Budismo temprano
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/budismo-temprano/
+URL: https://lapuertadelatlas.com/pensamiento/budismo-temprano/
 
 - Zona: India
 - Fechas: El Buda vivió probablemente hacia 480–400 a. C. (fechas discutidas); el canon pali se puso por escrito en Sri Lanka hacia el s. I a. C.
@@ -1423,7 +1423,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/budismo-temprano/
 
 ## Pensamiento jurídico romano
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/pensamiento-juridico-romano/
+URL: https://lapuertadelatlas.com/pensamiento/pensamiento-juridico-romano/
 
 - Zona: Europa y Mediterráneo
 - Fechas: Ley de las XII Tablas (hacia 450 a. C.); los grandes juristas (Gayo, Papiniano, Ulpiano, s. II–III); el Digesto de Justiniano (533–534).
@@ -1433,7 +1433,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/pensamiento-juridico-r
 
 ## Atomismo
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/atomismo/
+URL: https://lapuertadelatlas.com/pensamiento/atomismo/
 
 - Zona: Europa y Mediterráneo
 - Fechas: Leucipo (s. V a. C.); Demócrito (hacia 460–370 a. C.).
@@ -1443,7 +1443,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/atomismo/
 
 ## Pensamiento socrático
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/pensamiento-socratico/
+URL: https://lapuertadelatlas.com/pensamiento/pensamiento-socratico/
 
 - Zona: Europa y Mediterráneo
 - Fechas: Sócrates (469–399 a. C.), condenado a muerte en Atenas en 399 a. C.
@@ -1454,7 +1454,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/pensamiento-socratico/
 
 ## Moísmo
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/moismo/
+URL: https://lapuertadelatlas.com/pensamiento/moismo/
 
 - Zona: China
 - Fechas: Mozi (hacia 470–391 a. C.); la escuela desaparece con la unificación Qin (221 a. C.).
@@ -1464,7 +1464,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/moismo/
 
 ## Escuela megárica
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/escuela-megarica/
+URL: https://lapuertadelatlas.com/pensamiento/escuela-megarica/
 
 - Zona: Europa y Mediterráneo
 - Fechas: Euclides de Mégara (hacia 435–365 a. C.), discípulo de Sócrates; Eubúlides y Diodoro Crono (s. IV a. C.).
@@ -1474,7 +1474,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/escuela-megarica/
 
 ## Cinismo
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/cinismo/
+URL: https://lapuertadelatlas.com/pensamiento/cinismo/
 
 - Zona: Europa y Mediterráneo
 - Fechas: Antístenes (hacia 445–365 a. C.); Diógenes de Sinope (hacia 412–323 a. C.); Crates; el cinismo revive en época imperial romana.
@@ -1484,7 +1484,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/cinismo/
 
 ## Escuela cirenaica
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/escuela-cirenaica/
+URL: https://lapuertadelatlas.com/pensamiento/escuela-cirenaica/
 
 - Zona: Europa y Mediterráneo
 - Fechas: Aristipo de Cirene (hacia 435–356 a. C.); su nieto Aristipo el Joven sistematizó la doctrina.
@@ -1494,7 +1494,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/escuela-cirenaica/
 
 ## Platonismo (Academia)
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/platonismo-academia/
+URL: https://lapuertadelatlas.com/pensamiento/platonismo-academia/
 
 - Zona: Europa y Mediterráneo
 - Fechas: Platón (hacia 428–348 a. C.) fundó la Academia hacia 387 a. C.; la institución duró hasta el saqueo de Atenas por Sila (86 a. C.).
@@ -1504,7 +1504,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/platonismo-academia/
 
 ## Escuela de los Nombres
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/escuela-de-los-nombres/
+URL: https://lapuertadelatlas.com/pensamiento/escuela-de-los-nombres/
 
 - Zona: China
 - Fechas: Hui Shi (hacia 370–310 a. C.), amigo de Zhuangzi; Gongsun Long (hacia 320–250 a. C.).
@@ -1514,7 +1514,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/escuela-de-los-nombres
 
 ## Legalismo
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/legalismo/
+URL: https://lapuertadelatlas.com/pensamiento/legalismo/
 
 - Zona: China
 - Fechas: Shang Yang reformó Qin hacia 356 a. C.; Han Fei (hacia 280–233 a. C.); Li Si, ministro de Qin, murió en 208 a. C.
@@ -1524,7 +1524,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/legalismo/
 
 ## Taoísmo filosófico
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/taoismo-filosofico/
+URL: https://lapuertadelatlas.com/pensamiento/taoismo-filosofico/
 
 - Zona: China
 - Fechas: Los textos conservados son de los s. IV–III a. C.: el Tao Te Ching (manuscrito de Guodian, hacia 300 a. C.) y el Zhuangzi (capítulos interiores, s. IV a. C.).
@@ -1534,7 +1534,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/taoismo-filosofico/
 
 ## Aristotelismo (Liceo)
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/aristotelismo-liceo/
+URL: https://lapuertadelatlas.com/pensamiento/aristotelismo-liceo/
 
 - Zona: Europa y Mediterráneo
 - Fechas: Aristóteles (384–322 a. C.) fundó el Liceo en Atenas en 335 a. C.; Teofrasto lo dirigió hasta 287 a. C.; Alejandro de Afrodisias comentó la obra hacia 200 d. C.
@@ -1544,7 +1544,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/aristotelismo-liceo/
 
 ## Escepticismo pirrónico
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/escepticismo-pirronico/
+URL: https://lapuertadelatlas.com/pensamiento/escepticismo-pirronico/
 
 - Zona: Europa y Mediterráneo
 - Fechas: Pirrón de Elis (hacia 360–270 a. C.) viajó con Alejandro a la India; Timón lo difundió; Enesidemo lo renovó (s. I a. C.); Sexto Empírico escribió hacia 200 d. C.
@@ -1555,7 +1555,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/escepticismo-pirronico
 
 ## Epicureísmo
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/epicureismo/
+URL: https://lapuertadelatlas.com/pensamiento/epicureismo/
 
 - Zona: Europa y Mediterráneo
 - Fechas: Epicuro (341–270 a. C.) abrió el Jardín en Atenas en 306 a. C.; Lucrecio escribió en Roma hacia 55 a. C.; Diógenes de Enoanda grabó su inscripción en el s. II d. C.
@@ -1565,7 +1565,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/epicureismo/
 
 ## Estoicismo
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/estoicismo/
+URL: https://lapuertadelatlas.com/pensamiento/estoicismo/
 
 - Zona: Europa y Mediterráneo
 - Fechas: Zenón de Citio enseñó en la Stoa Poikile hacia 300 a. C.; Crisipo (hacia 279–206 a. C.); estoicismo romano: Séneca (m. 65 d. C.), Epicteto (hacia 50–135), Marco Aurelio (121–180).
@@ -1575,7 +1575,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/estoicismo/
 
 ## Sāṃkhya
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/samkhya/
+URL: https://lapuertadelatlas.com/pensamiento/samkhya/
 
 - Zona: India
 - Fechas: Ideas sāṃkhya aparecen en las Upanishads tardías y en el Mahābhārata; el texto clásico, la Sāṃkhyakārikā de Īśvarakṛṣṇa, es de época gupta (hacia 320–540 d. C.).
@@ -1585,7 +1585,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/samkhya/
 
 ## Escuela naturalista del yin-yang
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/escuela-naturalista-del-yin-yang/
+URL: https://lapuertadelatlas.com/pensamiento/escuela-naturalista-del-yin-yang/
 
 - Zona: China
 - Fechas: Zou Yan (305–240 a. C.), de la academia de Jixia en Qi; sus obras se perdieron; la teoría se integra en el pensamiento Han.
@@ -1595,7 +1595,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/escuela-naturalista-de
 
 ## Yoga
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/yoga/
+URL: https://lapuertadelatlas.com/pensamiento/yoga/
 
 - Zona: India
 - Fechas: Las prácticas son antiguas; los Yoga Sūtras de Patañjali se fechan hacia 325–425 d. C. según Philipp Maas; otros los sitúan antes.
@@ -1605,7 +1605,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/yoga/
 
 ## Mīmāṃsā
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/mimamsa/
+URL: https://lapuertadelatlas.com/pensamiento/mimamsa/
 
 - Zona: India
 - Fechas: Los Mīmāṃsā Sūtras de Jaimini se fechan entre los s. III a. C. y I d. C.; Śabara los comentó (s. V); Kumārila y Prabhākara (s. VII).
@@ -1615,7 +1615,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/mimamsa/
 
 ## Tradiciones druidas
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/tradiciones-druidas/
+URL: https://lapuertadelatlas.com/pensamiento/tradiciones-druidas/
 
 - Zona: Europa y Mediterráneo
 - Fechas: Conocidas por autores griegos y romanos: Posidonio (s. I a. C.), César, Guerra de las Galias 6.13–14 (hacia 50 a. C.); el poder romano las suprime en el s. I d. C.
@@ -1626,7 +1626,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/tradiciones-druidas/
 
 ## Vaiśeṣika
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/vaisesika/
+URL: https://lapuertadelatlas.com/pensamiento/vaisesika/
 
 - Zona: India
 - Fechas: El Vaiśeṣika Sūtra de Kaṇāda se fecha hacia 100 a. C.; Praśastapāda lo sistematizó hacia el s. VI; hacia los s. XI–XII se fundió con el Nyāya (Navya-Nyāya).
@@ -1636,7 +1636,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/vaisesika/
 
 ## Platonismo medio
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/platonismo-medio/
+URL: https://lapuertadelatlas.com/pensamiento/platonismo-medio/
 
 - Zona: Europa y Mediterráneo
 - Fechas: Desde Antíoco de Ascalón (m. hacia 68 a. C.) hasta Plotino; Plutarco (hacia 46–120 d. C.); Alcínoo (s. II d. C.).
@@ -1646,7 +1646,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/platonismo-medio/
 
 ## Filosofía judeohelenística
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/filosofia-judeohelenistica/
+URL: https://lapuertadelatlas.com/pensamiento/filosofia-judeohelenistica/
 
 - Zona: Oriente Próximo y norte de África
 - Fechas: Filón de Alejandría (hacia 20 a. C.–50 d. C.).
@@ -1656,7 +1656,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/filosofia-judeohelenis
 
 ## Nyāya
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/nyaya/
+URL: https://lapuertadelatlas.com/pensamiento/nyaya/
 
 - Zona: India
 - Fechas: El Nyāya Sūtra de Gautama Akṣapāda se fecha hacia 100 d. C.; Vātsyāyana lo comentó hacia el s. V; la escuela sigue en el Navya-Nyāya.
@@ -1666,7 +1666,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/nyaya/
 
 ## Hermetismo
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/hermetismo/
+URL: https://lapuertadelatlas.com/pensamiento/hermetismo/
 
 - Zona: Oriente Próximo y norte de África
 - Fechas: Los tratados del Corpus Hermeticum se compusieron en el Egipto romano, hacia los s. I–III d. C.; Ficino los tradujo al latín en 1463.
@@ -1676,7 +1676,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/hermetismo/
 
 ## Gnosticismos
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/gnosticismos/
+URL: https://lapuertadelatlas.com/pensamiento/gnosticismos/
 
 - Zona: Oriente Próximo y norte de África
 - Fechas: Basílides (activo hacia 120–140), Valentín (hacia 100–160); los códices de Nag Hammadi son del s. IV.
@@ -1687,7 +1687,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/gnosticismos/
 
 ## Patrística cristiana
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/patristica-cristiana/
+URL: https://lapuertadelatlas.com/pensamiento/patristica-cristiana/
 
 - Zona: Oriente Próximo y norte de África
 - Fechas: Desde los apologistas del s. II (Justino) hasta Juan Damasceno (m. hacia 750); Orígenes (hacia 185–253); Agustín (354–430).
@@ -1698,7 +1698,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/patristica-cristiana/
 
 ## Madhyamaka
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/madhyamaka/
+URL: https://lapuertadelatlas.com/pensamiento/madhyamaka/
 
 - Zona: India
 - Fechas: Nāgārjuna (s. II–III d. C.); Āryadeva; Candrakīrti (s. VII).
@@ -1708,7 +1708,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/madhyamaka/
 
 ## Budismo de la Tierra Pura
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/budismo-de-la-tierra-pura/
+URL: https://lapuertadelatlas.com/pensamiento/budismo-de-la-tierra-pura/
 
 - Zona: China
 - Fechas: Sutras de la Tierra Pura traducidos al chino desde el s. II; Tanluan (476–542); en Japón, Hōnen (1133–1212) y Shinran (1173–1263).
@@ -1718,7 +1718,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/budismo-de-la-tierra-p
 
 ## Vedānta
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/vedanta/
+URL: https://lapuertadelatlas.com/pensamiento/vedanta/
 
 - Zona: India
 - Fechas: Raíces en las Upanishads; los Brahma Sūtras de Bādarāyaṇa se fechan entre los s. II a. C. y V d. C. (Nakamura propone su forma final hacia 400–450).
@@ -1728,7 +1728,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/vedanta/
 
 ## Maniqueísmo
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/maniqueismo/
+URL: https://lapuertadelatlas.com/pensamiento/maniqueismo/
 
 - Zona: Oriente Próximo y norte de África
 - Fechas: Mani (216–274 o 277) empezó a predicar hacia 240 en el Imperio sasánida; la religión llegó a China y sobrevivió allí hasta el s. XIV o después.
@@ -1738,7 +1738,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/maniqueismo/
 
 ## Neoplatonismo
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/neoplatonismo/
+URL: https://lapuertadelatlas.com/pensamiento/neoplatonismo/
 
 - Zona: Europa y Mediterráneo
 - Fechas: Plotino enseñó en Roma desde 244–245 (m. 270); Porfirio editó sus Enéadas; Jámblico (m. hacia 325); Proclo (412–485); Justiniano cerró las escuelas paganas de Atenas en 529.
@@ -1748,7 +1748,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/neoplatonismo/
 
 ## Pensamiento cosmológico maya
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/pensamiento-cosmologico-maya/
+URL: https://lapuertadelatlas.com/pensamiento/pensamiento-cosmologico-maya/
 
 - Zona: América
 - Fechas: Inscripciones del período clásico (250–900); códices (s. XI–XV); el Popol Vuh se escribió en kʼicheʼ con letras latinas hacia 1554–1558.
@@ -1758,7 +1758,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/pensamiento-cosmologic
 
 ## Yogācāra
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/yogacara/
+URL: https://lapuertadelatlas.com/pensamiento/yogacara/
 
 - Zona: India
 - Fechas: Asaṅga y Vasubandhu (s. IV–V d. C.); Xuanzang lo llevó a China (s. VII).
@@ -1768,7 +1768,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/yogacara/
 
 ## Filosofía de la gramática india
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/filosofia-de-la-gramatica-india/
+URL: https://lapuertadelatlas.com/pensamiento/filosofia-de-la-gramatica-india/
 
 - Zona: India
 - Fechas: Bhartṛhari, autor del Vākyapadīya, se fecha hacia el s. V d. C.
@@ -1778,7 +1778,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/filosofia-de-la-gramat
 
 ## Escuela lógica y epistemológica budista
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/escuela-logica-y-epistemologica-budista/
+URL: https://lapuertadelatlas.com/pensamiento/escuela-logica-y-epistemologica-budista/
 
 - Zona: India
 - Fechas: Dignāga (hacia 480–540); Dharmakīrti (s. VI–VII; fechas discutidas entre hacia 550–610 y 600–660).
@@ -1789,7 +1789,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/escuela-logica-y-epist
 
 ## Budismo Chan y Zen
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/budismo-chan-y-zen/
+URL: https://lapuertadelatlas.com/pensamiento/budismo-chan-y-zen/
 
 - Zona: China
 - Fechas: Bodhidharma (s. V–VI, figura semilegendaria); Huineng (638–713); en Japón, Eisai (1141–1215) y Dōgen (1200–1253).
@@ -1799,7 +1799,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/budismo-chan-y-zen/
 
 ## Bhakti
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/bhakti/
+URL: https://lapuertadelatlas.com/pensamiento/bhakti/
 
 - Zona: India
 - Fechas: Poetas tamiles del s. VI–IX (Āḻvārs y Nāyaṉmārs); el Bhāgavata Purāṇa (hacia el s. IX–X); Kabīr y Mīrābāī (s. XV–XVI).
@@ -1809,7 +1809,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/bhakti/
 
 ## Advaita Vedānta
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/advaita-vedanta/
+URL: https://lapuertadelatlas.com/pensamiento/advaita-vedanta/
 
 - Zona: India
 - Fechas: Śaṅkara, tradicionalmente 788–820 (muchos estudiosos proponen hacia 700–750); Gauḍapāda lo precede.
@@ -1819,7 +1819,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/advaita-vedanta/
 
 ## Muʿtazila
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/mutazila/
+URL: https://lapuertadelatlas.com/pensamiento/mutazila/
 
 - Zona: Oriente Próximo y norte de África
 - Fechas: Wāṣil ibn ʿAṭāʾ (m. 748) en Basora; apogeo bajo los califas al-Maʾmūn y sus sucesores (833–848); el qāḍī ʿAbd al-Jabbār (m. 1025).
@@ -1829,7 +1829,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/mutazila/
 
 ## Kalām
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/kalam/
+URL: https://lapuertadelatlas.com/pensamiento/kalam/
 
 - Zona: Oriente Próximo y norte de África
 - Fechas: Teología argumentativa desde el s. VIII; al-Ashʿarī (874–936) y al-Māturīdī (m. 944) fundan las escuelas que se volverán mayoritarias.
@@ -1839,7 +1839,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/kalam/
 
 ## Filosofía budista tibetana
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/filosofia-budista-tibetana/
+URL: https://lapuertadelatlas.com/pensamiento/filosofia-budista-tibetana/
 
 - Zona: Tíbet y Japón
 - Fechas: Padmasambhava y Śāntarakṣita en el Tíbet (hacia 770, monasterio de Samye); Atiśa llega en 1042; Tsongkhapa (1357–1419).
@@ -1850,7 +1850,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/filosofia-budista-tibe
 
 ## Tendai y Shingon
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/tendai-y-shingon/
+URL: https://lapuertadelatlas.com/pensamiento/tendai-y-shingon/
 
 - Zona: Tíbet y Japón
 - Fechas: Saichō (767–822) fundó Tendai en 806; Kūkai (774–835) fundó Shingon hacia 816 en el monte Kōya.
@@ -1860,7 +1860,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/tendai-y-shingon/
 
 ## Falsafa
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/falsafa/
+URL: https://lapuertadelatlas.com/pensamiento/falsafa/
 
 - Zona: Oriente Próximo y norte de África
 - Fechas: al-Kindī (hacia 800–870); al-Fārābī (m. 950); Avicena (980–1037); Averroes (1126–1198), en al-Ándalus.
@@ -1870,7 +1870,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/falsafa/
 
 ## Sufismo filosófico
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/sufismo-filosofico/
+URL: https://lapuertadelatlas.com/pensamiento/sufismo-filosofico/
 
 - Zona: Oriente Próximo y norte de África
 - Fechas: Desde los s. IX–X (al-Junayd, m. 910); al-Ghazālī (1058–1111); Ibn ʿArabī (1165–1240); Rūmī (1207–1273).
@@ -1880,7 +1880,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/sufismo-filosofico/
 
 ## Filosofía judía medieval
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/filosofia-judia-medieval/
+URL: https://lapuertadelatlas.com/pensamiento/filosofia-judia-medieval/
 
 - Zona: Oriente Próximo y norte de África
 - Fechas: Saadia Gaón (882–942) en Bagdad; Maimónides (1138–1204), de Córdoba a Egipto; Gersónides (1288–1344) en Provenza.
@@ -1891,7 +1891,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/filosofia-judia-mediev
 
 ## Viśiṣṭādvaita y Dvaita
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/visistadvaita-y-dvaita/
+URL: https://lapuertadelatlas.com/pensamiento/visistadvaita-y-dvaita/
 
 - Zona: India
 - Fechas: Rāmānuja (tradicionalmente 1017–1137); Madhva (1238–1317).
@@ -1901,7 +1901,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/visistadvaita-y-dvaita
 
 ## Neoconfucianismo
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/neoconfucianismo/
+URL: https://lapuertadelatlas.com/pensamiento/neoconfucianismo/
 
 - Zona: China
 - Fechas: Zhou Dunyi (1017–1073) y los hermanos Cheng; Zhu Xi (1130–1200); Wang Yangming (1472–1529).
@@ -1911,7 +1911,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/neoconfucianismo/
 
 ## Escolástica cristiana
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/escolastica-cristiana/
+URL: https://lapuertadelatlas.com/pensamiento/escolastica-cristiana/
 
 - Zona: Europa y Mediterráneo
 - Fechas: Anselmo (1033–1109); Abelardo (1079–1142); las universidades de París y Oxford (hacia 1200); Alberto Magno (hacia 1200–1280).
@@ -1921,7 +1921,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/escolastica-cristiana/
 
 ## Iluminacionismo
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/iluminacionismo/
+URL: https://lapuertadelatlas.com/pensamiento/iluminacionismo/
 
 - Zona: Oriente Próximo y norte de África
 - Fechas: Shihāb al-Dīn Suhrawardī (1154–1191), ejecutado en Alepo; la escuela sigue en Irán hasta la escuela de Isfahán.
@@ -1931,7 +1931,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/iluminacionismo/
 
 ## Cábala
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/cabala/
+URL: https://lapuertadelatlas.com/pensamiento/cabala/
 
 - Zona: Europa y Mediterráneo
 - Fechas: Sefer ha-Bahir (Provenza, hacia 1180); Zohar (Castilla, hacia 1280–1290, Moisés de León); Isaac Luria en Safed (1534–1572).
@@ -1941,7 +1941,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/cabala/
 
 ## Mística cristiana
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/mistica-cristiana/
+URL: https://lapuertadelatlas.com/pensamiento/mistica-cristiana/
 
 - Zona: Europa y Mediterráneo
 - Fechas: Maestro Eckhart (hacia 1260–1328); Teresa de Ávila (1515–1582); Juan de la Cruz (1542–1591).
@@ -1951,7 +1951,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/mistica-cristiana/
 
 ## Tomismo
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/tomismo/
+URL: https://lapuertadelatlas.com/pensamiento/tomismo/
 
 - Zona: Europa y Mediterráneo
 - Fechas: Tomás de Aquino (1225–1274) escribió la Suma de teología entre 1265 y 1274; doctrina recomendada por la Iglesia (encíclica Aeterni Patris, 1879).
@@ -1961,7 +1961,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/tomismo/
 
 ## Escotismo
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/escotismo/
+URL: https://lapuertadelatlas.com/pensamiento/escotismo/
 
 - Zona: Europa y Mediterráneo
 - Fechas: Juan Duns Escoto (hacia 1266–1308); escuela franciscana activa hasta el s. XVII.
@@ -1971,7 +1971,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/escotismo/
 
 ## Pensamiento maorí
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/pensamiento-maori/
+URL: https://lapuertadelatlas.com/pensamiento/pensamiento-maori/
 
 - Zona: Oceanía
 - Fechas: Los antepasados de los maoríes llegaron a Aotearoa hacia 1250–1300; las tradiciones se pusieron por escrito desde la década de 1840 (Grey, 1854).
@@ -1981,7 +1981,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/pensamiento-maori/
 
 ## Nominalismo medieval
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/nominalismo-medieval/
+URL: https://lapuertadelatlas.com/pensamiento/nominalismo-medieval/
 
 - Zona: Europa y Mediterráneo
 - Fechas: Guillermo de Ockham (hacia 1287–1347); Juan Buridán (hacia 1300–1361); la via moderna en las universidades del s. XV.
@@ -1991,7 +1991,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/nominalismo-medieval/
 
 ## Navya-Nyāya
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/navya-nyaya/
+URL: https://lapuertadelatlas.com/pensamiento/navya-nyaya/
 
 - Zona: India
 - Fechas: Gaṅgeśa, Tattvacintāmaṇi (s. XIV); Raghunātha Śiromaṇi (hacia 1460–1540).
@@ -2001,7 +2001,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/navya-nyaya/
 
 ## Pensamiento nahua
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/pensamiento-nahua/
+URL: https://lapuertadelatlas.com/pensamiento/pensamiento-nahua/
 
 - Zona: América
 - Fechas: Los sabios (tlamatinime) del mundo mexica (s. XIV–XVI) se conocen por los textos recogidos tras la conquista: Coloquios de los doce (1564) y Códice Florentino (1577).
@@ -2012,7 +2012,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/pensamiento-nahua/
 
 ## Humanismo renacentista
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/humanismo-renacentista/
+URL: https://lapuertadelatlas.com/pensamiento/humanismo-renacentista/
 
 - Zona: Europa y Mediterráneo
 - Fechas: Petrarca (1304–1374); Pico della Mirandola, Discurso sobre la dignidad del hombre (1486); Erasmo (hacia 1466–1536).
@@ -2022,7 +2022,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/humanismo-renacentista
 
 ## Ibn Jaldún
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/ibn-jaldun/
+URL: https://lapuertadelatlas.com/pensamiento/ibn-jaldun/
 
 - Zona: Oriente Próximo y norte de África
 - Fechas: Ibn Jaldún (1332–1406) escribió la Muqaddima en 1377, en el norte de África.
@@ -2032,7 +2032,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/ibn-jaldun/
 
 ## Pensamiento andino
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/pensamiento-andino/
+URL: https://lapuertadelatlas.com/pensamiento/pensamiento-andino/
 
 - Zona: América
 - Fechas: Mundo inca (s. XV–1532) y su prolongación colonial; conocido por cronistas: Betanzos (1551), el manuscrito de Huarochirí (hacia 1598–1608), Guaman Poma (1615).
@@ -2042,7 +2042,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/pensamiento-andino/
 
 ## Pensamiento político haudenosaunee
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/pensamiento-politico-haudenosaunee/
+URL: https://lapuertadelatlas.com/pensamiento/pensamiento-politico-haudenosaunee/
 
 - Zona: América
 - Fechas: Fundación de la Liga discutida: la mayoría la sitúa a mediados o fines del s. XV (eclipse de 1451); Mann y Fields proponen 1142. La Gran Ley se puso por escrito a fines del s. XIX.
@@ -2053,7 +2053,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/pensamiento-politico-h
 
 ## Erudición de Tombuctú
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/erudicion-de-tombuctu/
+URL: https://lapuertadelatlas.com/pensamiento/erudicion-de-tombuctu/
 
 - Zona: África subsahariana
 - Fechas: Mezquita y centros de estudio de Sankore; auge en los s. XV–XVI; dispersión tras la invasión marroquí de 1591.
@@ -2063,7 +2063,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/erudicion-de-tombuctu/
 
 ## Filosofía sij
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/filosofia-sij/
+URL: https://lapuertadelatlas.com/pensamiento/filosofia-sij/
 
 - Zona: India
 - Fechas: Guru Nanak (1469–1539) empezó a predicar hacia 1499; el Adi Granth se compiló en 1604; el Khalsa se fundó en 1699.
@@ -2073,7 +2073,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/filosofia-sij/
 
 ## Realismo político renacentista
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/realismo-politico-renacentista/
+URL: https://lapuertadelatlas.com/pensamiento/realismo-politico-renacentista/
 
 - Zona: Europa y Mediterráneo
 - Fechas: Maquiavelo escribió El príncipe en 1513 (publicado en 1532); Guicciardini, Historia de Italia (1537–1540).
@@ -2083,7 +2083,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/realismo-politico-rena
 
 ## Escuela de Salamanca
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/escuela-de-salamanca/
+URL: https://lapuertadelatlas.com/pensamiento/escuela-de-salamanca/
 
 - Zona: Europa y Mediterráneo
 - Fechas: Francisco de Vitoria obtuvo la cátedra de Prima en 1526 (relecciones sobre los indios, 1539); Domingo de Soto; Francisco Suárez (1548–1617).
@@ -2093,7 +2093,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/escuela-de-salamanca/
 
 ## Ahmad Baba
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/ahmad-baba/
+URL: https://lapuertadelatlas.com/pensamiento/ahmad-baba/
 
 - Zona: África subsahariana
 - Fechas: Ahmad Baba (1556–1627); deportado a Marrakech (1594–1608); escribió el Miʿrāj al-ṣuʿūd en 1615.
@@ -2104,7 +2104,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/ahmad-baba/
 
 ## Escepticismo renacentista
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/escepticismo-renacentista/
+URL: https://lapuertadelatlas.com/pensamiento/escepticismo-renacentista/
 
 - Zona: Europa y Mediterráneo
 - Fechas: Henri Estienne publicó en latín los Esbozos de Sexto Empírico en 1562; Montaigne, Ensayos (1580–1588).
@@ -2114,7 +2114,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/escepticismo-renacenti
 
 ## Escuela de Isfahán
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/escuela-de-isfahan/
+URL: https://lapuertadelatlas.com/pensamiento/escuela-de-isfahan/
 
 - Zona: Oriente Próximo y norte de África
 - Fechas: Mīr Dāmād (m. 1631); Mullā Ṣadrā (hacia 1571–1640), bajo los safávidas.
@@ -2124,7 +2124,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/escuela-de-isfahan/
 
 ## Neoconfucianismo japonés
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/neoconfucianismo-japones/
+URL: https://lapuertadelatlas.com/pensamiento/neoconfucianismo-japones/
 
 - Zona: Tíbet y Japón
 - Fechas: Fujiwara Seika (1561–1619); Hayashi Razan (1583–1657) al servicio de los Tokugawa.
@@ -2134,7 +2134,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/neoconfucianismo-japon
 
 ## Empirismo moderno
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/empirismo-moderno/
+URL: https://lapuertadelatlas.com/pensamiento/empirismo-moderno/
 
 - Zona: Europa y Mediterráneo
 - Fechas: Francis Bacon, Novum Organum (1620); Locke, Ensayo sobre el entendimiento humano (1689); Berkeley (1710); Hume, Tratado (1739–1740).
@@ -2144,7 +2144,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/empirismo-moderno/
 
 ## Filosofía natural mecanicista
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/filosofia-natural-mecanicista/
+URL: https://lapuertadelatlas.com/pensamiento/filosofia-natural-mecanicista/
 
 - Zona: Europa y Mediterráneo
 - Fechas: Galileo (1564–1642); Descartes, Principios de filosofía (1644); Boyle (1627–1691).
@@ -2154,7 +2154,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/filosofia-natural-meca
 
 ## Filosofía experimental
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/filosofia-experimental/
+URL: https://lapuertadelatlas.com/pensamiento/filosofia-experimental/
 
 - Zona: Europa y Mediterráneo
 - Fechas: Bacon, Novum Organum (1620); fundación de la Royal Society (1660); Newton, Principia (1687) y Óptica (1704).
@@ -2164,7 +2164,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/filosofia-experimental
 
 ## Deísmo
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/deismo/
+URL: https://lapuertadelatlas.com/pensamiento/deismo/
 
 - Zona: Europa y Mediterráneo
 - Fechas: Herbert de Cherbury, De veritate (1624); John Toland (1696); Matthew Tindal (1730); Voltaire.
@@ -2174,7 +2174,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/deismo/
 
 ## Contractualismo
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/contractualismo/
+URL: https://lapuertadelatlas.com/pensamiento/contractualismo/
 
 - Zona: Europa y Mediterráneo
 - Fechas: Grocio, Del derecho de la guerra y de la paz (1625); Hobbes, Leviatán (1651); Locke, Segundo tratado (1689); Rousseau, El contrato social (1762).
@@ -2184,7 +2184,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/contractualismo/
 
 ## Racionalismo moderno
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/racionalismo-moderno/
+URL: https://lapuertadelatlas.com/pensamiento/racionalismo-moderno/
 
 - Zona: Europa y Mediterráneo
 - Fechas: Descartes, Discurso del método (1637); Spinoza, Ética (1677); Leibniz (1646–1716).
@@ -2194,7 +2194,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/racionalismo-moderno/
 
 ## Materialismo moderno
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/materialismo-moderno/
+URL: https://lapuertadelatlas.com/pensamiento/materialismo-moderno/
 
 - Zona: Europa y Mediterráneo
 - Fechas: Hobbes, Leviatán (1651); La Mettrie, El hombre máquina (1747); d’Holbach, Sistema de la naturaleza (1770).
@@ -2204,7 +2204,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/materialismo-moderno/
 
 ## Filosofía etíope racionalista
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/filosofia-etiope-racionalista/
+URL: https://lapuertadelatlas.com/pensamiento/filosofia-etiope-racionalista/
 
 - Zona: África subsahariana
 - Fechas: Zera Yacob (1600–1693) habría escrito su Hatata en 1667–1668; su discípulo Walda Heywat escribió la suya después de 1693.
@@ -2215,7 +2215,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/filosofia-etiope-racio
 
 ## Ilustración
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/ilustracion/
+URL: https://lapuertadelatlas.com/pensamiento/ilustracion/
 
 - Zona: Europa y Mediterráneo
 - Fechas: Desde fines del s. XVII (Bayle, Locke); Montesquieu, Del espíritu de las leyes (1748); Voltaire (1694–1778); Kant, ¿Qué es la Ilustración? (1784).
@@ -2226,7 +2226,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/ilustracion/
 
 ## Kokugaku
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/kokugaku/
+URL: https://lapuertadelatlas.com/pensamiento/kokugaku/
 
 - Zona: Tíbet y Japón
 - Fechas: Keichū (1640–1701); Kamo no Mabuchi (1697–1769); Motoori Norinaga (1730–1801), comentarista del Kojiki.
@@ -2236,7 +2236,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/kokugaku/
 
 ## Ilustración escocesa
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/ilustracion-escocesa/
+URL: https://lapuertadelatlas.com/pensamiento/ilustracion-escocesa/
 
 - Zona: Europa y Mediterráneo
 - Fechas: Hutcheson (1694–1746); Hume (1711–1776); Adam Smith, Teoría de los sentimientos morales (1759) y La riqueza de las naciones (1776).
@@ -2246,7 +2246,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/ilustracion-escocesa/
 
 ## Anton Wilhelm Amo
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/anton-wilhelm-amo/
+URL: https://lapuertadelatlas.com/pensamiento/anton-wilhelm-amo/
 
 - Zona: Europa y Mediterráneo
 - Fechas: Nacido hacia 1703 en Axim (Ghana actual); doctorado en Wittenberg en 1734; enseñó en Halle y Jena; volvió a África hacia 1747 y murió después de 1753.
@@ -2257,7 +2257,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/anton-wilhelm-amo/
 
 ## Enciclopedismo
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/enciclopedismo/
+URL: https://lapuertadelatlas.com/pensamiento/enciclopedismo/
 
 - Zona: Europa y Mediterráneo
 - Fechas: La Enciclopedia de Diderot y d’Alembert se publicó entre 1751 y 1772.
@@ -2267,7 +2267,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/enciclopedismo/
 
 ## Fisiocracia
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/fisiocracia/
+URL: https://lapuertadelatlas.com/pensamiento/fisiocracia/
 
 - Zona: Europa y Mediterráneo
 - Fechas: François Quesnay publicó el Tableau économique en 1758; Turgot fue ministro de 1774 a 1776.
@@ -2277,7 +2277,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/fisiocracia/
 
 ## Idealismo alemán
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/idealismo-aleman/
+URL: https://lapuertadelatlas.com/pensamiento/idealismo-aleman/
 
 - Zona: Europa y Mediterráneo
 - Fechas: De la Crítica de la razón pura de Kant (1781) a la muerte de Hegel (1831); entre medio, Fichte y Schelling. La Fenomenología del espíritu de Hegel es de 1807.
@@ -2287,7 +2287,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/idealismo-aleman/
 
 ## Utilitarismo
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/utilitarismo/
+URL: https://lapuertadelatlas.com/pensamiento/utilitarismo/
 
 - Zona: Europa y Mediterráneo
 - Fechas: Bentham publicó su Introducción a los principios de la moral y la legislación en 1789; Mill, El utilitarismo, en artículos de 1861 y en libro en 1863.
@@ -2298,7 +2298,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/utilitarismo/
 
 ## Filosofía feminista
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/filosofia-feminista/
+URL: https://lapuertadelatlas.com/pensamiento/filosofia-feminista/
 
 - Zona: Europa y Mediterráneo
 - Fechas: Mary Wollstonecraft publicó Vindicación de los derechos de la mujer en enero de 1792; Simone de Beauvoir, El segundo sexo, en 1949.
@@ -2309,7 +2309,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/filosofia-feminista/
 
 ## Hermenéutica filosófica
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/hermeneutica-filosofica/
+URL: https://lapuertadelatlas.com/pensamiento/hermeneutica-filosofica/
 
 - Zona: Europa y Mediterráneo
 - Fechas: De Schleiermacher y Dilthey en el siglo XIX a Gadamer, que publicó Verdad y método en 1960.
@@ -2320,7 +2320,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/hermeneutica-filosofic
 
 ## Neovedanta
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/neovedanta/
+URL: https://lapuertadelatlas.com/pensamiento/neovedanta/
 
 - Zona: India
 - Fechas: Los movimientos de reforma hindú empiezan con el Brahmo Samaj de Ram Mohan Roy en Calcuta; Vivekananda habló en el Parlamento de las Religiones de Chicago en 1893.
@@ -2331,7 +2331,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/neovedanta/
 
 ## Positivismo
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/positivismo/
+URL: https://lapuertadelatlas.com/pensamiento/positivismo/
 
 - Zona: Europa y Mediterráneo
 - Fechas: Comte publicó su Curso de filosofía positiva entre 1830 y 1842; desde comienzos del siglo XX declinó bajo la crítica.
@@ -2342,7 +2342,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/positivismo/
 
 ## Modernismo islámico
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/modernismo-islamico/
+URL: https://lapuertadelatlas.com/pensamiento/modernismo-islamico/
 
 - Zona: Oriente Próximo y norte de África
 - Fechas: Surgió como movimiento intelectual en el siglo XIX, en la época de las reformas otomanas; Iqbal publicó La reconstrucción del pensamiento religioso en el islam en 1930.
@@ -2353,7 +2353,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/modernismo-islamico/
 
 ## Anarquismo
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/anarquismo/
+URL: https://lapuertadelatlas.com/pensamiento/anarquismo/
 
 - Zona: Europa y Mediterráneo
 - Fechas: Proudhon publicó ¿Qué es la propiedad? en 1840; Kropotkin, El apoyo mutuo, en 1902.
@@ -2363,7 +2363,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/anarquismo/
 
 ## Existencialismo
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/existencialismo/
+URL: https://lapuertadelatlas.com/pensamiento/existencialismo/
 
 - Zona: Europa y Mediterráneo
 - Fechas: Se remonta a Kierkegaard, en el siglo XIX; el nombre lo acuñó Gabriel Marcel a mediados de los años cuarenta. Su auge fue en Francia en los años cuarenta y cincuenta; El ser y la nada de Sartre es de 1943.
@@ -2374,7 +2374,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/existencialismo/
 
 ## Marxismo
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/marxismo/
+URL: https://lapuertadelatlas.com/pensamiento/marxismo/
 
 - Zona: Europa y Mediterráneo
 - Fechas: El Manifiesto comunista de Marx y Engels es de 1848; el primer tomo de El capital, de 1867 (los otros dos, de 1885 y 1894).
@@ -2385,7 +2385,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/marxismo/
 
 ## Pragmatismo
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/pragmatismo/
+URL: https://lapuertadelatlas.com/pensamiento/pragmatismo/
 
 - Zona: América
 - Fechas: Peirce formuló su máxima pragmática en 1878; James publicó Pragmatismo en 1907.
@@ -2395,7 +2395,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/pragmatismo/
 
 ## Filosofía analítica
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/filosofia-analitica/
+URL: https://lapuertadelatlas.com/pensamiento/filosofia-analitica/
 
 - Zona: Europa y Mediterráneo
 - Fechas: Frege publicó su Conceptografía en 1879; Wittgenstein, el Tractatus, en 1921. Después, el Círculo de Viena.
@@ -2405,7 +2405,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/filosofia-analitica/
 
 ## Latinoamericanismo
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/latinoamericanismo/
+URL: https://lapuertadelatlas.com/pensamiento/latinoamericanismo/
 
 - Zona: América
 - Fechas: Martí publicó «Nuestra América» en enero de 1891, en Nueva York y en México; Rodó, Ariel, en 1900.
@@ -2416,7 +2416,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/latinoamericanismo/
 
 ## Pensamiento yoruba e Ifá
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/pensamiento-yoruba-e-ifa/
+URL: https://lapuertadelatlas.com/pensamiento/pensamiento-yoruba-e-ifa/
 
 - Zona: África subsahariana
 - Fechas: La práctica es antigua; su fecha de origen no se puede fijar. Primeras descripciones europeas en el s. XIX (Ellis 1894; Johnson, escrita hacia 1897); la UNESCO proclamó Ifá patrimonio oral en 2005.
@@ -2427,7 +2427,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/pensamiento-yoruba-e-i
 
 ## Fenomenología
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/fenomenologia/
+URL: https://lapuertadelatlas.com/pensamiento/fenomenologia/
 
 - Zona: Europa y Mediterráneo
 - Fechas: Husserl publicó las Investigaciones lógicas en 1900 y 1901; Heidegger, Ser y tiempo, en 1927.
@@ -2437,7 +2437,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/fenomenologia/
 
 ## Satyagraha
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/satyagraha/
+URL: https://lapuertadelatlas.com/pensamiento/satyagraha/
 
 - Zona: India
 - Fechas: La palabra nació en 1906 en un concurso del periódico Indian Opinion, en Sudáfrica; Gandhi escribió Hind Swaraj en 1909.
@@ -2448,7 +2448,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/satyagraha/
 
 ## Escuela de Kioto
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/escuela-de-kioto/
+URL: https://lapuertadelatlas.com/pensamiento/escuela-de-kioto/
 
 - Zona: Tíbet y Japón
 - Fechas: Nishida publicó Indagación del bien en 1911; el nombre de la escuela se usó por primera vez en 1932.
@@ -2459,7 +2459,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/escuela-de-kioto/
 
 ## Estructuralismo
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/estructuralismo/
+URL: https://lapuertadelatlas.com/pensamiento/estructuralismo/
 
 - Zona: Europa y Mediterráneo
 - Fechas: El Curso de lingüística general de Saussure se publicó en 1916; Lévi-Strauss reunió su Antropología estructural en 1958. Su auge fue en Francia en los años sesenta.
@@ -2470,7 +2470,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/estructuralismo/
 
 ## Nuevo confucianismo
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/nuevo-confucianismo/
+URL: https://lapuertadelatlas.com/pensamiento/nuevo-confucianismo/
 
 - Zona: China
 - Fechas: La primera generación (1921–1949) respondió al movimiento del Cuatro de Mayo; en 1958 Tang Junyi, Mou Zongsan, Xu Fuguan y Zhang Junmai publicaron su manifiesto.
@@ -2481,7 +2481,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/nuevo-confucianismo/
 
 ## Pensamiento akan
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/pensamiento-akan/
+URL: https://lapuertadelatlas.com/pensamiento/pensamiento-akan/
 
 - Zona: África subsahariana
 - Fechas: Tradición oral de fecha de origen desconocida; las primeras descripciones escritas son europeas (s. XVIII–XX; Rattray, 1923–1930); su lectura filosófica moderna, de Kwame Gyekye (1987).
@@ -2491,7 +2491,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/pensamiento-akan/
 
 ## Escuela de Fráncfort
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/escuela-de-francfort/
+URL: https://lapuertadelatlas.com/pensamiento/escuela-de-francfort/
 
 - Zona: Europa y Mediterráneo
 - Fechas: El Instituto de Investigación Social se fundó en Fráncfort el 3 de febrero de 1923; Horkheimer definió la teoría crítica en 1937.
@@ -2501,7 +2501,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/escuela-de-francfort/
 
 ## Filosofía de la ciencia del siglo XX
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/filosofia-de-la-ciencia-del-siglo-xx/
+URL: https://lapuertadelatlas.com/pensamiento/filosofia-de-la-ciencia-del-siglo-xx/
 
 - Zona: Europa y Mediterráneo
 - Fechas: Popper publicó La lógica de la investigación científica en 1934; Kuhn, La estructura de las revoluciones científicas, en 1962.
@@ -2511,7 +2511,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/filosofia-de-la-cienci
 
 ## Negritud
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/negritud/
+URL: https://lapuertadelatlas.com/pensamiento/negritud/
 
 - Zona: África subsahariana
 - Fechas: Aimé Césaire usó la palabra en su sentido actual en L’Étudiant noir (mayo y junio de 1935), en París; su Cuaderno de un retorno al país natal se publicó en 1939.
@@ -2522,7 +2522,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/negritud/
 
 ## Filosofía africana contemporánea
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/filosofia-africana-contemporanea/
+URL: https://lapuertadelatlas.com/pensamiento/filosofia-africana-contemporanea/
 
 - Zona: África subsahariana
 - Fechas: Tempels publicó La filosofía bantú en 1945; Hountondji la criticó como «etnofilosofía» en 1976.
@@ -2533,7 +2533,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/filosofia-africana-con
 
 ## Posestructuralismo
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/posestructuralismo/
+URL: https://lapuertadelatlas.com/pensamiento/posestructuralismo/
 
 - Zona: Europa y Mediterráneo
 - Fechas: Surgió en Francia en los años sesenta como crítica del estructuralismo; en 1966 Derrida dio la conferencia «La estructura, el signo y el juego».
@@ -2544,7 +2544,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/posestructuralismo/
 
 ## Filosofía de la liberación
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/filosofia-de-la-liberacion/
+URL: https://lapuertadelatlas.com/pensamiento/filosofia-de-la-liberacion/
 
 - Zona: América
 - Fechas: Nació en Argentina a comienzos de los años setenta; con la dictadura militar sus autores se dispersaron por América Latina. Dussel publicó Filosofía de la liberación en 1977.
@@ -2554,7 +2554,7 @@ URL: https://concordancia.ernestocisneros.art/pensamiento/filosofia-de-la-libera
 
 ## Ubuntu (África austral)
 
-URL: https://concordancia.ernestocisneros.art/pensamiento/ubuntu-africa-austral/
+URL: https://lapuertadelatlas.com/pensamiento/ubuntu-africa-austral/
 
 - Zona: África subsahariana
 - Fechas: Palabra y proverbio de las lenguas bantúes, de origen oral sin fecha (en zulú y xhosa, umuntu ngumuntu ngabantu). Primer tratado escrito: Hunhuism or Ubuntuism, de Stanlake y Tommie Marie Samkange (Zimbabue, 1980); en 1993 entra en el epílogo de la Constitución provisional de Sudáfrica.
@@ -2898,7 +2898,7 @@ Clasificación según Glottolog 5.4; cada tramo y cada uso lleva su fuente. Cert
 
 ## Geʽez
 
-URL: https://concordancia.ernestocisneros.art/lenguas/geez/
+URL: https://lapuertadelatlas.com/lenguas/geez/
 
 Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Glottolog la marca como extinta.
 
@@ -2909,7 +2909,7 @@ URL: https://concordancia.ernestocisneros.art/lenguas/geez/
 
 ## Arameo de los manuscritos de Qumrán
 
-URL: https://concordancia.ernestocisneros.art/lenguas/arameo-qumran/
+URL: https://lapuertadelatlas.com/lenguas/arameo-qumran/
 
 Glottolog trata el arameo como una familia y no da un código propio para esta variedad literaria.
 
@@ -2918,7 +2918,7 @@ Glottolog trata el arameo como una familia y no da un código propio para esta v
 
 ## Griego antiguo (jónico-ático y koiné)
 
-URL: https://concordancia.ernestocisneros.art/lenguas/griego-antiguo/
+URL: https://lapuertadelatlas.com/lenguas/griego-antiguo/
 
 Glottolog incluye la koiné bajo el griego antiguo jónico-ático.
 
@@ -2926,7 +2926,7 @@ Glottolog incluye la koiné bajo el griego antiguo jónico-ático.
 
 ## Copto
 
-URL: https://concordancia.ernestocisneros.art/lenguas/copto/
+URL: https://lapuertadelatlas.com/lenguas/copto/
 
 Última etapa de la lengua egipcia, escrita con un alfabeto tomado del griego. Glottolog la marca como extinta.
 
@@ -2936,7 +2936,7 @@ URL: https://concordancia.ernestocisneros.art/lenguas/copto/
 
 ## Siríaco clásico
 
-URL: https://concordancia.ernestocisneros.art/lenguas/siriaco/
+URL: https://lapuertadelatlas.com/lenguas/siriaco/
 
 Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Glottolog lo marca como extinto y usado solo como segunda lengua.
 
@@ -2946,7 +2946,7 @@ URL: https://concordancia.ernestocisneros.art/lenguas/siriaco/
 
 ## Hebreo
 
-URL: https://concordancia.ernestocisneros.art/lenguas/hebrea/
+URL: https://lapuertadelatlas.com/lenguas/hebrea/
 
 Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Glottolog separa el hebreo antiguo del moderno (hebr1245).
 
@@ -2956,7 +2956,7 @@ URL: https://concordancia.ernestocisneros.art/lenguas/hebrea/
 
 ## Avéstico
 
-URL: https://concordancia.ernestocisneros.art/lenguas/avestico/
+URL: https://lapuertadelatlas.com/lenguas/avestico/
 
 Glottolog lo marca como extinto y usado solo como segunda lengua.
 
@@ -2966,7 +2966,7 @@ Glottolog lo marca como extinto y usado solo como segunda lengua.
 
 ## Sánscrito
 
-URL: https://concordancia.ernestocisneros.art/lenguas/sanscrito/
+URL: https://lapuertadelatlas.com/lenguas/sanscrito/
 
 Línea de vida con lo que las fuentes permiten fechar: el comienzo (hacia 1500 a. C.) y la vigencia actual como lengua de cultura. Ninguna fuente consultada fija cuándo dejó de ser lengua materna.
 
@@ -2975,7 +2975,7 @@ Línea de vida con lo que las fuentes permiten fechar: el comienzo (hacia 1500 a
 
 ## Pali
 
-URL: https://concordancia.ernestocisneros.art/lenguas/pali/
+URL: https://lapuertadelatlas.com/lenguas/pali/
 
 Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Glottolog la marca como extinta y usada solo como segunda lengua.
 
@@ -2984,7 +2984,7 @@ URL: https://concordancia.ernestocisneros.art/lenguas/pali/
 
 ## Latín
 
-URL: https://concordancia.ernestocisneros.art/lenguas/latin/
+URL: https://lapuertadelatlas.com/lenguas/latin/
 
 Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Glottolog lo marca como extinto; lengua de trabajo de los documentos oficiales de la Santa Sede.
 
@@ -2994,7 +2994,7 @@ URL: https://concordancia.ernestocisneros.art/lenguas/latin/
 
 ## Eslavo eclesiástico
 
-URL: https://concordancia.ernestocisneros.art/lenguas/eslavo-eclesiastico/
+URL: https://lapuertadelatlas.com/lenguas/eslavo-eclesiastico/
 
 Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Glottolog lo marca como extinto y usado solo como segunda lengua.
 
@@ -3004,7 +3004,7 @@ URL: https://concordancia.ernestocisneros.art/lenguas/eslavo-eclesiastico/
 
 ## Yoruba
 
-URL: https://concordancia.ernestocisneros.art/lenguas/yoruba/
+URL: https://lapuertadelatlas.com/lenguas/yoruba/
 
 Lengua viva del suroeste de Nigeria y del sur de Benín; Glottolog no la considera en peligro.
 
@@ -3012,7 +3012,7 @@ Lengua viva del suroeste de Nigeria y del sur de Benín; Glottolog no la conside
 
 ## Lucumí
 
-URL: https://concordancia.ernestocisneros.art/lenguas/lucumi/
+URL: https://lapuertadelatlas.com/lenguas/lucumi/
 
 Glottolog la marca como extinta y usada solo como segunda lengua. Fernando Ortiz la identificó con el yoruba en 1906 (Los negros brujos), según Villepastour.
 
@@ -3024,7 +3024,7 @@ Glottolog la marca como extinta y usada solo como segunda lengua. Fernando Ortiz
 
 ## Náhuatl clásico
 
-URL: https://concordancia.ernestocisneros.art/lenguas/nahuatl-clasico/
+URL: https://lapuertadelatlas.com/lenguas/nahuatl-clasico/
 
 Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios.
 
@@ -3032,7 +3032,7 @@ URL: https://concordancia.ernestocisneros.art/lenguas/nahuatl-clasico/
 
 ## Kʼicheʼ (quiché)
 
-URL: https://concordancia.ernestocisneros.art/lenguas/kiche/
+URL: https://lapuertadelatlas.com/lenguas/kiche/
 
 Lengua viva de Guatemala.
 
@@ -3040,7 +3040,7 @@ Lengua viva de Guatemala.
 
 ## Massachusett (wampanoag, wôpanâak)
 
-URL: https://concordancia.ernestocisneros.art/lenguas/massachusett/
+URL: https://lapuertadelatlas.com/lenguas/massachusett/
 
 Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. La Biblia que se imprimió para evangelizar en esta lengua es hoy la herramienta principal para volver a hablarla.
 
@@ -3052,7 +3052,7 @@ URL: https://concordancia.ernestocisneros.art/lenguas/massachusett/
 
 ## Cheroqui
 
-URL: https://concordancia.ernestocisneros.art/lenguas/cheroqui/
+URL: https://lapuertadelatlas.com/lenguas/cheroqui/
 
 Lengua viva.
 
@@ -3060,7 +3060,7 @@ Lengua viva.
 
 ## Guaraní paraguayo
 
-URL: https://concordancia.ernestocisneros.art/lenguas/guarani-paraguayo/
+URL: https://lapuertadelatlas.com/lenguas/guarani-paraguayo/
 
 Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Lengua viva y oficial del Paraguay.
 
@@ -3068,7 +3068,7 @@ URL: https://concordancia.ernestocisneros.art/lenguas/guarani-paraguayo/
 
 ## Maya epigráfico (maya clásico)
 
-URL: https://concordancia.ernestocisneros.art/lenguas/maya-epigrafico/
+URL: https://lapuertadelatlas.com/lenguas/maya-epigrafico/
 
 Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios.
 
@@ -3078,7 +3078,7 @@ URL: https://concordancia.ernestocisneros.art/lenguas/maya-epigrafico/
 
 ## Mapudungun
 
-URL: https://concordancia.ernestocisneros.art/lenguas/mapudungun/
+URL: https://lapuertadelatlas.com/lenguas/mapudungun/
 
 Lengua viva del pueblo mapuche, en Chile y la Argentina.
 
@@ -3086,7 +3086,7 @@ Lengua viva del pueblo mapuche, en Chile y la Argentina.
 
 ## Tupinambá (tupí antiguo)
 
-URL: https://concordancia.ernestocisneros.art/lenguas/tupinamba/
+URL: https://lapuertadelatlas.com/lenguas/tupinamba/
 
 Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios.
 
@@ -3096,7 +3096,7 @@ URL: https://concordancia.ernestocisneros.art/lenguas/tupinamba/
 
 ## Navajo (diné bizaad)
 
-URL: https://concordancia.ernestocisneros.art/lenguas/navajo/
+URL: https://lapuertadelatlas.com/lenguas/navajo/
 
 Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Lengua viva del pueblo navajo (diné).
 
@@ -3104,7 +3104,7 @@ URL: https://concordancia.ernestocisneros.art/lenguas/navajo/
 
 ## Taíno
 
-URL: https://concordancia.ernestocisneros.art/lenguas/taino/
+URL: https://lapuertadelatlas.com/lenguas/taino/
 
 Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios.
 
@@ -3114,7 +3114,7 @@ URL: https://concordancia.ernestocisneros.art/lenguas/taino/
 
 ## Vai
 
-URL: https://concordancia.ernestocisneros.art/lenguas/vai/
+URL: https://lapuertadelatlas.com/lenguas/vai/
 
 Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Lengua viva de Liberia y Sierra Leona.
 
@@ -3122,7 +3122,7 @@ URL: https://concordancia.ernestocisneros.art/lenguas/vai/
 
 ## Bamum (shüpamom)
 
-URL: https://concordancia.ernestocisneros.art/lenguas/bamum/
+URL: https://lapuertadelatlas.com/lenguas/bamum/
 
 Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios.
 
@@ -3130,7 +3130,7 @@ URL: https://concordancia.ernestocisneros.art/lenguas/bamum/
 
 ## Suajili
 
-URL: https://concordancia.ernestocisneros.art/lenguas/suajili/
+URL: https://lapuertadelatlas.com/lenguas/suajili/
 
 Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Lengua bantú de la costa de África oriental.
 
@@ -3138,7 +3138,7 @@ URL: https://concordancia.ernestocisneros.art/lenguas/suajili/
 
 ## |xam
 
-URL: https://concordancia.ernestocisneros.art/lenguas/xam/
+URL: https://lapuertadelatlas.com/lenguas/xam/
 
 - Viva, fecha sin precisar (lengua de los |xam, originarios de lo que hoy es el Cabo Norte (Sudáfrica)).
 - Extinta, hacia 1915–hoy. Glottolog fecha su última documentación en 1915. La Universidad de Ciudad del Cabo habla de la lengua perdida de un pueblo |xam destruido.
@@ -3146,7 +3146,7 @@ URL: https://concordancia.ernestocisneros.art/lenguas/xam/
 
 ## Wolof
 
-URL: https://concordancia.ernestocisneros.art/lenguas/wolof/
+URL: https://lapuertadelatlas.com/lenguas/wolof/
 
 Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios.
 
@@ -3154,7 +3154,7 @@ URL: https://concordancia.ernestocisneros.art/lenguas/wolof/
 
 ## Númida (líbico antiguo)
 
-URL: https://concordancia.ernestocisneros.art/lenguas/numidio/
+URL: https://lapuertadelatlas.com/lenguas/numidio/
 
 Glottolog lo deja sin clasificar. Se escribía con el alfabeto líbico-bereber; si era una forma antigua de bereber o su antecesora se discute.
 
@@ -3162,7 +3162,7 @@ Glottolog lo deja sin clasificar. Se escribía con el alfabeto líbico-bereber; 
 
 ## Meroítico
 
-URL: https://concordancia.ernestocisneros.art/lenguas/meroitico/
+URL: https://lapuertadelatlas.com/lenguas/meroitico/
 
 Glottolog no la asigna a ninguna familia; según Rilly, la familia a la que pertenece se discutió hasta hace poco.
 
@@ -3173,7 +3173,7 @@ Glottolog no la asigna a ninguna familia; según Rilly, la familia a la que pert
 
 ## Amárico
 
-URL: https://concordancia.ernestocisneros.art/lenguas/amarico/
+URL: https://lapuertadelatlas.com/lenguas/amarico/
 
 Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Lengua de la corte etíope (lǝssāna nǝguś, «lengua del rey»); hoy, lengua de comunicación de Etiopía.
 
@@ -3181,7 +3181,7 @@ URL: https://concordancia.ernestocisneros.art/lenguas/amarico/
 
 ## Hausa
 
-URL: https://concordancia.ernestocisneros.art/lenguas/hausa/
+URL: https://lapuertadelatlas.com/lenguas/hausa/
 
 Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios.
 
@@ -3189,7 +3189,7 @@ URL: https://concordancia.ernestocisneros.art/lenguas/hausa/
 
 ## Criollo caboverdiano (kabuverdianu)
 
-URL: https://concordancia.ernestocisneros.art/lenguas/kabuverdianu/
+URL: https://lapuertadelatlas.com/lenguas/kabuverdianu/
 
 Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Glottolog lo clasifica entre las lenguas indoeuropeas; cómo se formó se discute (Jiménez Sanabria repasa los modelos monogenético y poligenético).
 
@@ -3198,14 +3198,14 @@ URL: https://concordancia.ernestocisneros.art/lenguas/kabuverdianu/
 
 ## Maʼanyan
 
-URL: https://concordancia.ernestocisneros.art/lenguas/maanyan/
+URL: https://lapuertadelatlas.com/lenguas/maanyan/
 
 Lengua del sur de Borneo (Indonesia), la pariente más cercana del malgache.
 
 
 ## Malgache
 
-URL: https://concordancia.ernestocisneros.art/lenguas/malgache/
+URL: https://lapuertadelatlas.com/lenguas/malgache/
 
 Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Glottolog registra aquí el malgache de la meseta, base del estándar.
 
@@ -3214,7 +3214,7 @@ URL: https://concordancia.ernestocisneros.art/lenguas/malgache/
 
 ## Afrikáans
 
-URL: https://concordancia.ernestocisneros.art/lenguas/afrikaans/
+URL: https://lapuertadelatlas.com/lenguas/afrikaans/
 
 Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios.
 
@@ -3222,7 +3222,7 @@ URL: https://concordancia.ernestocisneros.art/lenguas/afrikaans/
 
 ## Sango
 
-URL: https://concordancia.ernestocisneros.art/lenguas/sango/
+URL: https://lapuertadelatlas.com/lenguas/sango/
 
 Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Su principal lengua de base es el ngbandi.
 
@@ -3232,7 +3232,7 @@ URL: https://concordancia.ernestocisneros.art/lenguas/sango/
 
 ## Lingala
 
-URL: https://concordancia.ernestocisneros.art/lenguas/lingala/
+URL: https://lapuertadelatlas.com/lenguas/lingala/
 
 Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Glottolog registra aquí el lingala de Kinshasa.
 
@@ -3241,14 +3241,14 @@ URL: https://concordancia.ernestocisneros.art/lenguas/lingala/
 
 ## Árabe egipcio
 
-URL: https://concordancia.ernestocisneros.art/lenguas/arabe-egipcio/
+URL: https://lapuertadelatlas.com/lenguas/arabe-egipcio/
 
 Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios.
 
 
 ## Kikongo de San Salvador
 
-URL: https://concordancia.ernestocisneros.art/lenguas/kikongo/
+URL: https://lapuertadelatlas.com/lenguas/kikongo/
 
 Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Variedad de la antigua capital del reino del Kongo.
 
@@ -3257,7 +3257,7 @@ URL: https://concordancia.ernestocisneros.art/lenguas/kikongo/
 
 ## Xhosa
 
-URL: https://concordancia.ernestocisneros.art/lenguas/xhosa/
+URL: https://lapuertadelatlas.com/lenguas/xhosa/
 
 Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios.
 
@@ -3265,7 +3265,7 @@ URL: https://concordancia.ernestocisneros.art/lenguas/xhosa/
 
 ## Zulú
 
-URL: https://concordancia.ernestocisneros.art/lenguas/zulu/
+URL: https://lapuertadelatlas.com/lenguas/zulu/
 
 Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Arndt sostiene que los misioneros, al traducir la Biblia con ayuda de intermediarios africanos, contribuyeron a separar el zulú y el xhosa como lenguas distintas.
 
@@ -3273,7 +3273,7 @@ URL: https://concordancia.ernestocisneros.art/lenguas/zulu/
 
 ## Somalí
 
-URL: https://concordancia.ernestocisneros.art/lenguas/somali/
+URL: https://lapuertadelatlas.com/lenguas/somali/
 
 Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios.
 
@@ -3281,7 +3281,7 @@ URL: https://concordancia.ernestocisneros.art/lenguas/somali/
 
 ## Setsuana
 
-URL: https://concordancia.ernestocisneros.art/lenguas/setswana/
+URL: https://lapuertadelatlas.com/lenguas/setswana/
 
 Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios.
 
@@ -3289,7 +3289,7 @@ URL: https://concordancia.ernestocisneros.art/lenguas/setswana/
 
 ## Sesoto del sur
 
-URL: https://concordancia.ernestocisneros.art/lenguas/sesotho/
+URL: https://lapuertadelatlas.com/lenguas/sesotho/
 
 Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios.
 
@@ -3297,7 +3297,7 @@ URL: https://concordancia.ernestocisneros.art/lenguas/sesotho/
 
 ## Igbo
 
-URL: https://concordancia.ernestocisneros.art/lenguas/igbo/
+URL: https://lapuertadelatlas.com/lenguas/igbo/
 
 Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios.
 
@@ -3305,7 +3305,7 @@ URL: https://concordancia.ernestocisneros.art/lenguas/igbo/
 
 ## Oromo central y occidental
 
-URL: https://concordancia.ernestocisneros.art/lenguas/oromo/
+URL: https://lapuertadelatlas.com/lenguas/oromo/
 
 Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Variedad de referencia del oromo escrito en Etiopía.
 
@@ -3313,7 +3313,7 @@ URL: https://concordancia.ernestocisneros.art/lenguas/oromo/
 
 ## Tigriña
 
-URL: https://concordancia.ernestocisneros.art/lenguas/tigrina/
+URL: https://lapuertadelatlas.com/lenguas/tigrina/
 
 Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios.
 
@@ -3323,7 +3323,7 @@ URL: https://concordancia.ernestocisneros.art/lenguas/tigrina/
 
 ## Efik
 
-URL: https://concordancia.ernestocisneros.art/lenguas/efik/
+URL: https://lapuertadelatlas.com/lenguas/efik/
 
 Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios.
 
@@ -3331,7 +3331,7 @@ URL: https://concordancia.ernestocisneros.art/lenguas/efik/
 
 ## Kituba (kikongo ya leta)
 
-URL: https://concordancia.ernestocisneros.art/lenguas/kituba/
+URL: https://lapuertadelatlas.com/lenguas/kituba/
 
 Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Glottolog la sitúa dentro del grupo kikongo. Mufwene la trata como lengua de contacto surgida de variedades del kikongo; el nombre kikongo ya leta significa «el kikongo de la administración».
 
@@ -3339,35 +3339,35 @@ URL: https://concordancia.ernestocisneros.art/lenguas/kituba/
 
 ## Chino antiguo
 
-URL: https://concordancia.ernestocisneros.art/lenguas/chino-antiguo/
+URL: https://lapuertadelatlas.com/lenguas/chino-antiguo/
 
 Glottolog la da como extinta, el grado más alto de su escala agregada de amenaza (AES). Glottolog fecha su documentación entre 1200 a. C. y 400.
 
 
 ## Chino medio
 
-URL: https://concordancia.ernestocisneros.art/lenguas/chino-medio/
+URL: https://lapuertadelatlas.com/lenguas/chino-medio/
 
 Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Glottolog la da como extinta, el grado más alto de su escala agregada de amenaza (AES). Glottolog fecha su documentación entre 601 y 1150.
 
 
 ## Chino mandarín
 
-URL: https://concordancia.ernestocisneros.art/lenguas/mandarin/
+URL: https://lapuertadelatlas.com/lenguas/mandarin/
 
 Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Estado según la escala agregada de amenaza de Glottolog (AES): no amenazada (equivale a «a salvo» en la escala de la UNESCO).
 
 
 ## Tibetano clásico
 
-URL: https://concordancia.ernestocisneros.art/lenguas/tibetano-clasico/
+URL: https://lapuertadelatlas.com/lenguas/tibetano-clasico/
 
 Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Glottolog la da como extinta, el grado más alto de su escala agregada de amenaza (AES). Se escribe con la escritura tibetana, creada según la tradición para traducir los textos budistas.
 
 
 ## Japonés antiguo
 
-URL: https://concordancia.ernestocisneros.art/lenguas/japones-antiguo/
+URL: https://lapuertadelatlas.com/lenguas/japones-antiguo/
 
 Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Glottolog la da como extinta, el grado más alto de su escala agregada de amenaza (AES).
 
@@ -3376,63 +3376,63 @@ URL: https://concordancia.ernestocisneros.art/lenguas/japones-antiguo/
 
 ## Japonés
 
-URL: https://concordancia.ernestocisneros.art/lenguas/japones/
+URL: https://lapuertadelatlas.com/lenguas/japones/
 
 Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Estado según la escala agregada de amenaza de Glottolog (AES): no amenazada (equivale a «a salvo» en la escala de la UNESCO).
 
 
 ## Coreano
 
-URL: https://concordancia.ernestocisneros.art/lenguas/coreano/
+URL: https://lapuertadelatlas.com/lenguas/coreano/
 
 Estado según la escala agregada de amenaza de Glottolog (AES): no amenazada (equivale a «a salvo» en la escala de la UNESCO). Se escribe con el hangul, promulgado en 1446.
 
 
 ## Ainu de Hokkaido
 
-URL: https://concordancia.ernestocisneros.art/lenguas/ainu-hokkaido/
+URL: https://lapuertadelatlas.com/lenguas/ainu-hokkaido/
 
 Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Glottolog la da como extinta, el grado más alto de su escala agregada de amenaza (AES). La escala equivale a «extinta» para la UNESCO; el catálogo ElCat la considera «dormida o en despertar».
 
 
 ## Tamil antiguo
 
-URL: https://concordancia.ernestocisneros.art/lenguas/tamil-antiguo/
+URL: https://lapuertadelatlas.com/lenguas/tamil-antiguo/
 
 Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Glottolog la da como extinta, el grado más alto de su escala agregada de amenaza (AES). Glottolog fecha su documentación entre 200 a. C. y 600.
 
 
 ## Tamil
 
-URL: https://concordancia.ernestocisneros.art/lenguas/tamil/
+URL: https://lapuertadelatlas.com/lenguas/tamil/
 
 Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Estado según la escala agregada de amenaza de Glottolog (AES): no amenazada (equivale a «a salvo» en la escala de la UNESCO).
 
 
 ## Vietnamita
 
-URL: https://concordancia.ernestocisneros.art/lenguas/vietnamita/
+URL: https://lapuertadelatlas.com/lenguas/vietnamita/
 
 Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Estado según la escala agregada de amenaza de Glottolog (AES): no amenazada (equivale a «a salvo» en la escala de la UNESCO).
 
 
 ## Armenio (oriental)
 
-URL: https://concordancia.ernestocisneros.art/lenguas/armenio/
+URL: https://lapuertadelatlas.com/lenguas/armenio/
 
 Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Estado según la escala agregada de amenaza de Glottolog (AES): no amenazada (equivale a «a salvo» en la escala de la UNESCO). Se escribe con el alfabeto armenio, creado hacia 406.
 
 
 ## Georgiano
 
-URL: https://concordancia.ernestocisneros.art/lenguas/georgiano/
+URL: https://lapuertadelatlas.com/lenguas/georgiano/
 
 Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Estado según la escala agregada de amenaza de Glottolog (AES): no amenazada (equivale a «a salvo» en la escala de la UNESCO). Se escribe con el alfabeto georgiano, ideado en el siglo V.
 
 
 ## Hawaiano
 
-URL: https://concordancia.ernestocisneros.art/lenguas/hawaiano/
+URL: https://lapuertadelatlas.com/lenguas/hawaiano/
 
 Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Estado según la escala agregada de amenaza de Glottolog (AES): moribunda (equivale a «en peligro severo» en la escala de la UNESCO).
 
@@ -3440,56 +3440,56 @@ URL: https://concordancia.ernestocisneros.art/lenguas/hawaiano/
 
 ## Maorí
 
-URL: https://concordancia.ernestocisneros.art/lenguas/maori/
+URL: https://lapuertadelatlas.com/lenguas/maori/
 
 Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Estado según la escala agregada de amenaza de Glottolog (AES): en retroceso (equivale a «en peligro» en la escala de la UNESCO).
 
 
 ## Tahitiano
 
-URL: https://concordancia.ernestocisneros.art/lenguas/tahitiano/
+URL: https://lapuertadelatlas.com/lenguas/tahitiano/
 
 Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Estado según la escala agregada de amenaza de Glottolog (AES): no amenazada (equivale a «a salvo» en la escala de la UNESCO).
 
 
 ## Rapanui
 
-URL: https://concordancia.ernestocisneros.art/lenguas/rapanui/
+URL: https://lapuertadelatlas.com/lenguas/rapanui/
 
 Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Estado según la escala agregada de amenaza de Glottolog (AES): en retroceso (equivale a «en peligro» en la escala de la UNESCO).
 
 
 ## Samoano
 
-URL: https://concordancia.ernestocisneros.art/lenguas/samoano/
+URL: https://lapuertadelatlas.com/lenguas/samoano/
 
 Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Estado según la escala agregada de amenaza de Glottolog (AES): no amenazada (equivale a «a salvo» en la escala de la UNESCO).
 
 
 ## Fiyiano
 
-URL: https://concordancia.ernestocisneros.art/lenguas/fiyiano/
+URL: https://lapuertadelatlas.com/lenguas/fiyiano/
 
 Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Estado según la escala agregada de amenaza de Glottolog (AES): no amenazada (equivale a «a salvo» en la escala de la UNESCO).
 
 
 ## Warlpiri
 
-URL: https://concordancia.ernestocisneros.art/lenguas/warlpiri/
+URL: https://lapuertadelatlas.com/lenguas/warlpiri/
 
 Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Estado según la escala agregada de amenaza de Glottolog (AES): en retroceso (equivale a «en peligro» en la escala de la UNESCO).
 
 
 ## Pitjantjatjara
 
-URL: https://concordancia.ernestocisneros.art/lenguas/pitjantjatjara/
+URL: https://lapuertadelatlas.com/lenguas/pitjantjatjara/
 
 Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Estado según la escala agregada de amenaza de Glottolog (AES): amenazada (equivale a «vulnerable» en la escala de la UNESCO).
 
 
 ## Quechua clásico
 
-URL: https://concordancia.ernestocisneros.art/lenguas/quechua-clasico/
+URL: https://lapuertadelatlas.com/lenguas/quechua-clasico/
 
 Glottolog la da como extinta, el grado más alto de su escala agregada de amenaza (AES).
 
@@ -3497,70 +3497,70 @@ Glottolog la da como extinta, el grado más alto de su escala agregada de amenaz
 
 ## Quechua cusqueño
 
-URL: https://concordancia.ernestocisneros.art/lenguas/quechua-cusco/
+URL: https://lapuertadelatlas.com/lenguas/quechua-cusco/
 
 Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Estado según la escala agregada de amenaza de Glottolog (AES): amenazada (equivale a «vulnerable» en la escala de la UNESCO).
 
 
 ## Aimara central
 
-URL: https://concordancia.ernestocisneros.art/lenguas/aimara-central/
+URL: https://lapuertadelatlas.com/lenguas/aimara-central/
 
 Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Estado según la escala agregada de amenaza de Glottolog (AES): amenazada (equivale a «vulnerable» en la escala de la UNESCO).
 
 
 ## Lakota
 
-URL: https://concordancia.ernestocisneros.art/lenguas/lakota/
+URL: https://lapuertadelatlas.com/lenguas/lakota/
 
 Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Estado según la escala agregada de amenaza de Glottolog (AES): en retroceso (equivale a «en peligro» en la escala de la UNESCO).
 
 
 ## Inuktitut oriental canadiense
 
-URL: https://concordancia.ernestocisneros.art/lenguas/inuktitut/
+URL: https://lapuertadelatlas.com/lenguas/inuktitut/
 
 Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Estado según la escala agregada de amenaza de Glottolog (AES): amenazada (equivale a «vulnerable» en la escala de la UNESCO).
 
 
 ## Maya yucateco
 
-URL: https://concordancia.ernestocisneros.art/lenguas/maya-yucateco/
+URL: https://lapuertadelatlas.com/lenguas/maya-yucateco/
 
 Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Estado según la escala agregada de amenaza de Glottolog (AES): no amenazada (equivale a «a salvo» en la escala de la UNESCO).
 
 
 ## Lengua de señas francesa
 
-URL: https://concordancia.ernestocisneros.art/lenguas/lsf/
+URL: https://lapuertadelatlas.com/lenguas/lsf/
 
 Estado según la escala agregada de amenaza de Glottolog (AES): no amenazada (equivale a «a salvo» en la escala de la UNESCO).
 
 
 ## Lengua de señas americana (ASL)
 
-URL: https://concordancia.ernestocisneros.art/lenguas/asl/
+URL: https://lapuertadelatlas.com/lenguas/asl/
 
 Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Estado según la escala agregada de amenaza de Glottolog (AES): no amenazada (equivale a «a salvo» en la escala de la UNESCO). Glottolog la clasifica en la familia de la lengua de señas francesa, no junto al inglés: el parentesco de una lengua de señas no sigue al de la lengua hablada de su país.
 
 
 ## Lengua de señas mexicana
 
-URL: https://concordancia.ernestocisneros.art/lenguas/lsm/
+URL: https://lapuertadelatlas.com/lenguas/lsm/
 
 Estado según la escala agregada de amenaza de Glottolog (AES): amenazada (equivale a «vulnerable» en la escala de la UNESCO).
 
 
 ## Lengua de signos española
 
-URL: https://concordancia.ernestocisneros.art/lenguas/lse/
+URL: https://lapuertadelatlas.com/lenguas/lse/
 
 Árbol simplificado respecto a Glottolog 5.4: se omiten niveles intermedios. Estado según la escala agregada de amenaza de Glottolog (AES): amenazada (equivale a «vulnerable» en la escala de la UNESCO).
 
 
 # El mundo moderno
 
-De la máquina de vapor a hoy, por capas. Certeza: documentado o discutido. URL: https://concordancia.ernestocisneros.art/moderno/
+De la máquina de vapor a hoy, por capas. Certeza: documentado o discutido. URL: https://lapuertadelatlas.com/moderno/
 
 ## Revolución industrial
 

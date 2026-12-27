@@ -8,7 +8,7 @@
 **Autor del proyecto:** Ernesto Cisneros Cino  
 **Fecha:** 25 de diciembre de 2026  
 **Estado:** aprobado por el autor el 25 de diciembre de 2026; en construcción desde la versión 5.0.0  
-**Sitio:** [concordancia.ernestocisneros.art](https://concordancia.ernestocisneros.art/)
+**Sitio:** [lapuertadelatlas.com](https://lapuertadelatlas.com/)
 
 *Una exploración del humor, el absurdo, el error y las trampas de nuestra propia inteligencia.*
 

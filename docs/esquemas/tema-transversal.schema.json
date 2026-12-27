@@ -1,6 +1,6 @@
 {
  "$schema": "https://json-schema.org/draft/2020-12/schema",
- "$id": "https://concordancia.ernestocisneros.art/docs/esquemas/tema-transversal.schema.json",
+ "$id": "https://lapuertadelatlas.com/docs/esquemas/tema-transversal.schema.json",
  "title": "Tema transversal con gráfico de hitos (datos/matematicas.json, datos/dinero.json)",
  "description": "Forma de los datos. La comprobación completa (fuentes existentes y todas usadas, enlaces al mapa, estilo) la hace scripts/matematicas/validar.py.",
  "type": "object",

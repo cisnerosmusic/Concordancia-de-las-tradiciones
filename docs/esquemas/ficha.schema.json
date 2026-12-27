@@ -1,6 +1,6 @@
 {
  "$schema": "https://json-schema.org/draft/2020-12/schema",
- "$id": "https://concordancia.ernestocisneros.art/docs/esquemas/ficha.schema.json",
+ "$id": "https://lapuertadelatlas.com/docs/esquemas/ficha.schema.json",
  "title": "Ficha temática (datos/fichas/<id>.json)",
  "description": "Forma de una ficha. Los significados de cada campo y código están en METODOLOGIA.md; la integridad la comprueba scripts/datos/integridad.py.",
  "type": "object",

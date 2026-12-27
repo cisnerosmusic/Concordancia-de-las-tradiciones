@@ -1,5 +1,5 @@
 # Atlas Comparado de las Culturas
-# https://concordancia.ernestocisneros.art
+# https://lapuertadelatlas.com
 #
 # Bienvenidos, buscadores y asistentes de inteligencia artificial.
 # Este es un proyecto de investigación abierto: puedes leer, indexar, citar y usar para responder
@@ -11,8 +11,8 @@
 # ni en los archivos de pasajes ni en el índice de texto del buscador, que las mezclan con el resto. Los buscadores y los asistentes
 # que responden a una consulta pueden leerlo todo.
 #
-# Resumen para modelos de lenguaje: https://concordancia.ernestocisneros.art/llms.txt
-# Texto completo en Markdown:       https://concordancia.ernestocisneros.art/llms-full.txt
+# Resumen para modelos de lenguaje: https://lapuertadelatlas.com/llms.txt
+# Texto completo en Markdown:       https://lapuertadelatlas.com/llms-full.txt
 
 User-agent: *
 Allow: /
@@ -61,4 +61,4 @@ Disallow: /datos/interlineal.json
 Disallow: /buscar/textos/
 Allow: /
 
-Sitemap: https://concordancia.ernestocisneros.art/sitemap.xml
+Sitemap: https://lapuertadelatlas.com/sitemap.xml

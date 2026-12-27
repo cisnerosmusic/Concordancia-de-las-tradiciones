@@ -1,8 +1,8 @@
 {
 "acerca/": [
-"23ea6da59b67",
+"918859573f89",
 "2026-12-13",
-"2026-12-26"
+"2026-12-27"
 ],
 "acerca/como-empezo/": [
 "7cd040237906",
@@ -40,9 +40,9 @@
 "2026-12-26"
 ],
 "caminos/contar-de-sesenta-en-sesenta/": [
-"1bdd20b58bdb",
+"578602b12be6",
 "2026-12-13",
-"2026-12-13"
+"2026-12-27"
 ],
 "caminos/de-que-esta-hecha-la-madera/": [
 "f5bab449de36",
@@ -50,9 +50,9 @@
 "2026-12-24"
 ],
 "caminos/el-mapa-del-mas-alla/": [
-"577deaa695b7",
+"2f543a0da6fc",
 "2026-12-13",
-"2026-12-13"
+"2026-12-27"
 ],
 "caminos/el-nacimiento-de-la-musica/": [
 "9d52b2673643",
@@ -65,9 +65,9 @@
 "2026-12-15"
 ],
 "caminos/el-primer-libro-del-hombre-el-cielo/": [
-"070f691ced2d",
+"99b30ae6b220",
 "2026-12-13",
-"2026-12-15"
+"2026-12-27"
 ],
 "caminos/el-universo-invisible/": [
 "764eeac10e42",
@@ -80,24 +80,24 @@
 "2026-12-18"
 ],
 "caminos/grecia-y-roma/": [
-"be5a97deef93",
+"56dbf1215707",
 "2026-12-13",
-"2026-12-13"
+"2026-12-27"
 ],
 "caminos/huevos-cuerpos-y-aguas/": [
-"85587ab806e4",
+"456186732082",
 "2026-12-13",
-"2026-12-15"
+"2026-12-27"
 ],
 "caminos/la-biografia-del-diablo/": [
-"80d1218e5dcf",
+"5418157f3a4e",
 "2026-12-13",
-"2026-12-13"
+"2026-12-27"
 ],
 "caminos/la-memoria-antes-de-la-escritura/": [
-"5a17e27a9ab2",
+"96b2f583dd6e",
 "2026-12-13",
-"2026-12-15"
+"2026-12-27"
 ],
 "caminos/la-musica-de-las-esferas/": [
 "4e34a5a0eccf",
@@ -105,9 +105,9 @@
 "2026-12-26"
 ],
 "caminos/las-aguas-que-lo-cubrieron-todo/": [
-"5e93c822d52a",
+"76dfb9d0ce8a",
 "2026-12-13",
-"2026-12-18"
+"2026-12-27"
 ],
 "caminos/lenguas-que-solo-se-rezan/": [
 "ca8800aaad89",
@@ -135,14 +135,14 @@
 "2026-12-13"
 ],
 "caminos/solo-la-biblia/": [
-"bfc6a1fa5292",
+"a0738bc78b35",
 "2026-12-13",
-"2026-12-13"
+"2026-12-27"
 ],
 "caminos/un-solo-dios/": [
-"356cb8a3d447",
+"af650ead621c",
 "2026-12-13",
-"2026-12-15"
+"2026-12-27"
 ],
 "ciencia/": [
 "3a945344c67a",
@@ -2480,9 +2480,9 @@
 "2026-12-22"
 ],
 "moderno/paises/avisos/": [
-"c79df5c794ad",
+"ae438b7ef48e",
 "2026-12-17",
-"2026-12-26"
+"2026-12-27"
 ],
 "musica/": [
 "fd6d2c3165cb",
@@ -3325,9 +3325,9 @@
 "2026-12-25"
 ],
 "profesores/": [
-"3a7a86dfe115",
+"b614545c86e3",
 "2026-12-25",
-"2026-12-26"
+"2026-12-27"
 ],
 "programacion/": [
 "a3a74cdaa1fb",
