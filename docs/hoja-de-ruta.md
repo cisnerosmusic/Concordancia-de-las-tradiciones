@@ -70,7 +70,7 @@ El Atlas no se limita a contar cómo llegamos hasta aquí. Cada capítulo puede 
 
 Ese «algo más» tiene un límite que no se negocia: **el Atlas no publica nada que pueda resultar nocivo, dañino o peligroso para los seres humanos, los animales o las plantas.** En la práctica:
 
-- No da dosis, recetas, remedios ni procedimientos que alguien pueda aplicar sobre su cuerpo, el de otra persona o un animal.
+- No da dosis, remedios ni procedimientos que alguien pueda aplicar sobre su cuerpo, el de otra persona o un animal. Las recetas de cocina no entran en este límite (excepción de la gastronomía en `AGENTS.md`, decisión del autor del 1 de enero de 2027).
 - No propone experimentos que impliquen fuego, sustancias tóxicas, electricidad de red, presión, animales vivos o plantas protegidas.
 - No da instrucciones que permitan fabricar armas, venenos o sustancias peligrosas, aunque se presenten como historia.
 - La historia de los venenos, de las armas o de cualquier otro peligro puede contarse, siempre sin instrucciones.
