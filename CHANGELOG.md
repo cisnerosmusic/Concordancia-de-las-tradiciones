@@ -2,7 +2,7 @@
 
 ## v5.1.9 · 2027-01-02 · La portada enlaza con La Puerta
 
-- La portada del Atlas tiene ahora un camino hacia La Puerta (cronica.lapuertadelatlas.com), la crónica del Atlas, que sale con cada luna nueva y cada luna llena.
+- La portada del Atlas tiene ahora un camino hacia La Puerta (cronica.lapuertadelatlas.com), con el ícono del periódico. Es la crónica del Atlas, que sale con cada luna nueva y cada luna llena.
 - El registro de la versión 5.1.8 ya no llama semanal a La Puerta.
 
 ## v5.1.8 · 2026-12-27 · El Atlas se muda a lapuertadelatlas.com
