@@ -1,8 +1,13 @@
 # Registro de cambios
 
+## v5.1.9 · 2027-01-02 · La portada enlaza con La Puerta
+
+- La portada del Atlas tiene ahora un camino hacia La Puerta (cronica.lapuertadelatlas.com), la crónica del Atlas, que sale con cada luna nueva y cada luna llena.
+- El registro de la versión 5.1.8 ya no llama semanal a La Puerta.
+
 ## v5.1.8 · 2026-12-27 · El Atlas se muda a lapuertadelatlas.com
 
-- El Atlas pasa a su dominio propio, lapuertadelatlas.com, donde vivirá junto a La Puerta, su crónica semanal. Todas las direcciones conservan su ruta: lo que era concordancia.ernestocisneros.art/vida/ es ahora lapuertadelatlas.com/vida/.
+- El Atlas pasa a su dominio propio, lapuertadelatlas.com, donde vivirá junto a La Puerta, su crónica. Todas las direcciones conservan su ruta: lo que era concordancia.ernestocisneros.art/vida/ es ahora lapuertadelatlas.com/vida/.
 - La dirección anterior redirige de forma permanente a la nueva, página por página.
 - Actualizados la dirección canónica de cada página, el mapa del sitio, robots.txt, llms.txt, la cita sugerida, CITATION.cff, los esquemas de datos y la documentación para agentes.
 

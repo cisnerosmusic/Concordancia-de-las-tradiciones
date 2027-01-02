@@ -1,6 +1,6 @@
 # El mundo moderno: plan del capítulo (serie 0.9)
 
-Versión 5.1.8 · 27 de diciembre de 2026
+Versión 5.1.9 · 2 de enero de 2027
 
 ## Por qué un capítulo propio
 
@@ -205,6 +205,7 @@ Desde la Revolución industrial los acontecimientos se multiplican (revoluciones
 | 185 | 5.1.6 | La pandemia de covid-19 y el ARN mensajero |
 | 186 | 5.1.7 | Un reconocimiento a la ciencia frente a la pandemia |
 | 187 | 5.1.8 | Mudanza al dominio lapuertadelatlas.com |
+| 188 | 5.1.9 | Enlace a La Puerta desde la portada |
 | más adelante | hecho | Los dos temas transversales del cierre, matemáticas y dinero (0.9.30 a 0.9.35) |
 
 ## Etapas de la línea del tiempo (0.9.1)
