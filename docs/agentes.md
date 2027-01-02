@@ -79,7 +79,7 @@ Abre un *issue* con la plantilla **«Auditoría»**. Para cada hallazgo: el arch
 
 - **Una fuente localizable por cada afirmación.** Si no la encuentras, dilo; no la completes de memoria.
 - **Certeza honesta.** Un parecido no es una influencia; donde hay debate, se dice.
-- **Nada nocivo** (regla 8): ni dosis, ni recetas, ni instrucciones peligrosas. La historia de un peligro puede contarse, siempre sin instrucciones.
+- **Nada nocivo** (regla 8): ni dosis, ni remedios, ni instrucciones peligrosas. Las recetas de cocina sí se permiten (excepción de la gastronomía en [AGENTS.md](../AGENTS.md)). La historia de un peligro puede contarse, siempre sin instrucciones.
 - **Estilo:** sin raya larga (U+2014) y sin la construcción «coma más y»; las notas del proyecto como «(Nota del proyecto: …)».
 - **Licencias:** nada con derechos; los textos de terceros, solo con licencia compatible.
 - **Que otra IA esté de acuerdo no es una verificación.** Tampoco que lo esté tu propia versión anterior.

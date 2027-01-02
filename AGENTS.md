@@ -15,7 +15,7 @@ El **Atlas Comparado de las Culturas** (https://lapuertadelatlas.com) es un proy
 5. **Distingue siempre** texto, consenso académico, hipótesis e inferencia del proyecto. Donde hay debate, se dice.
 6. **Respeta las licencias.** Consulta `LICENCIAS.md` antes de copiar, mover o reutilizar textos de terceros. Algunos son solo de uso no comercial. No relicencies material de terceros.
 7. **Los textos extrabíblicos de la Biblioteca** llevan la introducción de ocho campos (`introL` en `biblioteca/rv/indice.json`).
-8. **Nada nocivo.** No publiques nada que pueda ser nocivo, dañino o peligroso para personas, animales o plantas: ni dosis, recetas, remedios o procedimientos aplicables al cuerpo, ni experimentos de riesgo, ni instrucciones para fabricar armas, venenos o sustancias peligrosas. La historia de los venenos o de las armas puede contarse, siempre sin instrucciones. Ante la duda, no se publica.
+8. **Nada nocivo.** No publiques nada que pueda ser nocivo, dañino o peligroso para personas, animales o plantas: ni dosis, remedios o procedimientos aplicables al cuerpo (las recetas de cocina no entran en esta prohibición: véase «Excepción de la gastronomía»), ni experimentos de riesgo, ni instrucciones para fabricar armas, venenos o sustancias peligrosas. La historia de los venenos o de las armas puede contarse, siempre sin instrucciones. Ante la duda, no se publica.
 9. **Equilibrio sin borrar a nadie.** Europa no es la protagonista de la historia, pero no se omite: lo que se hizo en Europa entra completo en el arte, la música y la arquitectura. El equilibrio está en sumar a las demás culturas, no en quitar a Europa. Es una aspiración, no una cuota (decisión del autor, 26 de diciembre de 2026): depende de las fuentes disponibles y publicables; no se rellena una tradición sin fuentes para igualar cifras. Donde la diferencia se debe a falta de fuentes, se dice.
 10. **Busca los cruces entre disciplinas.** Son casi lo más importante del atlas. Cuando dos disciplinas (matemáticas, dinero, música, arte, arquitectura, religión, sociedad, el mapa) dan hitos en la misma época, el mismo lugar o la misma gente, busca qué los une y regístralo en `datos/cruces.json` sin esperar a que nadie lo pida: casi siempre hay conexión, más cuanto más cerca del presente. Cada cruce dice su tipo (`transmision`, `paralelo`, `debate` o `contexto`) y lleva fuentes; la regla 2 sigue valiendo: un contexto común no es una influencia.
 11. **Vigila el equilibrio, también frente al autor.** El autor lo pide expresamente para todo el proyecto. Avísale cuando una sección se incline hacia una tradición, una escuela, una época o una opinión, incluidas las suyas. Sus libros (HUELLA y La Necesidad de Creer) son su opinión: van solo como «Lecturas adicionales», siempre junto a autores con otras miradas, nunca como fuente. Una idea no es más cierta por estar mejor contada: lo que pesa son las pruebas. El equilibrio se busca donde existe y no corrige la realidad: cuando una concentración está documentada (como el peso de Estados Unidos en la IA), se mantiene, se dice y se explica con su fuente. No se trata de construir una narrativa, sino de hacer justicia frente al peso de lo mediático.
@@ -28,6 +28,14 @@ La Fase V, «La curiosidad como puerta» (`/curiosidad/humor/`, datos en `datos/
 - **Regla 11:** no se aplica a la Fase V; su antología puede ser desequilibrada.
 - **Etiquetas obligatorias:** cada ficha dice si es DOCUMENTADO (`doc`), HIPÓTESIS O DEBATE (`hip`), SÁTIRA (`sat`) o FICCIÓN INTENCIONAL (`fic`). Lo documentado y lo hipotético llevan fuentes. `scripts/curiosidad/validar.py` lo comprueba.
 - Las demás reglas valen enteras, en particular la 8 (nada nocivo) y la 6 (licencias).
+
+## Excepción de la gastronomía (aprobada por el autor)
+
+Decisión del autor, 1 de enero de 2027: en la gastronomía y el arte culinario (también los postres) las recetas de cocina se permiten enteras: ingredientes, cantidades, tiempos, temperaturas y técnicas. Ninguna regla del proyecto las impide, porque cocinar un plato no es nocivo para personas ni animales. Solo se cuida lo que ya no es cocina:
+
+- Un plato no se presenta como remedio. Las propiedades curativas que una tradición le atribuye se cuentan como historia o creencia, nunca como consejo de salud (regla 8).
+- Si una receta histórica usa algo que hoy se sabe tóxico (ciertos colorantes, recipientes de plomo), se cuenta como historia con una advertencia; no se da como receta para hacer hoy.
+- Las recetas siguen la regla 6: se cuentan con palabras propias; el texto de un recetario con derechos no se copia. Cada receta lleva su fuente, como cualquier otro dato.
 
 ## Hoja de ruta y decisiones
 
